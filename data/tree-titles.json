@@ -8297,7 +8297,8 @@
 "es": "Los árboles de Júpiter de Busanjin (Yangjeong-dong)",
 "it": "Le lagerstroemie di Busanjin (Yangjeong-dong)",
 "pt": "As árvores-de-júpiter de Busanjin (Yangjeong-dong)",
-"ja": "Busanjinのサルスベリ（Yangjeong-dong）"
+"ja": "Busanjinのサルスベリ（Yangjeong-dong）",
+"ko": "부산진 배롱나무(양정동)"
 },
 "bsn_002": {
 "en": "The Suyeong Fortress Gomsol (Black Pine)",
@@ -8307,7 +8308,8 @@
 "es": "El gomsol de la fortaleza de Suyeong (pino negro)",
 "it": "Il gomsol della fortezza di Suyeong (pino nero)",
 "pt": "O gomsol da fortaleza de Suyeong (pinheiro-negro)",
-"ja": "Suyeong要塞のゴムソル（クロマツ）"
+"ja": "Suyeong要塞のゴムソル（クロマツ）",
+"ko": "수영성 곰솔"
 },
 "bsv_001": {
 "en": "The Weeping Willow of Via Dante Alighieri",
@@ -44947,7 +44949,8 @@
 "es": "El ginkgo de Munmyo",
 "it": "Il ginkgo di Munmyo",
 "pt": "O ginkgo de Munmyo",
-"ja": "Munmyoのイチョウ"
+"ja": "Munmyoのイチョウ",
+"ko": "문묘 은행나무"
 },
 "seo_002": {
 "en": "The Changdeokgung Chinese Juniper",
@@ -44957,7 +44960,8 @@
 "es": "El enebro chino de Changdeokgung",
 "it": "Il ginepro cinese di Changdeokgung",
 "pt": "O zimbro-chinês de Changdeokgung",
-"ja": "Changdeokgungのビャクシン"
+"ja": "Changdeokgungのビャクシン",
+"ko": "창덕궁 향나무"
 },
 "seo_003": {
 "en": "The Banghak-dong Ginkgo",
@@ -44967,7 +44971,8 @@
 "es": "El ginkgo de Banghak-dong",
 "it": "Il ginkgo di Banghak-dong",
 "pt": "O ginkgo de Banghak-dong",
-"ja": "Banghak-dongのイチョウ"
+"ja": "Banghak-dongのイチョウ",
+"ko": "방학동 은행나무"
 },
 "seo_004": {
 "en": "The Jaedong Lacebark Pine",
@@ -44977,7 +44982,8 @@
 "es": "El pino de corteza blanca de Jaedong",
 "it": "Il pino di Bunge di Jaedong",
 "pt": "O pinheiro-de-bunge de Jaedong",
-"ja": "Jaedongのシロマツ"
+"ja": "Jaedongのシロマツ",
+"ko": "재동 백송"
 },
 "seo_005": {
 "en": "The Siheung-dong Ginkgos",
@@ -44987,7 +44993,8 @@
 "es": "Los ginkgos de Siheung-dong",
 "it": "I ginkgo di Siheung-dong",
 "pt": "Os ginkgos de Siheung-dong",
-"ja": "Siheung-dongのイチョウ"
+"ja": "Siheung-dongのイチョウ",
+"ko": "시흥동 은행나무"
 },
 "seo_006": {
 "en": "The Hwayang-dong Zelkova",
@@ -44997,7 +45004,8 @@
 "es": "La zelkova de Hwayang-dong",
 "it": "La zelkova di Hwayang-dong",
 "pt": "A zelkova de Hwayang-dong",
-"ja": "Hwayang-dongのケヤキ"
+"ja": "Hwayang-dongのケヤキ",
+"ko": "화양동 느티나무"
 },
 "seo_007": {
 "en": "The Sillim-dong Cork Oak",
@@ -45007,7 +45015,8 @@
 "es": "El alcornoque oriental de Sillim-dong",
 "it": "La quercia da sughero cinese di Sillim-dong",
 "pt": "O sobreiro-chinês de Sillim-dong",
-"ja": "Sillim-dongのアベマキ"
+"ja": "Sillim-dongのアベマキ",
+"ko": "신림동 굴참나무"
 },
 "seo_008": {
 "en": "The Jogyesa Pagoda Tree",
@@ -45017,7 +45026,8 @@
 "es": "La sófora del Jogyesa",
 "it": "La sofora di Jogyesa",
 "pt": "A sófora de Jogyesa",
-"ja": "Jogyesaのエンジュ"
+"ja": "Jogyesaのエンジュ",
+"ko": "조계사 회화나무"
 },
 "seo_009": {
 "en": "The Olympic Park Ginkgo",
@@ -45027,7 +45037,8 @@
 "es": "El ginkgo del Olympic Park",
 "it": "Il ginkgo dell'Olympic Park",
 "pt": "O ginkgo do Olympic Park",
-"ja": "オリンピック公園のイチョウ"
+"ja": "オリンピック公園のイチョウ",
+"ko": "올림픽공원 은행나무"
 },
 "seq_001": {
 "en": "General Sherman Tree",
@@ -55877,7 +55888,8 @@
 "es": "El ginkgo del templo Yongmunsa",
 "it": "Il ginkgo del tempio Yongmunsa",
 "pt": "O ginkgo do templo de Yongmunsa",
-"ja": "龍門寺のイチョウ"
+"ja": "龍門寺のイチョウ",
+"ko": "용문사 은행나무"
 },
 "ynh_001": {
 "en": "Okkazuma no Shidarezakura (the Weeping Cherry of Okkazuma)",

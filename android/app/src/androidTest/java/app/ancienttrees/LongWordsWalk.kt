@@ -79,4 +79,5 @@ class LongWordsWalk {
     @Test fun french() = nothingCut("fr")
     @Test fun spanish() = nothingCut("es")
     @Test fun italian() = nothingCut("it")
+    @Test fun korean() = nothingCut("ko")
 }

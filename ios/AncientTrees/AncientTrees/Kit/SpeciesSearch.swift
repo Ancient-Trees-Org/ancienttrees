@@ -127,6 +127,7 @@ extension Tree {
         case "pt": return "\(n) anos"
         case "fr": return "\(n) ans"
         case "ja": return "\(n)年"
+        case "ko": return "\(n)년"
         default: return s
         }
     }

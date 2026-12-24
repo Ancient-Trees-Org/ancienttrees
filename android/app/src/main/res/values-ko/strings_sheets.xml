@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The remaining sheets (Directions.kt, ReviewAsk.kt, Contribute.kt), the iPhone's words. -->
+<resources>
+    <string name="directions_title">길찾기에 사용할 앱</string>
+    <string name="directions_message">설정에서 변경할 수 있어요.</string>
+    <string name="directions_google">Google 지도</string>
+    <string name="directions_other">다른 지도 앱</string>
+    <string name="directions_ask_each">매번 묻기</string>
+    <string name="settings_directions">길찾기</string>
+    <string name="review_title">Ancient Trees가 마음에 드시나요?</string>
+    <string name="review_message">평가를 남겨 주시면 나무를 좋아하는 다른 사람들이 앱을 찾는 데 도움이 돼요.</string>
+    <string name="review_yes">네</string>
+    <string name="review_no">별로예요</string>
+    <string name="contribute_kind_tree">빠진 나무</string>
+    <string name="contribute_kind_city">지도에 있어야 할 곳</string>
+    <string name="contribute_kind_correction">문제 신고</string>
+    <string name="contribute_kind_feedback">앱에 대한 아이디어</string>
+    <string name="contribute_where">위치</string>
+    <string name="contribute_place_or_city">장소 또는 도시</string>
+    <string name="contribute_which_tree">어느 나무</string>
+    <string name="contribute_where_exactly">알고 있다면 정확한 위치</string>
+    <string name="feedback_title">의견</string>
+    <string name="feedback_header">원하는 점을 알려 주세요</string>
+    <string name="feedback_placeholder">원하는 기능이나 그 밖의 의견</string>
+</resources>

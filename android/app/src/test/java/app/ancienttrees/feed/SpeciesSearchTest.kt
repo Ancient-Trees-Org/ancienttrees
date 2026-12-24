@@ -99,6 +99,7 @@ class SpeciesSearchTest {
         assertEquals("120 jaar", ageInLanguage("120 years", "nl"))
         assertEquals("~130 Jahre", ageInLanguage("~130 years", "de"))
         assertEquals("1,000年", ageInLanguage("1,000 years", "ja"))
+        assertEquals("1,000년", ageInLanguage("1,000 years", "ko"))
         assertEquals("120 years", ageInLanguage("120 years", "en"))
         assertEquals("planted 1880", ageInLanguage("planted 1880", "nl"))
     }

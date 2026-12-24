@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The place and species screens (parity session 8): Species.swift, SpeciesChooser.swift,
+     SpeciesPicker.swift, PlacePin.swift, PlaceAmbassadors.swift, AmbassadorBadge.swift, PlusAsk.swift. -->
+<resources>
+    <string name="sp_on_map">지도에 %1$d그루</string>
+    <string name="sp_any">모든 수종</string>
+    <string name="sp_which">어떤 종류의 나무인가요?</string>
+    <string name="sp_no_match">그런 이름의 수종이 없어요.</string>
+    <string name="sp_picker_title">수종</string>
+    <string name="sp_not_mapped">아직 지도에 없음</string>
+
+    <string name="pp_title">실제로 어디에 있나요?</string>
+    <string name="pp_thanks">고마워요</string>
+    <string name="pp_cancel">취소</string>
+    <string name="pp_done">완료</string>
+    <string name="pp_drag">핀이 나무 위에 오도록 지도를 움직이세요.</string>
+    <string name="pp_zoom">원하는 만큼 확대하세요. 핀을 옮기면 보낼 수 있어요.</string>
+    <string name="pp_far">저희가 표시한 위치에서 %1$d m 떨어져 있어요.</string>
+    <string name="pp_zoom_own">원하는 만큼 확대한 다음, 지도를 나무 위치로 움직이세요.</string>
+    <string name="pp_far_own">이전 핀 위치에서 %1$d m 떨어져 있어요.</string>
+    <string name="pp_send">나무가 여기 있어요</string>
+    <string name="pp_sending">보내는 중</string>
+    <string name="pp_sent">확인한 뒤 핀을 옮길게요.</string>
+    <string name="pp_failed">전송되지 않았어요. 잠시 후 다시 시도하세요.</string>
+    <string name="pp_account">계정이 있으면 이 내용을 보내고 무엇이 바로잡혔는지 볼 수 있어요.</string>
+
+    <string name="amb_become_the">%1$s 앰배서더 되기</string>
+    <string name="amb_become_a">%1$s 앰배서더 되기</string>
+    <string name="amb_role">%1$s 앰배서더</string>
+    <string name="amb_one_too">나도 앰배서더 되기</string>
+    <string name="amb_request_sent">신청을 보냈어요</string>
+    <string name="amb_title_seated">%1$s 앰배서더 되기</string>
+    <string name="amb_open_profile">%1$s님의 프로필 열기</string>
+
+    <string name="plus_row">Ancient Trees Plus 함께 만들기</string>
+    <string name="plus_title">Ancient Trees Plus</string>
+    <string name="plus_message">Ancient Trees를 오래 이어 가기 위해 Plus를 준비하고 있어요. 아직 없는 기능 중 무엇이 있으면 좋을까요?</string>
+    <string name="plus_idea_hint">이런 걸 하고 싶어요…</string>
+    <string name="plus_skip">건너뛰기</string>
+    <string name="plus_next">다음</string>
+    <string name="plus_choice_title">가장 원하는 것은 무엇인가요?</string>
+    <string name="plus_pick_two">최대 두 개까지 고르세요.</string>
+    <string name="plus_send">보내기</string>
+    <string name="plus_thanks">고마워요</string>
+    <string name="plus_tell_q">출시되면 알려 드릴까요?</string>
+    <string name="plus_tell_me">알림 받기</string>
+    <string name="plus_sending">보내는 중</string>
+    <string name="plus_no_thanks">괜찮아요</string>
+    <string name="plus_listed">알림 신청이 완료됐어요</string>
+    <string name="plus_done">완료</string>
+    <string name="plus_opt_walks">도시 여행을 위한 추천 나무 산책</string>
+    <string name="plus_opt_offline">오프라인 지도 다운로드</string>
+    <string name="plus_opt_season">나무가 가장 아름다운 때를 알려 주는 계절 알림</string>
+    <string name="plus_opt_log">지금까지 수집한 모든 나무의 더 자세한 기록</string>
+    <string name="plus_opt_other">기타</string>
+    <string name="plus_other_hint">무엇을 원하시나요?</string>
+    <string name="dropped_pin">지정한 위치</string>
+    <string name="dropped_add">여기에 나무 추가</string>
+    <string name="dropped_share">이 위치 공유</string>
+</resources>

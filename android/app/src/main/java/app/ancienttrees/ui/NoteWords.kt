@@ -110,7 +110,8 @@ internal fun NoteWords(text: String, mine: Boolean) {
     }
 }
 
-private val APP_LANGUAGES = setOf("en", "de", "es", "fr", "it", "ja", "nl", "pt")
+/** The languages the app speaks. Korean is one the website does not have (WebLink.LANGUAGES). */
+internal val APP_LANGUAGES = setOf("en", "de", "es", "fr", "it", "ja", "ko", "nl", "pt")
 
 /** The language a note is written in, or null when the phone is not sure or cannot translate it. */
 private suspend fun languageOf(text: String): String? {

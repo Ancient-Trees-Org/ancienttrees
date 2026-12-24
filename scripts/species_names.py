@@ -49,11 +49,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "species-names.json"
+# Names written by hand, for a language that has no data/i18n/<lang>/.
+HAND = ROOT / "data" / "species-names-hand.json"
 # Wikidata's raw answer per taxon, so a rebuild asks only for what is new.
 CACHE = ROOT / "data" / "research" / "wikidata-species-names.json"
 # Wikipedia's langlinks per taxon title, kept for the same reason.
 WP_CACHE = ROOT / "data" / "research" / "wikipedia-species-langlinks.json"
-LANGS = ["nl", "de", "es", "it", "fr", "pt", "ja"]
+# Korean is an app language only (Hidde, 2026-12-24: "voor de app"); the website has no /ko.
+LANGS = ["nl", "de", "es", "it", "fr", "pt", "ja", "ko"]
 WIKIDATA = "https://query.wikidata.org/sparql"
 UA = "AncientTreesSpeciesNames/1.0 (https://ancienttrees.app)"
 
@@ -153,6 +156,14 @@ def gather():
                 if name and latin:
                     c = exact.setdefault(fold(latin), {}).setdefault(lang, {})
                     c[name] = c.get(name, 0) + 1
+    # A language without translated pages has its everyday names by hand.
+    for lang, names in json.load(open(HAND, encoding="utf-8")).get("names", {}).items():
+        for latin, name in names.items():
+            sp = latin.endswith(" sp.")
+            b = latin[:-4] if sp else binomial(latin)
+            if b and (sp or fold(b) == fold(latin)):  # a cultivar's name is not the species'
+                local.setdefault(fold(b), {}).setdefault(lang, set()).add(name)
+            exact.setdefault(fold(latin), {}).setdefault(lang, {})[name] = 1
     return mapped, leads, local, exact
 
 

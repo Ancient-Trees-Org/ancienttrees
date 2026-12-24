@@ -706,7 +706,7 @@ fun AddFacts(tree: app.ancienttrees.feed.Tree, account: app.ancienttrees.account
 fun factList(labels: List<String>): String {
     // The language the strings came out in: a phone in Swedish reads us in English.
     val lang = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language
-        .takeIf { it in app.ancienttrees.feed.WebLink.LANGUAGES } ?: "en"
+        .takeIf { it in APP_LANGUAGES } ?: "en"
     val words = factWords(labels, lang)
     val locale = if (lang == "en") Locale.UK else Locale(lang)
     return android.icu.text.ListFormatter.getInstance(locale).format(words)

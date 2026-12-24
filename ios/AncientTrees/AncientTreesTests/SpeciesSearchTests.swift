@@ -113,6 +113,7 @@ final class SpeciesSearchTests: XCTestCase {
         XCTAssertEqual(Tree.ageInLanguage("120 years", "nl"), "120 jaar")
         XCTAssertEqual(Tree.ageInLanguage("~130 years", "de"), "~130 Jahre")
         XCTAssertEqual(Tree.ageInLanguage("1,000 years", "ja"), "1,000年")
+        XCTAssertEqual(Tree.ageInLanguage("1,000 years", "ko"), "1,000년")
         XCTAssertEqual(Tree.ageInLanguage("120 years", "en"), "120 years")
         XCTAssertEqual(Tree.ageInLanguage("planted 1880", "nl"), "planted 1880")
     }

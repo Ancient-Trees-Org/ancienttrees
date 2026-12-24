@@ -57,7 +57,7 @@ android {
     // them for Android 13+'s per-app language setting (CONVENTIONS.md, "Translating an
     // APP"), so somebody who prefers English keeps English on a Dutch phone.
     androidResources {
-        localeFilters += listOf("en", "nl", "de", "fr", "es", "it", "pt", "ja")
+        localeFilters += listOf("en", "nl", "de", "fr", "es", "it", "pt", "ja", "ko")
         generateLocaleConfig = true
     }
 

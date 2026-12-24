@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The collect flow, word for word from ios Screens/CollectSheet.swift,
+     CollectIntro.swift, SpeciesChooser.swift and TreeDetail.swift (a draft). -->
+<resources>
+    <string name="cf_add_photo">사진 추가</string>
+    <string name="cf_add_tree">나무 추가</string>
+    <string name="cf_add_this_tree">이 나무 추가</string>
+    <string name="cf_intro_photo">이 나무 페이지에 사진을 공유하세요.</string>
+    <string name="cf_intro">나무를 사진으로 찍어 컬렉션에 추가하고 지도에서 공유하세요.</string>
+    <string name="cf_take">사진 찍기</string>
+    <string name="cf_choose">내 사진에서 선택</string>
+
+    <string name="cf_discard_title">이 나무를 추가하지 않고 나갈까요?</string>
+    <string name="cf_discard_body">사진과 입력한 내용이 사라져요.</string>
+    <string name="cf_discard">나가기</string>
+    <string name="cf_keep_editing">계속 수정하기</string>
+
+    <string name="cf_where">어디에 있나요?</string>
+    <string name="cf_place_reason">사진에 촬영 위치가 없어요. 장소나 주소를 검색한 다음, 핀이 나무 위에 오도록 지도를 움직이세요.</string>
+    <string name="cf_tree_is_here">나무가 여기 있어요</string>
+    <string name="cf_zoom_to_tree">나무까지 확대하기</string>
+
+    <string name="cf_tap_to_compare">어느 것인지 모르겠나요? %1$s을(를) 탭해서 비교해 보세요.</string>
+    <string name="cf_blurb_yours">전에 바로 이곳에 나무를 추가하셨어요. 같은 나무라면 사진이 그 나무에 함께 추가돼요.</string>
+    <string name="cf_blurb_far">사진 근처에 핀이 있는 나무가 없어요. 지도에서 가장 가까운 나무들이에요. 이 중 하나라면 저희 핀이 틀린 것이니, 이 사진이 바로잡는 데 도움이 돼요.</string>
+    <string name="cf_blurb_far_query">사진 근처에 핀이 있는 나무가 없어요. 지도에 있는 나무라면 저희 핀이 틀린 것이니, 이 사진이 바로잡는 데 도움이 돼요.</string>
+    <string name="cf_blurb_rough">일부 핀은 대략적이어서 어느 것이 어느 나무인지 알려 드릴 수 없어요. 아는 나무가 있으면 고르고, 아니면 잘 모르겠다고 알려 주세요.</string>
+    <string name="cf_blurb_device">지도에 있는 나무들 사이에 계시네요. 사진 속 나무를 고르세요.</string>
+    <string name="cf_blurb_photo">사진이 이 나무들 근처에서 촬영됐어요. 촬영한 나무를 고르거나, 이 중에 없다고 알려 주세요.</string>
+    <string name="cf_none_of_these">이 중에 없어요</string>
+    <string name="cf_not_sure">어느 것인지 잘 모르겠어요</string>
+    <string name="cf_work_it_out">사진을 보고 저희가 알아낼게요</string>
+    <string name="cf_compare_named">%1$s 비교하기</string>
+    <string name="cf_search">나무 이름으로 검색</string>
+    <string name="cf_none_called">그런 이름의 나무가 없어요.</string>
+    <string name="cf_rough_row">이 나무의 핀은 대략적인 위치예요</string>
+
+    <string name="cf_thanks">고마워요, 도움이 됐어요</string>
+    <string name="cf_unsure_message">사진을 보고 어느 나무인지 알아낼게요. 알게 되면 내 기록에 표시돼요.</string>
+    <string name="cf_done">완료</string>
+    <string name="cf_unsure_foot">가까이 붙어 있는 나무는 저희도 헷갈려요. 잘 모르겠으면 편하게 알려 주세요.</string>
+
+    <string name="cf_how_find">어떻게 찾나요?</string>
+    <string name="cf_pin_far">저희 핀은 사진을 찍은 곳에서 %1$s 떨어져 있어요. 이 나무가 맞다면, 이 사진으로 실제 위치를 알 수 있어요.</string>
+    <string name="cf_this_one">이 나무예요</string>
+    <string name="cf_back_to_list">목록으로 돌아가기</string>
+    <string name="cf_foot_nothing">이 나무는 사진도 설명도 없고 핀도 대략적이어서, 맞는지 확인해 드리기 어려워요.</string>
+    <string name="cf_foot_rough">이 나무의 핀은 대략적이에요. 나무가 있는 장소를 나타낼 뿐, 정확한 위치는 아니에요.</string>
+
+    <string name="cf_you_found">%1$s을(를) 찾았어요</string>
+    <string name="cf_photo_added">%1$s에 사진을 추가했어요</string>
+    <string name="cf_pin_thanks">위치를 알려 주셔서 고마워요. 확인한 뒤 핀을 옮길게요.</string>
+    <string name="cf_worth">찾아갈 만했나요?</string>
+    <string name="cf_worth_yes">네, 찾아갈 만했어요</string>
+    <string name="cf_worth_no">아니요, 갈 만하지 않았어요</string>
+    <string name="cf_note_hint">메모 남기기: 다음 방문자에게 이 나무에 대해 들려주고 싶은 이야기를 적어 주세요</string>
+    <string name="cf_note_failed">전송되지 않았어요. 잠시 후 다시 시도하세요.</string>
+    <string name="cf_add_note">메모 추가</string>
+    <string name="cf_adding">추가하는 중…</string>
+    <string name="cf_share">이 나무 공유</string>
+    <string name="cf_age_old">%1$s</string>
+    <string-array name="cf_compass">
+        <item>북쪽</item>
+        <item>북동쪽</item>
+        <item>동쪽</item>
+        <item>남동쪽</item>
+        <item>남쪽</item>
+        <item>남서쪽</item>
+        <item>서쪽</item>
+        <item>북서쪽</item>
+    </string-array>
+
+    <string name="cf_unnamed">내가 발견한 나무</string>
+    <string name="cf_unplaced">어느 나무인지 몰랐던 나무</string>
+    <string name="cf_in_city">%1$s</string>
+    <string name="cf_near_city">%1$s 근처</string>
+    <string name="cf_a_tree_at">%1$s의 나무</string>
+
+    <string name="cf_back">뒤로</string>
+    <string name="cf_save_tree">나무 저장</string>
+    <string name="cf_age">나이</string>
+    <string name="cf_girth">둘레</string>
+    <string name="cf_species">수종</string>
+    <string name="cf_cancel">취소</string>
+    <string name="cf_save">저장</string>
+    <string name="cf_kind_q">어떤 종류의 나무인가요?</string>
+    <string name="cf_kind_search">어떤 종류의 나무인가요?</string>
+    <string name="cf_near_first">주변에서 자라는 수종 먼저</string>
+    <string name="cf_use_typed">“%1$s” 사용</string>
+    <string name="cf_use_typed_foot">아직 지도에 없는 종류의 나무 이름도 입력할 수 있어요.</string>
+    <string name="cf_close">닫기</string>
+    <string name="cf_your_tree_at">내 나무 · %1$s</string>
+    <string name="cf_added_title">내 나무에 추가했어요</string>
+    <string name="pin_address_search">장소 또는 주소 검색</string>
+    <string name="pin_address_none">주소를 찾을 수 없어요. 지도를 움직여 위치를 맞춰 주세요.</string>
+    <string name="pin_address_coords">좌표</string>
+    <string name="pin_address_clear">지우기</string>
+
+    <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
+    <string name="cf_new_tree_q">새 나무인가요?</string>
+    <string name="cf_your_photo">내 사진</string>
+    <string name="cf_near_one">%1$s 안에 지도에 있는 나무가 한 그루 있어요.</string>
+    <string name="cf_near_many">%2$s 안에 지도에 있는 나무가 %1$s 있어요.</string>
+    <string name="cf_far_intro">아직 이곳에는 지도에 있는 나무가 없어요. 가장 가까운 나무는 %1$s 떨어져 있어요.</string>
+    <string name="cf_or_ours">아니면 지도에 있는 나무인가요?</string>
+    <string name="cf_unsure_title">어느 것인지 모름</string>
+    <string name="cf_unsure_card">어느 나무인지 몰랐던 후보</string>
+    <string name="cf_unsure_card_sub">사진을 보고 저희가 알아낼게요.</string>
+    <string name="cf_tells_apart">구별할 만한 특징이 있나요?</string>
+    <string-array name="cf_count"><item>두 그루</item><item>세 그루</item><item>네 그루</item><item>다섯 그루</item></string-array>
+    <string name="own_photo_title">직접 찍은 사진인가요?</string>
+    <string name="own_photo_body">스크린샷처럼 보여요. 직접 찍은 사진만 사용할 수 있어요.</string>
+    <string name="own_photo_yes">네, 제가 찍었어요</string>
+    <string name="own_photo_no">아니요</string>
+    <string name="cf_is_it_one">이 나무인가요?</string>
+    <string name="cf_is_it_these">이 중에 있나요?</string>
+    <string name="cf_yes_add">네, 이 나무를 추가할게요</string>
+    <string name="cf_no_new">아니요, 새 나무예요</string>
+    <string name="cf_none_new">이 중에 없어요, 새 나무예요</string>
+    <string name="cf_in_metres">미터 단위</string>
+    <string name="cf_share_yours">내 나무 공유</string>
+</resources>

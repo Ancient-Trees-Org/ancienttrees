@@ -41,6 +41,9 @@
   ],
   "ja": [
    "モミ属"
+  ],
+  "ko": [
+   "전나무속"
   ]
  },
  "Abies alba": {
@@ -109,6 +112,9 @@
    "Abeto-prateado",
    "Abies alba",
    "Ábies"
+  ],
+  "ko": [
+   "유럽전나무"
   ]
  },
  "Abies cephalonica": {
@@ -151,6 +157,9 @@
   ],
   "pt": [
    "Abies cephalonica"
+  ],
+  "ko": [
+   "그리스전나무"
   ]
  },
  "Abies cilicica": {
@@ -181,6 +190,9 @@
   ],
   "pt": [
    "Abies cilicica"
+  ],
+  "ko": [
+   "abies cilicica"
   ]
  },
  "Abies concolor": {
@@ -336,6 +348,11 @@
   ],
   "pt": [
    "Abies holophylla"
+  ],
+  "ko": [
+   "저수리",
+   "전나무",
+   "젓나무"
   ]
  },
  "Abies homolepis": {
@@ -395,6 +412,9 @@
   ],
   "pt": [
    "Abies koreana"
+  ],
+  "ko": [
+   "구상나무"
   ]
  },
  "Abies nebrodensis": {
@@ -686,6 +706,9 @@
   ],
   "es": [
    "Acacia"
+  ],
+  "ko": [
+   "아카시아속"
   ]
  },
  "Acacia koa": {
@@ -832,6 +855,10 @@
    "Goiaba-ananás",
    "Goiaba-serrana",
    "Orthostemon sellowianus"
+  ],
+  "ko": [
+   "파인애플구아바",
+   "페이조아"
   ]
  },
  "Acer": {
@@ -877,6 +904,9 @@
   "nl": [
    "Esdoorn",
    "esdoorn"
+  ],
+  "ko": [
+   "단풍나무속"
   ]
  },
  "Acer campestre": {
@@ -998,6 +1028,9 @@
   ],
   "pt": [
    "Acer ginnala"
+  ],
+  "ko": [
+   "신나무"
   ]
  },
  "Acer glabrum": {
@@ -1251,6 +1284,10 @@
   ],
   "pt": [
    "Acer negundo"
+  ],
+  "ko": [
+   "네군도단풍",
+   "네군도단풍나무"
   ]
  },
  "Acer nigrum": {
@@ -1353,6 +1390,9 @@
   ],
   "nl": [
    "Japanse esdoorn"
+  ],
+  "ko": [
+   "단풍나무"
   ]
  },
  "Acer platandides": {},
@@ -1406,6 +1446,9 @@
   ],
   "ja": [
    "ノルウェーカエデ"
+  ],
+  "ko": [
+   "노르웨이단풍"
   ]
  },
  "Acer pseudoplatanus": {
@@ -1465,6 +1508,9 @@
   "pt": [
    "Falso-plátano",
    "Plátano-bastardo"
+  ],
+  "ko": [
+   "개버즘단풍나무"
   ]
  },
  "Acer pubipalmatum": {
@@ -1644,6 +1690,10 @@
   ],
   "it": [
    "Acero canadese"
+  ],
+  "ko": [
+   "설탕단풍",
+   "설탕단풍나무"
   ]
  },
  "Acer tataricum": {
@@ -1904,6 +1954,9 @@
    "Adansonia",
    "Affenbrotbaum",
    "Affenbrotbäume"
+  ],
+  "ko": [
+   "바오밥나무속"
   ]
  },
  "Adansonia digitata": {
@@ -1955,6 +2008,9 @@
   ],
   "ja": [
    "アフリカバオバブ"
+  ],
+  "ko": [
+   "바오밥나무"
   ]
  },
  "Adansonia gregorii": {
@@ -2101,6 +2157,9 @@
   ],
   "pt": [
    "Aesculus"
+  ],
+  "ko": [
+   "칠엽수속"
   ]
  },
  "Aesculus californica": {
@@ -2169,6 +2228,9 @@
   ],
   "de": [
    "Ohio-Rosskastanie"
+  ],
+  "ko": [
+   "오하이오칠엽수"
   ]
  },
  "Aesculus hippocastanum": {
@@ -2237,6 +2299,10 @@
    "Castanha-da-índia",
    "Castanheiro da índia",
    "Castanheiro-da-índia"
+  ],
+  "ko": [
+   "마로니에",
+   "서양칠엽수"
   ]
  },
  "Aesculus parviflora": {
@@ -2283,6 +2349,9 @@
   ],
   "fr": [
    "Aesculus turbinata"
+  ],
+  "ko": [
+   "칠엽수"
   ]
  },
  "Aesculus × carnea": {
@@ -2459,6 +2528,9 @@
   ],
   "ja": [
    "カウリマツ"
+  ],
+  "ko": [
+   "카우리소나무"
   ]
  },
  "Agathis robusta": {
@@ -2660,6 +2732,10 @@
    "Ailanto",
    "Espanta-lobos",
    "Árvore-do-céu"
+  ],
+  "ko": [
+   "가죽나무",
+   "가중나무"
   ]
  },
  "Albizia": {
@@ -2688,6 +2764,9 @@
   ],
   "pt": [
    "Albizia"
+  ],
+  "ko": [
+   "자귀나무속"
   ]
  },
  "Albizia julibrissin": {
@@ -2752,6 +2831,9 @@
    "Albizia julibrissin",
    "Perzische slaapboom",
    "zijdeboom"
+  ],
+  "ko": [
+   "자귀나무"
   ]
  },
  "Albizia niopoides": {
@@ -2972,6 +3054,9 @@
   ],
   "ja": [
    "ハンノキ属"
+  ],
+  "ko": [
+   "오리나무속"
   ]
  },
  "Alnus cordata": {
@@ -3094,6 +3179,9 @@
   "ja": [
    "セイヨウヤマハンノキ",
    "ヨーロッパハンノキ"
+  ],
+  "ko": [
+   "검은오리나무"
   ]
  },
  "Alnus tenuifolia": {
@@ -3203,6 +3291,9 @@
   ],
   "pt": [
    "Alstonia scholaris"
+  ],
+  "ko": [
+   "Alstonia scholaris"
   ]
  },
  "Amelanchier": {
@@ -3262,6 +3353,9 @@
   ],
   "pt": [
    "Amelanchier"
+  ],
+  "ko": [
+   "채진목속"
   ]
  },
  "Amelanchier arborea": {
@@ -3473,6 +3567,11 @@
    "カシューナットノキ",
    "カシューノキ",
    "マガタマノキ"
+  ],
+  "ko": [
+   "캐슈",
+   "캐슈너트",
+   "캐슈넛"
   ]
  },
  "Angophora": {
@@ -3564,6 +3663,9 @@
   ],
   "ja": [
    "バンレイシ属"
+  ],
+  "ko": [
+   "안노나속"
   ]
  },
  "Annona glabra": {
@@ -3723,6 +3825,9 @@
   ],
   "pt": [
    "Aphananthe aspera"
+  ],
+  "ko": [
+   "푸조나무"
   ]
  },
  "Apollonias": {
@@ -3818,6 +3923,9 @@
   ],
   "pt": [
    "Aralia"
+  ],
+  "ko": [
+   "두릅나무속"
   ]
  },
  "Aralia spinosa": {
@@ -3880,6 +3988,9 @@
   ],
   "pt": [
    "Araucaria"
+  ],
+  "ko": [
+   "아라우카리아속"
   ]
  },
  "Araucaria araucana": {
@@ -3949,6 +4060,9 @@
   "pt": [
    "Araucaria araucana",
    "Araucária-do-Chile"
+  ],
+  "ko": [
+   "칠레소나무"
   ]
  },
  "Araucaria bidwillii": {
@@ -3988,6 +4102,9 @@
   "pt": [
    "Araucaria bidwillii",
    "Bunia-bunia"
+  ],
+  "ko": [
+   "버냐소나무"
   ]
  },
  "Araucaria columnaris": {
@@ -4114,6 +4231,11 @@
    "Araucaria excelsa",
    "Araucaria heterophylla",
    "pinheiro-de-norfolk"
+  ],
+  "ko": [
+   "노퍽소나무",
+   "아라우카리아",
+   "아라우카리아 헤테로필라"
   ]
  },
  "Arbutus": {
@@ -4412,6 +4534,9 @@
   ],
   "pt": [
    "Arctostaphylos"
+  ],
+  "ko": [
+   "곰들쭉속"
   ]
  },
  "Arctostaphylos manzanita": {
@@ -4537,6 +4662,9 @@
   ],
   "pt": [
    "palmeira"
+  ],
+  "ko": [
+   "종려과"
   ]
  },
  "Argania": {
@@ -4618,6 +4746,9 @@
   ],
   "pt": [
    "Artocarpus"
+  ],
+  "ko": [
+   "빵나무속"
   ]
  },
  "Artocarpus altilis": {
@@ -4663,6 +4794,9 @@
   "it": [
    "Artocarpus altilis",
    "albero del pane"
+  ],
+  "ko": [
+   "빵나무"
   ]
  },
  "Artocarpus elasticus": {
@@ -4687,6 +4821,72 @@
   ],
   "pt": [
    "Artocarpus elasticus"
+  ]
+ },
+ "Artocarpus heterophyllus": {
+  "es": [
+   "Arbol de Jack",
+   "Arbol jack",
+   "Arbol yaka",
+   "Artocarpus heterophyllus",
+   "Fruta de jack",
+   "Fruta de yaka",
+   "Jackfruit",
+   "Yaca",
+   "nanca",
+   "Árbol de jack",
+   "Árbol jack",
+   "Árbol yaka"
+  ],
+  "en": [
+   "Artocarpus heterophyllus",
+   "Artocarpus macrocrapon",
+   "jack tree",
+   "jackfruit",
+   "jackfruit tree",
+   "nangka Tree"
+  ],
+  "fr": [
+   "Artocarpus heterophyllus",
+   "jacque",
+   "jacquier",
+   "jaque",
+   "jaquier",
+   "pomme de jacque",
+   "ti jac",
+   "ti'jac",
+   "tijac"
+  ],
+  "de": [
+   "Artocarpus heterophyllus",
+   "Jackbaum",
+   "Jackbaumfrucht",
+   "Jackfrucht",
+   "Jackfruit",
+   "Jakobsfrucht"
+  ],
+  "pt": [
+   "Artocarpus heterophyllus",
+   "Artocarpus intergrifoliam",
+   "Jaca"
+  ],
+  "it": [
+   "Artocarpus heterophyllus",
+   "Jackfruit"
+  ],
+  "ja": [
+   "ジャックフルーツ",
+   "ハラミツ",
+   "パラミツ"
+  ],
+  "ko": [
+   "잭프루트",
+   "잭프룻"
+  ],
+  "nl": [
+   "Artocarpus heterophyllus",
+   "Jackfruit",
+   "nangka"
   ]
  },
  "Asimina": {
@@ -4714,6 +4914,9 @@
   ],
   "pt": [
    "Asimina"
+  ],
+  "ko": [
+   "뽀뽀나무속"
   ]
  },
  "Asimina triloba": {
@@ -4758,6 +4961,9 @@
   ],
   "pt": [
    "Asimina triloba"
+  ],
+  "ko": [
+   "뽀뽀나무"
   ]
  },
  "Attalea": {
@@ -4909,6 +5115,9 @@
   ],
   "pt": [
    "Bauhinia"
+  ],
+  "ko": [
+   "난초나무속"
   ]
  },
  "Bauhinia variegata": {
@@ -5005,6 +5214,9 @@
   "pt": [
    "Bétula",
    "Vidoeiro"
+  ],
+  "ko": [
+   "자작나무속"
   ]
  },
  "Betula aetnensis": {
@@ -5293,6 +5505,9 @@
    "Vidoeiro-branco",
    "Vidoeiro-prateado",
    "vidoeiro-branco"
+  ],
+  "ko": [
+   "은자작나무"
   ]
  },
  "Betula pubescens": {
@@ -5467,6 +5682,9 @@
   ],
   "pt": [
    "Bombax"
+  ],
+  "ko": [
+   "봄백스"
   ]
  },
  "Bombax ceiba": {
@@ -5498,6 +5716,9 @@
    "cotton tree",
    "kapok",
    "red silk cottontree"
+  ],
+  "ko": [
+   "봄백스 세이바"
   ]
  },
  "Borassus": {
@@ -5612,6 +5833,9 @@
   ],
   "nl": [
    "Bougainvillea"
+  ],
+  "ko": [
+   "부겐빌레아"
   ]
  },
  "Bougainvillea spectabilis": {
@@ -5705,6 +5929,9 @@
   ],
   "pt": [
    "Brachychiton acerifolius"
+  ],
+  "ko": [
+   "단풍잎병나무"
   ]
  },
  "Brachychiton discolor": {
@@ -5771,6 +5998,9 @@
   ],
   "pt": [
    "Brachychiton populneus"
+  ],
+  "ko": [
+   "포플러잎병나무"
   ]
  },
  "Brachychiton rupestris": {
@@ -5929,6 +6159,11 @@
   ],
   "nl": [
    "Bretschneidera sinensis"
+  ],
+  "ko": [
+   "브렛슈나이더",
+   "브렛슈나이더과",
+   "브렛슈나이더속"
   ]
  },
  "Brosimum": {
@@ -6038,6 +6273,9 @@
   ],
   "pt": [
    "Broussonetia"
+  ],
+  "ko": [
+   "닥나무속"
   ]
  },
  "Broussonetia papyrifera": {
@@ -6066,6 +6304,9 @@
   ],
   "pt": [
    "Broussonetia papyrifera"
+  ],
+  "ko": [
+   "꾸지나무"
   ]
  },
  "Bucida": {
@@ -6300,6 +6541,9 @@
   ],
   "pt": [
    "Buxus"
+  ],
+  "ko": [
+   "회양목속"
   ]
  },
  "Buxus balearica": {
@@ -6727,6 +6971,9 @@
    "花椿",
    "薮椿",
    "藪椿"
+  ],
+  "ko": [
+   "동백나무속"
   ]
  },
  "Camellia japonica": {
@@ -6764,6 +7011,11 @@
   ],
   "pt": [
    "Camellia japonica"
+  ],
+  "ko": [
+   "동백",
+   "동백꽃",
+   "동백나무"
   ]
  },
  "Camphora": {
@@ -6818,6 +7070,9 @@
   ],
   "ja": [
    "ネッラ"
+  ],
+  "ko": [
+   "카넬라속"
   ]
  },
  "Canella winterana": {
@@ -6848,6 +7103,9 @@
   ],
   "it": [
    "Canella winterana"
+  ],
+  "ko": [
+   "카넬라"
   ]
  },
  "Cariniana": {
@@ -6939,6 +7197,9 @@
   ],
   "pt": [
    "Carpinus"
+  ],
+  "ko": [
+   "서어나무속"
   ]
  },
  "Carpinus betulus": {
@@ -7192,6 +7453,9 @@
    "Nogueira-pecã",
    "Noz-pecã",
    "Nós-pecã"
+  ],
+  "ko": [
+   "피칸"
   ]
  },
  "Carya laciniosa": {
@@ -7363,6 +7627,11 @@
   ],
   "pt": [
    "Casimiroa edulis"
+  ],
+  "ko": [
+   "카시미로아",
+   "카시미로아나무",
+   "흰사포테"
   ]
  },
  "Cassia": {
@@ -7390,6 +7659,9 @@
   "pt": [
    "Cassia",
    "Cássia Aromatica"
+  ],
+  "ko": [
+   "카시아속"
   ]
  },
  "Cassia javanica": {
@@ -7450,6 +7722,10 @@
    "Castaño",
    "Madera de castano",
    "Madera de castaño"
+  ],
+  "ko": [
+   "밤꽃",
+   "밤나무속"
   ]
  },
  "Castanea crenata": {
@@ -7493,6 +7769,10 @@
    "Castanea crenata",
    "Japanese Chestnut",
    "Japanese chestnut"
+  ],
+  "ko": [
+   "밤나무",
+   "밤나무꽃"
   ]
  },
  "Castanea dentata": {
@@ -7523,6 +7803,9 @@
   ],
   "pt": [
    "Castanea dentata"
+  ],
+  "ko": [
+   "미국밤나무"
   ]
  },
  "Castanea sativa": {
@@ -7599,6 +7882,9 @@
   ],
   "nl": [
    "tamme kastanje"
+  ],
+  "ko": [
+   "유럽밤나무"
   ]
  },
  "Castanopsis": {
@@ -7638,6 +7924,10 @@
   ],
   "pt": [
    "Castanopsis"
+  ],
+  "ko": [
+   "모밀잣밤나무",
+   "모밀잣밤나무속"
   ]
  },
  "Castanopsis sieboldii": {
@@ -7681,6 +7971,10 @@
   ],
   "pt": [
    "Castanopsis sieboldii"
+  ],
+  "ko": [
+   "구슬잣밤나무",
+   "구실잣밤나무"
   ]
  },
  "Castanospermum": {
@@ -7879,6 +8173,9 @@
   ],
   "pt": [
    "Catalpa"
+  ],
+  "ko": [
+   "개오동속"
   ]
  },
  "Catalpa bignonioides": {
@@ -7915,6 +8212,9 @@
   ],
   "ja": [
    "アメリカ木大角豆"
+  ],
+  "ko": [
+   "꽃개오동"
   ]
  },
  "Catalpa lingissima": {},
@@ -7950,6 +8250,13 @@
   ],
   "pt": [
    "Catalpa ovata"
+  ],
+  "ko": [
+   "개오동",
+   "개오동나무",
+   "노끈나무",
+   "향오동",
+   "향오동나무"
   ]
  },
  "Catalpa speciosa": {
@@ -8200,6 +8507,10 @@
   "ja": [
    "ヒマラヤスギ属",
    "香柏"
+  ],
+  "ko": [
+   "개잎갈나무속",
+   "시더우드"
   ]
  },
  "Cedrus atlantica": {
@@ -8248,6 +8559,10 @@
   "pt": [
    "Cedro do Atlas",
    "Cedro-do-atlas"
+  ],
+  "ko": [
+   "아틀라스개잎갈나무",
+   "아틀라스시다"
   ]
  },
  "Cedrus atlatica": {},
@@ -8305,6 +8620,10 @@
    "ヒマラヤシーダー",
    "ヒマラヤスギ",
    "ヒマラヤ杉"
+  ],
+  "ko": [
+   "개잎갈나무",
+   "히말라야시다"
   ]
  },
  "Cedrus libani": {
@@ -8380,6 +8699,9 @@
    "Cedrus libani",
    "Libanese ceder",
    "libanonceder"
+  ],
+  "ko": [
+   "레바논시다"
   ]
  },
  "Ceiba": {
@@ -8410,6 +8732,9 @@
   ],
   "ja": [
    "セイバ属"
+  ],
+  "ko": [
+   "세이바"
   ]
  },
  "Ceiba aesculifolia": {
@@ -8548,6 +8873,9 @@
    "Mafumeira",
    "Samaúma",
    "Sumaúma"
+  ],
+  "ko": [
+   "양목면"
   ]
  },
  "Ceiba speciosa": {
@@ -8627,6 +8955,9 @@
   ],
   "nl": [
    "netelboom"
+  ],
+  "ko": [
+   "팽나무속"
   ]
  },
  "Celtis australis": {
@@ -8746,6 +9077,10 @@
   ],
   "pt": [
    "Celtis sinensis"
+  ],
+  "ko": [
+   "팽나무",
+   "폭낭"
   ]
  },
  "Cerasus": {
@@ -8955,6 +9290,9 @@
    "Figueira-do-egipto",
    "Figueira-do-egito",
    "alfarrobeira"
+  ],
+  "ko": [
+   "케럽"
   ]
  },
  "Cercidiphyllum": {
@@ -8994,6 +9332,9 @@
   ],
   "pt": [
    "Cercidiphyllum"
+  ],
+  "ko": [
+   "계수나무속"
   ]
  },
  "Cercidiphyllum japonicum": {
@@ -9025,6 +9366,9 @@
   ],
   "pt": [
    "Cercidiphyllum japonicum"
+  ],
+  "ko": [
+   "계수나무"
   ]
  },
  "Cercis": {
@@ -9112,6 +9456,9 @@
   ],
   "ja": [
    "セイヨウハナズオウ"
+  ],
+  "ko": [
+   "박태기나무"
   ]
  },
  "Cercocarpus": {
@@ -9218,6 +9565,9 @@
   ],
   "ja": [
    "ヒノキ属"
+  ],
+  "ko": [
+   "편백속"
   ]
  },
  "Chamaecyparis formosensis": {
@@ -9358,6 +9708,12 @@
   ],
   "nl": [
    "Chamaecyparis obtusa"
+  ],
+  "ko": [
+   "노송",
+   "노송나무",
+   "편백",
+   "편백나무"
   ]
  },
  "Chamaecyparis pisifera": {
@@ -9403,6 +9759,9 @@
    "Cipreste-sawara",
    "Tuia azul",
    "Tuia macarrão"
+  ],
+  "ko": [
+   "화백나무"
   ]
  },
  "Chamaecyparis thyoides": {
@@ -9624,6 +9983,9 @@
   ],
   "pt": [
    "Chionanthus"
+  ],
+  "ko": [
+   "이팝나무속"
   ]
  },
  "Chionanthus retusus": {
@@ -9659,6 +10021,9 @@
   ],
   "pt": [
    "Chionanthus retusus"
+  ],
+  "ko": [
+   "이팝나무"
   ]
  },
  "Chionanthus virginicus": {
@@ -9821,6 +10186,9 @@
   ],
   "pt": [
    "Chrysobalanus"
+  ],
+  "ko": [
+   "코코플럼속"
   ]
  },
  "Chrysobalanus icaco": {
@@ -9858,6 +10226,9 @@
   ],
   "es": [
    "Chrysobalanus icaco"
+  ],
+  "ko": [
+   "코코플럼"
   ]
  },
  "Chrysophyllum": {
@@ -9886,6 +10257,9 @@
   ],
   "pt": [
    "Chrysophyllum"
+  ],
+  "ko": [
+   "스타애플속"
   ]
  },
  "Chrysophyllum imperiale": {
@@ -9998,6 +10372,9 @@
   ],
   "pt": [
    "Cinnamomum"
+  ],
+  "ko": [
+   "녹나무속"
   ]
  },
  "Cinnamomum camphora": {
@@ -10059,6 +10436,9 @@
    "Cinnamomum camphora",
    "Laurus camphora",
    "Árbol del alcanfor"
+  ],
+  "ko": [
+   "녹나무"
   ]
  },
  "Cinnamomum glanduliferum": {
@@ -10118,6 +10498,9 @@
   ],
   "es": [
    "Cinnamomum verum"
+  ],
+  "ko": [
+   "계피"
   ]
  },
  "Citharexylum": {
@@ -10228,6 +10611,9 @@
   ],
   "ja": [
    "ミカン属"
+  ],
+  "ko": [
+   "귤속"
   ]
  },
  "Citrus aurantium": {},
@@ -10258,7 +10644,14 @@
  "Citrus sinensis": {},
  "Citrus tachibana": {},
  "Citrus × paradisi": {},
- "Citrus × sinensis": {},
+ "Citrus × sinensis": {
+  "ko": [
+   "당귤",
+   "당귤나무",
+   "스위트오렌지",
+   "오렌지"
+  ]
+ },
  "Cladrastis": {
   "en": [
    "Cladrastis",
@@ -10646,6 +11039,9 @@
    "Cocos nucifera",
    "Kokospalm",
    "kokospalm"
+  ],
+  "ko": [
+   "코코야자"
   ]
  },
  "Cola": {
@@ -10688,6 +11084,10 @@
   ],
   "it": [
    "Cola"
+  ],
+  "ko": [
+   "콜라나무",
+   "콜라나무속"
   ]
  },
  "Cola gigantea": {
@@ -10857,6 +11257,9 @@
   ],
   "pt": [
    "Cordia"
+  ],
+  "ko": [
+   "개송양나무속"
   ]
  },
  "Cordia boisieri": {},
@@ -11082,6 +11485,9 @@
   ],
   "pt": [
    "Cornus"
+  ],
+  "ko": [
+   "층층나무속"
   ]
  },
  "Cornus alternifolia": {
@@ -11200,6 +11606,9 @@
   ],
   "pt": [
    "Cornus kousa"
+  ],
+  "ko": [
+   "산딸나무"
   ]
  },
  "Cornus mas": {
@@ -11267,6 +11676,9 @@
    "Cornus mas",
    "corniso",
    "cornizo"
+  ],
+  "ko": [
+   "서양산수유"
   ]
  },
  "Cornus nuttallii": {
@@ -11360,6 +11772,9 @@
   ],
   "pt": [
    "Corylus"
+  ],
+  "ko": [
+   "개암나무속"
   ]
  },
  "Corylus colurna": {
@@ -11734,6 +12149,9 @@
   "ja": [
    "サンザシ",
    "サンザシ属"
+  ],
+  "ko": [
+   "산사나무속"
   ]
  },
  "Crataegus ambigua": {
@@ -12031,6 +12449,9 @@
   ],
   "ja": [
    "フクベノキ属"
+  ],
+  "ko": [
+   "박나무속"
   ]
  },
  "Crescentia alata": {
@@ -12149,6 +12570,10 @@
   ],
   "nl": [
    "Cryptomeria japonica"
+  ],
+  "ko": [
+   "삼나무",
+   "삼나무속"
   ]
  },
  "Cunninghamia": {
@@ -12352,6 +12777,9 @@
   ],
   "pt": [
    "Cupressus"
+  ],
+  "ko": [
+   "쿠프레수스속"
   ]
  },
  "Cupressus arizonica": {
@@ -12614,6 +13042,9 @@
    "Cupressus macrocarpa",
    "Cupressus macrocarpa var lambertiana",
    "Cupressus macrocarpa var. lambertiana"
+  ],
+  "ko": [
+   "율마"
   ]
  },
  "Cupressus nootkatensis": {
@@ -12776,6 +13207,9 @@
   ],
   "nl": [
    "Cycas"
+  ],
+  "ko": [
+   "소철속"
   ]
  },
  "Cycas circinalis": {
@@ -12857,6 +13291,10 @@
   ],
   "de": [
    "Cycas revoluta"
+  ],
+  "ko": [
+   "소철",
+   "소철나무"
   ]
  },
  "Cydonia": {
@@ -12886,6 +13324,9 @@
   ],
   "es": [
    "Cydonia"
+  ],
+  "ko": [
+   "마르멜루속"
   ]
  },
  "Cydonia oblonga": {
@@ -12970,6 +13411,9 @@
    "Cognassier",
    "Cydonia oblonga",
    "cognassier"
+  ],
+  "ko": [
+   "마르멜루"
   ]
  },
  "Cyrtophyllum": {
@@ -13163,6 +13607,9 @@
   ],
   "es": [
    "Dacrydium cupressinum"
+  ],
+  "ko": [
+   "리무 (나무)"
   ]
  },
  "Dalbergia": {
@@ -13190,6 +13637,9 @@
   ],
   "pt": [
    "Dalbergia"
+  ],
+  "ko": [
+   "자단속"
   ]
  },
  "Dalbergia oliveri": {
@@ -13254,6 +13704,10 @@
   ],
   "pt": [
    "Dalbergia sissoo"
+  ],
+  "ko": [
+   "북인도황단",
+   "인디언 로즈우드"
   ]
  },
  "Davidia": {
@@ -13411,6 +13865,9 @@
    "Flamboyant",
    "Poinciana regia",
    "Royal poinciana"
+  ],
+  "ko": [
+   "봉황목"
   ]
  },
  "Dermatophyllum": {
@@ -13539,6 +13996,9 @@
   ],
   "pt": [
    "Diospyros"
+  ],
+  "ko": [
+   "감나무속"
   ]
  },
  "Diospyros kaki": {
@@ -13622,6 +14082,9 @@
    "Sharon",
    "Sharonfrucht",
    "Sharoni"
+  ],
+  "ko": [
+   "감나무"
   ]
  },
  "Diospyros lotus": {
@@ -13651,6 +14114,9 @@
   ],
   "pt": [
    "Diospyros lotus"
+  ],
+  "ko": [
+   "고욤나무"
   ]
  },
  "Diospyros sandwicensis": {
@@ -13744,6 +14210,9 @@
   ],
   "pt": [
    "Dipterocarpus"
+  ],
+  "ko": [
+   "딥테로카르푸스속"
   ]
  },
  "Dipterocarpus alatus": {
@@ -13822,6 +14291,9 @@
   ],
   "pt": [
    "Distylium racemosum"
+  ],
+  "ko": [
+   "조록나무"
   ]
  },
  "Diverso": {},
@@ -13974,6 +14446,10 @@
    "Peregun",
    "Peregun ko",
    "Pèrègún"
+  ],
+  "ko": [
+   "드라카이나속",
+   "용혈수속"
   ]
  },
  "Dracaena draco": {
@@ -14042,6 +14518,9 @@
    "Dracaena draco",
    "Dragoeiro",
    "Sangue-de-dragão"
+  ],
+  "ko": [
+   "용혈수"
   ]
  },
  "Dracaena tamaranae": {
@@ -14089,6 +14568,9 @@
   ],
   "pt": [
    "Dryobalanops"
+  ],
+  "ko": [
+   "용뇌수속"
   ]
  },
  "Dryobalanops aromatica": {
@@ -14121,6 +14603,10 @@
    "Borneokampferbaum",
    "Dryobalanops aromatica",
    "Sumatrakampferbaum"
+  ],
+  "ko": [
+   "용뇌",
+   "용뇌수"
   ]
  },
  "Dryobalanops oblongifolia": {
@@ -14221,6 +14707,9 @@
   ],
   "es": [
    "Durio"
+  ],
+  "ko": [
+   "두리안속"
   ]
  },
  "Durio zibethinus": {
@@ -14258,6 +14747,9 @@
   ],
   "fr": [
    "Durio zibethinus"
+  ],
+  "ko": [
+   "두리안"
   ]
  },
  "Dyera": {
@@ -14953,6 +15445,9 @@
   ],
   "pt": [
    "Erythrina variegata"
+  ],
+  "ko": [
+   "자동나무"
   ]
  },
  "Erythrophleum": {
@@ -15048,6 +15543,10 @@
    "Eucalipto",
    "Eucaliptos",
    "Eucalyptus"
+  ],
+  "ko": [
+   "유칼립투스",
+   "유칼립투스속"
   ]
  },
  "Eucalyptus apocynifolia": {
@@ -15475,6 +15974,9 @@
   "it": [
    "Eucaljptus globulus",
    "Eucalyptus globulus"
+  ],
+  "ko": [
+   "유칼립투스"
   ]
  },
  "Eucalyptus gomphocephala": {
@@ -15879,6 +16381,42 @@
    "Eucalyptus saligna"
   ]
  },
+ "Eucalyptus tereticornis": {
+  "es": [
+   "Eucalyptus insignis",
+   "Eucalyptus populifolia",
+   "Eucalyptus subulata",
+   "Eucalyptus tereticornis",
+   "Eucalyptus tereticornis var pruiniflora",
+   "Eucalyptus tereticornis var umbellatus",
+   "Eucalyptus tereticornis var. pruiniflora",
+   "Eucalyptus tereticornis var. umbellatus",
+   "Eucalyptus umbellata",
+   "Eucalyptus umbellata var pruiniflora",
+   "Eucalyptus umbellata var. pruiniflora",
+   "Eucalyptus umbellatus",
+   "Leptospermum umbellatum"
+  ],
+  "en": [
+   "Eucalyptus tereticornis",
+   "forest redgum"
+  ],
+  "de": [
+   "Eucalyptus tereticornis"
+  ],
+  "fr": [
+   "Eucalyptus tereticornis"
+  ],
+  "it": [
+   "Eucalyptus tereticornis"
+  ],
+  "nl": [
+   "Eucalyptus tereticornis"
+  ],
+  "pt": [
+   "Eucalyptus tereticornis"
+  ]
+ },
  "Eucommia": {
   "en": [
    "Eucommia"
@@ -15903,6 +16441,9 @@
   ],
   "ja": [
    "トチュウ属"
+  ],
+  "ko": [
+   "두충속"
   ]
  },
  "Eucommia ulmoides": {
@@ -15938,6 +16479,10 @@
   ],
   "nl": [
    "Eucommia ulmoides"
+  ],
+  "ko": [
+   "두충",
+   "두충나무"
   ]
  },
  "Eugenia": {
@@ -16090,6 +16635,9 @@
   "pt": [
    "Euonymus",
    "Evonymus"
+  ],
+  "ko": [
+   "화살나무속"
   ]
  },
  "Euonymus atropurpureus": {
@@ -16223,6 +16771,9 @@
   ],
   "pt": [
    "Euonymus hamiltonianus"
+  ],
+  "ko": [
+   "참빗살나무"
   ]
  },
  "European": {},
@@ -16312,6 +16863,9 @@
   ],
   "ja": [
    "ブナ属"
+  ],
+  "ko": [
+   "너도밤나무속"
   ]
  },
  "Fagus crenata": {
@@ -16526,6 +17080,9 @@
   "pt": [
    "Faia europeia",
    "Faia-europeia"
+  ],
+  "ko": [
+   "유럽너도밤나무"
   ]
  },
  "Fagus sylvatica,": {},
@@ -16564,6 +17121,9 @@
   ],
   "it": [
    "Ficus"
+  ],
+  "ko": [
+   "무화과나무속"
   ]
  },
  "Ficus altissima": {
@@ -16663,6 +17223,9 @@
   ],
   "nl": [
    "Ficus benghalensis"
+  ],
+  "ko": [
+   "벵골보리수"
   ]
  },
  "Ficus benjamina": {
@@ -16717,6 +17280,9 @@
   ],
   "pt": [
    "Ficus benjamina"
+  ],
+  "ko": [
+   "벤자민고무나무"
   ]
  },
  "Ficus carica": {
@@ -16771,6 +17337,10 @@
    "Figuier",
    "Figuier Commun",
    "figuier comestible"
+  ],
+  "ko": [
+   "무화과",
+   "무화과나무"
   ]
  },
  "Ficus concinna": {
@@ -16856,6 +17426,9 @@
   ],
   "ja": [
    "インドゴムノキ"
+  ],
+  "ko": [
+   "인도고무나무"
   ]
  },
  "Ficus kerkhovenii": {
@@ -17017,6 +17590,9 @@
   ],
   "it": [
    "Ficus microcarpa"
+  ],
+  "ko": [
+   "대만고무나무"
   ]
  },
  "Ficus nekbuda": {},
@@ -17072,6 +17648,9 @@
   ],
   "pt": [
    "Ficus racemosa"
+  ],
+  "ko": [
+   "우담화"
   ]
  },
  "Ficus religiosa": {
@@ -17122,6 +17701,9 @@
   ],
   "it": [
    "Ficus religiosa"
+  ],
+  "ko": [
+   "인도보리수"
   ]
  },
  "Ficus rubiginosa": {
@@ -17224,6 +17806,10 @@
   ],
   "ja": [
    "エジプトイチジク"
+  ],
+  "ko": [
+   "돌무화과",
+   "돌무화과나무"
   ]
  },
  "Ficus triangularis": {
@@ -17370,6 +17956,9 @@
   ],
   "pt": [
    "Firmiana simplex"
+  ],
+  "ko": [
+   "벽오동"
   ]
  },
  "Fitzroya": {
@@ -17520,6 +18109,9 @@
   ],
   "pt": [
    "Fontanesia"
+  ],
+  "ko": [
+   "향선나무속"
   ]
  },
  "Fontanesia phillyreoides": {},
@@ -17627,6 +18219,9 @@
    "アッシュツリー",
    "アッシュ・ツリー",
    "トネリコ属"
+  ],
+  "ko": [
+   "물푸레나무속"
   ]
  },
  "Fraxinus americana": {
@@ -17681,6 +18276,9 @@
   ],
   "pt": [
    "Fraxinus americana"
+  ],
+  "ko": [
+   "미국물푸레"
   ]
  },
  "Fraxinus angustifolia": {
@@ -17783,6 +18381,9 @@
   ],
   "ja": [
    "セイヨウトネリコ"
+  ],
+  "ko": [
+   "구주물푸레나무"
   ]
  },
  "Fraxinus holotricha": {
@@ -17907,6 +18508,9 @@
   ],
   "nl": [
    "Pennsylvaanse es"
+  ],
+  "ko": [
+   "붉은물푸레"
   ]
  },
  "Fraxinus pennsylvanica,": {},
@@ -18042,6 +18646,9 @@
   ],
   "pt": [
    "Garcinia"
+  ],
+  "ko": [
+   "망고스틴속"
   ]
  },
  "Garcinia subelliptica": {
@@ -18069,6 +18676,9 @@
   ],
   "pt": [
    "Garcinia subelliptica"
+  ],
+  "ko": [
+   "복나무"
   ]
  },
  "Gastrococos": {
@@ -18145,6 +18755,10 @@
   ],
   "pt": [
    "Ginkgo"
+  ],
+  "ko": [
+   "은행나무",
+   "은행나무속"
   ]
  },
  "Ginkgo biloba": {
@@ -18233,6 +18847,10 @@
    "Ginkgo biloba",
    "Nogueira do Japão",
    "Nogueira-do-japão"
+  ],
+  "ko": [
+   "은행나무",
+   "행단"
   ]
  },
  "Gleditsia": {
@@ -18403,6 +19021,9 @@
    "Grevílea",
    "Grevílea robusta",
    "Grevílea-robusta"
+  ],
+  "ko": [
+   "우의목"
   ]
  },
  "Guaiacum": {
@@ -18480,6 +19101,9 @@
   "pt": [
    "Guaiacum officinale",
    "Guaiacum officinale L."
+  ],
+  "ko": [
+   "유창목"
   ]
  },
  "Gymnocladus": {
@@ -18663,6 +19287,9 @@
   ],
   "pt": [
    "Hedera"
+  ],
+  "ko": [
+   "송악속"
   ]
  },
  "Hedera helix": {
@@ -18706,6 +19333,9 @@
   ],
   "it": [
    "Hedera helix"
+  ],
+  "ko": [
+   "아이비"
   ]
  },
  "Hemiptelea": {
@@ -18756,6 +19386,10 @@
   ],
   "pt": [
    "Hemiptelea davidii"
+  ],
+  "ko": [
+   "시무나무",
+   "시무나무속"
   ]
  },
  "Heptacodium": {
@@ -19049,6 +19683,9 @@
    "Hevea brasiliensis",
    "Hévéa",
    "Hévéas"
+  ],
+  "ko": [
+   "파라고무나무"
   ]
  },
  "Hibiscus": {
@@ -19095,6 +19732,9 @@
    "Trionum",
    "rosa china",
    "sinesia"
+  ],
+  "ko": [
+   "무궁화속"
   ]
  },
  "Hibiscus arnottianus": {
@@ -19192,6 +19832,9 @@
   ],
   "pt": [
    "Hibiscus tiliaceus"
+  ],
+  "ko": [
+   "히비스커스 틸라세우스"
   ]
  },
  "Hippophae": {
@@ -19269,6 +19912,9 @@
    "Espinheiro cerval",
    "Espinheiro marítimo",
    "Hippophae"
+  ],
+  "ko": [
+   "산자나무"
   ]
  },
  "Holoptelea": {
@@ -19609,6 +20255,9 @@
   "ja": [
    "ホリー",
    "モチノキ属"
+  ],
+  "ko": [
+   "감탕나무속"
   ]
  },
  "Ilex anomala": {
@@ -19738,6 +20387,9 @@
   ],
   "pt": [
    "Ilex integra"
+  ],
+  "ko": [
+   "감탕나무"
   ]
  },
  "Ilex krugiana": {
@@ -19846,6 +20498,9 @@
   ],
   "pt": [
    "Ilex rotunda"
+  ],
+  "ko": [
+   "먼나무"
   ]
  },
  "Ilex vomitoria": {
@@ -20065,6 +20720,9 @@
   ],
   "it": [
    "noce"
+  ],
+  "ko": [
+   "가래나무속"
   ]
  },
  "Juglans cinerea": {
@@ -20098,6 +20756,9 @@
   ],
   "pt": [
    "Juglans cinerea"
+  ],
+  "ko": [
+   "백호두나무"
   ]
  },
  "Juglans nigra": {
@@ -20133,6 +20794,9 @@
   ],
   "fr": [
    "Noyer noir"
+  ],
+  "ko": [
+   "흑호두나무"
   ]
  },
  "Juglans regia": {
@@ -20193,6 +20857,10 @@
    "nogueira",
    "nogueira-comum",
    "nozes"
+  ],
+  "ko": [
+   "호도나무(胡桃나무)",
+   "호두나무"
   ]
  },
  "Juglians": {},
@@ -20245,6 +20913,9 @@
    "Juniperus",
    "Junípero",
    "Zimbro"
+  ],
+  "ko": [
+   "향나무속"
   ]
  },
  "Juniperus cedrus": {
@@ -20318,6 +20989,9 @@
   ],
   "it": [
    "Juniperus chinensis"
+  ],
+  "ko": [
+   "향나무"
   ]
  },
  "Juniperus grandis": {
@@ -20449,6 +21123,9 @@
   ],
   "pt": [
    "Juniperus rigida"
+  ],
+  "ko": [
+   "노간주나무"
   ]
  },
  "Juniperus scopulorum": {
@@ -20557,6 +21234,9 @@
    "Enebro de Virginia",
    "Juniperus virginiana",
    "Sabina virginiana"
+  ],
+  "ko": [
+   "연필향나무"
   ]
  },
  "Kalopanax": {
@@ -20584,6 +21264,9 @@
   ],
   "it": [
    "Kalopanax"
+  ],
+  "ko": [
+   "음나무속"
   ]
  },
  "Kalopanax septemlobus": {
@@ -20612,6 +21295,9 @@
   ],
   "pt": [
    "Kalopanax septemlobus"
+  ],
+  "ko": [
+   "음나무"
   ]
  },
  "Khaya": {
@@ -20759,6 +21445,9 @@
   ],
   "pt": [
    "Koelreuteria"
+  ],
+  "ko": [
+   "모감주나무속"
   ]
  },
  "Koelreuteria elegans": {
@@ -20826,6 +21515,9 @@
   "it": [
    "Albero delle lanterne cinesi",
    "Koelreuteria paniculata"
+  ],
+  "ko": [
+   "모감주나무"
   ]
  },
  "Koompassia": {
@@ -21096,6 +21788,11 @@
    "Lilas d'été",
    "Lilas d'été commun",
    "Lilas des Indes braise d'été"
+  ],
+  "ko": [
+   "간지럼나무",
+   "배롱나무",
+   "백일홍나무"
   ]
  },
  "Lagerstroemia speciosa": {
@@ -21131,6 +21828,9 @@
   "pt": [
    "Resedá gigante",
    "Resedá-gigante"
+  ],
+  "ko": [
+   "바나바"
   ]
  },
  "Lagunaria": {
@@ -21252,6 +21952,9 @@
   "fr": [
    "Larix",
    "mélèzes"
+  ],
+  "ko": [
+   "잎갈나무속"
   ]
  },
  "Larix decidua": {
@@ -21387,6 +22090,9 @@
   ],
   "pt": [
    "Laurus"
+  ],
+  "ko": [
+   "월계수속"
   ]
  },
  "Laurus nobilis": {
@@ -21463,6 +22169,10 @@
    "Laurierboom",
    "Laurus nobilis",
    "laurier"
+  ],
+  "ko": [
+   "월계꽃",
+   "월계수"
   ]
  },
  "Leptospermum": {
@@ -21570,6 +22280,9 @@
   ],
   "pt": [
    "Ligustrum"
+  ],
+  "ko": [
+   "쥐똥나무속"
   ]
  },
  "Ligustrum lucidum": {
@@ -21625,6 +22338,9 @@
   ],
   "pt": [
    "Liquidâmbar"
+  ],
+  "ko": [
+   "풍나무속"
   ]
  },
  "Liquidambar styraciflua": {
@@ -21715,6 +22431,9 @@
   ],
   "pt": [
    "Liriodendron"
+  ],
+  "ko": [
+   "백합나무속"
   ]
  },
  "Liriodendron tulipifera": {
@@ -21772,6 +22491,9 @@
   "pt": [
    "Liriodendron tulipifera",
    "tulipeiro-da-virgínia"
+  ],
+  "ko": [
+   "백합나무"
   ]
  },
  "Litchi": {
@@ -21832,6 +22554,9 @@
   ],
   "nl": [
    "lychee"
+  ],
+  "ko": [
+   "리치"
   ]
  },
  "Lithocarpus": {
@@ -21939,6 +22664,9 @@
   "es": [
    "Madreselva",
    "Madreselvas"
+  ],
+  "ko": [
+   "인동속"
   ]
  },
  "Lonicera korolkowii": {
@@ -22131,6 +22859,9 @@
   ],
   "pt": [
    "Maackia amurensis"
+  ],
+  "ko": [
+   "다릅나무"
   ]
  },
  "Maackia chinensis": {
@@ -22182,6 +22913,9 @@
   "en": [
    "Macadamia",
    "macadamia"
+  ],
+  "ko": [
+   "마카다미아"
   ]
  },
  "Macadamia integrifolia": {
@@ -22266,6 +23000,9 @@
   ],
   "pt": [
    "Machilus thunbergii"
+  ],
+  "ko": [
+   "후박나무"
   ]
  },
  "Maclura": {
@@ -22302,6 +23039,9 @@
   ],
   "pt": [
    "Maclura"
+  ],
+  "ko": [
+   "꾸지뽕나무속"
   ]
  },
  "Maclura pomifera": {
@@ -22355,6 +23095,9 @@
   ],
   "nl": [
    "Osagedoorn"
+  ],
+  "ko": [
+   "오세이지뽕나무"
   ]
  },
  "Magnolia": {
@@ -22409,6 +23152,9 @@
   "pt": [
    "Magnólia",
    "Magnólias"
+  ],
+  "ko": [
+   "목련속"
   ]
  },
  "Magnolia acuminata": {
@@ -22517,6 +23263,9 @@
   ],
   "pt": [
    "Magnolia compressa"
+  ],
+  "ko": [
+   "초령목"
   ]
  },
  "Magnolia denudata": {
@@ -22553,6 +23302,9 @@
   ],
   "pt": [
    "Magnolia denudata"
+  ],
+  "ko": [
+   "백목련"
   ]
  },
  "Magnolia grandiflora": {
@@ -22597,6 +23349,9 @@
   ],
   "nl": [
    "Magnolia grandiflora"
+  ],
+  "ko": [
+   "태산목"
   ]
  },
  "Magnolia grandifloria": {},
@@ -22714,6 +23469,9 @@
   ],
   "it": [
    "Malus"
+  ],
+  "ko": [
+   "사과나무속"
   ]
  },
  "Malus baccata": {
@@ -22800,6 +23558,9 @@
    "Kultur-Apfel",
    "Kulturapfelbaum",
    "Malus domestica"
+  ],
+  "ko": [
+   "개량사과나무"
   ]
  },
  "Malus fusca": {
@@ -22954,6 +23715,9 @@
   ],
   "pt": [
    "Mammea"
+  ],
+  "ko": [
+   "매미애플속"
   ]
  },
  "Mammea americana": {
@@ -22998,6 +23762,9 @@
   "pt": [
    "Abricó-do-pará",
    "Mammea americana"
+  ],
+  "ko": [
+   "매미애플"
   ]
  },
  "Mangifera": {
@@ -23031,6 +23798,9 @@
   ],
   "ja": [
    "マンゴー属"
+  ],
+  "ko": [
+   "망고속"
   ]
  },
  "Mangifera foetida": {
@@ -23102,6 +23872,9 @@
   ],
   "ja": [
    "マンゴー"
+  ],
+  "ko": [
+   "망고"
   ]
  },
  "Markhamia": {
@@ -23421,6 +24194,9 @@
    "Melia azedarach",
    "Para-raio",
    "Pára raio"
+  ],
+  "ko": [
+   "멀구슬나무"
   ]
  },
  "Melicope": {
@@ -23507,6 +24283,9 @@
   ],
   "pt": [
    "Mespilus"
+  ],
+  "ko": [
+   "양모과속"
   ]
  },
  "Mespilus germanica": {
@@ -23573,6 +24352,9 @@
    "Mespilus germanicus",
    "Mispel",
    "mispel"
+  ],
+  "ko": [
+   "양모과"
   ]
  },
  "Metasequoia": {
@@ -23585,6 +24367,9 @@
   ],
   "en": [
    "dawn redwood"
+  ],
+  "ko": [
+   "메타세쿼이아속"
   ]
  },
  "Metasequoia glyptostroboides": {
@@ -23638,6 +24423,13 @@
   ],
   "it": [
    "Metasequoia glyptostroboides"
+  ],
+  "ko": [
+   "메타세콰이아",
+   "메타세콰이아속",
+   "메타세쿼이아",
+   "메타세쿼이아속",
+   "메타쉐콰이어"
   ]
  },
  "Metrosideros": {
@@ -23975,6 +24767,9 @@
    "Morus (Sulidae)",
    "Murier",
    "mûrier"
+  ],
+  "ko": [
+   "뽕나무속"
   ]
  },
  "Morus alba": {
@@ -24032,6 +24827,11 @@
    "morera",
    "morera blanca",
    "morera blanco"
+  ],
+  "ko": [
+   "뽕나무",
+   "뽕나무꽃",
+   "오디"
   ]
  },
  "Morus bombycis": {
@@ -24102,6 +24902,9 @@
   ],
   "ja": [
    "クロミグワ"
+  ],
+  "ko": [
+   "검뽕나무"
   ]
  },
  "Morus rubra": {
@@ -24263,6 +25066,10 @@
   ],
   "pt": [
    "Myrica rubra"
+  ],
+  "ko": [
+   "소귀나무",
+   "속나무"
   ]
  },
  "Myrica rubra,": {},
@@ -24298,6 +25105,9 @@
   ],
   "nl": [
    "Myristica"
+  ],
+  "ko": [
+   "육두구속"
   ]
  },
  "Myristica fragrans": {
@@ -24431,6 +25241,11 @@
   ],
   "nl": [
    "mirte"
+  ],
+  "ko": [
+   "도금양",
+   "미르투스",
+   "은매화"
   ]
  },
  "Myrtus communis": {
@@ -24472,6 +25287,9 @@
   ],
   "fr": [
    "Myrtus communis"
+  ],
+  "ko": [
+   "은매화"
   ]
  },
  "Nageia": {
@@ -24672,6 +25490,11 @@
   ],
   "pt": [
    "Nothofagus"
+  ],
+  "ko": [
+   "남부너도밤나무",
+   "노토파구스과",
+   "노토파구스속"
   ]
  },
  "Nothofagus antarctica": {
@@ -24853,6 +25676,11 @@
   "de": [
    "Nyssa",
    "Tupelobäume"
+  ],
+  "ko": [
+   "니사나무속",
+   "니사속",
+   "투펠로나무속"
   ]
  },
  "Nyssa aquatica": {
@@ -25037,6 +25865,9 @@
   ],
   "ja": [
    "オリーブ属"
+  ],
+  "ko": [
+   "올리브나무속"
   ]
  },
  "Olea cerasiformis": {
@@ -25125,6 +25956,9 @@
   ],
   "pt": [
    "Oliveira"
+  ],
+  "ko": [
+   "올리브나무"
   ]
  },
  "Olmediella": {
@@ -25205,6 +26039,9 @@
   ],
   "pt": [
    "Osmanthus"
+  ],
+  "ko": [
+   "목서속"
   ]
  },
  "Osmanthus americanus": {
@@ -25280,6 +26117,10 @@
   ],
   "pt": [
    "Osmanthus fragrans"
+  ],
+  "ko": [
+   "목서",
+   "은목서"
   ]
  },
  "Ostrya": {
@@ -25477,6 +26318,9 @@
   ],
   "pt": [
    "Pachycereus"
+  ],
+  "ko": [
+   "무륜주선인장속"
   ]
  },
  "Pachycereus pringlei": {
@@ -25751,6 +26595,9 @@
   ],
   "pt": [
    "Paulownia"
+  ],
+  "ko": [
+   "오동나무속"
   ]
  },
  "Paulownia tomentosa": {
@@ -25801,6 +26648,9 @@
   "nl": [
    "Anna Paulownaboom",
    "Paulownia tomentosa"
+  ],
+  "ko": [
+   "참오동나무"
   ]
  },
  "Peltophorum": {
@@ -26067,6 +26917,9 @@
    "advocaatpeer",
    "advocado",
    "avocado"
+  ],
+  "ko": [
+   "아보카도"
   ]
  },
  "Persian": {},
@@ -26129,6 +26982,9 @@
    "オウバク",
    "キハダ",
    "黄柏"
+  ],
+  "ko": [
+   "황벽나무"
   ]
  },
  "Phoenix": {
@@ -26255,6 +27111,9 @@
    "Palmas datileras",
    "Phoenix dactilifera",
    "Phoenix dactylifera"
+  ],
+  "ko": [
+   "대추야자"
   ]
  },
  "Phoenix reclinata": {
@@ -26406,6 +27265,9 @@
   ],
   "pt": [
    "Phyllostachys"
+  ],
+  "ko": [
+   "왕대속"
   ]
  },
  "Phyllostachys bambusoides": {
@@ -26448,6 +27310,9 @@
   ],
   "pt": [
    "Phyllostachys bambusoides"
+  ],
+  "ko": [
+   "왕대"
   ]
  },
  "Phytolacca": {
@@ -26513,6 +27378,9 @@
   ],
   "nl": [
    "Phytolacca dioica"
+  ],
+  "ko": [
+   "옴부나무"
   ]
  },
  "Picea": {
@@ -26555,6 +27423,9 @@
    "Espruce",
    "Picea",
    "Pícea"
+  ],
+  "ko": [
+   "가문비나무속"
   ]
  },
  "Picea abies": {
@@ -26616,6 +27487,9 @@
   ],
   "pt": [
    "Picea abies"
+  ],
+  "ko": [
+   "독일가문비나무"
   ]
  },
  "Picea breweriana": {
@@ -26727,6 +27601,9 @@
   ],
   "pt": [
    "Picea omorika"
+  ],
+  "ko": [
+   "세르비아가문비나무"
   ]
  },
  "Picea orientalis": {
@@ -26797,6 +27674,64 @@
   ],
   "pt": [
    "Picea polita"
+  ]
+ },
+ "Picea pungens": {
+  "en": [
+   "Blue Spruce",
+   "Colorado blue spruce",
+   "Colorado spruce",
+   "Picea pungens",
+   "blue spruce"
+  ],
+  "es": [
+   "Picea azul",
+   "Picea azul del Colorado",
+   "Picea de Colorado",
+   "Picea pungens glauca",
+   "Piceas azules",
+   "Pícea azul",
+   "Pícea azul del Colorado",
+   "Pícea de Colorado",
+   "Píceas azules"
+  ],
+  "fr": [
+   "Picea pungens",
+   "Épicéa bleu",
+   "Épicéa du Colorado",
+   "Épinette du Colorado"
+  ],
+  "it": [
+   "Peccio del Colorado",
+   "Picea pungens"
+  ],
+  "nl": [
+   "Blauwe spar",
+   "Blauwspar",
+   "Colorado spar",
+   "Picea pungens"
+  ],
+  "ko": [
+   "은청가문비",
+   "은청가문비나무"
+  ],
+  "de": [
+   "Blau-Fichte",
+   "Blaue Stech-Fichte",
+   "Blaue Stechfichte",
+   "Blaufichte",
+   "Picea parryana",
+   "Picea pungens",
+   "Picea pungens 'Glauca'",
+   "Picea pungens ‘Glauca’",
+   "Stech-Fichte",
+   "Stechfichte"
+  ],
+  "ja": [
+   "コロラドトウヒ"
+  ],
+  "pt": [
+   "Picea pungens"
   ]
  },
  "Picea sitchensis": {
@@ -26870,6 +27805,80 @@
   ],
   "pt": [
    "Picea smithiana"
+  ],
+  "ko": [
+   "히말라야가문비나무"
+  ]
+ },
+ "Pinophyta": {
+  "en": [
+   "Conifers",
+   "conifer",
+   "coniferous plant",
+   "coniferous tree",
+   "conifers",
+   "evergreen",
+   "evergreen tree"
+  ],
+  "ja": [
+   "マツ植物門",
+   "マツ門",
+   "毬果植物",
+   "球果植物",
+   "球果植物門",
+   "裸子植物門",
+   "針葉樹類"
+  ],
+  "es": [
+   "Conifera",
+   "Coniferas",
+   "Coniferopsida",
+   "Conífera",
+   "Coníferas",
+   "Pinatae",
+   "Pinidae",
+   "Pinofita",
+   "Pinófita"
+  ],
+  "fr": [
+   "Coniférophyte",
+   "Coniférophytes",
+   "Coniféropsidés",
+   "Pinophyta (classification phylogenetique)",
+   "Pinophyte",
+   "Pinophytes"
+  ],
+  "it": [
+   "Conifera",
+   "Conifere",
+   "Coniferopside"
+  ],
+  "ko": [
+   "구과식물",
+   "구과식물강",
+   "구과식물문",
+   "바늘잎나무",
+   "침엽수"
+  ],
+  "nl": [
+   "Coniferen",
+   "Naaldbomen",
+   "conifeer",
+   "conifeerachtige",
+   "conifeerachtigen",
+   "kegeldrager",
+   "kegeldragers",
+   "naaktzadige planten",
+   "naaldbomen",
+   "naaldboom"
+  ],
+  "pt": [
+   "Coniferopsida",
+   "Conífera",
+   "Coníferas"
+  ],
+  "de": [
+   "Nadelholzgewächse"
   ]
  },
  "Pinus": {
@@ -26917,6 +27926,9 @@
   "pt": [
    "Pinheiro",
    "pinheiro"
+  ],
+  "ko": [
+   "소나무속"
   ]
  },
  "Pinus ayacahuite": {
@@ -27056,6 +28068,9 @@
   ],
   "pt": [
    "Pinus bungeana"
+  ],
+  "ko": [
+   "백송"
   ]
  },
  "Pinus canariensis": {
@@ -27319,6 +28334,11 @@
   ],
   "pt": [
    "Pinus densiflora"
+  ],
+  "ko": [
+   "금강송",
+   "소나무",
+   "적송"
   ]
  },
  "Pinus eldarica": {
@@ -27489,6 +28509,9 @@
    "Pinheiro-de-alepo",
    "Pinheiro-do-alepo",
    "Pinus halepensis"
+  ],
+  "ko": [
+   "알레포소나무"
   ]
  },
  "Pinus heldreichii": {
@@ -27592,6 +28615,9 @@
   ],
   "pt": [
    "Pinus longaeva"
+  ],
+  "ko": [
+   "히코리소나무"
   ]
  },
  "Pinus luchuensis": {
@@ -27620,6 +28646,9 @@
   ],
   "pt": [
    "Pinus luchuensis"
+  ],
+  "ko": [
+   "류큐소나무"
   ]
  },
  "Pinus monophylla": {
@@ -27785,6 +28814,9 @@
   "pt": [
    "Pinheiro-larício",
    "Pinus nigra"
+  ],
+  "ko": [
+   "유럽흑송"
   ]
  },
  "Pinus palustris": {
@@ -27824,6 +28856,9 @@
   ],
   "pt": [
    "Pinus palustris"
+  ],
+  "ko": [
+   "대왕소나무"
   ]
  },
  "Pinus parviflora": {
@@ -27861,6 +28896,9 @@
   ],
   "pt": [
    "Pinus parviflora"
+  ],
+  "ko": [
+   "섬잣나무"
   ]
  },
  "Pinus parvifolia": {},
@@ -27969,6 +29007,10 @@
    "Pinus pinaster",
    "pinheiro bravo",
    "pinheiro-bravo"
+  ],
+  "ko": [
+   "프랑스해안소나무",
+   "프랑스해안송"
   ]
  },
  "Pinus pinea": {
@@ -28022,6 +29064,9 @@
    "Pinheiro manso",
    "Pinheiro-manso",
    "Pinus pinea"
+  ],
+  "ko": [
+   "우산소나무"
   ]
  },
  "Pinus ponderosa": {
@@ -28298,6 +29343,9 @@
   ],
   "pt": [
    "Pinus strobus"
+  ],
+  "ko": [
+   "스트로브잣나무"
   ]
  },
  "Pinus sylvestris": {
@@ -28362,6 +29410,9 @@
    "Pinho nórdico",
    "Pinho-de-riga",
    "Pinus sylvestris"
+  ],
+  "ko": [
+   "구주소나무"
   ]
  },
  "Pinus taeda": {
@@ -28391,6 +29442,9 @@
   ],
   "pt": [
    "Pinus taeda"
+  ],
+  "ko": [
+   "테다소나무"
   ]
  },
  "Pinus thunbergii": {
@@ -28433,6 +29487,10 @@
   ],
   "pt": [
    "Pinus thunbergii"
+  ],
+  "ko": [
+   "곰솔",
+   "흑송"
   ]
  },
  "Pinus torreyana": {
@@ -28740,6 +29798,9 @@
    "Mastic Tree",
    "Pistacia lentiscus",
    "mastic tree"
+  ],
+  "ko": [
+   "매스틱나무"
   ]
  },
  "Pistacia terebinthus": {
@@ -28889,6 +29950,9 @@
    "Pistáchio",
    "Pistácio",
    "pistache"
+  ],
+  "ko": [
+   "피스타치오"
   ]
  },
  "Pithecellobium": {
@@ -29032,6 +30096,9 @@
   ],
   "pt": [
    "Pittosporum tobira"
+  ],
+  "ko": [
+   "돈나무"
   ]
  },
  "Pittosporum undulatum": {
@@ -29163,6 +30230,10 @@
    "Platanaceae",
    "Platanus",
    "Plátano"
+  ],
+  "ko": [
+   "버즘나무속",
+   "플라타너스"
   ]
  },
  "Platanus acerifolia": {},
@@ -29242,6 +30313,9 @@
   ],
   "pt": [
    "Platanus occidentalis"
+  ],
+  "ko": [
+   "양버즘나무"
   ]
  },
  "Platanus orientalis": {
@@ -29279,6 +30353,9 @@
   ],
   "pt": [
    "Platanus orientalis"
+  ],
+  "ko": [
+   "버즘나무"
   ]
  },
  "Platanus racemosa": {
@@ -29372,6 +30449,9 @@
   ],
   "pt": [
    "Platycladus"
+  ],
+  "ko": [
+   "측백나무속"
   ]
  },
  "Platycladus orientalis": {
@@ -29423,6 +30503,9 @@
   ],
   "ja": [
    "コノテガシワ"
+  ],
+  "ko": [
+   "측백나무"
   ]
  },
  "Podocarpus": {
@@ -29460,6 +30543,9 @@
   ],
   "pt": [
    "Podocarpus"
+  ],
+  "ko": [
+   "나한송속"
   ]
  },
  "Podocarpus grayae": {
@@ -29553,6 +30639,9 @@
   ],
   "pt": [
    "Podocarpus macrophyllus"
+  ],
+  "ko": [
+   "나한송"
   ]
  },
  "Podocarpus neriifolius": {
@@ -29702,6 +30791,9 @@
   "nl": [
    "Populier",
    "populier"
+  ],
+  "ko": [
+   "사시나무속"
   ]
  },
  "Populus acuminata": {
@@ -29787,6 +30879,9 @@
   ],
   "pt": [
    "Choupo-branco"
+  ],
+  "ko": [
+   "은백양"
   ]
  },
  "Populus balsamifera": {
@@ -29906,6 +31001,9 @@
    "Peuplier deltoïde",
    "Peuplier noir d'Amérique",
    "Peuplier à feuille deltoïde"
+  ],
+  "ko": [
+   "미루나무"
   ]
  },
  "Populus fremontii": {
@@ -30035,6 +31133,9 @@
   ],
   "pt": [
    "Álamo-negro"
+  ],
+  "ko": [
+   "흑양"
   ]
  },
  "Populus tremula": {
@@ -30094,6 +31195,9 @@
   ],
   "pt": [
    "Populus tremula"
+  ],
+  "ko": [
+   "유럽사시나무"
   ]
  },
  "Populus tremuloides": {
@@ -30628,6 +31732,11 @@
   ],
   "pt": [
    "Prunus"
+  ],
+  "ko": [
+   "벚나무속",
+   "앵두나무속",
+   "자두속"
   ]
  },
  "Prunus armeniaca": {
@@ -30745,6 +31854,10 @@
   "it": [
    "Prunus armeniaca",
    "albicocco"
+  ],
+  "ko": [
+   "살구",
+   "살구나무"
   ]
  },
  "Prunus avium": {
@@ -30819,6 +31932,9 @@
   ],
   "pt": [
    "Prunus avium"
+  ],
+  "ko": [
+   "양벚나무"
   ]
  },
  "Prunus cerasifera": {
@@ -30885,6 +32001,9 @@
   ],
   "pt": [
    "Prunus cerasifera"
+  ],
+  "ko": [
+   "자엽꽃자두"
   ]
  },
  "Prunus domestica": {
@@ -30924,6 +32043,9 @@
   ],
   "ja": [
    "セイヨウスモモ"
+  ],
+  "ko": [
+   "서양자두나무"
   ]
  },
  "Prunus dulcis": {
@@ -30971,6 +32093,11 @@
   "it": [
    "Prunus dulcis",
    "mandorlo"
+  ],
+  "ko": [
+   "아몬드",
+   "편도",
+   "편도나무"
   ]
  },
  "Prunus ilicifolia": {
@@ -31024,6 +32151,9 @@
   ],
   "pt": [
    "Prunus itosakura"
+  ],
+  "ko": [
+   "올벚나무"
   ]
  },
  "Prunus itosakura,": {},
@@ -31053,6 +32183,9 @@
   ],
   "pt": [
    "Prunus jamasakura"
+  ],
+  "ko": [
+   "벚나무"
   ]
  },
  "Prunus laurocerasus": {
@@ -31259,6 +32392,9 @@
   ],
   "pt": [
    "Prunus mahaleb"
+  ],
+  "ko": [
+   "루치아벚나무"
   ]
  },
  "Prunus mandshurica": {
@@ -31285,6 +32421,11 @@
   ],
   "pt": [
    "Prunus mandshurica"
+  ],
+  "ko": [
+   "개살구",
+   "개살구나무",
+   "산살구나무"
   ]
  },
  "Prunus mexicana": {
@@ -31372,6 +32513,14 @@
   ],
   "pt": [
    "Prunus mume"
+  ],
+  "ko": [
+   "매실",
+   "매실나무",
+   "매조",
+   "매화",
+   "매화나무",
+   "매화나무꽃"
   ]
  },
  "Prunus padus": {
@@ -31445,6 +32594,9 @@
   ],
   "ja": [
    "エゾノウワミズザクラ"
+  ],
+  "ko": [
+   "귀룽나무"
   ]
  },
  "Prunus salicina": {
@@ -31483,6 +32635,10 @@
   ],
   "pt": [
    "Prunus salicina"
+  ],
+  "ko": [
+   "자두",
+   "자두나무"
   ]
  },
  "Prunus sargentii": {
@@ -31511,6 +32667,9 @@
   ],
   "pt": [
    "Prunus sargentii"
+  ],
+  "ko": [
+   "산벚나무"
   ]
  },
  "Prunus serotina": {
@@ -31617,6 +32776,9 @@
   "ja": [
    "サトザクラ",
    "桜"
+  ],
+  "ko": [
+   "꽃벚나무"
   ]
  },
  "Prunus sp.,": {},
@@ -31722,6 +32884,9 @@
   "it": [
    "Prunus speciosa × Prunus itosakura",
    "Prunus ×yedoensis"
+  ],
+  "ko": [
+   "왕벚나무"
   ]
  },
  "Prunus × yedonesis": {},
@@ -31772,6 +32937,9 @@
   ],
   "pt": [
    "Pseudobombax ellipticum"
+  ],
+  "ko": [
+   "Pseudobombax 타원형"
   ]
  },
  "Pseudolarix": {
@@ -31796,6 +32964,9 @@
   ],
   "nl": [
    "Pseudolarix"
+  ],
+  "ko": [
+   "금전송속"
   ]
  },
  "Pseudolarix amabilis": {
@@ -31835,6 +33006,9 @@
   ],
   "pt": [
    "Pseudolarix"
+  ],
+  "ko": [
+   "금전송"
   ]
  },
  "Pseudotsuga": {
@@ -31865,6 +33039,9 @@
   ],
   "pt": [
    "Pseudotsuga"
+  ],
+  "ko": [
+   "미송속"
   ]
  },
  "Pseudotsuga macrocarpa": {
@@ -31971,6 +33148,9 @@
   "pt": [
    "Abeto de Douglas",
    "Pseudotsuga menziesii"
+  ],
+  "ko": [
+   "미송"
   ]
  },
  "Pseudotsuga taxifola": {},
@@ -32162,6 +33342,9 @@
   ],
   "pt": [
    "Pterocarya"
+  ],
+  "ko": [
+   "개굴피나무속"
   ]
  },
  "Pterocarya fraxinifolia": {
@@ -32341,6 +33524,10 @@
    "有翅亜綱",
    "有翅昆虫亜綱",
    "有翅類"
+  ],
+  "ko": [
+   "유시류",
+   "유시아강"
   ]
  },
  "Pterygota alata": {
@@ -32459,6 +33646,9 @@
   ],
   "es": [
    "Pyrus"
+  ],
+  "ko": [
+   "배나무속"
   ]
  },
  "Pyrus amygdaliformis": {
@@ -32589,6 +33779,10 @@
   ],
   "pt": [
    "Pyrus communis"
+  ],
+  "ko": [
+   "서양배",
+   "서양배나무"
   ]
  },
  "Pyrus elaeagrifolia": {
@@ -32730,6 +33924,9 @@
   ],
   "pt": [
    "Pyrus ussuriensis"
+  ],
+  "ko": [
+   "산돌배나무"
   ]
  },
  "Quercus": {
@@ -32768,6 +33965,9 @@
   "nl": [
    "Eik",
    "eik"
+  ],
+  "ko": [
+   "참나무속"
   ]
  },
  "Quercus acuta": {
@@ -32800,6 +34000,9 @@
   ],
   "pt": [
    "Quercus acuta"
+  ],
+  "ko": [
+   "붉가시나무"
   ]
  },
  "Quercus acutissima": {
@@ -32846,6 +34049,10 @@
   ],
   "it": [
    "Quercus acutissima"
+  ],
+  "ko": [
+   "상수리 나무",
+   "상수리나무"
   ]
  },
  "Quercus agrifolia": {
@@ -33283,6 +34490,10 @@
   ],
   "pt": [
    "Quercus dentata"
+  ],
+  "ko": [
+   "도톨나무",
+   "떡갈나무"
   ]
  },
  "Quercus ellipsoidalis": {
@@ -33868,6 +35079,10 @@
   ],
   "pt": [
    "Quercus mongolica"
+  ],
+  "ko": [
+   "돌참나무",
+   "신갈나무"
   ]
  },
  "Quercus montana": {
@@ -34012,6 +35227,9 @@
    "Carvalho-branco",
    "Roble-alvo",
    "Roble-branco"
+  ],
+  "ko": [
+   "세실 오크"
   ]
  },
  "Quercus phellos": {
@@ -34232,6 +35450,9 @@
    "carvalho roble",
    "carvalho-alvarinho",
    "carvalho-roble"
+  ],
+  "ko": [
+   "로부르참나무"
   ]
  },
  "Quercus robur,": {},
@@ -34503,6 +35724,9 @@
   ],
   "ja": [
    "コルクガシ"
+  ],
+  "ko": [
+   "코르크나무"
   ]
  },
  "Quercus texana": {
@@ -34587,6 +35811,9 @@
   ],
   "pt": [
    "Quercus variabilis"
+  ],
+  "ko": [
+   "굴참나무"
   ]
  },
  "Quercus velutina": {
@@ -34720,6 +35947,23 @@
   ]
  },
  "Quercus × benderii": {},
+ "Quercus × filialis": {
+  "de": [
+   "Quercus filialis"
+  ],
+  "es": [
+   "Quercus filialis"
+  ],
+  "it": [
+   "Quercus filialis"
+  ],
+  "nl": [
+   "Quercus filialis"
+  ],
+  "pt": [
+   "Quercus filialis"
+  ]
+ },
  "Quercus × heterophylla": {
   "de": [
    "Quercus heterophylla"
@@ -34806,6 +36050,9 @@
   ],
   "fr": [
    "Nerprun"
+  ],
+  "ko": [
+   "갈매나무속"
   ]
  },
  "Rhamnus pershiana": {},
@@ -34920,6 +36167,9 @@
   "pt": [
    "Rhododendron",
    "Rododendro"
+  ],
+  "ko": [
+   "진달래속"
   ]
  },
  "Rhododendron arboreum": {
@@ -35045,6 +36295,10 @@
   ],
   "fr": [
    "Rhus"
+  ],
+  "ko": [
+   "붉나무속",
+   "옻나무속"
   ]
  },
  "Rhus sandwicensis": {
@@ -35187,6 +36441,13 @@
    "Maruga",
    "Robinia",
    "Robinie"
+  ],
+  "ko": [
+   "아까시 나무",
+   "아까시나무",
+   "아카시 나무",
+   "아카시나무",
+   "아카시아나무"
   ]
  },
  "Roystonea": {
@@ -35414,6 +36675,9 @@
    "osier",
    "sallow",
    "willow"
+  ],
+  "ko": [
+   "버드나무속"
   ]
  },
  "Salix alba": {
@@ -35475,6 +36739,9 @@
   ],
   "ja": [
    "セイヨウシロヤナギ"
+  ],
+  "ko": [
+   "흰버드나무"
   ]
  },
  "Salix amygdaloides": {
@@ -35570,6 +36837,10 @@
    "Salgueiro-chorão",
    "Salix babylonica",
    "Salso-chorão"
+  ],
+  "ko": [
+   "살릭스 바빌로니카",
+   "수양버들"
   ]
  },
  "Salix caprea": {
@@ -35624,6 +36895,9 @@
   ],
   "ja": [
    "バッコヤナギ"
+  ],
+  "ko": [
+   "호랑버들"
   ]
  },
  "Salix caroliniana": {
@@ -35885,6 +37159,10 @@
   ],
   "pt": [
    "Sabugueiro"
+  ],
+  "ko": [
+   "덧나무",
+   "딱총나무속"
   ]
  },
  "Sambucus caerulea": {
@@ -36033,6 +37311,9 @@
    "Gewone vlier",
    "Sambucus nigra",
    "gewone vlier"
+  ],
+  "ko": [
+   "서양접골목"
   ]
  },
  "Sapindus": {
@@ -36119,6 +37400,9 @@
   ],
   "pt": [
    "Sapindus mukorossi"
+  ],
+  "ko": [
+   "무환자나무"
   ]
  },
  "Sapindus oahuensis": {
@@ -36267,6 +37551,9 @@
   ],
   "pt": [
    "Sassafras"
+  ],
+  "ko": [
+   "찰나무속"
   ]
  },
  "Sassafras albidum": {
@@ -36296,6 +37583,9 @@
   ],
   "pt": [
    "Sassafras albidum"
+  ],
+  "ko": [
+   "미국찰나무"
   ]
  },
  "Schinus": {
@@ -36321,6 +37611,9 @@
   ],
   "pt": [
    "Schinus"
+  ],
+  "ko": [
+   "페퍼나무속"
   ]
  },
  "Schinus longifolia": {
@@ -36415,6 +37708,9 @@
   ],
   "ja": [
    "コショウボク"
+  ],
+  "ko": [
+   "페퍼나무"
   ]
  },
  "Schinus terebinthifolia": {
@@ -36460,6 +37756,9 @@
   "nl": [
    "Schinus terebinthifolia",
    "roze peper"
+  ],
+  "ko": [
+   "브라질페퍼나무"
   ]
  },
  "Schinus terebinthifolius": {},
@@ -36486,6 +37785,9 @@
   ],
   "pt": [
    "Sciadopitys"
+  ],
+  "ko": [
+   "금송속"
   ]
  },
  "Sciadopitys verticillata": {
@@ -36530,6 +37832,9 @@
   ],
   "fr": [
    "Sciadopitys verticillata"
+  ],
+  "ko": [
+   "금송"
   ]
  },
  "Sciadopitys virticillata": {},
@@ -36642,6 +37947,9 @@
   ],
   "ja": [
    "センナ属"
+  ],
+  "ko": [
+   "결명속"
   ]
  },
  "Senna siamea": {
@@ -36707,6 +38015,9 @@
   ],
   "pt": [
    "Sequoia"
+  ],
+  "ko": [
+   "세쿼이아속"
   ]
  },
  "Sequoia sempervirens": {
@@ -36768,6 +38079,12 @@
   "pt": [
    "Sequoia sempervirens",
    "Sequoia vermelha"
+  ],
+  "ko": [
+   "세쿼이아",
+   "세쿼이아속",
+   "아메리카 삼나무",
+   "아메리카삼나무"
   ]
  },
  "Sequoiadendron": {
@@ -36852,6 +38169,9 @@
    "Sequoiadendron giganteum",
    "Sequóia gigante",
    "sequoia-gigante"
+  ],
+  "ko": [
+   "거삼나무"
   ]
  },
  "Sequoiadendron sempervirens": {},
@@ -37144,6 +38464,9 @@
    "Kowhai",
    "Sophora",
    "sófora"
+  ],
+  "ko": [
+   "고삼속"
   ]
  },
  "Sophora chrysohylla": {},
@@ -37207,6 +38530,9 @@
   ],
   "nl": [
    "lijsterbes"
+  ],
+  "ko": [
+   "마가목속"
   ]
  },
  "Sorbus alnifolia": {
@@ -37234,6 +38560,9 @@
   ],
   "pt": [
    "Sorbus alnifolia"
+  ],
+  "ko": [
+   "팥배나무"
   ]
  },
  "Sorbus aria": {
@@ -37360,6 +38689,9 @@
   "pt": [
    "Sorbus aucuparia",
    "Tramazeira"
+  ],
+  "ko": [
+   "유럽팥배나무"
   ]
  },
  "Sorbus domestica": {
@@ -37908,6 +39240,9 @@
   "nl": [
    "Styphnolobium japonicum",
    "honingboom"
+  ],
+  "ko": [
+   "회화나무"
   ]
  },
  "Styphnolobium or": {},
@@ -38130,6 +39465,9 @@
    "ドスナラ",
    "ハシドイ属",
    "ライラック"
+  ],
+  "ko": [
+   "수수꽃다리속"
   ]
  },
  "Syringa reticulata": {
@@ -38175,6 +39513,9 @@
   ],
   "pt": [
    "Syringa reticulata"
+  ],
+  "ko": [
+   "개회나무"
   ]
  },
  "Syzygium": {
@@ -38238,6 +39579,9 @@
   ],
   "ja": [
    "フトモモ属"
+  ],
+  "ko": [
+   "시지기움속"
   ]
  },
  "Syzygium malaccense": {
@@ -38393,6 +39737,11 @@
   ],
   "de": [
    "Tabebuia"
+  ],
+  "ko": [
+   "타베부이아",
+   "타베브이아",
+   "트럼펫트리"
   ]
  },
  "Tabebuia aurea": {
@@ -38489,6 +39838,9 @@
   ],
   "ja": [
    "タマリンド属"
+  ],
+  "ko": [
+   "타마린드속"
   ]
  },
  "Tamarindus indica": {
@@ -38531,6 +39883,9 @@
   "it": [
    "Tamarindo",
    "Tamarindus indica"
+  ],
+  "ko": [
+   "타마린드"
   ]
  },
  "Tamarix": {
@@ -38572,6 +39927,9 @@
   ],
   "pt": [
    "Tamarix"
+  ],
+  "ko": [
+   "위성류속"
   ]
  },
  "Tamarix canariensis": {
@@ -38623,6 +39981,9 @@
   ],
   "pt": [
    "Tamarix chinensis"
+  ],
+  "ko": [
+   "위성류"
   ]
  },
  "Taxodium": {
@@ -38657,6 +40018,9 @@
   ],
   "ja": [
    "ヌマスギ属"
+  ],
+  "ko": [
+   "낙우송속"
   ]
  },
  "Taxodium ascendens": {
@@ -38739,6 +40103,9 @@
   ],
   "pt": [
    "Taxodium distichum"
+  ],
+  "ko": [
+   "낙우송"
   ]
  },
  "Taxodium mucronatum": {
@@ -38823,6 +40190,9 @@
   "nl": [
    "Taxus",
    "taxus"
+  ],
+  "ko": [
+   "주목속"
   ]
  },
  "Taxus baccata": {
@@ -38888,6 +40258,9 @@
   "pt": [
    "Taxus baccata",
    "Teixo"
+  ],
+  "ko": [
+   "서양주목"
   ]
  },
  "Taxus brevifolia": {
@@ -38956,6 +40329,9 @@
   ],
   "pt": [
    "Taxus cuspidata"
+  ],
+  "ko": [
+   "주목"
   ]
  },
  "Tectona": {
@@ -39027,6 +40403,9 @@
   "nl": [
    "djati",
    "teakboom"
+  ],
+  "ko": [
+   "티크"
   ]
  },
  "Terminalia": {
@@ -39281,6 +40660,10 @@
   ],
   "pt": [
    "Tetradium daniellii"
+  ],
+  "ko": [
+   "수유나무",
+   "쉬나무"
   ]
  },
  "Tetrameles": {
@@ -39471,6 +40854,9 @@
   ],
   "ja": [
    "クロベ属"
+  ],
+  "ko": [
+   "눈측백속"
   ]
  },
  "Thuja occidentalis": {
@@ -39580,6 +40966,9 @@
   ],
   "nl": [
    "reuzenlevensboom"
+  ],
+  "ko": [
+   "투야 플리카타"
   ]
  },
  "Thujopsis": {
@@ -39607,6 +40996,9 @@
   ],
   "ja": [
    "ヒバ"
+  ],
+  "ko": [
+   "나한백속"
   ]
  },
  "Thujopsis dolabrata": {
@@ -39643,6 +41035,9 @@
   ],
   "pt": [
    "Thujopsis dolabrata"
+  ],
+  "ko": [
+   "나한백"
   ]
  },
  "Tilia": {
@@ -39686,6 +41081,10 @@
    "リンデンの木",
    "リンデン・ツリー",
    "リンデン・トゥリー"
+  ],
+  "ko": [
+   "피나무",
+   "피나무속"
   ]
  },
  "Tilia americana": {
@@ -39796,6 +41195,9 @@
   ],
   "pt": [
    "Tilia mandshurica"
+  ],
+  "ko": [
+   "찰피나무"
   ]
  },
  "Tilia miqueliana": {
@@ -39804,6 +41206,9 @@
   ],
   "ja": [
    "ボダイジュ"
+  ],
+  "ko": [
+   "보리자나무"
   ]
  },
  "Tilia platophyllos": {},
@@ -40087,6 +41492,9 @@
   "de": [
    "Nusseiben",
    "Torreya"
+  ],
+  "ko": [
+   "비자나무속"
   ]
  },
  "Torreya californica": {
@@ -40156,6 +41564,9 @@
   ],
   "nl": [
    "Torreya nucifera"
+  ],
+  "ko": [
+   "비자나무"
   ]
  },
  "Trachycarpus": {
@@ -40248,6 +41659,9 @@
   ],
   "pt": [
    "Trachycarpus fortunei"
+  ],
+  "ko": [
+   "당종려"
   ]
  },
  "Trema": {
@@ -40413,6 +41827,9 @@
   ],
   "pt": [
    "Tsuga"
+  ],
+  "ko": [
+   "솔송나무속"
   ]
  },
  "Tsuga canadensis": {
@@ -40584,6 +42001,9 @@
    "Negrilho",
    "Ulmeiro",
    "Ulmus"
+  ],
+  "ko": [
+   "느릅나무속"
   ]
  },
  "Ulmus alata": {
@@ -40746,6 +42166,9 @@
   ],
   "pt": [
    "Ulmus davidiana"
+  ],
+  "ko": [
+   "당느릅나무"
   ]
  },
  "Ulmus glabra": {
@@ -40935,6 +42358,9 @@
   ],
   "pt": [
    "Ulmus parvifolia"
+  ],
+  "ko": [
+   "참느릅나무"
   ]
  },
  "Ulmus procera": {
@@ -40999,6 +42425,9 @@
   ],
   "pt": [
    "Ulmus pumila"
+  ],
+  "ko": [
+   "비술나무"
   ]
  },
  "Ulmus rubra": {
@@ -41146,6 +42575,9 @@
   ],
   "nl": [
    "Umbellularia californica"
+  ],
+  "ko": [
+   "움벨룰라리아"
   ]
  },
  "Urostigma": {
@@ -41195,6 +42627,9 @@
   ],
   "nl": [
    "Vachellia"
+  ],
+  "ko": [
+   "바첼리아속"
   ]
  },
  "Vachellia erioloba": {
@@ -41319,6 +42754,9 @@
   ],
   "ja": [
    "ガマズミ属"
+  ],
+  "ko": [
+   "가막살나무속"
   ]
  },
  "Viburnum prunifolium": {
@@ -41431,6 +42869,9 @@
   ],
   "pt": [
    "Vitex"
+  ],
+  "ko": [
+   "순비기나무속"
   ]
  },
  "Vitex lucens": {
@@ -41501,6 +42942,9 @@
   ],
   "pt": [
    "Vitis"
+  ],
+  "ko": [
+   "포도속"
   ]
  },
  "Wales": {},
@@ -41643,6 +43087,9 @@
    "Fädige Washingtonie",
    "Kalifornische Washingtonpalme",
    "Washingtonia filifera"
+  ],
+  "ko": [
+   "워싱턴야자"
   ]
  },
  "Washingtonia robusta": {
@@ -41775,6 +43222,9 @@
   ],
   "nl": [
    "blauweregen"
+  ],
+  "ko": [
+   "등속 (생물학)"
   ]
  },
  "Wisteria floribunda": {
@@ -41817,6 +43267,11 @@
   ],
   "pt": [
    "Wisteria floribunda"
+  ],
+  "ko": [
+   "등",
+   "등나무",
+   "참등"
   ]
  },
  "Wisteria sinensis": {
@@ -41882,6 +43337,9 @@
   ],
   "pt": [
    "Xanthoceras"
+  ],
+  "ko": [
+   "기름밤나무속"
   ]
  },
  "Xanthoceras sorbifolium": {
@@ -41911,6 +43369,9 @@
   ],
   "nl": [
    "Xanthoceras sorbifolium"
+  ],
+  "ko": [
+   "기름밤나무"
   ]
  },
  "Xanthorrhoea": {
@@ -41989,6 +43450,9 @@
   ],
   "pt": [
    "Xylosma"
+  ],
+  "ko": [
+   "산유자나무"
   ]
  },
  "Xylosma congestum": {},
@@ -42025,6 +43489,9 @@
   ],
   "pt": [
    "Yucca"
+  ],
+  "ko": [
+   "유카속"
   ]
  },
  "Yucca filifera": {
@@ -42145,6 +43612,9 @@
   ],
   "pt": [
    "Yucca gloriosa"
+  ],
+  "ko": [
+   "유카"
   ]
  },
  "Zanthoxylum": {
@@ -42174,6 +43644,9 @@
   ],
   "pt": [
    "Zanthoxylum"
+  ],
+  "ko": [
+   "초피나무속"
   ]
  },
  "Zanthoxylum flavum": {
@@ -42333,6 +43806,9 @@
   ],
   "pt": [
    "Zelkova serrata"
+  ],
+  "ko": [
+   "느티나무"
   ]
  },
  "Ziziphus": {
@@ -42404,6 +43880,10 @@
   "nl": [
    "Chinese jujube",
    "Ziziphus jujuba"
+  ],
+  "ko": [
+   "대추",
+   "대추나무"
   ]
  },
  "Ziziphus mauritiana": {

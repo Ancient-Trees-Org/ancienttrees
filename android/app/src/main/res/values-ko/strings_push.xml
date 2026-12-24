@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications (ui/NotificationSettings.kt, account/Push.kt); the iPhone's words (Kit/Push.swift). -->
+<resources>
+    <string name="push_title">알림</string>
+    <string name="push_yours">내 나무와 사진</string>
+    <string name="push_saved">저장한 나무</string>
+    <string name="push_following">팔로잉</string>
+    <string name="push_trees">나무 추천</string>
+    <string name="push_off">알림이 꺼져 있어요</string>
+    <string name="push_turn_on">알림 켜기</string>
+    <string name="push_ask_title">내 나무 소식</string>
+    <string name="push_ask_message">주변의 특별한 나무, 새 사진, 하트 소식을 받아 보세요.</string>
+    <string name="push_ask_plain">내 나무가 지도에 올라가거나 누군가 내 사진에 하트를 누르면 알려 드려요.</string>
+    <string name="push_continue">계속</string>
+    <string name="push_sample_title">내 주변: 창덕궁 향나무</string>
+    <string name="push_sample_body">약 750년 된 나무로, 하늘로 오르는 용에 비유되곤 해요.</string>
+    <string name="push_sample_own_title">내 나무가 지도에 올라갔어요</string>
+    <string name="push_sample_own_body">마을 어귀의 오래된 느티나무</string>
+    <string name="push_sample_now">지금</string>
+    <string name="perm_push_title">설정에서 알림을 켜세요</string>
+    <string name="perm_push_body">설정을 열고 알림을 켜세요.</string>
+    <string name="perm_push_path">설정 › 앱 › Ancient Trees › 알림</string>
+</resources>

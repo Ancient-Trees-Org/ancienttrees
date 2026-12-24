@@ -118,6 +118,9 @@
     ],
     "ja": [
      "アレッポマツ"
+    ],
+    "ko": [
+     "알레포소나무"
     ]
    },
    "shown": {
@@ -127,7 +130,8 @@
     "it": "Pino d'Aleppo",
     "fr": "Pin d'Alep",
     "pt": "Pinheiro-de-alepo",
-    "ja": "アレッポマツ"
+    "ja": "アレッポマツ",
+    "ko": "알레포소나무"
    }
   },
   {
@@ -189,6 +193,11 @@
      "ハタンキョウ",
      "ヘントウ",
      "巴旦杏"
+    ],
+    "ko": [
+     "아몬드",
+     "편도",
+     "편도나무"
     ]
    },
    "shown": {
@@ -197,7 +206,8 @@
     "it": "Mandorlo",
     "fr": "Amandier",
     "pt": "Amendoeira",
-    "ja": "アーモンド"
+    "ja": "アーモンド",
+    "ko": "아몬드"
    }
   },
   {
@@ -248,12 +258,16 @@
     ],
     "ja": [
      "ティリア・アメリカーナ"
+    ],
+    "ko": [
+     "미국피나무"
     ]
    },
    "shown": {
     "nl": "Amerikaanse linde",
     "de": "Amerikanische Linde",
-    "fr": "Tilleul d'Amérique"
+    "fr": "Tilleul d'Amérique",
+    "ko": "미국피나무"
    }
   },
   {
@@ -275,12 +289,16 @@
     ],
     "ja": [
      "アメリカブナ"
+    ],
+    "ko": [
+     "미국너도밤나무"
     ]
    },
    "shown": {
     "de": "Amerikanische Buche",
     "fr": "Hêtre à grandes feuilles",
-    "ja": "アメリカブナ"
+    "ja": "アメリカブナ",
+    "ko": "미국너도밤나무"
    }
   },
   {
@@ -299,13 +317,17 @@
     ],
     "ja": [
      "アメリカグリ"
+    ],
+    "ko": [
+     "미국밤나무"
     ]
    },
    "shown": {
     "nl": "Amerikaanse kastanje",
     "de": "Amerikanische Kastanie",
     "fr": "Châtaignier d'Amérique",
-    "ja": "アメリカグリ"
+    "ja": "アメリカグリ",
+    "ko": "미국밤나무"
    }
   },
   {
@@ -334,11 +356,15 @@
     ],
     "ja": [
      "アメリカニレ"
+    ],
+    "ko": [
+     "미국느릅나무"
     ]
    },
    "shown": {
     "de": "Amerikanische Ulme",
-    "fr": "Orme d'Amérique"
+    "fr": "Orme d'Amérique",
+    "ko": "미국느릅나무"
    }
   },
   {
@@ -392,6 +418,9 @@
     ],
     "ja": [
      "ティリア・アメリカーナ"
+    ],
+    "ko": [
+     "미국피나무"
     ]
    }
   },
@@ -434,13 +463,17 @@
      "アメリカスズカケノキ",
      "セイヨウボタンノキ",
      "ボタンの木"
+    ],
+    "ko": [
+     "양버즘나무"
     ]
    },
    "shown": {
     "nl": "Westerse plataan",
     "de": "Amerikanische Platane",
     "it": "Platano americano",
-    "ja": "アメリカスズカケノキ"
+    "ja": "アメリカスズカケノキ",
+    "ko": "양버즘나무"
    }
   },
   {
@@ -474,13 +507,17 @@
      "オウバク",
      "キハダ",
      "黄柏"
+    ],
+    "ko": [
+     "황벽나무"
     ]
    },
    "shown": {
     "nl": "Mantsjoerijse kurkboom",
     "de": "Amur-Korkbaum",
     "fr": "Phellodendron de l'Amour",
-    "ja": "キハダ"
+    "ja": "キハダ",
+    "ko": "황벽나무"
    }
   },
   {
@@ -528,6 +565,10 @@
      "セイヨウリンゴ",
      "リンゴ",
      "西洋林檎"
+    ],
+    "ko": [
+     "사과나무",
+     "개량사과나무"
     ]
    },
    "shown": {
@@ -537,7 +578,8 @@
     "it": "Mela",
     "fr": "Pomme",
     "pt": "Maçã",
-    "ja": "リンゴ"
+    "ja": "リンゴ",
+    "ko": "사과나무"
    }
   },
   {
@@ -608,6 +650,10 @@
      "アンズ",
      "カラモモ",
      "ホンアンズ"
+    ],
+    "ko": [
+     "살구",
+     "살구나무"
     ]
    },
    "shown": {
@@ -615,7 +661,8 @@
     "de": "Aprikose",
     "fr": "Abricotier",
     "pt": "Damasqueiro",
-    "ja": "アンズ"
+    "ja": "アンズ",
+    "ko": "살구나무"
    }
   },
   {
@@ -636,11 +683,15 @@
     "ja": [
      "アロウカリア",
      "ナンヨウスギ属"
+    ],
+    "ko": [
+     "아라우카리아속"
     ]
    },
    "shown": {
     "de": "Araukarien",
-    "ja": "ナンヨウスギ属"
+    "ja": "ナンヨウスギ属",
+    "ko": "아라우카리아속"
    }
   },
   {
@@ -717,12 +768,17 @@
      "アッシュツリー",
      "アッシュ・ツリー",
      "トネリコ属"
+    ],
+    "ko": [
+     "물푸레나무",
+     "물푸레나무속"
     ]
    },
    "shown": {
     "de": "Eschen",
     "fr": "Frêne",
-    "ja": "トネリコ属"
+    "ja": "トネリコ属",
+    "ko": "물푸레나무"
    }
   },
   {
@@ -785,6 +841,10 @@
      "アトラスシーダー",
      "アトラス・シダー",
      "アトラス杉"
+    ],
+    "ko": [
+     "아틀라스개잎갈나무",
+     "아틀라스시다"
     ]
    },
    "shown": {
@@ -793,7 +853,8 @@
     "es": "Cedro del Atlas",
     "it": "Cedro dell'Atlante",
     "fr": "Cèdre de l'Atlas",
-    "pt": "Cedro-do-atlas"
+    "pt": "Cedro-do-atlas",
+    "ko": "아틀라스개잎갈나무"
    }
   },
   {
@@ -899,6 +960,9 @@
     "ja": [
      "ヨーロッパクロマツ",
      "ヨーローッパクロマツ"
+    ],
+    "ko": [
+     "유럽흑송"
     ]
    },
    "shown": {
@@ -907,7 +971,8 @@
     "it": "Pino nero",
     "fr": "Pin noir",
     "pt": "Pinheiro-larício",
-    "ja": "ヨーロッパクロマツ"
+    "ja": "ヨーロッパクロマツ",
+    "ko": "유럽흑송"
    }
   },
   {
@@ -949,12 +1014,16 @@
      "アヴォカド",
      "ワニナシ",
      "森のバター"
+    ],
+    "ko": [
+     "아보카도"
     ]
    },
    "shown": {
     "es": "Aguacate",
     "fr": "Avocatier",
-    "ja": "アボカド"
+    "ja": "アボカド",
+    "ko": "아보카도"
    }
   },
   {
@@ -1020,6 +1089,9 @@
      "ヌマスギ",
      "ラクウショウ",
      "落羽松"
+    ],
+    "ko": [
+     "낙우송"
     ]
    },
    "shown": {
@@ -1028,7 +1100,8 @@
     "es": "Ciprés calvo",
     "it": "Cipresso calvo",
     "fr": "Cyprès chauve",
-    "ja": "ラクウショウ"
+    "ja": "ラクウショウ",
+    "ko": "낙우송"
    }
   },
   {
@@ -1130,13 +1203,17 @@
     ],
     "ja": [
      "アフリカバオバブ"
+    ],
+    "ko": [
+     "바오밥나무"
     ]
    },
    "shown": {
     "nl": "Afrikaanse baobab",
     "de": "Afrikanischer Affenbrotbaum",
     "fr": "Baobab africain",
-    "ja": "アフリカバオバブ"
+    "ja": "アフリカバオバブ",
+    "ko": "바오밥나무"
    }
   },
   {
@@ -1215,13 +1292,18 @@
      "ゲッケイジュ",
      "ゲッケイジュ属",
      "ゲッケイヨウ"
+    ],
+    "ko": [
+     "월계꽃",
+     "월계수"
     ]
    },
    "shown": {
     "nl": "Laurier",
     "de": "Echter Lorbeer",
     "pt": "Loureiro",
-    "ja": "ゲッケイジュ"
+    "ja": "ゲッケイジュ",
+    "ko": "월계수"
    }
   },
   {
@@ -1251,11 +1333,16 @@
     ],
     "ja": [
      "ブナ属"
+    ],
+    "ko": [
+     "너도밤나무",
+     "너도밤나무속"
     ]
    },
    "shown": {
     "de": "Buchen",
-    "ja": "ブナ属"
+    "ja": "ブナ属",
+    "ko": "너도밤나무"
    }
   },
   {
@@ -1415,13 +1502,17 @@
      "カバノキ属",
      "バーチ",
      "ベツラ"
+    ],
+    "ko": [
+     "자작나무속"
     ]
    },
    "shown": {
     "nl": "Berk",
     "de": "Birken",
     "fr": "Bouleau",
-    "ja": "カバノキ属"
+    "ja": "カバノキ属",
+    "ko": "자작나무속"
    }
   },
   {
@@ -1472,6 +1563,9 @@
     ],
     "pt": [
      "Laranja-azeda"
+    ],
+    "ko": [
+     "쓴귤"
     ]
    },
    "shown": {
@@ -1479,7 +1573,8 @@
     "de": "Bitterorange",
     "es": "Naranjo amargo",
     "fr": "Bigaradier",
-    "pt": "Laranja-azeda"
+    "pt": "Laranja-azeda",
+    "ko": "쓴귤"
    }
   },
   {
@@ -1542,12 +1637,16 @@
     "ja": [
      "セイヨウヤマハンノキ",
      "ヨーロッパハンノキ"
+    ],
+    "ko": [
+     "검은오리나무"
     ]
    },
    "shown": {
     "nl": "Zwarte els",
     "de": "Schwarz-Erle",
-    "pt": "Amieiro"
+    "pt": "Amieiro",
+    "ko": "검은오리나무"
    }
   },
   {
@@ -1707,6 +1806,12 @@
     "ja": [
      "ニセアカシア",
      "ハリエンジュ"
+    ],
+    "ko": [
+     "아까시 나무",
+     "아까시나무",
+     "아카시 나무",
+     "아카시나무"
     ]
    },
    "shown": {
@@ -1714,7 +1819,8 @@
     "de": "Robinie",
     "es": "Falsa acacia",
     "fr": "Robinier faux-acacia",
-    "ja": "ニセアカシア"
+    "ja": "ニセアカシア",
+    "ko": "아까시나무"
    }
   },
   {
@@ -1766,12 +1872,16 @@
     ],
     "ja": [
      "クロミグワ"
+    ],
+    "ko": [
+     "검뽕나무"
     ]
    },
    "shown": {
     "nl": "Zwarte moerbei",
     "de": "Schwarze Maulbeere",
-    "fr": "Mûrier noir"
+    "fr": "Mûrier noir",
+    "ko": "검뽕나무"
    }
   },
   {
@@ -1849,6 +1959,9 @@
     "ja": [
      "ヨーロッパクロマツ",
      "ヨーローッパクロマツ"
+    ],
+    "ko": [
+     "유럽흑송"
     ]
    }
   },
@@ -1887,6 +2000,10 @@
     ],
     "ja": [
      "セイヨウハコヤナギ"
+    ],
+    "ko": [
+     "유럽흑포플러",
+     "흑양"
     ]
    },
    "shown": {
@@ -1895,7 +2012,8 @@
     "es": "Chopo negro",
     "it": "Pioppo nero",
     "fr": "Peuplier noir",
-    "ja": "セイヨウハコヤナギ"
+    "ja": "セイヨウハコヤナギ",
+    "ko": "유럽흑포플러"
    }
   },
   {
@@ -1956,12 +2074,16 @@
      "クログルミ",
      "ユグランス・ニグラ",
      "黒くるみ"
+    ],
+    "ko": [
+     "흑호두나무"
     ]
    },
    "shown": {
     "nl": "Zwarte walnoot",
     "de": "Schwarznuss",
-    "fr": "Noyer noir"
+    "fr": "Noyer noir",
+    "ko": "흑호두나무"
    }
   },
   {
@@ -2030,6 +2152,10 @@
      "アトラスシーダー",
      "アトラス・シダー",
      "アトラス杉"
+    ],
+    "ko": [
+     "아틀라스개잎갈나무",
+     "아틀라스시다"
     ]
    }
   },
@@ -2108,6 +2234,10 @@
      "アトラスシーダー",
      "アトラス・シダー",
      "アトラス杉"
+    ],
+    "ko": [
+     "아틀라스개잎갈나무",
+     "아틀라스시다"
     ]
    }
   },
@@ -2123,10 +2253,14 @@
     ],
     "fr": [
      "Baobab australien"
+    ],
+    "ko": [
+     "호주바오밥나무"
     ]
    },
    "shown": {
-    "nl": "Australische baobab"
+    "nl": "Australische baobab",
+    "ko": "호주바오밥나무"
    }
   },
   {
@@ -2161,13 +2295,17 @@
     ],
     "ja": [
      "インドボタイジュ"
+    ],
+    "ko": [
+     "인도보리수"
     ]
    },
    "shown": {
     "nl": "Bodhiboom",
     "de": "Pappel-Feige",
     "fr": "Figuier des pagodes",
-    "ja": "インドボダイジュ"
+    "ja": "インドボダイジュ",
+    "ko": "인도보리수"
    }
   },
   {
@@ -2213,10 +2351,14 @@
      "Árbol botella",
      "braquiquito",
      "kurrajong"
+    ],
+    "ko": [
+     "포플러잎병나무"
     ]
    },
    "shown": {
-    "es": "Árbol botella"
+    "es": "Árbol botella",
+    "ko": "포플러잎병나무"
    }
   },
   {
@@ -2270,12 +2412,17 @@
     "ja": [
      "トネリコバノカエデ",
      "ネグンドカエデ"
+    ],
+    "ko": [
+     "네군도단풍",
+     "네군도단풍나무"
     ]
    },
    "shown": {
     "nl": "Vederesdoorn",
     "de": "Eschen-Ahorn",
-    "ja": "トネリコバノカエデ"
+    "ja": "トネリコバノカエデ",
+    "ko": "네군도단풍"
    }
   },
   {
@@ -2297,13 +2444,17 @@
     ],
     "ja": [
      "サンショウモドキ"
+    ],
+    "ko": [
+     "브라질페퍼나무"
     ]
    },
    "shown": {
     "nl": "Roze peper",
     "de": "Brasilianischer Pfefferbaum",
     "pt": "Aroeira-vermelha",
-    "ja": "サンショウモドキ"
+    "ja": "サンショウモドキ",
+    "ko": "브라질페퍼나무"
    }
   },
   {
@@ -2370,12 +2521,16 @@
      "クサマキ",
      "槇",
      "犬槇"
+    ],
+    "ko": [
+     "나한송"
     ]
    },
    "shown": {
     "de": "Großblättrige Steineibe",
     "it": "Podocarpo",
-    "ja": "イヌマキ"
+    "ja": "イヌマキ",
+    "ko": "나한송"
    }
   },
   {
@@ -2408,13 +2563,17 @@
     ],
     "ja": [
      "ヒロハノナンヨウスギ"
+    ],
+    "ko": [
+     "버냐소나무"
     ]
    },
    "shown": {
     "de": "Queensland-Araukarie",
     "es": "Araucaria bunya",
     "it": "Pino di Bunya",
-    "pt": "Araucária-bunya"
+    "pt": "Araucária-bunya",
+    "ko": "버냐소나무"
    }
   },
   {
@@ -2484,6 +2643,9 @@
      "セイヨウアカマツ",
      "ヨーロッパアカマツ",
      "レッドパイン"
+    ],
+    "ko": [
+     "구주소나무"
     ]
    }
   },
@@ -2516,13 +2678,17 @@
      "オトコグルミ",
      "バタークルミ",
      "バターナット"
+    ],
+    "ko": [
+     "백호두나무"
     ]
    },
    "shown": {
     "nl": "Witte walnoot",
     "de": "Butternuss",
     "it": "Noce cinerino",
-    "fr": "Noyer cendré"
+    "fr": "Noyer cendré",
+    "ko": "백호두나무"
    }
   },
   {
@@ -2625,13 +2791,17 @@
     "ja": [
      "カリフォルニア・ファン・パーム",
      "ワシントンヤシ"
+    ],
+    "ko": [
+     "워싱턴야자"
     ]
    },
    "shown": {
     "de": "Kalifornische Washingtonpalme",
     "es": "Washingtonia de California",
     "fr": "Palmier de Californie",
-    "ja": "ワシントンヤシ"
+    "ja": "ワシントンヤシ",
+    "ko": "워싱턴야자"
    }
   },
   {
@@ -2790,6 +2960,9 @@
      "クス",
      "クスノキ",
      "クスノキ（樟、楠）"
+    ],
+    "ko": [
+     "녹나무"
     ]
    },
    "shown": {
@@ -2799,7 +2972,8 @@
     "it": "Canfora",
     "fr": "Camphrier",
     "pt": "Canforeira",
-    "ja": "クスノキ"
+    "ja": "クスノキ",
+    "ko": "녹나무"
    }
   },
   {
@@ -2829,7 +3003,8 @@
     ]
    },
    "shown": {
-    "nl": "Canadapopulier"
+    "nl": "Canadapopulier",
+    "ko": "이태리포플러"
    }
   },
   {
@@ -2866,6 +3041,9 @@
     "ja": [
      "カナリーヤシ",
      "フェニックス"
+    ],
+    "ko": [
+     "카나리아야자"
     ]
    },
    "shown": {
@@ -2874,7 +3052,8 @@
     "es": "Palmera canaria",
     "fr": "Palmier des Canaries",
     "pt": "Palmeira-das-canárias",
-    "ja": "カナリーヤシ"
+    "ja": "カナリーヤシ",
+    "ko": "카나리아야자"
    }
   },
   {
@@ -2920,13 +3099,17 @@
      "カナリアマツ",
      "カナリーマツ",
      "ピナス・カナリアンシス"
+    ],
+    "ko": [
+     "카나리아소나무"
     ]
    },
    "shown": {
     "nl": "Canarische den",
     "de": "Kanarische Kiefer",
     "es": "Pino canario",
-    "pt": "Pinheiro-das-canárias"
+    "pt": "Pinheiro-das-canárias",
+    "ko": "카나리아소나무"
    }
   },
   {
@@ -3108,6 +3291,10 @@
     "ja": [
      "カロブ",
      "キャロブ"
+    ],
+    "ko": [
+     "캐럽나무",
+     "케럽"
     ]
    },
    "shown": {
@@ -3116,7 +3303,8 @@
     "es": "Algarrobo",
     "fr": "Caroubier",
     "pt": "Alfarrobeira",
-    "ja": "キャロブ"
+    "ja": "キャロブ",
+    "ko": "캐럽나무"
    }
   },
   {
@@ -3159,6 +3347,11 @@
      "カシューナッツ",
      "カシューナットノキ",
      "カシューノキ"
+    ],
+    "ko": [
+     "캐슈",
+     "캐슈너트",
+     "캐슈넛"
     ]
    },
    "shown": {
@@ -3166,7 +3359,8 @@
     "de": "Cashewbaum",
     "fr": "Anacardier",
     "pt": "Cajueiro",
-    "ja": "カシューナッツ"
+    "ja": "カシューナッツ",
+    "ko": "캐슈나무"
    }
   },
   {
@@ -3187,6 +3381,9 @@
     ],
     "ja": [
      "ハリギリ"
+    ],
+    "ko": [
+     "음나무"
     ]
    },
    "shown": {
@@ -3217,12 +3414,16 @@
     "ja": [
      "カタルパ",
      "梓"
+    ],
+    "ko": [
+     "개오동속"
     ]
    },
    "shown": {
     "nl": "Trompetboom",
     "de": "Trompetenbäume",
-    "ja": "梓"
+    "ja": "梓",
+    "ko": "개오동속"
    }
   },
   {
@@ -3248,13 +3449,17 @@
     "fr": [
      "Faux Orme de Sibérie",
      "Orme du Caucase"
+    ],
+    "ko": [
+     "캅카스느티나무"
     ]
    },
    "shown": {
     "de": "Kaukasische Zelkove",
     "es": "Olmo del Cáucaso",
     "it": "Olmo del Caucaso",
-    "fr": "Zelkova du Caucase"
+    "fr": "Zelkova du Caucase",
+    "ko": "캅카스느티나무"
    }
   },
   {
@@ -3296,13 +3501,17 @@
     "fr": [
      "Ptérocaryer du Caucase",
      "Noyer du Caucase"
+    ],
+    "ko": [
+     "캅카스굴피나무"
     ]
    },
    "shown": {
     "nl": "Kaukasische vleugelnoot",
     "de": "Kaukasische Flügelnuss",
     "it": "Noce del Caucaso",
-    "fr": "Ptérocaryer du Caucase"
+    "fr": "Ptérocaryer du Caucase",
+    "ko": "캅카스굴피나무"
    }
   },
   {
@@ -3335,6 +3544,10 @@
     "ja": [
      "ヒマラヤスギ属",
      "香柏"
+    ],
+    "ko": [
+     "개잎갈나무속",
+     "시더우드"
     ]
    },
    "shown": {
@@ -3342,7 +3555,8 @@
     "de": "Zedern",
     "it": "Cedro",
     "fr": "Cèdre",
-    "ja": "ヒマラヤスギ属"
+    "ja": "ヒマラヤスギ属",
+    "ko": "개잎갈나무속"
    }
   },
   {
@@ -3386,6 +3600,9 @@
      "レバノンシーダー",
      "レバノンスギ",
      "レバノン杉"
+    ],
+    "ko": [
+     "레바논시다"
     ]
    },
    "shown": {
@@ -3395,7 +3612,8 @@
     "it": "Cedro del Libano",
     "fr": "Cèdre du Liban",
     "pt": "Cedro-do-líbano",
-    "ja": "レバノンスギ"
+    "ja": "レバノンスギ",
+    "ko": "레바논시다"
    }
   },
   {
@@ -3431,10 +3649,18 @@
      "スモモ属",
      "プルヌス属",
      "広義のサクラ属"
+    ],
+    "ko": [
+     "벚나무",
+     "벚나무속",
+     "앵두나무속",
+     "자두속"
     ]
    },
    "shown": {
-    "ja": "サクラ属"
+    "fr": "Cerisier",
+    "ja": "サクラ属",
+    "ko": "벚나무"
    }
   },
   {
@@ -3470,11 +3696,16 @@
     ],
     "ja": [
      "クリ属"
+    ],
+    "ko": [
+     "밤꽃",
+     "밤나무속"
     ]
    },
    "shown": {
     "de": "Kastanien",
-    "ja": "クリ属"
+    "ja": "クリ属",
+    "ko": "밤나무속"
    }
   },
   {
@@ -3533,10 +3764,14 @@
     ],
     "ja": [
      "チリサケヤシ"
+    ],
+    "ko": [
+     "칠레야자"
     ]
    },
    "shown": {
-    "it": "Palma del Cile"
+    "it": "Palma del Cile",
+    "ko": "칠레야자"
    }
   },
   {
@@ -3599,6 +3834,9 @@
      "クレンピ",
      "センダン",
      "栴檀"
+    ],
+    "ko": [
+     "멀구슬나무"
     ]
    },
    "shown": {
@@ -3606,7 +3844,8 @@
     "de": "Zedrachbaum",
     "es": "Cinamomo",
     "fr": "Lilas de Perse",
-    "ja": "センダン"
+    "ja": "センダン",
+    "ko": "멀구슬나무"
    }
   },
   {
@@ -3639,6 +3878,9 @@
     ],
     "ja": [
      "コノテガシワ"
+    ],
+    "ko": [
+     "측백나무"
     ]
    },
    "shown": {
@@ -3682,10 +3924,15 @@
      "えのき",
      "エノキ",
      "榎"
+    ],
+    "ko": [
+     "팽나무",
+     "폭낭"
     ]
    },
    "shown": {
-    "ja": "エノキ"
+    "ja": "エノキ",
+    "ko": "팽나무"
    }
   },
   {
@@ -3710,13 +3957,17 @@
      "イブキビャクシン",
      "キンイブキ",
      "シンパク"
+    ],
+    "ko": [
+     "향나무"
     ]
    },
    "shown": {
     "nl": "Chinese jeneverbes",
     "de": "Chinesischer Wacholder",
     "fr": "Genévrier de Chine",
-    "ja": "イブキ"
+    "ja": "イブキ",
+    "ko": "향나무"
    }
   },
   {
@@ -3737,11 +3988,15 @@
     "ja": [
      "アオギリ",
      "青桐"
+    ],
+    "ko": [
+     "벽오동"
     ]
    },
    "shown": {
     "de": "Chinesischer Sonnenschirmbaum",
-    "ja": "アオギリ"
+    "ja": "アオギリ",
+    "ko": "벽오동"
    }
   },
   {
@@ -3783,10 +4038,14 @@
      "ムク",
      "ムクロジ",
      "ムニンムクロジ"
+    ],
+    "ko": [
+     "무환자나무"
     ]
    },
    "shown": {
-    "ja": "ムクロジ"
+    "ja": "ムクロジ",
+    "ko": "무환자나무"
    }
   },
   {
@@ -3823,11 +4082,15 @@
      "ワジュロ",
      "和棕櫚",
      "棕梠"
+    ],
+    "ko": [
+     "당종려"
     ]
    },
    "shown": {
     "de": "Chinesische Hanfpalme",
-    "es": "Palmera excelsa"
+    "es": "Palmera excelsa",
+    "ko": "당종려"
    }
   },
   {
@@ -3949,10 +4212,14 @@
      "ウドンゲ",
      "フサナリイチジク",
      "優曇華"
+    ],
+    "ko": [
+     "우담화"
     ]
    },
    "shown": {
-    "ja": "うどんげ"
+    "ja": "うどんげ",
+    "ko": "우담화"
    }
   },
   {
@@ -4014,6 +4281,9 @@
      "アメリカマツ",
      "オレゴンパイン",
      "オレゴン松"
+    ],
+    "ko": [
+     "미송"
     ]
    }
   },
@@ -4067,6 +4337,12 @@
      "セコイア",
      "セコイアスギ",
      "セコイアメスギ"
+    ],
+    "ko": [
+     "세쿼이아",
+     "세쿼이아속",
+     "아메리카 삼나무",
+     "아메리카삼나무"
     ]
    },
    "shown": {
@@ -4076,7 +4352,8 @@
     "it": "Sequoia sempreverde",
     "fr": "Séquoia toujours vert",
     "pt": "Sequoia-vermelha",
-    "ja": "セコイア"
+    "ja": "セコイア",
+    "ko": "세쿼이아"
    }
   },
   {
@@ -4174,13 +4451,17 @@
      "ココヤシ",
      "ココ椰子",
      "古々椰子"
+    ],
+    "ko": [
+     "코코야자"
     ]
    },
    "shown": {
     "nl": "Kokosnoot",
     "es": "Coco",
     "fr": "Noix de coco",
-    "ja": "ココナッツ"
+    "ja": "ココナッツ",
+    "ko": "코코넛"
    }
   },
   {
@@ -4224,6 +4505,9 @@
     "ja": [
      "セイヨウヤマハンノキ",
      "ヨーロッパハンノキ"
+    ],
+    "ko": [
+     "검은오리나무"
     ]
    }
   },
@@ -4294,13 +4578,19 @@
      "ヤブツバキ",
      "椿",
      "海柘榴"
+    ],
+    "ko": [
+     "동백",
+     "동백꽃",
+     "동백나무"
     ]
    },
    "shown": {
     "de": "Kamelie",
     "fr": "Camélia du Japon",
     "pt": "Camélia",
-    "ja": "ツバキ"
+    "ja": "ツバキ",
+    "ko": "동백나무"
    }
   },
   {
@@ -4346,6 +4636,10 @@
      "イチジク",
      "ムカカ",
      "ムカカヨウ"
+    ],
+    "ko": [
+     "무화과",
+     "무화과나무"
     ]
    },
    "shown": {
@@ -4354,7 +4648,8 @@
     "es": "Higuera",
     "fr": "Figuier commun",
     "pt": "Figueira-comum",
-    "ja": "イチジク"
+    "ja": "イチジク",
+    "ko": "무화과나무"
    }
   },
   {
@@ -4383,13 +4678,17 @@
     ],
     "fr": [
      "Micocoulier Occidental"
+    ],
+    "ko": [
+     "미국팽나무"
     ]
    },
    "shown": {
     "nl": "Zwepenboom",
     "de": "Amerikanischer Zürgelbaum",
     "it": "Bagolaro americano",
-    "fr": "Micocoulier occidental"
+    "fr": "Micocoulier occidental",
+    "ko": "미국팽나무"
    }
   },
   {
@@ -4524,7 +4823,8 @@
    },
    "shown": {
     "nl": "Hollandse linde",
-    "it": "Tiglio comune"
+    "it": "Tiglio comune",
+    "ko": "유럽피나무"
    }
   },
   {
@@ -4554,12 +4854,16 @@
     ],
     "ja": [
      "ポーポー"
+    ],
+    "ko": [
+     "뽀뽀나무"
     ]
    },
    "shown": {
     "de": "Dreilappige Papau",
     "fr": "Asiminier trilobé",
-    "ja": "ポポー"
+    "ja": "ポポー",
+    "ko": "뽀뽀나무"
    }
   },
   {
@@ -4642,6 +4946,10 @@
      "カシグルミ",
      "シナノグルミ",
      "ペルシャグルミ"
+    ],
+    "ko": [
+     "호도나무(胡桃나무)",
+     "호두나무"
     ]
    },
    "shown": {
@@ -4649,7 +4957,63 @@
     "de": "Echte Walnuss",
     "fr": "Noyer commun",
     "pt": "Nogueira-comum",
-    "ja": "シナノグルミ"
+    "ja": "シナノグルミ",
+    "ko": "호두나무"
+   }
+  },
+  {
+   "common": "Conifer",
+   "latin": "Pinophyta",
+   "names": {
+    "en": [
+     "Conifers",
+     "coniferous plant",
+     "coniferous tree",
+     "evergreen"
+    ],
+    "nl": [
+     "Coniferen",
+     "Naaldbomen",
+     "conifeer",
+     "conifeerachtige"
+    ],
+    "de": [
+     "Nadelholzgewächse"
+    ],
+    "es": [
+     "Conifera",
+     "Coniferas",
+     "Coniferopsida",
+     "Pinatae"
+    ],
+    "it": [
+     "Conifera",
+     "Conifere",
+     "Coniferopside"
+    ],
+    "fr": [
+     "Coniférophyte",
+     "Coniférophytes",
+     "Coniféropsidés",
+     "Pinophyte"
+    ],
+    "pt": [
+     "Coniferopsida",
+     "Conífera",
+     "Coníferas"
+    ],
+    "ja": [
+     "マツ植物門",
+     "マツ門",
+     "毬果植物",
+     "球果植物"
+    ],
+    "ko": [
+     "구과식물",
+     "구과식물강",
+     "구과식물문",
+     "바늘잎나무"
+    ]
    }
   },
   {
@@ -4741,12 +5105,16 @@
     "ja": [
      "ヨーロッパブナ",
      "ヨーロッパブナ (植物)"
+    ],
+    "ko": [
+     "유럽너도밤나무"
     ]
    },
    "shown": {
     "nl": "Rode beuk",
     "de": "Blutbuche",
-    "fr": "Hêtre pourpre"
+    "fr": "Hêtre pourpre",
+    "ko": "자엽너도밤나무"
    }
   },
   {
@@ -4812,6 +5180,9 @@
     ],
     "ja": [
      "コルクガシ"
+    ],
+    "ko": [
+     "코르크나무"
     ]
    },
    "shown": {
@@ -4820,7 +5191,8 @@
     "it": "Quercia da sughero",
     "fr": "Chêne-liège",
     "pt": "Sobreiro",
-    "ja": "コルクガシ"
+    "ja": "コルクガシ",
+    "ko": "코르크나무"
    }
   },
   {
@@ -4880,12 +5252,16 @@
     ],
     "ja": [
      "セイヨウサンシュユ"
+    ],
+    "ko": [
+     "서양산수유"
     ]
    },
    "shown": {
     "nl": "Gele kornoelje",
     "de": "Kornelkirsche",
-    "ja": "セイヨウサンシュユ"
+    "ja": "セイヨウサンシュユ",
+    "ko": "서양산수유"
    }
   },
   {
@@ -4929,6 +5305,9 @@
     "ja": [
      "ヨーロッパクロマツ",
      "ヨーローッパクロマツ"
+    ],
+    "ko": [
+     "유럽흑송"
     ]
    },
    "shown": {
@@ -5025,10 +5404,16 @@
      "サルスベリ",
      "ヒャクジツコウ",
      "猿滑"
+    ],
+    "ko": [
+     "배롱나무",
+     "간지럼나무",
+     "백일홍나무"
     ]
    },
    "shown": {
-    "ja": "サルスベリ"
+    "ja": "サルスベリ",
+    "ko": "배롱나무"
    }
   },
   {
@@ -5184,6 +5569,11 @@
      "チェストナットバッド",
      "ホワイトチェストナット",
      "マロニエ"
+    ],
+    "ko": [
+     "가시칠엽수",
+     "마로니에",
+     "서양칠엽수"
     ]
    }
   },
@@ -5213,13 +5603,17 @@
      "イトスギ属",
      "セイヨウヒノキ",
      "糸杉"
+    ],
+    "ko": [
+     "쿠프레수스속"
     ]
    },
    "shown": {
     "de": "Zypressen",
     "it": "Cipresso",
     "fr": "Cyprès",
-    "ja": "イトスギ"
+    "ja": "イトスギ",
+    "ko": "쿠프레수스속"
    }
   },
   {
@@ -5238,12 +5632,17 @@
     "ja": [
      "カシワ",
      "槲"
+    ],
+    "ko": [
+     "도톨나무",
+     "떡갈나무"
     ]
    },
    "shown": {
     "nl": "Japanse keizereik",
     "de": "Japanische Kaiser-Eiche",
-    "ja": "カシワ"
+    "ja": "カシワ",
+    "ko": "떡갈나무"
    }
   },
   {
@@ -5284,6 +5683,9 @@
     "ja": [
      "なつめやし",
      "ナツメヤシ"
+    ],
+    "ko": [
+     "대추야자"
     ]
    },
    "shown": {
@@ -5292,7 +5694,8 @@
     "es": "Palmera datilera",
     "it": "Palma da dattero",
     "pt": "Tamareira",
-    "ja": "ナツメヤシ"
+    "ja": "ナツメヤシ",
+    "ko": "대추야자"
    }
   },
   {
@@ -5311,13 +5714,21 @@
     ],
     "ja": [
      "マメガキ"
+    ],
+    "ko": [
+     "고욤나무"
     ]
    },
    "shown": {
     "nl": "Dadelpruim",
     "de": "Lotuspflaume",
-    "ja": "マメガキ"
+    "ja": "マメガキ",
+    "ko": "고욤나무"
    }
+  },
+  {
+   "common": "Davis Hybrid Oak",
+   "latin": "Quercus x filialis"
   },
   {
    "common": "Dawn Redwood",
@@ -5354,13 +5765,20 @@
      "アケボノスギ",
      "メタセコイア",
      "メタセコイヤ"
+    ],
+    "ko": [
+     "메타세콰이아",
+     "메타세콰이아속",
+     "메타세쿼이아",
+     "메타세쿼이아속"
     ]
    },
    "shown": {
     "nl": "Watercipres",
     "de": "Urweltmammutbaum",
     "pt": "Metasequoia",
-    "ja": "メタセコイア"
+    "ja": "メタセコイア",
+    "ko": "메타세쿼이아"
    }
   },
   {
@@ -5401,6 +5819,10 @@
      "ニレ",
      "ニレ属",
      "楡"
+    ],
+    "ko": [
+     "느릅나무",
+     "느릅나무속"
     ]
    }
   },
@@ -5509,6 +5931,11 @@
      "チェストナットバッド",
      "ホワイトチェストナット",
      "マロニエ"
+    ],
+    "ko": [
+     "가시칠엽수",
+     "마로니에",
+     "서양칠엽수"
     ]
    }
   },
@@ -5559,6 +5986,9 @@
      "アメリカマツ",
      "オレゴンパイン",
      "オレゴン松"
+    ],
+    "ko": [
+     "미송"
     ]
    },
    "shown": {
@@ -5567,7 +5997,8 @@
     "es": "Abeto de Douglas",
     "fr": "Sapin de Douglas",
     "pt": "Pseudotsuga",
-    "ja": "ベイマツ"
+    "ja": "ベイマツ",
+    "ko": "미송"
    }
   },
   {
@@ -5642,11 +6073,15 @@
     ],
     "fr": [
      "Chene pubescent"
+    ],
+    "ko": [
+     "솜털참나무"
     ]
    },
    "shown": {
     "es": "Roble pubescente",
-    "it": "Roverella"
+    "it": "Roverella",
+    "ko": "솜털참나무"
    }
   },
   {
@@ -5690,6 +6125,10 @@
      "ドラセナ",
      "ドラセナ属",
      "リュウケツジュ属"
+    ],
+    "ko": [
+     "드라카이나속",
+     "용혈수속"
     ]
    },
    "shown": {
@@ -5737,6 +6176,9 @@
      "竜血樹",
      "麒麟血",
      "龍血樹"
+    ],
+    "ko": [
+     "용혈수"
     ]
    },
    "shown": {
@@ -5746,7 +6188,8 @@
     "it": "Albero del drago",
     "fr": "Dragonnier des Canaries",
     "pt": "Dragoeiro",
-    "ja": "リュウケツジュ"
+    "ja": "リュウケツジュ",
+    "ko": "용혈수"
    }
   },
   {
@@ -5771,7 +6214,8 @@
     ]
    },
    "shown": {
-    "nl": "Hollandse iep"
+    "nl": "Hollandse iep",
+    "ko": "네덜란드느릅나무"
    }
   },
   {
@@ -5867,11 +6311,15 @@
     "ja": [
      "コットンウッド",
      "ヒロハハコヤナギ"
+    ],
+    "ko": [
+     "미루나무"
     ]
    },
    "shown": {
     "nl": "Amerikaanse populier",
-    "de": "Kanadische Schwarz-Pappel"
+    "de": "Kanadische Schwarz-Pappel",
+    "ko": "미루나무"
    }
   },
   {
@@ -5939,12 +6387,16 @@
     ],
     "ja": [
      "エンピツビャクシン"
+    ],
+    "ko": [
+     "연필향나무"
     ]
    },
    "shown": {
     "de": "Virginischer Wacholder",
     "fr": "Genévrier de Virginie",
-    "ja": "エンピツビャクシン"
+    "ja": "エンピツビャクシン",
+    "ko": "연필향나무"
    }
   },
   {
@@ -5985,12 +6437,16 @@
     ],
     "ja": [
      "ストローブマツ"
+    ],
+    "ko": [
+     "스트로브잣나무"
     ]
    },
    "shown": {
     "nl": "Weymouthden",
     "de": "Weymouth-Kiefer",
-    "ja": "ストローブマツ"
+    "ja": "ストローブマツ",
+    "ko": "스트로브잣나무"
    }
   },
   {
@@ -6006,10 +6462,14 @@
     ],
     "ja": [
      "エドヒガン"
+    ],
+    "ko": [
+     "올벚나무"
     ]
    },
    "shown": {
-    "ja": "エドヒガン"
+    "ja": "エドヒガン",
+    "ko": "올벚나무"
    }
   },
   {
@@ -6075,6 +6535,10 @@
      "ニレ",
      "ニレ属",
      "楡"
+    ],
+    "ko": [
+     "느릅나무",
+     "느릅나무속"
     ]
    },
    "shown": {
@@ -6083,7 +6547,8 @@
     "es": "Olmo",
     "fr": "Orme",
     "pt": "Ulmeiro",
-    "ja": "ニレ"
+    "ja": "ニレ",
+    "ko": "느릅나무"
    }
   },
   {
@@ -6121,13 +6586,17 @@
      "キリ",
      "キリ科",
      "桐"
+    ],
+    "ko": [
+     "참오동나무"
     ]
    },
    "shown": {
     "nl": "Anna Paulownaboom",
     "de": "Blauglockenbaum",
     "it": "Paulonia",
-    "ja": "キリ"
+    "ja": "キリ",
+    "ko": "참오동나무"
    }
   },
   {
@@ -6141,11 +6610,15 @@
     ],
     "de": [
      "Englische Ulme"
+    ],
+    "ko": [
+     "영국느릅나무"
     ]
    },
    "shown": {
     "nl": "Engelse veldiep",
-    "de": "Englische Ulme"
+    "de": "Englische Ulme",
+    "ko": "영국느릅나무"
    }
   },
   {
@@ -6184,12 +6657,17 @@
     "ja": [
      "ユーカリ",
      "ユーカリ属"
+    ],
+    "ko": [
+     "유칼립투스",
+     "유칼립투스속"
     ]
    },
    "shown": {
     "de": "Eukalypten",
     "es": "Eucalipto",
-    "ja": "ユーカリ"
+    "ja": "ユーカリ",
+    "ko": "유칼립투스"
    }
   },
   {
@@ -6232,6 +6710,9 @@
     ],
     "ja": [
      "セイヨウトネリコ"
+    ],
+    "ko": [
+     "구주물푸레나무"
     ]
    },
    "shown": {
@@ -6239,7 +6720,8 @@
     "de": "Gemeine Esche",
     "es": "Fresno común",
     "fr": "Frêne commun",
-    "ja": "セイヨウトネリコ"
+    "ja": "セイヨウトネリコ",
+    "ko": "구주물푸레나무"
    }
   },
   {
@@ -6282,13 +6764,17 @@
     "ja": [
      "ヨーロッパブナ",
      "ヨーロッパブナ (植物)"
+    ],
+    "ko": [
+     "유럽너도밤나무"
     ]
    },
    "shown": {
     "nl": "Beuk",
     "de": "Rotbuche",
     "fr": "Hêtre commun",
-    "ja": "ヨーロッパブナ"
+    "ja": "ヨーロッパブナ",
+    "ko": "유럽너도밤나무"
    }
   },
   {
@@ -6411,13 +6897,17 @@
      "ヨーロッパカラマツ",
      "ラリクス・デキドゥア",
      "ラーチ"
+    ],
+    "ko": [
+     "유럽잎갈나무"
     ]
    },
    "shown": {
     "nl": "Europese lork",
     "de": "Europäische Lärche",
     "pt": "Lariço-europeu",
-    "ja": "ヨーロッパカラマツ"
+    "ja": "ヨーロッパカラマツ",
+    "ko": "유럽잎갈나무"
    }
   },
   {
@@ -6454,13 +6944,18 @@
      "洋なし",
      "洋ナシ",
      "洋梨"
+    ],
+    "ko": [
+     "서양배",
+     "서양배나무"
     ]
    },
    "shown": {
     "nl": "Peer",
     "de": "Kulturbirne",
     "fr": "Poirier commun",
-    "ja": "セイヨウナシ"
+    "ja": "セイヨウナシ",
+    "ko": "서양배나무"
    }
   },
   {
@@ -6492,11 +6987,15 @@
     ],
     "ja": [
      "ヨーロッパの白いニレ"
+    ],
+    "ko": [
+     "유럽흰느릅나무"
     ]
    },
    "shown": {
     "nl": "Fladderiep",
-    "de": "Flatterulme"
+    "de": "Flatterulme",
+    "ko": "유럽흰느릅나무"
    }
   },
   {
@@ -6546,6 +7045,9 @@
      "セイヨウオンコ",
      "ヨーロッパイチイ",
      "西洋イチイ"
+    ],
+    "ko": [
+     "서양주목"
     ]
    },
    "shown": {
@@ -6555,7 +7057,8 @@
     "it": "Tasso",
     "fr": "If commun",
     "pt": "Teixo",
-    "ja": "ヨーロッパイチイ"
+    "ja": "ヨーロッパイチイ",
+    "ko": "서양주목"
    }
   },
   {
@@ -6666,6 +7169,9 @@
     "ja": [
      "ヤシ科",
      "棕櫚科"
+    ],
+    "ko": [
+     "종려과"
     ]
    }
   },
@@ -6712,11 +7218,15 @@
     "ja": [
      "ヨーロッパブナ",
      "ヨーロッパブナ (植物)"
+    ],
+    "ko": [
+     "유럽너도밤나무"
     ]
    },
    "shown": {
     "de": "Farnblättrige Buche",
-    "it": "Faggio a foglie di felce"
+    "it": "Faggio a foglie di felce",
+    "ko": "고사리잎너도밤나무"
    }
   },
   {
@@ -6834,13 +7344,17 @@
     "ja": [
      "イチジク属",
      "フィカス属"
+    ],
+    "ko": [
+     "무화과나무속"
     ]
    },
    "shown": {
     "de": "Feigen",
     "es": "Ficus",
     "pt": "Figueira",
-    "ja": "イチジク属"
+    "ja": "イチジク属",
+    "ko": "무화과나무속"
    }
   },
   {
@@ -6872,13 +7386,17 @@
     ],
     "ja": [
      "モミ属"
+    ],
+    "ko": [
+     "전나무속"
     ]
    },
    "shown": {
     "nl": "Zilverspar",
     "de": "Tannen",
     "pt": "Abeto",
-    "ja": "モミ属"
+    "ja": "モミ属",
+    "ko": "전나무속"
    }
   },
   {
@@ -6899,10 +7417,14 @@
     ],
     "it": [
      "Albero del fuoco"
+    ],
+    "ko": [
+     "단풍잎병나무"
     ]
    },
    "shown": {
-    "it": "Albero del fuoco"
+    "it": "Albero del fuoco",
+    "ko": "단풍잎병나무"
    }
   },
   {
@@ -6988,6 +7510,18 @@
    },
    "shown": {
     "de": "Fontanesie"
+   }
+  },
+  {
+   "common": "Forest Red Gum",
+   "latin": "Eucalyptus tereticornis",
+   "names": {
+    "en": [
+     "forest redgum"
+    ],
+    "es": [
+     "Leptospermum umbellatum"
+    ]
    }
   },
   {
@@ -7093,6 +7627,9 @@
     "ja": [
      "セコイアデンドロン",
      "セコイアデンドロン属"
+    ],
+    "ko": [
+     "거삼나무"
     ]
    },
    "shown": {
@@ -7100,7 +7637,8 @@
     "de": "Riesenmammutbaum",
     "es": "Secuoya gigante",
     "fr": "Séquoia géant",
-    "ja": "セコイアデンドロン"
+    "ja": "セコイアデンドロン",
+    "ko": "거삼나무"
    }
   },
   {
@@ -7174,10 +7712,15 @@
      "イチョウ",
      "オハツキイチョウ",
      "キレハイチョウ"
+    ],
+    "ko": [
+     "은행나무",
+     "행단"
     ]
    },
    "shown": {
-    "ja": "イチョウ"
+    "ja": "イチョウ",
+    "ko": "은행나무"
    }
   },
   {
@@ -7223,6 +7766,9 @@
     "ja": [
      "ヨーロッパブナ",
      "ヨーロッパブナ (植物)"
+    ],
+    "ko": [
+     "유럽너도밤나무"
     ]
    }
   },
@@ -7297,6 +7843,9 @@
     ],
     "pt": [
      "Pseudolarix"
+    ],
+    "ko": [
+     "금전송"
     ]
    },
    "shown": {
@@ -7347,6 +7896,9 @@
     ],
     "ja": [
      "セイヨウミザクラ"
+    ],
+    "ko": [
+     "양벚나무"
     ]
    }
   },
@@ -7383,11 +7935,15 @@
     "ja": [
      "アメリカオオモミ",
      "グランディスモミ"
+    ],
+    "ko": [
+     "그랜드전나무"
     ]
    },
    "shown": {
     "nl": "Reuzenzilverspar",
-    "de": "Küsten-Tanne"
+    "de": "Küsten-Tanne",
+    "ko": "그랜드전나무"
    }
   },
   {
@@ -7411,6 +7967,9 @@
     ],
     "ja": [
      "グレープフルーツ"
+    ],
+    "ko": [
+     "그레이프프루트"
     ]
    },
    "shown": {
@@ -7448,11 +8007,15 @@
      "ブドウの木",
      "ブドウ属",
      "ヴィティス"
+    ],
+    "ko": [
+     "포도속"
     ]
    },
    "shown": {
     "de": "Weinreben",
-    "ja": "ブドウ属"
+    "ja": "ブドウ属",
+    "ko": "포도속"
    }
   },
   {
@@ -7508,11 +8071,15 @@
     "ja": [
      "ネバダイガゴヨウマツ",
      "ブリスルコーンパイン"
+    ],
+    "ko": [
+     "히코리소나무"
     ]
    },
    "shown": {
     "de": "Langlebige Kiefer",
-    "fr": "Pin Bristlecone"
+    "fr": "Pin Bristlecone",
+    "ko": "히코리소나무"
    }
   },
   {
@@ -7573,11 +8140,15 @@
      "グリーンアッシュ",
      "グリーン・アッシュ",
      "ビロードトネリコ"
+    ],
+    "ko": [
+     "붉은물푸레"
     ]
    },
    "shown": {
     "de": "Rot-Esche",
-    "es": "Fresno americano"
+    "es": "Fresno americano",
+    "ko": "붉은물푸레나무"
    }
   },
   {
@@ -7650,13 +8221,17 @@
     "fr": [
      "fourchier",
      "micocoulier"
+    ],
+    "ko": [
+     "팽나무속"
     ]
    },
    "shown": {
     "nl": "Netelboom",
     "de": "Zürgelbäume",
     "it": "Bagolaro",
-    "fr": "Micocoulier"
+    "fr": "Micocoulier",
+    "ko": "팽나무속"
    }
   },
   {
@@ -7671,6 +8246,10 @@
     ],
     "pt": [
      "Hemiptelea"
+    ],
+    "ko": [
+     "시무나무",
+     "시무나무속"
     ]
    },
    "shown": {
@@ -7785,10 +8364,15 @@
     "ja": [
      "トチュウ",
      "杜仲"
+    ],
+    "ko": [
+     "두충",
+     "두충나무"
     ]
    },
    "shown": {
-    "ja": "トチュウ"
+    "ja": "トチュウ",
+    "ko": "두충"
    }
   },
   {
@@ -7844,13 +8428,17 @@
     "ja": [
      "サンザシ",
      "サンザシ属"
+    ],
+    "ko": [
+     "산사나무속"
     ]
    },
    "shown": {
     "nl": "Meidoorn",
     "de": "Weißdorne",
     "fr": "Aubépine",
-    "ja": "サンザシ属"
+    "ja": "サンザシ属",
+    "ko": "산사나무속"
    }
   },
   {
@@ -7921,6 +8509,9 @@
      "アスナロ",
      "アスナロ属",
      "ヒノキアスナロ"
+    ],
+    "ko": [
+     "나한백"
     ]
    },
    "shown": {
@@ -7954,6 +8545,9 @@
    "names": {
     "ja": [
      "コヒガン"
+    ],
+    "ko": [
+     "올벚나무"
     ]
    }
   },
@@ -7983,6 +8577,9 @@
      "ガジュマルの木",
      "ガジュマロ",
      "榕樹"
+    ],
+    "ko": [
+     "대만고무나무"
     ]
    }
   },
@@ -8028,6 +8625,10 @@
      "ヒマラヤシーダー",
      "ヒマラヤスギ",
      "ヒマラヤ杉"
+    ],
+    "ko": [
+     "개잎갈나무",
+     "히말라야시다"
     ]
    },
    "shown": {
@@ -8037,7 +8638,8 @@
     "it": "Cedro dell'Himalaya",
     "fr": "Cèdre de l'Himalaya",
     "pt": "Cedro-do-himalaia",
-    "ja": "ヒマラヤスギ"
+    "ja": "ヒマラヤスギ",
+    "ko": "개잎갈나무"
    }
   },
   {
@@ -8132,11 +8734,18 @@
      "ヒノキ",
      "扁柏",
      "桧"
+    ],
+    "ko": [
+     "노송",
+     "노송나무",
+     "편백",
+     "편백나무"
     ]
    },
    "shown": {
     "de": "Hinoki-Scheinzypresse",
-    "ja": "ヒノキ"
+    "ja": "ヒノキ",
+    "ko": "편백"
    }
   },
   {
@@ -8168,10 +8777,14 @@
     "ja": [
      "ホリー",
      "モチノキ属"
+    ],
+    "ko": [
+     "감탕나무속"
     ]
    },
    "shown": {
-    "de": "Stechpalmen"
+    "de": "Stechpalmen",
+    "ko": "감탕나무속"
    }
   },
   {
@@ -8215,6 +8828,9 @@
      "セイヨウヒイラギガシ",
      "トキワガシ",
      "ホルムオーク"
+    ],
+    "ko": [
+     "털가시나무"
     ]
    },
    "shown": {
@@ -8224,7 +8840,8 @@
     "it": "Leccio",
     "fr": "Chêne vert",
     "pt": "Azinheira",
-    "ja": "セイヨウヒイラギガシ"
+    "ja": "セイヨウヒイラギガシ",
+    "ko": "털가시나무"
    }
   },
   {
@@ -8269,6 +8886,9 @@
      "セイヨウヒイラギガシ",
      "トキワガシ",
      "ホルムオーク"
+    ],
+    "ko": [
+     "털가시나무"
     ]
    }
   },
@@ -8310,13 +8930,17 @@
     ],
     "ja": [
      "アメリカサイカチ"
+    ],
+    "ko": [
+     "미국주엽나무"
     ]
    },
    "shown": {
     "nl": "Valse christusdoorn",
     "de": "Amerikanische Gleditschie",
     "it": "Spino di Giuda",
-    "fr": "Févier d'Amérique"
+    "fr": "Févier d'Amérique",
+    "ko": "미국주엽나무"
    }
   },
   {
@@ -8388,13 +9012,17 @@
     ],
     "ja": [
      "セイヨウシデ"
+    ],
+    "ko": [
+     "유럽서어나무"
     ]
    },
    "shown": {
     "nl": "Gewone haagbeuk",
     "de": "Hainbuche",
     "es": "Carpe",
-    "fr": "Charme commun"
+    "fr": "Charme commun",
+    "ko": "유럽서어나무"
    }
   },
   {
@@ -8446,6 +9074,11 @@
      "チェストナットバッド",
      "ホワイトチェストナット",
      "マロニエ"
+    ],
+    "ko": [
+     "가시칠엽수",
+     "마로니에",
+     "서양칠엽수"
     ]
    },
    "shown": {
@@ -8455,7 +9088,8 @@
     "it": "Ippocastano",
     "fr": "Marronnier d'Inde",
     "pt": "Castanheiro-da-índia",
-    "ja": "セイヨウトチノキ"
+    "ja": "セイヨウトチノキ",
+    "ko": "가시칠엽수"
    }
   },
   {
@@ -8520,12 +9154,16 @@
     ],
     "ja": [
      "ハンガリーオーク"
+    ],
+    "ko": [
+     "헝가리참나무"
     ]
    },
    "shown": {
     "nl": "Hongaarse eik",
     "de": "Ungarische Eiche",
-    "fr": "Chêne de Hongrie"
+    "fr": "Chêne de Hongrie",
+    "ko": "헝가리참나무"
    }
   },
   {
@@ -8638,12 +9276,16 @@
     "ja": [
      "バンヤンジュ",
      "ベンガルボダイジュ"
+    ],
+    "ko": [
+     "벵골보리수"
     ]
    },
    "shown": {
     "de": "Banyan-Feige",
     "fr": "Figuier des banians",
-    "ja": "ベンガルボダイジュ"
+    "ja": "ベンガルボダイジュ",
+    "ko": "벵골보리수"
    }
   },
   {
@@ -8676,12 +9318,16 @@
      "ガジュマルの木",
      "ガジュマロ",
      "榕樹"
+    ],
+    "ko": [
+     "대만고무나무"
     ]
    },
    "shown": {
     "de": "Chinesische Feige",
     "es": "Laurel de Indias",
-    "ja": "ガジュマル"
+    "ja": "ガジュマル",
+    "ko": "대만고무나무"
    }
   },
   {
@@ -8732,6 +9378,9 @@
      "セイヨウオンコ",
      "ヨーロッパイチイ",
      "西洋イチイ"
+    ],
+    "ko": [
+     "서양주목"
     ]
    }
   },
@@ -8803,6 +9452,57 @@
    }
   },
   {
+   "common": "Jackfruit",
+   "latin": "Artocarpus heterophyllus",
+   "names": {
+    "en": [
+     "jack tree",
+     "jackfruit tree",
+     "nangka Tree"
+    ],
+    "nl": [
+     "nangka"
+    ],
+    "de": [
+     "Jackbaum",
+     "Jackbaumfrucht",
+     "Jackfrucht",
+     "Jakobsfrucht"
+    ],
+    "es": [
+     "Arbol de Jack",
+     "Arbol jack",
+     "Arbol yaka",
+     "Fruta de jack"
+    ],
+    "fr": [
+     "jacque",
+     "jacquier",
+     "jaque",
+     "jaquier"
+    ],
+    "pt": [
+     "Jaca"
+    ],
+    "ja": [
+     "ジャックフルーツ",
+     "ハラミツ"
+    ],
+    "ko": [
+     "잭프루트",
+     "잭프룻"
+    ]
+   },
+   "shown": {
+    "nl": "Nangka",
+    "de": "Jackfruchtbaum",
+    "fr": "Jacquier",
+    "pt": "Jaca",
+    "ja": "パラミツ",
+    "ko": "잭프루트"
+   }
+  },
+  {
    "common": "Jamuju",
    "latin": "Dacrycarpus imbricatus"
   },
@@ -8842,13 +9542,20 @@
      "ウメ",
      "ウメ（梅）",
      "コウバイ"
+    ],
+    "ko": [
+     "매실",
+     "매실나무",
+     "매조",
+     "매화"
     ]
    },
    "shown": {
     "nl": "Japanse abrikoos",
     "de": "Ume",
     "fr": "Abricotier du Japon",
-    "ja": "ウメ"
+    "ja": "ウメ",
+    "ko": "매실나무"
    }
   },
   {
@@ -8874,10 +9581,14 @@
    "names": {
     "ja": [
      "タブノキ"
+    ],
+    "ko": [
+     "후박나무"
     ]
    },
    "shown": {
-    "ja": "タブノキ"
+    "ja": "タブノキ",
+    "ko": "후박나무"
    }
   },
   {
@@ -8940,13 +9651,18 @@
      "オマツ",
      "クロマツ",
      "タギョウクロマツ"
+    ],
+    "ko": [
+     "곰솔",
+     "흑송"
     ]
    },
    "shown": {
     "nl": "Japanse zwarte den",
     "de": "Japanische Schwarzkiefer",
     "fr": "Pin noir du Japon",
-    "ja": "クロマツ"
+    "ja": "クロマツ",
+    "ko": "곰솔"
    }
   },
   {
@@ -8988,13 +9704,18 @@
      "スギ",
      "タテヤマスギ",
      "杉"
+    ],
+    "ko": [
+     "삼나무",
+     "삼나무속"
     ]
    },
    "shown": {
     "nl": "Sikkelcipres",
     "de": "Sicheltanne",
     "it": "Criptomeria",
-    "ja": "スギ"
+    "ja": "スギ",
+    "ko": "삼나무"
    }
   },
   {
@@ -9037,6 +9758,10 @@
      "スギ",
      "タテヤマスギ",
      "杉"
+    ],
+    "ko": [
+     "삼나무",
+     "삼나무속"
     ]
    }
   },
@@ -9058,12 +9783,16 @@
     ],
     "ja": [
      "トベラ"
+    ],
+    "ko": [
+     "돈나무"
     ]
    },
    "shown": {
     "de": "Chinesischer Klebsame",
     "es": "Pitosporo",
-    "ja": "トベラ"
+    "ja": "トベラ",
+    "ko": "돈나무"
    }
   },
   {
@@ -9085,11 +9814,16 @@
      "くり",
      "クリ",
      "栗"
+    ],
+    "ko": [
+     "밤나무",
+     "밤나무꽃"
     ]
    },
    "shown": {
     "de": "Japanische Kastanie",
-    "ja": "クリ"
+    "ja": "クリ",
+    "ko": "밤나무"
    }
   },
   {
@@ -9101,15 +9835,25 @@
      "イタジイ",
      "オキナワジイ",
      "シイ"
+    ],
+    "ko": [
+     "구슬잣밤나무",
+     "구실잣밤나무"
     ]
    },
    "shown": {
-    "ja": "スダジイ"
+    "ja": "スダジイ",
+    "ko": "구실잣밤나무"
    }
   },
   {
    "common": "Japanese Elm",
-   "latin": "Ulmus davidiana var. japonica"
+   "latin": "Ulmus davidiana var. japonica",
+   "names": {
+    "ko": [
+     "당느릅나무"
+    ]
+   }
   },
   {
    "common": "Japanese Evergreen Oak",
@@ -9126,10 +9870,14 @@
      "オオガシ",
      "オオバガシ",
      "赤樫"
+    ],
+    "ko": [
+     "붉가시나무"
     ]
    },
    "shown": {
-    "ja": "アカガシ"
+    "ja": "アカガシ",
+    "ko": "붉가시나무"
    }
   },
   {
@@ -9180,6 +9928,12 @@
      "スモモ属",
      "プルヌス属",
      "広義のサクラ属"
+    ],
+    "ko": [
+     "벚나무",
+     "벚나무속",
+     "앵두나무속",
+     "자두속"
     ]
    }
   },
@@ -9194,10 +9948,14 @@
      "ホンモチ",
      "モチノキ",
      "黐の木"
+    ],
+    "ko": [
+     "감탕나무"
     ]
    },
    "shown": {
-    "ja": "モチノキ"
+    "ja": "モチノキ",
+    "ko": "감탕나무"
    }
   },
   {
@@ -9215,11 +9973,15 @@
      "栃",
      "栃の木",
      "橡"
+    ],
+    "ko": [
+     "칠엽수"
     ]
    },
    "shown": {
     "de": "Japanische Rosskastanie",
-    "ja": "トチノキ"
+    "ja": "トチノキ",
+    "ko": "칠엽수"
    }
   },
   {
@@ -9243,13 +10005,17 @@
      "イロハモミジ",
      "タカオカエデ",
      "伊呂波楓"
+    ],
+    "ko": [
+     "단풍나무"
     ]
    },
    "shown": {
     "nl": "Japanse esdoorn",
     "de": "Fächer-Ahorn",
     "fr": "Érable palmé",
-    "ja": "イロハモミジ"
+    "ja": "イロハモミジ",
+    "ko": "단풍나무"
    }
   },
   {
@@ -9261,7 +10027,13 @@
     ],
     "ja": [
      "ヤマザクラ"
+    ],
+    "ko": [
+     "벚나무"
     ]
+   },
+   "shown": {
+    "ko": "벚나무"
    }
   },
   {
@@ -9285,12 +10057,16 @@
     "ja": [
      "カヤ",
      "カヤノキ"
+    ],
+    "ko": [
+     "비자나무"
     ]
    },
    "shown": {
     "de": "Japanische Nusseibe",
     "pt": "Kaya",
-    "ja": "カヤ"
+    "ja": "カヤ",
+    "ko": "비자나무"
    }
   },
   {
@@ -9315,6 +10091,9 @@
     "ja": [
      "カヤ",
      "カヤノキ"
+    ],
+    "ko": [
+     "비자나무"
     ]
    }
   },
@@ -9340,6 +10119,9 @@
     "ja": [
      "カヤ",
      "カヤノキ"
+    ],
+    "ko": [
+     "비자나무"
     ]
    }
   },
@@ -9365,6 +10147,9 @@
     "ja": [
      "カヤ",
      "カヤノキ"
+    ],
+    "ko": [
+     "비자나무"
     ]
    }
   },
@@ -9401,6 +10186,9 @@
      "えにす",
      "エンジュ",
      "ニガキ"
+    ],
+    "ko": [
+     "회화나무"
     ]
    },
    "shown": {
@@ -9408,7 +10196,8 @@
     "de": "Japanischer Schnurbaum",
     "es": "Árbol de las pagodas",
     "it": "Sofora del Giappone",
-    "fr": "Sophora du Japon"
+    "fr": "Sophora du Japon",
+    "ko": "회화나무"
    }
   },
   {
@@ -9460,11 +10249,15 @@
      "シャロン・フルーツ",
      "木守柿",
      "柿"
+    ],
+    "ko": [
+     "감나무"
     ]
    },
    "shown": {
     "fr": "Plaqueminier",
-    "ja": "カキノキ"
+    "ja": "カキノキ",
+    "ko": "감나무"
    }
   },
   {
@@ -9497,13 +10290,19 @@
      "me-matsu",
      "アカマツ",
      "メマツ"
+    ],
+    "ko": [
+     "금강송",
+     "소나무",
+     "적송"
     ]
    },
    "shown": {
     "nl": "Japanse rode den",
     "de": "Japanische Rotkiefer",
     "fr": "Pin rouge du Japon",
-    "ja": "アカマツ"
+    "ja": "アカマツ",
+    "ko": "소나무"
    }
   },
   {
@@ -9518,10 +10317,14 @@
      "マユミ",
      "檀",
      "檀弓"
+    ],
+    "ko": [
+     "참빗살나무"
     ]
    },
    "shown": {
-    "ja": "マユミ"
+    "ja": "マユミ",
+    "ko": "참빗살나무"
    }
   },
   {
@@ -9554,12 +10357,16 @@
      "コウヤマキ",
      "コウヤマキ属",
      "コウヤマキ科"
+    ],
+    "ko": [
+     "금송"
     ]
    },
    "shown": {
     "nl": "Kransspar",
     "de": "Schirmtanne",
-    "ja": "コウヤマキ"
+    "ja": "コウヤマキ",
+    "ko": "금송"
    }
   },
   {
@@ -9591,13 +10398,17 @@
      "hime-ko-matsu",
      "ゴヨウマツ",
      "五葉松"
+    ],
+    "ko": [
+     "섬잣나무"
     ]
    },
    "shown": {
     "nl": "Japanse witte den",
     "de": "Mädchen-Kiefer",
     "fr": "Pin blanc du Japon",
-    "ja": "ゴヨウマツ"
+    "ja": "ゴヨウマツ",
+    "ko": "섬잣나무"
    }
   },
   {
@@ -9620,11 +10431,17 @@
      "ノダフジ（野田藤）",
      "フジ",
      "フジ（藤）"
+    ],
+    "ko": [
+     "등나무",
+     "등",
+     "참등"
     ]
    },
    "shown": {
     "de": "Japanische Wisteria",
-    "ja": "フジ"
+    "ja": "フジ",
+    "ko": "등나무"
    }
   },
   {
@@ -9645,12 +10462,16 @@
      "イチイ",
      "イチイの木",
      "オンコ"
+    ],
+    "ko": [
+     "주목"
     ]
    },
    "shown": {
     "de": "Japanische Eibe",
     "fr": "If du Japon",
-    "ja": "イチイ"
+    "ja": "イチイ",
+    "ko": "주목"
    }
   },
   {
@@ -9717,6 +10538,10 @@
     ],
     "ja": [
      "セイヨウハナズオウ"
+    ],
+    "ko": [
+     "유다박태기나무",
+     "박태기나무"
     ]
    },
    "shown": {
@@ -9725,7 +10550,8 @@
     "es": "Árbol del amor",
     "fr": "Arbre de Judée",
     "pt": "Olaia",
-    "ja": "セイヨウハナズオウ"
+    "ja": "セイヨウハナズオウ",
+    "ko": "유다박태기나무"
    }
   },
   {
@@ -9761,13 +10587,18 @@
      "棗",
      "インドナツメ",
      "インド梅"
+    ],
+    "ko": [
+     "대추",
+     "대추나무"
     ]
    },
    "shown": {
     "de": "Chinesische Jujube",
     "es": "Azufaifo",
     "fr": "Jujubier commun",
-    "ja": "ナツメ"
+    "ja": "ナツメ",
+    "ko": "대추나무"
    }
   },
   {
@@ -9803,6 +10634,9 @@
     ],
     "ja": [
      "エンピツビャクシン"
+    ],
+    "ko": [
+     "연필향나무"
     ]
    }
   },
@@ -9880,13 +10714,18 @@
     "ja": [
      "カポック",
      "パンヤノキ"
+    ],
+    "ko": [
+     "케이폭나무",
+     "양목면"
     ]
    },
    "shown": {
     "nl": "Kapokboom",
     "de": "Kapokbaum",
     "pt": "Sumaúma",
-    "ja": "カポック"
+    "ja": "カポック",
+    "ko": "케이폭나무"
    }
   },
   {
@@ -9904,10 +10743,15 @@
     ],
     "ja": [
      "リュウノウジュ"
+    ],
+    "ko": [
+     "용뇌",
+     "용뇌수"
     ]
    },
    "shown": {
-    "ja": "リュウノウジュ"
+    "ja": "リュウノウジュ",
+    "ko": "용뇌수"
    }
   },
   {
@@ -9971,11 +10815,15 @@
     ],
     "ja": [
      "カツラ"
+    ],
+    "ko": [
+     "계수나무"
     ]
    },
    "shown": {
     "de": "Kuchenbaum",
-    "ja": "カツラ"
+    "ja": "カツラ",
+    "ko": "계수나무"
    }
   },
   {
@@ -9999,10 +10847,14 @@
     ],
     "ja": [
      "カウリマツ"
+    ],
+    "ko": [
+     "카우리소나무"
     ]
    },
    "shown": {
-    "de": "Neuseeländischer Kauri-Baum"
+    "de": "Neuseeländischer Kauri-Baum",
+    "ko": "카우리소나무"
    }
   },
   {
@@ -10124,11 +10976,16 @@
     ],
     "ja": [
      "イヌゴシュユ"
+    ],
+    "ko": [
+     "수유나무",
+     "쉬나무"
     ]
    },
    "shown": {
     "nl": "Bijenboom",
-    "de": "Samthaarige Stinkesche"
+    "de": "Samthaarige Stinkesche",
+    "ko": "쉬나무"
    }
   },
   {
@@ -10138,10 +10995,14 @@
     "ja": [
      "クロガネモチ",
      "黒鉄黐"
+    ],
+    "ko": [
+     "먼나무"
     ]
    },
    "shown": {
-    "ja": "クロガネモチ"
+    "ja": "クロガネモチ",
+    "ko": "먼나무"
    }
   },
   {
@@ -10173,12 +11034,16 @@
      "イシゲヤキ",
      "カワラゲヤキ",
      "ヤマニレ"
+    ],
+    "ko": [
+     "참느릅나무"
     ]
    },
    "shown": {
     "de": "Chinesische Ulme",
     "fr": "Orme de Chine",
-    "ja": "アキニレ"
+    "ja": "アキニレ",
+    "ko": "참느릅나무"
    }
   },
   {
@@ -10206,13 +11071,17 @@
      "サンコノマツ",
      "シロマツ",
      "白皮松"
+    ],
+    "ko": [
+     "백송"
     ]
    },
    "shown": {
     "nl": "Lacebark-den",
     "de": "Bunges Kiefer",
     "fr": "Pin de Bunge",
-    "ja": "シロマツ"
+    "ja": "シロマツ",
+    "ko": "백송"
    }
   },
   {
@@ -10252,13 +11121,17 @@
     ],
     "ja": [
      "ナツボダイジュ"
+    ],
+    "ko": [
+     "큰잎피나무"
     ]
    },
    "shown": {
     "nl": "Zomerlinde",
     "de": "Sommerlinde",
     "fr": "Tilleul à grandes feuilles",
-    "ja": "ナツボダイジュ"
+    "ja": "ナツボダイジュ",
+    "ko": "큰잎피나무"
    }
   },
   {
@@ -10295,6 +11168,9 @@
     ],
     "ja": [
      "ナツボダイジュ"
+    ],
+    "ko": [
+     "큰잎피나무"
     ]
    }
   },
@@ -10332,6 +11208,9 @@
     ],
     "ja": [
      "ナツボダイジュ"
+    ],
+    "ko": [
+     "큰잎피나무"
     ]
    }
   },
@@ -10407,10 +11286,43 @@
     "ja": [
      "ユソウボク",
      "癒瘡木"
+    ],
+    "ko": [
+     "유창목"
     ]
    },
    "shown": {
-    "ja": "ユソウボク"
+    "ja": "ユソウボク",
+    "ko": "유창목"
+   }
+  },
+  {
+   "common": "Limber Pine",
+   "latin": "Pinus flexilis",
+   "names": {
+    "en": [
+     "Rocky Mountain White Pine"
+    ],
+    "nl": [
+     "buigzame den"
+    ],
+    "de": [
+     "Biegsame Kiefer"
+    ],
+    "es": [
+     "pino torcido"
+    ],
+    "fr": [
+     "Pin flexible"
+    ],
+    "ja": [
+     "フレキシマツ"
+    ]
+   },
+   "shown": {
+    "nl": "Buigzame den",
+    "de": "Biegsame Kiefer",
+    "fr": "Pin flexible"
    }
   },
   {
@@ -10449,12 +11361,17 @@
      "ライム・ツリー",
      "ライム・トゥリー",
      "リンデンの木"
+    ],
+    "ko": [
+     "피나무",
+     "피나무속"
     ]
    },
    "shown": {
     "nl": "Linde",
     "de": "Linde",
-    "ja": "シナノキ属"
+    "ja": "シナノキ属",
+    "ko": "피나무"
    }
   },
   {
@@ -10491,6 +11408,9 @@
     ],
     "ja": [
      "ナツボダイジュ"
+    ],
+    "ko": [
+     "큰잎피나무"
     ]
    }
   },
@@ -10510,11 +11430,15 @@
     ],
     "ja": [
      "テーダマツ"
+    ],
+    "ko": [
+     "테다소나무"
     ]
    },
    "shown": {
     "de": "Weihrauch-Kiefer",
-    "ja": "テーダマツ"
+    "ja": "テーダマツ",
+    "ko": "테다소나무"
    }
   },
   {
@@ -10599,11 +11523,16 @@
     ],
     "ja": [
      "セイヨウハコヤナギ"
+    ],
+    "ko": [
+     "유럽흑포플러",
+     "흑양"
     ]
    },
    "shown": {
     "nl": "Italiaanse populier",
-    "de": "Pyramidenpappel"
+    "de": "Pyramidenpappel",
+    "ko": "양버들"
    }
   },
   {
@@ -10638,7 +11567,8 @@
     "es": "Plátano de sombra",
     "it": "Platano comune",
     "fr": "Platane commun",
-    "pt": "Plátano"
+    "pt": "Plátano",
+    "ko": "단풍버즘나무"
    }
   },
   {
@@ -10765,6 +11695,10 @@
     "ja": [
      "オーク",
      "コナラ属"
+    ],
+    "ko": [
+     "참나무",
+     "참나무속"
     ]
    }
   },
@@ -10870,13 +11804,17 @@
     ],
     "pt": [
      "Abricó-do-pará"
+    ],
+    "ko": [
+     "매미애플"
     ]
    },
    "shown": {
     "nl": "Amerikaanse mammi-appel",
     "de": "Mammiapfel",
     "fr": "Abricotier des Antilles",
-    "pt": "Abricó-do-pará"
+    "pt": "Abricó-do-pará",
+    "ko": "매미애플"
    }
   },
   {
@@ -10888,10 +11826,14 @@
     ],
     "de": [
      "Mandschurische Linde"
+    ],
+    "ko": [
+     "찰피나무"
     ]
    },
    "shown": {
-    "de": "Mandschurische Linde"
+    "de": "Mandschurische Linde",
+    "ko": "찰피나무"
    }
   },
   {
@@ -10927,11 +11869,15 @@
     ],
     "ja": [
      "マンゴー"
+    ],
+    "ko": [
+     "망고"
     ]
    },
    "shown": {
     "fr": "Manguier",
-    "ja": "マンギフェラ・インディカ"
+    "ja": "マンギフェラ・インディカ",
+    "ko": "망고"
    }
   },
   {
@@ -11003,13 +11949,18 @@
      "カイガンショウ",
      "カイガンマツ",
      "フッコクカイガンショウ"
+    ],
+    "ko": [
+     "프랑스해안소나무",
+     "프랑스해안송"
     ]
    },
    "shown": {
     "nl": "Zeeden",
     "de": "See-Kiefer",
     "pt": "Pinheiro-bravo",
-    "ja": "フランスカイガンショウ"
+    "ja": "フランスカイガンショウ",
+    "ko": "프랑스해안소나무"
    }
   },
   {
@@ -11053,12 +12004,16 @@
      "ピスタシア・レンチスクス",
      "マスチックスノキ",
      "マスティクス"
+    ],
+    "ko": [
+     "매스틱나무"
     ]
    },
    "shown": {
     "nl": "Mastiekboom",
     "de": "Mastixstrauch",
-    "es": "Lentisco"
+    "es": "Lentisco",
+    "ko": "매스틱나무"
    }
   },
   {
@@ -11115,6 +12070,9 @@
     ],
     "ja": [
      "ホソイトスギ"
+    ],
+    "ko": [
+     "지중해사이프러스"
     ]
    },
    "shown": {
@@ -11122,7 +12080,8 @@
     "de": "Mittelmeer-Zypresse",
     "es": "Ciprés mediterráneo",
     "it": "Cipresso comune",
-    "fr": "Cyprès de Provence"
+    "fr": "Cyprès de Provence",
+    "ko": "지중해사이프러스"
    }
   },
   {
@@ -11158,6 +12117,9 @@
     "ja": [
      "ケルティス・アウストラリス",
      "ヨーロッパエノキ"
+    ],
+    "ko": [
+     "남유럽팽나무"
     ]
    },
    "shown": {
@@ -11166,7 +12128,8 @@
     "es": "Almez",
     "it": "Bagolaro",
     "fr": "Micocoulier de Provence",
-    "pt": "Lódão-bastardo"
+    "pt": "Lódão-bastardo",
+    "ko": "남유럽팽나무"
    }
   },
   {
@@ -11271,13 +12234,17 @@
     ],
     "ja": [
      "メキシコイトスギ"
+    ],
+    "ko": [
+     "멕시코사이프러스"
     ]
    },
    "shown": {
     "de": "Mexikanische Zypresse",
     "es": "Ciprés mexicano",
     "fr": "Cyprès du Portugal",
-    "pt": "Cipreste-do-buçaco"
+    "pt": "Cipreste-do-buçaco",
+    "ko": "멕시코사이프러스"
    }
   },
   {
@@ -11308,6 +12275,9 @@
      "オニジュロ",
      "ワシントンヤシモドキ",
      "鬼棕櫚"
+    ],
+    "ko": [
+     "멕시코워싱턴야자"
     ]
    },
    "shown": {
@@ -11315,7 +12285,8 @@
     "es": "Washingtonia mexicana",
     "it": "Palma messicana",
     "pt": "Palmeira-de-leque-mexicana",
-    "ja": "ワシントンヤシモドキ"
+    "ja": "ワシントンヤシモドキ",
+    "ko": "멕시코워싱턴야자"
    }
   },
   {
@@ -11406,11 +12377,15 @@
     ],
     "ja": [
      "ボダイジュ"
+    ],
+    "ko": [
+     "보리자나무"
     ]
    },
    "shown": {
     "de": "Miquels Linde",
-    "ja": "ボダイジュ"
+    "ja": "ボダイジュ",
+    "ko": "보리자나무"
    }
   },
   {
@@ -11483,12 +12458,17 @@
      "ミズナラ",
      "モウコガシワ",
      "モンゴリナラ"
+    ],
+    "ko": [
+     "돌참나무",
+     "신갈나무"
     ]
    },
    "shown": {
     "nl": "Mongoolse eik",
     "de": "Mongolische Eiche",
-    "ja": "モンゴリナラ"
+    "ja": "モンゴリナラ",
+    "ko": "신갈나무"
    }
   },
   {
@@ -11532,12 +12512,16 @@
     ],
     "ja": [
      "チリマツ"
+    ],
+    "ko": [
+     "칠레소나무"
     ]
    },
    "shown": {
     "nl": "Slangenden",
     "de": "Chilenische Araukarie",
-    "es": "Araucaria"
+    "es": "Araucaria",
+    "ko": "칠레소나무"
    }
   },
   {
@@ -11580,6 +12564,9 @@
     ],
     "ja": [
      "モントレーサイプレス"
+    ],
+    "ko": [
+     "율마"
     ]
    },
    "shown": {
@@ -11587,7 +12574,8 @@
     "de": "Monterey-Zypresse",
     "it": "Cipresso di Monterey",
     "fr": "Cyprès de Lambert",
-    "pt": "Cipreste-de-Monterey"
+    "pt": "Cipreste-de-Monterey",
+    "ko": "율마"
    }
   },
   {
@@ -11662,6 +12650,9 @@
     ],
     "ja": [
      "メキシコラクウショウ"
+    ],
+    "ko": [
+     "멕시코낙우송"
     ]
    },
    "shown": {
@@ -11669,7 +12660,8 @@
     "de": "Mexikanische Sumpfzypresse",
     "es": "Ahuehuete",
     "it": "Cipresso di Montezuma",
-    "pt": "Taxódio-mexicano"
+    "pt": "Taxódio-mexicano",
+    "ko": "멕시코낙우송"
    }
   },
   {
@@ -11730,13 +12722,17 @@
     ],
     "pt": [
      "Figueira-da-Austrália"
+    ],
+    "ko": [
+     "모턴베이무화과나무"
     ]
    },
    "shown": {
     "de": "Großblättrige Feige",
     "es": "Ficus de Moreton Bay",
     "it": "Ficus magnolioide",
-    "pt": "Figueira-da-Austrália"
+    "pt": "Figueira-da-Austrália",
+    "ko": "모턴베이무화과나무"
    }
   },
   {
@@ -11756,11 +12752,15 @@
     ],
     "ja": [
      "ヒマラヤトウヒ"
+    ],
+    "ko": [
+     "히말라야가문비나무"
     ]
    },
    "shown": {
     "de": "Himalaja-Fichte",
-    "es": "Picea del Himalaya"
+    "es": "Picea del Himalaya",
+    "ko": "히말라야가문비나무"
    }
   },
   {
@@ -11834,10 +12834,14 @@
      "ムクエノキ",
      "ムクノキ",
      "椋"
+    ],
+    "ko": [
+     "푸조나무"
     ]
    },
    "shown": {
-    "ja": "ムクノキ"
+    "ja": "ムクノキ",
+    "ko": "푸조나무"
    }
   },
   {
@@ -11876,10 +12880,15 @@
      "クワ属",
      "シロカツオドリ属",
      "桑"
+    ],
+    "ko": [
+     "뽕나무",
+     "뽕나무속"
     ]
    },
    "shown": {
-    "de": "Maulbeerbaum"
+    "de": "Maulbeerbaum",
+    "ko": "뽕나무"
    }
   },
   {
@@ -11913,13 +12922,17 @@
      "ミルテ",
      "ミルト",
      "銀梅花"
+    ],
+    "ko": [
+     "은매화"
     ]
    },
    "shown": {
     "nl": "Mirte",
     "de": "Myrte",
     "pt": "Murta-comum",
-    "ja": "ギンバイカ"
+    "ja": "ギンバイカ",
+    "ko": "은매화"
    }
   },
   {
@@ -12116,6 +13129,11 @@
      "コバノナンヨウスギ",
      "シマナンヨウスギ",
      "ノーフォークマツ"
+    ],
+    "ko": [
+     "노퍽소나무",
+     "아라우카리아",
+     "아라우카리아 헤테로필라"
     ]
    },
    "shown": {
@@ -12124,7 +13142,8 @@
     "es": "Araucaria de Norfolk",
     "it": "Pino di Norfolk",
     "pt": "Araucária-de-Norfolk",
-    "ja": "ノーフォークマツ"
+    "ja": "ノーフォークマツ",
+    "ko": "노퍽소나무"
    }
   },
   {
@@ -12206,13 +13225,17 @@
     ],
     "ja": [
      "アカガシワ"
+    ],
+    "ko": [
+     "루브라참나무"
     ]
    },
    "shown": {
     "nl": "Amerikaanse eik",
     "de": "Roteiche",
     "it": "Quercia rossa",
-    "fr": "Chêne rouge d'Amérique"
+    "fr": "Chêne rouge d'Amérique",
+    "ko": "루브라참나무"
    }
   },
   {
@@ -12288,13 +13311,17 @@
     ],
     "ja": [
      "ノルウェーカエデ"
+    ],
+    "ko": [
+     "노르웨이단풍"
     ]
    },
    "shown": {
     "nl": "Noorse esdoorn",
     "de": "Spitzahorn",
     "fr": "Érable plane",
-    "ja": "ノルウェーカエデ"
+    "ja": "ノルウェーカエデ",
+    "ko": "노르웨이단풍"
    }
   },
   {
@@ -12334,6 +13361,9 @@
     ],
     "ja": [
      "ノルウェーカエデ"
+    ],
+    "ko": [
+     "노르웨이단풍"
     ]
    },
    "shown": {
@@ -12377,6 +13407,9 @@
     ],
     "ja": [
      "ノルウェーカエデ"
+    ],
+    "ko": [
+     "노르웨이단풍"
     ]
    }
   },
@@ -12416,13 +13449,17 @@
      "ドイツトウヒ",
      "ドイツマツ",
      "ドイツ松"
+    ],
+    "ko": [
+     "독일가문비나무"
     ]
    },
    "shown": {
     "nl": "Fijnspar",
     "de": "Gemeine Fichte",
     "fr": "Épicéa commun",
-    "ja": "オウシュウトウヒ"
+    "ja": "オウシュウトウヒ",
+    "ko": "독일가문비나무"
    }
   },
   {
@@ -12497,6 +13534,10 @@
     "ja": [
      "オーク",
      "コナラ属"
+    ],
+    "ko": [
+     "참나무",
+     "참나무속"
     ]
    },
    "shown": {
@@ -12506,7 +13547,8 @@
     "it": "Quercia",
     "fr": "Chêne",
     "pt": "Carvalho",
-    "ja": "コナラ属"
+    "ja": "コナラ属",
+    "ko": "참나무"
    }
   },
   {
@@ -12545,6 +13587,9 @@
     ],
     "ja": [
      "セイヨウシデ"
+    ],
+    "ko": [
+     "유럽서어나무"
     ]
    },
    "shown": {
@@ -12560,10 +13605,14 @@
      "オガタマノキ",
      "トキワコブシ",
      "黄心樹"
+    ],
+    "ko": [
+     "초령목"
     ]
    },
    "shown": {
-    "ja": "オガタマノキ"
+    "ja": "オガタマノキ",
+    "ko": "초령목"
    }
   },
   {
@@ -12614,6 +13663,10 @@
      "イチョウ",
      "オハツキイチョウ",
      "キレハイチョウ"
+    ],
+    "ko": [
+     "은행나무",
+     "행단"
     ]
    }
   },
@@ -12660,11 +13713,15 @@
     "ja": [
      "アメリカトチノキ",
      "オハイオトチノキ"
+    ],
+    "ko": [
+     "오하이오칠엽수"
     ]
    },
    "shown": {
     "de": "Ohio-Rosskastanie",
-    "fr": "Marronnier glabre"
+    "fr": "Marronnier glabre",
+    "ko": "오하이오칠엽수"
    }
   },
   {
@@ -12696,6 +13753,12 @@
      "スモモ属",
      "プルヌス属",
      "広義のサクラ属"
+    ],
+    "ko": [
+     "벚나무",
+     "벚나무속",
+     "앵두나무속",
+     "자두속"
     ]
    }
   },
@@ -12743,6 +13806,9 @@
      "オリーヴ",
      "オレフ",
      "オレーフ"
+    ],
+    "ko": [
+     "올리브나무"
     ]
    },
    "shown": {
@@ -12752,7 +13818,8 @@
     "it": "Olivo",
     "fr": "Olivier",
     "pt": "Oliveira",
-    "ja": "オリーブ"
+    "ja": "オリーブ",
+    "ko": "올리브나무"
    }
   },
   {
@@ -12801,11 +13868,15 @@
     "pt": [
      "Bela-sombra",
      "umbú"
+    ],
+    "ko": [
+     "옴부나무"
     ]
    },
    "shown": {
     "de": "Zweihäusige Kermesbeere",
-    "pt": "Bela-sombra"
+    "pt": "Bela-sombra",
+    "ko": "옴부나무"
    }
   },
   {
@@ -12884,11 +13955,15 @@
      "アベマキ",
      "コルククヌギ",
      "ワタクヌギ"
+    ],
+    "ko": [
+     "굴참나무"
     ]
    },
    "shown": {
     "de": "Chinesische Korkeiche",
-    "ja": "アベマキ"
+    "ja": "アベマキ",
+    "ko": "굴참나무"
    }
   },
   {
@@ -12918,6 +13993,9 @@
     ],
     "ja": [
      "スズカケノキ"
+    ],
+    "ko": [
+     "버즘나무"
     ]
    },
    "shown": {
@@ -12926,7 +14004,8 @@
     "es": "Plátano oriental",
     "it": "Platano orientale",
     "fr": "Platane d'Orient",
-    "ja": "スズカケノキ"
+    "ja": "スズカケノキ",
+    "ko": "버즘나무"
    }
   },
   {
@@ -13000,6 +14079,9 @@
     "ja": [
      "アメリカハリグワ",
      "オセージ・オレンジ"
+    ],
+    "ko": [
+     "오세이지뽕나무"
     ]
    },
    "shown": {
@@ -13007,7 +14089,8 @@
     "de": "Milchorangenbaum",
     "es": "Naranjo de los osages",
     "fr": "Oranger des Osages",
-    "pt": "Laranjeira-de-osage"
+    "pt": "Laranjeira-de-osage",
+    "ko": "오세이지뽕나무"
    }
   },
   {
@@ -13163,6 +14246,9 @@
     ],
     "ja": [
      "パラゴムノキ"
+    ],
+    "ko": [
+     "파라고무나무"
     ]
    },
    "shown": {
@@ -13170,7 +14256,8 @@
     "de": "Kautschukbaum",
     "fr": "Hévéa",
     "pt": "Seringueira",
-    "ja": "パラゴムノキ"
+    "ja": "パラゴムノキ",
+    "ko": "파라고무나무"
    }
   },
   {
@@ -13265,6 +14352,10 @@
      "洋なし",
      "洋ナシ",
      "洋梨"
+    ],
+    "ko": [
+     "서양배",
+     "서양배나무"
     ]
    }
   },
@@ -13303,12 +14394,17 @@
     "ja": [
      "ピーカン",
      "ペカン"
+    ],
+    "ko": [
+     "피칸나무",
+     "피칸"
     ]
    },
    "shown": {
     "es": "Pacana",
     "it": "Noce pecan",
-    "fr": "Pacanier"
+    "fr": "Pacanier",
+    "ko": "피칸나무"
    }
   },
   {
@@ -13357,6 +14453,9 @@
      "イングリッシュオーク",
      "オウシュウナラ",
      "コモンオーク"
+    ],
+    "ko": [
+     "로부르참나무"
     ]
    },
    "shown": {
@@ -13366,7 +14465,8 @@
     "it": "Farnia",
     "fr": "Chêne pédonculé",
     "pt": "Carvalho-alvarinho",
-    "ja": "ヨーロッパナラ"
+    "ja": "ヨーロッパナラ",
+    "ko": "로부르참나무"
    }
   },
   {
@@ -13420,6 +14520,9 @@
      "イングリッシュオーク",
      "オウシュウナラ",
      "コモンオーク"
+    ],
+    "ko": [
+     "로부르참나무"
     ]
    },
    "shown": {
@@ -13523,6 +14626,10 @@
     ],
     "ja": [
      "コショウボク"
+    ],
+    "ko": [
+     "페루후추나무",
+     "페퍼나무"
     ]
    },
    "shown": {
@@ -13530,7 +14637,8 @@
     "es": "Pimentero del Perú",
     "fr": "Faux-poivrier odorant",
     "pt": "Aroeira-salso",
-    "ja": "コショウボク"
+    "ja": "コショウボク",
+    "ko": "페루후추나무"
    }
   },
   {
@@ -13589,12 +14697,16 @@
     ],
     "ja": [
      "ピンオーク"
+    ],
+    "ko": [
+     "대왕참나무"
     ]
    },
    "shown": {
     "nl": "Moeraseik",
     "de": "Sumpf-Eiche",
-    "fr": "Chêne des marais"
+    "fr": "Chêne des marais",
+    "ko": "대왕참나무"
    }
   },
   {
@@ -13633,6 +14745,10 @@
      "ピヌス",
      "マツ",
      "マツ属"
+    ],
+    "ko": [
+     "소나무",
+     "소나무속"
     ]
    },
    "shown": {
@@ -13640,7 +14756,8 @@
     "de": "Kiefern",
     "fr": "Pin",
     "pt": "Pinheiro",
-    "ja": "マツ"
+    "ja": "マツ",
+    "ko": "소나무"
    }
   },
   {
@@ -13685,6 +14802,10 @@
     "ja": [
      "フィジュア",
      "フェイジョア"
+    ],
+    "ko": [
+     "파인애플구아바",
+     "페이조아"
     ]
    },
    "shown": {
@@ -13692,7 +14813,8 @@
     "de": "Brasilianische Guave",
     "es": "Guayabo del Brasil",
     "pt": "Feijoa",
-    "ja": "フェイジョア"
+    "ja": "フェイジョア",
+    "ko": "파인애플구아바"
    }
   },
   {
@@ -13778,6 +14900,9 @@
     "ja": [
      "ピスタチオ",
      "ピスターチア・ヴェラ"
+    ],
+    "ko": [
+     "피스타치오"
     ]
    },
    "shown": {
@@ -13785,7 +14910,8 @@
     "de": "Pistazie",
     "fr": "Pistachier",
     "pt": "Pistache",
-    "ja": "ピスタチオ"
+    "ja": "ピスタチオ",
+    "ko": "피스타치오"
    }
   },
   {
@@ -13820,6 +14946,11 @@
     "ja": [
      "スズカケノキ属",
      "プラタナス"
+    ],
+    "ko": [
+     "버즘나무",
+     "버즘나무속",
+     "플라타너스"
     ]
    },
    "shown": {
@@ -13827,7 +14958,8 @@
     "de": "Platane",
     "fr": "Platane",
     "pt": "Plátano",
-    "ja": "プラタナス"
+    "ja": "プラタナス",
+    "ko": "버즘나무"
    }
   },
   {
@@ -13858,11 +14990,15 @@
      "ニュージーランドクリスマスツリー",
      "ポウフータカーワ",
      "ポフツカワ"
+    ],
+    "ko": [
+     "포후투카와"
     ]
    },
    "shown": {
     "pt": "Metrosídero",
-    "ja": "メトロシデロス・エクスケルサ"
+    "ja": "メトロシデロス・エクスケルサ",
+    "ko": "포후투카와"
    }
   },
   {
@@ -13989,13 +15125,18 @@
      "ポプラ",
      "ポプラ属",
      "ヤマナラシ属"
+    ],
+    "ko": [
+     "포플러",
+     "사시나무속"
     ]
    },
    "shown": {
     "nl": "Populier",
     "de": "Pappel",
     "fr": "Peuplier",
-    "ja": "ポプラ"
+    "ja": "ポプラ",
+    "ko": "포플러"
    }
   },
   {
@@ -14303,11 +15444,15 @@
      "オオバナサルスベリ",
      "バナバ",
      "大花百日紅"
+    ],
+    "ko": [
+     "바나바"
     ]
    },
    "shown": {
     "de": "Königinblume",
-    "ja": "バナバ"
+    "ja": "バナバ",
+    "ko": "바나바"
    }
   },
   {
@@ -14340,7 +15485,13 @@
      "Dammara bidwillii",
      "Dammara palmerstonii",
      "Guilfoyle"
+    ],
+    "ko": [
+     "퀸즐랜드카우리소나무"
     ]
+   },
+   "shown": {
+    "ko": "퀸즐랜드카우리소나무"
    }
   },
   {
@@ -14371,12 +15522,16 @@
     ],
     "ja": [
      "モンキーポッド"
+    ],
+    "ko": [
+     "레인트리"
     ]
    },
    "shown": {
     "de": "Regenbaum",
     "pt": "Árvore-da-chuva",
-    "ja": "モンキーポッド"
+    "ja": "モンキーポッド",
+    "ko": "레인트리"
    }
   },
   {
@@ -14425,6 +15580,10 @@
      "ミリカ",
      "ヤマモモ",
      "ヤマモモ属"
+    ],
+    "ko": [
+     "소귀나무",
+     "속나무"
     ]
    },
    "shown": {
@@ -14586,13 +15745,17 @@
     ],
     "ja": [
      "キワタ"
+    ],
+    "ko": [
+     "봄백스 세이바"
     ]
    },
    "shown": {
     "nl": "Indische kapokboom",
     "de": "Asiatischer Kapokbaum",
     "pt": "Paineira-vermelha-da-índia",
-    "ja": "キワタ"
+    "ja": "キワタ",
+    "ko": "목면"
    }
   },
   {
@@ -14653,10 +15816,14 @@
     "ja": [
      "リム (植物)",
      "リムノキ"
+    ],
+    "ko": [
+     "리무 (나무)"
     ]
    },
    "shown": {
-    "de": "Rimu-Harzeibe"
+    "de": "Rimu-Harzeibe",
+    "ko": "리무"
    }
   },
   {
@@ -14718,13 +15885,17 @@
      "セキザイユーカリ",
      "ユーカリプタス・カマルドゥレンシス",
      "ユーカリ・カマルドレンシス"
+    ],
+    "ko": [
+     "리버레드검"
     ]
    },
    "shown": {
     "de": "Roter Eukalyptus",
     "es": "Eucalipto rojo",
     "it": "Eucalipto rosso",
-    "ja": "セキザイユーカリ"
+    "ja": "セキザイユーカリ",
+    "ko": "리버레드검"
    }
   },
   {
@@ -14790,6 +15961,9 @@
     "ja": [
      "ヨーロッパブナ",
      "ヨーロッパブナ (植物)"
+    ],
+    "ko": [
+     "유럽너도밤나무"
     ]
    }
   },
@@ -14843,6 +16017,19 @@
    }
   },
   {
+   "common": "Rose Gum",
+   "latin": "Eucalyptus grandis",
+   "names": {
+    "en": [
+     "Flooded Gum",
+     "grand eucalyptus"
+    ],
+    "ja": [
+     "ユーカリプタス・グランディス"
+    ]
+   }
+  },
+  {
    "common": "Rowan",
    "latin": "Sorbus aucuparia",
    "names": {
@@ -14878,12 +16065,16 @@
     ],
     "ja": [
      "セイヨウナナカマド"
+    ],
+    "ko": [
+     "유럽팥배나무"
     ]
    },
    "shown": {
     "nl": "Wilde lijsterbes",
     "de": "Vogelbeere",
-    "ja": "セイヨウナナカマド"
+    "ja": "セイヨウナナカマド",
+    "ko": "유럽마가목"
    }
   },
   {
@@ -14916,6 +16107,9 @@
     ],
     "ja": [
      "クルミ"
+    ],
+    "ko": [
+     "가래나무속"
     ]
    }
   },
@@ -14990,12 +16184,16 @@
     "ja": [
      "ホウオウボク",
      "鳳凰木"
+    ],
+    "ko": [
+     "봉황목"
     ]
    },
    "shown": {
     "nl": "Flamboyant",
     "de": "Flammenbaum",
-    "ja": "ホウオウボク"
+    "ja": "ホウオウボク",
+    "ko": "봉황목"
    }
   },
   {
@@ -15038,6 +16236,9 @@
     ],
     "ja": [
      "インドゴムノキ"
+    ],
+    "ko": [
+     "인도고무나무"
     ]
    },
    "shown": {
@@ -15045,7 +16246,8 @@
     "de": "Gummibaum",
     "es": "Gomero",
     "pt": "Figueira-da-borracha",
-    "ja": "インドゴムノキ"
+    "ja": "インドゴムノキ",
+    "ko": "인도고무나무"
    }
   },
   {
@@ -15061,11 +16263,15 @@
     ],
     "ja": [
      "リュウキュウマツ"
+    ],
+    "ko": [
+     "류큐소나무"
     ]
    },
    "shown": {
     "nl": "Luchu-den",
-    "ja": "リュウキュウマツ"
+    "ja": "リュウキュウマツ",
+    "ko": "류큐소나무"
    }
   },
   {
@@ -15125,12 +16331,17 @@
     "ja": [
      "ソテツ",
      "蘇鉄"
+    ],
+    "ko": [
+     "소철",
+     "소철나무"
     ]
    },
    "shown": {
     "de": "Japanischer Sagopalmfarn",
     "es": "Cica",
-    "ja": "ソテツ"
+    "ja": "ソテツ",
+    "ko": "소철"
    }
   },
   {
@@ -15193,11 +16404,15 @@
     ],
     "ja": [
      "サッサフラス"
+    ],
+    "ko": [
+     "미국찰나무"
     ]
    },
    "shown": {
     "de": "Sassafrasbaum",
-    "ja": "サッサフラス"
+    "ja": "サッサフラス",
+    "ko": "미국찰나무"
    }
   },
   {
@@ -15269,13 +16484,17 @@
      "けやき",
      "ケヤキ",
      "チョウセンケヤキ"
+    ],
+    "ko": [
+     "느티나무"
     ]
    },
    "shown": {
     "nl": "Japanse zelkova",
     "de": "Japanische Zelkove",
     "it": "Zelkova giapponese",
-    "ja": "ケヤキ"
+    "ja": "ケヤキ",
+    "ko": "느티나무"
    }
   },
   {
@@ -15304,12 +16523,16 @@
      "ヒムロ杉",
      "椹",
      "檜榁"
+    ],
+    "ko": [
+     "화백나무"
     ]
    },
    "shown": {
     "de": "Sawara-Scheinzypresse",
     "pt": "Cipreste-sawara",
-    "ja": "サワラ"
+    "ja": "サワラ",
+    "ko": "화백나무"
    }
   },
   {
@@ -15341,12 +16564,17 @@
      "つるばみ",
      "クヌギ",
      "ツルバミ"
+    ],
+    "ko": [
+     "상수리 나무",
+     "상수리나무"
     ]
    },
    "shown": {
     "nl": "Gezaagdbladige eik",
     "de": "Japanische Kastanien-Eiche",
-    "ja": "クヌギ"
+    "ja": "クヌギ",
+    "ko": "상수리나무"
    }
   },
   {
@@ -15428,13 +16656,17 @@
      "セイヨウアカマツ",
      "ヨーロッパアカマツ",
      "レッドパイン"
+    ],
+    "ko": [
+     "구주소나무"
     ]
    },
    "shown": {
     "nl": "Grove den",
     "de": "Waldkiefer",
     "fr": "Pin sylvestre",
-    "ja": "ヨーロッパアカマツ"
+    "ja": "ヨーロッパアカマツ",
+    "ko": "구주소나무"
    }
   },
   {
@@ -15470,12 +16702,16 @@
      "シーバックソーン",
      "シーバックソーン油",
      "シーベリー"
+    ],
+    "ko": [
+     "산자나무"
     ]
    },
    "shown": {
     "nl": "Duindoorn",
     "de": "Sanddorn",
-    "fr": "Argousier"
+    "fr": "Argousier",
+    "ko": "산자나무"
    }
   },
   {
@@ -15602,12 +16838,16 @@
     ],
     "ja": [
      "オモリカトウヒ"
+    ],
+    "ko": [
+     "세르비아가문비나무"
     ]
    },
    "shown": {
     "nl": "Servische spar",
     "de": "Serbische Fichte",
-    "ja": "オモリカトウヒ"
+    "ja": "オモリカトウヒ",
+    "ko": "세르비아가문비나무"
    }
   },
   {
@@ -15693,6 +16933,10 @@
     ],
     "ja": [
      "フユナラ"
+    ],
+    "ko": [
+     "세실참나무",
+     "세실 오크"
     ]
    },
    "shown": {
@@ -15701,7 +16945,8 @@
     "es": "Roble albar",
     "it": "Rovere",
     "fr": "Chêne sessile",
-    "ja": "フユナラ"
+    "ja": "フユナラ",
+    "ko": "세실참나무"
    }
   },
   {
@@ -15745,6 +16990,10 @@
     ],
     "ja": [
      "フユナラ"
+    ],
+    "ko": [
+     "세실참나무",
+     "세실 오크"
     ]
    },
    "shown": {
@@ -15792,6 +17041,10 @@
     ],
     "ja": [
      "フユナラ"
+    ],
+    "ko": [
+     "세실참나무",
+     "세실 오크"
     ]
    },
    "shown": {
@@ -15866,7 +17119,15 @@
   },
   {
    "common": "Shiny Xylosma",
-   "latin": "Xylosma congestum"
+   "latin": "Xylosma congestum",
+   "names": {
+    "ko": [
+     "산유자나무"
+    ]
+   },
+   "shown": {
+    "ko": "산유자나무"
+   }
   },
   {
    "common": "Shumard Oak",
@@ -15905,12 +17166,16 @@
     "ja": [
      "ノニレ",
      "野楡"
+    ],
+    "ko": [
+     "비술나무"
     ]
    },
    "shown": {
     "de": "Sibirische Ulme",
     "es": "Olmo siberiano",
-    "it": "Olmo siberiano"
+    "it": "Olmo siberiano",
+    "ko": "비술나무"
    }
   },
   {
@@ -15941,12 +17206,16 @@
      "トックリノキ",
      "トボロチ",
      "パイネリア"
+    ],
+    "ko": [
+     "명주솜나무"
     ]
    },
    "shown": {
     "es": "Palo borracho",
     "it": "Albero della seta",
-    "pt": "Paineira"
+    "pt": "Paineira",
+    "ko": "명주솜나무"
    }
   },
   {
@@ -15989,12 +17258,16 @@
      "ねむのき",
      "ネム",
      "ネムノキ"
+    ],
+    "ko": [
+     "자귀나무"
     ]
    },
    "shown": {
     "de": "Seidenbaum",
     "es": "Acacia de Constantinopla",
-    "ja": "ネムノキ"
+    "ja": "ネムノキ",
+    "ko": "자귀나무"
    }
   },
   {
@@ -16024,13 +17297,17 @@
     "ja": [
      "シルキーオーク",
      "シルバーオーク"
+    ],
+    "ko": [
+     "우의목"
     ]
    },
    "shown": {
     "nl": "Australische zilvereik",
     "es": "Roble australiano",
     "pt": "Grevílea-robusta",
-    "ja": "ハゴロモノキ"
+    "ja": "ハゴロモノキ",
+    "ko": "우의목"
    }
   },
   {
@@ -16072,13 +17349,17 @@
     "ja": [
      "オウシュウシラカバ",
      "オウシュウシラカンバ"
+    ],
+    "ko": [
+     "은자작나무"
     ]
    },
    "shown": {
     "nl": "Ruwe berk",
     "de": "Hänge-Birke",
     "fr": "Bouleau verruqueux",
-    "pt": "Vidoeiro-branco"
+    "pt": "Vidoeiro-branco",
+    "ko": "은자작나무"
    }
   },
   {
@@ -16121,12 +17402,16 @@
     ],
     "ja": [
      "ヨーロッパモミ"
+    ],
+    "ko": [
+     "유럽전나무"
     ]
    },
    "shown": {
     "nl": "Gewone zilverspar",
     "de": "Weiß-Tanne",
-    "ja": "ヨーロッパモミ"
+    "ja": "ヨーロッパモミ",
+    "ko": "유럽전나무"
    }
   },
   {
@@ -16156,13 +17441,17 @@
     "ja": [
      "ギンヨウボダイジュ",
      "シルバーライム"
+    ],
+    "ko": [
+     "은피나무"
     ]
    },
    "shown": {
     "nl": "Zilverlinde",
     "de": "Silberlinde",
     "fr": "Tilleul argenté",
-    "ja": "ギンヨウボダイジュ"
+    "ja": "ギンヨウボダイジュ",
+    "ko": "은피나무"
    }
   },
   {
@@ -16199,13 +17488,17 @@
      "ギンカエデ",
      "ギンヨウカエデ",
      "シルバーメイプル"
+    ],
+    "ko": [
+     "은단풍"
     ]
    },
    "shown": {
     "nl": "Zilveresdoorn",
     "de": "Silber-Ahorn",
     "es": "Arce plateado",
-    "fr": "Érable argenté"
+    "fr": "Érable argenté",
+    "ko": "은단풍"
    }
   },
   {
@@ -16255,6 +17548,9 @@
      "ギンカエデ",
      "ギンヨウカエデ",
      "シルバーメイプル"
+    ],
+    "ko": [
+     "은단풍"
     ]
    }
   },
@@ -16308,7 +17604,14 @@
     ],
     "ja": [
      "シッソノキ"
+    ],
+    "ko": [
+     "북인도황단",
+     "인디언 로즈우드"
     ]
+   },
+   "shown": {
+    "ko": "북인도황단"
    }
   },
   {
@@ -16334,12 +17637,16 @@
      "シトカスプルース",
      "シトカトウヒ",
      "シトカ・スプルース"
+    ],
+    "ko": [
+     "시트카가문비나무"
     ]
    },
    "shown": {
     "nl": "Sitkaspar",
     "de": "Sitka-Fichte",
-    "fr": "Épicéa de Sitka"
+    "fr": "Épicéa de Sitka",
+    "ko": "시트카가문비나무"
    }
   },
   {
@@ -16422,6 +17729,9 @@
     "ja": [
      "コバノシナノキ",
      "フユボダイジュ"
+    ],
+    "ko": [
+     "작은잎피나무"
     ]
    },
    "shown": {
@@ -16429,7 +17739,8 @@
     "de": "Winterlinde",
     "it": "Tiglio selvatico",
     "fr": "Tilleul à petites feuilles",
-    "ja": "フユボダイジュ"
+    "ja": "フユボダイジュ",
+    "ko": "작은잎피나무"
    }
   },
   {
@@ -16473,6 +17784,9 @@
      "ドイツトウヒ",
      "ドイツマツ",
      "ドイツ松"
+    ],
+    "ko": [
+     "독일가문비나무"
     ]
    }
   },
@@ -16560,13 +17874,17 @@
     ],
     "ja": [
      "アメリカ木大角豆"
+    ],
+    "ko": [
+     "꽃개오동"
     ]
    },
    "shown": {
     "nl": "Trompetboom",
     "de": "Gewöhnlicher Trompetenbaum",
     "it": "Catalpa",
-    "pt": "Árvore-das-trombetas"
+    "pt": "Árvore-das-trombetas",
+    "ko": "꽃개오동"
    }
   },
   {
@@ -16586,11 +17904,15 @@
      "Roble de Virginia",
      "Dryopsila virens",
      "Encina del Sur"
+    ],
+    "ko": [
+     "남부라이브오크"
     ]
    },
    "shown": {
     "de": "Virginia-Eiche",
-    "es": "Roble de Virginia"
+    "es": "Roble de Virginia",
+    "ko": "남부라이브오크"
    }
   },
   {
@@ -16627,6 +17949,9 @@
      "大山木",
      "広玉蘭",
      "泰山木"
+    ],
+    "ko": [
+     "태산목"
     ]
    },
    "shown": {
@@ -16635,7 +17960,8 @@
     "it": "Magnolia",
     "fr": "Magnolia à grandes fleurs",
     "pt": "Magnólia",
-    "ja": "タイサンボク"
+    "ja": "タイサンボク",
+    "ko": "태산목"
    }
   },
   {
@@ -16715,6 +18041,9 @@
     "ja": [
      "ヨーロッパクロマツ",
      "ヨーローッパクロマツ"
+    ],
+    "ko": [
+     "유럽흑송"
     ]
    },
    "shown": {
@@ -16796,12 +18125,16 @@
     ],
     "ja": [
      "スペインモミ"
+    ],
+    "ko": [
+     "스페인전나무"
     ]
    },
    "shown": {
     "nl": "Spaanse zilverspar",
     "de": "Spanische Tanne",
-    "es": "Pinsapo"
+    "es": "Pinsapo",
+    "ko": "스페인전나무"
    }
   },
   {
@@ -16845,11 +18178,15 @@
     ],
     "ja": [
      "プルヌス・マハレブ"
+    ],
+    "ko": [
+     "루치아벚나무"
     ]
    },
    "shown": {
     "nl": "Weichselboom",
-    "de": "Steinweichsel"
+    "de": "Steinweichsel",
+    "ko": "루치아벚나무"
    }
   },
   {
@@ -16908,6 +18245,9 @@
     "ja": [
      "イタリアカサマツ",
      "カサマツ"
+    ],
+    "ko": [
+     "우산소나무"
     ]
    },
    "shown": {
@@ -16917,7 +18257,8 @@
     "it": "Pino domestico",
     "fr": "Pin parasol",
     "pt": "Pinheiro-manso",
-    "ja": "イタリアカサマツ"
+    "ja": "イタリアカサマツ",
+    "ko": "우산소나무"
    }
   },
   {
@@ -16926,11 +18267,15 @@
    "names": {
     "es": [
      "Baniano"
+    ],
+    "ko": [
+     "반얀나무"
     ]
    },
    "shown": {
     "es": "Baniano",
-    "pt": "Figueira-mata-pau"
+    "pt": "Figueira-mata-pau",
+    "ko": "반얀나무"
    }
   },
   {
@@ -16971,6 +18316,9 @@
     ],
     "ja": [
      "イチゴノキ"
+    ],
+    "ko": [
+     "아르부투스"
     ]
    },
    "shown": {
@@ -16979,7 +18327,8 @@
     "es": "Madroño",
     "it": "Corbezzolo",
     "fr": "Arbousier",
-    "ja": "イチゴノキ"
+    "ja": "イチゴノキ",
+    "ko": "아르부투스"
    }
   },
   {
@@ -17022,13 +18371,18 @@
      "シュガーメイプル",
      "シュガーメープル",
      "シュガー・メイプル"
+    ],
+    "ko": [
+     "설탕단풍",
+     "설탕단풍나무"
     ]
    },
    "shown": {
     "nl": "Suikeresdoorn",
     "de": "Zucker-Ahorn",
     "fr": "Érable à sucre",
-    "ja": "サトウカエデ"
+    "ja": "サトウカエデ",
+    "ko": "설탕단풍"
    }
   },
   {
@@ -17187,6 +18541,9 @@
      "スイートチェストナット",
      "セイヨウグリ",
      "ヨーロッパグリ"
+    ],
+    "ko": [
+     "유럽밤나무"
     ]
    },
    "shown": {
@@ -17195,7 +18552,8 @@
     "es": "Castaño",
     "fr": "Châtaignier",
     "pt": "Castanheiro",
-    "ja": "ヨーロッパグリ"
+    "ja": "ヨーロッパグリ",
+    "ko": "유럽밤나무"
    }
   },
   {
@@ -17230,17 +18588,29 @@
      "アメリカフウ",
      "アメリカンレッドガム",
      "モミジバフウ"
+    ],
+    "ko": [
+     "미국풍나무"
     ]
    },
    "shown": {
     "nl": "Amberboom",
     "de": "Amerikanischer Amberbaum",
-    "ja": "モミジバフウ"
+    "ja": "モミジバフウ",
+    "ko": "미국풍나무"
    }
   },
   {
    "common": "Sweet Orange",
-   "latin": "Citrus x sinensis"
+   "latin": "Citrus x sinensis",
+   "names": {
+    "ko": [
+     "당귤",
+     "당귤나무",
+     "스위트오렌지",
+     "오렌지"
+    ]
+   }
   },
   {
    "common": "Sweet Osmanthus",
@@ -17271,12 +18641,17 @@
      "モクセイ",
      "桂花",
      "金木犀"
+    ],
+    "ko": [
+     "목서",
+     "은목서"
     ]
    },
    "shown": {
     "de": "Süße Duftblüte",
     "fr": "Olivier odorant",
-    "ja": "モクセイ"
+    "ja": "モクセイ",
+    "ko": "목서"
    }
   },
   {
@@ -17368,6 +18743,9 @@
     "ja": [
      "シカモアカエデ",
      "セイヨウカジカエデ"
+    ],
+    "ko": [
+     "개버즘단풍나무"
     ]
    },
    "shown": {
@@ -17376,7 +18754,8 @@
     "es": "Arce sicómoro",
     "fr": "Érable sycomore",
     "pt": "Bordo-sicómoro",
-    "ja": "セイヨウカジカエデ"
+    "ja": "セイヨウカジカエデ",
+    "ko": "개버즘단풍"
    }
   },
   {
@@ -17423,6 +18802,9 @@
     "ja": [
      "シカモアカエデ",
      "セイヨウカジカエデ"
+    ],
+    "ko": [
+     "개버즘단풍나무"
     ]
    },
    "shown": {
@@ -17459,13 +18841,18 @@
     ],
     "ja": [
      "エジプトイチジク"
+    ],
+    "ko": [
+     "돌무화과",
+     "돌무화과나무"
     ]
    },
    "shown": {
     "nl": "Wilde vijgenboom",
     "de": "Maulbeerfeige",
     "fr": "Figuier sycomore",
-    "ja": "エジプトイチジク"
+    "ja": "エジプトイチジク",
+    "ko": "돌무화과나무"
    }
   },
   {
@@ -17533,6 +18920,9 @@
     "ja": [
      "タマリンド",
      "チョウセンモダマ"
+    ],
+    "ko": [
+     "타마린드"
     ]
    },
    "shown": {
@@ -17594,6 +18984,10 @@
      "ユーカリノキ",
      "ユーカリプタス・グロブルス",
      "ユーカリ・グロビュラス"
+    ],
+    "ko": [
+     "블루검유칼립투스",
+     "유칼립투스"
     ]
    },
    "shown": {
@@ -17601,7 +18995,8 @@
     "de": "Blauer Eukalyptus",
     "es": "Eucalipto blanco",
     "it": "Eucalipto blu",
-    "pt": "Eucalipto-comum"
+    "pt": "Eucalipto-comum",
+    "ko": "블루검유칼립투스"
    }
   },
   {
@@ -17640,12 +19035,16 @@
     "ja": [
      "チーク",
      "チーク材"
+    ],
+    "ko": [
+     "티크"
     ]
    },
    "shown": {
     "nl": "Teakboom",
     "de": "Teakbaum",
-    "ja": "チーク"
+    "ja": "チーク",
+    "ko": "티크나무"
    }
   },
   {
@@ -17680,13 +19079,17 @@
      "ネズミサシ",
      "ムロ",
      "モロノキ"
+    ],
+    "ko": [
+     "노간주나무"
     ]
    },
    "shown": {
     "nl": "Heilige jeneverbes",
     "de": "Igel-Wacholder",
     "fr": "Genévrier rigide",
-    "ja": "ネズ"
+    "ja": "ネズ",
+    "ko": "노간주나무"
    }
   },
   {
@@ -17759,7 +19162,15 @@
   },
   {
    "common": "Texas Live Oak",
-   "latin": "Quercus fusiformis"
+   "latin": "Quercus fusiformis",
+   "names": {
+    "ko": [
+     "텍사스라이브오크"
+    ]
+   },
+   "shown": {
+    "ko": "텍사스라이브오크"
+   }
   },
   {
    "common": "Texas Madrone",
@@ -17857,6 +19268,9 @@
     ],
     "ja": [
      "アメリカサイカチ"
+    ],
+    "ko": [
+     "미국주엽나무"
     ]
    },
    "shown": {
@@ -18031,6 +19445,10 @@
     "ja": [
      "シンジュ",
      "ニワウルシ"
+    ],
+    "ko": [
+     "가죽나무",
+     "가중나무"
     ]
    },
    "shown": {
@@ -18038,7 +19456,8 @@
     "de": "Götterbaum",
     "fr": "Ailante glanduleux",
     "pt": "Árvore-do-céu",
-    "ja": "ニワウルシ"
+    "ja": "ニワウルシ",
+    "ko": "가죽나무"
    }
   },
   {
@@ -18113,6 +19532,9 @@
      "ユリノキ",
      "百合木",
      "百合樹"
+    ],
+    "ko": [
+     "백합나무"
     ]
    },
    "shown": {
@@ -18120,7 +19542,8 @@
     "de": "Tulpenbaum",
     "fr": "Tulipier de Virginie",
     "pt": "Tulipeiro-da-virgínia",
-    "ja": "ユリノキ"
+    "ja": "ユリノキ",
+    "ko": "백합나무"
    }
   },
   {
@@ -18158,13 +19581,17 @@
      "トルコオーク",
      "トルコカシ",
      "トルコナラ"
+    ],
+    "ko": [
+     "터키참나무"
     ]
    },
    "shown": {
     "nl": "Moseik",
     "de": "Zerreiche",
     "it": "Cerro",
-    "fr": "Chêne chevelu"
+    "fr": "Chêne chevelu",
+    "ko": "터키참나무"
    }
   },
   {
@@ -18191,12 +19618,16 @@
     ],
     "fr": [
      "Noisetier de Byzance"
+    ],
+    "ko": [
+     "터키개암나무"
     ]
    },
    "shown": {
     "nl": "Boomhazelaar",
     "de": "Baumhasel",
-    "fr": "Noisetier de Byzance"
+    "fr": "Noisetier de Byzance",
+    "ko": "터키개암나무"
    }
   },
   {
@@ -18292,6 +19723,9 @@
     "ja": [
      "ヨーロッパブナ",
      "ヨーロッパブナ (植物)"
+    ],
+    "ko": [
+     "유럽너도밤나무"
     ]
    },
    "shown": {
@@ -18305,7 +19739,13 @@
     "ja": [
      "トタラ",
      "トタラマキ"
+    ],
+    "ko": [
+     "토타라"
     ]
+   },
+   "shown": {
+    "ko": "토타라"
    }
   },
   {
@@ -18334,6 +19774,9 @@
     ],
     "ja": [
      "シベリアナシ"
+    ],
+    "ko": [
+     "산돌배나무"
     ]
    }
   },
@@ -18416,6 +19859,9 @@
     "ja": [
      "シカモアカエデ",
      "セイヨウカジカエデ"
+    ],
+    "ko": [
+     "개버즘단풍나무"
     ]
    }
   },
@@ -18425,7 +19871,15 @@
   },
   {
    "common": "Washington Navel Orange",
-   "latin": "Citrus x sinensis 'Washington'"
+   "latin": "Citrus x sinensis 'Washington'",
+   "names": {
+    "ko": [
+     "당귤",
+     "당귤나무",
+     "스위트오렌지",
+     "오렌지"
+    ]
+   }
   },
   {
    "common": "Water Gum",
@@ -18518,6 +19972,9 @@
     ],
     "ja": [
      "セイヨウトネリコ"
+    ],
+    "ko": [
+     "구주물푸레나무"
     ]
    },
    "shown": {
@@ -18567,12 +20024,16 @@
     "ja": [
      "ヨーロッパブナ",
      "ヨーロッパブナ (植物)"
+    ],
+    "ko": [
+     "유럽너도밤나무"
     ]
    },
    "shown": {
     "nl": "Treurbeuk",
     "de": "Hängebuche",
-    "fr": "Hêtre pleureur"
+    "fr": "Hêtre pleureur",
+    "ko": "처진너도밤나무"
    }
   },
   {
@@ -18613,13 +20074,17 @@
      "ベンジャミン",
      "ベンジャミンゴム",
      "ベンジャミンゴムノキ"
+    ],
+    "ko": [
+     "벤자민고무나무"
     ]
    },
    "shown": {
     "nl": "Waringin",
     "de": "Birkenfeige",
     "pt": "Figueira-benjamim",
-    "ja": "ベンジャミン"
+    "ja": "ベンジャミン",
+    "ko": "벤자민고무나무"
    }
   },
   {
@@ -18628,10 +20093,14 @@
    "names": {
     "ja": [
      "コヒガン"
+    ],
+    "ko": [
+     "올벚나무"
     ]
    },
    "shown": {
-    "ja": "コヒガン"
+    "ja": "コヒガン",
+    "ko": "올벚나무"
    }
   },
   {
@@ -18668,6 +20137,9 @@
      "えにす",
      "エンジュ",
      "ニガキ"
+    ],
+    "ko": [
+     "회화나무"
     ]
    },
    "shown": {
@@ -18714,6 +20186,11 @@
     "ja": [
      "kuwa",
      "マグワ"
+    ],
+    "ko": [
+     "뽕나무",
+     "뽕나무꽃",
+     "오디"
     ]
    }
   },
@@ -18761,6 +20238,9 @@
     "ja": [
      "ギンヨウボダイジュ",
      "シルバーライム"
+    ],
+    "ko": [
+     "은피나무"
     ]
    }
   },
@@ -18804,10 +20284,15 @@
      "オオシダレ",
      "オオシダレヤナギ",
      "シダリヤナギ"
+    ],
+    "ko": [
+     "수양버들",
+     "살릭스 바빌로니카"
     ]
    },
    "shown": {
-    "es": "Sauce llorón"
+    "es": "Sauce llorón",
+    "ko": "수양버들"
    }
   },
   {
@@ -18868,6 +20353,9 @@
     ],
     "ja": [
      "シダレヤナギ"
+    ],
+    "ko": [
+     "수양버들"
     ]
    }
   },
@@ -18976,6 +20464,10 @@
      "ウェスタンレッドシダー",
      "ウエスタンレッドシダー",
      "ベイスギ"
+    ],
+    "ko": [
+     "서양붉은삼나무",
+     "투야 플리카타"
     ]
    },
    "shown": {
@@ -18983,7 +20475,8 @@
     "de": "Riesen-Lebensbaum",
     "fr": "Thuya géant",
     "pt": "Tuia-gigante",
-    "ja": "アメリカネズコ"
+    "ja": "アメリカネズコ",
+    "ko": "서양붉은삼나무"
    }
   },
   {
@@ -19063,13 +20556,17 @@
      "アメリカトネリコ",
      "スワンプ・アッシュ",
      "ホワイト・アッシュ"
+    ],
+    "ko": [
+     "미국물푸레"
     ]
    },
    "shown": {
     "de": "Weiß-Esche",
     "fr": "Frêne blanc",
     "pt": "Freixo-americano",
-    "ja": "ホワイト・アッシュ"
+    "ja": "ホワイト・アッシュ",
+    "ko": "미국물푸레나무"
    }
   },
   {
@@ -19169,6 +20666,11 @@
     "ja": [
      "kuwa",
      "マグワ"
+    ],
+    "ko": [
+     "뽕나무",
+     "뽕나무꽃",
+     "오디"
     ]
    },
    "shown": {
@@ -19177,7 +20679,8 @@
     "es": "Morera blanca",
     "it": "Gelso bianco",
     "fr": "Mûrier blanc",
-    "ja": "マグワ"
+    "ja": "マグワ",
+    "ko": "뽕나무"
    }
   },
   {
@@ -19204,11 +20707,15 @@
     ],
     "ja": [
      "アルバオーク"
+    ],
+    "ko": [
+     "미국흰참나무"
     ]
    },
    "shown": {
     "nl": "Amerikaanse witte eik",
-    "de": "Amerikanische Weiß-Eiche"
+    "de": "Amerikanische Weiß-Eiche",
+    "ko": "미국흰참나무"
    }
   },
   {
@@ -19253,13 +20760,17 @@
      "ウラジロハコヤナギ",
      "ギンドロ",
      "ハクヨウ"
+    ],
+    "ko": [
+     "은백양"
     ]
    },
    "shown": {
     "nl": "Witte abeel",
     "de": "Silberpappel",
     "it": "Pioppo bianco",
-    "ja": "ギンドロ"
+    "ja": "ギンドロ",
+    "ko": "은백양"
    }
   },
   {
@@ -19298,12 +20809,16 @@
     ],
     "ja": [
      "セイヨウシロヤナギ"
+    ],
+    "ko": [
+     "흰버드나무"
     ]
    },
    "shown": {
     "nl": "Schietwilg",
     "de": "Silberweide",
-    "pt": "Salgueiro-branco"
+    "pt": "Salgueiro-branco",
+    "ko": "흰버드나무"
    }
   },
   {
@@ -19343,6 +20858,9 @@
     ],
     "ja": [
      "セイヨウシロヤナギ"
+    ],
+    "ko": [
+     "흰버드나무"
     ]
    }
   },
@@ -19432,12 +20950,16 @@
     ],
     "ja": [
      "セイヨウミザクラ"
+    ],
+    "ko": [
+     "양벚나무"
     ]
    },
    "shown": {
     "nl": "Zoete kers",
     "de": "Vogelkirsche",
-    "ja": "セイヨウミザクラ"
+    "ja": "セイヨウミザクラ",
+    "ko": "양벚나무"
    }
   },
   {
@@ -19450,7 +20972,13 @@
     "ja": [
      "ヤマザクラ",
      "山桜"
+    ],
+    "ko": [
+     "벚나무"
     ]
+   },
+   "shown": {
+    "ko": "벚나무"
    }
   },
   {
@@ -19499,6 +21027,9 @@
      "オリーヴ",
      "オレフ",
      "オレーフ"
+    ],
+    "ko": [
+     "올리브나무"
     ]
    },
    "shown": {
@@ -19550,6 +21081,9 @@
      "オリーヴ",
      "オレフ",
      "オレーフ"
+    ],
+    "ko": [
+     "올리브나무"
     ]
    }
   },
@@ -19663,6 +21197,10 @@
      "ウィロー",
      "ヤナギ",
      "ヤナギ属"
+    ],
+    "ko": [
+     "버드나무",
+     "버드나무속"
     ]
    },
    "shown": {
@@ -19670,7 +21208,8 @@
     "de": "Weiden",
     "fr": "Saule",
     "pt": "Salgueiro",
-    "ja": "ヤナギ"
+    "ja": "ヤナギ",
+    "ko": "버드나무"
    }
   },
   {
@@ -19682,10 +21221,14 @@
     ],
     "de": [
      "Weiden-Eiche"
+    ],
+    "ko": [
+     "버들참나무"
     ]
    },
    "shown": {
-    "de": "Weiden-Eiche"
+    "de": "Weiden-Eiche",
+    "ko": "버들참나무"
    }
   },
   {
@@ -19809,6 +21352,9 @@
     ],
     "ja": [
      "ヤマザクラ"
+    ],
+    "ko": [
+     "벚나무"
     ]
    }
   },
@@ -19845,10 +21391,17 @@
      "オオアメリカキササゲ",
      "キササゲ",
      "キササゲ属"
+    ],
+    "ko": [
+     "개오동",
+     "개오동나무",
+     "노끈나무",
+     "향오동"
     ]
    },
    "shown": {
-    "ja": "キササゲ"
+    "ja": "キササゲ",
+    "ko": "개오동"
    }
   },
   {
@@ -19924,6 +21477,9 @@
      "ソメイヨシノ",
      "吉野桜",
      "染井吉野"
+    ],
+    "ko": [
+     "왕벚나무"
     ]
    }
   },
@@ -19944,11 +21500,15 @@
      "ユッカ",
      "ユッカ属",
      "青年の木"
+    ],
+    "ko": [
+     "유카속"
     ]
    },
    "shown": {
     "de": "Palmlilien",
-    "ja": "ユッカ"
+    "ja": "ユッカ",
+    "ko": "유카속"
    }
   },
   {
@@ -19991,12 +21551,16 @@
     ],
     "ja": [
      "ギリシャモミ"
+    ],
+    "ko": [
+     "그리스전나무"
     ]
    },
    "shown": {
     "nl": "Griekse zilverspar",
     "de": "Griechische Tanne",
-    "fr": "Sapin de Céphalonie"
+    "fr": "Sapin de Céphalonie",
+    "ko": "그리스전나무"
    }
   },
   {
@@ -20038,11 +21602,17 @@
     ],
     "es": [
      "Abeto de Manchuria"
+    ],
+    "ko": [
+     "저수리",
+     "전나무",
+     "젓나무"
     ]
    },
    "shown": {
     "nl": "Mantsjoerijse zilverspar",
-    "de": "Mandschurische Tanne"
+    "de": "Mandschurische Tanne",
+    "ko": "전나무"
    }
   },
   {
@@ -20064,12 +21634,16 @@
      "チョウセンシラベ",
      "朝鮮白檜",
      "済州白檜"
+    ],
+    "ko": [
+     "구상나무"
     ]
    },
    "shown": {
     "nl": "Koreaanse zilverspar",
     "de": "Korea-Tanne",
-    "fr": "Sapin de Corée"
+    "fr": "Sapin de Corée",
+    "ko": "구상나무"
    }
   },
   {
@@ -20217,11 +21791,15 @@
     ],
     "fr": [
      "érable de l'Amour"
+    ],
+    "ko": [
+     "신나무"
     ]
    },
    "shown": {
     "nl": "Amoeresdoorn",
-    "de": "Feuer-Ahorn"
+    "de": "Feuer-Ahorn",
+    "ko": "신나무"
    }
   },
   {
@@ -20672,6 +22250,9 @@
     ],
     "ja": [
      "パンノキ"
+    ],
+    "ko": [
+     "빵나무"
     ]
    },
    "shown": {
@@ -20679,7 +22260,8 @@
     "de": "Brotfruchtbaum",
     "fr": "Arbre à pain",
     "pt": "Árvore-do-pão",
-    "ja": "パンノキ"
+    "ja": "パンノキ",
+    "ko": "빵나무"
    }
   },
   {
@@ -20753,13 +22335,17 @@
     ],
     "ja": [
      "セイヨウハコヤナギ"
+    ],
+    "ko": [
+     "흑양"
     ]
    },
    "shown": {
     "nl": "Zwarte populier",
     "de": "Schwarz-Pappel",
     "fr": "Peuplier noir",
-    "ja": "セイヨウハコヤナギ"
+    "ja": "セイヨウハコヤナギ",
+    "ko": "흑양"
    }
   },
   {
@@ -20824,6 +22410,11 @@
     "ja": [
      "ブレッシュネイデラ・シネンシス",
      "ブレッシュネイデラ科"
+    ],
+    "ko": [
+     "브렛슈나이더",
+     "브렛슈나이더과",
+     "브렛슈나이더속"
     ]
    },
    "shown": {
@@ -20848,13 +22439,17 @@
     ],
     "ja": [
      "カジノキ"
+    ],
+    "ko": [
+     "꾸지나무"
     ]
    },
    "shown": {
     "nl": "Papiermoerbei",
     "de": "Papiermaulbeerbaum",
     "pt": "Amoreira-do-papel",
-    "ja": "カジノキ"
+    "ja": "カジノキ",
+    "ko": "꾸지나무"
    }
   },
   {
@@ -20929,10 +22524,14 @@
     ],
     "ja": [
      "ネッラ"
+    ],
+    "ko": [
+     "카넬라"
     ]
    },
    "shown": {
-    "nl": "Canella"
+    "nl": "Canella",
+    "ko": "카넬라"
    }
   },
   {
@@ -20992,12 +22591,18 @@
     ],
     "ja": [
      "ホワイトサポテ"
+    ],
+    "ko": [
+     "카시미로아",
+     "카시미로아나무",
+     "흰사포테"
     ]
    },
    "shown": {
     "nl": "Witte zapote",
     "fr": "Sapotier blanc",
-    "ja": "ホワイトサポテ"
+    "ja": "ホワイトサポテ",
+    "ko": "카시미로아"
    }
   },
   {
@@ -21012,10 +22617,14 @@
    "names": {
     "ja": [
      "チャンチン"
+    ],
+    "ko": [
+     "참죽나무"
     ]
    },
    "shown": {
-    "ja": "チャンチン"
+    "ja": "チャンチン",
+    "ko": "참죽나무"
    }
   },
   {
@@ -21080,10 +22689,14 @@
     ],
     "ja": [
      "ヒトツバタゴ"
+    ],
+    "ko": [
+     "이팝나무"
     ]
    },
    "shown": {
-    "ja": "ヒトツバタゴ"
+    "ja": "ヒトツバタゴ",
+    "ko": "이팝나무"
    }
   },
   {
@@ -21155,12 +22768,16 @@
     ],
     "ja": [
      "ココプラム"
+    ],
+    "ko": [
+     "코코플럼"
     ]
    },
    "shown": {
     "nl": "Ikakopruim",
     "de": "Kokospflaume",
-    "pt": "Guajuru"
+    "pt": "Guajuru",
+    "ko": "코코플럼"
    }
   },
   {
@@ -21207,12 +22824,16 @@
     "ja": [
      "シナモン",
      "セイロンニッケイ"
+    ],
+    "ko": [
+     "계피"
     ]
    },
    "shown": {
     "de": "Ceylon-Zimtbaum",
     "fr": "Cannelier de Ceylan",
-    "ja": "セイロンニッケイ"
+    "ja": "セイロンニッケイ",
+    "ko": "실론계피나무"
    }
   },
   {
@@ -21241,11 +22862,15 @@
     ],
     "ja": [
      "オレンジ"
+    ],
+    "ko": [
+     "당귤나무"
     ]
    },
    "shown": {
     "fr": "Oranger",
-    "ja": "オレンジ"
+    "ja": "オレンジ",
+    "ko": "당귤나무"
    }
   },
   {
@@ -21459,12 +23084,16 @@
      "ヤマボウシ",
      "山帽子",
      "山法師"
+    ],
+    "ko": [
+     "산딸나무"
     ]
    },
    "shown": {
     "de": "Asiatischer Blüten-Hartriegel",
     "fr": "Cornouiller du Japon",
-    "ja": "ヤマボウシ"
+    "ja": "ヤマボウシ",
+    "ko": "산딸나무"
    }
   },
   {
@@ -21705,6 +23334,9 @@
     "ja": [
      "マルメロ",
      "マルメロ属"
+    ],
+    "ko": [
+     "마르멜루"
     ]
    },
    "shown": {
@@ -21712,7 +23344,8 @@
     "de": "Quitte",
     "fr": "Cognassier",
     "pt": "Marmeleiro",
-    "ja": "マルメロ"
+    "ja": "マルメロ",
+    "ko": "마르멜루"
    }
   },
   {
@@ -21741,10 +23374,14 @@
      "イスノキ",
      "ヒョンノキ",
      "ユシノキ"
+    ],
+    "ko": [
+     "조록나무"
     ]
    },
    "shown": {
-    "ja": "イスノキ"
+    "ja": "イスノキ",
+    "ko": "조록나무"
    }
   },
   {
@@ -21825,12 +23462,16 @@
     ],
     "ja": [
      "ドリアン"
+    ],
+    "ko": [
+     "두리안"
     ]
    },
    "shown": {
     "nl": "Doerian",
     "pt": "Durião",
-    "ja": "ドリアン"
+    "ja": "ドリアン",
+    "ko": "두리안"
    }
   },
   {
@@ -21936,11 +23577,15 @@
     "ja": [
      "デイゴ",
      "梯梧"
+    ],
+    "ko": [
+     "자동나무"
     ]
    },
    "shown": {
     "de": "Indischer Korallenbaum",
-    "ja": "デイゴ"
+    "ja": "デイゴ",
+    "ko": "자동나무"
    }
   },
   {
@@ -22097,13 +23742,17 @@
     ],
     "ja": [
      "ヨーロッパイチイ"
+    ],
+    "ko": [
+     "서양주목"
     ]
    },
    "shown": {
     "nl": "Venijnboom",
     "de": "Europäische Eibe",
     "fr": "If commun",
-    "ja": "ヨーロッパイチイ"
+    "ja": "ヨーロッパイチイ",
+    "ko": "서양주목"
    }
   },
   {
@@ -22196,10 +23845,14 @@
    "names": {
     "ja": [
      "フクギ"
+    ],
+    "ko": [
+     "복나무"
     ]
    },
    "shown": {
-    "ja": "フクギ"
+    "ja": "フクギ",
+    "ko": "복나무"
    }
   },
   {
@@ -22294,13 +23947,17 @@
     "ja": [
      "アイビー",
      "セイヨウキヅタ"
+    ],
+    "ko": [
+     "아이비"
     ]
    },
    "shown": {
     "nl": "Klimop",
     "de": "Gemeiner Efeu",
     "fr": "Lierre grimpant",
-    "ja": "セイヨウキヅタ"
+    "ja": "セイヨウキヅタ",
+    "ko": "아이비"
    }
   },
   {
@@ -22386,6 +24043,9 @@
     ],
     "ja": [
      "オオハマボウ"
+    ],
+    "ko": [
+     "히비스커스 틸라세우스"
     ]
    },
    "shown": {
@@ -22559,12 +24219,16 @@
      "Coreutéria",
      "Quereutéria",
      "Sapindus chinensis"
+    ],
+    "ko": [
+     "모감주나무"
     ]
    },
    "shown": {
     "nl": "Chinese vernisboom",
     "de": "Blasenesche",
-    "pt": "Coreutéria"
+    "pt": "Coreutéria",
+    "ko": "모감주나무"
    }
   },
   {
@@ -22676,12 +24340,16 @@
      "ライチ",
      "ライチー",
      "レイシ"
+    ],
+    "ko": [
+     "리치"
     ]
    },
    "shown": {
     "de": "Litschibaum",
     "fr": "Litchi",
-    "ja": "レイシ"
+    "ja": "レイシ",
+    "ko": "리치"
    }
   },
   {
@@ -22790,11 +24458,15 @@
     "ja": [
      "イヌエンジュ",
      "犬槐"
+    ],
+    "ko": [
+     "다릅나무"
     ]
    },
    "shown": {
     "de": "Asiatisches Gelbholz",
-    "ja": "イヌエンジュ"
+    "ja": "イヌエンジュ",
+    "ko": "다릅나무"
    }
   },
   {
@@ -22818,11 +24490,15 @@
      "ハクモクレン",
      "白モクレン",
      "白木蓮"
+    ],
+    "ko": [
+     "백목련"
     ]
    },
    "shown": {
     "de": "Yulan-Magnolie",
-    "ja": "ハクモクレン"
+    "ja": "ハクモクレン",
+    "ko": "백목련"
    }
   },
   {
@@ -23036,13 +24712,17 @@
      "セイヨウカリン",
      "西洋カリン",
      "西洋花梨"
+    ],
+    "ko": [
+     "양모과"
     ]
    },
    "shown": {
     "nl": "Mispel",
     "de": "Mispel",
     "fr": "Néflier",
-    "ja": "セイヨウカリン"
+    "ja": "セイヨウカリン",
+    "ko": "양모과"
    }
   },
   {
@@ -23088,11 +24768,15 @@
     ],
     "ja": [
      "ヤマモモ"
+    ],
+    "ko": [
+     "소귀나무"
     ]
    },
    "shown": {
     "nl": "Yang mei",
-    "ja": "ヤマモモ"
+    "ja": "ヤマモモ",
+    "ko": "소귀나무"
    }
   },
   {
@@ -23330,10 +25014,14 @@
     ],
     "ja": [
      "マダケ"
+    ],
+    "ko": [
+     "왕대"
     ]
    },
    "shown": {
-    "ja": "マダケ"
+    "ja": "マダケ",
+    "ko": "왕대"
    }
   },
   {
@@ -23409,6 +25097,57 @@
    }
   },
   {
+   "common": "Colorado Blue Spruce",
+   "latin": "Picea pungens",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Blue Spruce",
+     "Colorado spruce"
+    ],
+    "nl": [
+     "Blauwe spar",
+     "Blauwspar",
+     "Colorado spar"
+    ],
+    "de": [
+     "Blau-Fichte",
+     "Blaue Stech-Fichte",
+     "Blaue Stechfichte",
+     "Blaufichte"
+    ],
+    "es": [
+     "Piceas azules"
+    ],
+    "it": [
+     "Peccio del Colorado"
+    ],
+    "fr": [
+     "Épicéa bleu",
+     "Épicéa du Colorado",
+     "Épinette du Colorado"
+    ],
+    "pt": [
+     "Pícea-azul"
+    ],
+    "ja": [
+     "コロラドトウヒ"
+    ],
+    "ko": [
+     "은청가문비",
+     "은청가문비나무"
+    ]
+   },
+   "shown": {
+    "nl": "Blauwe spar",
+    "de": "Stech-Fichte",
+    "fr": "Épicéa bleu",
+    "pt": "Pícea-azul",
+    "ja": "コロラドトウヒ",
+    "ko": "은청가문비나무"
+   }
+  },
+  {
    "common": "Coulter Pine",
    "latin": "Pinus coulteri",
    "mapped": false,
@@ -23436,36 +25175,6 @@
     "nl": "Grootkegelden",
     "de": "Coulter-Kiefer",
     "fr": "Pin à gros cônes"
-   }
-  },
-  {
-   "common": "Limber Pine",
-   "latin": "Pinus flexilis",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Rocky Mountain White Pine"
-    ],
-    "nl": [
-     "buigzame den"
-    ],
-    "de": [
-     "Biegsame Kiefer"
-    ],
-    "es": [
-     "pino torcido"
-    ],
-    "fr": [
-     "Pin flexible"
-    ],
-    "ja": [
-     "フレキシマツ"
-    ]
-   },
-   "shown": {
-    "nl": "Buigzame den",
-    "de": "Biegsame Kiefer",
-    "fr": "Pin flexible"
    }
   },
   {
@@ -23564,13 +25273,17 @@
     "ja": [
      "ダイオウショウ",
      "ダイオウマツ"
+    ],
+    "ko": [
+     "대왕소나무"
     ]
    },
    "shown": {
     "nl": "Moerasden",
     "de": "Sumpf-Kiefer",
     "fr": "Pin des marais",
-    "ja": "ダイオウマツ"
+    "ja": "ダイオウマツ",
+    "ko": "대왕소나무"
    }
   },
   {
@@ -23830,12 +25543,16 @@
      "アスペン",
      "ヨーロッパヤマナラシ",
      "ヨーロピアンアスペン"
+    ],
+    "ko": [
+     "유럽사시나무"
     ]
    },
    "shown": {
     "nl": "Ratelpopulier",
     "de": "Espe",
-    "fr": "Tremble"
+    "fr": "Tremble",
+    "ko": "유럽사시나무"
    }
   },
   {
@@ -23919,11 +25636,15 @@
      "チェリープラム",
      "ベニバスモモ",
      "紅葉スモモ"
+    ],
+    "ko": [
+     "자엽꽃자두"
     ]
    },
    "shown": {
     "nl": "Kerspruim",
-    "de": "Kirschpflaume"
+    "de": "Kirschpflaume",
+    "ko": "자엽꽃자두"
    }
   },
   {
@@ -23959,13 +25680,17 @@
     ],
     "ja": [
      "セイヨウスモモ"
+    ],
+    "ko": [
+     "서양자두나무"
     ]
    },
    "shown": {
     "nl": "Pruim",
     "de": "Pflaume",
     "fr": "Prunier",
-    "ja": "セイヨウスモモ"
+    "ja": "セイヨウスモモ",
+    "ko": "서양자두나무"
    }
   },
   {
@@ -24098,10 +25823,16 @@
     ],
     "de": [
      "Mandschurische Aprikose"
+    ],
+    "ko": [
+     "개살구",
+     "개살구나무",
+     "산살구나무"
     ]
    },
    "shown": {
-    "de": "Mandschurische Aprikose"
+    "de": "Mandschurische Aprikose",
+    "ko": "개살구나무"
    }
   },
   {
@@ -24155,12 +25886,16 @@
     ],
     "ja": [
      "エゾノウワミズザクラ"
+    ],
+    "ko": [
+     "귀룽나무"
     ]
    },
    "shown": {
     "nl": "Gewone vogelkers",
     "de": "Gewöhnliche Traubenkirsche",
-    "ja": "エゾノウワミズザクラ"
+    "ja": "エゾノウワミズザクラ",
+    "ko": "귀룽나무"
    }
   },
   {
@@ -24186,12 +25921,17 @@
      "スモモ",
      "李",
      "酢桃"
+    ],
+    "ko": [
+     "자두",
+     "자두나무"
     ]
    },
    "shown": {
     "nl": "Japanse pruim",
     "de": "Chinesische Pflaume",
-    "ja": "スモモ"
+    "ja": "スモモ",
+    "ko": "자두나무"
    }
   },
   {
@@ -24211,10 +25951,14 @@
      "オオヤマザクラ",
      "ベニヤマザクラ",
      "大山桜"
+    ],
+    "ko": [
+     "산벚나무"
     ]
    },
    "shown": {
-    "ja": "オオヤマザクラ"
+    "ja": "オオヤマザクラ",
+    "ko": "산벚나무"
    }
   },
   {
@@ -24260,6 +26004,9 @@
     "ja": [
      "サトザクラ",
      "桜"
+    ],
+    "ko": [
+     "꽃벚나무"
     ]
    },
    "shown": {
@@ -24679,13 +26426,17 @@
     ],
     "ja": [
      "バッコヤナギ"
+    ],
+    "ko": [
+     "호랑버들"
     ]
    },
    "shown": {
     "nl": "Boswilg",
     "de": "Sal-Weide",
     "fr": "Saule marsault",
-    "ja": "バッコヤナギ"
+    "ja": "バッコヤナギ",
+    "ko": "호랑버들"
    }
   },
   {
@@ -24775,12 +26526,16 @@
      "エルダーフラワー",
      "エルダーベリー",
      "セッコツボク"
+    ],
+    "ko": [
+     "서양접골목"
     ]
    },
    "shown": {
     "nl": "Gewone vlier",
     "de": "Schwarzer Holunder",
-    "ja": "セイヨウニワトコ"
+    "ja": "セイヨウニワトコ",
+    "ko": "서양접골목"
    }
   },
   {
@@ -24840,6 +26595,9 @@
     ],
     "ja": [
      "ナンキンハゼ"
+    ],
+    "ko": [
+     "오구나무"
     ]
    },
    "shown": {
@@ -24847,7 +26605,8 @@
     "es": "Triadica sebifera",
     "it": "Triadica sebifera",
     "fr": "Triadica sebifera",
-    "ja": "ナンキンハゼ"
+    "ja": "ナンキンハゼ",
+    "ko": "오구나무"
    }
   },
   {
@@ -24876,6 +26635,9 @@
     ],
     "ja": [
      "サンショウモドキ"
+    ],
+    "ko": [
+     "브라질페퍼나무"
     ]
    }
   },
@@ -24955,12 +26717,16 @@
     ],
     "ja": [
      "エンジュ"
+    ],
+    "ko": [
+     "회화나무"
     ]
    },
    "shown": {
     "nl": "Honingboom",
     "de": "Japanischer Schnurbaum",
-    "ja": "エンジュ"
+    "ja": "エンジュ",
+    "ko": "회화나무"
    }
   },
   {
@@ -24973,7 +26739,13 @@
     ],
     "ja": [
      "アズキナシ"
+    ],
+    "ko": [
+     "팥배나무"
     ]
+   },
+   "shown": {
+    "ko": "팥배나무"
    }
   },
   {
@@ -25013,7 +26785,13 @@
     ],
     "ja": [
      "ホワイト・ビーム"
+    ],
+    "ko": [
+     "유럽팥배나무"
     ]
+   },
+   "shown": {
+    "ko": "유럽팥배나무"
    }
   },
   {
@@ -25108,11 +26886,15 @@
     ],
     "ja": [
      "ハシドイ"
+    ],
+    "ko": [
+     "개회나무"
     ]
    },
    "shown": {
     "de": "Japanischer Flieder",
-    "ja": "ハシドイ"
+    "ja": "ハシドイ",
+    "ko": "개회나무"
    }
   },
   {
@@ -25200,6 +26982,9 @@
     ],
     "ja": [
      "ギョリュウ"
+    ],
+    "ko": [
+     "위성류"
     ]
    }
   },
@@ -25474,6 +27259,9 @@
     ],
     "pt": [
      "Umbellularia"
+    ],
+    "ko": [
+     "움벨룰라리아"
     ]
    },
    "shown": {
@@ -25567,6 +27355,9 @@
     ],
     "ja": [
      "ブンカンカ"
+    ],
+    "ko": [
+     "기름밤나무"
     ]
    },
    "shown": {
@@ -25596,10 +27387,14 @@
     ],
     "ja": [
      "アツバキミガヨラン"
+    ],
+    "ko": [
+     "유카"
     ]
    },
    "shown": {
-    "de": "Kerzen-Palmlilie"
+    "de": "Kerzen-Palmlilie",
+    "ko": "유카"
    }
   },
   {
@@ -25660,13 +27455,17 @@
     ],
     "ja": [
      "モミ属"
+    ],
+    "ko": [
+     "전나무속"
     ]
    },
    "shown": {
     "nl": "Zilverspar",
     "de": "Tannen",
     "pt": "Abeto",
-    "ja": "モミ属"
+    "ja": "モミ属",
+    "ko": "전나무속"
    }
   },
   {
@@ -25695,10 +27494,14 @@
      "アカシア属",
      "アカシヤ",
      "アケイシャ"
+    ],
+    "ko": [
+     "아카시아속"
     ]
    },
    "shown": {
-    "ja": "アカシア"
+    "ja": "アカシア",
+    "ko": "아카시아속"
    }
   },
   {
@@ -25739,7 +27542,14 @@
      "イースタン・カーリー・メイプル",
      "カエデ",
      "カエデ属"
+    ],
+    "ko": [
+     "단풍나무",
+     "단풍나무속"
     ]
+   },
+   "shown": {
+    "ko": "단풍나무"
    }
   },
   {
@@ -25774,12 +27584,16 @@
      "バオバブ",
      "バオバブノキ",
      "バオバブ属"
+    ],
+    "ko": [
+     "바오밥나무속"
     ]
    },
    "shown": {
     "de": "Affenbrotbäume",
     "pt": "Baobá",
-    "ja": "バオバブ"
+    "ja": "バオバブ",
+    "ko": "바오밥나무속"
    }
   },
   {
@@ -25825,12 +27639,16 @@
      "トチ",
      "トチノキ属",
      "栃"
+    ],
+    "ko": [
+     "칠엽수속"
     ]
    },
    "shown": {
     "nl": "Paardenkastanje",
     "de": "Rosskastanien",
-    "ja": "トチノキ連"
+    "ja": "トチノキ連",
+    "ko": "칠엽수속"
    }
   },
   {
@@ -25942,13 +27760,17 @@
     ],
     "ja": [
      "ハンノキ属"
+    ],
+    "ko": [
+     "오리나무속"
     ]
    },
    "shown": {
     "nl": "Els",
     "de": "Erlen",
     "fr": "Aulne",
-    "ja": "ハンノキ属"
+    "ja": "ハンノキ属",
+    "ko": "오리나무속"
    }
   },
   {
@@ -25977,12 +27799,16 @@
     "ja": [
      "ザイフリボク属",
      "ジューンベリー"
+    ],
+    "ko": [
+     "채진목속"
     ]
    },
    "shown": {
     "nl": "Krentenboompje",
     "de": "Felsenbirnen",
-    "ja": "ザイフリボク属"
+    "ja": "ザイフリボク属",
+    "ko": "채진목속"
    }
   },
   {
@@ -25999,10 +27825,14 @@
     ],
     "ja": [
      "バンレイシ属"
+    ],
+    "ko": [
+     "안노나속"
     ]
    },
    "shown": {
-    "ja": "バンレイシ属"
+    "ja": "バンレイシ属",
+    "ko": "안노나속"
    }
   },
   {
@@ -26025,11 +27855,15 @@
     ],
     "ja": [
      "タラノキ属"
+    ],
+    "ko": [
+     "두릅나무속"
     ]
    },
    "shown": {
     "fr": "Aralie",
-    "ja": "タラノキ属"
+    "ja": "タラノキ属",
+    "ko": "두릅나무속"
    }
   },
   {
@@ -26051,11 +27885,15 @@
     "ja": [
      "アロウカリア",
      "ナンヨウスギ属"
+    ],
+    "ko": [
+     "아라우카리아속"
     ]
    },
    "shown": {
     "de": "Araukarien",
-    "ja": "ナンヨウスギ属"
+    "ja": "ナンヨウスギ属",
+    "ko": "아라우카리아속"
    }
   },
   {
@@ -26103,10 +27941,14 @@
     ],
     "ja": [
      "クマコケモモ属"
+    ],
+    "ko": [
+     "곰들쭉속"
     ]
    },
    "shown": {
-    "de": "Bärentrauben"
+    "de": "Bärentrauben",
+    "ko": "곰들쭉속"
    }
   },
   {
@@ -26166,13 +28008,17 @@
     "ja": [
      "ヤシ科",
      "棕櫚科"
+    ],
+    "ko": [
+     "종려과"
     ]
    },
    "shown": {
     "nl": "Palmenfamilie",
     "de": "Palmengewächse",
     "pt": "Arecáceas",
-    "ja": "ヤシ"
+    "ja": "ヤシ",
+    "ko": "종려과"
    }
   },
   {
@@ -26191,10 +28037,14 @@
     ],
     "ja": [
      "パンノキ属"
+    ],
+    "ko": [
+     "빵나무속"
     ]
    },
    "shown": {
-    "de": "Brotfruchtbäume"
+    "de": "Brotfruchtbäume",
+    "ko": "빵나무속"
    }
   },
   {
@@ -26207,11 +28057,15 @@
     ],
     "ja": [
      "ポーポー"
+    ],
+    "ko": [
+     "뽀뽀나무속"
     ]
    },
    "shown": {
     "de": "Papau",
-    "ja": "ポポー属"
+    "ja": "ポポー属",
+    "ko": "뽀뽀나무속"
    }
   },
   {
@@ -26255,13 +28109,17 @@
      "カバノキ属",
      "バーチ",
      "ベツラ"
+    ],
+    "ko": [
+     "자작나무속"
     ]
    },
    "shown": {
     "nl": "Berk",
     "de": "Birken",
     "fr": "Bouleau",
-    "ja": "カバノキ属"
+    "ja": "カバノキ属",
+    "ko": "자작나무속"
    }
   },
   {
@@ -26311,12 +28169,16 @@
      "ツゲ属",
      "小葉黄楊",
      "黄楊"
+    ],
+    "ko": [
+     "회양목속"
     ]
    },
    "shown": {
     "de": "Buchsbäume",
     "fr": "Buis",
-    "ja": "ツゲ属"
+    "ja": "ツゲ属",
+    "ko": "회양목속"
    }
   },
   {
@@ -26394,12 +28256,16 @@
      "カメリア",
      "カメリア属",
      "ツバキ属"
+    ],
+    "ko": [
+     "동백나무속"
     ]
    },
    "shown": {
     "de": "Kamelien",
     "pt": "Camélia",
-    "ja": "ツバキ属"
+    "ja": "ツバキ属",
+    "ko": "동백나무속"
    }
   },
   {
@@ -26414,6 +28280,9 @@
    "names": {
     "ja": [
      "ネッラ"
+    ],
+    "ko": [
+     "카넬라속"
     ]
    }
   },
@@ -26446,12 +28315,16 @@
      "シデ",
      "ホーンビーム",
      "四手"
+    ],
+    "ko": [
+     "서어나무속"
     ]
    },
    "shown": {
     "de": "Hainbuchen",
     "fr": "Charme",
-    "ja": "シデ"
+    "ja": "シデ",
+    "ko": "서어나무속"
    }
   },
   {
@@ -26509,11 +28382,16 @@
     ],
     "ja": [
      "クリ属"
+    ],
+    "ko": [
+     "밤꽃",
+     "밤나무속"
     ]
    },
    "shown": {
     "de": "Kastanien",
-    "ja": "クリ属"
+    "ja": "クリ属",
+    "ko": "밤나무속"
    }
   },
   {
@@ -26535,11 +28413,16 @@
      "シイガシ",
      "シイノキ",
      "シイノキ属"
+    ],
+    "ko": [
+     "모밀잣밤나무",
+     "모밀잣밤나무속"
     ]
    },
    "shown": {
     "de": "Scheinkastanien",
-    "ja": "シイ"
+    "ja": "シイ",
+    "ko": "모밀잣밤나무속"
    }
   },
   {
@@ -26577,12 +28460,16 @@
     "ja": [
      "カタルパ",
      "梓"
+    ],
+    "ko": [
+     "개오동속"
     ]
    },
    "shown": {
     "nl": "Trompetboom",
     "de": "Trompetenbäume",
-    "ja": "梓"
+    "ja": "梓",
+    "ko": "개오동속"
    }
   },
   {
@@ -26630,6 +28517,10 @@
     "ja": [
      "ヒマラヤスギ属",
      "香柏"
+    ],
+    "ko": [
+     "개잎갈나무속",
+     "시더우드"
     ]
    },
    "shown": {
@@ -26637,7 +28528,8 @@
     "de": "Zedern",
     "it": "Cedro",
     "fr": "Cèdre",
-    "ja": "ヒマラヤスギ属"
+    "ja": "ヒマラヤスギ属",
+    "ko": "개잎갈나무속"
    }
   },
   {
@@ -26655,6 +28547,9 @@
     ],
     "ja": [
      "セイバ属"
+    ],
+    "ko": [
+     "세이바"
     ]
    }
   },
@@ -26672,13 +28567,17 @@
     "fr": [
      "fourchier",
      "micocoulier"
+    ],
+    "ko": [
+     "팽나무속"
     ]
    },
    "shown": {
     "nl": "Netelboom",
     "de": "Zürgelbäume",
     "it": "Bagolaro",
-    "fr": "Micocoulier"
+    "fr": "Micocoulier",
+    "ko": "팽나무속"
    }
   },
   {
@@ -26728,10 +28627,14 @@
     "ja": [
      "カツラ属",
      "カツラ科"
+    ],
+    "ko": [
+     "계수나무속"
     ]
    },
    "shown": {
-    "de": "Kuchenbäume"
+    "de": "Kuchenbäume",
+    "ko": "계수나무속"
    }
   },
   {
@@ -26779,11 +28682,15 @@
     ],
     "ja": [
      "ヒノキ属"
+    ],
+    "ko": [
+     "편백속"
     ]
    },
    "shown": {
     "nl": "Schijncipres",
-    "de": "Scheinzypressen"
+    "de": "Scheinzypressen",
+    "ko": "편백속"
    }
   },
   {
@@ -26809,6 +28716,9 @@
      "Campanolea",
      "Ceranthus",
      "Cylindria"
+    ],
+    "ko": [
+     "이팝나무속"
     ]
    },
    "shown": {
@@ -26834,10 +28744,14 @@
      "ニッケイ属",
      "桂枝",
      "桂皮"
+    ],
+    "ko": [
+     "녹나무속"
     ]
    },
    "shown": {
-    "ja": "ニッケイ属"
+    "ja": "ニッケイ属",
+    "ko": "녹나무속"
    }
   },
   {
@@ -26887,11 +28801,15 @@
     ],
     "ja": [
      "ミカン属"
+    ],
+    "ko": [
+     "귤속"
     ]
    },
    "shown": {
     "de": "Zitruspflanzen",
-    "ja": "ミカン属"
+    "ja": "ミカン属",
+    "ko": "귤속"
    }
   },
   {
@@ -26971,12 +28889,17 @@
      "コラノキ",
      "コーラ",
      "コーラナッツ"
+    ],
+    "ko": [
+     "콜라나무",
+     "콜라나무속"
     ]
    },
    "shown": {
     "es": "Bebida de cola",
     "pt": "Bebida de cola",
-    "ja": "コーラ"
+    "ja": "コーラ",
+    "ko": "콜라"
    }
   },
   {
@@ -27014,12 +28937,16 @@
      "サンシュユ属",
      "ミズキ属",
      "ヤマボウシ属"
+    ],
+    "ko": [
+     "층층나무속"
     ]
    },
    "shown": {
     "nl": "Kornoelje",
     "de": "Hartriegel",
-    "ja": "ミズキ属"
+    "ja": "ミズキ属",
+    "ko": "층층나무속"
    }
   },
   {
@@ -27048,12 +28975,16 @@
     ],
     "ja": [
      "ハシバミ属"
+    ],
+    "ko": [
+     "개암나무속"
     ]
    },
    "shown": {
     "de": "Haseln",
     "fr": "Noisetier",
-    "ja": "ハシバミ属"
+    "ja": "ハシバミ属",
+    "ko": "개암나무속"
    }
   },
   {
@@ -27119,13 +29050,17 @@
     "ja": [
      "サンザシ",
      "サンザシ属"
+    ],
+    "ko": [
+     "산사나무속"
     ]
    },
    "shown": {
     "nl": "Meidoorn",
     "de": "Weißdorne",
     "fr": "Aubépine",
-    "ja": "サンザシ属"
+    "ja": "サンザシ属",
+    "ko": "산사나무속"
    }
   },
   {
@@ -27145,7 +29080,13 @@
     ],
     "ja": [
      "フクベノキ属"
+    ],
+    "ko": [
+     "박나무속"
     ]
+   },
+   "shown": {
+    "ko": "박나무속"
    }
   },
   {
@@ -27202,13 +29143,17 @@
      "イトスギ属",
      "セイヨウヒノキ",
      "糸杉"
+    ],
+    "ko": [
+     "쿠프레수스속"
     ]
    },
    "shown": {
     "de": "Zypressen",
     "it": "Cipresso",
     "fr": "Cyprès",
-    "ja": "イトスギ"
+    "ja": "イトスギ",
+    "ko": "쿠프레수스속"
    }
   },
   {
@@ -27238,10 +29183,14 @@
     ],
     "ja": [
      "ソテツ属"
+    ],
+    "ko": [
+     "소철속"
     ]
    },
    "shown": {
-    "de": "Sagopalmfarne"
+    "de": "Sagopalmfarne",
+    "ko": "소철속"
    }
   },
   {
@@ -27263,6 +29212,9 @@
     ],
     "ja": [
      "シドニア"
+    ],
+    "ko": [
+     "마르멜루속"
     ]
    },
    "shown": {
@@ -27326,6 +29278,10 @@
      "ドラセナ",
      "ドラセナ属",
      "リュウケツジュ属"
+    ],
+    "ko": [
+     "드라카이나속",
+     "용혈수속"
     ]
    },
    "shown": {
@@ -27335,7 +29291,15 @@
   {
    "common": "Camphor",
    "latin": "Dryobalanops",
-   "genus": true
+   "genus": true,
+   "names": {
+    "ko": [
+     "용뇌수속"
+    ]
+   },
+   "shown": {
+    "ko": "용뇌수속"
+   }
   },
   {
    "common": "Oleaster",
@@ -27455,12 +29419,17 @@
     "ja": [
      "ユーカリ",
      "ユーカリ属"
+    ],
+    "ko": [
+     "유칼립투스",
+     "유칼립투스속"
     ]
    },
    "shown": {
     "de": "Eukalypten",
     "es": "Eucalipto",
-    "ja": "ユーカリ"
+    "ja": "ユーカリ",
+    "ko": "유칼립투스"
    }
   },
   {
@@ -27506,6 +29475,9 @@
     "ja": [
      "ニシキギ属",
      "錦木属"
+    ],
+    "ko": [
+     "화살나무속"
     ]
    },
    "shown": {
@@ -27542,11 +29514,16 @@
     ],
     "ja": [
      "ブナ属"
+    ],
+    "ko": [
+     "너도밤나무",
+     "너도밤나무속"
     ]
    },
    "shown": {
     "de": "Buchen",
-    "ja": "ブナ属"
+    "ja": "ブナ属",
+    "ko": "너도밤나무"
    }
   },
   {
@@ -27572,13 +29549,17 @@
     "ja": [
      "イチジク属",
      "フィカス属"
+    ],
+    "ko": [
+     "무화과나무속"
     ]
    },
    "shown": {
     "de": "Feigen",
     "es": "Ficus",
     "pt": "Figueira",
-    "ja": "イチジク属"
+    "ja": "イチジク属",
+    "ko": "무화과나무속"
    }
   },
   {
@@ -27630,12 +29611,17 @@
      "アッシュツリー",
      "アッシュ・ツリー",
      "トネリコ属"
+    ],
+    "ko": [
+     "물푸레나무",
+     "물푸레나무속"
     ]
    },
    "shown": {
     "de": "Eschen",
     "fr": "Frêne",
-    "ja": "トネリコ属"
+    "ja": "トネリコ属",
+    "ko": "물푸레나무"
    }
   },
   {
@@ -27646,10 +29632,14 @@
     "ja": [
      "ガルシニア",
      "フクギ属"
+    ],
+    "ko": [
+     "망고스틴속"
     ]
    },
    "shown": {
-    "ja": "フクギ属"
+    "ja": "フクギ属",
+    "ko": "망고스틴속"
    }
   },
   {
@@ -27663,7 +29653,14 @@
     "ja": [
      "イチョウ",
      "イチョウ属"
+    ],
+    "ko": [
+     "은행나무",
+     "은행나무속"
     ]
+   },
+   "shown": {
+    "ko": "은행나무속"
    }
   },
   {
@@ -27802,11 +29799,15 @@
      "キヅタ属",
      "セイヨウキヅタ",
      "ヘデラ"
+    ],
+    "ko": [
+     "송악속"
     ]
    },
    "shown": {
     "de": "Efeu",
-    "ja": "キヅタ属"
+    "ja": "キヅタ属",
+    "ko": "송악속"
    }
   },
   {
@@ -27848,11 +29849,15 @@
     ],
     "ja": [
      "フヨウ属"
+    ],
+    "ko": [
+     "무궁화속"
     ]
    },
    "shown": {
     "de": "Hibiskus",
-    "ja": "フヨウ属"
+    "ja": "フヨウ属",
+    "ko": "무궁화속"
    }
   },
   {
@@ -27916,10 +29921,14 @@
     "ja": [
      "ホリー",
      "モチノキ属"
+    ],
+    "ko": [
+     "감탕나무속"
     ]
    },
    "shown": {
-    "de": "Stechpalmen"
+    "de": "Stechpalmen",
+    "ko": "감탕나무속"
    }
   },
   {
@@ -27977,12 +29986,16 @@
     ],
     "ja": [
      "クルミ"
+    ],
+    "ko": [
+     "가래나무속"
     ]
    },
    "shown": {
     "de": "Walnüsse",
     "fr": "Noyer",
-    "ja": "クルミ"
+    "ja": "クルミ",
+    "ko": "가래나무속"
    }
   },
   {
@@ -28022,12 +30035,16 @@
     "ja": [
      "ネズミサシ属",
      "ビャクシン属"
+    ],
+    "ko": [
+     "향나무속"
     ]
    },
    "shown": {
     "de": "Wacholder",
     "fr": "Genévrier",
-    "ja": "ビャクシン属"
+    "ja": "ビャクシン属",
+    "ko": "향나무속"
    }
   },
   {
@@ -28037,6 +30054,9 @@
    "names": {
     "ja": [
      "ハリギリ"
+    ],
+    "ko": [
+     "음나무속"
     ]
    }
   },
@@ -28140,13 +30160,17 @@
      "カラマツ属",
      "唐松",
      "落葉松"
+    ],
+    "ko": [
+     "잎갈나무속"
     ]
    },
    "shown": {
     "nl": "Lork",
     "de": "Lärchen",
     "pt": "Larício",
-    "ja": "カラマツ属"
+    "ja": "カラマツ属",
+    "ko": "잎갈나무속"
    }
   },
   {
@@ -28173,11 +30197,15 @@
      "laurier",
      "laurier noble",
      "laurier sauce"
+    ],
+    "ko": [
+     "월계수속"
     ]
    },
    "shown": {
     "nl": "Laurier",
-    "de": "Lorbeeren"
+    "de": "Lorbeeren",
+    "ko": "월계수속"
    }
   },
   {
@@ -28234,6 +30262,9 @@
     ],
     "ja": [
      "イボタノキ属"
+    ],
+    "ko": [
+     "쥐똥나무속"
     ]
    },
    "shown": {
@@ -28270,12 +30301,16 @@
     ],
     "ja": [
      "ユリノキ属"
+    ],
+    "ko": [
+     "백합나무속"
     ]
    },
    "shown": {
     "de": "Tulpenbäume",
     "fr": "Tulipier",
-    "ja": "ユリノキ属"
+    "ja": "ユリノキ属",
+    "ko": "백합나무속"
    }
   },
   {
@@ -28348,13 +30383,17 @@
     "ja": [
      "スイカズラ属",
      "ハニーサックル"
+    ],
+    "ko": [
+     "인동속"
     ]
    },
    "shown": {
     "nl": "Kamperfoelie",
     "de": "Heckenkirschen",
     "fr": "Chèvrefeuille",
-    "ja": "スイカズラ属"
+    "ja": "スイカズラ属",
+    "ko": "인동속"
    }
   },
   {
@@ -28384,7 +30423,13 @@
     ],
     "ja": [
      "ハリグワ属"
+    ],
+    "ko": [
+     "꾸지뽕나무속"
     ]
+   },
+   "shown": {
+    "ko": "꾸지뽕나무속"
    }
   },
   {
@@ -28423,11 +30468,16 @@
     "ja": [
      "マグノリア",
      "モクレン属"
+    ],
+    "ko": [
+     "목련",
+     "목련속"
     ]
    },
    "shown": {
     "de": "Magnolien",
-    "ja": "モクレン属"
+    "ja": "モクレン属",
+    "ko": "목련"
    }
   },
   {
@@ -28458,13 +30508,17 @@
     ],
     "ja": [
      "リンゴ属"
+    ],
+    "ko": [
+     "사과나무속"
     ]
    },
    "shown": {
     "nl": "Appel",
     "de": "Äpfel",
     "fr": "Pommier",
-    "ja": "リンゴ属"
+    "ja": "リンゴ属",
+    "ko": "사과나무속"
    }
   },
   {
@@ -28486,10 +30540,14 @@
     ],
     "ja": [
      "マンゴー属"
+    ],
+    "ko": [
+     "망고속"
     ]
    },
    "shown": {
-    "de": "Mangos"
+    "de": "Mangos",
+    "ko": "망고속"
    }
   },
   {
@@ -28530,7 +30588,13 @@
     ],
     "ja": [
      "セイヨウカリン属"
+    ],
+    "ko": [
+     "양모과속"
     ]
+   },
+   "shown": {
+    "ko": "양모과속"
    }
   },
   {
@@ -28541,7 +30605,13 @@
     "ja": [
      "アケボノスギ属",
      "メタセコイア属"
+    ],
+    "ko": [
+     "메타세쿼이아속"
     ]
+   },
+   "shown": {
+    "ko": "메타세쿼이아속"
    }
   },
   {
@@ -28599,10 +30669,15 @@
      "クワ属",
      "シロカツオドリ属",
      "桑"
+    ],
+    "ko": [
+     "뽕나무",
+     "뽕나무속"
     ]
    },
    "shown": {
-    "de": "Maulbeerbaum"
+    "de": "Maulbeerbaum",
+    "ko": "뽕나무"
    }
   },
   {
@@ -28635,10 +30710,14 @@
      "ナツメグ属",
      "ニクズク属",
      "ミリスティカ属"
+    ],
+    "ko": [
+     "육두구속"
     ]
    },
    "shown": {
-    "ja": "ニクズク属"
+    "ja": "ニクズク属",
+    "ko": "육두구속"
    }
   },
   {
@@ -28666,6 +30745,11 @@
      "マートル",
      "ミルタス",
      "ミルトス"
+    ],
+    "ko": [
+     "도금양",
+     "미르투스",
+     "은매화"
     ]
    },
    "shown": {
@@ -28689,6 +30773,11 @@
    "names": {
     "de": [
      "Tupelobäume"
+    ],
+    "ko": [
+     "니사나무속",
+     "니사속",
+     "투펠로나무속"
     ]
    }
   },
@@ -28719,6 +30808,9 @@
     ],
     "ja": [
      "オリーブ属"
+    ],
+    "ko": [
+     "올리브나무속"
     ]
    },
    "shown": {
@@ -28746,6 +30838,9 @@
     ],
     "ja": [
      "モクセイ属"
+    ],
+    "ko": [
+     "목서속"
     ]
    },
    "shown": {
@@ -28809,10 +30904,14 @@
     ],
     "it": [
      "Paulonia"
+    ],
+    "ko": [
+     "오동나무속"
     ]
    },
    "shown": {
-    "de": "Paulownien"
+    "de": "Paulownien",
+    "ko": "오동나무속"
    }
   },
   {
@@ -28866,10 +30965,14 @@
     ],
     "ja": [
      "ナツメヤシ属"
+    ],
+    "ko": [
+     "피닉스"
     ]
    },
    "shown": {
-    "ja": "フェニックス"
+    "ja": "フェニックス",
+    "ko": "피닉스"
    }
   },
   {
@@ -28893,10 +30996,14 @@
     ],
     "ja": [
      "マダケ属"
+    ],
+    "ko": [
+     "왕대속"
     ]
    },
    "shown": {
-    "ja": "マダケ属"
+    "ja": "マダケ属",
+    "ko": "왕대속"
    }
   },
   {
@@ -28961,12 +31068,79 @@
     "ja": [
      "スプルース",
      "トウヒ属"
+    ],
+    "ko": [
+     "가문비나무속"
     ]
    },
    "shown": {
     "nl": "Spar",
     "de": "Fichten",
-    "ja": "トウヒ属"
+    "ja": "トウヒ属",
+    "ko": "가문비나무속"
+   }
+  },
+  {
+   "common": "Conifers",
+   "latin": "Pinophyta",
+   "genus": true,
+   "names": {
+    "en": [
+     "conifer",
+     "coniferous plant",
+     "coniferous tree",
+     "evergreen"
+    ],
+    "nl": [
+     "Coniferen",
+     "Naaldbomen",
+     "conifeer",
+     "conifeerachtige"
+    ],
+    "de": [
+     "Nadelholzgewächse"
+    ],
+    "es": [
+     "Conifera",
+     "Coniferas",
+     "Coniferopsida",
+     "Pinatae"
+    ],
+    "it": [
+     "Conifera",
+     "Conifere",
+     "Coniferopside"
+    ],
+    "fr": [
+     "Coniférophyte",
+     "Coniférophytes",
+     "Coniféropsidés",
+     "Pinophyte"
+    ],
+    "pt": [
+     "Coniferopsida",
+     "Conífera",
+     "Coníferas"
+    ],
+    "ja": [
+     "マツ植物門",
+     "マツ門",
+     "毬果植物",
+     "球果植物"
+    ],
+    "ko": [
+     "구과식물",
+     "구과식물강",
+     "구과식물문",
+     "바늘잎나무"
+    ]
+   },
+   "shown": {
+    "nl": "Coniferen",
+    "es": "Pinopsida",
+    "pt": "Coníferas",
+    "ja": "球果植物",
+    "ko": "구과식물"
    }
   },
   {
@@ -29006,6 +31180,10 @@
      "ピヌス",
      "マツ",
      "マツ属"
+    ],
+    "ko": [
+     "소나무",
+     "소나무속"
     ]
    },
    "shown": {
@@ -29013,7 +31191,8 @@
     "de": "Kiefern",
     "fr": "Pin",
     "pt": "Pinheiro",
-    "ja": "マツ"
+    "ja": "マツ",
+    "ko": "소나무"
    }
   },
   {
@@ -29129,6 +31308,11 @@
     "ja": [
      "スズカケノキ属",
      "プラタナス"
+    ],
+    "ko": [
+     "버즘나무",
+     "버즘나무속",
+     "플라타너스"
     ]
    },
    "shown": {
@@ -29136,7 +31320,8 @@
     "de": "Platane",
     "fr": "Platane",
     "pt": "Plátano",
-    "ja": "プラタナス"
+    "ja": "プラタナス",
+    "ko": "버즘나무"
    }
   },
   {
@@ -29161,10 +31346,14 @@
     "ja": [
      "ポドカルプス属",
      "マキ属"
+    ],
+    "ko": [
+     "나한송속"
     ]
    },
    "shown": {
-    "de": "Steineiben"
+    "de": "Steineiben",
+    "ko": "나한송속"
    }
   },
   {
@@ -29206,13 +31395,18 @@
      "ポプラ",
      "ポプラ属",
      "ヤマナラシ属"
+    ],
+    "ko": [
+     "포플러",
+     "사시나무속"
     ]
    },
    "shown": {
     "nl": "Populier",
     "de": "Pappel",
     "fr": "Peuplier",
-    "ja": "ポプラ"
+    "ja": "ポプラ",
+    "ko": "포플러"
    }
   },
   {
@@ -29282,16 +31476,32 @@
      "スモモ属",
      "プルヌス属",
      "広義のサクラ属"
+    ],
+    "ko": [
+     "벚나무",
+     "벚나무속",
+     "앵두나무속",
+     "자두속"
     ]
    },
    "shown": {
-    "ja": "サクラ属"
+    "fr": "Cerisier",
+    "ja": "サクラ属",
+    "ko": "벚나무"
    }
   },
   {
    "common": "Golden larch",
    "latin": "Pseudolarix",
-   "genus": true
+   "genus": true,
+   "names": {
+    "ko": [
+     "금전송속"
+    ]
+   },
+   "shown": {
+    "ko": "금전송속"
+   }
   },
   {
    "common": "Douglas-fir",
@@ -29309,11 +31519,15 @@
     ],
     "ja": [
      "トガサワラ属"
+    ],
+    "ko": [
+     "미송속"
     ]
    },
    "shown": {
     "de": "Douglasien",
-    "ja": "トガサワラ属"
+    "ja": "トガサワラ属",
+    "ko": "미송속"
    }
   },
   {
@@ -29355,6 +31569,9 @@
     ],
     "ja": [
      "サワグルミ"
+    ],
+    "ko": [
+     "개굴피나무속"
     ]
    },
    "shown": {
@@ -29399,13 +31616,18 @@
      "有翅亜綱",
      "有翅昆虫亜綱",
      "有翅類"
+    ],
+    "ko": [
+     "유시류",
+     "유시아강"
     ]
    },
    "shown": {
     "nl": "Gevleugelde insecten",
     "de": "Fluginsekten",
     "pt": "Pterigotos",
-    "ja": "有翅亜綱"
+    "ja": "有翅亜綱",
+    "ko": "유시류"
    }
   },
   {
@@ -29435,13 +31657,17 @@
     ],
     "ja": [
      "ナシ属"
+    ],
+    "ko": [
+     "배나무속"
     ]
    },
    "shown": {
     "nl": "Peer",
     "de": "Birnen",
     "pt": "Pera",
-    "ja": "ナシ属"
+    "ja": "ナシ属",
+    "ko": "배나무속"
    }
   },
   {
@@ -29477,6 +31703,10 @@
     "ja": [
      "オーク",
      "コナラ属"
+    ],
+    "ko": [
+     "참나무",
+     "참나무속"
     ]
    },
    "shown": {
@@ -29486,7 +31716,8 @@
     "it": "Quercia",
     "fr": "Chêne",
     "pt": "Carvalho",
-    "ja": "コナラ属"
+    "ja": "コナラ属",
+    "ko": "참나무"
    }
   },
   {
@@ -29506,6 +31737,9 @@
     ],
     "ja": [
      "クロウメモドキ属"
+    ],
+    "ko": [
+     "갈매나무속"
     ]
    }
   },
@@ -29550,11 +31784,16 @@
     "ja": [
      "スーマック",
      "ヌルデ属"
+    ],
+    "ko": [
+     "붉나무속",
+     "옻나무속"
     ]
    },
    "shown": {
     "nl": "Sumak",
-    "ja": "スマック"
+    "ja": "スマック",
+    "ko": "붉나무속"
    }
   },
   {
@@ -29657,6 +31896,10 @@
      "ウィロー",
      "ヤナギ",
      "ヤナギ属"
+    ],
+    "ko": [
+     "버드나무",
+     "버드나무속"
     ]
    },
    "shown": {
@@ -29664,7 +31907,8 @@
     "de": "Weiden",
     "fr": "Saule",
     "pt": "Salgueiro",
-    "ja": "ヤナギ"
+    "ja": "ヤナギ",
+    "ko": "버드나무"
    }
   },
   {
@@ -29705,13 +31949,18 @@
     ],
     "ja": [
      "ニワトコ属"
+    ],
+    "ko": [
+     "덧나무",
+     "딱총나무속"
     ]
    },
    "shown": {
     "nl": "Vlier",
     "de": "Holunder",
     "fr": "Sureau",
-    "ja": "ニワトコ属"
+    "ja": "ニワトコ属",
+    "ko": "딱총나무속"
    }
   },
   {
@@ -29757,10 +32006,14 @@
    "names": {
     "de": [
      "Pfefferbäume"
+    ],
+    "ko": [
+     "페퍼나무속"
     ]
    },
    "shown": {
-    "de": "Pfefferbäume"
+    "de": "Pfefferbäume",
+    "ko": "페퍼나무속"
    }
   },
   {
@@ -29776,10 +32029,14 @@
     ],
     "ja": [
      "セコイア"
+    ],
+    "ko": [
+     "세쿼이아속"
     ]
    },
    "shown": {
-    "ja": "セコイア"
+    "ja": "セコイア",
+    "ko": "세쿼이아"
    }
   },
   {
@@ -29847,6 +32104,9 @@
     "pt": [
      "Kowhai",
      "sófora"
+    ],
+    "ko": [
+     "고삼속"
     ]
    }
   },
@@ -29880,12 +32140,16 @@
     ],
     "ja": [
      "ナナカマド属"
+    ],
+    "ko": [
+     "마가목속"
     ]
    },
    "shown": {
     "nl": "Lijsterbes",
     "de": "Mehlbeeren",
-    "ja": "ナナカマド属"
+    "ja": "ナナカマド属",
+    "ko": "마가목속"
    }
   },
   {
@@ -29980,10 +32244,14 @@
      "ドスナラ",
      "ハシドイ属",
      "ライラック"
+    ],
+    "ko": [
+     "수수꽃다리속"
     ]
    },
    "shown": {
-    "de": "Flieder"
+    "de": "Flieder",
+    "ko": "수수꽃다리속"
    }
   },
   {
@@ -30019,7 +32287,13 @@
     ],
     "ja": [
      "フトモモ属"
+    ],
+    "ko": [
+     "시지기움속"
     ]
+   },
+   "shown": {
+    "ko": "시지기움속"
    }
   },
   {
@@ -30045,10 +32319,16 @@
     ],
     "ja": [
      "タベブイア属"
+    ],
+    "ko": [
+     "타베부이아",
+     "타베브이아",
+     "트럼펫트리"
     ]
    },
    "shown": {
-    "ja": "タベブイア属"
+    "ja": "タベブイア属",
+    "ko": "타베부이아속"
    }
   },
   {
@@ -30067,13 +32347,17 @@
     ],
     "ja": [
      "タマリンド属"
+    ],
+    "ko": [
+     "타마린드속"
     ]
    },
    "shown": {
     "nl": "Tamarinde",
     "de": "Tamarindenbaum",
     "fr": "Tamarinier",
-    "ja": "タマリンド"
+    "ja": "タマリンド",
+    "ko": "타마린드"
    }
   },
   {
@@ -30108,11 +32392,15 @@
      "ギョリュウ属",
      "タマリクス",
      "タマリスク"
+    ],
+    "ko": [
+     "위성류속"
     ]
    },
    "shown": {
     "nl": "Tamarisk",
-    "de": "Tamarisken"
+    "de": "Tamarisken",
+    "ko": "위성류속"
    }
   },
   {
@@ -30138,10 +32426,14 @@
     ],
     "ja": [
      "ヌマスギ属"
+    ],
+    "ko": [
+     "낙우송속"
     ]
    },
    "shown": {
-    "de": "Sumpfzypressen"
+    "de": "Sumpfzypressen",
+    "ko": "낙우송속"
    }
   },
   {
@@ -30174,11 +32466,15 @@
      "イチイ属",
      "タクサス属",
      "一位属"
+    ],
+    "ko": [
+     "주목속"
     ]
    },
    "shown": {
     "de": "Eiben",
-    "ja": "イチイ属"
+    "ja": "イチイ属",
+    "ko": "주목속"
    }
   },
   {
@@ -30257,12 +32553,16 @@
     ],
     "ja": [
      "クロベ属"
+    ],
+    "ko": [
+     "눈측백속"
     ]
    },
    "shown": {
     "nl": "Levensboom",
     "de": "Lebensbäume",
-    "fr": "Thuya"
+    "fr": "Thuya",
+    "ko": "눈측백속"
    }
   },
   {
@@ -30302,12 +32602,17 @@
      "ライム・ツリー",
      "ライム・トゥリー",
      "リンデンの木"
+    ],
+    "ko": [
+     "피나무",
+     "피나무속"
     ]
    },
    "shown": {
     "nl": "Linde",
     "de": "Linde",
-    "ja": "シナノキ属"
+    "ja": "シナノキ属",
+    "ko": "피나무"
    }
   },
   {
@@ -30339,10 +32644,14 @@
    "names": {
     "de": [
      "Nusseiben"
+    ],
+    "ko": [
+     "비자나무속"
     ]
    },
    "shown": {
-    "de": "Nusseiben"
+    "de": "Nusseiben",
+    "ko": "비자나무속"
    }
   },
   {
@@ -30388,12 +32697,16 @@
     ],
     "ja": [
      "ツガ属"
+    ],
+    "ko": [
+     "솔송나무속"
     ]
    },
    "shown": {
     "nl": "Hemlockspar",
     "de": "Hemlocktannen",
-    "ja": "ツガ属"
+    "ja": "ツガ属",
+    "ko": "솔송나무속"
    }
   },
   {
@@ -30434,6 +32747,10 @@
      "ニレ",
      "ニレ属",
      "楡"
+    ],
+    "ko": [
+     "느릅나무",
+     "느릅나무속"
     ]
    },
    "shown": {
@@ -30442,7 +32759,8 @@
     "es": "Olmo",
     "fr": "Orme",
     "pt": "Ulmeiro",
-    "ja": "ニレ"
+    "ja": "ニレ",
+    "ko": "느릅나무"
    }
   },
   {
@@ -30482,13 +32800,17 @@
     ],
     "ja": [
      "ガマズミ属"
+    ],
+    "ko": [
+     "가막살나무속"
     ]
    },
    "shown": {
     "nl": "Sneeuwbal",
     "de": "Schneeball",
     "fr": "Viorne",
-    "ja": "ガマズミ属"
+    "ja": "ガマズミ属",
+    "ko": "가막살나무속"
    }
   },
   {
@@ -30498,10 +32820,14 @@
    "names": {
     "ja": [
      "ハマゴウ属"
+    ],
+    "ko": [
+     "순비기나무속"
     ]
    },
    "shown": {
-    "ja": "ハマゴウ属"
+    "ja": "ハマゴウ属",
+    "ko": "순비기나무속"
    }
   },
   {
@@ -30536,11 +32862,15 @@
      "ブドウの木",
      "ブドウ属",
      "ヴィティス"
+    ],
+    "ko": [
+     "포도속"
     ]
    },
    "shown": {
     "de": "Weinreben",
-    "ja": "ブドウ属"
+    "ja": "ブドウ属",
+    "ko": "포도속"
    }
   },
   {
@@ -30588,12 +32918,16 @@
     "ja": [
      "ウィステリア",
      "フジ属"
+    ],
+    "ko": [
+     "등속 (생물학)"
     ]
    },
    "shown": {
     "nl": "Blauweregen",
     "de": "Blauregen",
-    "ja": "フジ属"
+    "ja": "フジ属",
+    "ko": "등속"
    }
   },
   {
@@ -30639,10 +32973,14 @@
     "ja": [
      "サンショウ属",
      "山椒属"
+    ],
+    "ko": [
+     "초피나무속"
     ]
    },
    "shown": {
-    "ja": "サンショウ属"
+    "ja": "サンショウ属",
+    "ko": "초피나무속"
    }
   },
   {

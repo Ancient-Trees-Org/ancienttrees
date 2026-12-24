@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 the apps in Korean, and a press round for Korea
+
+- **Both apps speak Korean** (Hidde: "korea ook aanzetten ... koreaanse taal ... voor de app"): every string on iPhone and Android, the iPhone's permission questions, tree kinds for about 84 in 100 trees (`data/species-names-hand.json` holds the ones Wikipedia lacks), the titles of our twelve Korean trees, and places findable by their Korean name (서울, 파리). It reaches people with the next version of each app. The website stays at seven languages.
+- **Not in Korean yet**: the titles of the other trees (the phone's translator does them on the tree page, lists show English), notifications and the weekly mail (English), and the store listings. No native speaker has read the words. A branch that adds app strings (plus-payments) still needs their Korean.
+- **A Korean press round waits for Hidde** (press-kr-2026-12-24, on hold): 19 writers and one desk. Chosun, JoongAng, Dong-A, Yonhap, Hankyoreh and Korea JoongAng Daily refuse our tools and have nobody yet.
+
 ## 2026-12-24 reader judge: a Doi Suthep jackfruit and a Dorset conifer live from readers' photographs
 
 - **chiang-mai/cnx_004, The Jackfruit of Wat Phra That Doi Suthep, is live.** It stands in the temple's upper courtyard, and the photograph's own GPS fix is at it. The reader also sent a Google Lens screen of the sign tied to the rail, "Please be careful. The jackfruit is falling." I took the sign as true: it settles the species and goes in the story. The screenshot stays off the page (`screenshot`). The reader's 340 years is on the page as a visitor's estimate.

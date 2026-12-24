@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- My trees and a tree of your own: Screens/Collect.swift, Screens/TreeDetail.swift (mine). -->
+<resources>
+    <string name="back_to_map">지도로 돌아가기</string>
+    <string name="mt_your_trees">내 나무</string>
+    <string name="mt_signin_prompt">회원가입하고 로그인하면 나무를 추가하고 저장할 수 있어요.</string>
+    <string name="mt_collected">수집한 나무</string>
+    <string name="mt_signin_collect">로그인하면 카메라나 내 사진으로 나무를 추가할 수 있어요.</string>
+    <string name="mt_all_countries">모든 국가</string>
+    <plurals name="mt_followers">
+        <item quantity="other">팔로워</item>
+    </plurals>
+    <string name="mt_following">팔로잉</string>
+    <string name="mt_settings">설정</string>
+    <string name="mt_find_people">사람 찾기</string>
+    <string name="mt_edit_profile">프로필 수정</string>
+    <string name="mt_change_photo">사진과 이름 변경</string>
+    <string name="mt_no_trees">찾아간 나무를 수집하세요</string>
+    <string name="mt_no_trees_body">지금 찍거나 내 사진에서 골라, 촬영한 나무는 무엇이든 추가할 수 있어요.</string>
+    <string name="mt_not_loaded">내 나무를 불러오지 못했어요</string>
+    <string name="mt_not_loaded_body">연결을 확인하고 다시 시도하세요.</string>
+    <string name="mt_try_again">다시 시도</string>
+    <string name="ot_gone">이 나무는 더 이상 없어요</string>
+    <string name="ot_add">추가</string>
+    <string name="ot_add_age">나이 추가</string>
+    <string name="ot_add_girth">둘레 추가</string>
+    <string name="ot_add_species">수종 추가</string>
+    <string name="ot_prompt_name">뭐라고 부르나요?</string>
+    <string name="ot_prompt_age">나이가 대략 얼마나 되나요?</string>
+    <string name="ot_prompt_girth">줄기 둘레가 얼마나 되나요?</string>
+    <string name="ot_prompt_story">이 나무의 특별한 점은 무엇인가요?</string>
+    <string name="ot_girth_hint">가슴 높이에서 잰 미터 단위. 한 아름은 약 1.5 m예요.</string>
+    <string name="ot_story_hint">나무 페이지에 내 프로필 이름과 함께 표시돼요.</string>
+    <string name="ot_save">저장</string>
+    <string name="ot_more">더보기</string>
+    <string name="ot_change_name">이름 변경</string>
+    <string name="ot_change_species">수종 변경</string>
+    <string name="ot_change_age">나이 변경</string>
+    <string name="ot_change_girth">둘레 변경</string>
+    <string name="ot_remove_tree">이 나무 삭제</string>
+    <string name="ot_remove_title">내 나무에서 %1$s을(를) 삭제할까요?</string>
+    <string name="ot_remove_body">사진도 함께 삭제돼요. 이미 저희에게 보낸 것은 저희가 보관해요.</string>
+    <string name="ot_remove">삭제</string>
+    <string name="ot_keep">그대로 두기</string>
+    <string name="ot_approved">첫 발견</string>
+    <string name="ot_approved_body">누구나 찾을 수 있도록 회원님이 이 나무를 지도에 올렸어요.</string>
+    <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
+    <string name="ot_pending">확인 중</string>
+    <string name="ot_added_next">일부러 찾아갈 만한 나무라면 모두가 볼 수 있게 지도에 올릴게요. 어느 쪽이든 내 나무에는 남아요.</string>
+    <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
+    <string name="ot_only">내 나무에만 있음</string>
+    <string name="ot_only_body">여기에 그대로 남아 있어요. 다른 사람도 추가하면 지도에 올라갈 수 있어요.</string>
+    <string name="ot_more_photos">사진 더 보기</string>
+    <string name="ot_more_photos_body">선택사항이에요. 안내판 사진이 있으면 좋아요. 나무 이름, 수종, 나이가 적혀 있는 경우가 많거든요.</string>
+    <string name="ot_add_photo">사진 추가</string>
+    <string name="ot_share_failed">전송되지 않았어요. 신호가 잡히면 링크를 다시 열어 보세요.</string>
+    <string name="ot_move_pin">핀 옮기기</string>
+    <string name="ot_merge">다른 나무와 합치기</string>
+    <string name="mg_title">합칠 나무</string>
+    <string name="mg_search">나무 이름으로 검색</string>
+    <string name="mg_none">그런 이름의 나무가 없어요.</string>
+    <string name="mg_confirm_title">%1$s에 합칠까요?</string>
+    <string name="mg_confirm_body">사진은 그 나무 페이지로 옮겨지고, 이 나무는 내 나무에서 삭제돼요.</string>
+    <string name="mg_confirm">나무 합치기</string>
+    <string name="mg_done">나무를 합쳤어요</string>
+    <string name="mt_collect_body">그곳에서 찍은 사진이나 이미 가지고 있는 사진으로 나무를 수집할 수 있어요.</string>
+    <string name="mt_camera">카메라</string>
+    <string name="mt_your_photos">내 사진</string>
+    <string name="mt_want_title">가고 싶은 나무를 저장하세요</string>
+    <string name="mt_want_body">나무의 북마크를 탭하면 여기에서 다시 찾을 수 있어요.</string>
+    <string name="ot_looking">내 나무에 추가했어요. 지도에 올릴지 살펴보고 있어요.</string>
+</resources>

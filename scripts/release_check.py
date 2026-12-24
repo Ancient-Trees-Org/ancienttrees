@@ -64,7 +64,7 @@ MIN = 60
 
 # The app's languages besides English (Localizable.xcstrings).
 LANGUAGES = [("nl", "Dutch"), ("de", "German"), ("fr", "French"), ("es", "Spanish"),
-             ("it", "Italian"), ("pt", "Portuguese"), ("ja", "Japanese")]
+             ("it", "Italian"), ("pt", "Portuguese"), ("ja", "Japanese"), ("ko", "Korean")]
 
 
 def xcode(action, device, only=None, skip=None, env=None):

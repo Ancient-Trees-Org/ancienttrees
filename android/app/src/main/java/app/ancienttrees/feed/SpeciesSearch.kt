@@ -170,6 +170,7 @@ fun ageInLanguage(short: String?, language: String): String? {
         "pt" -> "$n anos"
         "fr" -> "$n ans"
         "ja" -> "${n}年"
+        "ko" -> "${n}년"
         else -> short
     }
 }

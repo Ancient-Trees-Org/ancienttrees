@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy that was typed into Kotlin until 2026-12-04, moved here so every screen speaks the phone's language. Words shared with the iPhone come from its Localizable.xcstrings. -->
+<resources>
+    <string name="activity_title">활동</string>
+    <string name="activity_new_label">활동, 새 소식 있음</string>
+    <string name="activity_day_new">새 소식</string>
+    <string name="activity_day_earlier">이전</string>
+    <string name="activity_empty">아직 소식이 없어요. 누군가 내 사진에 하트를 누르거나 나를 팔로우하면 여기에 표시돼요.</string>
+    <string name="activity_followed">**%1$s**님이 회원님을 팔로우하기 시작했어요.</string>
+    <string name="activity_a_tree">나무</string>
+    <string name="activity_heart_one">**%1$s**님이 회원님의 **%2$s** 사진에 하트를 눌렀어요.</string>
+    <string name="activity_heart_two">**%1$s**님과 **%2$s**님이 회원님의 **%3$s** 사진에 하트를 눌렀어요.</string>
+    <plurals name="activity_heart_many">
+        <item quantity="other">**%1$s**님 외 **%2$d명**이 회원님의 **%3$s** 사진에 하트를 눌렀어요.</item>
+    </plurals>
+    <string name="likes_you_liked">이 사진에 하트를 눌렀어요</string>
+    <string name="likes_note_like">이 메모에 하트 누르기</string>
+    <string name="likes_note_you_liked">이 메모에 하트를 눌렀어요</string>
+    <string name="likes_like">이 사진에 하트 누르기</string>
+    <string name="likes_you">나</string>
+    <plurals name="likes_hearts">
+        <item quantity="other">하트 %1$d개</item>
+    </plurals>
+    <plurals name="likes_see_who">
+        <item quantity="other">하트 %1$d개. 하트를 누른 사람 보기</item>
+    </plurals>
+    <string name="search_lane_top">인기 결과</string>
+    <string name="search_lane_places">장소</string>
+    <string name="search_lane_species">수종</string>
+    <string name="search_lane_trees">나무</string>
+    <string name="search_lane_people">사람</string>
+    <plurals name="search_country_sub">
+        <item quantity="other">%1$s(%2$d곳)</item>
+    </plurals>
+    <string name="search_show_on_map">지도에서 보기</string>
+    <string name="search_country_show_on_map">%1$s · 지도에서 보기</string>
+    <string name="search_recent">최근 검색</string>
+    <string name="search_clear_all">모두 지우기</string>
+    <string name="search_remove_recent">최근 검색에서 %1$s 삭제</string>
+    <string name="search_places_worth">찾아가 볼 만한 곳</string>
+    <string name="search_nearest_tree">가장 가까운 나무</string>
+    <string name="search_distance_from">%2$s에서 %1$s · %3$s</string>
+    <string name="search_nothing_matches">“%1$s”에 대한 결과가 없어요. 철자를 확인하거나 가까운 도시를 검색해 보세요.</string>
+    <string name="search_nothing_under">%1$s에는 결과가 없어요. 인기 결과를 확인해 보세요.</string>
+    <string name="map_nearest">가까운 순</string>
+    <string name="map_none_within_fifty">50 km 안에 지도에 있는 나무가 없어요.</string>
+    <string name="map_none_in_view">화면에 보이는 나무가 없어요. 지도를 움직여 보세요.</string>
+    <string name="map_highlights">추천 나무</string>
+    <string name="map_the_nearest">가장 가까운 나무 %1$d그루</string>
+    <string name="map_the_one_tree">나무 1그루</string>
+    <string name="map_all_trees">나무 %1$d그루 모두 보기</string>
+    <string name="map_no_trees_in_view">화면에 보이는 나무가 없어요</string>
+    <string name="map_free_to_visit">무료 입장</string>
+    <string name="map_back_to_my_location">내 위치로 돌아가기</string>
+    <string name="map_standing_in_front">지금 눈앞에 있는 나무</string>
+    <string name="map_photograph_to_collect">사진을 찍어 수집하기</string>
+    <string name="map_none_mapped_in">아직 %1$s에는 지도에 있는 나무가 없어요</string>
+    <string name="map_none_mapped_here">아직 이곳에는 지도에 있는 나무가 없어요</string>
+    <string name="map_know_an_old_tree">이곳의 오래된 나무를 아시나요? 첫 나무를 추가해 보세요.</string>
+    <string name="worth_the_visit">찾아갈 만해요</string>
+    <string name="own_unnamed_photographed">내가 촬영한 나무</string>
+    <string name="translated_by_phone">휴대폰에서 번역됨</string>
+    <string name="translate_show_original">원문 보기</string>
+    <string name="translate_show_translation">번역 보기</string>
+    <string name="translate_offer">번역</string>
+    <string name="translate_working">번역하는 중</string>
+</resources>

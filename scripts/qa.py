@@ -4943,8 +4943,8 @@ def check_every_search_finds_a_place_in_every_language():
             problems.append("%s no longer reads the country names (%s), so its search "
                             "finds a country only by its English name" % (rel, needle))
     cn = (ROOT / "scripts" / "city_names.py").read_text(encoding="utf-8")
-    if 'SITE_LANGS = ["nl", "de", "fr", "es", "it", "pt", "ja"]' not in cn:
-        problems.append("scripts/city_names.py no longer keeps the site's seven languages "
+    if 'SITE_LANGS = ["nl", "de", "fr", "es", "it", "pt", "ja", "ko"]' not in cn:
+        problems.append("scripts/city_names.py no longer keeps the site's seven languages and the app's Korean "
                         "(SITE_LANGS) in every city's search names")
     return problems
 
