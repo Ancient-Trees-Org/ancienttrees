@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-24 Japan press list, writers at big titles
+
+- **Six mails wait for Hidde's yes** in drafts/batches/press-jp-2026-12-24.json (private, on hold): five named writers and one magazine desk of a national daily. The text is the Japanese round he approved on 17 December. Not before 5 January (press pause).
+- **Five new names on his LinkedIn list** (press.html#linkedin), one of them also in the batch: one route only. One name that was in doubt is confirmed.
+- **Who fits but has no address, whom first, and what to ask our contact in Kyoto on 7 January** stand in the batch's `notes`. Yomiuri, Mainichi and Sankei gave no tree writer in two rounds: do not repeat those searches.
+- **The 71 Japanese mails of the first rounds went out from 22 December**; no Japanese outlet had answered on the 24th. Judge them mid-January.
+- **Languages** (Hidde): never suggest one for a country that reads English well (Danish, Swedish, Norwegian and Polish are out). Korean in the apps was decided the same day in another session; see its own entry.
+
 ## 2026-12-24 the press map
 
 - **A world map of the press rounds** for Hidde (`scripts/press_map.py`, http://127.0.0.1:8766/press.html, local only). His rules: green is a chance, a market worth it where we have not mailed enough yet; sand is done, mailed enough for its size (Japan); grey is the archive, too few trees or no market for us, and a country leaves it by itself once it has the trees. A click opens his four steps (big titles, journalists, LinkedIn, regional). Rebuilt with every digest and after `press_markets.py --done` and `--linkedin`. The mail goals, tree goals and big titles (data/press-big-titles.json) are Claude's first numbers, for Hidde to correct.
