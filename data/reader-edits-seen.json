@@ -1691,6 +1691,22 @@
     "species": "Sawtooth Oak"
    }
   },
+  "39f14880-0a73-47f5-89f8-06803d386437": {
+   "seen_at": "2026-12-24T13:08:40",
+   "tree": "wootton-fitzpaine/wfz_001",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 50.770785,
+    "lng": -2.917363,
+    "months": [
+     12
+    ],
+    "name": "Black Pine",
+    "note": "1ce9caf0476447b7",
+    "species": "Black Pine"
+   }
+  },
   "3a1ebb25-d7fe-47f3-a20c-3ae4d8192d74": {
    "seen_at": "2026-12-17T00:41:51",
    "tree": "colchester/cls_003",
@@ -1836,6 +1852,22 @@
     "name": "The Moreton Bay Fig of Curtain Square",
     "note": null,
     "species": null
+   }
+  },
+  "3f521370-f6ad-42f2-b583-7c4892a7acaa": {
+   "seen_at": "2026-12-24T13:16:51",
+   "tree": "wootton-fitzpaine/wfz_002",
+   "values": {
+    "age": null,
+    "girth_cm": 300,
+    "lat": 50.77141,
+    "lng": -2.917495,
+    "months": [
+     12
+    ],
+    "name": "Black Pine",
+    "note": "c6a1427d7119cd3c",
+    "species": "Black Pine"
    }
   },
   "3fb92f89-3fec-4c52-bf64-9d8dfdcc08cf": {
@@ -4700,6 +4732,23 @@
     ],
     "name": "A tree I found",
     "note": null,
+    "species": null
+   }
+  },
+  "a018217b-ba25-4f02-b40f-e0f2521ebd9d": {
+   "seen_at": "2026-12-24T13:08:40",
+   "tree": "chiang-mai/cnx_004",
+   "values": {
+    "age": "340",
+    "girth_cm": null,
+    "lat": 18.804886,
+    "lng": 98.921258,
+    "months": [
+     12,
+     12
+    ],
+    "name": "A tree in Chiang Mai",
+    "note": "3d59e47c7d9cddab",
     "species": null
    }
   },

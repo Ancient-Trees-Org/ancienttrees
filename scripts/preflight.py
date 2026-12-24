@@ -215,6 +215,17 @@ def check_recognise(slug, d):
                 out.append("%s: %s how_to_recognise shows our method (%s). "
                            "The reader wants the tree, not the evidence."
                            % (slug, tree.get("id"), pat))
+    # Our reading trouble is not the reader's (2026-12-24): a Frankfurt page told
+    # Google and visitors "frankfurt.de returns 403". It belongs in verify_notes.
+    for tree in d.get("trees") or []:
+        for k in ("story", "access", "transport", "how_to_recognise"):
+            m = re.search(r"returns? 40\d|search (?:summary|snippet)|summarised by search|JavaScript-rendered"
+                          r"|(?:was|were|been) (?:not |)read (?:in full|from a source)|not checked on (?:site|foot)"
+                          r"|\bpage blocked\b|register not opened", tree.get(k) or "", re.I)
+            if m:
+                out.append("%s: %s %s prints a work note (%r). Say what is known, "
+                           "and keep how we checked in verify_notes."
+                           % (slug, tree.get("id"), k, m.group(0)))
     return out
 
 

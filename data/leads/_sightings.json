@@ -23568,6 +23568,79 @@
    "seen": "2026-12-24",
    "judged": "2026-12-24",
    "published_as": "wootton-fitzpaine/wfz_001"
+  },
+  {
+   "sighting_id": "3f521370-f6ad-42f2-b583-7c4892a7acaa",
+   "user_id": "p_33155e1a0ba48694a88c3b27",
+   "mine": false,
+   "name": "Black Pine",
+   "unsure_among": null,
+   "species": "Black Pine",
+   "age": null,
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "beautiful",
+   "latitude": 50.77141005,
+   "longitude": -2.91749463,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_33155e1a0ba48694a88c3b27/3F521370-F6AD-42F2-B583-7C4892A7ACAA.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 70,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-24: looking up a single straight conifer trunk from its foot, thick reddish-brown bark in scaly plates, long branches of soft drooping sprays above, birches and other conifers of the wood around it, overcast winter daylight, colour. Live as wootton-fitzpaine/wfz_002 under the closed list; same account and figures as wfz_001 70 m south, trunks not comparable, so its own tree until proved the same (reader asked).",
+   "seen": "2026-12-24",
+   "judged": "2026-12-24",
+   "published_as": "wootton-fitzpaine/wfz_002"
+  },
+  {
+   "sighting_id": "042e3691-e5b1-43f4-a02b-fe414dc1837e",
+   "user_id": "p_311a78ad7eac7cca45e69aac",
+   "mine": false,
+   "name": "A tree in Tronchet",
+   "unsure_among": null,
+   "species": "Horse Chestnut",
+   "age": "150 ans ",
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.1784083333333,
+   "longitude": 0.0816111666666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_311a78ad7eac7cca45e69aac/042E3691-E5B1-43F4-A02B-FE414DC1837E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/042e3691-e5b1-43f4-a02b-fe414dc1837e-extra-1.jpg",
+    "out/sightings/042e3691-e5b1-43f4-a02b-fe414dc1837e-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "held",
+   "why": "Photograph viewed 2026-12-24: a big horse chestnut, its short burred trunk splitting into several stems under a wide bare crown, standing in a gravel yard between a brick shed with a wooden door, buckets, a stacked pallet bar and a tractor, pasture and woods beyond; three photographs, winter daylight, colour. A striking old chestnut, but it stands in what looks like somebody's yard (hard rule 10); held not_public until the reader says it can be seen from a road or path, then it goes live with the pin on that spot.",
+   "seen": "2026-12-24",
+   "hold": "not_public",
+   "not_public_evidence": "the photographs show a private yard round the tree: a brick shed with a wooden door, buckets, a homemade pallet bar, a tractor and building materials, with no road or path in view",
+   "judged": "2026-12-24"
   }
  ]
 }

@@ -31,7 +31,7 @@ import os
 import re
 import unicodedata
 
-from findable import findable, has_photo, enriched, app_only, reader_page, WEB_CUT
+from findable import findable, has_photo, enriched, app_only, reader_page, visitor_photo, WEB_CUT
 from enrich import gaps as enrich_gaps
 
 # Only a tree page WITH a photograph stays in Google's index (Hidde, 2026-10-06:
@@ -254,6 +254,12 @@ def place_page_min_trees():
             return int(m.group(1)) if m else 1
     except OSError:
         return 1
+
+
+def country_open_min_photos():
+    """COUNTRY_OPEN_MIN_PHOTOS from site/src/lib/place-page.ts, read as text."""
+    with open(os.path.join(ROOT, "site", "src", "lib", "place-page.ts"), encoding="utf-8") as fh:
+        return int(re.search(r"^export const COUNTRY_OPEN_MIN_PHOTOS = (\d+);", fh.read(), re.M).group(1))
 
 
 def translations_kept():
@@ -510,31 +516,42 @@ def main():
                 groups["reader_cut"].append(u)
 
     # THE GOOGLE CUT (Hidde, 2026-12-24, "dus doe alles"): the pages that are
-    # left ARE the reader's pages, so the rules above have one line each now. A
-    # tree with something from a reader is open to Google, photograph or not. A
-    # place page exists only with place_page_min_trees() of those, and is open.
-    # The pages kept for proven visits (data/web-pages-kept.json) and the
-    # listing pages stay out of Google and in Bing, as before.
+    # left ARE the reader's pages, so the rules above have one line each now.
+    # Tightened the same day (Hidde, asked whether one note is enough: "Bomen en
+    # steden strenger, en 12 landenpagina's open met alleen bezoekersbomen").
+    # A tree is open to Google with a photograph somebody gave us
+    # (findable.visitor_photo); a place page with place_page_min_trees() of
+    # those; a country page with country_open_min_photos() of them. Everything
+    # else that has a page keeps it, for people and for Bing.
     if WEB_CUT:
         groups = {k: [] for k in groups}
         returning, kept_thin, a_places, indexable, total_pages = [], [], [], set(), 0
+        in_country = {}
         for path in sorted(glob.glob(os.path.join(ROOT, "data", "cities", "*.json"))):
             slug = os.path.basename(path)[:-5]
-            web = [t for t in json.load(open(path)).get("trees") or [] if renderable(t)]
+            doc = json.load(open(path))
+            web = [t for t in doc.get("trees") or [] if renderable(t)]
+            shots = sum(1 for t in web if visitor_photo(t))
+            in_country[doc.get("country")] = in_country.get(doc.get("country"), 0) + shots
             total_pages += len(web)
             for t in web:
                 u = f"{BASE}/{slug}/{slugify(t['name'])}"
                 indexable.add(u)
-                if not reader_page(t):
+                if not visitor_photo(t):
                     groups["reader_cut"].append(u)
             if sum(1 for t in web if reader_page(t)) >= place_page_min_trees():
                 total_pages += 1
                 indexable.add(f"{BASE}/{slug}")
+                if shots < place_page_min_trees():
+                    groups["reader_cut"].append(f"{BASE}/{slug}")
         for folder, prefix in LISTINGS:
             for p in sorted(glob.glob(os.path.join(ROOT, "data", folder, "*.json"))):
                 d = json.load(open(p))
                 s = (d.get("slug") if isinstance(d, dict) else None) or os.path.basename(p)[:-5]
                 indexable.add(f"{BASE}{prefix}{s}")
+                if folder == "countries" and in_country.get(d.get("country"), 0) >= country_open_min_photos():
+                    print(f"country open to Google: {s}, {in_country[d['country']]} trees with a visitor's photograph")
+                    continue
                 groups["strict_cut"].append(f"{BASE}{prefix}{s}")
 
     returning.sort(key=lambda r: -r[0])

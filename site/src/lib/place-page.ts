@@ -29,6 +29,13 @@ import { readerPage } from "./app-first";
 
 export const PLACE_PAGE_MIN_TREES = 3;
 
+// A COUNTRY PAGE OPEN TO GOOGLE (Hidde, 2026-12-24: "Bomen en steden strenger,
+// en 12 landenpagina's open met alleen bezoekersbomen"): from this many trees
+// with a photograph somebody gave us, the page shows those trees and nothing
+// else of ours, and scripts/thin_pages.py (which reads this number as text)
+// takes it off the googlebot list.
+export const COUNTRY_OPEN_MIN_PHOTOS = 20;
+
 const readerCounts = new Map<string, number>();
 
 /** How many of this place's trees carry something from a reader. */

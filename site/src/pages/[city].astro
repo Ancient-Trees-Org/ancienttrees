@@ -9,7 +9,7 @@ import Base from "../layouts/Base.astro";
 import { cityIsRenderable, renderableTrees, mapTrees, treeSlugsForCity, oldestTree, hasQuestionPage, type CityEntry } from "../lib/trees";
 import { collectionEntries, collectionHasPage } from "../lib/collection-rank";
 import { speciesCommon, speciesPageSlugs } from "../lib/species";
-import { usablePhoto, readerPhotoId, photoLikeIds, metaImageUrls, ogImageUrl, cityFaceTree, faceTreesOf } from "../lib/images";
+import { usablePhoto, metaImageUrls, ogImageUrl, cityFaceTree, faceTreesOf } from "../lib/images";
 import { speciesIcon } from "../lib/species-icons";
 import { peakFor } from "../lib/phenology";
 import { breadcrumbSchema, ldScript, SITE_SCHEMA, BASE_URL } from "../lib/schema";
@@ -25,7 +25,7 @@ import TreeCard from "../components/TreeCard.astro";
 import { readerScore } from "../lib/highlights";
 import { readerPage } from "../lib/app-first";
 import { builtNotes, noteDay } from "../lib/notes-built";
-import { isOwnPhoto, ownPhotoDay } from "../lib/visitor-photos";
+import { ownShot, cardTree, byline } from "../lib/visitor-card";
 import { READER_NAMES_JS } from "../lib/reader-names-js";
 import { ageShort } from "../lib/age-short";
 import { icon } from "../lib/icons";
@@ -113,9 +113,6 @@ const oneMap = oneMapOn(cslug, "en")
 // THE CITY PAGE IS WHAT VISITORS GAVE US (Hidde, 2026-12-24, Contract C v1.30):
 // their photographs large, with who and when; then what they wrote; every
 // other tree is a pin on the map. The stories stay on the trees' own pages.
-type AnyPhoto = { url?: string | null; source?: string | null; status?: string | null };
-const ownShot = (t: any): AnyPhoto | undefined =>
-  [t.photo, ...(t.photos ?? [])].find((p: any) => isOwnPhoto(p) && (p.status ?? "approved") === "approved");
 const paged = renderableTrees(city);
 const paperOrder = new Map(paged.map((t, i) => [t.id, i]));
 const byReaders = (list: any[]) => [...list].sort((a, b) =>
@@ -139,20 +136,6 @@ const shotCount = trees.filter((t) => ownShot(t)).length;
 // find, a photographer who gave us theirs) are rows under it, in map order.
 const big = shotCount > 0 ? inTown.filter((t) => ownShot(t)) : inTown;
 const small = shotCount > 0 ? inTown.filter((t) => !ownShot(t)) : [];
-/** The card's photograph is the visitor's own, so the name under it is true. */
-const cardTree = (t: any) => { const p = ownShot(t); return p ? { ...t, photo: p } : t; };
-function byline(t: any): string {
-  const p = ownShot(t) as any;
-  if (!p) return "";
-  const all = [t.photo, ...(t.photos ?? [])];
-  const at = all.indexOf(p);
-  const day = noteDay(ownPhotoDay(p), "en");
-  const who = p.source === "mine" ? "Ancient Trees" : ui("en").noteVisitor;
-  const words = `Photo: ${who}${day ? ` &middot; ${day}` : ""}`;
-  const id = readerPhotoId(p);
-  if (!id) return p.source === "mail" ? "" : words;
-  return `<span data-photo-by="${esc(id)}" data-heart="${esc(photoLikeIds(all)[at] ?? id)}">${words}</span>`;
-}
 const quotes = trees.flatMap((t) => builtNotes(t.id).map((n) => ({ n, t })))
   .sort((x, y) => (y.n.created_at ?? "").localeCompare(x.n.created_at ?? ""));
 // Contract B v1.18: a one-tree place has no question page to link to.
@@ -173,16 +156,20 @@ const tslugs = treeSlugsForCity(city);
 // below 200 years it is dropped, because "Oldest 100 Years" on Cadiz is
 // honest and sells the page worse than saying nothing (14 cities take that
 // fallback).
+// THE TITLE COUNTS WHAT THE PAGE SHOWS (2026-12-24): Trieste said 36 to See
+// over four trees, and Rome named the age of a tree it does not list. The map's
+// own count stands in the intro, which says it is the map's.
 const oldestHere = oldestTree(onMap, city.data);
-const oldestAge = oldestHere ? ageToken(oldestHere) : null;
+const oldestShown = oldestTree(trees, city.data);
+const oldestAge = oldestShown ? ageToken(oldestShown) : null;
 const oldestYears = oldestAge ? parseInt(oldestAge.replace(/,/g, ""), 10) : 0;
 const ageHook = oldestYears >= 200 ? oldestAge : null;
 // A title is title-cased, so the count is spelled out at one: "1 tree Worth
 // Visiting" is what nTrees() gives here and it reads like a bug rather than a
 // sentence. Everywhere else on the page the digit is right.
 const one = false; // a page has three trees at least
-const seeN = one ? "One Tree to See" : `${onMap.length} to See`;
-const treesN = one ? "One Tree" : `${onMap.length} Trees`;
+const seeN = one ? "One Tree to See" : `${trees.length} to See`;
+const treesN = one ? "One Tree" : `${trees.length} Trees`;
 // COPY TEST, running since 2026-09-10 (scripts/copytest.py, Contract C
 // v1.16). Half the pages with real demand name the age before the count, on
 // the hypothesis that the age is the hook and the count is inventory. The
@@ -209,7 +196,7 @@ const agedTitles = titleArm === "age_first"
     ];
 const title = fitTitle([
   ...(ageHook ? agedTitles : []),
-  `Ancient Trees in ${cityName}: ${one ? "One Remarkable Tree" : `${onMap.length} Remarkable Trees`} Worth Visiting`,
+  `Ancient Trees in ${cityName}: ${one ? "One Remarkable Tree" : `${trees.length} Remarkable Trees`} Worth Visiting`,
   `Ancient Trees in ${cityName}: ${treesN} Worth Visiting`,
   // A long place name (a national park, a German/Slovak compound name, an
   // American "City, State") can burn the whole budget before any hook fits,
@@ -229,8 +216,8 @@ const intro = shotCount > 0
   ? `${onMap.length} old trees in ${cityName} are on the map. Visitors photographed ${shotCount} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`
   : `${onMap.length} old trees in ${cityName} are on the map. Visitors added ${trees.length} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`;
 const description = shotCount > 0
-  ? `${shotCount} old trees in ${cityName}, photographed by people who went to see them, with their notes and the exact spot of every tree.`
-  : `The old trees of ${cityName} that visitors told us about, with their notes and the exact spot of every tree on the map.`;
+  ? `${shotCount} old trees in ${cityName}, photographed by people who went to see them${quotes.length ? ", with what they wrote and" : ", and"} where each one stands on the map.`
+  : `${trees.length} old trees in ${cityName} that visitors told us about${quotes.length ? ", with what they wrote and" : ", and"} where each one stands on the map.`;
 
 const countryUrl = countryPages.has(country) ? `${BASE_URL}/${countryPages.get(country)}` : null;
 const usState = country === "United States" ? usStateOf()[city.id] : undefined;

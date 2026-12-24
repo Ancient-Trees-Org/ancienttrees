@@ -2,8 +2,8 @@
   "city": "Wootton Fitzpaine",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Wootton Fitzpaine is a small village in the hills of west Dorset, a short way inland from Charmouth and the Jurassic Coast. In the woods by Champernhayes Lane, above the hamlet of Penn, stands a tall conifer whose trunk is about three metres round, as the visitor who sent us its photograph measured it. Which conifer it is we would still like to know.",
-  "meta_description": "A tall conifer in the woods by Champernhayes Lane near Wootton Fitzpaine, west Dorset, about three metres round: where it stands and what we know.",
+  "intro": "Wootton Fitzpaine is a small village in the hills of west Dorset, a short way inland from Charmouth and the Jurassic Coast. In the woods by Champernhayes Lane, above the hamlet of Penn, stand two big conifers about 70 metres apart, each about three metres round as the visitor who sent us their photographs measured them. Which conifers they are we would still like to know.",
+  "meta_description": "Two big conifers in the woods by Champernhayes Lane near Wootton Fitzpaine, west Dorset, each about three metres round: where they stand and what we know.",
   "hero_tree_id": "wfz_001",
   "oldest_tree_id": "wfz_001",
   "trees": [
@@ -49,23 +49,66 @@
         "sighting_id": "39f14880-0a73-47f5-89f8-06803d386437",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-24, through the app); viewed and approved on 2026-12-24: a tall single-stemmed conifer from the bracken at its foot, a straight dark trunk rising through tiers of long level branches into a high crown of soft, drooping sprays, other conifers and rhododendron around it in a wood, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
+    },
+    {
+      "id": "wfz_002",
+      "name": "The Red-Barked Conifer of Champernhayes Lane",
+      "species": "Conifer (Pinophyta)",
+      "location": {
+        "address": "Woodland by Champernhayes Lane, Penn, near Wootton Fitzpaine, Dorset",
+        "latitude": 50.77141005,
+        "longitude": -2.91749463,
+        "neighbourhood": "Penn"
+      },
+      "story": "A big conifer in the woods by Champernhayes Lane, near Wootton Fitzpaine in west Dorset. Its trunk is about three metres round, as a visitor measured it.",
+      "how_to_recognise": "One straight trunk in thick reddish-brown bark that comes away in scaly plates, with long branches of soft, drooping sprays high above, among birches and other conifers.",
+      "access": "In woodland by Champernhayes Lane near Wootton Fitzpaine; we do not know whether a path passes it.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "3f521370-f6ad-42f2-b583-7c4892a7acaa",
+        "date": "2026-12-24"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "3f521370-f6ad-42f2-b583-7c4892a7acaa",
+        "moved_m": 0,
+        "date": "2026-12-24",
+        "note": "The phone's own fix where the reader photographed the trunk from its foot."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-24 reader judge: sent by a reader (3f521370-f6ad-42f2-b583-7c4892a7acaa, through the app, the phone's own fix). Photograph viewed: looking up a single straight conifer trunk from its foot, thick reddish-brown bark in scaly plates, long branches of soft drooping sprays above, birches and other conifers of the wood around it, overcast winter daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name and species 'Black Pine', girth 300 cm. The same account sent wfz_001 the same day with the same name and girth, its fix about 70 m to the south. wfz_001's photograph is a silhouette from the bracken that shows no bark, so the trunks cannot be compared; with an exact fix and nothing that proves them one tree, this goes live as its own tree (Hidde, 2026-12-24, BRIEF_READER_JUDGE.md 'Doubt is no hold either') and the reader is asked. If it proves to be the same trunk, fold it into wfz_001 (retire.py --reason 'duplicate of wfz_001', photo into the strip). Species left open: plated reddish bark and soft drooping sprays do not read as a black pine; a spruce, hemlock or Douglas fir is likelier. Girth is the visitor's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wfz_002-red-barked-conifer-of-champernhayes-lane.jpg",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_33155e1a0ba48694a88c3b27",
+        "sighting_id": "3f521370-f6ad-42f2-b583-7c4892a7acaa",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-24, through the app); viewed and approved on 2026-12-24: looking up a single straight conifer trunk from its foot, thick reddish-brown bark in scaly plates, long branches of soft drooping sprays above, birches and other conifers of the wood around it, overcast winter daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ],
-  "question_meta": "The big conifer by Champernhayes Lane near Wootton Fitzpaine in west Dorset, about three metres round: where it stands and what we know.",
-  "question_answer": "The Big Conifer of Champernhayes Lane stands in woodland by Champernhayes Lane, above the hamlet of Penn near Wootton Fitzpaine in west Dorset. Its trunk is about three metres round, as a visitor measured it.",
-  "question_context": "Wootton Fitzpaine is a village in the hills of west Dorset, a short way inland from Charmouth on the Jurassic Coast. Above the hamlet of Penn, Champernhayes Lane climbs through woods, and in them a visitor stopped at this conifer and sent us its photograph. It is one straight dark trunk rising out of the bracken, with long level branches in tiers and a high crown that stands above the trees around it. The visitor measured the trunk at about three metres round, which for a conifer in an English wood is a big tree. They know it as a black pine. The soft, drooping sprays of its crown look more like a Douglas fir or a hemlock to us, so the page leaves the species open until somebody who has stood under it can say which it is, from its needles, cones or bark. We do not know who planted it or when, or whether a path passes it. The pin marks where the visitor stood. If you go, look for the tallest single crown in the wood above the bracken, and send us a photograph of the needles or a cone if you can.",
+  "question_meta": "The big conifers by Champernhayes Lane near Wootton Fitzpaine in west Dorset, each about three metres round: where they stand and what we know.",
+  "question_answer": "Two big conifers stand in woodland by Champernhayes Lane, above the hamlet of Penn near Wootton Fitzpaine in west Dorset, about 70 metres apart. Each trunk is about three metres round, as a visitor measured them.",
+  "question_context": "Wootton Fitzpaine is a village in the hills of west Dorset, a short way inland from Charmouth on the Jurassic Coast. Above the hamlet of Penn, Champernhayes Lane climbs through woods, and in them a visitor stopped at two conifers and sent us their photographs. The first is one straight dark trunk rising out of the bracken, with long level branches in tiers and a high crown that stands above the trees around it. The second, about 70 metres to the north, has thick reddish-brown bark that comes away in scaly plates. The visitor measured each trunk at about three metres round, which for a conifer in an English wood is a big tree. They know both as black pines. Soft, drooping sprays and plated red bark look more like a Douglas fir, a hemlock or a spruce to us, so the pages leave the species open until somebody who has stood under them can say, from the needles, cones or bark. If you go, look for the tallest crowns in the wood above the bracken, and send us a photograph of the needles or a cone if you can.",
   "faq": [
     {
-      "q": "Where is the big conifer near Wootton Fitzpaine?",
-      "a": "In woodland by Champernhayes Lane, above the hamlet of Penn near Wootton Fitzpaine in west Dorset. The pin marks where a visitor stood to see it."
+      "q": "Where are the big conifers near Wootton Fitzpaine?",
+      "a": "In woodland by Champernhayes Lane, above the hamlet of Penn near Wootton Fitzpaine in west Dorset, about 70 metres apart."
     },
     {
-      "q": "How big is it?",
-      "a": "About three metres round, as a visitor measured it. No height has been measured yet."
+      "q": "How big are they?",
+      "a": "About three metres round each, as a visitor measured them. No height has been measured yet."
     },
     {
-      "q": "What kind of tree is it?",
-      "a": "A conifer. The visitor who sent it knows it as a black pine; its drooping sprays look more like a Douglas fir or a hemlock, so the species is still open."
+      "q": "What kind of trees are they?",
+      "a": "Conifers. The visitor who sent them knows them as black pines; their drooping sprays and plated red bark look more like a Douglas fir, a hemlock or a spruce, so the species is still open."
     }
   ]
 }

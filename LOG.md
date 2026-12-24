@@ -6,6 +6,25 @@
 - **Not in Korean yet**: the titles of the other trees (the phone's translator does them on the tree page, lists show English), notifications and the weekly mail (English), and the store listings. No native speaker has read the words. A branch that adds app strings (plus-payments) still needs their Korean.
 - **A Korean press round waits for Hidde** (press-kr-2026-12-24, on hold): 19 writers and one desk. Chosun, JoongAng, Dong-A, Yonhap, Hankyoreh and Korea JoongAng Daily refuse our tools and have nobody yet.
 
+## 2026-12-24 (session with Hidde): four faults from the Google audit repaired
+
+- **City titles count what the page shows.** The count and the oldest age in a title now come from the trees listed on the page, not from the whole map (Trieste said 36 over four trees). The intro still gives the map's count and says so.
+- **City descriptions** mention what visitors wrote only where the page has notes.
+- **Photo makers in structured data:** where the page prints a photographer's name, the ImageObject now names the same person instead of "A visitor" with our copyright (`lib/visitor-photos.ts`).
+- **Work notes out of the texts** of 13 places (Frankfurt "returns 403", St. Francisville, Dunkeld and others), empty brackets and our register file names out of the source lines. `preflight.py` now refuses such notes in story, access, transport and how_to_recognise.
+- **Copy test city-title-age-first closed** (no winner, the control stays). It was 49 days past its review, and the titles that count only the page's own trees broke its split, which failed the 13:15 deploy. The next test waits in the queue until after the March verdict.
+- **Stricter, same day (Hidde's yes, blueprint v1.31):** a tree page is open to Google only with a photograph somebody gave us, a city page only with three such trees, and twelve country pages (twenty or more such trees) open, rebuilt to show only those trees with direct links. That also gives Google a path to most of the tree pages it could reach only by the sitemap. The other pages stay live and in Bing.
+
+## 2026-12-24 reader judge: a second Dorset conifer live, a Tronchet chestnut held behind a yard
+
+- **wootton-fitzpaine/wfz_002, The Red-Barked Conifer of Champernhayes Lane, is live.** The reader who sent wfz_001 sent it later the same day, about 70 m north, with the same name (black pine) and the same 3 m girth. The phone's own fix stands at the foot of the trunk. wfz_001's photograph is a silhouette with no bark showing, so the two trunks cannot be compared. Under today's ruling ("Doubt is no hold either") it went live as a tree of its own. If it turns out to be the same trunk, fold it into wfz_001 (verify_notes says how). The species is still left open: the bark is reddish and in plates, which does not read as a black pine. The place's intro, question texts and FAQ now speak of two trees. Titles were added in seven languages.
+- **Held: the horse chestnut in Tronchet (Sarthe), as `not_public`.** It is a striking burred old tree, but all three photographs show a private yard round it (shed, buckets, a pallet bar, a tractor) and no road or path in view (hard rule 10). The standard not_public mail is queued for the next knock (row 3005). If they say it can be seen from public ground, it goes live with the pin on that spot.
+- **tip:2997 (Dötlingen, Lower Saxony) is filed as a lead** in data/leads/dotlingen.json. The app sighting behind the row never reached the sightings table: it was deleted or kept to the reader's own collection. So there is no photograph and no words, and no mail went.
+- `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems after fixing my own two), i18ncheck and season_seen are all clean. No copyright notices, queue photographs, reports, note checks, reader edits, feedback or readers' words were waiting.
+## 2026-12-24 night run (fourth attempt): rung 2 only, nothing changed
+
+- health.py is red on two rows, both already known. The smoke failure is the 12:21 run. Its fix, 347456645 at 12:39, has not run, because every later push run was skipped and this runner gets HTTP 403 dispatching smoke.yml. If `.ambassador-apply` or the settings-page heart lines still fail, they are separate and need a look at the rerun. The open app BUG row (Perth count) waits for the reader. Rung 1 shows 2 reader photographs without a verdict (a Black Pine near 50.77, -2.92 and a tree in Tronchet); the reader judge owns them, and its entry above says Tronchet was held. No trees written, since own research is paused and the shelf is under the floor.
+
 ## 2026-12-24 reader judge: a Doi Suthep jackfruit and a Dorset conifer live from readers' photographs
 
 - **chiang-mai/cnx_004, The Jackfruit of Wat Phra That Doi Suthep, is live.** It stands in the temple's upper courtyard, and the photograph's own GPS fix is at it. The reader also sent a Google Lens screen of the sign tied to the rail, "Please be careful. The jackfruit is falling." I took the sign as true: it settles the species and goes in the story. The screenshot stays off the page (`screenshot`). The reader's 340 years is on the page as a visitor's estimate.

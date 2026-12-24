@@ -26,7 +26,7 @@
   {
    "id": "city-title-age-first",
    "surface": "city title",
-   "status": "running",
+   "status": "closed",
    "started": "2026-09-10",
    "review": "2026-11-05",
    "hypothesis": "The age is the hook and the count is inventory, so naming the oldest tree before the number earns more clicks.",
@@ -380,7 +380,36 @@
     "leeuwarden": "control",
     "montreal": "age_first",
     "strasbourg": "control"
-   }
+   },
+   "closed": "2026-12-24",
+   "result": {
+    "winner": null,
+    "margin": -0.127,
+    "why": "best challenger was -0.13 against control, under the 0.25 margin, so the control stays",
+    "arms": {
+     "age_first": {
+      "n": 2,
+      "bc": 13,
+      "be": 18.321,
+      "ac": 4,
+      "ae": 3.951,
+      "before": 0.71,
+      "after": 1.012,
+      "delta": 0.303
+     },
+     "control": {
+      "n": 1,
+      "bc": 8,
+      "be": 13.366,
+      "ac": 1,
+      "ae": 0.972,
+      "before": 0.599,
+      "after": 1.029,
+      "delta": 0.43
+     }
+    }
+   },
+   "note": "Closed 2026-12-24, 49 days after its review date, because the Google cut left 3 of its 56 pages with enough numbers and city titles now count only the trees on the page. The queued test stays queued: no title experiment before the Google verdict at the end of March 2027."
   }
  ]
 }

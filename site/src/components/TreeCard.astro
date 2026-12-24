@@ -75,13 +75,15 @@ interface Props {
    *  and offers the action from the map, not from a list of suggestions. A page
    *  that passes this must also ship VISITED_SYNC_JS (qa.py checks). */
   canTick?: boolean;
-  /** Who photographed it and when, as HTML (the city page). */
+  /** Where it stands, first in the meta line (the country page). */
+  place?: string;
+  /** Who photographed it and when, as HTML (the city and country pages). */
   byHtml?: string;
 }
 
 const {
   tree, citySlug, treeSlug, index, variant = "compact", note,
-  headingLevel = 3, omitSpecies = false, omitAge = false, lang = "en", overrides, canTick = false, fallback = false, byHtml = "",
+  headingLevel = 3, omitSpecies = false, omitAge = false, lang = "en", overrides, canTick = false, fallback = false, byHtml = "", place = "",
 } = Astro.props as Props;
 
 // Labels come from the one shared table rather than a ternary, which is what
@@ -148,7 +150,7 @@ const linkName = true;
 // common name and the short age, nothing else. The scientific name stays in the
 // story and on the species page; the neighbourhood is on the tree page.
 const commonName = species.replace(/\s*\(.*\)\s*$/, "").trim();
-const metaParts = [omitSpecies ? "" : commonName, omitAge ? "" : age]
+const metaParts = [place, omitSpecies ? "" : commonName, omitAge ? "" : age]
   .map((s) => (s ?? "").trim())
   .filter(Boolean);
 // THE TAG ROW (Hidde, 2026-10-04, approving the mockup): at most two small

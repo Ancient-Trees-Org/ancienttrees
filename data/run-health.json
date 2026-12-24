@@ -2,44 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-13T01:15:27+00:00",
-   "date": "2026-10-13",
-   "run_id": "38331208937",
-   "minutes": 21.3,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 104,
-   "denials": 0,
-   "denials_source": "permission_denials: no names in the record",
-   "ended": "success",
-   "tokens": 149339,
-   "claims_held": [
-    "oss"
-   ],
-   "commits": 5,
-   "cities_touched": 4,
-   "cities": [
-    {
-     "city": "roosendaal",
-     "trees": 2
-    },
-    {
-     "city": "alicante",
-     "trees": 0
-    },
-    {
-     "city": "ghent",
-     "trees": 0
-    },
-    {
-     "city": "hong-kong",
-     "trees": 0
-    }
-   ],
-   "trees": 2,
-   "logged": true
-  },
-  {
    "started": "2026-10-13T01:46:17+00:00",
    "date": "2026-10-13",
    "run_id": "38333672451",
@@ -12877,6 +12839,83 @@
    "trees": 0,
    "logged": true,
    "other_files": 7
+  },
+  {
+   "started": "2026-12-24T13:08:04+00:00",
+   "date": "2026-12-24",
+   "run_id": "51590922495",
+   "minutes": 2.6,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 60,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(git)",
+   "ended": "success",
+   "tokens": 456750,
+   "claims_held": [],
+   "commits": 7,
+   "cities_touched": 14,
+   "cities": [
+    {
+     "city": "wootton-fitzpaine",
+     "trees": 1
+    },
+    {
+     "city": "angra-do-heroismo",
+     "trees": 0
+    },
+    {
+     "city": "bamberg",
+     "trees": 0
+    },
+    {
+     "city": "crom",
+     "trees": 0
+    },
+    {
+     "city": "dunkeld",
+     "trees": 0
+    },
+    {
+     "city": "frankfurt",
+     "trees": 0
+    },
+    {
+     "city": "guimaraes",
+     "trees": 0
+    },
+    {
+     "city": "key-west",
+     "trees": 0
+    },
+    {
+     "city": "ko-pha-ngan",
+     "trees": 0
+    },
+    {
+     "city": "maria-aurora",
+     "trees": 0
+    },
+    {
+     "city": "st-francisville",
+     "trees": 0
+    },
+    {
+     "city": "stanislaus-national-forest",
+     "trees": 0
+    },
+    {
+     "city": "washington-dc",
+     "trees": 0
+    },
+    {
+     "city": "zwolle",
+     "trees": 0
+    }
+   ],
+   "trees": 1,
+   "logged": true,
+   "other_files": 29
   }
  ],
  "schedule_changes": [

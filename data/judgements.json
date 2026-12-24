@@ -492,8 +492,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": null,
-   "reason": null,
+   "verdict": "lead",
+   "reason": "App tree near Dotlingen, Lower Saxony: the sighting behind the row never reached the sightings table (deleted or kept to the reader's own collection), so there is no photograph and no words; filed as a lead in data/leads/dotlingen.json until a photograph shows it. No mail: nothing to ask that they did not withdraw.",
    "hidde": null,
    "agreed": null
   },
@@ -547,6 +547,62 @@
    },
    "verdict": "publish",
    "reason": "Live as wootton-fitzpaine/wfz_001. The photograph shows a tall single-stemmed conifer above the bracken in a Dorset wood, the phone's own fix at it; about 3 m round by the reader. Somewhat special: a big conifer standing over the wood. Species left open (the reader says black pine; the drooping sprays read as a Douglas fir or hemlock). Unsure whether a path passes it, so it goes live with an honest access line.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:3f521370-f6ad-42f2-b583-7c4892a7acaa",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "Black Pine",
+   "city": null,
+   "species": "Black Pine",
+   "photo": "p_33155e1a0ba48694a88c3b27/3F521370-F6AD-42F2-B583-7C4892A7ACAA.jpg",
+   "reader_note": "beautiful",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Black Pine"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big conifer trunk from its foot, plated reddish bark, phone's own fix. Live as wootton-fitzpaine/wfz_002. Same account and figures as wfz_001 70 m south, but that photo shows no bark to compare, so its own tree until proved the same (2026-12-24 ruling).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:042e3691-e5b1-43f4-a02b-fe414dc1837e",
+   "seen": "2026-12-24",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Tronchet",
+   "city": null,
+   "species": "Horse Chestnut",
+   "photo": "p_311a78ad7eac7cca45e69aac/042E3691-E5B1-43F4-A02B-FE414DC1837E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Horse Chestnut"
+   },
+   "verdict": "hold",
+   "reason": "not_public: a striking burred old horse chestnut, but the three photographs show a private yard round it (brick shed, buckets, pallet bar, tractor) and no road or path. Standard not_public mail asks whether it can be seen from public ground; a yes puts it live.",
    "hidde": null,
    "agreed": null
   },

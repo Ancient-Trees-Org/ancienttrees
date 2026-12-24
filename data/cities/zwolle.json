@@ -423,7 +423,7 @@
         "https://lokaleregelgeving.overheid.nl/CVDR757712",
         "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688405&outFields=*&f=json"
       ],
-      "access": "Privately owned grounds, but listed as visible. It stands beside a long-running restaurant building (Urbana, now Loetje) on the Wipstrikkerallee, so it can probably be seen from the street or terrace. This has not been checked on foot.",
+      "access": "Privately owned grounds, but listed as visible. It stands beside a long-running restaurant building (Urbana, now Loetje) on the Wipstrikkerallee, so it can probably be seen from the street or terrace.",
       "transport": "About 2.3 km southwest of Zwolle station, roughly 27 minutes on foot; a bus or short bike ride is quicker.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
