@@ -11,8 +11,15 @@ type AnyPhoto = { url?: string | null; source?: string | null; status?: string |
 /** The first photograph on this tree that somebody gave to us: a reader's
  *  through the app, one mailed to us, or our own. scripts/findable.py
  *  visitor_photo() is the same test and decides what Google may list. */
-export const ownShot = (t: any): AnyPhoto | undefined =>
-  [t.photo, ...(t.photos ?? [])].find((p: any) => isOwnPhoto(p) && (p.status ?? "approved") === "approved");
+export const ownShot = (t: any): AnyPhoto | undefined => {
+  const own = [t.photo, ...(t.photos ?? [])].filter((p: any) => isOwnPhoto(p) && (p.status ?? "approved") === "approved");
+  // A visitor's goes before one of our own on the same tree.
+  return own.find((p: any) => p.source !== "mine") ?? own[0];
+};
+
+/** Taken by a visitor, not by us: what a sentence may call "photographed by
+ *  visitors" (Taketa said 3 of 3 over three of our own, 2026-12-24). */
+export const visitorShot = (t: any): boolean => { const p = ownShot(t); return Boolean(p && p.source !== "mine"); };
 
 /** The card's photograph is the visitor's own, so the name under it is true. */
 export const cardTree = (t: any) => { const p = ownShot(t); return p ? { ...t, photo: p } : t; };

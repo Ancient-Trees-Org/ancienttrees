@@ -30,11 +30,27 @@ export function isOwnPhoto(p: Shot | null | undefined): boolean {
   return !!p?.url && OURS.has(p.source ?? "");
 }
 
-/** The day the photograph reached us, from the note every publishing script
- *  writes ("sent through the app (2026-11-16)"); null when it does not say. */
+const day = (m: RegExpExecArray | null) => (m ? m[1] : null);
+
+/** The day the photograph was taken, only where the note states it: "sent
+ *  through the app (2026-11-16)" is the camera's own date. A date that
+ *  disagrees with taken_month is no date. */
+export function ownPhotoTaken(p: Shot): string | null {
+  const d = day(/sent through the app \((20\d\d-\d\d-\d\d)\)/.exec(p.note ?? ""));
+  return d && p.taken_month && Number(d.slice(5, 7)) !== p.taken_month ? null : d;
+}
+
+/** The day shown beside it: taken, else the day it reached us ("sent to Ancient
+ *  Trees (2026-11-17, through the app)"). Never just any date in brackets: every
+ *  note ends on our rule "No name is printed beside it (2026-09-04)", and 287
+ *  tree pages told Google their photograph was from that day (2026-12-24). */
 export function ownPhotoDay(p: Shot): string | null {
-  const m = /\((20\d\d-\d\d-\d\d)\)/.exec(p.note ?? "");
-  return m ? m[1] : null;
+  return ownPhotoTaken(p) ?? day(/\((20\d\d-\d\d-\d\d), (?:through|by)\b/.exec(p.note ?? ""));
+}
+
+/** The day we looked at it and put it on the page. */
+function ownPhotoPlaced(p: Shot): string | null {
+  return day(/(?:approved(?: it)?|looked at|in its gallery)(?: on)? (20\d\d-\d\d-\d\d)/.exec(p.note ?? ""));
 }
 
 /** The photographer the page itself names under the picture (creditRequired),
@@ -55,7 +71,7 @@ function byWhom(p: Shot): string {
  *  only, in the order the page shows them. */
 export function ownImageObjects(shots: Shot[], treeName: string, place: string): Record<string, unknown>[] {
   return shots.filter(isOwnPhoto).map((p) => {
-    const day = ownPhotoDay(p);
+    const taken = ownPhotoTaken(p), placed = ownPhotoPlaced(p);
     return {
       "@type": "ImageObject",
       // The address the file is served from: the Supabase bucket since
@@ -74,7 +90,8 @@ export function ownImageObjects(shots: Shot[], treeName: string, place: string):
       creator: p.source === "mine"
         ? { "@type": "Organization", name: "Ancient Trees" }
         : { "@type": "Person", name: named(p) ?? "A visitor to the tree" },
-      ...(day ? { dateCreated: day, uploadDate: day } : {}),
+      ...(taken ? { dateCreated: taken } : {}),
+      ...(placed ? { uploadDate: placed } : {}),
     };
   });
 }

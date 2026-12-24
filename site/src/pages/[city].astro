@@ -25,7 +25,7 @@ import TreeCard from "../components/TreeCard.astro";
 import { readerScore } from "../lib/highlights";
 import { readerPage } from "../lib/app-first";
 import { builtNotes, noteDay } from "../lib/notes-built";
-import { ownShot, cardTree, byline } from "../lib/visitor-card";
+import { ownShot, visitorShot, cardTree, byline } from "../lib/visitor-card";
 import { READER_NAMES_JS } from "../lib/reader-names-js";
 import { ageShort } from "../lib/age-short";
 import { icon } from "../lib/icons";
@@ -132,6 +132,8 @@ const split = { inTown, away };
 const onMap = mapTrees(city);
 const restCount = onMap.length - trees.length;
 const shotCount = trees.filter((t) => ownShot(t)).length;
+const visitorCount = trees.filter((t) => visitorShot(t)).length;
+const ourCount = shotCount - visitorCount; // our own photographs, never called a visitor's
 // Large: what a visitor photographed. The other trees with a page (a note, a
 // find, a photographer who gave us theirs) are rows under it, in map order.
 const big = shotCount > 0 ? inTown.filter((t) => ownShot(t)) : inTown;
@@ -159,7 +161,6 @@ const tslugs = treeSlugsForCity(city);
 // THE TITLE COUNTS WHAT THE PAGE SHOWS (2026-12-24): Trieste said 36 to See
 // over four trees, and Rome named the age of a tree it does not list. The map's
 // own count stands in the intro, which says it is the map's.
-const oldestHere = oldestTree(onMap, city.data);
 const oldestShown = oldestTree(trees, city.data);
 const oldestAge = oldestShown ? ageToken(oldestShown) : null;
 const oldestYears = oldestAge ? parseInt(oldestAge.replace(/,/g, ""), 10) : 0;
@@ -209,14 +210,20 @@ const title = fitTitle([
   `Ancient Trees in ${cityName}`,
 ]);
 // Facts counted from what is on the page, nothing written ahead of them.
-const oldestLine = oldestHere && ageShort(oldestHere as any, ui("en"), "en")
-  ? ` The oldest is ${oldestHere.name.replace(/^The /, "the ")} (${ageShort(oldestHere as any, ui("en"), "en")}).` : "";
 const nNotes = quotes.length === 1 ? "one note" : `${quotes.length} notes`;
+// The same tree the title's age comes from: New York said 300 years above and
+// 350 to 450 below, because this line read the whole map (2026-12-24).
+const oldestLine = oldestShown && ageShort(oldestShown as any, ui("en"), "en")
+  ? ` The oldest on this page is ${oldestShown.name.replace(/^The /, "the ")} (${ageShort(oldestShown as any, ui("en"), "en")}).` : "";
+const whoShot = visitorCount > 0
+  ? `Visitors photographed ${visitorCount} of them${ourCount > 0 ? `, we photographed ${ourCount}` : ""}`
+  : `We photographed ${ourCount} of them`;
+const visitorsWrote = quotes.length ? (ourCount > 0 ? `, and visitors wrote ${nNotes}` : ` and wrote ${nNotes}`) : "";
 const intro = shotCount > 0
-  ? `${onMap.length} old trees in ${cityName} are on the map. Visitors photographed ${shotCount} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`
+  ? `${onMap.length} old trees in ${cityName} are on the map. ${whoShot}${visitorsWrote}.${oldestLine}`
   : `${onMap.length} old trees in ${cityName} are on the map. Visitors added ${trees.length} of them${quotes.length ? ` and wrote ${nNotes}` : ""}.${oldestLine}`;
 const description = shotCount > 0
-  ? `${shotCount} old trees in ${cityName}, photographed by people who went to see them${quotes.length ? ", with what they wrote and" : ", and"} where each one stands on the map.`
+  ? `${shotCount} old trees in ${cityName}, photographed ${visitorCount > 0 ? "by people who went to see them" : "by us at the tree"}${quotes.length ? ", with what they wrote and" : ", and"} where each one stands on the map.`
   : `${trees.length} old trees in ${cityName} that visitors told us about${quotes.length ? ", with what they wrote and" : ", and"} where each one stands on the map.`;
 
 const countryUrl = countryPages.has(country) ? `${BASE_URL}/${countryPages.get(country)}` : null;
@@ -349,7 +356,7 @@ const avgLng = markers.reduce((s, m) => s + m.lng, 0) / markers.length;
           <a class="passport-save" href="/account#saved">{ui("en").seeCollection}</a>
         </p>
       </PlaceIntro>
-      <h2 class="city-section-head">{shotCount > 0 ? "Photographed by visitors" : "Added by visitors"}</h2>
+      <h2 class="city-section-head">{shotCount === 0 ? "Added by visitors" : ourCount > 0 ? "Photographed at the tree" : "Photographed by visitors"}</h2>
       <div class="city-shots">
         {big.map((t) => (
           <TreeCard tree={cardTree(t)} citySlug={cslug} treeSlug={tslugs[t.id]} index={trees.indexOf(t) + 1}

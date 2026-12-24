@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-24 (session with Hidde): five faults from the second Google audit repaired
+
+- **Photo dates:** 287 tree pages told Google their photograph was from 2026-09-04. The parser took any date in brackets, and every note ends on our own rule "No name is printed beside it (2026-09-04)". `dateCreated` is now only a stated camera date, `uploadDate` the day we placed it, and a photograph without either has no date (`lib/visitor-photos.ts`).
+- **City title and intro name the same oldest tree**, the oldest on the page. The mismatch came in with this morning's title change.
+- **Our own photographs are never counted as a visitor's** (Tokyo, Kyoto, Baarn, Taketa and others): counted apart in the intro, and left out of the country counts. Their pages stay open to Google.
+- **isAccessibleForFree** is sent only when we know; "not stated" had gone out as not free on 275 pages.
+- **/sources** says that most photographs come from visitors, which the data shows (about 1,870 against 930).
+
 ## 2026-12-24 reader judge: a rubber fig in Castellón de la Plana
 
 - **A reader's rubber fig on the Ronda Sud in Castellón de la Plana is live** (castellon-de-la-plana/cdp_001), with their photograph leading: a wide fig on a public square, its long limbs held out level in every direction. It is a one-tree place, so there is no place page yet. The pin is the reader's hand-placed one, so it is approximate (OpenStreetMap places it on Ronda Sud). The species and the six-metre girth are the reader's, and the story says so. Titles are in the app's eight languages, and the city's other-language names have been looked up.

@@ -202,7 +202,10 @@ const graph = [
     description: (tree.story ?? "").slice(0, 300),
     // paid_entry first: "under 6 free" in a paid tree's access line made 118
     // paid trees tell Google they were free (found 2026-10-22).
-    isAccessibleForFree: !tree.paid_entry && !/^paid/i.test(tree.access ?? "") && (tree.access ?? "").toLowerCase().includes("free"),
+    // Said only when we know: "not stated" went out as not free on 275 pages,
+    // an oak on a public footpath among them (2026-12-24).
+    ...(tree.paid_entry || /^paid/i.test(tree.access ?? "") ? { isAccessibleForFree: false }
+      : /\bfree\b(?!-)/i.test(tree.access ?? "") ? { isAccessibleForFree: true } : {}),
     // Our own photographs as ImageObjects beside the lead's urls (2026-11-27,
     // lib/visitor-photos.ts): taken at the tree, by a visitor, on that day.
     ...(photo?.url || ownImages.length ? { image: [...(photo?.url ? metaImageUrls(photo.url) : []), ...ownImages] } : {}),
