@@ -49,7 +49,13 @@ public enum WebLink {
                 treeId: { path in
                     let parts = path.split(separator: "/").map(String.init)
                     guard let city = parts.first else { return nil }
-                    return cat.trees(inCity: city).first(where: { $0.url == path })?.id
+                    let trees = cat.trees(inCity: city)
+                    if let id = trees.first(where: { $0.url == path })?.id { return id }
+                    // A tree without a web page any more (the Google cut,
+                    // 2026-12-24) has another url in the feed; a link shared
+                    // before then still names it.
+                    guard parts.count >= 2 else { return nil }
+                    return trees.first(where: { WebLink.slugify($0.name) == parts[1] })?.id
                 },
                 isCity: { !cat.trees(inCity: $0).isEmpty },
                 countryName: { slug in cat.countriesWithTrees.keys.first(where: { WebLink.slugify($0) == slug }) },
@@ -100,6 +106,11 @@ public enum WebLink {
         }
         if let first = parts.first, languages.contains(first) { parts.removeFirst() }
         guard let first = parts.first else { return .none }
+        // The feed's address of a tree without a page: the map, or its city's
+        // map, with its card (Android the same).
+        if let f = comps.fragment, f.hasPrefix("tree="), f.count > 5, first == "explore" || lookup.isCity(first) {
+            return .route(.tree(String(f.dropFirst(5))))
+        }
         switch first {
         case "explore":
             return .map

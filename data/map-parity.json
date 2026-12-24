@@ -787,6 +787,14 @@
    "android": "the same as the iPhone",
    "status": "open",
    "owed": "ios and android: the Latin instead of the English where we hold no name in the language, as the website does since 2026-12-21"
+  },
+  {
+   "what": "A tree or place without a web page opens on the map with its card, from a pin, a search or an old shared link",
+   "since": "2026-12-24",
+   "web": "404.astro with /api/gone.json: an old address opens /explore#tree=<id> or the place on the map; pins and search rows of such trees link to /explore#tree=<id>",
+   "ios": "WebLink.swift: #tree=<id> on /explore and on a place, and an old /<city>/<tree> address finds the tree by its name (in the next build)",
+   "android": "WebLink.kt: the same (in the next build)",
+   "status": "same"
   }
  ]
 }

@@ -20,6 +20,12 @@ final class WebLinkTests: XCTestCase {
         XCTAssertEqual(parse("https://ancienttrees.app/paris/turkey-oak-of-square-rene-le-gall"), .route(.tree("par_033")))
     }
 
+    func testATreeWithoutAPageOpensFromItsMapLink() {
+        XCTAssertEqual(parse("https://ancienttrees.app/explore#tree=lis_099"), .route(.tree("lis_099")))
+        XCTAssertEqual(parse("https://ancienttrees.app/lisbon#tree=lis_099"), .route(.tree("lis_099")))
+        XCTAssertEqual(parse("https://ancienttrees.app/explore#map=6/52/5"), .map)
+    }
+
     func testATranslatedTreePageOpensTheSameTree() {
         XCTAssertEqual(parse("https://ancienttrees.app/fr/paris/turkey-oak-of-square-rene-le-gall"), .route(.tree("par_033")))
         XCTAssertEqual(parse("https://ancienttrees.app/ja/lisbon/dragon-tree-of-quinta-conde-dos-arcos"), .route(.tree("lis_030")))

@@ -31,6 +31,7 @@ class WebLinkTest {
 
     @Test fun anAppOnlyTreesAddress() {
         assertEquals(LinkTarget.TreeAt("lis_099"), p("/lisbon", f = "tree=lis_099"))
+        assertEquals(LinkTarget.TreeAt("lis_099"), p("/explore", f = "tree=lis_099"))
     }
 
     @Test fun whatTheAppHasNoScreenForStaysOnTheWeb() {

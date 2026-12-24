@@ -3,7 +3,7 @@
 // /open?tree= or ?city= continues in the app, a language prefix is dropped,
 // /explore is the map, /species/<slug> and /collections/<slug> their pages, a
 // tree's own path its page, a city slug its place, a country slug its country.
-// Beyond the iPhone: /<city>#tree=<id>, the address the feed gives an app-only tree.
+// /<city>#tree=<id> and /explore#tree=<id>, the addresses the feed gives a tree without a page.
 
 package app.ancienttrees.feed
 
@@ -38,7 +38,11 @@ object WebLink {
                 return Lookup(
                     treeId = { path ->
                         val city = path.trim('/').substringBefore('/')
+                        // A tree without a web page any more (the Google cut, 2026-12-24) has
+                        // another url in the feed; a link shared before then still names it.
+                        val slug = path.trim('/').substringAfter('/', "")
                         c.trees(city).firstOrNull { it.url == path }?.id
+                            ?: c.trees(city).firstOrNull { slug.isNotEmpty() && slugify(it.name) == slug }?.id
                     },
                     isCity = { c.trees(it).isNotEmpty() },
                     countryName = { slug -> c.byCountry.keys.firstOrNull { slugify(it) == slug } },
@@ -79,14 +83,14 @@ object WebLink {
         }
         if (parts.firstOrNull() in LANGUAGES) parts = parts.drop(1)
         val first = parts.firstOrNull() ?: return null
+        // The feed's address of an app-only tree: its city's map, or /explore, with its card.
+        fragment?.removePrefix("tree=")?.takeIf { fragment.startsWith("tree=") && it.isNotEmpty() }?.let {
+            return LinkTarget.TreeAt(it)
+        }
         when (first) {
             "explore" -> return LinkTarget.Map
             "species" -> return if (parts.size == 2) lookup.speciesName(parts[1])?.let { LinkTarget.SpeciesAt(it) } else null
             "collections" -> return if (parts.size == 2) LinkTarget.Collection(parts[1]) else null
-        }
-        // The feed's address of an app-only tree: the city map with its card.
-        fragment?.removePrefix("tree=")?.takeIf { fragment.startsWith("tree=") && it.isNotEmpty() }?.let {
-            return LinkTarget.TreeAt(it)
         }
         if (parts.size >= 2) lookup.treeId("/" + parts[0] + "/" + parts[1])?.let { return LinkTarget.TreeAt(it) }
         if (lookup.isCity(first)) return LinkTarget.City(first)
