@@ -11041,6 +11041,17 @@
 "ja": "Cathedral Groveの大木",
 "ko": "Cathedral Grove의 큰 나무"
 },
+"cgy_001": {
+"en": "Reader's Blue Spruce",
+"nl": "De blauwspar van Reader",
+"de": "Die Blaufichte von Reader",
+"fr": "L'épicéa bleu de Reader",
+"es": "La pícea azul de Reader",
+"it": "L'abete del Colorado di Reader",
+"pt": "A pícea-azul de Reader",
+"ja": "Reader Rock Gardenのコロラドトウヒ",
+"ko": "Reader의 콜로라도가문비나무"
+},
 "chc_001": {
 "en": "The Alpine Ash of the Botanic Gardens",
 "nl": "De alpine ash van de Botanic Gardens",
@@ -58028,6 +58039,28 @@
 "pt": "O medronheiro-do-pacífico de Witty's Lagoon",
 "ja": "Witty's Lagoonのマドローナ",
 "ko": "Witty's Lagoon 마드로나"
+},
+"vic_011": {
+"en": "Goldstream Giant Redcedar",
+"nl": "De grote reuzenlevensboom van Goldstream",
+"de": "Der riesige Riesenlebensbaum von Goldstream",
+"fr": "Le thuya géant de Goldstream",
+"es": "El gran cedro rojo de Goldstream",
+"it": "Il grande cedro rosso di Goldstream",
+"pt": "O grande cedro-vermelho de Goldstream",
+"ja": "Goldstreamの巨大なベイスギ",
+"ko": "Goldstream의 거대한 미국측백나무"
+},
+"vic_012": {
+"en": "Prospector's Trail Douglas-firs",
+"nl": "De douglassparren van de Prospector's Trail",
+"de": "Die Douglasien am Prospector's Trail",
+"fr": "Les douglas du Prospector's Trail",
+"es": "Los abetos de Douglas del Prospector's Trail",
+"it": "Gli abeti di Douglas del Prospector's Trail",
+"pt": "Os abetos-de-douglas da Prospector's Trail",
+"ja": "Prospector's Trailのダグラスファー",
+"ko": "Prospector's Trail의 미송"
 },
 "vie_001": {
 "en": "The Cemetery Plane of Singerstraße",

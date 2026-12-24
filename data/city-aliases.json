@@ -1312,6 +1312,15 @@
       "カルダス・ダ・ライーニャ",
       "Kaldas da Rainja"
     ],
+    "calgary": [
+      "カルガリー",
+      "캘거리",
+      "Kalgaris",
+      "Kalgari",
+      "Calgaria",
+      "Kalgario",
+      "Kalqari"
+    ],
     "cambridge": [
       "ケンブリッジ",
       "케임브리지",
@@ -8316,6 +8325,7 @@
     "cairo": "Cairo",
     "cajvana": "Cajvana",
     "caldas-da-rainha": "Caldas da Rainha",
+    "calgary": "Calgary",
     "calvert": "Calvert, Queensland",
     "calvos": "Calvos e Frades",
     "camaldoli": "Camaldoli",

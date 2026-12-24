@@ -394,6 +394,74 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "vic_011",
+      "name": "Goldstream Giant Redcedar",
+      "species": "Western Red Cedar (Thuja plicata)",
+      "age_estimate": "not documented",
+      "girth_cm": 1222,
+      "height_m": 35,
+      "location": {
+        "address": "Goldstream Provincial Park",
+        "latitude": 48.482222,
+        "longitude": -123.548897
+      },
+      "story": "This western red cedar is more than twelve metres round. The BC BigTree Registry measured it in April 2022 at 3.89 metres across and 34.7 metres tall, in Goldstream Provincial Park, about 16 kilometres from Victoria. BC Parks says the park holds western red cedars and Douglas-firs up to 600 years old, though nobody has put an age on this trunk itself. It stands on the day-use side of the park, by the nature house, a few metres from the footpaths. In late October and November the park's salmon run fills the car parks.",
+      "how_to_recognise": "You can recognise it by the girth, close to four metres across and over twelve metres round. It stands within about 15 m of the footpaths on the day-use and nature house side of Goldstream Provincial Park.",
+      "verified_sources": [
+        "https://bcparks.ca/goldstream-park/",
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://www.inaturalist.org/observations/267649913",
+        "https://www.inaturalist.org/observations/402627416"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (University of British Columbia)",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Goldstream Provincial Park, day-use area / nature house side, about 16 km from Victoria; footpaths within about 15 m. No pedestrian link between the park's east and west sides of Highway 1.",
+      "location_precision": "approximate",
+      "verify_notes": "Registry #1321 (measured 2022-04-06): 3.89 m diameter, 34.7 m tall. BC Parks: the park has 600-year-old Douglas-firs and western redcedar (park-wide, not dated to this tree). Many iNaturalist redcedar observations 2020 to October 2026 cluster within 30 m, none naming this trunk. Register only for the individual tree; name is descriptive, not an official one. Salmon run late October to November crowds the parking.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vic_012",
+      "name": "Prospector's Trail Douglas-firs",
+      "species": "Douglas Fir (Pseudotsuga menziesii)",
+      "age_estimate": "not documented",
+      "girth_cm": 688,
+      "height_m": 61,
+      "location": {
+        "address": "Goldstream Provincial Park, Prospector's Trail",
+        "latitude": 48.478056,
+        "longitude": -123.545556
+      },
+      "story": "Two Douglas-firs stand side by side off Prospector's Trail in Goldstream Provincial Park, and both are about 60 metres tall. The BC BigTree Registry measured them in April 2023 and named them Prospector Doug, 60.9 metres tall and 2.19 metres across, and Buddy Doug, 59.6 metres and 2.12 metres. BC Parks says some of the park's firs are over 600 years old; these two have not been dated. The registry puts them about 20 metres off the trail, which is steep and climbs in steps.",
+      "how_to_recognise": "You can recognise them as a pair: two tall Douglas-firs side by side, each a little over two metres across. They stand about 20 m off Prospector's Trail in Goldstream Provincial Park.",
+      "verified_sources": [
+        "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/",
+        "https://bcparks.ca/goldstream-park/"
+      ],
+      "official_register": {
+        "name": "BC BigTree Registry (University of British Columbia)",
+        "url": "https://bigtrees.forestry.ubc.ca/bc-bigtree-registry/"
+      },
+      "access": "Goldstream Provincial Park, Prospector's Trail (steep, with steps); the registry point is about 20 m from the trail.",
+      "location_precision": "approximate",
+      "verify_notes": "Register only. Two registry firs side by side folded into one: #1504 'Prospector Doug' 2.19 m diameter, 60.9 m; #1505 'Buddy Doug' 2.12 m, 59.6 m (both measured 2023-04-20). No age for these trees; BC Parks gives 600+ years for some firs park-wide. No photo or observation of these trunks found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

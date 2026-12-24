@@ -69,6 +69,13 @@
         "https://commons.wikimedia.org/wiki/File:Couple_Tree_and_Yuanlin_Bus_stop_sign_20170128b.jpg"
       ],
       "reason": "DEAD, confirmed by two sources (English and Chinese coverage of Tataka/塔塔加夫妻樹, Yushan National Park): two Formosan cypress trunks killed by a forest fire in 1963, standing since only as bleached dead wood at 2,478 m elevation on the New Central Cross-Island Highway near the Yushan trailhead (coordinates match Wikidata Q10930747, 23.5126, 120.8906, within 20 m of this lead). Fails the never-a-dead-tree-as-an-entry rule outright, however famous the remains. Checked 2026-09-08."
+    },
+    {
+      "name": "Alishan No. 28 Giant Tree (28號巨木)",
+      "latitude": 23.5191726,
+      "longitude": 120.8097294,
+      "reason": "duplicate: already live as alh_002 (data/cities, 0 m away, same name); a28_001 from taiwan-verified.json folded 2026-12-24",
+      "date": "2026-12-24"
     }
   ]
 }

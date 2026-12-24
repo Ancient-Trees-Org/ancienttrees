@@ -1,0 +1,48 @@
+{
+  "leads": [],
+  "blocked": [
+    {
+      "name": "Harris Creek Spruce",
+      "latitude": 48.66035,
+      "longitude": -124.22572,
+      "reason": "duplicate: already live as prv_003 (data/cities, 0 m away, same name); bc_001 from canada-bc-dec24-verified.json folded 2026-12-24",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "San Juan Spruce",
+      "latitude": 48.58817,
+      "longitude": -124.18676,
+      "reason": "duplicate: already live as prv_004 (data/cities, 0 m away, same name); bc_002 from canada-bc-dec24-verified.json folded 2026-12-24",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Grandpa Capilano",
+      "latitude": 49.35622,
+      "longitude": -123.11265,
+      "reason": "duplicate: already live as nvc_001 (data/cities, 0 m away, same name); bc_005 from canada-bc-dec24-verified.json folded 2026-12-24",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Big Cedar of Kennedy Falls Trail",
+      "latitude": 49.38398,
+      "longitude": -123.039,
+      "reason": "duplicate: already live as nvc_002 (data/cities, 0 m away, same name); bc_006 from canada-bc-dec24-verified.json folded 2026-12-24",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Holowach Tree",
+      "latitude": 53.540304,
+      "longitude": -113.5022826,
+      "reason": "duplicate: already live as edt_001 (data/cities, 0 m away, same name); pr_001 from canada-prairies-dec24-verified.json folded 2026-12-24",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Whirlpool Point Limber Pine",
+      "latitude": 52.00095,
+      "longitude": -116.46905,
+      "reason": "duplicate: already live as ndg_001 (data/cities, 0 m away, same name); pr_002 from canada-prairies-dec24-verified.json folded 2026-12-24",
+      "date": "2026-12-24"
+    }
+  ],
+  "notes": "Duplicates folded from the 2026-12-24 Canada verify files."
+}

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-24 write pass: three more Canadian trees, app first
+
+- **Three trees written and live in the app**: the Goldstream redcedar (vic_011, over 12 m round) and the Prospector's Trail Douglas-firs (vic_012, a pair near 60 m) in Goldstream Provincial Park under Victoria, and the 1918 Colorado blue spruce in Reader Rock Garden (cgy_001, new place Calgary). Earlier runs held them for one register source or no dated sighting; neither is on the closed list, so they ship flagged, pins approximate, with recognition lines. Titles in eight languages.
+- Duplicates folded: six Canadian entries already live under other ids (data/leads/canada-dec24.json) and Alishan No. 28 (alh_002, _famous-taiwan.json); the two Canada verify files are gone. Wexford wxf_001 stays held: its pin is in Bunclody, 37 km from Wexford town, and needs a verify pass to restate the place.
+
 ## 2026-12-24 night run, fifth attempt (21:51): nothing shipped, nothing to ship
 
 - **Rung 2 read again, still no code fault.** The failed iOS run on main (13:37 push) never got a macOS runner ("job was not acquired ... capacity constraints"), so no fix applies; a scheduled run was queued at 21:49. The one open app BUG (Perth count) has its fix and test and waits for the reader. Live page check orange once in 24h, site up. Rung 1 empty (reader backlog nothing over 24h).

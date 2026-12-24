@@ -1,0 +1,58 @@
+{
+  "city": "Calgary",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "Reader Rock Garden, a free public garden in Calgary, was built by William Reader, the city's parks superintendent. On the corner of its main lawn, by the house, stands a Colorado blue spruce planted in 1918. Back then a blue spruce counted as an exotic tree in Calgary. More than a century later, the city's own walking tour of the garden still points it out.",
+  "meta_description": "A Colorado blue spruce planted in 1918 in Reader Rock Garden, Calgary.",
+  "question_meta": "Calgary's Reader Rock Garden holds a Colorado blue spruce planted in 1918, over a century old.",
+  "question_answer": "The remarkable tree in Calgary is the Colorado blue spruce in Reader Rock Garden, planted in 1918 and now over 100 years old. It stands on the corner of the main lawn by the house.",
+  "question_context": "The City of Calgary, which owns the garden, records that the spruce was planted in 1918, so its age comes from a date rather than an estimate. When it went in, a blue spruce counted as an exotic tree in Calgary. The species is native to the Rocky Mountains further south, in the United States, and its name comes from Colorado. The garden around it was the work of William Reader, Calgary's parks superintendent, whom the city credits with over 800 acres of park space and tens of thousands of trees. His rock garden was restored in 2006 and is now a Provincial Historic Resource. The spruce stands on the corner of the main lawn, beside the house, and the city's walking tour of the garden names it as one of the things to see there. Reader Rock Garden is a public city park garden and free to enter. The map pin marks the garden rather than the tree itself, so look for the blue spruce at the corner of the lawn by the house.",
+  "faq": [
+    {
+      "q": "Where is the old blue spruce in Calgary?",
+      "a": "On the corner of the main lawn by the house in Reader Rock Garden."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It was planted in 1918, so it is over 100 years old."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes, for free. Reader Rock Garden is a public city park garden."
+    }
+  ],
+  "hero_tree_id": "cgy_001",
+  "oldest_tree_id": "cgy_001",
+  "trees": [
+    {
+      "id": "cgy_001",
+      "name": "Reader's Blue Spruce",
+      "species": "Colorado Blue Spruce (Picea pungens)",
+      "age_estimate": "over 100 years",
+      "age_min": 108,
+      "age_max": 125,
+      "location": {
+        "address": "Reader Rock Garden, Calgary, Alberta, on the corner of the main lawn by the house",
+        "latitude": 51.03006,
+        "longitude": -114.05635,
+        "neighbourhood": "Reader Rock Garden"
+      },
+      "story": "This Colorado blue spruce went into the ground in 1918, when a blue spruce counted as an exotic tree in Calgary. More than a century later the city's walking tour of Reader Rock Garden still points it out, on the corner of the lawn. The garden was built by William Reader, Calgary's parks superintendent, whom the city credits with over 800 acres of parkland and tens of thousands of trees. It was restored in 2006 and is a Provincial Historic Resource.",
+      "how_to_recognise": "You can recognise it as the Colorado blue spruce planted in 1918, now over a century old. It stands on the corner of the main lawn, by the house in Reader Rock Garden.",
+      "verified_sources": [
+        "https://www.calgary.ca/parks/reader-rock-garden-walking-tour.html",
+        "https://www.calgary.ca/parks/reader-rock-garden.html"
+      ],
+      "access": "Free; public city park garden",
+      "location_precision": "approximate",
+      "verify_notes": "City of Calgary walking tour (ground's owner): a Colorado blue spruce on the corner of the lawn, planted in 1918, over 100 years old, considered exotic in Calgary then. It is in the garden built by William Reader, parks superintendent, credited by the city with over 800 acres of park space and tens of thousands of trees; do not state he planted this tree himself unless another source says so. Garden restored 2006, Provincial Historic Resource. Flagged: one owner source, and no dated observation of this particular spruce (city page current; iNaturalist has Picea pungens in the garden 2023-05-01, ids 158996741 and 158989110, not proven to be this tree). Pin is the OpenStreetMap garden centre, not the tree. To tell apart: blue spruce at the corner of the main lawn. No photo found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
