@@ -3089,8 +3089,8 @@
       "species": "Cherry (Prunus sp.)",
       "location": {
         "address": "Square Gabriel-Pierné, 5 rue de Seine, 75006 Paris",
-        "latitude": 48.8571279414527,
-        "longitude": 2.33660799805304,
+        "latitude": 48.85706,
+        "longitude": 2.33669,
         "neighbourhood": "Saint-Germain-des-Prés"
       },
       "how_to_recognise": "One of the row of cherries in the little square behind the dome of the Institut de France: a stout, mossy trunk in a ring of cobbles, opening into several wide limbs over the stone benches carved like open books.",
@@ -3111,12 +3111,12 @@
         "sighting_id": "bb4fa165-8cb8-436b-adf5-de984334d7b7",
         "date": "2026-12-24"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "sighting_id": "bb4fa165-8cb8-436b-adf5-de984334d7b7",
+        "kind": "reader GPS fix",
+        "report_id": 1000230,
         "date": "2026-12-24",
-        "note": "The app sent this position from a build that does not say whether it is a fix; kept approximate."
+        "note": "The reader who added the tree stood at it with the phone's GPS (app collect flow, report 1000230), 8 m from the hand-placed pin of sighting bb4fa165-8cb8-436b-adf5-de984334d7b7."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-24 reader judge: sent by a reader (bb4fa165-8cb8-436b-adf5-de984334d7b7, 2026-12-24, through the app). Photograph viewed: a bare cherry in the small square behind the Institut de France: a stout mossy trunk ringed by cobbles, splitting into several limbs that spread wide over stone benches, two more cherries of the same row behind, railings and pale stone buildings, daylight, colour. The further photograph shows the square's row of cherries in front of the Institut's dome. Published under the closed list for a reader's tree. Reader's own figures: species 'None', girth None cm. Facts in the story not in verified_sources are stated as a visitor's.",

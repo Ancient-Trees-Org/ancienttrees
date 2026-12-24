@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-24 reader judge: the Paris cherry's pin confirmed, two "which tree" reports closed
+
+- **paris/par_082 (Cherry of Square Gabriel-Pierné) now has a confirmed pin.** Report 1000230 came from the ambassador who added the tree. It carries a GPS fix taken standing at the tree, 8 m from their hand-placed pin. The pin moved to the fix and `pin_source` records it.
+- **Reports 1000228 and 1000230 are closed `holds`.** The earlier run had left them open while it waited for photographs. Both came from the app's collect flow, sent from par_082's square a minute after that ambassador added the tree. The app offered only three trees about 900 m away, because par_082 was not in its feed yet. Sighting 0eccfd35 is a photo-less "mine" row that the app named after par_001, so the name is the app's guess. Sighting 5824764c has no row at all. Neither has anything to judge, and both point to the tree that is now live. A photograph that arrives later comes in through the sightings intake on its own. No mail was sent: it is the reader's own new tree.
+- Nothing else waited: no copyright notices, queue photographs, leads, note checks, reader edits, feedback or tips. `--unjudged` was 0 at the start and the end. preflight (0 problems), qa source checks and i18ncheck are clean.
+
 ## 2026-12-24 reader judge: Madrid's olive of 1396 and a Paris cherry live
 
 - **New in Madrid: madrid/mad_022, the Olive of 1396 in the Retiro.** A reader sent it as a photograph of our white-trunked eucalyptus (mad_019, 20 m off). It is a different tree, so it became a tree of its own. Madrid city council dates it to 1396, which makes it the oldest tree in the Retiro. It came from a nursery in Carabaña and was planted in the park in April 2023 (council press note and elDiario.es). The reader's photo leads and their trunk close-up is in the gallery. The pin is approximate: their build did not say whether the position was a fix. Madrid's oldest-tree answer, question texts, FAQ and count (now 22) were rewritten in English and Spanish, because they had named the Ahuehuete as the oldest tree.
