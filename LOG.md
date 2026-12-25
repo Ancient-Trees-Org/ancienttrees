@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-25 reader judge: a reader's banyan tip in Arambol, Goa, is live
+
+- **New tree, new place**: arambol/arl_001, The Banyan of the Arambol Jungle Valley (website tip 3024, no photograph). It is an Indian banyan in the jungle valley behind Arambol in North Goa, with Jacek Tylicki's Money Stone sculpture at its foot. The sources are Wikipedia's Arambol article (the sculpture, captioned "at the banyan tree") and Wikivoyage (a spectacular banyan in that valley). The pin is the reader's Google Maps point, marked approximate. A second banyan, under the Shri Rashtroli temple near the village, is often taken for this one. The reader's point lies 1.6 km north-east of that temple, towards the valley; verify_notes records this. No age or size is known. Titles are in all eight app languages. One tree, so no place page shows.
+- 12 waiting leads in _sightings.json date from September to October and are all `mine` (our own account), so they are not reader work and stay as they are. No copyright notices, reports, note checks, readers' edits or feedback were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-25 reader judge: a reader's araucaria in Wollongong is live
 
 - **New tree, new place**: wollongong/wlo_001, The Tall Araucaria of West Wollongong (sighting 8c39caea), a tall araucaria column with a taller one behind it, standing above townhouses near Dempster Street. The phone's own fix at the shutter, so a confirmed pin where they stood. The reader picked Willowleaf Podocarp, but the photograph shows araucaria foliage (bunya-like tufts), so the page says Araucaria sp. until someone settles it. Their age (100+) and girth (about 3 m) are on the page as theirs. Access says honestly that we do not know whether the ground is open. One tree, so no place page; titles in all eight app languages; the congratulation mail goes after the deploy (tell-readers.yml).

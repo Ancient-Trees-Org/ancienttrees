@@ -1,0 +1,65 @@
+{
+  "city": "Arambol",
+  "country": "India",
+  "status": "needs_curation",
+  "intro": "Arambol is a beach village at the northern tip of Goa, where low wooded hills come down to the Arabian Sea. Behind the village and its sweet water lake lies a jungle valley between those hills, and in it grows a large Indian banyan. At its foot stands the Money Stone, a sculpture by the Polish artist Jacek Tylicki that has become a pilgrimage destination of its own. A visitor sent us the tree and its place on the map.",
+  "meta_description": "The banyan in the jungle valley behind Arambol, North Goa, with Jacek Tylicki's Money Stone sculpture at its foot: where it grows and what we know.",
+  "hero_tree_id": "arl_001",
+  "oldest_tree_id": "arl_001",
+  "trees": [
+    {
+      "id": "arl_001",
+      "name": "The Banyan of the Arambol Jungle Valley",
+      "species": "Indian Banyan (Ficus benghalensis)",
+      "location": {
+        "address": "Jungle valley behind Arambol, North Goa",
+        "latitude": 15.700291,
+        "longitude": 73.715034,
+        "neighbourhood": "Arambol"
+      },
+      "story": "At the foot of this banyan stands the Money Stone, a stone sculpture by the Polish artist Jacek Tylicki titled Give if you can, Take if you have to, which has become a pilgrimage destination. The tree grows in the jungle valley between the low hills behind Arambol, at the northern tip of Goa.",
+      "how_to_recognise": "A large banyan in the jungle valley behind Arambol village, with the Money Stone sculpture beside it.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Arambol",
+        "https://en.wikivoyage.org/wiki/Arambol",
+        "A reader's website tip, 2026-12-25"
+      ],
+      "found_by_reader": {
+        "tip": "website, 2026-12-25"
+      },
+      "verify_notes": "2026-12-25 reader judge: a reader's website tip (submission 3024), no photograph, a Google Maps link that resolves to 15.700291, 73.715034, just inland of Arambol. Wikipedia's Arambol article: a stone sculpture by Jacek Tylicki, 'Give if you can - Take if you have to' (the Money Stone), stands in the jungle valley and 'has become a pilgrimage destination'; its photo caption reads 'The money stone sculpture at the banyan tree'. Wikivoyage's Arambol article: 'The jungle valley, enclosed between low hills hide a spectacular banyan tree.' Travel write-ups (Tripoto, not reread: 403) describe a track from the sweet water lake to a sacred banyan with enormous hanging roots, a gathering place for yoga and meditation. Caution: a second, temple banyan at the Shri Rashtroli Devasthan (about 15.6865, 73.7101, per Wanderlog) is often mistaken for this one; the reader's pin is about 1.6 km north-east of that temple, towards the jungle valley, and their words fit the jungle tree. Pin approximate until a photograph or GPS fix at the tree. Age and size unknown. India is out of focus for our own research only, never for a reader's tree.",
+      "access": "In the jungle valley behind Arambol, reached on foot; we know of no gate or fee.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader tip",
+        "submission": 3024,
+        "date": "2026-12-25",
+        "note": "A Google Maps point the reader gave with their tip; not checked against a photograph."
+      }
+    }
+  ],
+  "question_meta": "The banyan in the jungle valley behind Arambol, North Goa, with the Money Stone sculpture at its foot: where it grows and how to find it.",
+  "question_answer": "The Banyan of the Arambol Jungle Valley is a large Indian banyan in the jungle valley between the low hills behind Arambol, at the northern tip of Goa. The Money Stone sculpture by Jacek Tylicki stands at its foot.",
+  "question_context": "Arambol is the northernmost of the beach villages of Goa, on India's west coast. Behind the village and its sweet water lake, low wooded hills enclose a jungle valley, and travel guides to the place describe a spectacular banyan tree hidden in it. The tree is an Indian banyan, Ficus benghalensis, the fig that drops roots from its branches until they thicken into trunks of their own. At its foot the Polish artist Jacek Tylicki placed a stone sculpture titled Give if you can, Take if you have to, also called the Money Stone, and the sculpture has become a pilgrimage destination. A visitor sent us the tree with a point on the map, which places it in the valley north-east of the village. Note that a second banyan, with a temple beneath it near the village, is often taken for this one; the tree on this page is the one in the jungle valley. We do not know its age or size. The valley is open ground reached on foot, and we know of no gate or fee. If you have been there and can tell us more about the tree, or send a photograph, we will add it.",
+  "faq": [
+    {
+      "q": "Where is the Arambol banyan?",
+      "a": "In the jungle valley between the low hills behind Arambol village, at the northern tip of Goa."
+    },
+    {
+      "q": "What is the stone at the banyan?",
+      "a": "The Money Stone, a sculpture by the Polish artist Jacek Tylicki titled Give if you can, Take if you have to."
+    },
+    {
+      "q": "Is it the banyan with the temple beneath it?",
+      "a": "No. That tree stands near the village; this one grows in the jungle valley behind it."
+    }
+  ]
+}

@@ -46,6 +46,21 @@
    "agreed": null
   },
   {
+   "id": "tip:3024",
+   "seen": "2026-12-25",
+   "kind": "a tip without a photograph",
+   "tree": "Indian Banyan tree",
+   "city": "Arambol Goa",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "Two sources (Wikipedia, Wikivoyage) confirm a large banyan in Arambol's jungle valley with the Money Stone at its foot; published as arambol/arl_001 on the reader's map point, approximate, no photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
