@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 night run 19:46 window: nothing to publish, notes read
+
+- Rung 1: read the 5 new tree notes (Augusta x3, Tacoma, LaCrosse); none on the closed list, marked seen. The Augusta notes carry facts (planting years) and are flagged for the reader judge's note checks. The one waiting reader photo (dub_001) belongs to the reader judge; the backlog is empty.
+- Rung 2: health.py is red only for iOS app. The newest runs failed with "job was not acquired by Runner of type hosted" (macOS capacity), not a test failure, so there is no code fix. The scheduled run ran 1h8m and failed, which I did not open. Web errors orange: one `disabledUntilTimestamp` promise error on one page, below threshold, looks injected by the browser.
+- Own research is paused, and no READY leads exist, so nothing new was published.
+
 ## 2026-12-25 daily publish: queue empty
 
 - **Daily publish: queue empty.** No new builder or verified research file since the 2026-12-24 check, on main or any branch; the evening Canada commit put its last three trees live and folded its files. All 393 verified and written files were compared with data/cities on origin/main by id, name and position (within 60 m). What did not match is not held for the pace: two Amsterdam trees sit in data/leads, the Bagheera beech (bos_046) was retired today, and seven rows have no story written. Nothing published by this run.
