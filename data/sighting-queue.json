@@ -1,5 +1,54 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-25",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "a12fd092-0248-499e-8b4a-01730bc579e0",
+   "user_id": "p_c96d2584f93578b1d72be3bd",
+   "tree_id": "dub_001",
+   "city_slug": "dublin",
+   "city": "Dublin",
+   "tree_name": "The Hungry Tree",
+   "match": "app",
+   "distance_m": 0,
+   "mine": false,
+   "location_kind": "placed",
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "London Plane (Platanus x acerifolia)",
+   "recognise": "You can recognise it by the cast iron Victorian bench disappearing into its trunk, bark spilling over the seat's arms and back. It stands near the south gate of King's Inns off Constitution Hill.",
+   "tree_girth_cm": 347,
+   "tree_height_m": 21,
+   "story": "This London plane is swallowing a bench. It grew up right against a Victorian cast iron seat, and over the years the bark has spread over the arms and the back. A photographer gave it the name Hungry Tree, and it has been on the covers of guidebooks and in Robert Ballagh's book Dublin from 1981.\n\nThe tree is about a hundred years old, by estimates that run from 80 to 120. The Tree Council of Ireland says it would otherwise be unremarkable. It grows in the grounds of King's Inns, where Irish barristers have trained since the time of Henry VIII.",
+   "name": "The Hungry Tree",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2018-04-13",
+   "photo_path": "p_c96d2584f93578b1d72be3bd/A12FD092-0248-499E-8B4A-01730BC579E0.jpg",
+   "long_edge": 800,
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 53.35222,
+   "longitude": -6.27306,
+   "file": "out/sightings/a12fd092-0248-499e-8b4a-01730bc579e0.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 125.6,
+    "contrast": 59.6,
+    "colour": 0.18,
+    "blown": 0.09,
+    "dark": 0.0,
+    "subject": 113.1,
+    "subject_colour": 0.2
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
