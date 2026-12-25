@@ -1498,6 +1498,16 @@
    "outcome": "holds",
    "what": "already on the page: the 1791 planting for Washington's visit stands in the story and age as the visitor's account",
    "closed": "2026-12-25"
+  },
+  "p_858a4a574dfc54ba6c4ccb8c|aug_003": {
+   "tree_id": "aug_003",
+   "city": "augusta-georgia",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-25T19:50:52.669214+00:00",
+   "flagged": "2026-12-25T19:56:50",
+   "status": "open"
   }
  }
 }
