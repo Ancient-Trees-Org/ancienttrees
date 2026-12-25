@@ -83,7 +83,7 @@ export function ageInSentence(tree: any): string | null {
  * protected in 1968"), or for one the page's own bounds contradict: the facts
  * row says 60-99 beside "under 100 years". A planting band from a register
  * runs one year behind its bounds, so a few percent is not a contradiction.
- * scripts/preflight.py (age_lead) is the same rule and refuses its misses. */
+ * scripts/qa.py check_pages_say_what_is_true refuses its misses. */
 const STATED = /(\d[\d,]*)(?:\s*(?:-|\u2013|to|and)\s*(?:over |nearly |about )?(\d[\d,]*))?\+?[\s-]years?\b(?!\s+(?:when|since|later|after|before|ago)\b)/gi;
 const NOT_STATED = /\b(disputed|contested|unmeasured|not measured|not documented|unknown|undated|not established|under \d|less than|million)\b/i;
 export function statedAge(tree: any): { lo: number; hi: number } | null {
