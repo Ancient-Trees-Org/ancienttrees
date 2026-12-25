@@ -6,6 +6,12 @@
 - Copyright notices, the sighting queue, reports, note checks, readers' edits and feedback: all empty. reader_backlog --unjudged was empty at the start and at the end.
 - The 12 leads still marked `lead` in data/leads/_sightings.json are all our own account's photographs (`mine`, September and October). Those never go up automatically, so they are not reader work and stay as they are.
 
+## 2026-12-25 Night run: smoke test fixed, iOS red is the queue
+
+- **Smoke test red since the Henry Lane gum went live**: the tree page check demanded `td-facts`, but a tree with no age, girth or height has no facts, only the "+ Add" offer, so the page was right and the test wrong. The check now reads `td-factrow` (smoke_test.py). Not yet seen green on GitHub.
+- **iOS app red**: run 51750708798 never got a macOS machine ("job was not acquired by Runner"), so it says nothing about the PushWalk fix. Nothing to change in code; re-dispatch when capacity returns.
+- Two reader notes read (wlo_001, tny_001), both kept. No reader backlog. Rung 3 onward untouched this window so far.
+
 ## 2026-12-25 The US jump explained, and the red lines of the quality table
 
 - **US jump of 24 December**: Good News Network published "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are 'Worth a Detour'" at 20:00:59 UTC on 24 December, the same hour the new phones began. Recorded with press_watch.py --source.
