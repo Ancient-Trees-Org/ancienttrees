@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-25 reader judge: the Hungry Tree gets its first photograph
+
+- Dublin's Hungry Tree (dub_001) now leads with a reader's photograph: the iron bench vanishing into the plane's trunk on the King's Inns lawn, April, bare. The page had no photograph before; the reader is mailed it is live.
+- Note check on aug_003 (Magnolia Cemetery crape myrtle) closed `holds`: its facts were already on the page, which the same reader added.
+- No reports, reader edits, feedback, tips or copyright notices open. `reader_backlog.py --unjudged` empty at start and end.
+- Twelve old `mine` leads (owner-account photos, Nara, Kumamoto, Kagoshima, Fukuoka, Amersfoort) still read as waiting in data/leads/_sightings.json; owner photos are never auto-published, so the judge leaves them.
+
 ## 2026-12-25 fourth attempt, same window: nothing to publish
 
 - Claims: none. READY leads: 0. Pending write files: stale or duplicates of live ids; bos_046 was retired as dead, taiwan and wexford hold one tree each (below the six-candidate floor, and own research is paused). Nothing shipped; no new finding beyond the earlier attempts.

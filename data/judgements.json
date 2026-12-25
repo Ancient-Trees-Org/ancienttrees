@@ -1181,6 +1181,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a12fd092-0248-499e-8b4a-01730bc579e0",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Hungry Tree",
+   "city": "Dublin",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/a12fd092-0248-499e-8b4a-01730bc579e0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "The Hungry Tree itself, the iron bench vanishing into its trunk on the King's Inns lawn; now the page's lead photograph (it had none)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

@@ -50,10 +50,18 @@
       "access": "Free. The King's Inns grounds are open to the public daily, 7am to 7:30pm per Wikipedia; King's Inns' listing on Visit Dublin says daylight hours, entering from Henrietta Street. The tree is just inside the south gate.",
       "transport": "15 min walk from O'Connell Street, or bus routes along Church Street / North King Street",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/dub_001-the-hungry-tree.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 600,
+        "height": 800,
+        "taken_month": 4,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_c96d2584f93578b1d72be3bd",
+        "sighting_id": "a12fd092-0248-499e-8b4a-01730bc579e0",
+        "note": "Photographed by a reader and sent through the app (2018-04-13); a viewing pass approved it on 2026-12-25: The Hungry Tree itself: a massive burred plane trunk growing over the arms and back of a cast iron bench, on the King's Inns lawn with the Inns building behind. Fills the frame, daylight. The page had no photograph. Species seen: mottled flaking plane bark, buttressed base, bare spreading crown of a large plane. Fits the description: a Victorian cast iron bench disappearing into the base of the trunk, on a lawn before the classical King's Inns facade, exactly as the recognition line and story say.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
