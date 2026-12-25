@@ -6646,6 +6646,22 @@
     "species": "Oriental Plane"
    }
   },
+  "c525d442-6aa7-43a1-8253-e67250d04254": {
+   "seen_at": "2026-12-25T16:00:03",
+   "tree": "manistee/mnt_001",
+   "values": {
+    "age": "1948",
+    "girth_cm": 1000,
+    "lat": 44.290188,
+    "lng": -86.31067,
+    "months": [
+     7
+    ],
+    "name": "Giant Sequoia in Manistee",
+    "note": "1585cdca2efc396f",
+    "species": "Giant Sequoia"
+   }
+  },
   "c5a401e5-de41-4982-9114-587fffb14ffb": {
    "seen_at": "2026-11-30T11:00:00",
    "tree": "mainau/mnu_004",
