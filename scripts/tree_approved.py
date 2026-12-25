@@ -369,6 +369,56 @@ def bundle_for(name, items, did=None, full_ask=None):
     return subject, body
 
 
+def sent_as(sid, tree):
+    """The tree of ours a reader sent this photograph for, when it went live as
+    a tree of its own instead; None for an ordinary added tree."""
+    sid = str(sid).lower()
+    want = next((l.get("sent_for") for l in (load(LEADS, {}).get("leads") or [])
+                 if str(l.get("sighting_id") or "").lower() == sid), None)
+    if not want or want == tree["id"]:
+        return None
+    for path in glob.glob(os.path.join(ROOT, "data", "cities", "*.json")):
+        with open(path, encoding="utf-8") as fh:
+            raw = fh.read()
+        if '"%s"' % want in raw:
+            for t in json.loads(raw).get("trees") or []:
+                if t.get("id") == want:
+                    return t
+    return None
+
+
+# Metres within which the other tree stands "around the corner".
+AROUND_THE_CORNER_M = 300
+
+
+def own_page_mail(name, tree, city_name, page, other):
+    """LIVE FIRST, THE QUESTION AFTER, AND IT GOES BY ITSELF (Hidde, 2026-12-25,
+    the gum on Henry Lane: "just put it live and ask your question instead of
+    the other way around", then "dont ask me again in these cases just add this
+    to your system"). They sent a photograph of a tree we have and it went live
+    as another one, so "the tree you added" would be wrong. The words are the
+    mail he approved that day; only the names change."""
+    import math
+    near = False
+    try:
+        la, lo, lb, lp = (float(t["location"][k]) for t in (tree, other) for k in ("latitude", "longitude"))
+        near = math.hypot((la - lb) * 111320, (lo - lp) * 111320 * math.cos(math.radians(la))) \
+            <= AROUND_THE_CORNER_M
+    except (KeyError, TypeError, ValueError):
+        pass
+    theirs = re.sub(r"^The ", "the ", other["name"])
+    # Asked only while the page itself does not know it ("Oak (Quercus sp.)").
+    kind = " And do you happen to know what kind of tree it is?" \
+        if re.search(r"\bspp?\.", tree.get("species") or "") or not tree.get("species") else ""
+    body = (f"Hi {name or 'there'},\n\n"
+            f"Thanks a lot for your photo of the tree in {city_name}! You sent it with {theirs}, but to us "
+            f"it looks like another tree{', around the corner' if near else ''}. So we gave it its own page:\n\n"
+            f"{page}\n\n"
+            f"Is that right?{kind}\n\n"
+            f"Ancient Trees\n")
+    return f"Your photo has its own page: {tree['name']}", body
+
+
 def mark_tip_published(sid, tree, page, really):
     """Tell the reader's own My trees page that a tree they added on the
     WEBSITE is live, whether or not our mail reaches them.
@@ -412,7 +462,8 @@ def mark_tip_published(sid, tree, page, really):
     return True
 
 
-CONGRATULATIONS = ("Your tree is on Ancient Trees", "Your trees are on Ancient Trees")
+CONGRATULATIONS = ("Your tree is on Ancient Trees", "Your trees are on Ancient Trees",
+                   "Your photo has its own page")
 
 
 def congratulated_elsewhere(sent_log, addr, sids, today):
@@ -494,6 +545,11 @@ def main(argv):
     if sent_log is None:
         ready = {}
     for uid, items in ready.items():
+        # A photograph that became another tree than it was sent for has a mail
+        # of its own; this reader's other trees wait for tomorrow (one a day).
+        other_tree = next(((it, o) for it in items for o in [sent_as(it[0], it[2])] if o), None)
+        if other_tree:
+            items = [other_tree[0]]
         addr = address_of(people.uid(uid))
         if not addr:
             print(f"  {items[0][2]['id']}: no address for the account (no service key, or the account is gone)")
@@ -508,6 +564,13 @@ def main(argv):
             print(f"  {items[0][2]['id']}: another run congratulated this reader today, tomorrow's knock")
             continue
         name = display_name(people.uid(uid))
+        if other_tree:
+            sid, _, tree, city_name, _, page = items[0]
+            subject, body = own_page_mail(name, tree, city_name, page, other_tree[1])
+            if send_mail(addr, subject, body, really, sid):
+                done[sid] = {"tree_id": tree["id"], "date": today}
+                sent += 1
+            continue
         kinds = [(it, seat_kind(uid, it[4])) for it in items]
         seat_at, kind = next((k for k in kinds if k[1] == "ask"), None) or \
             next((k for k in kinds if k[1]), (None, None))
@@ -533,7 +596,7 @@ def main(argv):
             sent += 1
     if really:
         save(MAILED, mailed)
-    print(f"tree_approved: {sent} congratulation(s) sent")
+    print(f"tree_approved: {sent} mail(s) sent")
     return 0
 
 

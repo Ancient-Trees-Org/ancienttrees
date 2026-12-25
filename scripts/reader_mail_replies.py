@@ -68,7 +68,10 @@ SUBJECTS = ("about what you sent us", "your tree is on ancient trees",
 # are not filed a second time.
 NEW_SUBJECTS = ("fixed, thanks to you", "opgelost, dankzij jou", "the fix is in the app now",
                 "de oplossing staat nu in de app", "looking after ", "new on the ",
-                "help us test the android app", "the android test has moved")
+                "help us test the android app", "the android test has moved",
+                # A photograph that became a tree of its own (tree_approved.py
+                # own_page_mail, 2026-12-25), and the first one, sent by hand.
+                "your photo has its own page", "your gum on henry lane")
 # The ambassador invitation, "Your Lisbon trees", and since 2026-12-01 the ask
 # to the badges it gave unasked, "Your Lisbon badge" (ambassador.py --keep-ask).
 # Since 2026-12-22 the three mails to a quiet ambassador (ambassador_quiet.py).

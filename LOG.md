@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 A photo that became its own tree: the question goes by itself
+
+- The Henry Lane reader was mailed ("Your gum on Henry Lane") on Hidde's yes, with: "dont ask me again in these cases just add this to your system".
+- **tree_approved.py `own_page_mail`**: a photograph sent for a tree we have that went live as another tree gets that text by itself once the page is live, instead of "the tree you added". Asks the species only when the page has none. Replies are filed (reader_mail_replies.py). Test: test_own_page_mail.py, in qa.py.
+
 ## 2026-12-25 reader judge: Queenstown photograph still missing (eleventh look)
 
 - **Queenstown, lead:34905235 (submission 3031)**: eleventh look at 11:01 UTC, still HTTP 400 from storage. Not judged blind; `reader_backlog --unjudged` names it at start and end. hold_reply.py has no template for "your photograph did not arrive", and a new reader mail is not a run's to write. For Hidde / a session: ask the reader to send the photograph again (a short mail, or a `no_photo` template in hold_reply.py), and look at the app's upload retry. Health.py turns red at about 11:59 UTC.

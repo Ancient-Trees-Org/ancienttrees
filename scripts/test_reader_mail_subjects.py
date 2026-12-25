@@ -28,6 +28,7 @@ def main():
     # The new ones, from NEW_SINCE on.
     for s in ("Re: Fixed, thanks to you", "Re: The fix is in the app now", "RE: Opgelost, dankzij jou",
               "Re: Looking after Warlingham", "Re: Your Lisbon trees", "Re: Your Bilbao badge","Re: New on the New Orleans list",
+              "Re: Your photo has its own page: The Gum of X", "Re: Your gum on Henry Lane",
               "Re: Help us test the Android app", "Re: The Android test has moved"):
         assert r.ours(s, NEW), s
         assert not r.ours(s, OLD), "answered by hand before the change: " + s
