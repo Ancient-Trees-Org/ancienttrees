@@ -1103,6 +1103,34 @@
    "agreed": null
   },
   {
+   "id": "lead:248d0fa1-7a89-4977-bfbc-9fb120ab9248",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Sycamore in Augusta",
+   "city": null,
+   "species": "Sycamore",
+   "photo": "p_858a4a574dfc54ba6c4ccb8c/248D0FA1-7A89-4977-BFBC-9FB120AB9248.jpg",
+   "reader_note": "Planted around 1850. Sits in front of Augusta Swim Shop. Notable for its 4 trunks.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sycamore"
+   },
+   "verdict": "hold",
+   "reason": "not_theirs: both pictures are Google Street View captures (a Hill Rd street label over the first, the Street View compass on the second), so not the reader's photographs; hand-placed pin, no GPS fix. The standard mail asks for a photograph of their own, which puts it live.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

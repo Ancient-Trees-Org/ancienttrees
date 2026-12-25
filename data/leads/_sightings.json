@@ -24478,9 +24478,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "held",
+   "why": "Photographs viewed 2026-12-25: both are captures of Google Street View, not photographs the reader took (a street label 'Hill Rd' laid over the first, the Street View compass in the corner of the second). They show a big multi-stemmed sycamore with white upper limbs behind a picket fence beside a timber building, which fits the reader's four trunks. Hand-placed pin. Their own photograph would put it live with their planting date as their account.",
+   "seen": "2026-12-25",
+   "hold": "not_theirs",
+   "judged": "2026-12-25"
   }
  ]
 }

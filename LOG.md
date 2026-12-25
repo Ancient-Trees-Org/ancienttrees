@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: two Street View captures held, two pins moved
+
+- **A multi-trunk sycamore in Augusta (lead 248d0fa1), held `not_theirs`**: both pictures are captures of Google Street View, not the reader's own photographs. The first has a "Hill Rd" street label over it and the second has the Street View compass in the corner. The pin was placed by hand, so there is no GPS fix to go live on. The standard friendly mail asking for a photograph of their own goes at the next knock (submission 3062). With one, the tree goes live with their 1850 planting as their account. The intake had not downloaded the second picture, so I fetched it before judging. The same reader's two live Augusta trees (aug_001, aug_002) are real phone photographs, so they stay.
+- **Pins moved by readers, both of them approximate**: Burbank's Royal Walnut (sebastopol/srs_001), moved 98 m within the Burbank Experiment Farm (report 1000237), and the Memorial Park tulip poplar (atlanta/atl_003), moved 5 m (report 1000238). Both stay `approximate`, `pin_source` records the report, and each reader got the standard pin thank-you.
+- No copyright notices, queued photographs, note checks or reader edits were open. The 12 `lead` rows from our own account (`mine`) were left alone as before. `--unjudged` was 0 at the start and at the end. The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-25 reader judge: Augusta note checks
 
 - **aug_002 (the Bransford Place saucer magnolia)**: the reader's note was flagged `given`. Under the brief's rule for given facts, the planting behind Fruitland Nursery now goes in the story as the visitor's account. The earlier run had left it out because it was unchecked. That Fruitland's grounds became Augusta National is the club's own history. Closed `fixed`, with no answer under the note.

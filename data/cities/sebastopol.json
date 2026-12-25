@@ -34,10 +34,11 @@
       "age_basis": "source",
       "location": {
         "address": "Luther Burbank Experiment Farm, 7781 Bodega Ave, Sebastopol, CA 95472 (county tourism and Wikipedia print 7777)",
-        "latitude": 38.39667,
-        "longitude": -122.83472,
+        "latitude": 38.396473,
+        "longitude": -122.833623,
         "neighbourhood": "Gold Ridge, Sebastopol"
       },
+      "pin_source": "reader report 1000237, pin moved by hand 98 m on 2026-12-25",
       "location_site": {
         "name": "Luther Burbank Experiment Farm (three-acre remnant)",
         "radius_m": 50
