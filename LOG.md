@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: seven signed photographs of the Via Lame oak avenue stay off the page
+
+- **Held**: seven website photographs of The Oak Avenue of Via Lame (volta-reno/vre_002) came from one reader, and every one has a photographer's signature written across it. Under the Brimmon Oak rule (text over the image), five are held with no mail and two are rejected as copies of pictures already in the set. The avenue's existing photographs stay as they are.
+- **Note check closed**: the same reader's note about the avenue (two kilometres long, replanted about fifty years ago, counted as local heritage) was flagged as `given`. Its facts are already in the story as a visitor's account, so it's closed `holds`.
+- No copyright notices, reports, reader edits, feedback or tips were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end. Twelve old leads (September and October 2026, nearly all from our own account) still read `lead` with no hold. I left them because they are our own sightings, not a reader's. A session should settle them or give them a hold.
+
 ## 2026-12-25 reader judge: the Boschetto plane in Trieste gets its first photographs
 
 - **Photos live**: two app photographs of The Plane of the Boschetto Roundabout (trieste/tri_008), which had no photograph before. The whole tree on its island leads and the close view of its trunk goes in the gallery. Both blind looks agreed it is the same three-way fork. The close-up had gone up as the lead, so I swapped it back with `lead_photo.py --swap`.

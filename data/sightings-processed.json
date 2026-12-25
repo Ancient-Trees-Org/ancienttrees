@@ -13777,6 +13777,48 @@
    "lon": 13.8222637579638,
    "extras": 0,
    "pin_checked": "2026-12-25"
+  },
+  "5e1773b8-70db-49f3-9303-137385589e45": {
+   "outcome": "held",
+   "date": "2026-12-25",
+   "tree_id": "vre_002",
+   "reason": "text over the image: a photographer's signature written across the road (Brimmon Oak rule, 2026-12-10). Shows the oak avenue in spring leaf, plainly Via Lame, but cannot go on the page with the signature on it."
+  },
+  "2683b356-4065-45a0-91f3-d11a2cc6252b": {
+   "outcome": "held",
+   "date": "2026-12-25",
+   "tree_id": "vre_002",
+   "reason": "text over the image: a photographer's signature across the field; also a distant view of a tree line beyond a wheat field, no one tree."
+  },
+  "97ad43bb-1f54-47f7-811f-2eb5dc70e0e8": {
+   "outcome": "held",
+   "date": "2026-12-25",
+   "tree_id": "vre_002",
+   "reason": "text over the image: a photographer's signature across the road; people walking and cycling on the avenue in spring leaf."
+  },
+  "ba85b910-c0c7-42e3-a584-754c49fa5636": {
+   "outcome": "held",
+   "date": "2026-12-25",
+   "tree_id": "vre_002",
+   "reason": "text over the image: a photographer's signature across the road; a walker on the bare winter avenue at dusk."
+  },
+  "0a274a96-4693-464b-9815-30d9025c45d6": {
+   "outcome": "held",
+   "date": "2026-12-25",
+   "tree_id": "vre_002",
+   "reason": "text over the image: a photographer's signature across the road; the bare winter avenue against an evening sky."
+  },
+  "fc5e1665-ed61-4bef-a43a-b08d17c0e6a0": {
+   "outcome": "rejected",
+   "date": "2026-12-25",
+   "tree_id": "vre_002",
+   "reason": "duplicate of sighting ba85b910 (the same picture sent twice), and it carries a signature over the image as well."
+  },
+  "05a49a81-7ba9-4ae3-8bec-4163d8f715ea": {
+   "outcome": "rejected",
+   "date": "2026-12-25",
+   "tree_id": "vre_002",
+   "reason": "duplicate of sighting 0a274a96 (the same picture sent twice), and it carries a signature over the image as well."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
