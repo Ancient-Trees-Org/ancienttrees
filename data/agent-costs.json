@@ -17631,6 +17631,22 @@
       "tokens": 83000,
       "trees": 0,
       "note": "One verify pass on 8 trees: nothing closed (the city's register service timed out, no per-tree page). 20 gaps recorded as dead ends."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "enrich",
+      "target": "naples",
+      "tokens": 79000,
+      "trees": 0,
+      "note": "One verify pass on 11 trees: nothing closed (no striking season moments, the comune's cemetery page returned 403, no coordinates for the Mostra and Capodimonte trees). 18 gaps recorded as dead ends."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "enrich",
+      "target": "washington-dc",
+      "tokens": 79000,
+      "trees": 2,
+      "note": "One verify pass on 11 trees. wdc_040 girth and height from the City of Alexandria's tree page; wdc_042 Arlington specimen-tree record with girth, height and an autumn best_time. 14 gaps recorded as dead ends."
     }
   ]
 }

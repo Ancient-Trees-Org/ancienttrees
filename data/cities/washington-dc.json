@@ -1331,7 +1331,9 @@
           "note": "Photographed by a reader and sent through the app (2026-12-05); a viewing pass approved it on 2026-12-10: The tree's own plaque on its furrowed trunk: 'Alexandria Bicentennial Tree, Liquidambar styraciflua, Sweet Gum, Estimated age 200 years, December 1976', with the American Revolution Bicentennial and City of Alexandria seals. A sign close-up, so it goes in the gallery behind the reader's whole-tree lead; the light score reads POOR only because grey bark and a silver plate have no colour. Species seen: deeply furrowed grey sweet gum bark, and the plaque itself names Liquidambar styraciflua. Fits the description: the City of Alexandria Bicentennial Tree plaque of December 1976 that the story describes, sent from the tree's pin in Alexandria National Cemetery.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "sign_subject": true
         }
-      ]
+      ],
+      "girth_cm": 528,
+      "height_m": 35.4
     },
     {
       "id": "wdc_041",
@@ -1402,7 +1404,19 @@
         "status": "missing"
       },
       "location_precision": "approximate",
-      "curation_status": "ai_generated"
+      "curation_status": "ai_generated",
+      "official_register": {
+        "name": "Arlington County Specimen Trees (Arlington County Forestry)",
+        "url": "https://www.arlingtonva.us/Government/Programs/Sustainability/Trees/Notable-Specimen-and-Champion-Trees/Specimen-Trees"
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "October to November: clear yellow autumn colour",
+        "kind": "colour"
+      }
     },
     {
       "id": "wdc_043",
