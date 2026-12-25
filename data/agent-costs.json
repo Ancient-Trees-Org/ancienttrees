@@ -17615,6 +17615,14 @@
       "tokens": 76000,
       "trees": 0,
       "note": "One verify pass on 11 enrichment gaps. One tree improved (tro_013: Heritage Tree Map record id and a pin about 20 m closer); the Geneva page timed out, no season moment fit the others. 27 gaps recorded as dead ends for 90 days."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "enrich",
+      "target": "stockholm",
+      "tokens": 69000,
+      "trees": 0,
+      "note": "One verify pass on 12 trees. Two pins improved from Swedish Wikipedia coordinates (sto_010, sto_011); 20 gaps recorded as dead ends."
     }
   ]
 }

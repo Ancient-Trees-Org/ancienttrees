@@ -404,8 +404,8 @@
       "girth_cm": 700,
       "location": {
         "address": "Corner of Manillavägen and Djurgårdsvägen, east of Manillaskolan",
-        "latitude": 59.3233,
-        "longitude": 18.1347,
+        "latitude": 59.32333333,
+        "longitude": 18.13472222,
         "neighbourhood": "Södra Djurgården"
       },
       "story": "In the 19th century the royal carriages turned round at this oak on their drives through Djurgården, so it became Kungseken, the King's Oak. The people of Stockholm copied the court and turned round here too. For years it was the end point of the First of May promenade.\n\nThe trunk was 7 metres round in 2011, among the hundred thickest oaks in Stockholm. It is usually said to be about 400 years old, but nobody knows where that number comes from.\n\nThe oak caught fire on 10 October 2016. The fire brigade was there quickly, and it survived without major damage.",
@@ -419,13 +419,19 @@
         "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
       },
       "access": "Free, open public roadside on Royal Djurgården, no hours",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
         "url": null,
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://sv.wikipedia.org/wiki/Kungseken,_Djurg%C3%A5rden",
+        "date": "2026-12-25",
+        "moved_m": 4
       }
     },
     {
@@ -438,8 +444,8 @@
       "girth_cm": 610,
       "location": {
         "address": "Outside the main entrance of Värtaverket, Hjorthagen",
-        "latitude": 59.3523,
-        "longitude": 18.1019,
+        "latitude": 59.35166667,
+        "longitude": 18.10194444,
         "neighbourhood": "Hjorthagen"
       },
       "story": "This oak grows out of a well in front of a power station. When the road to Värtaverket was widened, the ground around the tree was raised, and a stone-edged well with a railing was built to keep the trunk free.\n\nIt is 6.1 metres round. The local heritage trail says it took root in the 1400s, about 600 years ago, without saying what that is based on.\n\nIt is called Kungseken, the King's Oak, probably after Oscar II, who came out to Hjorthagen in spring to see it. There is another King's Oak on Djurgården.",
@@ -453,13 +459,19 @@
         "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
       },
       "access": "View from the public road outside the Värtaverket power-plant entrance; do not enter the plant grounds. The tree stands on the plant's own plot.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
         "url": null,
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "pin_source": {
+        "kind": "enrich",
+        "url": "https://sv.wikipedia.org/wiki/Kungseken,_Hjorthagen",
+        "date": "2026-12-25",
+        "moved_m": 70
       }
     },
     {
