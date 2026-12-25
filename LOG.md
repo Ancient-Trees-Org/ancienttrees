@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 Night run, third attempt: mexico-city enrich pass found nothing
+
+- Finished the claimed mexico-city enrich pass (mex_011 El Sargento): no register record, no authority measurement (only a magazine's figures, no girth height stated), access page has no hours. Recorded as dead ends for 90 days with `enrich.py --done`, claim released.
+- Still no READY leads and own research is paused. Nothing shipped. Plan Verde (CDMX) page timed out; a later pass with network could retry it for a measurement. verona enrich brief exists in out/enrich/.
+
 ## 2026-12-25 Night run, late attempt: nothing shipped, nothing claimed
 
 - No claims standing, no READY leads (0), and `passcheck.py --pending` holds only 2 truly unwritten trees (taiwan, wexford) plus files whose ids collide with live trees, so no write pass (under six candidates). Own research is paused, so no verify pass.
