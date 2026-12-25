@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-24T08:45Z",
+  "synced": "2026-12-25T09:41Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -311,21 +311,21 @@
       "profile_public": true
     },
     {
-      "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
-      "place_slug": "chiang-mai",
-      "place_name": "Chiang Mai",
-      "public": true,
-      "since": "2026-11-22",
-      "display_name": "Jonardon G.",
-      "profile_public": true
-    },
-    {
       "user_id": "e9fbc8d1-1c6a-4d4f-8e5b-2b53d42a6d0b",
       "place_slug": "horn-bremen",
       "place_name": "Horn-Lehe",
       "public": true,
       "since": "2026-11-22",
       "display_name": "ElleP",
+      "profile_public": true
+    },
+    {
+      "user_id": "965d5ffa-755e-46ab-a43b-3a5cae84f1db",
+      "place_slug": "chiang-mai",
+      "place_name": "Chiang Mai",
+      "public": true,
+      "since": "2026-11-22",
+      "display_name": "Jonardon G.",
       "profile_public": true
     },
     {
@@ -595,6 +595,15 @@
       "profile_public": true
     },
     {
+      "user_id": "9c341121-17b4-417f-bc1f-da5b055e102b",
+      "place_slug": "split",
+      "place_name": "Split",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Lara B.",
+      "profile_public": true
+    },
+    {
       "user_id": "662634e7-1ca5-4591-9365-1a63fbe5c910",
       "place_slug": "melbourne",
       "place_name": "Melbourne",
@@ -610,15 +619,6 @@
       "public": true,
       "since": "2026-12-20",
       "display_name": "Eazy-E",
-      "profile_public": true
-    },
-    {
-      "user_id": "9c341121-17b4-417f-bc1f-da5b055e102b",
-      "place_slug": "split",
-      "place_name": "Split",
-      "public": true,
-      "since": "2026-12-20",
-      "display_name": "Lara B.",
       "profile_public": true
     },
     {
@@ -640,6 +640,15 @@
       "profile_public": true
     },
     {
+      "user_id": "3243c487-c3d5-40e1-9b7a-3fb210b10abb",
+      "place_slug": "perth",
+      "place_name": "Perth",
+      "public": true,
+      "since": "2026-12-24",
+      "display_name": "Carbon Sink",
+      "profile_public": true
+    },
+    {
       "user_id": "a918bde1-e5b4-41a0-b7dc-45da649ffacf",
       "place_slug": "paris",
       "place_name": "Paris",
@@ -649,12 +658,12 @@
       "profile_public": true
     },
     {
-      "user_id": "3243c487-c3d5-40e1-9b7a-3fb210b10abb",
-      "place_slug": "perth",
-      "place_name": "Perth",
+      "user_id": "9a779025-bfce-4b9f-ac41-25e2c4205e53",
+      "place_slug": "cape-town",
+      "place_name": "Cape Town",
       "public": true,
-      "since": "2026-12-24",
-      "display_name": "Carbon Sink",
+      "since": "2026-12-25",
+      "display_name": "Etienne P.",
       "profile_public": true
     },
     {
@@ -5440,6 +5449,13 @@
       "place_name": "Paris",
       "date": "2026-12-24",
       "note": "their yes by mail, answered with the standard editor mail on Hidde's word"
+    },
+    {
+      "row": 3032,
+      "user_id": "p_845315f9bf7e4da0fb9568e9",
+      "place_slug": "cape-town",
+      "place_name": "Cape Town",
+      "date": "2026-12-25"
     }
   ],
   "told": {
