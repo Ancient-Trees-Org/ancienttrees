@@ -3216,6 +3216,22 @@
     "species": "White Oak"
    }
   },
+  "62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072": {
+   "seen_at": "2026-12-25T18:17:07",
+   "tree": "varese/var_013",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.815637,
+    "lng": 8.822845,
+    "months": [
+     12
+    ],
+    "name": "A tree in Varese",
+    "note": null,
+    "species": null
+   }
+  },
   "6315b918-2200-4671-8eab-e0771a6065a5": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "bad-homburg/bhg_007",
@@ -3843,6 +3859,22 @@
     "name": "A tree in Heemstede",
     "note": null,
     "species": null
+   }
+  },
+  "795d8932-cea4-468d-9c1b-83103aadd7af": {
+   "seen_at": "2026-12-25T18:17:07",
+   "tree": "tacoma/tac_011",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 47.259041,
+    "lng": -122.485978,
+    "months": [
+     9
+    ],
+    "name": "Big Leaf Maple in Tacoma",
+    "note": "aaef2500b7c0439b",
+    "species": "Big Leaf Maple (Acer macrophylum)"
    }
   },
   "79b43f0c-4ee3-4174-8f8f-dd20e37c9e41": {
@@ -4866,6 +4898,22 @@
     "species": null
    }
   },
+  "9ffe35a0-8c69-421b-80e3-d5ff1947c559": {
+   "seen_at": "2026-12-25T18:17:07",
+   "tree": "varese/var_011",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.816033,
+    "lng": 8.823195,
+    "months": [
+     12
+    ],
+    "name": "A tree in Varese",
+    "note": null,
+    "species": null
+   }
+  },
   "a018217b-ba25-4f02-b40f-e0f2521ebd9d": {
    "seen_at": "2026-12-24T15:03:02",
    "tree": "chiang-mai/cnx_004",
@@ -5003,6 +5051,22 @@
     "name": "Common Fig",
     "note": "05532a12afebd81a",
     "species": "Common Fig"
+   }
+  },
+  "a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2": {
+   "seen_at": "2026-12-25T18:17:07",
+   "tree": "varese/var_014",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.815342,
+    "lng": 8.822737,
+    "months": [
+     12
+    ],
+    "name": "A tree in Varese",
+    "note": null,
+    "species": null
    }
   },
   "a1cc7175-6472-47b7-9edb-2053cec7be85": {
@@ -7914,6 +7978,25 @@
     "species": "Ombu"
    }
   },
+  "f038fc76-6ab0-4ee4-9a57-3b3eecbaad95": {
+   "seen_at": "2026-12-25T18:17:07",
+   "tree": "varese/var_012",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.815895,
+    "lng": 8.823422,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "A tree in Varese",
+    "note": null,
+    "species": null
+   }
+  },
   "f0ac690d-989a-4400-a70a-cee219b24988": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "bristol/bri_026",
@@ -9099,6 +9182,22 @@
     "name": "Dawn Redwood in Toronto",
     "note": null,
     "species": "Dawn Redwood"
+   }
+  },
+  "ff06bb23-19b8-4576-abc6-958e79f5b14c": {
+   "seen_at": "2026-12-25T18:17:07",
+   "tree": "augusta-georgia/aug_001",
+   "values": {
+    "age": "240",
+    "girth_cm": null,
+    "lat": 33.468973,
+    "lng": -81.959342,
+    "months": [
+     12
+    ],
+    "name": "Old Government House ginkgo",
+    "note": "68c74ba8a134eecb",
+    "species": "Ginkgo"
    }
   },
   "ff8f7eac-05bb-4474-a1bf-b44629a370cd": {
