@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-25 night run, fifth attempt: nothing to ship, re-checked
+
+- Pulled; no claims standing; `leads.py --ready` 0; `passcheck.py --pending` shows only stale files, id clashes, duplicates within 50 m of live trees, and bos_046 (dead since July, refused by preflight). Own research is paused, so no verify pass was dispatched. No trees shipped.
+
 ## 2026-12-25 night run, second attempt: still nothing to ship
 
 - Claims none, `leads.py --ready` 0, `prepare.py --status` has nothing to enrich and own research stays paused. The only "written, ready to merge" entry, bos_046 (Boston beech), was tried and refused by preflight: its slug is in REMOVED_TREE_SLUGS (dead since July, retired again today). Edit reverted; data/research/boston-common-verified.json is stale and should not be merged. Taiwan (txf_001) and Wexford (wxf_001) hold one tree each, below the floor, and wxf_001's pin is 37 km off. health.py still exits 1 only on the iOS UI walks (waits for the Mac). Nothing pushed except this entry.
