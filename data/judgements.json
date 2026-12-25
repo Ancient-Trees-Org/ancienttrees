@@ -564,6 +564,28 @@
    "agreed": null
   },
   {
+   "id": "sight:623d4278-488a-4099-9c12-b4f6811ca426",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Bruce Castle Oak",
+   "city": "London",
+   "species": "Sessile Oak (Quercus petraea)",
+   "photo": "out/sightings/623d4278-488a-4099-9c12-b4f6811ca426.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 67,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sessile Oak (Quercus petraea)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed: the Bruce Castle Oak in winter from the path, its long low limbs inside the picket-fence ring; in the gallery of london/lon_050 behind the closer lead. Blind look could not match a limb at this distance, nothing against it, GPS 67 m from our pin.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
@@ -11814,6 +11836,21 @@
    },
    "verdict": "publish",
    "reason": "Leaf close-up of the fig from the reader who added it, at the pin; in the gallery behind the whole-tree lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:2208",
+   "seen": "2026-12-06",
+   "kind": "a tip without a photograph",
+   "tree": "42BF3F13-EEDA-46C9-A088-6009B81F758C",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "publish",
+   "reason": "Not a tip: the submissions row of the app tree whose photograph 42bf3f13 went live on 2026-12-06 as cimadolmo/cmd_001, the Black Poplar of San Michele di Piave; nothing to add.",
    "hidde": null,
    "agreed": null
   },
