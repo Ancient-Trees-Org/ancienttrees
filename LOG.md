@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-25 night run, sixth attempt: nothing to ship, re-checked
+
+- No claims, `leads.py --ready` 0, nothing to enrich, `reader_words.py` 0 waiting, `pagegaps.py` species gaps are not real species. Open code-audit BUG (Perth count) waits on Hidde's word. health.py exit 1 is still only the iOS UI walks (Mac). Nothing shipped.
+
 ## 2026-12-25 night run, fifth attempt: nothing to ship, re-checked
 
 - Pulled; no claims standing; `leads.py --ready` 0; `passcheck.py --pending` shows only stale files, id clashes, duplicates within 50 m of live trees, and bos_046 (dead since July, refused by preflight). Own research is paused, so no verify pass was dispatched. No trees shipped.
