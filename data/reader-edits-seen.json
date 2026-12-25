@@ -4430,6 +4430,22 @@
     "species": "White Willow"
    }
   },
+  "9135a485-9170-4fef-9cae-c1e3a92eef6d": {
+   "seen_at": "2026-12-25T08:11:21",
+   "tree": "adelaide/ads_014",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": -34.964278,
+    "lng": 138.587623,
+    "months": [
+     12
+    ],
+    "name": "The Red Gum of Overbury Drive",
+    "note": null,
+    "species": null
+   }
+  },
   "91a05164-37fb-4d24-b428-ecc2c8a9bdf7": {
    "seen_at": "2026-12-02T12:13:07",
    "tree": "trowutta/trw_001",
