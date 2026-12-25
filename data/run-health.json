@@ -2,168 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-13T21:10:48+00:00",
-   "date": "2026-10-13",
-   "run_id": "38468535030",
-   "minutes": 18.8,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 265,
-   "denials": 0,
-   "denials_source": "permission_denials: no names in the record",
-   "ended": "success",
-   "tokens": 595189,
-   "claims_held": [
-    "potsdam"
-   ],
-   "commits": 14,
-   "cities_touched": 35,
-   "cities": [
-    {
-     "city": "alicante",
-     "trees": 0
-    },
-    {
-     "city": "amersfoort",
-     "trees": 0
-    },
-    {
-     "city": "arnhem",
-     "trees": 0
-    },
-    {
-     "city": "boston",
-     "trees": 0
-    },
-    {
-     "city": "brighton",
-     "trees": 0
-    },
-    {
-     "city": "cadiz",
-     "trees": 0
-    },
-    {
-     "city": "chicago",
-     "trees": 0
-    },
-    {
-     "city": "copenhagen",
-     "trees": 0
-    },
-    {
-     "city": "enschede",
-     "trees": 0
-    },
-    {
-     "city": "frankfurt",
-     "trees": 0
-    },
-    {
-     "city": "ghent",
-     "trees": 0
-    },
-    {
-     "city": "glasgow",
-     "trees": 0
-    },
-    {
-     "city": "gornja-stubica",
-     "trees": 0
-    },
-    {
-     "city": "graz",
-     "trees": 0
-    },
-    {
-     "city": "heidelberg",
-     "trees": 0
-    },
-    {
-     "city": "krakow",
-     "trees": 0
-    },
-    {
-     "city": "leipzig",
-     "trees": 0
-    },
-    {
-     "city": "leuven",
-     "trees": 0
-    },
-    {
-     "city": "maastricht",
-     "trees": 0
-    },
-    {
-     "city": "nijmegen",
-     "trees": 0
-    },
-    {
-     "city": "nuremberg",
-     "trees": 0
-    },
-    {
-     "city": "ottawa",
-     "trees": 0
-    },
-    {
-     "city": "perouges",
-     "trees": 0
-    },
-    {
-     "city": "pittsburgh",
-     "trees": 0
-    },
-    {
-     "city": "portland",
-     "trees": 0
-    },
-    {
-     "city": "prague",
-     "trees": 0
-    },
-    {
-     "city": "reykjavik",
-     "trees": 0
-    },
-    {
-     "city": "salzburg",
-     "trees": 0
-    },
-    {
-     "city": "sapporo",
-     "trees": 0
-    },
-    {
-     "city": "spokane",
-     "trees": 0
-    },
-    {
-     "city": "the-hague",
-     "trees": 0
-    },
-    {
-     "city": "ueda",
-     "trees": 0
-    },
-    {
-     "city": "utrecht",
-     "trees": 0
-    },
-    {
-     "city": "valencia",
-     "trees": 0
-    },
-    {
-     "city": "warsaw",
-     "trees": 0
-    }
-   ],
-   "trees": 0,
-   "logged": true
-  },
-  {
    "started": "2026-10-13T22:12:04+00:00",
    "date": "2026-10-13",
    "run_id": "38476075284",
@@ -12709,6 +12547,46 @@
    "trees": 0,
    "logged": true,
    "other_files": 7
+  },
+  {
+   "started": "2026-12-25T02:10:58+00:00",
+   "date": "2026-12-25",
+   "run_id": "51706897494",
+   "minutes": 22.1,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 119,
+   "denials": 0,
+   "denials_source": "permission_denials: no names in the record",
+   "ended": "success",
+   "tokens": 608406,
+   "claims_held": [
+    "mexico-city",
+    "verona"
+   ],
+   "commits": 12,
+   "cities_touched": 4,
+   "cities": [
+    {
+     "city": "naples",
+     "trees": 0
+    },
+    {
+     "city": "perth",
+     "trees": 0
+    },
+    {
+     "city": "philadelphia",
+     "trees": 0
+    },
+    {
+     "city": "washington-dc",
+     "trees": 0
+    }
+   ],
+   "trees": 0,
+   "logged": true,
+   "other_files": 31
   }
  ],
  "schedule_changes": [
