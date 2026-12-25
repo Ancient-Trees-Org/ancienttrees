@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-25T09:41Z",
+  "synced": "2026-12-25T15:21Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -664,6 +664,15 @@
       "public": true,
       "since": "2026-12-25",
       "display_name": "Etienne P.",
+      "profile_public": true
+    },
+    {
+      "user_id": "00d26428-e063-421f-b6c7-3d731ada28a1",
+      "place_slug": "boulder",
+      "place_name": "Boulder",
+      "public": true,
+      "since": "2026-12-25",
+      "display_name": "Windy Yew 9056",
       "profile_public": true
     },
     {
@@ -5495,6 +5504,13 @@
       "user_id": "p_845315f9bf7e4da0fb9568e9",
       "place_slug": "cape-town",
       "place_name": "Cape Town",
+      "date": "2026-12-25"
+    },
+    {
+      "row": 3043,
+      "user_id": "p_f915ccab9f7e803cc5261c05",
+      "place_slug": "boulder",
+      "place_name": "Boulder",
       "date": "2026-12-25"
     }
   ],
