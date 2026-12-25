@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: Pando's sign read onto the page, pin moved
+
+- A reader's photograph of the welcome sign at the trail into Pando (Fish Lake, Utah) went into the gallery behind the lead, marked as a sign. I read the sign: it was put up by the USDA Forest Service and Friends of Pando and is now a source. Pando's age is now "about 9,000 years", from the sign. The story now gives the sign's facts: 13.2 million pounds; identified in 1976, named in 1993, confirmed as one plant by genetic tests in 2008. The 80,000-year range from other sources stays beside them. The full sign text is in `verify_notes`.
+- Report 1000240 moved Pando's approximate pin 293 m, still inside the clone. The reader's place was taken (still approximate) and the standard pin thank-you was sent.
+- Nothing else was waiting: no copyright notices, note checks, reader edits, feedback, tips, further photographs or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and at the end. qa source checks found nothing to fix, preflight showed 0 problems and i18ncheck was clean.
+
 ## 2026-12-25 night run, fourth attempt: depth lanes empty too
 
 - Pulled; no claims; `leads.py --ready` 0; `enrich.py --next` nothing anywhere; `recognise.py --stuck` 0; `reader_words.py` 0 notes waiting (3 mail sentences wait for the sender's yes). health.py: only the iOS runner-capacity failure and one orange web error ("disabledUntilTimestamp" in a promise, one type, looks like a browser extension). Only bos_046 is written and unmerged; Taiwan and Wexford hold one tree each, under the six a pass needs. Nothing shipped.

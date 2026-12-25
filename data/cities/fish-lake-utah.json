@@ -31,24 +31,25 @@
       "id": "fsh_001",
       "name": "Pando",
       "species": "Quaking Aspen (Populus tremuloides)",
-      "age_estimate": "estimated thousands of years (a single precise figure is disputed)",
-      "age_min": null,
-      "age_max": null,
+      "age_estimate": "about 9,000 years",
+      "age_min": 9000,
+      "age_max": 9000,
       "location": {
         "address": "Old Spanish Trailhead, Highway 25 (Fishlake Scenic Byway), Fishlake National Forest, near Fish Lake, Utah",
-        "latitude": 38.523324,
-        "longitude": -111.748295,
+        "latitude": 38.525507,
+        "longitude": -111.746398,
         "neighbourhood": "the Old Spanish Trailhead parking area, where the Lakeshore National Recreation Trail runs a spur directly through the Pando clone"
       },
       "verified_sources": [
         "https://www.fs.usda.gov/r04/fishlake/recreation/explore-forest/pando",
-        "https://www.sltrib.com/artsliving/outdoors/2017/11/14/hike-to-the-pando-overlook-via-lakeshore-national-recreation-trail-at-fish-lake-for-a-glimpse-of-the-worlds-most-massive-known-living-thing/"
+        "https://www.sltrib.com/artsliving/outdoors/2017/11/14/hike-to-the-pando-overlook-via-lakeshore-national-recreation-trail-at-fish-lake-for-a-glimpse-of-the-worlds-most-massive-known-living-thing/",
+        "Welcome sign at the trail by the USDA Forest Service and Friends of Pando, photographed by a reader 2025-09-22"
       ],
       "access": "Free, US Forest Service land, no permit needed; a flat, easy 1.4-mile out-and-back trail from the Old Spanish Trailhead walks directly through the clone, and a further overlook is reachable via the Lakeshore National Recreation Trail off Forest Road 046N.",
       "transport": "No public transit; nearest town is Richfield, UT, about 25 minutes' drive.",
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "story": "Pando is not a tree. It is one quaking aspen, a single organism of roughly 40,000 stems sharing one root system across about 106 acres, commonly reckoned the most massive known living thing on Earth. Every stem is genetically identical, which is why the whole hillside changes colour in the same week each autumn, and why the trunks you walk between are closer to branches than to neighbours. Its age is a live argument rather than a rounded number. The popular figure is 80,000 years, derived from an assumed rate of spread. Other researchers put it anywhere from several hundred to about 14,000, and the disagreement is about method rather than about Pando. Nobody has settled it and we are not going to tidy it here. What is documented is that the clone is failing to replace itself: deer and cattle eat the young stems before they clear browsing height, so an organism of that age currently consists mostly of old wood, and the Forest Service manages it with that in mind. The Old Spanish Trailhead sits on Highway 25 by Fish Lake, free, no permit, and a flat 1.4 mile walk out and back goes straight into the clone. There is no single trunk to stand in front of and no way to see the whole of it at once. That is the thing you have come for.",
+      "story": "Pando is not a tree. It is one quaking aspen, a single organism of roughly 40,000 stems sharing one root system across about 106 acres, commonly reckoned the most massive known living thing on Earth. Every stem is genetically identical, which is why the whole hillside changes colour in the same week each autumn, and why the trunks you walk between are closer to branches than to neighbours. It is about 9,000 years old and weighs some 13.2 million pounds; scientists first identified it in 1976, named it in 1993 and confirmed it as one plant by genetic tests in 2008. Other estimates of its age have run from several hundred to 80,000 years. What is documented is that the clone is failing to replace itself: deer and cattle eat the young stems before they clear browsing height, so an organism of that age currently consists mostly of old wood, and the Forest Service manages it with that in mind. The Old Spanish Trailhead sits on Highway 25 by Fish Lake, free, no permit, and a flat 1.4 mile walk out and back goes straight into the clone. There is no single trunk to stand in front of and no way to see the whole of it at once. That is the thing you have come for.",
       "best_time": {
         "months": [
           9,
@@ -115,8 +116,25 @@
           "sighting_id": "14402db3-8eb4-4a0e-b2b5-4d2f49ea6a65-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "turning"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/fsh_001-pando-b86e323a.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "taken_month": 9,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_12e5dab0a858fda3f49e3eee",
+          "sighting_id": "b86e323a-67bc-4f61-b4e5-d28a429c32fb",
+          "note": "Photographed by a reader and sent through the app (2025-09-22); a viewing pass approved it on 2026-12-25: The Forest Service and Friends of Pando welcome sign at the trail into Pando, in daylight, with aspen stems of the clone on either side and behind it. The sign is the subject, so it goes in the gallery behind the lead. Species seen: smooth white aspen stems with small round leaves behind and beside the sign: quaking aspen. Fits the description: the sign reads 'Welcome to Pando, the world's largest tree', with a 'you are here' map of the clone, standing among pale aspen stems on a hillside: the place the page describes. Beside the photographs on the page: The new photograph shows the clone's own welcome sign with aspen stems around it; the page's photographs show the grove of pale stems in autumn gold. Same kind of stems and hillside; no single trunk can be compared, since the sign is the subject... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
-      ]
+      ],
+      "pin_source": "reader report 1000240, a pin they moved on the map (2026-12-25)",
+      "verify_notes": "2026-12-25: sign at the trail (sighting b86e323a), by the USDA Forest Service and Friends of Pando: 'Welcome to Pando. The world's largest tree. 106 acres | 13.2M lbs | 9,000 yrs. old | elevation 8,907 ft.' It says Pando was first identified by scientists in 1976, named in 1993 and verified by genetic tests in 2008; an estimated 47,000 trunks; 53 acres of the 106 are fenced against overgrazing. Other published estimates of its age run from several hundred to 80,000 years; the page keeps that range.",
+      "age_basis": "source"
     }
   ]
 }

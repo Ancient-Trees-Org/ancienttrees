@@ -1275,6 +1275,28 @@
    "agreed": null
   },
   {
+   "id": "sight:b86e323a-67bc-4f61-b4e5-d28a429c32fb",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "Pando",
+   "city": "Fish Lake, Utah",
+   "species": "Quaking Aspen (Populus tremuloides)",
+   "photo": "out/sightings/b86e323a-67bc-4f61-b4e5-d28a429c32fb.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Quaking Aspen (Populus tremuloides)"
+   },
+   "verdict": "publish",
+   "reason": "The Forest Service and Friends of Pando welcome sign at the trail into Pando, aspen stems of the clone around it; in Pando's gallery behind the lead, as a sign. Its facts (9,000 years, 106 acres, 13.2 million pounds, identified 1976, named 1993, genetic test 2008) went into the story and verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
