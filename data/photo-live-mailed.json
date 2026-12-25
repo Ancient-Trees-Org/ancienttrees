@@ -5533,19 +5533,15 @@
    "sent": []
   },
   "p_1a56ff63a7b033d3b075e845": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-25",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "a64ab591-ece9-46f5-8c74-b05419ad5b8c",
      "tree_id": "plf_001",
-     "tree_name": "The Big Tree of Peel Forest",
-     "city": "Peel Forest",
-     "city_slug": "peel-forest",
-     "display_name": null,
-     "live": "2026-12-25"
+     "mailed": "2026-12-25"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
