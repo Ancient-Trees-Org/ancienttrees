@@ -1297,6 +1297,34 @@
    "agreed": null
   },
   {
+   "id": "lead:92825933-e620-4fc7-9d9f-f90dcd715516",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Valley Oak in Novato",
+   "city": null,
+   "species": "Valley Oak",
+   "photo": "p_97a010dfeb9d6779930268d6/92825933-E620-4FC7-9D9F-F90DCD715516.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Valley Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big spreading valley oak, bare in winter, moss-green limbs far over a meadow in O'Hair Park, Novato; device GPS fix on the Reuben Kaehler Memorial Trail. Live as novato/nvt_001 with its second photograph in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

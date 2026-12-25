@@ -1,0 +1,95 @@
+{
+  "city": "Novato",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Novato is the northernmost city of Marin County, in the hills north of San Francisco Bay. On its west side, O'Hair Park follows Novato Creek through meadows and evergreen woods, and at the edge of one meadow, beside the Reuben Kaehler Memorial Trail, grows a wide valley oak whose long limbs are green with moss. A visitor sent it to us in winter, with the crown bare. Valley oaks grow only in California and are the biggest oaks in North America.",
+  "meta_description": "A moss-covered valley oak on the meadow of O'Hair Park in Novato, Marin County: where it stands and what is known.",
+  "hero_tree_id": "nvt_001",
+  "oldest_tree_id": "nvt_001",
+  "question_meta": "The valley oak of O'Hair Park in Novato, Marin County: where to find it and what is known about it.",
+  "question_answer": "A wide valley oak stands at the edge of the meadow in O'Hair Park on the west side of Novato, beside the Reuben Kaehler Memorial Trail; a visitor puts it at about 120 years old.",
+  "question_context": "Novato lies in the north of Marin County, where the hills come down to the northern edge of San Francisco Bay. O'Hair Park is one of the city's parks, on its west side, where Novato Creek runs out of the hills between meadows and woods of evergreen oak and bay. The Reuben Kaehler Memorial Trail crosses the park, and beside it, where the meadow meets the wood, grows the oak a visitor sent us. It is a valley oak, Quercus lobata, a tree found only in California and the largest oak in North America. Valley oaks grow in the valleys and low foothills, often as single trees in open grassland, and can live for several centuries. They drop their leaves in winter, which is when the visitor photographed this one: a short trunk dividing into long, crooked limbs that reach far out over the grass, many of them green with moss in the damp Marin air. The visitor puts it at about 120 years old. We do not yet know its girth or height; a measurement from anyone who walks past would be welcome.",
+  "faq": [
+    {
+      "q": "Where is the valley oak in O'Hair Park?",
+      "a": "At the edge of the meadow beside the Reuben Kaehler Memorial Trail, on the west side of Novato, in front of a wood of evergreen oaks."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 120 years by a visitor's estimate. No measurement or planting record is known to us."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. O'Hair Park is a public park run by the City of Novato."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nvt_001",
+      "name": "The Valley Oak of O'Hair Park",
+      "species": "Valley Oak (Quercus lobata)",
+      "age_estimate": "about 120 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "O'Hair Park, beside the Reuben Kaehler Memorial Trail, Novato, California",
+        "latitude": 38.1177793805257,
+        "longitude": -122.614699284747,
+        "neighbourhood": "O'Hair Park"
+      },
+      "how_to_recognise": "A wide, low-spreading oak at the edge of the meadow, its long crooked limbs furred with green moss and reaching far out over the grass in front of a dark wood of evergreen oaks.",
+      "access": "Free. In O'Hair Park, a City of Novato park, on the meadow beside the Reuben Kaehler Memorial Trail.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/way/157641755 (OpenStreetMap: the Reuben Kaehler Memorial Trail in Ohair Park, a City of Novato park, which the tree stands beside)"
+      ],
+      "story": "This valley oak spreads its moss-covered limbs over the meadow of O'Hair Park on the west side of Novato, beside the Reuben Kaehler Memorial Trail. Valley oaks are found only in California and are the largest oaks in North America; they lose their leaves in winter, when the shape of the crown shows best. This one is about 120 years old by a visitor's estimate.",
+      "found_by_reader": {
+        "sighting_id": "92825933-e620-4fc7-9d9f-f90dcd715516",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "92825933-e620-4fc7-9d9f-f90dcd715516",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (92825933-e620-4fc7-9d9f-f90dcd715516, through the app, location_kind device). Photograph viewed: a big spreading oak, bare in winter, its long crooked limbs thick with green moss reaching far out over a meadow, a dark wall of evergreen oaks and bay behind it, a dirt path through the grass, overcast daylight, colour. Second photograph: the same oak from the meadow a little further round: the same moss-green limbs spreading wide from one short trunk against the evergreen wood, a lichen-white limb arching down to the grass on the right, overcast daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'Valley Oak in Novato', species 'Valley Oak', age '120', no girth. The bare, deciduous, wide-spreading habit fits valley oak; the species is the reader's and readers may correct it. OpenStreetMap places the pin on the Reuben Kaehler Memorial Trail inside Ohair Park (operator City of Novato). No register entry within 100 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nvt_001-valley-oak-of-ohair-park.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_97a010dfeb9d6779930268d6",
+        "sighting_id": "92825933-e620-4fc7-9d9f-f90dcd715516",
+        "people_shown": false,
+        "sign_subject": false,
+        "season_seen": "bare",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a big spreading oak, bare in winter, its long crooked limbs thick with green moss reaching far out over a meadow, a dark wall of evergreen oaks and bay behind it, a dirt path through the grass, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/nvt_001-the-valley-oak-of-o-hair-park-92825933-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_97a010dfeb9d6779930268d6",
+          "sighting_id": "92825933-e620-4fc7-9d9f-f90dcd715516-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: a valley oak in Novato, California, live
+
+- New tree, new place: **The Valley Oak of O'Hair Park** (novato/nvt_001). A reader sent it from the app with a phone GPS fix. It is a big, wide-spreading oak, bare in winter, with moss-green limbs reaching over the meadow beside the Reuben Kaehler Memorial Trail. OpenStreetMap puts that trail inside O'Hair Park, a City of Novato park. The pin is confirmed. The species, Valley Oak, is the reader's word and fits the photograph. The age, about 120 years, is given on the page as a visitor's estimate. Both of the reader's photographs are on the page: the first leads and the second is in the gallery as the same tree (the same moss-covered limb shows in both). Both are marked `season_seen` bare, December. The tree has titles in all eight app languages. novato was added to data/us-states.json and its names were looked up. Novato has only one tree, so it gets no place page (`PLACE_PAGE_MIN_TREES`). The congratulation mail goes through tree_approved.py after the deploy.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, open feedback, tips or mailed words. `--unjudged` was 0 at the start and at the end. qa source checks found nothing to fix, preflight showed 0 problems and i18ncheck was clean.
+
 ## 2026-12-25 reader judge: nothing from readers, one more test photo held
 
 - No product change. The only queued photograph (0883e9da, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point). It is the same shrine camphor picture as before. Held `wrong_tree` as test data through sightings_publish.py. Nothing on the page changed and no mail went out.

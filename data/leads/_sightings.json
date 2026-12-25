@@ -24589,9 +24589,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a big spreading oak, bare in winter, its long crooked limbs thick with green moss reaching far out over a meadow, a dark wall of evergreen oaks and bay behind it, a dirt path through the grass, overcast daylight, colour. Live as novato/nvt_001 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "novato/nvt_001"
   }
  ]
 }

@@ -3292,6 +3292,23 @@
    },
    "tree": "fort-lauderdale/ftl_017"
   },
+  "92825933-e620-4fc7-9d9f-f90dcd715516": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "file": "nvt_001-the-valley-oak-of-o-hair-park-92825933-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the long moss-green limb running out to the right from the short trunk",
+     "in_new": "middle right, below the bare upper crown",
+     "in_old": "middle right, the same limb thick with moss"
+    }
+   },
+   "tree": "novato/nvt_001"
+  },
   "9346a413-9678-4046-8f2b-266a66952e01": {
    "extras": {
     "1": {
