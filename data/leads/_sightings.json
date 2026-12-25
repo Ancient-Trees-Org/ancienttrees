@@ -23812,6 +23812,45 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "tannay/tny_001"
+  },
+  {
+   "sighting_id": "befc5b75-558b-40df-b36e-a77487cc8765",
+   "user_id": "p_53aaa669253594e00af0eac0",
+   "mine": false,
+   "name": "Coast Redwood in Central Saanich",
+   "unsure_among": null,
+   "species": "Coast Redwood",
+   "age": "92",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 48.5654283333333,
+   "longitude": -123.469911666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_53aaa669253594e00af0eac0/BEFC5B75-558B-40DF-B36E-A77487CC8765.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/befc5b75-558b-40df-b36e-a77487cc8765-extra-1.jpg",
+    "out/sightings/befc5b75-558b-40df-b36e-a77487cc8765-extra-2.jpg",
+    "out/sightings/befc5b75-558b-40df-b36e-a77487cc8765-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    null,
+    null
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
   }
  ]
 }
