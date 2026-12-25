@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: nothing new waiting, one verdict filed
+
+- The Gum of Henry Lane (adelaide/ads_014) was live already, but its lead stub (lead:9135a485) had no verdict. It now reads publish.
+- Copyright notices, the sighting queue, reports, note checks, readers' edits and feedback: all empty. reader_backlog --unjudged was empty at the start and at the end.
+- The 12 leads still marked `lead` in data/leads/_sightings.json are all our own account's photographs (`mine`, September and October). Those never go up automatically, so they are not reader work and stay as they are.
+
 ## 2026-12-25 The US jump explained, and the red lines of the quality table
 
 - **US jump of 24 December**: Good News Network published "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are 'Worth a Detour'" at 20:00:59 UTC on 24 December, the same hour the new phones began. Recorded with press_watch.py --source.

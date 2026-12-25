@@ -161,6 +161,27 @@
    "agreed": false
   },
   {
+   "id": "lead:9135a485-9170-4fef-9cae-c1e3a92eef6d",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Adelaide",
+   "species": null,
+   "photo": "p_7e5cd8e52767327c57d166de/9135A485-9170-4FEF-9CAE-C1E3A92EEF6D.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as adelaide/ads_014, the Gum of Henry Lane: another tree than ads_003 (smooth pale trunk behind a fence on Henry Lane, where the photograph's coordinate lies), so it went up as a tree of its own on 2026-12-25",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
