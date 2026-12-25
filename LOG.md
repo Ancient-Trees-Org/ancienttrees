@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 Night run, late attempt: nothing shipped, nothing claimed
+
+- No claims standing, no READY leads (0), and `passcheck.py --pending` holds only 2 truly unwritten trees (taiwan, wexford) plus files whose ids collide with live trees, so no write pass (under six candidates). Own research is paused, so no verify pass.
+- Smoke: the fix (49e54e6c2) is on main, but the runs after it were skipped; no green run seen yet. This session cannot dispatch workflows (HTTP 403), so a session with rights should run `gh workflow run smoke.yml` and `ios.yml`.
+- Open for a session: id-collision files in data/research/*-verified.json need free ids before a write pass.
+
 ## 2026-12-25 reader judge: nothing new waiting, one verdict filed
 
 - The Gum of Henry Lane (adelaide/ads_014) was live already, but its lead stub (lead:9135a485) had no verdict. It now reads publish.
