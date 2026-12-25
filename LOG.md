@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 night run, second attempt: still nothing to ship
+
+- Claims: none standing. `leads.py --ready` is 0. `passcheck.py --pending` lists only stale files plus three single trees: bos_046 is written and waits for a merge check, and txf_001 (Taiwan) and wxf_001 (Wexford) still need stories. Taiwan's file also holds a duplicate of clg_001 and Wexford's holds one of wvh_002. These were not written this window because own research is paused and each is a single tree.
+- health.py: only the iOS runner-capacity failure (see the entry below) and one orange web error remain. Nothing was pushed from this run.
+
 ## 2026-12-25 night run: checked the ladder, nothing to ship
 
 - Rung 1: reader backlog is empty (nothing over 24h). Rung 2: health.py names the iOS app as failed. The failed runs (51789231593 and its scheduled siblings) never started: GitHub reported "The job was not acquired by Runner of type hosted" because macOS arm64 runners are at capacity, so this is not an app fault and there is nothing to fix in code. A newer scheduled run was still in progress. Web errors: one new orange type ("disabledUntilTimestamp" in a promise), below the red threshold of 3 pages or 5 reports.
