@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 night run: nothing new to do on rungs 1 to 3
+
+- Rung 1: the three new tree notes were read and marked seen. The Boston beech (bos_046) was already retired by the reader judge. The other two (Lake Bluff sequoia, Via Lame oak avenue) need no action. `reader_backlog.py` is clean.
+- Rung 2: health.py exits 1 only because the iOS app run failed. The failure is GitHub's macOS runner capacity ("job was not acquired by Runner of type hosted"), not a code fault, so there is nothing to fix. Web errors are orange for one new error type on 1 page (below the 3-page and 5-report bar). The live page check failed once in 24h.
+- Rungs 5 to 10: own research is paused and `prepare.py` shows 0 READY leads. I did no enrichment this window, so the 15 open gaps in cambridge, mexico-city and verona are untouched.
+
 ## 2026-12-25 reader judge: the Bagheera Fountain Beech in Boston is gone
 
 - **Retired**: The Bagheera Fountain Beech (boston/bos_046). A reader's note under it said it had been taken down. The Friends of the Public Garden, who look after the trees there, confirm it on their own site (post of 2026-07-09): the beech just north of the Bagheera Fountain was removed in July 2026 because of disease inside the trunk. We used their 2019 post as a source for this tree. Ran `retire.py`, which moved the tree to leads and added the redirect. The rock elm's story (bos_048) no longer sends people to it. The note check is closed `retired`, and our answer sits under the note. Boston now has 39 trees.
