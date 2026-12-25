@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 night run, later attempt: nothing workable on the shelf
+
+- `passcheck.py --claims` empty, `leads.py --ready` 0. Pending research files are stale (already published) or flagged as duplicates of live trees under other ids. The only "ready to merge" entry, bos_046 (Boston beech), is the tree retired today because it was removed in July 2026, so it must not ship; its file data/research/boston-common-verified.json is stale. Taiwan and Wexford have one verified entry each that still needs a story (not written this attempt).
+- Own research is paused, so no verify pass was dispatched.
+
 ## 2026-12-25 night run: nothing new to do on rungs 1 to 3
 
 - Rung 1: the three new tree notes were read and marked seen. The Boston beech (bos_046) was already retired by the reader judge. The other two (Lake Bluff sequoia, Via Lame oak avenue) need no action. `reader_backlog.py` is clean.
