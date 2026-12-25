@@ -730,7 +730,22 @@
         "name": "Paisaje de la Luz (Ayuntamiento de Madrid), catalogue of the trees of the Paseo del Prado and Retiro",
         "url": "https://paisajedelaluz.es/arbol.html?id=F"
       },
-      "height_m": 33
+      "height_m": 33,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mad_016-the-tall-cedar-of-the-avenida-del-peru-d8300dd7.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "d8300dd7-db95-4375-b48f-1e06a8e93136",
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: A tall cedar shot steeply upward against a blue winter sky, a long straight dark trunk with tufts of drooping sprays and a crown still pointed at the top. Same kind of tree as our photograph and 25 m from our pin; nobody could match one feature of the trunk, and nothing differs, so it goes in the gallery behind our lead. Species seen: evergreen conifer with short needles in dense drooping sprays on tiered branches: a cedar. Fits the description: a very tall single straight trunk with the crown high up and still pointed at the top, as the recognition line says. Beside the photographs on the page: Both show one very tall, straight, single-stemmed cedar with a long bare dark trunk and the crown high up, pointed at the top. The new one is shot steeply up from close by, so its crown looks denser; ours from further off in spring. No fork or scar to point to in both, and nothing that differs. Blind look: cannot_tell, nothing plainly different... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mad_017",
@@ -754,10 +769,17 @@
       "access": "Free, public park",
       "transport": "Retiro (Metro L2), 8 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/mad_017-the-blue-gum-north-of-the-estanque.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+        "sighting_id": "b4d47a1a-6629-48f8-bdf7-93bbbf8c8469",
+        "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: A tall eucalyptus in the Retiro in winter sun: a wide, pale trunk with bark peeling in long strips, a crown of drooping narrow grey-green leaves, dwarf fan palms around its foot and a lawn beside it. Our page has no photograph yet; this one shows the tree from foot to crown. Species seen: narrow sickle-shaped drooping leaves, pale trunk shedding bark in long strips: a eucalyptus. Fits the description: a broad trunk with bark peeling in ribbons, a big tree well over 20 m, in parkland with palms, matching the recognition line's peeling bark and wide trunk; 14 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",

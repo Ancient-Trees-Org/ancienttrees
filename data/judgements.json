@@ -346,6 +346,106 @@
    "agreed": null
   },
   {
+   "id": "sight:b4d47a1a-6629-48f8-bdf7-93bbbf8c8469",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Blue Gum North of the Estanque",
+   "city": "Madrid",
+   "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+   "photo": "out/sightings/b4d47a1a-6629-48f8-bdf7-93bbbf8c8469.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 14,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tasmanian Blue Gum (Eucalyptus globulus)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph of mad_017, which had none: the whole blue gum in winter sun, pale trunk peeling in strips, drooping eucalyptus leaves, palms at its foot, 14 m from our pin.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:d8300dd7-db95-4375-b48f-1e06a8e93136",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Tall Cedar of the Avenida del Peru",
+   "city": "Madrid",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/d8300dd7-db95-4375-b48f-1e06a8e93136.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "publish",
+   "reason": "Into the gallery of mad_016 behind our lead: a tall straight cedar shot up against the sky, 25 m from our pin; neither look could match a trunk feature, nothing differs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b386e84f-7bf3-400b-95ac-73143b129d46",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "European Beech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_2148c0446f3fa2f271c63512/B386E84F-7BF3-400B-95AC-73143B129D46.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 450,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Live as merley/mrl_002: a veteran beech in Delph Woods, squat mossy trunk hollowed at the foot, long limbs twisting out sideways; photo GPS, girth 450 cm by the reader.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:aaeda51d-abfb-4422-be88-1faa58b6acfd",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "European Yew",
+   "city": null,
+   "species": "European Yew",
+   "photo": "p_2148c0446f3fa2f271c63512/AAEDA51D-ABFB-4422-BE88-1FAA58B6ACFD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "Live as merley/mrl_003: a yew in Delph Woods raised on a great splayed mass of bare roots, many stems and long low limbs; photo GPS, girth 300 cm by the reader.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

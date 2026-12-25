@@ -23974,9 +23974,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: the whole beech standing in open woodland on a floor of copper leaves, bare in winter: a squat moss-green trunk with a dark hollowed burr at its foot, splitting low into several long twisting limbs that reach out sideways, younger trees all round, overcast daylight, colour, nobody in the frame. Live as merley/mrl_002 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "merley/mrl_002"
   },
   {
    "sighting_id": "aaeda51d-abfb-4422-be88-1faa58b6acfd",
@@ -24005,9 +24007,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: the whole yew from a few metres off on a floor of fallen leaves: its trunk raised on a great splayed mass of bare roots, many stems and long low limbs spreading from it under a dense evergreen crown, holly and woodland behind, overcast daylight, colour, nobody in the frame. Live as merley/mrl_003 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "merley/mrl_003"
   }
  ]
 }

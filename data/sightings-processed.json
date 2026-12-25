@@ -13670,12 +13670,36 @@
    "pin_checked": "2026-12-25"
   },
   "b386e84f-7bf3-400b-95ac-73143b129d46": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-25"
   },
   "aaeda51d-abfb-4422-be88-1faa58b6acfd": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-25"
+  },
+  "b4d47a1a-6629-48f8-bdf7-93bbbf8c8469": {
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "mad_017",
+   "city_slug": "madrid",
+   "file": "mad_017-the-blue-gum-north-of-the-estanque.jpg",
+   "reason": "A tall eucalyptus in the Retiro in winter sun: a wide, pale trunk with bark peeling in long strips, a crown of drooping narrow grey-green leaves, dwarf fan palms around its foot and a lawn beside it. Our page has no photograph yet; this one shows the tree from foot to crown. Species seen: narrow sic",
+   "lat": 40.4187894858746,
+   "lon": -3.68200398832248,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
+  },
+  "d8300dd7-db95-4375-b48f-1e06a8e93136": {
+   "outcome": "added",
+   "date": "2026-12-25",
+   "tree_id": "mad_016",
+   "city_slug": "madrid",
+   "file": "mad_016-the-tall-cedar-of-the-avenida-del-peru-d8300dd7.jpg",
+   "reason": "A tall cedar shot steeply upward against a blue winter sky, a long straight dark trunk with tufts of drooping sprays and a crown still pointed at the top. Same kind of tree as our photograph and 25 m from our pin; nobody could match one feature of the trunk, and nothing differs, so it goes in the ga",
+   "lat": 40.4175697810356,
+   "lon": -3.68078258706327,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

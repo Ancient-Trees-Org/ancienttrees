@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-25 reader judge: a beech and a yew in Delph Woods, two Retiro photographs
+
+- **Two new trees in Merley, both in Delph Woods** (Broadstone, Poole). They come from the reader who sent the Fenners Field oak, and stand about 700 m south of it. **The Twisting Beech of Delph Woods** (merley/mrl_002): a squat, mossy veteran, hollowed at its foot, whose long limbs twist out sideways. **The Stilted Yew of Delph Woods** (merley/mrl_003): a yew whose trunk stands on a splayed mass of bare roots. Both pins come from the photos' own GPS. Girth and age are the reader's figures (450 cm and 200 to 400 years for the beech; 300 cm and about 250 years for the yew). Merley now has three trees. Its intro, meta and one FAQ now include the two woodland trees. Titles are in all eight app languages. Congratulation mails go from tell-readers.yml after the deploy.
+- **Madrid, The Blue Gum North of the Estanque** (mad_017): its first photograph, the whole eucalyptus in winter sun with its peeling trunk and palms at its foot, 14 m from our pin.
+- **Madrid, The Tall Cedar of the Avenida del Peru** (mad_016): a reader's view up the tree, 25 m from our pin, goes into the gallery. Neither my look nor the blind one could match a trunk feature, and nothing differs (rule of 2026-12-20).
+- Copyright notices, reports, note checks, readers' edits, feedback, tips, extras and readers' words: all empty. `reader_backlog --unjudged` is empty at the start and at the end. Older leads marked `mine` (the owner's own sightings from September and October) were left as earlier runs left them.
+
 ## 2026-12-25 reader judge: a giant sequoia in Queenstown
 
 - **New tree: The Giant Sequoia by Queenstown Gardens** (queenstown/qtn_001, submission 3031, lead:34905235). A huge fluted red trunk with two people at its foot for scale, beside a path at the edge of the gardens. The pin was placed by hand, so it is approximate. The story gives what the sources say: the gardens were begun in 1867 by the first mayor, and a Frankton sequoia planted around 1870 has the largest girth for the species outside California (NZ Tree Register 1160). It does not claim this is the Wellingtonia on the gardens' heritage list, because no source says so. It is a new one-tree place. Titles are in all eight app languages, and Queenstown's names were looked up.

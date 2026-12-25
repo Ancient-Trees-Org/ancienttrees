@@ -2,8 +2,8 @@
   "city": "Merley",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Merley is a village on the northern edge of Poole in Dorset, between Wimborne Minster and Canford Heath, where the houses give way to fields and woodland along the River Stour. A reader sent us an oak from Fenners Field, off Merley Lane: a broad, low-forked tree at the woodland edge with a bench beside it, which they measured at about seven metres round and put at 200 to 400 years old.",
-  "meta_description": "An old oak on Fenners Field in Merley, Poole, sent by a reader: where it stands, how to recognise it and what we know so far.",
+  "intro": "Merley is a village on the northern edge of Poole in Dorset, between Wimborne Minster and Broadstone, where the houses give way to fields and woodland along the River Stour. A reader sent us three of its trees: a broad oak on Fenners Field off Merley Lane, about seven metres round by their measure, and in Delph Woods to the south a beech whose limbs twist out sideways and a yew raised on its own bare roots.",
+  "meta_description": "Three old trees in Merley and Delph Woods, Poole, sent by a reader: an oak on Fenners Field, a twisting beech and a yew on stilted roots.",
   "hero_tree_id": "mrl_001",
   "oldest_tree_id": "mrl_001",
   "trees": [
@@ -58,6 +58,109 @@
         "sign_subject": false,
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: the whole oak standing alone at the edge of a mown field against woodland, bare in winter: a broad crown of many big limbs from a trunk that forks low, a pale split remnant of a lost stem at its foot on the left, a wooden bench beside it and a sawn log behind, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "mrl_002",
+      "name": "The Twisting Beech of Delph Woods",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "200 to 400 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Delph Woods, off Delph Road, Broadstone, Poole, Dorset",
+        "latitude": 50.7772694444444,
+        "longitude": -1.98263888888889,
+        "neighbourhood": "Broadstone"
+      },
+      "how_to_recognise": "A beech standing apart in the open wood, its short mossy trunk swollen and hollowed at the foot and splitting low into several long limbs that twist out sideways like arms.",
+      "access": "In Delph Woods, a wood with footpaths between Broadstone and Merley; we have not confirmed who looks after it.",
+      "story": "A beech about four and a half metres round, as a visitor measured it, in Delph Woods on the edge of Broadstone in Poole. Its short trunk splits low into several long limbs that reach far out sideways through the younger wood around it.",
+      "age_basis": "source",
+      "verified_sources": [
+        "https://www.openstreetmap.org/relation/11554678 (OpenStreetMap: Delph Woods, a wood between Broadstone and Merley, Poole; names where the tree stands, not the tree)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b386e84f-7bf3-400b-95ac-73143b129d46",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b386e84f-7bf3-400b-95ac-73143b129d46",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (b386e84f-7bf3-400b-95ac-73143b129d46), named 'European Beech', species 'European Beech', age '200-400', girth 450 cm, no note. Location from the photograph's own GPS (location_kind photo), in Delph Woods (OpenStreetMap relation 11554678; Nominatim: Broadstone, Merley, BCP), about 0.7 km south of mrl_001, sent by the same reader. Photograph viewed: the whole beech standing in open woodland on a floor of copper leaves, bare in winter: a squat moss-green trunk with a dark hollowed burr at its foot, splitting low into several long twisting limbs that reach out sideways, younger trees all round, overcast daylight, colour, nobody in the frame. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Species, age and girth are the reader's; nothing in the photograph contradicts the species. Published under the closed list for a reader's tree (photograph and GPS, somewhat special).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mrl_002-twisting-beech-of-delph-woods.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2148c0446f3fa2f271c63512",
+        "sighting_id": "b386e84f-7bf3-400b-95ac-73143b129d46",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: the whole beech standing in open woodland on a floor of copper leaves, bare in winter: a squat moss-green trunk with a dark hollowed burr at its foot, splitting low into several long twisting limbs that reach out sideways, younger trees all round, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "mrl_003",
+      "name": "The Stilted Yew of Delph Woods",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Delph Woods, off Delph Road, Broadstone, Poole, Dorset",
+        "latitude": 50.7761861111111,
+        "longitude": -1.98306388888889,
+        "neighbourhood": "Broadstone"
+      },
+      "how_to_recognise": "A yew whose trunk stands on a tangle of bare roots raised above the woodland floor, with many stems and long low limbs spreading from it.",
+      "access": "In Delph Woods, a wood with footpaths between Broadstone and Merley; we have not confirmed who looks after it.",
+      "story": "This yew stands on its own roots, a splayed tangle of them that lifts the trunk clear of the woodland floor in Delph Woods, on the edge of Broadstone in Poole. It is about three metres round, as a visitor measured it.",
+      "age_basis": "source",
+      "verified_sources": [
+        "https://www.openstreetmap.org/relation/11554678 (OpenStreetMap: Delph Woods, a wood between Broadstone and Merley, Poole; names where the tree stands, not the tree)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "aaeda51d-abfb-4422-be88-1faa58b6acfd",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "aaeda51d-abfb-4422-be88-1faa58b6acfd",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (aaeda51d-abfb-4422-be88-1faa58b6acfd), named 'European Yew', species 'European Yew', age '250', girth 300 cm, no note. Location from the photograph's own GPS (location_kind photo), in Delph Woods (OpenStreetMap relation 11554678; Nominatim: Broadstone, Merley, BCP), about 0.7 km south of mrl_001, sent by the same reader. Photograph viewed: the whole yew from a few metres off on a floor of fallen leaves: its trunk raised on a great splayed mass of bare roots, many stems and long low limbs spreading from it under a dense evergreen crown, holly and woodland behind, overcast daylight, colour, nobody in the frame. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Species, age and girth are the reader's; nothing in the photograph contradicts the species. Published under the closed list for a reader's tree (photograph and GPS, somewhat special).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mrl_003-stilted-yew-of-delph-woods.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2148c0446f3fa2f271c63512",
+        "sighting_id": "aaeda51d-abfb-4422-be88-1faa58b6acfd",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: the whole yew from a few metres off on a floor of fallen leaves: its trunk raised on a great splayed mass of bare roots, many stems and long low limbs spreading from it under a dense evergreen crown, holly and woodland behind, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
   "question_meta": "An old oak on Fenners Field in Merley, Poole, sent by a reader: where it stands, how to recognise it and what we know so far.",
@@ -75,6 +178,10 @@
     {
       "q": "How do I recognise the oak on Fenners Field?",
       "a": "Look for an oak standing alone at the woodland edge of the field, forking low into a broad crown, with a pale split stump against its foot and a wooden bench beside it."
+    },
+    {
+      "q": "What else grows near the Fenners Field oak?",
+      "a": "About 700 metres south, in Delph Woods, stand a beech whose long limbs twist out sideways and a yew whose trunk rises on a tangle of bare roots. A reader sent us both."
     }
   ]
 }

@@ -5417,7 +5417,26 @@
   },
   "p_f4256ac164eadc8da4b08338": {
    "last": "2026-12-25",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "b4d47a1a-6629-48f8-bdf7-93bbbf8c8469",
+     "tree_id": "mad_017",
+     "tree_name": "The Blue Gum North of the Estanque",
+     "city": "Madrid",
+     "city_slug": "madrid",
+     "display_name": null,
+     "live": "2026-12-25"
+    },
+    {
+     "sighting_id": "d8300dd7-db95-4375-b48f-1e06a8e93136",
+     "tree_id": "mad_016",
+     "tree_name": "The Tall Cedar of the Avenida del Peru",
+     "city": "Madrid",
+     "city_slug": "madrid",
+     "display_name": null,
+     "live": "2026-12-25"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "65e3404a-1142-4603-8df8-c3cb8edeaf06",
