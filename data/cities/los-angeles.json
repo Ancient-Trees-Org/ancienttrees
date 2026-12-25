@@ -212,10 +212,11 @@
       "girth_cm": null,
       "location": {
         "address": "Beverly Gardens Park, beside the Electric Fountain, at Santa Monica Blvd and Wilshire Blvd, Beverly Hills, CA 90210",
-        "latitude": 34.06745,
-        "longitude": -118.41037,
+        "latitude": 34.067293,
+        "longitude": -118.410318,
         "neighbourhood": "Beverly Hills"
       },
+      "pin_source": "reader report 1000236, pin moved by hand 18 m on 2026-12-25",
       "verified_sources": [
         "https://juliadelorme.com/moreton-bay-fig-tree-in-beverly-hills-ca-a-unique-place/",
         "https://www.tripadvisor.com/Attraction_Review-g32070-d15555191-Reviews-Moreton_Bay_Fig_tree-Beverly_Hills_California.html",

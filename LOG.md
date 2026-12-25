@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: one pin report, nothing else waiting
+
+- Report 1000236: a reader moved the pin of the Beverly Hills Moreton Bay Fig (lax_008) 18 m by hand; ours was approximate, so their spot replaces it, still `approximate`, `pin_source` records the report. Standard pin thank-you sent.
+- No photographs, reader trees, note checks, edits, tips, feedback or copyright notices waiting; `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-25 night run, third attempt: nothing shipped
 
 - Claims empty, `leads.py --ready` 0, own research paused. The iOS runs on main are cancelled jobs (look, floor, floor-look), not failed tests, so nothing to fix from here; the test job passed on the scheduled run.
