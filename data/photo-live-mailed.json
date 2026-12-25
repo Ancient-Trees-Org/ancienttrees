@@ -5507,19 +5507,15 @@
    ]
   },
   "p_c96d2584f93578b1d72be3bd": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-25",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "a12fd092-0248-499e-8b4a-01730bc579e0",
      "tree_id": "dub_001",
-     "tree_name": "The Hungry Tree",
-     "city": "Dublin",
-     "city_slug": "dublin",
-     "display_name": null,
-     "live": "2026-12-25"
+     "mailed": "2026-12-25"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
