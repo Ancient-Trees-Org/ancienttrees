@@ -24513,9 +24513,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a crape myrtle with a thick, fluted, multi-stemmed trunk and a wide open crown in fresh spring leaf, graves and a high brick wall behind it, a cemetery lane in front, blue sky, daylight, colour. Live as augusta-georgia/aug_003 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "augusta-georgia/aug_003"
   }
  ]
 }

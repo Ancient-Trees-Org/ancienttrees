@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: Augusta's crape myrtle live, a new lead photo for the Stow yews
+
+- **New tree: the Crape Myrtle of Magnolia Cemetery (augusta-georgia/aug_003)**. It came from the same reader as aug_001 and aug_002, and this time it is a real phone photograph: a crape myrtle with a thick, fluted trunk and a wide crown, with graves and a brick wall behind it. Explore Southern History and Wikipedia both say the cemetery holds what is thought to be Georgia's oldest tree, which other pages name as a crape myrtle. The 250 years is the reader's estimate; no source gives a measured age. The pin was placed by hand, so it is approximate. I cut a thin black strip off the bottom of the photo. It is filed as spring, from the fresh leaf it shows. The Augusta intro now names three trees, and the eight app titles are written.
+- **Stow-on-the-Wold, the north door yews (stw_001)**: a reader's photograph of the pair of yews in dry daylight is added and now leads, with the old photographs behind it. My look and the blind look both matched the trunks.
+- No reports, note checks, readers' edits or copyright notices were open. `reader_backlog.py --unjudged` is empty at the start and the end.
+
 ## 2026-12-25 night run, later attempt: Bristol enrichment
 
 - **Bristol enrichment pass (verify agent, ~78k tokens)**: bri_027 (Greenbank Cemetery Beech) gained a best_time, October to November autumn colour. No authority record or measurement turned up for the other 19 trees; 45 gaps are recorded as dead ends for 90 days. Claim released, preflight 0 problems. READY list was empty, no other claims stood.

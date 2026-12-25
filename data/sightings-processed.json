@@ -13881,8 +13881,20 @@
    "date": "2026-12-25"
   },
   "76206847-d61f-4691-a87f-18452eb2c28e": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-25"
+  },
+  "52d9cf38-3308-4ae4-9e82-d0960b5d4c09": {
+   "outcome": "added",
+   "date": "2026-12-25",
+   "tree_id": "stw_001",
+   "city_slug": "stow-on-the-wold",
+   "file": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-52d9cf38.jpg",
+   "reason": "The pair of veteran yews either side of the north door of St Edward's, in dry daylight with full dark green crowns, both trunks whole in frame. A sharper, fuller view of the pair than our lead. Species seen: dark evergreen needle sprays, red fluted peeling trunks: yew. Fits the description: two old ",
+   "lat": 51.930187,
+   "lon": -1.723858,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

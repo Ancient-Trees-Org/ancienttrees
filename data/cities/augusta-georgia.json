@@ -2,7 +2,7 @@
   "city": "Augusta",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Augusta stands on the Savannah River in eastern Georgia, one of the state's oldest towns. Visitors have sent us two of its trees: a ginkgo by Old Government House on Telfair Street, which they say was planted in 1791 to mark George Washington's visit, and a saucer magnolia on a front lawn on Bransford Place, said to date from 1860, that turns pink in late winter. If you know either tree, tell us what you know.",
+  "intro": "Augusta stands on the Savannah River in eastern Georgia, one of the state's oldest towns. Visitors have sent us three of its trees: a ginkgo by Old Government House on Telfair Street, which they say was planted in 1791 to mark George Washington's visit; a saucer magnolia on Bransford Place, said to date from 1860; and the crape myrtle in Magnolia Cemetery that is said to be the oldest tree in Georgia. If you know any of them, tell us what you know.",
   "meta_description": "The ginkgo at Old Government House in Augusta, Georgia, said to be planted in 1791 for George Washington's visit: where it stands and what we know.",
   "hero_tree_id": "aug_001",
   "oldest_tree_id": "aug_001",
@@ -115,6 +115,56 @@
         "season_seen": "blossom",
         "taken_month_basis": "not the photo's date: the app's December is the day it was sent, and the full blossom shows late winter",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a saucer magnolia in full pink blossom on the lawn of a front garden, several stems rising from one short trunk into a wide crown, petals on the grass and the sidewalk, a porch and a hedge behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    },
+    {
+      "id": "aug_003",
+      "name": "The Crape Myrtle of Magnolia Cemetery",
+      "species": "Crape Myrtle (Lagerstroemia indica)",
+      "age_estimate": "about 250 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "Magnolia Cemetery, 702 Third Street, Augusta, Georgia",
+        "latitude": 33.4640362554127,
+        "longitude": -81.9572264562587,
+        "neighbourhood": "Magnolia Cemetery"
+      },
+      "how_to_recognise": "A crape myrtle far bigger than the garden kind, its fluted, twisting trunk splitting into several grey stems under a wide open crown, beside a cemetery lane with a high brick wall behind.",
+      "access": "Free. Magnolia Cemetery is a city cemetery open to visitors in daytime.",
+      "verified_sources": [
+        "https://exploresouthernhistory.com/augustamagnolia.html (Explore Southern History: Magnolia Cemetery is home to what is thought to be the oldest tree in Georgia)",
+        "https://en.wikipedia.org/wiki/Magnolia_Cemetery_(Augusta,_Georgia) (Wikipedia: the oldest tree in the state of Georgia is among the cemetery's features)"
+      ],
+      "story": "Magnolia Cemetery, Augusta's city burial ground since 1818, is said to hold the oldest tree in Georgia, and the tree people point to is a crape myrtle. By a visitor's account this is it, about 250 years old by their estimate. Crape myrtles are usually shrubs or small street trees in the South; this one has a thick, fluted trunk and a crown that reaches over the lane.",
+      "found_by_reader": {
+        "sighting_id": "76206847-d61f-4691-a87f-18452eb2c28e",
+        "date": "2026-12-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "76206847-d61f-4691-a87f-18452eb2c28e",
+        "date": "2026-12-25",
+        "note": "Where the reader put the tree on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (76206847-d61f-4691-a87f-18452eb2c28e, through the app). Photograph viewed: a crape myrtle with a thick, fluted, multi-stemmed trunk and a wide open crown in fresh spring leaf, graves and a high brick wall behind it, a cemetery lane in front, blue sky, daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'Crape Myrtle in Magnolia Cemetery', species 'Crape Myrtle', age '250'. Explore Southern History and Wikipedia say the cemetery holds what is thought to be Georgia's oldest tree; other pages name it as a crape myrtle (Lagerstroemia indica) near the end of Third Street. No source we found gives a measured age. Crape myrtle reached the American South around the 1780s and the cemetery opened in 1818, so 250 years stays the reader's estimate. The app's month (12) is the sending day; the photo shows fresh spring leaf. A thin black strip at the bottom of the file was cut off.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/aug_003-crape-myrtle-of-magnolia-cemetery.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1125,
+        "height": 1498,
+        "source": "contributor",
+        "contributor_user_id": "p_858a4a574dfc54ba6c4ccb8c",
+        "sighting_id": "76206847-d61f-4691-a87f-18452eb2c28e",
+        "people_shown": false,
+        "sign_subject": false,
+        "season_seen": "fresh_leaf",
+        "taken_month": 4,
+        "taken_month_basis": "not the photo's date: the app's December is the day it was sent, and the thin new spring leaf shows April",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a crape myrtle with a thick, fluted, multi-stemmed trunk and a wide open crown in fresh spring leaf, graves and a high brick wall behind it, a cemetery lane in front, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

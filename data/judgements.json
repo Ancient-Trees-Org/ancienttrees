@@ -1131,6 +1131,56 @@
    "agreed": null
   },
   {
+   "id": "sight:52d9cf38-3308-4ae4-9e82-d0960b5d4c09",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The north door yews of St Edward's, Stow-on-the-Wold",
+   "city": "Stow-on-the-Wold",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/52d9cf38-3308-4ae4-9e82-d0960b5d4c09.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Added to stw_001 and now its lead: the same pair of yews beside the north door, in dry daylight. Both looks matched the trunks: the left one's fan of roots and the right one's fluted, flaring base.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:76206847-d61f-4691-a87f-18452eb2c28e",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Crape Myrtle in Magnolia Cemetery",
+   "city": null,
+   "species": "Crape Myrtle",
+   "photo": "p_858a4a574dfc54ba6c4ccb8c/76206847-D61F-4691-A87F-18452EB2C28E.jpg",
+   "reader_note": "Oldest tree in Augusta. Located in Magnolia Cemetery",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Crape Myrtle"
+   },
+   "verdict": "publish",
+   "reason": "Live as augusta-georgia/aug_003. The photograph shows a crape myrtle far bigger than usual: a thick, fluted trunk and a wide crown in a cemetery, with a brick wall behind it. Two sources say Magnolia Cemetery is thought to hold Georgia's oldest tree, a crape myrtle. Pin placed by hand, so approximate. The age of 250 is the reader's estimate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
