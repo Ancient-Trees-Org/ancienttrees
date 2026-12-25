@@ -1081,6 +1081,28 @@
    "agreed": null
   },
   {
+   "id": "sight:c69d8476-6086-4968-8363-7ff1f47024f5",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "Cellon Oak",
+   "city": "LaCrosse, Florida",
+   "species": "Southern Live Oak (Quercus virginiana)",
+   "photo": "out/sightings/c69d8476-6086-4968-8363-7ff1f47024f5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Live Oak (Quercus virginiana)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Cellon Oak in daylight, alone on the park's mown lawn with a picnic table under its crown, as the page describes; southern live oak leaves, moss and limbs. First photograph of this tree, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

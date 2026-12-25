@@ -57,10 +57,17 @@
       "curation_status": "flagged",
       "verify_notes": "FLAGGED: a county park and register plus press, but no photo with a geotag and no public transport. LONG-DAY-TRIP: roughly 19 km (straight line) from UF; rule says within about 30 minutes by public transport; none found, so the writer or queue may prefer to keep it as a lone tree page. ALIVE: lifecheck RECENT 2026-10-31 (iNaturalist, https://www.inaturalist.org/observations/412314976, within about 150 m of the register point); WCJB 2025-04-10: Alachua County Parks and Open Space installed a new lightning protection system to keep lightning from killing the tree. SIZE: register 2018 measurement as seen on the register's public ArcGIS layer: circumference 390 inches (991 cm), height 91 ft (27.7 m), crown spread 171 ft; WCJB 2025: measures more than 32 feet around and about 91 feet high; WUFT 2019: 91 ft tall, circumference more than 30 ft. A 2019/2023 WUFT piece says it is the Florida co-champion; WUFT 2023: the title passed in October 2022 to a bigger-trunked live oak on private land in Alachua (36.5 ft around, 78 ft tall, crown 180 ft); Cellon Oak is about 13 ft taller. Species size check: 991 cm is 118% of the species reference of 843 cm (n=11, species_size.py). AGE: WCJB: more than 200 years old (no source named); WUFT 2019 caption: estimated planted in 1832 and calls it a 187-year-old tree; an unattributed blog says 300 to 500 years, rejected as unsupported (same blog says no way to age it without killing it). Nobody cored it. Held broad. CONDITION per blog (not a source for facts): lightning rods, cable support for a large limb. NOTE: the register spells the place Cellon, WUFT 2015 and a UF fact sheet spell it Ceylon; Cellon is the park's name. PIN: register coordinate in a single-tree park; no aerial check or geotagged photo this pass, so approximate. No Commons photo exists (searched Cellon Oak and geosearch within 400 m, none).",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/gvl_001-cellon-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 10,
+        "source": "contributor",
+        "contributor_user_id": "p_9f51bb39a83a510f85e9ccc4",
+        "sighting_id": "c69d8476-6086-4968-8363-7ff1f47024f5",
+        "note": "Photographed by a reader and sent through the app (2026-10-24); a viewing pass approved it on 2026-12-25: The whole Cellon Oak in daylight: one enormous live oak alone on the park's mown lawn, a short massive trunk dividing into long low limbs, crown far wider than tall, a picnic table under its edge. First photograph this tree has. Species seen: small dark evergreen leaves, dense rounded spreading crown hung with Spanish moss, dark furrowed trunk and long near-horizontal limbs: a southern live oak. Fits the description: a single giant tree the mown lawn is kept around, crown spreading far wider than its height, picnic table beneath, as the recognition line and story describe for Cellon Oak Park.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       }
     }
   ]

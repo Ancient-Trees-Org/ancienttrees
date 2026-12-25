@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: the Cellon Oak's first photograph
+
+- **Cellon Oak, LaCrosse, Florida (gvl_001)**: a reader's photograph of the whole tree in daylight, alone on the park's mown lawn with the picnic table under its crown, exactly as the page describes it. It is the first photograph the tree has, so it leads. The reader placed the pin by hand on ours, so the pin did not move. The photo is filed as October, from its own date.
+- aug_002 (the Augusta saucer magnolia): its one further photograph shows a different evergreen tree on gravel, so it stays off as `other_tree`. An ordinary tree, so it does not become a tree of its own.
+- The 12 waiting leads in `_sightings.json` are all the owner's own sightings (`mine`), so this run leaves them alone. `reader_backlog.py --unjudged` was empty at start and end. No reports, note checks, reader edits, feedback or copyright notices were open.
+
 ## 2026-12-25 reader judge: a saucer magnolia in Augusta
 
 - **Augusta, Georgia (aug_002)**: a saucer magnolia in full pink blossom on a front lawn on Bransford Place, from the same reader who sent the Old Government House ginkgo. The garden is private but plainly seen from the sidewalk, so it went live with "Seen from the sidewalk; the garden is private." The pin was placed by hand, so it is approximate. The 1860 planting is given as the reader's account. Their note also ties the tree to Fruitland Nursery, which stood about 2.8 km away where Augusta National is now; we have not checked that, so it stays out of the story. The app filed the photo as December, which is the day it was sent, so the photo goes by what it shows (`season_seen` blossom) with no month. The Augusta intro now names both trees. Titles in the eight app languages are done.
