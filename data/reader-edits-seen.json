@@ -4365,6 +4365,22 @@
     "species": "Southern Magnolia"
    }
   },
+  "8c39caea-04e5-4885-a5cc-c8c4be4c66b6": {
+   "seen_at": "2026-12-25T04:52:40",
+   "tree": "wollongong/wlo_001",
+   "values": {
+    "age": "100+ years old",
+    "girth_cm": 300,
+    "lat": -34.420489,
+    "lng": 150.877027,
+    "months": [
+     12
+    ],
+    "name": "Willowleaf Podocarp in West Wollongong",
+    "note": "cbdcd7b7db9244d7",
+    "species": "Willowleaf Podocarp"
+   }
+  },
   "8c6ed139-9a7d-4fba-bf87-a4638979f07f": {
    "seen_at": "2026-12-13T13:16:28",
    "tree": "ipswich/ips_001",
