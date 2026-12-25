@@ -24552,9 +24552,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: an old apple tree, bare in winter with fat buds, its pale weathered trunk with a big hole near the foot and sawn-off limbs, a split-rail fence round it, open dry grassland with a grazing deer, pines and picnic tables behind, blue sky, daylight, colour. Live as colorado-springs/cos_001 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "colorado-springs/cos_001"
   }
  ]
 }

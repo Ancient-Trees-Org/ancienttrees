@@ -3292,6 +3292,29 @@
    },
    "tree": "fort-lauderdale/ftl_017"
   },
+  "9346a413-9678-4046-8f2b-266a66952e01": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a single dark backlit trunk with a knob at mid-height and no hole or bleached wood, so another apple in the same fenced field"
+    },
+    "2": {
+     "date": "2026-12-25",
+     "file": "cos_001-old-rosy-of-rock-ledge-ranch-9346a413-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "2": {
+     "feature": "the big hole through the lower trunk and the sawn-off limb stubs above it",
+     "in_new": "the hole at the bottom centre, two sawn stubs at the left of the trunk",
+     "in_old": "the hole at the foot of the trunk, behind the fence rail, sawn stubs at left"
+    }
+   },
+   "tree": "colorado-springs/cos_001"
+  },
   "94210788-0477-4f73-85b6-d3cc0f417d9f": {
    "extras": {
     "1": {

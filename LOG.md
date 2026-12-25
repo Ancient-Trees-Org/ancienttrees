@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: Old Rosy, the apple of Rock Ledge Ranch, a new tree in Colorado Springs
+
+- New tree from a reader: Old Rosy of Rock Ledge Ranch (colorado-springs/cos_001). It is a gnarled old apple standing alone in a fenced field by the Garden of the Gods, with a hole through its trunk. Westside Pioneer (2011, 2013) names it, says the Chambers family planted it in the late 1800s, and records that clones grafted from it were planted nearby in 2011. The reader's photograph leads and their trunk close-up is in the gallery. Their third photograph shows a different, darker trunk in the same fenced field, so it was left off as `other_tree`. The pin is approximate because the reader placed it by hand. Colorado Springs is a new one-tree place (added to data/us-states.json, names looked up), and the tree's title is in all eight app languages.
+- No copyright notices, reports, note checks, reader edits or open feedback were waiting. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-25 reader judge: the Big Tree of Peel Forest, from a reader's walk
 
 - Peel Forest's Big Tree (plf_001) has a reader's photograph in its gallery: four walkers sitting and standing at the foot of the tōtara on the gravel track. The flared base with its roots across the path matches our lead. The people make it `people_subject`, so our iNaturalist photograph keeps the lead and the Feed shows no card. The blind look said cannot_tell, and nothing spoke against the match. The reader's coordinate was placed by hand 1.8 km off, so the far check was passed with `photo_checks.py --allow far` and our confirmed pin stays.

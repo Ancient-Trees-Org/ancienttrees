@@ -1247,6 +1247,34 @@
    "agreed": null
   },
   {
+   "id": "lead:9346a413-9678-4046-8f2b-266a66952e01",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Rock Ledge Apple",
+   "city": null,
+   "species": "Apple",
+   "photo": "p_7751579f7bbcefdf7c812e1d/9346A413-9678-4046-8F2B-266A66952E01.jpg",
+   "reader_note": "Now protected at the edge of a pioneer era orchard, this century plus old apple tree hold history, resilience and beauty. ",
+   "reader_girth_cm": 200,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Apple"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a gnarled old apple in a fenced field at Rock Ledge Ranch, Colorado Springs, with a hole through its trunk; Westside Pioneer names it Old Rosy, planted by the Chambers family in the late 1800s. Live as colorado-springs/cos_001 with the reader's photo leading and their trunk close-up in the gallery; a third photo shows another trunk and stays off (other_tree).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

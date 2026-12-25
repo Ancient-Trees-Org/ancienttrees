@@ -1,0 +1,94 @@
+{
+  "city": "Colorado Springs",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Colorado Springs lies at the foot of Pikes Peak, where the plains meet the Front Range. Beside the red rocks of the Garden of the Gods stands Rock Ledge Ranch, a homestead the Chambers family farmed in the late 1800s and the city now keeps as a living-history site. One apple from their orchards is still there, Old Rosy, with a hole through its trunk. A visitor sent it to us.",
+  "meta_description": "Old Rosy, the late-1800s apple of Rock Ledge Ranch in Colorado Springs, with a hole through its trunk: where it stands and what is known.",
+  "hero_tree_id": "cos_001",
+  "oldest_tree_id": "cos_001",
+  "question_meta": "Old Rosy, the late-1800s apple of Rock Ledge Ranch in Colorado Springs, with a hole through its trunk: where it stands and what is known.",
+  "question_answer": "Old Rosy, an apple tree planted in the late 1800s by the Chambers family, stands alone in a field at Rock Ledge Ranch Historic Site by the Garden of the Gods.",
+  "question_context": "Rock Ledge Ranch Historic Site sits at the foot of the Garden of the Gods on the west side of Colorado Springs. The Chambers family farmed here from the 1870s, built the stone Rock Ledge House, raised a steam greenhouse and planted orchards of apples and cherries. Of those orchards only a few trees remain, and the best known is an apple the ranch calls the granddaddy tree and a local painter named Old Rosy. It stands by itself in an open field inside a ring of split-rail fence, its trunk pale and weathered, with a hole through it big enough to pass a picnic basket through. It was planted in the late 1800s and still bears apples in years when spring frost spares the blossom. Because it has weathered some big storms and cannot last for ever, the city and the Broadmoor Garden Club had young trees grafted from its cuttings, and in 2011 one was planted about five metres from it behind a deer fence and two more in the replanted orchard near the house. Deer graze the field around it.",
+  "faq": [
+    {
+      "q": "Where is Old Rosy?",
+      "a": "In an open field at Rock Ledge Ranch Historic Site, by the Garden of the Gods on the west side of Colorado Springs, inside a ring of split-rail fence."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The Chambers family planted it in the late 1800s, which makes it well over a century old. No planting record gives the exact year."
+    },
+    {
+      "q": "Does it still bear apples?",
+      "a": "Yes, in years when no frost hits the blossom. Young trees grafted from it grow nearby, so its apples will go on after it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cos_001",
+      "name": "Old Rosy of Rock Ledge Ranch",
+      "species": "Apple (Malus domestica)",
+      "age_estimate": "planted in the late 1800s",
+      "age_basis": "source",
+      "location": {
+        "address": "Rock Ledge Ranch Historic Site, Gateway Road, Colorado Springs, Colorado",
+        "latitude": 38.8722032689514,
+        "longitude": -104.873675448152,
+        "neighbourhood": "Garden of the Gods"
+      },
+      "how_to_recognise": "A gnarled old apple standing alone in an open field inside a ring of split-rail fence, its pale weathered trunk pierced by a large hole near the foot.",
+      "access": "On the grounds of Rock Ledge Ranch Historic Site, the city's living-history ranch by the Garden of the Gods. Check rockledgeranch.com for opening hours.",
+      "verified_sources": [
+        "https://westsidepioneer.com/Articles/060911/AppleTree.html (Westside Pioneer, 2011: the 'granddaddy' or 'Old Rosy' apple, planted in the late 1800s by the Chambers family, a hole big enough for a picnic basket, still bears apples)",
+        "https://westsidepioneer.com/Articles/053013/RockLedge.html (Westside Pioneer: the 100-year-old-plus Old Rosy, one of four trees left from the Chambers orchards; grafted clones planted 15 feet away and in the orchard)"
+      ],
+      "story": "Old Rosy has a hole through its trunk big enough to pass a picnic basket through, and it still bears apples in years when frost spares the blossom. The Chambers family planted it in the late 1800s, when they farmed Rock Ledge Ranch below the Garden of the Gods, and it is one of the few trees left from their orchards. The ranch manager has called it the most famous tree on the ranch. In 2011 young trees grafted from its cuttings were planted nearby, one about five metres away behind a deer fence, so that its line goes on when it falls.",
+      "found_by_reader": {
+        "sighting_id": "9346a413-9678-4046-8f2b-266a66952e01",
+        "date": "2026-12-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "9346a413-9678-4046-8f2b-266a66952e01",
+        "date": "2026-12-25",
+        "note": "Where the reader put the tree on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (9346a413-9678-4046-8f2b-266a66952e01, through the app). Photograph viewed: an old apple tree, bare in winter with fat buds, its pale weathered trunk with a big hole near the foot and sawn-off limbs, a split-rail fence round it, open dry grassland with a grazing deer, pines and picnic tables behind, blue sky, daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'Rock Ledge Apple', species 'Apple', age '100', girth 200 cm. Westside Pioneer (2011 and 2013) names it Old Rosy and the 'granddaddy' tree, planted by the Chambers family in the late 1800s, with a hole in the trunk big enough for a picnic basket; the hole and the lone field match the photograph. Other pages give 130 or about 145 years; the planting decade is what the sources share. The reader's girth is not on the page as a field (readers' girths stay out of girth_cm).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cos_001-old-rosy-of-rock-ledge-ranch.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7751579f7bbcefdf7c812e1d",
+        "sighting_id": "9346a413-9678-4046-8f2b-266a66952e01",
+        "people_shown": false,
+        "sign_subject": false,
+        "season_seen": "bare",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: an old apple tree, bare in winter with fat buds, its pale weathered trunk with a big hole near the foot and sawn-off limbs, a split-rail fence round it, open dry grassland with a grazing deer, pines and picnic tables behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cos_001-old-rosy-of-rock-ledge-ranch-9346a413-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7751579f7bbcefdf7c812e1d",
+          "sighting_id": "9346a413-9678-4046-8f2b-266a66952e01-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}
