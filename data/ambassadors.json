@@ -7900,6 +7900,17 @@
       ],
       "since": "2026-12-25",
       "mailed": []
+    },
+    "boulder": {
+      "trees": [
+        "bld_001",
+        "bld_002",
+        "bld_003",
+        "bld_004",
+        "bld_005"
+      ],
+      "since": "2026-12-25",
+      "mailed": []
     }
   },
   "keep_ask": [
