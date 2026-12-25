@@ -19,6 +19,14 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-25
+
+Last 24 hours: reader-judge data commits only (Tannay tny_001, Arambol arl_001, West Wollongong wlo_001, Cathedral Grove cgv_001, Butchart Gardens vic_013). The five built tree pages have no em dashes and carry their photographs under the reader licence with no name. The findings below sit in the shared meta-description code and show on those pages too.
+
+- WARN, meta description states a planting year as an age, on 41 built pages (site/src/lib/tree-copy.ts:208-211): the age is the first 2-to-4 digit number in `age_estimate`, so "planted 1894" or "from the register's planting band of 1890 to 1900" becomes "A 1894-year-old London Plane in Cordeliers, Lyon" (site/dist/lyon/plane-tree-of-place-antoine-rivoire.html; also "A 1811-year-old Bur Oak" in Paris, "A 1930-year-old Baobab" in Oahu, "A 1822-year-old Cedar" in Bad Homburg). That is the SERP snippet and og text, a false claim of age in the first sentence (hard rule 2, fabrication by parsing; CLAUDE.md Register checks: "a year in an age column"). Suggested: take the age only from a number followed by "year", never a four-digit number starting 18, 19 or 20, and prefer the leading figure of a range.
+- WARN, wrong article in the same meta description, 69+ pages (site/src/lib/i18n.ts:1454 `metaLead`, `/^(8|11|18|8\d)$/`): the test matches only the exact strings 8, 11, 18 and 80 to 89, so "A 800-year-old Coast Douglas-fir in MacMillan Provincial Park, Cathedral Grove" (the page that went live today, cathedral-grove/big-tree-of-cathedral-grove.html) and "A 850-year-old", "A 180-year-old" (21 pages) ship with "A". Spoken, "eight hundred", "eighteen hundred" and "eight hundred and fifty" take "an". Suggested: `/^(8|18)\d*$/` on the leading digits, with 11 only for exactly 11 and 11000 and up read case by case. (The 2026-09-08 comment in that function says this exact class of fault was found once before.)
+- NOTE, tannay place intro (data/cities/tannay.json, built tannay/index.html redirects to the tree, so it is not shown): "A visitor sent it to us. We have no official measurement or planting date for it yet; if you know its history, tell us on its page." narrates our process and ends on what is not known (CLAUDE.md Stories: "Never end on what is not known"; "Public copy never narrates our process"). The meta_description repeats "sent by a visitor". Harmless while the place has no page; rewrite before it gets one.
+
 ## 2026-12-24 code (full)
 
 - APP-CODE-unused-topspecies, ios/AncientTrees/AncientTrees/Screens/MapTab.swift:1647: MapTab.topSpecies is never read.
