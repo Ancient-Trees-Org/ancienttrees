@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Willowleaf Podocarp in West Wollongong",
+   "city": null,
+   "species": "Willowleaf Podocarp",
+   "photo": "p_4839c27640d913a32f3b358f/8C39CAEA-04E5-4885-A5CC-C8C4BE4C66B6.jpg",
+   "reader_note": "Originally planted during early south coast settlement. Harboured great use for hut and shelter builds.",
+   "reader_girth_cm": 300,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Willowleaf Podocarp"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall araucaria column (hanging tufts, likely bunya) with a taller araucaria behind, above townhouses near Dempster Street; phone fix at the shutter. Somewhat special, seen from around the houses. Live as wollongong/wlo_001, species Araucaria sp. (reader chose Willowleaf Podocarp, the foliage is araucaria).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

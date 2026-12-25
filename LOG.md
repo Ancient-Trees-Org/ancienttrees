@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-25 reader judge: a reader's araucaria in Wollongong is live
+
+- **New tree, new place**: wollongong/wlo_001, The Tall Araucaria of West Wollongong (sighting 8c39caea), a tall araucaria column with a taller one behind it, standing above townhouses near Dempster Street. The phone's own fix at the shutter, so a confirmed pin where they stood. The reader picked Willowleaf Podocarp, but the photograph shows araucaria foliage (bunya-like tufts), so the page says Araucaria sp. until someone settles it. Their age (100+) and girth (about 3 m) are on the page as theirs. Access says honestly that we do not know whether the ground is open. One tree, so no place page; titles in all eight app languages; the congratulation mail goes after the deploy (tell-readers.yml).
+- Nothing else waiting: no copyright notices, reports, note checks, readers' edits or feedback. `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-25 night run (window from 23:55): iOS scheduled red traced to one flaky test
 
 - **Rung 2: the iOS app's scheduled runs (12:14 and 21:49) failed on a real test, not on capacity.** `PushWalk.testAfterANoItSaysHow`: the "Turn on notifications" button existed, then was gone ("Activation point invalid", then no match) because the settings page rebuilds when the phone's and the server's answers arrive. Not a product fault. The test now finds the button again and taps only a settled one, up to four times, until the recovery sheet is up. Not compiled here (Linux runner); the next iOS run on main is the proof. No visible change.

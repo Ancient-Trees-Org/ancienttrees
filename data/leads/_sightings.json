@@ -23768,9 +23768,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a dense dark column of a conifer, its foliage in hanging tufts, with a second, taller araucaria rising just behind it, both standing above a row of townhouses and the gums around them; taken over a black fence and a gardenia hedge, overcast daylight, colour, nobody in the frame. Live as wollongong/wlo_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "wollongong/wlo_001"
   }
  ]
 }

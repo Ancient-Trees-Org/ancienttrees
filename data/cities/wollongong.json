@@ -1,0 +1,77 @@
+{
+  "city": "Wollongong",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "Wollongong is a city on the south coast of New South Wales, about 80 kilometres south of Sydney, squeezed between the Pacific beaches and the steep escarpment of the Illawarra. In West Wollongong, near Dempster Street, an araucaria stands taller than the houses and gums around it. A visitor who knows it says it was planted in the early years of settlement on the south coast.",
+  "meta_description": "A tall araucaria in West Wollongong, New South Wales, sent by a visitor: where it stands and what we know about it.",
+  "hero_tree_id": "wlo_001",
+  "oldest_tree_id": "wlo_001",
+  "trees": [
+    {
+      "id": "wlo_001",
+      "name": "The Tall Araucaria of West Wollongong",
+      "species": "Araucaria (Araucaria sp.)",
+      "age_estimate": "more than 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Near Dempster Street, West Wollongong, New South Wales",
+        "latitude": -34.4204887031057,
+        "longitude": 150.877027138195,
+        "neighbourhood": "West Wollongong"
+      },
+      "story": "An araucaria in West Wollongong that stands taller than the houses and gums around it, near Dempster Street. A visitor who knows it says it was planted in the early years of settlement on the south coast, puts it at more than a hundred years old, and measured its trunk at about three metres round.",
+      "how_to_recognise": "Behind a row of townhouses near Dempster Street: a narrow, dark conifer whose foliage hangs in dense tufts all the way up, with a second, taller araucaria rising just behind it, both well above every roof and gum around.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
+        "date": "2026-12-25"
+      },
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (sighting 8c39caea-04e5-4885-a5cc-c8c4be4c66b6), the phone's own fix at the shutter (location_kind device), so the pin is where they stood to take it. Photograph viewed: a dense dark column of a conifer, its foliage in hanging tufts, with a second, taller araucaria rising just behind it, both standing above a row of townhouses and the gums around them; taken over a black fence and a gardenia hedge, overcast daylight, colour, nobody in the frame. Reverse geocode of the pin (OpenStreetMap): Dempster Street, West Wollongong, NSW 2500. No register entry within 100 m, no encyclopaedia article within 300 m. The reader's own figures: name 'Willowleaf Podocarp in West Wollongong', species 'Willowleaf Podocarp', age '100+ years old', girth 300 cm. Species: the reader chose Willowleaf Podocarp, but the photograph shows araucaria foliage (the nearer tree's hanging tufts look like a bunya pine, the taller one behind like a hoop pine), so the page says Araucaria sp. until a reader settles it. Whether the ground it stands on is open is not known; it is plainly seen from around the houses, so it ships (Hidde, 2026-12-07). Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "access": "Seen from around the houses near Dempster Street in West Wollongong; we do not know whether the ground it stands on is open.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wlo_001-tall-araucaria-of-west-wollongong.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4839c27640d913a32f3b358f",
+        "sighting_id": "8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: a dense dark column of a conifer, its foliage in hanging tufts, with a second, taller araucaria rising just behind it, both standing above a row of townhouses and the gums around them; taken over a black fence and a gardenia hedge, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A tall araucaria in West Wollongong, New South Wales, sent by a visitor: where it stands and what we know about it.",
+  "question_answer": "The Tall Araucaria of West Wollongong stands near Dempster Street in West Wollongong, taller than the houses and gums around it. It can be seen from around the houses there.",
+  "question_context": "Wollongong grew from a cedar-cutting and farming settlement on the Illawarra coast into the third city of New South Wales, and its older suburbs still hold trees planted by the families who cleared the land. Araucarias were a favourite of that time across eastern Australia: the bunya pine and the hoop pine are both native to the rainforests further north, and settlers planted them beside homesteads, churches and schools, where their dark, narrow crowns soon stood above everything else. The tree on our map stands in West Wollongong, near Dempster Street, at the foot of the escarpment. It is a tall araucaria, its foliage hanging in dense tufts, with a second, still taller araucaria just behind it. A visitor who knows it says it was planted in the early years of settlement on the south coast, gives it more than a hundred years, and measured its trunk at about three metres round. We do not have an official record of it. If you know which araucaria it is, or its history, tell us on its page and we will add what you found.",
+  "faq": [
+    {
+      "q": "Where is the tall araucaria in West Wollongong?",
+      "a": "Near Dempster Street in West Wollongong, behind a row of townhouses. Our pin marks where a visitor stood to photograph it."
+    },
+    {
+      "q": "Can I visit The Tall Araucaria of West Wollongong?",
+      "a": "It can be seen from around the houses near Dempster Street. We do not know whether the ground it stands on is open."
+    },
+    {
+      "q": "How old is the araucaria in West Wollongong?",
+      "a": "A visitor puts it at more than a hundred years old and its trunk at about three metres round. We have no official measurement yet."
+    }
+  ]
+}
