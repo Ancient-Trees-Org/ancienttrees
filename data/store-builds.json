@@ -31,6 +31,10 @@
   "state": "READY_FOR_SALE",
   "version": "1.0.8"
  },
+ "53": {
+  "state": "PENDING_DEVELOPER_RELEASE",
+  "version": "1.0.9"
+ },
  "9": {
   "state": "READY_FOR_SALE",
   "version": "1.0"

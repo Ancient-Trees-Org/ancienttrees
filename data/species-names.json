@@ -4465,6 +4465,56 @@
    }
   },
   {
+   "common": "Colorado Blue Spruce",
+   "latin": "Picea pungens",
+   "names": {
+    "en": [
+     "Blue Spruce",
+     "Colorado spruce"
+    ],
+    "nl": [
+     "Blauwe spar",
+     "Blauwspar",
+     "Colorado spar"
+    ],
+    "de": [
+     "Blau-Fichte",
+     "Blaue Stech-Fichte",
+     "Blaue Stechfichte",
+     "Blaufichte"
+    ],
+    "es": [
+     "Piceas azules"
+    ],
+    "it": [
+     "Peccio del Colorado"
+    ],
+    "fr": [
+     "Épicéa bleu",
+     "Épicéa du Colorado",
+     "Épinette du Colorado"
+    ],
+    "pt": [
+     "Pícea-azul"
+    ],
+    "ja": [
+     "コロラドトウヒ"
+    ],
+    "ko": [
+     "은청가문비",
+     "은청가문비나무"
+    ]
+   },
+   "shown": {
+    "nl": "Blauwe spar",
+    "de": "Stech-Fichte",
+    "fr": "Épicéa bleu",
+    "pt": "Pícea-azul",
+    "ja": "コロラドトウヒ",
+    "ko": "은청가문비나무"
+   }
+  },
+  {
    "common": "Common Alder",
    "latin": "Alnus glutinosa 'Imperialis'",
    "names": {
@@ -25094,57 +25144,6 @@
    "shown": {
     "de": "Tigerschwanz-Fichte",
     "ja": "ハリモミ"
-   }
-  },
-  {
-   "common": "Colorado Blue Spruce",
-   "latin": "Picea pungens",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Blue Spruce",
-     "Colorado spruce"
-    ],
-    "nl": [
-     "Blauwe spar",
-     "Blauwspar",
-     "Colorado spar"
-    ],
-    "de": [
-     "Blau-Fichte",
-     "Blaue Stech-Fichte",
-     "Blaue Stechfichte",
-     "Blaufichte"
-    ],
-    "es": [
-     "Piceas azules"
-    ],
-    "it": [
-     "Peccio del Colorado"
-    ],
-    "fr": [
-     "Épicéa bleu",
-     "Épicéa du Colorado",
-     "Épinette du Colorado"
-    ],
-    "pt": [
-     "Pícea-azul"
-    ],
-    "ja": [
-     "コロラドトウヒ"
-    ],
-    "ko": [
-     "은청가문비",
-     "은청가문비나무"
-    ]
-   },
-   "shown": {
-    "nl": "Blauwe spar",
-    "de": "Stech-Fichte",
-    "fr": "Épicéa bleu",
-    "pt": "Pícea-azul",
-    "ja": "コロラドトウヒ",
-    "ko": "은청가문비나무"
    }
   },
   {

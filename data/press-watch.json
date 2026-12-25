@@ -251,6 +251,16 @@
    "web": 2,
    "web_normal": 4,
    "follows": "2026-12-13"
+  },
+  {
+   "day": "2026-12-24",
+   "country": "US",
+   "source": null,
+   "source_url": null,
+   "app": 23,
+   "app_normal": 5,
+   "web": 5,
+   "web_normal": 1
   }
  ],
  "alerts": [
