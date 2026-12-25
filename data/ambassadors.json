@@ -4781,6 +4781,20 @@
         "The Rubber Fig of the Ronda Sud"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_08293df73d646dc2b1163407",
+      "place_slug": "boston",
+      "place_name": "Boston",
+      "date": "2026-12-25",
+      "trees": [
+        "The Moss Path Scarlet Oak",
+        "The Pilgrim Path Nikko Fir",
+        "The Anemone Path Zelkova",
+        "The Willow Pond Dawn Redwood",
+        "The Sedum Path Himalayan Pine"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
@@ -5677,21 +5691,25 @@
         "sto_019"
       ],
       "since": "2026-10-06",
-      "mailed": [],
-      "owed": {
-        "mail:Daniel Daggfeldt": [
-          "sto_009",
-          "sto_010",
-          "sto_011",
-          "sto_012",
-          "sto_013",
-          "sto_014",
-          "sto_016",
-          "sto_017",
-          "sto_018",
-          "sto_019"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-25",
+          "trees": [
+            "sto_009",
+            "sto_010",
+            "sto_011",
+            "sto_012",
+            "sto_013",
+            "sto_014",
+            "sto_016",
+            "sto_017",
+            "sto_018",
+            "sto_019"
+          ],
+          "to": "mail:Daniel Daggfeldt"
+        }
+      ],
+      "owed": {}
     },
     "brighton": {
       "trees": [
@@ -6319,13 +6337,17 @@
         "cls_003"
       ],
       "since": "2026-11-16",
-      "mailed": [],
-      "owed": {
-        "p_f0928aeb25ec62a35e302db8": [
-          "cls_002",
-          "cls_003"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-25",
+          "trees": [
+            "cls_002",
+            "cls_003"
+          ],
+          "to": "p_f0928aeb25ec62a35e302db8"
+        }
+      ],
+      "owed": {}
     },
     "adelaide": {
       "trees": [
@@ -6587,12 +6609,16 @@
         "wds_003"
       ],
       "since": "2026-11-19",
-      "mailed": [],
-      "owed": {
-        "p_a915d9e03e385ddb1824e749": [
-          "wds_003"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-25",
+          "trees": [
+            "wds_003"
+          ],
+          "to": "p_a915d9e03e385ddb1824e749"
+        }
+      ],
+      "owed": {}
     },
     "stratford-upon-avon": {
       "trees": [
@@ -7260,12 +7286,16 @@
         "kti_002"
       ],
       "since": "2026-11-28",
-      "mailed": [],
-      "owed": {
-        "p_bbdee5b7a8f38ffa1b4a1176": [
-          "kti_002"
-        ]
-      }
+      "mailed": [
+        {
+          "date": "2026-12-25",
+          "trees": [
+            "kti_002"
+          ],
+          "to": "p_bbdee5b7a8f38ffa1b4a1176"
+        }
+      ],
+      "owed": {}
     },
     "waipoua-forest": {
       "trees": [
