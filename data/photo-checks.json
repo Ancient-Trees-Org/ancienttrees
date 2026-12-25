@@ -208,6 +208,13 @@
    "photo": "aec623a5-c1f9-4988-8e06-5bfeab1c39c3",
    "why": "the blue street sign reads Viale al Cacciatore, the register's locality for this plane; same forked trunk, cars and wooded slope as the reader's other photo of the same send. The app build sent no location_kind, its fix lies 2.8 km off",
    "date": "2026-12-25"
+  },
+  {
+   "rule": "turn",
+   "photo": "4cee6b91-648e-4235-980f-1a83d1f2a131",
+   "why": "forest floor along the left edge, the sign's text runs bottom to top",
+   "date": "2026-12-25",
+   "clockwise": 270
   }
  ]
 }

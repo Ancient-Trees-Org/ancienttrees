@@ -347,8 +347,8 @@
       "height_m": 61,
       "location": {
         "address": "Big Tree Trail, Point Defiance Park, Tacoma",
-        "latitude": 47.3168,
-        "longitude": -122.54025,
+        "latitude": 47.31678,
+        "longitude": -122.540188,
         "neighbourhood": "Point Defiance"
       },
       "story": "Tacoma's Heritage Tree register says this Douglas fir has been growing since the 1500s. Other accounts make it 400 to 450 years old. It is about 61 metres tall, and the trunk is roughly 7.3 metres round.\n\nThe Tacoma branch of The Mountaineers formally recognised it in 1949, and that is where the name comes from. The Big Tree Trail beside it was dedicated six years later. Eagle Scouts of Troop 27 helped to make it.\n\nIt may not be the biggest fir in the park. Parks Tacoma says a local arborist has found a slightly larger one, with no name and no sign.",
@@ -364,7 +364,7 @@
       "access": "Free, public city park (Point Defiance), Big Tree Trail dedicated 1955; walk from the trail",
       "transport": "Pierce Transit route 11 serves Point Defiance (about 15 to 20 min walk in the park from the Ruston Way / Pearl St entrance); verify current route",
       "how_to_recognise": "You can recognise it by the sign naming the Mountaineer Tree and a trunk about 7.3 metres round, standing out among the old-growth stand. It stands on the Big Tree Trail in Point Defiance Park.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "verify_notes": "Register: DBH 92 in (about 234 cm diameter, trunk 24 ft around per register text), over 200 ft tall (register), 'growing since the 1500s'. Named 1949 when the Tacoma branch of The Mountaineers first formally recognised it. Gig Harbor Now and other secondary sources give 400 to 450 years, 200 ft, 7.5 to 8 ft diameter; one Parks Tacoma post says a local arborist found a Douglas fir that edges it out, unnamed (lead: unnamed taller fir in Point Defiance). Height_m 61 = 200 ft from the register, not measured by us. Age given vaguely by sources, so range 400 to 500 is broad. Register map coordinate is at the Big Tree Trail area of Point Defiance; I could not verify it on the crown, so approximate. Gig Harbor Now page returned 403 to fetch, its content seen only as a search summary, so the second source is weak; the register is the primary one. Big Tree Trail: Eagle Scouts Troop 27 helped blaze it (1955). Distinguish the tree by the sign naming it and its trunk size amid the old-growth stand of the trail. Photo pass 2026-11-04 (approved): iNaturalist observation of Pseudotsuga 11 m from our pin in Point Defiance; one massive deep-furrowed Douglas fir trunk fills the portrait frame, forest daylight (photo_light WEAK).",
       "photo": {
@@ -375,6 +375,29 @@
         "status": "approved",
         "width": 859,
         "height": 2048
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tac_009-mountaineer-tree-4cee6b91.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_340629d569ebae7a883bc2a5",
+          "sighting_id": "4cee6b91-648e-4235-980f-1a83d1f2a131",
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: The tree's own interpretive sign, headed 'Mountaineer Tree' (The Mountaineers and Metro Parks Tacoma), with the lower trunk of a huge Douglas fir right behind it, 5 m from our pin. The sign fills most of the frame, so it goes in the gallery behind our full-tree lead. Species seen: Douglas fir: deeply furrowed thick bark on a massive single trunk in an old-growth conifer stand. Fits the description: The named sign at the tree on the Big Tree Trail, the trunk behind it. Beside the photographs on the page: New: the sign in front, the lower trunk of one massive furrowed fir behind it, a dark burled swelling at its base. Old: a view straight up one tall single-stemmed fir from its flared foot. The sign names the tree and the GPS lies 5 m from our pin; no trunk feature can be matched because the sign covers most of it, and nothing speaks against it... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ],
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "4cee6b91-648e-4235-980f-1a83d1f2a131",
+        "moved_m": 5,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       }
     },
     {

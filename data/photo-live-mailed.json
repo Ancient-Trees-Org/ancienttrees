@@ -5516,6 +5516,21 @@
      "mailed": "2026-12-25"
     }
    ]
+  },
+  "p_340629d569ebae7a883bc2a5": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "4cee6b91-648e-4235-980f-1a83d1f2a131",
+     "tree_id": "tac_009",
+     "tree_name": "Mountaineer Tree",
+     "city": "Tacoma",
+     "city_slug": "tacoma",
+     "display_name": null,
+     "live": "2026-12-25"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

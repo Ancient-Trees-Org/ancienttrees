@@ -1203,6 +1203,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4cee6b91-648e-4235-980f-1a83d1f2a131",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "Mountaineer Tree",
+   "city": "Tacoma",
+   "species": "Douglas Fir (Pseudotsuga menziesii)",
+   "photo": "out/sightings/4cee6b91-648e-4235-980f-1a83d1f2a131.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Douglas Fir (Pseudotsuga menziesii)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at the photograph: the Mountaineer Tree's own named sign with the furrowed lower trunk of the fir behind it, 5 m from our pin. Into the gallery behind our full-tree lead (sign_subject); the pin moved 5 m to the reader's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

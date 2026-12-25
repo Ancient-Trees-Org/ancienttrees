@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: the Mountaineer Tree's sign, from a reader
+
+- Tacoma's Mountaineer Tree (tac_009) has a reader's photograph in its gallery: the tree's own named sign on the Big Tree Trail, the furrowed trunk behind it. It arrived lying on its side and was turned upright first. It is marked `sign_subject`, so our full-tree photograph keeps the lead and the Feed shows no sign card. Neither look could match a trunk feature (the sign covers it), but the sign names the tree and its GPS is 5 m from our pin, so nothing speaks against it. The pin moved those 5 m to the reader's fix and now reads confirmed.
+- No copyright notices, reports, note checks, reader edits, feedback, tips or mailed words were open. The 12 `mine` leads in _sightings.json were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-25 reader judge: the Hungry Tree gets its first photograph
 
 - Dublin's Hungry Tree (dub_001) now leads with a reader's photograph: the iron bench vanishing into the plane's trunk on the King's Inns lawn, April, bare. The page had no photograph before; the reader is mailed it is live.
