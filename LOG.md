@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 night run, third attempt: nothing shipped
+
+- Claims empty, `leads.py --ready` 0, own research paused. The iOS runs on main are cancelled jobs (look, floor, floor-look), not failed tests, so nothing to fix from here; the test job passed on the scheduled run.
+- Not done: enrichment for cambridge, mexico-city and verona (15 open gaps) and the Taiwan and Wexford stories. Next run can take those.
+
 ## 2026-12-25 night run, later attempt: nothing workable on the shelf
 
 - `passcheck.py --claims` empty, `leads.py --ready` 0. Pending research files are stale (already published) or flagged as duplicates of live trees under other ids. The only "ready to merge" entry, bos_046 (Boston beech), is the tree retired today because it was removed in July 2026, so it must not ship; its file data/research/boston-common-verified.json is stale. Taiwan and Wexford have one verified entry each that still needs a story (not written this attempt).
