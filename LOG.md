@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: a winter photograph for the Rosenvænget plane, Queenstown still without its picture
+
+- **copenhagen/cop_033, The Plane Tree of Rosenvaenget**: a reader's close view up the trunk (sighting f242d919), bare in winter, 11 m from our pin. Our two photographs show the tree from down the street, so neither the blind look nor mine could match a feature on the trunk, but nothing speaks against it either (same species and setting, GPS close). So it went into the gallery behind our lead, filed under winter (`season_seen` bare). The verdict is recorded.
+- **Queenstown, lead:34905235 (submission 3031)**: sixth look, still HTTP 400. The photograph never reached storage, so it is still not judged blind, and `reader_backlog --unjudged` names it at the start and the end. Health.py goes red at 3 hours (about 11:59 UTC); after that a session should look at why the app's upload never finished.
+- Copyright notices, reports, note checks, readers' edits, feedback and tree titles: all empty. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-25 reader judge: one new tree near Queenstown, its photograph not uploaded yet
 
 - A reader sent a tree near Queenstown (NZ) through the app at 08:59 UTC (lead:34905235, pin placed by hand). Its photograph was not in storage 13 minutes later (`fetch_waiting_photos.py`: HTTP 400), probably still uploading. Not judged blind; it stays a waiting lead. If it still has no verdict at 45 minutes, `reader_backlog.py --unjudged` wakes the judge again.
