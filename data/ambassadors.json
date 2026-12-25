@@ -4795,6 +4795,16 @@
         "The Sedum Path Himalayan Pine"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_4839c27640d913a32f3b358f",
+      "place_slug": "wollongong",
+      "place_name": "Wollongong",
+      "date": "2026-12-25",
+      "trees": [
+        "The Tall Araucaria of West Wollongong"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
