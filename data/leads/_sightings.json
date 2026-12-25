@@ -24197,6 +24197,162 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "manistee/mnt_001"
+  },
+  {
+   "sighting_id": "f038fc76-6ab0-4ee4-9a57-3b3eecbaad95",
+   "user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+   "mine": false,
+   "name": "A tree in Varese",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.815895,
+   "longitude": 8.82342166666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/F038FC76-6AB0-4EE4-9A57-3B3EECBAAD95.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f038fc76-6ab0-4ee4-9a57-3b3eecbaad95-extra-1.jpg",
+    "out/sightings/f038fc76-6ab0-4ee4-9a57-3b3eecbaad95-extra-2.jpg",
+    "out/sightings/f038fc76-6ab0-4ee4-9a57-3b3eecbaad95-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 77,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 83 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 45.815417,
+      "lng": 8.82425,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Ippocastano",
+      "species": "Aesculus hippocastanum L.",
+      "girth_cm": 387.0,
+      "height_m": 32.0,
+      "distance_m": 83.4
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
+  },
+  {
+   "sighting_id": "9ffe35a0-8c69-421b-80e3-d5ff1947c559",
+   "user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+   "mine": false,
+   "name": "A tree in Varese",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.8160333333333,
+   "longitude": 8.823195,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/9FFE35A0-8C69-421B-80E3-D5FF1947C559.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 77,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 92 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 45.815556,
+      "lng": 8.822222,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Cedro del Libano",
+      "species": "Cedrus libani A.Richard",
+      "girth_cm": 1130.0,
+      "height_m": 34.0,
+      "distance_m": 92.3
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
+  },
+  {
+   "sighting_id": "ff06bb23-19b8-4576-abc6-958e79f5b14c",
+   "user_id": "p_858a4a574dfc54ba6c4ccb8c",
+   "mine": false,
+   "name": "Old Government House ginkgo",
+   "unsure_among": null,
+   "species": "Ginkgo",
+   "age": "240",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Planted in 1791 to commemorate George Washington’s visit",
+   "latitude": 33.4689733797888,
+   "longitude": -81.9593416000186,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_858a4a574dfc54ba6c4ccb8c/FF06BB23-19B8-4576-ABC6-958E79F5B14C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
+  },
+  {
+   "sighting_id": "795d8932-cea4-468d-9c1b-83103aadd7af",
+   "user_id": "p_340629d569ebae7a883bc2a5",
+   "mine": false,
+   "name": "Big Leaf Maple in Tacoma",
+   "unsure_among": null,
+   "species": "Big Leaf Maple (Acer macrophylum)",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "two giant maple trees 🍁",
+   "latitude": 47.259040919274,
+   "longitude": -122.485977852943,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 9,
+   "photo": "p_340629d569ebae7a883bc2a5/795D8932-CEA4-468D-9C1B-83103AADD7AF.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
   }
  ]
 }
