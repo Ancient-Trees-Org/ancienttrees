@@ -99,8 +99,9 @@ def test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it():
         assert "two different" in sp.same_tree_problem(verdict(**kw), OTHERS, (), near), "a no stays a hold"
 
 
-def test_an_unmatched_trunk_with_two_sure_places_is_a_new_tree():
-    """Hidde, 2026-12-24: "just put it as a new tree if youre doubting"."""
+def test_an_unmatched_trunk_at_its_own_spot_is_a_new_tree():
+    """Hidde, 2026-12-24: "just put it as a new tree if youre doubting"; and
+    2026-12-25: "just put it live and ask your question instead of the other way around"."""
     real = sp.load
     pin = {"precision": "confirmed"}
     sp.load = lambda p, d=None: ({"trees": [{"id": "t", "location_precision": pin["precision"]}]}
@@ -110,8 +111,9 @@ def test_an_unmatched_trunk_with_two_sure_places_is_a_new_tree():
     try:
         assert sp.another_tree(e, {})
         assert sp.another_tree(dict(e, location_kind="photo"), {})
-        for kind in ("placed", None):
-            assert sp.another_tree(dict(e, location_kind=kind), {}) is None, "not a sure place: " + str(kind)
+        assert sp.another_tree(dict(e, location_kind=None), {}), "an older build that does not say is no reason to wait"
+        assert sp.another_tree(dict(e, location_kind="placed"), {}) is None, "a finger on the map is no place"
+        assert sp.another_tree(dict(e, latitude=None), {}) is None, "nowhere to put it"
         assert sp.another_tree(dict(e, distance_m=40), {}) is None, "near our pin is no other tree"
         same_visit = {"b": {"outcome": "added", "tree_id": "t", "lat": 1.0, "lon": 1.0}}
         assert sp.another_tree(e, same_visit) is None, "the same spot already showed our trunk"
@@ -123,7 +125,7 @@ def test_an_unmatched_trunk_with_two_sure_places_is_a_new_tree():
         assert sp.same_tree_problem(v, OTHERS, (), e, same_visit) is None, "it goes in the gallery"
         assert sp.same_tree_problem(v, OTHERS, (), e, {}), "without that proof its place speaks against it"
         pin["precision"] = "approximate"
-        assert sp.another_tree(e, {}) is None, "our own pin is not sure"
+        assert sp.another_tree(dict(e, distance_m=89, location_kind=None), {}), "the Henry Lane gum: our pin is not sure, theirs still goes live"
     finally:
         sp.load = real
 
@@ -164,7 +166,7 @@ if __name__ == "__main__":
         test_a_lead_that_shows_no_one_tree_compares_nothing()
         test_cannot_tell_is_only_for_a_hidden_trunk()
         test_an_unmatched_trunk_goes_up_unless_its_place_speaks_against_it()
-        test_an_unmatched_trunk_with_two_sure_places_is_a_new_tree()
+        test_an_unmatched_trunk_at_its_own_spot_is_a_new_tree()
         test_our_own_pin_echoed_back_is_no_evidence()
         test_a_photograph_on_its_side_is_turned_before_anybody_compares()
         test_no_photo_on_the_page_needs_no_comparison()

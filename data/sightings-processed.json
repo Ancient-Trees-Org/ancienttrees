@@ -13589,10 +13589,14 @@
    "pin_checked": "2026-12-25"
   },
   "9135a485-9170-4fef-9cae-c1e3a92eef6d": {
-   "outcome": "held",
+   "outcome": "published",
    "date": "2026-12-25",
-   "tree_id": "ads_003",
-   "reason": "doubt_location: a tall smooth-barked gum, its trunk at the fence line beside a straight narrow back lane with sheds and bins, while our tree stands in the middle of Overbury Drive with the road bending round it. The page has no photograph to lay beside it and the coordinate is not an exact fix (no l"
+   "tree_id": "ads_014",
+   "reason": "Another tree than ads_003: our Red Gum of Overbury Drive stands in the road and has rough, furrowed brown bark (its earlier photographs, taken down 2026-12-06, show it); this one has a smooth pale trunk behind a fence, and the photograph's coordinate lies on Henry Lane, the narrow lane it shows (OpenStreetMap).",
+   "lat": -34.9642781333799,
+   "lon": 138.587623252643,
+   "taken_at": "2026-12-25",
+   "pin_checked": "2026-12-25"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

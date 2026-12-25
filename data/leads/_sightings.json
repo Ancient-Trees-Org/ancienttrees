@@ -23853,6 +23853,33 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "victoria/vic_013"
+  },
+  {
+   "sighting_id": "9135a485-9170-4fef-9cae-c1e3a92eef6d",
+   "user_id": "p_7e5cd8e52767327c57d166de",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -34.9642781333799,
+   "longitude": 138.587623252643,
+   "near": "Adelaide",
+   "location_kind": null,
+   "taken_month": 12,
+   "photo": "p_7e5cd8e52767327c57d166de/9135A485-9170-4FEF-9CAE-C1E3A92EEF6D.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 89,
+   "sent_for": "ads_003",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a tall gum over a narrow back lane between fences, one smooth pale cream trunk with big limbs curving up from low down, a full green crown, blue sky, daylight, colour, nobody in the frame. Another tree than ads_003: our Red Gum of Overbury Drive stands in the road and has rough, furrowed brown bark (its earlier photographs, taken down 2026-12-06, show it); this one has a smooth pale trunk behind a fence, and the photograph's coordinate lies on Henry Lane, the narrow lane it shows (OpenStreetMap). Live as adelaide/ads_014.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "adelaide/ads_014"
   }
  ]
 }

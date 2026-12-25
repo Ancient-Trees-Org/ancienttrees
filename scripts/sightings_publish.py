@@ -1180,23 +1180,32 @@ def seen_here(entry, done):
                for sid, d in done.items())
 
 
+# Nearer to our pin than this, a doubt is about the trunk and not the place.
+OTHER_SPOT_M = 50
+
+
 def another_tree(entry, done):
     """Why a photograph nobody can match is a tree of its own, or None.
 
     Hidde, 2026-12-24, on a doubt we kept holding: "just put it as a new tree
     if youre doubting ... en ik zou zorgen dat dingen niet tegengehouden
-    worden, maar gewoon live geknald worden". Both places must be sure: the
-    photograph's own fix (`device`, `photo`) and our pin (not approximate). A
+    worden, maar gewoon live geknald worden". And 2026-12-25, on a gum in
+    Adelaide held because our own pin was approximate and the app did not say
+    whether its coordinate was a fix: "again just put it live and ask your
+    question instead of the other way around". So neither is a reason to wait:
+    a coordinate of its own, away from our pin, is enough. The question goes
+    out after the tree is live. Only a pin placed by hand (`placed`: a finger,
+    or ours echoed back) says nothing about where the photograph was taken. A
     photograph of the same visit that did show our trunk from the same spot
-    says the fix is off, not the tree (the Chiang Mai yang na, the same day)."""
-    if entry.get("location_kind") not in ("device", "photo"):
+    says the fix is off, not the tree (the Chiang Mai yang na)."""
+    if entry.get("location_kind") == "placed":
         return None
-    path = os.path.join(ROOT, "data", "cities", f"{entry.get('city_slug')}.json")
-    tree = next((t for t in load(path, {}).get("trees", []) if t.get("id") == entry.get("tree_id")), {})
-    if tree.get("location_precision") != "confirmed":
+    d = entry.get("distance_m")
+    if entry.get("latitude") is None or entry.get("longitude") is None or d is None or d <= OTHER_SPOT_M:
         return None
-    far = against(entry)
-    return None if not far or seen_here(entry, done) else far
+    if seen_here(entry, done):
+        return None
+    return f"it was taken {round(d)} m from our pin"
 
 
 def same_tree_problem(r, others, off=(), entry=None, done=None):
@@ -1612,7 +1621,7 @@ def main():
                 reason = reason.split(":", 1)[-1].strip() + " Another photograph from the same spot shows our trunk."
             elif far:
                 verdict = "other_tree"
-                reason = f"no look could match it to our trunk and {far}, both places exact. {reason}"
+                reason = f"no look could match it to our trunk and {far}. {reason}"
         if verdict == "other_tree":
             # A different tree than the one it was sent for: a new tree's
             # lead, never a reject. `other_tree` in done is not reopened by

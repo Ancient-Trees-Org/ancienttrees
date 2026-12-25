@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 The Gum of Henry Lane is live, and doubt no longer holds a reader's tree
+
+- **adelaide/ads_014, The Gum of Henry Lane**: the photograph the judge held this morning as a doubtful Red Gum of Overbury Drive (ads_003). It is another tree: smooth pale trunk behind a fence, its coordinate on Henry Lane (OpenStreetMap), while ours has rough brown bark and stands in the road. Pin approximate, species given as the genus. drafts/hold-question-9135a485-2026-12-25.md is replaced by a question sent after it is live.
+- **Rule** (Hidde: "again just put it live and ask your question instead of the other way around"): `another_tree()` in sightings_publish.py no longer needs our pin to be confirmed or the photograph's place to be marked exact; a coordinate of its own more than 50 m from our pin is enough. BRIEF_READER_JUDGE.md, scripts/test_same_trunk.py.
+- **Bute Park, sight d0f93b6e**: stays held, Hidde agrees ("doesnt look that special either").
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:

@@ -481,6 +481,52 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "ads_014",
+      "name": "The Gum of Henry Lane",
+      "species": "Eucalyptus (Eucalyptus sp.)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Henry Lane, Clarence Park, South Australia",
+        "latitude": -34.9642781333799,
+        "longitude": 138.587623252643,
+        "neighbourhood": "Clarence Park"
+      },
+      "story": "A tall gum over Henry Lane, a narrow back lane in Clarence Park. It is a short walk from the red gum that stands in the middle of Overbury Drive.",
+      "how_to_recognise": "Beside the lane, just behind a fence: one smooth, pale cream trunk with big limbs that curve out low down and then turn straight up.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "9135a485-9170-4fef-9cae-c1e3a92eef6d",
+        "date": "2026-12-25"
+      },
+      "access": "Seen from Henry Lane. The trunk stands behind a fence, so look from the lane.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "9135a485-9170-4fef-9cae-c1e3a92eef6d",
+        "date": "2026-12-25",
+        "note": "The app sent this position from a build that does not say whether it is a fix; it lies on Henry Lane, the lane the photograph shows. Kept approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 session, on Hidde's word (put it live and ask after): sent by a reader through the app (9135a485-9170-4fef-9cae-c1e3a92eef6d) as a photograph of ads_003. Photograph viewed: a tall gum over a narrow back lane between fences, one smooth pale cream trunk with big limbs curving up from low down, a full green crown, blue sky, daylight, colour, nobody in the frame. Another tree than ads_003: our Red Gum of Overbury Drive stands in the road and has rough, furrowed brown bark (its earlier photographs, taken down 2026-12-06, show it); this one has a smooth pale trunk behind a fence, and the photograph's coordinate lies on Henry Lane, the narrow lane it shows (OpenStreetMap). The reader gave no species of their own; smooth pale bark fits several gums, so only the genus is given, and the reader is asked.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ads_014-gum-of-henry-lane.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7e5cd8e52767327c57d166de",
+        "sighting_id": "9135a485-9170-4fef-9cae-c1e3a92eef6d",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-25); viewed and approved on 2026-12-25: a tall gum over a narrow back lane between fences, one smooth pale cream trunk with big limbs curving up from low down, a full green crown, blue sky, daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
     }
   ],
   "question_meta": "A River Red Gum in Rostrevor, Adelaide, about 200 years old by a visitor's estimate. Where it stands and how to see it.",
