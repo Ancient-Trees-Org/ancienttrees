@@ -3997,6 +3997,93 @@ def check_no_name_promise(pages):
     return out
 
 
+def check_pages_say_what_is_true(pages):
+    """The built pages, held against the data, for the sentences that were false
+    in the audit of 2026-12-25: a planting year as an age in the text Google
+    shows ("A 1863-year-old Pedunculate Oak", 29 pages), a city that names a
+    tree of 163 its oldest above a card that says 530 (5 cities), country totals
+    on the homepage below the country's own page (all 10), "every tree page
+    lists its sources" with 220 pages that list none, and "every country on the
+    map" over a list without 30 of them.
+
+    Reads the HTML and not the code, so it holds whichever file writes the
+    sentence next. Hidde, 2026-12-25: the promise has to be a check, not my word.
+    Removing this needs Hidde."""
+    import html as _html
+    out = []
+    num = lambda x: int(x.replace(",", ""))
+    by_name = {}
+    for f in (ROOT / "data" / "cities").glob("*.json"):
+        for t in json.loads(f.read_text(encoding="utf-8")).get("trees") or []:
+            by_name[(f.stem, t.get("name"))] = t
+    no_sources, totals, home, index, promises = [], {}, "", "", []
+    for page in pages:
+        rel = page.relative_to(DIST).as_posix()
+        rel = re.sub(r"(/index)?\.html$", "", rel)
+        rel = "" if rel == "index" else rel
+        text = page.read_text(encoding="utf-8", errors="replace")
+        if rel == "":
+            home = text
+        elif rel == "countries":
+            index = text
+        m = re.search(r'<p class="eyebrow">([\d,]+) trees? · ([\d,]+) places?', text)
+        if m and "/" not in rel:
+            totals[rel] = (num(m[1]), num(m[2]))
+        for m in re.finditer(r"\b(?:every|each) tree page (?:lists|names)[^.<]*source|\bevery country on the map", text, re.I):
+            promises.append((rel, m[0]))
+        m = re.search(r"The oldest on this page is (.{3,90}?) \(~?[^)]*?([\d,]+) years?\)", text)
+        if m:
+            cards = [num(n) for n in re.findall(r'data-meta="[^"]*? · ~?(?:[\d,]+-)?([\d,]+) years?"', text)]
+            if cards and max(cards) > num(m[2]):
+                out.append(f"/{rel}: says the oldest is {_html.unescape(m[1])} ({m[2]} years), "
+                           f"and a card on the same page says {max(cards)} years (lib/trees.ts oldestTree)")
+        if rel.count("/") != 1:
+            continue
+        m = re.search(r'"@type":"TouristAttraction","name":("(?:[^"\\\\]|\\\\.)*")', text)
+        tree = by_name.get((rel.split("/")[0], json.loads(m[1]))) if m else None
+        if not tree:
+            continue
+        if "tree-sources" not in text.split("</style>")[-1]:
+            no_sources.append(rel)
+        said = tree.get("age_estimate") or ""
+        lo, hi = tree.get("age_min") or 0, tree.get("age_max") or 0
+        meta = re.search(r'<meta name="description" content="([^"]*)"', text)
+        title = re.search(r"<title>(.*?)</title>", text, re.S)
+        for where, line in (("description", meta), ("title", title)):
+            a = re.search(r"\b([\d,]+)\+?[- ]year[- ]old\b", line[1] if line else "", re.I)
+            # The composed opening only: a story may say "a 400-year-old church".
+            if not a or (where == "description" and a.start() > 3):
+                continue
+            n = num(a[1])
+            stated = re.search(r"(?<![\d,])0*%s(?![\d,]*\d)[^.;]{0,30}?years?\b" % re.escape(f"{n:,}"), said) \
+                or re.search(r"(?<!\d)%d(?!\d)[^.;]{0,30}?years?\b" % n, said)
+            # "often cited as roughly 800" inside bounds of 300-800 is an age too.
+            stated = stated or (where == "title" and lo and hi and re.search(r"\byears?\b", said))
+            if (lo and n < lo * 0.97) or (hi and n > hi * 1.03) or not stated or "million" in said:
+                out.append(f"/{rel}: the {where} says {a[0]!r}, and the data says {said!r} "
+                           f"({lo or '?'}-{hi or '?'}). An age is a number followed by years (lib/age-short.ts statedAge)")
+    for rel, words in promises:
+        if no_sources or "country" in words.lower():
+            out.append(f"/{rel}: {words!r} is not true: {len(no_sources)} tree pages list no source"
+                       if "country" not in words.lower() else
+                       f"/{rel}: {words!r} is not true: /countries lists only the countries with a page")
+    seen = 0
+    for name, body in (("homepage", home), ("/countries", index)):
+        for href, card in re.findall(r'<a class="(?:shelf|exc)-card" href="/([a-z-]+)"(.*?)</a>', body, re.S):
+            m = re.search(r"([\d,]+) cit(?:y|ies) &middot; ([\d,]+) trees?<", card)
+            if not m or href not in totals:
+                continue
+            seen += 1
+            places, trees = num(m[1]), num(m[2])
+            if (trees, places) != totals[href]:
+                out.append(f"{name}: {href} is {places} cities and {trees} trees on its card, "
+                           f"and {totals[href][1]} and {totals[href][0]} on its own page")
+    if home and index and seen < 15:
+        out.append(f"only {seen} country cards could be compared with their pages: the markup changed, "
+                   "so teach check_pages_say_what_is_true the new one")
+    return out
+
+
 def check_tree_count_claims(pages):
     """A rendered "N trees" claim may never overstate what we actually map.
 
@@ -7068,6 +7155,7 @@ def main():
     failures += check_our_own_site_is_read_by_name()
     failures += check_no_name_promise(pages)
     failures += check_tree_count_claims(pages)
+    failures += check_pages_say_what_is_true(pages)
     failures += check_tree_photo_dimensions(pages)
     failures += check_species_face_is_chosen()
     failures += check_faces_travel_to_the_app()

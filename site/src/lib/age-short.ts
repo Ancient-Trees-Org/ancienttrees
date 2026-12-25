@@ -74,3 +74,49 @@ export function ageInSentence(tree: any): string | null {
   if (!m) return null;
   return `${m[1] ? "about " : ""}${m[2]}${m[3] ? ` to ${m[3]}` : ""} years old`;
 }
+
+/** THE AGE THE SENTENCE STATES, or null: a number followed by "years", never
+ * the first number in it. "planted in 1863" went to Google as "A 1863-year-old
+ * English Oak" on 29 pages, and a fossil of 45 million years as a 45-year-old
+ * tree (audit 2026-12-25). Nothing for an age that is disputed or that nobody
+ * measured, for one that belongs to another year ("530 years when it was
+ * protected in 1968"), or for one the page's own bounds contradict: the facts
+ * row says 60-99 beside "under 100 years". A planting band from a register
+ * runs one year behind its bounds, so a few percent is not a contradiction.
+ * scripts/preflight.py (age_lead) is the same rule and refuses its misses. */
+const STATED = /(\d[\d,]*)(?:\s*(?:-|\u2013|to|and)\s*(?:over |nearly |about )?(\d[\d,]*))?\+?[\s-]years?\b(?!\s+(?:when|since|later|after|before|ago)\b)/gi;
+const NOT_STATED = /\b(disputed|contested|unmeasured|not measured|not documented|unknown|undated|not established|under \d|less than|million)\b/i;
+export function statedAge(tree: any): { lo: number; hi: number } | null {
+  const said = String(tree?.age_estimate ?? "");
+  if (NOT_STATED.test(said)) return null;
+  const min = Number(tree?.age_min) || 0;
+  const max = Number(tree?.age_max) || 0;
+  const n = (s: string) => Number(s.replace(/,/g, ""));
+  for (const m of said.matchAll(STATED)) {
+    const lo = n(m[1]);
+    const hi = m[2] ? n(m[2]) : lo;
+    if (lo < 10 || hi < lo) continue;
+    if ((min && lo < min * 0.97) || (max && lo > max * 1.03)) continue;
+    return { lo, hi };
+  }
+  return null;
+}
+
+const CLAIMED = /visitor|reader|tradition|legend|claim|said|common account|may be|possibly|perhaps|up to|local|not (?:scientifically )?dated|not verified/i;
+/** The bounds a ranking may use: the tree's own, else what its sentence
+ * states. A tree with only a sentence ("about 2,600 years, on the sign") was
+ * never the oldest anywhere, so pages called a younger one the oldest. An age
+ * that is only somebody's estimate or a tradition ranks nothing. */
+export function ageBounds(tree: any): { lo: number; hi: number } {
+  const lo = Number(tree?.age_min) || 0;
+  const hi = Number(tree?.age_max) || 0;
+  if (lo || hi) return { lo, hi: Math.max(lo, hi) };
+  if (CLAIMED.test(String(tree?.age_estimate ?? ""))) return { lo: 0, hi: 0 };
+  return statedAge(tree) ?? { lo: 0, hi: 0 };
+}
+
+/** The highest number a card prints for this tree, 0 for none. */
+export function shownAge(tree: any): number {
+  const nums = String(ageShort(tree) ?? "").match(/^~?\d[\d,]*(?:-\d[\d,]*)? years?$/) ? String(ageShort(tree)).match(/\d[\d,]*/g)! : [];
+  return nums.length ? Number(nums[nums.length - 1].replace(/,/g, "")) : 0;
+}

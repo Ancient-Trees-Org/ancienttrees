@@ -935,7 +935,7 @@ const EN: UIStrings = {
     // here: European (ash, beech, larch, pear, yew, white elm, hop-hornbeam)
     // and Eucalyptus all start on a consonant "y" sound. Found 2026-09-08 by
     // reading the generated snippets rather than the code.
-    const vowel = age ? /^(8|11|18|8\d)$/.test(age)
+    const vowel = age ? /^(8\d*|11|18)$/.test(age)
       : /^[AEIOU]/.test(sp) && !/^Eu/i.test(sp);
     const a = vowel ? "An" : "A";
     const m = size?.girth ? `${size.girth} metres round`

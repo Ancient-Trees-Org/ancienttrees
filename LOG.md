@@ -1,5 +1,16 @@
 # LOG
 
+## 2026-12-25 the false sentences of the third Google audit, repaired, with checks that refuse them
+
+Hidde asked for one more look through Google's eyes and then "herstel alles, met vaste controles; de opzet blijft gelijk". No layout or rule about what is open changed.
+
+- **A planting year is no longer an age.** 29 tree pages told Google "A 1863-year-old Pedunculate Oak". `statedAge` (lib/age-short.ts) takes only a number followed by "years", never a disputed or unmeasured one, and none the page's own bounds contradict (Azores, Moffat, three in Melbourne). "An 800-year-old" is spelled right too.
+- **The oldest tree on a city page is the highest age its cards show.** Castlemaine said 163 above a card of 530; also Chiang Mai, Granada, Sydney, Tauranga, York, New Orleans. When the highest is only a visitor's estimate, the page names no oldest. Country, state and homepage lists now see trees whose age stands only in the sentence (Hahakosugi, Warlingham). The app's own shelf still ranks on age_min alone.
+- **Homepage country totals** count the map, as the country's own page does (Netherlands 49 became 578).
+- **/sources and /countries** no longer say "every": 220 open tree pages list no source, and about 30 countries on the map have no page.
+- **Six stories** said nobody had seen the tree lately under a visitor's photograph of it (slc_002, slc_003, slc_005's question, lgc_001, bng_001, cop_043). Warsaw's Mieszko grew four centuries after the king, not two and a half; the Meoto-sugi stands 10 metres from its neighbour, not 35; the Olympic Park Ginkgo's 530 years were counted in 1968.
+- **The checks**: qa.py `check_pages_say_what_is_true` reads the built pages and refused 56 lines of the old site; preflight `check_a_story_knows_its_readers_photograph`.
+
 ## 2026-12-25 reader judge: a winter view of the Bruce Castle Oak
 
 - **London, The Bruce Castle Oak** (lon_050): a reader's winter photograph from the path, showing the whole low crown inside its fenced ring, went into the gallery behind the closer lead. Its GPS is 67 m from our pin. The blind look said cannot_tell (too far off to match one limb) and found nothing against it, so it went up under the 2026-12-20 rule.

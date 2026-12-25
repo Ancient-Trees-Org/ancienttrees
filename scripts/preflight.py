@@ -4407,6 +4407,33 @@ def check_agent_costs_shape():
     return out
 
 
+NO_SIGN_OF_LIFE = re.compile(
+    r"[^.]*\b(?:no (?:recent|dated|more recent) (?:photograph|sighting|observation)"
+    r"|newest sign of life|latest sign of life|newest observation|tell us it is (?:still )?there)\b[^.]*", re.I)
+
+
+def check_a_story_knows_its_readers_photograph():
+    """A tree a reader photographed is not a tree nobody has seen lately. Three
+    stories in Utah and Wisconsin still said "we found no recent photograph"
+    under a visitor's photograph of that very tree (audit 2026-12-25). Whoever
+    adds the photograph rewrites the sentence."""
+    out = []
+    for p in sorted(glob.glob("data/cities/*.json")):
+        with open(p, encoding="utf-8") as fh:
+            trees = json.load(fh).get("trees") or []
+        for t in trees:
+            shots = [t.get("photo") or {}] + (t.get("photos") or [])
+            if not any(s.get("source") in ("contributor", "mine", "mail")
+                       and s.get("status") == "approved" for s in shots):
+                continue
+            m = NO_SIGN_OF_LIFE.search(t.get("story") or "")
+            if m:
+                out.append("%s: %s (%s) carries a visitor's photograph and its story says %r. "
+                           "Say what the photograph shows instead."
+                           % (os.path.basename(p)[:-5], t.get("id"), t.get("name"), m.group(0).strip()[:140]))
+    return out
+
+
 def main():
     problems = (check_id_prefixes() + check_pin_upgrades() + check_a_gps_pin_is_confirmed()
                 + check_a_hand_placed_pin_is_not_a_fix()
@@ -4457,6 +4484,7 @@ def main():
                 + check_own_supply_is_paused()
                 + check_our_own_photograph_says_so()
                 + check_story_length()
+                + check_a_story_knows_its_readers_photograph()
                 + check_one_common_name_per_species()
                 + check_one_latin_name_per_common_name()
                 + check_register_says_the_tree_is_gone()

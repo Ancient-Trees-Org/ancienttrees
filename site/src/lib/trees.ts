@@ -3,6 +3,7 @@
 // copy of the same logic ported from build_site.py.
 import type { CollectionEntry } from "astro:content";
 import { haversineKm } from "./walks";
+import { ageBounds, shownAge } from "./age-short";
 // One slug rule, shared with the build integration; see ./slug.
 //
 // IMPORTED as well as re-exported, and the two lines are not the same thing.
@@ -140,7 +141,8 @@ export function treeSlugsForCity(city: CityEntry): Record<string, string> {
   return out;
 }
 
-/** Highest age_max wins, unless the city names its answer explicitly via
+/** The highest age the cards print wins (the bounds where no card prints one),
+ * unless the city names its answer explicitly via
  * oldest_tree_id (build_site.py:2768-2779). Amsterdam's Hortus cycad
  * out-ages the Heimanseik but is a potted cycad, not a tree. */
 export function oldestTree(trees: Tree[], cityData?: { oldest_tree_id?: string | null }): Tree {
@@ -148,7 +150,11 @@ export function oldestTree(trees: Tree[], cityData?: { oldest_tree_id?: string |
     const named = trees.find((t) => t.id === cityData.oldest_tree_id);
     if (named) return named;
   }
-  return trees.reduce((best, t) => ((t.age_max ?? 0) > (best.age_max ?? 0) ? t : best));
+  // What a reader can check on the page: Castlemaine named a tree of 163 the
+  // oldest above a card that said 530, because only age_max counted here
+  // (2026-12-25).
+  const key = (t: Tree) => shownAge(t) || ageBounds(t).hi;
+  return trees.reduce((best, t) => (key(t) > key(best) ? t : best));
 }
 
 /** Trees a WALK may pass.

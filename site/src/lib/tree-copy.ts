@@ -1,6 +1,7 @@
 // Small text-derivation helpers ported from build_site.py:927-961, 2433-2437, 2782-2789.
 import { DESC_MAX, DESC_MIN } from "./site-config";
 import type { Tree } from "./trees";
+import { statedAge } from "./age-short";
 
 /** The number a page's title quotes for this tree's age: the figure the
  * age_estimate text itself states, even when a qualifier ("roughly", "over",
@@ -54,39 +55,26 @@ export function ageToken(tree: Tree): string | null {
   const nums = [...said.matchAll(/(\d[\d,]*\+?)/g)].map((m) => m[1]);
   const lo = tree.age_min ?? null;
   const hi = tree.age_max ?? null;
-  if (lo || hi) {
-    const inRange = nums.find((n) => {
-      const v = parseInt(n.replace(/[,+]/g, ""), 10);
-      return (!lo || v >= lo) && (!hi || v <= hi);
-    });
-    if (inRange) return inRange;
-
-    // The sentence offers no usable number, so the old code reached for
-    // age_min instead and printed a figure the age field never contains. 211
-    // pages did that. Aarhus reads "not documented" and said "100 Year Old";
-    // Alicante reads "over a century" and said "90 Year Old", which is not
-    // merely overconfident but lower than the data claims. age_min is a bound
-    // for sorting and filtering, not a statement anybody wrote down, and a
-    // title is a statement.
-    return null;
+  // Without an upper bound nothing here stops a year: "older than 1682" has a
+  // lower bound of 344 and read "1682 Year Old" (2026-12-25).
+  if (!hi) {
+    const stated = statedAge(tree);
+    return stated ? stated.lo.toLocaleString("en-US") : null;
   }
+  const inRange = nums.find((n) => {
+    const v = parseInt(n.replace(/[,+]/g, ""), 10);
+    return (!lo || v >= lo) && (!hi || v <= hi);
+  });
+  if (inRange) return inRange;
 
-  // With no age_min/age_max to check a number against, the raw first match
-  // can be anything the sentence contains, including a planting year: "planted
-  // 2017, a genetic clone of the fallen original" states no age at all, and
-  // this fallback printed "2017 Years Old", contradicting the very page's own
-  // FAQ ("a young clone planted in 2017"). Found by the fresh-eyes reviewer
-  // 2026-09-13, Trainiskis's city and question pages (trn_001). Every genuine
-  // age estimate in this corpus is written as "N years" (or "yrs"); a
-  // sentence naming no years at all is stating a date, not a duration,
-  // whatever number it happens to contain.
-  if (!/\byears?\b|\byrs?\b/i.test(said)) return null;
-
-  // The capturing group's character class includes the comma so a number
-  // like "1,000" reads whole, but that also swallows a trailing comma that
-  // is punctuation rather than digits ("2017," from "planted 2017, a..."),
-  // which is how the malformed literal "2017," reached a rendered title.
-  return (nums[0] ?? null)?.replace(/,+$/, "") ?? null;
+  // The sentence offers no usable number, so the old code reached for
+  // age_min instead and printed a figure the age field never contains. 211
+  // pages did that. Aarhus reads "not documented" and said "100 Year Old";
+  // Alicante reads "over a century" and said "90 Year Old", which is not
+  // merely overconfident but lower than the data claims. age_min is a bound
+  // for sorting and filtering, not a statement anybody wrote down, and a
+  // title is a statement.
+  return null;
 }
 
 /** Build a meta description from the story's opening sentences, max
@@ -189,6 +177,7 @@ export type TreeSize = { girth?: number; height?: number };
  */
 export function metaForTree(tree: {
   species?: string; age_estimate?: string;
+  age_min?: number | null; age_max?: number | null;
   girth_cm?: number | null; height_m?: number | null;
   location?: { neighbourhood?: string | null; address?: string | null } | null;
   story?: string;
@@ -204,12 +193,9 @@ export function metaForTree(tree: {
   // "Mixed species" is our placeholder for an ensemble, not a name, and it
   // reads as a database field rather than as a tree.
   const species = rawSpecies && !/^mixed species$/i.test(rawSpecies) ? rawSpecies : "";
-  const ageText = (overrides?.age_estimate ?? tree.age_estimate ?? "").trim();
-  const age = /not documented|unknown|undated|not established/i.test(ageText)
-    // Thousands separators of every overlay language, not only the comma:
-    // "1.000 Jahre" read as "000" and shipped as "rund 000 Jahre alt" on five
-    // translated pages (audit 2026-10-01).
-    ? "" : (ageText.replace(/(\d)[,.\s\u00a0\u202f'](?=\d{3}(?!\d))/g, "$1").replace(/,/g, "").match(/\d{2,4}/) ?? [""])[0];
+  // The number the English sentence states as an age, in every language: it is
+  // the same number, and only English is written to one pattern (age-short.ts).
+  const age = String(statedAge(tree)?.lo ?? "");
 
   const loc = tree.location ?? {};
   const raw = (loc.neighbourhood ?? "").split("/")[0].split(",")[0].trim()

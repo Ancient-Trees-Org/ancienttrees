@@ -51,7 +51,7 @@ const countryCards = intros
 const canonical = `${BASE_URL}/countries`;
 const title = fitTitle(["Ancient Trees by Country", "Browse Ancient Trees by Country"], canonical);
 const description =
-  "Every country on the map, with the cities and trees mapped in each: Japan's shrine camphors, Spain's imported giants, Portugal's register.";
+  "Countries with the cities and trees we map in each: Japan's shrine camphors, Spain's imported giants, Portugal's register.";
 const crumbItems: [string, string | null][] = [["Home", BASE_URL], ["Countries", null]];
 
 const totalC = countryCards.reduce((s, c) => s + c.cities, 0);
@@ -71,7 +71,7 @@ const graph = [
 <main class="content-page">
   <Breadcrumbs items={crumbItems} />
   <h1>Ancient trees by country</h1>
-  <p class="answer-first">{totalC} cities across {countryCards.length} countries, {totalT} remarkable trees between them. Pick a country, or go straight to <a href="/cities">the city list</a>.</p>
+  <p class="answer-first">{totalC} cities across {countryCards.length} countries, {totalT} remarkable trees between them. Pick a country, or go straight to <a href="/cities">the city list</a>. The trees in other countries are on the map.</p>
   <div class="cindex-grid" set:html={countryCards.map((c) => browseCard(`/${c.slug}`, c.display, `${c.cities} cities &middot; ${c.trees} trees`, c.face)).join("")} />
 </main>
 </Base>

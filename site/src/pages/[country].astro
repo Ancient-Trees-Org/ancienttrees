@@ -6,7 +6,7 @@ import { areaMapScript } from "../lib/map-page-script";
 import { oneMapView } from "../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { nTrees } from "../lib/tree-count";
-import { ageInSentence, ageShort } from "../lib/age-short";
+import { ageBounds, ageInSentence, ageShort } from "../lib/age-short";
 import Base from "../layouts/Base.astro";
 import TreeCard from "../components/TreeCard.astro";
 import { placeHref, placeHasPage, COUNTRY_OPEN_MIN_PHOTOS, PLACE_PAGE_MIN_TREES } from "../lib/place-page";
@@ -196,10 +196,10 @@ const ranked = [...cityStats].sort((a, b) => b.count - a.count || a.cityName.loc
 const COUNTRY_TOP_N = 10;
 const agedTrees = cityStats
   .flatMap((stat) => mapTrees(stat.city).map((t) => ({ tree: t, stat })))
-  .filter((r) => (r.tree.age_min ?? 0) > 0 || (r.tree.age_max ?? 0) > 0)
+  .filter((r) => ageBounds(r.tree).lo > 0)
   .sort((a, b) =>
-    (b.tree.age_min ?? 0) - (a.tree.age_min ?? 0) ||
-    (b.tree.age_max ?? 0) - (a.tree.age_max ?? 0) ||
+    ageBounds(b.tree).lo - ageBounds(a.tree).lo ||
+    ageBounds(b.tree).hi - ageBounds(a.tree).hi ||
     a.tree.name.localeCompare(b.tree.name));
 const oldestTrees = agedTrees.slice(0, COUNTRY_TOP_N).map(({ tree, stat }) => ({
   tree,
@@ -220,8 +220,8 @@ const rows = ranked.map((c, i) => {
     : NO_PHOTO_SVG;
   const cityOldest = mapTrees(c.city).reduce<null | (typeof c.city.data.trees)[number]>((best, t) => {
     if (!best) return t;
-    const a: [number, number] = [t.age_min ?? 0, t.age_max ?? 0];
-    const b: [number, number] = [best.age_min ?? 0, best.age_max ?? 0];
+    const a: [number, number] = [ageBounds(t).lo, ageBounds(t).hi];
+    const b: [number, number] = [ageBounds(best).lo, ageBounds(best).hi];
     return a[0] > b[0] || (a[0] === b[0] && a[1] > b[1]) ? t : best;
   }, null);
   let sub = nTrees(c.count);

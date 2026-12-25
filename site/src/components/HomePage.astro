@@ -40,6 +40,7 @@ const homeVariants = Object.fromEntries(WEB_LANGUAGES.map((l) => [l, `/${l}`]));
 // actually renders, not what an unused variable suggests it might.
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
+import { ageBounds } from "../lib/age-short";
 import { cityIsRenderable, renderableTrees, slugify, mapTrees, cityIsOnMap, treeHasPage, treeSlugsForCity, type CityEntry } from "../lib/trees";
 import { usablePhoto, imgSrcset, imgSrcsetAttrs, photoWidth, MIN_CARD_PX, cityFaceTree, faceTreesOf, thumbUrl } from "../lib/images";
 import { placeHasPage, exploreAt } from "../lib/place-page";
@@ -155,7 +156,7 @@ const collCol =
 const oldest: { ageMax: number; name: string; citySlug: string; treeSlug: string }[] = [];
 for (const entry of renderable) {
   for (const t of renderableTrees(entry)) {
-    if (t.age_max) oldest.push({ ageMax: t.age_max, name: treeNameIn(t, entry.id, lang), citySlug: entry.id, treeSlug: slugify(t.name) });
+    if (ageBounds(t).hi) oldest.push({ ageMax: ageBounds(t).hi, name: treeNameIn(t, entry.id, lang), citySlug: entry.id, treeSlug: slugify(t.name) });
   }
 }
 oldest.sort((a, b) => b.ageMax - a.ageMax);
@@ -305,15 +306,14 @@ function treeShelfCard(t: AnyTree, name: string, href: string, photoUrl: string,
 // a tree card can only be its own tree. That is why the favourites loop
 // below skips a picture this shelf has taken.
 function shortAge(t: AnyTree): string {
-  const lo = t.age_min ?? 0;
-  const hi = t.age_max ?? 0;
+  const { lo, hi } = ageBounds(t);
   if (lo > 0) return u.ageYears(hi > lo ? `${lo}-${hi}` : String(lo));
   return "";
 }
 const oldestCards = renderable
   .flatMap((c) => renderableTrees(c).map((t) => ({ t, city: cityName(c), slug: c.id })))
-  .filter((o) => (o.t.age_min ?? 0) > 0 && usablePhoto(o.t)?.url)
-  .sort((a, b) => (b.t.age_min ?? 0) - (a.t.age_min ?? 0))
+  .filter((o) => ageBounds(o.t).lo > 0 && usablePhoto(o.t)?.url)
+  .sort((a, b) => ageBounds(b.t).lo - ageBounds(a.t).lo)
   // Ten, where the app shows twelve: every shelf on this page prints ten and
   // wideShelf caps at ten anyway, so building twelve only claimed two
   // photographs that were never rendered and took them from the shelves
@@ -408,13 +408,22 @@ for (const c of renderable) {
   if (!citiesByCountry.has(c.data.country)) citiesByCountry.set(c.data.country, []);
   citiesByCountry.get(c.data.country)!.push(c);
 }
+const countryMap = new Map<string, CityEntry[]>();
+for (const c of (await getCollection("cities")).filter(cityIsOnMap)) {
+  if (!countryMap.has(c.data.country)) countryMap.set(c.data.country, []);
+  countryMap.get(c.data.country)!.push(c);
+}
 const countryCards = countryIntros
   .map((intro) => {
     const cities = (citiesByCountry.get(intro.data.country) ?? [])
       .slice()
       .sort((x, y) => renderableTrees(y).length - renderableTrees(x).length);
     if (cities.length < COUNTRY_MIN_CITIES) return null;
-    const trees = cities.reduce((n, c) => n + renderableTrees(c).length, 0);
+    // What the map holds, as the country's own page and /countries count it:
+    // the pages alone said 49 trees for the Netherlands beside 578 there
+    // (2026-12-25). The photographs below still come from the pages.
+    const mapped = countryMap.get(intro.data.country) ?? [];
+    const trees = mapped.reduce((n, c) => n + mapTrees(c).length, 0);
     // Four photographs from four different cities, biggest cities first; a
     // country with fewer than four photographed cities shows one picture.
     const urls: string[] = [];
@@ -425,7 +434,7 @@ const countryCards = countryIntros
       if (urls.length === 4) break;
     }
     if (urls.length === 0) return null;
-    const meta = `${nCities(cities.length)} &middot; ${u.homeTreesCount(trees)}`;
+    const meta = `${nCities(mapped.length)} &middot; ${u.homeTreesCount(trees)}`;
     const html = urls.length === 4
       ? `<a class="shelf-card" href="/${esc(intro.data.slug)}" data-ev="home-country" data-detail="${esc(intro.data.slug)}">${mosaic(urls)}<b>${esc(countryName(intro.data.country))}</b><span class="shelf-meta">${meta}</span></a>`
       : shelfCard(`/${esc(intro.data.slug)}`, urls[0], countryName(intro.data.country), meta, "home-country", intro.data.slug);

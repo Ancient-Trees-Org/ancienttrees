@@ -9,7 +9,7 @@ import { areaMapScript } from "../../lib/map-page-script";
 import { oneMapView } from "../../lib/place-head";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { nTrees } from "../../lib/tree-count";
-import { ageInSentence } from "../../lib/age-short";
+import { ageBounds, ageInSentence } from "../../lib/age-short";
 import Base from "../../layouts/Base.astro";
 import TreeCard from "../../components/TreeCard.astro";
 import { placeHref, placeHasPage } from "../../lib/place-page";
@@ -97,10 +97,10 @@ const ranked = [...stats].sort((a, b) => b.count - a.count || a.name.localeCompa
 const TOP_N = 10;
 const oldestTrees = stats
   .flatMap((stat) => mapTrees(stat.city).map((t) => ({ tree: t, stat })))
-  .filter((r) => (r.tree.age_min ?? 0) > 0 || (r.tree.age_max ?? 0) > 0)
+  .filter((r) => ageBounds(r.tree).lo > 0)
   .sort((a, b) =>
-    (b.tree.age_min ?? 0) - (a.tree.age_min ?? 0) ||
-    (b.tree.age_max ?? 0) - (a.tree.age_max ?? 0) ||
+    ageBounds(b.tree).lo - ageBounds(a.tree).lo ||
+    ageBounds(b.tree).hi - ageBounds(a.tree).hi ||
     a.tree.name.localeCompare(b.tree.name))
   .slice(0, TOP_N)
   .map(({ tree, stat }) => ({ tree, stat, tslug: treeSlugsForCity(stat.city)[tree.id], note: MODES.oldest.note(tree) }));
