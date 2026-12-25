@@ -5455,19 +5455,15 @@
    ]
   },
   "p_06516dc2e330debb9b12e82f": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-25",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "623d4278-488a-4099-9c12-b4f6811ca426",
      "tree_id": "lon_050",
-     "tree_name": "The Bruce Castle Oak",
-     "city": "London",
-     "city_slug": "london",
-     "display_name": null,
-     "live": "2026-12-25"
+     "mailed": "2026-12-25"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
