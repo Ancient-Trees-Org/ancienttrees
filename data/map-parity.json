@@ -2,6 +2,15 @@
  "_about": "Every way the maps differ between website, iPhone and Android, and what is owed. scripts/mapparity.py refuses a push that changes one platform's map without touching this file; qa check_map_parity_ledger() holds its shape. status: open (a platform owes the change), one-sided (different on purpose, with why), done. Hidde, 2026-11-20: \"niet alles moet hetzelfde maar als het kan wel\".",
  "rows": [
   {
+   "what": "An unused property (MapTab.topSpecies) is deleted from the iPhone map screen; nothing read it, so no map behaves differently",
+   "since": "2026-12-25",
+   "web": "nothing to do: no behaviour changed",
+   "ios": "MapTab.swift, dead code removed",
+   "android": "nothing to do: no behaviour changed",
+   "status": "one-sided",
+   "why": "Dead code removal on one platform; the map's behaviour is the same on all three"
+  },
+  {
    "what": "A tap between two pins opens the nearest, and your own tree's pin opens the same card with your photograph",
    "since": "2026-12-23",
    "web": "nothing to do: a pin is an element of its own there, so the one under the finger answers",
