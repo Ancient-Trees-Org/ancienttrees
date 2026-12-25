@@ -61,6 +61,34 @@
    "agreed": null
   },
   {
+   "id": "lead:961716a4-4584-4b93-835b-45a7c60166f8",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Giant Sequoia",
+   "city": null,
+   "species": "Giant Sequoia",
+   "photo": "p_1efe418523787b9fdfa3795f/961716A4-4584-4B93-835B-45A7C60166F8.jpg",
+   "reader_note": "A beautiful specimen on the shores of Lake Geneva in the gardens of the Tannay Castle",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a giant sequoia rising above every tree in the Chateau de Tannay park on Lake Geneva, flared trunk, low limb to a bench; photo GPS fix. Plainly special, in a park with paths and benches. Live as tannay/tny_001; daylight shot leads, dusk silhouette in the gallery, the third file (an unrelated screenshot) left off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

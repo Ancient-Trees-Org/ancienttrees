@@ -23807,9 +23807,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: the whole giant sequoia from across the park lawn at dusk, a dark tiered column well above the bare trees beside it, a small information panel at its foot, a gravel path in front; colour, low light, nobody in the frame. Live as tannay/tny_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "tannay/tny_001"
   }
  ]
 }

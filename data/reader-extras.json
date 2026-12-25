@@ -3314,6 +3314,29 @@
    },
    "tree": "aihole/aih_001"
   },
+  "961716a4-4584-4b93-835b-45a7c60166f8": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "file": "tny_001-the-giant-sequoia-of-the-ch-teau-de-tannay-961716a4-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-25",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a screenshot of an article about bond funds, no tree"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the low limb that curves out and down to the ground beside a bench",
+     "in_new": "right of the trunk, over the bench",
+     "in_old": "bottom left of the crown, curling down near the bench"
+    }
+   },
+   "tree": "tannay/tny_001"
+  },
   "9620278d-6885-4b27-b86b-e5211e651a36": {
    "extras": {
     "1": {

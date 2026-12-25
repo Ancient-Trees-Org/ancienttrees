@@ -1,0 +1,93 @@
+{
+  "city": "Tannay",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Tannay is a small village in the canton of Vaud, on the north shore of Lake Geneva, between Geneva and Nyon and next to Coppet. Its château stands in a park that runs down towards the lake, and in that park grows a giant sequoia that rises above every other tree around it. A visitor sent it to us. We have no official measurement or planting date for it yet; if you know its history, tell us on its page.",
+  "meta_description": "A giant sequoia in the park of the Château de Tannay on Lake Geneva, sent by a visitor: where it stands and what we know about it.",
+  "hero_tree_id": "tny_001",
+  "oldest_tree_id": "tny_001",
+  "trees": [
+    {
+      "id": "tny_001",
+      "name": "The Giant Sequoia of the Château de Tannay",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "location": {
+        "address": "Park of the Château de Tannay, Tannay, Vaud",
+        "latitude": 46.3085632222222,
+        "longitude": 6.17747783333333,
+        "neighbourhood": "Tannay"
+      },
+      "story": "A giant sequoia in the lakeside park of the Château de Tannay, a village on the north shore of Lake Geneva between Geneva and Nyon. It rises well above every other tree in the park.",
+      "how_to_recognise": "The biggest tree in the château park, in front of the yellow house with green shutters: a wide, flared reddish trunk with one low limb curving out and down towards a bench, and a small information panel at its foot.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "961716a4-4584-4b93-835b-45a7c60166f8",
+        "date": "2026-12-25"
+      },
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (sighting 961716a4-4584-4b93-835b-45a7c60166f8), location from the photograph's own GPS (location_kind photo), so the pin is where they stood to take it, across the lawn from the tree. Photographs viewed: the whole giant sequoia from across the park lawn at dusk, a dark tiered column well above the bare trees beside it, a small information panel at its foot, a gravel path in front; colour, low light, nobody in the frame. A second photograph of the same send shows the tree by day from close by: the flared trunk, a low limb curving to the right over a bench, the yellow château with green shutters behind; a third is a screenshot of an unrelated article and stays off. The information panel at its foot is too small in both to read. No register entry within 100 m, no encyclopaedia article within 300 m; two web searches found no source naming this tree. The reader's own figures: name 'Giant Sequoia', species 'Giant Sequoia', no age or girth. Paths, benches and a panel suggest a park open to visitors; hours not confirmed. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "access": "In the park of the Château de Tannay, with paths and benches around the tree; we have not confirmed its opening hours.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "961716a4-4584-4b93-835b-45a7c60166f8",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tny_001-the-giant-sequoia-of-the-ch-teau-de-tannay-961716a4-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_1efe418523787b9fdfa3795f",
+        "sighting_id": "961716a4-4584-4b93-835b-45a7c60166f8-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-25",
+          "why": "the daylight photograph shows the whole trunk and crown in colour; the old lead is a dusk silhouette against the sky"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tny_001-giant-sequoia-of-the-chateau-de-tannay.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_1efe418523787b9fdfa3795f",
+          "sighting_id": "961716a4-4584-4b93-835b-45a7c60166f8",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "people_shown": false,
+          "sign_subject": false,
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: the whole giant sequoia from across the park lawn at dusk, a dark tiered column well above the bare trees beside it, a small information panel at its foot, a gravel path in front; colour, low light, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        }
+      ]
+    }
+  ],
+  "question_meta": "A giant sequoia in the park of the Château de Tannay on Lake Geneva, sent by a visitor: where it stands and what we know about it.",
+  "question_answer": "The Giant Sequoia of the Château de Tannay stands in the château's park in Tannay, on the north shore of Lake Geneva in the canton of Vaud. It rises above every other tree in the park, with benches and a gravel path around it.",
+  "question_context": "The north shore of Lake Geneva between Geneva and Nyon is lined with country houses and their parks, and many of them were planted in the nineteenth century with the conifers then arriving from North America. The giant sequoia, from the western slopes of the Sierra Nevada in California, was the most admired of them: it reached European gardens in the 1850s and grows fast, so a tree planted then can already dwarf the oaks and limes around it. Geneva's Parc Barton and Lausanne's Parc de Mon Repos both have famous ones. The tree on our map stands in the park of the Château de Tannay, a village beside Coppet, in front of the yellow house with green shutters. Its trunk flares wide at the foot, and one low limb curves out and down towards the grass beside a bench. A visitor sent it to us. We do not yet know when it was planted, how tall it is or how wide its trunk is. If you know, or if the panel at its foot gives figures, tell us on its page and we will add them.",
+  "faq": [
+    {
+      "q": "Where is the giant sequoia in Tannay?",
+      "a": "In the park of the Château de Tannay, in front of the yellow house with green shutters, on the north shore of Lake Geneva."
+    },
+    {
+      "q": "Can I visit The Giant Sequoia of the Château de Tannay?",
+      "a": "The park has paths and benches around the tree. We have not confirmed its opening hours."
+    },
+    {
+      "q": "How old is the giant sequoia in Tannay?",
+      "a": "We do not know yet. Giant sequoias reached European gardens in the 1850s, but we have no record of when this one was planted."
+    }
+  ]
+}
