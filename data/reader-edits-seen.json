@@ -4956,6 +4956,22 @@
     "species": "Tuart (Eucalyptus gomphocephala)"
    }
   },
+  "a248c08d-c245-4e32-819f-11f8dfbb0804": {
+   "seen_at": "2026-12-25T11:28:19",
+   "tree": "merley/mrl_001",
+   "values": {
+    "age": "200 - 400",
+    "girth_cm": 700,
+    "lat": 50.784053,
+    "lng": -1.977242,
+    "months": [
+     12
+    ],
+    "name": "Pedunculate Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "a25305ba-d0cd-4a81-a418-08a4882525b7": {
    "seen_at": "2026-12-19T16:26:18",
    "tree": "store-heddinge/shd_001",

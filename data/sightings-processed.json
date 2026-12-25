@@ -13642,7 +13642,8 @@
    "outcome": "published",
    "date": "2026-12-25",
    "tree_id": "mrl_001",
-   "city_slug": "merley"
+   "city_slug": "merley",
+   "pin_checked": "2026-12-25"
   },
   "3792cb17-d468-4905-bd60-12441830d61f": {
    "outcome": "added",
