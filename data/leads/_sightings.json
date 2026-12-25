@@ -24012,6 +24012,119 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "merley/mrl_003"
+  },
+  {
+   "sighting_id": "679652ec-8067-4608-b88b-846497c2de77",
+   "user_id": "p_5c45546e169ec2b7d5dff150",
+   "mine": false,
+   "name": "Silver Fir in Kraków",
+   "unsure_among": null,
+   "species": "Silver Fir",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.0756371121437,
+   "longitude": 20.0370136605049,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5c45546e169ec2b7d5dff150/679652EC-8067-4608-B88B-846497C2DE77.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
+  },
+  {
+   "sighting_id": "122304c6-8709-4011-b6c9-d2ee85051071",
+   "user_id": "p_5c45546e169ec2b7d5dff150",
+   "mine": false,
+   "name": "European Beech in Kraków",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.0755348375599,
+   "longitude": 20.0395173407777,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5c45546e169ec2b7d5dff150/122304C6-8709-4011-B6C9-D2EE85051071.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/122304c6-8709-4011-b6c9-d2ee85051071-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 19 m away (poland-gdos-pomniki-przyrody): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 50.0757007178324,
+      "lng": 20.039592103758608,
+      "source": "poland-gdos-pomniki-przyrody",
+      "designation": "Pomnik przyrody (natural monument), point-geometry natural monuments designated under Poland's Nature Conservation Act (Ustawa o ochronie przyrody), obiekt='drzewo' filter applied to exclude boulders (glaz narzutowy), rock outcrops (skalka), springs (zrodlo), caves and shrubs also carried by the same layer",
+      "name": "",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 19.2
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
+  },
+  {
+   "sighting_id": "d31606ec-be2c-4fb9-b766-cfab31fd24f0",
+   "user_id": "p_5c45546e169ec2b7d5dff150",
+   "mine": false,
+   "name": "Eastern White Pine in Kraków",
+   "unsure_among": null,
+   "species": "Eastern White Pine",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.0759294732216,
+   "longitude": 20.0409975060867,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_5c45546e169ec2b7d5dff150/D31606EC-BE2C-4FB9-B766-CFAB31FD24F0.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/d31606ec-be2c-4fb9-b766-cfab31fd24f0-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
   }
  ]
 }
