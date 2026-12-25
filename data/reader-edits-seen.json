@@ -586,6 +586,23 @@
     "species": "Birch"
    }
   },
+  "122304c6-8709-4011-b6c9-d2ee85051071": {
+   "seen_at": "2026-12-25T12:30:33",
+   "tree": "krakow/kra_039",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.075535,
+    "lng": 20.039517,
+    "months": [
+     12,
+     12
+    ],
+    "name": "European Beech in Kraków",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
   "12a88725-88e2-4a96-85f6-0966bb59db6b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "sydney/syd_008",
@@ -3326,6 +3343,22 @@
     "name": "Fig in Pandegelang",
     "note": "2d48ea567a67c391",
     "species": "Fig"
+   }
+  },
+  "679652ec-8067-4608-b88b-846497c2de77": {
+   "seen_at": "2026-12-25T12:30:33",
+   "tree": "krakow/kra_040",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.075637,
+    "lng": 20.037014,
+    "months": [
+     12
+    ],
+    "name": "Silver Fir in Kraków",
+    "note": null,
+    "species": "Silver Fir"
    }
   },
   "68515bbd-0bdc-475a-bb16-5e8e324db9c9": {
@@ -6903,6 +6936,23 @@
     "name": "A tree I found",
     "note": null,
     "species": null
+   }
+  },
+  "d31606ec-be2c-4fb9-b766-cfab31fd24f0": {
+   "seen_at": "2026-12-25T12:30:33",
+   "tree": "krakow/kra_041",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 50.075929,
+    "lng": 20.040998,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Eastern White Pine in Kraków",
+    "note": null,
+    "species": "Eastern White Pine"
    }
   },
   "d406dd32-8c5f-442a-8a0a-1b718b18040b": {
