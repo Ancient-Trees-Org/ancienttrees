@@ -17,7 +17,7 @@
 // its own callbackURLScheme in process. What it DOES need is Supabase's redirect
 // allow-list to contain ancienttrees://auth-callback, which is Hidde's, and
 // until it is there Supabase quietly redirects to the website instead. So a
-// missing token is reported as "not switched on yet" rather than as a mystery.
+// missing token is reported as "did not work" rather than as a mystery.
 
 import Foundation
 import AuthenticationServices

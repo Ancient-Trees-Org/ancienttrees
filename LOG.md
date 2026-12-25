@@ -178,6 +178,15 @@ Hidde asked how good the lists were; the honest mark for the big search of the 2
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-25 iPhone 1.0.9 is out; two quick taps on Apple's button kept people out
+
+- Hidde released 1.0.9 (build 53) at 08:28, phased. The 3-hourly watch (scheduled task ios-108-release-watch, on his Mac) now follows 1.0.9: crashes, freezes, repeated angry taps, taps without an answer, sign-in, trees opened, each beside 1.0.8. At 12:15: 19 phones, no crash, no freeze.
+- **Apple's error 1000 was mostly ours.** Two taps within a second made two requests with one shared nonce: Apple refused the second (1000), the first sheet went on, and its answer was checked against the second nonce, so Supabase refused it ("Apple sign-in is not switched on yet"). Since build 52, 130 iPhones used the button; 4 had two requests within about a second and all 4 failed with Apple (2 got in with Google, 2 not seen getting in). With 3 s or more between taps nearly all got in. Read from the events and the code, not reproduced: Apple's sheet does not come up on the simulator.
+- Fixed for the build after 1.0.9 (SignIn.swift AppleAsk): one request at a time, each with its own nonce, a tap in the first 2 s is the same wish, later it replaces a request Apple never answered. "Not switched on yet" is gone for Apple and Google, in every language. Android needs nothing: its Apple is a web page without a nonce, and its words already said "did not work".
+- Same build, both phones (Hidde, 2026-12-24): a tapped pin never zooms, the map stays still under a pin in sight, the list rises from the foot when the card closes. CONVENTIONS.md, data/map-parity.json.
+- BackKeepsPlaceWalk failed on the iPhone 17 simulator while another session opened its own pages on the same one; on two simulators nobody else used it passed 8 of 8. Look for foreign screens before blaming the Feed.
+- Android's Feed test failed four times in a row on an emulator that could not look up addresses; started with `-dns-server 1.1.1.1` it passed.
+
 ## 2026-12-25 reader judge: a photograph for the Red Gum of Overbury Drive is held with a question
 
 - **Held as `doubt_location`: adelaide/ads_003, The Red Gum of Overbury Drive** (sighting 9135a485). The reader's photograph shows a tall, smooth-barked gum, but the setting does not match. In the photo, the trunk stands at a fence beside a straight, narrow back lane. Our tree stands in the middle of Overbury Drive, with the road bending around it. Nothing could settle it:

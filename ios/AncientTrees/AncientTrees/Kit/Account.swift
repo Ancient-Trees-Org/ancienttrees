@@ -620,7 +620,7 @@ public final class Account {
                              body: ["provider": "apple", "id_token": idToken, "nonce": nonce])
         guard var parsed = await Self.send(r) else {
             state = .signedOut
-            fail("apple_off", String(localized: "Apple sign-in is not switched on yet. Use your email for now."))
+            fail("apple_off", String(localized: "Apple sign-in did not work. Try again, or use Google or your email."))
             return
         }
         if let name, !name.trimmingCharacters(in: .whitespaces).isEmpty { parsed.providerName = name }
@@ -642,7 +642,7 @@ public final class Account {
         guard let access = f["access_token"], let refresh = f["refresh_token"] else {
             state = .signedOut
             fail("google_off", f["error_description"]?.replacingOccurrences(of: "+", with: " ")
-                ?? String(localized: "Google sign-in is not switched on yet. Use your email for now."))
+                ?? String(localized: "Google sign-in did not work. Use your email for now."))
             return
         }
         let expires = Double(f["expires_in"] ?? "3600") ?? 3600

@@ -49,7 +49,6 @@ struct SignInSheet: View {
     @State private var code = ""
     /// The field just dropped a digit too many and stands as it was.
     @State private var putBack = false
-    @State private var rawNonce = ""
     @State private var merged: Int?
     /// For the sign-in events (2026-12-03): where the sheet was asked from,
     /// which button signed in (nil means the email route), and whether
@@ -231,7 +230,7 @@ struct SignInSheet: View {
         if !account.isSignedIn {
             Measure.event("signin_shown", ["reason": Self.kind(reason), "from": origin])
         }
-        apple.onCredential = { cred in
+        apple.onCredential = { cred, nonce in
             guard let data = cred.identityToken,
                   let token = String(data: data, encoding: .utf8) else { return }
             let given = [cred.fullName?.givenName, cred.fullName?.familyName]
@@ -240,7 +239,7 @@ struct SignInSheet: View {
                 // The wall's own sheet keeps its name, as Android's google_sheet.
                 if method != "apple_sheet" { method = "apple" }
                 step("came_back")
-                await account.signInWithApple(idToken: token, nonce: rawNonce, name: given)
+                await account.signInWithApple(idToken: token, nonce: nonce, name: given)
                 await finishIfSignedIn()
             }
         }
@@ -278,7 +277,7 @@ struct SignInSheet: View {
             guard !account.isSignedIn, !emailOpen, account.state == .signedOut else { return }
             method = "apple_sheet"
             step("provider_opened")
-            apple.start(auto: true, nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) })
+            apple.start(auto: true, nonce: Self.nonce())
         }
     }
 
@@ -353,13 +352,16 @@ struct SignInSheet: View {
                     // page and was never affected. Close the field, let the
                     // keyboard go, then ask.
                     guard account.state != .working else { return }
+                    // Apple's sheet is on its way up: a second tap is the same
+                    // wish, not a second request (AppleAsk).
+                    guard !apple.tappedWhileOpening() else { return }
                     let typing = focus != nil
                     focus = nil
                     method = "apple"
                     holdMailYes()
                     step("provider_opened")
                     DispatchQueue.main.asyncAfter(deadline: .now() + (typing ? 0.35 : 0)) {
-                        apple.start(nonce: { rawNonce = Self.nonce(); return Self.sha256(rawNonce) })
+                        apple.start(nonce: Self.nonce())
                     }
                 } label: {
                     SignInPill(title: String(localized: "Continue with Apple"), loud: true) {
@@ -828,7 +830,7 @@ struct SignInSheet: View {
         return out
     }
 
-    private static func sha256(_ input: String) -> String {
+    fileprivate static func sha256(_ input: String) -> String {
         SHA256.hash(data: Data(input.utf8)).map { String(format: "%02x", $0) }.joined()
     }
 }
@@ -879,6 +881,43 @@ struct AppIconTile: View {
 }
 
 
+/// ONE REQUEST TO APPLE AT A TIME, WITH ITS OWN NONCE (2026-12-25). Two taps
+/// within a second made two requests: Apple refused the second with error 1000,
+/// the first one's sheet went on, and its answer was checked against the
+/// second one's nonce, so the server refused a person who had just used Face ID.
+/// All four phones that did it since build 52 failed with Apple.
+struct AppleAsk {
+    struct Request: Equatable { let id: Int; let nonce: String; var auto: Bool; let at: Date }
+    private(set) var current: Request?
+    private var last = 0
+    /// How long Apple's sheet may take to come up. After it a tap counts again:
+    /// the sheet covers the button, so somebody who can tap it has no sheet,
+    /// and a request Apple never answered must not leave a dead button.
+    static let opening: TimeInterval = 2
+
+    func isOpening(_ now: Date) -> Bool {
+        current.map { now.timeIntervalSince($0.at) < Self.opening } ?? false
+    }
+
+    /// Takes the place of an older request, whose answer then counts for nothing.
+    mutating func begin(nonce: String, auto: Bool, now: Date) -> Request {
+        last += 1
+        let r = Request(id: last, nonce: nonce, auto: auto, at: now)
+        current = r
+        return r
+    }
+
+    /// The person tapped, so a failure of the wall's own sheet is now said.
+    mutating func wanted() { current?.auto = false }
+
+    /// The request an answer belongs to, once; nil for one that was replaced.
+    mutating func finish(_ id: Int) -> Request? {
+        guard let r = current, r.id == id else { return nil }
+        current = nil
+        return r
+    }
+}
+
 /// Runs Apple's own authorisation sheet for the custom button above. The
 /// request is the one SignInWithAppleButton made: name and email, a hashed
 /// nonce. A cancel or an error simply leaves the sheet where it was.
@@ -886,7 +925,7 @@ struct AppIconTile: View {
 final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
                          ASAuthorizationControllerPresentationContextProviding {
     nonisolated deinit {}  // no MainActor hop on the way out: SheetDragClock in BottomSheet.swift says why
-    var onCredential: ((ASAuthorizationAppleIDCredential) -> Void)?
+    var onCredential: ((ASAuthorizationAppleIDCredential, _ nonce: String) -> Void)?
     /// Apple's answer was not a credential. `code` is ASAuthorizationError's
     /// number (1001 is a cancel); `auto` says the wall raised the sheet by
     /// itself, so nobody tapped anything and nothing should be shown.
@@ -894,54 +933,76 @@ final class AppleSignIn: NSObject, ASAuthorizationControllerDelegate,
     /// Held until Apple answers: a controller nobody holds can be let go
     /// before its sheet appears, which looks like a button that does nothing.
     private var controller: ASAuthorizationController?
-    /// Whether the sheet now up was raised by the wall rather than a tap.
-    private var auto = false
+    private var ask = AppleAsk()
+
+    /// True while Apple's sheet is still coming up, and then this tap counts
+    /// as the person's own.
+    func tappedWhileOpening() -> Bool {
+        guard ask.isOpening(Date()) else { return false }
+        ask.wanted()
+        return true
+    }
 
     /// `auto`: raised by the wall at the first start, not by the button.
-    func start(auto: Bool = false, nonce: () -> String) {
-        self.auto = auto
+    func start(auto: Bool = false, nonce: String) {
+        guard !ask.isOpening(Date()) else { return }
+        controller?.cancel()
+        let id = ask.begin(nonce: nonce, auto: auto, now: Date()).id
         // -apple-fails: Apple answers with its error 1000 at once, as on a
         // phone with no Apple Account, for SignInWallWalk.
         if ProcessInfo.processInfo.arguments.contains("-apple-fails") {
-            _ = nonce()
             let code = ASAuthorizationError.unknown.rawValue
-            Task { @MainActor in self.report(code) }
+            Task { @MainActor in self.report(code, id) }
             return
         }
         let request = ASAuthorizationAppleIDProvider().createRequest()
         // The name as well, which Apple gives ONCE, on the first
         // authorisation, and only if asked (2026-10-02).
         request.requestedScopes = [.fullName, .email]
-        request.nonce = nonce()
-        let controller = ASAuthorizationController(authorizationRequests: [request])
+        request.nonce = SignInSheet.sha256(nonce)
+        let controller = Controller(authorizationRequests: [request])
+        controller.ask = id
         controller.delegate = self
         controller.presentationContextProvider = self
         self.controller = controller
         controller.performRequests()
     }
 
+    /// Carries its request's number, so an answer finds its own nonce.
+    private final class Controller: ASAuthorizationController {
+        nonisolated deinit {}  // SheetDragClock in BottomSheet.swift says why
+        nonisolated(unsafe) var ask = 0
+    }
+
     nonisolated func authorizationController(controller: ASAuthorizationController,
                                              didCompleteWithAuthorization authorization: ASAuthorization) {
         guard let cred = authorization.credential as? ASAuthorizationAppleIDCredential else { return }
-        Task { @MainActor in self.controller = nil; self.onCredential?(cred) }
+        let id = (controller as? Controller)?.ask ?? 0
+        Task { @MainActor in
+            guard let r = self.ask.finish(id) else { return }
+            self.controller = nil
+            self.onCredential?(cred, r.nonce)
+        }
     }
 
     nonisolated func authorizationController(controller: ASAuthorizationController,
                                              didCompleteWithError error: Error) {
         let code = (error as? ASAuthorizationError)?.code.rawValue ?? -1
-        Task { @MainActor in self.report(code) }
+        let id = (controller as? Controller)?.ask ?? 0
+        Task { @MainActor in self.report(code, id) }
     }
 
     /// A cancel is the person's answer. Anything else is counted (Measure, no
     /// personal data, the error's number only) and, after a TAP, also said
     /// on the screen (2026-12-14: build 51's two code-1000 phones saw a
     /// button that did nothing).
-    private func report(_ code: Int) {
+    private func report(_ code: Int, _ id: Int) {
+        guard let r = ask.finish(id) else { return }
         controller = nil
         if code != ASAuthorizationError.canceled.rawValue {
-            Measure.event("signin_apple_error", ["code": String(code), "auto": auto ? "yes" : "no"])
+            Measure.event("signin_apple_error", ["code": String(code), "auto": r.auto ? "yes" : "no"])
         }
-        onFailure?(code, auto)
+        onFailure?(code, r.auto)
     }
 
     nonisolated func presentationAnchor(for controller: ASAuthorizationController) -> ASPresentationAnchor {

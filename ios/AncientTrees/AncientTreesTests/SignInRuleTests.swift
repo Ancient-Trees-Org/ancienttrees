@@ -41,6 +41,32 @@ final class SignInRuleTests: XCTestCase {
         XCTAssertEqual(AppSwitches.codeLength(feed: true), 8)
     }
 
+    /// Two quick taps are one request, and its answer is checked against its own
+    /// nonce (2026-12-25: four of four phones that tapped twice failed with Apple).
+    func testASecondQuickTapIsNotASecondRequest() {
+        var ask = AppleAsk()
+        let t = Date()
+        let first = ask.begin(nonce: "one", auto: true, now: t)
+        XCTAssertTrue(ask.isOpening(t.addingTimeInterval(1)))
+        ask.wanted()
+        let answered = ask.finish(first.id)
+        XCTAssertEqual(answered?.nonce, "one")
+        XCTAssertEqual(answered?.auto, false, "the person tapped, so a failure must be said")
+        XCTAssertFalse(ask.isOpening(t.addingTimeInterval(1)), "answered: the button works again at once")
+    }
+
+    /// Apple never answering leaves no dead button, and an answer that comes
+    /// after all to the replaced request is nobody's.
+    func testALaterTapReplacesARequestAppleNeverAnswered() {
+        var ask = AppleAsk()
+        let t = Date()
+        let first = ask.begin(nonce: "one", auto: false, now: t)
+        XCTAssertFalse(ask.isOpening(t.addingTimeInterval(AppleAsk.opening)))
+        let second = ask.begin(nonce: "two", auto: false, now: t.addingTimeInterval(3))
+        XCTAssertNil(ask.finish(first.id))
+        XCTAssertEqual(ask.finish(second.id)?.nonce, "two")
+    }
+
     func testNeverToSomebodySignedIn() {
         XCTAssertFalse(SignInSheet.shouldOfferAppleSheet(wall: true, switchOn: true, offered: false, signedIn: true))
     }

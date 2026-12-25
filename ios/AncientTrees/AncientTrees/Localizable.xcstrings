@@ -6096,54 +6096,54 @@
         }
       }
     },
-    "Apple sign-in is not switched on yet. Use your email for now.": {
+    "Apple sign-in did not work. Try again, or use Google or your email.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Die Anmeldung mit Apple ist noch nicht freigeschaltet. Nimm vorerst deine E-Mail-Adresse."
+            "value": "Die Anmeldung mit Apple hat nicht geklappt. Versuch es noch einmal oder nimm Google oder deine E-Mail-Adresse."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar sesión con Apple aún no está disponible. Usa tu correo por ahora."
+            "value": "No se ha podido iniciar sesión con Apple. Inténtalo de nuevo o usa Google o tu correo."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "La connexion avec Apple n'est pas encore activée. Utilisez votre e-mail pour l'instant."
+            "value": "La connexion avec Apple n'a pas fonctionné. Réessayez, ou utilisez Google ou votre e-mail."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'accesso con Apple non è ancora attivo. Per ora usa la tua email."
+            "value": "L'accesso con Apple non ha funzionato. Riprova, oppure usa Google o la tua email."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Appleでのサインインはまだ使えません。今はメールをお使いください。"
+            "value": "Appleでサインインできませんでした。もう一度お試しいただくか、Googleかメールをお使いください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "아직 Apple 로그인을 사용할 수 없어요. 지금은 이메일을 사용하세요."
+            "value": "Apple로 로그인하지 못했어요. 다시 시도하거나 Google이나 이메일을 사용하세요."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inloggen met Apple staat nog niet aan. Gebruik voorlopig je e-mail."
+            "value": "Inloggen met Apple lukte niet. Probeer het nog eens, of gebruik Google of je e-mail."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "O início de sessão com a Apple ainda não está ativo. Usa o teu email por agora."
+            "value": "O início de sessão com a Apple não funcionou. Tenta de novo, ou usa o Google ou o teu email."
           }
         }
       }
@@ -11518,54 +11518,54 @@
         }
       }
     },
-    "Google sign-in is not switched on yet. Use your email for now.": {
+    "Google sign-in did not work. Use your email for now.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Die Anmeldung mit Google ist noch nicht freigeschaltet. Nimm vorerst deine E-Mail-Adresse."
+            "value": "Die Anmeldung mit Google hat nicht geklappt. Nimm vorerst deine E-Mail-Adresse."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar sesión con Google aún no está disponible. Usa tu correo por ahora."
+            "value": "No se ha podido iniciar sesión con Google. Usa tu correo por ahora."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "La connexion avec Google n'est pas encore activée. Utilisez votre e-mail pour l'instant."
+            "value": "La connexion avec Google n'a pas fonctionné. Utilisez votre e-mail pour l'instant."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'accesso con Google non è ancora attivo. Per ora usa la tua email."
+            "value": "L'accesso con Google non ha funzionato. Per ora usa la tua email."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Googleでのログインはまだ使えません。今はメールをお使いください。"
+            "value": "Googleでログインできませんでした。今はメールをお使いください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "아직 Google 로그인을 사용할 수 없어요. 지금은 이메일을 사용하세요."
+            "value": "Google로 로그인하지 못했어요. 지금은 이메일을 사용하세요."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inloggen met Google staat nog niet aan. Gebruik voorlopig je e-mail."
+            "value": "Inloggen met Google lukte niet. Gebruik voorlopig je e-mail."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "O início de sessão com o Google ainda não está ativo. Usa o teu email por agora."
+            "value": "O início de sessão com o Google não funcionou. Usa o teu email por agora."
           }
         }
       }

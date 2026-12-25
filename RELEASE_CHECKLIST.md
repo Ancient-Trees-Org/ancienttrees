@@ -178,6 +178,7 @@ Each is idempotent and each is his, the same as `saves.sql` was:
   `redirect_to` for whatever page the reader stood on since 2026-08-18, across
   2,800 pages. Only a wildcard can satisfy that, so `https://ancienttrees.app/auth`
   is already covered by it and needs nothing added.
+- [ ] **Two quick taps on "Continue with Apple", signed out, on his own phone with the next archived build** (2026-12-25): one Apple sheet, and signed in after it. Apple's sheet does not come up on the simulator, so the unit tests hold the rule (SignInRuleTests, AppleAsk) and only a phone proves the whole.
 - [ ] **Everything in part 2 above**, which needs a real phone and cannot be done here.
 
 ### Getting a build into TestFlight, which nothing here does for you
