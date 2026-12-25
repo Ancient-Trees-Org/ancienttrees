@@ -4902,6 +4902,26 @@
         "A Giant Sequoia of Lake Bluff"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_858a4a574dfc54ba6c4ccb8c",
+      "place_slug": "augusta-georgia",
+      "place_name": "Augusta",
+      "date": "2026-12-25",
+      "trees": [
+        "The Ginkgo of Old Government House"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_340629d569ebae7a883bc2a5",
+      "place_slug": "tacoma",
+      "place_name": "Tacoma",
+      "date": "2026-12-25",
+      "trees": [
+        "The Bigleaf Maple of West Tacoma"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
