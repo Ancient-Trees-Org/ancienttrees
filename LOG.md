@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: Queenstown photograph still missing (eleventh look)
+
+- **Queenstown, lead:34905235 (submission 3031)**: eleventh look at 11:01 UTC, still HTTP 400 from storage. Not judged blind; `reader_backlog --unjudged` names it at start and end. hold_reply.py has no template for "your photograph did not arrive", and a new reader mail is not a run's to write. For Hidde / a session: ask the reader to send the photograph again (a short mail, or a `no_photo` template in hold_reply.py), and look at the app's upload retry. Health.py turns red at about 11:59 UTC.
+- Copyright notices, the sighting queue, reports, note checks, readers' edits, feedback and new submissions: all empty.
+
 ## 2026-12-25 reader judge: Queenstown photograph still missing (tenth look)
 
 - **Queenstown, lead:34905235 (submission 3031)**: tenth look at 10:52 UTC, still HTTP 400 from storage. No photograph, no note, only a hand-placed pin: not judged blind, so `reader_backlog --unjudged` still names it at the end. Health.py goes red at about 11:59 UTC. For Hidde / a session: the app's upload never finished; ask the reader to send it again or find why the upload failed.
