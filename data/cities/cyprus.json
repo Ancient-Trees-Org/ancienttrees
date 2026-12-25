@@ -367,7 +367,8 @@
         "status": "missing"
       },
       "curation_status": "flagged",
-      "location_precision": "approximate"
+      "location_precision": "approximate",
+      "verify_notes": "2026-12-25: reader report 1000233 moved the pin by hand 3.2 km south to 34.759942, 32.981599, which OpenStreetMap places in Paramytha, another village. Every source puts the tree in Apesia (village entrance or old school courtyard), the report carried no photo or words, so the pin stays on Apesia."
     },
     {
       "id": "cyp_010",

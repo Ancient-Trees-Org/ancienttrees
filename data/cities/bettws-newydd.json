@@ -33,8 +33,8 @@
       "girth_cm": 1006,
       "location": {
         "address": "St Aeddan's churchyard, Bettws Newydd, near Usk, Monmouthshire NP15 1JN",
-        "latitude": 51.74792,
-        "longitude": -2.92527,
+        "latitude": 51.747784,
+        "longitude": -2.925196,
         "neighbourhood": "Bettws Newydd"
       },
       "location_site": {
@@ -56,6 +56,7 @@
       "transport": "Rural, between Abergavenny and Usk. The nearest railway is at Abergavenny; check Traveline Cymru for buses.",
       "how_to_recognise": "You can recognise it by the slender second stem standing inside its hollow, battered shell. It stands beside the path on the west side of St Aeddan's church.",
       "location_precision": "approximate",
+      "pin_source": "reader report 1000232, a hand-placed pin 15 m from ours inside St Aeddan's churchyard (2026-12-25)",
       "curation_status": "ai_generated",
       "photo": {
         "url": null,

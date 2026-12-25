@@ -65,6 +65,12 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - No product change. The only queued photograph (343aede4, sent for the Totteridge Yew lon_001) was again our own UI-test account ("Demo", the test phone's Amsterdam point) with the shrine camphor picture. Held `wrong_tree` as test data. Nothing on the page changed and no mail went out.
 - Nothing else waited: no copyright notices, reports, note checks, reader edits, feedback, tips or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
 
+## 2026-12-25 reader judge: Bettws Newydd yew pin moved, Apesia terebinth pin kept
+
+- Report 1000232: a reader moved the approximate pin of the Bettws Newydd Yew (bwn_001) by hand, 15 m, still inside St Aeddan's churchyard. Our old pin was the church's own coordinate, so we cannot tell which is right and the reader wins. Taken, still approximate, and `pin_source` names the report. Closed with the standard pin thank-you.
+- Report 1000233: a reader moved the approximate pin of the Terebinth of Apesia (cyp_009) by hand, 3.2 km south. OpenStreetMap puts that spot in Paramytha, a different village. Every source places the tree in Apesia (at the village entrance or in the old school courtyard), and the report carried no photo and no words, so the pin stays on Apesia. The reason is recorded in `verify_notes`. It was closed with the standard pin thank-you, whose text claims no move. Note: the script filed this report as `changed` even though the pin did not move.
+- Nothing else waited: no copyright notices, queued photographs, note checks, reader edits, feedback or tips. `--unjudged` was 0 at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-24 reader judge: Bingley beech pin moved
 
 - Report 1000231: a reader moved the approximate pin of the Forked Beech of St Ives (bgy_002, Bingley) 24 m on the map. Taken: the pin is placed by hand, so it stays approximate, `pin_source` names the report. Closed with the standard pin thank-you (sent without a page link: the tree feed answered 403).
