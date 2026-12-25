@@ -59,7 +59,24 @@
         "height": 1024,
         "taken_month": 9,
         "taken_month_basis": "the observation's date, 2023-09-01"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/plf_001-the-big-tree-of-peel-forest-a64ab591.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "people_subject": true,
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_1a56ff63a7b033d3b075e845",
+          "sighting_id": "a64ab591-ece9-46f5-8c74-b05419ad5b8c",
+          "note": "Photographed by a reader and sent through the app (2026-12-04); a viewing pass approved it on 2026-12-25: The Big Tree's trunk on the gravel track with four walkers posing at its foot; the same tree as our lead, so it goes in the gallery behind the lead without people (people_subject). Species seen: thick fibrous, stringy reddish-grey bark peeling in long strips, a conifer of podocarp forest. Fits the description: an enormous trunk, far wider than four grown men standing side by side, on the Big Tree Walk's gravel path in native bush. Beside the photographs on the page: Both show one huge straight tōtara trunk of stringy bark with a broad flared base whose long surface roots spread out to the right across a gravel path, and a mossy fallen root lying in the lower left; the reader stands closer and lower, ours looks up from the path. The reader's pin was placed by hand 1.8 km off; our pin is confirmed from OpenStreetMap and iNaturalist, so the hand-placed spot says nothing against it.. The same trunk by: the flared base whose long surface roots run out to the right across the path. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ]
 }

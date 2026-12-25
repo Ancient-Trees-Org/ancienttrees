@@ -215,6 +215,12 @@
    "why": "forest floor along the left edge, the sign's text runs bottom to top",
    "date": "2026-12-25",
    "clockwise": 270
+  },
+  {
+   "rule": "far",
+   "photo": "a64ab591-ece9-46f5-8c74-b05419ad5b8c",
+   "why": "the coordinate was placed by hand on the map, not a GPS fix; the picture shows a stringy-barked totara far wider than four men on a gravel bush track, the largest tree on the Big Tree Walk, with the flared base and surface roots of our lead",
+   "date": "2026-12-25"
   }
  ]
 }

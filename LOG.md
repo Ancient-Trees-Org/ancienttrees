@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-25 reader judge: the Big Tree of Peel Forest, from a reader's walk
+
+- Peel Forest's Big Tree (plf_001) has a reader's photograph in its gallery: four walkers sitting and standing at the foot of the tōtara on the gravel track. The flared base with its roots across the path matches our lead. The people make it `people_subject`, so our iNaturalist photograph keeps the lead and the Feed shows no card. The blind look said cannot_tell, and nothing spoke against the match. The reader's coordinate was placed by hand 1.8 km off, so the far check was passed with `photo_checks.py --allow far` and our confirmed pin stays.
+- The same reader's "collected far" report (1000239) is closed `holds`: the photograph went on the tree and the pin stays.
+- Mail reply 3072 was a second yes to the Manistee ambassador question. The badge was already granted earlier today and their question is already in drafts, so it is closed `handled`.
+- No copyright notices, note checks, reader edits or tips were open. `--unjudged` was 0 at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-25 reader judge: the Mountaineer Tree's sign, from a reader
 
 - Tacoma's Mountaineer Tree (tac_009) has a reader's photograph in its gallery: the tree's own named sign on the Big Tree Trail, the furrowed trunk behind it. It arrived lying on its side and was turned upright first. It is marked `sign_subject`, so our full-tree photograph keeps the lead and the Feed shows no sign card. Neither look could match a trunk feature (the sign covers it), but the sign names the tree and its GPS is 5 m from our pin, so nothing speaks against it. The pin moved those 5 m to the reader's fix and now reads confirmed.

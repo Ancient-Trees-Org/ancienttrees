@@ -1225,6 +1225,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a64ab591-ece9-46f5-8c74-b05419ad5b8c",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Big Tree of Peel Forest",
+   "city": "Peel Forest",
+   "species": "Tōtara (Podocarpus totara)",
+   "photo": "out/sightings/a64ab591-ece9-46f5-8c74-b05419ad5b8c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 1812,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Tōtara (Podocarpus totara)"
+   },
+   "verdict": "publish",
+   "reason": "Gallery photograph on the Big Tree of Peel Forest: the same huge totara (flared base, surface roots across the gravel path), four walkers posing at its foot, so it sits behind the stock lead and stays off the feed; the coordinate was placed by hand 1.8 km off, our confirmed pin stays",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
