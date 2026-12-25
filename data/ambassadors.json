@@ -4834,6 +4834,26 @@
         "The 1934 Coast Redwood of The Butchart Gardens"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_2148c0446f3fa2f271c63512",
+      "place_slug": "merley",
+      "place_name": "Merley",
+      "date": "2026-12-25",
+      "trees": [
+        "The Oak of Fenners Field"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_c63f6ce8fa53053fe7d1680c",
+      "place_slug": "queenstown",
+      "place_name": "Queenstown",
+      "date": "2026-12-25",
+      "trees": [
+        "The Giant Sequoia by Queenstown Gardens"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
