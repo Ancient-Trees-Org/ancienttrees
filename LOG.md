@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-25 reader judge: Augusta note checks
+
+- **aug_002 (the Bransford Place saucer magnolia)**: the reader's note was flagged `given`. Under the brief's rule for given facts, the planting behind Fruitland Nursery now goes in the story as the visitor's account. The earlier run had left it out because it was unchecked. That Fruitland's grounds became Augusta National is the club's own history. Closed `fixed`, with no answer under the note.
+- **aug_001 (the Old Government House ginkgo)**: its note gives the 1791 planting for Washington's visit, which the page already carries as the visitor's account. Closed `holds`.
+- Reader edit on aug_002: the only change is the month on the further photograph that was left off as another tree, so nothing changed on the page. Marked `--done`.
+- No trees, photographs, reports, feedback or copyright notices were waiting. `reader_backlog.py --unjudged` was empty at start and end.
+
 ## 2026-12-25 reader judge: the Cellon Oak's first photograph
 
 - **Cellon Oak, LaCrosse, Florida (gvl_001)**: a reader's photograph of the whole tree in daylight, alone on the park's mown lawn with the picnic table under its crown, exactly as the page describes it. It is the first photograph the tree has, so it leads. The reader placed the pin by hand on ours, so the pin did not move. The photo is filed as October, from its own date.

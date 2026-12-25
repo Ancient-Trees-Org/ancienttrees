@@ -3330,8 +3330,7 @@
    }
   },
   "663684fd-15d3-48a8-9189-62d5743d0806": {
-   "edit_since": "2026-12-25T18:52:24",
-   "seen_at": "2026-12-25T18:47:29",
+   "seen_at": "2026-12-25T18:53:43",
    "tree": "augusta-georgia/aug_002",
    "values": {
     "age": "175",
@@ -3339,6 +3338,7 @@
     "lat": 33.478162,
     "lng": -82.016363,
     "months": [
+     12,
      12
     ],
     "name": "Japanese Magnolia in Augusta",

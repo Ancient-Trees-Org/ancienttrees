@@ -1481,7 +1481,10 @@
    ],
    "updated_at": "2026-12-25T18:50:29.03112+00:00",
    "flagged": "2026-12-25T18:52:21",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "the 1860 planting behind Fruitland Nursery, later Augusta National, added to the story as the visitor's account",
+   "closed": "2026-12-25"
   },
   "p_858a4a574dfc54ba6c4ccb8c|aug_001": {
    "tree_id": "aug_001",
@@ -1491,7 +1494,10 @@
    ],
    "updated_at": "2026-12-25T18:50:28.830314+00:00",
    "flagged": "2026-12-25T18:52:21",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the 1791 planting for Washington's visit stands in the story and age as the visitor's account",
+   "closed": "2026-12-25"
   }
  }
 }
