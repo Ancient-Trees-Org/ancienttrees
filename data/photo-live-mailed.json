@@ -5288,6 +5288,24 @@
      "city_slug": "chiang-mai",
      "display_name": null,
      "live": "2026-12-24"
+    },
+    {
+     "sighting_id": "08d26432-66f7-4f3e-8041-1bae4d1d6680",
+     "tree_id": "cnx_002",
+     "tree_name": "The Fig That Holds the Stones",
+     "city": "Chiang Mai",
+     "city_slug": "chiang-mai",
+     "display_name": null,
+     "live": "2026-12-25"
+    },
+    {
+     "sighting_id": "2e39c082-b2b2-42aa-a644-11eeaac5a6e8",
+     "tree_id": "cnx_002",
+     "tree_name": "The Fig That Holds the Stones",
+     "city": "Chiang Mai",
+     "city_slug": "chiang-mai",
+     "display_name": null,
+     "live": "2026-12-25"
     }
    ],
    "sent": [

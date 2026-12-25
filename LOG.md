@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: two more photographs for the Chiang Mai fig, Queenstown still without its picture
+
+- **chiang-mai/cnx_002, The Fig That Holds the Stones**: one reader sent two photographs. The close view of the lower trunk (sighting 08d26432) shows the same two stacked windows of old bark in the root lattice as our lead, and the blind look agreed. It went into the gallery, because our lead shows more of the roots in better light. The wide evening view of the whole tree (sighting 2e39c082) was taken 5 m from our pin. It is too far off to match a trunk feature, but nothing speaks against it, so it went into the gallery too. Both verdicts are recorded.
+- **Queenstown, lead:34905235 (submission 3031)**: seventh look at 10:26 UTC, still HTTP 400. The photograph never reached storage, so the tree is not judged blind and `reader_backlog --unjudged` still names it at the end. Health.py goes red at about 11:59 UTC. A session should find out why the app's upload never finished, or ask the reader to send it again.
+- Copyright notices, reports, note checks, readers' edits, feedback, readers' words and tree titles: all empty. qa source, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-25 reader judge: a winter photograph for the Rosenvænget plane, Queenstown still without its picture
 
 - **copenhagen/cop_033, The Plane Tree of Rosenvaenget**: a reader's close view up the trunk (sighting f242d919), bare in winter, 11 m from our pin. Our two photographs show the tree from down the street, so neither the blind look nor mine could match a feature on the trunk, but nothing speaks against it either (same species and setting, GPS close). So it went into the gallery behind our lead, filed under winter (`season_seen` bare). The verdict is recorded.

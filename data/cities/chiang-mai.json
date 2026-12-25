@@ -172,7 +172,35 @@
         "contributor_user_id": "p_fa491d448dbf3f24e47cfa8b",
         "sighting_id": "c1046494-aeff-40b3-81da-d0f3fc7ac3e4",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: a pale fig trunk made of fused roots that have grown round rounded brown lumps like boulders, a web of surface roots running over the ground to the kerb of a park road, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cnx_002-the-fig-that-holds-the-stones-08d26432.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+          "sighting_id": "08d26432-66f7-4f3e-8041-1bae4d1d6680",
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: A closer view of the same fig's lower trunk: the root lattice with the two stacked windows of old host bark, roots spread over leaf litter. Our lead shows the same trunk with more of its roots to the kerb, so this goes in the gallery behind it. Species seen: strangler fig: pale grey fused aerial roots forming a lattice trunk, buttress roots across the ground. Fits the description: pale grey lattice of fused roots with rounded brown lumps held in the gaps, roots spreading over the ground, beside a park path. Beside the photographs on the page: Same single lattice trunk in both; the two lens-shaped windows of host bark, the lower one larger and heart-shaped, sit at the same height a third of the way up; same flare of roots. New is a step closer and from slightly to the left.. The same trunk by: two stacked windows in the root lattice, the lower larger and heart-shaped, host bark showing through. A blind look agreed, by: two lens-shaped windows in the strangler-fig root lattice, one above the other, the lower one larger and heart-shaped with the old host bark showing through and a root crossing it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cnx_002-the-fig-that-holds-the-stones-2e39c082.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_2321c482caf037b1114cb7c2",
+          "sighting_id": "2e39c082-b2b2-42aa-a644-11eeaac5a6e8",
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: The whole fig from along the path in evening light, its lattice trunk leaning with a limb arching left, taken 5 m from our pin by the same reader who sent the close view. Too far off to match the lattice windows, nothing speaks against it, so it goes in the gallery. Species seen: strangler fig: lattice of fused roots round a leaning trunk, roots spreading over the ground, broad evergreen crown. Fits the description: a pale lattice-trunked fig beside a paved park path with roots spreading over the ground. Beside the photographs on the page: All show a strangler fig with a fused-root trunk flaring into surface roots beside a paved path. New shows the whole tree from a distance, both page photographs only the lower trunk, so the lattice windows cannot be seen in the new one. Setting fits, GPS 5 m from our pin... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "cnx_003",

@@ -229,6 +229,50 @@
    "agreed": null
   },
   {
+   "id": "sight:08d26432-66f7-4f3e-8041-1bae4d1d6680",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig That Holds the Stones",
+   "city": "Chiang Mai",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/08d26432-66f7-4f3e-8041-1bae4d1d6680.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 60,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Closer view of the same fig's lattice trunk, the two stacked windows of host bark match ours and the blind look agreed; into the gallery behind our lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2e39c082-b2b2-42aa-a644-11eeaac5a6e8",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Fig That Holds the Stones",
+   "city": "Chiang Mai",
+   "species": "Fig (Ficus sp.)",
+   "photo": "out/sightings/2e39c082-b2b2-42aa-a644-11eeaac5a6e8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Fig (Ficus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "The whole fig from along the path at dusk, 5 m from our pin; too far to match the lattice, nothing against it; into the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
