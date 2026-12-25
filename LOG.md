@@ -1,5 +1,16 @@
 # LOG
 
+## 2026-12-25, the new press list read person by person
+
+Hidde asked how good the lists were; the honest mark for the big search of the 24th was a 6 minus, and he said "doe" to three repairs. All 3,033 new addresses (Korea left out: no programs on those sites) were read, one by one, on what they published since January 2025; 709 nobody could place got a second search.
+
+- Result: 104 names to do together with Hidde (was 209, Korea apart), 678 who write about trees, nature, walks, gardens or travel at home, 857 at local papers, 1,316 for last (another subject, or nothing recent found), 78 off the list (stopped, moved, commercial, a namesake). Korea went from 15 to 5 names.
+- The lists are now `press-<country>-top / 1-nature / 2-local / 3-rest-2026-12-25`, in sending order; the 24 December files they came from are closed and empty. Grade, page and region sit on each row under `reading`.
+- 624 people have a tree from their own part of the country in the P.S.; the rest keep the country's tree. Every one of those trees has a live page.
+- Off-list people are in `press-off-list-2026-12-25`, held for good, so no search brings them back.
+- Lesson: a job title and a member directory are not evidence. In Germany a second search of 124 people found four who fit.
+- Nothing was sent; everything is on hold until 5 January and his yes per list.
+
 ## 2026-12-24 the big press search
 
 - **3,106 new addresses in 25 countries** wait on hold (Hidde: "zo groot mogelijke lijst"), beside 1,061 that already stood ready. Every address was read on a page that lets us in, and its domain takes mail. Nothing was sent; the press pause runs until 5 January.
