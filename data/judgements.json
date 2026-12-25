@@ -611,6 +611,50 @@
    "agreed": null
   },
   {
+   "id": "sight:dbb08cb5-c5d9-4a0b-9425-ed4817fce71e",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of the Boschetto Roundabout",
+   "city": "Trieste",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/dbb08cb5-c5d9-4a0b-9425-ed4817fce71e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 2777,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Live as the lead of trieste/tri_008: the whole plane on its island beside Viale al Cacciatore (street sign in the same send), Boschetto wood behind, board at its foot. Its GPS lies 2.8 km off (older app build, no location_kind), so the register pin stays.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:aec623a5-c1f9-4988-8e06-5bfeab1c39c3",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of the Boschetto Roundabout",
+   "city": "Trieste",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/aec623a5-c1f9-4988-8e06-5bfeab1c39c3.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 2777,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Live in the gallery of trieste/tri_008: the same three-way trunk fork seen close, blind look agreed; Viale al Cacciatore street sign behind it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

@@ -13753,6 +13753,30 @@
    "date": "2026-12-25",
    "tree_id": "lon_001",
    "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam) for the Totteridge Yew. Photograph viewed: a great camphor with a burred, swollen trunk on a grassy mound behind a wooden rail fence, a small shrine hut at its foot; not the hollow, propped "
+  },
+  "dbb08cb5-c5d9-4a0b-9425-ed4817fce71e": {
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "tri_008",
+   "city_slug": "trieste",
+   "file": "tri_008-the-plane-of-the-boschetto-roundabout.jpg",
+   "reason": "The whole plane on its grass island at the junction of Viale al Cacciatore (street sign in the reader's other photo of this send), Boschetto wood behind, interpretive board at its foot. Daylight, bare winter crown; closes the tree's photo gap. Fix 2.8 km off from an older app build, pin not moved. S",
+   "lat": 45.6735823520751,
+   "lon": 13.8222637579638,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
+  },
+  "aec623a5-c1f9-4988-8e06-5bfeab1c39c3": {
+   "outcome": "added",
+   "date": "2026-12-25",
+   "tree_id": "tri_008",
+   "city_slug": "trieste",
+   "file": "tri_008-the-plane-of-the-boschetto-roundabout-aec623a5.jpg",
+   "reason": "Closer view of the same trunk from the same send, blue sign behind reading Viale al Cacciatore. Gallery behind the full-tree lead. Species seen: plane bark flaking in patches of cream and grey with moss at the base. Fits the description: a trunk about five metres round forking into three stems besid",
+   "lat": 45.6735823520751,
+   "lon": 13.8222637579638,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

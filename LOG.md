@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: the Boschetto plane in Trieste gets its first photographs
+
+- **Photos live**: two app photographs of The Plane of the Boschetto Roundabout (trieste/tri_008), which had no photograph before. The whole tree on its island leads and the close view of its trunk goes in the gallery. Both blind looks agreed it is the same three-way fork. The close-up had gone up as the lead, so I swapped it back with `lead_photo.py --swap`.
+- **Pin kept**: the phone's position lay 2.8 km from our pin, up on the karst, and this older app build doesn't say whether that's a real fix. The street sign behind the tree reads Viale al Cacciatore, the register's locality, so the photos are ours and the register pin stays (`photo_checks.py --allow far`). The "collected far" report 1000234 is closed `holds`.
+- No copyright notices, note checks, reader edits, feedback, tips or new leads were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-25 reader judge: a big plane in Girton goes live
 
 - **New tree**: The Great Plane of Girton (cambridge/cam_013), a bare plane hung with seed balls on a green beside Cambridge Road, sent through the app with the phone's own GPS fix. The bark doesn't settle which plane it is, so the page gives the genus. Its photograph leads, and its titles are done in eight languages.

@@ -349,10 +349,22 @@
       "access": "Free, on a public street at the entrance to the Boschetto",
       "transport": "About 20 min walk uphill from the Giardino Pubblico along Via Giulia, or bus to Boschetto",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/tri_008-the-plane-of-the-boschetto-roundabout.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_ef0ae91affd85e51cfd936c8",
+        "sighting_id": "dbb08cb5-c5d9-4a0b-9425-ed4817fce71e",
+        "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: The whole plane on its grass island at the junction of Viale al Cacciatore (street sign in the reader's other photo of this send), Boschetto wood behind, interpretive board at its foot. Daylight, bare winter crown; closes the tree's photo gap. Fix 2.8 km off from an older app build, pin not moved. Species seen: mottled flaking plane bark in cream, grey and olive, bare crown with seed balls. Fits the description: a massive forked plane on a traffic island at the entrance to a wood, with a board beside it, as the register and our recognition line describe.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "lead_since": {
+          "date": "2026-12-25",
+          "why": "the whole tree on its island beats a close view of the trunk (Cadiz standard); both from the same reader's send"
+        }
       },
       "curation_status": "ai_generated",
       "notes": "Register 54/L424/TS/06, 510 cm, 25 m, locality Viale al Cacciatore. Il Piccolo's survey names the plane at the Viale al Cacciatore / Boschetto roundabout as the oldest tree in the city at over 200 years, which is the independent age source. Its companion 55/L424 (440 cm, 23 m) stands about 25 m away and is recorded as a lead. Pin marked approximate: the two register coordinates are 25 m apart and there is no way to confirm from the data which of the pair carries the 510 cm measurement, though the larger of the two is the one meant.",
@@ -364,7 +376,23 @@
       "official_register": {
         "name": "Elenco degli alberi monumentali d'Italia (MASAF), no. 54/L424/TS/06",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tri_008-the-plane-of-the-boschetto-roundabout-aec623a5.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_ef0ae91affd85e51cfd936c8",
+          "sighting_id": "aec623a5-c1f9-4988-8e06-5bfeab1c39c3",
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: Closer view of the same trunk from the same send, blue sign behind reading Viale al Cacciatore. Gallery behind the full-tree lead. Species seen: plane bark flaking in patches of cream and grey with moss at the base. Fits the description: a trunk about five metres round forking into three stems beside Viale al Cacciatore with the Boschetto slope behind. Beside the photographs on the page: One flared mossy plane bole in both, forking at one point into three stems with a slim straight centre stem between two broad outer ones; same mottled bark pattern low on the trunk; new is a close low view, old the whole tree.. The same trunk by: the fork of the trunk into three stems, the slim centre stem rising straight between the broad left and right stems. A blind look agreed, by: a single plane bole that splits at one point into three stems: a broad left stem, a slimmer centre stem rising straight up between them, and a broad right stem leaning out to the right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "tri_009",

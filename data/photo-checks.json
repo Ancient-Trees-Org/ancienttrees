@@ -196,6 +196,18 @@
    "photo": "4bac4496-9c98-440a-9bb8-26172ea454a9-extra-1",
    "why": "the same reader sent this file again as an unsure-which-tree sighting 0eccfd35, now a duplicate of par_082",
    "date": "2026-12-24"
+  },
+  {
+   "rule": "far",
+   "photo": "dbb08cb5-c5d9-4a0b-9425-ed4817fce71e",
+   "why": "the street sign behind reads Viale al Cacciatore, the register's locality for this plane; big plane on a grass island at a road junction with the Boschetto wood behind and an interpretive board at its foot. The app build sent no location_kind, its fix lies 2.8 km off on the karst at a height the urban scene does not fit",
+   "date": "2026-12-25"
+  },
+  {
+   "rule": "far",
+   "photo": "aec623a5-c1f9-4988-8e06-5bfeab1c39c3",
+   "why": "the blue street sign reads Viale al Cacciatore, the register's locality for this plane; same forked trunk, cars and wooded slope as the reader's other photo of the same send. The app build sent no location_kind, its fix lies 2.8 km off",
+   "date": "2026-12-25"
   }
  ]
 }

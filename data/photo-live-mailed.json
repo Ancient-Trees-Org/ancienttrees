@@ -5243,7 +5243,26 @@
   },
   "p_ef0ae91affd85e51cfd936c8": {
    "last": "2026-12-23",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "dbb08cb5-c5d9-4a0b-9425-ed4817fce71e",
+     "tree_id": "tri_008",
+     "tree_name": "The Plane of the Boschetto Roundabout",
+     "city": "Trieste",
+     "city_slug": "trieste",
+     "display_name": null,
+     "live": "2026-12-25"
+    },
+    {
+     "sighting_id": "aec623a5-c1f9-4988-8e06-5bfeab1c39c3",
+     "tree_id": "tri_008",
+     "tree_name": "The Plane of the Boschetto Roundabout",
+     "city": "Trieste",
+     "city_slug": "trieste",
+     "display_name": null,
+     "live": "2026-12-25"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "bccfa82a-85f3-43de-a5bb-52b17a015c81",
