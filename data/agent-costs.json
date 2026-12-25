@@ -17647,6 +17647,22 @@
       "tokens": 79000,
       "trees": 2,
       "note": "One verify pass on 11 trees. wdc_040 girth and height from the City of Alexandria's tree page; wdc_042 Arlington specimen-tree record with girth, height and an autumn best_time. 14 gaps recorded as dead ends."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "enrich",
+      "target": "nice",
+      "tokens": 74000,
+      "trees": 0,
+      "note": "One verify pass on the Nice trees: nothing closed (no official measurement for the Chambrun cedar, no pin evidence for parks). 9 gaps recorded as dead ends."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "enrich",
+      "target": "vancouver+philadelphia",
+      "tokens": 81000,
+      "trees": 1,
+      "note": "One verify pass on 14 gaps. phl_007 got the cemetery's own Notable Trees page as register record; a list page for phl_020 was refused. 26 gaps recorded as dead ends, about half never researched."
     }
   ]
 }

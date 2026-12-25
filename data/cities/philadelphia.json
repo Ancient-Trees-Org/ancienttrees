@@ -286,7 +286,8 @@
       "how_to_recognise": "You can recognise it by the leaves, irregularly lobed and cut so they look shredded, and by its tag, number 473. It stands in Section T of Laurel Hill East.",
       "verified_sources": [
         "https://laurelhillphl.com/arboretum/notable-trees-collection-highlights/",
-        "https://laurelhillphl.com/?p=109"
+        "https://laurelhillphl.com/?p=109",
+        "https://laurelhillphl.com/notable-trees/cut-leaf-linden/"
       ],
       "access": "Free; cemetery gates open 7am to 7pm spring to fall and 7am to 5pm fall to spring (owner page)",
       "transport": "SEPTA bus 61 or 35 to Ridge Ave and Huntingdon St, short walk; roughly 30 minutes from Center City",
@@ -339,7 +340,11 @@
           "season_seen": "green"
         }
       ],
-      "girth_cm": 420
+      "girth_cm": 420,
+      "official_register": {
+        "name": "Laurel Hill Cemetery Arboretum, Notable Trees (State Champion Tree Collection, Section T, tag 473)",
+        "url": "https://laurelhillphl.com/notable-trees/cut-leaf-linden/"
+      }
     },
     {
       "id": "phl_008",
