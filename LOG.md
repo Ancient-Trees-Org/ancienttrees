@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: Queenstown still without its picture
+
+- **Queenstown, lead:34905235 (submission 3031)**: eighth look at 10:34 UTC, still HTTP 400 from storage. The lead has no note, no name and a pin placed by hand, so without the photograph there is nothing to judge, and it is not judged blind. `reader_backlog --unjudged` names it at the start and the end. Health.py goes red at about 11:59 UTC. For Hidde / a session: the app's upload never finished; ask the reader to send it again or look at why the upload failed.
+- Copyright notices, the sighting queue, reports, note checks and readers' edits: all empty. Nothing else changed.
+
 ## 2026-12-25 reader judge: two more photographs for the Chiang Mai fig, Queenstown still without its picture
 
 - **chiang-mai/cnx_002, The Fig That Holds the Stones**: one reader sent two photographs. The close view of the lower trunk (sighting 08d26432) shows the same two stacked windows of old bark in the root lattice as our lead, and the blind look agreed. It went into the gallery, because our lead shows more of the roots in better light. The wide evening view of the whole tree (sighting 2e39c082) was taken 5 m from our pin. It is too far off to match a trunk feature, but nothing speaks against it, so it went into the gallery too. Both verdicts are recorded.
