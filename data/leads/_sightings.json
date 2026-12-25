@@ -24131,6 +24131,37 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "krakow/kra_041"
+  },
+  {
+   "sighting_id": "01014269-f329-4163-879c-f05c747fe4cb",
+   "user_id": "p_c7a4ca5cb6b3ec857ef912cc",
+   "mine": false,
+   "name": "A tree in Cambridge",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.2401275676754,
+   "longitude": 0.0835980254374173,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c7a4ca5cb6b3ec857ef912cc/01014269-F329-4163-879C-F05C747FE4CB.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
   }
  ]
 }
