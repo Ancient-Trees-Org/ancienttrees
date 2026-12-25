@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 daily publish: queue empty
+
+- **Daily publish: queue empty.** No new builder or verified research file since the 2026-12-24 check, on main or any branch; the evening Canada commit put its last three trees live and folded its files. All 393 verified and written files were compared with data/cities on origin/main by id, name and position (within 60 m). What did not match is not held for the pace: two Amsterdam trees sit in data/leads, the Bagheera beech (bos_046) was retired today, and seven rows have no story written. Nothing published by this run.
+- For Hidde: the daily task "publish-held-trees-daily" can be switched off under Scheduled; it has now found nothing five days in a row.
+
 ## 2026-12-25 reader judge: Augusta's crape myrtle live, a new lead photo for the Stow yews
 
 - **New tree: the Crape Myrtle of Magnolia Cemetery (augusta-georgia/aug_003)**. It came from the same reader as aug_001 and aug_002, and this time it is a real phone photograph: a crape myrtle with a thick, fluted trunk and a wide crown, with graves and a brick wall behind it. Explore Southern History and Wikipedia both say the cemetery holds what is thought to be Georgia's oldest tree, which other pages name as a crape myrtle. The 250 years is the reader's estimate; no source gives a measured age. The pin was placed by hand, so it is approximate. I cut a thin black strip off the bottom of the photo. It is filed as spring, from the fresh leaf it shows. The Augusta intro now names three trees, and the eight app titles are written.
