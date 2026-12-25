@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: three trees in Nowa Huta, Krakow; the Crystal Palace cedar gets its first photograph
+
+- **Three new trees in Krakow's Nowa Huta**, all from one reader, each with the phone's own GPS fix and two photographs where sent. **The Aleja Przyjazni Beech** (krakow/kra_039): a big near-black beech that is an official natural monument (CRFOP PL.ZIPOP.1393.PP.1261011.3230, designated December 2023, 19 m from the photo). It is pinned on the register point, and the green eagle tag in the reader's second photo confirms it. **The Tall Conifer of Aleja Przyjazni** (krakow/kra_040): a lone evergreen far above the bare trees around it. It is listed as a conifer because the reader said silver fir but the hanging branchlets look like a spruce. Readers can tell us which. **The White Pine of School No. 88** (krakow/kra_041): an eastern white pine taller than the school. It can be seen from the street; the school grounds are fenced, and its access line says so. Titles are in all eight app languages.
+- **Madrid, The Himalayan Cedar of the Crystal Palace** (mad_002): its first photograph, a view up the cedar's tiered limbs taken 8 m from our pin.
+- No reports, note checks, reader edits, feedback or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-25 A quality round for the press lists, nineteen countries
 
 - **169 better names** (Hidde: "maak zoveel mogelijk landen met potentie een sterke lijst"): only people or titles with a piece of their own on trees, nature, gardens, walks or travel at home since January 2025. Netherlands 17, United States 22, Germany 15, Australia 15, Czechia 13, Poland 13, Belgium 10, Switzerland 9, Canada and Greece 8, Norway 7, Sweden and Finland 6, Japan 5, Denmark and New Zealand 4, Ireland 3, Austria and Singapore 2. On hold, nothing sent.

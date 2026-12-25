@@ -13702,16 +13702,31 @@
    "pin_checked": "2026-12-25"
   },
   "679652ec-8067-4608-b88b-846497c2de77": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "published_as": "krakow/kra_040"
   },
   "122304c6-8709-4011-b6c9-d2ee85051071": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "published_as": "krakow/kra_039"
   },
   "d31606ec-be2c-4fb9-b766-cfab31fd24f0": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "published_as": "krakow/kra_041"
+  },
+  "9036f633-05c5-4f1d-86e3-f5544e88e54e": {
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "mad_002",
+   "city_slug": "madrid",
+   "file": "mad_002-the-himalayan-cedar-of-the-crystal-palace.jpg",
+   "reason": "Looking up the trunk of a big cedar against a clear blue sky: a thick, rough dark trunk with old pruning stubs, long tiered limbs with grey-green needles and drooping tips, daylight, colour, nobody in the frame. Sent 8 m from our pin in front of the Palacio de Cristal pond; the page has no photograp",
+   "lat": 40.4136602361544,
+   "lon": -3.6806993050763,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

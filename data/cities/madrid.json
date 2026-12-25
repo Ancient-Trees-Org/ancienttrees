@@ -103,10 +103,17 @@
       "access": "Free, public park",
       "transport": "Ibiza (Metro L9) or Retiro (Metro L2), 8 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/mad_002-the-himalayan-cedar-of-the-crystal-palace.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+        "sighting_id": "9036f633-05c5-4f1d-86e3-f5544e88e54e",
+        "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: Looking up the trunk of a big cedar against a clear blue sky: a thick, rough dark trunk with old pruning stubs, long tiered limbs with grey-green needles and drooping tips, daylight, colour, nobody in the frame. Sent 8 m from our pin in front of the Palacio de Cristal pond; the page has no photograph yet, so this is its first. Species seen: short grey-green needles in tufts on long horizontal tiered limbs whose tips droop, rough dark fissured bark: a deodar cedar. Fits the description: a big old cedar with dark tiered branches, as the recognition line says, photographed 8 m from our pin by the pond.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Age is an estimate based on the Palacio de Cristal's 1887 construction date and typical planting-alongside-building practice; no source gives a precise planting date for this specific tree. Pin moved 2026-07-27 about 160m to the Palacio de Cristal building itself, still an anchor rather than a surveyed point. Resolved to confirmed 2026-07-29: an individually-tagged OpenStreetMap node named \"Cedro del Himalaya\" (Spanish for this exact species) sits on Paseo Julio Romero de Torres, the pond-side walkway immediately beside the Palacio de Cristal, about 30m from mad_004's already-confirmed Bald Cypress pin in the same pond and roughly 115m from the prior building-level anchor. A second \"Cedro del Himalaya\" node exists elsewhere in Retiro (Paseo de Lagasca, over 700m away, clearly a different specimen) and was not used.",

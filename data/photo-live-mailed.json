@@ -5435,6 +5435,15 @@
      "city_slug": "madrid",
      "display_name": null,
      "live": "2026-12-25"
+    },
+    {
+     "sighting_id": "9036f633-05c5-4f1d-86e3-f5544e88e54e",
+     "tree_id": "mad_002",
+     "tree_name": "The Himalayan Cedar of the Crystal Palace",
+     "city": "Madrid",
+     "city_slug": "madrid",
+     "display_name": null,
+     "live": "2026-12-25"
     }
    ],
    "sent": [

@@ -446,6 +446,124 @@
    "agreed": null
   },
   {
+   "id": "sight:9036f633-05c5-4f1d-86e3-f5544e88e54e",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Himalayan Cedar of the Crystal Palace",
+   "city": "Madrid",
+   "species": "Himalayan Cedar (Cedrus deodara)",
+   "photo": "out/sightings/9036f633-05c5-4f1d-86e3-f5544e88e54e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Himalayan Cedar (Cedrus deodara)"
+   },
+   "verdict": "publish",
+   "reason": "First photograph of mad_002: looking up a big deodar cedar's dark tiered limbs and rough trunk against blue sky, 8 m from our pin; species and description match.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:679652ec-8067-4608-b88b-846497c2de77",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Silver Fir in Kraków",
+   "city": null,
+   "species": "Silver Fir",
+   "photo": "p_5c45546e169ec2b7d5dff150/679652EC-8067-4608-B88B-846497C2DE77.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Silver Fir"
+   },
+   "verdict": "publish",
+   "reason": "Live as krakow/kra_040: a tall conifer standing alone on the Aleja Przyjazni lawn, far above the bare trees round it; phone GPS fix. Given as a conifer: the reader said silver fir, the hanging branchlets look like a spruce.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:122304c6-8709-4011-b6c9-d2ee85051071",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "European Beech in Kraków",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_5c45546e169ec2b7d5dff150/122304C6-8709-4011-B6C9-D2EE85051071.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 19 m away (poland-gdos-pomniki-przyrody): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 50.0757007178324,
+      "lng": 20.039592103758608,
+      "source": "poland-gdos-pomniki-przyrody",
+      "designation": "Pomnik przyrody (natural monument), point-geometry natural monuments designated under Poland's Nature Conservation Act (Ustawa o ochronie przyrody), obiekt='drzewo' filter applied to exclude boulders (glaz narzutowy), rock outcrops (skalka), springs (zrodlo), caves and shrubs also carried by the same layer",
+      "name": "",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 19.2
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Live as krakow/kra_039: a big near-black beech with ribbed root flare on Aleja Przyjazni, the CRFOP natural monument PL.ZIPOP.1393.PP.1261011.3230 (Fagus sylvatica, 2023) 19 m off; pinned on the register point, both photos on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d31606ec-be2c-4fb9-b766-cfab31fd24f0",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Eastern White Pine in Kraków",
+   "city": null,
+   "species": "Eastern White Pine",
+   "photo": "p_5c45546e169ec2b7d5dff150/D31606EC-BE2C-4FB9-B766-CFAB31FD24F0.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eastern White Pine"
+   },
+   "verdict": "publish",
+   "reason": "Live as krakow/kra_041: a tall eastern white pine above the four-storey School No. 88 in Nowa Huta, seen from the street through the fence (access says view-only); phone GPS fix, both photos on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

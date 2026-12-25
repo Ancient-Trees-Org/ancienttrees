@@ -1480,6 +1480,187 @@
         "status": "missing"
       },
       "photos": []
+    },
+    {
+      "id": "kra_039",
+      "name": "The Aleja Przyjazni Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "Aleja Przyjazni, Nowa Huta, Krakow",
+        "latitude": 50.0757007178324,
+        "longitude": 20.039592103758608,
+        "neighbourhood": "Nowa Huta"
+      },
+      "how_to_recognise": "A big beech with near-black bark on bare, leaf-strewn ground, its trunk spreading into thick ribbed roots, a small green eagle tag on the trunk and a white sign on a post at its foot.",
+      "access": "Free, on a public park avenue, open at all hours.",
+      "story": "This beech has been a protected natural monument since December 2023, and the green eagle tag on its trunk says so. It stands on Aleja Przyjazni, the park avenue through the middle of Nowa Huta, Krakow's planned new town of the 1950s.",
+      "verified_sources": [
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1261011.3230 (Centralny Rejestr Form Ochrony Przyrody, GDOS: pomnik przyrody, single tree, Fagus sylvatica, designated 2023-12-28, 19 m from the reader's photograph)",
+        "Natural-monument tag on the trunk, photographed by a reader 2026-12-25",
+        "https://www.openstreetmap.org/search?query=Aleja%20Przyja%C5%BAni%20Krak%C3%B3w (OpenStreetMap: Aleja Przyjazni, the park avenue in Nowa Huta, Krakow; names where the tree stands, not the tree)",
+        "https://en.wikipedia.org/wiki/Nowa_Huta (Nowa Huta: the district of Krakow built from 1949 as a planned new town)"
+      ],
+      "official_register": {
+        "name": "Pomniki przyrody (CRFOP, GDOS), no. PL.ZIPOP.1393.PP.1261011.3230",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1261011.3230"
+      },
+      "found_by_reader": {
+        "sighting_id": "122304c6-8709-4011-b6c9-d2ee85051071",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "sighting_id": "122304c6-8709-4011-b6c9-d2ee85051071",
+        "date": "2026-12-25",
+        "note": "CRFOP register point for this natural monument; the reader's own GPS fix at the photograph lies 19 m from it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (122304c6-8709-4011-b6c9-d2ee85051071), named 'European Beech in Kraków', species 'European Beech', no age, girth or note. Location from the phone's own fix (location_kind device), on Aleja Przyjazni, Nowa Huta (Nominatim). Photograph viewed: the whole beech in winter from the leaf-covered ground: a dark, near-black trunk spreading at the foot into thick ribbed roots, a great bare crown of long limbs, a small white sign on a post at its foot, park benches and blocks behind, overcast daylight, colour, nobody in the frame. The white sign on a post at its foot is too small in the photograph to read; the green tag on the trunk in the second photograph reads 'Pomnik przyrody' under the Polish eagle. Published under the closed list for a reader's tree (photograph and GPS, somewhat special).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kra_039-aleja-przyjazni-beech.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+        "sighting_id": "122304c6-8709-4011-b6c9-d2ee85051071",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: the whole beech in winter from the leaf-covered ground: a dark, near-black trunk spreading at the foot into thick ribbed roots, a great bare crown of long limbs, a small white sign on a post at its foot, park benches and blocks behind, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kra_039-the-aleja-przyjazni-beech-122304c6-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+          "sighting_id": "122304c6-8709-4011-b6c9-d2ee85051071-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "kra_040",
+      "name": "The Tall Conifer of Aleja Przyjazni",
+      "species": "Conifer (Pinophyta)",
+      "location": {
+        "address": "Aleja Przyjazni, Nowa Huta, Krakow",
+        "latitude": 50.0756371121437,
+        "longitude": 20.0370136605049,
+        "neighbourhood": "Nowa Huta"
+      },
+      "how_to_recognise": "A tall, narrow evergreen standing on its own on the lawn, rising high above the bare trees around it, with the long apartment blocks of the avenue behind.",
+      "access": "Free, on a public park avenue, open at all hours.",
+      "story": "This conifer rises above every other tree on its stretch of Aleja Przyjazni, the park avenue through the middle of Nowa Huta, the new town Krakow began building in 1949.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/search?query=Aleja%20Przyja%C5%BAni%20Krak%C3%B3w (OpenStreetMap: Aleja Przyjazni, the park avenue in Nowa Huta, Krakow; names where the tree stands, not the tree)",
+        "https://en.wikipedia.org/wiki/Nowa_Huta (Nowa Huta: the district of Krakow built from 1949 as a planned new town)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "679652ec-8067-4608-b88b-846497c2de77",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "679652ec-8067-4608-b88b-846497c2de77",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (679652ec-8067-4608-b88b-846497c2de77), named 'Silver Fir in Kraków', species 'Silver Fir', no age, girth or note. Location from the phone's own fix (location_kind device), on Aleja Przyjazni, Nowa Huta (Nominatim). Photograph viewed: a tall, narrow evergreen conifer standing alone on a park lawn, rising far above the bare limes and birches around it, a straight trunk to the ground, the avenue's apartment blocks behind, overcast daylight, colour, nobody in the frame. The reader named it a silver fir; the branchlets hanging in curtains from the branches look more like a spruce, so the page gives it as a conifer and asks. Published under the closed list for a reader's tree (photograph and GPS, somewhat special).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kra_040-tall-conifer-of-aleja-przyjazni.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+        "sighting_id": "679652ec-8067-4608-b88b-846497c2de77",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a tall, narrow evergreen conifer standing alone on a park lawn, rising far above the bare limes and birches around it, a straight trunk to the ground, the avenue's apartment blocks behind, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    },
+    {
+      "id": "kra_041",
+      "name": "The White Pine of School No. 88",
+      "species": "Eastern White Pine (Pinus strobus)",
+      "location": {
+        "address": "Szkola Podstawowa nr 88, Osiedle Szklane Domy 2, Nowa Huta, Krakow",
+        "latitude": 50.0759294732216,
+        "longitude": 20.0409975060867,
+        "neighbourhood": "Nowa Huta"
+      },
+      "how_to_recognise": "A tall pine with soft grey-green tufted needles and a straight trunk ringed by branch whorls, just inside the green fence of the school, taller than the building behind it.",
+      "access": "Seen from the street through the school's green fence; the school grounds are not open to the public.",
+      "story": "An eastern white pine, a tree of North America's eastern forests, grows taller than the four-storey building of Primary School No. 88 in Osiedle Szklane Domy, Nowa Huta.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/search?query=Szko%C5%82a%20Podstawowa%20nr%2088%20Krak%C3%B3w (OpenStreetMap: Szkola Podstawowa nr 88 im. Stefana Zeromskiego, Osiedle Szklane Domy 2, Nowa Huta; names where the tree stands, not the tree)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "d31606ec-be2c-4fb9-b766-cfab31fd24f0",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "d31606ec-be2c-4fb9-b766-cfab31fd24f0",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (d31606ec-be2c-4fb9-b766-cfab31fd24f0), named 'Eastern White Pine in Kraków', species 'Eastern White Pine', no age, girth or note. Location from the phone's own fix (location_kind device), at Szkola Podstawowa nr 88, Osiedle Szklane Domy (Nominatim). Photograph viewed: a tall pine with soft grey-green tufted needles rising above the four-storey school building, beside a bare deciduous tree, just inside a green metal fence over clipped conifers, overcast daylight, colour, nobody in the frame. Grounds fenced (green metal fence and gate in the photograph); the tree is plainly seen from the street, so it ships view-only with the reader's own pin. Published under the closed list for a reader's tree (photograph and GPS, somewhat special).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/kra_041-white-pine-of-school-no-88-nowa-huta.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+        "sighting_id": "d31606ec-be2c-4fb9-b766-cfab31fd24f0",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a tall pine with soft grey-green tufted needles rising above the four-storey school building, beside a bare deciduous tree, just inside a green metal fence over clipped conifers, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/kra_041-the-white-pine-of-school-no-88-d31606ec-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+          "sighting_id": "d31606ec-be2c-4fb9-b766-cfab31fd24f0-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

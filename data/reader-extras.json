@@ -447,6 +447,23 @@
    },
    "tree": "derby/der_001"
   },
+  "122304c6-8709-4011-b6c9-d2ee85051071": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "file": "kra_039-the-aleja-przyjazni-beech-122304c6-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the small green natural-monument tag on the trunk",
+     "in_new": "on the upper trunk, left of centre, just below the fork",
+     "in_old": "on the trunk just below where it forks, centre"
+    }
+   },
+   "tree": "krakow/kra_039"
+  },
   "12a88725-88e2-4a96-85f6-0966bb59db6b": {
    "extras": {
     "1": {
@@ -4986,6 +5003,23 @@
     }
    },
    "tree": "east-hampton/ehp_003"
+  },
+  "d31606ec-be2c-4fb9-b766-cfab31fd24f0": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "file": "kra_041-the-white-pine-of-school-no-88-d31606ec-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the single straight trunk ringed by regular branch whorls under a grey-green tufted crown",
+     "in_new": "the trunk running up the centre of the frame into the crown",
+     "in_old": "the straight trunk rising in the centre behind the bare tree, above the green fence"
+    }
+   },
+   "tree": "krakow/kra_041"
   },
   "d406dd32-8c5f-442a-8a0a-1b718b18040b": {
    "extras": {
