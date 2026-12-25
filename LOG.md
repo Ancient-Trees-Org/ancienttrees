@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-25 A quality round for the press lists, nineteen countries
+
+- **169 better names** (Hidde: "maak zoveel mogelijk landen met potentie een sterke lijst"): only people or titles with a piece of their own on trees, nature, gardens, walks or travel at home since January 2025. Netherlands 17, United States 22, Germany 15, Australia 15, Czechia 13, Poland 13, Belgium 10, Switzerland 9, Canada and Greece 8, Norway 7, Sweden and Finland 6, Japan 5, Denmark and New Zealand 4, Ireland 3, Austria and Singapore 2. On hold, nothing sent.
+- **Worked out**: the good titles are on the list, closed to our reader, or show only a contact form. Do not repeat these searches. Austria, Finland, Czechia and Greece stay redelijk, Japan stays zwak.
+- **46 names Hidde can look up himself** (press map, "Zelf opzoeken"): good writers who show no address.
+- Eight Dutch provincial landscape societies were found and left out: they belong to the societies' lane in OUTREACH_STRATEGY.md, not to press.
+
 ## 2026-12-25 reader judge: a beech and a yew in Delph Woods, two Retiro photographs
 
 - **Two new trees in Merley, both in Delph Woods** (Broadstone, Poole). They come from the reader who sent the Fenners Field oak, and stand about 700 m south of it. **The Twisting Beech of Delph Woods** (merley/mrl_002): a squat, mossy veteran, hollowed at its foot, whose long limbs twist out sideways. **The Stilted Yew of Delph Woods** (merley/mrl_003): a yew whose trunk stands on a splayed mass of bare roots. Both pins come from the photos' own GPS. Girth and age are the reader's figures (450 cm and 200 to 400 years for the beech; 300 cm and about 250 years for the yew). Merley now has three trees. Its intro, meta and one FAQ now include the two woodland trees. Titles are in all eight app languages. Congratulation mails go from tell-readers.yml after the deploy.
