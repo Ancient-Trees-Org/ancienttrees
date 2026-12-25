@@ -1152,7 +1152,9 @@ setTimeout(function(){
             # plus two circles, and the map sits in the photograph's corner.
             ('class="td-bar"', "the pinned action bar, the app's actionBar"),
             ('class="td-open', "Open in the app, the loud button (Hidde, 2026-09-24)"),
-            ('class="td-facts"', "the facts under the name (Hidde, 2026-12-16)"),
+            # The row holds the facts, or the "+ Add" offer when a tree has
+            # none (the Henry Lane gum, 2026-12-25: no facts, so no td-facts).
+            ('class="td-factrow"', "the facts or the add offer under the name (Hidde, 2026-12-16)"),
             ("save-btn", "the save heart (local, no account)"),
             ("Take me there", "directions, the primary action"),
             ("maplibregl-canvas", "map canvas (JS on this page executed)"),
