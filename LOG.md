@@ -11,6 +11,10 @@
 - **Stow-on-the-Wold, the north door yews (stw_001)**: a reader's photograph of the pair of yews in dry daylight is added and now leads, with the old photographs behind it. My look and the blind look both matched the trunks.
 - No reports, note checks, readers' edits or copyright notices were open. `reader_backlog.py --unjudged` is empty at the start and the end.
 
+## 2026-12-25 night run, third attempt: last enrichment pass
+
+- **Glastonbury, Girona, Jaegerspris Nordskov (verify agent, ~77k tokens)**: closed nothing; 13 gaps recorded as dead ends for 90 days. Snoegen's 800 cm came from an 1840s trunk circumference at an unstated height, so I left it out (not a 1.30 m girth). `enrich.py --next` now says nothing to do anywhere. READY holds only a reader's Augusta crape myrtle (reader judge's), no claims stood, own research is paused. Nothing shipped.
+
 ## 2026-12-25 night run, later attempt: Bristol enrichment
 
 - **Bristol enrichment pass (verify agent, ~78k tokens)**: bri_027 (Greenbank Cemetery Beech) gained a best_time, October to November autumn colour. No authority record or measurement turned up for the other 19 trees; 45 gaps are recorded as dead ends for 90 days. Claim released, preflight 0 problems. READY list was empty, no other claims stood.
