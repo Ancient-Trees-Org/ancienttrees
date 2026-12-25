@@ -42,6 +42,8 @@ import json
 import os
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -125,10 +127,18 @@ def req(path, method="GET", body=None, prefer=None):
         h["Prefer"] = prefer
     r = urllib.request.Request(SUPA + path, method=method, headers=h,
                                data=json.dumps(body).encode() if body is not None else None)
-    with urllib.request.urlopen(r, timeout=60) as resp:
-        raw = resp.read()
-        if resp.headers.get("Content-Encoding") == "gzip":
-            raw = gzip.decompress(raw)
+    for wait in (2, 6, None):
+        try:
+            with urllib.request.urlopen(r, timeout=60) as resp:
+                raw = resp.read()
+                if resp.headers.get("Content-Encoding") == "gzip":
+                    raw = gzip.decompress(raw)
+            break
+        except urllib.error.HTTPError as e:
+            # Only a read is tried again, and only when the server itself failed.
+            if wait is None or method != "GET" or e.code < 500:
+                raise
+            time.sleep(wait)
     return json.loads(raw) if raw else None
 
 
@@ -143,16 +153,19 @@ def remote(paths=None):
             for r in req(f"/rest/v1/private_files?select=path,content&path={q}") or []:
                 out[r["path"]] = r["content"]
         return out
+    # 40 files a request: 200 at once was 17 MB, and Supabase answered it with a
+    # 500 now and then once the press lists came in (2026-12-25).
     start = 0
     while True:
-        rows = req(f"/rest/v1/private_files?select=path,content&order=path&offset={start}&limit=200") or []
+        rows = req(f"/rest/v1/private_files?select=path,content&order=path&offset={start}&limit={PAGE}") or []
         for r in rows:
             out[r["path"]] = r["content"]
-        if len(rows) < 200:
+        if len(rows) < PAGE:
             return out
-        start += 200
+        start += PAGE
 
 
+PAGE = 40
 SNAPSHOT = os.path.join(ROOT, "out", "private-store-pulled.json")
 
 
