@@ -17623,6 +17623,14 @@
       "tokens": 69000,
       "trees": 0,
       "note": "One verify pass on 12 trees. Two pins improved from Swedish Wikipedia coordinates (sto_010, sto_011); 20 gaps recorded as dead ends."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "enrich",
+      "target": "zurich",
+      "tokens": 83000,
+      "trees": 0,
+      "note": "One verify pass on 8 trees: nothing closed (the city's register service timed out, no per-tree page). 20 gaps recorded as dead ends."
     }
   ]
 }
