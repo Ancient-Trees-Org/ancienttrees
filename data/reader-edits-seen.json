@@ -3814,6 +3814,22 @@
     "species": "European Yew"
    }
   },
+  "76206847-d61f-4691-a87f-18452eb2c28e": {
+   "seen_at": "2026-12-25T19:37:43",
+   "tree": "augusta-georgia/aug_003",
+   "values": {
+    "age": "250",
+    "girth_cm": null,
+    "lat": 33.464036,
+    "lng": -81.957226,
+    "months": [
+     12
+    ],
+    "name": "Crape Myrtle in Magnolia Cemetery",
+    "note": "d464af37ed7993ee",
+    "species": "Crape Myrtle"
+   }
+  },
   "76e80f98-75f5-41e4-8580-c33b871f7e9a": {
    "seen_at": "2026-12-16T20:35:17",
    "tree": "new-york/nyc_147",
