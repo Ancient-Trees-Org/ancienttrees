@@ -6256,6 +6256,25 @@
     "species": null
    }
   },
+  "befc5b75-558b-40df-b36e-a77487cc8765": {
+   "seen_at": "2026-12-25T06:12:52",
+   "tree": "victoria/vic_013",
+   "values": {
+    "age": "92",
+    "girth_cm": null,
+    "lat": 48.565428,
+    "lng": -123.469912,
+    "months": [
+     12,
+     12,
+     null,
+     null
+    ],
+    "name": "Coast Redwood in Central Saanich",
+    "note": null,
+    "species": "Coast Redwood"
+   }
+  },
   "bf30b7a2-fe72-4e2f-beeb-7757e1e9174b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "la-tene/prf_004",
