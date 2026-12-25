@@ -1060,6 +1060,7 @@
     ]
    }
   ],
+  "KR": [{"name": "조선일보 Chosun Ilbo", "match": ["chosun.com", "chosun ilbo"]}, {"name": "중앙일보 JoongAng Ilbo", "match": ["joongang.co.kr", "joongang ilbo"]}, {"name": "동아일보 Dong-A Ilbo", "match": ["donga.com", "dong-a ilbo"]}, {"name": "한겨레 Hankyoreh", "match": ["hani.co.kr", "hankyoreh"]}, {"name": "경향신문 Kyunghyang Shinmun", "match": ["kyunghyang.com", "kyunghyang shinmun"]}, {"name": "한국일보 Hankook Ilbo", "match": ["hankookilbo.com", "hankook ilbo"]}, {"name": "연합뉴스 Yonhap", "match": ["yna.co.kr", "yonhap"]}, {"name": "The Korea Herald", "match": ["heraldcorp.com", "the korea herald"]}, {"name": "The Korea Times", "match": ["koreatimes.co.kr", "the korea times"]}, {"name": "Korea JoongAng Daily", "match": ["koreajoongangdaily.com", "korea joongang daily"]}],
   "JP": [
    {
     "name": "朝日新聞 Asahi",
@@ -1996,11 +1997,6 @@
   ]
  },
  "other": [
-  {
-   "id": "KR",
-   "name": "South Korea",
-   "population_m": 52.0
-  },
   {
    "id": "BR",
    "name": "Brazil",

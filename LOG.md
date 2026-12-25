@@ -10,6 +10,9 @@ Hidde asked how good the lists were; the honest mark for the big search of the 2
 - Off-list people are in `press-off-list-2026-12-25`, held for good, so no search brings them back.
 - Lesson: a job title and a member directory are not evidence. In Germany a second search of 124 people found four who fit.
 - Nothing was sent; everything is on hold until 5 January and his yes per list.
+- The press map shows these parts per country (click a country, "Mails klaar"), and a market we had mailed enough turns green again when a new list is ready for it.
+- **Next**: 27 December, the Dutch and the Canadian mail text to Hidde; before 5 January the digest's press block must carry some 120 lists. Italy waits for his word (2026-12-11: no regional press there).
+- The nightly laptop backup now also takes the research behind the lists (out/press-wave) and the memory of sessions in the old Documents folder. On another computer: clone, `python3 scripts/private_store.py pull`, then `python3 scripts/press_map.py`.
 
 ## 2026-12-24 the big press search
 

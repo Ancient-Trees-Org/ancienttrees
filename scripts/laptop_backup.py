@@ -9,7 +9,10 @@ covers the rest:
     upload key among them
   - repository files that are not on GitHub: changed and untracked files, and
     the gitignored private files under data/ and drafts/ (outreach, replies)
-  - Claude's project memory (~/.claude/projects/<this repo>/memory)
+  - Claude's project memory (~/.claude/projects/<this repo>/memory), also of the
+    old Documents folder, where sessions still run (2026-12-25)
+  - the research behind the press lists (out/press-wave: who was read, on which
+    page, with which mark), which is rebuildable only by reading 3,000 people again
 
 One archive, AES-256 with openssl (pbkdf2), written to the Ancient Trees Google
 Drive (hidde@ancienttrees.app, Drive for desktop), the last KEEP kept. The
@@ -39,6 +42,7 @@ from pathlib import Path
 HOME = Path.home()
 REPO = Path(__file__).resolve().parent.parent
 MEMORY = HOME / ".claude/projects/-Users-hidde-Developer-Ancienttrees/memory"
+MEMORY_OLD = HOME / ".claude/projects/-Users-hidde-Documents-Ancienttrees/memory"
 DRIVE = HOME / "Library/CloudStorage/GoogleDrive-hidde@ancienttrees_app/My Drive"
 DEST = DRIVE / "Ancient Trees backup"
 KEEP = 14
@@ -46,7 +50,8 @@ ITER = "200000"
 KEYCHAIN_SERVICE = "ancienttrees-backup"
 # Ignored files are taken only from these folders: the rest (build output,
 # worktrees, out/, photos) is rebuildable or lives elsewhere.
-IGNORED_FROM = ("data/", "drafts/", "android/local.properties",
+IGNORED_FROM = ("data/", "drafts/", "out/press-wave/", "out/linkedin-round3/",
+                "android/local.properties",
                 ".claude/settings.local.json")
 MAX_FILE = 50 * 1024 * 1024
 
@@ -75,10 +80,9 @@ def home_files():
 
 
 def memory_files():
-    if not MEMORY.is_dir():
-        return []
-    return [(p, "memory/" + str(p.relative_to(MEMORY)))
-            for p in sorted(MEMORY.rglob("*")) if p.is_file()]
+    return [(p, name + "/" + str(p.relative_to(root)))
+            for name, root in (("memory", MEMORY), ("memory-documents", MEMORY_OLD))
+            if root.is_dir() for p in sorted(root.rglob("*")) if p.is_file()]
 
 
 def passphrase():
