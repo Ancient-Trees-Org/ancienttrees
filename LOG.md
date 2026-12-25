@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: Queenstown photograph still missing (ninth look)
+
+- **Queenstown, lead:34905235 (submission 3031)**: ninth look at 10:42 UTC. `fetch_waiting_photos.py` still gets HTTP 400, nearly two hours after it was sent. There is no photograph, no note and only a hand-placed pin, so there is nothing to judge, and it is not judged blind. `reader_backlog --unjudged` names it at the start and the end. Health.py goes red at about 11:59 UTC. For Hidde / a session: the app's upload never finished. Ask the reader to send the photograph again, or find out why the upload failed. Another look every hour adds nothing until a session acts.
+- Copyright notices, the sighting queue, reports, note checks, readers' edits and feedback: all empty.
+
 ## 2026-12-25 reader judge: Queenstown still without its picture
 
 - **Queenstown, lead:34905235 (submission 3031)**: eighth look at 10:34 UTC, still HTTP 400 from storage. The lead has no note, no name and a pin placed by hand, so without the photograph there is nothing to judge, and it is not judged blind. `reader_backlog --unjudged` names it at the start and the end. Health.py goes red at about 11:59 UTC. For Hidde / a session: the app's upload never finished; ask the reader to send it again or look at why the upload failed.
