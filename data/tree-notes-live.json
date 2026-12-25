@@ -2,6 +2,7 @@
  "note": "Trees with a visible note from a reader, ids only. Written by scripts/tree_notes.py --noted; read by thin_pages.reader_content().",
  "trees": [
   "aac_001",
+  "abp_001",
   "abq_001",
   "ach_001",
   "agm_001",
@@ -120,6 +121,7 @@
   "fln_003",
   "for_001",
   "frn_001",
+  "fsh_001",
   "ftl_007",
   "ftl_017",
   "ftl_018",
