@@ -13741,8 +13741,17 @@
    "pin_checked": "2026-12-25"
   },
   "01014269-f329-4163-879c-f05c747fe4cb": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "cam_013",
+   "city_slug": "cambridge",
+   "reason": "A new tree: a big bare plane on a green by Cambridge Road, Girton; live as cambridge/cam_013"
+  },
+  "c63b92fb-079f-4ae7-a703-1ce7b89ab43f": {
+   "outcome": "held",
+   "date": "2026-12-25",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: sent from our own UI-test account (mine, named Demo, the test phone's default point in Amsterdam) for the Totteridge Yew. Photograph viewed: a great camphor with a burred, swollen trunk on a grassy mound behind a wooden rail fence, a small shrine hut at its foot; not the hollow, propped "
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

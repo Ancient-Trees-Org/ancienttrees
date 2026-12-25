@@ -24159,9 +24159,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: the whole plane, bare, its wide crown hung with seed balls, on a small green beside Cambridge Road, a bench and short wooden posts in front, red-brick buildings beyond, overcast daylight, colour. Live as cambridge/cam_013 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "cambridge/cam_013"
   }
  ]
 }

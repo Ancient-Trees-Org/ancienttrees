@@ -604,6 +604,54 @@
         "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-21: a broad, low-crowned oak in full summer leaf on open grass, new brick flats behind it, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       },
       "verify_notes": "2026-12-21 session: held doubt_photo on 2026-12-20 only because the file is 1170 px wide with no camera data; Hidde the same day ('are we being more strict than needed'), so a crop is no reason to hold. The reader gave pedunculate oak, 430 years and 626 cm; the university's page and the Ancient Tree Inventory give the same age and girth. The date on the photograph is the day it was sent (December) and it shows full summer leaf, so no month is stored."
+    },
+    {
+      "id": "cam_013",
+      "name": "The Great Plane of Girton",
+      "species": "Plane (Platanus sp.)",
+      "location": {
+        "address": "Green beside Cambridge Road, Girton, Cambridge CB3",
+        "latitude": 52.2401275676754,
+        "longitude": 0.0835980254374173,
+        "neighbourhood": "Girton"
+      },
+      "story": "A big plane spreads its crown over a small green beside Cambridge Road in Girton, the village on the north-western edge of Cambridge.",
+      "how_to_recognise": "The one big plane on the green beside Cambridge Road: a short, thick trunk on a patch of bare earth under a wide, domed crown, with a bench and a row of short wooden posts at the edge of the grass.",
+      "verified_sources": [
+        "Photograph sent by a reader through the Ancient Trees app, 2026-12-25, taken at the tree (sighting 01014269)"
+      ],
+      "access": "Free. On a public green beside Cambridge Road, seen from the pavement at any time.",
+      "found_by_reader": {
+        "sighting_id": "01014269-f329-4163-879c-f05c747fe4cb",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "01014269-f329-4163-879c-f05c747fe4cb",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cam_013-great-plane-of-girton.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_c7a4ca5cb6b3ec857ef912cc",
+        "sighting_id": "01014269-f329-4163-879c-f05c747fe4cb",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-25: the whole plane, bare, its wide crown hung with seed balls, on a small green beside Cambridge Road, a bench and short wooden posts in front, red-brick buildings beyond, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-25 reader judge: sent through the app with no name, species, age or note. Photograph viewed: the whole plane, bare, its wide crown hung with seed balls, on a small green beside Cambridge Road, a bench and short wooden posts in front, red-brick buildings beyond, overcast daylight, colour. Seed balls in the bare crown make it a plane; the bark is not close enough to settle which, so the genus. No register entry within 100 m (corroborate.py) and no source; published under the closed list for a reader's tree (a photograph and a GPS fix, and a tree that stands out on its green). OSM places the spot by Cambridge Road, Girton."
     }
   ]
 }

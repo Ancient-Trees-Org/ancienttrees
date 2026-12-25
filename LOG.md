@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: a big plane in Girton goes live
+
+- **New tree**: The Great Plane of Girton (cambridge/cam_013), a bare plane hung with seed balls on a green beside Cambridge Road, sent through the app with the phone's own GPS fix. The bark doesn't settle which plane it is, so the page gives the genus. Its photograph leads, and its titles are done in eight languages.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew. The picture is the same camphor at a Japanese shrine as before, so it's held as `wrong_tree`. Nothing went up and no mail was sent.
+- No copyright notices, reports, note checks, reader edits or feedback were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-25 the Mac was full again: the cleanup now knows what fills it
 
 Hidde: "hoe kan het dat we nu alweer low storage hebben, ik dacht dat we daar een systeem voor hadden", then "Alles doen". 70 GB free on the 24th at 04:00, 5.5 GB a day later.

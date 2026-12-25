@@ -586,6 +586,31 @@
    "agreed": null
   },
   {
+   "id": "lead:01014269-f329-4163-879c-f05c747fe4cb",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Cambridge",
+   "city": null,
+   "species": null,
+   "photo": "p_c7a4ca5cb6b3ec857ef912cc/01014269-F329-4163-879C-F05C747FE4CB.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big bare plane, crown hung with seed balls, on a green by Cambridge Road in Girton, from the phone's own GPS fix. Stands out on its green; live as cambridge/cam_013, species as the genus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
