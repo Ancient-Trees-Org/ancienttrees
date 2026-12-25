@@ -182,6 +182,31 @@
    "agreed": null
   },
   {
+   "id": "lead:34905235-89f5-4619-b36d-3f140212348a",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Queenstown-Wakatipu Ward",
+   "city": null,
+   "species": null,
+   "photo": "p_c63f6ce8fa53053fe7d1680c/34905235-89F5-4619-B36D-3F140212348A.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

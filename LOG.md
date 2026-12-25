@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: one new tree near Queenstown, its photograph not uploaded yet
+
+- A reader sent a tree near Queenstown (NZ) through the app at 08:59 UTC (lead:34905235, pin placed by hand). Its photograph was not in storage 13 minutes later (`fetch_waiting_photos.py`: HTTP 400), probably still uploading. Not judged blind; it stays a waiting lead. If it still has no verdict at 45 minutes, `reader_backlog.py --unjudged` wakes the judge again.
+- Copyright notices, the sighting queue, reports, note checks, readers' edits and feedback: all empty. `reader_backlog --unjudged` was empty at the start and at the end, because this tree is under 45 minutes old.
+
 ## 2026-12-25 Night run, late attempt: nothing shipped, nothing claimed
 
 - No claims standing, no READY leads (0), and `passcheck.py --pending` holds only 2 truly unwritten trees (taiwan, wexford) plus files whose ids collide with live trees, so no write pass (under six candidates). Own research is paused, so no verify pass.
