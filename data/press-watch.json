@@ -255,12 +255,13 @@
   {
    "day": "2026-12-24",
    "country": "US",
-   "source": null,
-   "source_url": null,
+   "source": "Good News Network, 24 December 20:00 UTC",
+   "source_url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
    "app": 23,
    "app_normal": 5,
    "web": 5,
-   "web_normal": 1
+   "web_normal": 1,
+   "source_found": "2026-12-25"
   }
  ],
  "alerts": [

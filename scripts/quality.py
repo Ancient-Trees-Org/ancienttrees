@@ -124,7 +124,7 @@ def runs(workflow, limit=60):
         return None
     try:
         out = subprocess.run([gh, "run", "list", "--workflow", workflow, "-b", "main",
-                              "-L", str(limit), "--json", "conclusion,status,createdAt"],
+                              "-L", str(limit), "--json", "databaseId,conclusion,status,createdAt"],
                              capture_output=True, text=True, timeout=60, cwd=ROOT)
         if out.returncode != 0:
             return None
@@ -153,6 +153,23 @@ def newest_commit():
     return None
 
 
+def never_ran(run, jobs=None):
+    """True when a red run judged nothing: no job of it failed a step, and at
+    least one job never got a machine (GitHub: "The job was not acquired by
+    Runner"). Three such iPhone runs on 24 and 25 December 2026 stood in the
+    digest as "iOS build failure on main" (Hidde: "fix this"). A run where any
+    step failed is never excused, and neither is one gh cannot explain."""
+    if jobs is None:
+        try:
+            out = subprocess.run([_gh(), "run", "view", str(run["databaseId"]), "--json", "jobs"],
+                                 capture_output=True, text=True, timeout=30, cwd=ROOT)
+            jobs = json.loads(out.stdout)["jobs"]
+        except Exception:
+            return False
+    stopped = [j for j in jobs if j.get("conclusion") not in ("success", "skipped", "", None)]
+    return bool(stopped) and all(not j.get("steps") for j in stopped)
+
+
 def ci_cell(workflow, label, now, deploy=False):
     rows = runs(workflow)
     if rows is None:
@@ -161,6 +178,11 @@ def ci_cell(workflow, label, now, deploy=False):
               and r.get("conclusion") not in ("", None, "cancelled", "skipped")]
     if not judged:
         return "grey", "no finished %s run in the last %d" % (label, len(rows))
+    # Runs GitHub had no machine for say nothing: read the newest that ran.
+    idle = 0
+    while idle < min(6, len(judged) - 1) and judged[idle]["conclusion"] != "success" and never_ran(judged[idle]):
+        idle += 1
+    judged = judged[idle:]
     if judged[0]["conclusion"] != "success":
         return "red", "%s %s on main" % (label, judged[0]["conclusion"])
     if deploy:

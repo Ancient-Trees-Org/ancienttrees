@@ -1015,8 +1015,17 @@ def walk_stays_signed_in(browser, base):
         # Two tabs wake together: the refresh token works once.
         ctx, calls = context()
         one, two = opened(ctx, tree), opened(ctx, tree)
+        # The second tab reads the store 150 ms late, as a busy machine's does:
+        # by luck alone this failed once in many runs (2026-12-24).
+        two.evaluate("""() => { const k = 'ancienttrees_session', g = Storage.prototype.getItem, seen = [];
+            setInterval(() => { seen.push([Date.now(), g.call(localStorage, k)]); if (seen.length > 200) seen.shift(); }, 5);
+            Storage.prototype.getItem = function(x) {
+              if (x !== k || this !== localStorage) return g.call(this, x);
+              const old = seen.filter((e) => e[0] <= Date.now() - 150);
+              return old.length ? old[old.length - 1][1] : g.call(this, x); }; }""")
         one.evaluate("""() => { const k = 'ancienttrees_session', s = JSON.parse(localStorage.getItem(k));
             s.expires_at = 1; localStorage.setItem(k, JSON.stringify(s)); }""")
+        one.wait_for_timeout(400)
         for p in (one, two):
             p.evaluate("() => { window.atRenew(); }")
         one.wait_for_timeout(2000)

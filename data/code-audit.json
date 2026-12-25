@@ -2036,7 +2036,7 @@
    "id": "ESC-2026-12-15-a-reader-in-perth-sees-the-perth-tree-co",
    "surface": "APP",
    "kind": "BUG",
-   "file": "ios/AncientTrees/AncientTrees/Screens/Home.swift",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/MapTab.kt",
    "summary": "A reader in Perth sees the Perth tree count change between 13 and 14 from one look to the next; Perth has 13 trees and their own tree is in Toodyay, so something sometimes counts it under Perth",
    "first_seen": "2026-12-15",
    "status": "open",

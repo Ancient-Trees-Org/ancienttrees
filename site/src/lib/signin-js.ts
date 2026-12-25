@@ -358,7 +358,16 @@ export const SIGNIN_JS = `
     if (!due(storedSession())) return Promise.resolve();
     var turn;
     try {
-      turn = navigator.locks ? navigator.locks.request('ancienttrees-renew', askForRenewal) : askForRenewal();
+      // The turn is kept half a second after the new session is stored: another
+      // tab can read the store a moment late, and would spend the same token
+      // (live page check, 2026-12-24). This tab goes on without that wait.
+      turn = navigator.locks ? new Promise(function(done) {
+        navigator.locks.request('ancienttrees-renew', function() {
+          return askForRenewal().then(done, done).then(function() {
+            return new Promise(function(next) { setTimeout(next, 500); });
+          });
+        }).catch(function() { askForRenewal().then(done, done); });
+      }) : askForRenewal();
     } catch (e) { turn = askForRenewal(); }
     renewing = window.atRefreshing = Promise.resolve(turn).catch(function() {}).then(function() { renewing = null; });
     return renewing;

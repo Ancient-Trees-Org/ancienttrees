@@ -1275,6 +1275,19 @@ def check_a_new_photo_is_the_same_trunk():
     return []
 
 
+def check_a_run_without_a_machine_is_no_verdict():
+    """The quality table reads past a run GitHub had no machine for, and never
+    past one that failed a step: scripts/test_quality_runs.py (no network).
+    2026-12-25."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_quality_runs.py")],
+                       capture_output=True, text=True, cwd=root, timeout=120)
+    if r.returncode:
+        return ["scripts/test_quality_runs.py fails: " + (r.stdout + r.stderr).strip()[-400:]]
+    return []
+
+
 def check_photographs_are_compared_by_a_script_too():
     """Plain bands wait until a judge looked, one picture never stands on two
     trees, and a further photograph or a new lead is compared with the page
@@ -6735,6 +6748,7 @@ def main():
         check_a_readers_lead_is_never_lost,
         check_a_replaced_lead_is_the_same_tree,
         check_a_new_photo_is_the_same_trunk,
+        check_a_run_without_a_machine_is_no_verdict,
         check_photographs_are_compared_by_a_script_too,
         check_one_faulty_place_never_stops_the_site,
         check_sign_in_buttons_never_grey_while_one_works,

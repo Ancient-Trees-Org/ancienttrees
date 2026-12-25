@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-25 The US jump explained, and the red lines of the quality table
+
+- **US jump of 24 December**: Good News Network published "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are 'Worth a Detour'" at 20:00:59 UTC on 24 December, the same hour the new phones began. Recorded with press_watch.py --source.
+- **Website, two open tabs**: a tab could read the store a moment after another tab had renewed the session, and spend the same refresh token again, which ends the session. signin-js.ts keeps its turn half a second after storing. pagecheck's walk now makes the second tab read 150 ms late: the old code fails it every time, the new one passes.
+- **iPhone build**: three of the four red runs since 24 December never got a machine from GitHub; quality.py now reads past such a run (test_quality_runs.py), never past a failed step. The fourth was PushWalk.testAfterANoItSaysHow, fixed in b39a02b1a but not proven on GitHub yet: run 51750708798 was started for it and stood in the queue.
+- **Perth count** (ESC-2026-12-15): now filed under Android, where the reader is. iPhone 1.0.9 has the fix, Android waits for build 17. Still open on Hidde's answer about the count on a map moved by hand.
+
 ## 2026-12-25 The Gum of Henry Lane is live, and doubt no longer holds a reader's tree
 
 - **adelaide/ads_014, The Gum of Henry Lane**: the photograph the judge held this morning as a doubtful Red Gum of Overbury Drive (ads_003). It is another tree: smooth pale trunk behind a fence, its coordinate on Henry Lane (OpenStreetMap), while ours has rough brown bark and stands in the road. Pin approximate, species given as the genus. drafts/hold-question-9135a485-2026-12-25.md is replaced by a question sent after it is live.
