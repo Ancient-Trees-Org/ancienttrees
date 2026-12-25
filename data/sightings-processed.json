@@ -13825,20 +13825,38 @@
    "date": "2026-12-25"
   },
   "f038fc76-6ab0-4ee4-9a57-3b3eecbaad95": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree": "varese/var_012"
   },
   "9ffe35a0-8c69-421b-80e3-d5ff1947c559": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree": "varese/var_011"
   },
   "ff06bb23-19b8-4576-abc6-958e79f5b14c": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree": "augusta-georgia/aug_001"
   },
   "795d8932-cea4-468d-9c1b-83103aadd7af": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree": "tacoma/tac_011"
+  },
+  "a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2": {
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "var_001",
+   "reason": "other_tree: a compact upright conifer with yellow-green sprays and a short red fluted trunk splitting into several stems beside a gravel path; our tree is the broad tiered blue-grey cedar of Lebanon on the lawn. Blind look: no.",
+   "tree": "varese/var_014"
+  },
+  "62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072": {
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "var_001",
+   "reason": "other_tree: a large evergreen magnolia with glossy rounded leaf clumps and one reddish trunk between lamp posts; our tree is a cedar of Lebanon. Blind look: no.",
+   "tree": "varese/var_013"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

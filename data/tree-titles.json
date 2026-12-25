@@ -3024,6 +3024,17 @@
 "ja": "Altamontのヨーロッパアカマツ",
 "ko": "Altamont 구주소나무"
 },
+"aug_001": {
+"en": "The Ginkgo of Old Government House",
+"nl": "De ginkgo van Old Government House",
+"de": "Der Ginkgo am Old Government House",
+"fr": "Le ginkgo d'Old Government House",
+"es": "El ginkgo de Old Government House",
+"it": "Il ginkgo di Old Government House",
+"pt": "O ginkgo da Old Government House",
+"ja": "オールド・ガバメント・ハウスのイチョウ",
+"ko": "올드 거번먼트 하우스의 은행나무"
+},
 "aus_001": {
 "en": "The Treaty Oak",
 "nl": "De Treaty Oak",
@@ -54169,6 +54180,17 @@
 "ja": "日本語学校のニレ",
 "ko": "일본어 학교 느릅나무"
 },
+"tac_011": {
+"en": "The Bigleaf Maple of West Tacoma",
+"nl": "De grootbladige esdoorn van West Tacoma",
+"de": "Der Oregon-Ahorn von West Tacoma",
+"fr": "L'érable à grandes feuilles de West Tacoma",
+"es": "El arce de hoja grande de West Tacoma",
+"it": "L'acero a foglie grandi di West Tacoma",
+"pt": "O bordo-de-folha-grande de West Tacoma",
+"ja": "ウェスト・タコマのオオバカエデ",
+"ko": "웨스트 타코마의 큰잎단풍"
+},
 "tak_001": {
 "en": "Takeo no Okusu (The Great Camphor of Takeo)",
 "ja": "武雄の大楠",
@@ -57709,6 +57731,50 @@
 "pt": "O cedro da Via Rossetti",
 "ja": "ロセッティ通りのシーダー",
 "ko": "로세티 거리 시다"
+},
+"var_011": {
+"en": "The Plane of Villa Mirabello",
+"nl": "De plataan van Villa Mirabello",
+"de": "Die Platane der Villa Mirabello",
+"fr": "Le platane de la Villa Mirabello",
+"es": "El plátano de Villa Mirabello",
+"it": "Il platano di Villa Mirabello",
+"pt": "O plátano da Villa Mirabello",
+"ja": "ヴィッラ・ミラベッロのプラタナス",
+"ko": "빌라 미라벨로의 플라타너스"
+},
+"var_012": {
+"en": "The Conifer beside Villa Mirabello",
+"nl": "De conifeer naast Villa Mirabello",
+"de": "Der Nadelbaum neben der Villa Mirabello",
+"fr": "Le conifère près de la Villa Mirabello",
+"es": "La conífera junto a Villa Mirabello",
+"it": "La conifera accanto a Villa Mirabello",
+"pt": "A conífera ao lado da Villa Mirabello",
+"ja": "ヴィッラ・ミラベッロ脇の針葉樹",
+"ko": "빌라 미라벨로 옆의 침엽수"
+},
+"var_013": {
+"en": "The Great Magnolia of Villa Mirabello",
+"nl": "De grote magnolia van Villa Mirabello",
+"de": "Die große Magnolie der Villa Mirabello",
+"fr": "Le grand magnolia de la Villa Mirabello",
+"es": "La gran magnolia de Villa Mirabello",
+"it": "La grande magnolia di Villa Mirabello",
+"pt": "A grande magnólia da Villa Mirabello",
+"ja": "ヴィッラ・ミラベッロの大きなタイサンボク",
+"ko": "빌라 미라벨로의 큰 태산목"
+},
+"var_014": {
+"en": "The Red-Trunked Conifer of Villa Mirabello",
+"nl": "De roodstammige conifeer van Villa Mirabello",
+"de": "Der rotstämmige Nadelbaum der Villa Mirabello",
+"fr": "Le conifère au tronc rouge de la Villa Mirabello",
+"es": "La conífera de tronco rojo de Villa Mirabello",
+"it": "La conifera dal tronco rosso di Villa Mirabello",
+"pt": "A conífera de tronco vermelho da Villa Mirabello",
+"ja": "ヴィッラ・ミラベッロの赤い幹の針葉樹",
+"ko": "빌라 미라벨로의 붉은 줄기 침엽수"
 },
 "vbo_001": {
 "en": "The Pine of Veľké Borové",

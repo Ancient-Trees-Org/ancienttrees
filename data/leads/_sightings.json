@@ -24245,9 +24245,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a very tall many-stemmed conifer with dark drooping sprays, its stems rising together beside a pink villa with grey shutters, a gravel path at its foot, daylight, colour. Live as varese/var_012 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "varese/var_012"
   },
   {
    "sighting_id": "9ffe35a0-8c69-421b-80e3-d5ff1947c559",
@@ -24288,9 +24290,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a tall plane with mottled bark, a big fork above a knobbly lower trunk, the last brown leaves in its crown, an information board at its foot beside a path with a lamp post, low winter sun, colour. Live as varese/var_011 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "varese/var_011"
   },
   {
    "sighting_id": "ff06bb23-19b8-4576-abc6-958e79f5b14c",
@@ -24319,9 +24323,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a big ginkgo on a bare earth lawn, one massive straight trunk under a wide green crown, a small stone marker at its foot, white porched houses behind, overcast daylight, colour. Live as augusta-georgia/aug_001 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "augusta-georgia/aug_001"
   },
   {
    "sighting_id": "795d8932-cea4-468d-9c1b-83103aadd7af",
@@ -24350,9 +24356,63 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: the huge low trunk of a bigleaf maple splitting into many thick stems, ivy over its swollen base on a street verge, a person standing at it with a hand on the bark, houses across the road, sunlight, colour. Live as tacoma/tac_011 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "tacoma/tac_011"
+  },
+  {
+   "sighting_id": "a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2",
+   "user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.8153416666667,
+   "longitude": 8.82273666666667,
+   "near": "Varese",
+   "location_kind": null,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/A100EB7D-5C8B-4A45-8C24-9C5C9E2A83E2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 13,
+   "sent_for": "var_001",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a dense upright conifer glowing yellow-green in low sun, its short red fluted trunk splitting into several stems above the ground, a gravel path curving past it and green park benches on the lawn, colour. Live as varese/var_014 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "varese/var_014"
+  },
+  {
+   "sighting_id": "62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072",
+   "user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.8156366666667,
+   "longitude": 8.822845,
+   "near": "Varese",
+   "location_kind": null,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/62D65D2F-B3A3-4DB5-BFEC-9BB3D5DCD072.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 25,
+   "sent_for": "var_001",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a big evergreen magnolia with glossy leaves in a tall rounded crown on one reddish trunk, two park lamp posts and a flower bed in front, low winter sun, colour. Live as varese/var_013 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "varese/var_013"
   }
  ]
 }

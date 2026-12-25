@@ -2,17 +2,17 @@
   "city": "Varese",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Varese is the garden city of Lombardy, between Lake Maggiore and Lake Como, its villas and parks full of planted trees. Visitors have sent us ten: a Lebanon cedar 34 metres tall and a gold November ginkgo, both on Italy's national register; two more register cedars in the park of Villa Augusta; on a university campus a blue-grey cedar, a pair of cedars and a copper beech; and in Robarello a many-stemmed cedar seen over a garden wall. In the park of Villa Cagnola at Gazzada, just south of town, stand two more great cedars.",
-  "meta_description": "Varese's great trees: three register cedars of Lebanon, a gold November ginkgo, campus trees, a cedar in Robarello and two cedars at Villa Cagnola.",
-  "question_meta": "Varese's great trees: three register cedars of Lebanon, a gold November ginkgo, campus trees, a cedar in Robarello and two cedars at Villa Cagnola.",
-  "question_answer": "The register cedar and the ginkgo stand a few dozen metres apart in a public garden off Viale Sant'Antonio; three more trees, two cedars and a beech, grow within a short walk of each other on a university campus in south-east Varese, and these are free to see; two more register cedars stand in the public park of Villa Augusta on Via San Giusto; a big cedar in a private garden on Via Gabriele Rossetti in Robarello is seen from the street. Two great cedars stand in the park of Villa Cagnola at Gazzada, just south of town, which is not always open.",
-  "question_context": "Varese calls itself the garden city, and its villas and public parks hold some of the finest planted trees in Lombardy. A visitor sent us two that stand a few dozen metres apart in a public garden off Viale Sant'Antonio, both on Italy's national register: a cedar of Lebanon recorded at 34 metres tall, its several trunks carrying a dark tiered crown, and a ginkgo 365 centimetres round that turns butter yellow in November. A third visitor sent the two register cedars of Lebanon in the public park of Villa Augusta, the larger 750 centimetres round and 35 metres tall; the register's board says the villa's owners shaped the park between 1911 and 1949. Another visitor added three trees on a university campus, a broad blue-grey cedar, a pair of cedars over picnic tables and a beech that turns copper in late November, and later two great cedars in the park of Villa Cagnola at Gazzada, just south of town. In Robarello, in the north of town, a cedar about six metres round by a visitor's measure is seen over a garden wall. If you know when the older trees were planted, tell us on their pages.",
+  "intro": "Varese is the garden city of Lombardy, between Lake Maggiore and Lake Como. Visitors have sent us fourteen of its trees. The park of Villa Mirabello holds a register cedar of Lebanon 34 metres tall and a gold November ginkgo, with a tall plane, a big evergreen magnolia and two many-stemmed conifers around them. Two more register cedars stand at Villa Augusta, three trees on a university campus, a cedar over a garden wall in Robarello, and two great cedars at Villa Cagnola in Gazzada, just south of town.",
+  "meta_description": "Varese's great trees: register cedars and a gold ginkgo, a plane and a magnolia at Villa Mirabello, campus trees, and two cedars at Villa Cagnola.",
+  "question_meta": "Varese's great trees: register cedars and a gold ginkgo, a plane and a magnolia at Villa Mirabello, campus trees, and two cedars at Villa Cagnola.",
+  "question_answer": "The register cedar and the ginkgo stand a few dozen metres apart in the public park of Villa Mirabello, with a plane, an evergreen magnolia and two conifers a visitor sent us around them; three more trees, two cedars and a beech, grow within a short walk of each other on a university campus in south-east Varese, and these are free to see; two more register cedars stand in the public park of Villa Augusta on Via San Giusto; a big cedar in a private garden on Via Gabriele Rossetti in Robarello is seen from the street. Two great cedars stand in the park of Villa Cagnola at Gazzada, just south of town, which is not always open.",
+  "question_context": "Varese calls itself the garden city. In the public park of Villa Mirabello stand two trees on Italy's national register: a cedar of Lebanon recorded at 34 metres tall, its several trunks carrying a dark tiered crown, and a ginkgo 365 centimetres round that turns butter yellow in November. Around them visitors sent a tall plane with a board at its foot, a big evergreen magnolia, and two conifers of several stems, one right beside the villa. Another visitor sent the two register cedars of Lebanon in the public park of Villa Augusta, the larger 750 centimetres round and 35 metres tall; the register's board says the villa's owners shaped the park between 1911 and 1949. On a university campus stand a broad blue-grey cedar, a pair of cedars over picnic tables and a beech that turns copper in late November, and two great cedars grow in the park of Villa Cagnola at Gazzada, just south of town. In Robarello a cedar about six metres round by a visitor's measure is seen over a garden wall. If you know when the older trees were planted, or which conifers those two are, tell us on their pages.",
   "hero_tree_id": "var_001",
   "oldest_tree_id": "var_001",
   "faq": [
     {
       "q": "What are the monumental trees of Varese?",
-      "a": "A cedar of Lebanon 34 metres tall and a ginkgo 365 centimetres round, both listed on Italy's national register of monumental trees and standing in the same garden, two more register cedars of Lebanon in the park of Villa Augusta, and three trees a visitor sent us from a university campus: two cedars and a beech, a cedar seen over a garden wall in Robarello, plus two great cedars in the park of Villa Cagnola at Gazzada, just south of town."
+      "a": "A cedar of Lebanon 34 metres tall and a ginkgo 365 centimetres round, both listed on Italy's national register of monumental trees and standing in the park of Villa Mirabello with a plane, an evergreen magnolia and two conifers around them, two more register cedars of Lebanon in the park of Villa Augusta, and three trees a visitor sent us from a university campus: two cedars and a beech, a cedar seen over a garden wall in Robarello, plus two great cedars in the park of Villa Cagnola at Gazzada, just south of town."
     },
     {
       "q": "When is the ginkgo at its best?",
@@ -20,7 +20,7 @@
     },
     {
       "q": "Are they free to visit?",
-      "a": "The eight in Varese are free to see. Two stand in a public garden, two in the public park of Villa Augusta, the three campus trees are best seen in campus hours, and the cedar on Via Gabriele Rossetti is in a private garden, seen from the street. The park of Villa Cagnola at Gazzada is not always open, but a visitor says it is worth a try."
+      "a": "The twelve in Varese are free to see. Six stand in the public park of Villa Mirabello, two in the public park of Villa Augusta, the three campus trees are best seen in campus hours, and the cedar on Via Gabriele Rossetti is in a private garden, seen from the street. The park of Villa Cagnola at Gazzada is not always open, but a visitor says it is worth a try."
     }
   ],
   "trees": [
@@ -642,6 +642,187 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-18 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "var_011",
+      "name": "The Plane of Villa Mirabello",
+      "species": "London Plane (Platanus x acerifolia)",
+      "location": {
+        "address": "Parco di Villa Mirabello, Piazza della Motta, Varese",
+        "latitude": 45.8160333333333,
+        "longitude": 8.823195,
+        "neighbourhood": "Centro"
+      },
+      "how_to_recognise": "A tall plane with patchy grey and cream bark and a knobbly swelling where the trunk forks, an information board standing at its foot beside a path and a lamp post.",
+      "access": "Free, in the public park of Villa Mirabello, open in daytime.",
+      "verified_sources": [
+        "Information board at the tree in the park of Villa Mirabello, photographed by a reader 2026-12-25 (too small in the photograph to read)"
+      ],
+      "story": "A London plane in the park of Villa Mirabello, a short walk from Varese's register cedar. An information board stands at its foot.",
+      "found_by_reader": {
+        "sighting_id": "9ffe35a0-8c69-421b-80e3-d5ff1947c559",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "9ffe35a0-8c69-421b-80e3-d5ff1947c559",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (9ffe35a0-8c69-421b-80e3-d5ff1947c559, through the app). Photograph viewed: a tall plane with mottled bark, a big fork above a knobbly lower trunk, the last brown leaves in its crown, an information board at its foot beside a path with a lamp post, low winter sun, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'A tree in Varese', species 'None', age 'None'. 2026-12-25 reader judge: Italy's register (MASAF) lists two London planes about 100 m from this spot, 03/L682/VA/03 sheet 17 (Villa Mirabello, 570 cm, 35 m) and sheet 11 (Giardini Estensi, 452 cm, 34 m); neither is within 50 m, so neither is claimed. The board at its foot is too small to read in the photograph.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/var_011-plane-of-villa-mirabello.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+        "sighting_id": "9ffe35a0-8c69-421b-80e3-d5ff1947c559",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a tall plane with mottled bark, a big fork above a knobbly lower trunk, the last brown leaves in its crown, an information board at its foot beside a path with a lamp post, low winter sun, colour. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare"
+      }
+    },
+    {
+      "id": "var_012",
+      "name": "The Conifer beside Villa Mirabello",
+      "species": "Conifer (Pinophyta)",
+      "location": {
+        "address": "Parco di Villa Mirabello, Piazza della Motta, Varese",
+        "latitude": 45.815895,
+        "longitude": 8.82342166666667,
+        "neighbourhood": "Centro"
+      },
+      "how_to_recognise": "Right beside the pink villa with grey shutters: a tall dark conifer of several stems growing as one, its sprays hanging in layers, taller than the villa's roof.",
+      "access": "Free, in the public park of Villa Mirabello, open in daytime.",
+      "verified_sources": [],
+      "story": "A tall conifer of several stems grown together, standing right beside Villa Mirabello in the park around it. If you know which conifer it is, tell us.",
+      "found_by_reader": {
+        "sighting_id": "f038fc76-6ab0-4ee4-9a57-3b3eecbaad95",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f038fc76-6ab0-4ee4-9a57-3b3eecbaad95",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (f038fc76-6ab0-4ee4-9a57-3b3eecbaad95, through the app). Photograph viewed: a very tall many-stemmed conifer with dark drooping sprays, its stems rising together beside a pink villa with grey shutters, a gravel path at its foot, daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'A tree in Varese', species 'None', age 'None'. 2026-12-25 reader judge: the species is not settled from the photograph (scale-leaved sprays, possibly a western red cedar or a cypress); given as a conifer until a reader says.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/var_012-conifer-beside-villa-mirabello.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+        "sighting_id": "f038fc76-6ab0-4ee4-9a57-3b3eecbaad95",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a very tall many-stemmed conifer with dark drooping sprays, its stems rising together beside a pink villa with grey shutters, a gravel path at its foot, daylight, colour. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "var_013",
+      "name": "The Great Magnolia of Villa Mirabello",
+      "species": "Southern Magnolia (Magnolia grandiflora)",
+      "location": {
+        "address": "Parco di Villa Mirabello, Piazza della Motta, Varese",
+        "latitude": 45.8156366666667,
+        "longitude": 8.822845,
+        "neighbourhood": "Centro"
+      },
+      "how_to_recognise": "A big evergreen magnolia with glossy dark leaves, its crown far above two park lamp posts, a flower bed in front of its single reddish trunk.",
+      "access": "Free, in the public park of Villa Mirabello, open in daytime.",
+      "verified_sources": [],
+      "story": "A big evergreen magnolia in the park of Villa Mirabello, a few steps from Varese's register cedar.",
+      "found_by_reader": {
+        "sighting_id": "62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072",
+        "date": "2026-12-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "approximate, from the tree it was sent for",
+        "sighting_id": "62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072",
+        "date": "2026-12-25",
+        "note": "Sent for the Great Cedar (var_001); the app gave no location kind, so this may be near the cedar's pin rather than at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072, through the app). Photograph viewed: a big evergreen magnolia with glossy leaves in a tall rounded crown on one reddish trunk, two park lamp posts and a flower bed in front, low winter sun, colour. Published under the closed list for a reader's tree. The reader's own figures: name '', species 'None', age 'None'. 2026-12-25 reader judge: sent for the Great Cedar (var_001) and judged another tree (blind look: no). The phone gave no location kind; the coordinate stands 25 m from the cedar's pin, so the pin is approximate.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/var_013-great-magnolia-of-villa-mirabello.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+        "sighting_id": "62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a big evergreen magnolia with glossy leaves in a tall rounded crown on one reddish trunk, two park lamp posts and a flower bed in front, low winter sun, colour. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
+    },
+    {
+      "id": "var_014",
+      "name": "The Red-Trunked Conifer of Villa Mirabello",
+      "species": "Conifer (Pinophyta)",
+      "location": {
+        "address": "Parco di Villa Mirabello, Piazza della Motta, Varese",
+        "latitude": 45.8153416666667,
+        "longitude": 8.82273666666667,
+        "neighbourhood": "Centro"
+      },
+      "how_to_recognise": "Where the gravel path bends past the lawn with green benches: a dense conifer whose short red fluted trunk splits into several stems just above the ground, an information board on the far side of the path.",
+      "access": "Free, in the public park of Villa Mirabello, open in daytime.",
+      "verified_sources": [],
+      "story": "A conifer on a bend of the gravel path in the park of Villa Mirabello, its short red trunk splitting into several stems just above the ground. If you know which conifer it is, tell us.",
+      "found_by_reader": {
+        "sighting_id": "a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2",
+        "date": "2026-12-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "approximate, from the tree it was sent for",
+        "sighting_id": "a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2",
+        "date": "2026-12-25",
+        "note": "Sent for the Great Cedar (var_001); the app gave no location kind, so this may be near the cedar's pin rather than at the tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2, through the app). Photograph viewed: a dense upright conifer glowing yellow-green in low sun, its short red fluted trunk splitting into several stems above the ground, a gravel path curving past it and green park benches on the lawn, colour. Published under the closed list for a reader's tree. The reader's own figures: name '', species 'None', age 'None'. 2026-12-25 reader judge: sent for the Great Cedar (var_001) and judged another tree (blind look: no). Species not settled from the photograph (red stringy bark and several stems, possibly a western red cedar or a Japanese cedar). The phone gave no location kind; the coordinate stands 13 m from the cedar's pin, so the pin is approximate.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/var_014-red-trunked-conifer-of-villa-mirabello.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+        "sighting_id": "a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a dense upright conifer glowing yellow-green in low sun, its short red fluted trunk splitting into several stems above the ground, a gravel path curving past it and green park benches on the lawn, colour. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      }
     }
   ]
 }

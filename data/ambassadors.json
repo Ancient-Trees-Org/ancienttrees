@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-25T15:21Z",
+  "synced": "2026-12-25T18:12Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -586,15 +586,6 @@
       "profile_public": true
     },
     {
-      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
-      "place_slug": "london",
-      "place_name": "London",
-      "public": true,
-      "since": "2026-12-20",
-      "display_name": "Joseph B.",
-      "profile_public": true
-    },
-    {
       "user_id": "9c341121-17b4-417f-bc1f-da5b055e102b",
       "place_slug": "split",
       "place_name": "Split",
@@ -604,21 +595,30 @@
       "profile_public": true
     },
     {
-      "user_id": "662634e7-1ca5-4591-9365-1a63fbe5c910",
-      "place_slug": "melbourne",
-      "place_name": "Melbourne",
-      "public": true,
-      "since": "2026-12-20",
-      "display_name": "Angela S.",
-      "profile_public": true
-    },
-    {
       "user_id": "43113d9c-0cc5-476c-9f2a-5c6258f90527",
       "place_slug": "seoul",
       "place_name": "Seoul",
       "public": true,
       "since": "2026-12-20",
       "display_name": "Eazy-E",
+      "profile_public": true
+    },
+    {
+      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
+      "place_slug": "london",
+      "place_name": "London",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Joseph B.",
+      "profile_public": true
+    },
+    {
+      "user_id": "662634e7-1ca5-4591-9365-1a63fbe5c910",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Angela S.",
       "profile_public": true
     },
     {
@@ -658,12 +658,12 @@
       "profile_public": true
     },
     {
-      "user_id": "9a779025-bfce-4b9f-ac41-25e2c4205e53",
-      "place_slug": "cape-town",
-      "place_name": "Cape Town",
+      "user_id": "3b21572a-9685-4542-b3f5-de808012494c",
+      "place_slug": "manistee",
+      "place_name": "Manistee",
       "public": true,
       "since": "2026-12-25",
-      "display_name": "Etienne P.",
+      "display_name": "Chris L.",
       "profile_public": true
     },
     {
@@ -673,6 +673,15 @@
       "public": true,
       "since": "2026-12-25",
       "display_name": "Windy Yew 9056",
+      "profile_public": true
+    },
+    {
+      "user_id": "9a779025-bfce-4b9f-ac41-25e2c4205e53",
+      "place_slug": "cape-town",
+      "place_name": "Cape Town",
+      "public": true,
+      "since": "2026-12-25",
+      "display_name": "Etienne P.",
       "profile_public": true
     },
     {

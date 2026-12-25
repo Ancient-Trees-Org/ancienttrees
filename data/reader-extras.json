@@ -5647,6 +5647,29 @@
    },
    "tree": "zaanstad/zaa_006"
   },
+  "f038fc76-6ab0-4ee4-9a57-3b3eecbaad95": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the plane, sent again on its own and live as var_011"
+    },
+    "2": {
+     "date": "2026-12-25",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the magnolia, sent again on its own and live as var_013"
+    },
+    "3": {
+     "date": "2026-12-25",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the red-trunked conifer, sent again on its own and live as var_014"
+    }
+   },
+   "tree": "varese/var_012"
+  },
   "f05d3a86-b304-47ac-bf24-2e0f88ad99a1": {
    "extras": {
     "1": {

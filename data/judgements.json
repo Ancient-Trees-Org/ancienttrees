@@ -837,6 +837,222 @@
    "agreed": null
   },
   {
+   "id": "sight:a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Cedar of Varese",
+   "city": "Varese",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "distance",
+   "distance_m": 13,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "publish",
+   "reason": "other_tree: not the Great Cedar (a red-trunked many-stemmed conifer; blind look agrees); live as its own tree, varese/var_014",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Great Cedar of Varese",
+   "city": "Varese",
+   "species": "Cedar of Lebanon (Cedrus libani)",
+   "photo": "out/sightings/62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "distance",
+   "distance_m": 25,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cedar of Lebanon (Cedrus libani)"
+   },
+   "verdict": "publish",
+   "reason": "other_tree: not the Great Cedar (an evergreen magnolia; blind look agrees); live as its own tree, varese/var_013",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f038fc76-6ab0-4ee4-9a57-3b3eecbaad95",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Varese",
+   "city": null,
+   "species": null,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/F038FC76-6AB0-4EE4-9A57-3B3EECBAAD95.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 83 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 45.815417,
+      "lng": 8.82425,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Ippocastano",
+      "species": "Aesculus hippocastanum L.",
+      "girth_cm": 387.0,
+      "height_m": 32.0,
+      "distance_m": 83.4
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a very tall many-stemmed conifer beside Villa Mirabello, GPS fix from the photo; live as varese/var_012; its three further photos are the plane, magnolia and conifer sent on their own, left off as duplicates",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:9ffe35a0-8c69-421b-80e3-d5ff1947c559",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Varese",
+   "city": null,
+   "species": null,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/9FFE35A0-8C69-421B-80E3-D5FF1947C559.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 92 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 45.815556,
+      "lng": 8.822222,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Cedro del Libano",
+      "species": "Cedrus libani A.Richard",
+      "girth_cm": 1130.0,
+      "height_m": 34.0,
+      "distance_m": 92.3
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall London plane with a board at its foot in the Villa Mirabello park, GPS fix from the photo; live as varese/var_011; register planes ~100 m off not claimed",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:ff06bb23-19b8-4576-abc6-958e79f5b14c",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Old Government House ginkgo",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_858a4a574dfc54ba6c4ccb8c/FF06BB23-19B8-4576-ABC6-958E79F5B14C.jpg",
+   "reader_note": "Planted in 1791 to commemorate George Washington’s visit",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big single-trunked ginkgo with a stone marker at Old Government House, Augusta GA; hand-placed pin, approximate; 1791 planting given as the visitor's account; live as augusta-georgia/aug_001",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:795d8932-cea4-468d-9c1b-83103aadd7af",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Big Leaf Maple in Tacoma",
+   "city": null,
+   "species": "Big Leaf Maple (Acer macrophylum)",
+   "photo": "p_340629d569ebae7a883bc2a5/795D8932-CEA4-468D-9C1B-83103AADD7AF.jpg",
+   "reader_note": "two giant maple trees 🍁",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Big Leaf Maple (Acer macrophylum)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a bigleaf maple with a huge low trunk splitting into many stems on a street verge, a person at it (people_shown); hand-placed pin, approximate; live as tacoma/tac_011",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a100eb7d-5c8b-4a45-8c24-9c5c9e2a83e2",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Varese",
+   "species": null,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/A100EB7D-5C8B-4A45-8C24-9C5C9E2A83E2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a dense conifer whose short red fluted trunk splits into several stems by a park path; stands out in the Villa Mirabello park; live as varese/var_014, species asked as a conifer",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:62d65d2f-b3a3-4db5-bfec-9bb3d5dcd072",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Varese",
+   "species": null,
+   "photo": "p_f9f3e84f1ef4f5ec211c3bff/62D65D2F-B3A3-4DB5-BFEC-9BB3D5DCD072.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big evergreen magnolia, crown far above the park lamps, in the Villa Mirabello park; live as varese/var_013",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

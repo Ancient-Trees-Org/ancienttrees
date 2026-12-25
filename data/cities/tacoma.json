@@ -2,11 +2,11 @@
   "city": "Tacoma",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Tacoma's oldest mapped tree is the Mountaineer Tree, a Douglas fir on Point Defiance's Big Tree Trail that the city's register says has been growing since the 1500s and stands over 200 feet. The rest of this page is a single afternoon in Wright Park, where eight heritage trees from far away share one lawn: a red oak planted for Theodore Roosevelt's 1903 visit, a giant sequoia from 1939, a European and an American chestnut 25 metres apart, and a rock elm. The tenth, an American elm, stands outside the old Japanese Language School address at UW Tacoma.",
-  "meta_description": "Ten Tacoma heritage trees: the 1500s Mountaineer fir at Point Defiance, Roosevelt's 1903 oak and two chestnuts in Wright Park, and an elm at UW Tacoma.",
+  "intro": "Tacoma's oldest mapped tree is the Mountaineer Tree, a Douglas fir on Point Defiance's Big Tree Trail that the city's register says has been growing since the 1500s and stands over 200 feet. In Wright Park eight heritage trees from far away share one lawn: a red oak planted for Theodore Roosevelt's 1903 visit, a giant sequoia from 1939, a European and an American chestnut 25 metres apart, and a rock elm. An American elm stands at UW Tacoma, and a visitor added a bigleaf maple in west Tacoma.",
+  "meta_description": "Eleven Tacoma trees: the 1500s Mountaineer fir, Roosevelt's 1903 oak and two chestnuts in Wright Park, an elm at UW Tacoma, a bigleaf maple.",
   "question_meta": "The Mountaineer Tree, a Douglas fir growing since the 1500s, is Tacoma's oldest mapped tree. Free, on Point Defiance's Big Tree Trail.",
   "question_answer": "The oldest tree mapped in Tacoma is the Mountaineer Tree, a Douglas fir on the Big Tree Trail in Point Defiance Park that the city's Heritage Tree register says has been growing since the 1500s, roughly 400 to 500 years. For a walk past several old trees at once, go to Wright Park, where eight heritage trees stand within a few minutes of each other.",
-  "question_context": "Tacoma's trees on this page sit in three places, and none of them costs anything to visit. The oldest is the Mountaineer Tree in Point Defiance Park, a Douglas fir more than 200 feet tall with a trunk about 7.3 metres round, named in 1949 by the Tacoma branch of The Mountaineers. It stands on the Big Tree Trail, dedicated in 1955. One caveat belongs here. A local arborist has reported a bigger, unnamed fir elsewhere in the park.\n\nWright Park, in the Stadium District, holds the other eight within a short walk. The Roosevelt oak dates from 1903 and the giant sequoia from 1939; the tulip tree and the rock elm went in somewhere between the late 1800s and the early 1900s; the sugar maple, the pedunculate oak and the two chestnuts have no recorded planting date. The park labels more than 400 trees with Metro Parks signs, which is how you tell them apart, because every pin here comes from the city register's map and is approximate.\n\nThe tenth is an American elm on the Tacoma Avenue South frontage of UW Tacoma, which the register suggests could be 150 years old or more.",
+  "question_context": "Tacoma's trees on this page sit in four places, all free to visit. The oldest is the Mountaineer Tree in Point Defiance Park, a Douglas fir more than 200 feet tall with a trunk about 7.3 metres round, named in 1949 by the Tacoma branch of The Mountaineers. It stands on the Big Tree Trail, dedicated in 1955. A local arborist has reported a bigger, unnamed fir elsewhere in the park.\n\nWright Park, in the Stadium District, holds the other eight within a short walk. The Roosevelt oak dates from 1903 and the giant sequoia from 1939; the tulip tree and the rock elm went in somewhere between the late 1800s and the early 1900s; the sugar maple, the pedunculate oak and the two chestnuts have no recorded planting date. The park labels more than 400 trees with Metro Parks signs; use them, since every pin there is approximate, from the city register's map.\n\nThe tenth is an American elm on the Tacoma Avenue South frontage of UW Tacoma, which the register suggests could be 150 years old or more. The eleventh, a bigleaf maple a visitor sent us, stands on a street verge in west Tacoma.",
   "hero_tree_id": "tac_009",
   "oldest_tree_id": "tac_009",
   "faq": [
@@ -412,6 +412,51 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      }
+    },
+    {
+      "id": "tac_011",
+      "name": "The Bigleaf Maple of West Tacoma",
+      "species": "Bigleaf Maple (Acer macrophyllum)",
+      "location": {
+        "address": "Street verge, west Tacoma, Washington",
+        "latitude": 47.259040919274,
+        "longitude": -122.485977852943,
+        "neighbourhood": "West Tacoma"
+      },
+      "how_to_recognise": "On a grass verge by the road: a bigleaf maple whose trunk is wider than a person is tall, ivy over its swollen base, splitting into a crown of many thick stems.",
+      "access": "On a street verge, seen from the pavement.",
+      "verified_sources": [],
+      "story": "A bigleaf maple on a street verge in west Tacoma, its trunk splitting low into many thick stems. A visitor says a second giant maple stands with it.",
+      "found_by_reader": {
+        "sighting_id": "795d8932-cea4-468d-9c1b-83103aadd7af",
+        "date": "2026-12-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "795d8932-cea4-468d-9c1b-83103aadd7af",
+        "date": "2026-12-25",
+        "note": "Where the reader put the tree on the map in the app."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (795d8932-cea4-468d-9c1b-83103aadd7af, through the app). Photograph viewed: the huge low trunk of a bigleaf maple splitting into many thick stems, ivy over its swollen base on a street verge, a person standing at it with a hand on the bark, houses across the road, sunlight, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'Big Leaf Maple in Tacoma', species 'Big Leaf Maple (Acer macrophylum)', age 'None'. 2026-12-25 reader judge: the reader's note speaks of two giant maples; the photograph shows one.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tac_011-bigleaf-maple-of-west-tacoma.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_340629d569ebae7a883bc2a5",
+        "sighting_id": "795d8932-cea4-468d-9c1b-83103aadd7af",
+        "people_shown": true,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: the huge low trunk of a bigleaf maple splitting into many thick stems, ivy over its swollen base on a street verge, a person standing at it with a hand on the bark, houses across the road, sunlight, colour. Not an open licence: ask before reuse elsewhere.",
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green"
       }
     }
   ]

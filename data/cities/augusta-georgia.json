@@ -1,0 +1,75 @@
+{
+  "city": "Augusta",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Augusta stands on the Savannah River in eastern Georgia, one of the state's oldest towns. A visitor sent us a ginkgo by Old Government House on Telfair Street, which they say was planted in 1791 to mark George Washington's visit, the year he toured the South as president. A small stone marker stands at its foot. If you have read the marker, tell us what it says.",
+  "meta_description": "The ginkgo at Old Government House in Augusta, Georgia, said to be planted in 1791 for George Washington's visit: where it stands and what we know.",
+  "hero_tree_id": "aug_001",
+  "oldest_tree_id": "aug_001",
+  "question_meta": "The ginkgo at Old Government House in Augusta, Georgia, said to be planted in 1791 for George Washington's visit: where it stands and what we know.",
+  "question_answer": "The Ginkgo of Old Government House stands on the grounds of Old Government House on Telfair Street in downtown Augusta, Georgia, with a small stone marker at its foot.",
+  "question_context": "A visitor sent us this ginkgo from the grounds of Old Government House on Telfair Street in downtown Augusta, Georgia. They say it was planted in 1791 to commemorate George Washington's visit to the town, the year the first president made his tour of the southern states. That is their account, and a small stone marker in the earth at the tree's foot may say the same, but it is too small in their photograph for us to read. The tree itself is a big one for a ginkgo: a single thick trunk rises straight from bare earth to a wide crown, and white porched houses stand around the lawn behind it. Ginkgo came to America from China by way of Europe in the late eighteenth century, so a tree of 1791 would be among the oldest in the country. If you visit, read the marker and tell us what it says; if you know when it was really planted, tell us too.",
+  "faq": [
+    {
+      "q": "Where is the ginkgo of Old Government House?",
+      "a": "On the grounds of Old Government House on Telfair Street in downtown Augusta, Georgia, with a small stone marker at its foot."
+    },
+    {
+      "q": "How old is it?",
+      "a": "A visitor says it was planted in 1791 to mark George Washington's visit. We have not yet read the marker that stands at its foot; if you have, tell us what it says."
+    },
+    {
+      "q": "When is it at its best?",
+      "a": "Ginkgos turn butter yellow in autumn, usually in November in Georgia, and drop their leaves within days."
+    }
+  ],
+  "trees": [
+    {
+      "id": "aug_001",
+      "name": "The Ginkgo of Old Government House",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "planted in 1791, by a visitor's account",
+      "age_basis": "source",
+      "location": {
+        "address": "Old Government House, Telfair Street, Augusta, Georgia",
+        "latitude": 33.4689733797888,
+        "longitude": -81.9593416000186,
+        "neighbourhood": "Downtown"
+      },
+      "how_to_recognise": "A single big ginkgo on the open ground by Old Government House, its trunk thick and straight up to a wide crown, with a small stone marker in the earth in front of it.",
+      "access": "Seen from the grounds of Old Government House; we have not confirmed the hours.",
+      "verified_sources": [
+        "Stone marker at the tree, photographed by a reader 2026-12-25 (too small in the photograph to read)"
+      ],
+      "story": "A ginkgo at Old Government House in Augusta, planted in 1791 to mark George Washington's visit, as a visitor tells it. A small stone marker stands at its foot.",
+      "found_by_reader": {
+        "sighting_id": "ff06bb23-19b8-4576-abc6-958e79f5b14c",
+        "date": "2026-12-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "ff06bb23-19b8-4576-abc6-958e79f5b14c",
+        "date": "2026-12-25",
+        "note": "Where the reader put the tree on the map in the app."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (ff06bb23-19b8-4576-abc6-958e79f5b14c, through the app). Photograph viewed: a big ginkgo on a bare earth lawn, one massive straight trunk under a wide green crown, a small stone marker at its foot, white porched houses behind, overcast daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'Old Government House ginkgo', species 'Ginkgo', age '240'. 2026-12-25 reader judge: the planting year and the reason are the reader's (app note); the stone marker in the photograph is too small to read, so it does not settle them.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/aug_001-ginkgo-of-old-government-house.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 600,
+        "height": 800,
+        "source": "contributor",
+        "contributor_user_id": "p_858a4a574dfc54ba6c4ccb8c",
+        "sighting_id": "ff06bb23-19b8-4576-abc6-958e79f5b14c",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a big ginkgo on a bare earth lawn, one massive straight trunk under a wide green crown, a small stone marker at its foot, white porched houses behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere.",
+        "season_seen": "green"
+      }
+    }
+  ]
+}

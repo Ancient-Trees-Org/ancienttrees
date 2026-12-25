@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-25 reader judge: six readers' trees live, a Manistee ambassador
+
+- **Varese, park of Villa Mirabello, four new trees** from one reader: a London plane (var_011) and a many-stemmed conifer beside the villa (var_012), both pinned from the photos' own GPS; an evergreen magnolia (var_013) and a red-trunked conifer (var_014), sent as photos of the Great Cedar (var_001) but plainly other trees (my look and the blind look both said no), so `other_tree`, then live with approximate pins (`SENT_FOR_PIN`). The two conifers are given as "Conifer (Pinophyta)" until a reader names them. Two register planes stand about 100 m off, so neither is claimed. The conifer tree's three further photos were the other three trees again, so they were left off as `duplicate`. The Varese intro, FAQ and question texts now say fourteen.
+- **Augusta, Georgia (new place, aug_001)**: the ginkgo at Old Government House. The reader says it was planted in 1791 for Washington's visit, so the page gives that as their account; the stone marker in the photo is too small to read. The pin was placed by hand, so it is approximate. Added `augusta-georgia` to data/us-states.json. `city_names.py` could not resolve it (Wikipedia disambiguation), which is fine for now.
+- **Tacoma (tac_011)**: a bigleaf maple on a street verge in west Tacoma; the pin was placed by hand, so it is approximate. The photo has a person in it (`people_shown`), but it is the only one, so it leads. The Tacoma texts now count eleven.
+- Titles for all six in the app's eight languages; `season_seen.py --check` clean.
+- Feedback 3058, a mail reply: the reader asked to be ambassador of Manistee, so the badge was granted (`ambassador.py --grant`). This run had no mail credentials, so the "Looking after Manistee" mail did not go; `--welcome-missing --send` on the next knock carries it. Their question about an ancient-tree archive in Michigan is closed `needs_hidde`, suggested answer in drafts/reply-reader-3058-2026-12-25.md.
+- For Hidde: feedback 3058's question waits for your answer (draft in drafts/).
+- `reader_backlog.py --unjudged` empty at start and end; no reports, note checks, reader edits or copyright notices.
+
 ## 2026-12-25 reader judge: one pin report, nothing else waiting
 
 - Report 1000236: a reader moved the pin of the Beverly Hills Moreton Bay Fig (lax_008) 18 m by hand; ours was approximate, so their spot replaces it, still `approximate`, `pin_source` records the report. Standard pin thank-you sent.
