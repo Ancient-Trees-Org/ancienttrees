@@ -67,6 +67,22 @@
     "species": "Kapok"
    }
   },
+  "01014269-f329-4163-879c-f05c747fe4cb": {
+   "seen_at": "2026-12-25T13:10:54",
+   "tree": "cambridge/cam_013",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 52.240128,
+    "lng": 0.083598,
+    "months": [
+     12
+    ],
+    "name": "A tree in Cambridge",
+    "note": null,
+    "species": null
+   }
+  },
   "017ca42d-d76d-4780-b798-67c72e4e0dca": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "goll-woods/gol_002",
