@@ -23880,6 +23880,37 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "adelaide/ads_014"
+  },
+  {
+   "sighting_id": "34905235-89f5-4619-b36d-3f140212348a",
+   "user_id": "p_c63f6ce8fa53053fe7d1680c",
+   "mine": false,
+   "name": "A tree in Queenstown-Wakatipu Ward",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -45.0348287463754,
+   "longitude": 168.66185564507,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_c63f6ce8fa53053fe7d1680c/34905235-89F5-4619-B36D-3F140212348A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
   }
  ]
 }
