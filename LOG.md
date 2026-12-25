@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-25 fourth attempt, same window: nothing to publish
+
+- Claims: none. READY leads: 0. Pending write files: stale or duplicates of live ids; bos_046 was retired as dead, taiwan and wexford hold one tree each (below the six-candidate floor, and own research is paused). Nothing shipped; no new finding beyond the earlier attempts.
+
 ## 2026-12-25 third attempt, same window: nothing to publish
 
 - Claims: none. READY leads: 0. Pending write files: stale, duplicates of live ids, or retired (bos_046). The only live candidate, the Wexford pollard lime (wxf_001), is held: its pin is on Main Street in Bunclody, 37 km from Wexford town, so it needs a verify pass to restate the place first. That is own research (paused), for one register-only street tree, so it waits. dub_001 is a reader photograph, owned by the reader judge. Nothing shipped.
