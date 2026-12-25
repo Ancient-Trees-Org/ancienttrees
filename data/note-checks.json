@@ -1400,12 +1400,9 @@
    "kinds": [
     "given"
    ],
-   "updated_at": "2026-12-23T16:32:45.633854+00:00",
-   "flagged": "2026-12-23T16:34:16",
-   "status": "closed",
-   "outcome": "holds",
-   "what": "Page already says an avenue of about 50-year-old oaks along Via Lame; the note's facts match.",
-   "closed": "2026-12-23"
+   "updated_at": "2026-12-25T15:28:06.924+00:00",
+   "flagged": "2026-12-25T15:37:36",
+   "status": "open"
   },
   "p_3bb2d9b77f839015a3f92de9|phl_024": {
    "tree_id": "phl_024",
