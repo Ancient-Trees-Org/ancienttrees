@@ -273,6 +273,79 @@
    "agreed": null
   },
   {
+   "id": "sight:3792cb17-d468-4905-bd60-12441830d61f",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Fitolacca of the Capitoline",
+   "city": "Rome",
+   "species": "Ombu (Phytolacca dioica)",
+   "photo": "out/sightings/3792cb17-d468-4905-bd60-12441830d61f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 54,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ombu (Phytolacca dioica)"
+   },
+   "verdict": "publish",
+   "reason": "In the gallery of rome/rom_010 behind the lead: the tree's own Alberi Monumentali d'Italia board (register 02/H501/RM/12). Its girth (700 cm at 1.30 m), its 1911 history and its full text are now on the page and in verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:65e3404a-1142-4603-8df8-c3cb8edeaf06",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The White-Trunked Eucalyptus of the Retiro",
+   "city": "Madrid",
+   "species": "Eucalyptus (Eucalyptus sp.)",
+   "photo": "out/sightings/65e3404a-1142-4603-8df8-c3cb8edeaf06.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 7,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Eucalyptus (Eucalyptus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "In the gallery of madrid/mad_019 behind the first reader's lead: the same tall pale eucalyptus among cedars, taken 7 m from our pin; neither look could tie one limb across the two angles, nothing differs, so it goes up (rule of 2026-12-20).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:a248c08d-c245-4e32-819f-11f8dfbb0804",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_2148c0446f3fa2f271c63512/A248C08D-C245-4E32-819F-11F8DFBB0804.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 700,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.786,
+    "via": "girth",
+    "note": "179% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Live as merley/mrl_001: a broad open-grown oak at the woodland edge of Fenners Field, Merley (Poole), bare in winter, trunk forking low into a wide crown; the photograph's own GPS places it. Girth 700 cm and age 200 to 400 years are the reader's, on the page as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

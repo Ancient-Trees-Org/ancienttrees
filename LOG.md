@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-25 reader judge: an oak in Merley, two photographs into galleries, Queenstown still missing
+
+- **New tree: The Oak of Fenners Field, Merley (Poole, Dorset)** (merley/mrl_001). A broad oak growing in the open at the woodland edge of a mown field, bare in winter. The pin is the photo's own GPS fix; the girth (700 cm) and age (200 to 400 years) are the reader's figures. It is a new one-tree place, so it gets no place page. Titles are in all eight app languages. The congratulation mail goes from tell-readers.yml after the deploy.
+- **Rome, The Fitolacca of the Capitoline** (rom_010): the reader photographed the tree's own Alberi Monumentali d'Italia board. The photo goes into the gallery as a sign. Read from the board: `girth_cm` 700 (the largest of five figures at 1.30 m), and a sentence in the story in English and Italian that ombus came to Rome in 1911 as a gift from Italians who had emigrated to Argentina. The full board text is in `verify_notes`, with what differs from our record (18 m in 2015 against the register's 20 m; about 112 years in 2015).
+- **Madrid, The White-Trunked Eucalyptus of the Retiro** (mad_019): a second reader's photo, taken 7 m from our pin, goes into the gallery. Neither my look nor the blind one could tie one limb across the two angles, and nothing differs (rule of 2026-12-20).
+- **Queenstown, lead:34905235 (submission 3031)**: still not judged, and `reader_backlog --unjudged` names it at the end. New this run: listing the storage folder of the account behind it returns nothing, so the upload never reached us. Looking again will not change that. **For Hidde / a session**: ask the reader to send the photograph again, and look at why the app's upload never finished.
+- Copyright notices, reports, note checks, readers' edits, feedback and readers' words: all empty.
+
 ## 2026-12-25, the new press list read person by person
 
 Hidde asked how good the lists were; the honest mark for the big search of the 24th was a 6 minus, and he said "doe" to three repairs. All 3,033 new addresses (Korea left out: no programs on those sites) were read, one by one, on what they published since January 2025; 709 nobody could place got a second search.

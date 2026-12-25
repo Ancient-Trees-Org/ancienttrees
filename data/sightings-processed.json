@@ -13639,8 +13639,34 @@
    "pin_checked": "2026-12-25"
   },
   "a248c08d-c245-4e32-819f-11f8dfbb0804": {
-   "outcome": "lead",
-   "date": "2026-12-25"
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "mrl_001",
+   "city_slug": "merley"
+  },
+  "3792cb17-d468-4905-bd60-12441830d61f": {
+   "outcome": "added",
+   "date": "2026-12-25",
+   "tree_id": "rom_010",
+   "city_slug": "rome",
+   "file": "rom_010-the-fitolacca-of-the-capitoline-3792cb17.jpg",
+   "reason": "The official Alberi Monumentali d'Italia board of La Phytolacca del Campidoglio, filling the frame, photographed 54 m from our pin at the Cordonata. The sign is the subject, so it goes behind our lead in the gallery; its facts go on the page. Species seen: The board names Phytolacca dioica L., fitol",
+   "lat": 41.8938849075156,
+   "lon": 12.4827972427127,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
+  },
+  "65e3404a-1142-4603-8df8-c3cb8edeaf06": {
+   "outcome": "added",
+   "date": "2026-12-25",
+   "tree_id": "mad_019",
+   "city_slug": "madrid",
+   "file": "mad_019-the-white-trunked-eucalyptus-of-the-retiro-65e3404a.jpg",
+   "reason": "A tall eucalyptus with a pale smooth trunk and a thin open crown among dark cedars, a slim dark-trunked tree to its left, a gravel path behind, blue sky, daylight, colour, nobody in the frame; taken 7 m from our pin, which is the first reader's own standing spot. Species seen: Smooth pale mottled ba",
+   "lat": 40.4108620268345,
+   "lon": -3.68695911826475,
+   "extras": 0,
+   "pin_checked": "2026-12-25"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

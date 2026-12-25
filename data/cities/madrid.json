@@ -839,7 +839,22 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-26, through the app); viewed and approved on 2026-11-26: the whole tree from the lawn: a tall, pale, smooth trunk rising almost straight among dark drooping cedars beside a gravel path, a loose silvery crown of narrow leaves well above them, yellow autumn trees beyond, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mad_019-the-white-trunked-eucalyptus-of-the-retiro-65e3404a.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "65e3404a-1142-4603-8df8-c3cb8edeaf06",
+          "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-25: A tall eucalyptus with a pale smooth trunk and a thin open crown among dark cedars, a slim dark-trunked tree to its left, a gravel path behind, blue sky, daylight, colour, nobody in the frame; taken 7 m from our pin, which is the first reader's own standing spot. Species seen: Smooth pale mottled bark shedding in strips, long clear bole, narrow drooping leaves in a loose crown: a eucalyptus. Fits the description: A tall pale smooth trunk rising almost straight among dark drooping cedars beside a gravel path, its loose crown above theirs, as the recognition line says. Beside the photographs on the page: Both show one tall pale smooth-barked eucalyptus with a long clear bole and an open crown, a slim dark-trunked tree just left of it and cedars to the right, a gravel path behind. The limbs cannot be tied together across the two angles (the blind look agrees), but nothing differs and the photograph was taken 7 m from our pin... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mad_020",

@@ -484,11 +484,14 @@
         "longitude": 12.4828,
         "neighbourhood": "Capitoline Hill"
       },
-      "story": "Prince Baldassarre Ladislao Odescalchi planted this ombu in 1911, when Italy celebrated fifty years of unification. The species comes from the Argentine pampas and grows fast, with a swollen, buttressed trunk. After about 115 years its crown shades part of the climb up Michelangelo's staircase, the Cordonata, and it is one of Rome's official monumental trees.",
+      "story": "Prince Baldassarre Ladislao Odescalchi planted this ombu in 1911, when Italy celebrated fifty years of unification. That year ombus came to Rome as a gift to the capital from Italians who had emigrated to Argentina. The species comes from the Argentine pampas and grows fast, with a swollen, buttressed trunk. After about 115 years its crown shades part of the climb up Michelangelo's staircase, the Cordonata, and it is one of Rome's official monumental trees.",
       "verified_sources": [
         "https://www.romatoday.it/attualita/alberi-monumentali-roma-quali-sono.html",
-        "https://www.loquis.com/it/loquis/750409/La+fitolacca+del+Campidoglio+a+Roma"
+        "https://www.loquis.com/it/loquis/750409/La+fitolacca+del+Campidoglio+a+Roma",
+        "Board at the tree by Alberi Monumentali d'Italia (Ministero dell'Agricoltura, Roma Capitale), photographed by a reader 2026-12-25"
       ],
+      "girth_cm": 700,
+      "verify_notes": "2026-12-25, board at the tree (Alberi Monumentali d'Italia), read from a reader's photograph: 'LA PHYTOLACCA DEL CAMPIDOGLIO - ROMA(RM). Albero iscritto nell'Elenco degli alberi monumentali d'Italia. Dati generali (data rilievo 16 luglio 2015): nome scientifico Phytolacca dioica L.; nome comune fitolacca arborea; età stimata circa 112 anni; circonferenza a m 1,30: 100-110-100-700-330 cm; altezza dendrometrica 18 m; identificativo elenco 02/H501/RM/12. Aspetti di monumentalità: età e/o dimensioni, forma e portamento, rarità botanica, pregio paesaggistico. ... La fitolacca è entrata a far parte del paesaggio romano nel 1911 quando alcuni italiani immigrati in Argentina vollero portare in omaggio alla capitale alcuni esemplari della specie.' girth_cm takes the largest of the five figures at 1.30 m. The board's height (18 m, 2015) differs from the register's 20 m kept in height_m; its age (about 112 in 2015) runs a little older than the 1911 planting in the story, which stays.",
       "access": "Free, public steps, always accessible",
       "transport": "2 min walk from Piazza Venezia",
       "photo": {
@@ -507,7 +510,23 @@
         "name": "Alberi monumentali del Lazio (Regione Lazio, elenco 2025), no. 02/H501/RM/12",
         "url": null
       },
-      "height_m": 20
+      "height_m": 20,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/rom_010-the-fitolacca-of-the-capitoline-3792cb17.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_e62f1f6f81f7b4087f55bce5",
+          "sighting_id": "3792cb17-d468-4905-bd60-12441830d61f",
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-25: The official Alberi Monumentali d'Italia board of La Phytolacca del Campidoglio, filling the frame, photographed 54 m from our pin at the Cordonata. The sign is the subject, so it goes behind our lead in the gallery; its facts go on the page. Species seen: The board names Phytolacca dioica L., fitolacca arborea, register no. 02/H501/RM/12; the leaf pictures on it are the ombu's. Fits the description: The board is the monumental-tree sign of the Capitoline fitolacca, the tree our page describes, with the same register number our page carries. Beside the photographs on the page: The new photograph shows only the tree's own board, no trunk or crown; ours shows the dense evergreen crown beside the brick church. Nothing to compare on the tree, nothing against it, and the board carries our tree's register number... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "rom_011",

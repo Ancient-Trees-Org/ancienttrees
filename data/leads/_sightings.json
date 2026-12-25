@@ -23939,9 +23939,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: the whole oak standing alone at the edge of a mown field against woodland, bare in winter: a broad crown of many big limbs from a trunk that forks low, a pale split remnant of a lost stem at its foot on the left, a wooden bench beside it and a sawn log behind, overcast daylight, colour, nobody in the frame. Live as merley/mrl_001 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "merley/mrl_001"
   }
  ]
 }

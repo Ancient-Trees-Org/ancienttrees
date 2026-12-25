@@ -1,0 +1,80 @@
+{
+  "city": "Merley",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Merley is a village on the northern edge of Poole in Dorset, between Wimborne Minster and Canford Heath, where the houses give way to fields and woodland along the River Stour. A reader sent us an oak from Fenners Field, off Merley Lane: a broad, low-forked tree at the woodland edge with a bench beside it, which they measured at about seven metres round and put at 200 to 400 years old.",
+  "meta_description": "An old oak on Fenners Field in Merley, Poole, sent by a reader: where it stands, how to recognise it and what we know so far.",
+  "hero_tree_id": "mrl_001",
+  "oldest_tree_id": "mrl_001",
+  "trees": [
+    {
+      "id": "mrl_001",
+      "name": "The Oak of Fenners Field",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "200 to 400 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Fenners Field, off Merley Lane, Merley, Poole, Dorset",
+        "latitude": 50.7840527777778,
+        "longitude": -1.97724166666667,
+        "neighbourhood": "Merley"
+      },
+      "how_to_recognise": "An oak standing alone at the woodland edge of a mown field, its trunk forking low into a broad crown of big limbs, a pale split stump of a lost stem against its foot and a wooden bench beside it.",
+      "access": "On Fenners Field, a mown grass field off Merley Lane with a bench beside the tree; we have not confirmed who looks after the field.",
+      "story": "An oak about seven metres round, as a visitor measured it, standing at the edge of Fenners Field in Merley, on the northern edge of Poole.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/way/368671305 (OpenStreetMap: Fenners Field, a grass field off Merley Lane, Merley; names where the tree stands, not the tree)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "a248c08d-c245-4e32-819f-11f8dfbb0804",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "a248c08d-c245-4e32-819f-11f8dfbb0804",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (a248c08d-c245-4e32-819f-11f8dfbb0804), named 'Pedunculate Oak', species 'Pedunculate Oak', age '200 - 400', girth 700 cm, no note. Location from the photograph's own GPS (location_kind photo), on Fenners Field off Merley Lane (OpenStreetMap way 368671305; Nominatim: Merley Lane, Oakley, Merley, BCP). Photograph viewed: the whole oak standing alone at the edge of a mown field against woodland, bare in winter: a broad crown of many big limbs from a trunk that forks low, a pale split remnant of a lost stem at its foot on the left, a wooden bench beside it and a sawn log behind, overcast daylight, colour, nobody in the frame. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Species is the reader's; bare in the photograph, nothing contradicts it. Age and girth are the reader's. Published under the closed list for a reader's tree (photograph and GPS, somewhat special: a broad open-grown veteran).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mrl_001-oak-of-fenners-field.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2148c0446f3fa2f271c63512",
+        "sighting_id": "a248c08d-c245-4e32-819f-11f8dfbb0804",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: the whole oak standing alone at the edge of a mown field against woodland, bare in winter: a broad crown of many big limbs from a trunk that forks low, a pale split remnant of a lost stem at its foot on the left, a wooden bench beside it and a sawn log behind, overcast daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "An old oak on Fenners Field in Merley, Poole, sent by a reader: where it stands, how to recognise it and what we know so far.",
+  "question_answer": "The Oak of Fenners Field stands at the woodland edge of Fenners Field, off Merley Lane in Merley, on the northern edge of Poole. The reader who sent it puts it at 200 to 400 years old; that is their estimate, not a measurement.",
+  "question_context": "A reader sent us this oak from Fenners Field in Merley, a village on the northern edge of Poole in Dorset, close to Wimborne Minster. The field is a mown stretch of grass off Merley Lane, edged by woodland, and the oak stands alone at that edge with a wooden bench beside it. In the reader's winter photograph the tree is bare, which shows its shape well: a trunk that forks low into several big limbs, spreading into a broad crown wider than it is tall, the shape an oak takes when it grows with open ground around it. Against its foot on the left stands a pale, split remnant of a stem the tree lost long ago. The reader gives its girth as about seven metres and its age as 200 to 400 years, and names it a pedunculate oak. We have seen no register entry or record of this tree, so those figures are theirs. If you know more about the field or the tree, tell us on its page.",
+  "faq": [
+    {
+      "q": "Can I visit The Oak of Fenners Field?",
+      "a": "It stands on Fenners Field, a mown grass field off Merley Lane in Merley, with a bench beside it. We have not confirmed who looks after the field."
+    },
+    {
+      "q": "How old is The Oak of Fenners Field?",
+      "a": "The reader who sent it puts it at 200 to 400 years. That is their estimate; we have seen no record or measurement of this tree."
+    },
+    {
+      "q": "How do I recognise the oak on Fenners Field?",
+      "a": "Look for an oak standing alone at the woodland edge of the field, forking low into a broad crown, with a pale split stump against its foot and a wooden bench beside it."
+    }
+  ]
+}
