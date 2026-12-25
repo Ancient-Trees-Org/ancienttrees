@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 night run: nothing to ship, iOS CI red waits for the Mac
+
+- Rung 1: reader backlog is empty. Rung 2: health.py exits 1 on the iOS app only. The scheduled run 51852950575 failed on `AmbassadorAskWalk.testFullCitySheetSeatOpensApplySignedIn` ("ambassador-wanted" not hittable) and `PushWalk.testAfterANoItSaysHow` (no way back after the retry loop added in b39a02b1a). Both are simulator UI timing tests; this Linux runner has no simulator, so I did not change them blind. They need a session on the Mac. The orange web error (`disabledUntilTimestamp` TypeError, one type) is a note.
+- prepare.py: nothing to enrich, 0 READY leads, own research paused. No trees made. No pages written.
+
 ## 2026-12-25 reader judge: a valley oak in Novato, California, live
 
 - New tree, new place: **The Valley Oak of O'Hair Park** (novato/nvt_001). A reader sent it from the app with a phone GPS fix. It is a big, wide-spreading oak, bare in winter, with moss-green limbs reaching over the meadow beside the Reuben Kaehler Memorial Trail. OpenStreetMap puts that trail inside O'Hair Park, a City of Novato park. The pin is confirmed. The species, Valley Oak, is the reader's word and fits the photograph. The age, about 120 years, is given on the page as a visitor's estimate. Both of the reader's photographs are on the page: the first leads and the second is in the gallery as the same tree (the same moss-covered limb shows in both). Both are marked `season_seen` bare, December. The tree has titles in all eight app languages. novato was added to data/us-states.json and its names were looked up. Novato has only one tree, so it gets no place page (`PLACE_PAGE_MIN_TREES`). The congratulation mail goes through tree_approved.py after the deploy.
