@@ -1644,12 +1644,6 @@ struct MapTab: View {
         .dynamicTypeSize(...DynamicTypeSize.accessibility1)
     }
 
-    private var topSpecies: [String] {
-        Array(Dictionary(grouping: catalogue.trees, by: \.commonName)
-            .sorted { $0.value.count > $1.value.count }
-            .prefix(14).map(\.key))
-    }
-
     /// The same field, in the sheet's header at full height, under its own
     /// identifier so a test can tell the two apart.
 
