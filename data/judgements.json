@@ -809,6 +809,34 @@
    "agreed": null
   },
   {
+   "id": "lead:c525d442-6aa7-43a1-8253-e67250d04254",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Giant Sequoia in Manistee",
+   "city": null,
+   "species": "Giant Sequoia",
+   "photo": "p_5e66cf4a033c9e0635ea64b6/C525D442-6AA7-43A1-8253-E67250D04254.jpg",
+   "reader_note": "Brought to Michigan from California as a seedling. Miraculously thriving on the banks of Lake Michigan.",
+   "reader_girth_cm": 1000,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall giant sequoia above a red shed at Lake Bluff, Manistee, with photo GPS. One of three survivors of the Grays' 1948/49 California seedlings (KSAT 2021, Awesome Mitten); the Michigan Audubon sanctuary is open dawn to dusk. Live as manistee/mnt_001; reader's 1000 cm girth left off as implausible.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

@@ -1,0 +1,80 @@
+{
+  "city": "Manistee",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Manistee is a town on the eastern shore of Lake Michigan, where the Manistee River meets the lake. Just north of it, on a bluff above the water, Gertrude and Edward Gray planted six giant sequoia seedlings from California in 1948 or 1949. Three survived, among them Michigan's champion, and their estate is now Michigan Audubon's Lake Bluff Bird Sanctuary, open to visitors from dawn to dusk. A reader sent us one of the three.",
+  "meta_description": "Giant sequoias on Lake Michigan: the trees the Gray family planted at Lake Bluff in Manistee in 1948, where they stand and how to visit.",
+  "hero_tree_id": "mnt_001",
+  "oldest_tree_id": "mnt_001",
+  "trees": [
+    {
+      "id": "mnt_001",
+      "name": "A Giant Sequoia of Lake Bluff",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 77 years, planted in 1948 or 1949",
+      "age_min": 76,
+      "age_max": 77,
+      "age_basis": "source",
+      "location": {
+        "address": "Lake Bluff Bird Sanctuary (Lake Bluff Farms), 2890 Lakeshore Road, Manistee, Michigan",
+        "latitude": 44.2901883333333,
+        "longitude": -86.31067,
+        "neighbourhood": "Manistee Township"
+      },
+      "how_to_recognise": "A tall dark-green cone of a conifer rising far above everything around it, its thick red trunk showing low down behind junipers, beside a small red shed with a white arched door.",
+      "access": "Free. The grounds of Michigan Audubon's Lake Bluff Bird Sanctuary are open to visitors from dawn to dusk.",
+      "story": "A giant sequoia growing on the shore of Lake Michigan, far from the Sierra Nevada. Gertrude and Edward Gray brought six seedlings home from northern California in 1948 or 1949 and planted them on Lake Bluff, their estate in Manistee. Three survived, and this is one of them. The estate is now Michigan Audubon's Lake Bluff Bird Sanctuary, and the tallest of the three, the state's champion, measured more than 30 metres in 2016.",
+      "verified_sources": [
+        "https://ksat.com/features/2021/11/03/a-giant-sequoia-tree-in-northern-michigan-yes-and-its-not-only-surviving-but-thriving (KSAT/Graham Media, 2021: Gertrude and Edward Gray brought six sequoia seedlings back from Northern California, planted in 1949; three survived; at the Lake Bluff Bird Sanctuary, owned by Michigan Audubon; the largest measured more than 100 feet tall in 2016)",
+        "https://awesomemitten.com/giant-sequoia-trees-in-michigan (Awesome Mitten: Lake Bluff Bird Sanctuary, 2890 Lakeshore Road, Manistee; six sequoias brought from California in 1948 by the Grays, the Michigan Champion and two smaller ones; visitors can freely explore the sanctuary, open dawn to dusk)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "c525d442-6aa7-43a1-8253-e67250d04254",
+        "date": "2026-12-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c525d442-6aa7-43a1-8253-e67250d04254",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (c525d442-6aa7-43a1-8253-e67250d04254), named 'Giant Sequoia in Manistee', species 'Giant Sequoia', age '1948', girth 1000 cm, with a note on its California origin. Location from the photograph's own GPS (location_kind photo), at the Lake Bluff Bird Sanctuary, Manistee. Photograph viewed: a tall conical giant sequoia above a small red shed with a white door, its red trunk showing low down behind junipers, a flowering chestnut on the right, mown lawn, clear blue sky, summer daylight, colour, nobody in the frame. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Two sources (above) confirm the Grays' sequoias at Lake Bluff, three surviving, and the sanctuary open to visitors. Which of the three this is (the champion stands near the bluff edge) is not settled, so the page does not call it the champion. The reader's girth of 1000 cm is left off: implausible for a tree planted in 1948 and not in any source. Published under the closed list for a reader's tree (photograph and GPS, somewhat special).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mnt_001-giant-sequoia-of-lake-bluff.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_5e66cf4a033c9e0635ea64b6",
+        "sighting_id": "c525d442-6aa7-43a1-8253-e67250d04254",
+        "taken_month": 7,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a tall conical giant sequoia above a small red shed with a white door, its red trunk showing low down behind junipers, a flowering chestnut on the right, mown lawn, clear blue sky, summer daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A giant sequoia at Lake Bluff in Manistee, Michigan: who planted it, how old it is, and how to visit the sanctuary.",
+  "question_answer": "This giant sequoia grows at the Lake Bluff Bird Sanctuary, 2890 Lakeshore Road in Manistee, Michigan. It is one of three survivors of six seedlings Gertrude and Edward Gray brought from northern California and planted in 1948 or 1949, which makes it about 77 years old.",
+  "question_context": "Giant sequoias belong to the western slopes of California's Sierra Nevada, and few grow this far east. In 1948 or 1949, accounts differ on the year, Gertrude and Edward Gray travelled to northern California and brought six sequoia seedlings home to Lake Bluff, their estate on the bluff above Lake Michigan just north of Manistee. Three of them survived the Michigan winters. The tallest, known as the state's champion, stands near the edge of the bluff and measured more than 30 metres in 2016; two smaller ones grow with it. The estate was laid out as an arboretum and is now the Lake Bluff Bird Sanctuary, owned by Michigan Audubon, with paths through about 75 acres of woods and meadow and a stretch of beach. Visitors may walk the grounds from dawn to dusk. The tree on this page is the one a reader photographed in summer, a tall dark cone above a small red shed. Which of the three it is we have not settled, so if you know, tell us on its page.",
+  "faq": [
+    {
+      "q": "Can I visit the giant sequoias at Lake Bluff?",
+      "a": "Yes. The Lake Bluff Bird Sanctuary at 2890 Lakeshore Road, Manistee, is owned by Michigan Audubon and its grounds are open to visitors from dawn to dusk."
+    },
+    {
+      "q": "How old are the Lake Bluff sequoias?",
+      "a": "About 77 years. Gertrude and Edward Gray planted them as seedlings from California in 1948 or 1949; sources differ on the year."
+    },
+    {
+      "q": "How tall is Michigan's champion giant sequoia?",
+      "a": "The tallest of the three at Lake Bluff measured more than 30 metres, over 100 feet, in 2016."
+    }
+  ]
+}

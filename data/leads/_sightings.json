@@ -24192,9 +24192,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a tall conical giant sequoia above a small red shed with a white door, its red trunk showing low down behind junipers, a flowering chestnut on the right, mown lawn, clear blue sky, summer daylight, colour, nobody in the frame. Live as manistee/mnt_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "manistee/mnt_001"
   }
  ]
 }

@@ -1554,7 +1554,7 @@
     {
       "id": "kra_040",
       "name": "The Tall Conifer of Aleja Przyjazni",
-      "species": "Conifer (Pinophyta)",
+      "species": "Silver Fir (Abies alba)",
       "location": {
         "address": "Aleja Przyjazni, Nowa Huta, Krakow",
         "latitude": 50.0756371121437,
@@ -1563,7 +1563,7 @@
       },
       "how_to_recognise": "A tall, narrow evergreen standing on its own on the lawn, rising high above the bare trees around it, with the long apartment blocks of the avenue behind.",
       "access": "Free, on a public park avenue, open at all hours.",
-      "story": "This conifer rises above every other tree on its stretch of Aleja Przyjazni, the park avenue through the middle of Nowa Huta, the new town Krakow began building in 1949.",
+      "story": "This silver fir rises above every other tree on its stretch of Aleja Przyjazni, the park avenue through the middle of Nowa Huta, the new town Krakow began building in 1949.",
       "verified_sources": [
         "https://www.openstreetmap.org/search?query=Aleja%20Przyja%C5%BAni%20Krak%C3%B3w (OpenStreetMap: Aleja Przyjazni, the park avenue in Nowa Huta, Krakow; names where the tree stands, not the tree)",
         "https://en.wikipedia.org/wiki/Nowa_Huta (Nowa Huta: the district of Krakow built from 1949 as a planned new town)"
@@ -1581,7 +1581,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (679652ec-8067-4608-b88b-846497c2de77), named 'Silver Fir in Kraków', species 'Silver Fir', no age, girth or note. Location from the phone's own fix (location_kind device), on Aleja Przyjazni, Nowa Huta (Nominatim). Photograph viewed: a tall, narrow evergreen conifer standing alone on a park lawn, rising far above the bare limes and birches around it, a straight trunk to the ground, the avenue's apartment blocks behind, overcast daylight, colour, nobody in the frame. The reader named it a silver fir; the branchlets hanging in curtains from the branches look more like a spruce, so the page gives it as a conifer and asks. Published under the closed list for a reader's tree (photograph and GPS, somewhat special).",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (679652ec-8067-4608-b88b-846497c2de77), named 'Silver Fir in Kraków', species 'Silver Fir', no age, girth or note. Location from the phone's own fix (location_kind device), on Aleja Przyjazni, Nowa Huta (Nominatim). Photograph viewed: a tall, narrow evergreen conifer standing alone on a park lawn, rising far above the bare limes and birches around it, a straight trunk to the ground, the avenue's apartment blocks behind, overcast daylight, colour, nobody in the frame. The reader named it a silver fir; the branchlets hanging in curtains from the branches look more like a spruce, so the page gives it as a conifer and asks. Published under the closed list for a reader's tree (photograph and GPS, somewhat special). 2026-12-25 reader judge: suggested edit 1000235 from the reader who added it names it a silver fir (Abies alba); the photograph (a tall dense dark conifer with level, slightly upturned branches) does not contradict it, so the species and the story's first noun follow them.",
       "photo": {
         "url": "https://ancienttrees.app/photos/kra_040-tall-conifer-of-aleja-przyjazni.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",

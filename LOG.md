@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: a giant sequoia on Lake Michigan, and a Krakow fir named
+
+- **New tree live**: A Giant Sequoia of Lake Bluff (manistee/mnt_001), a new one-tree place in Michigan (added to data/us-states.json). A reader sent its photograph through the app, with the photo's own GPS. Two sources (KSAT 2021, Awesome Mitten) confirm it: Gertrude and Edward Gray planted six California seedlings at Lake Bluff in 1948 or 1949 and three survived. The estate is now Michigan Audubon's Lake Bluff Bird Sanctuary, open dawn to dusk. We have not settled which of the three this one is, so the page does not call it the state champion. The reader's girth of 1000 cm is left off as implausible. Its eight app titles are written.
+- **Suggested edit taken in**: report 1000235. The reader who added The Tall Conifer of Aleja Przyjazni (krakow/kra_040) named it a silver fir. Nothing in the photograph says otherwise, so the species and the story now say Silver Fir (Abies alba). Closed `changed`.
+- No copyright notices, note checks, reader edits, feedback or readers' words were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-25 reader judge: seven signed photographs of the Via Lame oak avenue stay off the page
 
 - **Held**: seven website photographs of The Oak Avenue of Via Lame (volta-reno/vre_002) came from one reader, and every one has a photographer's signature written across it. Under the Brimmon Oak rule (text over the image), five are held with no mail and two are rejected as copies of pictures already in the set. The avenue's existing photographs stay as they are.
