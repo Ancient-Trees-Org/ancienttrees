@@ -5328,6 +5328,22 @@
     "species": "River Red Gum"
    }
   },
+  "aaeda51d-abfb-4422-be88-1faa58b6acfd": {
+   "seen_at": "2026-12-25T11:57:33",
+   "tree": "merley/mrl_003",
+   "values": {
+    "age": "250",
+    "girth_cm": 300,
+    "lat": 50.776186,
+    "lng": -1.983064,
+    "months": [
+     12
+    ],
+    "name": "European Yew",
+    "note": null,
+    "species": "European Yew"
+   }
+  },
   "ab15972a-d09e-438d-8116-f9ac37960955": {
    "seen_at": "2026-12-08T09:27:04",
    "tree": "magliano-in-toscana/mgt_001",
@@ -5736,6 +5752,22 @@
     "name": "The Sweeping Horse Chestnut of Ripley Park",
     "note": null,
     "species": "Horse Chestnut"
+   }
+  },
+  "b386e84f-7bf3-400b-95ac-73143b129d46": {
+   "seen_at": "2026-12-25T11:57:33",
+   "tree": "merley/mrl_002",
+   "values": {
+    "age": "200-400",
+    "girth_cm": 450,
+    "lat": 50.777269,
+    "lng": -1.982639,
+    "months": [
+     12
+    ],
+    "name": "European Beech",
+    "note": null,
+    "species": "European Beech"
    }
   },
   "b3d8ef18-9557-48f5-a24c-7ed7daa2f005": {
