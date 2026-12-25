@@ -5551,6 +5551,14 @@
       "place_slug": "boulder",
       "place_name": "Boulder",
       "date": "2026-12-25"
+    },
+    {
+      "row": null,
+      "user_id": "p_5e66cf4a033c9e0635ea64b6",
+      "place_slug": "manistee",
+      "place_name": "Manistee",
+      "date": "2026-12-25",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
@@ -7937,6 +7945,13 @@
         "bld_003",
         "bld_004",
         "bld_005"
+      ],
+      "since": "2026-12-25",
+      "mailed": []
+    },
+    "manistee": {
+      "trees": [
+        "mnt_001"
       ],
       "since": "2026-12-25",
       "mailed": []
