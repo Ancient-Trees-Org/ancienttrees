@@ -1206,8 +1206,8 @@
       "age_min": null,
       "age_max": null,
       "age_basis": null,
-      "girth_cm": null,
-      "height_m": null,
+      "girth_cm": 430,
+      "height_m": 35.0,
       "location": {
         "address": "Real Bosco di Capodimonte, Via Miano 2, 80131 Napoli",
         "latitude": 40.87645,
@@ -1217,7 +1217,8 @@
       "location_precision": "approximate",
       "verified_sources": [
         "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11260",
-        "https://www.museionline.info/napoli-musei-e-monumenti/real-bosco-di-capodimonte"
+        "https://www.museionline.info/napoli-musei-e-monumenti/real-bosco-di-capodimonte",
+        "italy-masaf.json, no. 53/F839/NA/15"
       ],
       "official_register": {
         "name": "Elenco degli alberi monumentali d'Italia (MASAF), sheet 53/F839/NA/15",
@@ -1226,7 +1227,7 @@
       "access": "Free. The Real Bosco di Capodimonte park is free to enter (the museum charges, the park does not); park hours run from 7:00 to between 17:00 and 19:00 depending on the season, so check capodimonte.cultura.gov.it.",
       "transport": "Bus C63 to Capodimonte, or about 20 minutes uphill from Museo Nazionale metro.",
       "curation_status": "flagged",
-      "verify_notes": "MASAF 53/F839: 430 cm, 35 m at 40.87645,14.24929. This is the same tree as the existing lead 'The Plane of the Pheasantry' (regional scheda 250 at 40.876389,14.249167 gives 170 cm and 25 m, age 200 years, in a circular plot west of the pheasantry reached from the Porta Miano): a 2.5x girth conflict, so girth and height are left empty here; the writer should state both figures. No dated sighting of this plane; iNaturalist within 150 m only returned herbs. Not the plane on the Scale della Principessa Jolanda that lightning destroyed in August 2022. Flagged. Recognise: an isolated plane in a circular plot, west of the pheasantry building, reached from the Porta Miano gate.",
+      "verify_notes": "MASAF 53/F839: 430 cm, 35 m at 40.87645,14.24929. This is the same tree as the existing lead 'The Plane of the Pheasantry' (regional scheda 250 at 40.876389,14.249167 gives 170 cm and 25 m, age 200 years, in a circular plot west of the pheasantry reached from the Porta Miano): a 2.5x girth conflict, so girth and height are left empty here; the writer should state both figures. No dated sighting of this plane; iNaturalist within 150 m only returned herbs. Not the plane on the Scale della Principessa Jolanda that lightning destroyed in August 2022. Flagged. Recognise: an isolated plane in a circular plot, west of the pheasantry building, reached from the Porta Miano gate. Girth and height from Elenco degli alberi monumentali d'Italia (MASAF) no. 53/F839/NA/15 (data/registers/italy-masaf.json), matched on our pin at 0 m (register_match.py, 2026-12-25).",
       "story": "Italy's two official registers agree this plane exists and stands in the same circle of ground at Capodimonte. They do not agree on how big it is. The national register gives a trunk 4.3 metres round and a height of 35 metres. The Campania regional register gives 1.7 metres and 25. That is a difference of two and a half times in girth, too large to be a tape held at a different height, and nobody has published which figure is right.\n\nThe regional record adds the one thing the national list leaves out, an age of 200 years. It is that register's estimate alone, and given the confusion over the measurements, treat it as a claim rather than a fact.\n\nThe tree itself is easy to place. It stands alone in a circular plot just west of the pheasantry, the Fagianeria, in the Real Bosco di Capodimonte, the old Bourbon hunting estate on the hill above the city. The nearest way in is the Porta Miano gate on the park's northern side.\n\nIt is not the plane that stood on the staircase of the Principessa Jolanda gardens, which lightning destroyed in August 2022. This one is still on the register and still in its circle. Go with a tape measure if you like, and tell us which register was right.",
       "how_to_recognise": "You can recognise it as the plane standing alone in a circular plot just west of the pheasantry building, a short walk in from the Porta Miano gate.",
       "photo": {
