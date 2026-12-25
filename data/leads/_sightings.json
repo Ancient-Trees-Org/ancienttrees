@@ -23740,6 +23740,37 @@
    "seen": "2026-12-24",
    "judged": "2026-12-24",
    "published_as": "castellon-de-la-plana/cdp_001"
+  },
+  {
+   "sighting_id": "8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
+   "user_id": "p_4839c27640d913a32f3b358f",
+   "mine": false,
+   "name": "Willowleaf Podocarp in West Wollongong",
+   "unsure_among": null,
+   "species": "Willowleaf Podocarp",
+   "age": "100+ years old",
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "Originally planted during early south coast settlement. Harboured great use for hut and shelter builds.",
+   "latitude": -34.4204887031057,
+   "longitude": 150.877027138195,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_4839c27640d913a32f3b358f/8C39CAEA-04E5-4885-A5CC-C8C4BE4C66B6.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
   }
  ]
 }
