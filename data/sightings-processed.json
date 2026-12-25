@@ -13947,6 +13947,12 @@
    "lon": -111.748295,
    "extras": 0,
    "pin_checked": "2026-12-25"
+  },
+  "0883e9da-073a-45c0-aa9f-e53bf33efdd7": {
+   "outcome": "held",
+   "date": "2026-12-25",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: our own UI-test account (Demo, the test phone's Amsterdam point) sent the same camphor on a fenced shrine mound as its earlier test sends; not the hollow propped churchyard yew. Test data, no mail."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

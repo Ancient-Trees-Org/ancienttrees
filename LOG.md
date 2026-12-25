@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: nothing from readers, one more test photo held
+
+- No product change. The only queued photograph (0883e9da, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point). It is the same shrine camphor picture as before. Held `wrong_tree` as test data through sightings_publish.py. Nothing on the page changed and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone as before. `--unjudged` was 0 at the start and at the end. qa source checks found nothing to fix and preflight showed 0 problems.
+
 ## 2026-12-25 reader judge: Pando's sign read onto the page, pin moved
 
 - A reader's photograph of the welcome sign at the trail into Pando (Fish Lake, Utah) went into the gallery behind the lead, marked as a sign. I read the sign: it was put up by the USDA Forest Service and Friends of Pando and is now a source. Pando's age is now "about 9,000 years", from the sign. The story now gives the sign's facts: 13.2 million pounds; identified in 1976, named in 1993, confirmed as one plant by genetic tests in 2008. The 80,000-year range from other sources stays beside them. The full sign text is in `verify_notes`.
