@@ -6,6 +6,7 @@
 - Copyright notices, the sighting queue, reports, note checks, readers' edits and feedback: all empty. `reader_backlog --unjudged` was empty at the start and at the end, because this tree is under 45 minutes old.
 - Second look at 09:16 UTC: the photograph is still not in storage (HTTP 400 again), every other list still empty. Still not judged blind. If the upload never finishes, the 45-minute wake-up brings it back, and at 3 hours health.py turns red.
 - Third look at 09:22 UTC (23 minutes after sending): still HTTP 400 from storage, every other list (copyright, queue, reports, note checks, edits, feedback) still empty, `reader_backlog --unjudged` empty at start and end. Nothing judged, nothing changed.
+- Fourth look at 09:42 UTC (43 minutes after sending): still HTTP 400. Listing the reader's storage folder shows it holds no objects at all, so the photograph never left the phone (not a naming mismatch). The lead has no words and a hand-placed pin, so there is nothing to judge without the picture; it stays waiting, as the Horn-Lehe camellia did. If it is still empty when the 45-minute wake-up comes, the likely cause is an upload the app gave up on: worth a look at the app's upload retry, not at the reader. Every other list empty; `reader_backlog --unjudged` empty at start and end.
 
 ## 2026-12-25 Night run, late attempt: nothing shipped, nothing claimed
 
