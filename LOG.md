@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 night run: checked the ladder, nothing to ship
+
+- Rung 1: reader backlog is empty (nothing over 24h). Rung 2: health.py names the iOS app as failed. The failed runs (51789231593 and its scheduled siblings) never started: GitHub reported "The job was not acquired by Runner of type hosted" because macOS arm64 runners are at capacity, so this is not an app fault and there is nothing to fix in code. A newer scheduled run was still in progress. Web errors: one new orange type ("disabledUntilTimestamp" in a promise), below the red threshold of 3 pages or 5 reports.
+- Own research is paused and prepare.py shows 0 READY leads and nothing to enrich, so no pass was dispatched. No trees were added and nothing was pushed from this run.
+
 ## 2026-12-25 reader judge: Old Rosy, the apple of Rock Ledge Ranch, a new tree in Colorado Springs
 
 - New tree from a reader: Old Rosy of Rock Ledge Ranch (colorado-springs/cos_001). It is a gnarled old apple standing alone in a fenced field by the Garden of the Gods, with a hole through its trunk. Westside Pioneer (2011, 2013) names it, says the Chambers family planted it in the late 1800s, and records that clones grafted from it were planted nearby in 2011. The reader's photograph leads and their trunk close-up is in the gallery. Their third photograph shows a different, darker trunk in the same fenced field, so it was left off as `other_tree`. The pin is approximate because the reader placed it by hand. Colorado Springs is a new one-tree place (added to data/us-states.json, names looked up), and the tree's title is in all eight app languages.
