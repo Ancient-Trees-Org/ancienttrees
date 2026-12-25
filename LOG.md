@@ -13,6 +13,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-25 reader judge: Cathedral Grove's Big Tree gets its first photograph; a 1934 coast redwood at The Butchart Gardens goes live
+
+- **First photograph on cathedral-grove/cgv_001**, The Big Tree of Cathedral Grove (sighting 32e10b19). A reader's view straight up the furrowed Douglas-fir column, taken 9 m from our pin. The species and size match. A second photograph of the same send is in the gallery, matched on the band where the dark lower trunk meets the paler upper column.
+- **New tree victoria/vic_013**, The 1934 Coast Redwood of The Butchart Gardens (sighting befc5b75), in Central Saanich. The pin comes from the photograph's own GPS, so it is confirmed. Sources:
+  - the gardens' label at its foot, read off the reader's photograph: "Seedling planted 1934";
+  - butchartgardens.com: the gardens' 1934 redwoods were planted by head gardener Alfred Shiner and are among their largest trees.
+
+  The age is 92 years, with the sign as its basis. It is behind paid entry (`paid_entry` set). Gallery: the label photo (marked as a sign) and a whole-trunk view. A third photograph left off as `other_tree`: its bark is paler and stringier, and it may show the gardens' second 1934 redwood. A lead swap to the whole-trunk view was not made: the trunk-blind look said cannot_tell, so the straight-up view stays the lead. Titles are in all eight app languages. The tree went into Victoria, whose trees already reach Saanich, Colwood and Metchosin.
+- No copyright notices, reports, note checks, readers' edits, tips or feedback were open. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-25 reader judge: a reader's giant sequoia at the Château de Tannay is live
 
 - **New tree, new place**: tannay/tny_001, The Giant Sequoia of the Château de Tannay (sighting 961716a4), in the château park on Lake Geneva, Vaud. It rises above every other tree in the park. The pin comes from the photograph's own GPS, so it is confirmed. Two web searches found no source naming the tree, so the story keeps to what is known. The panel at its foot is too small to read in both photographs. Two photographs were the same tree: the daylight one now leads (lead_photo.py swap; the old lead was a dusk silhouette, "night") and the dusk one is in the gallery. The third file was a screenshot of an unrelated article and stays off. Access says we have not confirmed the park's hours. Titles are in all eight app languages; city_names.py resolved Tannay. One tree, so no place page. Switzerland is an open research country, so this also feeds that market.

@@ -1169,6 +1169,23 @@
    },
    "tree": "pemberton/pem_004"
   },
+  "32e10b19-edc4-4e16-a9ae-a44bf41433b7": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "file": "cgv_001-the-big-tree-of-cathedral-grove-32e10b19-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the band where the dark lower trunk meets the paler grey upper column, with a ragged bark ring just above it",
+     "in_new": "about halfway up the frame",
+     "in_old": "a little above the middle of the frame"
+    }
+   },
+   "tree": "cathedral-grove/cgv_001"
+  },
   "33839a6b-fb3e-433c-8569-aad9237e2d00": {
    "extras": {
     "1": {
@@ -4542,6 +4559,37 @@
     }
    },
    "tree": "mumbai/mum_001"
+  },
+  "befc5b75-558b-40df-b36e-a77487cc8765": {
+   "extras": {
+    "1": {
+     "date": "2026-12-25",
+     "file": "vic_013-the-1934-coast-redwood-of-the-butchart-gardens-befc5b75-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-25",
+     "file": "vic_013-the-1934-coast-redwood-of-the-butchart-gardens-befc5b75-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-25",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a redwood with paler, stringy, fibrous bark among ferns and birches, unlike the dark blocky lichened bark of the tree sent; possibly the gardens' second 1934 redwood"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    },
+    "2": {
+     "feature": "the ring of long thin branches radiating from the stem just below the crown",
+     "in_new": "top of the frame, above the tapering trunk",
+     "in_old": "middle of the frame, around the top of the trunk"
+    }
+   },
+   "tree": "victoria/vic_013"
   },
   "c07c7ae8-48d1-4406-9571-1d8e4a7ed0da": {
    "extras": {

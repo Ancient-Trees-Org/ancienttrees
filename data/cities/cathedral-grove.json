@@ -38,10 +38,16 @@
       "verify_notes": "2026-11-16: tipped by a reader by mail (reply to our Tule tree answer; 'the only other place I visited often is Cathedral Grove, Vancouver Island, with Douglas fir'). Words not quoted: a mail needs their yes first. BC Parks: some trees more than 800 years old, largest Douglas fir more than 9 m in circumference, 136 ha donated by H.R. MacMillan in 1944, Class A park three years later, New Year's Day 1997 windstorm toppled hundreds of trees and closed some trail sections for good, largest firs on the south side, cedars by Cameron Lake on the north side, stay off trails on windy days. Wikipedia agrees on 800+ years, ~9 m circumference, 1944 donation after years of refusal, 1947 park. Height 76 m: the park's Big Tree marker as transcribed by HMDB (311179, which compares it with the 56 m Leaning Tower of Pisa; page 403 to our fetch, read through search) and the OSM tree node's height tag (76, circumference 9, start_date before 1200). Age 800+ is BC Parks' figure for the grove's oldest trees and the trailside sign's for this tree (HMDB, via search); kept as a minimum, no maximum. Pin: OSM node for the tree (49.2904865,-124.6618600, natural=tree, Pseudotsuga menziesii, height 76, circumference 9) and komoot's highlight 'The Big Tree (Douglas-fir)' (49.29037,-124.661789) agree within 15 m, south of Highway 4 (road at about 49.2914 there), on the Big Tree Trail side. Confirmed. Photo: Aaron Carlson, Commons, CC BY-SA 2.0, May 2010, described as Douglas firs at Cathedral Grove; its geotag (49.28147,-124.64264) is about 1.6 km from the Big Tree, so it shows the grove's firs and not necessarily this trunk: status held until a photo of this trunk is found. Parking fees not stated by BC Parks; not claimed.",
       "access": "Free, in MacMillan Provincial Park, open to all. Roadside parking beside Highway 4; the Big Tree Trail starts there and runs south of the road through the old growth. Some trails are accessible. Cross the highway with care. Stay off the trails on windy days: branches and trees can fall without warning. Dogs on a leash.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/cgv_001-the-big-tree-of-cathedral-grove.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_53aaa669253594e00af0eac0",
+        "sighting_id": "32e10b19-edc4-4e16-a9ae-a44bf41433b7",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-25: A view straight up a massive, deeply furrowed Douglas-fir column among younger hemlocks and cedars in old-growth forest, taken 9 m from our pin; the page had no photograph at all. A view up the trunk leads while nothing shows more of the tree. Species seen: thick, deeply ridged grey-brown bark in long vertical plates, straight unbranched bole, short-needled sprays high up: Douglas-fir. Fits the description: a single straight column far wider than every trunk round it, rising out of the forest canopy, as the recognition line describes the widest trunk on the Big Tree Trail.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -49,7 +55,21 @@
         "kind": "OpenStreetMap",
         "date": "2026-11-16",
         "note": "The OSM node for the Big Tree (height 76, circumference 9) and komoot's 'The Big Tree (Douglas-fir)' highlight agree within 15 m, on the Big Tree Trail south of Highway 4."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cgv_001-the-big-tree-of-cathedral-grove-32e10b19-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_53aaa669253594e00af0eac0",
+          "sighting_id": "32e10b19-edc4-4e16-a9ae-a44bf41433b7-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ],
   "question_meta": "The Big Tree of Cathedral Grove on Vancouver Island: how big and how old it is, and how to find it.",

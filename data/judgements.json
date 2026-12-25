@@ -89,6 +89,56 @@
    "agreed": null
   },
   {
+   "id": "sight:32e10b19-edc4-4e16-a9ae-a44bf41433b7",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Big Tree of Cathedral Grove",
+   "city": "Cathedral Grove",
+   "species": "Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)",
+   "photo": "out/sightings/32e10b19-edc4-4e16-a9ae-a44bf41433b7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Coast Douglas-fir (Pseudotsuga menziesii var. menziesii)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph of cathedral-grove/cgv_001, which had none: the furrowed Douglas-fir column 9 m from our pin, species and size match. The second photograph of the same send in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:befc5b75-558b-40df-b36e-a77487cc8765",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Coast Redwood in Central Saanich",
+   "city": null,
+   "species": "Coast Redwood",
+   "photo": "p_53aaa669253594e00af0eac0/BEFC5B75-558B-40DF-B36E-A77487CC8765.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Coast Redwood"
+   },
+   "verdict": "publish",
+   "reason": "Live as victoria/vic_013: a 1934 coast redwood in The Butchart Gardens, photo GPS fix, its label read off the reader's photograph (seedling planted 1934); the gardens name their 1934 redwoods among their largest trees. Two further photographs in the gallery, a third of another redwood left off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

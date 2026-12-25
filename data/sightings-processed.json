@@ -13573,8 +13573,20 @@
    "date": "2026-12-25"
   },
   "befc5b75-558b-40df-b36e-a77487cc8765": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-25"
+  },
+  "32e10b19-edc4-4e16-a9ae-a44bf41433b7": {
+   "outcome": "published",
+   "date": "2026-12-25",
+   "tree_id": "cgv_001",
+   "city_slug": "cathedral-grove",
+   "file": "cgv_001-the-big-tree-of-cathedral-grove.jpg",
+   "reason": "A view straight up a massive, deeply furrowed Douglas-fir column among younger hemlocks and cedars in old-growth forest, taken 9 m from our pin; the page had no photograph at all. A view up the trunk leads while nothing shows more of the tree. Species seen: thick, deeply ridged grey-brown bark in lo",
+   "lat": 49.2904383333333,
+   "lon": -124.661766666667,
+   "extras": 1,
+   "pin_checked": "2026-12-25"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

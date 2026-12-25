@@ -23848,9 +23848,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: looking straight up a thick, deeply furrowed red-brown redwood trunk into its crown of flat sprays, branches radiating from the stem, daylight, colour, nobody in the frame. The label at its foot says planted as a seedling in 1934; the gardens name their 1934 redwoods among their largest trees. Live as victoria/vic_013 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "victoria/vic_013"
   }
  ]
 }

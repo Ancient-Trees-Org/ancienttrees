@@ -462,6 +462,86 @@
         "status": "missing"
       },
       "curation_status": "flagged"
+    },
+    {
+      "id": "vic_013",
+      "name": "The 1934 Coast Redwood of The Butchart Gardens",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "age_estimate": "about 92 years (planted as a seedling in 1934)",
+      "age_min": 92,
+      "age_max": 92,
+      "age_basis": "source",
+      "location": {
+        "address": "The Butchart Gardens, 800 Benvenuto Avenue, Brentwood Bay, Central Saanich",
+        "latitude": 48.5654283333333,
+        "longitude": -123.469911666667,
+        "neighbourhood": "The Butchart Gardens, Central Saanich"
+      },
+      "story": "The Butchart Gardens planted their coast redwoods in 1934, under head gardener Alfred Shiner, and count them among their largest specimen trees. This one went in as a seedling that year, the sign at its foot says, so it is now about 92 years old. It stands among rhododendrons and sword ferns in the gardens at Brentwood Bay, Central Saanich, north of Victoria.",
+      "how_to_recognise": "A thick, deeply furrowed red-brown redwood trunk rising from a bed of sword ferns and fallen needles between rhododendrons, with a small green label at its foot: 'Coast redwood, Sequoia sempervirens, Seedling planted 1934'.",
+      "verified_sources": [
+        "Label at the tree by The Butchart Gardens, photographed by a reader 2026-12-25: 'Coast redwood / Sequoia sempervirens / Seedling planted 1934'",
+        "https://butchartgardens.com/?p=3338 (The Butchart Gardens: California redwoods, Sequoia sempervirens, planted in 1934 by head gardener Alfred Shiner, perhaps two of the gardens' largest specimen trees)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "befc5b75-558b-40df-b36e-a77487cc8765",
+        "date": "2026-12-25"
+      },
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (sighting befc5b75-558b-40df-b36e-a77487cc8765), location from the photograph's own GPS (location_kind photo), about 190 m north of the gardens' centre, inside The Butchart Gardens. Photographs viewed: looking straight up a thick, deeply furrowed red-brown redwood trunk into its crown of flat sprays, branches radiating from the stem, daylight, colour, nobody in the frame. Further photographs of the same send: the base of the trunk on a bed of fallen redwood needles and sword ferns with the label 'Coast redwood / Sequoia sempervirens / Seedling planted 1934'; the whole trunk from its flared base to the crown between rhododendrons; and a redwood with paler, more fibrous bark among ferns and birches, possibly the second of the gardens' two 1934 redwoods. The reader's own figures: name 'Coast Redwood in Central Saanich', species 'Coast Redwood', age '92', no girth. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "access": "Inside The Butchart Gardens, a private garden open to visitors every day with paid entry; check the gardens' hours and tickets before you go.",
+      "paid_entry": true,
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "befc5b75-558b-40df-b36e-a77487cc8765",
+        "moved_m": 0,
+        "date": "2026-12-25",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vic_013-1934-coast-redwood-of-the-butchart-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_53aaa669253594e00af0eac0",
+        "sighting_id": "befc5b75-558b-40df-b36e-a77487cc8765",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-25); viewed and approved on 2026-12-25: looking straight up a thick, deeply furrowed red-brown redwood trunk into its crown of flat sprays, branches radiating from the stem, daylight, colour, nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/vic_013-the-1934-coast-redwood-of-the-butchart-gardens-befc5b75-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_53aaa669253594e00af0eac0",
+          "sighting_id": "befc5b75-558b-40df-b36e-a77487cc8765-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vic_013-the-1934-coast-redwood-of-the-butchart-gardens-befc5b75-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_53aaa669253594e00af0eac0",
+          "sighting_id": "befc5b75-558b-40df-b36e-a77487cc8765-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-25 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

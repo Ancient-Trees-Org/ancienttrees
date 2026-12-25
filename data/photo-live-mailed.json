@@ -5365,6 +5365,21 @@
      "mailed": "2026-12-24"
     }
    ]
+  },
+  "p_53aaa669253594e00af0eac0": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "32e10b19-edc4-4e16-a9ae-a44bf41433b7",
+     "tree_id": "cgv_001",
+     "tree_name": "The Big Tree of Cathedral Grove",
+     "city": "Cathedral Grove",
+     "city_slug": "cathedral-grove",
+     "display_name": null,
+     "live": "2026-12-25"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
