@@ -962,54 +962,6 @@
       }
     },
     {
-      "id": "bos_046",
-      "name": "The Bagheera Fountain Beech",
-      "species": "European Beech (Fagus sylvatica)",
-      "age_estimate": "possibly over 150 years",
-      "age_min": 150,
-      "age_max": 170,
-      "age_basis": "source",
-      "girth_cm": 570,
-      "height_m": null,
-      "location": {
-        "address": "Public Garden, beside the Bagheera Fountain on the Lagoon Path, Boston",
-        "latitude": 42.3541832,
-        "longitude": -71.0692825,
-        "neighbourhood": "Beacon Hill"
-      },
-      "verified_sources": [
-        "https://friendsofthepublicgarden.org/2019/09/17/tree-blog-the-beeches-september-17-2019/",
-        "https://data.boston.gov/dataset/bprd-trees",
-        "https://nominatim.openstreetmap.org/ui/details.html?osmtype=N&osmid=4408379864"
-      ],
-      "official_register": {
-        "name": "City of Boston Parks and Recreation Department tree inventory (BPRD Trees, open data, PDDL)",
-        "url": "https://data.boston.gov/dataset/bprd-trees"
-      },
-      "access": "Public park, free, open daily (Boston Parks hours apply).",
-      "transport": "Arlington (Green Line) 3 min walk; Boylston (Green) 5 min. Charles/MGH (Red) 8 min.",
-      "location_precision": "approximate",
-      "pin_source": "City inventory point id 56199 (European beech, DBH 71.4 in), 10 m from the OSM node of Bagheera Fountain (42.3541423,-71.0691591). Tree-level coordinate, but identity as the Friends' tree is inferred from fountain proximity and being by far the largest beech in the Garden (next 60 in, 45.6 in).",
-      "curation_status": "flagged",
-      "how_to_recognise": "You can recognise it by the smooth grey stems reaching right over the path and the Bagheera panther fountain, with a cable in the crown. It stands on the Lagoon Path, the biggest beech in the Garden.",
-      "verify_notes": "Friends of the Public Garden (2019): 14 beeches in the Garden, some from the original 1870s plantings; one venerable specimen reaches out over the pathway and over the Bagheera fountain, a large branch has rooted in the bed beyond and is cabled to its multi-stemmed main trunk; 'may be over 150 years old'; in decline with significant interior rot, the Friends are working to prolong its life and may reduce crown weight. Inventory DBH 71.4 in (181 cm), girth computed as DBH x pi = about 570 cm; it is a multi-stem so treat as a combined figure. Inventory shows no height. Decline since 2019: ALIVE as of the inventory (2026-11-03) but I could not find a post-2019 statement on its condition, so flagged. A cabled tree in decline may be removed; check condition before publishing. Sources: Friends are the Parks' care partner of the Boston Parks Dept; two independent sources for existence (Friends text, city inventory). python3 scripts/lifecheck.py 2026-11-03: RECENT iNaturalist observation within the radius (not proven to be this trunk). City inventory file regenerated 2026-11-03.",
-      "story": "One of this beech's branches grew so long that it put down roots of its own in the flower bed beyond the path. The Friends of the Public Garden, who care for the Garden's trees alongside the city, described it in 2019 as a venerable specimen reaching out over the walkway and over the Bagheera fountain, with that rooted limb cabled back to its many-stemmed trunk to keep the whole thing together.\n\nThe Garden holds fourteen beeches, and the Friends say some of them date from its original plantings in the 1870s. Of this one they wrote that it may be over 150 years old, which is an estimate, not a planting record. It is by far the biggest beech in the Garden. The city's tree inventory gives its stems a combined 71 inches across, where the next largest beech is 60.\n\nAge has a cost. In the same 2019 note the Friends reported that the tree was in decline, with significant rot inside, and that they were working to prolong its life, possibly by taking weight off the crown. No public word on its health has followed since. The city inventory still lists it, and that is the latest record we have. If you visit and it has changed, tell us.\n\nIt stands on the Lagoon Path, over the fountain with the panther, a few minutes' walk from Arlington station.",
-      "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
-      },
-      "best_time": {
-        "months": [
-          10,
-          11
-        ],
-        "label": "October to November: the leaves turn copper and russet",
-        "kind": "colour"
-      }
-    },
-    {
       "id": "bos_047",
       "name": "The Public Garden Pagoda Tree",
       "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
@@ -1095,7 +1047,7 @@
       "curation_status": "ai_generated",
       "how_to_recognise": "You can recognise it as the one rock elm in the Common, the Garden and the Mall, an elm about 2.9 metres round. It stands near the Public Garden's tool shed.",
       "verify_notes": "Friends of the Public Garden (2020): the rock elm near the tool shed is the lone specimen of its species in the Common, Garden and Mall. City inventory DBH 36 in (91 cm), girth computed about 287 cm. Species is rare in cultivation (Arnold Arboretum article is species-only background, not this tree). Age unknown. python3 scripts/lifecheck.py 2026-11-03: RECENT iNaturalist observation within the radius (not proven to be this trunk). City inventory file regenerated 2026-11-03.",
-      "story": "Among the roughly 1,500 trees the city has recorded on Boston Common, in the Public Garden and along the Commonwealth Avenue Mall, there is exactly one rock elm, and it stands near the Public Garden's tool shed. The Friends of the Public Garden call it the lone specimen of its species in all three parks, and the city's inventory agrees.\n\nRock elm is a North American tree that is rare in cultivation, even in North America. Harvard's Arnold Arboretum titled an article on it \"the hard elm that's hard to find\", and the title holds up. Seeing one in the middle of a city park is the exception, not the rule, and this one has no relatives nearby to give it away.\n\nThis one is a good size, 36 inches across in the city's records, about 2.9 metres round. That is not huge by the standards of the Garden's beeches and oaks, and it does not need to be. Its distinction is the species, not the girth. Walk past it without knowing and it reads as one more elm among the hundreds in these parks.\n\nNobody has published when it was planted, or why a gardener chose a rock elm for the Public Garden in the first place. If you know either part of that story, tell us. The Bagheera beech and the Garden's lagoon are a short walk away.",
+      "story": "Among the roughly 1,500 trees the city has recorded on Boston Common, in the Public Garden and along the Commonwealth Avenue Mall, there is exactly one rock elm, and it stands near the Public Garden's tool shed. The Friends of the Public Garden call it the lone specimen of its species in all three parks, and the city's inventory agrees.\n\nRock elm is a North American tree that is rare in cultivation, even in North America. Harvard's Arnold Arboretum titled an article on it \"the hard elm that's hard to find\", and the title holds up. Seeing one in the middle of a city park is the exception, not the rule, and this one has no relatives nearby to give it away.\n\nThis one is a good size, 36 inches across in the city's records, about 2.9 metres round. That is not huge by the standards of the Garden's beeches and oaks, and it does not need to be. Its distinction is the species, not the girth. Walk past it without knowing and it reads as one more elm among the hundreds in these parks.\n\nNobody has published when it was planted, or why a gardener chose a rock elm for the Public Garden in the first place. If you know either part of that story, tell us. The Garden's lagoon is a short walk away.",
       "photo": {
         "url": null,
         "license": null,

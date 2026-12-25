@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: the Bagheera Fountain Beech in Boston is gone
+
+- **Retired**: The Bagheera Fountain Beech (boston/bos_046). A reader's note under it said it had been taken down. The Friends of the Public Garden, who look after the trees there, confirm it on their own site (post of 2026-07-09): the beech just north of the Bagheera Fountain was removed in July 2026 because of disease inside the trunk. We used their 2019 post as a source for this tree. Ran `retire.py`, which moved the tree to leads and added the redirect. The rock elm's story (bos_048) no longer sends people to it. The note check is closed `retired`, and our answer sits under the note. Boston now has 39 trees.
+- No photographs, leads, reports, reader edits, feedback, tips or readers' words were waiting. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-25 reader judge: a giant sequoia on Lake Michigan, and a Krakow fir named
 
 - **New tree live**: A Giant Sequoia of Lake Bluff (manistee/mnt_001), a new one-tree place in Michigan (added to data/us-states.json). A reader sent its photograph through the app, with the photo's own GPS. Two sources (KSAT 2021, Awesome Mitten) confirm it: Gertrude and Edward Gray planted six California seedlings at Lake Bluff in 1948 or 1949 and three survived. The estate is now Michigan Audubon's Lake Bluff Bird Sanctuary, open dawn to dusk. We have not settled which of the three this one is, so the page does not call it the state champion. The reader's girth of 1000 cm is left off as implausible. Its eight app titles are written.

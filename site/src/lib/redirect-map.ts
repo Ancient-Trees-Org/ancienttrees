@@ -223,6 +223,8 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2026-12-25, scripts/retire.py: removed in July 2026 for internal disease, confirmed by the Friends of the Public Garden (
+  ["boston", "bagheera-fountain-beech"],
   // 2026-12-16, scripts/retire.py: Same register entry as maa_005, no. 1696504.
   ["maastricht", "plane-trees-of-mgr-nolenspark"],
   // 2026-12-16, scripts/retire.py: Same tree as tok_014: the Yogo pine of Zenyoji.
