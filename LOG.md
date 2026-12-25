@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-25 night run, fourth attempt: depth lanes empty too
+
+- Pulled; no claims; `leads.py --ready` 0; `enrich.py --next` nothing anywhere; `recognise.py --stuck` 0; `reader_words.py` 0 notes waiting (3 mail sentences wait for the sender's yes). health.py: only the iOS runner-capacity failure and one orange web error ("disabledUntilTimestamp" in a promise, one type, looks like a browser extension). Only bos_046 is written and unmerged; Taiwan and Wexford hold one tree each, under the six a pass needs. Nothing shipped.
+
 ## 2026-12-25 night run, third attempt: re-checked, still nothing to ship
 
 - Pulled; no claims standing; `leads.py --ready` 0; reader backlog empty. `passcheck.py --pending` still shows only stale files, id clashes and duplicates (many sit within 50 m of live trees under other ids), plus the single written bos_046. Own research is paused, so no verify pass was dispatched. Nothing was pushed except this entry.
