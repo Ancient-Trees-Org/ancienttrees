@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-25 the Mac was full again: the cleanup now knows what fills it
+
+Hidde: "hoe kan het dat we nu alweer low storage hebben, ik dacht dat we daar een systeem voor hadden", then "Alles doen". 70 GB free on the 24th at 04:00, 5.5 GB a day later.
+
+- **Why**: `devices_tidy.py` hangs on a session start in this repository, and his sessions open in ~/Documents/Ancienttrees, so it never fired for them. `weekly_cleanup.py` only knew builds named dd*, and nobody cleared the 12 GB of pages the press search had downloaded.
+- **Removed by hand**: those pages, fifteen idle session builds, seven worktrees that were clean and on main (their small out/ files are in out/worktree-leftovers). 43 GB free.
+- **From now on** `weekly_cleanup.py` runs every two hours (`--scheduled`): in full at 04:00, else only under 40 GB free, when 12 idle hours are enough instead of 48 and it runs `devices_tidy.py` too. Builds are known by their content. Under 15 GB it does not wait for a running build. `devices_tidy.py` now leaves a worktree alone when a program works in it. Test: scripts/test_weekly_cleanup.py.
+
 ## 2026-12-25 the false sentences of the third Google audit, repaired, with checks that refuse them
 
 Hidde asked for one more look through Google's eyes and then "herstel alles, met vaste controles; de opzet blijft gelijk". No layout or rule about what is open changed.
