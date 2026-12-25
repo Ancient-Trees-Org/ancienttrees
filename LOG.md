@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-25 night run, later attempt: Bristol enrichment
+
+- **Bristol enrichment pass (verify agent, ~78k tokens)**: bri_027 (Greenbank Cemetery Beech) gained a best_time, October to November autumn colour. No authority record or measurement turned up for the other 19 trees; 45 gaps are recorded as dead ends for 90 days. Claim released, preflight 0 problems. READY list was empty, no other claims stood.
+
 ## 2026-12-25 reader judge: two Street View captures held, two pins moved
 
 - **A multi-trunk sycamore in Augusta (lead 248d0fa1), held `not_theirs`**: both pictures are captures of Google Street View, not the reader's own photographs. The first has a "Hill Rd" street label over it and the second has the Street View compass in the corner. The pin was placed by hand, so there is no GPS fix to go live on. The standard friendly mail asking for a photograph of their own goes at the next knock (submission 3062). With one, the tree goes live with their 1850 planting as their account. The intake had not downloaded the second picture, so I fetched it before judging. The same reader's two live Augusta trees (aug_001, aug_002) are real phone photographs, so they stay.

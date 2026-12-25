@@ -1183,6 +1183,14 @@
         "taken_month_basis": "the photograph's own date",
         "season_seen": "bare",
         "note": "Photographed by a reader and sent through the app (2026-12-20); viewed and approved on 2026-12-20: the whole European beech in bare winter crown, standing alone on grass among gravestones, its short smooth grey trunk dividing low into a great fan of rising limbs, a carpet of copper beech leaves round its foot, holly and evergreen shrubs behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "copper and russet autumn leaves",
+        "kind": "colour"
       }
     }
   ]
