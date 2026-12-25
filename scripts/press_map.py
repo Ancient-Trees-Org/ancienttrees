@@ -34,6 +34,8 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import press_markets as pm  # noqa: E402
 
 TITLES = os.path.join(ROOT, "data", "press-big-titles.json")
+GROUPS = ("top", "natuur", "lokaal", "laatst", "eerder")
+GOOD = GROUPS[:3]
 OUT = os.path.join(ROOT, "out", "preview", "press.html")
 PHONES = os.path.join(ROOT, "out", "press-map-phones.json")
 
@@ -159,7 +161,7 @@ def contacts():
                 continue
             mid = m.get("market") or d.get("market")
             rows[to] = {"to": to, "market": names.get(mid, mid), "name": m.get("name"), "outlet": m.get("outlet") or to,
-                        "state": "klaar", "date": "", "tier": m.get("tier"), "url": m.get("linkedin_url"),
+                        "state": "klaar", "date": "", "group": group(d, m), "tier": m.get("tier"), "url": m.get("linkedin_url"),
                         "note": m.get("linkedin_note"), "answer": ""}
     for to, r in rows.items():
         r["person"] = bool(r["name"] or (tag.get(to) or {}).get("person"))
@@ -176,6 +178,14 @@ def contacts():
     for r in rows.values():
         out.setdefault(r["market"], []).append(r)
     return out
+
+
+def group(batch, mail):
+    """Which part of the list a ready mail is in: the reading of 2026-12-25 (batch `order` 0 to 3), one by one
+    with Hidde (`together`), or an older list that was not read person by person."""
+    if batch.get("together"):
+        return "top"
+    return {0: "top", 1: "natuur", 2: "lokaal", 3: "laatst"}.get(batch.get("order"), "eerder")
 
 
 def refused():
@@ -320,6 +330,9 @@ def build(offline=False):
         elif t[0] < TREES_SHARE * goal["trees"]:
             status, why = "archief", "Wacht op bomen: %d nu, vanaf %d komt dit land terug." % (
                 t[0], math.ceil(TREES_SHARE * goal["trees"]))
+        elif share >= ENOUGH and sum(1 for r in rows if r.get("group") in GOOD) >= READY_MIN and good != "zwak":
+            # full speed from January (Hidde, 2026-12-24): a new list reopens a market we had mailed enough
+            status, why = "versturen", "%d gemaild, %d nieuwe mails klaar." % (mailed, ready)
         elif share >= ENOUGH:
             status, why = "gedaan", "%d gemaild, genoeg voor deze ronde. LinkedIn is de volgende stap." % mailed
         elif ready >= READY_MIN and good != "zwak":
@@ -334,7 +347,8 @@ def build(offline=False):
                     "mailed": mailed, "ready": ready, "steps": steps, "titles": titles,
                     "machine": m["kind"] != "other",
                     "published": [p for p in published if p["market"] == mid],
-                    "contacts": sorted(({k: r[k] for k in ("name", "outlet", "state", "date", "layer", "answer")}
+                    "groups": {g: sum(1 for r in rows if r.get("group") == g) for g in GROUPS},
+                    "contacts": sorted(({k: r.get(k) for k in ("name", "outlet", "state", "date", "layer", "answer", "group")}
                                         for r in rows), key=lambda r: (r["state"], r["date"], r["outlet"])),
                     "linkedin": links, "quality": good, "writers": len(writers),
                     "search": "" if good == "sterk" else "uitgezocht" if mid in dry else "nog te vinden",
