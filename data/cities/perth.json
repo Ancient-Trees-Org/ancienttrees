@@ -373,7 +373,8 @@
       "how_to_recognise": "On James Street by the railway car park: the tallest of a line of pale-barked gums behind a low red brick wall, its smooth white trunk splitting low into long limbs.",
       "verified_sources": [
         "https://inherit.dplh.wa.gov.au/public/inventory/details/e440cc97-9590-4ddc-a6ca-6a991822bf70 (inHerit, Heritage Council of Western Australia: Sugar Gum Trees, James Street, Guildford, place 07097; City of Swan Municipal Inventory no. 640; first sugar gums planted in Guildford in 1874, the James Street line probably in the late 1890s; a landmark that helps define the town)",
-        "https://echonewspaper.com.au/news/guildfords-gums-in-the-magical-spotlight/ (Echo News, 2024-10-10: Guildford's sugar gums planted in 1897 to mark Queen Victoria's golden jubilee; the shire agreed to keep them in 1999 after a community protest)"
+        "https://echonewspaper.com.au/news/guildfords-gums-in-the-magical-spotlight/ (Echo News, 2024-10-10: Guildford's sugar gums planted in 1897 to mark Queen Victoria's golden jubilee; the shire agreed to keep them in 1999 after a community protest)",
+        "https://inherit.dplh.wa.gov.au/public/inventory/details/e440cc97-9590-4ddc-a6ca-6a991822bf70"
       ],
       "access": "Free. On the public footpath of James Street, beside the railway station car park.",
       "curation_status": "flagged",
@@ -418,7 +419,11 @@
           "sighting_id": "4a43a291-97a7-4c40-8bf9-c183b1f07830",
           "note": "Photographed by a reader and sent through the app (2026-12-10); viewed and approved on 2026-12-10: the whole tree from across the road in bright sun: a tall pale-barked gum, its trunk splitting low into long smooth white limbs under an open, airy crown, one of a line of big gums along the street, a red brick wall and the railway car park behind; colour, daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
-      ]
+      ],
+      "official_register": {
+        "name": "inHerit, Heritage Council of Western Australia (place 07097, Sugar Gum Trees, James Street, Guildford)",
+        "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/e440cc97-9590-4ddc-a6ca-6a991822bf70"
+      }
     },
     {
       "id": "per_008",
