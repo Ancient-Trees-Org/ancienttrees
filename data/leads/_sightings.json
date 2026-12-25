@@ -23946,6 +23946,68 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "merley/mrl_001"
+  },
+  {
+   "sighting_id": "b386e84f-7bf3-400b-95ac-73143b129d46",
+   "user_id": "p_2148c0446f3fa2f271c63512",
+   "mine": false,
+   "name": "European Beech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": "200-400",
+   "girth_cm": 450,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.7772694444444,
+   "longitude": -1.98263888888889,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_2148c0446f3fa2f271c63512/B386E84F-7BF3-400B-95AC-73143B129D46.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 844,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
+  },
+  {
+   "sighting_id": "aaeda51d-abfb-4422-be88-1faa58b6acfd",
+   "user_id": "p_2148c0446f3fa2f271c63512",
+   "mine": false,
+   "name": "European Yew",
+   "unsure_among": null,
+   "species": "European Yew",
+   "age": "250",
+   "girth_cm": 300,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 50.7761861111111,
+   "longitude": -1.98306388888889,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_2148c0446f3fa2f271c63512/AAEDA51D-ABFB-4422-BE88-1FAA58B6ACFD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 966,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-25"
   }
  ]
 }
