@@ -13,6 +13,16 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-25 reader judge: a photograph for the Red Gum of Overbury Drive is held with a question
+
+- **Held as `doubt_location`: adelaide/ads_003, The Red Gum of Overbury Drive** (sighting 9135a485). The reader's photograph shows a tall, smooth-barked gum, but the setting does not match. In the photo, the trunk stands at a fence beside a straight, narrow back lane. Our tree stands in the middle of Overbury Drive, with the road bending around it. Nothing could settle it:
+  - our page has no photograph to compare with (the earlier one came down on 2026-12-06);
+  - the coordinate is not an exact fix (no `location_kind`);
+  - the press sources do not describe the tree's setting.
+
+  So we ask the reader with the `photo_elsewhere` question. The photograph was only added to their own collection, so it has no submissions row, and `hold_reply.py` sent nothing. The text is in drafts/hold-question-9135a485-2026-12-25.md. A session sends it to the account's address as a one-mail batch. If they say it is another gum, it becomes a new tree at their spot.
+- Nothing else waited: no copyright notices, reports, note checks, readers' edits, feedback, tips or mailed words. The 12 `lead` rows in _sightings.json belong to our own account (`mine`) and were left alone as before. `--unjudged` was 0 at the start and at the end. The qa source checks found nothing to fix, preflight showed 0 problems and i18ncheck was clean.
+
 ## 2026-12-25 reader judge: Cathedral Grove's Big Tree gets its first photograph; a 1934 coast redwood at The Butchart Gardens goes live
 
 - **First photograph on cathedral-grove/cgv_001**, The Big Tree of Cathedral Grove (sighting 32e10b19). A reader's view straight up the furrowed Douglas-fir column, taken 9 m from our pin. The species and size match. A second photograph of the same send is in the gallery, matched on the band where the dark lower trunk meets the paler upper column.

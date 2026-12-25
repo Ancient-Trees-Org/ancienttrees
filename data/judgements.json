@@ -139,6 +139,28 @@
    "agreed": null
   },
   {
+   "id": "sight:9135a485-9170-4fef-9cae-c1e3a92eef6d",
+   "seen": "2026-12-25",
+   "kind": "photo of a tree we map",
+   "tree": "The Red Gum of Overbury Drive",
+   "city": "Adelaide",
+   "species": "River Red Gum (Eucalyptus camaldulensis)",
+   "photo": "out/sightings/9135a485-9170-4fef-9cae-c1e3a92eef6d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 89,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about River Red Gum (Eucalyptus camaldulensis)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_location: a big gum beside a straight back lane behind a fence, while ours stands in the middle of Overbury Drive; no exact fix and no photo on the page to compare, so the reader is asked which tree and where (no submissions row, so a session sends the question)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",
