@@ -14,7 +14,9 @@ A rule asking sessions to reuse phones and clean up after themselves would not
 hold: the duplicate "iPhone SE (sweep)" exists because a session did not find
 the first. So this script enforces the set instead, and runs at every session
 start (the SessionStart hook in .claude/settings.json) but only does anything
-when the disk is getting full:
+when the disk is getting full. weekly_cleanup.py runs it too, every two hours
+under 40 GB, because the hook misses sessions opened in another folder
+(2026-12-25):
 
     python3 scripts/devices_tidy.py               # say what it would do
     python3 scripts/devices_tidy.py --apply       # do it
@@ -33,7 +35,7 @@ What it does, and only to things nobody used in the last IDLE_HOURS:
   (clean, no commit that is not on origin/main) and that nobody touched lately.
 
 It never touches anything running: a booted simulator, a live emulator, a
-worktree with uncommitted files. Those are a session at work.
+worktree with uncommitted files or one a running program works in. Those are a session at work.
 """
 
 import argparse
@@ -173,9 +175,26 @@ def plan_android(now):
     return actions, notes
 
 
+def open_paths():
+    """Every file and working folder a running program holds, or None when that cannot be told."""
+    try:
+        out = subprocess.run(["lsof", "-n", "-P", "-Fn"], capture_output=True, text=True, errors="replace").stdout
+    except OSError:
+        return None
+    return [l[1:] for l in out.splitlines() if l.startswith("n/")] or None
+
+
+def in_use(path, opened):
+    p = str(path)
+    return any(o == p or o.startswith(p + "/") for o in opened)
+
+
 def plan_worktrees(now):
     import checkouts
     actions = []
+    opened = open_paths()
+    if opened is None:
+        return actions
     for w in checkouts.worktrees()[1:]:
         path = pathlib.Path(w["path"])
         if WORKTREES not in path.parents:
@@ -191,7 +210,7 @@ def plan_worktrees(now):
             last = newest_mtime(gitdir)
         except (OSError, IndexError):
             continue
-        if not idle(last, now):
+        if not idle(last, now) or in_use(path, opened):
             continue
         actions.append(("worktree", path, path.name, "clean and on origin/main"))
     return actions
