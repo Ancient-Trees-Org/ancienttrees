@@ -1472,6 +1472,26 @@
    "outcome": "retired",
    "what": "Friends of the Public Garden confirm the beech north of the Bagheera Fountain was removed in July 2026; retired, and the rock elm's story no longer points to it",
    "closed": "2026-12-25"
+  },
+  "p_858a4a574dfc54ba6c4ccb8c|aug_002": {
+   "tree_id": "aug_002",
+   "city": "augusta-georgia",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-25T18:50:29.03112+00:00",
+   "flagged": "2026-12-25T18:52:21",
+   "status": "open"
+  },
+  "p_858a4a574dfc54ba6c4ccb8c|aug_001": {
+   "tree_id": "aug_001",
+   "city": "augusta-georgia",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-25T18:50:28.830314+00:00",
+   "flagged": "2026-12-25T18:52:21",
+   "status": "open"
   }
  }
 }
