@@ -1053,6 +1053,34 @@
    "agreed": null
   },
   {
+   "id": "lead:663684fd-15d3-48a8-9189-62d5743d0806",
+   "seen": "2026-12-25",
+   "kind": "a tree we do not map",
+   "tree": "Japanese Magnolia in Augusta",
+   "city": null,
+   "species": "Japanese Magnolia",
+   "photo": "p_858a4a574dfc54ba6c4ccb8c/663684FD-15D3-48A8-9189-62D5743D0806.jpg",
+   "reader_note": "Magnolia x soulangiana planted in 1860 behind Fruitland Nursery which became Augusta National Golf Course",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Magnolia"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a saucer magnolia in full pink blossom alone on a front lawn, wide crown on several stems. Somewhat special in its setting; private garden seen from the sidewalk, so it ships with an honest access line. Hand-placed pin, approximate. The 1860 planting is the reader's account. Live as augusta-georgia/aug_002.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:9656ddd1-0d50-4191-8a15-c1a23cfe36bb",
    "seen": "2026-12-24",
    "kind": "photo of a tree we map",

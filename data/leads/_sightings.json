@@ -24441,9 +24441,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: a saucer magnolia in full pink blossom on the lawn of a front garden, several stems rising from one short trunk into a wide crown, petals on the grass and the sidewalk, a porch and a hedge behind, blue sky, daylight, colour. Live as augusta-georgia/aug_002 under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "augusta-georgia/aug_002"
   }
  ]
 }

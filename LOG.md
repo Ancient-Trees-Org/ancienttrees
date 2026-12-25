@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-25 reader judge: a saucer magnolia in Augusta
+
+- **Augusta, Georgia (aug_002)**: a saucer magnolia in full pink blossom on a front lawn on Bransford Place, from the same reader who sent the Old Government House ginkgo. The garden is private but plainly seen from the sidewalk, so it went live with "Seen from the sidewalk; the garden is private." The pin was placed by hand, so it is approximate. The 1860 planting is given as the reader's account. Their note also ties the tree to Fruitland Nursery, which stood about 2.8 km away where Augusta National is now; we have not checked that, so it stays out of the story. The app filed the photo as December, which is the day it was sent, so the photo goes by what it shows (`season_seen` blossom) with no month. The Augusta intro now names both trees. Titles in the eight app languages are done.
+- `reader_backlog.py --unjudged` empty at start and end; no reports, note checks, reader edits, feedback or copyright notices open.
+
 ## 2026-12-25 reader judge: six readers' trees live, a Manistee ambassador
 
 - **Varese, park of Villa Mirabello, four new trees** from one reader: a London plane (var_011) and a many-stemmed conifer beside the villa (var_012), both pinned from the photos' own GPS; an evergreen magnolia (var_013) and a red-trunked conifer (var_014), sent as photos of the Great Cedar (var_001) but plainly other trees (my look and the blind look both said no), so `other_tree`, then live with approximate pins (`SENT_FOR_PIN`). The two conifers are given as "Conifer (Pinophyta)" until a reader names them. Two register planes stand about 100 m off, so neither is claimed. The conifer tree's three further photos were the other three trees again, so they were left off as `duplicate`. The Varese intro, FAQ and question texts now say fourteen.

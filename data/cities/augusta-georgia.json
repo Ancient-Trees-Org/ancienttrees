@@ -2,7 +2,7 @@
   "city": "Augusta",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Augusta stands on the Savannah River in eastern Georgia, one of the state's oldest towns. A visitor sent us a ginkgo by Old Government House on Telfair Street, which they say was planted in 1791 to mark George Washington's visit, the year he toured the South as president. A small stone marker stands at its foot. If you have read the marker, tell us what it says.",
+  "intro": "Augusta stands on the Savannah River in eastern Georgia, one of the state's oldest towns. Visitors have sent us two of its trees: a ginkgo by Old Government House on Telfair Street, which they say was planted in 1791 to mark George Washington's visit, and a saucer magnolia on a front lawn on Bransford Place, said to date from 1860, that turns pink in late winter. If you know either tree, tell us what you know.",
   "meta_description": "The ginkgo at Old Government House in Augusta, Georgia, said to be planted in 1791 for George Washington's visit: where it stands and what we know.",
   "hero_tree_id": "aug_001",
   "oldest_tree_id": "aug_001",
@@ -69,6 +69,52 @@
         "sign_subject": false,
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a big ginkgo on a bare earth lawn, one massive straight trunk under a wide green crown, a small stone marker at its foot, white porched houses behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere.",
         "season_seen": "green"
+      }
+    },
+    {
+      "id": "aug_002",
+      "name": "The Saucer Magnolia of Bransford Place",
+      "species": "Saucer Magnolia (Magnolia x soulangeana)",
+      "age_estimate": "planted in 1860, by a visitor's account",
+      "age_basis": "source",
+      "location": {
+        "address": "Front garden on Bransford Place, Augusta, Georgia 30904",
+        "latitude": 33.4781617860463,
+        "longitude": -82.0163631206583,
+        "neighbourhood": "Bransford Place"
+      },
+      "how_to_recognise": "A spreading magnolia alone on the front lawn of a house with a white porch, several pale grey stems from one short trunk, a dark hedge behind it; pink and white blossom in late winter.",
+      "access": "Seen from the sidewalk; the garden is private.",
+      "verified_sources": [],
+      "story": "A saucer magnolia on the front lawn of a house on Bransford Place in Augusta, Georgia, planted in 1860 by a visitor's account. Each late winter it covers itself in pink and white flowers before a single leaf opens.",
+      "found_by_reader": {
+        "sighting_id": "663684fd-15d3-48a8-9189-62d5743d0806",
+        "date": "2026-12-25"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "663684fd-15d3-48a8-9189-62d5743d0806",
+        "date": "2026-12-25",
+        "note": "Where the reader put the tree on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-25 reader judge: sent by a reader (663684fd-15d3-48a8-9189-62d5743d0806, through the app). Photograph viewed: a saucer magnolia in full pink blossom on the lawn of a front garden, several stems rising from one short trunk into a wide crown, petals on the grass and the sidewalk, a porch and a hedge behind, blue sky, daylight, colour. Published under the closed list for a reader's tree: private front garden but plainly seen from the sidewalk (CLAUDE.md hard rule 10). The reader's own figures: name 'Japanese Magnolia in Augusta', species 'Japanese Magnolia', age '175'. The planting year is theirs (app note); their note also links it to Fruitland Nursery, which we have not checked and do not repeat. Pin hand-placed, reverse lookup Bransford Place (OpenStreetMap). The app's month (12) is the sending day: the photo shows full blossom, which saucer magnolias in Augusta carry in late winter.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/aug_002-saucer-magnolia-of-bransford-place.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1015,
+        "height": 1468,
+        "source": "contributor",
+        "contributor_user_id": "p_858a4a574dfc54ba6c4ccb8c",
+        "sighting_id": "663684fd-15d3-48a8-9189-62d5743d0806",
+        "people_shown": false,
+        "sign_subject": false,
+        "season_seen": "blossom",
+        "taken_month_basis": "not the photo's date: the app's December is the day it was sent, and the full blossom shows late winter",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-25, through the app); viewed and approved on 2026-12-25: a saucer magnolia in full pink blossom on the lawn of a front garden, several stems rising from one short trunk into a wide crown, petals on the grass and the sidewalk, a porch and a hedge behind, blue sky, daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]
