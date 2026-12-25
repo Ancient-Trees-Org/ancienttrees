@@ -3329,6 +3329,22 @@
     "species": null
    }
   },
+  "663684fd-15d3-48a8-9189-62d5743d0806": {
+   "seen_at": "2026-12-25T18:47:29",
+   "tree": "augusta-georgia/aug_002",
+   "values": {
+    "age": "175",
+    "girth_cm": null,
+    "lat": 33.478162,
+    "lng": -82.016363,
+    "months": [
+     12
+    ],
+    "name": "Japanese Magnolia in Augusta",
+    "note": "0e33a1f9c248b65c",
+    "species": "Japanese Magnolia"
+   }
+  },
   "665082d2-815b-4630-883a-5f619725cdb9": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "melbourne/mel_017",
