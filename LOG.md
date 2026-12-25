@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 reader judge: a giant sequoia in Queenstown
+
+- **New tree: The Giant Sequoia by Queenstown Gardens** (queenstown/qtn_001, submission 3031, lead:34905235). A huge fluted red trunk with two people at its foot for scale, beside a path at the edge of the gardens. The pin was placed by hand, so it is approximate. The story gives what the sources say: the gardens were begun in 1867 by the first mayor, and a Frankton sequoia planted around 1870 has the largest girth for the species outside California (NZ Tree Register 1160). It does not claim this is the Wellingtonia on the gardens' heritage list, because no source says so. It is a new one-tree place. Titles are in all eight app languages, and Queenstown's names were looked up.
+- **Where the earlier run got stuck**: the private upload is still missing from the `sightings` bucket (HTTP 400), but the app's public copy in `shared-sightings` was there, so the photograph was looked at from that copy. **For a session**: `fetch_waiting_photos.py` / `sightings_inbox.fetch_photo()` could fall back to `shared-sightings` when the private object is missing. Also find out why the app's private upload never finished.
+- Copyright notices, the sighting queue, reports, note checks, readers' edits, feedback, tips and readers' words: all empty. `reader_backlog --unjudged` is empty at the end.
+
 ## 2026-12-25 reader judge: an oak in Merley, two photographs into galleries, Queenstown still missing
 
 - **New tree: The Oak of Fenners Field, Merley (Poole, Dorset)** (merley/mrl_001). A broad oak growing in the open at the woodland edge of a mown field, bare in winter. The pin is the photo's own GPS fix; the girth (700 cm) and age (200 to 400 years) are the reader's figures. It is a new one-tree place, so it gets no place page. Titles are in all eight app languages. The congratulation mail goes from tell-readers.yml after the deploy.

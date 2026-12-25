@@ -23908,9 +23908,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-25"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-25: the whole lower trunk of a giant sequoia from the path, deeply fluted red bark, long upturned limbs, two people standing against its foot for scale, a lawn, a path and a rope fence behind, daylight, colour. A giant sequoia worth the walk; live as queenstown/qtn_001 with an approximate pin (placed by hand) under the closed list.",
+   "seen": "2026-12-25",
+   "judged": "2026-12-25",
+   "published_as": "queenstown/qtn_001"
   },
   {
    "sighting_id": "a248c08d-c245-4e32-819f-11f8dfbb0804",

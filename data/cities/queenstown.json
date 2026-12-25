@@ -1,0 +1,77 @@
+{
+  "city": "Queenstown",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Queenstown sits on the shore of Lake Wakatipu in Otago, under the Remarkables. Its first mayor, James Robertson, began planting the town's gardens on a lakeside peninsula in 1867, and the settlers' conifers have grown huge since. A giant sequoia beside the gardens, with a fluted red trunk flaring wide at the foot, was sent to us by a visitor.",
+  "meta_description": "A giant sequoia by Queenstown Gardens on Lake Wakatipu, sent by a visitor: where it stands and what we know about it.",
+  "hero_tree_id": "qtn_001",
+  "oldest_tree_id": "qtn_001",
+  "trees": [
+    {
+      "id": "qtn_001",
+      "name": "The Giant Sequoia by Queenstown Gardens",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "location": {
+        "address": "Near Queenstown Gardens, Queenstown, Otago",
+        "latitude": -45.0348287463754,
+        "longitude": 168.66185564507,
+        "neighbourhood": "Queenstown Gardens"
+      },
+      "story": "A giant sequoia planted around 1870 in Frankton, across the bay, has the largest girth recorded for the species outside its native California, and this one stands in the same town, near Queenstown Gardens. The gardens were begun in 1867 by James Robertson, Queenstown's first mayor, on the peninsula that reaches into Lake Wakatipu.",
+      "how_to_recognise": "A giant sequoia beside a gravel path and a lawn: a huge fluted red trunk flaring wide at the foot, its long limbs curving out and turning up at the tips.",
+      "access": "Beside a path at the edge of the public gardens, open at all hours.",
+      "verified_sources": [
+        "Reader's photograph and pin, sent through the app on 2026-12-25 (sighting 34905235)",
+        "https://en.wikipedia.org/wiki/Queenstown_Gardens (Queenstown Gardens: created 1867, first trees planted by the first mayor, James W. Robertson)",
+        "https://www.treeregister.nz/tree/view/1160 (New Zealand Tree Register: the Highview Terrace giant sequoia in Frankton, planted c1870, largest recorded girth for the species outside its natural range)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "34905235-89f5-4619-b36d-3f140212348a",
+        "date": "2026-12-25"
+      },
+      "verify_notes": "2026-12-25 reader judge: sent by a reader through the app (submission 3031, sighting 34905235), no name, species or note given; pin placed on the map by hand at the edge of Queenstown Gardens. Its private upload was missing from storage (HTTP 400); the shared copy was read instead. Photograph viewed: the whole lower trunk of a giant sequoia from the path, deeply fluted red bark, long upturned limbs, two people standing against its foot for scale, a lawn, a path and a rope fence behind, daylight, colour. Species from the photograph (fluted red bark, upturned limbs). Not the New Zealand Tree Register's St Omer Park sequoia (TR 1175, 1 km west, with a big second stem from the base) nor the Frankton one (TR 1160). Queenstown Gardens' heritage list includes a Wellingtonia planted by J. W. Robertson; whether this is it is not known, so the story does not say so.",
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "34905235-89f5-4619-b36d-3f140212348a",
+        "date": "2026-12-25",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/qtn_001-the-giant-sequoia-by-queenstown-gardens.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_c63f6ce8fa53053fe7d1680c",
+        "sighting_id": "34905235-89f5-4619-b36d-3f140212348a",
+        "people_shown": true,
+        "sign_subject": false,
+        "season_seen": "green",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "note": "Photographed by a reader and sent through the app (2026-12-25); viewed and approved on 2026-12-25: the whole lower trunk of a giant sequoia from the path, deeply fluted red bark, long upturned limbs, two people standing against its foot for scale, a lawn, a path and a rope fence behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A giant sequoia by Queenstown Gardens on Lake Wakatipu, sent by a visitor: where it stands and what we know about it.",
+  "question_answer": "The Giant Sequoia by Queenstown Gardens stands beside a path at the edge of the public gardens in Queenstown, open at all hours.",
+  "question_context": "Queenstown grew up in the 1860s gold rush on the shore of Lake Wakatipu, and its gardens were among the first things the new town made. James Robertson, the first mayor, planted the first two trees, English oaks, in 1866 with the nurseryman of the day, and the gardens opened in 1867 on the peninsula that reaches out into the lake. Today they cover almost fifteen hectares, and the trees Robertson planted, among them a Wellingtonia, as New Zealanders long called the giant sequoia, are protected as heritage trees. The giant sequoia on this page stands beside a path at the edge of the gardens, where a visitor photographed it and sent it to us. Giant sequoias come from the western slopes of the Sierra Nevada in California, and settlers planted them across New Zealand. One in Frankton, across the bay, planted around 1870, has the largest girth recorded for the species outside its native range, according to the New Zealand Tree Register. We have no age or measurement for this one yet, and our pin marks the area rather than the trunk.",
+  "faq": [
+    {
+      "q": "Can I visit The Giant Sequoia by Queenstown Gardens?",
+      "a": "Yes. It stands beside a path at the edge of the public gardens, open at all hours."
+    },
+    {
+      "q": "How old is the giant sequoia by Queenstown Gardens?",
+      "a": "We do not have an age for it yet. The gardens were begun in 1867, and a giant sequoia in Frankton nearby was planted around 1870."
+    },
+    {
+      "q": "Where is the biggest giant sequoia near Queenstown?",
+      "a": "The New Zealand Tree Register records a giant sequoia at Highview Terrace in Frankton, planted around 1870, with the largest girth known for the species outside California."
+    }
+  ]
+}
