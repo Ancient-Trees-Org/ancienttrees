@@ -6,6 +6,13 @@
 - **Pins moved by readers, both of them approximate**: Burbank's Royal Walnut (sebastopol/srs_001), moved 98 m within the Burbank Experiment Farm (report 1000237), and the Memorial Park tulip poplar (atlanta/atl_003), moved 5 m (report 1000238). Both stay `approximate`, `pin_source` records the report, and each reader got the standard pin thank-you.
 - No copyright notices, queued photographs, note checks or reader edits were open. The 12 `lead` rows from our own account (`mine`) were left alone as before. `--unjudged` was 0 at the start and at the end. The qa source checks, preflight (0 problems) and i18ncheck are clean.
 
+## 2026-12-25 night run (window from 19:12): Verona cedar retired, El Sargento girth
+
+- **Retired ver_010 (the cedar of Piazza Indipendenza, Verona)**: L'Arena and Verona Sera report the city felled it on 19 August 2026, at risk of collapse, a paulownia to replace it. Reader tip 1490 had put it on the map in November from older pictures. Verona is at 11 trees; question_meta now says "ten more"; the tip's row carries `photo_unused: retired`.
+- **Enrichment pass (cambridge, mexico-city, verona, verify agent, ~97k tokens)**: mex_011 El Sargento gained girth 1250 cm (Universidad Veracruzana article). ver_009's location_site was refused by enrich.py (it needs a source URL), so nothing was added there. The other 12 gaps are recorded as dead ends for 90 days.
+- Rung 2: health.py exits 1 on the iOS run only, which never got a macOS runner (capacity). Not a code fault, nothing to fix. Web errors orange for one new type. Rung 1: reader_backlog is empty. The Augusta sycamore lead (248d0fa1) was the reader judge's and is held `not_theirs` by it.
+
+
 ## 2026-12-25 reader judge: Augusta note checks
 
 - **aug_002 (the Bransford Place saucer magnolia)**: the reader's note was flagged `given`. Under the brief's rule for given facts, the planting behind Fruitland Nursery now goes in the story as the visitor's account. The earlier run had left it out because it was unchecked. That Fruitland's grounds became Augusta National is the club's own history. Closed `fixed`, with no answer under the note.
