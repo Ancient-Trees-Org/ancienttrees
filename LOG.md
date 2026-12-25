@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-25 night run, third attempt: re-checked, still nothing to ship
+
+- Pulled; no claims standing; `leads.py --ready` 0; reader backlog empty. `passcheck.py --pending` still shows only stale files, id clashes and duplicates (many sit within 50 m of live trees under other ids), plus the single written bos_046. Own research is paused, so no verify pass was dispatched. Nothing was pushed except this entry.
+
 ## 2026-12-25 night run, second attempt: still nothing to ship
 
 - Claims: none standing. `leads.py --ready` is 0. `passcheck.py --pending` lists only stale files plus three single trees: bos_046 is written and waits for a merge check, and txf_001 (Taiwan) and wxf_001 (Wexford) still need stories. Taiwan's file also holds a duplicate of clg_001 and Wexford's holds one of wvh_002. These were not written this window because own research is paused and each is a single tree.
