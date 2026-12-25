@@ -5405,34 +5405,26 @@
    "sent": []
   },
   "p_e62f1f6f81f7b4087f55bce5": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-25",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "3792cb17-d468-4905-bd60-12441830d61f",
      "tree_id": "rom_010",
-     "tree_name": "The Fitolacca of the Capitoline",
-     "city": "Rome",
-     "city_slug": "rome",
-     "display_name": null,
-     "live": "2026-12-25"
+     "mailed": "2026-12-25"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_f4256ac164eadc8da4b08338": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-25",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "65e3404a-1142-4603-8df8-c3cb8edeaf06",
      "tree_id": "mad_019",
-     "tree_name": "The White-Trunked Eucalyptus of the Retiro",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-25"
+     "mailed": "2026-12-25"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
