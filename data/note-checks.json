@@ -1458,6 +1458,17 @@
    "outcome": "holds",
    "what": "no number in the note; the visitor's girth estimate of about six metres is already on the page",
    "closed": "2026-12-24"
+  },
+  "p_8170e095b35509bddc4687ab|bos_046": {
+   "tree_id": "bos_046",
+   "city": "boston",
+   "kinds": [
+    "dead",
+    "given"
+   ],
+   "updated_at": "2026-12-25T16:00:58+00:00",
+   "flagged": "2026-12-25T16:01:36",
+   "status": "open"
   }
  }
 }
