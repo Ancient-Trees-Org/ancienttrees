@@ -2356,7 +2356,8 @@
    "summary": "MapTab.topSpecies is never read; it groups and sorts the whole catalogue but nothing calls it.",
    "fix": "Delete the property.",
    "first_seen": "2026-12-24",
-   "status": "open"
+   "status": "fixed",
+   "fixed_in": "954d0413c"
   }
  ]
 }
