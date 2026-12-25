@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-25 second attempt, same window: nothing to publish
+
+- Claims: none standing. READY leads: 0. Reader backlog empty. Own research paused, so no verify pass.
+- Rung 2: iOS runs are cancelled at 15 minutes with no failed step (runner capacity, not the app). The `disabledUntilTimestamp` web error is in none of our code (one report, a browser extension); both answered with `health.py --answer`.
+- Pending write files: all stale or duplicates of live ids; bos_046 is removed (dead since July 2026). Open code-audit row (Perth count on Android) waits for Hidde's word. Nothing else on the ladder was workable.
+
 ## 2026-12-25 night run 19:46 window: nothing to publish, notes read
 
 - Rung 1: read the 5 new tree notes (Augusta x3, Tacoma, LaCrosse); none on the closed list, marked seen. The Augusta notes carry facts (planting years) and are flagged for the reader judge's note checks. The one waiting reader photo (dub_001) belongs to the reader judge; the backlog is empty.
