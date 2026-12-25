@@ -4542,6 +4542,24 @@
     "species": null
    }
   },
+  "961716a4-4584-4b93-835b-45a7c60166f8": {
+   "seen_at": "2026-12-25T05:21:55",
+   "tree": "tannay/tny_001",
+   "values": {
+    "age": "150",
+    "girth_cm": null,
+    "lat": 46.308563,
+    "lng": 6.177478,
+    "months": [
+     12,
+     12,
+     null
+    ],
+    "name": "Giant Sequoia",
+    "note": "586f7d060b91e0e0",
+    "species": "Giant Sequoia"
+   }
+  },
   "9620278d-6885-4b27-b86b-e5211e651a36": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lightning-ridge/lri_001",
