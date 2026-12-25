@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-25 night run, second attempt: still nothing to ship
+
+- Claims none, `leads.py --ready` 0, `prepare.py --status` has nothing to enrich and own research stays paused. The only "written, ready to merge" entry, bos_046 (Boston beech), was tried and refused by preflight: its slug is in REMOVED_TREE_SLUGS (dead since July, retired again today). Edit reverted; data/research/boston-common-verified.json is stale and should not be merged. Taiwan (txf_001) and Wexford (wxf_001) hold one tree each, below the floor, and wxf_001's pin is 37 km off. health.py still exits 1 only on the iOS UI walks (waits for the Mac). Nothing pushed except this entry.
+
 ## 2026-12-25 night run: nothing to ship, iOS CI red waits for the Mac
 
 - Rung 1: reader backlog is empty. Rung 2: health.py exits 1 on the iOS app only. The scheduled run 51852950575 failed on `AmbassadorAskWalk.testFullCitySheetSeatOpensApplySignedIn` ("ambassador-wanted" not hittable) and `PushWalk.testAfterANoItSaysHow` (no way back after the retry loop added in b39a02b1a). Both are simulator UI timing tests; this Linux runner has no simulator, so I did not change them blind. They need a session on the Mac. The orange web error (`disabledUntilTimestamp` TypeError, one type) is a note.
