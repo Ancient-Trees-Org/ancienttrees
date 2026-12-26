@@ -624,7 +624,7 @@
    "name": "Texas",
    "kind": "us_state",
    "population_m": 31,
-   "last_sourced": "2026-12-19",
+   "last_sourced": "2026-12-26",
    "tree_pages": 66,
    "phones_30d": 45,
    "web_30d": 0,
@@ -634,6 +634,10 @@
     {
      "date": "2026-12-19",
      "batch": "press-us-tx-2026-12-19"
+    },
+    {
+     "date": "2026-12-26",
+     "batch": "press-us-tx-2026-12-26"
     }
    ]
   },
@@ -642,7 +646,7 @@
    "name": "Florida",
    "kind": "us_state",
    "population_m": 23,
-   "last_sourced": "2026-12-19",
+   "last_sourced": "2026-12-26",
    "tree_pages": 25,
    "phones_30d": 38,
    "web_30d": 0,
@@ -652,6 +656,11 @@
     {
      "date": "2026-12-19",
      "batch": "press-us-fl-2026-12-19"
+    },
+    {
+     "date": "2026-12-26",
+     "batch": "press-us-fl-2026-12-26",
+     "note": "dry: 1 new"
     }
    ]
   },
@@ -683,12 +692,19 @@
    "name": "Pennsylvania",
    "kind": "us_state",
    "population_m": 13,
-   "last_sourced": "2026-12-14",
+   "last_sourced": "2026-12-26",
    "tree_pages": 48,
    "phones_30d": 25,
    "web_30d": 0,
    "press_mails": 23,
-   "press_replies": 0
+   "press_replies": 0,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "batch": "press-us-pa-2026-12-26",
+     "note": "dry: 2 new"
+    }
+   ]
   },
   {
    "id": "US-IL",
