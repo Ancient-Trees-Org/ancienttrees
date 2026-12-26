@@ -25064,6 +25064,84 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "hamburg/hbg_008"
+  },
+  {
+   "sighting_id": "2e72f578-5089-4a82-9612-c4bb2d7ccd2a",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "The Louisiana Beech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 55.9697025124485,
+   "longitude": 12.5424452558813,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/2E72F578-5089-4A82-9612-C4BB2D7CCD2A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/2e72f578-5089-4a82-9612-c4bb2d7ccd2a-extra-1.jpg",
+    "out/sightings/2e72f578-5089-4a82-9612-c4bb2d7ccd2a-extra-2.jpg",
+    "out/sightings/2e72f578-5089-4a82-9612-c4bb2d7ccd2a-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
+  },
+  {
+   "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "Simmerbølle Oaks",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 54.9528680636263,
+   "longitude": 10.7747642837585,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/D6C0370D-68E9-4664-AAF3-620E49FABA0E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/d6c0370d-68e9-4664-aaf3-620e49faba0e-extra-1.jpg",
+    "out/sightings/d6c0370d-68e9-4664-aaf3-620e49faba0e-extra-2.jpg",
+    "out/sightings/d6c0370d-68e9-4664-aaf3-620e49faba0e-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
