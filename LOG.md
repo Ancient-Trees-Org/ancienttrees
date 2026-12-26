@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: one more test upload held, nothing else waiting
+
+- No product change. The only queued photograph (ed112fa5, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point), with the same shrine camphor picture as before. Held `wrong_tree` as test data through sightings_publish.py. Nothing on the page changed and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or open feedback. The 12 old `lead` rows without a `hold` are the owner's own September and October sightings, left as before. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-26 reader judge: a second visitor's photographs of the Winston-Salem willow oak
 
 - Two app photographs from a second visitor of The Willow Oak of Magnolia Street (winston-salem/wns_001), added by another reader earlier today, are confirmed in its gallery. They were already up there under live first. One shows the whole tree from the sidewalk, the other its flaring foot beside the iron fence. Both judges matched the same trunk: the low split into upright stems, and the knot just below it. The finder's sharp photograph stays the lead. Both new ones are filed as `bare`.
