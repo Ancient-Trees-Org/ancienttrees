@@ -19,7 +19,20 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
-## 2026-12-25
+## 2026-12-26
+
+Last 24 hours: reader-judge data commits (Bartonville btv_001, Katikati merge, pins, mail replies) plus digest and log files. Yesterday's two meta-description WARNs are fixed in the build (Lyon plane now "132-year-old", Cathedral Grove now "An 800-year-old").
+
+- NOTE, btv_001 hero photograph is 194 by 227 px (data/cities/bartonville.json, built bartonville/omg-tree-of-bartonville.html): the hero `<img>` has `sizes="(max-width: 900px) 100vw, 450px"` and a single 194w candidate, so it is upscaled to full phone width and will look soft. CLAUDE.md says a reader's photograph is never refused on the light score, so it ships rightly; the fault is only presentation. Also served from the Supabase storage host, not ancienttrees.app (the session brief's "2 photographs not on our own domain" is this class; "A photograph loads at the size it is shown" and vendoring rules). No rule broken; tell the reader judge to swap in a larger frame if the reader sends one.
+- NOTE, the tree page and place page for bartonville carry no em dashes, banned words or private location; access says honestly it is a private ranch seen from the road (hard rule 10 holds).
+
+App half (six iPhone SE screenshots: tree, visitors, city-map-full, city, collect-away, collect-compare):
+- NOTE APP, visitors.png ("New from visitors") shows only the title, its one-line subtitle and a spinner on an otherwise empty white screen. If that is the real state at capture time it is the sweep catching a load, but a person on a slow network sees an empty page with no timeout or empty-state line; check the Faults.swift `-fault=slow` and `-fault=offline` frames for this screen (QA: "Every button answers", Faults.swift).
+- NOTE APP, city.png and city-map-full.png are the same frame (Aachen, "1 tree in Aachen"); the sweep's "full" variant did not expand the sheet, so the full-height city list is not actually being looked at for this city.
+- NOTE APP, collect-compare.png: the "How do I find it?" text for the Wilhelminalinde ends "It is not certain which lime this is." That closes a recognition line on what is not known (CLAUDE.md Stories: "Never end on what is not known"); it is also the one place a collector is asked to confirm a trunk, so the doubt is arguably the point. Judgement call for a session, not a fix.
+- No contradictions found on tree.png (long title wraps to three lines but is not clipped; stats, Seasons "1 of 4" and the three bottom buttons are consistent) or collect-away.png ("Add a tree" sheet copy matches its two buttons).
+
+
 
 Last 24 hours: reader-judge data commits only (Tannay tny_001, Arambol arl_001, West Wollongong wlo_001, Cathedral Grove cgv_001, Butchart Gardens vic_013). The five built tree pages have no em dashes and carry their photographs under the reader licence with no name. The findings below sit in the shared meta-description code and show on those pages too.
 
