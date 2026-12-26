@@ -4903,6 +4903,25 @@
     "species": "Coolibah"
    }
   },
+  "96759107-c9c3-4276-86a0-5ca11ea70d1b": {
+   "seen_at": "2026-12-26T11:46:51",
+   "tree": "sandholts-lyndelse/sdl_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.191992,
+    "lng": 10.278361,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Sandholt pollarded ash avenue",
+    "note": null,
+    "species": "European Ash"
+   }
+  },
   "968c829e-effd-4454-8b9c-271da4d79854": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "new-forest/nwf_002",
