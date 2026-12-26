@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, seventh attempt: same picture, nothing shipped
+
+- Pulled, no claims standing, `leads.py --ready` 0, `passcheck.py --pending` holds only stale or duplicate-id files plus the bos_046 and wxf_001 entries named below. Reader backlog clear. health.py: iOS scheduled run still red (needs a Mac session); web errors orange on one `disabledUntilTimestamp` TypeError from a single report on one page, under the 3-page threshold, left. Own research is paused, so nothing was dispatched. No trees shipped.
+
 ## 2026-12-26 night run, sixth attempt: nothing shippable on the shelf
 
 - Pulled, no claims standing, `leads.py --ready` is 0. The only unpublished verified entries are bos_046 (removed July 2026, already marked removed in its lead), wxf_001 (held: its pin is in Bunclody, not Wexford town, needs a verify pass to restate) and a Taiwan note with no tree. Own research is paused, so no verify pass was dispatched. Reader backlog clear. No trees shipped.
