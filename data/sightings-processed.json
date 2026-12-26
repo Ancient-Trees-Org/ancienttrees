@@ -14118,13 +14118,15 @@
    "outcome": "published",
    "date": "2026-12-26",
    "city_slug": "humlebaek",
-   "tree_id": "hlb_001"
+   "tree_id": "hlb_001",
+   "pin_checked": "2026-12-26"
   },
   "d6c0370d-68e9-4664-aaf3-620e49faba0e": {
    "outcome": "published",
    "date": "2026-12-26",
    "city_slug": "simmerbolle",
-   "tree_id": "sbl_001"
+   "tree_id": "sbl_001",
+   "pin_checked": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
