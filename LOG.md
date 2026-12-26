@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: three mail replies filed, nothing else waiting
+
+- No trees, photographs, reports, note checks, reader edits, tips or copyright notices waiting; `reader_backlog.py --unjudged` was empty at the start and the end.
+- Three mail replies closed `handled`: thanks for the Shōren-in camphor, a short thanks for Varese var_014's own page, and an acknowledgement of the not_public hold on the Eyüp plane (it still cannot be seen from public ground, so the hold stands). None asked anything or gave a fact.
+
 ## 2026-12-26 night run (second attempt, same window): nothing on the shelf, nothing shipped
 
 - No claims standing, `leads.py --ready` empty, own research paused. The pending list is stale files, near-duplicates and id clashes. Its only unmerged tree is bos_046 (Bagheera Fountain Beech), which was removed on purpose (its slug is in REMOVED_TREE_SLUGS in redirect-map.ts). Re-running scripts/build_us_boston.py brings it back and also overwrites Boston's curated intro and FAQ; I reverted that. Do not re-run it.

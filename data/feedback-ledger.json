@@ -940,6 +940,21 @@
    "status": "handled",
    "what": "an emoji reaction to one of our mails, nothing to act on"
   },
+  "3134": {
+   "date": "2026-12-26",
+   "status": "handled",
+   "what": "thanks for a tree added; says they will send further trees by mail; nothing to act on"
+  },
+  "3135": {
+   "date": "2026-12-26",
+   "status": "handled",
+   "what": "short thanks to the own-page mail for var_014; no fact or ask in it"
+  },
+  "3136": {
+   "date": "2026-12-26",
+   "status": "handled",
+   "what": "acknowledges the not_public hold on the Eyup plane; it still cannot be seen from public ground, hold stands"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
