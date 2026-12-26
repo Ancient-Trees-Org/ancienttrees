@@ -7,6 +7,10 @@
 - **Reports 1000243 and 1000244** (wrong location on seo_004, both from the chip with no words of their own): our pin is the register's point beside the Constitutional Court, and the reader was standing at the other pine. The pin stays. 1000243 got the standard pin thank-you and 1000244, its duplicate, is closed `holds`, so nobody gets two mails.
 - No copyright notices, note checks, reader edits, feedback or tips were waiting. reader_backlog --unjudged was empty at the start and at the end. The qa source checks, preflight (0 problems) and i18ncheck are clean.
 
+## 2026-12-26 night run: enrichment pass, Heidelberg sequoia and Holdermann Oak
+
+Rung 5 (enrichment; rungs 1 to 4 clear: reader backlog empty, the two waiting photos are the reader judge's, health only an orange web error). One verify pass over savannah, bologna, heidelberg, catania and chadds-ford (14 trees, 38 gaps). It improved hei_008 (register record and girth 792 cm from the DDG champion-tree page) and hei_009 (OSM natural-monument node); `enrich.py --apply` refused both pins for lacking a lat/lng/URL in the answer. The other 12 trees stay as they were: several sources timed out or returned 403, so all 38 gaps are recorded as 90-day dead ends. preflight 0 problems. Pass cost not logged in data/agent-costs.json (agent reports 81k tokens, 20 tool calls).
+
 ## 2026-12-26 reader judge: the Franciszkanska Ginkgo of Krakow gets its first photograph
 
 - **The Franciszkanska Ginkgo** (krakow/kra_017, sighting 69167036) had no photograph. It now has a reader's, taken today: the whole tree bare in winter, seen from below, with the Old Town buildings behind it. The spur shoots on the twigs show it is a ginkgo, and the photograph was taken 29 m from our pin. The light script said POOR because the sky was grey, but it is a daylight photograph and that score never refuses a reader's photo. It is filed as December, `season_seen` bare. There was no photograph of ours to compare it with. The reader is mailed that it is live.
