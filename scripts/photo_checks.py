@@ -26,6 +26,11 @@ to what a judge wrote:
         one reader): one of the two pages is wrong. It waits until somebody
         looked at both.
 
+  small a long edge under MIN_EDGE pixels (Hidde, 2026-12-26, the OMG Tree of
+        Bartonville, 194 by 227 stretched over the page: "officially too
+        small for the website"). It stays off the page, lead and gallery.
+        About quality only: size still says nothing about who took it.
+
     python3 scripts/photo_checks.py --live              every rule over everything live (exit 1 on a hit)
     python3 scripts/photo_checks.py --file <image>...   the bands on these files
     python3 scripts/photo_checks.py --allow bars <photo or sighting id> "<their yes, or what the bands are>" [--crop left,top,right,bottom]
@@ -63,6 +68,7 @@ FLAT = 2.2         # a row whose colours vary less than this is a band
 BAR = 0.015        # the share of the side a band must cover, on both edges
 
 
+MIN_EDGE = 300     # pixels on the long edge; under it a page can only show blocks
 FAR_M = 1000       # metres between the photograph's place and our pin
 
 
@@ -429,8 +435,36 @@ def far_live():
     return out
 
 
+def small_problem(src, *names):
+    """Why this file is too small for any page, or None."""
+    import photo_size
+    size = src.size if hasattr(src, "size") else photo_size.size(src)
+    if not size or max(size) >= MIN_EDGE or allowed("small", src if isinstance(src, str) else None, *names):
+        return None
+    return (f"too small for the website ({size[0]} by {size[1]} pixels, the long edge needs {MIN_EDGE}). Leave the "
+            "photograph off (`photo_unused` too_small on a new tree's lead); the tree itself is judged as usual")
+
+
+def small_live(cities=None):
+    """[(city, tree id, n, width, height)] of live photographs too small for a
+    page. Read from the recorded size: the copy on disk may be a thumbnail."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(cities or os.path.join(ROOT, "data", "cities"), "*.json"))):
+        with open(path, encoding="utf-8") as fh:
+            trees = json.load(fh).get("trees", [])
+        for t in trees:
+            for n, b in enumerate([t.get("photo") or {}] + list(t.get("photos") or [])):
+                w, h = (b or {}).get("width"), (b or {}).get("height")
+                if not (w and h and b.get("url")) or max(w, h) >= MIN_EDGE:
+                    continue
+                if b.get("status") in (None, "approved") and not allowed("small", b["url"], b.get("sighting_id")):
+                    out.append((os.path.basename(path)[:-5], t.get("id"), n, w, h))
+    return out
+
+
 def problem(src, city, tree_id, sid="", user=None, names=(), rows=None, fix=None):
-    return (bar_problem(src, sid, *names)
+    return (small_problem(src, sid, *names)
+            or bar_problem(src, sid, *names)
             or far_problem(city, tree_id, fix, sid)
             or twin_problem(src, city, tree_id, sid, user, names, rows))
 
@@ -457,6 +491,9 @@ def live_problems(rows=None):
                        "page shows the wrong tree: look, and take it off that one")
     for city, tid, n, sid, m in far_live():
         out.append(f"{city}/{tid}: photograph {n} ({sid[:8]}): {_far_words(m)}")
+    for city, tid, n, w, h in small_live():
+        out.append(f"{city}/{tid}: photograph {n} is {w} by {h} pixels, too small for the website (the long edge "
+                   f"needs {MIN_EDGE}). Take it off")
     for name, r in ledger().get("rules", {}).items():
         if not r.get("swept"):
             out.append(f"data/photo-checks.json: the photo rule '{name}' was never run over the photographs that "

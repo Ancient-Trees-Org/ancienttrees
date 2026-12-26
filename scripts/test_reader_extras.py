@@ -24,10 +24,10 @@ SID = "11111111-2222-3333-4444-555555555555"
 
 def jpeg(path, shade):
     from PIL import Image
-    im = Image.new("RGB", (120, 90), (shade, 120, 255 - shade))
-    for x in range(0, 120, 10):  # a pattern, so the hashes differ by shade and layout
-        for y in range(90):
-            im.putpixel(((x + y) % 120, y), (255 - shade, shade, 0))  # slanted: upright ones are bands
+    im = Image.new("RGB", (480, 360), (shade, 120, 255 - shade))
+    for x in range(0, 480, 10):  # a pattern, so the hashes differ by shade and layout
+        for y in range(360):
+            im.putpixel(((x + y) % 480, y), (255 - shade, shade, 0))  # slanted: upright ones are bands
     if shade > 128:
         im = im.transpose(Image.FLIP_LEFT_RIGHT).rotate(90, expand=True)
     im.save(path, "JPEG")

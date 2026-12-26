@@ -25,6 +25,11 @@
    "swept": "2026-12-24",
    "what": "the lead shows the tree without people when such a photograph is on file (people_shown)",
    "found": "487 trees with a gallery looked at: 15 leads changed, 8 waited because the trunk could not be matched, the rest had no other photograph of the tree without people"
+  },
+  "small": {
+   "swept": "2026-12-26",
+   "what": "a photograph under 300 pixels on its long edge is too small for the website, lead and gallery",
+   "found": "every live photograph's recorded size read: 2 under it, 1 taken off (Bartonville), 1 kept below (Daintree)"
   }
  },
  "allowed": [
@@ -221,6 +226,12 @@
    "photo": "a64ab591-ece9-46f5-8c74-b05419ad5b8c",
    "why": "the coordinate was placed by hand on the map, not a GPS fix; the picture shows a stringy-barked totara far wider than four men on a gravel bush track, the largest tree on the Big Tree Walk, with the flared base and surface roots of our lead",
    "date": "2026-12-25"
+  },
+  {
+   "rule": "small",
+   "photo": "4fe1cb00-e56f-42e1-8c89-ec11bc883f73-extra-1",
+   "why": "Live before the rule; its maker confirmed by mail on 2026-12-06 that they took it, and their larger photograph is dominated by a posing man",
+   "date": "2026-12-26"
   }
  ]
 }

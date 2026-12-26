@@ -82,6 +82,7 @@ LEAVE_REASONS = {
     "not_theirs": "it looks like someone else's picture (a print or a board), and we can only show a photo once its maker says yes",
     "withheld":"you asked us not to show your photographs",
     "unreadable": "the file would not open on our side",
+    "too_small": "the file is too small to show well on a page",
 }
 
 
@@ -333,6 +334,10 @@ def publish_one(led, sid, n, path, month, city, tid, user, today, dry=False):
     import photo_checks
     wait = (None if dry else same_problem(led, sid, n)) or photo_checks.problem(
         path, city, tid, f"{sid}-extra-{n}", user, rows=shown_now())
+    if wait and not dry and photo_checks.small_problem(path, f"{sid}-extra-{n}"):
+        # Nothing to look at: no judge can make it bigger (2026-12-26).
+        record(led, sid, city, tid, n, "left_out", reason="too_small", what=wait[:80])
+        return "too_small"
     if wait and not dry:
         print(f"  WAITS   {city}/{tid} {sid[:8]} x{n}: {wait}")
         return "waits"

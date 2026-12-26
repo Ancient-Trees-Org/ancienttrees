@@ -60,6 +60,22 @@ class PhotoChecks(unittest.TestCase):
         im.save(p, "JPEG", quality=quality)
         return p
 
+    def test_a_photograph_too_small_for_a_page_is_refused_on_every_route(self):
+        """194 by 227 pixels, stretched over the page (the OMG Tree, 2026-12-26)."""
+        tiny = self.file("tiny.jpg", scene(3, (194, 227)))
+        self.assertIn("too small", pc.problem(tiny, "x", "x_001", rows=[]))
+        with self.assertRaises(pc.NeedsALook):
+            sp.write_image(tiny, os.path.join(self.tmp, "page.jpg"))
+        self.assertIsNone(pc.small_problem(self.file("ok.jpg", scene(3, (240, 320)))))
+        cities = os.path.join(self.tmp, "data", "cities")
+        os.makedirs(cities)
+        with open(os.path.join(cities, "x.json"), "w") as fh:
+            json.dump({"trees": [{"id": "x_001", "photo": {"url": "u/tiny.jpg", "status": "approved",
+                                                          "width": 194, "height": 227}}]}, fh)
+        self.assertEqual(pc.small_live(), [("x", "x_001", 0, 194, 227)])
+        self.ledger({}, [{"rule": "small", "photo": "tiny", "why": "its maker confirmed it"}])
+        self.assertIsNone(pc.small_problem(tiny))
+
     def row(self, city, tid, n, path, reader=True):
         return {"city": city, "id": tid, "n": n, "file": path, "url": "u/" + os.path.basename(path),
                 "reader": reader, "sid": None}

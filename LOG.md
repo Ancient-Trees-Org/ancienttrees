@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-26 session with Hidde: a photograph that is too small stays off the website
+
+- The OMG Tree of Bartonville (btv_001) lost its photograph: the reader's file was 194 by 227 pixels, and the page stretched it into blocks (Hidde: "dit is officieel te klein voor de website"). Nothing of ours had shrunk it. The tree stays live without a photograph.
+- New floor: a photograph under 300 pixels on its long edge is refused on every route, lead and gallery (`small` in scripts/photo_checks.py, with a test); a further photograph that small is left out by itself as `too_small`. Size still says nothing about who took it.
+- Run over every live photograph: two were under it. The other, the Daintree strangler fig (194 by 260), stays as a recorded exception: its maker confirmed it on 2026-12-06, and their larger photograph is dominated by a posing man.
+- Not sent: a mail asking the Bartonville reader for the original.
+
 ## 2026-12-26 reader judge: the Boller Oak near Horsens and Ulvedalsegen in Dyrehave go live, Skovfogedegen gets three more photographs
 
 - New tree horsens/hsn_001, the Boller Oak (sighting 173f1d10), a new one-tree place. It is a hollow oak on the moat bank in the park of Boller Slot, east of Horsens. The information board at the tree, photographed by the reader, is the source: about 8 m round, about 12 m tall, possibly up to 1,000 years old, hollow for 200 to 300 years, its top lost to lightning, also called the Viking Oak or Christian IV's Oak. The board's Danish text is in verify_notes. The pin was placed by hand, so it is approximate. The reader's summer view leads; the hollow close up, the view against the sun and the board (marked as a sign) are in the gallery. The prefix `hrs` already belonged to Hronsek, so the id is `hsn`. The reader's typed text was pasted from a web search panel, so it is under `left` in reader-text-notes.json and does not become a note.

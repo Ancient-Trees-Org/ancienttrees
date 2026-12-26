@@ -2071,7 +2071,7 @@ def check_not_public_names_what_shows_it():
 
 
 READER_PHOTO_UNUSED_REASONS = ("duplicate", "not_theirs", "not_a_photograph", "wrong_subject",
-                               "retired", "waits_for_their_yes")
+                               "retired", "waits_for_their_yes", "too_small")
 
 
 def check_a_published_readers_photo_is_on_the_page():
