@@ -24818,6 +24818,45 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "faaborg/fab_001"
+  },
+  {
+   "sighting_id": "45f426cb-9119-4bb1-bd78-169604385a60",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "Carl Nielsen Beech",
+   "unsure_among": null,
+   "species": "Copper Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Placed in the center of Nørre Lyndelse, close to the birthplace of the famous danish composer Carl Nielsen. ",
+   "latitude": 55.3022572053481,
+   "longitude": 10.3975932202738,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/45F426CB-9119-4BB1-BD78-169604385A60.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/45f426cb-9119-4bb1-bd78-169604385a60-extra-1.jpg",
+    "out/sightings/45f426cb-9119-4bb1-bd78-169604385a60-extra-2.jpg",
+    "out/sightings/45f426cb-9119-4bb1-bd78-169604385a60-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }

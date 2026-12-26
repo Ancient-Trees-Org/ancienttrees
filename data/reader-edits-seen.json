@@ -2000,6 +2000,25 @@
     "species": null
    }
   },
+  "409fada3-ae57-489e-9a2e-5ea49620fc76": {
+   "seen_at": "2026-12-26T09:26:26",
+   "tree": "taasinge/tas_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 54.997012,
+    "lng": 10.599572,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Elvira Madigan Oak",
+    "note": "9f3f721a17b48b15",
+    "species": "Pedunculate Oak"
+   }
+  },
   "40b57e0b-fc77-4f71-affd-50f82641ab10": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "bristol/bri_023",
@@ -2050,6 +2069,25 @@
     "name": "Kauri",
     "note": "2317bace7fb024b7",
     "species": "Kauri"
+   }
+  },
+  "41707fb3-3998-47de-8aa3-c3b79b914992": {
+   "seen_at": "2026-12-26T09:26:26",
+   "tree": "faaborg/fab_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.074928,
+    "lng": 10.224567,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "HC Andersen Oak",
+    "note": "09c27612c035db77",
+    "species": "Pedunculate Oak"
    }
   },
   "4228c0e1-fa01-4812-884c-0fa4aad14640": {
