@@ -4932,6 +4932,26 @@
         "Old Rosy of Rock Ledge Ranch"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_858a4a574dfc54ba6c4ccb8c",
+      "place_slug": "augusta-georgia",
+      "place_name": "Augusta",
+      "date": "2026-12-26",
+      "trees": [
+        "The Crape Myrtle of Magnolia Cemetery"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_97a010dfeb9d6779930268d6",
+      "place_slug": "novato",
+      "place_name": "Novato",
+      "date": "2026-12-26",
+      "trees": [
+        "The Valley Oak of O'Hair Park"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
