@@ -1,0 +1,26 @@
+name: iOS app, once more without a Mac
+
+# GitHub sometimes has no Mac free and calls the run red without one test having run
+# (2026-12-25). scripts/ci_no_mac.py asks again for those jobs only, two more times at
+# most; a test that failed stays red.
+on:
+  workflow_run:
+    workflows: ["iOS app"]
+    types: [completed]
+
+permissions:
+  actions: write
+  checks: read
+  contents: read
+
+jobs:
+  again:
+    if: github.event.workflow_run.conclusion != 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_ci_no_mac.py
+      - run: python3 scripts/ci_no_mac.py ${{ github.event.workflow_run.id }} --rerun
+        env:
+          GH_TOKEN: ${{ github.token }}
