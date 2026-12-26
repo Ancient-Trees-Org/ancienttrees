@@ -5030,6 +5030,16 @@
         "The Willow Oak of Magnolia Street"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_548c28e7ee05d2081fd61c72",
+      "place_slug": "williamsburg",
+      "place_name": "Williamsburg",
+      "date": "2026-12-26",
+      "trees": [
+        "The Compton Oak of Colonial Williamsburg"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
