@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run (second attempt): enrichment pass, Oxford Pagoda Tree girth
+
+Rung 5. One verify pass over yakushima, genoa and oxford (11 trees, 26 gaps). It closed one: oxf_007 gets girth 343 cm (University of Oxford Parks page, measured 2025; the page does not say 1.30 m). Magdalen's pages timed out for oxf_008's access line, no coordinates for the pin. The other 25 gaps are recorded as 90-day dead ends. Claims released, preflight 0 problems. Ready leads: 0; own research is paused, so nothing else was on the shelf. Pass cost not logged (agent: 68k tokens).
+
 ## 2026-12-26 reader judge: Seoul's Jogyesa pagoda tree gets its first photograph, and a second lacebark pine goes on the map
 
 - **The Jogyesa Pagoda Tree** (seoul/seo_008, sighting 99ab4534) had no photograph. It now has a reader's winter one: the whole bare tree in front of the main hall, under the 大雄殿 board, with strings of lanterns through its crown. It is filed `season_seen` bare. There was no photograph of ours to compare it with. The app sent no `location_kind`, and move_pin() took the reader's point 71 m away as a GPS fix, so the pin moved there and is now confirmed. The reader is mailed that it is live.
