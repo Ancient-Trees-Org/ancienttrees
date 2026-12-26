@@ -393,12 +393,19 @@
    "name": "Luxembourg",
    "kind": "country",
    "population_m": 0.67,
-   "last_sourced": "2026-12-11",
+   "last_sourced": "2026-12-26",
    "tree_pages": 18,
    "phones_30d": 3,
    "web_30d": 0,
    "press_mails": 9,
-   "press_replies": 0
+   "press_replies": 0,
+   "history": [
+    {
+     "date": "2026-12-26",
+     "batch": "press-lu-2026-12-26",
+     "note": "dry: 3 new"
+    }
+   ]
   },
   {
    "id": "FI",
@@ -1195,11 +1202,16 @@
    "web_30d": 0,
    "press_mails": 4,
    "press_replies": 0,
-   "last_sourced": "2026-12-12",
+   "last_sourced": "2026-12-26",
    "history": [
     {
      "date": "2026-12-12",
      "batch": "press-us-dc-2026-12-12"
+    },
+    {
+     "date": "2026-12-26",
+     "batch": "press-us-dc-2026-12-26",
+     "note": "dry: 4 new"
     }
    ]
   }
