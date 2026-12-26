@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, second attempt: nothing shipped, said plainly
+
+- Claims: none standing. READY leads: 0. `health.py` green, `reader_backlog.py` clean (the two wns_001 photographs belong to the reader judge). Own research is paused, so no verify pass. Rung 5: the Adelaide enrich brief (14 trees, 32 gaps) is Australian register points and measurements, which are a finding aid that may place one tree beside a second source and never be copied in bulk, plus pins and seasons with no evidence this runner can open. Dead-ended with `enrich.py --done adelaide` (90 days). Nothing else on the ladder had work; no trees, no product change.
+
 ## 2026-12-26 night run: nothing useful to ship
 
 - Rung 1: the reader judge owns the two waiting wns_001 photographs; `reader_backlog.py` clean. Rung 2: `health.py` all green. Own research is paused and READY leads are 0, so no write or verify pass. Rung 5: the enrich brief for perugia+tarragona+a-coruna (7 trees) held only season, pin and register gaps with no evidence to close them from this runner, so it was dead-ended with `enrich.py --done` (18 gaps, 90 days). Next enrich target is adelaide (32 gaps, not proven roster), not started. No trees, no commits besides this log.
