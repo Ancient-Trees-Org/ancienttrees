@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: a many-stemmed tree at Eastwoodhill, New Zealand's national arboretum
+
+- New on the map: **The Many-Stemmed Tree of Eastwoodhill** (ngatapa/ngt_001). A reader sent it through the app from Eastwoodhill Arboretum, the National Arboretum of New Zealand at Ngātapa, inland from Gisborne. It is a broad tree with many stems rising from one base. The reader puts it at over 100 years old, and the page gives that as their estimate. Neither the photograph nor the label on the trunk settles the species, so the page says "species not established" and the reader is asked after the page is live. The pin was placed by hand inside the arboretum, so it stays approximate. The arboretum's own site and Te Ara are its sources. This is a new one-tree place, with an intro, question texts and three FAQ. Titles are in the app's eight languages, and the reader's photograph leads.
+- Held: the same reader's second send (80894e6c) as `bad_frame`. It looks straight up into a stand of pines with no one tree picked out, and the pin was placed by hand, so nothing shows which tree they meant. The standard mail asks for a photograph of that tree (submission 3096, goes at the next knock).
+- Nothing else was waiting: no copyright notice, report, note check, reader edit or unjudged feedback. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-26 reader judge: the OMG Tree of Bartonville is live
 
 - New on the map: **The OMG Tree of Bartonville** (bartonville/btv_001, Texas), a pecan about 150 years old that has carried some 60,000 lights every winter since 2007. A reader sent it through the app. Two press sources back it (Texas Co-op Power, Cross Timbers Gazette): McMakin Road, seen from the road over a low fence, private ranch. New one-tree place with intro, question texts and three FAQ; `us-states.json` gets Bartonville, Texas. The reader placed the pin by hand, so it stays approximate. Their photograph leads. It is small (194 by 227 px), but nothing in it shows it belongs to somebody else, so it goes up under the terms; no reverse image search was run. The second file they sent was the same picture, left out as a duplicate. Titles are in the app's eight languages.

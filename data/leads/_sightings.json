@@ -24657,9 +24657,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "held",
+   "why": "bad_frame: photograph viewed 2026-12-26: looking straight up into a stand of tall pines, a dozen trunks and crowns against a grey sky, no one tree singled out; the pin was placed by hand, so nothing finds which tree the reader meant. Asked for a photograph of the one tree they meant.",
+   "seen": "2026-12-26",
+   "hold": "bad_frame",
+   "judged": "2026-12-26"
   },
   {
    "sighting_id": "82e5a490-cb9a-4469-85de-9f86d7b6a054",
@@ -24688,9 +24690,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a broad tree of many slender grey stems rising together from one base beside a gravel track, a small label fixed low on the trunk, full green summer crown, a bed of fallen leaves under it, a lawn and tall dark trunks behind, overcast daylight, colour. Live as ngatapa/ngt_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "ngatapa/ngt_001"
   }
  ]
 }

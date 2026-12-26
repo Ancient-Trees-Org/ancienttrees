@@ -46,6 +46,56 @@
    "agreed": null
   },
   {
+   "id": "lead:80894e6c-ceda-44cb-a20b-69ff44a3a55b",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Ngātapa",
+   "city": null,
+   "species": null,
+   "photo": "p_a88e88825277b2e39325dabd/80894E6C-CEDA-44CB-A20B-69FF44A3A55B.jpg",
+   "reader_note": "Part of the Eastwoodhill National Arboretum of New Zealand",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "bad_frame: photograph viewed, looking straight up into a stand of tall pines with no one tree singled out, and the pin was placed by hand, so nothing finds which tree is meant. Standard mail asks for a photograph of that tree.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:82e5a490-cb9a-4469-85de-9f86d7b6a054",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Ngātapa",
+   "city": null,
+   "species": null,
+   "photo": "p_a88e88825277b2e39325dabd/82E5A490-CB9A-4469-85DE-9F86D7B6A054.jpg",
+   "reader_note": "Part of the Eastwoodhill Arboretum of NZ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad many-stemmed tree beside a gravel track in Eastwoodhill Arboretum, full summer crown, a label on the trunk. Somewhat special; hand-placed pin inside the arboretum the note names, kept approximate. Live as ngatapa/ngt_001, species not established and asked of the reader.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

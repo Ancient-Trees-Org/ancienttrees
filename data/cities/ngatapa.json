@@ -1,0 +1,80 @@
+{
+  "city": "Ngātapa",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Ngātapa is a farming district in the hills inland from Gisborne, on the east coast of New Zealand's North Island. It is home to Eastwoodhill, the National Arboretum of New Zealand, which William Douglas Cook began planting on his farm in 1910 and which now holds more than 25,000 species of trees, shrubs and climbers along about 25 kilometres of tracks. A reader sent us a many-stemmed tree from the arboretum, more than a century old by their estimate.",
+  "meta_description": "A many-stemmed tree at Eastwoodhill, the National Arboretum of New Zealand at Ngātapa near Gisborne: where it stands and when to visit.",
+  "hero_tree_id": "ngt_001",
+  "oldest_tree_id": "ngt_001",
+  "question_meta": "Where can you see old trees near Gisborne, New Zealand? Eastwoodhill, the National Arboretum, at Ngātapa.",
+  "question_answer": "At Eastwoodhill, the National Arboretum of New Zealand, at 2392 Wharekopae Road in Ngātapa inland from Gisborne, open 9am to 4pm every day except Christmas Day.",
+  "question_context": "Ngātapa lies in the hill country west of Gisborne, on the east coast of the North Island, a district of sheep farms and steep pasture. In 1910 William Douglas Cook took over a farm here and began planting at once, first around his house and later, after the First World War, on a far larger scale. Over the following decades he gathered trees from the temperate world on the hills of his farm, and the collection became Eastwoodhill, now called the National Arboretum of New Zealand. The arboretum describes itself as an arboreal ark for threatened and endangered trees and lists more than 25,000 species of exotic and native trees, shrubs and climbers, reached by about 25 kilometres of trails and tracks. It is open from 9am to 4pm seven days a week, closed on Christmas Day, and charges admission, which can be paid by QR code, bank transfer or in cash at an honesty box. A reader sent us a tree from the grounds: a broad crown on many slender stems beside a gravel track, more than a century old by their estimate. We would like to know its species, so tell us if you know it.",
+  "faq": [
+    {
+      "q": "When is Eastwoodhill open?",
+      "a": "From 9am to 4pm seven days a week, closed on Christmas Day. Admission is charged."
+    },
+    {
+      "q": "Where is Eastwoodhill?",
+      "a": "At 2392 Wharekopae Road, Ngātapa, in the hills inland from Gisborne on the North Island's east coast."
+    },
+    {
+      "q": "How old is the arboretum?",
+      "a": "William Douglas Cook began planting it on his farm in 1910. It is now the National Arboretum of New Zealand."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ngt_001",
+      "name": "The Many-Stemmed Tree of Eastwoodhill",
+      "species": "species not established",
+      "age_estimate": "more than 100 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Eastwoodhill Arboretum, 2392 Wharekopae Road, Ngātapa, Gisborne",
+        "latitude": -38.5621129888004,
+        "longitude": 177.719276339982,
+        "neighbourhood": "Eastwoodhill"
+      },
+      "how_to_recognise": "Beside a gravel track: a broad tree of many slender grey stems rising together from one base, a small label fixed low on its trunk, a lawn and tall dark trunks behind it.",
+      "access": "Inside Eastwoodhill Arboretum, open 9am to 4pm every day except Christmas Day, with an admission charge. We do not know exactly which track it stands beside.",
+      "verified_sources": [
+        "https://www.eastwoodhill.org.nz/ (Eastwoodhill: the National Arboretum of New Zealand, 2392 Wharekopae Rd, Ngatapa, Gisborne; over 25,000 species of exotic and native trees, shrubs and climbers; open 9am to 4pm seven days a week, closed Christmas Day; admission charged)",
+        "https://teara.govt.nz/en/biographies/4c31/cook-william-douglas (Te Ara, Dictionary of New Zealand Biography: William Douglas Cook, who founded Eastwoodhill on his farm at Ngatapa from 1910)"
+      ],
+      "story": "This tree grows at Eastwoodhill, the National Arboretum of New Zealand, in the hills of Ngātapa inland from Gisborne. William Douglas Cook began planting there on his farm in 1910, and the arboretum now holds more than 25,000 species of trees, shrubs and climbers. Many slender stems rise together from a single base into one wide crown. It is more than 100 years old by a visitor's estimate.",
+      "found_by_reader": {
+        "sighting_id": "82e5a490-cb9a-4469-85de-9f86d7b6a054",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "82e5a490-cb9a-4469-85de-9f86d7b6a054",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls inside Eastwoodhill Arboretum, which their note names."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (82e5a490-cb9a-4469-85de-9f86d7b6a054, through the app, location_kind placed). Photograph viewed: a broad tree of many slender grey stems rising together from one base beside a gravel track, a small label fixed low on the trunk, full green summer crown, a bed of fallen leaves under it, a lawn and tall dark trunks behind, overcast daylight, colour. The reader's own figures: name 'A tree in Ngātapa', no species, age '100 plus years old', no girth; their note names Eastwoodhill Arboretum. Species not settled from the photograph (rounded toothed leaves, many stems from one base; possibly a Persian ironwood or a hornbeam, not stated). The label on the trunk is too small to read. No register entry within 100 m. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ngt_001-many-stemmed-tree-of-eastwoodhill.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1380,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a88e88825277b2e39325dabd",
+        "sighting_id": "82e5a490-cb9a-4469-85de-9f86d7b6a054",
+        "people_shown": false,
+        "sign_subject": false,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a broad tree of many slender grey stems rising together from one base beside a gravel track, a small label fixed low on the trunk, full green summer crown, a bed of fallen leaves under it, a lawn and tall dark trunks behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}
