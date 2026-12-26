@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: Wellfleet cedar pin moved on a reader's report
+
+- Report 1000241: a reader moved the pin of the Twisted Cedar of the Swamp Boardwalk (wfl_001, Wellfleet) 27 m. Our pin was hand-placed and approximate with no GPS fix to weigh against, so the pin moved to their spot, still `approximate`, `pin_source` names the report. Closed with the standard pin thank-you (sent without a page link: the tree feed answered 403).
+- Nothing else waiting: no photographs, new trees, note checks, reader edits, tips, feedback or copyright notices. No titles to translate.
+- `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-26 reader judge: nothing new from readers, one mail reply filed
 
 - No photographs, trees, reports, note checks, reader edits, tips or copyright notices waiting. The one mail reply (3088) was short thanks from the Varese reader after their four trees went live: closed `handled`, nothing to change.
