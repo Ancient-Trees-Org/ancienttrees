@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run (retry): nothing to write, shelf empty while own research is paused
+
+- No product change. The pull hit rebase conflicts in data/reader-edits-seen.json, data/note-checks.json and LOG.md (the reader judge had closed the same Williamsburg note check); kept the upstream side of each and finished the rebase. No claims stood. `leads.py --ready` listed 0. `passcheck.py --pending` shows only stale files, duplicates within 50 m of live trees, and id collisions with live trees (bristol, cardiff, cyprus-troodos, denver, croatia-central-dalmatia); three trees (taiwan, wexford, one boston-common ready to merge) are the only real remainder. Those need a by-hand duplicate check, not a write pass; left for a session. The iOS red is answered upstream; nothing else red in health.py.
+
 ## 2026-12-26 reader judge: one note check on the Compton oak closed, nothing else waiting
 
 - Only one item was open: a note check on the Compton Oak of Colonial Williamsburg (williamsburg/wbg_001), flagged `given`. The note claims the oak is the largest of its kind in the US. The page already says this, sourced from the International Oak Society, so the check was closed `holds` with "already on the page". No answer was posted.
