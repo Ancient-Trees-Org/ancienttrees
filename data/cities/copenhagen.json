@@ -771,7 +771,54 @@
       "official_register": {
         "name": "Dansk Traeregister (Dansk Dendrologisk Forening), no. 993",
         "url": "https://www.dendron.dk/dtr/detaljer.asp?Individual_id=993"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cop_014-skovfogedegen-ac315ad4.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1567,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "ac315ad4-b56f-4d4b-9dce-ab99edb59770",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The hollow oak bare in winter, close up on its trunk split into two shells around a walk-through cavity, the road and fence behind; daylight. Same trunk as our lead; it goes in the gallery behind it. Species seen: deeply furrowed oak bark, bare oak branching. Fits the description: a completely hollow trunk opened into two halves beside a road, as the recognition line says. Beside the photographs on the page: Same split hollow trunk: the left half leaning left with big rounded burrs low down, the right half with a broken limb stub pointing right and a limb below it; winter here, spring leaf in ours; the same fenced road behind.. The same trunk by: the trunk split into two halves around a walk-through cavity, with big rounded burrs low on the left half. A blind look agreed, by: the hollow trunk is split into two separate halves with a walk-through cavity; the right half carries a broken, splintered limb stub pointing right with a second, thinner limb just below it, and the left half has big rounded burrs low down.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cop_014-skovfogedegen-0135b697.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1587,
+          "season_seen": "green",
+          "people_subject": true,
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "0135b697-8142-438d-b4d5-bf359cf2ddff",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: A group of five people posing inside the hollow of the oak in summer leaf; the trunk's two halves and the level limb above them. A posed photo: gallery only, never the lead or the Feed. Species seen: furrowed oak bark, lobed oak leaves. Fits the description: a hollow trunk wide enough for people to stand inside. Beside the photographs on the page: The same two-column hollow trunk with a heavy limb running out level to the right above the cavity and burrs on the left column, seen from a lower, straighter angle in summer leaf. The winter close-up just added shows the same split trunk.. The same trunk by: the trunk split into two columns around a tall cavity, a heavy limb running out level to the right above it. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cop_014-skovfogedegen-5363c696.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 818,
+          "season_seen": "fresh_leaf",
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "5363c696-c569-4b72-a122-c3eaebf4d143",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The whole oak from across a gravel clearing in spring: its pale split trunk, a leafy crown and bare dead limbs on top, two people walking towards it; blue sky. Species seen: oak crown in fresh leaf over a pale hollow trunk. Fits the description: a hollow veteran oak in an open gravel area by the road. Beside the photographs on the page: From a distance: the trunk opens into two pale pillars with a dark hollow between them, as in ours; the dead limbs on top fit the broken stubs above our close-up. Too far off to place a single burr, but nothing speaks against it and the sender put it on this tree. The winter close-up just added shows the same split trunk.. The same trunk by: the trunk split into two pale pillars with a dark hollow between them. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a crown in fresh spring leaf"
+        }
+      ]
     },
     {
       "id": "cop_015",
@@ -3263,6 +3310,106 @@
         "note": "Photographed by a reader and sent through the app (2026-12-14); viewed and approved on 2026-12-15: two big bare broadleaf trees a few strides apart at the edge of a wood, the left one spreading wide from a trunk that divides near the ground, the right one taller with a leaning multi-stem trunk, frosted meadow in front, a disc golf basket and a dog, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 7f2e1555-bd1c-427f-bd62-f935e0f26870, submission 2549), no name or note, location from the photograph. Photograph viewed: two big bare broadleaf trees a few strides apart at the edge of a wood, the left one spreading wide from a trunk that divides near the ground, the right one taller with a leaning multi-stem trunk, frosted meadow in front, a disc golf basket and a dog, overcast daylight, colour. Species not identifiable from a bare winter crown; no age or girth known. Nothing else invented. 2026-12-19 reader judge: the reader who added the tree suggested Saw-leaf Zelkova (report 1000221); the bare crowns in their photograph, many fine upright limbs fanning from trunks that divide low into a broom shape, fit Zelkova serrata, and ours was a placeholder, so the species is theirs."
+    },
+    {
+      "id": "cop_065",
+      "name": "Ulvedalsegen",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "600 to 700 years (Danish Nature Agency); about 1,200 by a reader's estimate",
+      "age_min": 600,
+      "age_max": 700,
+      "age_basis": "source",
+      "location": {
+        "address": "Ulvedalene, Jægersborg Dyrehave, Klampenborg, north of Copenhagen",
+        "latitude": 55.7806641704786,
+        "longitude": 12.5633595713259,
+        "neighbourhood": "Jægersborg Dyrehave"
+      },
+      "story": "Generations of children have played inside this oak until its hollow wore smooth. Ulvedalsegen stands in the middle of Ulvedalene, the Wolf Valleys of Jægersborg Dyrehave, where open-air theatre has been played since 1910, and it was first called Teateregen, the Theatre Oak, because it stood in the scenery of the performances. The Danish Nature Agency puts it at 600 to 700 years old and says it was close to dying a hundred years ago; today it is one of the oldest oaks in the park.",
+      "how_to_recognise": "Alone on the open grass of Ulvedalene, beside the open-air theatre: a huge, broad-crowned oak on a short trunk split open into a hollow you can walk into, with a second low, twisted stem leaning beside it.",
+      "access": "Free. Jægersborg Dyrehave is a public deer park, open at all hours; in the theatre season the stands are built beside the tree.",
+      "verified_sources": [
+        "Photographs at the tree by a reader, sent through the app 2026-12-26 (sighting 8defbaca-0616-42f6-92f3-3afe0056db69)",
+        "https://eng.naturstyrelsen.dk/experience-nature/in-the-countryside/jaegersborg-deer-park/attractions (Danish Nature Agency: Ulvedalsegen, a 600 to 700 year old hollow oak in the middle of Ulvedalene, about to die 100 years ago, first named Teateregen as it figured in the scenery of the performances, worn smooth inside by children)",
+        "https://naturstyrelsen.dk/media/ieukifls/134e_jaegersborg-dyrehave_web_140626.pdf (Danish Nature Agency leaflet: Ulvedalsegen, one of the oldest oaks in the park, more than 600 years old)",
+        "https://lex.dk/Ulvedalene (Den Store Danske: Ulvedalene in Jægersborg Dyrehave, open-air theatre)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (8defbaca-0616-42f6-92f3-3afe0056db69, through the app, with the name 'Ulvedalsegen' and species 'None'). Photograph viewed: the whole oak alone on the grass of a wide open valley in fresh leaf, a vast spreading crown on a short massive trunk, a second low twisted stem beside it, theatre stands and a stage at the right edge; blue sky, daylight. Three further photographs: the tree from the other side with the stands behind, people looking up into the hollow trunk, and the walk-through hollow close up. The reader gives about 1,200 years and the story that digging round its roots to plant a lime nearby brought new growth; the Danish Nature Agency gives 600 to 700 years (more than 600 in its leaflet), and a German walking blog 450 to 500. The page gives the agency's figure with the reader's beside it. No register entry within 100 m (corroborate.py). Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cop_065-ulvedalsegen.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 883,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69",
+        "season_seen": "fresh_leaf",
+        "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a crown in fresh spring leaf",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole oak alone on the grass of a wide open valley in fresh leaf, a vast spreading crown on a short massive trunk, a second low twisted stem beside it, theatre stands and a stage at the right edge; blue sky, daylight. Three further photographs: the tree from the other side with the stands behind, people looking up into the hollow trunk, and the walk-through hollow close up. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cop_065-ulvedalsegen-8defbaca-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 894,
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a crown in fresh spring leaf",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "fresh_leaf",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cop_065-ulvedalsegen-8defbaca-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1577,
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/cop_065-ulvedalsegen-8defbaca-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1596,
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": false
+        }
+      ]
     }
   ]
 }

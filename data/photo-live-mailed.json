@@ -5557,6 +5557,33 @@
      "city_slug": "taasinge",
      "display_name": null,
      "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "ac315ad4-b56f-4d4b-9dce-ab99edb59770",
+     "tree_id": "cop_014",
+     "tree_name": "Skovfogedegen",
+     "city": "Copenhagen",
+     "city_slug": "copenhagen",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "0135b697-8142-438d-b4d5-bf359cf2ddff",
+     "tree_id": "cop_014",
+     "tree_name": "Skovfogedegen",
+     "city": "Copenhagen",
+     "city_slug": "copenhagen",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "5363c696-c569-4b72-a122-c3eaebf4d143",
+     "tree_id": "cop_014",
+     "tree_name": "Skovfogedegen",
+     "city": "Copenhagen",
+     "city_slug": "copenhagen",
+     "display_name": null,
+     "live": "2026-12-26"
     }
    ],
    "sent": []

@@ -14011,12 +14011,48 @@
    "pin_checked": "2026-12-26"
   },
   "173f1d10-525d-48ba-b583-b6c2e1c6e345": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-26"
   },
   "8defbaca-0616-42f6-92f3-3afe0056db69": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-26"
+  },
+  "ac315ad4-b56f-4d4b-9dce-ab99edb59770": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "cop_014",
+   "city_slug": "copenhagen",
+   "file": "cop_014-skovfogedegen-ac315ad4.jpg",
+   "reason": "The hollow oak bare in winter, close up on its trunk split into two shells around a walk-through cavity, the road and fence behind; daylight. Same trunk as our lead; it goes in the gallery behind it. Species seen: deeply furrowed oak bark, bare oak branching. Fits the description: a completely hollo",
+   "lat": 55.77911,
+   "lon": 12.58948,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
+  },
+  "0135b697-8142-438d-b4d5-bf359cf2ddff": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "cop_014",
+   "city_slug": "copenhagen",
+   "file": "cop_014-skovfogedegen-0135b697.jpg",
+   "reason": "A group of five people posing inside the hollow of the oak in summer leaf; the trunk's two halves and the level limb above them. A posed photo: gallery only, never the lead or the Feed. Species seen: furrowed oak bark, lobed oak leaves. Fits the description: a hollow trunk wide enough for people to ",
+   "lat": 55.77911,
+   "lon": 12.58948,
+   "extras": 1,
+   "pin_checked": "2026-12-26"
+  },
+  "5363c696-c569-4b72-a122-c3eaebf4d143": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "cop_014",
+   "city_slug": "copenhagen",
+   "file": "cop_014-skovfogedegen-5363c696.jpg",
+   "reason": "The whole oak from across a gravel clearing in spring: its pale split trunk, a leafy crown and bare dead limbs on top, two people walking towards it; blue sky. Species seen: oak crown in fresh leaf over a pale hollow trunk. Fits the description: a hollow veteran oak in an open gravel area by the roa",
+   "lat": 55.77911,
+   "lon": 12.58948,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

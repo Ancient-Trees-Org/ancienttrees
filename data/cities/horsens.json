@@ -1,0 +1,126 @@
+{
+  "city": "Horsens",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Horsens is a town in East Jutland at the head of Horsens Fjord. Three kilometres east of it, on the fjord's southern shore, lies Boller Slot, an old manor on a moated site with a park and a visitor garden, ringed by the beech woods of Boller Skov. In the castle park, on the bank of the moat, stands the Boller Oak, a hollow oak eight metres round that counts among the thickest in Denmark and may be as old as the Viking Age.",
+  "meta_description": "The Boller Oak at Boller Slot near Horsens: a hollow oak eight metres round, among the thickest in Denmark, perhaps 1,000 years old.",
+  "question_meta": "Horsens's remarkable tree is the Boller Oak, a hollow oak eight metres round in the park of Boller Slot, among the thickest in Denmark.",
+  "question_answer": "The remarkable tree near Horsens is the Boller Oak in the park of Boller Slot, on Horsens Fjord. Its trunk is eight metres round and hollow, and the board at its foot says it may be up to 1,000 years old.",
+  "question_context": "Boller Slot lies three kilometres east of Horsens, on the southern shore of Horsens Fjord, a manor built on a moated site that passed through several noble families and is now owned by Horsens Municipality. Its park and visitor garden are open to visitors, and a trail of about three kilometres runs out to it from the town through the beech woods of Boller Skov. The oak stands in the park on the bank of the moat, behind a rope barrier, and the information board beside it tells its story in Danish and English. Its trunk is about eight metres round and 1.5 to 2 metres thick, it is about twelve metres tall, and it has been hollow for two or three hundred years. Lightning once broke off its top, and the crooked limbs of the crown are shoots that grew from dormant buds. The board calls it the Viking Oak or Christian IV's Oak and says its age is uncertain but may be as much as 1,000 years. It has fungus and deep cracks in it, so the barrier is there to keep visitors at a safe distance.",
+  "faq": [
+    {
+      "q": "What is the remarkable tree near Horsens?",
+      "a": "The Boller Oak, a hollow oak eight metres round in the park of Boller Slot, east of the town on Horsens Fjord."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "The board at the tree says the park is privately owned but its public part is open to visitors. Stay outside the barrier round the tree."
+    },
+    {
+      "q": "How old is the Boller Oak?",
+      "a": "Nobody knows for certain. The board at its foot says it may be up to 1,000 years old, and that it has been hollow for the last 200 to 300 years."
+    }
+  ],
+  "hero_tree_id": "hsn_001",
+  "oldest_tree_id": "hsn_001",
+  "trees": [
+    {
+      "id": "hsn_001",
+      "name": "The Boller Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "possibly up to 1,000 years",
+      "age_min": null,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 800,
+      "height_m": 12,
+      "location": {
+        "address": "Park of Boller Slot, Boller Slotsvej, east of Horsens, Denmark",
+        "latitude": 55.8383775456335,
+        "longitude": 9.89750596638034,
+        "neighbourhood": "Boller"
+      },
+      "story": "Its trunk is eight metres round and has been hollow for the last two or three hundred years. The Boller Oak, also called the Viking Oak or Christian IV's Oak, stands in the park of Boller Slot, the old manor on Horsens Fjord, and counts among the thickest oaks in Denmark. Nobody knows its age for certain, but the board at its foot says it may be as much as 1,000 years old, old enough to have seen the Viking Age and the manor's first days. Lightning once broke off its top, and the crooked limbs of its crown grew back from dormant buds; it stands about twelve metres tall, its roots reaching down towards the castle moat.",
+      "how_to_recognise": "On the bank of the castle moat, behind a rope barrier with an information board: a squat oak with a dark walk-in hollow in its trunk and a broad, low crown leaning out over the water.",
+      "access": "In the park of Boller Slot. The board at the tree says the park is privately owned but its public part is open to visitors; stay outside the barrier round the tree.",
+      "verified_sources": [
+        "Information board at the tree in the park of Boller Slot, photographed by a reader 2026-12-26 (sighting 173f1d10-525d-48ba-b583-b6c2e1c6e345)",
+        "https://www.visitdenmark.com/denmark/plan-your-trip/boller-castle-park-and-flower-garden-gdk676845 (VisitDenmark: Boller Castle park and visitor garden, Boller Slotsvej 20, open to visitors)",
+        "https://lex.dk/Boller (Den Store Danske: Boller, a former manor on a moated site southeast of Horsens by Horsens Fjord)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "173f1d10-525d-48ba-b583-b6c2e1c6e345",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "173f1d10-525d-48ba-b583-b6c2e1c6e345",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (173f1d10-525d-48ba-b583-b6c2e1c6e345, through the app, with the name 'Boller Oak' and species 'Pedunculate Oak'). Photograph viewed: the whole oak in fresh summer leaf from the bank of the castle moat, its broad crown leaning out over the water, the dark hollow at the foot of its trunk, yellow irises in flower and a rope barrier in front; blue sky, daylight. Three further photographs: the hollow trunk close up under the leaves, the tree from the other side against the sun, and the information board at the tree. Information board at the tree: 'Boller-egen. Viking-egen eller Christian 4.'s Eg. Dette fantastiske egetræ kaldes Boller-egen. Alderen er tvivlsom, men det vurderes, at egen måske kan være op mod 1000 år gammel. I så fald kunne den \"fortælle historier\" helt tilbage fra vikingetiden og fra Boller Slots allerførste dage. Egens stamme er i omkreds 8 meter og tykkelse 1,5-2 meter. Højden er ca. 12 meter. Træet regnes for at være blandt de \"tykkeste\" egetræer i Danmark. Egen har dog været hul de sidste 200-300 år. På et tidspunkt har egen været ramt af lynet, så toppen brækkede af. De krogede grene er skudt frem som vanris (grene, der gror ud fra hvilende knopper). Træet har på trods af sin høje alder indtil nu været livskraftigt og i god vækst. Det har dog svamp og dybe revner. På et tidspunkt vil det falde fra hinanden. Gå derfor ikke indenfor afspærringen!! Boller-egen står i parken til Boller Slot, [som er privatejet, men] [offen]tlig tilgængelig ...' The board's English panel is cut off at the edge of the photograph; it adds that in 1615 the king fell in love with Kristine Munk, daughter of Lady Ellen [Marsvin], and ties her to Boller Castle. The board points readers to a horsens.dk page (address cut off). Girth, height, age and the lightning story are from the board. The reader's own note says 600 to 1,000 years and that estimates vary between sources. No register entry within 100 m (corroborate.py). Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hsn_001-boller-oak.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 891,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "173f1d10-525d-48ba-b583-b6c2e1c6e345",
+        "season_seen": "green",
+        "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown with yellow irises in flower",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole oak in fresh summer leaf from the bank of the castle moat, its broad crown leaning out over the water, the dark hollow at the foot of its trunk, yellow irises in flower and a rope barrier in front; blue sky, daylight. Three further photographs: the hollow trunk close up under the leaves, the tree from the other side against the sun, and the information board at the tree. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hsn_001-the-boller-oak-173f1d10-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1581,
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "173f1d10-525d-48ba-b583-b6c2e1c6e345-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hsn_001-the-boller-oak-173f1d10-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 898,
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "173f1d10-525d-48ba-b583-b6c2e1c6e345-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hsn_001-the-boller-oak-173f1d10-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1590,
+          "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a sign in sunshine, no season",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "173f1d10-525d-48ba-b583-b6c2e1c6e345-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
+    }
+  ]
+}

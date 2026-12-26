@@ -24895,9 +24895,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole oak in fresh summer leaf from the bank of the castle moat, its broad crown leaning out over the water, the dark hollow at the foot of its trunk, yellow irises in flower and a rope barrier in front; blue sky, daylight. Three further photographs: the hollow trunk close up under the leaves, the tree from the other side against the sun, and the information board at the tree. Live as horsens/hsn_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "horsens/hsn_001"
   },
   {
    "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69",
@@ -24934,9 +24936,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole oak alone on the grass of a wide open valley in fresh leaf, a vast spreading crown on a short massive trunk, a second low twisted stem beside it, theatre stands and a stage at the right edge; blue sky, daylight. Three further photographs: the tree from the other side with the stands behind, people looking up into the hollow trunk, and the walk-through hollow close up. Live as copenhagen/cop_065 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "copenhagen/cop_065"
   }
  ]
 }

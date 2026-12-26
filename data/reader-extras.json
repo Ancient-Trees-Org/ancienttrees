@@ -39,6 +39,16 @@
    },
    "tree": "tilaran/tlr_001"
   },
+  "0135b697-8142-438d-b4d5-bf359cf2ddff": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "cop_014-skovfogedegen-5363c696.jpg",
+     "verdict": "already_live"
+    }
+   },
+   "tree": "copenhagen/cop_014"
+  },
   "017ca42d-d76d-4780-b798-67c72e4e0dca": {
    "extras": {
     "1": {
@@ -631,6 +641,41 @@
     }
    },
    "tree": "bar/mtn_001"
+  },
+  "173f1d10-525d-48ba-b583-b6c2e1c6e345": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "hsn_001-the-boller-oak-173f1d10-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "hsn_001-the-boller-oak-173f1d10-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "hsn_001-the-boller-oak-173f1d10-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the dark walk-in hollow at the foot of the trunk between two leaning stems",
+     "in_new": "centre, the dark slot between the stems",
+     "in_old": "centre, the dark hollow under the crown"
+    },
+    "2": {
+     "feature": "the short broken-topped trunk opening into crooked limbs that spread low to both sides",
+     "in_new": "centre, the trunk under the sun",
+     "in_old": "centre, the trunk with limbs spreading over the moat"
+    },
+    "3": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "horsens/hsn_001"
   },
   "17ff735e-17dc-4bb7-96b3-e2323b355f4c": {
    "extras": {
@@ -3346,6 +3391,41 @@
     }
    },
    "tree": "ipswich/ips_001"
+  },
+  "8defbaca-0616-42f6-92f3-3afe0056db69": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "cop_065-ulvedalsegen-8defbaca-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "cop_065-ulvedalsegen-8defbaca-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "cop_065-ulvedalsegen-8defbaca-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short massive trunk with a second low twisted stem leaning out beside it on the right",
+     "in_new": "centre, the trunk with the twisted stem to its left",
+     "in_old": "centre, the trunk with the twisted stem to its right"
+    },
+    "2": {
+     "feature": "the trunk split open into a hollow, with a thick limb bending out level to the right",
+     "in_new": "centre, the hollow trunk and the level limb above the visitors",
+     "in_old": "centre, the trunk and the low twisted limb to its right"
+    },
+    "3": {
+     "cannot_tell_why": "close_up"
+    }
+   },
+   "tree": "copenhagen/cop_065"
   },
   "8dfcc988-999d-4d68-967f-0cb0f120f8bb": {
    "extras": {

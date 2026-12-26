@@ -230,6 +230,125 @@
    "agreed": null
   },
   {
+   "id": "sight:ac315ad4-b56f-4d4b-9dce-ab99edb59770",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "Skovfogedegen",
+   "city": "Copenhagen",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/ac315ad4-b56f-4d4b-9dce-ab99edb59770.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Skovfogedegen (cop_014) bare in winter, close on its split hollow trunk; same trunk by both looks; gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:0135b697-8142-438d-b4d5-bf359cf2ddff",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "Skovfogedegen",
+   "city": "Copenhagen",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/0135b697-8142-438d-b4d5-bf359cf2ddff.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Skovfogedegen (cop_014) in summer leaf with five people posing in the hollow; same two-column trunk; gallery only, posed, off the Feed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5363c696-c569-4b72-a122-c3eaebf4d143",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "Skovfogedegen",
+   "city": "Copenhagen",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/5363c696-c569-4b72-a122-c3eaebf4d143.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Skovfogedegen (cop_014) whole tree from across the gravel in spring; split pale trunk fits, nothing against it; gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:173f1d10-525d-48ba-b583-b6c2e1c6e345",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Boller Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_563e66eb1aa32638ed26aa65/173F1D10-525D-48BA-B583-B6C2E1C6E345.jpg",
+   "reader_note": "The Boller Oak (Boller-Egen) stands in the park beside Boller Castle, near Horsens. It is believed to be around 600–1,000 years old, making it one of Denmark's oldest oak trees. Estimates vary between sources. \n\nPublic castle park and flower garden\n+1\nThe magnificent tree is hollow inside, with enormous, twisted branches and roots reaching down towards the old castle moat.\nIts surroundings have witnessed centuries of Danish history. Boller Manor was first mentioned in 1350 and later belonged to ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "The Boller Oak, a huge hollow oak on the moat bank in the park of Boller Slot near Horsens, in summer leaf, three further photographs and the board at the tree (8 m girth, 12 m tall, up to 1,000 years). Live as horsens/hsn_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:8defbaca-0616-42f6-92f3-3afe0056db69",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Ulvedalsegen",
+   "city": null,
+   "species": null,
+   "photo": "p_563e66eb1aa32638ed26aa65/8DEFBACA-0616-42F6-92F3-3AFE0056DB69.jpg",
+   "reader_note": "Deep in Jægersborg Dyrehave, north of Copenhagen, stands Ulvedalsegen, an ancient hollow oak estimated to be around 1200 years old.\n\nIt was once close to death, with a decaying, hollow trunk. But when workers dug around its roots to plant a nearby lime tree, the disturbance somehow encouraged the old oak to sprout new life.\n\nFrom 1910 to 1949, the tree also served as a natural backdrop for open-air theatre performances, earning it the name Teateregen (The Theatre Oak).\n\nGenerations of children h",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Ulvedalsegen, the hollow theatre oak alone in Ulvedalene, Jaegersborg Dyrehave, in fresh leaf, three further photographs; the Danish Nature Agency gives 600 to 700 years. Live as copenhagen/cop_065.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
