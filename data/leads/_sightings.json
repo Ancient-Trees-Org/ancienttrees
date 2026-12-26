@@ -24859,6 +24859,84 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "norre-lyndelse/nly_001"
+  },
+  {
+   "sighting_id": "173f1d10-525d-48ba-b583-b6c2e1c6e345",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "Boller Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "The Boller Oak (Boller-Egen) stands in the park beside Boller Castle, near Horsens. It is believed to be around 600–1,000 years old, making it one of Denmark's oldest oak trees. Estimates vary between sources. \n\nPublic castle park and flower garden\n+1\nThe magnificent tree is hollow inside, with enormous, twisted branches and roots reaching down towards the old castle moat.\nIts surroundings have witnessed centuries of Danish history. Boller Manor was first mentioned in 1350 and later belonged to ",
+   "latitude": 55.8383775456335,
+   "longitude": 9.89750596638034,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/173F1D10-525D-48BA-B583-B6C2E1C6E345.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/173f1d10-525d-48ba-b583-b6c2e1c6e345-extra-1.jpg",
+    "out/sightings/173f1d10-525d-48ba-b583-b6c2e1c6e345-extra-2.jpg",
+    "out/sightings/173f1d10-525d-48ba-b583-b6c2e1c6e345-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
+  },
+  {
+   "sighting_id": "8defbaca-0616-42f6-92f3-3afe0056db69",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "Ulvedalsegen",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Deep in Jægersborg Dyrehave, north of Copenhagen, stands Ulvedalsegen, an ancient hollow oak estimated to be around 1200 years old.\n\nIt was once close to death, with a decaying, hollow trunk. But when workers dug around its roots to plant a nearby lime tree, the disturbance somehow encouraged the old oak to sprout new life.\n\nFrom 1910 to 1949, the tree also served as a natural backdrop for open-air theatre performances, earning it the name Teateregen (The Theatre Oak).\n\nGenerations of children h",
+   "latitude": 55.7806641704786,
+   "longitude": 12.5633595713259,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/8DEFBACA-0616-42F6-92F3-3AFE0056DB69.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/8defbaca-0616-42f6-92f3-3afe0056db69-extra-1.jpg",
+    "out/sightings/8defbaca-0616-42f6-92f3-3afe0056db69-extra-2.jpg",
+    "out/sightings/8defbaca-0616-42f6-92f3-3afe0056db69-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": 759,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }

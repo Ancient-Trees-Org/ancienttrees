@@ -14007,7 +14007,16 @@
    "outcome": "published",
    "date": "2026-12-26",
    "city_slug": "norre-lyndelse",
-   "tree_id": "nly_001"
+   "tree_id": "nly_001",
+   "pin_checked": "2026-12-26"
+  },
+  "173f1d10-525d-48ba-b583-b6c2e1c6e345": {
+   "outcome": "lead",
+   "date": "2026-12-26"
+  },
+  "8defbaca-0616-42f6-92f3-3afe0056db69": {
+   "outcome": "lead",
+   "date": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
