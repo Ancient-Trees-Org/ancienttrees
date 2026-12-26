@@ -4952,6 +4952,16 @@
         "The Valley Oak of O'Hair Park"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_3ec4ff05a1cac506b32fdf70",
+      "place_slug": "bartonville",
+      "place_name": "Bartonville",
+      "date": "2026-12-26",
+      "trees": [
+        "The OMG Tree of Bartonville"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
