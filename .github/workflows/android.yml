@@ -152,6 +152,11 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
+      # Built before the emulator starts, so the two never share the runner's processors.
+      - name: Build the app and its walks
+        working-directory: android
+        run: ./gradlew --no-daemon assembleDebug assembleDebugAndroidTest
+
       - name: Walk the app on an emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -165,22 +170,20 @@ jobs:
           # here instead of skipping (ui/InAppCamera.kt, 2026-12-02).
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
           working-directory: android
-          # The frames every step left (FlowWalk.shoot) come out whether it passed or not.
-          # A HANG FAILS FAST (2026-11-12: one sat 35 minutes after test 1 and the
-          # job's 40 cancelled it with nothing to read): gradle gets 25 minutes,
-          # each test 4 (FlowWalk's Timeout rule), and the runner's, crash and app lines
-          # of the phone's log (never the whole log: the artifact is public) go into the
-          # report, the last test that started printed here.
-          script: 'timeout 1500 ./gradlew --no-daemon connectedDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.AT_SESSION=$AT_SESSION" -Pandroid.testInstrumentationRunnerArguments.notClass=app.ancienttrees.ButtonWalk; s=$?; mkdir -p ../out/android-walk; adb pull /data/local/tmp/walk/. ../out/android-walk || true; adb logcat -d -s TestRunner:* AndroidRuntime:* AncientTrees:* > ../out/android-walk/logcat.txt || true; if [ $s -ne 0 ]; then echo "walk ended $s; the tests that started:"; grep "TestRunner: started" ../out/android-walk/logcat.txt | tail -3; fi; exit $s'
+          # THE MAC'S OWN SCRIPT (2026-12-26, scripts/android_walk.py): each test has 4
+          # minutes, the whole 25, and when Android itself never opens or closes a screen
+          # the tests that fell are run once more in a fresh process and said so; what
+          # fails twice is red. The frames and every stack land in out/android-walk, with
+          # the runner's, crash and app lines of the phone's log (never the whole log:
+          # the artifact is public).
+          script: 'python3 ../scripts/android_walk.py --no-build --no-button --no-location --limit 1500; s=$?; adb logcat -d -s TestRunner:* AndroidRuntime:* AncientTrees:* > ../out/android-walk/logcat.txt || true; exit $s'
 
       - name: Keep the walk's report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: android-walk-report
-          path: |
-            android/app/build/reports/androidTests/connected
-            out/android-walk
+          path: out/android-walk
           retention-days: 7
 
   # THE IPHONE'S VERTICAL SPACING (scripts/android_spacing.py; Hidde,
@@ -236,6 +239,11 @@ jobs:
   buttonwalk:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    # Signed out and signed in beside each other, so the verdict takes half as long.
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [SignedOut, SignedIn]
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
@@ -253,6 +261,11 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
+      # Built before the emulator starts, so the two never share the runner's processors.
+      - name: Build the app and its walks
+        working-directory: android
+        run: ./gradlew --no-daemon assembleDebug assembleDebugAndroidTest
+
       - name: Tap every button
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -263,16 +276,16 @@ jobs:
           ram-size: 4096M
           disable-animations: true
           working-directory: android
-          # THE DEAD TAP'S PICTURES COME HOME (night QA, 2026-12-10): ButtonWalk.kt
-          # leaves a before and after screenshot of every dead button in
-          # /data/local/tmp/walk, which died with the emulator, so a red night had
-          # only names. Pulled before the emulator goes, whatever the verdict.
-          script: ./gradlew --no-daemon connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=app.ancienttrees.ButtonWalk || { adb pull /data/local/tmp/walk app/build/reports/androidTests/connected/dead-taps || true; adb logcat -d -s ButtonWalk:* TestRunner:* AndroidRuntime:* AncientTrees:* > app/build/reports/androidTests/connected/dead-taps/logcat.txt || true; exit 1; }
+          # SCREEN BY SCREEN, EACH IN ITS OWN PROCESS WITH ITS OWN LIMIT (2026-12-26): one
+          # call for all of them hung on My trees on 12-25 and took both walks' 65 minutes
+          # with it. scripts/android_walk.py has walked it this way on the Mac since 11-27.
+          # The dead taps' before and after pictures come out with it (night QA, 2026-12-10).
+          script: 'python3 ../scripts/android_walk.py --no-build --no-location --only "ButtonWalk#everyButtonAnswers${{ matrix.side }}"; s=$?; adb logcat -d -s ButtonWalk:* TestRunner:* AndroidRuntime:* AncientTrees:* > ../out/android-walk/logcat.txt || true; exit $s'
 
       - name: Keep the walk's report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: android-buttonwalk-report
-          path: android/app/build/reports/androidTests/connected
+          name: android-buttonwalk-report-${{ matrix.side }}
+          path: out/android-walk
           retention-days: 7

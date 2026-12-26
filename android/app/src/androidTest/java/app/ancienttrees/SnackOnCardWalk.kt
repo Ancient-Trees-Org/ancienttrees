@@ -8,7 +8,6 @@ import android.content.Intent
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.waitUntilAtLeastOneExists
@@ -25,7 +24,7 @@ import org.junit.runner.RunWith
 @OptIn(ExperimentalTestApi::class)
 @RunWith(AndroidJUnit4::class)
 class SnackOnCardWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { scenario?.close() }
@@ -55,7 +54,7 @@ class SnackOnCardWalk {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
             .putExtra("args", arrayOf("-no-wall", "-signed-in", "-reset-collection", "-at=52.3731,4.8922", "-AppleLocale=en_NL",
                 "-no-location-ask", "-no-cover", "-no-review-prompt", "-no-nudge", "-no-push-ask", "-tab=0", "-select=ams_001"))
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         rule.waitUntilAtLeastOneExists(hasTestTag("place-header"), 60_000)
         Thread.sleep(2_000)
         tapBookmark(); check("snack-view", "added")

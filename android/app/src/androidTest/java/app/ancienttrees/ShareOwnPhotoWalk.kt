@@ -15,14 +15,12 @@ import android.graphics.Paint
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.isRoot
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipe
-import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -36,7 +34,7 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class ShareOwnPhotoWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
 
     private fun photo(w: Int, h: Int): Bitmap = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888).also {
@@ -100,7 +98,7 @@ class ShareOwnPhotoWalk {
             }
         }
         InstrumentationRegistry.getInstrumentation().addMonitor(watch)
-        ActivityScenario.launch<MainActivity>(intent).use {
+        openApp(intent).use {
             // On a slow machine the first look comes before the app has drawn
             // anything, and Compose throws then instead of waiting (2026-12-18).
             rule.waitUntil(60_000) {

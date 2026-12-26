@@ -12,7 +12,6 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -32,7 +31,7 @@ import org.junit.runner.RunWith
 @OptIn(ExperimentalTestApi::class)
 @RunWith(AndroidJUnit4::class)
 class PushWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
     private val manager = context.getSystemService(NotificationManager::class.java)
     private var scenario: ActivityScenario<MainActivity>? = null
@@ -47,7 +46,7 @@ class PushWalk {
 
     private fun launch(vararg more: String) {
         val args = listOf("-no-wall", "-no-cover", "-no-location-ask", "-no-review-prompt", "-signed-in", "-push") + more
-        scenario = ActivityScenario.launch(Intent(context, MainActivity::class.java).putExtra("args", args.toTypedArray()))
+        scenario = openApp(Intent(context, MainActivity::class.java).putExtra("args", args.toTypedArray()))
     }
 
     /** The tree's photograph comes along; without one the words stand alone. */

@@ -29,7 +29,17 @@ walked once more.
 
 The debug build is installed over whatever is on the phone; a build signed with
 another key (a release build) is uninstalled first, as android_parity.py does.
-CI runs the same tests through gradle's connectedDebugAndroidTest (android.yml).
+CI runs this same script (android.yml, since 2026-12-26: gradle's one long call went
+red on a different test each day because Android never opened or closed a screen).
+
+ANDROID HANGING IS NOT THE APP FAILING (2026-12-26): when a test timed out inside
+ActivityScenario's own launch or close (hung_in_android), the tests that failed are
+run once more in a fresh process and a note says so. What fails twice is red, so a
+fault in the app is never hidden.
+
+    python3 scripts/android_walk.py --no-button          # CI's walk: all but ButtonWalk
+    python3 scripts/android_walk.py --only ButtonWalk#everyButtonAnswersSignedIn
+    --no-location   leaves location unasked, so the map's arrow asks and is walked
 """
 import argparse
 import os
@@ -44,7 +54,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from emulator_lock import emulator  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SDK = pathlib.Path.home() / "Library" / "Android" / "sdk"
+SDK = pathlib.Path(os.environ.get("ANDROID_HOME") or pathlib.Path.home() / "Library" / "Android" / "sdk")
 ADB = str(SDK / "platform-tools" / "adb")
 JBR = "/Applications/Android Studio.app/Contents/jbr/Contents/Home"
 PACKAGE = "app.ancienttrees.map"
@@ -55,6 +65,8 @@ OUT = ROOT / "out" / "android-walk"
 
 def test_session():
     """The test account's session (scripts/test_session.py), or "" without the service key."""
+    if os.environ.get("AT_SESSION"):  # CI made and masked it already
+        return os.environ["AT_SESSION"]
     env = dict(os.environ)
     # On the Mac the service key lives in ~/.ancienttrees-supabase.env (never in the repo).
     keys = pathlib.Path.home() / ".ancienttrees-supabase.env"
@@ -209,6 +221,72 @@ def test_clock_race(got):
     return hit
 
 
+STUCK = "STUCK IN ANDROID"
+
+
+def hung_in_android(got):
+    """A test that timed out inside Android's own opening or closing of the screen: the
+    stack stands in ActivityScenario, waiting for an activity that was never created or
+    never went. SignedInRoundTrip on CI, 2026-12-25."""
+    for m in re.finditer(r"INSTRUMENTATION_STATUS: stack=(.*?)(?=INSTRUMENTATION_STATUS)", got, re.S):
+        s = m.group(1)
+        if "TestTimedOutException" in s and re.search(r"ActivityScenario\.(launchInternal|moveToState|close)", s):
+            return True
+    return False
+
+
+def button_stuck(got):
+    """ButtonWalk's watchdog ended the process because Android hung; the line it left, or ""."""
+    if "Process crashed" not in got and "INSTRUMENTATION_RESULT: shortMsg" not in got:
+        return ""
+    try:
+        log = adb("logcat", "-d", "-s", "ButtonWalkStall:*", timeout=60).stdout
+        adb("logcat", "-c", timeout=30)
+    except subprocess.TimeoutExpired:
+        return ""
+    return next((x.split(STUCK, 1)[1].strip() for x in reversed(log.splitlines()) if STUCK in x), "")
+
+
+def results(got):
+    """(class#test, code) per finished test, in order."""
+    out, cls, test = [], None, None
+    for line in got.splitlines():
+        m = re.match(r"INSTRUMENTATION_STATUS: (test|class)=(.*)", line)
+        if m:
+            cls, test = (m.group(2), test) if m.group(1) == "class" else (cls, m.group(2))
+        m = re.match(r"INSTRUMENTATION_STATUS_CODE: (-?\d+)", line)
+        if m and test and m.group(1) in ("0", "-1", "-2", "-3", "-4"):
+            out.append((f"{cls}#{test}", m.group(1)))
+            test = None
+    return out
+
+
+def without(got, names):
+    """The output with those tests' own blocks taken out, for a second run to speak for them."""
+    keep, block = [], []
+    for line in got.splitlines(True):
+        block.append(line)
+        if line.startswith("INSTRUMENTATION_STATUS_CODE:"):
+            text = "".join(block)
+            c = re.search(r"STATUS: class=(.*)", text)
+            t = re.search(r"STATUS: test=(.*)", text)
+            if not (c and t and f"{c.group(1).strip()}#{t.group(1).strip()}" in names):
+                keep.append(text)
+            block = []
+    return "".join(keep + block)
+
+
+def walked(head, which, timeout):
+    """One instrumentation of [which]; the failed tests once more when Android hung."""
+    got = instrument(head + which + [RUNNER], timeout)
+    failed = [n for n, code in results(got) if code in ("-1", "-2")]
+    if failed and hung_in_android(got):
+        print("note: Android never opened or closed a screen (stack in ActivityScenario); once more, "
+              "in a fresh process: " + ", ".join(n.split(".")[-1] for n in failed), flush=True)
+        got = without(got, set(failed)) + instrument(head + ["-e", "class", ",".join(failed), RUNNER], timeout)
+    return got
+
+
 def instrument(cmd, timeout):
     try:
         return adb(*cmd, timeout=timeout).stdout
@@ -225,33 +303,46 @@ def instrument(cmd, timeout):
         sys.exit(f"the emulator stopped answering and did not come back within {BOOT_LIMIT} s")
 
 
-def run_all(cmd, session, a):
+def head_of(session):
+    head = ["shell", "am", "instrument", "-w", "-r"]
+    # Quoted for the device shell: the session carries "|" between its parts.
+    return head + (["-e", "AT_SESSION", "'" + session + "'"] if session else [])
+
+
+def run_all(session, a):
     """Every asked walk; ButtonWalk screen by screen, each with its own limit."""
-    whole_button = not a.only or "ButtonWalk" in a.only
+    buttons = [o for o in a.only if o.split("#")[0] == "ButtonWalk"]
+    whole_button = (not a.only or buttons) and not a.no_button
     # --screens with ButtonWalk alone walks those screens the same way, each with its
     # own limit and the emulator's retry (2026-11-29).
     only_screens = [x for x in (a.screens or "").split(",") if x]
-    if not whole_button or (only_screens and [o for o in a.only if o != "ButtonWalk"]):
-        return Out(instrument(cmd, 3600))
-    head = ["shell", "am", "instrument", "-w", "-r"]
-    if session:
-        head += ["-e", "AT_SESSION", "'" + session + "'"]
+    if not whole_button or (only_screens and [o for o in a.only if o not in buttons]):
+        which = ["-e", "class", ",".join("app.ancienttrees." + o for o in a.only)] if a.only else ["-e", "notClass", "app.ancienttrees.ButtonWalk"]
+        if a.screens:
+            which += ["-e", "screens", a.screens]
+        return Out(walked(head_of(session), which, a.limit or 3600))
+    head = head_of(session)
     out = ""
-    others = [o for o in a.only if o != "ButtonWalk"]
+    others = [o for o in a.only if o not in buttons]
     if not a.only and not only_screens:
-        out += instrument(head + ["-e", "notClass", "app.ancienttrees.ButtonWalk", RUNNER], OTHERS)
+        out += walked(head, ["-e", "notClass", "app.ancienttrees.ButtonWalk"], a.limit or OTHERS)
     elif others:
-        out += instrument(head + ["-e", "class", ",".join("app.ancienttrees." + o for o in others), RUNNER], OTHERS)
+        out += walked(head, ["-e", "class", ",".join("app.ancienttrees." + o for o in others)], a.limit or OTHERS)
     for screen in (only_screens or button_screens()):
+        asked = {o.split("#")[1] for o in buttons if "#" in o}
         for t in ("everyButtonAnswersSignedOut", "everyButtonAnswersSignedIn"):
+            if asked and t not in asked:
+                continue
             one = head + ["-e", "screens", screen, "-e", "class", "app.ancienttrees.ButtonWalk#" + t, RUNNER]
             got = instrument(one, PER_SCREEN)
             focus = never_focused(got)
             clock = not focus and test_clock_race(got)
-            if "keyDispatchingTimedOut" in got or REVIVED in got or focus or clock:
+            stuck = "" if focus or clock else button_stuck(got)
+            if "keyDispatchingTimedOut" in got or REVIVED in got or focus or clock or stuck:
                 why = ("the emulator was restarted" if REVIVED in got else
                        "Android never gave the window focus (emulator, app idle)" if focus else
                        "the test rule's clock recomposed off the main thread (test, not app)" if clock else
+                       "Android hung opening or closing the screen, " + stuck if stuck else
                        "Android never finished the launch (emulator)")
                 print(f"note: ButtonWalk {screen} {t}: {why}; once more")
                 got = instrument(one, PER_SCREEN)
@@ -267,8 +358,13 @@ def main():
     ap.add_argument("--only", nargs="*", default=[], help="Class or Class#method, e.g. FlowWalk#settings")
     ap.add_argument("--no-build", action="store_true")
     ap.add_argument("--screens", help="ButtonWalk only: these screens, e.g. map,tree")
+    ap.add_argument("--no-button", action="store_true", help="every walk but ButtonWalk")
+    ap.add_argument("--no-location", action="store_true", help="do not grant location (a phone nobody answered)")
+    ap.add_argument("--limit", type=int, help="seconds for the walks that are not ButtonWalk")
     a = ap.parse_args()
-    env = dict(os.environ, JAVA_HOME=JBR, ANDROID_HOME=str(SDK))
+    env = dict(os.environ, ANDROID_HOME=str(SDK))
+    if os.path.isdir(JBR):
+        env["JAVA_HOME"] = JBR
     if not a.no_build:
         r = subprocess.run(["./gradlew", "-q", "assembleDebug", "assembleDebugAndroidTest"], cwd=ROOT / "android",
                            env=env, capture_output=True, text=True)
@@ -277,40 +373,31 @@ def main():
     # SIGNED IN FOR REAL (SignedInRoundTrip.kt): the test account, never a fake.
     session = test_session()
     print("signed-in round trip: " + ("on the test account" if session else "skipped, no service key"))
-    cmd = ["shell", "am", "instrument", "-w", "-r"]
-    if session:
-        # Quoted for the device shell: the session carries "|" between its parts.
-        cmd += ["-e", "AT_SESSION", "'" + session + "'"]
-    if a.screens:
-        cmd += ["-e", "screens", a.screens]
-    if a.only:
-        cmd += ["-e", "class", ",".join("app.ancienttrees." + o for o in a.only)]
-    cmd.append(RUNNER)
     with emulator("android_walk"):
         install(APKS / "debug" / "app-debug.apk")
         install(APKS / "androidTest" / "debug" / "app-debug-androidTest.apk")
-        for perm in ("ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"):
+        for perm in () if a.no_location else ("ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"):
             adb("shell", "pm", "grant", PACKAGE, "android.permission." + perm)
         adb("shell", "rm", "-rf", "/data/local/tmp/walk")
-        r = run_all(cmd, session, a)
+        r = run_all(session, a)
         # The frames each step left (FlowWalk.shoot), out of the app's own files.
         if OUT.exists():
             shutil.rmtree(OUT)
         OUT.mkdir(parents=True)
         adb("pull", "/data/local/tmp/walk/.", str(OUT))
+        # The whole report, every stack, beside the frames; never the test account's keys.
+        text = r.stdout
+        for part in filter(None, session.split("|")):
+            text = text.replace(part, "***")
+        (OUT / "instrument.txt").write_text(text)
     failed = 0
-    test = None
-    for line in r.stdout.splitlines():
-        m = re.match(r"INSTRUMENTATION_STATUS: (test|class|stack)=(.*)", line)
-        if m and m.group(1) == "test":
-            test = m.group(2)
-        m = re.match(r"INSTRUMENTATION_STATUS_CODE: (-?\d+)", line)
-        if m and test and m.group(1) in ("0", "-1", "-2", "-3", "-4"):
-            code = m.group(1)
-            word = {"0": "ok  ", "-3": "skip", "-4": "skip"}.get(code, "FAIL")
-            failed += word == "FAIL"
-            print(f"{word} {test}")
-            test = None
+    for name, code in results(r.stdout):
+        word = {"0": "ok  ", "-3": "skip", "-4": "skip"}.get(code, "FAIL")
+        failed += word == "FAIL"
+        print(f"{word} {name.split('.')[-1]}")
+    if not results(r.stdout):
+        print("no test ran at all")
+        failed += 1
     for m in re.finditer(r"INSTRUMENTATION_STATUS: stack=(.*?)(?=INSTRUMENTATION_STATUS)", r.stdout, re.S):
         print("   " + m.group(1).strip().splitlines()[0][:300])
     if "Process crashed" in r.stdout or "INSTRUMENTATION_RESULT: shortMsg" in r.stdout:

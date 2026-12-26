@@ -34,10 +34,20 @@ final class AmbassadorAskWalk: XCTestCase {
     /// coordinate fallback: a seat that is not hittable is the bug.
     private func tapSeat(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
         let seat = app.descendants(matching: .any)["ambassador-wanted"].firstMatch
+        // IN VIEW FIRST, THEN "CAN IT BE TAPPED" (2026-12-26): asked about a row that
+        // stands below the screen's edge, iOS 26 answers isHittable with a test failure
+        // ("Activation point invalid") and not with no. So scroll by its frame.
+        let screen = app.frame
+        func inView() -> Bool {
+            seat.exists && !seat.frame.isEmpty && screen.contains(CGPoint(x: seat.frame.midX, y: seat.frame.midY))
+        }
+        _ = seat.waitForExistence(timeout: 5)
         var tries = 0
-        while !(seat.exists && seat.isHittable) && tries < 14 {
-            if seat.waitForExistence(timeout: 2) && seat.isHittable { break }
-            app.swipeUp(); tries += 1
+        while !(inView() && seat.isHittable) && tries < 14 {
+            if seat.exists && seat.frame.maxY < screen.minY + 60 { app.swipeDown(velocity: .slow) }
+            else { app.swipeUp(velocity: seat.exists ? .slow : .default) }
+            tries += 1
+            _ = seat.waitForExistence(timeout: 2)
         }
         XCTAssertTrue(seat.exists, "no ambassador seat on screen", file: file, line: line)
         // CLEAR OF THE TAB BAR (night check, 2026-12-22): on the SE the swipe left
@@ -50,7 +60,7 @@ final class AmbassadorAskWalk: XCTestCase {
             mid.press(forDuration: 0.05, thenDragTo: mid.withOffset(CGVector(dx: 0, dy: -120)))
             nudges += 1
         }
-        XCTAssertTrue(seat.isHittable, "the ambassador seat is on screen but cannot be tapped", file: file, line: line)
+        XCTAssertTrue(inView() && seat.isHittable, "the ambassador seat is on screen but cannot be tapped", file: file, line: line)
         seat.tap()
     }
 
@@ -80,7 +90,16 @@ final class AmbassadorAskWalk: XCTestCase {
     }
 
     func testFullCitySheetSeatOpensApplySignedIn() {
-        let app = launch(["-tab=0", "-open=city:cadiz", "-sheet=full", "-signed-in"])
+        let app = launch(["-tab=0", "-open=city:cadiz", "-signed-in"])
+        // A picked city always opens the list halfway (Hidde, 2026-12-23), whatever
+        // -sheet= says, so the list is pulled up to the full page here, by its content.
+        let back = app.buttons["back-to-map"].firstMatch
+        for _ in 0..<3 where !back.exists {
+            app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.8))
+                .press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)))
+            _ = back.waitForExistence(timeout: 3)
+        }
+        XCTAssertTrue(back.exists, "the list did not open to the full page")
         tapSeat(app)
         expect(app, "ambassador-apply", "the apply sheet")
     }

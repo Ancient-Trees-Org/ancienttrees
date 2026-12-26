@@ -12,7 +12,6 @@ import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.window.DialogWindowProvider
 import androidx.core.view.WindowCompat
-import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import app.ancienttrees.ui.AncientTreesTheme
@@ -68,7 +67,7 @@ class BarIconsWalk {
             // The opposite of the phone's is the one that went wrong.
             prefs.edit().putString("appearance", if (phoneDark) "light" else "dark").commit()
             val intent = Intent(context, MainActivity::class.java).putExtra("args", arrayOf("-no-wall", "-at=52.37,4.89"))
-            ActivityScenario.launch<MainActivity>(intent).use { scenario ->
+            openApp(intent).use { scenario ->
                 Thread.sleep(6000) // the cover stands 2.4 seconds and fades
                 scenario.onActivity { a ->
                     val bars = WindowCompat.getInsetsController(a.window, a.window.decorView)

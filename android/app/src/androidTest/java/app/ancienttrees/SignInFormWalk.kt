@@ -11,7 +11,6 @@ package app.ancienttrees
 import android.content.Intent
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -33,7 +32,7 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class SignInFormWalk {
     @get:Rule(order = 0) val limit: Timeout = Timeout.builder().withTimeout(3, TimeUnit.MINUTES).withLookingForStuckThread(true).build()
-    @get:Rule(order = 1) val rule = createEmptyComposeRule()
+    @get:Rule(order = 1) val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
     private val slow = 45_000L
     private val asked = mutableListOf<String>()
@@ -50,7 +49,7 @@ class SignInFormWalk {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
             putExtra("args", arrayOf("-no-wall", "-no-cover", "-at=52.3731,4.8922", "-tab=0", "-signin"))
         }
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-sheet"), slow)
 
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
@@ -109,7 +108,7 @@ class SignInFormWalk {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
             putExtra("args", arrayOf("-no-wall", "-no-cover", "-at=52.3731,4.8922", "-tab=0", "-signin"))
         }
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-email"), slow)
         rule.onNodeWithTag("signin-email").performClick()
         rule.waitUntilAtLeastOneExists(hasTestTag("signin-email-field"), slow)

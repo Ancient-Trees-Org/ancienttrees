@@ -12,7 +12,6 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.isRoot
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performClick
@@ -29,7 +28,7 @@ import org.junit.runner.RunWith
 @OptIn(ExperimentalTestApi::class)
 @RunWith(AndroidJUnit4::class)
 class FeedTileWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { scenario?.close() }
@@ -37,7 +36,7 @@ class FeedTileWalk {
     private fun start(extra: List<String>) {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
             .putExtra("args", (listOf("-no-wall", "-at=52.3731,4.8922", "-AppleLocale=en_NL", "-no-location-ask", "-no-cover", "-no-review-prompt", "-tab=4") + extra).toTypedArray())
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         rule.waitUntil(60_000) { rule.onAllNodesWithTag("feed-tile").fetchSemanticsNodes().isNotEmpty() }
         rule.waitForIdle()
     }
