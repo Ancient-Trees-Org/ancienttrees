@@ -9482,6 +9482,22 @@
     "species": "Northern Catalpa"
    }
   },
+  "fb9c856d-c7e9-4e76-8ecb-3d3b924085bd": {
+   "seen_at": "2026-12-26T18:27:46",
+   "tree": "winston-salem/wns_001",
+   "values": {
+    "age": null,
+    "girth_cm": 650,
+    "lat": 36.082226,
+    "lng": -80.281608,
+    "months": [
+     12
+    ],
+    "name": "Willow Oak",
+    "note": null,
+    "species": "Willow Oak"
+   }
+  },
   "fbc6b2cd-171d-4b1c-89e5-7d8afe75ced6": {
    "seen_at": "2026-12-13T09:01:28",
    "tree": "jaegerspris-nordskov/jae_002",
