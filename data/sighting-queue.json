@@ -1,5 +1,54 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-26",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "1121f753-e4df-4aa1-b0c8-0ffd02843299",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "tree_id": "lon_001",
+   "city_slug": "london",
+   "city": "London",
+   "tree_name": "The Totteridge Yew",
+   "match": "app",
+   "distance_m": 358114,
+   "mine": true,
+   "location_kind": null,
+   "current_photo": "approved",
+   "current_source": "contributor",
+   "tree_species": "European Yew (Taxus baccata)",
+   "recognise": "You can recognise it by the hollow trunk, propped up and nearly eight metres round, cut back hard by repeated pollarding. It stands in St Andrew's churchyard at Totteridge, older by a thousand years than the church beside it.",
+   "tree_girth_cm": null,
+   "tree_height_m": null,
+   "story": "This yew is thought to be the oldest tree in London. A survey in 2008 by the Conservation Foundation, the Ancient Yew Group and Barnet Council put it at 1,000 to 2,000 years. The trunk is hollow, so there are no rings left to count. It is nearly eight metres round and held up by props.\n\nSt Andrew's church beside it dates from the 13th century. In the Middle Ages the Hundred Court, which settled local disputes and collected dues, met under the tree.",
+   "name": "Demo",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-12-26",
+   "photo_path": "p_509872fdf0d610368f037fd5/1121F753-E4DF-4AA1-B0C8-0FFD02843299.jpg",
+   "long_edge": 1600,
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "file": "out/sightings/1121f753-e4df-4aa1-b0c8-0ffd02843299.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 134.0,
+    "contrast": 54.8,
+    "colour": 0.47,
+    "blown": 0.05,
+    "dark": 0.0,
+    "subject": 128.0,
+    "subject_colour": 0.49
+   },
+   "vouched": null,
+   "rank": 1,
+   "worth": "the tree already has one: ship this only if it is better"
+  }
+ ]
 }
