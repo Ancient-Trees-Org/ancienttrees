@@ -1546,7 +1546,10 @@
    ],
    "updated_at": "2026-12-26T22:52:11.180467+00:00",
    "flagged": "2026-12-26T22:53:54",
-   "status": "open"
+   "status": "closed",
+   "outcome": "holds",
+   "what": "already on the page: the story and intro say it is reported to be the largest Compton oak in the US, from the International Oak Society",
+   "closed": "2026-12-26"
   }
  }
 }
