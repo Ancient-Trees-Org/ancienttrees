@@ -25291,6 +25291,37 @@
    "status": "lead",
    "why": "sent as a photograph of lon_001, but it shows a different tree (other_tree: a broadleaf evergreen giant (camphor-like) with one massive buttressed trunk on a grassy mound behind a wooden fence, a stone lantern beside it; not the low, hollow, pollarded yew in Totte), so it matches no tree we map: judge it as a new tree.",
    "seen": "2026-12-26"
+  },
+  {
+   "sighting_id": "406b2a2a-2517-467b-943a-a6f1692248ad",
+   "user_id": "p_9c65bec24b032bbce6313f16",
+   "mine": false,
+   "name": "Een boom in De Moer",
+   "unsure_among": null,
+   "species": "Common Lime",
+   "age": "150-180",
+   "girth_cm": 430,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 51.6193044834248,
+   "longitude": 5.02483102991364,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_9c65bec24b032bbce6313f16/406B2A2A-2517-467B-943A-A6F1692248AD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
