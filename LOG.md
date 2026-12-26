@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run (third retry): nothing shipped, the boston-common "ready" tree is a blocked lead
+
+- No product change. Pulled clean, no claims, `leads.py --ready` 0. Tried the one written tree `passcheck.py --pending` lists as ready to merge (bos_046, Bagheera Fountain Beech): preflight refuses it, its slug is in REMOVED_TREE_SLUGS and data/leads/boston.json holds it as blocked (decline, condition unknown since 2019). Reverted; not published. data/research/boston-common-verified.json is stale for it and can be dropped. Taiwan and wexford (1 tree each) still need a story, too few for a write pass. Own research is paused, so no verify dispatch. Nothing else to take on rung 5 to 10 that is a run's without a Mac session (iOS look job timeout).
+
 ## 2026-12-26 night run (second retry): nothing shipped, shelf still empty
 
 - No product change. Pulled clean, no claims standing, `leads.py --ready` 0, reader backlog clear. health.py red only for the scheduled iOS run (52005424646): its test, floor and floor-look jobs passed and the `look` job was cancelled at 1h34m, so this is a timeout, not a failed assertion; it needs a Mac session. Own research is paused, so no verify dispatch. `passcheck.py --pending` real remainder: one written boston-common tree ready to merge, one taiwan and one wexford tree needing a story; too few for a write pass, left for a session.
