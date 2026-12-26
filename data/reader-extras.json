@@ -350,6 +350,17 @@
    },
    "tree": "kununurra/knx_001"
   },
+  "0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "reason": "duplicate",
+     "verdict": "left_out",
+     "what": "the same picture as the lead, sent twice"
+    }
+   },
+   "tree": "bartonville/btv_001"
+  },
   "0fcb0522-5c0d-4680-8273-0b2a0ee20e27": {
    "extras": {
     "1": {

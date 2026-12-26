@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: the OMG Tree of Bartonville is live
+
+- New on the map: **The OMG Tree of Bartonville** (bartonville/btv_001, Texas), a pecan about 150 years old that has carried some 60,000 lights every winter since 2007. A reader sent it through the app. Two press sources back it (Texas Co-op Power, Cross Timbers Gazette): McMakin Road, seen from the road over a low fence, private ranch. New one-tree place with intro, question texts and three FAQ; `us-states.json` gets Bartonville, Texas. The reader placed the pin by hand, so it stays approximate. Their photograph leads. It is small (194 by 227 px), but nothing in it shows it belongs to somebody else, so it goes up under the terms; no reverse image search was run. The second file they sent was the same picture, left out as a duplicate. Titles are in the app's eight languages.
+- Nothing else waited: no copyright notice, report, note check, reader edit or unjudged feedback. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-26 night run, fourth attempt: same state, nothing shipped
 
 - Pulled; no claims; `leads.py --ready` 0; `--pending` still only stale files, duplicates, id clashes and bos_046 (dead, refused by preflight). Own research paused, so no verify pass. health.py rung 2: the scheduled iOS run is red on two UI walks (AmbassadorAskWalk testFullCitySheetSeatOpensApplySignedIn "Activation point invalid", PushWalk testAfterANoItSaysHow "no way back"); both are timing flakes on a busy runner, and a Linux run cannot reproduce them, so no blind Swift edit. They need a Mac session. One orange web error (disabledUntilTimestamp, one type). No trees shipped.

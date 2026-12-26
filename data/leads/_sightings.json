@@ -24624,9 +24624,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a lone wide-crowned tree in a mown pasture at dusk, every limb wrapped in white lights so the whole crown glows against a dark blue cloudy sky, a line of dark woods behind, colour. The second file sent is the same picture again. Live as bartonville/btv_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "bartonville/btv_001"
   }
  ]
 }

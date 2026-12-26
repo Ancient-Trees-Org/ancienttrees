@@ -18,6 +18,34 @@
    "agreed": null
   },
   {
+   "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Pecan in Bartonville",
+   "city": null,
+   "species": "Pecan",
+   "photo": "p_3ec4ff05a1cac506b32fdf70/0E6EB1A6-704C-4F34-8EF4-D263E3E89E7D.jpg",
+   "reader_note": "The tree is lit up in over 60,000.00 light in December.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pecan"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a lone pecan in a pasture at dusk, its whole crown wrapped in white lights. Two sources (Texas Co-op Power, Cross Timbers Gazette) confirm a pecan about 150 years old on McMakin Road, Bartonville, lit each winter since 2007 and seen from the road. Live as bartonville/btv_001, hand-placed pin kept approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
