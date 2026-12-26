@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, third attempt: same state, nothing shipped
+
+- Pulled; no claims; `leads.py --ready` 0; `prepare.py --status` enrich nothing, own research paused. `--pending` unchanged from the attempt below (duplicates, id clashes, Taiwan and Wexford held). No claim made, no tree made.
+
 ## 2026-12-26 night run, later attempt: nothing to write, nothing claimed
 
 - Pulled; `passcheck.py --claims` none; `leads.py --ready` 0; `prepare.py --status` has no enrichment anywhere and own research stays paused. `passcheck.py --pending`: the files not stale are duplicates or id clashes with live trees, plus Boston Common (written, ready to merge), Taiwan and Wexford (one tree each).
