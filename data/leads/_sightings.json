@@ -24942,6 +24942,43 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "copenhagen/cop_065"
+  },
+  {
+   "sighting_id": "c1661429-f9f0-479a-ba56-983c9c0ac981",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "The Soldier’s Beech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "\nSoldaterbøgen (The Soldier’s Beech) is located in Nørreskoven forest near Vejle, close to Store Pytsø. It has an interesting history dating back to the Second Schleswig War in 1864. During the Austrian occupation of Vejle, an Austrian soldier carved the outline of a soldier into the tree’s bark, together with the year 1864. \n\nThe beech tree was approximately 250 years old and became a historical reminder of the war and the occupation. Unfortunately, the tree fell during Storm Pia in December 20",
+   "latitude": 55.7108989684258,
+   "longitude": 9.56912971504561,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/C1661429-F9F0-479A-BA56-983C9C0AC981.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/c1661429-f9f0-479a-ba56-983c9c0ac981-extra-1.jpg",
+    "out/sightings/c1661429-f9f0-479a-ba56-983c9c0ac981-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }

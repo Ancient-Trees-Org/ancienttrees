@@ -779,6 +779,25 @@
     "species": "Blue Weeping Atlas Cedar"
    }
   },
+  "173f1d10-525d-48ba-b583-b6c2e1c6e345": {
+   "seen_at": "2026-12-26T10:18:58",
+   "tree": "horsens/hsn_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.838378,
+    "lng": 9.897506,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Boller Oak",
+    "note": "676c53d79c052482",
+    "species": "Pedunculate Oak"
+   }
+  },
   "1776f5e7-9154-4a89-90ce-b69c6ad32464": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "westerham/wsh_001",
@@ -4615,6 +4634,25 @@
     "name": "A tree I found",
     "note": null,
     "species": "Pedunculate Oak (Quercus robur)"
+   }
+  },
+  "8defbaca-0616-42f6-92f3-3afe0056db69": {
+   "seen_at": "2026-12-26T10:18:58",
+   "tree": "copenhagen/cop_065",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.780664,
+    "lng": 12.56336,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Ulvedalsegen",
+    "note": "bb74433ffcd7a3fd",
+    "species": null
    }
   },
   "8e99752e-a501-45c2-8247-ab981c960467": {
