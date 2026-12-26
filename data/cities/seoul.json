@@ -345,8 +345,8 @@
       "age_max": 450,
       "location": {
         "address": "55 Ujeongguk-ro, Gyeonji-dong, Jongno-gu (Jogyesa Temple)",
-        "latitude": 37.57385,
-        "longitude": 126.98186,
+        "latitude": 37.573412,
+        "longitude": 126.98127,
         "neighbourhood": "Insadong, Gyeonji-dong"
       },
       "story": "For Buddha's Birthday, thousands of paper lanterns are hung around this tree until you can no longer see the crown. It shades the whole courtyard of Jogyesa, and it is much older than the temple hall behind it. The hall was moved here from a temple in Jeongju in 1938. The tree is thought to be 400 to 450 years old.\n\nIt is a Japanese pagoda tree, 26 metres tall and four metres round. People used to plant them at Confucian academies and scholars' houses, because they were believed to bring luck and distinguished sons. It has small cream-coloured flowers in July and August.",
@@ -358,13 +358,20 @@
       "access": "Free, in the main courtyard of Jogyesa Temple, open daily.",
       "transport": "Jonggak Station (Line 1), Exit 2, about a 5 minute walk.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/seo_008-the-jogyesa-pagoda-tree.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_db04c8fdd8186832a156a36a",
+        "sighting_id": "99ab4534-480b-4af8-92e3-b4cf64b3e649",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-26: The big Japanese pagoda tree in the courtyard of Jogyesa, standing in front of the main hall with its 大雄殿 board, its bare crown hung with strings of lanterns. Winter daylight, blue sky, the whole tree in frame. Species seen: dark furrowed trunk forking low into wide spreading limbs, fine twiggy bare crown with a few dry pods, the habit of a Styphnolobium. Fits the description: the one tree big enough to shade the whole courtyard in front of Jogyesa's main hall, lanterns strung through its crown.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "best_time": {
         "months": [
           7,
@@ -379,7 +386,14 @@
         "url": null
       },
       "girth_cm": 400,
-      "height_m": 26
+      "height_m": 26,
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "99ab4534-480b-4af8-92e3-b4cf64b3e649",
+        "moved_m": 71,
+        "date": "2026-12-26",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "seo_009",
@@ -463,6 +477,75 @@
         "label": "the whole crown turns butter gold, then drops in a day or two",
         "kind": "autumn colour"
       }
+    },
+    {
+      "id": "seo_010",
+      "name": "The Susong-dong Lacebark Pine",
+      "species": "Lacebark Pine (Pinus bungeana)",
+      "age_estimate": "about 500 years, by the sign at its foot",
+      "age_min": 500,
+      "age_max": 500,
+      "age_basis": "source",
+      "location": {
+        "address": "55 Ujeongguk-ro, Gyeonji-dong / Susong-dong, Jongno-gu (Jogyesa Temple)",
+        "latitude": 37.573905,
+        "longitude": 126.982186666667,
+        "neighbourhood": "Insadong, Gyeonji-dong"
+      },
+      "story": "A Joseon envoy brought this pine home from the Chinese court about 500 years ago, and it still grows in the middle of Seoul, in the grounds of Jogyesa temple. It is Natural Monument No. 9, and 14 metres tall.\n\nIt is a lacebark pine, a slow-growing species from China that is hard to transplant. As the bark sheds, grey-white scales show underneath, so Koreans call it baeksong, white pine. Seoul's other monument lacebark pine, No. 8, stands about half a kilometre away beside the Constitutional Court.",
+      "verified_sources": [
+        "Sign at the tree by Jogyesa, photographed by a reader 2026-12-26 (Natural Monument No. 9, about 500 years, 14 m)",
+        "https://www.wikidata.org/wiki/Q12601128 (Seoul Jogyesa Baeksong, Pinus bungeana, Natural Monument of South Korea)"
+      ],
+      "access": "Free, in the grounds of Jogyesa Temple, open daily.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/seo_010-susong-dong-lacebark-pine.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_db04c8fdd8186832a156a36a",
+        "sighting_id": "d832cc48-d25a-41cb-9def-44c9982d76e2",
+        "people_shown": true,
+        "note": "Photographed by a reader and sent through the app (date unknown); viewed and approved on 2026-12-26: the whole pine in front of a painted temple hall at Jogyesa: a leaning trunk scaled grey-white, propped by a steel strut, a stone lantern beside it, winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "d832cc48-d25a-41cb-9def-44c9982d76e2",
+        "moved_m": 0,
+        "date": "2026-12-26",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it. 36 m from Wikidata's point for Q12601128."
+      },
+      "how_to_recognise": "You can recognise it by its leaning trunk scaled grey-white like a plane tree's, held up by a steel strut, in front of a painted temple hall at Jogyesa with a stone lantern beside it.",
+      "official_register": {
+        "name": "Natural Monument of South Korea No. 9 (Seoul Susong-dong Baeksong)",
+        "url": null
+      },
+      "height_m": 14,
+      "found_by_reader": {
+        "sighting_id": "d832cc48-d25a-41cb-9def-44c9982d76e2",
+        "date": "2026-12-26"
+      },
+      "verify_notes": "2026-12-26 reader judge: sent through the app as a photograph of seo_004 (the Jaedong pine, Natural Monument No. 8), but the reader's second photograph is the sign of this tree, No. 9, and the photograph's position is 513 m from seo_004 and 36 m from Wikidata's Jogyesa Baeksong. Photograph viewed: the whole pine in front of a painted temple hall at Jogyesa: a leaning trunk scaled grey-white, propped by a steel strut, a stone lantern beside it, winter daylight, colour. Sign at its foot, put up by Jogyesa (photographed by the reader, extra-1): '백송 / 서울 수송동의 백송. 白松 / 천연기념물 제9호. 나이 500년 정도로 추정되며, 조선시대에 중국에 갔던 사신이 가지고 와서 심었다고 한다. ... 높이 14m.' English side: 'Lacebark Pine. Pinus Bungeana / Height: 14m / Natural Treasure No.9. Estimated to be about five hundred years old, this tree was brought to Korea by a Joseon envoy to the Chinese court. Lacebark Pine, commonly referred to as baeksong (white pine), gets its name from the gray-white colored scales which are revealed when it sheds its bark. It is a slow growing, rare species, difficult to transplant and cultivate. This tree has been designated as a Natural Treasure, and is now being protected accordingly.'",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/seo_010-the-susong-dong-lacebark-pine-d832cc48-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "source": "contributor",
+          "contributor_user_id": "p_db04c8fdd8186832a156a36a",
+          "sighting_id": "d832cc48-d25a-41cb-9def-44c9982d76e2-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
     }
   ]
 }

@@ -25326,6 +25326,34 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "de-moer/dmo_001"
+  },
+  {
+   "sighting_id": "d832cc48-d25a-41cb-9def-44c9982d76e2",
+   "user_id": "p_db04c8fdd8186832a156a36a",
+   "mine": false,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 37.573905,
+   "longitude": 126.982186666667,
+   "near": "Seoul",
+   "location_kind": null,
+   "photo": "p_db04c8fdd8186832a156a36a/D832CC48-D25A-41CB-9DEF-44C9982D76E2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/d832cc48-d25a-41cb-9def-44c9982d76e2-extra-1.jpg"
+   ],
+   "nearest_published_m": 513,
+   "sent_for": "seo_004",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole pine in front of a painted temple hall at Jogyesa: a leaning trunk scaled grey-white, propped by a steel strut, a stone lantern beside it, winter daylight, colour. The sign at its foot names it Natural Monument No. 9. Live as seoul/seo_010.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "seoul/seo_010"
   }
  ]
 }

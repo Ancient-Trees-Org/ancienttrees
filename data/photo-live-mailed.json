@@ -5348,7 +5348,17 @@
   },
   "p_db04c8fdd8186832a156a36a": {
    "last": "2026-12-24",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "99ab4534-480b-4af8-92e3-b4cf64b3e649",
+     "tree_id": "seo_008",
+     "tree_name": "The Jogyesa Pagoda Tree",
+     "city": "Seoul",
+     "city_slug": "seoul",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "79b3f5e5-1502-4aad-93bb-5034dc2e266a",
