@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, fifth attempt: nothing to do on this runner
+
+- Rung 1: sightings inbox empty, reader backlog clear, the reader judge ran 0.1h ago. Rung 2: health.py still exits 1 only for the scheduled iOS run (AmbassadorAskWalk and PushWalk, the same two timing flakes as the attempts below); no simulator here, so no blind Swift edit, and it needs a Mac session. `prepare.py`: nothing ready to write, own research paused, enrichment empty. No trees shipped.
+
 ## 2026-12-26 reader judge: a many-stemmed tree at Eastwoodhill, New Zealand's national arboretum
 
 - New on the map: **The Many-Stemmed Tree of Eastwoodhill** (ngatapa/ngt_001). A reader sent it through the app from Eastwoodhill Arboretum, the National Arboretum of New Zealand at Ngātapa, inland from Gisborne. It is a broad tree with many stems rising from one base. The reader puts it at over 100 years old, and the page gives that as their estimate. Neither the photograph nor the label on the trunk settles the species, so the page says "species not established" and the reader is asked after the page is live. The pin was placed by hand inside the arboretum, so it stays approximate. The arboretum's own site and Te Ara are its sources. This is a new one-tree place, with an intro, question texts and three FAQ. Titles are in the app's eight languages, and the reader's photograph leads.
