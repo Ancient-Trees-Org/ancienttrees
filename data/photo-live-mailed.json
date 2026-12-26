@@ -5666,6 +5666,15 @@
      "city_slug": "london",
      "display_name": null,
      "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "34cd73cd-cf00-44dc-bdf3-d1e66e497e9e",
+     "tree_id": "lon_053",
+     "tree_name": "The Twisted Sweet Chestnut of Greenwich Park",
+     "city": "London",
+     "city_slug": "london",
+     "display_name": null,
+     "live": "2026-12-26"
     }
    ],
    "sent": []

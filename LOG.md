@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: a winter photograph of the Greenwich chestnut, the Wise Tree's story from its reader's note
+
+- A reader's winter photograph of **the Twisted Sweet Chestnut of Greenwich Park** (london/lon_053, sighting 34cd73cd) is now in its gallery, behind the sunlit autumn lead. It shows the bare tree with its low fork into two hollow stems. I said it was the same tree. The blind look said "cannot tell" but saw nothing different, and the photograph's GPS point is 9 m from our pin, so it went up under the 2026-12-20 rule.
+- **The Wise Tree of Sárospatak** (sarospatak/srp_001): the person who added it left a note with facts. The story now gives them as theirs: second-largest of its kind in Hungary, probably planted in the late 1820s when the castle grounds became an English landscape garden, the garden protected since 1977, and the tree fenced off. The note check is closed `fixed`. `girth_cm` stays empty, because the figure is the visitor's.
+- No copyright notices, reports, reader edits, feedback or tips without a verdict. reader_backlog --unjudged was empty at the start and at the end. The 12 older own-account leads in _sightings.json (Nara, Kumamoto, Fukuoka, Amersfoort, September and October) were left as before. The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 reader judge: the big lime of De Moer live, three photographs in galleries
 
 - New tree: **The Lime of De Moer** (de-moer/dmo_001), a lone common lime at a field's edge near De Moer in Loon op Zand, North Brabant. It is about 4.3 m round and 150 to 180 years old, both by the reader's figures, and stands in a skirt of young shoots. The pin is approximate (the app did not say how it was made), and the access line says we do not know whether a path passes it. It is a one-tree place, so it gets no place page. The titles are in all eight app languages.

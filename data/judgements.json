@@ -818,6 +818,28 @@
    "agreed": null
   },
   {
+   "id": "sight:34cd73cd-cf00-44dc-bdf3-d1e66e497e9e",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Twisted Sweet Chestnut of Greenwich Park",
+   "city": "London",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "out/sightings/34cd73cd-cf00-44dc-bdf3-d1e66e497e9e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "publish",
+   "reason": "Same trunk as our photographs (the low fork into two hollow stems), bare in winter; into the gallery behind the sunlit autumn lead, which shows the tree better.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
