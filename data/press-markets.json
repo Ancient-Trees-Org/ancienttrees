@@ -1012,11 +1012,16 @@
    "web_30d": 0,
    "press_mails": 2,
    "press_replies": 0,
-   "last_sourced": "2026-12-19",
+   "last_sourced": "2026-12-26",
    "history": [
     {
      "date": "2026-12-19",
      "batch": "press-us-la-2026-12-19"
+    },
+    {
+     "date": "2026-12-26",
+     "batch": "press-us-la-2026-12-26",
+     "note": "dry: 3 new"
     }
    ]
   },
