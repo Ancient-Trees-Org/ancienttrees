@@ -25432,6 +25432,41 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "winston-salem/wns_001"
+  },
+  {
+   "sighting_id": "997e962a-1e5a-48a5-8a44-14b41c4bd35c",
+   "user_id": "p_963228790aa813f312372bf7",
+   "mine": false,
+   "name": "Oak in Decatur",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": null,
+   "girth_cm": 900,
+   "girth_hugs": null,
+   "note": "It’s quite large, part of a beautiful walk ",
+   "latitude": 33.8447638891921,
+   "longitude": -84.2722073951215,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_963228790aa813f312372bf7/997E962A-1E5A-48A5-8A44-14B41C4BD35C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/997e962a-1e5a-48a5-8a44-14b41c4bd35c-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
