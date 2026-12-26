@@ -5716,19 +5716,15 @@
    ]
   },
   "p_24342d307e64bceaa53ab0a2": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-26",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "6f244975-0089-4776-8f41-2e8eef3d95fe",
      "tree_id": "rom_002",
-     "tree_name": "Adonis",
-     "city": "Rome",
-     "city_slug": "rome",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-26"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
