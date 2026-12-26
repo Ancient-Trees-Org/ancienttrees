@@ -1,0 +1,110 @@
+{
+  "city": "Sárospatak",
+  "country": "Hungary",
+  "status": "needs_curation",
+  "intro": "Sárospatak is a small town on the Bodrog river in north-east Hungary, in the Tokaj wine country, known for the Rákóczi Castle and its old Reformed College. In the castle garden, beside the cobbled paths, grows a broad Japanese pagoda tree known as the Wise Tree, about 190 to 200 years old by a visitor's estimate. A visitor sent us its photographs in winter.",
+  "meta_description": "The Wise Tree of Sárospatak: an old Japanese pagoda tree in the garden of the Rákóczi Castle, where it stands and what we know.",
+  "question_meta": "The remarkable tree of Sárospatak: the Wise Tree, an old Japanese pagoda tree in the Rákóczi Castle garden.",
+  "question_answer": "The Wise Tree, a Japanese pagoda tree about 190 to 200 years old by a visitor's estimate, stands in the garden of the Rákóczi Castle in Sárospatak, beside the cobbled paths below the castle's white wing.",
+  "question_context": "Sárospatak lies on the Bodrog river in Borsod-Abaúj-Zemplén county, at the edge of the Tokaj wine region in north-east Hungary. Its castle, also called the Rákóczi Castle after the princely family who held it, is counted the most valuable work of late Renaissance architecture in Hungary and is part of the country's national heritage; the Hungarian National Museum runs its Rákóczi Museum there. Around the castle lies a garden of lawns and cobbled paths, and in it stands a broad Japanese pagoda tree that people call the Wise Tree. A visitor who sent us its photographs counts it the oldest tree in the garden, puts it at about 190 to 200 years and measured its trunk at about 5.7 metres round. The Japanese pagoda tree comes from China and Korea and was planted in European gardens from the eighteenth century for its late summer flowers, creamy white sprays that open when most trees have finished. In winter the bare crown shows the tree's shape best: a short dark trunk that forks low and sends long twisting limbs out over the lawn, one reaching towards the castle wall. The lawn around it is roped off.",
+  "faq": [
+    {
+      "q": "What is the Wise Tree of Sárospatak?",
+      "a": "A Japanese pagoda tree in the garden of the Rákóczi Castle, about 190 to 200 years old by a visitor's estimate, its trunk about 5.7 metres round as a visitor measured it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "It stands beside the cobbled paths of the castle garden, which visitors to the Rákóczi Museum walk. The lawn around it is roped off. Check the castle's opening times before you go."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "In late summer the pagoda tree flowers in creamy white sprays; in winter the bare crown shows its forked trunk and long limbs."
+    }
+  ],
+  "hero_tree_id": "srp_001",
+  "oldest_tree_id": "srp_001",
+  "trees": [
+    {
+      "id": "srp_001",
+      "name": "The Wise Tree of Sárospatak Castle",
+      "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+      "age_estimate": "about 190 to 200 years, by a reader's estimate",
+      "age_basis": "source",
+      "location": {
+        "address": "Castle garden of the Rákóczi Castle, Sárospatak, Borsod-Abaúj-Zemplén, Hungary",
+        "latitude": 48.3157586691363,
+        "longitude": 21.5677723941443,
+        "neighbourhood": "Rákóczi Castle garden"
+      },
+      "how_to_recognise": "The big spreading tree on the roped-off lawn where two cobbled paths meet below the castle's white wing: a short dark trunk that forks low into two leaning stems, one long limb reaching out towards the castle.",
+      "access": "In the castle garden of the Rákóczi Castle, beside the cobbled paths visitors to the Rákóczi Museum walk; the lawn around it is roped off. Check the castle's opening times before you go.",
+      "verified_sources": [
+        "https://hu.wikipedia.org/wiki/S%C3%A1rospataki_v%C3%A1r (Sárospataki vár, the Rákóczi Castle: the most valuable late Renaissance building in Hungary, home of the Hungarian National Museum's Rákóczi Museum)"
+      ],
+      "story": "Known as the Wise Tree, this Japanese pagoda tree is the oldest tree in the garden of the Rákóczi Castle in Sárospatak, by a visitor's account, and about 190 to 200 years old by their estimate. Its trunk is about 5.7 metres round, as a visitor measured it. It stands beside the cobbled paths below the castle, counted the finest late Renaissance building in Hungary and home to the Hungarian National Museum's Rákóczi Museum.",
+      "found_by_reader": {
+        "sighting_id": "fabc5497-1e1d-4364-8806-92f525ad6818",
+        "date": "2026-12-26"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "fabc5497-1e1d-4364-8806-92f525ad6818",
+        "moved_m": 0,
+        "date": "2026-12-26",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (fabc5497-1e1d-4364-8806-92f525ad6818, through the app, with the name 'Japanese Pagoda Tree in Sárospatak', species 'Japanese Pagoda Tree', age '200', girth 566 cm). Photograph viewed: a broad old pagoda tree, bare in winter, its thick dark trunk forking into twisting limbs over a lawn roped off beside cobbled paths, the white wing of the castle to the left, low sun behind the crown, daylight, colour. Two further photographs: the same tree from the paths with the castle wing and the museum's modern pavilion, one with the sun behind the trunk. No register entry within 100 m and no encyclopaedia article about the tree. Published under the closed list for a reader's tree. Every figure on the page not in verified_sources is stated as a visitor's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/srp_001-wise-tree-of-sarospatak-castle.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_7a4e6552da477be959b066ed",
+        "sighting_id": "fabc5497-1e1d-4364-8806-92f525ad6818",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a broad old pagoda tree, bare in winter, its thick dark trunk forking into twisting limbs over a lawn roped off beside cobbled paths, the white wing of the castle to the left, low sun behind the crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/srp_001-the-wise-tree-of-s-rospatak-castle-fabc5497-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7a4e6552da477be959b066ed",
+          "sighting_id": "fabc5497-1e1d-4364-8806-92f525ad6818-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/srp_001-the-wise-tree-of-s-rospatak-castle-fabc5497-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_7a4e6552da477be959b066ed",
+          "sighting_id": "fabc5497-1e1d-4364-8806-92f525ad6818-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ]
+}

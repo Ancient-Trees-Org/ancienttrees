@@ -25221,9 +25221,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a broad old pagoda tree, bare in winter, its thick dark trunk forking into twisting limbs over a lawn roped off beside cobbled paths, the white wing of the castle to the left, low sun behind the crown, daylight, colour. Live as sarospatak/srp_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "sarospatak/srp_001"
   },
   {
    "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd",
@@ -25260,9 +25262,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a lone old oak, bare in winter, on the grass verge of a narrow country lane between green fields, a thick furrowed trunk with a broken, splintered stub of its old top standing inside a full round crown, woods behind, grey sky, daylight, colour. Live as brahetrolleborg/bht_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "brahetrolleborg/bht_001"
   }
  ]
 }

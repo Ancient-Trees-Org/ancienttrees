@@ -898,6 +898,43 @@
    },
    "tree": "los-angeles/lax_018"
   },
+  "2359f9e1-be59-4d7c-83dc-1d738d6100cd": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "bht_001-the-retrenching-oak-of-brahetrolleborg-2359f9e1-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "bht_001-the-retrenching-oak-of-brahetrolleborg-2359f9e1-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "bht_001-the-retrenching-oak-of-brahetrolleborg-2359f9e1-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short furrowed trunk on the verge at the bend, with the lane curving past its right side",
+     "in_new": "centre, the trunk on the verge with the lane bending behind it to the right",
+     "in_old": "centre, the same trunk at the same bend of the lane"
+    },
+    "2": {
+     "feature": "the pale splintered stub of the broken old top with its hollow, rising from the trunk among the newer limbs",
+     "in_new": "centre, the hollow broken stub above the furrowed trunk",
+     "in_old": "middle left of the crown, the pale broken stub standing above the trunk"
+    },
+    "3": {
+     "feature": "the pale broken stub of the old top beside the thick trunk, on the verge where the lane bends",
+     "in_new": "centre, the pale stub at the top of the trunk on the right of the lane",
+     "in_old": "middle left of the crown, the pale broken stub above the trunk"
+    }
+   },
+   "tree": "brahetrolleborg/bht_001"
+  },
   "24fdccb3-a454-4556-8169-2bad2fb36abd": {
    "extras": {
     "1": {
@@ -6814,6 +6851,33 @@
     }
    },
    "tree": "chiang-mai/cnx_003"
+  },
+  "fabc5497-1e1d-4364-8806-92f525ad6818": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "srp_001-the-wise-tree-of-s-rospatak-castle-fabc5497-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "srp_001-the-wise-tree-of-s-rospatak-castle-fabc5497-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the dark trunk forking low into two leaning stems, with one long limb reaching left towards the castle wing",
+     "in_new": "centre, the forked trunk on the roped lawn with the long limb reaching to the white wing",
+     "in_old": "centre, the same forked trunk and long left limb reaching to the white wing"
+    },
+    "2": {
+     "feature": "the dark trunk forking low into two leaning stems, with one long limb reaching left towards the castle wing",
+     "in_new": "centre, the forked trunk where the cobbled paths meet, long limb reaching left",
+     "in_old": "centre, the same forked trunk and long left limb over the roped lawn"
+    }
+   },
+   "tree": "sarospatak/srp_001"
   },
   "fb90e913-2733-4718-9aee-bdffee07a827": {
    "extras": {

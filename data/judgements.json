@@ -624,6 +624,84 @@
    "agreed": null
   },
   {
+   "id": "sight:d6050a55-df75-4cfd-ae15-29fbb2286780",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "Pino di Lenne",
+   "city": "Palagiano",
+   "species": "Aleppo Pine (Pinus halepensis)",
+   "photo": "out/sightings/d6050a55-df75-4cfd-ae15-29fbb2286780.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Aleppo Pine (Pinus halepensis)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the massive forked trunk of an old Aleppo pine, the biggest in a stand of slender pines, with its information board at its foot, daylight, colour. Matches the page's species and recognition line; now the lead photograph of palagiano/plj_001, which had none.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:fabc5497-1e1d-4364-8806-92f525ad6818",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Japanese Pagoda Tree in Sárospatak",
+   "city": null,
+   "species": "Japanese Pagoda Tree",
+   "photo": "p_7a4e6552da477be959b066ed/FABC5497-1E1D-4364-8806-92F525AD6818.jpg",
+   "reader_note": "The \"Wise Tree\" of Sárospatak Castle Garden\nStanding in the historic garden of Rákóczi Castle in Sárospatak, this ancient Japanese pagoda tree (Sophora japonica), affectionately known as the \"Wise Tree,\" is the oldest living inhabitant of the park.\nEstimated to be around 190–200 years old, the tree was likely planted in the late 1820s when the former Renaissance and Baroque castle grounds were redesigned into a romantic English landscape garden. Over nearly two centuries, it has grown to impress",
+   "reader_girth_cm": 566,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Japanese Pagoda Tree"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a broad old pagoda tree, bare in winter, forked trunk beside cobbled paths below the white wing of the Rakoczi Castle, phone GPS fix at the tree. Somewhat special in its setting; live as sarospatak/srp_001 with all three photographs, the visitor's age and girth stated as theirs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2359f9e1-be59-4d7c-83dc-1d738d6100cd",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Brahetrolleborg Retrenching Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_563e66eb1aa32638ed26aa65/2359F9E1-BE59-4D7C-83DC-1D738D6100CD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a lone old oak on a lane verge between fields, thick furrowed trunk with its broken old top standing inside a lower crown (retrenchment), winter and summer views. Somewhat special; live as brahetrolleborg/bht_001 with all four photographs, hand-placed pin kept approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

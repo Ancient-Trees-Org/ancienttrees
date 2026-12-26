@@ -1032,6 +1032,9 @@
       "Braqa",
       "Vraca"
     ],
+    "brahetrolleborg": [
+      "Schloss Brahetrolleborg"
+    ],
     "bratislava": [
       "ブラチスラヴァ",
       "브라티슬라바",
@@ -6503,6 +6506,9 @@
       "Sardinian alue",
       "Sardynia"
     ],
+    "sarospatak": [
+      "샤로슈퍼터크"
+    ],
     "saulkrasti": [
       "サウルクラスチ",
       "Saulkrastai",
@@ -8342,6 +8348,7 @@
     "bracon": "Arbois",
     "bradford-on-avon": "Bradford on Avon",
     "braga": "Braga",
+    "brahetrolleborg": "Brahetrolleborg",
     "bratislava": "Bratislava",
     "brecon": "Brecon",
     "breda": "Breda",
@@ -9184,6 +9191,7 @@
     "sapporo": "Sapporo",
     "sarcedo": "Sarcedo",
     "sardinia": "Sardinia",
+    "sarospatak": "Sárospatak",
     "saulkrasti": "Saulkrasti",
     "savannah": "Savannah, Georgia",
     "savernake-forest": "Savernake Forest",

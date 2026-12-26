@@ -5926,6 +5926,17 @@
 "ja": "Patchamの平和のイチイ",
 "ko": "Patcham 평화의 주목"
 },
+"bht_001": {
+"en": "The Retrenching Oak of Brahetrolleborg",
+"nl": "De teruggroeiende eik van Brahetrolleborg",
+"de": "Die sich zurückziehende Eiche von Brahetrolleborg",
+"fr": "Le chêne qui se rétracte de Brahetrolleborg",
+"es": "El roble que se repliega de Brahetrolleborg",
+"it": "La quercia che si ritira di Brahetrolleborg",
+"pt": "O carvalho que se recolhe de Brahetrolleborg",
+"ja": "ブラーエトロレボーの樹冠を縮めるオーク",
+"ko": "브라에트롤레보르의 수관을 줄이는 참나무"
+},
 "bib_001": {
 "en": "The Oak of Bierbaum (die dicke Oachn)",
 "nl": "De eik van Bierbaum (die dicke Oachn)",
@@ -52705,6 +52716,17 @@
 "pt": "O carvalho-albar do Vallone San Giuseppe",
 "ja": "Vallone San GiuseppeのRovere",
 "ko": "Vallone San Giuseppe Rovere"
+},
+"srp_001": {
+"en": "The Wise Tree of Sárospatak Castle",
+"nl": "De Wijze Boom van de burcht van Sárospatak",
+"de": "Der Weise Baum der Burg Sárospatak",
+"fr": "L'Arbre sage du château de Sárospatak",
+"es": "El Árbol Sabio del castillo de Sárospatak",
+"it": "L'Albero Saggio del castello di Sárospatak",
+"pt": "A Árvore Sábia do castelo de Sárospatak",
+"ja": "シャーロシュパタク城の賢者の木",
+"ko": "샤로슈퍼터크 성의 지혜의 나무"
 },
 "srs_001": {
 "en": "Burbank's Royal Walnut",

@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-26 reader judge: a first photograph for the Pino di Lenne, the Wise Tree of Sárospatak, the retrenching oak of Brahetrolleborg
+
+- Palagiano: the Pino di Lenne (plj_001), the Aleppo pine that a national report calls over 600 years old, had no photograph. A reader's photo now leads it: the huge forked trunk in the pinewood with its information board beside it.
+- New place Sárospatak, Hungary (one tree, so no place page yet): the Wise Tree of Sárospatak Castle (srp_001). It is a broad old Japanese pagoda tree beside the cobbled paths of the Rákóczi Castle garden. The phone's GPS fix puts the pin right at the tree. The visitor's figures (about 190 to 200 years, 5.7 m round) are on the page as theirs. The castle facts come from Hungarian Wikipedia. All three photographs are up.
+- New place Brahetrolleborg, Funen (one tree): the Retrenching Oak of Brahetrolleborg (bht_001), a lone oak on a lane verge. Its broken old top still stands inside the lower crown it grew after. The pin was placed by hand, so it is approximate. The manor facts come from Danish Wikipedia. All four photographs are up, in winter and summer. Same reader as Sandholt, Humlebæk and Langeland. Its id first came out as `btb_001`, which is Batenburg's prefix; preflight caught it, and the oak became bht_001 before anything was committed. Batenburg's own titles are restored.
+- No open reports, note checks, reader edits, copyright notices or feedback without a verdict. reader_backlog --unjudged was empty at the start and at the end. Titles in eight languages for both new trees.
+
 ## 2026-12-26 reader judge: a first photograph for the Vienna sequoias, the pollarded ashes of Sandholt on Funen
 
 - Vienna: the Giant Sequoias of Pötzleinsdorfer Schlosspark (vie_009) had no photograph; a reader's photo of the whole tree on the park lawn now leads it. Two people at its foot, so it carries `people_shown`; it leads only until a photograph without people comes in.

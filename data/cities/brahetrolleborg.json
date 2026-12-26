@@ -1,0 +1,122 @@
+{
+  "city": "Brahetrolleborg",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Brahetrolleborg is a parish in the south of Funen, in Faaborg-Midtfyn, named after the manor that began in 1172 as the Cistercian abbey of Holme. Out in its fields, on the verge of a narrow country lane, stands a lone old oak whose broken top still rises inside the lower crown it grew after. A visitor sent us its photographs in winter and summer.",
+  "meta_description": "The retrenching oak of Brahetrolleborg on Funen: a lone old oak by a country lane, its broken top inside a new lower crown.",
+  "question_meta": "The remarkable tree of Brahetrolleborg on Funen: a lone old pedunculate oak on a country lane, its old top broken.",
+  "question_answer": "A lone old pedunculate oak on the verge of a country lane in the fields of Brahetrolleborg parish, south Funen, its splintered old top standing inside a lower, rounder crown.",
+  "question_context": "Brahetrolleborg is a manor and parish in the south of Funen, in Faaborg-Midtfyn Municipality, in rolling farmland and woods between Odense and Faaborg. The manor began as a Cistercian abbey, known from 1172 as Holme Kloster; after the Reformation it became a noble seat, was renamed Rantzausholm in 1568 and has been called Brahetrolleborg since 1667. Its main building dates back to the fifteenth century. A few kilometres south-east of the manor, a narrow lane bends between fields, and on its grass verge stands a lone pedunculate oak. Its trunk is short, thick and deeply furrowed, and at the top of it the pale, splintered stub of the old crown still stands up among the branches. The tree has lost its highest limbs and grown a new, lower and rounder crown around the break. Old oaks often do this, shrinking as they age so that a smaller crown is easier for the trunk to carry; tree people call it retrenchment, and it is one of the ways an oak can go on living for centuries. A visitor sent us photographs of it in full summer leaf and bare in winter.",
+  "faq": [
+    {
+      "q": "What is the remarkable tree at Brahetrolleborg?",
+      "a": "A lone old pedunculate oak on a country lane in the fields of the parish, its broken old top standing inside the lower crown it grew after."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands on the verge of a public lane and is seen from the road; the fields around it are farmland."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "In winter the bare crown shows the broken stub of the old top best; in summer the oak carries a full round crown."
+    }
+  ],
+  "hero_tree_id": "bht_001",
+  "oldest_tree_id": "bht_001",
+  "trees": [
+    {
+      "id": "bht_001",
+      "name": "The Retrenching Oak of Brahetrolleborg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Verge of a country lane in the fields of Brahetrolleborg parish, Faaborg-Midtfyn, Funen, Denmark",
+        "latitude": 55.120409708934,
+        "longitude": 10.3832639210293,
+        "neighbourhood": "Brahetrolleborg, Funen"
+      },
+      "how_to_recognise": "A lone oak on the grass verge where a narrow lane bends between fields: a short, thick, furrowed trunk with the pale, splintered stub of its old broken top standing up inside a rounded crown.",
+      "access": "Free. On the verge of a public country lane, seen from the road; the fields around it are farmland.",
+      "verified_sources": [
+        "https://da.wikipedia.org/wiki/Brahetrolleborg (Brahetrolleborg: a former Cistercian abbey known from 1172 as Holme Kloster, called Brahetrolleborg since 1667, in Faaborg-Midtfyn)"
+      ],
+      "story": "The splintered stub of this oak's old top still stands inside its crown. The tree has lost its highest limbs and grown a lower, rounder crown around the break, which is how old oaks shrink as they age, a habit tree people call retrenchment. It stands alone on the verge of a country lane in the fields of Brahetrolleborg parish in the south of Funen, named after the manor that began in 1172 as the Cistercian abbey of Holme.",
+      "found_by_reader": {
+        "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (2359f9e1-be59-4d7c-83dc-1d738d6100cd, through the app, with the name 'Brahetrolleborg Retrenching Oak', species 'Pedunculate Oak', age 'None', girth None cm). Photograph viewed: a lone old oak, bare in winter, on the grass verge of a narrow country lane between green fields, a thick furrowed trunk with a broken, splintered stub of its old top standing inside a full round crown, woods behind, grey sky, daylight, colour. Three further photographs: the same oak from the same spot in full summer leaf, a view up the trunk to the hollow broken stub among the newer limbs, and the oak from the other side of the bend. No register entry within 100 m and no encyclopaedia article about the tree. Published under the closed list for a reader's tree. Every figure on the page not in verified_sources is stated as a visitor's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bht_001-retrenching-oak-of-brahetrolleborg.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 1583,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a lone old oak, bare in winter, on the grass verge of a narrow country lane between green fields, a thick furrowed trunk with a broken, splintered stub of its old top standing inside a full round crown, woods behind, grey sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bht_001-the-retrenching-oak-of-brahetrolleborg-2359f9e1-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1558,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bht_001-the-retrenching-oak-of-brahetrolleborg-2359f9e1-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1584,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bht_001-the-retrenching-oak-of-brahetrolleborg-2359f9e1-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1017,
+          "height": 1299,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ]
+}
