@@ -70,7 +70,37 @@
         "people_shown": false,
         "sign_subject": false,
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole lower tree from beside its foot: a massive flaring grey trunk that splits low into many tall upright stems, the crown bare with a few brown leaves left, a sidewalk, a black iron gate, a street and a pale house behind, low sun, daylight, colour. No people, no sign. Not an open licence: ask before reuse elsewhere."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wns_001-the-willow-oak-of-magnolia-street-a6cb5b70.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_a2afd485c059f22bfa1dc141",
+          "sighting_id": "a6cb5b70-db17-4905-90b9-1f8b313b1dcf",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); in the strip since 2026-12-26, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "live_first_on": "2026-12-26"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wns_001-the-willow-oak-of-magnolia-street-dabd48fe.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_a2afd485c059f22bfa1dc141",
+          "sighting_id": "dabd48fe-ec5d-4d9d-935c-f42b767b942a",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); in the strip since 2026-12-26, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "live_first_on": "2026-12-26"
+        }
+      ]
     }
   ]
 }
