@@ -14298,6 +14298,30 @@
   "997e962a-1e5a-48a5-8a44-14b41c4bd35c": {
    "outcome": "published",
    "date": "2026-12-26"
+  },
+  "6eb369b5-2b3f-407e-ba96-ab2e0855b9bd": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "aus_001",
+   "city_slug": "austin",
+   "file": "aus_001-the-treaty-oak-6eb369b5.jpg",
+   "reason": "A view straight up a thick, furrowed live oak trunk, wire mesh round its base, a broken leader with a pale wound and hollow, big limbs spreading wide. It fits the poisoned and cut-back Treaty Oak; taken 55 m from our pin. Our lead shows the crown from afar with the trunk hidden, so it goes in the ga",
+   "lat": 30.2712166666667,
+   "lon": -97.7555383333333,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
+  },
+  "bace5828-88dd-4c98-b558-8cf70790816c": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "aus_004",
+   "city_slug": "austin",
+   "file": "aus_004-old-baldy-bace5828.jpg",
+   "reason": "A tall, straight, bare bald cypress with a flared base on the creek bank beside the boardwalk, in winter. Taken 12 m from our pin. Our lead shows it in summer leaf from the boardwalk; no trunk feature can be matched in both, nothing conflicts, so it goes in the gallery as the winter view. Species se",
+   "lat": 30.18418,
+   "lon": -97.7235116666667,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

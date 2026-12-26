@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: two reader photographs on Austin trees
+
+- One reader's app photographs went into the galleries of two Austin trees. The Treaty Oak (aus_001): a view straight up the trunk, showing the mesh round its base and the wounded leader, taken 55 m from our pin. Old Baldy (aus_004): the bald cypress bare in winter beside the creek boardwalk, 12 m from our pin, filed as `bare`. Our lead photographs show no trunk feature that either look could match in both, the blind look found nothing that conflicts, and the GPS agrees, so both are in the gallery and neither leads. The reader is mailed by sightings_publish.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or new submissions. The 12 old `lead` rows in data/leads/_sightings.json without a `hold` are all from September and October, almost all from our own account or retired pages; none came in today. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-26 reader judge: a big oak in Briarlake Forest Park live
 
 - New on the map: The Big Oak of Briarlake Forest Park (atlanta/atl_013), in a public park north-east of Decatur, Georgia. A reader sent it through the app with both photographs showing the same tree (the lead is the whole tree; the second looks up into its forks). They placed the pin by hand, so it is approximate. The species is given as Oak (Quercus sp.). The reader gave a girth of 900 cm, which looks far too big for the trunk in the photograph, so it stays off the page (noted in verify_notes). The Atlanta intro now counts two visitor trees. Titles are in all eight app languages.

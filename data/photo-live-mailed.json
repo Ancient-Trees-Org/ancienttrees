@@ -1999,7 +1999,26 @@
   },
   "p_43296b4149990a775a24a4a6": {
    "last": "2026-12-19",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "6eb369b5-2b3f-407e-ba96-ab2e0855b9bd",
+     "tree_id": "aus_001",
+     "tree_name": "The Treaty Oak",
+     "city": "Austin",
+     "city_slug": "austin",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "bace5828-88dd-4c98-b558-8cf70790816c",
+     "tree_id": "aus_004",
+     "tree_name": "Old Baldy",
+     "city": "Austin",
+     "city_slug": "austin",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "ee80ee46-48b1-4e89-bc8d-23c892d50b1d",

@@ -68,7 +68,22 @@
       "official_register": {
         "name": "Famous Trees of Texas (Texas A&M Forest Service)",
         "url": "https://famoustreesoftexas.tfs.tamu.edu/treaty-oak/"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/aus_001-the-treaty-oak-6eb369b5.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "source": "contributor",
+          "contributor_user_id": "p_43296b4149990a775a24a4a6",
+          "sighting_id": "6eb369b5-2b3f-407e-ba96-ab2e0855b9bd",
+          "note": "Photographed by a reader and sent through the app (2026-12-24); a viewing pass approved it on 2026-12-26: A view straight up a thick, furrowed live oak trunk, wire mesh round its base, a broken leader with a pale wound and hollow, big limbs spreading wide. It fits the poisoned and cut-back Treaty Oak; taken 55 m from our pin. Our lead shows the crown from afar with the trunk hidden, so it goes in the gallery. Species seen: small leathery evergreen oak leaves, dark furrowed bark, wide low limbs: a live oak. Fits the description: a big old live oak with a damaged leader and a protected base, consistent with the lopsided, fenced Treaty Oak. Beside the photographs on the page: New: looking up the trunk, mesh round the base, broken leader with a wound, limbs left and right. Old: the whole evergreen crown from a distance behind a chain barrier, shrubs and palms hiding the trunk. Same species and build, nothing that conflicts, but no trunk feature visible in both... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "aus_002",
@@ -178,7 +193,23 @@
         "name": "Famous Trees of Texas (Texas A&M Forest Service)",
         "url": "https://famoustreesoftexas.tfs.tamu.edu/old-baldy/"
       },
-      "height_m": 31.4
+      "height_m": 31.4,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/aus_004-old-baldy-bace5828.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_43296b4149990a775a24a4a6",
+          "sighting_id": "bace5828-88dd-4c98-b558-8cf70790816c",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: A tall, straight, bare bald cypress with a flared base on the creek bank beside the boardwalk, in winter. Taken 12 m from our pin. Our lead shows it in summer leaf from the boardwalk; no trunk feature can be matched in both, nothing conflicts, so it goes in the gallery as the winter view. Species seen: deciduous conifer bare in December, fibrous furrowed bark, flared buttressed base at the water: a bald cypress. Fits the description: a very large buttressed bald cypress on the creek bank, taller than the trees around it, beside the trail boardwalk. Beside the photographs on the page: New: one tall single stem, flared base, furrowed bark, first big limb leaving to the left high up, bare in winter. Old: one tall single stem in leaf, flared base, a large limb up and to the left in the upper third. Build agrees; no scar or fork distinct enough to name in both; nothing conflicts... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "aus_005",

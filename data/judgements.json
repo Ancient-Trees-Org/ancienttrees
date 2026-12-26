@@ -1058,6 +1058,50 @@
    "agreed": null
   },
   {
+   "id": "sight:6eb369b5-2b3f-407e-ba96-ab2e0855b9bd",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Treaty Oak",
+   "city": "Austin",
+   "species": "Texas Live Oak (Quercus fusiformis)",
+   "photo": "out/sightings/6eb369b5-2b3f-407e-ba96-ab2e0855b9bd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 55,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Texas Live Oak (Quercus fusiformis)"
+   },
+   "verdict": "publish",
+   "reason": "Live oak trunk view with mesh-wrapped base and a wounded leader, 55 m from our pin; no trunk visible in our crown photo to match, nothing conflicts (blind look agrees): in the Treaty Oak's gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:bace5828-88dd-4c98-b558-8cf70790816c",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "Old Baldy",
+   "city": "Austin",
+   "species": "Bald Cypress (Taxodium distichum)",
+   "photo": "out/sightings/bace5828-88dd-4c98-b558-8cf70790816c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bald Cypress (Taxodium distichum)"
+   },
+   "verdict": "publish",
+   "reason": "Bare winter bald cypress with a flared base beside the creek boardwalk, 12 m from our pin; build matches our summer photo, nothing conflicts (blind look agrees): in Old Baldy's gallery as the winter view.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
