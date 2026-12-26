@@ -4217,6 +4217,22 @@
     "species": null
    }
   },
+  "82e5a490-cb9a-4469-85de-9f86d7b6a054": {
+   "seen_at": "2026-12-26T08:06:32",
+   "tree": "ngatapa/ngt_001",
+   "values": {
+    "age": "100 plus years old",
+    "girth_cm": null,
+    "lat": -38.562113,
+    "lng": 177.719276,
+    "months": [
+     12
+    ],
+    "name": "A tree in Ngātapa",
+    "note": "e6fc3946d59cbd65",
+    "species": null
+   }
+  },
   "8350d39b-7429-41c8-b1e6-18f499d6df51": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "yellowstone/yel_001",
