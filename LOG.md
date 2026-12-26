@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: nothing new from readers, one mail reply filed
+
+- No photographs, trees, reports, note checks, reader edits, tips or copyright notices waiting. The one mail reply (3088) was short thanks from the Varese reader after their four trees went live: closed `handled`, nothing to change.
+- `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-25 night run, sixth attempt: nothing to ship, re-checked
 
 - No claims, `leads.py --ready` 0, nothing to enrich, `reader_words.py` 0 waiting, `pagegaps.py` species gaps are not real species. Open code-audit BUG (Perth count) waits on Hidde's word. health.py exit 1 is still only the iOS UI walks (Mac). Nothing shipped.
