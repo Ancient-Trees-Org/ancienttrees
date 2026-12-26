@@ -25394,9 +25394,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a leaning dark trunk with spiral-twisted bark rising from a bed of low grass, its bare limbs coiling back on themselves like snakes, a few dry leaves and dark pods left in the crown, the garden's wisteria pergola on the left and its gravel walk, hedges and a Venetian lamp behind, people on the walk, winter daylight, colour. Exact photo GPS in the Giardini Reali, a public garden. Live as venice/ven_013.",
+   "seen": "2026-12-26",
+   "published_as": "venice/ven_013",
+   "judged": "2026-12-26"
   }
  ]
 }

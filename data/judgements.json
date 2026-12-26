@@ -927,6 +927,43 @@
    "agreed": null
   },
   {
+   "id": "lead:8485c272-32fc-41fc-80e7-97e1b37c1c6f",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Venice",
+   "city": null,
+   "species": null,
+   "photo": "p_e6433d003905deb21485153b/8485C272-32FC-41FC-80E7-97E1B37C1C6F.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 70 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 45.433108,
+      "lng": 12.338869,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Sofora del Giappone",
+      "species": "Styphnolobium japonicum (L.) Schott",
+      "girth_cm": 282.0,
+      "height_m": 16.0,
+      "distance_m": 70.1
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A leaning trunk with spiral-twisted bark and limbs that coil back on themselves, in the Giardini Reali by Piazza San Marco, a public garden; exact photo GPS. Live as venice/ven_013, species left unknown (bare winter crown), pin confirmed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
@@ -51854,6 +51891,22 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:8485c272-32fc-41fc-80e7-97e1b37c1c6f",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Coiled Tree of the Giardini Reali",
+   "city": "Venice",
+   "species": "Unknown species (broadleaf, to be confirmed)",
+   "photo": "https://ancienttrees.app/photos/ven_013-coiled-tree-of-the-giardini-reali.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "The reader's own photograph leads the page of the tree they added (ven_013); viewed 2026-12-26.",
    "hidde": null,
    "agreed": null
   }

@@ -6,7 +6,7 @@
   "intro": "Venice's historic islands are built on water and packed with stone, leaving almost nowhere for a tree to grow old by accident. Every remarkable tree here survives because someone deliberately made room for it: Napoleon's engineers draining marshland for a public garden in 1810, Armenian monks building a monastery garden from 1717, a cemetery planted with cypress the year it opened. The oldest trees hide on islands and behind garden walls rather than lining streets, and the closest thing to a forest stands on the mainland in Mestre. Venice's green history is told in gardens and avenues, not single record-holders.",
   "meta_description": "Venice has almost no room for old trees to grow by accident. Meet the cypresses, cedars and garden trees planted deliberately on its islands since 1717.",
   "question_answer": "Venice has no single, individually dated oldest tree the way some cities do. Its best-documented old plantings are the trees of the Giardini della Biennale (the Napoleonic Gardens) in Castello, laid out by Giannantonio Selva for the garden's 1810 opening, which makes some of its lindens, hackberries and plane trees up to around 216 years old, though no individual specimen there has been separately measured or aged.",
-  "question_meta": "Venice's oldest documented trees grow in the 1810 Napoleonic Gardens. Why the city has no single record-holder, and twelve remarkable trees worth the walk.",
+  "question_meta": "Venice's oldest documented trees grow in the 1810 Napoleonic Gardens. Why the city has no single record-holder, and 13 remarkable trees worth the walk.",
   "question_context": "Ring counts and growth-based estimates work poorly in Venice's own record because almost nothing here has been measured the way a monumental tree in Milan or Rome has. What the city does have is documented planting and construction dates for the gardens themselves: the Giardini della Biennale (Castello) laid out in 1810, the cemetery island of San Michele completed in 1813, San Lazzaro degli Armeni's monastery garden begun in 1717. Those dates set an upper bound on how old any tree standing there today could be, but they are not proof that any single tree dates back that far, since replanting is common and mostly undocumented. That gap between a garden's founding date and an individual tree's real age is stated honestly across every entry on this list rather than smoothed into a false precision. The Giardini della Biennale is reachable on foot from the Giardini vaporetto stop (lines 1, 4.1, 4.2), a few minutes from the Biennale's own entrance on Riva dei Sette Martiri.",
   "faq": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "q": "Are Venice's remarkable trees free to visit?",
-      "a": "Most are. Nine of the twelve stand in free public parks and gardens. San Lazzaro degli Armeni charges a small fee for its guided tour, San Francesco del Deserto asks for a donation and requires a private boat, and Ca' Zenobio's garden is open mainly during scheduled exhibitions."
+      "a": "Most are. Ten of the thirteen stand in free public parks and gardens. San Lazzaro degli Armeni charges a small fee for its guided tour, San Francesco del Deserto asks for a donation and requires a private boat, and Ca' Zenobio's garden is open mainly during scheduled exhibitions."
     },
     {
       "q": "Where can I see trees in the Venice lagoon islands rather than the main city?",
@@ -448,6 +448,52 @@
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-24: looking up from the foot of a thick, smooth grey trunk wound with old ivy stems, dividing low into several limbs that climb into a tall open crown of small leaves turning yellow-green, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "green"
       }
+    },
+    {
+      "id": "ven_013",
+      "name": "The Coiled Tree of the Giardini Reali",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Giardini Reali, San Marco, 30124 Venezia",
+        "latitude": 45.432975,
+        "longitude": 12.3379916666667,
+        "neighbourhood": "San Marco"
+      },
+      "story": "Its trunk twists like a wrung rope, and above it the limbs loop and coil back on themselves. It stands in the Giardini Reali, the small public garden between Piazza San Marco and the lagoon, laid out under Napoleon's rule in the early nineteenth century and reopened in 2019 after a restoration.",
+      "how_to_recognise": "A leaning dark trunk with spiral-twisted bark whose bare limbs coil like snakes, in a bed of low grass beside the wisteria pergola on the garden's gravel walk.",
+      "verified_sources": [],
+      "access": "Free, in the Giardini Reali beside Piazza San Marco, open daily in daytime.",
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8485c272-32fc-41fc-80e7-97e1b37c1c6f",
+        "moved_m": 0,
+        "date": "2026-12-26",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "found_by_reader": {
+        "sighting_id": "8485c272-32fc-41fc-80e7-97e1b37c1c6f",
+        "date": "2026-12-26"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ven_013-coiled-tree-of-the-giardini-reali.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_e6433d003905deb21485153b",
+        "sighting_id": "8485c272-32fc-41fc-80e7-97e1b37c1c6f",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": true,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a leaning dark trunk with spiral-twisted bark rising from a bed of low grass, its bare limbs coiling back on themselves like snakes, a few dry leaves and dark pods left in the crown, the garden's wisteria pergola on the left and its gravel walk, hedges and a Venetian lamp behind, people on the walk, winter daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (8485c272-32fc-41fc-80e7-97e1b37c1c6f, 2026-12-26, through the app), location_kind photo. Photograph viewed: a leaning dark trunk with spiral-twisted bark rising from a bed of low grass, its bare limbs coiling back on themselves like snakes, a few dry leaves and dark pods left in the crown, the garden's wisteria pergola on the left and its gravel walk, hedges and a Venetian lamp behind, people on the walk, winter daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Nearest register entry: MASAF 13/L736/VE/05, a Japanese pagoda tree (Styphnolobium japonicum) in the Giardini Reali, 282 cm round and 16 m tall, 70 m east of this fix; not taken as this tree, since the photographed tree looks smaller and the species cannot be read from a bare winter crown. If a visitor confirms it is the pagoda tree, move its register figures here. Species left unknown."
     }
   ],
   "oldest_tree_id": "ven_001"

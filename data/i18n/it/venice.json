@@ -1,11 +1,11 @@
 {
   "_note": "Overlay italiano per Venezia, scritto a mano il 2026-09-02. Reso da data/cities/venice.json, che resta la fonte di verità: coordinate, foto, licenze, età e note di accesso vivono lì e qui non cambia nulla. I termini di ricerca sono l'unica cosa che non è una traduzione: il termine legale e quotidiano in Italia è 'alberi monumentali', quindi titolo, meta description e campi della domanda sono scritti come li cercherebbe un lettore italiano. Due correzioni di conteggio rispetto alla pagina inglese, entrambe nella FAQ. La FAQ inglese sull'accesso dice 'seven of the eleven' gratuiti, ma le sole eccezioni che elenca sono tre (San Lazzaro, San Francesco del Deserto, Ca' Zenobio), quindi i gratuiti sono otto e l'italiano scrive otto. E la FAQ sulle isole elenca San Michele, San Lazzaro, la Certosa e San Francesco del Deserto ma dimentica San Servolo, che tiene due alberi di questa lista, quindi l'italiano lo nomina. Vanno sistemate anche sul file inglese.",
   "city": "Venezia",
-  "title": "Alberi monumentali di Venezia: i 12 più notevoli",
+  "title": "Alberi monumentali di Venezia: i 13 più notevoli",
   "meta_description": "A Venezia non c'è spazio perché un albero invecchi per caso. I cipressi, i cedri e gli alberi dei giardini piantati sulle isole dal 1717.",
   "intro": "Le isole storiche di Venezia stanno sull'acqua e sono stipate di pietra: quasi nessun albero ci invecchia per caso. Ognuno è qui perché qualcuno gli ha fatto posto: gli ingegneri di Napoleone che prosciugano la palude per un giardino pubblico nel 1810, i monaci armeni che alzano un giardino di monastero dal 1717, un cimitero piantato a cipressi l'anno dell'apertura. I più vecchi stanno sulle isole e dietro i muri dei giardini, non lungo le strade, e la cosa più simile a un bosco è a Mestre. Il verde di Venezia sta in giardini e viali, non in primati.",
   "question_title": "Qual è l'albero più antico di Venezia?",
-  "question_meta": "Gli alberi più antichi di Venezia stanno nei Giardini napoleonici del 1810. Perché la città non ha un primatista, e dodici alberi che valgono il giro.",
+  "question_meta": "Gli alberi più antichi di Venezia stanno nei Giardini napoleonici del 1810. Perché la città non ha un primatista, e tredici alberi che valgono il giro.",
   "question_answer": "Venezia non ha un singolo albero più antico datato uno per uno come lo hanno altre città. Gli impianti antichi meglio documentati sono gli alberi dei Giardini della Biennale, i Giardini napoleonici di Castello, disegnati da Giannantonio Selva per l'apertura del 1810, il che porta alcuni dei suoi tigli, bagolari e platani fino a circa 216 anni, anche se nessun esemplare è stato lì misurato o datato a parte.",
   "question_context": "I conteggi degli anelli e le stime di accrescimento funzionano male nel caso di Venezia, perché qui quasi nulla è stato misurato come lo è un albero monumentale a Milano o a Roma. Quello che la città ha sono date documentate di impianto e di costruzione dei giardini: i Giardini della Biennale a Castello disegnati nel 1810, l'isola cimiteriale di San Michele completata nel 1813, il giardino del monastero di San Lazzaro degli Armeni avviato nel 1717. Quelle date fissano un limite massimo all'età che può avere un albero oggi in piedi lì, ma non provano che un singolo albero risalga davvero a quel momento, perché i reimpianti sono frequenti e quasi mai documentati. Lo scarto fra la data di fondazione di un giardino e l'età reale di un albero è detto apertamente in ogni scheda di questa lista invece di essere lisciato in una falsa precisione. Ai Giardini della Biennale si arriva a piedi dalla fermata vaporetto Giardini (linee 1, 4.1, 4.2), a pochi minuti dall'ingresso della Biennale sulla Riva dei Sette Martiri.",
   "faq": [
@@ -19,7 +19,7 @@
     },
     {
       "q": "Gli alberi notevoli di Venezia si visitano gratis?",
-      "a": "Quasi tutti. Nove dei dodici stanno in parchi e giardini pubblici gratuiti. San Lazzaro degli Armeni chiede una piccola quota per la sua visita guidata, San Francesco del Deserto chiede un'offerta e si raggiunge solo con una barca privata, e il giardino di Ca' Zenobio apre soprattutto durante le mostre in calendario."
+      "a": "Quasi tutti. Dieci dei tredici stanno in parchi e giardini pubblici gratuiti. San Lazzaro degli Armeni chiede una piccola quota per la sua visita guidata, San Francesco del Deserto chiede un'offerta e si raggiunge solo con una barca privata, e il giardino di Ca' Zenobio apre soprattutto durante le mostre in calendario."
     },
     {
       "q": "Dove si vedono alberi sulle isole della laguna invece che in città?",
@@ -123,6 +123,13 @@
       "access": "Gratuito. Sull'isola della Certosa, aperta dall'alba al tramonto; il vaporetto ferma alla Certosa.",
       "how_to_recognise": "Un bagolaro dal tronco grigio, grosso e liscio, avvolto da vecchi fusti d'edera, che si divide in basso in più rami saliti verso una chioma alta e aperta.",
       "story": "Un bagolaro sulla Certosa, l'isola boscosa a un breve tragitto in barca a est di San Marco. L'isola fu un monastero certosino dal 1424 e poi per più di un secolo un deposito militare; dopo la partenza dell'esercito nel 1997 il terreno si inselvatichì. Un visitatore stima il tronco in circa cinque metri di circonferenza."
+    },
+    "ven_013": {
+      "name": "L'albero attorcigliato dei Giardini Reali",
+      "species": "Specie sconosciuta (latifoglia, da confermare)",
+      "access": "Gratuito, nei Giardini Reali accanto a Piazza San Marco, aperti ogni giorno di giorno.",
+      "how_to_recognise": "Un tronco scuro e inclinato dalla corteccia ritorta a spirale, i cui rami spogli si avvolgono come serpenti, in un'aiuola d'erba bassa accanto al pergolato di glicine sul viale di ghiaia del giardino.",
+      "story": "Il tronco si torce come una corda strizzata, e sopra i rami si avvolgono e si ripiegano su se stessi. Sta nei Giardini Reali, il piccolo giardino pubblico tra Piazza San Marco e la laguna, sistemato sotto il dominio napoleonico all'inizio dell'Ottocento e riaperto nel 2019 dopo un restauro."
     }
   }
 }

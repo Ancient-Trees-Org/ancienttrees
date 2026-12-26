@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: a reader's coiled tree in Venice's Giardini Reali goes live
+
+- New on the site: venice/ven_013, The Coiled Tree of the Giardini Reali. A reader sent it from the app with the photo's own GPS fix, so the pin is confirmed. The trunk twists like a rope and its bare limbs coil back on themselves, in the public garden beside Piazza San Marco. Their photograph leads the page (`people_shown`, since people are walking on the path behind; `season_seen` bare, December). The species is left unknown because a bare winter crown does not settle it. The register's Japanese pagoda tree in the same garden (MASAF 13/L736/VE/05, 282 cm, 16 m) stands 70 m east. It is not taken as this tree; verify_notes says so.
+- Venice is now 13 trees. Updated: the English question_meta and access FAQ ("Ten of the thirteen"), the Italian overlay (title, meta, FAQ, a ven_013 entry) and the eight app titles.
+- Nothing else was waiting: no queue photograph, report, note check, reader edit, tip, feedback or copyright notice. reader_backlog --unjudged was empty at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 reader judge: nothing new waiting, one mail reaction filed
 
 - Nothing changed on the site. No reader's tree, photograph, report, note check, reader edit, tip, copyright notice or further photograph was waiting. The two Seoul photographs were already judged in the run before; the intake has now emptied them from the queue file.
