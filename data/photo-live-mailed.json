@@ -5737,28 +5737,20 @@
    ]
   },
   "p_a2afd485c059f22bfa1dc141": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-26",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "a6cb5b70-db17-4905-90b9-1f8b313b1dcf",
      "tree_id": "wns_001",
-     "tree_name": "The Willow Oak of Magnolia Street",
-     "city": "Winston-Salem",
-     "city_slug": "winston-salem",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-26"
     },
     {
      "sighting_id": "dabd48fe-ec5d-4d9d-935c-f42b767b942a",
      "tree_id": "wns_001",
-     "tree_name": "The Willow Oak of Magnolia Street",
-     "city": "Winston-Salem",
-     "city_slug": "winston-salem",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-26"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
