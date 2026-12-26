@@ -24594,6 +24594,39 @@
    "seen": "2026-12-25",
    "judged": "2026-12-25",
    "published_as": "novato/nvt_001"
+  },
+  {
+   "sighting_id": "0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
+   "user_id": "p_3ec4ff05a1cac506b32fdf70",
+   "mine": false,
+   "name": "Pecan in Bartonville",
+   "unsure_among": null,
+   "species": "Pecan",
+   "age": "150",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "The tree is lit up in over 60,000.00 light in December.",
+   "latitude": 33.0633467685777,
+   "longitude": -97.1317110000067,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": null,
+   "photo": "p_3ec4ff05a1cac506b32fdf70/0E6EB1A6-704C-4F34-8EF4-D263E3E89E7D.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d-extra-1.jpg"
+   ],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
