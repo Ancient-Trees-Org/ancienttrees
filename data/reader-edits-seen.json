@@ -5965,6 +5965,25 @@
     "species": "Weeping willow hybrid"
    }
   },
+  "b2361e29-3fe1-44c4-8f38-a592c1bc71fa": {
+   "seen_at": "2026-12-26T10:45:52",
+   "tree": "eutin/eut_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 54.135153,
+    "lng": 10.556175,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "The Bridegroom Oak (Bräutigamseiche)",
+    "note": "b022c84da7645514",
+    "species": null
+   }
+  },
   "b236b30f-6f5b-4a10-8cd2-11a7524b5403": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "copenhagen/cop_053",
@@ -7052,6 +7071,25 @@
     "name": "Northern Pin Oak at Willistown Friends - Quaker Meetinghouse",
     "note": "27470184fd642876",
     "species": "Northern Pin Oak"
+   }
+  },
+  "cb51f496-b079-4885-b475-62b206a467bb": {
+   "seen_at": "2026-12-26T10:45:52",
+   "tree": "hamburg/hbg_008",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 53.549808,
+    "lng": 9.864645,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Jenischpark-Copperbeech",
+    "note": "9009523e42c097fc",
+    "species": "Copper Beech"
    }
   },
   "cc4293ff-8120-4c19-a667-25947845b4ff": {
