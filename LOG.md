@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run: nothing useful to ship
+
+- Rung 1: the reader judge owns the two waiting wns_001 photographs; `reader_backlog.py` clean. Rung 2: `health.py` all green. Own research is paused and READY leads are 0, so no write or verify pass. Rung 5: the enrich brief for perugia+tarragona+a-coruna (7 trees) held only season, pin and register gaps with no evidence to close them from this runner, so it was dead-ended with `enrich.py --done` (18 gaps, 90 days). Next enrich target is adelaide (32 gaps, not proven roster), not started. No trees, no commits besides this log.
+
 ## 2026-12-26 reader judge: two reader photographs on Austin trees
 
 - One reader's app photographs went into the galleries of two Austin trees. The Treaty Oak (aus_001): a view straight up the trunk, showing the mesh round its base and the wounded leader, taken 55 m from our pin. Old Baldy (aus_004): the bald cypress bare in winter beside the creek boardwalk, 12 m from our pin, filed as `bare`. Our lead photographs show no trunk feature that either look could match in both, the blind look found nothing that conflicts, and the GPS agrees, so both are in the gallery and neither leads. The reader is mailed by sightings_publish.
