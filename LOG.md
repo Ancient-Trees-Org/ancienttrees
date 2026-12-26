@@ -27,7 +27,7 @@
 - The OMG Tree of Bartonville (btv_001) lost its photograph: the reader's file was 194 by 227 pixels, and the page stretched it into blocks (Hidde: "dit is officieel te klein voor de website"). Nothing of ours had shrunk it. The tree stays live without a photograph.
 - New floor: a photograph under 300 pixels on its long edge is refused on every route, lead and gallery (`small` in scripts/photo_checks.py, with a test); a further photograph that small is left out by itself as `too_small`. Size still says nothing about who took it.
 - Run over every live photograph: two were under it. The other, the Daintree strangler fig (194 by 260), stays as a recorded exception: its maker confirmed it on 2026-12-06, and their larger photograph is dominated by a posing man.
-- Not sent: a mail asking the Bartonville reader for the original.
+- Sent on Hidde's yes: a mail asking the Bartonville reader (submission 3095) whether they took it and for the original. Their yes with a larger file puts it on the page.
 
 ## 2026-12-26 reader judge: the Boller Oak near Horsens and Ulvedalsegen in Dyrehave go live, Skovfogedegen gets three more photographs
 
