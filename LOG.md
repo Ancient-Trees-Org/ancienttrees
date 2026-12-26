@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: the Louisiana Beech at Humlebæk and the oaks on Bjerrebygaard long dolmen on Langeland
+
+- New place Humlebæk (one tree, so no place page yet): the Louisiana Beech (hlb_001), a dozen grey stems grown from one fluted base, right beside a gallery wing in the park of the Louisiana Museum of Modern Art. The park needs a museum ticket (`paid_entry`). Facts from Wikipedia: the villa of 1855, named after Brun's three wives who were all called Louise, and the park's huge old trees. All four of the reader's photographs are on the page. The one with an arborist at the trunk is marked `people_shown` and does not lead.
+- New place Simmerbølle (one tree): the Oaks on Bjerrebygaard Long Dolmen (sbl_001), old oaks on a Stone Age burial mound. The reader's pin is exactly VisitDenmark's coordinate for the dolmen. VisitDenmark also gives the facts: one oak has grown up out of the south-west chamber, there are Bronze Age cup marks, and the mound was never dug. The photographs show it in summer and winter, plus a hollow split trunk and a look down inside it. Both pins were placed by hand, so both are approximate.
+- Same reader as this morning's Tranekær and Hamburg trees. Titles in the app's eight languages for both. No open reports, note checks, reader edits, copyright notices or feedback without a verdict. reader_backlog --unjudged was empty at the start and the end. city_names.py found no Wikipedia article for Simmerbølle, so it has no other-language names.
+
 ## 2026-12-26 reader judge: the Bridegroom Oak live near Eutin, a copper beech in Jenischpark, Ulvedalsegen's note used
 
 - New place Eutin (one tree, so no place page yet): the Bridegroom Oak (eut_001) in the Dodauer Forst, the oak with its own postal address where people leave letters looking for love. The reader's photograph shows the whole tree and leads. Their ladder shot (somebody on the ladder), the letters in the knothole and the signpost are in the gallery. The facts come from Wikipedia: the wedding of 2 June 1891, post delivered since 1927, over 500 years by tradition, 5 m round, 25 m tall. Species given as Oak (Quercus sp.). The reader placed the pin by hand, so it is marked approximate.

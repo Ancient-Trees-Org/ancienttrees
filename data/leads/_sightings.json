@@ -25100,9 +25100,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a broad old beech from beneath, many grey stems rising from one fluted, buttressed base under a full green crown, a glass gallery wing of the museum behind, overcast daylight, colour. Live as humlebaek/hlb_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "humlebaek/hlb_001"
   },
   {
    "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e",
@@ -25139,9 +25141,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a group of big oaks in full summer leaf on a low mound in a meadow of tall grass, a small sign on a post in front, grey sky, daylight, colour. Live as simmerbolle/sbl_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "simmerbolle/sbl_001"
   }
  ]
 }

@@ -1,0 +1,127 @@
+{
+  "city": "Simmerbølle",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Simmerbølle is a village in the middle of Langeland, the long island south of Funen. Between it and Tullebølle, beside route 305, lies Bjerrebygaard long dolmen, a Stone Age mound with two burial chambers, crowned by old oaks. One of them has grown up out of a chamber. A visitor sent us photographs of the oaks in summer and in winter.",
+  "meta_description": "The oaks on Bjerrebygaard long dolmen near Simmerbølle on Langeland: old oaks on a Stone Age burial mound, one grown out of a chamber.",
+  "question_meta": "The remarkable trees near Simmerbølle on Langeland: old oaks crowning Bjerrebygaard long dolmen, one grown up out of a burial chamber.",
+  "question_answer": "The oaks stand on Bjerrebygaard long dolmen, a Stone Age burial mound beside route 305 between Simmerbølle and Tullebølle on Langeland. It is free and seen from the road.",
+  "question_context": "Langeland is the long, narrow island south of Funen, reached by bridge from Tåsinge. In the middle of it, beside route 305 between the villages of Simmerbølle and Tullebølle, a low mound rises from the fields: Bjerrebygaard long dolmen, built in the Stone Age as a grave, probably for local families. It has two burial chambers and is one of the most visited ancient monuments on the island, partly because it lies so close to the road. Nobody has ever excavated it, and its original length is unknown because its kerb stones are gone. Small round cup marks on the north-eastern capstone were carved in the Bronze Age, about two thousand years after the dolmen was built. Oaks have taken over the mound, and one has grown up in the centre of the south-west chamber, which gives the place its atmosphere and threatens the chamber in the long run. A visitor sent us photographs of the oaks in summer leaf and bare in winter, one of them a hollow, split trunk.",
+  "faq": [
+    {
+      "q": "What are the remarkable trees near Simmerbølle?",
+      "a": "The old oaks on Bjerrebygaard long dolmen, a Stone Age burial mound, one of which grows out of a burial chamber."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. The dolmen is beside route 305 and a mown path crosses the meadow to it."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "Winter shows the shape of the oaks and the chambers best; in summer the mound is a dome of leaves. Keep away in strong wind, when branches can fall."
+    }
+  ],
+  "hero_tree_id": "sbl_001",
+  "oldest_tree_id": "sbl_001",
+  "trees": [
+    {
+      "id": "sbl_001",
+      "name": "The Oaks on Bjerrebygaard Long Dolmen",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Bjerrebygaard long dolmen, Nordre Landevej (route 305) between Simmerbølle and Tullebølle, Langeland, Denmark",
+        "latitude": 54.9528680636263,
+        "longitude": 10.7747642837585,
+        "neighbourhood": "Simmerbølle, Langeland"
+      },
+      "how_to_recognise": "A low Stone Age mound in a meadow beside route 305, crowned by a clump of old oaks with the capstones of two burial chambers among their trunks; one oak has grown up out of a chamber, and a hollow, split trunk stands at its edge.",
+      "access": "Free. Seen from route 305; a mown path crosses the meadow to the mound. Watch out for falling branches in wind.",
+      "verified_sources": [
+        "https://www.visitdenmark.com/denmark/plan-your-trip/bjerrebygaard-long-dolmen-gdk612331 (VisitDenmark: Bjerrebygaard long dolmen south of Tullebølle, two chambers under the trees on its mound, many oaks on the mound, one grown up in the centre of the south-west chamber; Bronze Age cup marks on the north-eastern capstone; never excavated)"
+      ],
+      "story": "One of these oaks has grown up out of the middle of a Stone Age burial chamber. They stand on Bjerrebygaard long dolmen, a mound between Simmerbølle and Tullebølle on Langeland with two chambers under the trees, one of the island's most visited ancient monuments. Small round cup marks on the north-eastern capstone were carved in the Bronze Age, long after the dolmen was built, and the mound has never been excavated. The oaks' roots now threaten the chambers they grow in.",
+      "found_by_reader": {
+        "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (d6c0370d-68e9-4664-aaf3-620e49faba0e, through the app, with the name 'Simmerbølle Oaks' and species 'Pedunculate Oak'). Photograph viewed: a group of big oaks in full summer leaf on a low mound in a meadow of tall grass, a small sign on a post in front, grey sky, daylight, colour. Three further photographs: the mound and its oaks bare in winter with a mown path leading to it, a hollow split oak trunk beside a capstone with a fallen limb in front, a view down into the hollow trunk. No register entry within 100 m. Published under the closed list for a reader's tree. The reader's pin is exactly VisitDenmark's coordinate for Bjerrebygaard long dolmen (54.952866, 10.774776), and the photographs show a mound with capstones among the oaks, so the site is settled.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sbl_001-oaks-on-bjerrebygaard-long-dolmen.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 888,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a group of big oaks in full summer leaf on a low mound in a meadow of tall grass, a small sign on a post in front, grey sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sbl_001-the-oaks-on-bjerrebygaard-long-dolmen-d6c0370d-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 885,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare",
+          "people_shown": false,
+          "sign_subject": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/sbl_001-the-oaks-on-bjerrebygaard-long-dolmen-d6c0370d-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1590,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare",
+          "people_shown": false,
+          "sign_subject": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/sbl_001-the-oaks-on-bjerrebygaard-long-dolmen-d6c0370d-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1489,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "d6c0370d-68e9-4664-aaf3-620e49faba0e-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false,
+          "sign_subject": false
+        }
+      ]
+    }
+  ]
+}

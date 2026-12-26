@@ -518,6 +518,62 @@
    "agreed": null
   },
   {
+   "id": "lead:2e72f578-5089-4a82-9612-c4bb2d7ccd2a",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "The Louisiana Beech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_563e66eb1aa32638ed26aa65/2E72F578-5089-4A82-9612-C4BB2D7CCD2A.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a broad many-stemmed old beech in the park of the Louisiana Museum of Modern Art, Humlebaek, beside a gallery wing; plainly special. Hand-placed pin, so approximate. Live as humlebaek/hlb_001 with all four photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:d6c0370d-68e9-4664-aaf3-620e49faba0e",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Simmerbølle Oaks",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_563e66eb1aa32638ed26aa65/D6C0370D-68E9-4664-AAF3-620E49FABA0E.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: the clump of old oaks on Bjerrebygaard long dolmen, Langeland, in summer and winter, one hollow and split; VisitDenmark names the oaks on the mound at the reader's exact coordinate. Live as simmerbolle/sbl_001 with all four photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

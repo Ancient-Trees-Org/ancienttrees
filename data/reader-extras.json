@@ -1061,6 +1061,43 @@
    },
    "tree": "barmstedt/bms_001"
   },
+  "2e72f578-5089-4a82-9612-c4bb2d7ccd2a": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "hlb_001-the-louisiana-beech-2e72f578-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "hlb_001-the-louisiana-beech-2e72f578-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "hlb_001-the-louisiana-beech-2e72f578-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the glass gallery wing against the crown",
+     "in_new": "the gallery wing with its dark posts on the right, the crown behind it",
+     "in_old": "the same wing with its dark posts behind the trunk on the left"
+    },
+    "2": {
+     "feature": "the many grey stems fused into one fluted base",
+     "in_new": "a dozen smooth grey stems rising from one base with roots spread over bare earth, the gallery wall with lettering behind",
+     "in_old": "the same fused stems from one base in the centre, roots over bare earth, the gallery wall with lettering at the left"
+    },
+    "3": {
+     "feature": "the many fused grey stems with a round knob scar on the right-hand stem",
+     "in_new": "the fused stems filling the frame, a round knob scar on a right-hand stem, the gallery's dark post at the left",
+     "in_old": "the same fused stems at the centre of the frame"
+    }
+   },
+   "tree": "humlebaek/hlb_001"
+  },
   "2ec0418a-ac10-4c61-9daf-a287193ae994": {
    "extras": {
     "1": {
@@ -5534,6 +5571,41 @@
     }
    },
    "tree": "hong-kong/hkg_022"
+  },
+  "d6c0370d-68e9-4664-aaf3-620e49faba0e": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "sbl_001-the-oaks-on-bjerrebygaard-long-dolmen-d6c0370d-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "sbl_001-the-oaks-on-bjerrebygaard-long-dolmen-d6c0370d-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "sbl_001-the-oaks-on-bjerrebygaard-long-dolmen-d6c0370d-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the clump of oaks on the low mound, the tallest at the right with a forked crown",
+     "in_new": "the oaks bare on the mound, the biggest at the right, a mown path leading to it",
+     "in_old": "the same clump in leaf on the mound, the biggest at the right, the sign in front"
+    },
+    "2": {
+     "feature": "a hollow split oak trunk on the mound beside a capstone",
+     "in_new": "the hollow trunk in the centre, a big lichened capstone on the right",
+     "in_old": "the oaks on the mound, the capstones hidden in the leaves at their feet"
+    },
+    "3": {
+     "cannot_tell_why": "close_up"
+    }
+   },
+   "tree": "simmerbolle/sbl_001"
   },
   "d6e19c81-357b-4bb8-a5a1-c3c3af4931f8": {
    "extras": {

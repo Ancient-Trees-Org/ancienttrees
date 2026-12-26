@@ -24186,6 +24186,17 @@
 "ja": "Heinkenszandのシダレブナ",
 "ko": "Heinkenszand 처진너도밤나무"
 },
+"hlb_001": {
+"en": "The Louisiana Beech",
+"nl": "De beuk van Louisiana",
+"de": "Die Louisiana-Buche",
+"fr": "Le hêtre du Louisiana",
+"es": "El haya del Louisiana",
+"it": "Il faggio del Louisiana",
+"pt": "A faia do Louisiana",
+"ja": "ルイジアナのブナ",
+"ko": "루이지애나의 너도밤나무"
+},
 "hlm_001": {
 "en": "The Silver Maple of the Castle Park",
 "nl": "De zilveresdoorn van het Kasteelpark",
@@ -48944,6 +48955,17 @@
 "pt": "Azinheira de Alportel",
 "ja": "Azinheira de Alportel",
 "ko": "Azinheira de Alportel"
+},
+"sbl_001": {
+"en": "The Oaks on Bjerrebygaard Long Dolmen",
+"nl": "De eiken op het hunebed van Bjerrebygaard",
+"de": "Die Eichen auf dem Langdolmen von Bjerrebygaard",
+"fr": "Les chênes du long dolmen de Bjerrebygaard",
+"es": "Los robles del dolmen largo de Bjerrebygaard",
+"it": "Le querce del dolmen lungo di Bjerrebygaard",
+"pt": "Os carvalhos do dólmen longo de Bjerrebygaard",
+"ja": "ビェレビューゴー長形ドルメンのオーク",
+"ko": "비에레뷔고르 장방형 고인돌의 참나무"
 },
 "sbr_001": {
 "en": "The Moreton Bay Fig of Santa Barbara",

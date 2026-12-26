@@ -14115,12 +14115,16 @@
    "date": "2026-12-26"
   },
   "2e72f578-5089-4a82-9612-c4bb2d7ccd2a": {
-   "outcome": "lead",
-   "date": "2026-12-26"
+   "outcome": "published",
+   "date": "2026-12-26",
+   "city_slug": "humlebaek",
+   "tree_id": "hlb_001"
   },
   "d6c0370d-68e9-4664-aaf3-620e49faba0e": {
-   "outcome": "lead",
-   "date": "2026-12-26"
+   "outcome": "published",
+   "date": "2026-12-26",
+   "city_slug": "simmerbolle",
+   "tree_id": "sbl_001"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -1,0 +1,130 @@
+{
+  "city": "Humlebæk",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Humlebæk is a small town on the Øresund coast of North Zealand, about 30 km north of Copenhagen, best known for the Louisiana Museum of Modern Art. The museum's park, laid out round a villa of 1855 and sloping to the sea, is full of big old trees. A visitor sent us one of them: a beech of a dozen fused grey stems standing against a gallery wing.",
+  "meta_description": "The Louisiana Beech at Humlebæk: a many-stemmed old beech in the park of the Louisiana Museum of Modern Art, where it stands and how to visit.",
+  "question_meta": "The remarkable tree at Humlebæk: a many-stemmed old beech beside a gallery wing in the park of the Louisiana Museum of Modern Art.",
+  "question_answer": "The Louisiana Beech stands in the park of the Louisiana Museum of Modern Art in Humlebæk, right beside one of the glass gallery wings. The park is part of the museum ticket.",
+  "question_context": "Humlebæk lies on the Øresund coast about 30 km north of central Copenhagen and 10 km south of Elsinore, and the Louisiana Museum of Modern Art is a 10 to 15 minute walk from its station. The museum opened in 1958 in a villa that Alexander Brun built in 1855 and named after his three wives, all of them called Louise. Its sculpture park runs across a plateau down towards the sea, among lawns and huge old specimen trees, with works by Jean Arp, Alexander Calder, Max Ernst and Henry Moore standing between them. In December 2026 a visitor sent us photographs of one of those trees, a European beech whose dozen smooth grey stems grow from a single fluted base, right against the glass of a gallery wing. We have no age, girth or planting date for it yet; it may well be older than the museum. If you know its story, tell us on the tree's page.",
+  "faq": [
+    {
+      "q": "What is the remarkable tree at Humlebæk?",
+      "a": "The Louisiana Beech, a European beech of many fused grey stems in the park of the Louisiana Museum of Modern Art."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "No. The park is part of the museum, so you need a museum ticket and come in opening hours."
+    },
+    {
+      "q": "How do I get there?",
+      "a": "Take the train to Humlebæk station, then walk 10 to 15 minutes to the museum. The beech stands beside one of the gallery wings."
+    }
+  ],
+  "hero_tree_id": "hlb_001",
+  "oldest_tree_id": "hlb_001",
+  "trees": [
+    {
+      "id": "hlb_001",
+      "name": "The Louisiana Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "Park of the Louisiana Museum of Modern Art, Gl. Strandvej 13, Humlebæk, Denmark",
+        "latitude": 55.9697025124485,
+        "longitude": 12.5424452558813,
+        "neighbourhood": "Humlebæk"
+      },
+      "how_to_recognise": "Right beside a glass-walled gallery wing: a beech of a dozen smooth grey stems fused into one fluted base, its roots running out over bare earth and long low limbs reaching across the path.",
+      "paid_entry": true,
+      "access": "Inside the museum's park, which is part of a paid museum ticket; open in museum hours. Humlebæk station is a 10 to 15 minute walk.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Louisiana_Museum_of_Modern_Art (Louisiana Museum of Modern Art, Humlebæk: villa built 1855 by Alexander Brun, named after his three wives, all called Louise; museum opened 1958; its sculpture park dominated by huge, ancient specimen trees)",
+        "https://www.visitcopenhagen.com/copenhagen/planning/louisiana-museum-modern-art-gdk621156 (VisitCopenhagen: Louisiana Museum of Modern Art and its park by the Øresund)"
+      ],
+      "story": "The Louisiana Museum of Modern Art takes its name from the three wives, all called Louise, of Alexander Brun, who built the villa here in 1855, and its park on the Øresund coast at Humlebæk is known for its huge old trees. This European beech stands right against one of the museum's glass gallery wings, a dozen smooth grey stems rising together from one fluted base.",
+      "found_by_reader": {
+        "sighting_id": "2e72f578-5089-4a82-9612-c4bb2d7ccd2a",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "2e72f578-5089-4a82-9612-c4bb2d7ccd2a",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (2e72f578-5089-4a82-9612-c4bb2d7ccd2a, through the app, with the name 'The Louisiana Beech' and species 'European Beech'). Photograph viewed: a broad old beech from beneath, many grey stems rising from one fluted, buttressed base under a full green crown, a glass gallery wing of the museum behind, overcast daylight, colour. Three further photographs: the crown from the lawn in summer, the fused stems and roots beside a gallery wall, an arborist in a vest at the trunk. No register entry within 100 m. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hlb_001-louisiana-beech.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 898,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "2e72f578-5089-4a82-9612-c4bb2d7ccd2a",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a broad old beech from beneath, many grey stems rising from one fluted, buttressed base under a full green crown, a glass gallery wing of the museum behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hlb_001-the-louisiana-beech-2e72f578-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1561,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "2e72f578-5089-4a82-9612-c4bb2d7ccd2a-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": false,
+          "sign_subject": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hlb_001-the-louisiana-beech-2e72f578-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1580,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "2e72f578-5089-4a82-9612-c4bb2d7ccd2a-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": false,
+          "sign_subject": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hlb_001-the-louisiana-beech-2e72f578-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1577,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "2e72f578-5089-4a82-9612-c4bb2d7ccd2a-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": true,
+          "sign_subject": false
+        }
+      ]
+    }
+  ]
+}
