@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 another attempt: Cardiff closed, nothing shipped
+
+- Nothing changed for readers. Cardiff's enrichment claim is released and its 8 open gaps (7 trees, season and pin) are recorded as dead ends for 90 days. Its verified file holds nothing to write: car_001 clashes with a live id, car_002 and car_003 sit 29 m and 11 m from live trees (crd_004, crd_008). They are duplicates and still need folding into leads by hand. READY leads 0, own research paused, so no dispatch. Lyon's briefed gaps (season, measurement, pin) came back empty on the earlier pass and were left.
+
 ## 2026-12-26 reader judge: an own-account test photo filed as another tree, nothing else waiting
 
 - Nothing changed on the site. One photograph was waiting, sent from our own account (`mine`) as "Demo" for the Totteridge Yew (lon_001). It shows a different tree: a big broadleaf that looks like a camphor, on a fenced mound with a stone lantern. Its point is in central Amsterdam, 358 km from our pin. Both looks (mine and the blind trunk-blind look) said no, so the verdict is `other_tree`. It is now an own-account lead (judgement `lead`), and like the other 12 it is never published automatically. Nothing about the yew changed.
