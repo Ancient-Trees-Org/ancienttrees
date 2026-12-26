@@ -7,6 +7,9 @@
 - Checked again after the search: the follower counts of the YouTube channels and Substacks that show one, and the published addresses on the pages that carry them. Eleven Instagram profiles were opened in the browser; seven showed a post dated this month. The other Instagram accounts were not opened, so their last post is not known.
 - One name is one row now: the private store's merge doubled seven edited rows the same morning. Fixed in private_store.py with a test (scripts/test_press_map.py).
 - Nothing is sent and nothing is drafted. Hidde writes to these people himself.
+## 2026-12-26 night run: nothing shipped, checked rung 1 and 2 only
+
+- Rung 1 is the reader judge's (two Hamburg photographs without a verdict are its work). Rung 2: the failed deploy was fixed by the commit "Three causes that stopped a whole deploy no longer do", and the newer deploys were cancelled by newer pushes while one was still running. iOS app is red on its schedule, and the `ci-green` branch ("Red app tests") has not reached main yet. The one new web error ("disabledUntilTimestamp" in a promise) looks like a browser extension's, not ours. I did no tree work and changed no data this window.
 
 ## 2026-12-26 session with Hidde: a yes to "Ambassador for <place>?" reaches the system by itself
 
