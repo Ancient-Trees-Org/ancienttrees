@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 night run, later attempt: nothing to write, nothing claimed
+
+- Pulled; `passcheck.py --claims` none; `leads.py --ready` 0; `prepare.py --status` has no enrichment anywhere and own research stays paused. `passcheck.py --pending`: the files not stale are duplicates or id clashes with live trees, plus Boston Common (written, ready to merge), Taiwan and Wexford (one tree each).
+- Wexford wxf_001 stays held: its pin lies in Bunclody, 37 km from Wexford town, approximate and from a register only. It needs a verify pass to restate the place before any story; own research is paused, so it waits. Nothing shipped.
+
 ## 2026-12-26 night run: nothing new from readers, nothing to write, iOS scheduled run still red
 
 - Rung 1: reader backlog empty; four new tree notes (Patriarch Tree, Pando, Old Rosy, Peel Forest) read, none on the closed hide list, marked seen.
