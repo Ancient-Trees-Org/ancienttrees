@@ -24695,6 +24695,45 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "ngatapa/ngt_001"
+  },
+  {
+   "sighting_id": "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "The Oehlenschläger Bech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 54.96367,
+   "longitude": 10.854375,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/9D272E8F-DDDB-4E2D-A69A-346F0D2FAA2C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/9d272e8f-dddb-4e2d-a69a-346f0d2faa2c-extra-1.jpg",
+    "out/sightings/9d272e8f-dddb-4e2d-a69a-346f0d2faa2c-extra-2.jpg",
+    "out/sightings/9d272e8f-dddb-4e2d-a69a-346f0d2faa2c-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
