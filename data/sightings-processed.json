@@ -14157,13 +14157,15 @@
    "outcome": "published",
    "date": "2026-12-26",
    "city_slug": "sarospatak",
-   "tree_id": "srp_001"
+   "tree_id": "srp_001",
+   "pin_checked": "2026-12-26"
   },
   "2359f9e1-be59-4d7c-83dc-1d738d6100cd": {
    "outcome": "published",
    "date": "2026-12-26",
    "city_slug": "brahetrolleborg",
-   "tree_id": "bht_001"
+   "tree_id": "bht_001",
+   "pin_checked": "2026-12-26"
   },
   "d6050a55-df75-4cfd-ae15-29fbb2286780": {
    "outcome": "published",

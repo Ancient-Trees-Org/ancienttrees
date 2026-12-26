@@ -1057,6 +1057,25 @@
     "species": "Moreton Bay Fig"
    }
   },
+  "2359f9e1-be59-4d7c-83dc-1d738d6100cd": {
+   "seen_at": "2026-12-26T12:10:08",
+   "tree": "brahetrolleborg/bht_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.12041,
+    "lng": 10.383264,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Brahetrolleborg Retrenching Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "24c1e280-6404-4056-af86-c3ac625d6e16": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "london/lon_053",
@@ -9347,6 +9366,24 @@
     "name": "Wat Jed Yod",
     "note": null,
     "species": "Bodhi Tree"
+   }
+  },
+  "fabc5497-1e1d-4364-8806-92f525ad6818": {
+   "seen_at": "2026-12-26T12:10:08",
+   "tree": "sarospatak/srp_001",
+   "values": {
+    "age": "200",
+    "girth_cm": 566,
+    "lat": 48.315759,
+    "lng": 21.567772,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Japanese Pagoda Tree in Sárospatak",
+    "note": "4dd9a9bf15a4740a",
+    "species": "Japanese Pagoda Tree"
    }
   },
   "fafd56a7-78ff-4f0d-9a2a-550ebc6a4895": {
