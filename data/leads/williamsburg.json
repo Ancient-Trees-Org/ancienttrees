@@ -12,9 +12,10 @@
       "location_precision": "approximate",
       "pin_source": "reader's hand-placed pin (submissions row 3151)",
       "reason": "Reader tree sent from the app 2026-12-26 22:31 UTC (submissions row 3151, sighting 787F5BAE), pin placed by hand in Williamsburg. The reader says it is the largest Compton oak known in the United States (unconfirmed). The sighting and its photograph had not reached the database when the reader judge looked a minute later (likely still uploading), so it was not judged blind. When the sighting arrives the intake files it again and it is judged under the closed list.",
-      "status": "lead",
+      "status": "published",
       "needs_verification": true,
-      "sighting_id": "787f5bae-cba2-4883-b963-1a7d295aab99"
+      "sighting_id": "787f5bae-cba2-4883-b963-1a7d295aab99",
+      "published_as": "williamsburg/wbg_001"
     }
   ],
   "blocked": []

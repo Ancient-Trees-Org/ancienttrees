@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: the Compton oak of Colonial Williamsburg is live
+
+- New place, Williamsburg, Virginia, with one tree: the Compton Oak of Colonial Williamsburg (williamsburg/wbg_001). It came in earlier as a tip waiting for its photograph. The three photographs have arrived: the whole tree on the green, its trunk seen from the path, and its arboretum label. The facts come from the International Oak Society. It is a natural overcup × live oak hybrid, found wild at Boush Creek south of Norfolk in 1937 and moved here in 1938. In 2024 it measured 66 ft tall with a girth of 18 ft 2 in. It is a former state champion and is reported to be the largest of its species in the US. The reader's 553 cm girth matches that measurement. The pin is OpenStreetMap's node for this tree, 23 m from the reader's hand-placed pin, and stays approximate. The lead photograph has a walker at its edge (`people_shown`); no frame of the tree without people was sent. The label photo is marked `sign_subject`. Titles were added in eight languages and the state was added to data/us-states.json. The congratulation mail goes by itself after the deploy.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or open feedback. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 reader judge: a Compton oak tip near Williamsburg waits for its photograph
 
 - No product change. An app tree came in at 22:31 UTC (row 3151): a pin placed by hand in Williamsburg, Virginia, with a line saying it is the largest Compton oak known in the US. Its sighting and photograph were not on the server a minute later, most likely still uploading. It is filed as a lead in data/leads/williamsburg.json (verdict `lead` on tip:3151) and gets judged from the photograph when the intake brings it in, not blind.

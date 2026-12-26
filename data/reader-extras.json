@@ -2997,6 +2997,31 @@
    },
    "tree": "new-york/nyc_147"
   },
+  "787f5bae-cba2-4883-b963-1a7d295aab99": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "wbg_001-the-compton-oak-of-colonial-williamsburg-787f5bae-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "wbg_001-the-compton-oak-of-colonial-williamsburg-787f5bae-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short massive trunk with flaring roots inside a rope fence on short wooden posts",
+     "in_new": "centre, behind the rope and posts beside the path",
+     "in_old": "centre bottom, behind the same rope fence"
+    },
+    "2": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "williamsburg/wbg_001"
+  },
   "78b88780-f090-4c13-8360-95570ebe3113": {
    "extras": {
     "1": {

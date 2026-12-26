@@ -1199,8 +1199,36 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": "lead",
-   "reason": "App tree near Williamsburg, Virginia, sent 22:31 UTC with a hand-placed pin and a line saying it is the largest Compton oak known in the US; its sighting and photograph were not on the server a minute later (still uploading). Filed in data/leads/williamsburg.json and judged from the photograph when the sighting arrives through the intake, never blind.",
+   "verdict": "publish",
+   "reason": "Same tree as lead:787f5bae once its photographs arrived: live as williamsburg/wbg_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:787f5bae-cba2-4883-b963-1a7d295aab99",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Compton Oak in Williamsburg",
+   "city": null,
+   "species": "Compton Oak",
+   "photo": "p_548c28e7ee05d2081fd61c72/787F5BAE-CBA2-4883-B963-1A7D295AAB99.jpg",
+   "reader_note": "Largest Compton oak known to exist in the United States. ",
+   "reader_girth_cm": 553,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Compton Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photographs viewed: a huge spreading Compton oak behind the Courthouse in Colonial Williamsburg, its label at the foot, and the trunk from the path. Sourced (International Oak Society 2024: 66 ft, 18 ft 2 in girth; former state champion, reported largest of its species in the US). Live as williamsburg/wbg_001, pin from the OpenStreetMap tree node 23 m from the reader's hand-placed pin, approximate.",
    "hidde": null,
    "agreed": null
   },

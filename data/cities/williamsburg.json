@@ -1,0 +1,114 @@
+{
+  "city": "Williamsburg",
+  "country": "United States",
+  "state": "Virginia",
+  "status": "needs_curation",
+  "intro": "Williamsburg was the capital of colonial Virginia, and its restored Historic Area keeps the streets, greens and gardens of the eighteenth-century town. Behind the Courthouse on Market Square grows a Compton oak, a rare natural cross between the overcup oak and the southern live oak, brought here from the woods south of Norfolk in 1938. It is reported to be the largest of its kind in the United States, and its limbs now spread some forty metres across the green.",
+  "meta_description": "The Compton oak behind the Courthouse in Colonial Williamsburg, reported to be the largest in the United States: its story, size and where to find it.",
+  "hero_tree_id": "wbg_001",
+  "oldest_tree_id": "wbg_001",
+  "trees": [
+    {
+      "id": "wbg_001",
+      "name": "The Compton Oak of Colonial Williamsburg",
+      "species": "Compton Oak (Quercus × comptoniae)",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 554,
+      "height_m": 20,
+      "location": {
+        "address": "Courthouse Green, behind the Courthouse, Market Square, Colonial Williamsburg Historic Area, Williamsburg, Virginia",
+        "latitude": 37.2720907,
+        "longitude": -76.7005264,
+        "neighbourhood": "Historic Area"
+      },
+      "how_to_recognise": "On the green behind the Courthouse: a short, massive trunk with roots flaring over bare earth, its long limbs sweeping low over the grass, inside a rope fence on short posts with a black Colonial Williamsburg Arboretum label at its foot.",
+      "access": "Free. On the green behind the Courthouse in Colonial Williamsburg's Historic Area, whose streets and greens are open to walk; a ticket is needed only for the buildings.",
+      "verified_sources": [
+        "https://www.internationaloaksociety.org/content/origin-locations-and-date-planting-colonial-williamsburg%E2%80%99s-compton-oak (International Oak Society: found by Justus Brouwers at Boush Creek south of Norfolk in 1937, transplanted to Williamsburg in 1938; in 2024 66 ft tall, girth 18 ft 2 in, crown spread 130 ft; former state champion, reported largest of its species in the US)",
+        "https://www.colonialwilliamsburg.org/discover/resource-hub/trend-tradition-magazine/trend-tradition-spring-2019/a-tall-treasure/ (Colonial Williamsburg, Trend & Tradition, spring 2019: the Compton oak behind the Courthouse, a hybrid of overcup and southern live oak)",
+        "https://www.openstreetmap.org/node/10026045047 (OpenStreetMap: Quercus × comptoniae, landmark tree, at this point)",
+        "Label at the tree by the Colonial Williamsburg Arboretum ('Compton Oak *, Quercus x comptoniae'), photographed by a reader on 2026-12-26"
+      ],
+      "story": "Colonial Williamsburg's first landscape superintendent, Justus Brouwers, found this oak growing wild at Boush Creek, south of Norfolk, in 1937, and had it dug up and moved here the next year. It is a Compton oak, a natural cross between the overcup oak and the southern live oak, and it is reported to be the largest of its kind in the United States. Measured in 2024 it stood 66 feet (about 20 m) tall, with a trunk 18 feet 2 inches (about 5.5 m) round and a crown some 130 feet (40 m) across. It was Virginia's state champion until hybrids were left out of the champion tree programme. It stands on the green behind the Courthouse, part of the Colonial Williamsburg Arboretum.",
+      "found_by_reader": {
+        "sighting_id": "787f5bae-cba2-4883-b963-1a7d295aab99",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "OpenStreetMap tree node beside the reader's hand-placed pin",
+        "sighting_id": "787f5bae-cba2-4883-b963-1a7d295aab99",
+        "date": "2026-12-26",
+        "note": "The reader placed a pin by hand 23 m from this point; OpenStreetMap maps this Compton oak as a single tree here (node 10026045047). Placed from a map, so approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader through the app (sighting 787f5bae-cba2-4883-b963-1a7d295aab99, location_kind placed, pin 37.27190,-76.70073). Photographs viewed: the whole oak from the grass of the green: a short massive trunk opening into many long, low, sweeping limbs under a wide grey-green crown, a rope fence on short posts round it, white clapboard houses and a red building behind, blue sky, daylight, colour. A man walks into the right edge of the frame. A second frame shows the trunk and its sweeping limbs from the path, two walkers in front; a third is the label at its foot: 'Compton Oak * / Quercus x comptoniae / Colonial Williamsburg Arboretum / Colonial Williamsburg' with a QR code. The reader's own figures: species 'Compton Oak', girth 553 cm, note that it is the largest known Compton oak in the US; the girth matches the International Oak Society's 2024 measurement (18 ft 2 in, 554 cm), and the claim is the Society's and Virginia Forests' too. Sources disagree on where Brouwers found it (Colonial Williamsburg: the Pungo woods near Virginia Beach; his own 1937 letters via the IOS: Boush Creek south of Norfolk); the story follows his letters. Age unknown: a wild tree of unknown age when moved in 1938, so left empty. No register entry within 100 m in our files.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wbg_001-compton-oak-of-colonial-williamsburg.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_548c28e7ee05d2081fd61c72",
+        "sighting_id": "787f5bae-cba2-4883-b963-1a7d295aab99",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": true,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole oak from the grass of the green: a short massive trunk opening into many long, low, sweeping limbs under a wide grey-green crown, a rope fence on short posts round it, white clapboard houses and a red building behind, blue sky, daylight, colour. A man walks into the right edge of the frame. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/wbg_001-the-compton-oak-of-colonial-williamsburg-787f5bae-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_548c28e7ee05d2081fd61c72",
+          "sighting_id": "787f5bae-cba2-4883-b963-1a7d295aab99-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/wbg_001-the-compton-oak-of-colonial-williamsburg-787f5bae-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_548c28e7ee05d2081fd61c72",
+          "sighting_id": "787f5bae-cba2-4883-b963-1a7d295aab99-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Compton oak behind the Courthouse in Colonial Williamsburg, reported to be the largest in the United States: its story, size and where to find it.",
+  "question_answer": "The Compton Oak of Colonial Williamsburg grows on the green behind the Courthouse on Market Square, in the Historic Area of Williamsburg, Virginia. It is free to visit.",
+  "question_context": "The best-known tree in Williamsburg's Historic Area is the Compton oak on the green behind the Courthouse. A Compton oak is a natural hybrid of two native oaks, the overcup oak and the southern live oak, and it is rare enough that most people have never heard of one. This tree was not planted as a sapling. Justus Brouwers, the first landscape superintendent of the Colonial Williamsburg Foundation, found it growing wild at Boush Creek, south of Norfolk, in 1937, and had it dug up and moved to Williamsburg in 1938. It has grown here ever since. When the International Oak Society reported its measurements in 2024 it was 66 feet tall, about 20 metres, with a trunk 18 feet 2 inches round and a crown spreading about 130 feet. It was once Virginia's state champion, until hybrids were left out of the champion programme, and it is reported to be the largest of its species in the United States. Its long limbs sweep out low over the grass, and a rope fence keeps feet off the roots. The streets and greens of the Historic Area are open to walk, so the tree can be seen without a ticket.",
+  "faq": [
+    {
+      "q": "Where is the Compton oak in Colonial Williamsburg?",
+      "a": "On the green behind the Courthouse on Market Square, in the Historic Area of Williamsburg, Virginia."
+    },
+    {
+      "q": "Do I need a ticket to see the Compton oak?",
+      "a": "No. The streets and greens of the Historic Area are open to walk; a ticket is needed only to go into the buildings."
+    },
+    {
+      "q": "How big is the Compton oak in Williamsburg?",
+      "a": "Measured in 2024, about 66 feet (20 m) tall, with a trunk 18 feet 2 inches (5.5 m) round and a crown some 130 feet (40 m) across, according to the International Oak Society."
+    }
+  ]
+}
