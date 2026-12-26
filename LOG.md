@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 later attempt: nothing to ship, said plainly
+
+- Nothing changed for readers. No claims standing, no READY leads (0), reader backlog clean, own research paused. Only rung 2 was red: the iOS app. The failures are UI tests (`AmbassadorAskWalk` hittability, `PushWalk` "no way back"); the fix sits on branch `ci-green`, whose own dispatched run also failed, and it needs the simulator on the Mac, so it was not touched from this Linux runner. The web error "disabledUntilTimestamp" is on 1 page and 1 report, under the red threshold (3 pages or 5 reports), likely a browser extension; left.
+
 ## 2026-12-26 night run: enrichment of Copenhagen and Bristol, little to close
 
 - Nothing changed for readers. Rung 1 was empty (reader_backlog clean). Health shows the iOS app red on one UI test (`AmbassadorAskWalk`, "activation point invalid"); a fix is already on branch `ci-green`, so it was not duplicated. Web errors orange: one new type, "undefined has no property 'disabledUntilTimestamp'", not looked into.
