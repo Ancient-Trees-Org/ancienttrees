@@ -25288,9 +25288,11 @@
    "extra_files": [],
    "nearest_published_m": 358114,
    "sent_for": "lon_001",
-   "status": "lead",
-   "why": "sent as a photograph of lon_001, but it shows a different tree (other_tree: a broadleaf evergreen giant (camphor-like) with one massive buttressed trunk on a grassy mound behind a wooden fence, a stone lantern beside it; not the low, hollow, pollarded yew in Totte), so it matches no tree we map: judge it as a new tree.",
-   "seen": "2026-12-26"
+   "status": "held",
+   "why": "2026-12-26, photograph viewed: a giant camphor-like evergreen on a grassy mound at what looks like a Japanese shrine (a stone lantern and a small shrine roof at its foot, a wooden fence in front). Sent from our own account (mine) as a test, for the Totteridge Yew; its point is central Amsterdam, which is not where this tree stands. Our own photographs are never auto-published or credited, so no page and no mail. doubt_location.",
+   "seen": "2026-12-26",
+   "hold": "doubt_location",
+   "judged": "2026-12-26"
   },
   {
    "sighting_id": "406b2a2a-2517-467b-943a-a6f1692248ad",
@@ -25319,9 +25321,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a big lime standing alone at a field's edge, bare in winter: one thick, ridged trunk rising from a dense skirt of young shoots at its foot and dividing into many upright limbs, a row of bare trees on the left, flat green fields and a few farm roofs on the horizon, overcast daylight, colour. Live as de-moer/dmo_001 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "de-moer/dmo_001"
   }
  ]
 }

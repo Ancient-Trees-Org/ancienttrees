@@ -349,6 +349,20 @@
           "width": 4032,
           "height": 3024,
           "taken_month": 8
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_005-the-sweet-chestnut-of-greenwich-park-900dc837.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_9150bbc25420a91dfa91c2ba",
+          "sighting_id": "900dc837-5e4e-4130-b5a5-2f6923cb91d9",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: A huge old sweet chestnut, bare in winter, beside a gravel path in Greenwich Park: a massive spiral-furrowed trunk, part hollow, splitting into several broken upright stems at head height. Taken 40 m from our pin; the page's two photographs show the crown in leaf and hide the trunk, so it goes in the gallery. Species seen: deeply spiral-furrowed bark, broad hollowing trunk, bare chestnut crown with a few dead leaves. Fits the description: a thickened, part hollow trunk pollarded more than once, in a garden with cedars and a path. Beside the photographs on the page: New: bare winter view of a massive spiral-barked, part hollow chestnut trunk breaking into several stems. Old: the same species in autumn and summer leaf, foliage down to the ground hiding the trunk, one dark twisting limb in the crown. Nothing contradicts; the trunk cannot be matched because the old photographs do not show it. Blind look: cannot_tell, no contradiction... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },
@@ -779,6 +793,20 @@
           "contributor_user_id": "p_9035d4edea813c14e7765e95",
           "sighting_id": "c1329a9b-7599-4363-84e1-3f06679dcfa5",
           "note": "Photographed by a reader and sent through the app (2026-12-20); a viewing pass approved it on 2026-12-20: The whole elm bare in winter, from across the street. Species seen: ridged bark, dense fine upswept winter twigs of an elm. Fits the description: a tall street elm on the Marylebone High Street pavement. Beside the photographs on the page: same single trunk on the pavement behind the same railings, against the same windowless brick gable.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lon_014-the-marylebone-elm-ac5034e8.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "season_seen": "turning",
+          "source": "contributor",
+          "contributor_user_id": "p_9150bbc25420a91dfa91c2ba",
+          "sighting_id": "ac5034e8-b33a-428d-89cd-eb5fd055dd70",
+          "note": "Photographed by a reader and sent through the app (2026-11-16); a viewing pass approved it on 2026-12-26: A tall elm in yellow autumn leaf on Marylebone High Street, beside the brick terrace and railings by the Memorial Garden of Rest, taken 18 m from our pin. The trunk is small in the frame, so it goes in the gallery. Species seen: tall single-stemmed broadleaf with a high domed crown of small yellowing elm leaves. Fits the description: a very tall street tree over the pavement by railings and a garden, on Marylebone High Street. Beside the photographs on the page: New: a tall single-trunk tree in autumn colour from a distance, its fork lost in the crown. Old: one straight trunk forking a third of the way up, in leaf and bare. Height, habit and the railings, road markings and terrace agree; no feature of the tree itself can be matched at this distance. Blind look: cannot_tell, no contradiction... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },

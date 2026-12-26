@@ -5645,6 +5645,45 @@
      "mailed": "2026-12-26"
     }
    ]
+  },
+  "p_9150bbc25420a91dfa91c2ba": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "900dc837-5e4e-4130-b5a5-2f6923cb91d9",
+     "tree_id": "lon_005",
+     "tree_name": "The Sweet Chestnut of Greenwich Park",
+     "city": "London",
+     "city_slug": "london",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "ac5034e8-b33a-428d-89cd-eb5fd055dd70",
+     "tree_id": "lon_014",
+     "tree_name": "The Marylebone Elm",
+     "city": "London",
+     "city_slug": "london",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
+   "sent": []
+  },
+  "p_78d5f27383d5bf9d258decdd": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "56cfdd83-c61c-44ed-aa37-9d80ec5d9d29",
+     "tree_id": "seq_001",
+     "tree_name": "General Sherman Tree",
+     "city": "Sequoia National Park",
+     "city_slug": "sequoia-national-park",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

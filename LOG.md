@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-26 reader judge: the big lime of De Moer live, three photographs in galleries
+
+- New tree: **The Lime of De Moer** (de-moer/dmo_001), a lone common lime at a field's edge near De Moer in Loon op Zand, North Brabant. It is about 4.3 m round and 150 to 180 years old, both by the reader's figures, and stands in a skirt of young shoots. The pin is approximate (the app did not say how it was made), and the access line says we do not know whether a path passes it. It is a one-tree place, so it gets no place page. The titles are in all eight app languages.
+- Readers' photographs went into the galleries, each behind the page's lead: the Sweet Chestnut of Greenwich Park (its trunk in winter, which our leafy photographs never showed), the Marylebone Elm in autumn yellow, and General Sherman from its stone sign, with two visitors in frame. My look and the blind look both said "cannot tell" on all three, nothing spoke against them, and every GPS point is within 40 m of our pin.
+- The own-account "Demo" photograph (1121f753, a camphor with an Amsterdam point) is now `held`, reason `doubt_location`, instead of a waiting lead, so it stops showing up as work. It was not published and no mail went.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. reader_backlog --unjudged was empty at the start and at the end. The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 another attempt: Cardiff closed, nothing shipped
 
 - Nothing changed for readers. Cardiff's enrichment claim is released and its 8 open gaps (7 trees, season and pin) are recorded as dead ends for 90 days. Its verified file holds nothing to write: car_001 clashes with a live id, car_002 and car_003 sit 29 m and 11 m from live trees (crd_004, crd_008). They are duplicates and still need folding into leads by hand. READY leads 0, own research paused, so no dispatch. Lyon's briefed gaps (season, measurement, pin) came back empty on the earlier pass and were left.

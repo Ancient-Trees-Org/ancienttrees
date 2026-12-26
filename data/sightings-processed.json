@@ -14180,14 +14180,51 @@
    "pin_checked": "2026-12-26"
   },
   "1121f753-e4df-4aa1-b0c8-0ffd02843299": {
-   "outcome": "other_tree",
+   "outcome": "held",
    "date": "2026-12-26",
    "tree_id": "lon_001",
    "reason": "other_tree: a broadleaf evergreen giant (camphor-like) with one massive buttressed trunk on a grassy mound behind a wooden fence, a stone lantern beside it; not the low, hollow, pollarded yew in Totteridge churchyard. Sent from our own account (mine) as 'Demo', its point in central Amsterdam, 358 km"
   },
   "406b2a2a-2517-467b-943a-a6f1692248ad": {
-   "outcome": "lead",
-   "date": "2026-12-26"
+   "outcome": "published",
+   "date": "2026-12-26",
+   "tree_id": "dmo_001"
+  },
+  "900dc837-5e4e-4130-b5a5-2f6923cb91d9": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "lon_005",
+   "city_slug": "london",
+   "file": "lon_005-the-sweet-chestnut-of-greenwich-park-900dc837.jpg",
+   "reason": "A huge old sweet chestnut, bare in winter, beside a gravel path in Greenwich Park: a massive spiral-furrowed trunk, part hollow, splitting into several broken upright stems at head height. Taken 40 m from our pin; the page's two photographs show the crown in leaf and hide the trunk, so it goes in th",
+   "lat": 51.4767562189617,
+   "lon": 0.00733991660660768,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
+  },
+  "ac5034e8-b33a-428d-89cd-eb5fd055dd70": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "lon_014",
+   "city_slug": "london",
+   "file": "lon_014-the-marylebone-elm-ac5034e8.jpg",
+   "reason": "A tall elm in yellow autumn leaf on Marylebone High Street, beside the brick terrace and railings by the Memorial Garden of Rest, taken 18 m from our pin. The trunk is small in the frame, so it goes in the gallery. Species seen: tall single-stemmed broadleaf with a high domed crown of small yellowin",
+   "lat": 51.5217283333333,
+   "lon": -0.151802833333333,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
+  },
+  "56cfdd83-c61c-44ed-aa37-9d80ec5d9d29": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "seq_001",
+   "city_slug": "sequoia-national-park",
+   "file": "seq_001-general-sherman-tree-56cfdd83.jpg",
+   "reason": "The General Sherman Tree from the viewing path: the whole huge red trunk and crown behind the split-rail fence, the stone sign carved GENERAL SHERMAN in front, two visitors posing small at the base for scale. Species seen: giant sequoia: enormous fibrous red-brown trunk with a flared base, rounded c",
+   "lat": 36.582101,
+   "lon": -118.750924,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

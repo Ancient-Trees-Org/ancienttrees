@@ -1,0 +1,79 @@
+{
+  "city": "De Moer",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "De Moer is a small village in the municipality of Loon op Zand in North Brabant, among flat farmland north-east of Tilburg. At the edge of one of its fields stands a big common lime, about 4.3 metres round by a visitor's measure and 150 to 180 years old by their estimate, whose thick trunk rises from a skirt of young shoots. A visitor sent us its photograph in winter.",
+  "meta_description": "The big common lime at De Moer in North Brabant: a lone field-edge tree about 4.3 metres round, and how to find it.",
+  "question_meta": "The remarkable tree of De Moer in North Brabant: a lone common lime about 4.3 metres round at a field's edge.",
+  "question_answer": "A lone common lime at the edge of a field near De Moer, in Loon op Zand, North Brabant: about 4.3 metres round and 150 to 180 years old, both by a visitor's estimate.",
+  "question_context": "De Moer is a village in the municipality of Loon op Zand, in the province of North Brabant in the south of the Netherlands. It lies in flat farmland north-east of Tilburg, between the city and the other villages of the municipality. At the edge of one of those fields stands a lone common lime. A visitor who sent us its photograph measured its trunk at about 4.3 metres round and put its age at 150 to 180 years. The common lime, Tilia x europaea, is a cross between the small-leaved and the large-leaved lime, and for centuries it was the lime most often planted in north-west Europe, along avenues, by churches and beside farms. It is a long-lived tree, and it has a habit that makes it easy to tell apart in winter: it sends up dense bunches of young shoots from the base of its trunk, so that an old tree often stands in a skirt of thin stems. This one does, its thick ridged trunk rising out of them before it divides into many upright limbs. We do not yet know who planted it or why it was left standing alone.",
+  "faq": [
+    {
+      "q": "What is the remarkable tree at De Moer?",
+      "a": "A lone common lime at the edge of a field, about 4.3 metres round and 150 to 180 years old by a visitor's estimate."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "It stands at the edge of a field near the village; we do not know whether a path passes it, so look from the nearest road or lane."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "In winter the bare crown shows its many upright limbs and the skirt of shoots at its foot; in early summer it flowers."
+    }
+  ],
+  "hero_tree_id": "dmo_001",
+  "oldest_tree_id": "dmo_001",
+  "trees": [
+    {
+      "id": "dmo_001",
+      "name": "The Lime of De Moer",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "150 to 180 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Edge of a field near De Moer, Loon op Zand, North Brabant, Netherlands",
+        "latitude": 51.6193044834248,
+        "longitude": 5.02483102991364,
+        "neighbourhood": "De Moer"
+      },
+      "how_to_recognise": "A lone, big lime at the edge of a field: one thick ridged trunk with a dense skirt of young shoots round its foot, dividing into many upright limbs.",
+      "access": "At the edge of a field near De Moer; we do not know whether a path passes it.",
+      "verified_sources": [
+        "https://nl.wikipedia.org/wiki/De_Moer (De Moer: a village in the municipality of Loon op Zand, North Brabant)"
+      ],
+      "story": "This common lime is about 4.3 metres round, as a visitor measured it, and 150 to 180 years old by their estimate. It stands alone at the edge of a field near De Moer, a village in the municipality of Loon op Zand, north-east of Tilburg in North Brabant.",
+      "found_by_reader": {
+        "sighting_id": "406b2a2a-2517-467b-943a-a6f1692248ad",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "406b2a2a-2517-467b-943a-a6f1692248ad",
+        "date": "2026-12-26",
+        "note": "The pin came with the reader's tree from the app without saying how it was made; not taken as a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (406b2a2a-2517-467b-943a-a6f1692248ad, through the app, with the name 'Een boom in De Moer', species 'Common Lime', age '150-180', girth 430 cm). Photograph viewed: a big lime standing alone at a field's edge, bare in winter: one thick, ridged trunk rising from a dense skirt of young shoots at its foot and dividing into many upright limbs, a row of bare trees on the left, flat green fields and a few farm roofs on the horizon, overcast daylight, colour. No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). Published under the closed list for a reader's tree. The girth and age on the page are the reader's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dmo_001-lime-of-de-moer.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_9c65bec24b032bbce6313f16",
+        "sighting_id": "406b2a2a-2517-467b-943a-a6f1692248ad",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a big lime standing alone at a field's edge, bare in winter: one thick, ridged trunk rising from a dense skirt of young shoots at its foot and dividing into many upright limbs, a row of bare trees on the left, flat green fields and a few farm roofs on the horizon, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ]
+}

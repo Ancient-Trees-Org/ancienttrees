@@ -723,6 +723,101 @@
    "agreed": null
   },
   {
+   "id": "sight:900dc837-5e4e-4130-b5a5-2f6923cb91d9",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Sweet Chestnut of Greenwich Park",
+   "city": "London",
+   "species": "Sweet Chestnut (Castanea sativa)",
+   "photo": "out/sightings/900dc837-5e4e-4130-b5a5-2f6923cb91d9.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 40,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the huge spiral-barked, part hollow sweet chestnut bare in winter, 40 m from our pin. Our photographs hide the trunk in leaf and neither look could match it, nothing against it; in the gallery of lon_005.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ac5034e8-b33a-428d-89cd-eb5fd055dd70",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Marylebone Elm",
+   "city": "London",
+   "species": "Huntingdon Elm (Ulmus x hollandica 'Vegeta')",
+   "photo": "out/sightings/ac5034e8-b33a-428d-89cd-eb5fd055dd70.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 18,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Huntingdon Elm (Ulmus x hollandica 'Vegeta')"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the tall elm in autumn yellow on Marylebone High Street by the railings, 18 m from our pin. Trunk too small in frame to match, nothing against it; in the gallery of lon_014.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:56cfdd83-c61c-44ed-aa37-9d80ec5d9d29",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "General Sherman Tree",
+   "city": "Sequoia National Park",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/56cfdd83-c61c-44ed-aa37-9d80ec5d9d29.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the General Sherman Tree whole from its named stone sign, two visitors at the base; in the gallery of seq_001 behind the lead (people in frame).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:406b2a2a-2517-467b-943a-a6f1692248ad",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Een boom in De Moer",
+   "city": null,
+   "species": "Common Lime",
+   "photo": "p_9c65bec24b032bbce6313f16/406B2A2A-2517-467B-943A-A6F1692248AD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 430,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 0.81,
+    "via": "girth",
+    "note": "81% of the genus reference (531 cm, n=1, max 531)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big lone common lime at a field's edge near De Moer, bare, a skirt of shoots at its foot, 430 cm round by the reader. Somewhat special; live as de-moer/dmo_001 with an approximate pin and an honest access line.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

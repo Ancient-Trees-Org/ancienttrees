@@ -83,7 +83,23 @@
       "official_register": {
         "name": "National Park Service, Sequoia & Kings Canyon: The General Sherman Tree",
         "url": "https://www.nps.gov/seki/learn/nature/sherman.htm"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/seq_001-general-sherman-tree-56cfdd83.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 4,
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_78d5f27383d5bf9d258decdd",
+          "sighting_id": "56cfdd83-c61c-44ed-aa37-9d80ec5d9d29",
+          "note": "Photographed by a reader and sent through the app (2026-04-17); a viewing pass approved it on 2026-12-26: The General Sherman Tree from the viewing path: the whole huge red trunk and crown behind the split-rail fence, the stone sign carved GENERAL SHERMAN in front, two visitors posing small at the base for scale. Species seen: giant sequoia: enormous fibrous red-brown trunk with a flared base, rounded clumped crown. Fits the description: an immense base on the Main Trail in the Giant Forest, the named stone sign before it. Beside the photographs on the page: Both show one giant sequoia behind a split-rail fence: one unforked reddish trunk with a flared base and a rounded crown whose lower limbs reach out to the left. The new one is taken from the sign at the base, the old one from further back at an angle. Blind look: cannot_tell, nothing against.. The same trunk by: the lowest big limbs of the crown reaching out to the left of the trunk. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "seq_002",
