@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run (second retry): nothing shipped, shelf still empty
+
+- No product change. Pulled clean, no claims standing, `leads.py --ready` 0, reader backlog clear. health.py red only for the scheduled iOS run (52005424646): its test, floor and floor-look jobs passed and the `look` job was cancelled at 1h34m, so this is a timeout, not a failed assertion; it needs a Mac session. Own research is paused, so no verify dispatch. `passcheck.py --pending` real remainder: one written boston-common tree ready to merge, one taiwan and one wexford tree needing a story; too few for a write pass, left for a session.
+
 ## 2026-12-26 night run (retry): nothing to write, shelf empty while own research is paused
 
 - No product change. The pull hit rebase conflicts in data/reader-edits-seen.json, data/note-checks.json and LOG.md (the reader judge had closed the same Williamsburg note check); kept the upstream side of each and finished the rebase. No claims stood. `leads.py --ready` listed 0. `passcheck.py --pending` shows only stale files, duplicates within 50 m of live trees, and id collisions with live trees (bristol, cardiff, cyprus-troodos, denver, croatia-central-dalmatia); three trees (taiwan, wexford, one boston-common ready to merge) are the only real remainder. Those need a by-hand duplicate check, not a write pass; left for a session. The iOS red is answered upstream; nothing else red in health.py.
