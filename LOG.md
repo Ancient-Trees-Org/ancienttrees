@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 session with Hidde: a yes to "Ambassador for <place>?" reaches the system by itself
+
+- The Boston ambassador said yes on 25 December and got no answer: the scan that turns mail replies into work did not know the subject "Ambassador for <place>?" (in use since 18 December). Earlier ones were only seen because sessions read the inbox. The scan knows it now, and scripts/test_reader_mail_replies.py fails when an ambassador mail gets a subject the scan does not know.
+- Sent on Hidde's word: the welcome to Boston and an answer to Manistee's question. The inbox back to 10 December holds no other yes without a reply.
+
 ## 2026-12-26 reader judge: eight reader photographs on two Jenischpark oaks, the Soldier's Beech held as fallen
 
 - Hamburg, Jenischpark: one reader sent four sets of photographs of two oaks. The Hollow Oak (hbg_002) now leads with their whole tree in snow; their view into the hollow with its iron rods and a close-up of the inside are in the gallery. The Birch-in-Oak (hbg_003) now leads with their snow view of the split trunk under its prop frame. Two summer views with a person at the foot, the trunk from the other side and a wide snow view are in the gallery. Two further photographs were the same frames sent twice and stay off. Each was compared with our page photograph and given a blind look: two blind "yes" and two "cannot tell", none against. The pins were placed by hand, so the place says nothing against them.

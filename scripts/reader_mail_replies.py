@@ -78,6 +78,13 @@ NEW_SUBJECTS = ("fixed, thanks to you", "opgelost, dankzij jou", "the fix is in 
 NEW_SUBJECT_RE = re.compile(r"^your .{1,60} (trees|badge)$|^the trees of .{1,120}$"
                             r"|^still our ambassador for .{1,120}\?$|^your ambassador badge for .{1,120}$")
 NEW_SINCE = datetime.datetime(2026, 11, 30, tzinfo=datetime.timezone.utc)
+# The full question, "Ambassador for Boston?" (ambassador.py FULL_SUBJECT, since
+# 2026-12-18), was missing here: a yes to it reached nobody until a session read
+# the inbox (Boston, 2026-12-25). Counted from the day after that yes, because
+# sessions answered every earlier one by hand. scripts/test_reader_mail_replies.py
+# checks that every ambassador subject we send is known here.
+FULL_ASK_RE = re.compile(r"^ambassador for .{1,120}\?$")
+FULL_ASK_SINCE = datetime.datetime(2026, 12, 26, tzinfo=datetime.timezone.utc)
 # Google Play Console's mail about a tester's private feedback or a store
 # review (alerts on since 2026-11-30). Matched loosely, because no such mail
 # had arrived yet to copy the exact subject from: a Google sender with "play"
@@ -146,6 +153,8 @@ def ours(subject, when=None):
         return True
     if when is not None and when < NEW_SINCE:
         return False
+    if FULL_ASK_RE.match(s):
+        return when is None or when >= FULL_ASK_SINCE
     return s.startswith(NEW_SUBJECTS) or bool(NEW_SUBJECT_RE.match(s))
 
 
