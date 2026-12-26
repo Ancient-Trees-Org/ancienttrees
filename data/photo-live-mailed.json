@@ -5623,6 +5623,21 @@
     }
    ],
    "sent": []
+  },
+  "p_26cca6c5ec6d65489d668c41": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "2fee821e-b5cb-4f55-a6dc-6e531a58926e",
+     "tree_id": "vie_009",
+     "tree_name": "The Giant Sequoias of Pötzleinsdorfer Schlosspark",
+     "city": "Vienna",
+     "city_slug": "vienna",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

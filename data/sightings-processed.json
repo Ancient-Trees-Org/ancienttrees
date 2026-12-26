@@ -14129,8 +14129,28 @@
    "pin_checked": "2026-12-26"
   },
   "96759107-c9c3-4276-86a0-5ca11ea70d1b": {
-   "outcome": "lead",
-   "date": "2026-12-26"
+   "outcome": "published",
+   "date": "2026-12-26",
+   "city_slug": "sandholts-lyndelse",
+   "tree_id": "sdl_001"
+  },
+  "2fee821e-b5cb-4f55-a6dc-6e531a58926e": {
+   "outcome": "published",
+   "date": "2026-12-26",
+   "tree_id": "vie_009",
+   "city_slug": "vienna",
+   "file": "vie_009-the-giant-sequoias-of-p-tzleinsdorfer-schlosspark.jpg",
+   "reason": "Photograph viewed: one huge giant sequoia standing alone on the park lawn beside a curving path, a broad flared reddish trunk under a dense conical crown far taller than the bare trees around it, two people at its foot for scale, overcast December daylight, colour. The page had no photograph; this f",
+   "lat": 48.2419671,
+   "lon": 16.3090292,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
+  },
+  "79ea1c91-1774-4c5f-94d2-3c632ca24a78": {
+   "outcome": "rejected",
+   "date": "2026-12-26",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: another 'Demo' upload from our own UI-test account (mine), sent from the test phone's default point in Amsterdam for the Totteridge Yew. The photograph shows the great camphor on a grassy mound behind a wooden fence with a small shrine hut, not a hollow propped yew. Test data, nothing go"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

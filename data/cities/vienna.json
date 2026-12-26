@@ -428,10 +428,18 @@
       "access": "Free, public park",
       "transport": "5 min walk from the Pötzleinsdorf tram terminus (Tram 41)",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/vie_009-the-giant-sequoias-of-p-tzleinsdorfer-schlosspark.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "people_shown": true,
+        "source": "contributor",
+        "contributor_user_id": "p_26cca6c5ec6d65489d668c41",
+        "sighting_id": "2fee821e-b5cb-4f55-a6dc-6e531a58926e",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: Photograph viewed: one huge giant sequoia standing alone on the park lawn beside a curving path, a broad flared reddish trunk under a dense conical crown far taller than the bare trees around it, two people at its foot for scale, overcast December daylight, colour. The page had no photograph; this fills the gap. Species seen: dense blue-green scale-leaf conifer crown in a tall cone, thick reddish fibrous trunk flaring at the base: Sequoiadendron. Fits the description: the bulk and the soft reddish trunk nothing else in the park comes near, on the lawn by a path in Pötzleinsdorfer Schlosspark.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Part of Naturdenkmal Nr. 62 (Pötzleinsdorfer Schlosspark's protected trees and tree groups). No individual girth or planting-year record found for this pair; age range is bounded only by the species' known arrival in Europe (1853), not by a measurement or record specific to these trees. Coordinates from the geotag on the source photo, which names Naturdenkmal 62 directly.",

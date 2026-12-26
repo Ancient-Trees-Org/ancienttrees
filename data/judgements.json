@@ -574,6 +574,56 @@
    "agreed": null
   },
   {
+   "id": "sight:2fee821e-b5cb-4f55-a6dc-6e531a58926e",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Giant Sequoias of Pötzleinsdorfer Schlosspark",
+   "city": "Vienna",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "photo": "out/sightings/2fee821e-b5cb-4f55-a6dc-6e531a58926e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 180,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Giant Sequoia (Sequoiadendron giganteum)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: one huge giant sequoia alone on the park lawn by a path, broad reddish trunk under a tall conical crown, two people at its foot. Fits our entry; the page had no photograph, now this one leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:96759107-c9c3-4276-86a0-5ca11ea70d1b",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Sandholt pollarded ash avenue",
+   "city": null,
+   "species": "European Ash",
+   "photo": "p_563e66eb1aa32638ed26aa65/96759107-C9C3-4276-86A0-5CA11EA70D1B.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Ash"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: an avenue of old pollarded ashes along the lane to Sandholt manor's half-timbered farm buildings on Funen, hollow gnarled trunks, one with a hole through its foot. Somewhat special; live as sandholts-lyndelse/sdl_001 with all four photographs, hand-placed pin kept approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

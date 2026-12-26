@@ -1,0 +1,122 @@
+{
+  "city": "Sandholts Lyndelse",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Sandholts Lyndelse is a parish in the south of Funen, in Faaborg-Midtfyn, named after Sandholt, a manor first mentioned in 1434. Along the lane to the manor's red-roofed, half-timbered farm buildings stands a row of old pollarded ashes, their trunks short, gnarled and hollow, one with a hole through its foot. A visitor sent us photographs of them in summer and autumn.",
+  "meta_description": "The pollarded ash avenue at Sandholt manor on Funen: old hollow ashes along the lane to the farm, one with a hole through its trunk.",
+  "question_meta": "The remarkable trees at Sandholts Lyndelse on Funen: a row of old pollarded ashes along the lane to Sandholt manor's farm.",
+  "question_answer": "The old pollarded ashes line the lane to the farm buildings of Sandholt manor in Sandholts Lyndelse, south Funen. The estate is private; the trees are seen from the lane.",
+  "question_context": "Sandholt is an old manor in the south of Funen, first mentioned in 1434, and the parish around it, Sandholts Lyndelse, carries its name. It lies in Faaborg-Midtfyn Municipality, in farmland between Odense and Faaborg. A lane leads past a meadow to the manor's farm buildings, long half-timbered ranges with red tile roofs, and along it stands a row of ashes that have been pollarded: cut back to the same height again and again, so that each trunk ends in a swollen head from which new poles grow. Farms once used those poles for fencing and firewood and the leaves as winter fodder. Pollarding keeps a tree young at the top while the trunk grows old, and these trunks are short, gnarled and in places hollow; one is split into two stems with a window between them, and the first in the row has a hole right through its foot. Ash dieback has killed many ashes across Denmark since the 2000s, which makes an old row like this rarer each year. A visitor sent us photographs of the avenue in summer and autumn.",
+  "faq": [
+    {
+      "q": "What are the remarkable trees at Sandholts Lyndelse?",
+      "a": "A row of old pollarded ashes along the lane to the farm buildings of Sandholt manor, their trunks hollow and gnarled."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Sandholt is a private estate. The trees stand along the lane to its farm; we do not know whether walkers may use it, so ask before going in."
+    },
+    {
+      "q": "When is the best time to see them?",
+      "a": "In winter the knobbed pollard heads show best; in summer each tree carries a round crown of new poles."
+    }
+  ],
+  "hero_tree_id": "sdl_001",
+  "oldest_tree_id": "sdl_001",
+  "trees": [
+    {
+      "id": "sdl_001",
+      "name": "The Pollarded Ashes of Sandholt",
+      "species": "European Ash (Fraxinus excelsior)",
+      "location": {
+        "address": "The lane to Sandholt manor's farm buildings, Sandholts Lyndelse, Faaborg-Midtfyn, Funen, Denmark",
+        "latitude": 55.1919924435758,
+        "longitude": 10.2783607912409,
+        "neighbourhood": "Sandholts Lyndelse, Funen"
+      },
+      "how_to_recognise": "A row of old pollarded ashes along the gravel lane to Sandholt's red-roofed, half-timbered farm buildings, their trunks short, gnarled and hollow; the first one has a hole right through the foot of its trunk.",
+      "access": "Along the lane to the farm buildings of Sandholt, a private estate. We do not know whether walkers may use the lane; the trees are seen from it.",
+      "verified_sources": [
+        "https://da.wikipedia.org/wiki/Sandholt (Sandholt: a manor in Sandholts Lyndelse parish, Faaborg-Midtfyn, first mentioned in 1434)"
+      ],
+      "story": "One of these old ashes has a hole clean through the foot of its trunk. They have been cut back again and again to the same knobbed heads, and their trunks are short, gnarled and hollow. They line the lane to the farm buildings of Sandholt, a manor in the south of Funen first mentioned in 1434. Pollarding, cutting a tree back to head height every few years, gave farms poles and fodder, and it lets a tree live far longer than it would uncut.",
+      "found_by_reader": {
+        "sighting_id": "96759107-c9c3-4276-86a0-5ca11ea70d1b",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "96759107-c9c3-4276-86a0-5ca11ea70d1b",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (96759107-c9c3-4276-86a0-5ca11ea70d1b, through the app, with the name 'Sandholt pollarded ash avenue' and species 'European Ash'). Photograph viewed: a broad old ash in full leaf beside a gravel lane, a short thick trunk with a hole right through its foot, more pollarded ashes in a row behind it and a red-roofed half-timbered farm building at the end of the lane, grey sky, daylight, colour. Three further photographs: the same first ash in summer under a blue sky, a split double pollard trunk with a hole between the stems by the farmyard, and a hollow twisted pollard with more of the row behind, in autumn leaf. No register entry within 100 m and no encyclopaedia article about the trees. Published under the closed list for a reader's tree: an avenue of old pollards is somewhat special. Ash dieback threatens Danish ash; the trees were in leaf in the photographs.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sdl_001-pollarded-ashes-of-sandholt.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 1571,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "96759107-c9c3-4276-86a0-5ca11ea70d1b",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a broad old ash in full leaf beside a gravel lane, a short thick trunk with a hole right through its foot, more pollarded ashes in a row behind it and a red-roofed half-timbered farm building at the end of the lane, grey sky, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sdl_001-the-pollarded-ashes-of-sandholt-96759107-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1579,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "96759107-c9c3-4276-86a0-5ca11ea70d1b-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/sdl_001-the-pollarded-ashes-of-sandholt-96759107-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1580,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "96759107-c9c3-4276-86a0-5ca11ea70d1b-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/sdl_001-the-pollarded-ashes-of-sandholt-96759107-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1564,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "96759107-c9c3-4276-86a0-5ca11ea70d1b-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
+        }
+      ]
+    }
+  ]
+}

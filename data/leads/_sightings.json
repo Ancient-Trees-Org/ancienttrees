@@ -25182,9 +25182,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a broad old ash in full leaf beside a gravel lane, a short thick trunk with a hole right through its foot, more pollarded ashes in a row behind it and a red-roofed half-timbered farm building at the end of the lane, grey sky, daylight, colour. Live as sandholts-lyndelse/sdl_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "sandholts-lyndelse/sdl_001"
   }
  ]
 }

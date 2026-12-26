@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: a first photograph for the Vienna sequoias, the pollarded ashes of Sandholt on Funen
+
+- Vienna: the Giant Sequoias of Pötzleinsdorfer Schlosspark (vie_009) had no photograph; a reader's photo of the whole tree on the park lawn now leads it. Two people at its foot, so it carries `people_shown`; it leads only until a photograph without people comes in.
+- New place Sandholts Lyndelse (one tree, so no place page yet): the Pollarded Ashes of Sandholt (sdl_001), a row of old pollarded ashes along the lane to the manor's half-timbered farm buildings in south Funen. Their trunks are gnarled and hollow, and one has a hole right through its foot. All four of the reader's photographs are on the page. The estate is private and we do not know whether walkers may use the lane, so the access line says exactly that. The pin was placed by hand, so it is approximate. The only source is Wikipedia's Sandholt entry (a manor first mentioned in 1434). Same reader as the Langeland and Humlebæk trees.
+- Rejected another "Demo" upload from our own UI-test account for the Totteridge Yew (the camphor picture again). No open reports, note checks, reader edits, copyright notices or feedback without a verdict. reader_backlog --unjudged was empty at the start and the end. Titles in the app's eight languages for sdl_001.
+
 ## 2026-12-26 reader judge: the Louisiana Beech at Humlebæk and the oaks on Bjerrebygaard long dolmen on Langeland
 
 - New place Humlebæk (one tree, so no place page yet): the Louisiana Beech (hlb_001), a dozen grey stems grown from one fluted base, right beside a gallery wing in the park of the Louisiana Museum of Modern Art. The park needs a museum ticket (`paid_entry`). Facts from Wikipedia: the villa of 1855, named after Brun's three wives who were all called Louise, and the park's huge old trees. All four of the reader's photographs are on the page. The one with an arborist at the trunk is marked `people_shown` and does not lead.
