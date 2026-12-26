@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, sixth attempt: nothing shippable on the shelf
+
+- Pulled, no claims standing, `leads.py --ready` is 0. The only unpublished verified entries are bos_046 (removed July 2026, already marked removed in its lead), wxf_001 (held: its pin is in Bunclody, not Wexford town, needs a verify pass to restate) and a Taiwan note with no tree. Own research is paused, so no verify pass was dispatched. Reader backlog clear. No trees shipped.
+
 ## 2026-12-26 night run, fifth attempt: nothing to do on this runner
 
 - Rung 1: sightings inbox empty, reader backlog clear, the reader judge ran 0.1h ago. Rung 2: health.py still exits 1 only for the scheduled iOS run (AmbassadorAskWalk and PushWalk, the same two timing flakes as the attempts below); no simulator here, so no blind Swift edit, and it needs a Mac session. `prepare.py`: nothing ready to write, own research paused, enrichment empty. No trees shipped.
