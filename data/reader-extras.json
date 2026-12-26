@@ -1673,6 +1673,41 @@
    },
    "tree": "aguas-de-moura/agm_001"
   },
+  "45f426cb-9119-4bb1-bd78-169604385a60": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "nly_001-the-great-beech-of-n-rre-lyndelse-45f426cb-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "nly_001-the-great-beech-of-n-rre-lyndelse-45f426cb-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "nly_001-the-great-beech-of-n-rre-lyndelse-45f426cb-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short dark trunk standing in the hedge line, the crown splitting into two main leaders",
+     "in_new": "centre, at the hedge, a road sign and lamp to its right",
+     "in_old": "centre, at the hedge, yellow building behind"
+    },
+    "2": {
+     "cannot_tell_why": "close_up"
+    },
+    "3": {
+     "feature": "the short dark trunk standing in the hedge line in front of the yellow building",
+     "in_new": "centre, before the gabled middle of the yellow building",
+     "in_old": "centre, before the left part of the yellow building"
+    }
+   },
+   "tree": "norre-lyndelse/nly_001"
+  },
   "4719535f-e707-4e21-b5ec-5ac6cc351db1": {
    "extras": {
     "1": {

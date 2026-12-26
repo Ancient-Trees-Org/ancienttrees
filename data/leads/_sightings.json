@@ -24854,9 +24854,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole beech, bare in winter, standing at a road corner on the line of a clipped beech hedge, a short massive trunk under a crown far wider than the long yellow building behind it; overcast daylight. Three further photographs: the same tree from along the road with red-roofed houses behind, a close-up of its burred, fluted trunk, and the tree from the other side with the yellow building and the village road. Live as norre-lyndelse/nly_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "norre-lyndelse/nly_001"
   }
  ]
 }

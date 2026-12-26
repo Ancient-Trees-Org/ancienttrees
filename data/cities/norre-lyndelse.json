@@ -1,0 +1,122 @@
+{
+  "city": "Nørre Lyndelse",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Nørre Lyndelse is a village in the middle of Funen, about fifteen kilometres south of Odense. The composer Carl Nielsen was born in 1865 at Sortelung, just outside it, and the house he grew up in is a museum on the road towards Nørre Søby. In the centre of the village, at the roadside in front of a long yellow building, stands a broad old beech whose crown spreads wider than the house behind it.",
+  "meta_description": "The great beech of Nørre Lyndelse on Funen: a broad old roadside beech in the village where Carl Nielsen was born.",
+  "question_meta": "Nørre Lyndelse's remarkable tree is a broad old beech at the roadside in the village centre, its crown wider than the house behind it.",
+  "question_answer": "The remarkable tree in Nørre Lyndelse is a broad old beech in the centre of the village, standing at the roadside in front of a long yellow building. It can be seen from the pavement at any time.",
+  "question_context": "Nørre Lyndelse lies in the farmland of central Funen, about fifteen kilometres south of Odense, in the municipality of Faaborg-Midtfyn. It is known beyond Denmark as the home ground of Carl Nielsen, the country's best-known composer, who was born on 9 June 1865 at Sortelung, just outside the village, the seventh of twelve children of a poor family. His first home was pulled down in 1873, and the family moved on; the house he grew up in, between Nørre Lyndelse and Nørre Søby, has been a museum since 1956. The beech stands in the centre of the village, at a road corner on the line of a clipped beech hedge, in front of a long yellow building with a grey slate roof. Its trunk is short and massive, swollen with round burrs and fluted where old limbs have grown together, and above it the crown spreads wider than the building behind it. Bare in winter, its shape is easy to pick out from far along the road. Nothing we have found records when it was planted or how big it is around; a measurement would be welcome.",
+  "faq": [
+    {
+      "q": "What is the remarkable tree in Nørre Lyndelse?",
+      "a": "A broad old beech in the centre of the village, at the roadside in front of a long yellow building, its crown wider than the house behind it."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands at the roadside and can be seen from the pavement; the ground behind the hedge is private."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In the centre of Nørre Lyndelse, about fifteen kilometres south of Odense on Funen. Our pin is approximate."
+    }
+  ],
+  "hero_tree_id": "nly_001",
+  "oldest_tree_id": "nly_001",
+  "trees": [
+    {
+      "id": "nly_001",
+      "name": "The Great Beech of Nørre Lyndelse",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "location": {
+        "address": "Centre of Nørre Lyndelse, Faaborg-Midtfyn, Funen, Denmark",
+        "latitude": 55.3022572053481,
+        "longitude": 10.3975932202738,
+        "neighbourhood": "Nørre Lyndelse"
+      },
+      "story": "A broad old beech in the centre of Nørre Lyndelse, the village on Funen south of Odense near which the composer Carl Nielsen was born in 1865. It stands at the roadside, its crown spreading wider than the long building behind it.",
+      "how_to_recognise": "At a road corner in the village centre: one huge beech on the line of a clipped beech hedge, its short trunk swollen with round burrs, in front of a long yellow building with a grey slate roof.",
+      "access": "Free. It stands at the roadside and is seen from the pavement; the ground behind the hedge belongs to the building.",
+      "verified_sources": [
+        "A reader's photographs of the tree, sent through the Ancient Trees app on 2026-12-26",
+        "https://en.wikipedia.org/wiki/N%C3%B8rre_Lyndelse (Nørre Lyndelse, a village on Funen south of Odense, near Carl Nielsen's birthplace)",
+        "https://www.carlnielsen.dk/gb/den-fynske-barndom/ (Carl Nielsen Society: born 9 June 1865 at Sortelung near Nørre Lyndelse)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "45f426cb-9119-4bb1-bd78-169604385a60",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "45f426cb-9119-4bb1-bd78-169604385a60",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (45f426cb-9119-4bb1-bd78-169604385a60, through the app, with the name 'Carl Nielsen Beech' and species 'Copper Beech'). The name links the tree to the composer only through the village, so the page carries a plain place name; the reader can rename it with Edit tree. Species is the reader's; the winter photographs show a beech but not its leaf colour. Photograph viewed: the whole beech, bare in winter, standing at a road corner on the line of a clipped beech hedge, a short massive trunk under a crown far wider than the long yellow building behind it; overcast daylight. Three further photographs: the same tree from along the road with red-roofed houses behind, a close-up of its burred, fluted trunk, and the tree from the other side with the yellow building and the village road. No register entry within 100 m. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nly_001-great-beech-of-norre-lyndelse.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 898,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "45f426cb-9119-4bb1-bd78-169604385a60",
+        "season_seen": "bare",
+        "people_shown": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole beech, bare in winter, standing at a road corner on the line of a clipped beech hedge, a short massive trunk under a crown far wider than the long yellow building behind it; overcast daylight. Three further photographs: the same tree from along the road with red-roofed houses behind, a close-up of its burred, fluted trunk, and the tree from the other side with the yellow building and the village road. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/nly_001-the-great-beech-of-n-rre-lyndelse-45f426cb-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 888,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "45f426cb-9119-4bb1-bd78-169604385a60-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/nly_001-the-great-beech-of-n-rre-lyndelse-45f426cb-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1593,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "45f426cb-9119-4bb1-bd78-169604385a60-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/nly_001-the-great-beech-of-n-rre-lyndelse-45f426cb-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 886,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "45f426cb-9119-4bb1-bd78-169604385a60-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
+    }
+  ]
+}

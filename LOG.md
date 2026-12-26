@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: the great beech of Nørre Lyndelse goes live
+
+- New tree norre-lyndelse/nly_001, The Great Beech of Nørre Lyndelse (sighting 45f426cb), a new one-tree place on Funen. It is a broad old beech at a road corner in the village centre, with a burred trunk and a crown wider than the yellow building behind it, seen from the pavement. The reader called it "Carl Nielsen Beech". The page uses a plain place name, because only the village links it to the composer, and the reader can rename it with Edit tree. The story names Nielsen only as born near the village in 1865 (Carl Nielsen Society). The species, copper beech, is the reader's word; the winter photographs cannot show leaf colour. The pin was placed by hand, so it is approximate. The reader's wide winter view leads. The other road view, a close-up of the burred trunk and the view from the other side are in the gallery. Titles were added in eight languages; Wikipedia has no other-language names for the village.
+- No copyright notices, reports, note checks, reader edits or feedback were waiting. `reader_backlog.py --unjudged` was empty at start and end. preflight 0, i18ncheck clean, qa source clean.
+
 ## 2026-12-26 reader judge: the Elvira Madigan Oak on Tåsinge and the H.C. Andersen Oak near Faaborg go live
 
 - New tree taasinge/tas_001, the Elvira Madigan Oak (sighting 409fada3): a big oak in the middle of Landet churchyard on Tåsinge, where, per lex.dk and VisitDenmark, Elvira Madigan and Sixten Sparre were buried in 1889. The reader's winter view leads (nobody in it), and three more photographs are in the gallery: summer leaf, the cut-limb scar, and a woman at the trunk marked `people_subject`. The pin was placed by hand, so it is approximate. Tåsinge now has two trees, and its intro, meta and FAQ name both.

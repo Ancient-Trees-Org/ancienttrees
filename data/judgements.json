@@ -202,6 +202,34 @@
    "agreed": null
   },
   {
+   "id": "lead:45f426cb-9119-4bb1-bd78-169604385a60",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Carl Nielsen Beech",
+   "city": null,
+   "species": "Copper Beech",
+   "photo": "p_563e66eb1aa32638ed26aa65/45F426CB-9119-4BB1-BD78-169604385A60.jpg",
+   "reader_note": "Placed in the center of Nørre Lyndelse, close to the birthplace of the famous danish composer Carl Nielsen. ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Copper Beech"
+   },
+   "verdict": "publish",
+   "reason": "A broad old beech at a road corner in the centre of Nørre Lyndelse on Funen, its burred trunk under a crown wider than the yellow building behind it, seen from the pavement; four photographs, hand-placed pin (approximate). Somewhat special under the closed list: live as norre-lyndelse/nly_001, a new one-tree place.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
