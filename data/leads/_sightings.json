@@ -25267,6 +25267,30 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "brahetrolleborg/bht_001"
+  },
+  {
+   "sighting_id": "1121f753-e4df-4aa1-b0c8-0ffd02843299",
+   "user_id": "p_509872fdf0d610368f037fd5",
+   "mine": true,
+   "name": "",
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3731,
+   "longitude": 4.8922,
+   "near": "London",
+   "location_kind": null,
+   "photo": "p_509872fdf0d610368f037fd5/1121F753-E4DF-4AA1-B0C8-0FFD02843299.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "nearest_published_m": 358114,
+   "sent_for": "lon_001",
+   "status": "lead",
+   "why": "sent as a photograph of lon_001, but it shows a different tree (other_tree: a broadleaf evergreen giant (camphor-like) with one massive buttressed trunk on a grassy mound behind a wooden fence, a stone lantern beside it; not the low, hollow, pollarded yew in Totte), so it matches no tree we map: judge it as a new tree.",
+   "seen": "2026-12-26"
   }
  ]
 }

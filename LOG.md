@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: an own-account test photo filed as another tree, nothing else waiting
+
+- Nothing changed on the site. One photograph was waiting, sent from our own account (`mine`) as "Demo" for the Totteridge Yew (lon_001). It shows a different tree: a big broadleaf that looks like a camphor, on a fenced mound with a stone lantern. Its point is in central Amsterdam, 358 km from our pin. Both looks (mine and the blind trunk-blind look) said no, so the verdict is `other_tree`. It is now an own-account lead (judgement `lead`), and like the other 12 it is never published automatically. Nothing about the yew changed.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or feedback. reader_backlog --unjudged was empty at the start and at the end. The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 later attempt: nothing to ship, said plainly
 
 - Nothing changed for readers. No claims standing, no READY leads (0), reader backlog clean, own research paused. Only rung 2 was red: the iOS app. The failures are UI tests (`AmbassadorAskWalk` hittability, `PushWalk` "no way back"); the fix sits on branch `ci-green`, whose own dispatched run also failed, and it needs the simulator on the Mac, so it was not touched from this Linux runner. The web error "disabledUntilTimestamp" is on 1 page and 1 report, under the red threshold (3 pages or 5 reports), likely a browser extension; left.

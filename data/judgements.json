@@ -702,6 +702,27 @@
    "agreed": null
   },
   {
+   "id": "lead:1121f753-e4df-4aa1-b0c8-0ffd02843299",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "London",
+   "species": null,
+   "photo": "p_509872fdf0d610368f037fd5/1121F753-E4DF-4AA1-B0C8-0FFD02843299.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "lead",
+   "reason": "Our own account's 'Demo' send (mine), filed for the Totteridge Yew but showing a different tree: a big broadleaf, camphor-like, on a fenced mound with a stone lantern. Its point is central Amsterdam, so the photo cannot be placed. Like every own-account photo it is never published automatically.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
