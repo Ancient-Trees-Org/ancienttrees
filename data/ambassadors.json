@@ -1,6 +1,6 @@
 {
   "_note": "Who looks after a place, written by scripts/ambassador.py --sync from the ambassadors table and never by hand. display_name appears only when the person consented to be named or their profile is public (public true, since 2026-10-28); the website prints that line and nothing else from here. An account that is deleted leaves on the next sync, which runs with photo_takedown.py on every knock.",
-  "synced": "2026-12-25T18:12Z",
+  "synced": "2026-12-26T10:16Z",
   "ambassadors": [
     {
       "user_id": "de4ed97a-01e5-42ce-83c3-28883cf6d91b",
@@ -24,8 +24,8 @@
     },
     {
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
-      "place_slug": "calvos",
-      "place_name": "Calvos",
+      "place_slug": "braga",
+      "place_name": "Braga",
       "public": true,
       "since": "2026-10-28",
       "display_name": "Miguel Portugal",
@@ -33,8 +33,8 @@
     },
     {
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
-      "place_slug": "guimaraes",
-      "place_name": "Guimaraes",
+      "place_slug": "calvos",
+      "place_name": "Calvos",
       "public": true,
       "since": "2026-10-28",
       "display_name": "Miguel Portugal",
@@ -51,20 +51,11 @@
     },
     {
       "user_id": "a9d4dda0-13ee-4f44-985a-c10fcc843402",
-      "place_slug": "braga",
-      "place_name": "Braga",
+      "place_slug": "guimaraes",
+      "place_name": "Guimaraes",
       "public": true,
       "since": "2026-10-28",
       "display_name": "Miguel Portugal",
-      "profile_public": true
-    },
-    {
-      "user_id": "ab3fc145-297e-4811-bf2b-2f530bffec20",
-      "place_slug": "pamplona",
-      "place_name": "Pamplona",
-      "public": true,
-      "since": "2026-11-02",
-      "display_name": "Mikel B.",
       "profile_public": true
     },
     {
@@ -83,6 +74,15 @@
       "public": true,
       "since": "2026-11-02",
       "display_name": "William G.",
+      "profile_public": true
+    },
+    {
+      "user_id": "ab3fc145-297e-4811-bf2b-2f530bffec20",
+      "place_slug": "pamplona",
+      "place_name": "Pamplona",
+      "public": true,
+      "since": "2026-11-02",
+      "display_name": "Mikel B.",
       "profile_public": true
     },
     {
@@ -131,15 +131,6 @@
       "profile_public": true
     },
     {
-      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
-      "place_slug": "edinburgh",
-      "place_name": "Edinburgh",
-      "public": true,
-      "since": "2026-11-16",
-      "display_name": "Ross B.",
-      "profile_public": true
-    },
-    {
       "user_id": "04e23b6d-749a-4f67-9508-bd0bb94cfba7",
       "place_slug": "melbourne",
       "place_name": "Melbourne",
@@ -164,6 +155,15 @@
       "public": true,
       "since": "2026-11-16",
       "display_name": "Laura T.",
+      "profile_public": true
+    },
+    {
+      "user_id": "0a819e62-0180-45de-8658-cbc56ec1c35d",
+      "place_slug": "edinburgh",
+      "place_name": "Edinburgh",
+      "public": true,
+      "since": "2026-11-16",
+      "display_name": "Ross B.",
       "profile_public": true
     },
     {
@@ -194,21 +194,21 @@
       "profile_public": true
     },
     {
-      "user_id": "e013665c-9cee-4f25-b8aa-8cea1abe7766",
-      "place_slug": "media-pennsylvania",
-      "place_name": "Media",
-      "public": true,
-      "since": "2026-11-17",
-      "display_name": "JOEY R.",
-      "profile_public": true
-    },
-    {
       "user_id": "6c1fe98c-3afc-4122-8bbe-2ee3bdd574fb",
       "place_slug": "sofia",
       "place_name": "Sofia",
       "public": true,
       "since": "2026-11-17",
       "display_name": "Калоян Р.",
+      "profile_public": true
+    },
+    {
+      "user_id": "e013665c-9cee-4f25-b8aa-8cea1abe7766",
+      "place_slug": "media-pennsylvania",
+      "place_name": "Media",
+      "public": true,
+      "since": "2026-11-17",
+      "display_name": "JOEY R.",
       "profile_public": true
     },
     {
@@ -329,13 +329,6 @@
       "profile_public": true
     },
     {
-      "user_id": "032767ea-3b0b-45c3-8bea-48d74fe01551",
-      "place_slug": "dresden",
-      "place_name": "Dresden",
-      "public": false,
-      "since": "2026-11-23"
-    },
-    {
       "user_id": "240eaf08-99c3-4433-a7da-b2744ccd45ac",
       "place_slug": "bergamo",
       "place_name": "Bergamo",
@@ -343,6 +336,13 @@
       "since": "2026-11-23",
       "display_name": "Nunzio F.",
       "profile_public": true
+    },
+    {
+      "user_id": "032767ea-3b0b-45c3-8bea-48d74fe01551",
+      "place_slug": "dresden",
+      "place_name": "Dresden",
+      "public": false,
+      "since": "2026-11-23"
     },
     {
       "user_id": "3893fe0b-e122-4eda-b8b5-7f58dbfe3075",
@@ -354,13 +354,6 @@
       "profile_public": true
     },
     {
-      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
-      "place_slug": "glasgow",
-      "place_name": "Glasgow",
-      "public": false,
-      "since": "2026-11-24"
-    },
-    {
       "user_id": "a469dfa2-201b-4959-bc95-8aee711ade79",
       "place_slug": "girona",
       "place_name": "Girona",
@@ -370,12 +363,28 @@
       "profile_public": true
     },
     {
+      "user_id": "67fb8609-5c7a-4ce5-b526-6dbb6da5616b",
+      "place_slug": "glasgow",
+      "place_name": "Glasgow",
+      "public": false,
+      "since": "2026-11-24"
+    },
+    {
       "user_id": "4f8f5bbc-4626-4507-9adc-afbd8c8eb4ba",
       "place_slug": "nottingham",
       "place_name": "Nottingham",
       "public": true,
       "since": "2026-11-25",
       "display_name": "Roger H.",
+      "profile_public": true
+    },
+    {
+      "user_id": "09dc21c2-9110-4680-8fe0-5257389a462d",
+      "place_slug": "powelltown",
+      "place_name": "Powelltown",
+      "public": true,
+      "since": "2026-11-27",
+      "display_name": "Evergreen Yew 7187",
       "profile_public": true
     },
     {
@@ -394,15 +403,6 @@
       "public": true,
       "since": "2026-11-27",
       "display_name": "Shady Sequoia 7424",
-      "profile_public": true
-    },
-    {
-      "user_id": "09dc21c2-9110-4680-8fe0-5257389a462d",
-      "place_slug": "powelltown",
-      "place_name": "Powelltown",
-      "public": true,
-      "since": "2026-11-27",
-      "display_name": "Evergreen Yew 7187",
       "profile_public": true
     },
     {
@@ -433,21 +433,21 @@
       "profile_public": true
     },
     {
-      "user_id": "d62cec71-74fe-4495-b0ca-cb1263944829",
-      "place_slug": "denver",
-      "place_name": "Denver",
-      "public": true,
-      "since": "2026-12-02",
-      "display_name": "AJ Petterson",
-      "profile_public": true
-    },
-    {
       "user_id": "75a59425-b80a-4839-ae0f-7f32df12ea2a",
       "place_slug": "tauranga",
       "place_name": "Tauranga",
       "public": true,
       "since": "2026-12-02",
       "display_name": "Philip S.",
+      "profile_public": true
+    },
+    {
+      "user_id": "d62cec71-74fe-4495-b0ca-cb1263944829",
+      "place_slug": "denver",
+      "place_name": "Denver",
+      "public": true,
+      "since": "2026-12-02",
+      "display_name": "AJ Petterson",
       "profile_public": true
     },
     {
@@ -586,6 +586,24 @@
       "profile_public": true
     },
     {
+      "user_id": "662634e7-1ca5-4591-9365-1a63fbe5c910",
+      "place_slug": "melbourne",
+      "place_name": "Melbourne",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Angela S.",
+      "profile_public": true
+    },
+    {
+      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
+      "place_slug": "london",
+      "place_name": "London",
+      "public": true,
+      "since": "2026-12-20",
+      "display_name": "Joseph B.",
+      "profile_public": true
+    },
+    {
       "user_id": "9c341121-17b4-417f-bc1f-da5b055e102b",
       "place_slug": "split",
       "place_name": "Split",
@@ -601,24 +619,6 @@
       "public": true,
       "since": "2026-12-20",
       "display_name": "Eazy-E",
-      "profile_public": true
-    },
-    {
-      "user_id": "7fbd8d77-a4c6-4e31-82c7-7772ee5b189a",
-      "place_slug": "london",
-      "place_name": "London",
-      "public": true,
-      "since": "2026-12-20",
-      "display_name": "Joseph B.",
-      "profile_public": true
-    },
-    {
-      "user_id": "662634e7-1ca5-4591-9365-1a63fbe5c910",
-      "place_slug": "melbourne",
-      "place_name": "Melbourne",
-      "public": true,
-      "since": "2026-12-20",
-      "display_name": "Angela S.",
       "profile_public": true
     },
     {
@@ -658,12 +658,12 @@
       "profile_public": true
     },
     {
-      "user_id": "3b21572a-9685-4542-b3f5-de808012494c",
-      "place_slug": "manistee",
-      "place_name": "Manistee",
+      "user_id": "9a779025-bfce-4b9f-ac41-25e2c4205e53",
+      "place_slug": "cape-town",
+      "place_name": "Cape Town",
       "public": true,
       "since": "2026-12-25",
-      "display_name": "Chris L.",
+      "display_name": "Etienne P.",
       "profile_public": true
     },
     {
@@ -676,12 +676,30 @@
       "profile_public": true
     },
     {
-      "user_id": "9a779025-bfce-4b9f-ac41-25e2c4205e53",
-      "place_slug": "cape-town",
-      "place_name": "Cape Town",
+      "user_id": "3b21572a-9685-4542-b3f5-de808012494c",
+      "place_slug": "manistee",
+      "place_name": "Manistee",
       "public": true,
       "since": "2026-12-25",
-      "display_name": "Etienne P.",
+      "display_name": "Chris L.",
+      "profile_public": true
+    },
+    {
+      "user_id": "c3a93d51-7f11-4ebc-bf43-9775f0f47cd9",
+      "place_slug": "boston",
+      "place_name": "Boston",
+      "public": true,
+      "since": "2026-12-26",
+      "display_name": "Bristlecone",
+      "profile_public": true
+    },
+    {
+      "user_id": "b2072ca3-1aad-4a2e-a185-10cc636496cb",
+      "place_slug": "chicago",
+      "place_name": "Chicago",
+      "public": true,
+      "since": "2026-12-26",
+      "display_name": "Hollow Sequoia 6236",
       "profile_public": true
     },
     {

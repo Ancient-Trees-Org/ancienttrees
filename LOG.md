@@ -44,6 +44,12 @@
 - **AmbassadorAskWalk.testFullCitySheetSeatOpensApplySignedIn**: the seat exists at y 685 on a 667 high screen, and `isHittable` raises there instead of answering false. Repair: scroll until its frame is inside the window before asking. Also, `-sheet=full` no longer holds with `-open=city:`: a chosen place sets the sheet to half (MapTab, Hidde 2026-12-23), so the test must raise the sheet itself.
 - **Android, cause not found**: run 51793623135 (ButtonWalk stuck in UiAutomation signed in, 65 minute limit signed out) and run 51789231754 (SignedInRoundTrip save timed out, 91 of 93 passed). Android code changed since the last green run, so a slow runner is not proven. Needs the emulator.
 - For the next Mac session: make the two iPhone repairs and run them on the iPhone SE, repeat the Android walks, and reconcile the Mac's main checkout (17 local commits, a rebase clashes in seven files, mostly the press map).
+## 2026-12-26 morning package (Mac): two ambassadors by mail, Boston and Chicago
+
+- **Boston and Chicago have an ambassador.** Both said yes by mail. Chicago's yes is from 10 December: no account existed for the address then, it does now. The badges are granted; the standard "Looking after" mails go with the next knock (`--welcome-missing --send`).
+- Mailed photos: nine entries that were a saved Google sign-in page and one calendar invite are closed as not photographs. Four things from Union Ridge Cemetery stay `waiting`; the second ask is a draft.
+- For Hidde: two drafts wait for your yes, drafts/reply-steve-union-ridge-2026-12-26.md and drafts/reply-chris-manistee-2026-12-26.md (both only on the Mac).
+- The Mac's main folder stands 17 commits ahead of and some 370 behind main. All 17 are on main already, under other commit ids, but `git pull --rebase` stops on conflicts there, for every night task. This run worked in a clean worktree and left the folder as it was.
 
 ## 2026-12-26 reader judge: the great beech of Nørre Lyndelse goes live
 

@@ -1,9 +1,9 @@
 {
  "items": {
   "0233b3b8c3756ad0": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "036c6ffc51bd0dca": {
    "date": "2026-12-21",
@@ -16,9 +16,9 @@
    "tree": "new-orleans/nol_011"
   },
   "04fb09e0dc79c4d0": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "089a94450bf93b09": {
    "date": "2026-12-11",
@@ -79,6 +79,11 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "Jephson Gardens tree walks leaflet, used as a source in Leamington; not a photograph"
+  },
+  "2ce6f39e45897255": {
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: calendar acceptance for the call of 7 January"
   },
   "2e5044bd2d27f7d5": {
    "date": "2026-12-11",
@@ -186,9 +191,9 @@
    "why": "Google Earth screenshot, used as pin evidence for djanet/djn_001; Google imagery is never published"
   },
   "5d36a64fed1fec97": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "5fd11d9c59fdbf69": {
    "date": "2026-12-11",
@@ -211,9 +216,9 @@
    "why": "screenshot of our app for a bug report, handled"
   },
   "63d7a78aa70fc3e0": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "65f4ec65b352e97e": {
    "date": "2026-12-11",
@@ -231,9 +236,9 @@
    "why": "the stump of the felled 1848 holm oak, lead moved to blocked"
   },
   "6df67c004a2fbbe0": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "712e4c6620a1cdb5": {
    "date": "2026-12-11",
@@ -271,9 +276,9 @@
    "why": "a calendar invitation, not a photograph"
   },
   "83a8260dde277770": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "89d6b91223f1bd6c": {
    "date": "2026-12-18",
@@ -301,9 +306,9 @@
    "tree": "chicago/chi_003"
   },
   "8fd24f278bfb10bd": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "901b79ff552881eb": {
    "date": "2026-12-19",
@@ -326,9 +331,9 @@
    "tree": "edinburgh/edi_008"
   },
   "9ac611ed7af9347c": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "9b3a7d6a0da40b46": {
    "date": "2026-12-11",
@@ -411,9 +416,9 @@
    "why": "newspaper page with the published article about Ancient Trees; the photo in it is the newspaper's and was not offered"
   },
   "ca7bf4aef169befe": {
-   "date": "2026-12-11",
-   "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask him to attach it or open the link to anyone (next reply)"
+   "date": "2026-12-26",
+   "outcome": "declined",
+   "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
   "ce5d9179e8093b72": {
    "date": "2026-12-11",
@@ -446,9 +451,9 @@
    "tree": "las-vegas/lvg_003"
   },
   "dfe4ac290f966c77": {
-   "date": "2026-12-11",
+   "date": "2026-12-26",
    "outcome": "waiting",
-   "why": "a 932x1081 PNG with no camera data, maybe a screenshot or video still: ask him whether he took it (next reply)"
+   "why": "asked 2026-12-11; second ask is a draft waiting for Hidde's yes: did he take IMG_1250 himself"
   },
   "dffe59707f40d4cd": {
    "date": "2026-12-11",
@@ -491,9 +496,9 @@
    "tree": "barcelona/bcn_062"
   },
   "url-11272dc353d5aeca": {
-   "date": "2026-12-11",
+   "date": "2026-12-26",
    "outcome": "waiting",
-   "why": "IMG_1250, possibly a screenshot or video still: ask Steve whether he took it (next reply)"
+   "why": "asked 2026-12-11; second ask is a draft waiting for Hidde's yes: did he take IMG_1250 himself"
   },
   "url-4485a6f1d8ba2d78": {
    "date": "2026-12-11",
@@ -506,9 +511,9 @@
    "why": "our own WeTransfer to Inspiring News, quoted in their reply"
   },
   "url-772dac140441cdfa": {
-   "date": "2026-12-11",
+   "date": "2026-12-26",
    "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask Steve to attach it or share it with anyone (next reply)"
+   "why": "asked 2026-12-11; second ask is a draft waiting for Hidde's yes: attach it, the Drive link still asks for a sign-in (tried 2026-12-26)"
   },
   "url-a123035e17a7ede5": {
    "date": "2026-12-11",
@@ -516,9 +521,9 @@
    "tree": "chicago/chi_065"
   },
   "url-b4364fa09b1488ad": {
-   "date": "2026-12-11",
+   "date": "2026-12-26",
    "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask Steve to attach it or share it with anyone (next reply)"
+   "why": "asked 2026-12-11; second ask is a draft waiting for Hidde's yes: attach it, the Drive link still asks for a sign-in (tried 2026-12-26)"
   },
   "url-c33c3392621698cb": {
    "date": "2026-12-11",
@@ -526,9 +531,9 @@
    "tree": "chicago/chi_065"
   },
   "url-c5efeda7008dd57c": {
-   "date": "2026-12-11",
+   "date": "2026-12-26",
    "outcome": "waiting",
-   "why": "Drive link answers with a sign-in page; ask Steve to attach it or share it with anyone (next reply)"
+   "why": "asked 2026-12-11; second ask is a draft waiting for Hidde's yes: attach it, the Drive link still asks for a sign-in (tried 2026-12-26)"
   },
   "url-d976fc5f3fa64bf5": {
    "date": "2026-12-11",
