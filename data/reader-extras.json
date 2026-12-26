@@ -2791,6 +2791,41 @@
    },
    "tree": "runnymede/ank_001"
   },
+  "7b8ec583-d4bb-4b60-a21a-cbef9107b204": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "amb_001-ambrosius-egen-7b8ec583-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "amb_001-ambrosius-egen-7b8ec583-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "amb_001-ambrosius-egen-7b8ec583-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the short thick trunk with the name sign on its post at the foot",
+     "in_new": "centre, the green sign on its post left of the trunk, bench behind on the left",
+     "in_old": "centre bottom, the trunk with the sign post just left of it"
+    },
+    "2": {
+     "cannot_tell_why": "sign"
+    },
+    "3": {
+     "feature": "the massively burred trunk with a broken limb stub low on the left",
+     "in_new": "the whole frame, the broken limb at left",
+     "in_old": "the trunk centre bottom, lower limbs reaching left"
+    }
+   },
+   "tree": "taasinge/amb_001"
+  },
   "7bf536d3-50d1-49f7-8ded-90a84364ac92": {
    "extras": {
     "1": {
@@ -3588,6 +3623,43 @@
     }
    },
    "tree": "new-york/nyc_024"
+  },
+  "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "tnk_002-oehlenschl-ger-s-beech-9d272e8f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "tnk_002-oehlenschl-ger-s-beech-9d272e8f-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "tnk_002-oehlenschl-ger-s-beech-9d272e8f-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "one long low limb sweeping out to the right down towards the beach",
+     "in_new": "right half, pale limb reaching right towards the sand",
+     "in_old": "right half, the dark limb arching right to the ground by the water"
+    },
+    "2": {
+     "feature": "the short thick fluted trunk splitting into several upright stems above head height",
+     "in_new": "centre, the trunk dividing into stems behind the man",
+     "in_old": "centre left, the dark trunk dividing into several stems above the standing figure"
+    },
+    "3": {
+     "feature": "the trunk base flaring into long surface roots over bare ground",
+     "in_new": "centre, roots running out over the path",
+     "in_old": "lower left, roots spreading over the bare ground at the trunk's foot"
+    }
+   },
+   "tree": "tranekaer/tnk_002"
   },
   "9dbd2f11-f823-466b-98a8-35194543795d": {
    "extras": {

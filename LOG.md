@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: Oehlenschläger's Beech live on Langeland, Ambrosius-egen gets its first photographs
+
+- New tree tranekaer/tnk_002, Oehlenschläger's Beech (sighting 9d272e8f): a huge low-branching beech where Stengade Skov meets the beach, east of Tranekær. The pin is from the photo's own GPS. VisitDenmark and VisitLangeland name it, and its story tells the national-anthem connection as tradition only. The reader's winter silhouette leads (a person stands small at its foot, `people_shown`). Three further photographs went in the gallery. The blind look could not match the autumn shot's trunk, so no lead swap. Tranekær's intro, meta and first FAQ now name both trees. Titles were added in eight languages.
+- taasinge/amb_001 Ambrosius-egen (sighting 7b8ec583): the page had no photograph; now the reader's summer view of the whole oak leads, with three more in the gallery (winter, the sign, a posed trunk shot marked `people_subject`). The sign at its foot reads "Plantet omkr. år 1600 - omkreds 7.30m", so the girth is now 730 cm in the fields, story and question text (it said just under 7.5 m). The sign text is in verify_notes, and the recognition line now names the sign.
+- No copyright notices, reports, note checks, reader edits, open feedback or mailed words waiting. `reader_backlog.py --unjudged` was empty at start and end. preflight 0, i18ncheck clean, qa source clean.
+
 ## 2026-12-26 night run, eighth attempt: same picture, nothing shipped
 
 - Pulled, no claims, `leads.py --ready` 0, pending holds only stale or duplicate-id files plus bos_046 (removed) and wxf_001 (pin in Bunclody). health.py unchanged: iOS scheduled run red (Mac session), one stray `disabledUntilTimestamp` web error under threshold. Own research paused, nothing dispatched. No trees shipped.

@@ -2,15 +2,15 @@
   "city": "Tranekær",
   "country": "Denmark",
   "status": "needs_curation",
-  "intro": "Tranekær is a village in the north of Langeland, the long island south of Funen, gathered around a red castle whose grounds outside the moats are open to walkers. At the edge of the castle woods, above an open meadow, a visitor found an old oak with a tangle of silver-white dead limbs and sent us its photograph. We do not yet know its age or girth.",
-  "meta_description": "An old oak with silver-white dead limbs at the edge of the castle woods in Tranekær on Langeland, sent by a visitor: where it stands and what we know.",
+  "intro": "Tranekær is a village in the north of Langeland, the long island south of Funen, gathered around a red castle whose grounds outside the moats are open to walkers. Visitors have sent us two of its trees: an old oak with silver-white dead limbs at the edge of the castle woods, and the beech in Stengade Skov on the east coast where, tradition says, Oehlenschläger wrote the words of Denmark's national anthem.",
+  "meta_description": "Two old trees at Tranekær on Langeland: Oehlenschläger's Beech by the shore in Stengade Skov and a silver-limbed oak at the castle woods.",
   "question_meta": "The remarkable tree at Tranekær on Langeland: an old oak with silver-white dead limbs at the edge of the castle woods, sent by a visitor.",
   "question_answer": "The Silver-Limbed Oak of Tranekær stands at the edge of the castle woods, about half a kilometre east of Tranekær Slot on Langeland. The castle grounds outside the moats are open to walkers.",
   "question_context": "A visitor walking at Tranekær in November 2026 sent us a photograph of this oak from the meadow at the edge of the castle woods. It stands out even among the old oaks around it. A thick, dark trunk leans out of the undergrowth and forks into two stems that carry a high crown, and from its lower half a tangle of dead limbs, bleached silver-white, twists out sideways, bright against the darker wood. Dead wood like this is normal on an old oak, which can keep it for decades, and it is valuable habitat for beetles, fungi and woodpeckers. Tranekær Slot, the red castle the village grew around, is not open inside except on guided tours, but its grounds outside the moats are open to walkers all year, with paths through the park. The oak is about half a kilometre east of the castle. We have no age, girth or exact species for it yet, and we would like visitors who know it to tell us.",
   "faq": [
     {
-      "q": "What is the remarkable tree at Tranekær?",
-      "a": "An old oak at the edge of the castle woods, with a tangle of silver-white dead limbs, sent to us by a visitor."
+      "q": "What are the remarkable trees at Tranekær?",
+      "a": "Oehlenschläger's Beech by the beach in Stengade Skov, linked by tradition to the national anthem, and an old oak with silver-white dead limbs at the edge of the castle woods."
     },
     {
       "q": "Is it free to visit?",
@@ -68,6 +68,104 @@
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-24, through the app); viewed and approved on 2026-11-24: a big old oak at the edge of a wood across an open meadow, its dark leaning trunk forking into two stems, a tangle of bleached silver-white dead limbs reaching sideways from its lower half, late autumn, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "tnk_002",
+      "name": "Oehlenschläger's Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "Stengade Skov, at the edge of the wood by the beach, east of Tranekær, Langeland, Denmark",
+        "latitude": 54.96367,
+        "longitude": 10.854375,
+        "neighbourhood": "Stengade Skov, Langeland"
+      },
+      "story": "Tradition says Adam Oehlenschläger wrote the words of Denmark's national anthem under this beech. Nobody knows whether that is true, but the poet did come to Langeland, and in the summer of 1804 he made a trip here that he turned into a collection of poems; the anthem text was published in 1819.\n\nThe beech stands in Stengade Skov, east of Tranekær, where the wood meets the beach on the island's east coast. On Constitution Day, 5 June, people gather under it in the morning.",
+      "how_to_recognise": "Where the wood meets the beach: a huge beech with a short, deeply fluted trunk on a spread of mossy surface roots, its long limbs branching low and sweeping out sideways.",
+      "access": "Free. At the edge of Stengade Skov beside the beach; a path along the wood passes its roots.",
+      "verified_sources": [
+        "https://www.visitdenmark.com/denmark/plan-your-trip/oehlenschlaeger-beech-gdk1125311 (VisitDenmark: Oehlenschläger's beech in Stengade Skov east of Tranekær; said to be where Oehlenschläger wrote the national anthem, unknown whether true; he visited Langeland, documented in summer 1804)",
+        "https://govisitlangeland.com/langeland/plan-journey/oehlenschlaegers-bog-gdk1125311 (VisitLangeland: Oehlenschlægers Bøg)",
+        "https://www.visitdenmark.se/danmark/planera-resan/grundlovsdag-ved-oehlenschlagers-bog-gdk1150265 (VisitDenmark: Constitution Day morning gathering at Oehlenschläger's beech)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c",
+        "date": "2026-12-26"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c",
+        "moved_m": 0,
+        "date": "2026-12-26",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (9d272e8f-dddb-4e2d-a69a-346f0d2faa2c, through the app, with the name 'The Oehlenschläger Bech' and species 'European Beech'). Photograph viewed: a huge low-branching beech, bare in winter, silhouetted against a misty sea at the edge of a wood, a short gnarled trunk on spreading roots and long limbs sweeping out to the sides; a person stands at the foot for scale; overcast daylight. Three further photographs: the crown in autumn colour at the wood's edge, the reader posing at the fluted trunk in summer, the roots on the path. VisitDenmark and VisitLangeland name Oehlenschläger's beech in Stengade Skov east of Tranekær; the anthem story is told there as tradition, not fact. No register entry within 100 m. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tnk_002-oehlenschlagers-beech.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": true,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: a huge low-branching beech, bare in winter, silhouetted against a misty sea at the edge of a wood, a short gnarled trunk on spreading roots and long limbs sweeping out to the sides; a person stands at the foot for scale; overcast daylight. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tnk_002-oehlenschl-ger-s-beech-9d272e8f-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 888,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "turning"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tnk_002-oehlenschl-ger-s-beech-9d272e8f-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1586,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": true,
+          "people_subject": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tnk_002-oehlenschl-ger-s-beech-9d272e8f-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 889,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        }
+      ]
     }
   ]
 }

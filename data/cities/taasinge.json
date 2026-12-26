@@ -6,7 +6,7 @@
   "meta_description": "Ambrosius-egen, a roughly 400-year-old oak on Tåsinge named for the poet Ambrosius Stub, protected as a natural monument since 1921. Free, no ticket.",
   "question_meta": "Tåsinge's remarkable tree is Ambrosius-egen, an oak dated to roughly 400 years by a 1997 core sample, named for the poet Ambrosius Stub.",
   "question_answer": "The remarkable tree on Tåsinge is Ambrosius-egen, a Pedunculate Oak on Nørreskovvej near Valdemars Slot. A 1997 core sample dated it to roughly 400 years, revising down an earlier 1962 estimate of about 700 years. It is a Danish natural monument, protected since 1921.",
-  "question_context": "Ambrosius-egen's age has been measured twice with very different results: a 1962 estimate put it near 700 years, and a 1997 core boring, which actually counts growth rings rather than guessing from size, brought that down to roughly 400. Both figures are on record and the ring count is the one to trust. The tree takes its name from Ambrosius Stub, a Danish poet who worked as a scribe and tutor at Valdemars Slot a kilometre away around 1750, and is said locally to have read and written beneath it. By then the oak had already stood for about a century and a half. Surgeons removed rot from the trunk in 1973, and some rot and fungal growth are still visible at the base today, which is ordinary for a working oak of this age rather than a sign of decline. Denmark protected it as a natural monument in 1921, and the trunk now measures just under 7.5 metres round, with the tree reaching about 20 metres in height.",
+  "question_context": "Ambrosius-egen's age has been measured twice with very different results: a 1962 estimate put it near 700 years, and a 1997 core boring, which actually counts growth rings rather than guessing from size, brought that down to roughly 400. Both figures are on record and the ring count is the one to trust. The tree takes its name from Ambrosius Stub, a Danish poet who worked as a scribe and tutor at Valdemars Slot a kilometre away around 1750, and is said locally to have read and written beneath it. By then the oak had already stood for about a century and a half. Surgeons removed rot from the trunk in 1973, and some rot and fungal growth are still visible at the base today, which is ordinary for a working oak of this age rather than a sign of decline. Denmark protected it as a natural monument in 1921, and the trunk measures 7.3 metres round, with the tree reaching about 20 metres in height.",
   "hero_tree_id": "amb_001",
   "oldest_tree_id": "amb_001",
   "faq": [
@@ -31,7 +31,7 @@
       "age_estimate": "roughly 400 years",
       "age_min": 350,
       "age_max": 450,
-      "girth_cm": 750,
+      "girth_cm": 730,
       "height_m": 20,
       "location": {
         "address": "Nørreskovvej, about 1 km southwest of Valdemars Slot, Tåsinge, near Svendborg, Denmark",
@@ -39,24 +39,34 @@
         "longitude": 10.64076,
         "neighbourhood": "Tåsinge island, Svendborg municipality"
       },
-      "story": "For a long time this oak was thought to be about 700 years old. In June 1997 a core was drilled from the trunk and the rings were counted, and that gave roughly 400, so it started growing around 1600.\n\nIt is named after the poet Ambrosius Stub. He worked as a scribe and tutor at Valdemars Slot around 1750 and is said to have read and written under it. The trunk is just under 7.5 metres round and the tree is about 20 metres tall. Denmark has protected it since 1921. In 1973 tree surgeons cut out some of the rot.",
+      "story": "For a long time this oak was thought to be about 700 years old. In June 1997 a core was drilled from the trunk and the rings were counted, and that gave roughly 400, so it started growing around 1600.\n\nIt is named after the poet Ambrosius Stub. He worked as a scribe and tutor at Valdemars Slot around 1750 and is said to have read and written under it. The trunk is 7.3 metres round and the tree is about 20 metres tall. Denmark has protected it since 1921. In 1973 tree surgeons cut out some of the rot.",
       "verified_sources": [
         "https://da.wikipedia.org/wiki/Ambrosius-egen",
         "https://www.visitfyn.dk/ambrosius-egen-ved-svendborg-gdk793875",
         "https://www2.blst.dk/nfr/00097.00.pdf",
-        "https://www.fredninger.dk/fredning/ambrosius-eg/"
+        "https://www.fredninger.dk/fredning/ambrosius-eg/",
+        "Sign at the tree, photographed by a reader 2026-12-26 (sighting 7b8ec583)"
       ],
       "access": "Free, standing beside Nørreskovvej near Valdemars Slot on Tåsinge; no ticket or booking needed, ordinary public road/forest edge.",
       "transport": "No station on Tåsinge; reached by car or bicycle from Svendborg, across the Svendborgsund bridge, then along Nørreskovvej.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/amb_001-ambrosius-egen.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 866,
+        "height": 840,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "7b8ec583-d4bb-4b60-a21a-cbef9107b204",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The whole oak in full summer leaf from Nørreskovvej, a short massive trunk with a green name sign on a post at its foot, open field behind; daylight, colour. The reader's close-up of that sign reads AMBROSIUS-EGEN, so this is our tree. The page had no photograph. Species seen: lobed oak leaves, deeply furrowed grey bark, broad spreading crown of a pedunculate oak. Fits the description: a very thick, burred old oak trunk beside the road at the edge of a field, rot hollows at its base, and the named sign Ambrosius-egen at its foot. Beside the photographs on the page: The page has no photograph to compare with; the reader's own photograph of the sign at this trunk names it Ambrosius-egen... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+        "people_shown": false
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by the rot and fungus still visible around its base, signs of a working four-hundred-year-old oak under care. It stands beside Nørreskovvej near Valdemars Slot on Tåsinge.",
+      "how_to_recognise": "A green sign on a post at its foot names it Ambrosius-egen. It stands beside Nørreskovvej near Valdemars Slot on Tåsinge, rot and fungus still visible around its base.",
       "best_time": {
         "months": [
           9,
@@ -75,7 +85,57 @@
       "official_register": {
         "name": "Fredet egetrae, fredningskendelse 1921 (Danmarks Naturfredningsforening, fredninger.dk)",
         "url": "https://www.fredninger.dk/fredning/ambrosius-eg/"
-      }
+      },
+      "verify_notes": "2026-12-26 reader judge: sign at its foot, photographed by a reader: 'AMBROSIUS-EGEN er opkaldt efter digteren Ambrosius Stub der omkring 1750 opholdt sig på Valdemars Slot. EGEN ER FREDET. Plantet omkr. år 1600 - omkreds 7.30m.' Girth set to the sign's 7.30 m (Wikipedia and the earlier page gave just under 7.5 m).",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/amb_001-ambrosius-egen-7b8ec583-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 891,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "7b8ec583-d4bb-4b60-a21a-cbef9107b204-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/amb_001-ambrosius-egen-7b8ec583-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1592,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "7b8ec583-d4bb-4b60-a21a-cbef9107b204-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/amb_001-ambrosius-egen-7b8ec583-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1595,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "7b8ec583-d4bb-4b60-a21a-cbef9107b204-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": true,
+          "people_subject": true
+        }
+      ]
     }
   ]
 }

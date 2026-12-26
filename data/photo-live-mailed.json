@@ -5545,6 +5545,21 @@
      "mailed": "2026-12-25"
     }
    ]
+  },
+  "p_563e66eb1aa32638ed26aa65": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "7b8ec583-d4bb-4b60-a21a-cbef9107b204",
+     "tree_id": "amb_001",
+     "tree_name": "Ambrosius-egen",
+     "city": "Taasinge",
+     "city_slug": "taasinge",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

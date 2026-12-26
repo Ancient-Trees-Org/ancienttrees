@@ -13971,8 +13971,22 @@
    "date": "2026-12-26"
   },
   "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c": {
-   "outcome": "lead",
-   "date": "2026-12-26"
+   "outcome": "published",
+   "date": "2026-12-26",
+   "city_slug": "tranekaer",
+   "tree_id": "tnk_002"
+  },
+  "7b8ec583-d4bb-4b60-a21a-cbef9107b204": {
+   "outcome": "published",
+   "date": "2026-12-26",
+   "tree_id": "amb_001",
+   "city_slug": "taasinge",
+   "file": "amb_001-ambrosius-egen.jpg",
+   "reason": "The whole oak in full summer leaf from Nørreskovvej, a short massive trunk with a green name sign on a post at its foot, open field behind; daylight, colour. The reader's close-up of that sign reads AMBROSIUS-EGEN, so this is our tree. The page had no photograph. Species seen: lobed oak leaves, deep",
+   "lat": 55.01865,
+   "lon": 10.64076,
+   "extras": 3,
+   "pin_checked": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

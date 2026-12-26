@@ -96,6 +96,56 @@
    "agreed": null
   },
   {
+   "id": "sight:7b8ec583-d4bb-4b60-a21a-cbef9107b204",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "Ambrosius-egen",
+   "city": "Taasinge",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/7b8ec583-d4bb-4b60-a21a-cbef9107b204.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole oak in summer leaf by Nørreskovvej with its name sign at the foot; the sign close-up reads Ambrosius-egen. First photograph on the page, three further ones in the gallery; girth set to the sign's 7.30 m.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:9d272e8f-dddb-4e2d-a69a-346f0d2faa2c",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "The Oehlenschläger Bech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_563e66eb1aa32638ed26aa65/9D272E8F-DDDB-4E2D-A69A-346F0D2FAA2C.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a huge low-branching beech at the edge of Stengade Skov by the beach, bare in winter, the photo's own GPS at it. VisitDenmark and VisitLangeland name it Oehlenschläger's beech. Live as tranekaer/tnk_002 with three further photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

@@ -24731,9 +24731,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: a huge low-branching beech, bare in winter, silhouetted against a misty sea at the edge of a wood, a short gnarled trunk on spreading roots and long limbs sweeping out to the sides; a person stands at the foot for scale; overcast daylight. Live as tranekaer/tnk_002 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "tranekaer/tnk_002"
   }
  ]
 }
