@@ -17498,6 +17498,17 @@
 "ja": "Shamona Creekのホワイトオーク",
 "ko": "Shamona Creek 미국흰참나무"
 },
+"fab_001": {
+"en": "The H.C. Andersen Oak",
+"nl": "De H.C. Andersen-eik",
+"de": "Die H.-C.-Andersen-Eiche",
+"fr": "Le chêne de H.C. Andersen",
+"es": "El roble de H.C. Andersen",
+"it": "La quercia di H.C. Andersen",
+"pt": "O carvalho de H.C. Andersen",
+"ja": "アンデルセンのオーク",
+"ko": "안데르센의 참나무"
+},
 "far_001": {
 "en": "L'Olivo di Canneto Sabino",
 "nl": "L'Olivo di Canneto Sabino",
@@ -54300,6 +54311,17 @@
 "pt": "Te Waha o Rerekohu",
 "ja": "Te Waha o Rerekohu",
 "ko": "Te Waha o Rerekohu"
+},
+"tas_001": {
+"en": "The Elvira Madigan Oak",
+"nl": "De Elvira Madigan-eik",
+"de": "Die Elvira-Madigan-Eiche",
+"fr": "Le chêne d'Elvira Madigan",
+"es": "El roble de Elvira Madigan",
+"it": "La quercia di Elvira Madigan",
+"pt": "O carvalho de Elvira Madigan",
+"ja": "エルヴィラ・マディガンのオーク",
+"ko": "엘비라 마디간의 참나무"
 },
 "tat_001": {
 "en": "The Thousand-Year Lime of Tatobity",

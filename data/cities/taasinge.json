@@ -2,8 +2,8 @@
   "city": "Taasinge",
   "country": "Denmark",
   "status": "needs_curation",
-  "intro": "A 1997 core sample knocked three centuries off this oak's reputation and it is still one of the most visited trees on the island. Ambrosius-egen carries the name of the poet Ambrosius Stub, who worked at nearby Valdemars Slot around 1750 and is said to have written under it. It has stood at the edge of Nørreskovvej on Tåsinge since roughly 1600, protected as a Danish natural monument since 1921, free to reach for anyone crossing the bridge from Svendborg.",
-  "meta_description": "Ambrosius-egen, a roughly 400-year-old oak on Tåsinge named for the poet Ambrosius Stub, protected as a natural monument since 1921. Free, no ticket.",
+  "intro": "A 1997 core sample knocked three centuries off this island's most famous oak and it is still one of the most visited trees on Tåsinge. Ambrosius-egen, named for the poet Ambrosius Stub, has stood beside Nørreskovvej near Valdemars Slot since roughly 1600 and has been protected since 1921. A few kilometres south, a big oak stands in the middle of Landet churchyard, where Elvira Madigan and Sixten Sparre were buried in 1889. Both are free to reach for anyone crossing the bridge from Svendborg.",
+  "meta_description": "Two old oaks on Tåsinge: Ambrosius-egen, about 400 years old and protected since 1921, and the oak in Landet churchyard by Elvira Madigan's grave.",
   "question_meta": "Tåsinge's remarkable tree is Ambrosius-egen, an oak dated to roughly 400 years by a 1997 core sample, named for the poet Ambrosius Stub.",
   "question_answer": "The remarkable tree on Tåsinge is Ambrosius-egen, a Pedunculate Oak on Nørreskovvej near Valdemars Slot. A 1997 core sample dated it to roughly 400 years, revising down an earlier 1962 estimate of about 700 years. It is a Danish natural monument, protected since 1921.",
   "question_context": "Ambrosius-egen's age has been measured twice with very different results: a 1962 estimate put it near 700 years, and a 1997 core boring, which actually counts growth rings rather than guessing from size, brought that down to roughly 400. Both figures are on record and the ring count is the one to trust. The tree takes its name from Ambrosius Stub, a Danish poet who worked as a scribe and tutor at Valdemars Slot a kilometre away around 1750, and is said locally to have read and written beneath it. By then the oak had already stood for about a century and a half. Surgeons removed rot from the trunk in 1973, and some rot and fungal growth are still visible at the base today, which is ordinary for a working oak of this age rather than a sign of decline. Denmark protected it as a natural monument in 1921, and the trunk measures 7.3 metres round, with the tree reaching about 20 metres in height.",
@@ -11,16 +11,16 @@
   "oldest_tree_id": "amb_001",
   "faq": [
     {
-      "q": "What is the remarkable tree on Tåsinge?",
-      "a": "Ambrosius-egen, an oak dated to roughly 400 years old by a 1997 core sample, named for the poet Ambrosius Stub."
+      "q": "What are the remarkable trees on Tåsinge?",
+      "a": "Ambrosius-egen, an oak dated to roughly 400 years old by a 1997 core sample and named for the poet Ambrosius Stub, and the big oak in Landet churchyard, where Elvira Madigan is buried."
     },
     {
       "q": "Is it free to visit?",
-      "a": "Yes. It stands at the forest edge on Nørreskovvej, no ticket, gate or booking needed."
+      "a": "Yes. Ambrosius-egen stands at the forest edge on Nørreskovvej and the other oak in a village churchyard; no ticket, gate or booking is needed for either."
     },
     {
       "q": "How do I get there?",
-      "a": "By car or bicycle from Svendborg, across the Svendborgsund bridge onto Tåsinge, then along Nørreskovvej. There is no train station on the island."
+      "a": "By car or bicycle from Svendborg, across the Svendborgsund bridge onto Tåsinge. Ambrosius-egen is on Nørreskovvej near Valdemars Slot, the churchyard oak in the village of Landet. There is no train station on the island."
     }
   ],
   "trees": [
@@ -130,6 +130,104 @@
           "source": "contributor",
           "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
           "sighting_id": "7b8ec583-d4bb-4b60-a21a-cbef9107b204-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": true,
+          "people_subject": true
+        }
+      ]
+    },
+    {
+      "id": "tas_001",
+      "name": "The Elvira Madigan Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Landet Kirkegård, Landet, Tåsinge, near Svendborg, Denmark",
+        "latitude": 54.9970117080766,
+        "longitude": 10.5995715557205,
+        "neighbourhood": "Landet, Tåsinge"
+      },
+      "story": "Elvira Madigan, the tightrope dancer whose death with the Swedish lieutenant Sixten Sparre in 1889 became one of Scandinavia's best-known love stories, lies in this churchyard. The couple were buried here in July 1889, and brides married in Landet church still lay their bouquets on her grave.\n\nThe oak stands in the middle of the churchyard at Landet on Tåsinge, among clipped box hedges and gravel paths, with the white church behind it.",
+      "how_to_recognise": "The big oak in the middle of Landet churchyard where the gravel paths meet: a short, thick grey trunk with a round healed scar where a limb was cut, opening low into a wide crown, the white church with its red roof just behind.",
+      "access": "Free. A village churchyard beside Landet church on Tåsinge, open in daylight.",
+      "verified_sources": [
+        "https://lex.dk/Landet_Kirke (Den Store Danske: Landet Kirke on Tåsinge; the churchyard holds the graves of Elvira Madigan, buried as Hedvig Jensen, and Sixten Sparre)",
+        "https://lex.dk/Elvira_Madigan (Den Store Danske: Elvira Madigan)",
+        "https://www.visitdenmark.com/denmark/plan-your-trip/landet-church-gdk1077284 (VisitDenmark: Landet church and churchyard, Elvira Madigan's grave)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "409fada3-ae57-489e-9a2e-5ea49620fc76",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "409fada3-ae57-489e-9a2e-5ea49620fc76",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (409fada3-ae57-489e-9a2e-5ea49620fc76, through the app, with the name 'Elvira Madigan Oak' and species 'Pedunculate Oak'). Photograph viewed: the whole oak, bare in winter, standing in the middle of a churchyard of clipped box hedges and gravel paths, a short massive trunk opening into a broad crown of spreading limbs, the white church with its red roof behind; overcast daylight. Three further photographs: the same oak in full summer leaf with the stepped gable of the church, a close-up of a healed-over cut limb on the trunk with the reader's hand, and a woman standing at the foot of the trunk for scale, a dark information post beside the path. No register entry within 100 m. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tas_001-elvira-madigan-oak.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 898,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "409fada3-ae57-489e-9a2e-5ea49620fc76",
+        "season_seen": "bare",
+        "people_shown": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole oak, bare in winter, standing in the middle of a churchyard of clipped box hedges and gravel paths, a short massive trunk opening into a broad crown of spreading limbs, the white church with its red roof behind; overcast daylight. Three further photographs: the same oak in full summer leaf with the stepped gable of the church, a close-up of a healed-over cut limb on the trunk with the reader's hand, and a woman standing at the foot of the trunk for scale, a dark information post beside the path. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tas_001-the-elvira-madigan-oak-409fada3-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 891,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "409fada3-ae57-489e-9a2e-5ea49620fc76-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "green",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tas_001-the-elvira-madigan-oak-409fada3-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1584,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "409fada3-ae57-489e-9a2e-5ea49620fc76-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tas_001-the-elvira-madigan-oak-409fada3-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1596,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "409fada3-ae57-489e-9a2e-5ea49620fc76-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "green",
           "people_shown": true,

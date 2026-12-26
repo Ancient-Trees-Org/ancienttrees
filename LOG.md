@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: the Elvira Madigan Oak on Tåsinge and the H.C. Andersen Oak near Faaborg go live
+
+- New tree taasinge/tas_001, the Elvira Madigan Oak (sighting 409fada3): a big oak in the middle of Landet churchyard on Tåsinge, where, per lex.dk and VisitDenmark, Elvira Madigan and Sixten Sparre were buried in 1889. The reader's winter view leads (nobody in it), and three more photographs are in the gallery: summer leaf, the cut-limb scar, and a woman at the trunk marked `people_subject`. The pin was placed by hand, so it is approximate. Tåsinge now has two trees, and its intro, meta and FAQ name both.
+- New tree faaborg/fab_001, the H.C. Andersen Oak (sighting 41707fb3), a new one-tree place: a lone old oak in a clearing in Dyreborg Skov. A komoot guide to the wood says it is over 400 years old and that Andersen and Riborg Voigt are believed to have rested under it. The H.C. Andersen Centre's 1830 timeline backs the Faaborg visit and the engagement. The story calls the resting-spot link a belief. The reader's own account (the bouquet, the oak-leaf wreath) becomes their note on its own and is not in our story. The pin was placed by hand, so it is approximate. The reader's summer photo leads; snow and spring views and a group hugging the trunk (`people_subject`) are in the gallery.
+- Titles were added in eight languages and Faaborg's names in other languages were looked up. No copyright notices, reports, note checks, reader edits or open feedback were waiting. `reader_backlog.py --unjudged` was empty at start and end. preflight 0, i18ncheck clean, qa source clean.
+
 ## 2026-12-26 reader judge: Oehlenschläger's Beech live on Langeland, Ambrosius-egen gets its first photographs
 
 - New tree tranekaer/tnk_002, Oehlenschläger's Beech (sighting 9d272e8f): a huge low-branching beech where Stengade Skov meets the beach, east of Tranekær. The pin is from the photo's own GPS. VisitDenmark and VisitLangeland name it, and its story tells the national-anthem connection as tradition only. The reader's winter silhouette leads (a person stands small at its foot, `people_shown`). Three further photographs went in the gallery. The blind look could not match the autumn shot's trunk, so no lead swap. Tranekær's intro, meta and first FAQ now name both trees. Titles were added in eight languages.

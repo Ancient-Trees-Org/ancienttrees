@@ -13990,12 +13990,16 @@
    "pin_checked": "2026-12-26"
   },
   "409fada3-ae57-489e-9a2e-5ea49620fc76": {
-   "outcome": "lead",
-   "date": "2026-12-26"
+   "outcome": "published",
+   "date": "2026-12-26",
+   "city_slug": "taasinge",
+   "tree_id": "tas_001"
   },
   "41707fb3-3998-47de-8aa3-c3b79b914992": {
-   "outcome": "lead",
-   "date": "2026-12-26"
+   "outcome": "published",
+   "date": "2026-12-26",
+   "city_slug": "faaborg",
+   "tree_id": "fab_001"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

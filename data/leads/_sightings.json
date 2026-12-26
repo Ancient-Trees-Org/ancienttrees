@@ -24772,9 +24772,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole oak, bare in winter, standing in the middle of a churchyard of clipped box hedges and gravel paths, a short massive trunk opening into a broad crown of spreading limbs, the white church with its red roof behind; overcast daylight. Three further photographs: the same oak in full summer leaf with the stepped gable of the church, a close-up of a healed-over cut limb on the trunk with the reader's hand, and a woman standing at the foot of the trunk for scale, a dark information post beside the path. Live as taasinge/tas_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "taasinge/tas_001"
   },
   {
    "sighting_id": "41707fb3-3998-47de-8aa3-c3b79b914992",
@@ -24811,9 +24813,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole old oak in summer leaf standing alone in a clearing of low undergrowth, a narrow path leading to its dark, split trunk, conifers behind; overcast daylight. Three further photographs: the same oak bare against a blue sky with snow on the ground, bare in spring sun with the path to its foot, and a group of people holding hands round the trunk with a dog. Live as faaborg/fab_001 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "faaborg/fab_001"
   }
  ]
 }

@@ -146,6 +146,62 @@
    "agreed": null
   },
   {
+   "id": "lead:409fada3-ae57-489e-9a2e-5ea49620fc76",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Elvira Madigan Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_563e66eb1aa32638ed26aa65/409FADA3-AE57-489E-9A2E-5EA49620FC76.jpg",
+   "reader_note": "It’s probably the oldest tree on a danish cemetery. Named after Elvira Madigan who is buried close by.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a big old oak in the middle of Landet churchyard on Tåsinge, short massive trunk, wide crown, church behind. Plainly special; live as taasinge/tas_001 with the reader's four photographs; hand-placed pin, approximate. Sources: lex.dk and VisitDenmark for the churchyard and Elvira Madigan's grave.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:41707fb3-3998-47de-8aa3-c3b79b914992",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "HC Andersen Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_563e66eb1aa32638ed26aa65/41707FB3-3998-47DE-8AA3-C3B79B914992.jpg",
+   "reader_note": "\nIn August 1830, the young H.C. Andersen visited Dyreborg Skov near Faaborg with Riborg Voigt, the woman he was deeply in love with. During their outing, Andersen picked a small bouquet of wildflowers for her, while Riborg made him a wreath of oak leaves.\n\nAlthough their romance was unrequited, Riborg treasured the bouquet throughout her life. After her death in 1883, it was donated to the museum in Odense, where it is preserved today.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a lone old oak in a clearing in Dyreborg Skov near Faaborg, dark trunk split where the limbs part, path to its foot. Plainly special; live as faaborg/fab_001 (new place, one tree) with the reader's four photographs; hand-placed pin, approximate. Sources: komoot guide to Dyreborg Skov (oak over 400 years, Andersen and Riborg Voigt) and the H.C. Andersen Centre's 1830 timeline.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

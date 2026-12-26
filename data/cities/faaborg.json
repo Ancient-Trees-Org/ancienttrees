@@ -1,0 +1,125 @@
+{
+  "city": "Faaborg",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Faaborg is an old harbour town on the south coast of Funen, looking out over the islands of the South Funen Archipelago. In Dyreborg Skov, the wood on the coast to its southwest, a lone oak more than 400 years old stands in a clearing, the tree where Hans Christian Andersen and Riborg Voigt, his first love, are believed to have rested in the summer of 1830.",
+  "meta_description": "The H.C. Andersen Oak in Dyreborg Skov near Faaborg on Funen: an oak over 400 years old linked to Andersen and his first love, Riborg Voigt.",
+  "question_meta": "Faaborg's remarkable tree is the H.C. Andersen Oak in Dyreborg Skov, over 400 years old, where Andersen and Riborg Voigt are believed to have rested.",
+  "question_answer": "The remarkable tree near Faaborg is the H.C. Andersen Oak, a lone oak in a clearing in Dyreborg Skov, southwest of the town. A guide to the wood puts it at more than 400 years old and says Andersen and Riborg Voigt are believed to have rested under it.",
+  "question_context": "Hans Christian Andersen spent the summer of 1830 travelling in Jutland and Funen. In July he came to Faaborg to visit Christian Voigt, a school friend and the son of a wealthy merchant in the town, and fell in love with Christian's sister Riborg. She was already engaged to another man, which Andersen learned from her brother that autumn, and he wrote of her in letters for months after. Riborg Voigt is remembered as his first love. Dyreborg Skov is the wood on the coast a few kilometres southwest of Faaborg, and in a clearing in it stands a lone oak that a guide to the wood puts at more than 400 years old, the tree where Andersen and Riborg are believed to have rested together. Nobody can prove that they did, but the oak itself is plainly old: a dark trunk split high up where the main limbs part, standing alone among brambles with conifers around it, a trodden path leading to its foot. The wood is open to walkers.",
+  "faq": [
+    {
+      "q": "What is the remarkable tree near Faaborg?",
+      "a": "The H.C. Andersen Oak in Dyreborg Skov, an oak over 400 years old where Andersen and his first love, Riborg Voigt, are believed to have rested in 1830."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. Dyreborg Skov is open to walkers, and a small path through the undergrowth leads to the trunk."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In a clearing in Dyreborg Skov, the wood on the coast southwest of Faaborg on Funen. Our pin is approximate."
+    }
+  ],
+  "hero_tree_id": "fab_001",
+  "oldest_tree_id": "fab_001",
+  "trees": [
+    {
+      "id": "fab_001",
+      "name": "The H.C. Andersen Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Dyreborg Skov, southwest of Faaborg, Funen, Denmark",
+        "latitude": 55.0749280911994,
+        "longitude": 10.2245670283392,
+        "neighbourhood": "Dyreborg Skov"
+      },
+      "story": "Hans Christian Andersen and Riborg Voigt, his first love, are believed to have rested under this oak, which a guide to Dyreborg Skov puts at more than 400 years old. Andersen came to Faaborg in July 1830 to visit his old school friend Christian Voigt and fell for his sister Riborg, who was already engaged to another man.\n\nThe oak stands alone in a clearing in Dyreborg Skov, the wood on the coast southwest of Faaborg, with a path running up to its trunk.",
+      "how_to_recognise": "A lone old oak in a clearing of brambles and low undergrowth, ringed by conifers, a narrow trodden path leading to its dark trunk, which is split open high up where the main limbs part.",
+      "access": "Free. Dyreborg Skov is open to walkers; a small trodden path through the undergrowth leads to the trunk.",
+      "verified_sources": [
+        "https://blog.komoot.it/guide/4174656/traffic-free-bike-rides-around-dyreborg-skov (komoot guide to Dyreborg Skov: an ancient oak over 400 years old is believed to have been a resting spot for H.C. Andersen and Riborg Voigt)",
+        "https://andersen.sdu.dk/liv/tidstavle/vis_e.html?aar=1830 (H.C. Andersen Centre, University of Southern Denmark: July 1830, Andersen in Faaborg visits his school friend Christian Voigt and becomes infatuated with his sister Riborg, already engaged)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "41707fb3-3998-47de-8aa3-c3b79b914992",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "41707fb3-3998-47de-8aa3-c3b79b914992",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (41707fb3-3998-47de-8aa3-c3b79b914992, through the app, with the name 'HC Andersen Oak' and species 'Pedunculate Oak'). Photograph viewed: the whole old oak in summer leaf standing alone in a clearing of low undergrowth, a narrow path leading to its dark, split trunk, conifers behind; overcast daylight. Three further photographs: the same oak bare against a blue sky with snow on the ground, bare in spring sun with the path to its foot, and a group of people holding hands round the trunk with a dog. No register entry within 100 m. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/fab_001-h-c-andersen-oak.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 1590,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "41707fb3-3998-47de-8aa3-c3b79b914992",
+        "season_seen": "green",
+        "people_shown": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole old oak in summer leaf standing alone in a clearing of low undergrowth, a narrow path leading to its dark, split trunk, conifers behind; overcast daylight. Three further photographs: the same oak bare against a blue sky with snow on the ground, bare in spring sun with the path to its foot, and a group of people holding hands round the trunk with a dog. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/fab_001-the-h-c-andersen-oak-41707fb3-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1599,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "41707fb3-3998-47de-8aa3-c3b79b914992-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "snow",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/fab_001-the-h-c-andersen-oak-41707fb3-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1581,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "41707fb3-3998-47de-8aa3-c3b79b914992-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/fab_001-the-h-c-andersen-oak-41707fb3-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1593,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "41707fb3-3998-47de-8aa3-c3b79b914992-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true,
+          "people_subject": true
+        }
+      ]
+    }
+  ]
+}
