@@ -487,11 +487,15 @@
    "web_30d": 2,
    "press_mails": 0,
    "press_replies": 0,
-   "last_sourced": "2026-12-19",
+   "last_sourced": "2026-12-26",
    "history": [
     {
      "date": "2026-12-18",
      "batch": "press-hr-2026-12-19"
+    },
+    {
+     "date": "2026-12-26",
+     "batch": "press-hr-2026-12-26"
     }
    ]
   },
@@ -516,11 +520,16 @@
    "web_30d": 1,
    "press_mails": 0,
    "press_replies": 0,
-   "last_sourced": "2026-12-19",
+   "last_sourced": "2026-12-26",
    "history": [
     {
      "date": "2026-12-18",
      "batch": "press-mx-2026-12-19"
+    },
+    {
+     "date": "2026-12-26",
+     "batch": "press-mx-2026-12-26",
+     "note": "dry: 4 new"
     }
    ]
   },
