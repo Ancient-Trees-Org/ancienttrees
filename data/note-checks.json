@@ -1537,6 +1537,16 @@
    "outcome": "fixed",
    "what": "the planting period, national rank, garden protection and fence from the note added to the story as the visitor's",
    "closed": "2026-12-26"
+  },
+  "p_548c28e7ee05d2081fd61c72|wbg_001": {
+   "tree_id": "wbg_001",
+   "city": "williamsburg",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-26T22:52:11.180467+00:00",
+   "flagged": "2026-12-26T22:53:54",
+   "status": "open"
   }
  }
 }

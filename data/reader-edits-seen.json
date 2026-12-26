@@ -4008,6 +4008,24 @@
     "species": null
    }
   },
+  "787f5bae-cba2-4883-b963-1a7d295aab99": {
+   "seen_at": "2026-12-26T22:53:56",
+   "tree": "williamsburg/wbg_001",
+   "values": {
+    "age": null,
+    "girth_cm": 553,
+    "lat": 37.271905,
+    "lng": -76.700728,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Compton Oak in Williamsburg",
+    "note": "7e664ce8bae74c8e",
+    "species": "Compton Oak"
+   }
+  },
   "792fd983-0f7d-4818-9112-8fbdf8e8c409": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "fukutsu/fkt_001",
