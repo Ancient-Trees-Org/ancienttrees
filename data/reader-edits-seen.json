@@ -7525,6 +7525,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "d832cc48-d25a-41cb-9def-44c9982d76e2": {
+   "seen_at": "2026-12-26T14:42:44",
+   "tree": "seoul/seo_010",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 37.573905,
+    "lng": 126.982187,
+    "months": [
+     12
+    ],
+    "name": "The Jaedong Lacebark Pine",
+    "note": null,
+    "species": null
+   }
+  },
   "d8edd734-1e64-45cb-afe4-47a85a4d804a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "colchester/cls_001",
