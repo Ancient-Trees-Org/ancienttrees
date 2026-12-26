@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: Adonis, Rome's oldest plane, gets its first photograph
+
+- rome/rom_002, Adonis in Villa Borghese's Valle dei Platani, had no photograph until now. A reader's photograph from the app is now its lead. It was taken at dusk 6 m from our pin by the phone's own GPS. The whole tree is in frame against the evening sky with stone pines behind, and the mottled plane bark is clear. The hollow and the props at its foot are in shadow, but nothing in the frame says it is another tree. It is dark, but as earlier dusk photographs on pages with no other photo show, darkness alone is not a reason to hold it. Marked `season_seen` bare, December. The pin was already confirmed and stays put.
+- Nothing else was waiting: no copyright notice, report, note check, reader edit, tip, feedback or further photograph. The 12 older own-account (`mine`) leads in _sightings.json were left as before. reader_backlog --unjudged was empty at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 reader judge: a reader's coiled tree in Venice's Giardini Reali goes live
 
 - New on the site: venice/ven_013, The Coiled Tree of the Giardini Reali. A reader sent it from the app with the photo's own GPS fix, so the pin is confirmed. The trunk twists like a rope and its bare limbs coil back on themselves, in the public garden beside Piazza San Marco. Their photograph leads the page (`people_shown`, since people are walking on the path behind; `season_seen` bare, December). The species is left unknown because a bare winter crown does not settle it. The register's Japanese pagoda tree in the same garden (MASAF 13/L736/VE/05, 282 cm, 16 m) stands 70 m east. It is not taken as this tree; verify_notes says so.
