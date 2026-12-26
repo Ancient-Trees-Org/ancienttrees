@@ -2057,6 +2057,22 @@
     "species": null
    }
   },
+  "406b2a2a-2517-467b-943a-a6f1692248ad": {
+   "seen_at": "2026-12-26T13:03:02",
+   "tree": "de-moer/dmo_001",
+   "values": {
+    "age": "150-180",
+    "girth_cm": 430,
+    "lat": 51.619304,
+    "lng": 5.024831,
+    "months": [
+     12
+    ],
+    "name": "Een boom in De Moer",
+    "note": null,
+    "species": "Common Lime"
+   }
+  },
   "409fada3-ae57-489e-9a2e-5ea49620fc76": {
    "seen_at": "2026-12-26T09:26:26",
    "tree": "taasinge/tas_001",

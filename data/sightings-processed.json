@@ -14188,7 +14188,11 @@
   "406b2a2a-2517-467b-943a-a6f1692248ad": {
    "outcome": "published",
    "date": "2026-12-26",
-   "tree_id": "dmo_001"
+   "tree_id": "dmo_001",
+   "lat": 51.6193044834248,
+   "lon": 5.02483102991364,
+   "taken_at": "2026-12-26",
+   "pin_checked": "2026-12-26"
   },
   "900dc837-5e4e-4130-b5a5-2f6923cb91d9": {
    "outcome": "added",
