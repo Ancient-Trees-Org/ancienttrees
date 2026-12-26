@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, third attempt: nothing shipped, nothing to write
+
+- No claims standing. Ready list: two reader leads in _sightings (Bridegroom Oak, Jenischpark copper beech), which the reader judge owns. Pending write list: bos_046 is a tree that was removed in July (retired, stays out), wxf_001 is held because its pin is in Bunclody and not Wexford town (needs a verify pass, own research paused), taiwan has no tree entry. Everything else is stale or a duplicate of a live id. No dispatch was possible.
+
 ## 2026-12-26, session: the press map gets a Makers tab, and the list went from 9 to 155 people
 
 - Newsletter writers and people with a large following of their own, searched in the ten countries at the top of the press map (eight search passes, two repeated where the result was thin) and joined with what the night search found the same morning: US 59, GB 22, IT 15, JP 10, DE 9, FR 9, NL 9, AU 7, CA 5, CH 5, five other countries one each. The Netherlands, Canada, Australia and Switzerland stay thin: a second search for the first three found few that are good enough.
