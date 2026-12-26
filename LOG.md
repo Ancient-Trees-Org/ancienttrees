@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, third attempt: nothing shipped, said plainly
+
+- Claims: none. READY leads: 0. The only written-and-unpublished entry (bos_046, Boston Public Garden beech) is already removed as dead (Friends of the Public Garden, July 2026), so nothing to merge. Every other pending research file is stale or a duplicate of a live id (alp, ea, car, cbr, cdx, croatia), flagged by `passcheck.py --pending`, not written. Reader backlog clean. Next enrich target (aihole+akaroa+albuquerque and six more, 25 gaps) not started. No trees shipped.
+
 ## 2026-12-26 night run, second attempt: nothing shipped, said plainly
 
 - Claims: none standing. READY leads: 0. `health.py` green, `reader_backlog.py` clean (the two wns_001 photographs belong to the reader judge). Own research is paused, so no verify pass. Rung 5: the Adelaide enrich brief (14 trees, 32 gaps) is Australian register points and measurements, which are a finding aid that may place one tree beside a second source and never be copied in bulk, plus pins and seasons with no evidence this runner can open. Dead-ended with `enrich.py --done adelaide` (90 days). Nothing else on the ladder had work; no trees, no product change.
