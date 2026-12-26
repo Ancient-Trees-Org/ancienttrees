@@ -1,5 +1,8 @@
 # LOG
 
+## 2026-12-26 night run, fourth attempt: nothing shipped, said plainly
+- No claims standing, `leads.py --ready` 0, health.py rung 2 clear, no open SPEED/CODE/BUG rows in code-audit.json, `recognise.py --stuck` and `reader_words.py` empty. The only written-and-unpublished entry is bos_046 again: I merged it into boston.json and preflight refused it (slug in REMOVED_TREE_SLUGS, retired on purpose), so I reverted. Still do not re-merge it; its stale entry in boston-common-verified.json is the thing that keeps showing. wxf_001 (pin in Bunclody) and the taiwan entry need a verify pass, which own research pausing forbids. `enrich.py --next` names nine long-tail cities outside the kept set, which the enrichment rule excludes. No trees shipped.
+
 ## 2026-12-26 night run, third attempt: nothing shipped, said plainly
 
 - Claims: none. READY leads: 0. The only written-and-unpublished entry (bos_046, Boston Public Garden beech) is already removed as dead (Friends of the Public Garden, July 2026), so nothing to merge. Every other pending research file is stale or a duplicate of a live id (alp, ea, car, cbr, cdx, croatia), flagged by `passcheck.py --pending`, not written. Reader backlog clean. Next enrich target (aihole+akaroa+albuquerque and six more, 25 gaps) not started. No trees shipped.
