@@ -81,6 +81,17 @@ def online(serial):
     return has_route(r.stdout + r.stderr)
 
 
+def comes_online(serial, seconds=60, look=online, sleep=time.sleep):
+    """A phone that has only just started gets its network a few seconds later: CI asked
+    within the second it had booted and both button walks ended there (2026-12-26)."""
+    end = time.time() + seconds
+    while not look(serial):
+        if time.time() >= end:
+            return False
+        sleep(3)
+    return True
+
+
 def clear_locks(avd):
     """A killed emulator leaves lock files, and the next start stops with "A snapshot
     operation ... is pending" (2026-11-29, again 2026-12-08)."""
@@ -119,7 +130,7 @@ def emulator(who, wait_minutes=30):
     f.flush()
     try:
         serial = pin_to_emulator()
-        if not online(serial):
+        if not comes_online(serial):
             sys.exit(f"{serial} has no network (no route out); every screen that loads trees would "
                      "fail for the emulator's sake. Cold-boot it: release_check.py --emulator does.")
         yield

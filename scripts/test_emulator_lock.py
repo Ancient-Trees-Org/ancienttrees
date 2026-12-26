@@ -70,5 +70,11 @@ class Network(unittest.TestCase):
         self.assertFalse(emulator_lock.has_route(""))
 
 
+def test_a_phone_just_started_gets_time_for_its_network():
+    answers = [False, False, True]
+    assert emulator_lock.comes_online("emulator-5554", 60, lambda _: answers.pop(0), lambda _: None)
+    assert not emulator_lock.comes_online("emulator-5554", 0, lambda _: False, lambda _: None)
+
+
 if __name__ == "__main__":
     unittest.main()
