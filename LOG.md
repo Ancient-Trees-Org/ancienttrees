@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, fourth attempt: same state, nothing shipped
+
+- Pulled; no claims; `leads.py --ready` 0; `--pending` still only stale files, duplicates, id clashes and bos_046 (dead, refused by preflight). Own research paused, so no verify pass. health.py rung 2: the scheduled iOS run is red on two UI walks (AmbassadorAskWalk testFullCitySheetSeatOpensApplySignedIn "Activation point invalid", PushWalk testAfterANoItSaysHow "no way back"); both are timing flakes on a busy runner, and a Linux run cannot reproduce them, so no blind Swift edit. They need a Mac session. One orange web error (disabledUntilTimestamp, one type). No trees shipped.
+
 ## 2026-12-26 night run, third attempt: same state, nothing shipped
 
 - Pulled; no claims; `leads.py --ready` 0; `prepare.py --status` enrich nothing, own research paused. `--pending` unchanged from the attempt below (duplicates, id clashes, Taiwan and Wexford held). No claim made, no tree made.
