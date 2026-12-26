@@ -6319,7 +6319,12 @@ def check_translated_cards_carry_translated_names():
                 out.append(f"{len(bad)} {lang} {where} names are English, e.g. {bad[0]}: {fix}")
         eng = [n for n in view["species"] if n in sp]
         if eng:
-            out.append(f"{len(eng)} species on the {lang} map are English, e.g. {eng[0]}: {fix}")
+            # Which trees, so hold_places.py can hold the place that brought the
+            # name in, not the whole site (2026-12-26; it stopped on 2026-12-21).
+            on = [f["properties"]["id"] for f in view["features"]
+                  if f["properties"].get("sp") is not None and view["species"][f["properties"]["sp"]] in eng]
+            out.append(f"{len(eng)} species on the {lang} map are English, e.g. {eng[0]}"
+                       f"{' (' + ', '.join(on[:6]) + ')' if on else ''}: {fix}")
         page = home.read_text(encoding="utf-8", errors="ignore")
         shelf = [_html.unescape(x) for x in re.findall(r'<b>([^<]+)</b><span class="shelf-meta">', page)]
         # The directory's tree and species columns under the shelves too.

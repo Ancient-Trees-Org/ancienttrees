@@ -482,6 +482,31 @@ def phone_copies(budget=0):
     return 0
 
 
+def drop_leftovers():
+    """Remove copies nothing points at that only the build's cache put back.
+
+    2026-12-26 ("zorg dat publicaties niet meer vastlopen"): the Actions cache
+    kept the 1200 copy of a photograph that had left the site (anu_001,
+    2026-12-24), and preflight stopped the whole deploy on it. Only files git
+    does not track go; a committed one is a real leftover and still stops.
+    """
+    import subprocess
+    import preflight
+    os.chdir(ROOT)
+    tracked = set(subprocess.run(["git", "ls-files", "-z", "site/public/photos"], capture_output=True,
+                                 text=True, check=True).stdout.split("\0"))
+    n = 0
+    for line in preflight.check_no_orphan_photos():
+        name = line.split(": nothing points at it")[0]
+        if name == line or name in tracked:
+            continue
+        os.remove(os.path.join(ROOT, name))
+        print("   removed %s: from the cache, nothing points at it" % name)
+        n += 1
+    print("leftovers: %d removed" % n)
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -492,9 +517,13 @@ def main():
                     help="make the build-only 250 copies from the 500s (deploy.yml)")
     ap.add_argument("--phone", action="store_true",
                     help="fetch the missing 1200 copies of Wikimedia photographs (photos.yml, cached)")
+    ap.add_argument("--leftovers", action="store_true",
+                    help="remove cached copies nothing points at (deploy.yml, after --small)")
     args = ap.parse_args()
 
     os.makedirs(OUT, exist_ok=True)
+    if args.leftovers:
+        return drop_leftovers()
     if args.phone:
         return phone_copies(args.limit)
     if args.small:

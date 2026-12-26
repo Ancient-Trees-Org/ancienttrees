@@ -10,6 +10,12 @@
 - Hamburg, Jenischpark: one reader sent four sets of photographs of two oaks. The Hollow Oak (hbg_002) now leads with their whole tree in snow; their view into the hollow with its iron rods and a close-up of the inside are in the gallery. The Birch-in-Oak (hbg_003) now leads with their snow view of the split trunk under its prop frame. Two summer views with a person at the foot, the trunk from the other side and a wide snow view are in the gallery. Two further photographs were the same frames sent twice and stay off. Each was compared with our page photograph and given a blind look: two blind "yes" and two "cannot tell", none against. The pins were placed by hand, so the place says nothing against them.
 - The Soldier's Beech (Soldaterbøgen, Nørreskoven near Vejle), from the same reader: held as `dead`. Their own note says it fell in Storm Pia in December 2023 and lies in the forest; the photographs of the 1864 carving show it before the storm. Kept as a lead with its history; no mail, since nothing the reader can do changes a fallen tree.
 - No open reports, note checks or reader edits; reader_backlog --unjudged empty at start and end. The owner-account leads from September and October (marked `mine`) were left as they stand.
+## 2026-12-26, session with Hidde: three causes that stopped a whole deploy no longer do
+
+- On Hidde's "zorg dat publicaties niet meer vastlopen". The Boller Oak (hsn_001) went live without its translated titles, and the feed check stopped the whole site on it. Its eight titles are in. A tree without titles now goes out with its English name, as every version of both apps already reads it; the whole field gone still stops the deploy (feedshape.py `MAY_BE_ABSENT`).
+- A photo copy that only the build's cache put back (24 December) is removed before the checks (`vendor_photos.py --leftovers`); a committed leftover still stops.
+- The English species name check (21 December) names its trees, so hold_places.py holds that place and the rest goes out.
+- Tests in scripts/test_hold_places.py. Faults in code, and pages that fail in Chrome, still stop the deploy on purpose.
 
 ## 2026-12-26, session: the press search also looks for newsletter writers and creators
 

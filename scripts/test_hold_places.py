@@ -26,6 +26,32 @@ AKAROA = ("1 city hero photo(s) soft while a bigger one is available: Akaroa: he
           "Tōtara of Montgomery Park is 500px while a 768px photo sits in the same city")
 
 
+class Feed(unittest.TestCase):
+    """feedshape.py: a tree without translated titles goes live in English (hsn_001, 2026-12-26)."""
+
+    def lost(self, field):
+        import feedshape
+        row = {"id": "a", "story": "x", "titles": {"nl": "De eik", "de": "Die Eiche"}}
+        new = dict(row, id="b")
+        if field == "titles.de":
+            new["titles"] = {"nl": "De eik"}
+        else:
+            new.pop(field)
+        return feedshape.compare("/api/trees.json", {"trees": [row, row]}, {"trees": [row, new]})
+
+    def test_a_missing_title_stops_nothing(self):
+        self.assertEqual(self.lost("titles"), [])
+        self.assertEqual(self.lost("titles.de"), [])
+
+    def test_a_missing_story_still_stops(self):
+        self.assertTrue(self.lost("story"))
+
+    def test_the_whole_field_gone_still_stops(self):
+        import feedshape
+        self.assertTrue(feedshape.compare("/api/trees.json", {"trees": [{"id": "a", "titles": {"nl": "x"}}]},
+                                          {"trees": [{"id": "a"}]}))
+
+
 class Named(unittest.TestCase):
     def holds(self, line, *slugs):
         self.assertEqual(hp.decide([line], CHANGED)[0], set(slugs), line)
@@ -38,6 +64,8 @@ class Named(unittest.TestCase):
         self.holds("FAIL imer: imr_001 has a pin the reader placed by hand", "imer")
         self.holds("copenhagen/black-walnut-of-vestre-kirkegard.html: explains our own publishing rule", "copenhagen")
         self.holds("copenhagen.html: explains our own publishing rule", "copenhagen")
+        self.holds("1 species on the pt map are English, e.g. Parrotia persica (cop_064): show it through "
+                   "site/src/lib/tree-lang.ts (treeNameIn, speciesIn)", "copenhagen")
         self.holds("ftl_018: its photograph has no measured width; run", "fort-lauderdale")
         self.holds("de/stuttgart     2 problem(s)", "stuttgart")
 

@@ -124,6 +124,7 @@ jobs:
           python3 -m pip install --quiet pillow
           python3 scripts/vendor_photos.py --manifest
           python3 scripts/vendor_photos.py --small
+          python3 scripts/vendor_photos.py --leftovers
 
       # THE PHOTOGRAPHS LIVE IN SUPABASE (Hidde, 2026-12-09, "Ja, verhuis ze").
       # GitHub Pages allows a 1 GB site and they were 2.35 GB of a 3.2 GB

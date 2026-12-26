@@ -49,6 +49,23 @@ KNOWN_OPTIONAL = {
     ("/api/trees.json", "trees[].photo.credit_line"),
 }
 
+# (feed, field prefix) that every app version in git reads as "may be absent",
+# so a row without it breaks nobody. titles (2026-12-26, "zorg dat publicaties
+# niet meer vastlopen"): the Boller Oak went live before its translated titles
+# and stopped the site. Checked in every version that ever declared it: iOS
+# Kit/Models.swift `titles: [String: String]? = nil` (since 0cb24d26f), Android
+# FeedParser `optJSONObject("titles")` with emptyMap() as default; both show the
+# English name. The whole field gone still stops the deploy. Same evidence rule
+# as KNOWN_OPTIONAL.
+MAY_BE_ABSENT = {
+    ("/api/trees.json", "trees[].titles"),
+}
+
+
+def may_be_absent(path, field):
+    return any(path == p and (field == f or field.startswith(f + ".")) for p, f in MAY_BE_ABSENT)
+
+
 # (feed, field) pairs REMOVED ON PURPOSE, where every app version in git already
 # decodes the field as optional, so its disappearance breaks no installed copy.
 # The same evidence rule as KNOWN_OPTIONAL and not one inch looser: a removal
@@ -167,7 +184,8 @@ def compare(path, live, new):
         # It used to be on every single row and now it is not. A decoder reading
         # a non-optional field gives up on the whole array at the first row that
         # lacks it, so "nearly always" is the same as "never".
-        if was["of"] and was["present"] == was["of"] and now["present"] < now["of"]:
+        if (was["of"] and was["present"] == was["of"] and now["present"] < now["of"]
+                and not may_be_absent(path, field)):
             missing = now["of"] - now["present"]
             problems.append(f"{path}  {field} is missing on {missing} of {now['of']} rows, "
                             f"and used to be on all of them")
