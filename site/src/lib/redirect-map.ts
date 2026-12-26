@@ -223,6 +223,8 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 // rather than a cleanup: check_register_says_the_tree_is_gone() in
 // scripts/preflight.py now fails on any published tree citing a status-5 row.
 const REMOVED_TREE_SLUGS: [string, string][] = [
+  // 2026-12-26, scripts/retire.py: duplicate of kti_001 (same trunk: identical sign and 2019 measurements, same track; reader
+  ["katikati", "tuahu-kauri"],
   // 2026-12-25, scripts/retire.py: felled 19 August 2026 by the city (L'Arena, Verona Sera: at risk of collapse, a paulownia 
   ["verona", "cedar-of-piazza-indipendenza"],
   // 2026-12-25, scripts/retire.py: removed in July 2026 for internal disease, confirmed by the Friends of the Public Garden (

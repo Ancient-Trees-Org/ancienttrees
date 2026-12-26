@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-26 reader judge: Katikati's two kauri were one tree, merged
+
+- Report 1000242: the reader who added the Kaimai Kauri (kti_001) said it is the same tree as the Tuahu Kauri (kti_002). This was checked against more than their word: the sign in their photograph gives exactly the figures a 2019 blog measured on the Tuahu Kauri (12.8 m to the first limb, 2.7 m across), both entries have a boardwalk round the trunk, and their earlier mail put the start at the end of Hot Springs Road, the Tuahu Track car park. Kept kti_001 with the reader's photographs. It now has kti_002's pin (OpenStreetMap plus two iNaturalist fixes accurate to 4 m; the app's position from when it was sent lay 12 km off, on farmland north of Katikati), its three sources, girth 848 cm and the DOC track facts, and the story names it the Tuahu Kauri. kti_002 retired with `retire.py` as a duplicate (slug on REMOVED_TREE_SLUGS, as for the other recent duplicates; no structural redirect work while the Google cut holds).
+- The report carried the reader's own words, so it closed `holds` with no mail. For Hidde: a suggested reply is in drafts/reply-reader-1000242-2026-12-26.md.
+- Nothing else waiting: no photographs, new trees, note checks, reader edits, tips, feedback or copyright notices. No titles to translate. qa source-only, preflight (0 problems) and i18ncheck are clean.
+- `reader_backlog.py --unjudged` empty at start and end.
+
 ## 2026-12-26 reader judge: Wellfleet cedar pin moved on a reader's report
 
 - Report 1000241: a reader moved the pin of the Twisted Cedar of the Swamp Boardwalk (wfl_001, Wellfleet) 27 m. Our pin was hand-placed and approximate with no GPS fix to weigh against, so the pin moved to their spot, still `approximate`, `pin_source` names the report. Closed with the standard pin thank-you (sent without a page link: the tree feed answered 403).

@@ -1,0 +1,49 @@
+{
+ "leads": [
+  {
+   "id": "kti_002",
+   "name": "The Tuahu Kauri",
+   "species": "Kauri (Agathis australis)",
+   "age_estimate": "not documented",
+   "girth_cm": 848,
+   "location": {
+    "address": "Tuahu Track, Kaimai Mamaku Conservation Park (track starts at the end of Hot Springs Road, off SH2, south of Katikati)",
+    "latitude": -37.6056481,
+    "longitude": 175.8576924,
+    "neighbourhood": "Katikati"
+   },
+   "story": "The lowest branch of this kauri is nearly thirteen metres up. Below it the trunk is about 8.5 metres round, going by a width of 2.7 metres measured in 2019, which makes it one of the largest kauri left in the Bay of Plenty. A platform surrounds the tree so that nobody treads on its roots. The way in follows the Tuahu Track, which has linked Katikati and Te Aroha over the Kaimai Range since the 1890s.",
+   "how_to_recognise": "You can recognise it by the viewing platform built around it and a trunk that rises nearly 13 metres to its first branch. It stands at the end of a side path off the Tuahu Track.",
+   "verified_sources": [
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/kaimai-mamaku-conservation-park/things-to-do/tracks/tuahu-track/",
+    "https://exploretauranga.co.nz/tuahu-kauri-walking-tracks/",
+    "https://lifeatno22.com/2019/04/11/the-tuahu-kauri-and-sentinel-rock-trail/"
+   ],
+   "access": "Free. Start at the car park at the end of Hot Springs Road, which has no facilities; the side track to the kauri branches off after 20 to 25 minutes, and the round trip takes about 50 minutes. Clean your shoes, bring no dogs or bikes, and check DOC alerts before you go.",
+   "location_precision": "confirmed",
+   "pin_source": {
+    "kind": "iNaturalist GPS fix",
+    "ref": "OSM tree node -37.6056481,175.8576924 plus iNaturalist 383986030 and 356373525 (both 2026-04-23, accuracy 4 m, within ~10 m of the node)",
+    "date": "2026-04-23"
+   },
+   "curation_status": "flagged",
+   "verify_notes": "Flagged: closure status not stated on any page (no alert text found, none proves open), and the girth figure comes from one 2019 blog. What it is: DOC calls it 'a mature stand of kauri trees'; exploretauranga.co.nz says the side track leads to a stand 'that includes one of the largest remaining in the Bay of Plenty region' with a viewing platform around 'the main Tuahu Kauri tree'. DOC's Kaimai-to-coast brochure was reported by a search summary as calling it one of the largest kauri in the Bay of Plenty, but that PDF could not be read, so that claim is not verified. Size: lifeatno22.com (2019 blog) measured the largest tree at 'diameter of 2.7m at a height of 1.5m' and '12.8m to the first limb'; girth_cm 848 is derived (2.7 m x pi), single source. Age not documented. The track is a historic east-west route over the Kaimai Range linking Katikati and Te Aroha, in use since the 1890s (DOC). DO NOT confuse with 'The Kaimai Kauri above Katikati' (kti_001, -37.5046866,175.9296561, girth about 8.5 m by a visitor): a different tree about 12 km away; the two girth figures are coincidentally similar. What tells it apart: the one with the viewing platform around it on the Tuahu Track side track. Life: iNaturalist observations 2013, 2025-12 and 2026-04 at the spot.",
+   "age_min": null,
+   "age_max": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607120729/large.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Hayden Jones, via iNaturalist",
+    "attribution_url": "https://www.inaturalist.org/observations/334331031",
+    "status": "approved",
+    "width": 769,
+    "height": 1024,
+    "taken_month": 12,
+    "taken_month_basis": "the observation's date, 2025-12-30"
+   },
+   "removed": "2026-12-26",
+   "removed_reason": "duplicate of kti_001 (same trunk: identical sign and 2019 measurements, same track; reader report 1000242)"
+  }
+ ],
+ "blocked": []
+}
