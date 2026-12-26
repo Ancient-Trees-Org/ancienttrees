@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: a Compton oak tip near Williamsburg waits for its photograph
+
+- No product change. An app tree came in at 22:31 UTC (row 3151): a pin placed by hand in Williamsburg, Virginia, with a line saying it is the largest Compton oak known in the US. Its sighting and photograph were not on the server a minute later, most likely still uploading. It is filed as a lead in data/leads/williamsburg.json (verdict `lead` on tip:3151) and gets judged from the photograph when the intake brings it in, not blind.
+- Nothing else was waiting: no copyright notices, queued photographs, reports, note checks, reader edits or open feedback. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 reader judge: two Austin trees get their first photographs
 
 - The Mother Pecan (aus_009) and the Durand Oak of Sir Swante Palm Park (aus_007) in Austin had no photograph. One visitor sent a photograph of each through the app today, and each one is now the tree's lead. The pecan is bare in winter on the Zilker Park lawn, with its marker stone at the foot and a visitor standing by the trunk (`people_shown`). The oak is on the Waller Creek bank with the bridge behind it, 8 m from our pin. The species and the description fit in both. The pecan's approximate pin moved 33 m to the photograph's fix, and its recognition line no longer says the spot is unconfirmed. The reader was mailed through sightings_publish.py `--send`.

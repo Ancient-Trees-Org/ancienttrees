@@ -1190,6 +1190,21 @@
    "agreed": null
   },
   {
+   "id": "tip:3151",
+   "seen": "2026-12-26",
+   "kind": "a tip without a photograph",
+   "tree": "787F5BAE-CBA2-4883-B963-1A7D295AAB99",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "lead",
+   "reason": "App tree near Williamsburg, Virginia, sent 22:31 UTC with a hand-placed pin and a line saying it is the largest Compton oak known in the US; its sighting and photograph were not on the server a minute later (still uploading). Filed in data/leads/williamsburg.json and judged from the photograph when the sighting arrives through the intake, never blind.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
