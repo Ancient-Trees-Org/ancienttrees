@@ -25017,10 +25017,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole double-stemmed oak in full summer leaf in a clearing of beech wood, the hollows in its lower trunk, a wooden picket fence round it, a ladder against the trunk and an information hut behind; daylight, colour. Three further photographs: the trunk from the fenced walkway with somebody on the ladder, the knothole close up with letters inside, and the carved wooden signpost 'Bräutigamseiche'. Live as eutin/eut_001 under the closed list.",
    "seen": "2026-12-26",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "judged": "2026-12-26",
+   "published_as": "eutin/eut_001"
   },
   {
    "sighting_id": "cb51f496-b079-4885-b475-62b206a467bb",
@@ -25057,9 +25059,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole copper beech in purple summer leaf at the edge of a meadow under a blue sky, a steel guy cable running from its crown to an anchor in the grass in front, a fallen silvered trunk lying to the right; daylight, colour. Three further photographs: the swollen, burred trunk with a bracket fungus, the foot of the trunk with fungi among the roots beside a path, and the view up into the crown with cables and straps bracing the limbs. Live as hamburg/hbg_008 under the closed list.",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "hamburg/hbg_008"
   }
  ]
 }

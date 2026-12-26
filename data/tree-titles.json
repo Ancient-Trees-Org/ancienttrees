@@ -17465,6 +17465,17 @@
 "ja": "エトワの傾いた松",
 "ko": "에투아의 기울어진 소나무"
 },
+"eut_001": {
+"en": "The Bridegroom Oak",
+"nl": "De Bruidegomseik",
+"de": "Die Bräutigamseiche",
+"fr": "Le Chêne du Fiancé",
+"es": "El Roble del Novio",
+"it": "La Quercia dello Sposo",
+"pt": "O Carvalho do Noivo",
+"ja": "花婿のオーク",
+"ko": "신랑의 참나무"
+},
 "evr_001": {
 "en": "Sobreira Grande (The Big Cork Oak)",
 "nl": "Sobreira Grande (de grote kurkeik)",
@@ -22689,6 +22700,17 @@
 "pt": "O plátano de Lehmann do Planten un Blomen",
 "ja": "Planten un BlomenのLehmannのプラタナス",
 "ko": "Planten un Blomen Lehmann 플라타너스"
+},
+"hbg_008": {
+"en": "The Copper Beech of Jenischpark",
+"nl": "De bruine beuk van het Jenischpark",
+"de": "Die Blutbuche im Jenischpark",
+"fr": "Le hêtre pourpre du Jenischpark",
+"es": "El haya roja del Jenischpark",
+"it": "Il faggio rosso del Jenischpark",
+"pt": "A faia-púrpura do Jenischpark",
+"ja": "イェーニッシュ公園のムラサキブナ",
+"ko": "예니슈 공원의 자주너도밤나무"
 },
 "hbi_001": {
 "en": "The Kalakaua Park Banyan",

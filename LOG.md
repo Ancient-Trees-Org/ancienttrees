@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-26 reader judge: the Bridegroom Oak live near Eutin, a copper beech in Jenischpark, Ulvedalsegen's note used
+
+- New place Eutin (one tree, so no place page yet): the Bridegroom Oak (eut_001) in the Dodauer Forst, the oak with its own postal address where people leave letters looking for love. The reader's photograph shows the whole tree and leads. Their ladder shot (somebody on the ladder), the letters in the knothole and the signpost are in the gallery. The facts come from Wikipedia: the wedding of 2 June 1891, post delivered since 1927, over 500 years by tradition, 5 m round, 25 m tall. Species given as Oak (Quercus sp.). The reader placed the pin by hand, so it is marked approximate.
+- Hamburg: the Copper Beech of Jenischpark (hbg_008), on the park's western side, held up by guy cables and crown bracing, with fungi at its foot. Same reader, four photographs, all on the page. Hamburg now has seven trees: the counts in the English and German FAQ, the German title and the Jenischpark walk answer are updated, and the German overlay has the tree.
+- Ulvedalsegen (cop_065), note check `given`: the same reader's note adds the theatre-backdrop years 1910 to 1949, Henry Heerup's paintings and the lime-planting story. These went into the story as a visitor's, and the check is closed `fixed` with no answer, since nothing on the page was wrong.
+- Titles in the app's eight languages for both new trees. No open reports, reader edits, copyright notices or feedback without a verdict. reader_backlog --unjudged was empty at the start and the end.
+
 ## 2026-12-26 night run, third attempt: nothing shipped, nothing to write
 
 - No claims standing. Ready list: two reader leads in _sightings (Bridegroom Oak, Jenischpark copper beech), which the reader judge owns. Pending write list: bos_046 is a tree that was removed in July (retired, stays out), wxf_001 is held because its pin is in Bunclody and not Wexford town (needs a verify pass, own research paused), taiwan has no tree entry. Everything else is stale or a duplicate of a live id. No dispatch was possible.

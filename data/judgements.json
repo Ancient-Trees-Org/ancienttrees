@@ -465,6 +465,59 @@
    "agreed": null
   },
   {
+   "id": "lead:b2361e29-3fe1-44c4-8f38-a592c1bc71fa",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "The Bridegroom Oak (Bräutigamseiche)",
+   "city": null,
+   "species": null,
+   "photo": "p_563e66eb1aa32638ed26aa65/B2361E29-3FE1-44C4-8F38-A592C1BC71FA.jpg",
+   "reader_note": "The Bridegroom Oak (Bräutigamseiche) is a famous, approximately 500-year-oldoak tree located in the Dodauer Forestnear Eutin in northern Germany, not farfrom the Danish border.\n\nThe tree is famous for its unusual romantictradition. It has its own official postal address,and people from all over the world writeletters to it in the hope of finding love. Theirletters are placed inside a hollow in the treetrunk, where visitors can read them and, ifinterested, reply directly to the sender. Overthe ye",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as eutin/eut_001: the Bridegroom Oak in the Dodauer Forst, a famous old oak with its own postal address; whole tree in summer leaf, three further photographs (ladder, letters in the knothole, signpost). Hand-placed pin, approximate; facts from Wikipedia and the signpost.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:cb51f496-b079-4885-b475-62b206a467bb",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Jenischpark-Copperbeech",
+   "city": null,
+   "species": "Copper Beech",
+   "photo": "p_563e66eb1aa32638ed26aa65/CB51F496-B079-4885-B475-62B206A467BB.jpg",
+   "reader_note": "Beautiful old copper beech with lots of fruiting bodies at the base. Supported by 8 wires as well as bracing in the canopy.",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Copper Beech"
+   },
+   "verdict": "publish",
+   "reason": "Live as hamburg/hbg_008: an old copper beech in Jenischpark held by guy cables and crown bracing, fungi at its foot; whole tree in purple summer leaf, three further photographs. Hand-placed pin, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

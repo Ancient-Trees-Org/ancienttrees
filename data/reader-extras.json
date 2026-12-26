@@ -4444,6 +4444,39 @@
    },
    "tree": "chatenay-malabry/cma_002"
   },
+  "b2361e29-3fe1-44c4-8f38-a592c1bc71fa": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "eut_001-the-bridegroom-oak-b2361e29-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "eut_001-the-bridegroom-oak-b2361e29-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "eut_001-the-bridegroom-oak-b2361e29-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the trunk forking into two stems with a hollow at their base",
+     "in_new": "the two stems rising from behind the ladder in the middle",
+     "in_old": "the two stems above the hollow trunk in the middle"
+    },
+    "2": {
+     "cannot_tell_why": "close_up"
+    },
+    "3": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "eutin/eut_001"
+  },
   "b24f5c1e-b9c6-4f5a-af2e-c761fa60e614": {
    "extras": {
     "1": {
@@ -5278,6 +5311,39 @@
     }
    },
    "tree": "london/lon_053"
+  },
+  "cb51f496-b079-4885-b475-62b206a467bb": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "hbg_008-the-copper-beech-of-jenischpark-cb51f496-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-26",
+     "file": "hbg_008-the-copper-beech-of-jenischpark-cb51f496-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-26",
+     "file": "hbg_008-the-copper-beech-of-jenischpark-cb51f496-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "close_up"
+    },
+    "2": {
+     "cannot_tell_why": "close_up"
+    },
+    "3": {
+     "feature": "steel guy cables running from the crown limbs",
+     "in_new": "cables and straps between the limbs seen from below",
+     "in_old": "the cable running from the crown down to the anchor in the grass"
+    }
+   },
+   "tree": "hamburg/hbg_008"
   },
   "cc260294-0437-4efb-8c0f-5bf73fb0adf3": {
    "extras": {

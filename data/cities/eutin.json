@@ -1,0 +1,129 @@
+{
+  "city": "Eutin",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "Eutin is a small lakeside town in Holstein, between the Großer Eutiner See and the Kellersee, with a moated castle at its heart. In the Dodauer Forst just outside the town, off the road to Plön, stands the Bräutigamseiche, the Bridegroom Oak: a double oak said to be over 500 years old that has its own postal address. Since 1927 the post has delivered letters from people looking for a partner to a knothole in its trunk, where anyone may read them and reply.",
+  "meta_description": "The Bridegroom Oak near Eutin: a 500-year-old oak with its own postal address, where people leave letters looking for love.",
+  "question_meta": "Eutin's remarkable tree is the Bridegroom Oak in the Dodauer Forst, an old oak with its own postal address and letters in its knothole.",
+  "question_answer": "The remarkable tree near Eutin is the Bräutigamseiche, the Bridegroom Oak, in the Dodauer Forst just outside the town. It is a double oak said to be over 500 years old, and since 1927 the post has delivered letters to it.",
+  "question_context": "The Bridegroom Oak stands in a clearing of the Dodauer Forst, near the old forester's house at Dodau, reached off the B 76 towards Plön and found by a small wooden signpost. Its name comes from a wedding. The head forester's daughter, Fräulein Ohrt, and the chocolate maker Schütte-Felsche were forbidden to meet, so they passed letters through a knothole in the oak; her father gave way and they married beneath it on 2 June 1891. The story travelled, strangers began writing to the tree, and in 1927 a ladder went up against it and the post began delivering. The address is Bräutigamseiche, Dodauer Forst, 23701 Eutin. A postman leaves the letters in the hole about three metres up, the secrecy of the post does not apply, and anyone may read a letter and answer it. More than a hundred marriages are said to have followed. The oak is about five metres round and 25 metres tall, inside a round wooden fence.",
+  "faq": [
+    {
+      "q": "What is the remarkable tree near Eutin?",
+      "a": "The Bridegroom Oak (Bräutigamseiche) in the Dodauer Forst, an old double oak with its own postal address."
+    },
+    {
+      "q": "Can you really send a letter to the Bridegroom Oak?",
+      "a": "Yes. The address is Bräutigamseiche, Dodauer Forst, 23701 Eutin, and the post has delivered to its knothole since 1927."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands in a public forest outside Eutin, signposted off a forest track, inside a wooden fence."
+    }
+  ],
+  "hero_tree_id": "eut_001",
+  "oldest_tree_id": "eut_001",
+  "trees": [
+    {
+      "id": "eut_001",
+      "name": "The Bridegroom Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "over 500 years, by tradition",
+      "age_min": 500,
+      "age_max": null,
+      "age_basis": "source",
+      "girth_cm": 500,
+      "height_m": 25,
+      "location": {
+        "address": "Dodauer Forst, near Forsthaus Dodau, off the B 76 towards Plön, 23701 Eutin, Germany",
+        "latitude": 54.1351526758296,
+        "longitude": 10.5561754046145,
+        "neighbourhood": "Dodauer Forst"
+      },
+      "story": "This oak has its own postal address, and people write to it looking for love. The daughter of the Dodau head forester, Fräulein Ohrt, and the chocolate maker Schütte-Felsche, kept apart by her father, passed love letters through a knothole in its trunk. He gave in, and they married under its branches on 2 June 1891. Word spread, letters from strangers began to arrive, and in 1927 a ladder was set against the tree and the post started delivering to it. The address is Bräutigamseiche, Dodauer Forst, 23701 Eutin. A postman leaves the day's letters in the hole about three metres up, anyone may read them and answer, and more than a hundred marriages are said to have come of it. The Bräutigamseiche, the Bridegroom Oak, is a double oak said to be over 500 years old, five metres round and 25 metres tall, standing in the Dodauer Forst just outside Eutin.",
+      "how_to_recognise": "A small wooden signpost marked 'Bräutigamseiche' points to it off a forest track. The oak stands in a clearing inside a round picket fence, with a ladder up to the knothole and a little roofed information board behind it.",
+      "access": "Free, in the Dodauer Forst, a public forest outside Eutin, signposted off a forest track. A fence keeps visitors off the roots; the ladder to the letterbox is reached by a short walkway.",
+      "verified_sources": [
+        "https://de.wikipedia.org/wiki/Br%C3%A4utigamseiche (Wikipedia: the Bräutigamseiche in the Dodauer Forst near Eutin, over 500 years old by tradition, 5 m round, 25 m tall, the wedding of 2 June 1891, post delivered since 1927, address Bräutigamseiche, Dodauer Forst, 23701 Eutin)",
+        "Signpost 'Bräutigamseiche' and the tree with its ladder and fence, photographed by a reader 2026-12-26 (sighting b2361e29-3fe1-44c4-8f38-a592c1bc71fa)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b2361e29-3fe1-44c4-8f38-a592c1bc71fa",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "b2361e29-3fe1-44c4-8f38-a592c1bc71fa",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (b2361e29-3fe1-44c4-8f38-a592c1bc71fa, through the app, name 'The Bridegroom Oak (Bräutigamseiche)', species 'None'). Photograph viewed: the whole double-stemmed oak in full summer leaf in a clearing of beech wood, the hollows in its lower trunk, a wooden picket fence round it, a ladder against the trunk and an information hut behind; daylight, colour. Three further photographs: the trunk from the fenced walkway with somebody on the ladder, the knothole close up with letters inside, and the carved wooden signpost 'Bräutigamseiche'. No register entry within 100 m (corroborate.py). Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/eut_001-bridegroom-oak.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 1570,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "b2361e29-3fe1-44c4-8f38-a592c1bc71fa",
+        "season_seen": "green",
+        "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole double-stemmed oak in full summer leaf in a clearing of beech wood, the hollows in its lower trunk, a wooden picket fence round it, a ladder against the trunk and an information hut behind; daylight, colour. Three further photographs: the trunk from the fenced walkway with somebody on the ladder, the knothole close up with letters inside, and the carved wooden signpost 'Bräutigamseiche'. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/eut_001-the-bridegroom-oak-b2361e29-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1589,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "b2361e29-3fe1-44c4-8f38-a592c1bc71fa-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/eut_001-the-bridegroom-oak-b2361e29-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1576,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "b2361e29-3fe1-44c4-8f38-a592c1bc71fa-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/eut_001-the-bridegroom-oak-b2361e29-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1590,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "b2361e29-3fe1-44c4-8f38-a592c1bc71fa-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true,
+          "people_shown": false
+        }
+      ]
+    }
+  ]
+}

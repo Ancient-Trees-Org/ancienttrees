@@ -15,11 +15,11 @@
     },
     {
       "q": "Can I see several of these trees in one walk?",
-      "a": "Two of them, easily. The hollow oak and the birch-in-oak stand 500 metres apart in Jenischpark, about ten minutes on foot. The copper beech and the pagoda tree are a couple of minutes apart on the Alster promenade, across town. Hirschpark is a further 3 km west along the Elbchaussee."
+      "a": "Three of them, easily. The hollow oak and the birch-in-oak stand 500 metres apart in Jenischpark, about ten minutes on foot, and the copper beech on the park's western side is a few minutes from either. The copper beech and the pagoda tree on the Alster promenade are a couple of minutes apart, across town. Hirschpark is a further 3 km west along the Elbchaussee."
     },
     {
       "q": "Are Hamburg's remarkable trees free to visit?",
-      "a": "All six are. They stand in public parks, on an open lawn and on the Alster promenade, with no ticket and no gate."
+      "a": "All seven are. They stand in public parks, on an open lawn and on the Alster promenade, with no ticket and no gate."
     },
     {
       "q": "What is a Nationalerbe-Baum?",
@@ -414,6 +414,99 @@
       },
       "story": "Most old trees are dated by argument. This one has a date: 6 November 1821, when Professor Johann Georg Christian Lehmann put it in the ground as the first tree of Hamburg's new botanical garden, which he had founded and would direct. That makes it about 205 years old, and it is one of the few trees in this city whose age needs no tolerance attached to it.\n\nThe garden it was planted to open has since moved on and the ground around it has become Planten un Blomen, a public park in the old ramparts on the edge of the centre. The plane stayed put and kept growing: 29 metres tall and 6.15 metres round when it was measured on 1 November 2020, with a trunk that leans slightly out of true and throws its first branch off low and steeply, at about three metres.\n\nHamburgers call it the Lehmann-Platane. The botanical garden's own history describes it as its living founding document, which is unusually good phrasing for an institution writing about itself, and accurate. The garden was founded around this planting, and the planting is still standing, free to walk up to.",
       "how_to_recognise": "A tall plane with a slightly crooked trunk and one heavy branch angling off low, at about three metres, near the park exit toward the CCH congress centre."
+    },
+    {
+      "id": "hbg_008",
+      "name": "The Copper Beech of Jenischpark",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "location": {
+        "address": "Jenischpark, western side, Hamburg-Othmarschen",
+        "latitude": 53.5498084536312,
+        "longitude": 9.86464498293707,
+        "neighbourhood": "Othmarschen"
+      },
+      "story": "An old copper beech on the western side of Jenischpark that is held up by its own rigging: steel cables run from its crown down to anchors in the meadow, eight of them as a visitor counted, and straps brace the limbs inside the canopy. Its trunk is swollen with burrs, and bracket fungi grow from its foot. The park's two famous oaks, the hollow oak and the birch-in-oak, are a few minutes' walk to the east.",
+      "how_to_recognise": "A dark purple crown at the edge of a meadow on the park's western side, with steel guy cables running from it to anchors in the grass and a fallen silvered trunk lying nearby.",
+      "access": "Free, public park (Jenischpark), open year-round, no gates.",
+      "verified_sources": [
+        "Photographs of the tree in Jenischpark, sent by a reader 2026-12-26 (sighting cb51f496-b079-4885-b475-62b206a467bb)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "cb51f496-b079-4885-b475-62b206a467bb",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "cb51f496-b079-4885-b475-62b206a467bb",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (cb51f496-b079-4885-b475-62b206a467bb, through the app, name 'Jenischpark-Copperbeech', species 'Copper Beech'). Photograph viewed: the whole copper beech in purple summer leaf at the edge of a meadow under a blue sky, a steel guy cable running from its crown to an anchor in the grass in front, a fallen silvered trunk lying to the right; daylight, colour. Three further photographs: the swollen, burred trunk with a bracket fungus, the foot of the trunk with fungi among the roots beside a path, and the view up into the crown with cables and straps bracing the limbs. No register entry within 100 m (corroborate.py). Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hbg_008-copper-beech-of-jenischpark.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1206,
+        "height": 1586,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "cb51f496-b079-4885-b475-62b206a467bb",
+        "season_seen": "green",
+        "taken_month_basis": "not the photo's date: the app's month is when it was sent, and the photograph shows a full summer crown with buttercups in flower",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole copper beech in purple summer leaf at the edge of a meadow under a blue sky, a steel guy cable running from its crown to an anchor in the grass in front, a fallen silvered trunk lying to the right; daylight, colour. Three further photographs: the swollen, burred trunk with a bracket fungus, the foot of the trunk with fungi among the roots beside a path, and the view up into the crown with cables and straps bracing the limbs. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hbg_008-the-copper-beech-of-jenischpark-cb51f496-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1590,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "cb51f496-b079-4885-b475-62b206a467bb-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_008-the-copper-beech-of-jenischpark-cb51f496-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1579,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "cb51f496-b079-4885-b475-62b206a467bb-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_008-the-copper-beech-of-jenischpark-cb51f496-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1580,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "cb51f496-b079-4885-b475-62b206a467bb-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false
+        }
+      ]
     }
   ]
 }

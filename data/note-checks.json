@@ -1520,7 +1520,10 @@
    ],
    "updated_at": "2026-12-26T10:24:44.333131+00:00",
    "flagged": "2026-12-26T10:36:49",
-   "status": "open"
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "the theatre years, the Heerup paintings and the lime-planting story added to the story as a visitor's; the age was already on the page",
+   "closed": "2026-12-26"
   }
  }
 }
