@@ -681,10 +681,18 @@
       "curation_status": "flagged",
       "story": "This ginkgo grows beside the Church of the Franciscans, where monks have kept a garden for centuries. Its trunk is 2.58 metres round. The tree is old enough to fruit, and a ginkgo takes about forty years to get that far, but its exact age is not known.\n\nIn East Asia the species survived for centuries in cultivation around temples before European gardens took it up. This one has been a protected natural monument since the late 1990s.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/kra_017-the-franciszkanska-ginkgo.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_5c45546e169ec2b7d5dff150",
+        "sighting_id": "69167036-efca-4abb-9085-e8a8e974a406",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The whole tree in winter, bare, upright from below against an overcast sky, old buildings of the Old Town behind it; daylight, the grey is the sky, not the photo. It closes a gap: the page had no photograph. Species seen: bare crown full of short knobby spur shoots along the twigs, the ginkgo's winter mark; dark furrowed main trunk forking into several upright limbs. Fits the description: a big single-trunked old tree with a broad crown standing among the historic buildings of the Old Town, 29 m from our pin by ul. Franciszkanska.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "best_time": {
         "months": [

@@ -840,6 +840,28 @@
    "agreed": null
   },
   {
+   "id": "sight:69167036-efca-4abb-9085-e8a8e974a406",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Franciszkanska Ginkgo",
+   "city": "Krakow",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "photo": "out/sightings/69167036-efca-4abb-9085-e8a8e974a406.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 29,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo (Ginkgo biloba)"
+   },
+   "verdict": "publish",
+   "reason": "The whole ginkgo bare in winter from below, spur shoots on the twigs, Old Town buildings behind, 29 m from our pin; now the page's first photograph",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

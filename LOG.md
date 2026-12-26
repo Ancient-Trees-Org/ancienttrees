@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: the Franciszkanska Ginkgo of Krakow gets its first photograph
+
+- **The Franciszkanska Ginkgo** (krakow/kra_017, sighting 69167036) had no photograph. It now has a reader's, taken today: the whole tree bare in winter, seen from below, with the Old Town buildings behind it. The spur shoots on the twigs show it is a ginkgo, and the photograph was taken 29 m from our pin. The light script said POOR because the sky was grey, but it is a daylight photograph and that score never refuses a reader's photo. It is filed as December, `season_seen` bare. There was no photograph of ours to compare it with. The reader is mailed that it is live.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were waiting, and the photograph came with no further photographs. reader_backlog --unjudged was empty at the start and at the end. The 12 older own-account (`mine`) leads in _sightings.json were left as before. The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 reader judge: a winter photograph of the Greenwich chestnut, the Wise Tree's story from its reader's note
 
 - A reader's winter photograph of **the Twisted Sweet Chestnut of Greenwich Park** (london/lon_053, sighting 34cd73cd) is now in its gallery, behind the sunlit autumn lead. It shows the bare tree with its low fork into two hollow stems. I said it was the same tree. The blind look said "cannot tell" but saw nothing different, and the photograph's GPS point is 9 m from our pin, so it went up under the 2026-12-20 rule.

@@ -5693,6 +5693,21 @@
     }
    ],
    "sent": []
+  },
+  "p_5c45546e169ec2b7d5dff150": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "69167036-efca-4abb-9085-e8a8e974a406",
+     "tree_id": "kra_017",
+     "tree_name": "The Franciszkanska Ginkgo",
+     "city": "Krakow",
+     "city_slug": "krakow",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
