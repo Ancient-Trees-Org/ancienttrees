@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: one Plus answer, nothing else waiting
+
+- Plus answer 43 asks for a way to mark a tree as seen without posting a photo. That idea was already in PRODUCT_TODO.md "Ideas from readers" with Hidde's 2026-12-21 call: the photo stays the proof of a visit, and he will look again when more readers ask. This is the second reader to ask, so I noted it on that line and closed the answer `handled`.
+- Nothing else was waiting: no copyright notices, queued photographs, reports, note checks, reader edits, tips or mailed words. The 12 `lead` rows in _sightings.json are our own account's (`mine`) and were left alone, as in earlier runs. `reader_backlog.py --unjudged` was 0 at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems.
+
 ## 2026-12-26 night run (third retry): nothing shipped, the boston-common "ready" tree is a blocked lead
 
 - No product change. Pulled clean, no claims, `leads.py --ready` 0. Tried the one written tree `passcheck.py --pending` lists as ready to merge (bos_046, Bagheera Fountain Beech): preflight refuses it, its slug is in REMOVED_TREE_SLUGS and data/leads/boston.json holds it as blocked (decline, condition unknown since 2019). Reverted; not published. data/research/boston-common-verified.json is stale for it and can be dropped. Taiwan and wexford (1 tree each) still need a story, too few for a write pass. Own research is paused, so no verify dispatch. Nothing else to take on rung 5 to 10 that is a run's without a Mac session (iOS look job timeout).

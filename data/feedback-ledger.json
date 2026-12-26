@@ -1067,6 +1067,11 @@
    "status": "bug",
    "what": "zoom exists in the photo viewer on both phones but was not found: bug filed; the species link idea filed in PRODUCT_TODO.md"
   },
+  "plus:43": {
+   "date": "2026-12-26",
+   "status": "handled",
+   "what": "second ask to mark a tree visited without a photo; added to the existing idea in PRODUCT_TODO.md"
+  },
   "plus:9": {
    "date": "2026-11-27",
    "status": "handled",
