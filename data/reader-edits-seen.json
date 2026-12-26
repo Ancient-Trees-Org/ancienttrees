@@ -4950,6 +4950,25 @@
     "species": "Ginkgo"
    }
   },
+  "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c": {
+   "seen_at": "2026-12-26T09:18:48",
+   "tree": "tranekaer/tnk_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 54.96367,
+    "lng": 10.854375,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "The Oehlenschläger Bech",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
   "9ddf2500-b66a-438d-896c-462071590917": {
    "seen_at": "2026-12-14T11:30:44",
    "tree": "perth/per_013",

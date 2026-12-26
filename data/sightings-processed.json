@@ -13974,7 +13974,8 @@
    "outcome": "published",
    "date": "2026-12-26",
    "city_slug": "tranekaer",
-   "tree_id": "tnk_002"
+   "tree_id": "tnk_002",
+   "pin_checked": "2026-12-26"
   },
   "7b8ec583-d4bb-4b60-a21a-cbef9107b204": {
    "outcome": "published",
@@ -13987,6 +13988,14 @@
    "lon": 10.64076,
    "extras": 3,
    "pin_checked": "2026-12-26"
+  },
+  "409fada3-ae57-489e-9a2e-5ea49620fc76": {
+   "outcome": "lead",
+   "date": "2026-12-26"
+  },
+  "41707fb3-3998-47de-8aa3-c3b79b914992": {
+   "outcome": "lead",
+   "date": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
