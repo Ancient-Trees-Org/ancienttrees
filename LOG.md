@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 night run: enrichment of Copenhagen and Bristol, little to close
+
+- Nothing changed for readers. Rung 1 was empty (reader_backlog clean). Health shows the iOS app red on one UI test (`AmbassadorAskWalk`, "activation point invalid"); a fix is already on branch `ci-green`, so it was not duplicated. Web errors orange: one new type, "undefined has no property 'disabledUntilTimestamp'", not looked into.
+- Enrichment pass on cop_065, bri_020, bri_022 (verify agent, about 70k tokens): only bri_022 got a source for its existing grid-reference pin (the pin stays; `--apply` refused it for lacking a URL). The other gaps (registers, measurements, a season) found no honest answer and are recorded as dead ends for 90 days. Bristol's three horse chestnuts (bri_020) are one entry for three trees, so no single pin or girth fits.
+
 ## 2026-12-26 reader judge: one mail reply filed, nothing else waiting
 
 - Nothing changed on the site. One mail reply came in: a one-word thanks for our mail about the held Istanbul tree. It is filed as handled, and nothing needs doing or answering.
