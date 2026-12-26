@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 night run (second attempt, same window): nothing on the shelf, nothing shipped
+
+- No claims standing, `leads.py --ready` empty, own research paused. The pending list is stale files, near-duplicates and id clashes. Its only unmerged tree is bos_046 (Bagheera Fountain Beech), which was removed on purpose (its slug is in REMOVED_TREE_SLUGS in redirect-map.ts). Re-running scripts/build_us_boston.py brings it back and also overwrites Boston's curated intro and FAQ; I reverted that. Do not re-run it.
+- Left alone: wxf_001 (Wexford pollard lime) and the Taiwan entry still need stories. One tree each is too small for a write pass, and neither city has a page. Next enrichment: perugia+tarragona+a-coruna.
+
 ## 2026-12-26 night run (16:51 window): rungs 1 and 2 clear, one enrichment pass that closed nothing
 
 - Rungs 1 and 2: reader_backlog empty, health.py clear, 12 new tree notes read, none for the closed hide list, marked seen. note_checks had nothing open.
