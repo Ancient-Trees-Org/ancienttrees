@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-26 night run, eighth attempt: same picture, nothing shipped
+
+- Pulled, no claims, `leads.py --ready` 0, pending holds only stale or duplicate-id files plus bos_046 (removed) and wxf_001 (pin in Bunclody). health.py unchanged: iOS scheduled run red (Mac session), one stray `disabledUntilTimestamp` web error under threshold. Own research paused, nothing dispatched. No trees shipped.
+
 ## 2026-12-26 night run, seventh attempt: same picture, nothing shipped
 
 - Pulled, no claims standing, `leads.py --ready` 0, `passcheck.py --pending` holds only stale or duplicate-id files plus the bos_046 and wxf_001 entries named below. Reader backlog clear. health.py: iOS scheduled run still red (needs a Mac session); web errors orange on one `disabledUntilTimestamp` TypeError from a single report on one page, under the 3-page threshold, left. Own research is paused, so nothing was dispatched. No trees shipped.
