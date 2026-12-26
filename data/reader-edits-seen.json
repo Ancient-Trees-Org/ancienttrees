@@ -4428,6 +4428,22 @@
     "species": "Giant Sequoia"
    }
   },
+  "8485c272-32fc-41fc-80e7-97e1b37c1c6f": {
+   "seen_at": "2026-12-26T15:37:45",
+   "tree": "venice/ven_013",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 45.432975,
+    "lng": 12.337992,
+    "months": [
+     12
+    ],
+    "name": "A tree in Venice",
+    "note": null,
+    "species": null
+   }
+  },
   "84d248dd-6fa9-4dd5-acd3-1a33ec1a319d": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "florianopolis/fln_001",
