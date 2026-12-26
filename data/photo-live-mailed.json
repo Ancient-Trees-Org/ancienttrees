@@ -5636,19 +5636,15 @@
    ]
   },
   "p_d92a87747936ad3f940dcd88": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-26",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "d6050a55-df75-4cfd-ae15-29fbb2286780",
      "tree_id": "plj_001",
-     "tree_name": "Pino di Lenne",
-     "city": "Palagiano",
-     "city_slug": "palagiano",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-26"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -5645,6 +5645,14 @@
       "place_name": "Boston",
       "date": "2026-12-26",
       "note": "welcome sent by hand in the mail thread, batch replies-ambassadors-2026-12-26"
+    },
+    {
+      "row": null,
+      "user_id": "p_3979fe50e7e9b407bfb8d662",
+      "place_slug": "chicago",
+      "place_name": "Chicago",
+      "date": "2026-12-26",
+      "note": "catch-up 2026-11-22: badge given without the mail"
     }
   ],
   "told": {
@@ -5713,7 +5721,8 @@
         "cop_061",
         "cop_062",
         "cop_063",
-        "cop_064"
+        "cop_064",
+        "cop_065"
       ],
       "since": "2026-10-06",
       "mailed": [
@@ -5754,7 +5763,11 @@
           "to": "mail:Hans Erik Lund"
         }
       ],
-      "owed": {}
+      "owed": {
+        "mail:Hans Erik Lund": [
+          "cop_065"
+        ]
+      }
     },
     "florence": {
       "trees": [
@@ -8052,6 +8065,68 @@
         "mnt_001"
       ],
       "since": "2026-12-25",
+      "mailed": []
+    },
+    "chicago": {
+      "trees": [
+        "chi_001",
+        "chi_002",
+        "chi_003",
+        "chi_004",
+        "chi_005",
+        "chi_006",
+        "chi_007",
+        "chi_008",
+        "chi_009",
+        "chi_010",
+        "chi_011",
+        "chi_012",
+        "chi_013",
+        "chi_014",
+        "chi_015",
+        "chi_017",
+        "chi_018",
+        "chi_019",
+        "chi_020",
+        "chi_021",
+        "chi_022",
+        "chi_023",
+        "chi_024",
+        "chi_025",
+        "chi_026",
+        "chi_027",
+        "chi_028",
+        "chi_029",
+        "chi_030",
+        "chi_031",
+        "chi_032",
+        "chi_033",
+        "chi_034",
+        "chi_035",
+        "chi_036",
+        "chi_037",
+        "chi_038",
+        "chi_039",
+        "chi_040",
+        "chi_041",
+        "chi_042",
+        "chi_043",
+        "chi_044",
+        "chi_045",
+        "chi_046",
+        "chi_047",
+        "chi_048",
+        "chi_049",
+        "chi_051",
+        "chi_059",
+        "chi_060",
+        "chi_061",
+        "chi_062",
+        "chi_063",
+        "chi_064",
+        "chi_065"
+      ],
+      "since": "2026-12-26",
       "mailed": []
     }
   },
