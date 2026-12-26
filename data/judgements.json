@@ -349,6 +349,122 @@
    "agreed": true
   },
   {
+   "id": "sight:ab34344b-5d50-4ba6-ad4a-f1e7ace2c798",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Hollow Oak of Jenischpark",
+   "city": "Hamburg",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/ab34344b-5d50-4ba6-ad4a-f1e7ace2c798.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Live on hbg_002 as the lead: the whole Hollow Oak in snow, same trunk by the dark hollow at the base; two further photographs in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:c91b3d24-f1f7-40d7-91d8-aedd792cce05",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Birch-in-Oak of Jenischpark",
+   "city": "Hamburg",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/c91b3d24-f1f7-40d7-91d8-aedd792cce05.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Live on hbg_003 in the gallery: the Birch-in-Oak in full leaf with its lean and prop frame; a person at its foot keeps it out of the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:64e29857-98fa-4d69-9193-42cbd52e8f07",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Birch-in-Oak of Jenischpark",
+   "city": "Hamburg",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/64e29857-98fa-4d69-9193-42cbd52e8f07.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Live on hbg_003 as the lead: the split hollow trunk and prop frame in snow; two further photographs in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:47831bdb-5a23-4c6b-a3cb-1ec1f20b35c6",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Birch-in-Oak of Jenischpark",
+   "city": "Hamburg",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/47831bdb-5a23-4c6b-a3cb-1ec1f20b35c6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Live on hbg_003 in the gallery: the whole propped oak in leaf from the path; two further photographs duplicated the snow send and stayed off.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c1661429-f9f0-479a-ba56-983c9c0ac981",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "The Soldier’s Beech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_563e66eb1aa32638ed26aa65/C1661429-F9F0-479A-BA56-983C9C0AC981.jpg",
+   "reader_note": "\nSoldaterbøgen (The Soldier’s Beech) is located in Nørreskoven forest near Vejle, close to Store Pytsø. It has an interesting history dating back to the Second Schleswig War in 1864. During the Austrian occupation of Vejle, an Austrian soldier carved the outline of a soldier into the tree’s bark, together with the year 1864. \n\nThe beech tree was approximately 250 years old and became a historical reminder of the war and the occupation. Unfortunately, the tree fell during Storm Pia in December 20",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "hold",
+   "reason": "dead: the reader's note says the Soldaterbøgen near Vejle fell in Storm Pia in December 2023 and lies in the forest; the photographs of it standing are older. A fallen trunk never ships.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

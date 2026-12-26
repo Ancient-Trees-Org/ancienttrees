@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: eight reader photographs on two Jenischpark oaks, the Soldier's Beech held as fallen
+
+- Hamburg, Jenischpark: one reader sent four sets of photographs of two oaks. The Hollow Oak (hbg_002) now leads with their whole tree in snow; their view into the hollow with its iron rods and a close-up of the inside are in the gallery. The Birch-in-Oak (hbg_003) now leads with their snow view of the split trunk under its prop frame. Two summer views with a person at the foot, the trunk from the other side and a wide snow view are in the gallery. Two further photographs were the same frames sent twice and stay off. Each was compared with our page photograph and given a blind look: two blind "yes" and two "cannot tell", none against. The pins were placed by hand, so the place says nothing against them.
+- The Soldier's Beech (Soldaterbøgen, Nørreskoven near Vejle), from the same reader: held as `dead`. Their own note says it fell in Storm Pia in December 2023 and lies in the forest; the photographs of the 1864 carving show it before the storm. Kept as a lead with its history; no mail, since nothing the reader can do changes a fallen tree.
+- No open reports, note checks or reader edits; reader_backlog --unjudged empty at start and end. The owner-account leads from September and October (marked `mine`) were left as they stand.
+
 ## 2026-12-26, session: the press search also looks for newsletter writers and creators
 
 - On 25 December 507 new phones opened the app (24 to 54 a day before), 423 of them in the US. Aaron Parnas named it in his Christmas newsletter at 16:01 Dutch time; 118 of them came in the hour from 16:00.

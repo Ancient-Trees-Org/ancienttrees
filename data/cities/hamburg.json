@@ -51,18 +51,18 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://ancienttrees.app/photos/hbg_002-the-hollow-oak-of-jenischpark.jpg",
-        "license": "Provided by Rainer Lippert with permission, credit required",
-        "attribution": "Rainer Lippert",
-        "attribution_url": "https://www.monumentale-eichen.de/hamburg/othmarschen/",
+        "url": "https://ancienttrees.app/photos/hbg_002-the-hollow-oak-of-jenischpark-ab34344b.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 2140,
-        "height": 1427,
-        "note": "From Rainer Lippert's monumentale-eichen.de (https://www.monumentale-eichen.de/hamburg/othmarschen/), his caption 'Eiche im Jenischpark in Hamburg'. His permission by mail on 2026-10-10: 'Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link.' Matched because our entry already cites his page for this tree; looked at before approval. Not an open licence; ask him before reuse elsewhere.",
-        "permission": {
-          "words": "Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link",
-          "date": "2026-10-10"
-        }
+        "width": 1206,
+        "height": 1531,
+        "taken_month": 12,
+        "season_seen": "snow",
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "ab34344b-5d50-4ba6-ad4a-f1e7ace2c798",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The Hollow Oak itself in light snow: the whole open-grown veteran with its flared base and the dark open side of the trunk, the broad crown of heavy limbs. A good winter view beside our spring lead. Species seen: open-grown oak, deeply furrowed grey bark, heavy crooked limbs, a few brown oak leaves hanging on. Fits the description: the thickest oak on the lawn, trunk open on one side from the ground upwards as the recognition line says. Beside the photographs on the page: Both show one lone veteran oak on the open lawn with a short massive trunk opened by a dark hollow low down, splitting into a few thick limbs into a wide rounded crown; ours in spring from far across the lawn, the new one close in winter from another side.. The same trunk by: the dark hollow opening the short massive trunk at its base, under the first fork into heavy limbs. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "story": "Hamburg's thickest oak has a hole in it big enough to stand in. The opening runs up one side of the trunk from just above the ground to more than four metres, and the tree simply carries on around it: 8.30 metres of girth when it was last taped in April 2020, agreed to the centimetre by two separate German tree registers, and wider than any other pedunculate oak in the city.\n\nNobody recorded the planting. German arboriculture dates a tree like this from its trunk instead, which puts it at about 1600 with fifty years of tolerance either way, so somewhere between 375 and 475 years old. Either end of that band leaves it standing here long before the ground around it became a park. Jenischpark was laid out as an English landscape garden above the Elbe in the early 1800s, and the oak was already a large tree when that work began.\n\nIt has had help staying upright. In 1972 the tree surgeon Michael Maurer restored the trunk and braced the opening with iron rods, which are still in place and visible from several metres away. The park is free, open and ungated, and the oak stands about 100 metres east of the Jenischhaus, the villa that gives the place its name.",
       "how_to_recognise": "The trunk is open on one side, from just above the ground to over four metres up, with iron rods bracing the gap. It is the thickest oak in the park, about 100 metres east of the Jenischhaus.",
@@ -73,7 +73,53 @@
         ],
         "label": "September to October: acorns drop, and a good mast year buries the ground in them",
         "kind": "fruit"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hbg_002-the-hollow-oak-of-jenischpark.jpg",
+          "license": "Provided by Rainer Lippert with permission, credit required",
+          "attribution": "Rainer Lippert",
+          "attribution_url": "https://www.monumentale-eichen.de/hamburg/othmarschen/",
+          "status": "approved",
+          "width": 2140,
+          "height": 1427,
+          "note": "From Rainer Lippert's monumentale-eichen.de (https://www.monumentale-eichen.de/hamburg/othmarschen/), his caption 'Eiche im Jenischpark in Hamburg'. His permission by mail on 2026-10-10: 'Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link.' Matched because our entry already cites his page for this tree; looked at before approval. Not an open licence; ask him before reuse elsewhere.",
+          "permission": {
+            "words": "Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link",
+            "date": "2026-10-10"
+          }
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_002-the-hollow-oak-of-jenischpark-ab34344b-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1589,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "ab34344b-5d50-4ba6-ad4a-f1e7ace2c798-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_002-the-hollow-oak-of-jenischpark-ab34344b-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1586,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "ab34344b-5d50-4ba6-ad4a-f1e7ace2c798-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false
+        }
+      ]
     },
     {
       "id": "hbg_003",
@@ -98,18 +144,18 @@
       "location_precision": "confirmed",
       "curation_status": "ai_generated",
       "photo": {
-        "url": "https://ancienttrees.app/photos/hbg_003-the-birch-in-oak-of-jenischpark.jpg",
-        "license": "Provided by Rainer Lippert with permission, credit required",
-        "attribution": "Rainer Lippert",
-        "attribution_url": "https://www.monumentale-eichen.de/hamburg/3-kategorie/othmarschen-1/",
+        "url": "https://ancienttrees.app/photos/hbg_003-the-birch-in-oak-of-jenischpark-64e29857.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 2140,
-        "height": 1427,
-        "note": "From Rainer Lippert's monumentale-eichen.de (https://www.monumentale-eichen.de/hamburg/3-kategorie/othmarschen-1/), his caption 'Eiche mit Birke im Jenischpark in Hamburg'. His permission by mail on 2026-10-10: 'Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link.' Matched on his caption naming this tree and its place; looked at before approval. Not an open licence; ask him before reuse elsewhere.",
-        "permission": {
-          "words": "Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link",
-          "date": "2026-10-10"
-        }
+        "width": 1206,
+        "height": 1570,
+        "taken_month": 12,
+        "season_seen": "snow",
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "64e29857-98fa-4d69-9193-42cbd52e8f07",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The Birch-in-Oak in snow, close at the trunk: the oak split open at the base with a thinner stem rising inside it and the timber prop frame at the fork. Daylight; the snow makes it pale, which is no reason against it. Species seen: old oak bark, hollow split trunk, bare crooked limbs. Fits the description: the hollow open side of the leaning oak with the prop frame and crossbar at the fork, as the recognition line describes. Beside the photographs on the page: The new photograph is close at the base: a deeply hollow, split trunk forking into big limbs, a timber prop frame with a crossbar at the fork and a diagonal pole to the right. Ours shows the same propped trunk from across the lawn, the frame on the same side. Same lone tree on the open lawn. The reader's own summer photograph now in the gallery shows the same propped, leaning trunk.. The same trunk by: the hollow, split trunk with the timber prop frame and its crossbar braced at the fork. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "story": "A birch is growing inside this oak, and has been for decades. The oak's trunk is open along one side, a birch of roughly a hundred years took root in the gap, and neither has given way since; the two crowns have grown together overhead, so from underneath it reads as one canopy with two kinds of leaf in it.\n\nThe oak is the older half by two centuries, put at roughly 300 to 350 years by both sources that record it, and 6.74 metres round when it was measured in 2017. It leans badly enough to need a metal frame holding it up. That the two independent registers agree on the age and on the arrangement is worth noting, because a tree whose main feature is a curiosity rather than a measurement usually collects contradictions instead.\n\nIt stands in the southeast corner of Jenischpark, close to the Elbchaussee and about 500 metres from the hollow oak that is the thickest in the city. The park was laid out above the Elbe in the early 1800s as an English landscape garden, all sweeping lawns and arranged views. This is the arrangement nobody planned. Free, open, no gate, and the walk between the two oaks takes about ten minutes.",
       "how_to_recognise": "The leaning oak in the park's southeast corner, held by a metal frame, with a birch trunk rising out of the open side of it.",
@@ -120,7 +166,83 @@
         ],
         "label": "September to October: acorns drop, and a good mast year buries the ground in them",
         "kind": "fruit"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hbg_003-the-birch-in-oak-of-jenischpark.jpg",
+          "license": "Provided by Rainer Lippert with permission, credit required",
+          "attribution": "Rainer Lippert",
+          "attribution_url": "https://www.monumentale-eichen.de/hamburg/3-kategorie/othmarschen-1/",
+          "status": "approved",
+          "width": 2140,
+          "height": 1427,
+          "note": "From Rainer Lippert's monumentale-eichen.de (https://www.monumentale-eichen.de/hamburg/3-kategorie/othmarschen-1/), his caption 'Eiche mit Birke im Jenischpark in Hamburg'. His permission by mail on 2026-10-10: 'Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link.' Matched on his caption naming this tree and its place; looked at before approval. Not an open licence; ask him before reuse elsewhere.",
+          "permission": {
+            "words": "Ihr könnt gerne Fotos von meiner Seite verwenden, mit Namensangabe und Link",
+            "date": "2026-10-10"
+          }
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_003-the-birch-in-oak-of-jenischpark-c91b3d24.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 891,
+          "taken_month": 12,
+          "season_seen": "green",
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "c91b3d24-f1f7-40d7-91d8-aedd792cce05",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The Birch-in-Oak in full leaf, close: the leaning hollow trunk held up by its timber frame, one person standing at its foot. Goes in the gallery behind our lead. Species seen: oak leaves in a full summer crown, thick furrowed bark with hollows. Fits the description: the leaning oak held by a frame of props at the lawn's edge, a path curving past. Beside the photographs on the page: Both show one short, very thick trunk leaning hard to one side and forking into two main stems, held on its low side by a timber prop frame with an upright post, long diagonals and a crossbar; ours bare in spring from across the lawn, the new one in leaf from close by.. The same trunk by: the hard lean of the thick trunk, forking into two stems just above where the props meet it. A blind look agreed, by: a thick, short trunk leaning hard to one side that splits into two main stems just above where the props meet it. The lean is held up by a timber frame on the low side: one near-upright post, long diagonal props and a horizontal crossbar.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_003-the-birch-in-oak-of-jenischpark-47831bdb.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1581,
+          "taken_month": 12,
+          "season_seen": "green",
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "47831bdb-5a23-4c6b-a3cb-1ec1f20b35c6",
+          "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The Birch-in-Oak in full leaf from the path, the whole tree with its lean and its props, a person standing at the foot for scale. Gallery behind our lead. Species seen: oak foliage in a full summer crown, thick furrowed trunk. Fits the description: the leaning oak held by slanting props, at the edge of the open meadow by a path. Beside the photographs on the page: Both show one isolated veteran with a massive ribbed base, a strong lean and a low split into two leaders, propped on the leaning side by several angled poles; ours bare from further back, the new one in leaf from the path. The reader's own summer photograph now in the gallery shows the same propped, leaning trunk. So does their snow photograph of the split trunk and frame.. The same trunk by: the thick buttressed trunk leaning hard, splitting low into two leaders, its lean held by slanting props. A blind look agreed, by: a thick, buttressed trunk leaning hard to the right, splitting low into diverging leaders, with its leaning side held up by a row of about four slanting wooden props.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_003-the-birch-in-oak-of-jenischpark-64e29857-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 1560,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "64e29857-98fa-4d69-9193-42cbd52e8f07-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hbg_003-the-birch-in-oak-of-jenischpark-64e29857-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1206,
+          "height": 891,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "64e29857-98fa-4d69-9193-42cbd52e8f07-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_shown": false
+        }
+      ]
     },
     {
       "id": "hbg_004",

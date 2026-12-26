@@ -5584,6 +5584,42 @@
      "city_slug": "copenhagen",
      "display_name": null,
      "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "ab34344b-5d50-4ba6-ad4a-f1e7ace2c798",
+     "tree_id": "hbg_002",
+     "tree_name": "The Hollow Oak of Jenischpark",
+     "city": "Hamburg",
+     "city_slug": "hamburg",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "c91b3d24-f1f7-40d7-91d8-aedd792cce05",
+     "tree_id": "hbg_003",
+     "tree_name": "The Birch-in-Oak of Jenischpark",
+     "city": "Hamburg",
+     "city_slug": "hamburg",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "64e29857-98fa-4d69-9193-42cbd52e8f07",
+     "tree_id": "hbg_003",
+     "tree_name": "The Birch-in-Oak of Jenischpark",
+     "city": "Hamburg",
+     "city_slug": "hamburg",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "47831bdb-5a23-4c6b-a3cb-1ec1f20b35c6",
+     "tree_id": "hbg_003",
+     "tree_name": "The Birch-in-Oak of Jenischpark",
+     "city": "Hamburg",
+     "city_slug": "hamburg",
+     "display_name": null,
+     "live": "2026-12-26"
     }
    ],
    "sent": []

@@ -24976,9 +24976,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "held",
+   "why": "dead: the reader's own note says the Soldaterbøgen in Nørreskoven near Vejle fell in Storm Pia in December 2023 and was left lying in the forest. The three photographs (the 1864 soldier carving on the bark, twice, and the wooden signpost to it) show the trunk still standing, so they were taken before the storm. A fallen trunk never ships (CLAUDE.md Selection). Kept as a lead with its history; no mail, dead is not a reason the reader can fix.",
+   "seen": "2026-12-26",
+   "hold": "dead",
+   "judged": "2026-12-26"
   }
  ]
 }

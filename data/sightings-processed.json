@@ -14055,8 +14055,56 @@
    "pin_checked": "2026-12-26"
   },
   "c1661429-f9f0-479a-ba56-983c9c0ac981": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-26"
+  },
+  "ab34344b-5d50-4ba6-ad4a-f1e7ace2c798": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "hbg_002",
+   "city_slug": "hamburg",
+   "file": "hbg_002-the-hollow-oak-of-jenischpark-ab34344b.jpg",
+   "reason": "The Hollow Oak itself in light snow: the whole open-grown veteran with its flared base and the dark open side of the trunk, the broad crown of heavy limbs. A good winter view beside our spring lead. Species seen: open-grown oak, deeply furrowed grey bark, heavy crooked limbs, a few brown oak leaves ",
+   "lat": 53.552889,
+   "lon": 9.867611,
+   "extras": 2,
+   "pin_checked": "2026-12-26"
+  },
+  "c91b3d24-f1f7-40d7-91d8-aedd792cce05": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "hbg_003",
+   "city_slug": "hamburg",
+   "file": "hbg_003-the-birch-in-oak-of-jenischpark-c91b3d24.jpg",
+   "reason": "The Birch-in-Oak in full leaf, close: the leaning hollow trunk held up by its timber frame, one person standing at its foot. Goes in the gallery behind our lead. Species seen: oak leaves in a full summer crown, thick furrowed bark with hollows. Fits the description: the leaning oak held by a frame o",
+   "lat": 53.548081,
+   "lon": 9.871666,
+   "extras": 1,
+   "pin_checked": "2026-12-26"
+  },
+  "64e29857-98fa-4d69-9193-42cbd52e8f07": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "hbg_003",
+   "city_slug": "hamburg",
+   "file": "hbg_003-the-birch-in-oak-of-jenischpark-64e29857.jpg",
+   "reason": "The Birch-in-Oak in snow, close at the trunk: the oak split open at the base with a thinner stem rising inside it and the timber prop frame at the fork. Daylight; the snow makes it pale, which is no reason against it. Species seen: old oak bark, hollow split trunk, bare crooked limbs. Fits the descr",
+   "lat": 53.548081,
+   "lon": 9.871666,
+   "extras": 2,
+   "pin_checked": "2026-12-26"
+  },
+  "47831bdb-5a23-4c6b-a3cb-1ec1f20b35c6": {
+   "outcome": "added",
+   "date": "2026-12-26",
+   "tree_id": "hbg_003",
+   "city_slug": "hamburg",
+   "file": "hbg_003-the-birch-in-oak-of-jenischpark-47831bdb.jpg",
+   "reason": "The Birch-in-Oak in full leaf from the path, the whole tree with its lean and its props, a person standing at the foot for scale. Gallery behind our lead. Species seen: oak foliage in a full summer crown, thick furrowed trunk. Fits the description: the leaning oak held by slanting props, at the edge",
+   "lat": 53.548081,
+   "lon": 9.871666,
+   "extras": 3,
+   "pin_checked": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
