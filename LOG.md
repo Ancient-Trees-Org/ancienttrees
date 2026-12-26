@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: a big oak in Briarlake Forest Park live
+
+- New on the map: The Big Oak of Briarlake Forest Park (atlanta/atl_013), in a public park north-east of Decatur, Georgia. A reader sent it through the app with both photographs showing the same tree (the lead is the whole tree; the second looks up into its forks). They placed the pin by hand, so it is approximate. The species is given as Oak (Quercus sp.). The reader gave a girth of 900 cm, which looks far too big for the trunk in the photograph, so it stays off the page (noted in verify_notes). The Atlanta intro now counts two visitor trees. Titles are in all eight app languages.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or open feedback. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-26 reader judge: a willow oak in Winston-Salem live
 
 - New on the map: The Willow Oak of Magnolia Street (winston-salem/wns_001), Ardmore, Winston-Salem, North Carolina. A reader sent it through the app with a phone GPS fix. It is a big many-stemmed oak by the sidewalk, about 6.5 m round by the reader's measure (in the story as theirs). Their photograph leads. It is a new one-tree place with an intro, question block and FAQ, North Carolina is in us-states.json, and its titles are in all eight app languages.

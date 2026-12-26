@@ -3919,6 +3919,23 @@
    },
    "tree": "glenmoore/gle_001"
   },
+  "997e962a-1e5a-48a5-8a44-14b41c4bd35c": {
+   "extras": {
+    "1": {
+     "date": "2026-12-26",
+     "file": "atl_013-the-big-oak-of-briarlake-forest-park-997e962a-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the long curving limb on the left and the low limb snaking out to the right with a broken stub beside it",
+     "in_new": "left edge rising to the top, low limb across the lower right, stub at lower left",
+     "in_old": "left limb rising from the main fork, snaking limb at mid-right below the fork, stub at left of the trunk"
+    }
+   },
+   "tree": "atlanta/atl_013"
+  },
   "9a88b1d3-724d-43f0-8df0-5873cf98d6c7": {
    "extras": {
     "1": {

@@ -25464,9 +25464,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-26"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-26: the whole tree from near its foot, looking up: a thick, dark, blocky-barked trunk rising straight and forking high into several heavy, crooked limbs, the crown bare with a few brown leaves on sprouts low on the trunk, woods of pines and bare trees around, a low pale wall, a brick sign-like structure and a road with a sidewalk behind, blue sky, daylight, colour. A person with a dog far off on the sidewalk, a speck at card size. No sign is the subject. Live as atlanta/atl_013 under the closed list (Hidde, 2026-11-17).",
+   "seen": "2026-12-26",
+   "judged": "2026-12-26",
+   "published_as": "atlanta/atl_013"
   }
  ]
 }

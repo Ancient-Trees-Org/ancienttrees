@@ -2,7 +2,7 @@
   "city": "Atlanta",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Trees Atlanta keeps a list of the city's biggest trees, and its champions turn up in odd places, beside the drive to a tennis centre, outside the High Museum, leaning over the BeltLine path. Eleven trees here come from that list, and a visitor sent us a twelfth, a ginkgo in Decatur's Adair Park. The tallest, a tulip tree in Atlanta Memorial Park, was measured at 50.6 metres. The oldest by its own account is the Grandfather Beech, which Atlanta Magazine dates to 1863. Most are free to see.",
+  "intro": "Trees Atlanta keeps a list of the city's biggest trees, and its champions turn up in odd places, beside the drive to a tennis centre, outside the High Museum, leaning over the BeltLine path. Eleven trees here come from that list, and visitors sent us two more: a ginkgo in Decatur's Adair Park and a big oak in Briarlake Forest Park, north-east of Decatur. The tallest, a tulip tree in Atlanta Memorial Park, was measured at 50.6 metres. The oldest by its own account is the Grandfather Beech, which Atlanta Magazine dates to 1863. Most are free to see.",
   "meta_description": "Atlanta's champion trees, from a 50.6-metre tulip tree by a tennis centre to the Grandfather Beech and the ginkgo outside the High Museum.",
   "question_meta": "The oldest tree on Atlanta's list is the Grandfather Beech, dated to 1863 by Atlanta Magazine. An Oakland Cemetery magnolia dates from after the Civil War.",
   "question_answer": "The oldest tree on this Atlanta list is the Grandfather Beech at the Outdoor Activity Center in southwest Atlanta, which Atlanta Magazine dates to 1863, about 160 years ago, though it gives no basis for the year. Close behind is a southern magnolia in Oakland Cemetery that a Confederate soldier's brother planted after the Civil War, and which now holds up the soldier's leaning gravestone. Most of the city's other champion trees have never been dated.",
@@ -489,6 +489,69 @@
           "sighting_id": "13cfb80c-819a-4875-a382-2d95f3156bd8",
           "note": "Photographed by a reader and sent to Ancient Trees (2026-11-19, through the app); viewed and approved on 2026-11-19: the whole ginkgo from the park lawn in full autumn gold, a thick straight trunk by a white picket fence, fallen yellow leaves over the grass, white clapboard buildings behind, blue sky, daylight, colour; a second frame from the street side shows the same tree with an interpretive sign beside it. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
           "season_seen": "turning"
+        }
+      ]
+    },
+    {
+      "id": "atl_013",
+      "name": "The Big Oak of Briarlake Forest Park",
+      "species": "Oak (Quercus sp.)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Briarlake Forest Park, off Briarlake Road, DeKalb County, Georgia",
+        "latitude": 33.8447638891921,
+        "longitude": -84.2722073951215,
+        "neighbourhood": "Briarlake"
+      },
+      "how_to_recognise": "A big dark-barked oak with a thick straight trunk that forks high into several heavy, crooked limbs, near the park's edge with a low pale wall and a road with a sidewalk just beyond it.",
+      "access": "Free. In Briarlake Forest Park, a public park with footpaths.",
+      "verified_sources": [],
+      "story": "A big old oak in Briarlake Forest Park, a wooded park with footpaths in DeKalb County, north-east of Decatur, Georgia. Its trunk rises straight and thick before it forks high into a spread of heavy, crooked limbs.",
+      "found_by_reader": {
+        "sighting_id": "997e962a-1e5a-48a5-8a44-14b41c4bd35c",
+        "date": "2026-12-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "997e962a-1e5a-48a5-8a44-14b41c4bd35c",
+        "date": "2026-12-26",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (997e962a-1e5a-48a5-8a44-14b41c4bd35c, through the app, location_kind placed). Photographs viewed: the whole tree from near its foot, looking up: a thick, dark, blocky-barked trunk rising straight and forking high into several heavy, crooked limbs, the crown bare with a few brown leaves on sprouts low on the trunk, woods of pines and bare trees around, a low pale wall, a brick sign-like structure and a road with a sidewalk behind, blue sky, daylight, colour. A person with a dog far off on the sidewalk, a speck at card size. No sign is the subject. A second frame looks straight up the same trunk into the forks. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Park from OpenStreetMap at the pin (Briarlake Forest Park, footways around it; nearest address Amberwood Drive NE, 30345). The reader's own figures: name 'Oak in Decatur', species 'Oak', no age, girth 900 cm. That girth (about 2.9 m across) looks far larger than the trunk in the photograph, so it is left off the page and out of girth_cm until somebody measures again. No register entry within 100 m, no encyclopaedia article within 300 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/atl_013-big-oak-of-briarlake-forest-park.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_963228790aa813f312372bf7",
+        "sighting_id": "997e962a-1e5a-48a5-8a44-14b41c4bd35c",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole tree from near its foot, looking up: a thick, dark, blocky-barked trunk rising straight and forking high into several heavy, crooked limbs, the crown bare with a few brown leaves on sprouts low on the trunk, woods of pines and bare trees around, a low pale wall, a brick sign-like structure and a road with a sidewalk behind, blue sky, daylight, colour. A person with a dog far off on the sidewalk, a speck at card size. No sign is the subject. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/atl_013-the-big-oak-of-briarlake-forest-park-997e962a-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_963228790aa813f312372bf7",
+          "sighting_id": "997e962a-1e5a-48a5-8a44-14b41c4bd35c-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

@@ -1030,6 +1030,34 @@
    "agreed": null
   },
   {
+   "id": "lead:997e962a-1e5a-48a5-8a44-14b41c4bd35c",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Oak in Decatur",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_963228790aa813f312372bf7/997E962A-1E5A-48A5-8A44-14B41C4BD35C.jpg",
+   "reader_note": "It’s quite large, part of a beautiful walk ",
+   "reader_girth_cm": 900,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "A big old oak in Briarlake Forest Park north-east of Decatur, thick straight trunk forking high into heavy crooked limbs; two photographs of the whole tree in daylight, hand-placed pin in a public park with footpaths. Live as atlanta/atl_013 with an approximate pin; the reader's 900 cm girth looked too large for the photograph and stays off the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",
