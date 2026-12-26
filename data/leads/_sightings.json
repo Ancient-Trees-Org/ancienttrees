@@ -25187,6 +25187,82 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "sandholts-lyndelse/sdl_001"
+  },
+  {
+   "sighting_id": "fabc5497-1e1d-4364-8806-92f525ad6818",
+   "user_id": "p_7a4e6552da477be959b066ed",
+   "mine": false,
+   "name": "Japanese Pagoda Tree in Sárospatak",
+   "unsure_among": null,
+   "species": "Japanese Pagoda Tree",
+   "age": "200",
+   "girth_cm": 566,
+   "girth_hugs": null,
+   "note": "The \"Wise Tree\" of Sárospatak Castle Garden\nStanding in the historic garden of Rákóczi Castle in Sárospatak, this ancient Japanese pagoda tree (Sophora japonica), affectionately known as the \"Wise Tree,\" is the oldest living inhabitant of the park.\nEstimated to be around 190–200 years old, the tree was likely planted in the late 1820s when the former Renaissance and Baroque castle grounds were redesigned into a romantic English landscape garden. Over nearly two centuries, it has grown to impress",
+   "latitude": 48.3157586691363,
+   "longitude": 21.5677723941443,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_7a4e6552da477be959b066ed/FABC5497-1E1D-4364-8806-92F525AD6818.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/fabc5497-1e1d-4364-8806-92f525ad6818-extra-1.jpg",
+    "out/sightings/fabc5497-1e1d-4364-8806-92f525ad6818-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
+  },
+  {
+   "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "Brahetrolleborg Retrenching Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 55.120409708934,
+   "longitude": 10.3832639210293,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/2359F9E1-BE59-4D7C-83DC-1D738D6100CD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/2359f9e1-be59-4d7c-83dc-1d738d6100cd-extra-1.jpg",
+    "out/sightings/2359f9e1-be59-4d7c-83dc-1d738d6100cd-extra-2.jpg",
+    "out/sightings/2359f9e1-be59-4d7c-83dc-1d738d6100cd-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
