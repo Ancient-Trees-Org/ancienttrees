@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 night run: nothing new from readers, nothing to write, iOS scheduled run still red
+
+- Rung 1: reader backlog empty; four new tree notes (Patriarch Tree, Pando, Old Rosy, Peel Forest) read, none on the closed hide list, marked seen.
+- Rung 2: health.py exits 1 only for the iOS app. The scheduled run of 2026-12-25 21:48 failed on two UI tests, AmbassadorAskWalk testFullCitySheetSeatOpensApplySignedIn (hittability of "ambassador-wanted", line 39) and PushWalk testAfterANoItSaysHow ("no way back", line 110). Both look like timing flakes on a busy macOS runner (the same shape as the 2026-12-24 fixes). I could not reproduce them here (Linux runner, no Xcode), so I changed no test code. They need a session on the Mac. The web error type "disabledUntilTimestamp" is orange but under the 3 pages / 5 reports bar.
+- Rungs 5 to 10: own research is paused, 0 READY leads, enrich says nothing to do anywhere. No trees made.
+
 ## 2026-12-26 reader judge: Katikati's two kauri were one tree, merged
 
 - Report 1000242: the reader who added the Kaimai Kauri (kti_001) said it is the same tree as the Tuahu Kauri (kti_002). This was checked against more than their word: the sign in their photograph gives exactly the figures a 2019 blog measured on the Tuahu Kauri (12.8 m to the first limb, 2.7 m across), both entries have a boardwalk round the trunk, and their earlier mail put the start at the end of Hot Springs Road, the Tuahu Track car park. Kept kti_001 with the reader's photographs. It now has kti_002's pin (OpenStreetMap plus two iNaturalist fixes accurate to 4 m; the app's position from when it was sent lay 12 km off, on farmland north of Katikati), its three sources, girth 848 cm and the DOC track facts, and the story names it the Tuahu Kauri. kti_002 retired with `retire.py` as a duplicate (slug on REMOVED_TREE_SLUGS, as for the other recent duplicates; no structural redirect work while the Google cut holds).
