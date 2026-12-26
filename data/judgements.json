@@ -1002,6 +1002,34 @@
    "agreed": null
   },
   {
+   "id": "lead:fb9c856d-c7e9-4e76-8ecb-3d3b924085bd",
+   "seen": "2026-12-26",
+   "kind": "a tree we do not map",
+   "tree": "Willow Oak",
+   "city": null,
+   "species": "Willow Oak",
+   "photo": "p_024ce37ef311cd577d052fe6/FB9C856D-C7E9-4E76-8ECB-3D3B924085BD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 650,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Willow Oak"
+   },
+   "verdict": "publish",
+   "reason": "A big many-stemmed willow oak by the sidewalk in Ardmore, Winston-Salem, girth about 650 cm by the reader; phone GPS fix at the tree, photograph shows the whole lower tree in daylight. Live as winston-salem/wns_001, seen from the sidewalk.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

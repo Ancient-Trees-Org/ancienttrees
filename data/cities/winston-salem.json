@@ -1,0 +1,76 @@
+{
+  "city": "Winston-Salem",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Winston-Salem is a city in the Piedmont of North Carolina, grown from the Moravian town of Salem and the tobacco town of Winston. In Ardmore, a neighbourhood of tree-lined streets south-west of downtown, a willow oak by the sidewalk on Magnolia Street has a trunk that splits low into many tall stems. A visitor sent it to us in December and measured it at about 6.5 metres round.",
+  "meta_description": "A many-stemmed willow oak by the sidewalk on Magnolia Street in Ardmore, Winston-Salem, North Carolina: where it stands and what is known.",
+  "hero_tree_id": "wns_001",
+  "oldest_tree_id": "wns_001",
+  "question_meta": "The willow oak of Magnolia Street in Winston-Salem: where to find it and what is known about it.",
+  "question_answer": "A big willow oak stands by the sidewalk on Magnolia Street in Ardmore, south-west of downtown Winston-Salem; a visitor measured its trunk at about 6.5 metres round.",
+  "question_context": "Winston-Salem lies in the Piedmont of North Carolina, the rolling country between the mountains and the coastal plain. The city joined two towns in 1913: Salem, founded by Moravian settlers in the eighteenth century, and Winston, which grew up around tobacco. Ardmore is one of its residential neighbourhoods, south-west of downtown, with houses set back behind lawns and old trees along the streets. On Magnolia Street, beside the sidewalk and next to a black iron gate, grows the oak a visitor sent us. It is a willow oak, Quercus phellos, an oak native to the eastern United States whose narrow leaves look more like a willow's than an oak's. This one divides just above a broad, flaring foot into many tall stems that climb together into one wide crown. The visitor photographed it in December, with the crown nearly bare, and measured the trunk at about 6.5 metres round. We do not yet know its age or height, or who planted it; anyone who knows the street's history is welcome to tell us. The garden beside it is private, so look from the sidewalk.",
+  "faq": [
+    {
+      "q": "Where is the willow oak on Magnolia Street?",
+      "a": "By the sidewalk on Magnolia Street in Ardmore, south-west of downtown Winston-Salem, next to a black iron gate."
+    },
+    {
+      "q": "How big is it?",
+      "a": "About 6.5 metres round the trunk, as a visitor measured it. No age, height or planting record is known to us."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes, from the sidewalk, which is public. The garden beside the tree is private."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wns_001",
+      "name": "The Willow Oak of Magnolia Street",
+      "species": "Willow Oak (Quercus phellos)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Beside the sidewalk on Magnolia Street, Ardmore, Winston-Salem, North Carolina",
+        "latitude": 36.082226,
+        "longitude": -80.281608,
+        "neighbourhood": "Ardmore"
+      },
+      "how_to_recognise": "A grey oak with a huge flaring foot that splits low into a crowd of tall upright stems, standing by the sidewalk next to a black iron gate.",
+      "access": "Free. Seen from the sidewalk on Magnolia Street; the garden beside it is private.",
+      "verified_sources": [],
+      "story": "Just above its flaring foot this willow oak breaks into a crowd of great upright stems, and its trunk is about 6.5 metres round, as a visitor measured it. It stands by the sidewalk on Magnolia Street in Ardmore, a neighbourhood south-west of downtown Winston-Salem, North Carolina. Willow oaks are native to the eastern United States and take their name from their narrow, willow-like leaves.",
+      "found_by_reader": {
+        "sighting_id": "fb9c856d-c7e9-4e76-8ecb-3d3b924085bd",
+        "date": "2026-12-26"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "fb9c856d-c7e9-4e76-8ecb-3d3b924085bd",
+        "moved_m": 0,
+        "date": "2026-12-26",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-26 reader judge: sent by a reader (fb9c856d-c7e9-4e76-8ecb-3d3b924085bd, through the app, location_kind device). Photograph viewed: the whole lower tree from beside its foot: a massive flaring grey trunk that splits low into many tall upright stems, the crown bare with a few brown leaves left, a sidewalk, a black iron gate, a street and a pale house behind, low sun, daylight, colour. No people, no sign. Published under the closed list for a reader's tree (Hidde, 2026-11-17). Street from OpenStreetMap at the fix (Magnolia Street, Ardmore, Winston-Salem). The tree stands by the sidewalk, seen from public ground. The reader's own figures: name 'Willow Oak', species 'Willow Oak', no age, girth 650 cm (in the story as theirs, not in girth_cm). No register entry within 100 m, no encyclopaedia article within 300 m.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wns_001-willow-oak-of-magnolia-street.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_024ce37ef311cd577d052fe6",
+        "sighting_id": "fb9c856d-c7e9-4e76-8ecb-3d3b924085bd",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-26, through the app); viewed and approved on 2026-12-26: the whole lower tree from beside its foot: a massive flaring grey trunk that splits low into many tall upright stems, the crown bare with a few brown leaves left, a sidewalk, a black iron gate, a street and a pale house behind, low sun, daylight, colour. No people, no sign. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

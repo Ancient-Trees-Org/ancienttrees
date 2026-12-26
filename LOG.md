@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: a willow oak in Winston-Salem live
+
+- New on the map: The Willow Oak of Magnolia Street (winston-salem/wns_001), Ardmore, Winston-Salem, North Carolina. A reader sent it through the app with a phone GPS fix. It is a big many-stemmed oak by the sidewalk, about 6.5 m round by the reader's measure (in the story as theirs). Their photograph leads. It is a new one-tree place with an intro, question block and FAQ, North Carolina is in us-states.json, and its titles are in all eight app languages.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or open feedback. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-26 reader judge: three mail replies filed, nothing else waiting
 
 - No trees, photographs, reports, note checks, reader edits, tips or copyright notices waiting; `reader_backlog.py --unjudged` was empty at the start and the end.
