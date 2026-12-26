@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-26 reader judge: nothing new waiting, one mail reaction filed
+
+- Nothing changed on the site. No reader's tree, photograph, report, note check, reader edit, tip, copyright notice or further photograph was waiting. The two Seoul photographs were already judged in the run before; the intake has now emptied them from the queue file.
+- Feedback 3130 was an emoji reaction to one of our mails, with no words. It is closed `handled`.
+- The 12 older own-account (`mine`) leads in _sightings.json were left as before. reader_backlog --unjudged was empty at the start and at the end. The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 night run (second attempt): enrichment pass, Oxford Pagoda Tree girth
 
 Rung 5. One verify pass over yakushima, genoa and oxford (11 trees, 26 gaps). It closed one: oxf_007 gets girth 343 cm (University of Oxford Parks page, measured 2025; the page does not say 1.30 m). Magdalen's pages timed out for oxf_008's access line, no coordinates for the pin. The other 25 gaps are recorded as 90-day dead ends. Claims released, preflight 0 problems. Ready leads: 0; own research is paused, so nothing else was on the shelf. Pass cost not logged (agent: 68k tokens).
