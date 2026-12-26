@@ -2358,6 +2358,18 @@
    "first_seen": "2026-12-24",
    "status": "fixed",
    "fixed_in": "954d0413c"
+  },
+  {
+   "id": "ESC-2026-12-26-a-reader-s-yes-to-the-mail-ambassador-fo",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/reader_mail_replies.py:75",
+   "summary": "A reader's yes to the mail \"Ambassador for <place>?\" was never picked up",
+   "first_seen": "2026-12-26",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/test_reader_mail_replies.py",
+   "fixed_in": "c7bade9f9"
   }
  ]
 }
