@@ -25354,6 +25354,49 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "seoul/seo_010"
+  },
+  {
+   "sighting_id": "8485c272-32fc-41fc-80e7-97e1b37c1c6f",
+   "user_id": "p_e6433d003905deb21485153b",
+   "mine": false,
+   "name": "A tree in Venice",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.432975,
+   "longitude": 12.3379916666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_e6433d003905deb21485153b/8485C272-32FC-41FC-80E7-97E1B37C1C6F.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 1338,
+   "register": {
+    "verdict": "near",
+    "why": "the nearest register entry is 70 m away (italy-masaf): possibly the same tree, possibly its neighbour, so check before leaning on it",
+    "nearest": [
+     {
+      "lat": 45.433108,
+      "lng": 12.338869,
+      "source": "italy-masaf",
+      "designation": "Albero monumentale d'Italia",
+      "name": "Sofora del Giappone",
+      "species": "Styphnolobium japonicum (L.) Schott",
+      "girth_cm": 282.0,
+      "height_m": 16.0,
+      "distance_m": 70.1
+     }
+    ]
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
