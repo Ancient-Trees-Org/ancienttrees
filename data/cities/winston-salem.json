@@ -84,7 +84,8 @@
           "contributor_user_id": "p_a2afd485c059f22bfa1dc141",
           "sighting_id": "a6cb5b70-db17-4905-90b9-1f8b313b1dcf",
           "note": "Photographed by a reader and sent through the app (2026-12-26); in the strip since 2026-12-26, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-12-26"
+          "live_first_on": "2026-12-26",
+          "season_seen": "bare"
         },
         {
           "url": "https://ancienttrees.app/photos/wns_001-the-willow-oak-of-magnolia-street-dabd48fe.jpg",
@@ -98,7 +99,8 @@
           "contributor_user_id": "p_a2afd485c059f22bfa1dc141",
           "sighting_id": "dabd48fe-ec5d-4d9d-935c-f42b767b942a",
           "note": "Photographed by a reader and sent through the app (2026-12-26); in the strip since 2026-12-26, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
-          "live_first_on": "2026-12-26"
+          "live_first_on": "2026-12-26",
+          "season_seen": "bare"
         }
       ]
     }

@@ -1102,6 +1102,50 @@
    "agreed": null
   },
   {
+   "id": "sight:a6cb5b70-db17-4905-90b9-1f8b313b1dcf",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Willow Oak of Magnolia Street",
+   "city": "Winston-Salem",
+   "species": "Willow Oak (Quercus phellos)",
+   "photo": "out/sightings/a6cb5b70-db17-4905-90b9-1f8b313b1dcf.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Willow Oak (Quercus phellos)"
+   },
+   "verdict": "publish",
+   "reason": "A second visitor's photograph of the Willow Oak of Magnolia Street: the whole tree, flaring foot and low split into upright stems, same trunk as the lead by our look and the blind look. Confirmed in the gallery; the finder's photograph stays the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:dabd48fe-ec5d-4d9d-935c-f42b767b942a",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Willow Oak of Magnolia Street",
+   "city": "Winston-Salem",
+   "species": "Willow Oak (Quercus phellos)",
+   "photo": "out/sightings/dabd48fe-ec5d-4d9d-935c-f42b767b942a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Willow Oak (Quercus phellos)"
+   },
+   "verdict": "publish",
+   "reason": "A second visitor's photograph of the Willow Oak of Magnolia Street: the flaring foot, the knot below the split and the iron fence, same trunk as the lead by our look and the blind look. Confirmed in the gallery; the finder's photograph stays the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

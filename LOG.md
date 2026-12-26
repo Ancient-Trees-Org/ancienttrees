@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: a second visitor's photographs of the Winston-Salem willow oak
+
+- Two app photographs from a second visitor of The Willow Oak of Magnolia Street (winston-salem/wns_001), added by another reader earlier today, are confirmed in its gallery. They were already up there under live first. One shows the whole tree from the sidewalk, the other its flaring foot beside the iron fence. Both judges matched the same trunk: the low split into upright stems, and the knot just below it. The finder's sharp photograph stays the lead. Both new ones are filed as `bare`.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or open feedback. The 12 old `lead` rows without a `hold` are the owner's own September and October sightings, left as before. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-26 night run, fourth attempt: nothing shipped, said plainly
 - No claims standing, `leads.py --ready` 0, health.py rung 2 clear, no open SPEED/CODE/BUG rows in code-audit.json, `recognise.py --stuck` and `reader_words.py` empty. The only written-and-unpublished entry is bos_046 again: I merged it into boston.json and preflight refused it (slug in REMOVED_TREE_SLUGS, retired on purpose), so I reverted. Still do not re-merge it; its stale entry in boston-common-verified.json is the thing that keeps showing. wxf_001 (pin in Bunclody) and the taiwan entry need a verify pass, which own research pausing forbids. `enrich.py --next` names nine long-tail cities outside the kept set, which the enrichment rule excludes. No trees shipped.
 
