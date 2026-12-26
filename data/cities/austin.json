@@ -308,12 +308,19 @@
       "story": "This oak grew up wild on the bank of Waller Creek, and downtown Austin was built around it. The University of Texas has specimens of the species that were collected along the creek in 1901, 1933 and 1945, so the oaks here are a native population and were not planted for the park.\n\nIt is a Durand oak, also called bastard oak, and in 2014 it was certified as one of the largest in Texas, sharing the title of state champion. The 2021 measurement was 4.29 metres round and 13.7 metres tall. Its age is not known. At least four other large Durand oaks grow in the same park.",
       "how_to_recognise": "You can recognise it by the numbered metal tag, 809, nailed to its trunk, about 4.3 metres round; four other big Durand oaks stand nearby. It stands on the east bank of Waller Creek, just south of East 3rd Street.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/aus_007-the-durand-oak-of-sir-swante-palm-park.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_43296b4149990a775a24a4a6",
+        "sighting_id": "6dd5f468-2fe6-4538-9e6f-6e80e8fbd960",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The whole oak from below: a thick, gnarled, burred trunk that forks into heavy crooked limbs, a broad crown with thinning brown and green leaves, on a mulched bank above a concrete creek channel with a road bridge and apartment blocks behind. The page has no photograph yet. Species seen: small narrow oak-like leaves going brown on a semi-evergreen crown, dark rough deeply fissured bark, a massive short trunk with burls. Fits the description: a big old oak on the bank of an urban creek channel downtown with a road bridge just behind, which fits the east bank of Waller Creek just south of East 3rd Street; a second big oak stands to the left as the page says; sent 8 m from our pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": [],
       "official_register": {
         "name": "Texas Big Tree Registry (Texas A&M Forest Service), no. 1111",
         "url": null
@@ -367,8 +374,8 @@
       "age_estimate": "not documented",
       "location": {
         "address": "Zilker Park, near Barton Springs Pool, in the vicinity of 2201 Barton Springs Road / 802 Azie Morton Road",
-        "latitude": 30.2628,
-        "longitude": -97.7695,
+        "latitude": 30.26285,
+        "longitude": -97.769158,
         "neighbourhood": "Zilker / Barton Springs"
       },
       "verified_sources": [
@@ -378,17 +385,32 @@
       ],
       "access": "Free. Stands in Zilker Metropolitan Park, one of Austin's largest and most-visited public parks, near Barton Springs Pool; open during park hours.",
       "transport": "In Zilker Park near Barton Springs Pool, about a 20-25 minute walk or a short Capital Metro bus ride south of downtown Austin across the Lamar or South First bridges.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "This pecan was Austin's Tree of the Year in 2011, as the best large tree in the city. Margret Hoffman, a former council member whom people in Austin called the Tree Lady, came to the ceremony. How old it is has not been recorded. It grows in Zilker Park near Barton Springs Pool, and people do yoga and sit in the shade under it.",
-      "how_to_recognise": "You can recognise it by the people in its shade: a big pecan used as a yoga and resting spot. It stands in Zilker Park near Barton Springs Pool; the exact spot is unconfirmed, so a reader's photo helps.",
+      "how_to_recognise": "You can recognise it by the people in its shade: a big pecan on an open lawn used as a yoga and resting spot, with a stone marker at its foot. It stands in Zilker Park near Barton Springs Pool, beside a car park.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/aus_009-the-mother-pecan.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "people_shown": true,
+        "source": "contributor",
+        "contributor_user_id": "p_43296b4149990a775a24a4a6",
+        "sighting_id": "1c631021-6ffc-4ba3-8a92-63175355e6ce",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-26: The whole pecan in winter against a blue sky: a short massive trunk that splits into several big ascending limbs and a wide spreading crown, on an open lawn with a car park behind, a stone marker with a plaque at its foot. A visitor stands at the trunk for scale. The page has no photograph yet. Species seen: bare winter crown of a large hickory-type tree, coarse furrowed grey-brown bark, many long ascending limbs, a few old nuts or husks left in the twigs. Fits the description: a big lone shade tree on a lawn in a large park beside a parking area, with a commemorative stone marker at its foot, which fits the Tree of the Year pecan near Barton Springs Pool in Zilker Park; sent 33 m from our approximate pin.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "photos": []
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "1c631021-6ffc-4ba3-8a92-63175355e6ce",
+        "moved_m": 33,
+        "date": "2026-12-26",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "aus_010",

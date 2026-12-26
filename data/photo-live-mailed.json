@@ -1999,7 +1999,26 @@
   },
   "p_43296b4149990a775a24a4a6": {
    "last": "2026-12-26",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "1c631021-6ffc-4ba3-8a92-63175355e6ce",
+     "tree_id": "aus_009",
+     "tree_name": "The Mother Pecan",
+     "city": "Austin",
+     "city_slug": "austin",
+     "display_name": null,
+     "live": "2026-12-26"
+    },
+    {
+     "sighting_id": "6dd5f468-2fe6-4538-9e6f-6e80e8fbd960",
+     "tree_id": "aus_007",
+     "tree_name": "The Durand Oak of Sir Swante Palm Park",
+     "city": "Austin",
+     "city_slug": "austin",
+     "display_name": null,
+     "live": "2026-12-26"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "ee80ee46-48b1-4e89-bc8d-23c892d50b1d",

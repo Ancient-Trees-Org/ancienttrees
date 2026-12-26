@@ -14350,6 +14350,30 @@
    "date": "2026-12-26",
    "tree_id": "lon_001",
    "reason": "wrong_tree: test data from our own UI-test account ('Demo', the test phone's Amsterdam point). The photograph shows a broadleaf camphor on a fenced mound at a Japanese shrine, not the hollow propped yew of Totteridge churchyard."
+  },
+  "1c631021-6ffc-4ba3-8a92-63175355e6ce": {
+   "outcome": "published",
+   "date": "2026-12-26",
+   "tree_id": "aus_009",
+   "city_slug": "austin",
+   "file": "aus_009-the-mother-pecan.jpg",
+   "reason": "The whole pecan in winter against a blue sky: a short massive trunk that splits into several big ascending limbs and a wide spreading crown, on an open lawn with a car park behind, a stone marker with a plaque at its foot. A visitor stands at the trunk for scale. The page has no photograph yet. Spec",
+   "lat": 30.26285,
+   "lon": -97.7691583333333,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
+  },
+  "6dd5f468-2fe6-4538-9e6f-6e80e8fbd960": {
+   "outcome": "published",
+   "date": "2026-12-26",
+   "tree_id": "aus_007",
+   "city_slug": "austin",
+   "file": "aus_007-the-durand-oak-of-sir-swante-palm-park.jpg",
+   "reason": "The whole oak from below: a thick, gnarled, burred trunk that forks into heavy crooked limbs, a broad crown with thinning brown and green leaves, on a mulched bank above a concrete creek channel with a road bridge and apartment blocks behind. The page has no photograph yet. Species seen: small narro",
+   "lat": 30.2630033333333,
+   "lon": -97.7371133333333,
+   "extras": 0,
+   "pin_checked": "2026-12-26"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

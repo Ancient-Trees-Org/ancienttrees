@@ -1146,6 +1146,50 @@
    "agreed": null
   },
   {
+   "id": "sight:1c631021-6ffc-4ba3-8a92-63175355e6ce",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Mother Pecan",
+   "city": "Austin",
+   "species": "Pecan (Carya illinoinensis)",
+   "photo": "out/sightings/1c631021-6ffc-4ba3-8a92-63175355e6ce.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 33,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pecan (Carya illinoinensis)"
+   },
+   "verdict": "publish",
+   "reason": "The whole Mother Pecan in winter on the Zilker Park lawn, its marker stone at the foot; the page had no photograph. Now its lead, pin moved 33 m to the photograph's fix.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:6dd5f468-2fe6-4538-9e6f-6e80e8fbd960",
+   "seen": "2026-12-26",
+   "kind": "photo of a tree we map",
+   "tree": "The Durand Oak of Sir Swante Palm Park",
+   "city": "Austin",
+   "species": "Durand Oak (Quercus sinuata var. sinuata)",
+   "photo": "out/sightings/6dd5f468-2fe6-4538-9e6f-6e80e8fbd960.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Durand Oak (Quercus sinuata var. sinuata)"
+   },
+   "verdict": "publish",
+   "reason": "The whole gnarled Durand oak on the Waller Creek bank with the bridge behind, 8 m from our pin; the page had no photograph. Now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
    "seen": "2026-12-25",
    "kind": "a tree we do not map",

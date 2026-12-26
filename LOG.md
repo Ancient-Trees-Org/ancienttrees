@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: two Austin trees get their first photographs
+
+- The Mother Pecan (aus_009) and the Durand Oak of Sir Swante Palm Park (aus_007) in Austin had no photograph. One visitor sent a photograph of each through the app today, and each one is now the tree's lead. The pecan is bare in winter on the Zilker Park lawn, with its marker stone at the foot and a visitor standing by the trunk (`people_shown`). The oak is on the Waller Creek bank with the bridge behind it, 8 m from our pin. The species and the description fit in both. The pecan's approximate pin moved 33 m to the photograph's fix, and its recognition line no longer says the spot is unconfirmed. The reader was mailed through sightings_publish.py `--send`.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, tips or further photographs. The 12 old `lead` rows without a `hold` are the owner's own September and October sightings, left as before. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-26 reader judge: one more test upload held, nothing else waiting
 
 - No product change. The only queued photograph (ed112fa5, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point), with the same shrine camphor picture as before. Held `wrong_tree` as test data through sightings_publish.py. Nothing on the page changed and no mail went out.
