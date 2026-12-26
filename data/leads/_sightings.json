@@ -25146,6 +25146,45 @@
    "seen": "2026-12-26",
    "judged": "2026-12-26",
    "published_as": "simmerbolle/sbl_001"
+  },
+  {
+   "sighting_id": "96759107-c9c3-4276-86a0-5ca11ea70d1b",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "Sandholt pollarded ash avenue",
+   "unsure_among": null,
+   "species": "European Ash",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 55.1919924435758,
+   "longitude": 10.2783607912409,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/96759107-C9C3-4276-86A0-5CA11EA70D1B.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/96759107-c9c3-4276-86a0-5ca11ea70d1b-extra-1.jpg",
+    "out/sightings/96759107-c9c3-4276-86a0-5ca11ea70d1b-extra-2.jpg",
+    "out/sightings/96759107-c9c3-4276-86a0-5ca11ea70d1b-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-26"
   }
  ]
 }
