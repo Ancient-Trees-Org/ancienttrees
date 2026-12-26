@@ -538,6 +538,22 @@
     "species": "Boab"
    }
   },
+  "0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d": {
+   "seen_at": "2026-12-26T04:35:54",
+   "tree": "bartonville/btv_001",
+   "values": {
+    "age": "150",
+    "girth_cm": null,
+    "lat": 33.063347,
+    "lng": -97.131711,
+    "months": [
+     12
+    ],
+    "name": "Pecan in Bartonville",
+    "note": "655d0eeba5455192",
+    "species": "Pecan"
+   }
+  },
   "0f1bd32d-a74f-4e5f-a048-4ac0af441660": {
    "seen_at": "2026-12-19T16:09:41",
    "tree": "klippinge/kli_001",
