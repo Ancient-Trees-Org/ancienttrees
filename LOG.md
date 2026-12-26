@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 reader judge: one mail reply filed, nothing else waiting
+
+- Nothing changed on the site. One mail reply came in: a one-word thanks for our mail about the held Istanbul tree. It is filed as handled, and nothing needs doing or answering.
+- Nothing else was waiting: no copyright notices, photographs, reports, note checks, reader edits, tips, further photographs or note words. The 12 `lead` rows in _sightings.json belong to our own account (`mine`) and were left alone, as before. reader_backlog --unjudged was empty at the start and at the end.
+
 ## 2026-12-26 reader judge: a first photograph for the Pino di Lenne, the Wise Tree of Sárospatak, the retrenching oak of Brahetrolleborg
 
 - Palagiano: the Pino di Lenne (plj_001), the Aleppo pine that a national report calls over 600 years old, had no photograph. A reader's photo now leads it: the huge forked trunk in the pinewood with its information board beside it.
