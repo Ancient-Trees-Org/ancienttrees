@@ -5069,6 +5069,23 @@
     "species": "Crack Willow"
    }
   },
+  "997e962a-1e5a-48a5-8a44-14b41c4bd35c": {
+   "seen_at": "2026-12-26T19:16:01",
+   "tree": "atlanta/atl_013",
+   "values": {
+    "age": null,
+    "girth_cm": 550,
+    "lat": 33.844764,
+    "lng": -84.272207,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Oak in Decatur",
+    "note": "b4699c46b8c7f007",
+    "species": "Oak"
+   }
+  },
   "9a88b1d3-724d-43f0-8df0-5873cf98d6c7": {
    "seen_at": "2026-12-18T12:06:14",
    "tree": "beziers/bez_001",
