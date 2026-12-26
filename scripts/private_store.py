@@ -231,8 +231,13 @@ def merged(path, mine, theirs):
             edited = path.startswith("drafts/batches/") or path == "data/outreach-android-testers.json"
             if edited and isinstance(a, dict) and isinstance(b, dict):
                 return json.dumps(_merge_batch(a, b), indent=1, ensure_ascii=False) + "\n"
+            # Makers are edited too, and the night run adds new ones: a name is one row, the local one wins.
+            if path == "data/outreach-creators.json":
+                here = {p.get("name") for p in a["people"]}
+                a["people"] += [p for p in b["people"] if p.get("name") not in here]
+                return json.dumps(a, indent=1, ensure_ascii=False) + "\n"
             return json.dumps(_union(a, b), indent=1, ensure_ascii=False) + "\n"
-        except ValueError:
+        except (ValueError, KeyError, TypeError):
             pass
     return mine
 

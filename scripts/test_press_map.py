@@ -2,6 +2,7 @@
 import json
 import os
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import press_map as x  # noqa: E402
@@ -53,6 +54,31 @@ def main():
         assert x.pm.is_radio(name), name
     for name in ("Radio-Canada Québec", "Desert Companion (Nevada Public Radio magazine)", "Le Monde", "WELT"):
         assert not x.pm.is_radio(name), name
+    # Makers: best fit first, then reach; what we sent comes from the log; a no stays a no.
+    with tempfile.TemporaryDirectory() as tmp:
+        os.makedirs(os.path.join(tmp, "data"))
+        people = [{"name": "Big", "country": "US/Canada", "fit": 2, "reach": "909K+ readers (2026)", "example": "Old oak (2026-12-01), https://b.com/oak", "contact": "reply to the newsletter"},
+                  {"name": "Trees", "country": "US", "fit": 1, "reach_n": 20000, "contact": "me@trees.com"},
+                  {"name": "Held", "country": "UK", "fit": 1, "reach_n": 90000, "contact": "held@b.com"},
+                  {"name": "No", "country": "GB", "fit": 1, "contact": "no@paper.com"},
+                  {"name": "Wrote", "country": "NL", "fit": 3, "published": "2026-12-25", "contact": "no@paper.com"},
+                  {"name": "Gone", "country": "GB", "fit": 1, "status": "dropped"}]
+        for name, doc in (("outreach-creators", {"people": people}),
+                          ("outreach-sent", {"sent": [{"to": "Me@trees.com", "date": "2026-12-01"}]})):
+            with open(os.path.join(tmp, "data", name + ".json"), "w", encoding="utf-8") as f:
+                json.dump(doc, f)
+        x.pm.ready_batches = lambda: [("p", {"mails": [{"to": "held@b.com"}]})]
+        x.ROOT = tmp
+        made = x.creators()
+    assert [c["name"] for c in made] == ["Held", "Trees", "Big", "Wrote"], made
+    assert made[0]["country"] == "GB" and made[2]["country"] == "US" and made[2]["reach"] == 909000
+    assert made[2]["example"] == {"title": "Old oak (2026-12-01)", "url": "https://b.com/oak"}
+    assert x.reach_number("79,000+ readers") == 79000 and x.reach_number("3.35M") == 3350000 and not x.reach_number(None)
+    assert made[1]["mailed"] == "2026-12-01" and made[0]["ready"] and not made[2]["mailed"]
+    import private_store
+    mine, theirs = {"people": [{"name": "A", "fit": 1}]}, {"people": [{"name": "A"}, {"name": "B"}]}
+    both = json.loads(private_store.merged("data/outreach-creators.json", json.dumps(mine), json.dumps(theirs)))
+    assert both["people"] == [{"name": "A", "fit": 1}, {"name": "B"}], both
     print("press map: ok")
 
 

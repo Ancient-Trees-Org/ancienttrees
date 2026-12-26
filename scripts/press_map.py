@@ -7,7 +7,8 @@ kansen liggen en we gewoon nog niet genoeg hebben gemaild". A country mailed
 enough for its size is done (Japan that day), one with too few trees or no
 market for us is archived and comes back by itself once it has the trees. His round has four steps, in this order: the big papers, journalists
 who write for them, the same people on LinkedIn (his own handwork, told in a
-session), regional papers. The United States is a market per state plus the
+session), regional papers. Beside them the makers: newsletter writers and people
+with a large following of their own, whom he writes to one by one. The United States is a market per state plus the
 national titles.
 
 Reads what the press machine already keeps (press_markets.py: send log, batch
@@ -357,8 +358,11 @@ def build(offline=False):
                         ", ".join(missing[:4]) if missing else "de grote titels") + "."})
     rank = {"versturen": 0, "lijst": 0, "gedaan": 1, "archief": 2}
     out.sort(key=lambda r: (rank[r["status"]] == 2 and not r["waits"], -r["score"], -r["interest"]))
+    made = creators()
+    for m in out:
+        m["makers"] = sum(1 for c in made if c["country"] == m["id"])
     lost = sum(len(v) for k, v in by.items() if k not in {r["id"] for r in out})
-    return {"markets": out, "organisations": organisations(), "byhand": byhand(), "first": pm.linkedin_first(), "phonesDay": ph_day, "lost": lost,
+    return {"markets": out, "organisations": organisations(), "byhand": byhand(), "creators": made, "first": pm.linkedin_first(), "phonesDay": ph_day, "lost": lost,
             "built": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"), "quiet": quiet()}
 
 
@@ -395,6 +399,55 @@ def organisations():
                     "times": len(dates), "answered": any(at(a, o["site"]) for a in answered) or any(
                         "(reply" in str(r.get("outlet")).lower() and at(r.get("to"), o["site"]) for r in sent)})
     out.sort(key=lambda o: (not o["first"], -(o["members"] or 0)))
+    return out
+
+
+def reach_number(text):
+    """"909K+ free subscribers" is 909000, "79,000+" is 79000; 0 when the text holds no number."""
+    m = re.search(r"(\d[\d.,]*)\s*([MK])?", text or "")
+    if not m:
+        return 0
+    n = m.group(1).rstrip(".,")
+    return round(float(n) * {"M": 1e6, "K": 1e3}[m.group(2)]) if m.group(2) else int(re.sub(r"[.,]", "", n))
+
+
+def creators():
+    """Newsletter writers and people with a large following of their own (data/outreach-creators.json, private;
+    BRIEF_PRESS.md 3c), best fit first, then reach. Whether we wrote to them comes from the send log and the
+    lists on hold, never from the row alone: `mailed` a date, `ready` in a press list."""
+    try:
+        with open(os.path.join(ROOT, "data", "outreach-creators.json"), encoding="utf-8") as f:
+            rows = json.load(f)["people"]
+    except (OSError, ValueError, KeyError):
+        return []
+    try:
+        with open(os.path.join(ROOT, "data", "outreach-sent.json"), encoding="utf-8") as f:
+            sent = {(r.get("to") or "").lower(): r["date"][:10] for r in json.load(f)["sent"] if r.get("date")}
+    except (OSError, ValueError, KeyError):
+        sent = {}
+    ids = {m["name"]: m["id"] for m in pm.load()["markets"] if m["kind"] == "country"}
+    ids.update({"UK": "GB", "United States": "US"})
+    held, no = {(m.get("to") or "").lower() for _p, d in pm.ready_batches() for m in d["mails"]}, refused()
+    out = []
+    for r in rows:
+        contact = r.get("contact") or ""
+        to = contact.lower() if re.fullmatch(r"[^@\s]+@[^@\s]+", contact) else ""
+        known = r.get("published") or r.get("sent")     # one he already spoke to stays on the page
+        if r.get("status") == "dropped" or not known and to and (to in no or "@" + to.split("@")[-1] in no):
+            continue
+        link = r.get("url") or r.get("reach_source") or ""
+        ex = r.get("example") or {}
+        if isinstance(ex, str):     # the night run writes "title (date), url"
+            url = re.search(r"https?://\S+", ex)
+            ex = {"title": ex.split(", http")[0], "url": url and url.group(0)}
+        land = re.split(r"/| \(", r.get("country") or "")[0]
+        out.append({"country": ids.get(land, land), "name": r["name"], "who": r.get("who") or "",
+                    "kind": r.get("kind") or "", "reach": r.get("reach_n") or reach_number(r.get("reach")), "reachText": r.get("reach") or "", "why": r.get("why") or "",
+                    "fit": r.get("fit") or 3, "url": link, "contact": contact, "doubt": r.get("doubt") or "",
+                    "example": {"title": ex.get("title") or "", "url": ex.get("url") or ""},
+                    "published": r.get("published") or "", "written": r.get("sent") or "",
+                    "mailed": sent.get(to, "") if to else "", "ready": bool(to) and to in held})
+    out.sort(key=lambda c: (c["fit"], -c["reach"], c["name"]))
     return out
 
 

@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-26, session: the press map gets a Makers tab, and the list went from 9 to 155 people
+
+- Newsletter writers and people with a large following of their own, searched in the ten countries at the top of the press map (eight search passes, two repeated where the result was thin) and joined with what the night search found the same morning: US 59, GB 22, IT 15, JP 10, DE 9, FR 9, NL 9, AU 7, CA 5, CH 5, five other countries one each. The Netherlands, Canada, Australia and Switzerland stay thin: a second search for the first three found few that are good enough.
+- The press map (local only) has a tab Makers beside LinkedIn: per country, best fit first, with reach, what they make, why them, what to watch out for, an example and the way to reach them. Every country panel names its own.
+- Checked again after the search: the follower counts of the YouTube channels and Substacks that show one, and the published addresses on the pages that carry them. Eleven Instagram profiles were opened in the browser; seven showed a post dated this month. The other Instagram accounts were not opened, so their last post is not known.
+- One name is one row now: the private store's merge doubled seven edited rows the same morning. Fixed in private_store.py with a test (scripts/test_press_map.py).
+- Nothing is sent and nothing is drafted. Hidde writes to these people himself.
+
 ## 2026-12-26 session with Hidde: a yes to "Ambassador for <place>?" reaches the system by itself
 
 - The Boston ambassador said yes on 25 December and got no answer: the scan that turns mail replies into work did not know the subject "Ambassador for <place>?" (in use since 18 December). Earlier ones were only seen because sessions read the inbox. The scan knows it now, and scripts/test_reader_mail_replies.py fails when an ambassador mail gets a subject the scan does not know.

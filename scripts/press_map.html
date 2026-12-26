@@ -34,15 +34,15 @@ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}tbody tr{cursor:poi
 .sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 #tip{position:fixed;pointer-events:none;background:#1d2a1f;color:#fff;border-radius:8px;padding:7px 10px;font-size:13px;line-height:1.4;max-width:270px;z-index:9}#tip[hidden]{display:none}
 .btn{display:inline-block;font:inherit;font-size:13.5px;border:1px solid #d5d6cc;border-radius:9px;background:#fff;color:#1d2a1f;padding:5px 12px;cursor:pointer;text-decoration:none;white-space:nowrap}.btn.main{background:#2f5b2b;border-color:#2f5b2b;color:#fff}
-#land{font:inherit;font-size:13.5px;padding:6px 10px;border:1px solid #d5d6cc;border-radius:9px;background:#fff}
-#people,#orgs,#hand{max-width:860px}li.pp{align-items:center;padding:10px 0;font-size:15px}li.pp span:last-child{white-space:normal}li.pp .acts{display:flex;gap:8px;flex-shrink:0}[hidden]{display:none!important}
+#land,#makerLand{font:inherit;font-size:13.5px;padding:6px 10px;border:1px solid #d5d6cc;border-radius:9px;background:#fff}
+#people,#orgs,#makers,#hand{max-width:860px}li.pp{align-items:center;padding:10px 0;font-size:15px}li.pp span:last-child{white-space:normal}li.pp .acts{display:flex;gap:8px;flex-shrink:0}[hidden]{display:none!important}
 @media(max-width:600px){li.pp{flex-wrap:wrap}}
 @media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}}
 #tables th,#tables td{padding-left:7px;padding-right:7px}
 </style></head><body>
 <h1>Perskaart</h1><p class="muted" id="sub"></p>
 <div class="bar"><div class="seg" id="pages" role="group" aria-label="Pagina"></div></div>
-<section id="people" hidden></section><section id="orgs" hidden></section><section id="hand" hidden></section>
+<section id="people" hidden></section><section id="makers" hidden></section><section id="orgs" hidden></section><section id="hand" hidden></section>
 <div id="mapPage"><div class="bar"><div class="seg" id="views" role="group" aria-label="Gebied"></div><div class="seg" id="modes" role="group" aria-label="Kleur"></div></div>
 <div class="wrap"><div><div class="map"><div id="map"></div><div class="legend" id="legend"></div></div>
 <div id="tables"></div></div>
@@ -110,17 +110,29 @@ function panel(){const m=by.get(sel),s=m.steps,g=m.goal,who=(l)=>m.contacts.filt
  <div class="step"><b>2. Journalisten</b><span class="n">${s.people[0]} gemaild, ${s.people[1]} klaar</span>${meter(...s.people,g.people)}</div>
  <div class="step"><b>3. LinkedIn</b><span class="n">${s.linkedin[0]} benaderd</span>${meter(s.linkedin[0],0,Math.max(1,Math.min(g.people,s.linkedin[0]+s.linkedin[1]+s.linkedin[2])))}${m.linkedin.length?`<button class="btn" id="toLi">${s.linkedin[1]?s.linkedin[1]+' nu te benaderen':'Bekijk de namen'}</button>`:''}</div>
  <div class="step"><b>4. Regionaal en bladen</b><span class="n">${s.regional[0]} gemaild, ${s.regional[1]} klaar</span>${meter(...s.regional,g.regional)}</div>
+ ${m.makers?`<div class="step"><b>5. Makers</b><span class="n">${m.makers} gevonden, ${D.creators.filter(c=>c.country===m.id&&contactState(c)&&!c.ready).length} al contact</span><p><button class="btn" id="toMakers">Bekijk de namen</button></p></div>`:''}
  <div class="step"><b>Bomen</b><span class="n">${m.trees}, waarvan ${m.photos} met foto</span>${meter(m.trees,0,g.trees)}<p class="muted">Ongeveer ${g.trees} nodig. ${m.phones} nieuwe telefoons in 30 dagen.</p></div>
- ${lst('Grote titels',['groot'])}${lst('Journalisten',['journalist'])}${lst('Regionaal en bladen',['regionaal','blad'])}
+ ${lst('Grote titels',['groot'])}${lst('Journalisten',['journalist'])}${lst('Regionaal en bladen',['regionaal','blad'])}${m.makers?`<details><summary>Makers (${m.makers})</summary><ul>${D.creators.filter(c=>c.country===m.id).map(c=>`<li><span><b>${esc(c.name)}</b>, ${esc(kinds(c))}</span><span>${volgers(c)}</span></li>`).join('')}</ul></details>`:''}
 `;
- $('panel').scrollTop=0;const b=$('toUs');if(b)b.onclick=()=>{view='us';draw()};const l=$('toLi');if(l)l.onclick=()=>{land=sel;when=s.linkedin[1]?'nu':m.linkedin.some(p=>p.when==='mail')?'mail':'gedaan';go('linkedin')}}
+ $('panel').scrollTop=0;const b=$('toUs');if(b)b.onclick=()=>{view='us';draw()};const l=$('toLi');if(l)l.onclick=()=>{land=sel;when=s.linkedin[1]?'nu':m.linkedin.some(p=>p.when==='mail')?'mail':'gedaan';go('linkedin')};const k=$('toMakers');if(k)k.onclick=()=>{land=sel;go('makers')}}
 // LinkedIn: whom to write now, whom after their mail, whom he wrote already. He reports in the chat.
 let page='map',land='',when='nu';
 const WHEN={nu:'Nu te benaderen',mail:'Eerst de mail',gedaan:'Al contact'};
 function go(p){page=p;history.replaceState(null,'',p==='map'?location.pathname:'#'+p);nav();scrollTo(0,0)}
-function nav(){seg($('pages'),[['map','Kaart'],['linkedin','LinkedIn'],['organisaties','Organisaties'],['zelf','Zelf opzoeken'+(D.byhand.length?' ('+D.byhand.length+')':'')]],()=>page,p=>{page=p;land='';go(p)});$('mapPage').hidden=page!=='map';$('people').hidden=page!=='linkedin';$('orgs').hidden=page!=='organisaties';if(page==='linkedin')people();$('hand').hidden=page!=='zelf';if(page==='organisaties')orgs();if(page==='zelf')hand()}
+function nav(){seg($('pages'),[['map','Kaart'],['linkedin','LinkedIn'],['makers','Makers'],['organisaties','Organisaties'],['zelf','Zelf opzoeken'+(D.byhand.length?' ('+D.byhand.length+')':'')]],()=>page,p=>{page=p;land='';go(p)});$('mapPage').hidden=page!=='map';$('people').hidden=page!=='linkedin';$('orgs').hidden=page!=='organisaties';$('makers').hidden=page!=='makers';if(page==='makers')makers();if(page==='linkedin')people();$('hand').hidden=page!=='zelf';if(page==='organisaties')orgs();if(page==='zelf')hand()}
 // Big names on sites that refuse our reading: he opens the page, copies what is missing and says it in the chat.
 function hand(){$('hand').innerHTML=`<p>Deze sites laten mij niet binnen, jou wel. Van boven naar beneden: de grootste kans eerst. Zet wat je vindt in de chat, dan maak ik de mail.</p><ul>${D.byhand.map(o=>`<li class="pp"><span><b>${esc(o.name)}</b> <span class="muted">${esc(o.outlet)}</span><br>${esc(o.why)}<br><span class="muted">Nodig: ${esc(o.need[0].toLowerCase()+o.need.slice(1))}</span></span><span class="acts"><a class="btn main" href="${esc(o.url)}" target="_blank" rel="noreferrer">${o.url.includes('google.com/search')?'Zoek de pagina':'Open artikel'}</a></span></li>`).join('')||'<li>Niemand.</li>'}</ul>`}
+// Newsletter writers and people with their own following: he writes to them himself, one by one.
+const KIND={newsletter:'nieuwsbrief',instagram:'Instagram',tiktok:'TikTok',youtube:'YouTube',facebook:'Facebook',x:'X',note:'note',site:'site'};
+const kinds=c=>c.kind.split('/').map(k=>KIND[k.trim()]||k.trim()).join(', ');
+const volgers=c=>{const n=c.reach,w=c.kind.startsWith('newsletter')?' lezers':' volgers';return !n?esc(c.reachText)||'bereik onbekend':(n>=1e6?(n/1e6).toLocaleString('nl-NL',{maximumFractionDigits:1})+' mln':n>=1e4?Math.round(n/1e3)+' duizend':n.toLocaleString('nl-NL'))+w};
+const contactNl=c=>{const t=c.contact;return !t?'contact niet gevonden':/^reply to the newsletter/i.test(t)?'antwoord op de nieuwsbrief':/^message on /i.test(t)?'bericht op '+esc(t.slice(11)):/^message the group admin/i.test(t)?'bericht aan de beheerder op Facebook':/^comment under/i.test(t)?'reactie onder een video':/^contact form/i.test(t)?(u=>u?`<a href="${esc(u)}" target="_blank" rel="noreferrer">contactformulier</a>`:'contactformulier')((t.match(/https?:\S+/)||[])[0]):esc(t)};
+const contactState=c=>c.published?'schreef over ons '+dag(c.published):c.written?'je schreef '+dag(c.written):c.mailed?'gemaild '+dag(c.mailed):c.ready?'staat in een perslijst':'';
+function makers(){const act=D.markets.filter(m=>m.makers).sort((a,b)=>b.interest-a.interest),
+ li=c=>`<li class="pp"><span><b>${esc(c.name)}</b>${c.who&&!c.name.includes(c.who)?` <span class="muted">${esc(c.who)}</span>`:''}<br><span class="muted">${volgers(c)} · ${esc(kinds(c))} · ${contactNl(c)}${contactState(c)?` · <b>${contactState(c)}</b>`:''}</span><br>${esc(c.why)}${c.doubt?`<br><span class="muted">Let op: ${esc(c.doubt)}</span>`:''}</span><span class="acts">${/^https?:/.test(c.example.url)?`<a class="btn" href="${esc(c.example.url)}" target="_blank" rel="noreferrer" title="${esc(c.example.title)}">Voorbeeld</a>`:''}${/^https?:/.test(c.url)?`<a class="btn main" href="${esc(c.url)}" target="_blank" rel="noreferrer">Open pagina</a>`:''}</span></li>`;
+ $('makers').innerHTML=`<div class="bar"><select id="makerLand" aria-label="Land"><option value="">Alle landen</option>${act.map(m=>`<option value="${m.id}"${m.id===land?' selected':''}>${esc(nl(m))} (${m.makers})</option>`).join('')}</select></div>`+
+  (act.filter(m=>!land||m.id===land).map(m=>`<h3>${esc(nl(m))} (${m.makers})</h3><ul>${D.creators.filter(c=>c.country===m.id).map(li).join('')}</ul>`).join('')||'<p class="muted">Niemand.</p>');
+ $('makerLand').onchange=e=>{land=e.target.value;makers()}}
 function orgs(){const land=c=>nl(D.markets.find(m=>m.id===c)||{id:c,name:c}),li=o=>`<li class="pp"><span><b>${esc(o.name)}</b> <span class="muted">${esc(land(o.country))}</span><br><span class="muted">${[o.members?o.members.toLocaleString('nl-NL')+' leden':'',o.magazine,o.answered?'<b>antwoordde</b>':o.mailed?'gemaild '+dag(o.mailed):'nog niet benaderd'].filter(Boolean).map((x,i)=>i===1?esc(x):x).join(' · ')}</span></span><span class="acts">${/^https?:/.test(o.page)?`<a class="btn" href="${esc(o.page)}" target="_blank" rel="noreferrer">Open site</a>`:''}</span></li>`,
  a=D.organisations.filter(o=>o.first),b=D.organisations.filter(o=>!o.first);
  $('orgs').innerHTML=`<h3>Als eerste per land (${a.length})</h3><ul>${a.map(li).join('')}</ul><h3>Daarna (${b.length})</h3><ul>${b.map(li).join('')}</ul>`}
@@ -140,7 +152,7 @@ function people(){const act=D.markets.filter(m=>m.linkedin.length&&(m.status!=='
  for(const b of $('people').querySelectorAll('[data-note]'))b.onclick=()=>navigator.clipboard.writeText(b.dataset.note).then(()=>{b.textContent='Gekopieerd';setTimeout(()=>b.textContent='Kopieer bericht',1800)})}
 function draw(){seg($('views'),[['world','Wereld'],['eu','Europa'],['us','Verenigde Staten']],()=>view,v=>{view=v;if(v==='us'&&!by.get(sel).state)sel='US';if(v!=='us'&&by.get(sel).state)sel='US'});
  seg($('modes'),Object.entries(MODES).map(([k,m])=>[k,m.name]),()=>mode,v=>mode=v);map();legend();table();panel()}
-if(['#linkedin','#organisaties','#zelf'].includes(location.hash))page=location.hash.slice(1);
+if(['#linkedin','#makers','#organisaties','#zelf'].includes(location.hash))page=location.hash.slice(1);
 nav();draw();
 const J=u=>fetch('https://cdn.jsdelivr.net/npm/'+u).then(r=>{if(!r.ok)throw 0;return r.json()});
 Promise.all([J('world-atlas@2.0.2/countries-50m.json'),J('us-atlas@3.0.1/states-10m.json')]).then(([w,u])=>{geo={world:topojson.feature(w,w.objects.countries),us:topojson.feature(u,u.objects.states)};
