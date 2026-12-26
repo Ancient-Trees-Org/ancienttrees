@@ -38,6 +38,15 @@ His Guardian text, verbatim, English (copy it from drafts/batches/press-us-pa-20
 
 **Whom first on LinkedIn** (Hidde, 2026-12-24): after a round, read the confirmed names and choose who goes first, in `first` of data/outreach-linkedin-press.json (private): fit with old trees and places to visit, then the title's reach, then the country's market. One person per title at a time, a one-line reason in Dutch, nobody at The Guardian while the message itself cites The Guardian.
 
+## 3c. Newsletter writers and creators with their own following (Hidde, 2026-12-26)
+
+"voeg dit aan je zoektocht toe - dit soort influencers", after Aaron Parnas named the app in his Christmas newsletter and about 400 people in the US opened it for the first time that day (507 new phones worldwide, against 24 to 54 on the days before).
+
+- **Who**: one person, or a small team, who brings news to a following of their own: newsletters (Substack, Beehiiv, Ghost), Instagram, TikTok, YouTube. In this order: general and good-news writers who share stories like ours, then nature, trees, gardens, walking and travel. The US first, then the other focus countries. 50,000 followers or subscribers, or 10,000 when they write about trees or nature. Active in the last 30 days. No radio, no paid shout-outs, no accounts that only repost without credit.
+- **How much**: one subagent a night before the markets, about 40 minutes, until data/outreach-creators.json holds 60 people; after that once a week.
+- **Record** in data/outreach-creators.json (private, synced by private_store.py, never committed), one row each, in the shape of the rows there: the reach with its source and date, one piece of theirs that shows the fit (`example`), and `contact` only from their own page, with that page in `contact_source`. Newsletter with no address: `contact` "reply to the newsletter". Fill the gaps in the rows already there first. Skip anyone in data/outreach-sent.json.
+- **No drafts and no batch.** The big ones Hidde approaches himself, one by one, as with the biggest papers. Put the new names in out/night/<date>/press.md: name, reach, why.
+
 ## 4. LinkedIn note, for every A name
 
 Under 300 characters, counted by a script, one of the two openers only:

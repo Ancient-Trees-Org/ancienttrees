@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26, session: the press search also looks for newsletter writers and creators
+
+- On 25 December 507 new phones opened the app (24 to 54 a day before), 423 of them in the US. Aaron Parnas named it in his Christmas newsletter at 16:01 Dutch time; 118 of them came in the hour from 16:00.
+- On Hidde's word the night press search now looks for this kind of writer and creator too (BRIEF_PRESS.md 3c). The first nine stand in the private list. Nothing is sent; Hidde approaches them himself.
+
 ## 2026-12-26 session with Hidde: a photograph that is too small stays off the website
 
 - The OMG Tree of Bartonville (btv_001) lost its photograph: the reader's file was 194 by 227 pixels, and the page stretched it into blocks (Hidde: "dit is officieel te klein voor de website"). Nothing of ours had shrunk it. The tree stays live without a photograph.
