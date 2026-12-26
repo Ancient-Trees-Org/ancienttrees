@@ -5010,6 +5010,16 @@
         "The Wise Tree of Sárospatak Castle"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_9c65bec24b032bbce6313f16",
+      "place_slug": "de-moer",
+      "place_name": "De Moer",
+      "date": "2026-12-26",
+      "trees": [
+        "The Lime of De Moer"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
