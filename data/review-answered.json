@@ -184,6 +184,10 @@
     "2026-12-25": {
       "note": "Web error 'disabledUntilTimestamp' appears nowhere in our code, 1 page, 1 report: a browser extension. iOS runs are cancelled at 15 min with no failed step: runner capacity, not the app.",
       "at": "2026-12-25T19:53:31+00:00"
+    },
+    "2026-12-26": {
+      "note": "iOS run 52005424646: only the look job failed, 'job was not acquired by runner' (macOS capacity); floor, test and floor-look green. Not a code fault; next scheduled run decides.",
+      "at": "2026-12-26T22:58:56+00:00"
     }
   }
 }
