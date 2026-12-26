@@ -262,6 +262,16 @@
    "web": 5,
    "web_normal": 1,
    "source_found": "2026-12-25"
+  },
+  {
+   "day": "2026-12-25",
+   "country": "US",
+   "source": null,
+   "source_url": null,
+   "app": 423,
+   "app_normal": 5,
+   "web": 55,
+   "web_normal": 1
   }
  ],
  "alerts": [
@@ -288,6 +298,14 @@
    "published": "2026-12-23",
    "not_us": true,
    "found": "2026-12-24"
+  },
+  {
+   "id": "tag:google.com,2013:googlealerts/feed:11823977971200141816",
+   "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are 'Worth a Detour'",
+   "link": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+   "published": "2026-12-25",
+   "found": "2026-12-26",
+   "digest": "2026-12-25"
   }
  ],
  "rule": "Spikes of new phones per country and Google Alerts items, written by scripts/press_watch.py (Hidde, 2026-12-07). Public facts only: a post's outlet and address, never the people in its comments.",
