@@ -35,7 +35,6 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.isRoot
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performTouchInput
@@ -47,7 +46,6 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
-import kotlinx.coroutines.test.StandardTestDispatcher
 import org.junit.After
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -72,7 +70,7 @@ class ButtonWalk {
     // drew a frame while the main thread was drawing one ("performMeasureAndLayout called
     // during measure layout"), and every screen after it failed (CI 2026-12-18, eleven in
     // a row from Discover in Cadiz). A standard dispatcher queues it for the main thread.
-    @get:Rule(order = 1) val rule = createEmptyComposeRule(StandardTestDispatcher())
+    @get:Rule(order = 1) val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { watchdog?.interrupt(); scenario?.close() }
@@ -102,6 +100,16 @@ class ButtonWalk {
                             for (f in st.take(30)) dump.append("    at ").append(f).append('\n')
                         }
                         dump.lines().chunked(40).forEach { android.util.Log.e("ButtonWalkStall", it.joinToString("\n")) }
+                        // STUCK INSIDE ANDROID'S OWN LAUNCH OR CLOSE (CI, 2026-12-25): the interrupt
+                        // cannot free it, and every screen after it hung too, 65 minutes each. The
+                        // process ends here with the main thread's place in the log, and
+                        // scripts/android_walk.py walks this screen once more in a fresh one.
+                        if (test.stackTrace.any { it.className.startsWith("androidx.test.core.app.") }) {
+                            val main = android.os.Looper.getMainLooper().thread.stackTrace.firstOrNull()
+                            android.util.Log.e("ButtonWalkStall", "STUCK IN ANDROID at: $step | main thread at $main")
+                            Thread.sleep(500)
+                            android.os.Process.killProcess(android.os.Process.myPid())
+                        }
                         stalls.add(step)
                         beat = System.currentTimeMillis()
                         test.interrupt()
@@ -184,22 +192,7 @@ class ButtonWalk {
     private fun launch(args: List<String>) {
         beat("launch ${args.joinToString(" ")}")
         scenario?.close()
-        // THE OLD SCREEN GONE BEFORE THE NEXT (2026-11-27): launched straight after a
-        // close, Android's window manager on API 37 sometimes never gave the new screen
-        // its focus ("Duplicate finish request"), the app's main thread idle the whole
-        // time, and the launch waited for ever. Wait until no MainActivity is alive.
-        val gone = System.currentTimeMillis() + 10_000
-        while (System.currentTimeMillis() < gone) {
-            var alive = false
-            InstrumentationRegistry.getInstrumentation().runOnMainSync {
-                val m = ActivityLifecycleMonitorRegistry.getInstance()
-                alive = listOf(Stage.PRE_ON_CREATE, Stage.CREATED, Stage.STARTED, Stage.RESUMED, Stage.PAUSED, Stage.STOPPED)
-                    .any { st -> m.getActivitiesInStage(st).any { it is MainActivity } }
-            }
-            if (!alive) break
-            Thread.sleep(100)
-        }
-        Thread.sleep(300)
+        // The old screen gone before the next: openApp (Launches.kt).
         // A FRESH LAUNCH IS A FRESH PROCESS (night QA, 2026-12-10): the iPhone's walk
         // starts a new app for every tap, so nothing a tap left in memory reaches the
         // next screen. Here every screen runs in one process, and the open "which maps
@@ -211,7 +204,7 @@ class ButtonWalk {
         val at = if (args.any { it.startsWith("-at=") }) emptyList() else listOf(ORIGIN)
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
             .putExtra("args", (base + at + args).toTypedArray())
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         // The catalogue is read before anything stands; a tab bar or a page means it has.
         rule.waitUntil(45_000) { buttons().isNotEmpty() }
         // PAST THE LOADING SCREEN (release check, 2026-12-07): the map composes under it

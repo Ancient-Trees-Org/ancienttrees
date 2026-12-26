@@ -30,7 +30,6 @@ import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.ComposeTestRule
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
@@ -179,7 +178,7 @@ class FlowWalk {
     // test 1 until the job's 40 ran out, and said nothing). The stuck thread's
     // stack goes into the failure.
     @get:Rule(order = 0) val limit: Timeout = Timeout.builder().withTimeout(4, TimeUnit.MINUTES).withLookingForStuckThread(true).build()
-    @get:Rule(order = 1) val rule = createEmptyComposeRule()
+    @get:Rule(order = 1) val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
     private val walker by lazy { Walker(rule) }
 
@@ -195,7 +194,7 @@ class FlowWalk {
             if (data != null) { action = Intent.ACTION_VIEW; this.data = data }
         }
         scenario?.close()
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
     }
 
     /** Walk one flow: launch, every step, a frame and the invariant after each. */

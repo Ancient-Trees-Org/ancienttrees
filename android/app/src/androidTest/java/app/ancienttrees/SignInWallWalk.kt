@@ -15,7 +15,6 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
@@ -36,7 +35,7 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class SignInWallWalk {
     @get:Rule(order = 0) val limit: Timeout = Timeout.builder().withTimeout(3, TimeUnit.MINUTES).withLookingForStuckThread(true).build()
-    @get:Rule(order = 1) val rule = createEmptyComposeRule()
+    @get:Rule(order = 1) val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
     private val slow = 45_000L
     private val asked = mutableListOf<String>()
@@ -50,7 +49,7 @@ class SignInWallWalk {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java).apply {
             putExtra("args", arrayOf("-wall", "-no-cover", "-at=52.3731,4.8922") + extra)
         }
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
     }
 
     private fun exists(tag: String): Boolean =

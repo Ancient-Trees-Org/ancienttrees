@@ -17,7 +17,6 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.isSelected
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
@@ -40,7 +39,7 @@ class SignedInRoundTrip {
     // test 1 until the job's 40 ran out, and said nothing). The stuck thread's
     // stack goes into the failure.
     @get:Rule(order = 0) val limit: Timeout = Timeout.builder().withTimeout(4, TimeUnit.MINUTES).withLookingForStuckThread(true).build()
-    @get:Rule(order = 1) val rule = createEmptyComposeRule()
+    @get:Rule(order = 1) val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
     private var session = ""
     private val slow = 45_000L
@@ -61,7 +60,7 @@ class SignedInRoundTrip {
             putExtra("args", arrayOf("-no-wall", "-no-cover", "-at=37.9715,23.7275", "-open=tree:$tree"))
             putExtra("AT_TEST_SESSION", session)
         }
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         rule.waitUntilAtLeastOneExists(hasTestTag("tree-save"), slow)
     }
 
@@ -168,7 +167,7 @@ class SignedInRoundTrip {
             putExtra("args", arrayOf("-no-wall", "-no-cover", "-at=52.3731,4.8922", "-tab=4"))
             putExtra("AT_TEST_SESSION", session)
         }
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         rule.waitUntilAtLeastOneExists(hasTestTag("feed-tile-author"), slow)
         rule.waitForIdle()
         rule.onAllNodes(hasTestTag("feed-tile-author")).onFirst().performClick()

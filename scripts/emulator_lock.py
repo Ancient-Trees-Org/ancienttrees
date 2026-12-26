@@ -30,7 +30,7 @@ import sys
 import time
 
 LOCK = pathlib.Path.home() / "Library" / "Caches" / "ancienttrees-emulator.lock"
-ADB = str(pathlib.Path.home() / "Library" / "Android" / "sdk" / "platform-tools" / "adb")
+ADB = str(pathlib.Path(os.environ.get("ANDROID_HOME") or pathlib.Path.home() / "Library" / "Android" / "sdk") / "platform-tools" / "adb")
 
 
 def emulators(listing):

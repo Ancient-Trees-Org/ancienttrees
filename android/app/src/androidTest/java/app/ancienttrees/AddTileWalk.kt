@@ -8,12 +8,10 @@ import android.content.Context
 import android.content.Intent
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
-import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
@@ -24,7 +22,7 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 @OptIn(ExperimentalTestApi::class)
 class AddTileWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
 
     // THE LIST AT FULL HEIGHT (2026-12-24): at half, on a small phone, the tile's middle
     // stands behind the tab bar while the page opens, and the tap opened the Feed.
@@ -32,7 +30,7 @@ class AddTileWalk {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val intent = Intent(context, MainActivity::class.java)
             .putExtra("args", arrayOf("-no-cover", "-no-wall", "-signed-in", "-tab=2", "-sheet=full", "-at=51.5072,-0.1276", "-collected=$collected"))
-        ActivityScenario.launch<MainActivity>(intent).use { then() }
+        openApp(intent).use { then() }
     }
 
     @Test

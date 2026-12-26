@@ -11,7 +11,6 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.pinch
@@ -28,7 +27,7 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class PinchPhotoWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { scenario?.close() }
@@ -47,7 +46,7 @@ class PinchPhotoWalk {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
             .putExtra("args", arrayOf("-no-wall", "-AppleLocale=en_NL", "-no-location-ask", "-no-cover",
                 "-no-review-prompt", "-tab=0", "-open=tree:ath_004"))
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         rule.waitUntil(60_000) { rule.onAllNodes(hasContentDescription("Open the photograph")).fetchSemanticsNodes().isNotEmpty() }
         Thread.sleep(3_000)
         shoot("1-page")

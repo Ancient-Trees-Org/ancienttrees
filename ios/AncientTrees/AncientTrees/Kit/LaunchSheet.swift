@@ -16,6 +16,12 @@
 // So: ask after the screen has appeared, then LOOK whether something is
 // presented, and ask again if the request was dropped. A wider timeout in the
 // test would not help; the sheet was never coming.
+//
+// A PAGE COUNTS AS WELL AS A SHEET (2026-12-26). -notifications and -privacy push
+// a page, which is never "presented", so this looked, saw nothing, closed the page
+// and tried again, eight times, and left it closed: PushWalk.testAfterANoItSaysHow
+// tapped a button that was gone (red since 2026-12-22 on every slow runner). A
+// stack that grew is an answer too.
 
 import SwiftUI
 import UIKit
@@ -34,16 +40,27 @@ private struct LaunchSheet: ViewModifier {
     func body(content: Content) -> some View {
         content.task {
             guard ProcessInfo.processInfo.arguments.contains(argument) else { return }
+            let pages = Self.pushedPages
             for _ in 0..<8 {
                 isPresented = true
                 try? await Task.sleep(for: .seconds(0.6))
-                if Self.somethingIsPresented || Task.isCancelled { return }
+                if Self.somethingIsPresented || Self.pushedPages > pages || Task.isCancelled { return }
                 // Dropped: the binding still says true and nothing is up.
                 // Put it back so the next true is a new request.
                 isPresented = false
                 try? await Task.sleep(for: .seconds(0.3))
             }
         }
+    }
+
+    /// How many pages every navigation stack in the window holds together.
+    @MainActor private static var pushedPages: Int {
+        func count(_ vc: UIViewController) -> Int {
+            ((vc as? UINavigationController)?.viewControllers.count ?? 0) + vc.children.map(count).reduce(0, +)
+        }
+        return UIApplication.shared.connectedScenes
+            .compactMap { ($0 as? UIWindowScene)?.keyWindow?.rootViewController }
+            .map(count).reduce(0, +)
     }
 
     /// Whether any view controller in the window presents something: the

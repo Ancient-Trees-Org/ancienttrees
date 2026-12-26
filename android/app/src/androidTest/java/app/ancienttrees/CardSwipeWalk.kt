@@ -13,7 +13,6 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isRoot
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipe
@@ -33,7 +32,7 @@ import org.junit.runner.RunWith
 class CardSwipeWalk {
     private val NAME = "The Heimanseik"
 
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { scenario?.close() }
@@ -42,7 +41,7 @@ class CardSwipeWalk {
         val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
             .putExtra("args", arrayOf("-no-wall", "-at=52.3731,4.8922", "-AppleLocale=en_NL", "-no-location-ask",
                 "-no-cover", "-no-review-prompt", "-tab=0", "-select=ams_001"))
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
         // The tapped pin's card, by its tree's name (ams_001): the map's tab is there
         // under the loading screen already, so it says nothing about the card (the
         // first run swiped the loading screen, 2026-12-09).
