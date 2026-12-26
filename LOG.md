@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-26 night run (16:51 window): rungs 1 and 2 clear, one enrichment pass that closed nothing
+
+- Rungs 1 and 2: reader_backlog empty, health.py clear, 12 new tree notes read, none for the closed hide list, marked seen. note_checks had nothing open.
+- Rung 5 depth: enrichment pass on venice, york, hoorn, belfast, bilbao, buenos-aires, hamburg (10 trees). The verify agent looked up only 5 of the 10 trees, found no register record or measurement, and stopped early (Buenos Aires list 404, Deusto PDF 403, York beech paywalled). I recorded the 26 gaps as dead ends for 90 days with `enrich.py --done`, which also covers 5 trees it never searched; a later pass with a harder look could reopen them. Nothing published, no trees added. Next in line: perugia+tarragona+a-coruna, not started.
+
 ## 2026-12-26 reader judge: Adonis, Rome's oldest plane, gets its first photograph
 
 - rome/rom_002, Adonis in Villa Borghese's Valle dei Platani, had no photograph until now. A reader's photograph from the app is now its lead. It was taken at dusk 6 m from our pin by the phone's own GPS. The whole tree is in frame against the evening sky with stone pines behind, and the mottled plane bark is clear. The hollow and the props at its foot are in shadow, but nothing in the frame says it is another tree. It is dark, but as earlier dusk photographs on pages with no other photo show, darkness alone is not a reason to hold it. Marked `season_seen` bare, December. The pin was already confirmed and stays put.
