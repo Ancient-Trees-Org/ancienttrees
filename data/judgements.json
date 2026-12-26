@@ -67,8 +67,8 @@
    "measure": null,
    "verdict": "hold",
    "reason": "bad_frame: photograph viewed, looking straight up into a stand of tall pines with no one tree singled out, and the pin was placed by hand, so nothing finds which tree is meant. Standard mail asks for a photograph of that tree.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "first one is a cool extra picture if you know what tree theyre aimingfor also answer them i guess",
+   "agreed": true
   },
   {
    "id": "lead:82e5a490-cb9a-4469-85de-9f86d7b6a054",
@@ -320,8 +320,8 @@
    },
    "verdict": "publish",
    "reason": "The Boller Oak, a huge hollow oak on the moat bank in the park of Boller Slot near Horsens, in summer leaf, three further photographs and the board at the tree (8 m girth, 12 m tall, up to 1,000 years). Live as horsens/hsn_001.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "the second one seems to pixelate also nice to tell them that",
+   "agreed": true
   },
   {
    "id": "lead:8defbaca-0616-42f6-92f3-3afe0056db69",
@@ -345,8 +345,8 @@
    "measure": null,
    "verdict": "publish",
    "reason": "Ulvedalsegen, the hollow theatre oak alone in Ulvedalene, Jaegersborg Dyrehave, in fresh leaf, three further photographs; the Danish Nature Agency gives 600 to 700 years. Live as copenhagen/cop_065.",
-   "hidde": null,
-   "agreed": null
+   "hidde": "this tree seems legit why not?",
+   "agreed": true
   },
   {
    "id": "lead:8c39caea-04e5-4885-a5cc-c8c4be4c66b6",
@@ -1004,8 +1004,8 @@
    },
    "verdict": "hold",
    "reason": "text over the image: a photographer's signature across the picture (Brimmon Oak rule); the avenue in spring leaf",
-   "hidde": null,
-   "agreed": null
+   "hidde": "this one no - but maybe naice to email them wh",
+   "agreed": true
   },
   {
    "id": "sight:2683b356-4065-45a0-91f3-d11a2cc6252b",
