@@ -2429,7 +2429,7 @@
    "status": "fixed",
    "found_by": "hidde",
    "test": "MailButtonsWalk and WebLinkTests.testTheWeeklyMailsButtonsOpenTheApp (iPhone), WebLinkTest.theWeeklyMailsButtonsOpenTheApp (Android)",
-   "fixed_in": "b5f354ac1"
+   "fixed_in": "0ee691fd5"
   }
  ]
 }
