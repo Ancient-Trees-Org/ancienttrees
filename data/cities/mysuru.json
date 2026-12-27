@@ -1,0 +1,76 @@
+{
+  "city": "Mysuru",
+  "country": "India",
+  "status": "needs_curation",
+  "intro": "Mysuru, long known in English as Mysore, is the old royal city of southern Karnataka, famous for its palace and its Dasara festival. A visitor sent us a banyan from the centre of the city, a broad tree held up by a curtain of aerial roots that it dropped from its own branches. It stands at the edge of an open parking ground, with autorickshaws and cars drawn up in its shade.",
+  "meta_description": "An Indian banyan in central Mysuru, held up by a curtain of aerial roots: where it stands and what we know about it.",
+  "hero_tree_id": "mys_001",
+  "oldest_tree_id": "mys_001",
+  "trees": [
+    {
+      "id": "mys_001",
+      "name": "The Banyan of Central Mysuru",
+      "species": "Indian Banyan (Ficus benghalensis)",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Beside an open parking ground, central Mysuru, Karnataka",
+        "latitude": 12.3058350092867,
+        "longitude": 76.6524778199596,
+        "neighbourhood": "Central Mysuru"
+      },
+      "story": "A curtain of aerial roots, dropped from its branches and thickened into pillars, holds up this Indian banyan in central Mysuru. It stands at the edge of an open parking ground, about three metres round as a visitor measured it.",
+      "how_to_recognise": "A broad banyan whose crown rests on a dense curtain of thin hanging roots, at the edge of an unpaved parking ground, with a white building trimmed in red behind it.",
+      "access": "Beside an open parking ground where people walk and park; we have not confirmed who keeps the ground.",
+      "verified_sources": [
+        "A reader's photograph and map pin, sent through the Ancient Trees app on 2026-12-27"
+      ],
+      "found_by_reader": {
+        "sighting_id": "b132716d-084b-4980-8986-6efca786c6d2",
+        "date": "2026-12-27"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "b132716d-084b-4980-8986-6efca786c6d2",
+        "date": "2026-12-27",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (b132716d-084b-4980-8986-6efca786c6d2), pin placed by hand. Photograph viewed: the whole banyan from the ground, its broad crown resting on a dense curtain of thin aerial roots, cars and autorickshaws parked on bare ground beside it, a white building trimmed in red behind, daylight, colour. Prop-root curtain and leaves read as Ficus benghalensis. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'A tree in Mysuru', girth 300 cm (stated as theirs in the story). India is out of focus for our own research only, never for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mys_001-banyan-of-central-mysuru.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4e711537280354d5a8d8ab0b",
+        "sighting_id": "b132716d-084b-4980-8986-6efca786c6d2",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "people_shown": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: the whole banyan from the ground, its broad crown resting on a dense curtain of thin aerial roots, cars and autorickshaws parked on bare ground beside it, a white building trimmed in red behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "An Indian banyan in central Mysuru, held up by a curtain of aerial roots: where it stands and what we know about it.",
+  "question_answer": "The Banyan of Central Mysuru stands beside an open parking ground in the centre of Mysuru, in Karnataka. It can be seen from the ground around it.",
+  "question_context": "Mysuru, the old royal city of southern Karnataka, is better known for its palace than its trees, but a visitor stopped at this one in the centre of the city and sent us its photograph. It is an Indian banyan, Ficus benghalensis, the national tree of India. A banyan begins like any fig, but as it grows its branches let down thin roots that hang in the air until they reach the soil, then take hold and thicken into pillars that carry the weight of the limbs above. Given time and room, one tree can spread this way over a wide piece of ground. This one has dropped a dense curtain of such roots under its crown, so that from a distance its trunk is hard to tell apart from them. It stands at the edge of an open, unpaved parking ground, with cars and autorickshaws drawn up in its shade and a white building trimmed in red behind it. The visitor puts its girth at about three metres. We do not know its age, who planted it or what the ground it stands on is called. If you know, tell us on its page and we will add it.",
+  "faq": [
+    {
+      "q": "Can I visit The Banyan of Central Mysuru?",
+      "a": "Yes. It stands beside an open parking ground in central Mysuru, where people walk and park."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "An Indian banyan, Ficus benghalensis, a fig that holds up its branches on roots it lets down from them."
+    },
+    {
+      "q": "How big is it?",
+      "a": "About three metres round, as a visitor measured it. We have no height or age for it yet."
+    }
+  ]
+}

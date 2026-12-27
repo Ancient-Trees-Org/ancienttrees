@@ -11,6 +11,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 reader judge: a banyan in Mysuru goes live
+
+New on the site: mysuru/mys_001, The Banyan of Central Mysuru. It is an Indian banyan on a curtain of aerial roots beside an open parking ground, sent through the app (sighting b132716d). The photograph was viewed and is the lead. The pin was placed by hand, so it is approximate. The reader's 3 m girth is in the story as theirs. A new one-tree place with intro, question texts, three FAQ and its eight app titles. No register or encyclopaedia entry nearby. India is out of focus for our own research, not for a reader's tree. No copyright notices, reports, note checks, edits, feedback or readers' words were open. `reader_backlog.py --unjudged` is empty at the start and at the end.
+
 ## 2026-12-27 (night run, third attempt)
 
 No product change. Tried merging bos_046 from boston-common-verified.json: preflight refuses it because its slug is in REMOVED_TREE_SLUGS (deliberately removed, page redirects), so the merge was reverted. That file is not publishable. wxf_001 alone still needs a story; no write pass for one tree. The ready shelf is empty and own research is paused, so nothing else was workable.
