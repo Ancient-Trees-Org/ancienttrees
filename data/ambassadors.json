@@ -5123,6 +5123,26 @@
         "The Market Oak of Werder"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_0269a2d39a8dcafcbaa473a2",
+      "place_slug": "grantham",
+      "place_name": "Grantham",
+      "date": "2026-12-27",
+      "trees": [
+        "The Grantham Oak"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_ba7c1e72d16db243f33ac193",
+      "place_slug": "weston-under-penyard",
+      "place_name": "Weston-under-Penyard",
+      "date": "2026-12-27",
+      "trees": [
+        "The Sunken Lane Yew of Weston-under-Penyard"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
