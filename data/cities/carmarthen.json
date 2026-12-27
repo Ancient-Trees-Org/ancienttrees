@@ -52,6 +52,13 @@
         "moved_m": 0,
         "date": "2026-11-15",
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "best_time": {
+        "months": [
+          11
+        ],
+        "label": "The whole crown turns butter gold in November",
+        "kind": "colour"
       }
     }
   ],
