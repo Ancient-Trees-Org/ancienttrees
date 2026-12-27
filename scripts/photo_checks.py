@@ -31,6 +31,12 @@ to what a judge wrote:
         small for the website"). It stays off the page, lead and gallery.
         About quality only: size still says nothing about who took it.
 
+  blurry a photograph with no sharp part anywhere, however many pixels it has
+        (Hidde, 2026-12-27, the Boller Oak, a thumbnail blown up to 1,206
+        pixels that led its page: "dit is echt te lage kwaliteit"). Mist,
+        dusk and blossom measure soft too, so it waits for a look: a blurred
+        one stays off, lead and gallery, a good one goes in with --allow blurry.
+
     python3 scripts/photo_checks.py --live              every rule over everything live (exit 1 on a hit)
     python3 scripts/photo_checks.py --file <image>...   the bands on these files
     python3 scripts/photo_checks.py --allow bars <photo or sighting id> "<their yes, or what the bands are>" [--crop left,top,right,bottom]
@@ -68,6 +74,7 @@ FLAT = 2.2         # a row whose colours vary less than this is a band
 BAR = 0.015        # the share of the side a band must cover, on both edges
 
 
+MIN_SHARP = 14     # sharpness(); of 2,023 live readers' photographs six lay under it
 MIN_EDGE = 300     # pixels on the long edge; under it a page can only show blocks
 FAR_M = 1000       # metres between the photograph's place and our pin
 
@@ -212,8 +219,8 @@ def crop_of(text):
 def allow(rule, name, why, crop=None):
     import datetime
     doc = ledger()
-    if rule not in ("bars", "twin", "far") or len(why.strip()) < 12:
-        sys.exit("photo_checks: --allow bars|twin|far <photo or sighting id> \"why, in a sentence\"")
+    if rule not in ("bars", "twin", "far", "blurry") or len(why.strip()) < 12:
+        sys.exit("photo_checks: --allow bars|twin|far|blurry <photo or sighting id> \"why, in a sentence\"")
     key = os.path.splitext(os.path.basename(name))[0]
     row = {"rule": rule, "photo": key, "why": why.strip(), "date": datetime.date.today().isoformat()}
     if crop:
@@ -283,7 +290,10 @@ def live(cities=None, photos=None):
                                           for w in sorted(man[url].get("widths", [])) if w >= 250)
                               if os.path.exists(p)), None) if url in man else None
                 if f:
+                    # Sharpness is read from the full file: a thumbnail of a blurred picture is sharp.
+                    full = os.path.join(photos, url.rsplit("/", 1)[-1])
                     out.append({"city": slug, "id": t.get("id"), "n": n, "file": f, "url": url,
+                                "full": full if "/photos/" in url and os.path.exists(full) else f,
                                 "reader": b.get("source") == "contributor", "sid": b.get("sighting_id")})
     return out
 
@@ -302,15 +312,16 @@ def measured(rows):
     known, new = _cached(), {}
     def one(r):
         st = os.stat(r["file"])
-        key = f"{os.path.basename(r['file'])}:{st.st_size}:{int(r['reader'])}"
-        if key not in known:
+        key = f"{os.path.basename(r['file'])}:{st.st_size}:{int(r['reader'])}:s2"
+        if len(known.get(key) or ()) < 3:
             try:
                 im = _open(r["file"])
-                new[key] = [format(fingerprint(im), "x"), bars(im) if r["reader"] else None]
+                new[key] = [format(fingerprint(im), "x"), bars(im) if r["reader"] else None,
+                            sharpness(r.get("full") or im) if r["reader"] else None]
             except OSError:
                 return None
-        v = known.get(key) or new[key]
-        return dict(r, print=int(v[0], 16), bars=v[1])
+        v = new.get(key) or known[key]
+        return dict(r, print=int(v[0], 16), bars=v[1], sharp=v[2])
     with ThreadPoolExecutor(os.cpu_count() or 4) as ex:
         out = [r for r in ex.map(one, rows) if r]
     if new:
@@ -462,8 +473,36 @@ def small_live(cities=None):
     return out
 
 
+def sharpness(src):
+    """How sharp the sharpest tenth of a photograph is, at 1,200 pixels: the
+    mean edge strength per block of 48, 90th percentile. The Boller Oak's
+    blown-up thumbnail has 10. Pillow only: the build servers have no numpy."""
+    from PIL import Image, ImageFilter
+    # Never _open(): it shrinks the file first, and a shrunk blur looks sharp.
+    im = (src if hasattr(src, "size") else Image.open(src)).convert("L")
+    if max(im.size) > 1200:
+        im.thumbnail((1200, 1200), Image.LANCZOS)
+    edges = im.filter(ImageFilter.Kernel((3, 3), (0, -1, 0, -1, 4, -1, 0, -1, 0), scale=1, offset=128))
+    blocks = sorted(edges.point([min(255, abs(v - 128) * 4) for v in range(256)]).reduce(48).getdata())
+    return blocks[int(len(blocks) * 0.9)] / 4
+
+
+def blurry_problem(src, *names):
+    """Why this file waits for a look because nothing in it is sharp, or None."""
+    if allowed("blurry", src if isinstance(src, str) else None, *names):
+        return None
+    s = sharpness(src)
+    if s >= MIN_SHARP:
+        return None
+    return (f"nothing in it is sharp (sharpness {s:.0f}, it needs {MIN_SHARP}). Look at it at full size: "
+            "blurred or a blown-up thumbnail stays off the page (`photo_unused` too_blurry on a new tree's lead, and "
+            "a draft asks for the original); the tree itself is judged as usual. A good photograph that is soft by "
+            "nature (mist, dusk, blossom): photo_checks.py --allow blurry <sighting id> \"why\"")
+
+
 def problem(src, city, tree_id, sid="", user=None, names=(), rows=None, fix=None):
     return (small_problem(src, sid, *names)
+            or blurry_problem(src, sid, *names)
             or bar_problem(src, sid, *names)
             or far_problem(city, tree_id, fix, sid)
             or twin_problem(src, city, tree_id, sid, user, names, rows))
@@ -480,6 +519,10 @@ def live_problems(rows=None):
             out.append(f"{r['city']}/{r['id']}: photograph {r['n']} ({os.path.basename(r['file'])}) has plain "
                        "bands along two edges, a screenshot by our rule. Take it off and ask its maker, or "
                        "photo_checks.py --allow bars")
+    for r in rows:
+        if r.get("sharp") is not None and r["sharp"] < MIN_SHARP and not allowed("blurry", r["file"], r["url"], r["sid"]):
+            out.append(f"{r['city']}/{r['id']}: photograph {r['n']} ({os.path.basename(r['file'])}) has nothing sharp "
+                       f"in it ({r['sharp']:.0f} of {MIN_SHARP}). Look: take it off, or photo_checks.py --allow blurry")
     for i, a in enumerate(rows):
         for b in rows[i + 1:]:
             if apart(a["print"], b["print"]) > TWIN or (a["city"], a["id"]) == (b["city"], b["id"]):

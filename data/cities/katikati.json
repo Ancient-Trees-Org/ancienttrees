@@ -9,7 +9,7 @@
   "trees": [
     {
       "id": "kti_001",
-      "name": "The Kaimai Kauri above Katikati",
+      "name": "The Tuahu Kauri",
       "species": "Kauri (Agathis australis)",
       "age_estimate": "about 600 years, by a visitor's estimate",
       "age_min": null,
@@ -22,7 +22,7 @@
         "neighbourhood": "Kaimai Range"
       },
       "girth_cm": 848,
-      "story": "Known as the Tuahu Kauri, this is one of the largest kauri left in the Bay of Plenty, and the Kaimai Range is the southern edge of the kauri's natural home, a long way from the famous forests of Northland. A sign at its foot gives 12.8 metres of trunk to the first limb, and 2.7 metres across at one and a half metres up. The way in follows the Tuahu Track, which has linked Katikati and Te Aroha over the range since the 1890s. Stay on the boardwalk. It protects the shallow roots from kauri dieback, which travels in soil on boots.",
+      "story": "This is one of the largest kauri left in the Bay of Plenty, and the Kaimai Range is the southern edge of the kauri's natural home, a long way from the famous forests of Northland. A sign at its foot gives 12.8 metres of trunk to the first limb, and 2.7 metres across at one and a half metres up. The way in follows the Tuahu Track, which has linked Katikati and Te Aroha over the range since the 1890s. Stay on the boardwalk. It protects the shallow roots from kauri dieback, which travels in soil on boots.",
       "how_to_recognise": "A huge pale grey column of a trunk with no branches for its first twelve metres, ringed by a timber boardwalk with a green sign at its foot naming it Kauri, Agathis australis.",
       "access": "Free, on a forest track about 15 to 20 minutes' walk in. The walk starts from the car park at the end of Hot Springs Road, which has no facilities; the side track to the kauri branches off the Tuahu Track, and the round trip takes about 50 minutes. No dogs or bikes. Kauri tracks in the Kaimai Range can close to protect the trees from kauri dieback. Check the track's status with the Department of Conservation before you go, and clean your boots at any hygiene station.",
       "verified_sources": [
@@ -42,7 +42,7 @@
         "date": "2026-12-26"
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-27 reader judge: sent by a reader through the app (412d732a-a569-428b-a51e-cd7bb7f82119). Photograph viewed: the pale, hammered grey column of a kauri trunk rising straight from a timber boardwalk into the forest canopy, a DOC-style sign at its foot reading 'KAURI Agathis australis, Height to first limb 12.8 m, Diameter at 1.5 m 2.7 m', daylight, colour. A second photograph looks up the trunk into the crown. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Kauri', species 'Kauri', age '600', girth 850 cm (the sign's 2.7 m diameter agrees). No register entry within 100 m. A web search found the Tuahu Kauri Track and a NZ Herald piece on a 600-year-old kauri with a wraparound boardwalk south of Katikati, but nothing ties either to this pin, so neither is named. 2026-11-28 reader judge: the same reader wrote by mail (feedback 1785) that the walk starts from the end of Hot Springs Road; added to access and the walk FAQ as their account. 2026-12-26 reader judge: report 1000242 from the reader who added it said this is the same tree as kti_002, the Tuahu Kauri. Confirmed beyond their word: the sign's figures (12.8 m to the first limb, 2.7 m diameter at 1.5 m) are exactly those lifeatno22.com measured on the Tuahu Kauri in 2019, both entries describe a boardwalk/platform round the trunk, and the reader's own mail put the start at the end of Hot Springs Road, the Tuahu Track car park. Merged: kept this entry (the reader's photographs), took over kti_002's pin (OSM node plus two iNaturalist fixes at 4 m), its three sources, girth_cm 848 (derived from the 2.7 m diameter) and its DOC facts; kti_002 retired as a duplicate of kti_001. From kti_002's notes: DOC calls the site 'a mature stand of kauri trees'; exploretauranga.co.nz says the side track leads to a stand 'that includes one of the largest remaining in the Bay of Plenty region' with a viewing platform around the main tree; the track has linked Katikati and Te Aroha since the 1890s (DOC); iNaturalist observations 2013, 2025-12 and 2026-04 at the spot.",
+      "verify_notes": "2026-11-27 reader judge: sent by a reader through the app (412d732a-a569-428b-a51e-cd7bb7f82119). Photograph viewed: the pale, hammered grey column of a kauri trunk rising straight from a timber boardwalk into the forest canopy, a DOC-style sign at its foot reading 'KAURI Agathis australis, Height to first limb 12.8 m, Diameter at 1.5 m 2.7 m', daylight, colour. A second photograph looks up the trunk into the crown. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Kauri', species 'Kauri', age '600', girth 850 cm (the sign's 2.7 m diameter agrees). No register entry within 100 m. A web search found the Tuahu Kauri Track and a NZ Herald piece on a 600-year-old kauri with a wraparound boardwalk south of Katikati, but nothing ties either to this pin, so neither is named. 2026-11-28 reader judge: the same reader wrote by mail (feedback 1785) that the walk starts from the end of Hot Springs Road; added to access and the walk FAQ as their account. 2026-12-26 reader judge: report 1000242 from the reader who added it said this is the same tree as kti_002, the Tuahu Kauri. Confirmed beyond their word: the sign's figures (12.8 m to the first limb, 2.7 m diameter at 1.5 m) are exactly those lifeatno22.com measured on the Tuahu Kauri in 2019, both entries describe a boardwalk/platform round the trunk, and the reader's own mail put the start at the end of Hot Springs Road, the Tuahu Track car park. Merged: kept this entry (the reader's photographs), took over kti_002's pin (OSM node plus two iNaturalist fixes at 4 m), its three sources, girth_cm 848 (derived from the 2.7 m diameter) and its DOC facts; kti_002 retired as a duplicate of kti_001. From kti_002's notes: DOC calls the site 'a mature stand of kauri trees'; exploretauranga.co.nz says the side track leads to a stand 'that includes one of the largest remaining in the Bay of Plenty region' with a viewing platform around the main tree; the track has linked Katikati and Te Aroha since the 1890s (DOC); iNaturalist observations 2013, 2025-12 and 2026-04 at the spot. 2026-12-27: renamed from The Kaimai Kauri above Katikati, its usual name (Hidde: follow the reader's advice).",
       "photo": {
         "url": "https://ancienttrees.app/photos/kti_001-kaimai-kauri-above-katikati.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -76,15 +76,15 @@
     }
   ],
   "question_meta": "A giant kauri in the Kaimai Range above Katikati, Bay of Plenty: 2.7 metres across by its sign, reached on a short forest walk.",
-  "question_answer": "The Kaimai Kauri stands in the forest of the Kaimai Range above Katikati, about 15 to 20 minutes' walk along a track by a reader's account, with a boardwalk around its trunk.",
+  "question_answer": "The Tuahu Kauri stands in the forest of the Kaimai Range above Katikati, about 15 to 20 minutes' walk along a track by a reader's account, with a boardwalk around its trunk.",
   "question_context": "A reader who sent this tree from the forest above Katikati calls it one of the largest kauri in the Kaimai Range, and says it is only about 15 to 20 minutes' walk from the start of the track. The Kaimai Range is the southern edge of the kauri's natural home, so a big kauri here is rarer than in Northland. The sign at the tree's foot, which the reader photographed, gives a diameter of 2.7 metres at 1.5 metres up and a height of 12.8 metres to the first limb. The reader puts its girth at about 8.5 metres and its age at about 600 years; that age is their estimate, not a measurement we have seen. The trunk rises as one smooth grey column far above the surrounding forest before it opens into a crown of heavy limbs. A timber boardwalk runs around it and keeps visitors off the shallow roots, which kauri dieback attacks through soil carried on boots, and tracks in the range can close to protect the trees, so check with the Department of Conservation before you go.",
   "faq": [
     {
-      "q": "Can I visit the Kaimai Kauri above Katikati?",
+      "q": "Can I visit the Tuahu Kauri?",
       "a": "Yes, it is on a forest track, free to walk. Kauri tracks in the Kaimai Range can close to protect the trees from kauri dieback, so check the track's status with the Department of Conservation first."
     },
     {
-      "q": "How big is the Kaimai Kauri?",
+      "q": "How big is the Tuahu Kauri?",
       "a": "The sign at the tree gives 2.7 metres across at 1.5 metres up and 12.8 metres of trunk to the first limb."
     },
     {

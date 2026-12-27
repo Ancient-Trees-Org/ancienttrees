@@ -83,6 +83,7 @@ LEAVE_REASONS = {
     "withheld":"you asked us not to show your photographs",
     "unreadable": "the file would not open on our side",
     "too_small": "the file is too small to show well on a page",
+    "too_blurry": "nothing in the photograph is sharp",
 }
 
 

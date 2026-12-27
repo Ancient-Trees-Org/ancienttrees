@@ -389,7 +389,8 @@ def write_image(src, dest):
     """The reader's file, upright and at page size. Refuses one too
     small for a page or with plain bands (photo_checks.NeedsALook): every route to a page goes through here,
     a script written for one night included (2026-12-18, Tilaran)."""
-    problem = photo_checks.small_problem(src, dest) or photo_checks.bar_problem(src, dest)
+    problem = (photo_checks.small_problem(src, dest) or photo_checks.blurry_problem(src, dest)
+               or photo_checks.bar_problem(src, dest))
     if problem:
         raise photo_checks.NeedsALook(problem)
     try:

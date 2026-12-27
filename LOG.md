@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 session with Hidde: blurred photographs come off, the Boller Oak leads with a sharp one, Katikati's kauri gets its usual name
+
+- **The Boller Oak's blurred lead photograph is off** (hsn_001, Horsens); the page now opens with the sharp photograph of its hollow trunk. Its reader is asked for the original of the wide one.
+- **A blurred photograph no longer reaches a page, lead or gallery**: `blurry` in scripts/photo_checks.py measures the full file on every route. Run once over all 2,023 live readers' photographs: a grainy dusk frame in New York (nyc_145) and one of birds on the grass in Brisbane (bne_024) came off too; both trees keep their other photographs.
+- **The Kaimai Kauri is called The Tuahu Kauri** (kti_001), the name its reader says the tree already had; the old address redirects.
+
 ## 2026-12-27 session with Hidde: the Jaedong pine is off the map, on the word of Seoul's ambassador
 
 - **The Jaedong Lacebark Pine (seoul/seo_004) is retired.** The ambassador went there, could not find it and asked us to remove it. This morning's run kept it because sources place it behind the Constitutional Court's gate; Hidde: follow the local. The old address redirects, and the Seoul intro, FAQ and the Susong-dong pine's story no longer name it.

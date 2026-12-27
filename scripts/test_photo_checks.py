@@ -23,7 +23,9 @@ def scene(seed, size=(1200, 1600)):
     r = random.Random(seed)
     im = Image.new("RGB", (24, 32))
     im.putdata([tuple(r.randrange(256) for _ in range(3)) for _ in range(24 * 32)])
-    return im.resize(size, Image.BICUBIC).filter(ImageFilter.GaussianBlur(3))
+    im = im.resize(size, Image.BICUBIC).filter(ImageFilter.GaussianBlur(3))
+    # Fine grain, or it is a blurred picture by our own rule (2026-12-27).
+    return Image.blend(im, Image.effect_noise(size, 90).convert("RGB"), 0.3)
 
 
 def banded(im, colour, share=0.1, sides=False):
@@ -75,6 +77,18 @@ class PhotoChecks(unittest.TestCase):
         self.assertEqual(pc.small_live(), [("x", "x_001", 0, 194, 227)])
         self.ledger({}, [{"rule": "small", "photo": "tiny", "why": "its maker confirmed it"}])
         self.assertIsNone(pc.small_problem(tiny))
+
+    def test_a_blurred_photograph_is_refused_on_every_route(self):
+        """A thumbnail blown up to 1,206 pixels led the Boller Oak's page (Hidde, 2026-12-27)."""
+        blown_up = self.file("oak.jpg", scene(5).resize((150, 200)).resize((1200, 1600), Image.BICUBIC))
+        self.assertIn("nothing in it is sharp", pc.problem(blown_up, "x", "x_001", rows=[]))
+        with self.assertRaises(pc.NeedsALook):
+            sp.write_image(blown_up, os.path.join(self.tmp, "page.jpg"))
+        self.assertIsNone(pc.blurry_problem(self.file("sharp.jpg", scene(5))))
+        row = dict(self.row("x", "x_001", 0, blown_up), full=blown_up)
+        self.assertIn("nothing sharp", pc.live_problems(pc.measured([row]))[0])
+        self.ledger({}, [{"rule": "blurry", "photo": "oak", "why": "mist over the whole valley"}])
+        self.assertIsNone(pc.blurry_problem(blown_up))
 
     def row(self, city, tid, n, path, reader=True):
         return {"city": city, "id": tid, "n": n, "file": path, "url": "u/" + os.path.basename(path),

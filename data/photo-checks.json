@@ -30,6 +30,11 @@
    "swept": "2026-12-26",
    "what": "a photograph under 300 pixels on its long edge is too small for the website, lead and gallery",
    "found": "every live photograph's recorded size read: 2 under it, 1 taken off (Bartonville), 1 kept below (Daintree)"
+  },
+  "blurry": {
+   "swept": "2026-12-27",
+   "what": "a photograph with nothing sharp in it stays off the page, lead and gallery",
+   "found": "2,023 live readers' photographs measured on the full file, 6 looked at: 3 taken off (Boller Oak lead, a dusk frame in New York, galahs in Brisbane), 3 good ones allowed below"
   }
  },
  "allowed": [
@@ -232,6 +237,24 @@
    "photo": "4fe1cb00-e56f-42e1-8c89-ec11bc883f73-extra-1",
    "why": "Live before the rule; its maker confirmed by mail on 2026-12-06 that they took it, and their larger photograph is dominated by a posing man",
    "date": "2026-12-26"
+  },
+  {
+   "rule": "blurry",
+   "photo": "ftl_018-the-sea-grape-of-plantation-gardens-e1a38f32-x2",
+   "why": "A close-up of bark and leaf with the background out of focus on purpose; the subject is sharp",
+   "date": "2026-12-27"
+  },
+  {
+   "rule": "blurry",
+   "photo": "fkt_001-the-married-couple-cherry-trees-of-miyajidake-shrine-792fd983-x1",
+   "why": "Cherry blossom in front of a soft background; the flowers are sharp",
+   "date": "2026-12-27"
+  },
+  {
+   "rule": "blurry",
+   "photo": "mnu_005-the-victoria-lime-50b071cf",
+   "why": "The tree lit with coloured lights at night: a black picture with thin lines, sharp",
+   "date": "2026-12-27"
   }
  ]
 }

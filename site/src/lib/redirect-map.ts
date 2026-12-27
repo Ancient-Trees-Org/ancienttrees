@@ -70,6 +70,9 @@ const RENAMED_CITY_SLUGS: [string, string][] = [
 // A tree that gets renamed keeps its old URL resolving.
 // Mirrors RENAMED_TREE_SLUGS, build_site.py:5276.
 const RENAMED_TREE_SLUGS: [string, string, string][] = [
+  // kti_001 (2026-12-27): merged with the Tuahu Kauri on its reader's advice and
+  // carries that name, the one the track and the walking guides use.
+  ["katikati", "kaimai-kauri-above-katikati", "kti_001"],
   // mcm_001 (2026-12-16): a reader named it; the historical marker and the
   // Tennessee Urban Forestry Council's registry call it the Birthing Tree.
   ["mcminnville", "great-oak-of-mcminnville", "mcm_001"],
@@ -225,8 +228,6 @@ const CROSS_CITY_MERGED_TREE_SLUGS: [string, string, string, string][] = [
 const REMOVED_TREE_SLUGS: [string, string][] = [
   // 2026-12-27, scripts/retire.py: Seoul's ambassador went there, could not find the tree and asked us to take it off
   ["seoul", "jaedong-lacebark-pine"],
-  // 2026-12-26, scripts/retire.py: duplicate of kti_001 (same trunk: identical sign and 2019 measurements, same track; reader
-  ["katikati", "tuahu-kauri"],
   // 2026-12-25, scripts/retire.py: felled 19 August 2026 by the city (L'Arena, Verona Sera: at risk of collapse, a paulownia 
   ["verona", "cedar-of-piazza-indipendenza"],
   // 2026-12-25, scripts/retire.py: removed in July 2026 for internal disease, confirmed by the Friends of the Public Garden (

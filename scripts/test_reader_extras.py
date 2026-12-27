@@ -30,6 +30,8 @@ def jpeg(path, shade):
             im.putpixel(((x + y) % 480, y), (255 - shade, shade, 0))  # slanted: upright ones are bands
     if shade > 128:
         im = im.transpose(Image.FLIP_LEFT_RIGHT).rotate(90, expand=True)
+    # Grain, or the blurred-photograph rule holds it (2026-12-27).
+    im = Image.blend(im, Image.effect_noise(im.size, 90).convert("RGB"), 0.3)
     im.save(path, "JPEG")
 
 
