@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run: enrichment pass, three trees deepened
+
+Rungs 1 and 2 were clear: the one waiting reader photograph (nyc_015) belongs to the reader judge, and health.py was green. Own research is paused and nothing was ready to write, so I took rung 5 enrichment: ten cities (Istanbul to Canberra), 15 trees. One verify agent closed gaps on three: the National Trust register page for Caesar of Calvert (cvq_001), the Ancient Yew Group record and a 14 m height for the Buxted yew (bxt_001), and Natural Lands' opening hours for the Bryn Coed oak (bco_001). I dropped the Buxted best_time the agent proposed, because nobody confirmed the tree fruits. The other 25 gaps are recorded as dead ends for 90 days. Preflight is clean. No new trees, no refused commands.
+
 ## 2026-12-27 reader judge: an ahuehuete on Avenida Venustiano Carranza, Xalapa, goes live (xal_002)
 
 - A new tree from the reader who sent the Río Sedeño sycamore: an old Montezuma cypress with a huge fluted trunk, a couple of metres from Avenida Venustiano Carranza. It is behind a chain-link fence but seen from the street. Four daylight photographs came with a GPS fix from the photo, so the pin is confirmed. The age (about 200 years) and the girth (about 7 m) are theirs. No register entry or article within 300 m.

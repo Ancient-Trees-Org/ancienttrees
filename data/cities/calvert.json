@@ -43,7 +43,8 @@
       "how_to_recognise": "A tall gum standing on its own on the mown lawn of the creek bank, its pale, peeling trunk forking into two stems about a third of the way up, with a road bridge with white rails just behind it.",
       "access": "Free. On the mown bank of Western Creek beside the road bridge at Calvert; it is easiest to take in from the foot of the bank.",
       "verified_sources": [
-        "https://www.ipswichfirst.com.au/ipswichs-oldest-tree-long-roots/ (Ipswich First, Ipswich City Council's news site, 2018-02-08: 'Caesar', a Eucalyptus tereticornis on the bank of Western Creek at Calvert, about 468 years old, self-sown around 1550, age appraised with a Resistograph and sent to the National Trust's register of significant trees; 7.4 m round; the oldest tree known to council in the Ipswich area; spared because bullock teams could not haul a log up the creek bank)"
+        "https://www.ipswichfirst.com.au/ipswichs-oldest-tree-long-roots/ (Ipswich First, Ipswich City Council's news site, 2018-02-08: 'Caesar', a Eucalyptus tereticornis on the bank of Western Creek at Calvert, about 468 years old, self-sown around 1550, age appraised with a Resistograph and sent to the National Trust's register of significant trees; 7.4 m round; the oldest tree known to council in the Ipswich area; spared because bullock teams could not haul a log up the creek bank)",
+        "https://trusttrees.org.au/tree/QLD/Calvert/Gipps_Street"
       ],
       "found_by_reader": {
         "sighting_id": "d0dd5049-dceb-42d0-8a34-ab29b3a968af",
@@ -88,7 +89,11 @@
           "sighting_id": "d0dd5049-dceb-42d0-8a34-ab29b3a968af-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "official_register": {
+        "name": "National Trust Register of Significant Trees (Queensland)",
+        "url": "https://trusttrees.org.au/tree/QLD/Calvert/Gipps_Street"
+      }
     }
   ]
 }
