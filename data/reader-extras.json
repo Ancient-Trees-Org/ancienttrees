@@ -2181,6 +2181,21 @@
    },
    "tree": "kennett-square/kns_001"
   },
+  "543e385c-81ee-4220-b99c-5ec993b5ec35": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "voj_001-the-christiansdal-sweet-chestnut-543e385c-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "vojens/voj_001"
+  },
   "54dc7d2a-aaf6-4158-8784-3f3c256942a3": {
    "extras": {
     "1": {

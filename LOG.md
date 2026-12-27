@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: a sweet chestnut from 1800 at Christiansdal, near Vojens in Denmark, goes live
+
+- **Vojens, The Christiansdal Sweet Chestnut (voj_001)**, a new one-tree place in South Jutland. A reader sent a sharp winter photo of the whole tree. Its long limbs have bent down to the ground and coil along it. The pin is the photo's own GPS (confirmed), on Tørningvej at Christiansdal, about 1 km east of Tørning Mill. The reader's second photo shows marker post 13 at its foot, "Ægte Kastanie (Castanea sativa) 1800". The marker is taken as true: the story dates the tree to 1800. The marker photo is in the gallery as a sign. The story's Christiansdal facts come from VisitSønderjylland.
+- Titles are in the eight app languages, and the city name was looked up (Vojens has no other names). Nothing else was waiting: no reports, note checks, reader edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-27 reader judge: the first photograph of the Provost's Plane, Dublin
 
 - **Dublin, The Provost's Plane (dub_005)**: a reader sent the tree's first photograph. It looks up the thick plane trunk through the railings of the Provost's garden at Trinity, with low wide limbs and granite college buildings behind. The light is grey December but the picture is sharp and in colour. It now leads the page and is filed as `turning` for the Seasons row. The pin stayed as it was, because the reader's coordinate was our own pin and not a GPS fix.

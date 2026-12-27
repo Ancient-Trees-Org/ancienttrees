@@ -1,0 +1,99 @@
+{
+  "city": "Vojens",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Vojens is a town in South Jutland, in Haderslev Municipality, and east of it the Tørning valley holds Tørning Mill and, a kilometre on, Christiansdal, whose small hydroelectric plant once lit half of Haderslev. Beside Tørningvej there grows a sweet chestnut dating from 1800, whose long limbs have come down to the ground and coil along it. A visitor sent it to us in December 2026.",
+  "meta_description": "The sweet chestnut at Christiansdal near Vojens, from 1800: where it stands by Tørningvej and what is known about it.",
+  "hero_tree_id": "voj_001",
+  "oldest_tree_id": "voj_001",
+  "trees": [
+    {
+      "id": "voj_001",
+      "name": "The Christiansdal Sweet Chestnut",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 225 years (from 1800)",
+      "age_min": 225,
+      "age_max": 227,
+      "age_basis": "source",
+      "location": {
+        "address": "Christiansdal, Tørningvej, near Vojens, Haderslev Municipality",
+        "latitude": 55.2377406,
+        "longitude": 9.3729861,
+        "neighbourhood": "Christiansdal"
+      },
+      "how_to_recognise": "A short, mossy chestnut trunk with a red wooden marker post at its foot, number 13, its long twisting limbs reaching out low over the ground, one of them coiled like a snake before it rises again.",
+      "access": "At Christiansdal on Tørningvej, east of Tørning Mill, on the ground round the old power plant, which belongs to the Danish Nature Agency.",
+      "verified_sources": [
+        "Marker post at the tree, number 13: 'Ægte Kastanie (Castanea sativa) 1800', photographed by a reader 2026-12-27",
+        "https://www.visitsonderjylland.com/tourist/information/guided-trip-industrial-pearl-christiansdal-gdk1118967 (VisitSønderjylland: Christiansdal hydroelectric plant, about 1.2 km east of Tørning Mill, supplied about half of Haderslev's electricity in the 19th century; run by Tørning Mill since 2017, building owned by the Danish Nature Agency)",
+        "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-27"
+      ],
+      "story": "This sweet chestnut has stood at Christiansdal since 1800, and several of its great limbs have come down to the ground, coiled along it and turned up again, so the tree spreads far wider than its trunk suggests. It is number 13 among the marked trees here, a southern European species far north of its home.\n\nChristiansdal lies on Tørningvej, about a kilometre east of Tørning Mill near Vojens in South Jutland. It is best known for its small hydroelectric plant, which in the nineteenth century supplied about half of Haderslev's electricity and is now kept running by Tørning Mill.",
+      "found_by_reader": {
+        "sighting_id": "543e385c-81ee-4220-b99c-5ec993b5ec35",
+        "date": "2026-12-27"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "543e385c-81ee-4220-b99c-5ec993b5ec35",
+        "moved_m": 0,
+        "date": "2026-12-27",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (543e385c-81ee-4220-b99c-5ec993b5ec35), location_kind photo. Photograph viewed: the whole old chestnut in winter, a short mossy trunk on the left throwing out long twisting limbs, several bent down to the leaf litter and coiling along the ground before rising again, a red marker post at its foot, conifers and fields behind, overcast daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Reverse geocode: Tørningvej, Christiansdal, Haderslev Municipality. The reader's own figures: name 'Sweet Chestnut', species 'Sweet Chestnut', age '227', girth None cm. Marker post at its foot, read from the reader's second photograph: '13. Ægte Kastanie (Castanea sativa) 1800', with a QR code; who put it up is not on the post. Taken as true (CLAUDE.md, 2026-12-23): 1800 as its year.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/voj_001-christiansdal-sweet-chestnut.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "source": "contributor",
+        "contributor_user_id": "p_8c52e21253b2eed7a5eefa74",
+        "sighting_id": "543e385c-81ee-4220-b99c-5ec993b5ec35",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: the whole old chestnut in winter, a short mossy trunk on the left throwing out long twisting limbs, several bent down to the leaf litter and coiling along the ground before rising again, a red marker post at its foot, conifers and fields behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/voj_001-the-christiansdal-sweet-chestnut-543e385c-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_8c52e21253b2eed7a5eefa74",
+          "sighting_id": "543e385c-81ee-4220-b99c-5ec993b5ec35-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
+    }
+  ],
+  "question_meta": "The old sweet chestnut at Christiansdal near Vojens: where it stands, how old it is, and how to find it.",
+  "question_answer": "The Christiansdal Sweet Chestnut stands by Tørningvej at Christiansdal, about a kilometre east of Tørning Mill near Vojens in South Jutland. Its marker post dates it to 1800, which makes it about 225 years old.",
+  "question_context": "Sweet chestnut is a tree of southern Europe, grown in Denmark mostly where an estate or a garden once planted it, so an old one this far north is worth the detour. At Christiansdal, in the Tørning valley east of Vojens in Haderslev Municipality, one has grown since 1800. Its short, mossy trunk throws out long limbs that have bent down to the ground, run along it in twists and turned up again, so the tree covers far more ground than its trunk would suggest. A red wooden marker post at its foot gives it the number 13, its Danish name, ægte kastanie, and the year 1800. Christiansdal itself is best known for its small hydroelectric plant, about 1.2 kilometres east of Tørning Mill, which in the nineteenth century supplied about half of Haderslev's electricity. Tørning Mill has run the plant since 2017, and the Danish Nature Agency owns the building. The chestnut stands close by, beside Tørningvej, and in autumn its spiny husks cover the ground under it.",
+  "faq": [
+    {
+      "q": "Where is the Christiansdal Sweet Chestnut?",
+      "a": "At Christiansdal on Tørningvej, about a kilometre east of Tørning Mill near Vojens, by marker post number 13."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The marker post at its foot dates it to 1800, so it is about 225 years old."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "It stands on the ground round the old Christiansdal power plant, which belongs to the Danish Nature Agency; the tree is beside the path, by its marker post."
+    }
+  ]
+}

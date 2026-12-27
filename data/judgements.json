@@ -458,6 +458,34 @@
    "agreed": null
   },
   {
+   "id": "lead:543e385c-81ee-4220-b99c-5ec993b5ec35",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "Sweet Chestnut",
+   "city": null,
+   "species": "Sweet Chestnut",
+   "photo": "p_8c52e21253b2eed7a5eefa74/543E385C-81EE-4220-B99C-5EC993B5EC35.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Sweet Chestnut"
+   },
+   "verdict": "publish",
+   "reason": "A sweet chestnut whose long twisting limbs have come down and coil along the ground, marker post 13 at its foot dating it to 1800; photo's own GPS fix, sharp daylight photo of the whole tree. Live as vojens/voj_001, the marker photo in the gallery as a sign.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",
