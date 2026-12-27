@@ -2,7 +2,7 @@
   "city": "Seoul",
   "country": "South Korea",
   "status": "needs_curation",
-  "intro": "Seoul's oldest trees survive less through isolation than through protection: a lacebark pine at the Constitutional Court, a Confucian academy's ginkgo still shading students five centuries on, a gnarled juniper predating the palace built around it. None stand in deep forest. They stand at temple gates, apartment courtyards and traffic circles, having outlasted the Joseon dynasty, colonial occupation and the redevelopment that flattened almost everything built alongside them. South Korea's Cultural Heritage Administration has formally designated several as Natural Monuments; this list cross-checks those records against city archives, and states both figures where they disagree.",
+  "intro": "Seoul's oldest trees survive less through isolation than through protection: a lacebark pine in the grounds of Jogyesa temple, a Confucian academy's ginkgo still shading students five centuries on, a gnarled juniper predating the palace built around it. None stand in deep forest. They stand at temple gates, apartment courtyards and traffic circles, having outlasted the Joseon dynasty, colonial occupation and the redevelopment that flattened almost everything built alongside them. South Korea's Cultural Heritage Administration has formally designated several as Natural Monuments; this list cross-checks those records against city archives, and states both figures where they disagree.",
   "meta_description": "Seoul's oldest trees: a 750-year palace juniper, ancient ginkgos, and a pine linked to a Ming envoy, researched and mapped tree by tree.",
   "question_answer": "By local tradition, Seoul's oldest trees are the ginkgos at Siheung-dong's Ginkgo Tree Intersection in Geumcheon-gu, reputed to be nearly 880 years old and marking the site of a vanished royal way-station. That figure rests on oral history and district registration rather than a scientific survey, so it should be read as a well-established estimate, not a lab-verified one. The most rigorously documented ancient tree is instead the 750-year-old Chinese juniper inside Changdeokgung Palace, formally listed as a National Natural Monument.",
   "question_meta": "Seoul's oldest tree, by tradition: an 880-year ginkgo grove in Geumcheon-gu. The best documented is Changdeokgung's 750-year juniper.",
@@ -10,7 +10,7 @@
   "faq": [
     {
       "q": "Can you visit Seoul's ancient trees for free?",
-      "a": "Most of them, yes. Only Changdeokgung Palace charges admission, around KRW 3,000, since its 750-year-old juniper stands inside the palace grounds, and the Jaedong lacebark pine stands behind the Constitutional Court's gate. The ginkgos, the temple trees at Jogyesa and the others are viewable from public streets, temple courtyards or park paths at no cost."
+      "a": "Most of them, yes. Only Changdeokgung Palace charges admission, around KRW 3,000, since its 750-year-old juniper stands inside the palace grounds. The ginkgos, the temple trees at Jogyesa and the others are viewable from public streets, temple courtyards or park paths at no cost."
     },
     {
       "q": "Why are so many of Seoul's oldest trees ginkgos?",
@@ -147,39 +147,6 @@
         "url": null
       },
       "height_m": 25
-    },
-    {
-      "id": "seo_004",
-      "name": "The Jaedong Lacebark Pine",
-      "species": "Lacebark Pine (Pinus bungeana)",
-      "age_estimate": "about 600 years (partly legend)",
-      "age_min": 500,
-      "age_max": 600,
-      "location": {
-        "address": "15 Bukchon-ro, Jae-dong, Jongno-gu (beside the Constitutional Court)",
-        "latitude": 37.57806,
-        "longitude": 126.98472,
-        "neighbourhood": "Jae-dong, Bukchon"
-      },
-      "story": "The regent Heungseon Daewongun is said to have planned the fall of the powerful Andong Kim clan in a pavilion beside this pine, in the 19th century. The pavilion is gone, and so is the girls' high school that came later. The tree now belongs to the grounds of South Korea's Constitutional Court.\n\nIt is a lacebark pine, a species from China. The story goes that a Ming dynasty envoy brought it about 600 years ago, and nobody can prove that. The bark flakes off until parts of the trunk are bone white, so Koreans call it baeksong, white pine. The trunk splits near the ground, and the 17-metre tree looks like two.",
-      "verified_sources": [
-        "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%9E%AC%EB%8F%99_%EB%B0%B1%EC%86%A1",
-        "http://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1361100080000",
-        "Constitutional Court of Korea, entry rules for its grounds (헌법재판소 청사 출입 내규), article 5, in force 2024-07-01"
-      ],
-      "access": "Not visible from the street: the tree stands in the garden behind the Constitutional Court. Tell the guards at the main gate you have come for the pine (baeksong) and sign in with your name and phone number. Bring an ID.",
-      "verify_notes": "2026-12-27: a reader who visited wrote that they could not find this tree and that it can be removed (mail reply 3155). Kept: Korean Wikipedia (2026-12-27) places it inside the Constitutional Court's grounds (헌법재판소 구내), still Natural Monument No. 8, with no record of its death. The access line said it was visible from the street, which the visit contradicts, so it now says the tree is behind the court's gate. Settled the same day: the court's own entry rules (헌법재판소 청사 출입 내규, article 5 paragraphs 9 and 10, in force 2024-07-01) provide for visitors who come only to see the Jaedong baeksong, with a simplified or waived day pass and a sign-in form of its own (form 11, for the outdoor garden, asking name and contact). So the grounds take visitors for the tree and it stays. Opening days were not found.",
-      "transport": "Anguk Station (Line 3), Exit 1, about a 5 minute walk.",
-      "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
-      },
-      "curation_status": "flagged",
-      "location_precision": "confirmed",
-      "how_to_recognise": "You can recognise it by its bark, flaking into pale patches until whole sections look bone white, and its trunk splitting near the ground into what looks like two pines. It stands beside the Constitutional Court on Bukchon-ro.",
-      "height_m": 17
     },
     {
       "id": "seo_005",
@@ -494,7 +461,7 @@
         "longitude": 126.982186666667,
         "neighbourhood": "Insadong, Gyeonji-dong"
       },
-      "story": "A Joseon envoy brought this pine home from the Chinese court about 500 years ago, and it still grows in the middle of Seoul, in the grounds of Jogyesa temple. It is Natural Monument No. 9, and 14 metres tall.\n\nIt is a lacebark pine, a slow-growing species from China that is hard to transplant. As the bark sheds, grey-white scales show underneath, so Koreans call it baeksong, white pine. Seoul's other monument lacebark pine, No. 8, stands about half a kilometre away beside the Constitutional Court.",
+      "story": "A Joseon envoy brought this pine home from the Chinese court about 500 years ago, and it still grows in the middle of Seoul, in the grounds of Jogyesa temple. It is Natural Monument No. 9, and 14 metres tall.\n\nIt is a lacebark pine, a slow-growing species from China that is hard to transplant. As the bark sheds, grey-white scales show underneath, so Koreans call it baeksong, white pine.",
       "verified_sources": [
         "Sign at the tree by Jogyesa, photographed by a reader 2026-12-26 (Natural Monument No. 9, about 500 years, 14 m)",
         "https://www.wikidata.org/wiki/Q12601128 (Seoul Jogyesa Baeksong, Pinus bungeana, Natural Monument of South Korea)"

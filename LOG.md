@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 session with Hidde: the Jaedong pine is off the map, on the word of Seoul's ambassador
+
+- **The Jaedong Lacebark Pine (seoul/seo_004) is retired.** The ambassador went there, could not find it and asked us to remove it. This morning's run kept it because sources place it behind the Constitutional Court's gate; Hidde: follow the local. The old address redirects, and the Seoul intro, FAQ and the Susong-dong pine's story no longer name it.
+- New rule in CLAUDE.md and BRIEF_READER_JUDGE.md: an ambassador who went there and says a tree is gone or should go is followed the same day.
+
 ## 2026-12-27 session with Hidde: the nightly laptop backup carries the work that is not on GitHub
 
 - Nothing a visitor sees changed. After he switched Claude accounts Hidde asked whether code was lost: none was.

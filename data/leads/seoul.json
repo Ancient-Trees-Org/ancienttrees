@@ -1,0 +1,40 @@
+{
+ "leads": [
+  {
+   "id": "seo_004",
+   "name": "The Jaedong Lacebark Pine",
+   "species": "Lacebark Pine (Pinus bungeana)",
+   "age_estimate": "about 600 years (partly legend)",
+   "age_min": 500,
+   "age_max": 600,
+   "location": {
+    "address": "15 Bukchon-ro, Jae-dong, Jongno-gu (beside the Constitutional Court)",
+    "latitude": 37.57806,
+    "longitude": 126.98472,
+    "neighbourhood": "Jae-dong, Bukchon"
+   },
+   "story": "The regent Heungseon Daewongun is said to have planned the fall of the powerful Andong Kim clan in a pavilion beside this pine, in the 19th century. The pavilion is gone, and so is the girls' high school that came later. The tree now belongs to the grounds of South Korea's Constitutional Court.\n\nIt is a lacebark pine, a species from China. The story goes that a Ming dynasty envoy brought it about 600 years ago, and nobody can prove that. The bark flakes off until parts of the trunk are bone white, so Koreans call it baeksong, white pine. The trunk splits near the ground, and the 17-metre tree looks like two.",
+   "verified_sources": [
+    "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8_%EC%9E%AC%EB%8F%99_%EB%B0%B1%EC%86%A1",
+    "http://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1361100080000",
+    "Constitutional Court of Korea, entry rules for its grounds (헌법재판소 청사 출입 내규), article 5, in force 2024-07-01"
+   ],
+   "access": "Not visible from the street: the tree stands in the garden behind the Constitutional Court. Tell the guards at the main gate you have come for the pine (baeksong) and sign in with your name and phone number. Bring an ID.",
+   "verify_notes": "2026-12-27: a reader who visited wrote that they could not find this tree and that it can be removed (mail reply 3155). Kept: Korean Wikipedia (2026-12-27) places it inside the Constitutional Court's grounds (헌법재판소 구내), still Natural Monument No. 8, with no record of its death. The access line said it was visible from the street, which the visit contradicts, so it now says the tree is behind the court's gate. Settled the same day: the court's own entry rules (헌법재판소 청사 출입 내규, article 5 paragraphs 9 and 10, in force 2024-07-01) provide for visitors who come only to see the Jaedong baeksong, with a simplified or waived day pass and a sign-in form of its own (form 11, for the outdoor garden, asking name and contact). So the grounds take visitors for the tree and it stays. Opening days were not found.",
+   "transport": "Anguk Station (Line 3), Exit 1, about a 5 minute walk.",
+   "photo": {
+    "url": null,
+    "license": null,
+    "attribution": null,
+    "status": "missing"
+   },
+   "curation_status": "flagged",
+   "location_precision": "confirmed",
+   "how_to_recognise": "You can recognise it by its bark, flaking into pale patches until whole sections look bone white, and its trunk splitting near the ground into what looks like two pines. It stands beside the Constitutional Court on Bukchon-ro.",
+   "height_m": 17,
+   "removed": "2026-12-27",
+   "removed_reason": "Seoul's ambassador went there, could not find the tree and asked us to take it off (mail, 2026-12-27); Hidde: follow the local. It stands behind the Constitutional Court's gate and cannot be seen from the street."
+  }
+ ],
+ "blocked": []
+}
