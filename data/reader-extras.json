@@ -2327,6 +2327,43 @@
    },
    "tree": "xalapa/xal_001"
   },
+  "5a629f8b-1bdd-4b40-951a-a71ea72374b9": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "xal_002-the-montezuma-cypress-of-avenida-venustiano-carranza-5a629f8b-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-27",
+     "file": "xal_002-the-montezuma-cypress-of-avenida-venustiano-carranza-5a629f8b-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-27",
+     "file": "xal_002-the-montezuma-cypress-of-avenida-venustiano-carranza-5a629f8b-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the fluted red-brown trunk splitting into stems above a ring of stones",
+     "in_new": "trunk centre, stones at its foot",
+     "in_old": "trunk centre, stones at its foot"
+    },
+    "2": {
+     "feature": "the stems rising from the trunk with a fig wound round one",
+     "in_new": "the stems from below",
+     "in_old": "the stems above the fence"
+    },
+    "3": {
+     "feature": "several stems parting from one swollen base, thin aerial roots hanging beside them",
+     "in_new": "base and stems from below",
+     "in_old": "the trunk splitting into stems at the top"
+    }
+   },
+   "tree": "xalapa/xal_002"
+  },
   "5b3f2cb0-14f6-4477-b221-56b2911f76b2": {
    "extras": {
     "1": {

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: an ahuehuete on Avenida Venustiano Carranza, Xalapa, goes live (xal_002)
+
+- A new tree from the reader who sent the Río Sedeño sycamore: an old Montezuma cypress with a huge fluted trunk, a couple of metres from Avenida Venustiano Carranza. It is behind a chain-link fence but seen from the street. Four daylight photographs came with a GPS fix from the photo, so the pin is confirmed. The age (about 200 years) and the girth (about 7 m) are theirs. No register entry or article within 300 m.
+- All four photographs are up. Their first frame had a man sitting at the foot of the trunk, so their view of the tree without people leads (the trunk-blind agent agreed it is the same tree). The man's frame and two views up the stems are in the gallery. The Xalapa intro now names both trees. Titles are in the app's eight languages.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were open. `--unjudged` was empty at the start and at the end.
+
 ## 2026-12-27 reader judge: first photographs of the Adlestrop churchyard yew
 
 - adl_001 had no photograph. A reader sent two from a winter visit: the whole yew beside the church tower, and the trunk with its curved seat beside the stone lean-to shed. Both match the recognition line. The whole view leads, the shed view is in the gallery. The pin stays as it was: the app sent back our own pin, not a GPS fix.
