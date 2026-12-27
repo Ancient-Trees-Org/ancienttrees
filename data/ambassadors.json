@@ -5143,6 +5143,16 @@
         "The Sunken Lane Yew of Weston-under-Penyard"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_8c52e21253b2eed7a5eefa74",
+      "place_slug": "vojens",
+      "place_name": "Vojens",
+      "date": "2026-12-27",
+      "trees": [
+        "The Christiansdal Sweet Chestnut"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
