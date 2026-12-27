@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 session with Hidde: First find shows in the Feed's grid on both phones
+
+- The gold-sealed "First find" stood only in the one-by-one look. The Feed opens on the grid, so most people never saw it; the website's grid already had it. Now both looks carry it on iPhone and Android, at the size it has in a collection. With the next version of each app.
+- Looked at on an iPhone SE in French and Portuguese (the longest words), an iPhone 17 in English, and a narrow Android in English, French and Portuguese: it stays clear of the save button.
+
 ## 2026-12-27 reader judge: two winter photographs and an edit on the Wilderness Park tree (Lincoln, Nebraska)
 
 - lne_001: the reader who added it sent two more photographs from a December visit. One looks up the trunk with the crown bare, and the same high fork shows as in their summer lead. It went in the gallery, and the summer photograph in leaf keeps the lead. The blind look could not tell, and nothing spoke against it: 9 m from the pin, same reader. The other photograph shows them posing at the trunk. It went in the gallery as `people_subject` and stays off the Feed.
