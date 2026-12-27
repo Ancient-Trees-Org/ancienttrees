@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: a fourth test upload rejected, nothing else waiting
+
+- No product change. The only queued photograph (5830620a, sent for the Totteridge Yew lon_001) was the fourth "Demo" upload from our own UI-test account, the same shrine camphor picture from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py; nothing went up, no mail went out.
+- For Hidde: the UI test that sends "Demo" for lon_001 now uploads for real on every run (four today). Each one starts a reader-judge run, which costs agent minutes. Whoever runs that test may want it to stop uploading.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were open. `--unjudged` was empty at the start and the end; the qa source checks and preflight (0 problems) were clean.
+
 ## 2026-12-27 reader judge: a third test upload rejected, nothing else waiting
 
 - No product change. The only queued photograph (72b64966, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account: the same shrine camphor picture from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out. The test phone keeps sending this picture for lon_001; whoever runs that UI test may want it to stop uploading for real.
