@@ -695,6 +695,28 @@
    "agreed": null
   },
   {
+   "id": "sight:b08261ba-1832-4846-888a-190bc5709166",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Kansas Hawthorn of the Lily Pool",
+   "city": "New York",
+   "species": "Kansas Hawthorn (Crataegus coccinioides)",
+   "photo": "out/sightings/b08261ba-1832-4846-888a-190bc5709166.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Kansas Hawthorn (Crataegus coccinioides)"
+   },
+   "verdict": "publish",
+   "reason": "Sharp daylight photograph of the gnarled double-trunked hawthorn on the lawn across from the Lily Pool, conservatory behind; species and setting match our record. First photograph of the tree, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

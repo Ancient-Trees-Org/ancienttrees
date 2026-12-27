@@ -651,10 +651,17 @@
       "access": "Paid entry to Brooklyn Botanic Garden: adult $22 at the box office (autumn 2026). Open Tuesday to Sunday, 10 a.m. to 6 p.m. in October and to 3:30 p.m. in November; closed Mondays.",
       "transport": "Franklin Ave-Botanic Garden (Metro 2/3/4/5) or Prospect Park (B/Q/S), 5-10 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/nyc_015-the-kansas-hawthorn-of-the-lily-pool.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_40a09a3a1ced0026380e32c1",
+        "sighting_id": "b08261ba-1832-4846-888a-190bc5709166",
+        "note": "Photographed by a reader and sent through the app (date unknown); a viewing pass approved it on 2026-12-27: A sharp daylight photograph of a small, gnarled hawthorn with a twisted double trunk on a mulched lawn, its garden label on the trunk, the Lily Pool and the glass conservatory right behind it. The page has no photograph, so this one leads. Species seen: small tree with a short, twisted, fluted double trunk and a dense crown of fine, zigzag, spur-covered twigs, bare in winter: a hawthorn (Crataegus). Fits the description: a small thorny-looking tree about 10 m tall on a short trunk, standing on the lawn across from the Lily Pool by the conservatory, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "location_precision": "approximate",
