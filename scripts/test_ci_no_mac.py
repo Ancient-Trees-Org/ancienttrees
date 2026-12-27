@@ -5,7 +5,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from ci_no_mac import verdict  # noqa: E402
+from ci_no_mac import newer, verdict  # noqa: E402
 
 NO = ["The job was not acquired by Runner of type hosted even after multiple attempts"]
 
@@ -29,6 +29,13 @@ class Again(unittest.TestCase):
 
     def test_green_is_left_alone(self):
         self.assertFalse(verdict([job(1, "success"), job(2, "skipped")], {}, 1)[0])
+
+    def test_a_newer_run_is_never_ended_by_an_older_one(self):
+        def r(n, branch="main", event="push"):
+            return {"run_number": n, "head_branch": branch, "event": event}
+        self.assertEqual(newer(r(1504), [r(1505), r(1504)]), 1505)
+        self.assertIsNone(newer(r(1504), [r(1504), r(1503)]))
+        self.assertIsNone(newer(r(1504), [r(1505, "other"), r(1506, event="schedule")]))
 
 
 if __name__ == "__main__":

@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 session with Hidde: the automatic iPhone rerun no longer ends a newer run
+
+- Nothing changed for readers. The first automatic rerun (ios-again.yml) worked, but it asked for an older run again and that cancelled run 1505, the test of a newer change. scripts/ci_no_mac.py now leaves an old run alone when a newer one exists; a test in scripts/test_ci_no_mac.py holds it.
+
 ## 2026-12-27 session with Hidde: blurred photographs come off, the Boller Oak leads with a sharp one, Katikati's kauri gets its usual name
 
 - **The Boller Oak's blurred lead photograph is off** (hsn_001, Horsens); the page now opens with the sharp photograph of its hollow trunk. Its reader is asked for the original of the wide one.

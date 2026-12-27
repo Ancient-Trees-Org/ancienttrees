@@ -40,13 +40,29 @@ def verdict(jobs, notes, attempt):
     return True, f"GitHub never had a machine for: {names}"
 
 
+def newer(this, runs):
+    """The number of a later run in this run's concurrency group (ios.yml), or None.
+    Asking for the older one again would cancel it, and the newest commit then goes
+    untested (2026-12-27, run 1505, ended by the first rerun this script made)."""
+    def group(r):
+        return r["head_branch"], r["event"] == "schedule"
+    later = [r["run_number"] for r in runs if r["run_number"] > this["run_number"] and group(r) == group(this)]
+    return max(later) if later else None
+
+
 def main():
     run = sys.argv[1]
-    attempt = api(f"actions/runs/{run}")["run_attempt"]
+    this = api(f"actions/runs/{run}")
+    attempt = this["run_attempt"]
     jobs = api(f"actions/runs/{run}/jobs?per_page=100")["jobs"]
     notes = {j["id"]: [a["message"] or "" for a in api(f"check-runs/{j['id']}/annotations")]
              for j in jobs if j["conclusion"] not in ("success", "skipped", "neutral")}
     again, why = verdict(jobs, notes, attempt)
+    if again:
+        runs = api(f"actions/workflows/{this['workflow_id']}/runs?per_page=50&branch={this['head_branch']}")["workflow_runs"]
+        later = newer(this, runs)
+        if later:
+            again, why = False, f"a newer run ({later}) tests this work too"
     print(("again: " if again else "left alone: ") + why)
     if again and "--rerun" in sys.argv:
         subprocess.run(["gh", "run", "rerun", run, "--failed"], check=True, timeout=60)
