@@ -89,9 +89,12 @@ def adb(*a, timeout=ADB_LIMIT, **kw):
 
 
 def alive():
-    """The emulator answers a shell command within 15 seconds."""
+    """ANDROID ITSELF answers, not only its shell (2026-12-27): on the map-pin screen the
+    system behind the shell died, `echo` still said ok, so nobody restarted the emulator
+    and twenty-one screens in a row failed on a phone that was gone. The current user
+    comes from the activity manager, the same service that starts a walk."""
     try:
-        return adb("shell", "echo", "ok", timeout=15).stdout.strip() == "ok"
+        return adb("shell", "am", "get-current-user", timeout=30).stdout.strip().isdigit()
     except subprocess.TimeoutExpired:
         return False
 
@@ -287,9 +290,20 @@ def walked(head, which, timeout):
     return got
 
 
+def system_gone(got):
+    """`am instrument` found no activity manager to start the walk with: Android is down."""
+    return "startInstrumentation" in got and "null object reference" in got
+
+
 def instrument(cmd, timeout):
     try:
-        return adb(*cmd, timeout=timeout).stdout
+        got = adb(*cmd, timeout=timeout).stdout
+        if not system_gone(got):
+            return got
+        # Back by itself, or restarted here: either way the caller walks this one again.
+        if alive() or revive():
+            return got + f"\nINSTRUMENTATION_RESULT: shortMsg={REVIVED}\n"
+        sys.exit(f"Android went down in the emulator and did not come back within {BOOT_LIMIT} s")
     except subprocess.TimeoutExpired as e:
         out = e.stdout.decode() if isinstance(e.stdout, bytes) else (e.stdout or "")
         if alive():

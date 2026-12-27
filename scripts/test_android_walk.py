@@ -64,6 +64,34 @@ def test_a_failure_of_the_app_is_never_run_again():
         assert len(asked) == 1, stack
 
 
+GONE = ("onError: commandError=true message=Attempt to invoke interface method 'boolean "
+        "android.app.IActivityManager.startInstrumentation(...)' on a null object reference\n")
+INSTRUMENT = w.instrument
+
+
+class Said:
+    def __init__(self, stdout):
+        self.stdout = stdout
+
+
+def test_a_phone_whose_android_died_is_restarted():
+    """2026-12-27: the shell still answered echo while Android was gone, and 21 screens failed."""
+    was = w.adb, w.revive
+    revived = []
+    try:
+        w.adb = lambda *a, **kw: Said("ok\n" if "echo" in a else GONE if "instrument" in a else "")
+        w.revive = lambda: revived.append(1) or True
+        assert not w.alive()
+        got = INSTRUMENT(["shell", "am", "instrument"], 1)
+        assert revived and w.REVIVED in got, got
+        w.adb = lambda *a, **kw: Said("0\n" if "get-current-user" in a else "OK (1 test)\n")
+        assert w.alive()
+        revived.clear()
+        assert w.REVIVED not in INSTRUMENT(["shell", "am", "instrument"], 1) and not revived
+    finally:
+        w.adb, w.revive = was
+
+
 def test_every_walk_opens_the_app_the_same_way():
     """walkRule() and openApp() (Launches.kt), never the rule or the launch by hand."""
     for f in sorted(WALKS.glob("*.kt")):
