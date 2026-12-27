@@ -40,7 +40,8 @@
       "how_to_recognise": "At the turn into the lakeside car park: a huge oak with a dark hollow in its trunk at head height and three thick stems twisting apart above it, a small yellow plaque on the bark.",
       "access": "Free. Beside the road and the car park by the Rantzauer See, open at all hours.",
       "verified_sources": [
-        "https://de.wikipedia.org/wiki/Eiche_von_Barmstedt (Eiche von Barmstedt: a pedunculate oak, Quercus robur, listed as natural monument 01/03 by the district of Pinneberg since 19 December 1997; about 600 to 650 years old; girth 6.75 m at one metre (2011); by the L 75 at the access to the car park of the restaurant Zum Bootssteg and the playground at the Rantzauer See)"
+        "https://de.wikipedia.org/wiki/Eiche_von_Barmstedt (Eiche von Barmstedt: a pedunculate oak, Quercus robur, listed as natural monument 01/03 by the district of Pinneberg since 19 December 1997; about 600 to 650 years old; girth 6.75 m at one metre (2011); by the L 75 at the access to the car park of the restaurant Zum Bootssteg and the playground at the Rantzauer See)",
+        "https://de.wikipedia.org/wiki/Eiche_von_Barmstedt"
       ],
       "story": "People in Barmstedt call this the Tausendjährige Eiche, the thousand-year oak. The district of Pinneberg puts it at about 600 to 650 years, which still makes it the oldest natural monument in the district. It measured 6.75 metres round in 2011, and a wire mesh protects its hollow. It stands by the Rantzauer See, at the turn into the car park.",
       "age_basis": "source",
@@ -118,7 +119,12 @@
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "turning"
         }
-      ]
+      ],
+      "official_register": {
+        "name": "Naturdenkmal 01/03 (Untere Naturschutzbehörde, Kreis Pinneberg), no. 01/03",
+        "url": null
+      },
+      "girth_cm": 675
     }
   ]
 }
