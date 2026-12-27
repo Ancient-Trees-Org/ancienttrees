@@ -60,4 +60,20 @@ struct ScreenshotBarsTests {
         #expect(LibrarySheet.Picked(image: shot).withoutScreenshots() == nil)
         #expect(p.trimmed().hasScreenshot == false)
     }
+
+    /// Chosen together, one tree: the first photograph that knows its place answers.
+    @Test func theNextPhotographGivesThePlaceTheFirstLacks() throws {
+        let a = picture(900, 1200, photo: CGRect(x: 0, y: 0, width: 900, height: 1200))
+        let shot = picture(740, 1600, photo: CGRect(x: 0, y: 306, width: 740, height: 986))
+        let sydney = CLLocationCoordinate2D(latitude: -33.86, longitude: 151.21)
+        var p = LibrarySheet.Picked(image: a, extras: [a, a], extraDates: [nil, nil], extraPlaces: [nil, sydney])
+        #expect(p.place?.latitude == -33.86)
+        p.coordinate = .init(latitude: 52, longitude: 5)
+        #expect(p.place?.latitude == 52)
+        #expect(LibrarySheet.Picked(image: a, extras: [a], extraPlaces: [nil]).place == nil)
+        // A screenshot left out takes its place with it; the one kept has its own.
+        let kept = try #require(LibrarySheet.Picked(image: shot, coordinate: .init(latitude: 52, longitude: 5),
+                                                    extras: [a], extraPlaces: [sydney]).withoutScreenshots())
+        #expect(kept.place?.latitude == -33.86)
+    }
 }

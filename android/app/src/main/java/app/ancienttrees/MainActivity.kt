@@ -409,10 +409,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         scope.launch {
             val p = Collector.read(context, uris.first()) ?: return@launch
             // Each further one with the month its own file says (2026-11-20).
-            val more = uris.drop(1).mapNotNull { u ->
-                Collector.read(context, u)?.let { m -> Collector.downsized(m.raw)?.let { it to Collector.month(m.taken) } }
-            }
-            collectStart = pending.start(p, more.map { it.first }, more.map { it.second })
+            val others = uris.drop(1).mapNotNull { Collector.read(context, it) }
+            val more = others.mapNotNull { m -> Collector.downsized(m.raw)?.let { it to Collector.month(m.taken) } }
+            collectStart = pending.start(Collector.placed(p, others), more.map { it.first }, more.map { it.second })
         }
     }
     // From a tree page's own collect sheet: the camera first, then the flow opens

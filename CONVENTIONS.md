@@ -987,6 +987,11 @@ built with `PHPickerConfiguration(photoLibrary:)`, which returns an
 `assetIdentifier`; the location and the creation date then come off the
 `PHAsset`. That path needs photo library authorisation.
 
+**The picker's own Location switch is remembered** (measured 2026-12-27, iOS
+18.6 and 26.5): Options, Location, is on by default and the picker says
+"Location Is Included". Switched off once it stays off for that app, and the
+file then carries its date and no place. The app can neither read nor set it.
+
 Read 2026-08-28:
 - https://help.inaturalist.org/en/support/solutions/articles/151000197160-how-to-make-an-observation-with-the-inaturalist-iphone-app
 - https://www.inaturalist.org/posts/89210-getting-to-research-grade-or-casual-status
