@@ -5103,6 +5103,16 @@
         "The Many-Trunked Pagoda Tree of Margaret Island"
       ],
       "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_4e711537280354d5a8d8ab0b",
+      "place_slug": "mysuru",
+      "place_name": "Mysuru",
+      "date": "2026-12-27",
+      "trees": [
+        "The Banyan of Central Mysuru"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
