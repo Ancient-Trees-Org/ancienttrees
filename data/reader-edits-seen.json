@@ -1797,6 +1797,23 @@
     "species": null
    }
   },
+  "36558599-f93e-43ca-9935-b05ddfe8c658": {
+   "seen_at": "2026-12-27T18:37:47",
+   "tree": "istanbul/ist_026",
+   "values": {
+    "age": "300 years",
+    "girth_cm": 500,
+    "lat": 41.151914,
+    "lng": 29.189253,
+    "months": [
+     12,
+     12
+    ],
+    "name": "The Mahmut Şevket Paşa ‘anıt ağaç’",
+    "note": "75d28d611d2870d7",
+    "species": null
+   }
+  },
   "36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "lancaster/lan_001",
