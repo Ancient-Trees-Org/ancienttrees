@@ -87,6 +87,35 @@
    "agreed": null
   },
   {
+   "id": "lead:7c3ab911-2013-4cca-a7a9-17047acb6ba2",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "An Oak tree on Insel Werder",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_21d7ce197280a385f71075e3/7C3AB911-2013-4CCA-A7A9-17047ACB6BA2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 450,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.148,
+    "via": "girth",
+    "note": "115% of the genus reference (392 cm, n=2, max 392)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole oak in the middle of a cobbled market square, crown still holding dry brown leaves, daylight, colour. It is Brandenburg natural monument 656-03 on the Marktplatz of Werder (Havel), 13 m from the phone's fix; live as werder-havel/wer_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

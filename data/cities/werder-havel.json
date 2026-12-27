@@ -1,0 +1,83 @@
+{
+  "city": "Werder (Havel)",
+  "country": "Germany",
+  "status": "needs_curation",
+  "intro": "Werder (Havel) is a small town of orchards and fruit wine just west of Potsdam, and its old centre sits on an island in the Havel. In the middle of the island's cobbled market square stands a pedunculate oak with a crown 25 metres across, protected by Brandenburg as a natural monument. A visitor sent it to us in December 2026.",
+  "meta_description": "The protected pedunculate oak on the old market square of Werder (Havel): where it stands and what we know about it.",
+  "hero_tree_id": "wer_001",
+  "oldest_tree_id": "wer_001",
+  "trees": [
+    {
+      "id": "wer_001",
+      "name": "The Market Oak of Werder",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Marktplatz, Inselstadt, 14542 Werder (Havel), Brandenburg",
+        "latitude": 52.3794085,
+        "longitude": 12.9416046,
+        "neighbourhood": "Inselstadt (Insel Werder)"
+      },
+      "story": "A pedunculate oak with a crown 25 metres across fills the old market square of Werder's island town, on an island in the Havel west of Potsdam. Brandenburg protects it as a natural monument for its rarity, its character, its size and its place in the look of the town. It is about four and a half metres round, as a visitor measured it. No age has been published for it.",
+      "how_to_recognise": "The one big oak in the middle of the cobbled Marktplatz on the island, its trunk in a round bed ringed by a low rail, with a smaller lime nearby.",
+      "access": "Free. It stands in the middle of a public cobbled square in the island town.",
+      "verified_sources": [
+        "Naturdenkmal des Landes Brandenburg 656-03, 'Eiche', Alter Marktplatz Inselstadt, Werder: https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Werder_(Havel)",
+        "https://www.wikidata.org/wiki/Q105423698",
+        "https://www.openstreetmap.org/node/1279418044 (natural=tree, Quercus robur, natural monument 656-03, crown 25 m, checked 2026-07-23)",
+        "A reader's photograph and the phone's location, sent through the Ancient Trees app on 2026-12-27"
+      ],
+      "official_register": {
+        "name": "Naturdenkmal des Landes Brandenburg 656-03",
+        "url": "https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Werder_(Havel)"
+      },
+      "found_by_reader": {
+        "sighting_id": "7c3ab911-2013-4cca-a7a9-17047acb6ba2",
+        "date": "2026-12-27"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7c3ab911-2013-4cca-a7a9-17047acb6ba2",
+        "date": "2026-12-27",
+        "note": "The phone's own fix at the shutter (52.3795271, 12.9416211) stands about 13 m north of the natural monument's register point; the pin is on the register and OSM point (52.3794085, 12.9416046), the tree itself."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (7c3ab911-2013-4cca-a7a9-17047acb6ba2), location from the phone (location_kind device). Photograph viewed: the whole oak from the cobbled square, a broad crown still holding its dry brown leaves against a blue sky, the trunk in a round railed bed, town houses and parked cars behind, a child walking past at the left, daylight, colour. No register entry in our own registers within 100 m (corroborate.py), but the de.wikipedia list of natural monuments of Werder (Havel) has 656-03 'Eiche', Alter Marktplatz Inselstadt, Stiel-Eiche, crown 25 m, protected for Seltenheit, Eigenart, Groesse, Ortsbild, at 52.379449,12.941632; OSM node 1279418044 the same. Species from the register. The reader's own figures: name 'An Oak tree on Insel Werder', girth 450 cm (stated as theirs in the story), age 'no idea'. No age source.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wer_001-market-oak-of-werder.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_21d7ce197280a385f71075e3",
+        "sighting_id": "7c3ab911-2013-4cca-a7a9-17047acb6ba2",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": true,
+        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: the whole oak from the cobbled square, a broad crown still holding its dry brown leaves against a blue sky, the trunk in a round railed bed, town houses and parked cars behind, a child walking past at the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The protected pedunculate oak on the old market square of Werder (Havel): where it stands and what we know about it.",
+  "question_answer": "The Market Oak of Werder stands in the middle of the Marktplatz in the island town of Werder (Havel), west of Potsdam. It is a protected natural monument and can be seen from anywhere on the square.",
+  "question_context": "Werder (Havel) lies on the Havel a few kilometres west of Potsdam, and its oldest part, the Inselstadt, stands on an island in the river, joined to the mainland by a short bridge. The town is known for its orchards and for the blossom festival that has drawn people out from Berlin each spring for more than a century. At the heart of the island is the old market square, cobbled and ringed by low town houses, and in the middle of it grows a single pedunculate oak, Quercus robur. Brandenburg lists it as natural monument 656-03 and protects it for its rarity, its character, its size and its place in the look of the town. Its crown is about 25 metres across, wide enough to shade much of the square. A visitor who stopped there in December 2026 put its girth at about four and a half metres; the register itself gives no girth and no age, and we have found no published date for its planting. If you know when it was planted or what the town tells about it, tell us on its page and we will add it.",
+  "faq": [
+    {
+      "q": "Can I visit the Market Oak of Werder?",
+      "a": "Yes. It stands in the middle of the public Marktplatz on the island in Werder (Havel), free to see at any time."
+    },
+    {
+      "q": "Is it protected?",
+      "a": "Yes. Brandenburg lists it as natural monument 656-03, for its rarity, its character, its size and its place in the townscape."
+    },
+    {
+      "q": "How big is it?",
+      "a": "Its crown is about 25 metres across, and it is about four and a half metres round, as a visitor measured it. No age has been published."
+    }
+  ]
+}

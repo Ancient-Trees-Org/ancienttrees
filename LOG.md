@@ -20,6 +20,12 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 reader judge: the market oak of Werder (Havel) goes live (wer_001)
+
+- A reader sent an oak from Insel Werder through the app (sighting 7c3ab911), with the phone's own location. The photograph shows a big pedunculate oak in the middle of a cobbled market square. It is Brandenburg natural monument 656-03 on the old Marktplatz (de.wikipedia list, Wikidata Q105423698, OSM node 1279418044), 13 m from the phone's fix. It is live as werder-havel/wer_001, the reader's photograph leading: a new one-tree place (no place page), pinned confirmed on the register point, with the reader's girth of 450 cm given as theirs. A child walks past at the edge of the frame, so the photo carries `people_shown`; it is the only photograph. Titles in eight languages, city names looked up.
+- preflight's reader-age check read the reader's "no idea" in the age field as an age to put on the page. "no idea", "dont know" and "idk" now join "unknown" and "not sure" as not an age (bgr_001 had the same fix).
+- Nothing else was waiting: no copyright notices, queued photographs, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-27 night shift (Mac): the red iPhone run had no failed test, GitHub had no Mac for one part
 
 - Nothing changed for readers. The evening list was empty and Android is green on main.

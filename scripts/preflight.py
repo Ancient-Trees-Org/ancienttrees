@@ -2655,8 +2655,9 @@ def check_a_readers_age_reaches_the_page():
         if isinstance(o, dict):
             if o.get("sighting_id"):
                 # "Unknown" typed in the age field is the reader saying they do not
-                # know, not an age (bgr_001, 2026-11-17).
-                if (str(o.get("age") or "").strip().lower() not in ("", "unknown", "not sure", "?", "n/a", "don't know")
+                # know, not an age (bgr_001, 2026-11-17; "no idea", wer_001, 2026-12-27).
+                if (str(o.get("age") or "").strip().lower() not in ("", "unknown", "not sure", "?", "n/a", "don't know",
+                                                                     "dont know", "no idea", "idk")
                         and not ours.is_ours(o.get("user_id"))):
                     ages[str(o["sighting_id"]).lower()] = str(o["age"]).strip()
             else:
