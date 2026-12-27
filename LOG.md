@@ -11,6 +11,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 night run: nothing to fix, nothing new to write
+
+Rung 1: no reader backlog; one new note on mys_001 ("Grandeur") read and left standing. Rung 2: health.py flagged iOS and smoke, and neither is a code fault. The iOS run of 12-26 20:38 failed only because its `look` job was never given a macOS runner ("not acquired ... even after multiple attempts"); `test`, `floor` and `floor-look` all passed, and the earlier run was green. Smoke shows "skipped" because it skips pushes by the bot, and Build and deploy is green. prepare.py: 0 READY leads, own research paused, so no tree was written. Enrichment has 23 open gaps in 9 cities (seoul+aihole+akaroa+albuquerque+alerce-costero+algiers+alstonville+alum-creek+ames), not started in this run.
+
 ## 2026-12-27 reader judge: the Yanaka cedar gets its first photographs
 
 New on the site: tokyo/tok_012, The Himalayan Cedar of Yanaka, had no photograph and now leads with a reader's daylight shot of the whole tree at its street junction (sighting ae1385f2, sent through the app). Their three further photographs (looking up the stems, the base, the ward's plaque) are in the gallery, the plaque marked as a sign. The plaque says Taito ward designated it a Landscape Important Tree on 20 March 2018. That is now a sentence in the story, in English and Japanese, and a source line, with the plaque's text in `verify_notes`. The pin stays as it was: confirmed, 17 m from the photograph's point. No copyright notices, reports, note checks, edits, feedback or readers' words were open. The 12 leads with status `lead` and no hold all date from September and October and are our own account's photographs (`mine`) or old retired entries, so this run did not judge them again. `reader_backlog.py --unjudged` was empty at the start and at the end.
