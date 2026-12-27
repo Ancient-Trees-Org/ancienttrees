@@ -4955,6 +4955,10 @@ Built on the iPhone (Hidde, 2026-12-14, "Yes, build it"): the wall raises Apple'
 
 Slack, Notion and Medium mail a link to their own domain, which the phone opens straight in the app because it is the tapped link itself (Universal Links and App Links are not honoured at the end of a redirect: Account.swift's 2026-10-14 note). Supabase documents the template: `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email`, spent with `verifyOtp({ token_hash, type })` (supabase.com/docs/guides/auth/auth-email-passwordless). Ours links to supabase.co's verify, which redirects to `ancienttrees://auth-callback` (send-email/index.ts), so a computer cannot open it. Not built; drafts/convention-gaps-2026-12-13.md #2.
 
+**The page behind the link hands it back to the app** (2026-12-27). Built 2026-12-13, but a mail app that opens links in its own browser never offers them to the phone, and our page then spent the link and signed the person in on the website while the app stayed at its sign-in screen: three of the six iPhones that asked for a code and never got in had a good sign-in on our server. As Slack's page does (from memory): a button that opens the app, the website only for who chooses it, nothing spent before a tap so the code in the mail keeps working. site/src/pages/auth.astro, `walk_app_mail_link()` in pagecheck.py.
+
+**Google on the iPhone starts at our own address** (2026-12-27). iOS names the host the page starts at: "Ancient Trees" Wants to Use "ancienttrees.app" to Sign In, instead of Supabase's long host name (both looked at on iOS 26.5). site/src/pages/auth/google.astro, free; Supabase's custom domain costs money and is not needed for this.
+
 ## The code from the mail works on the website too (2026-12-13, from memory)
 
 Slack, Notion and Airbnb's websites show a code field after sending a sign-in mail, so the code works on whichever device reads the mail. The field carries `autocomplete="one-time-code"` and `inputmode="numeric"`. Built 2026-12-15 (Hidde: "en doe ook gelijk web"): SignInCode.astro, in the dialog and on /account; the last digit sends, a wrong code keeps the step.

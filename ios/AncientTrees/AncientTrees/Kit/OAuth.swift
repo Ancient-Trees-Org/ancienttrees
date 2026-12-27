@@ -25,37 +25,52 @@ import AuthenticationServices
 @MainActor
 public enum OAuth {
     public static let callbackScheme = "ancienttrees"
-    static let callback = "ancienttrees://auth-callback"
+    /// How the sheet ended. A cancel and a failure looked the same until
+    /// 2026-12-27, so nobody could say why 39 of 85 people in a week did not
+    /// come back from Google, and a failure said nothing to them either.
+    enum Outcome: Equatable {
+        case back([String: String])
+        case closed
+        case failed
+    }
 
-    /// Runs the sheet and returns the fragment Supabase puts on the callback,
-    /// or nil if the person cancelled or nothing came back.
-    public static func run(provider: String) async -> [String: String]? {
-        let url = URL(string: Supa.url
-            + "/auth/v1/authorize?provider=\(provider)"
-            // Google's account chooser every time (Hidde, 2026-11-24: "i cant
-            // switch account and i dont know the account it suggests"); without
-            // it Google takes the account the browser is signed in to.
-            + (provider == "google" ? "&prompt=select_account" : "")
-            + "&redirect_to=\(callback.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? callback)")!
+    /// STARTS ON OUR OWN SITE (2026-12-27). iOS asks first and names the host
+    /// the page starts at: from Supabase's address it asked to sign in with
+    /// "caimvxiyrtifilimlkqw.supabase.co", from ours with "ancienttrees.app".
+    /// The page (site/src/pages/auth/google.astro) goes straight on to
+    /// Supabase's authorize with Google's account chooser (Hidde, 2026-11-24:
+    /// "i cant switch account and i dont know the account it suggests") and
+    /// the callback above.
+    nonisolated static let googleStart = URL(string: "https://ancienttrees.app/auth/google")!
 
+    /// Runs the sheet; `back` carries the fragment Supabase puts on the callback.
+    static func google() async -> Outcome {
         let anchor = PresentationAnchor()
-        return await withCheckedContinuation { (c: CheckedContinuation<[String: String]?, Never>) in
-            let session = ASWebAuthenticationSession(url: url,
-                                                     callbackURLScheme: callbackScheme) { callbackURL, _ in
-                guard let callbackURL else { c.resume(returning: nil); return }
-                c.resume(returning: fragment(of: callbackURL))
+        return await withCheckedContinuation { (c: CheckedContinuation<Outcome, Never>) in
+            let session = ASWebAuthenticationSession(url: googleStart,
+                                                     callbackURLScheme: callbackScheme) { callbackURL, error in
+                c.resume(returning: outcome(callbackURL, error))
             }
             session.presentationContextProvider = anchor
             // The person may already be signed into Google in Safari, and using
             // that is the entire speed advantage over typing an address.
             session.prefersEphemeralWebBrowserSession = false
-            if !session.start() { c.resume(returning: nil) }
+            // Asked before start(), not after: the handler may also be called
+            // when start() refuses, and an answer is given once.
+            guard session.canStart else { c.resume(returning: .failed); return }
+            session.start()
         }
+    }
+
+    /// The rule on its own, for SignInRuleTests.
+    nonisolated static func outcome(_ url: URL?, _ error: Error?) -> Outcome {
+        if let url { return .back(fragment(of: url)) }
+        return (error as? ASWebAuthenticationSessionError)?.code == .canceledLogin ? .closed : .failed
     }
 
     /// Supabase returns its tokens in the URL fragment, the same shape the
     /// website's magic link uses.
-    static func fragment(of url: URL) -> [String: String] {
+    nonisolated static func fragment(of url: URL) -> [String: String] {
         var out: [String: String] = [:]
         let raw = (url.fragment ?? "").isEmpty ? (url.query ?? "") : (url.fragment ?? "")
         for pair in raw.split(separator: "&") {

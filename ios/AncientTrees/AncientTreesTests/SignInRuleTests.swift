@@ -3,6 +3,7 @@
 // Android build 15's 91% with Google's sheet over it, and 8 of 10 stuck
 // iPhones with nothing after the wall to say why).
 import XCTest
+import AuthenticationServices
 @testable import AncientTrees
 
 final class SignInRuleTests: XCTestCase {
@@ -39,6 +40,20 @@ final class SignInRuleTests: XCTestCase {
         XCTAssertEqual(AppSwitches.codeLength(feed: 6), 6)
         XCTAssertEqual(AppSwitches.codeLength(feed: 40), 8)
         XCTAssertEqual(AppSwitches.codeLength(feed: true), 8)
+    }
+
+    /// iOS names the host the Google page starts at, so it is ours (2026-12-27).
+    func testGoogleStartsAtOurOwnAddress() {
+        XCTAssertEqual(OAuth.googleStart.host, "ancienttrees.app")
+    }
+
+    /// A cancel is the person's own; anything else went wrong and is said.
+    func testAClosedGooglePageIsNotAFailedOne() {
+        XCTAssertEqual(OAuth.outcome(nil, ASWebAuthenticationSessionError(.canceledLogin)), .closed)
+        XCTAssertEqual(OAuth.outcome(nil, ASWebAuthenticationSessionError(.presentationContextInvalid)), .failed)
+        XCTAssertEqual(OAuth.outcome(nil, nil), .failed)
+        XCTAssertEqual(OAuth.outcome(URL(string: "ancienttrees://auth-callback#refresh_token=r&type=x"), nil),
+                       .back(["refresh_token": "r", "type": "x"]))
     }
 
     /// Two quick taps are one request, and its answer is checked against its own

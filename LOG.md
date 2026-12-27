@@ -15,6 +15,12 @@
 - Rung 1: read 4 new tree notes (Vojens x2, Dublin x2), none for the closed hide list, marked seen. The Dublin Provost's Plane note says the tree can only be seen from Grafton and Nassau Street, not from inside Trinity: left for the reader judge's note check. Reader backlog empty. Rung 2: health.py green, no BLOCKER. Nothing published is known wrong.
 - Own research is paused and 0 leads are ready to write. Enrichment only offers 9 long-tail cities outside the kept set, so I left it alone. `reader_words.py`, `recognise.py --stuck` and `pagegaps.py` had nothing real (7 generic species gaps, and species pages are cut anyway). The one open code-audit row (Perth tree count, ESC-2026-12-15) waits on the reader to confirm.
 - No trees, data or code changed. No tool call was refused.
+## 2026-12-27 session: the app's mail link goes back to the app; Google on the iPhone asks under our own name
+
+- **People who tapped the link in the app's sign-in mail could end up signed in on the website, with the app still at its sign-in screen.** Hidde asked about the iPhones that start signing in and do not get through. Read one by one, 14 days: 59 iPhones of 923 at the wall started and did not get in. Six of them asked for a code; three of those have a good sign-in on our server, one tried again a day later and met the same. The page behind the link spent it at once, which also used up the code in the mail. Now it offers "Open the app", points at the code on a computer, and signs in on the website only for who chooses it. A website change, so it works for every app version from the next deploy. `walk_app_mail_link()` in pagecheck.py stops a deploy that breaks it.
+- **Google on the iPhone** started at Supabase's address, so iOS asked to sign in with "caimvxiyrtifilimlkqw.supabase.co". It now starts at ancienttrees.app/auth/google and iOS names ancienttrees.app (both looked at on the simulator). No cost: this is a page of ours, not Supabase's paid domain. Comes with the next iPhone version.
+- **Same version:** a Google or Apple page the person closed is counted as closed, and a Google page that could not open now says so instead of nothing.
+- What the other 53 did: 27 opened the email step and left without asking for a code, most within 25 seconds; 21 opened Apple or Google and stopped there; 5 got Apple's error 1000 and found no other way in.
 
 ## 2026-12-27 reader judge: two Danish beeches go live, and the Vojens chestnut's location is corrected
 

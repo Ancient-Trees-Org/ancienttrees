@@ -1052,6 +1052,73 @@ def walk_stays_signed_in(browser, base):
                 pass
 
 
+def walk_app_mail_link(browser, base):
+    """The link in the app's sign-in mail goes back to the app (2026-12-27).
+    The page used to spend it at once and signed people in on the website,
+    while the app they came from stayed at its sign-in screen with the mail's
+    code used up too. And the iPhone's Google button starts at our own page."""
+    import json
+    bad = []
+    ios = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1"
+    droid = "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36"
+    cors = {"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*"}
+
+    def opened(kw, status=200):
+        ctx, spent = browser.new_context(**kw), []
+
+        def answer(route):
+            if route.request.method == "POST" and "/verify" in route.request.url:
+                spent.append(route.request.post_data)
+            route.fulfill(status=status, content_type="application/json", headers=cors,
+                          body=json.dumps({"access_token": "A", "refresh_token": "R", "expires_in": 3600}))
+        ctx.route("**/auth/v1/**", answer)
+        page = ctx.new_page()
+        page.goto(base + "/auth?token_hash=H&type=signup", wait_until="domcontentloaded", timeout=LOAD_MS)
+        page.wait_for_timeout(1000)
+        return ctx, page, spent
+    try:
+        for who, ua in (("iPhone", ios), ("Android", droid)):
+            ctx, page, spent = opened({"viewport": {"width": 375, "height": 812}, "user_agent": ua})
+            if spent:
+                bad.append("%s: opening the mail's link spent it before anybody chose" % who)
+            page.click("#auth-open")
+            page.wait_for_timeout(800)
+            if not (page.get_attribute("#auth-open", "href") or "").startswith(
+                    "ancienttrees://auth-callback#access_token=A&refresh_token=R"):
+                bad.append("%s: the button does not hand the sign-in to the app" % who)
+            if len(spent) != 1:
+                bad.append("%s: the link was spent %d times" % (who, len(spent)))
+            if page.evaluate("() => localStorage.getItem('ancienttrees_session')") or page.is_visible("#auth-web"):
+                bad.append("%s: the website kept the sign-in it gave to the app" % who)
+            ctx.close()
+        ctx, page, spent = opened({"viewport": {"width": 1280, "height": 800}})
+        if spent or page.is_visible("#auth-open") or not page.is_visible("#auth-app-desk"):
+            bad.append("computer: the page should point at the code, spend nothing and offer no app")
+        page.click("#auth-web")
+        page.wait_for_timeout(2000)
+        if "access_token" not in (page.evaluate("() => localStorage.getItem('ancienttrees_session')") or ""):
+            bad.append("computer: choosing the website did not sign in there")
+        ctx.close()
+        ctx, page, spent = opened({"viewport": {"width": 375, "height": 812}, "user_agent": ios}, status=403)
+        page.click("#auth-open")
+        page.wait_for_timeout(800)
+        if not page.is_visible("#auth-no"):
+            bad.append("a used link says nothing")
+        ctx.close()
+        ctx, went = browser.new_context(), []
+        ctx.route("**/auth/v1/authorize**", lambda r: (went.append(r.request.url), r.fulfill(status=200, body="google")))
+        page = ctx.new_page()
+        page.goto(base + "/auth/google", wait_until="domcontentloaded", timeout=LOAD_MS)
+        page.wait_for_timeout(1000)
+        if not any("provider=google" in u and "prompt=select_account" in u
+                   and "redirect_to=ancienttrees%3A%2F%2Fauth-callback" in u for u in went):
+            bad.append("/auth/google does not go on to Google (%s)" % went)
+        ctx.close()
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+
+
 def walk_open_in_app(browser, base):
     """On an iPhone the sheet's "Open in the app" goes to the tree that was
     tapped, else to the page's own tree or city, else nowhere in particular
@@ -1135,6 +1202,14 @@ def run_hand_walks(browser, base, failures):
         print("  FAIL  open in the app: %s" % one)
     if not what:
         print("  ok    open in the app: the tapped tree, else the page's own")
+    what = walk_app_mail_link(browser, base)
+    if what:
+        what = walk_app_mail_link(browser, base)
+    for one in what:
+        failures.append(("/auth", "the app's mail link", "phone", one))
+        print("  FAIL  the app's mail link: %s" % one)
+    if not what:
+        print("  ok    the app's mail link goes back to the app, and /auth/google on to Google")
     return browser
 
 

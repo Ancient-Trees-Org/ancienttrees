@@ -245,7 +245,9 @@ struct SignInSheet: View {
         }
         apple.onFailure = { code, auto in
             if code == ASAuthorizationError.canceled.rawValue {
-                if auto { step("closed") }
+                // Counted after a tap too since 2026-12-27: without it a
+                // cancel and a sheet that never came looked the same.
+                step("closed")
             } else if !auto {
                 // Said on the screen only after a tap: the wall's own sheet
                 // failing on a phone without an Apple Account is not news to
@@ -385,10 +387,11 @@ struct SignInSheet: View {
                     holdMailYes()
                     step("provider_opened")
                     Task {
-                        await account.signInWithGoogle()
-                        // Back from Google's page with an answer; a cancel
-                        // brings neither a session nor a problem.
-                        if account.isSignedIn || account.problemKind != nil { step("came_back") }
+                        let closed = await account.signInWithGoogle()
+                        // Closed by the person, or back from Google's page
+                        // with an answer; a page that never opened is neither.
+                        if closed { step("closed") }
+                        else if account.problemKind != "google_failed" { step("came_back") }
                         await finishIfSignedIn()
                     }
                 }

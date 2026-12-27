@@ -201,7 +201,8 @@ public final class Account {
     /// WHICH problem, as one word for the "signin_step" event (2026-12-14,
     /// the same names Android's Problem enum sends: not_an_email,
     /// could_not_send, no_mail, too_soon, no_signal, code_short, code_wrong, link_used, apple_off,
-    /// google_off, plus apple_failed for Apple's own sheet). Never shown.
+    /// google_off, plus apple_failed for Apple's own sheet and google_failed
+    /// for a Google page iOS could not open). Never shown.
     public private(set) var problemKind: String?
 
     /// A problem in words and in one word, always together.
@@ -632,18 +633,29 @@ public final class Account {
     /// The tokens come back on the callback URL rather than from a token
     /// exchange, because Supabase does the exchange with Google itself. So this
     /// builds the session out of the fragment instead of going through send().
-    public func signInWithGoogle() async {
+    ///
+    /// True when the person closed Google's page themselves: not an error, so
+    /// nothing is said, and the caller counts it as "closed".
+    @discardableResult
+    public func signInWithGoogle() async -> Bool {
         state = .working
         problem = nil
-        guard let f = await OAuth.run(provider: "google") else {
+        let f: [String: String]
+        switch await OAuth.google() {
+        case .back(let answer): f = answer
+        case .closed:
             state = .signedOut
-            return                                   // cancelled: not an error
+            return true
+        case .failed:
+            state = .signedOut
+            fail("google_failed", String(localized: "Google sign-in did not work. Use your email for now."))
+            return false
         }
         guard let access = f["access_token"], let refresh = f["refresh_token"] else {
             state = .signedOut
             fail("google_off", f["error_description"]?.replacingOccurrences(of: "+", with: " ")
                 ?? String(localized: "Google sign-in did not work. Use your email for now."))
-            return
+            return false
         }
         let expires = Double(f["expires_in"] ?? "3600") ?? 3600
         var session = Session(accessToken: access,
@@ -660,6 +672,7 @@ public final class Account {
             if let n = who.name, !n.isEmpty { session.providerName = n }
         }
         store(session)
+        return false
     }
 
     /// Apple hands the person's name to the sign-in button, once, and never

@@ -2382,6 +2382,16 @@
    "found_by": "hidde",
    "test": "PinStartTests.whereThePhoneIsIsNotAnAnswerUntilThePinWasMoved + FlowWalk library-photo-no-place (iOS); PinStartOpeningTest + FlowWalk.aLibraryPhotoWithoutAPlaceAsksWhereItStands (Android)",
    "fixed_in": "debb0c982"
+  },
+  {
+   "id": "ESC-2026-12-27-the-link-in-the-app-s-sign-in-mail-opene",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/pages/auth.astro",
+   "summary": "The link in the app's sign-in mail, opened in a browser, signed people in on the website and left the app at its sign-in screen; the code in the same mail was used up too",
+   "first_seen": "2026-12-27",
+   "status": "open",
+   "found_by": "review"
   }
  ]
 }

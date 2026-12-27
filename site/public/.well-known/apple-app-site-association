@@ -64,6 +64,10 @@
             "exclude": true
           },
           {
+            "/": "/auth/google",
+            "exclude": true
+          },
+          {
             "/": "/account",
             "exclude": true
           },

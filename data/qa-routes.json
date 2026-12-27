@@ -73,6 +73,13 @@
    "android": "android/app/src/androidTest/java/app/ancienttrees/FlowWalk.kt"
   },
   {
+   "route": "The app's mail link, opened in a browser, goes back to the app",
+   "web": "scripts/pagecheck.py walk_app_mail_link()",
+   "web_when": "deploy",
+   "ios": "scripts/pagecheck.py walk_app_mail_link() (the browser half; the app reads ancienttrees://auth-callback as it does Google's answer)",
+   "android": "scripts/pagecheck.py walk_app_mail_link() (the browser half)"
+  },
+  {
    "route": "The sign-in form sends the link and says check your inbox",
    "web": "scripts/signedin_walk.py step_signin_form()",
    "web_when": "daily",
