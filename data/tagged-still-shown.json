@@ -1,10 +1,10 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-25",
- "tagged_pages_shown": 159,
- "impressions": 953,
- "clicks": 26,
+ "google_data_through": "2026-12-26",
+ "tagged_pages_shown": 163,
+ "impressions": 965,
+ "clicks": 27,
  "pages": [
   {
    "path": "/united-states/maryland",
@@ -60,6 +60,22 @@
    "last_day": "2026-12-20"
   },
   {
+   "path": "/oslo",
+   "impressions": 14,
+   "clicks": 2,
+   "days": [
+    "2026-11-02",
+    "2026-11-04",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-26"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-26"
+  },
+  {
    "path": "/munich/hackberry-of-the-luitpoldpark",
    "impressions": 5,
    "clicks": 2,
@@ -87,7 +103,7 @@
   },
   {
    "path": "/porto",
-   "impressions": 24,
+   "impressions": 26,
    "clicks": 1,
    "days": [
     "2026-11-02",
@@ -99,10 +115,11 @@
     "2026-11-12",
     "2026-11-17",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-26"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-12-15"
+   "last_day": "2026-12-26"
   },
   {
    "path": "/parks/fort-canning-park-singapore",
@@ -177,17 +194,6 @@
    ],
    "first_day": "2026-11-04",
    "last_day": "2026-11-19"
-  },
-  {
-   "path": "/vienna/giant-sequoias-of-potzleinsdorfer-schlosspark",
-   "impressions": 3,
-   "clicks": 1,
-   "days": [
-    "2026-11-08",
-    "2026-12-07"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-12-07"
   },
   {
    "path": "/ljubljana/corner-plane-of-streliska-and-strossmayerjeva",
@@ -477,18 +483,19 @@
    "last_day": "2026-12-14"
   },
   {
-   "path": "/hamburg",
-   "impressions": 11,
+   "path": "/species/moreton-bay-fig",
+   "impressions": 12,
    "clicks": 0,
    "days": [
     "2026-11-02",
     "2026-11-03",
     "2026-11-08",
     "2026-11-09",
-    "2026-11-17"
+    "2026-12-11",
+    "2026-12-26"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-11-17"
+   "last_day": "2026-12-26"
   },
   {
    "path": "/palermo/white-fig-of-villino-favaloro",
@@ -519,20 +526,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-10"
-  },
-  {
-   "path": "/species/moreton-bay-fig",
-   "impressions": 11,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-12-11"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-12-11"
   },
   {
    "path": "/parks/balboa-park-san-diego",
@@ -573,21 +566,6 @@
     "2026-12-15"
    ],
    "first_day": "2026-11-03",
-   "last_day": "2026-12-15"
-  },
-  {
-   "path": "/oslo",
-   "impressions": 9,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-11-04",
-    "2026-11-08",
-    "2026-11-09",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "first_day": "2026-11-02",
    "last_day": "2026-12-15"
   },
   {
@@ -1041,6 +1019,28 @@
    "last_day": "2026-11-03"
   },
   {
+   "path": "/bucaco",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-03",
+    "2026-12-26"
+   ],
+   "first_day": "2026-11-03",
+   "last_day": "2026-12-26"
+  },
+  {
+   "path": "/copenhagen/kuppelegen-the-dome-oak-of-dyrehaven",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-26"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-26"
+  },
+  {
    "path": "/copenhagen/zelkova-of-landbohojskolens-have",
    "impressions": 3,
    "clicks": 0,
@@ -1061,6 +1061,28 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-03"
+  },
+  {
+   "path": "/dresden/splittereiche",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-12-03",
+    "2026-12-26"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-26"
+  },
+  {
+   "path": "/himmelsberg/tanzlinde-himmelsberg",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-26",
+   "last_day": "2026-12-26"
   },
   {
    "path": "/paris/sequoia-of-the-champs-elysees-gardens",
@@ -1093,6 +1115,17 @@
    ],
    "first_day": "2026-12-20",
    "last_day": "2026-12-23"
+  },
+  {
+   "path": "/ramsau-bei-berchtesgaden/hindenburglinde",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-25",
+   "last_day": "2026-12-26"
   },
   {
    "path": "/species/canadian-poplar",
@@ -1152,16 +1185,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/bucaco",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-03"
-   ],
-   "first_day": "2026-11-03",
-   "last_day": "2026-11-03"
-  },
-  {
    "path": "/cambridge/cambridge-oak",
    "impressions": 2,
    "clicks": 0,
@@ -1183,6 +1206,17 @@
    "last_day": "2026-12-15"
   },
   {
+   "path": "/copenhagen/pacifier-tree",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-12-16",
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-16",
+   "last_day": "2026-12-26"
+  },
+  {
    "path": "/copenhagen/vorteegen-the-wart-oak-of-dyrehaven",
    "impressions": 2,
    "clicks": 0,
@@ -1194,17 +1228,6 @@
    "last_day": "2026-11-08"
   },
   {
-   "path": "/dresden/splittereiche",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-01",
-    "2026-12-03"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-12-03"
-  },
-  {
    "path": "/effeltrich/tanzlinde-effeltrich",
    "impressions": 2,
    "clicks": 0,
@@ -1214,6 +1237,16 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-09"
+  },
+  {
+   "path": "/frankfurt/schwanheim-old-oaks",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-26",
+   "last_day": "2026-12-26"
   },
   {
    "path": "/koenigslutter/kaiser-lothar-linde",
@@ -1280,6 +1313,17 @@
    "last_day": "2026-11-20"
   },
   {
+   "path": "/porto/bunya-bunya-of-jardim-da-cordoaria",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-12-09",
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-09",
+   "last_day": "2026-12-26"
+  },
+  {
    "path": "/rogalin/russ-oak",
    "impressions": 2,
    "clicks": 0,
@@ -1331,6 +1375,17 @@
    ],
    "first_day": "2026-11-01",
    "last_day": "2026-11-02"
+  },
+  {
+   "path": "/species/cedar-of-lebanon",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-12-15",
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-15",
+   "last_day": "2026-12-26"
   },
   {
    "path": "/species/chilean-wine-palm",
@@ -1436,16 +1491,6 @@
    "last_day": "2026-11-03"
   },
   {
-   "path": "/copenhagen/kuppelegen-the-dome-oak-of-dyrehaven",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-02"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-11-02"
-  },
-  {
    "path": "/copenhagen/oriental-plane-of-j-c-jacobsens-have",
    "impressions": 1,
    "clicks": 0,
@@ -1454,16 +1499,6 @@
    ],
    "first_day": "2026-11-09",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/copenhagen/pacifier-tree",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-12-16"
-   ],
-   "first_day": "2026-12-16",
-   "last_day": "2026-12-16"
   },
   {
    "path": "/cork/great-western-red-cedar-of-blarney",
@@ -1506,16 +1541,6 @@
    "last_day": "2026-12-22"
   },
   {
-   "path": "/hamburg/hollow-oak-of-jenischpark",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-08"
-   ],
-   "first_day": "2026-11-08",
-   "last_day": "2026-11-08"
-  },
-  {
    "path": "/heidelberg",
    "impressions": 1,
    "clicks": 0,
@@ -1534,6 +1559,16 @@
    ],
    "first_day": "2026-11-08",
    "last_day": "2026-11-08"
+  },
+  {
+   "path": "/lisbon/pohutukawa-of-the-jardim-da-parada",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-26",
+   "last_day": "2026-12-26"
   },
   {
    "path": "/menorca/alzina-dalfuri-de-dalt",
@@ -1606,16 +1641,6 @@
    "last_day": "2026-11-09"
   },
   {
-   "path": "/porto/bunya-bunya-of-jardim-da-cordoaria",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-12-09"
-   ],
-   "first_day": "2026-12-09",
-   "last_day": "2026-12-09"
-  },
-  {
    "path": "/porto/ginkgo-of-the-jardim-das-virtudes",
    "impressions": 1,
    "clicks": 0,
@@ -1626,6 +1651,16 @@
    "last_day": "2026-11-09"
   },
   {
+   "path": "/porto/magnolia-ring-of-jardim-de-sao-lazaro",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-26",
+   "last_day": "2026-12-26"
+  },
+  {
    "path": "/porto/plane-of-quinta-da-macieirinha",
    "impressions": 1,
    "clicks": 0,
@@ -1634,6 +1669,26 @@
    ],
    "first_day": "2026-11-08",
    "last_day": "2026-11-08"
+  },
+  {
+   "path": "/porto/tulip-tree-of-casa-tait",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-26",
+   "last_day": "2026-12-26"
+  },
+  {
+   "path": "/potsdam/columnar-oaks-of-bassinplatz",
+   "impressions": 1,
+   "clicks": 0,
+   "days": [
+    "2026-12-26"
+   ],
+   "first_day": "2026-12-26",
+   "last_day": "2026-12-26"
   },
   {
    "path": "/reinborn/1000-jahrige-linde-in-reinborn",
@@ -1694,16 +1749,6 @@
    ],
    "first_day": "2026-11-02",
    "last_day": "2026-11-02"
-  },
-  {
-   "path": "/species/cedar-of-lebanon",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-12-15"
-   ],
-   "first_day": "2026-12-15",
-   "last_day": "2026-12-15"
   },
   {
    "path": "/species/coast-redwood",
