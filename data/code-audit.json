@@ -2378,9 +2378,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/CollectSheet.swift",
    "summary": "Adding a library photo without a location: the map opens where the phone is, and 'The tree is here' could be pressed without moving it, so the tree was filed where the phone was (iPhone up to 1.0.9, Android the same)",
    "first_seen": "2026-12-27",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "PinStartTests.whereThePhoneIsIsNotAnAnswerUntilThePinWasMoved + FlowWalk library-photo-no-place (iOS); PinStartOpeningTest + FlowWalk.aLibraryPhotoWithoutAPlaceAsksWhereItStands (Android)"
+   "test": "PinStartTests.whereThePhoneIsIsNotAnAnswerUntilThePinWasMoved + FlowWalk library-photo-no-place (iOS); PinStartOpeningTest + FlowWalk.aLibraryPhotoWithoutAPlaceAsksWhereItStands (Android)",
+   "fixed_in": "debb0c982"
   }
  ]
 }
