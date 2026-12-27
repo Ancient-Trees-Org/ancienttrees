@@ -6692,9 +6692,9 @@
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "extras": {
     "1": {
-     "verdict": "left_out",
      "date": "2026-12-27",
      "reason": "too_blurry",
+     "verdict": "left_out",
      "what": "grainy at dusk, nothing sharp; taken off 2026-12-27"
     },
     "2": {

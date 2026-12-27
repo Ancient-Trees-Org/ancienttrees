@@ -116,6 +116,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4a95a6ab-e2f8-46ad-a817-9a9ce945e225",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Marylebone Elm",
+   "city": "London",
+   "species": "Huntingdon Elm (Ulmus x hollandica 'Vegeta')",
+   "photo": "out/sightings/4a95a6ab-e2f8-46ad-a817-9a9ce945e225.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Huntingdon Elm (Ulmus x hollandica 'Vegeta')"
+   },
+   "verdict": "publish",
+   "reason": "Into the gallery of the Marylebone Elm behind the lead: a low view up its trunk at the pavement edge, bare in winter, 9 m from our pin; a person crossing, so not the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

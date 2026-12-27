@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: a winter photograph for the Marylebone Elm
+
+- The one photograph waiting, of the Marylebone Elm in London (lon_014), is now in that tree's gallery behind the lead. It is a low view up the trunk at the pavement edge, bare in winter, taken 9 m from our pin. Neither my look nor the blind look could match a feature of the trunk itself, because our photographs show it backlit or from across the road. Nothing spoke against it, and someone is crossing in the frame, so it went in the gallery and not as the lead. Filed as `bare`.
+- No reports, note checks, reader edits, feedback, tips or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and the end.
+- Left as they were: 12 leads from September and October in data/leads/_sightings.json still carry `status: "lead"` with no `hold`. Almost all came from our own account, and no judge list shows them.
+
 ## 2026-12-27, makers, second round (session, with Hidde)
 
 The Makers tab on the local press map went from 155 to 349 people, 194 of them new, in 25 countries: newsletter writers, link letters and accounts with a following of their own. Every row says how big they are (when a number could be read), an example, how to reach them and what to doubt. Six who already wrote about us were added and carry the date.
