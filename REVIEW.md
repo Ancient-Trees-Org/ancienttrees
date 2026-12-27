@@ -19,7 +19,14 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
-## 2026-12-26
+## 2026-12-27
+
+Last 24 hours: reader-judge data commits (Cat Island cypress stf_001 gets a reader's photograph and gallery shot, Seoul pin and access fixes, mail replies), digests and logs. No code changed. Built page checked: st-francisville/cat-island-bald-cypress.html.
+
+- NOTE, st-francisville/cat-island-bald-cypress.html meta description says "A 1200-year-old Bald Cypress" while the story and fields say the estimate runs 1,000 to 1,500 years (`age_min` 1000). The snippet takes the low end of a range from `age_estimate` ("estimated 1,200 to 1,500 years"), which is one of two stated figures and sharper than the page's own "1,000 to 1,500" (Verify: "never sharpen a vague source"). Suggested: say "up to 1,500 years old" or leave the age out of the description for ranged estimates.
+- NOTE, the same page has no em dashes or banned words, carries its reader photographs without a name (reader licence line, no attribution), and the hero and gallery are still served from the Supabase storage host rather than ancienttrees.app (the session brief's "2 photographs not on our own domain"; the daily photos.yml vendors them). No rule broken.
+- Story reads fine: opens on the DNA surprise, every sentence sourced, ends on access, not on what is unknown.
+
 
 Last 24 hours: reader-judge data commits (Bartonville btv_001, Katikati merge, pins, mail replies) plus digest and log files. Yesterday's two meta-description WARNs are fixed in the build (Lyon plane now "132-year-old", Cathedral Grove now "An 800-year-old").
 
