@@ -11,6 +11,11 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 reader judge: the Perth ambassador names Nora Hughes Park for two Morley tuarts
+
+- The ambassador of Perth sent two suggested edits (reports 1000245 and 1000246). Both descriptions are now the story of per_012 (The Tuart by the Picnic Shelter) and per_011 (The Many-Stemmed Tuart of Morley), word for word: the park is named as Nora Hughes Park (City of Bayswater). The address and access lines of both trees name the park too. Nothing was kept back. No overlay carries these trees. Both reports closed `changed`.
+- Nothing else was waiting: no copyright notices, queued photographs, note checks, reader edits, tips, feedback or mailed words. The 12 older own-account (`mine`) leads in _sightings.json were left as before. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-27 night run, third attempt: nothing to ship, shelf checked again
 
 No claims stood and `leads.py --ready` was 0. The only verified-unpublished tree that looked ready, bos_046 (Bagheera Fountain Beech), is on REMOVED_TREE_SLUGS (preflight refuses it), so it stays out; the rest of the shelf is duplicates under other ids or already published. Own research is paused, so no new verify pass. The iOS failure of 2026-12-26 is a hosted runner that was never acquired (`look` job), the other three jobs passed: infrastructure, not code. Nothing shipped.
