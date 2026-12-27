@@ -4205,6 +4205,22 @@
     "species": "Pedunculate Oak"
    }
   },
+  "7c552d79-9302-421f-b006-c1fe7c0313f3": {
+   "seen_at": "2026-12-27T15:32:55",
+   "tree": "london/lon_094",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.56898,
+    "lng": -0.143347,
+    "months": [
+     12
+    ],
+    "name": "Strawberry Tree in London",
+    "note": "c1887ae94742f82f",
+    "species": "Strawberry Tree"
+   }
+  },
   "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4": {
    "seen_at": "2026-12-02T07:51:51",
    "tree": "glenmoore/gle_002",
