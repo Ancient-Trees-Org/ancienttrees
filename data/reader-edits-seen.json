@@ -602,6 +602,22 @@
     "species": "Sweet Chestnut"
    }
   },
+  "11ce69bd-8647-48fa-bf8f-edb83dcb4014": {
+   "seen_at": "2026-12-27T12:34:00",
+   "tree": "weston-under-penyard/wup_001",
+   "values": {
+    "age": "700-1000 years old",
+    "girth_cm": 625,
+    "lat": 51.905382,
+    "lng": -2.538939,
+    "months": [
+     1
+    ],
+    "name": "Ancient Yew Tree near Penyard Woods, Weston-under-Penyard, Herefordshire",
+    "note": "adfb43cfcf29bf1a",
+    "species": "European Yew"
+   }
+  },
   "1215c9ad-3b03-438c-a3c4-74f631633f9a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "cannock-chase/cnk_004",
@@ -6951,6 +6967,23 @@
     "name": "Yang Na of the City Pillar, Wat Chedi Luang",
     "note": null,
     "species": null
+   }
+  },
+  "c305bd52-a9c9-4698-b4cc-bed3bceebdaf": {
+   "seen_at": "2026-12-27T12:34:00",
+   "tree": "grantham/gtm_001",
+   "values": {
+    "age": "500",
+    "girth_cm": null,
+    "lat": 52.924203,
+    "lng": -0.629155,
+    "months": [
+     12,
+     12
+    ],
+    "name": "The Grantham Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
    }
   },
   "c3bc464b-c6e2-4ef3-8e24-471e4e4e92c1": {
