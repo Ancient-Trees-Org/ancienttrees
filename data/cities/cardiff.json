@@ -613,6 +613,21 @@
           "sighting_id": "e3020f6d-ff65-4bc6-b609-48ed5ec5df78-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "turning"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/crd_012-roath-park-lake-pedunculate-oak-827cdbc1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+          "sighting_id": "827cdbc1-c547-4932-a688-914a63ee8095",
+          "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The whole oak from the lakeside path in winter sun, bare crown of twisting moss-green limbs, Roath Park Lake behind; a man walking past at the left edge. Same tree as the page's lead, so it goes in the gallery. Species seen: an oak: deeply furrowed bark, crooked angular limbs, a few dry brown oak leaves left in the crown. Fits the description: a short, broad trunk under a low spreading crown on the lakeside path, the lake right behind it, as the recognition line says. Beside the photographs on the page: One stout trunk flared at the base on the right, forking at about a third of its height into two twisting leaders, with the same downturned claw-shaped limb at upper right and the same low left limb curling down at its tip; seen from nearly the same spot on the path, bare in the new one and in autumn leaf on the page.. The same trunk by: the right leader's side limb ending in a short downturned hook like a claw, above the fork of the trunk into two leaders. A blind look agreed, by: a single stout trunk forks at about a third of its height into two leaders; the right leader throws out a limb that ends in a short downturned hook like a claw, and a long low limb on the left droops and curls down at its tip.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },

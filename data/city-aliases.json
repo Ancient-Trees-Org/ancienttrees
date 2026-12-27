@@ -2848,6 +2848,12 @@
       "Lloc històric nacional del Grand-Pré",
       "Grand-Pré National Historic Site"
     ],
+    "grantham": [
+      "그랜섬",
+      "Grantamas",
+      "Grentema",
+      "Grentem"
+    ],
     "graz": [
       "グラーツ",
       "그라츠",
@@ -7906,6 +7912,9 @@
       "베스테를로",
       "Vesterlas"
     ],
+    "weston-under-penyard": [
+      "Weston under Penyard"
+    ],
     "westonbirt": [
       "Arboretum national Westonbirt",
       "Westonbirt National Arboretum",
@@ -8646,6 +8655,7 @@
     "granada": "Granada",
     "grand-pre": "Grand-Pré National Historic Site",
     "granit": "Granit, Bulgaria",
+    "grantham": "Grantham",
     "graz": "Graz",
     "grazalema": "Sierra de Grazalema Natural Park",
     "great-smoky-mountains": "Great Smoky Mountains National Park",
@@ -9438,6 +9448,7 @@
     "wessobrunn": "Wessobrunn",
     "westerham": "Westerham",
     "westerlo": "Westerlo",
+    "weston-under-penyard": "Weston under Penyard",
     "westonbirt": "Westonbirt Arboretum",
     "whanganui": "Whanganui",
     "willistown": "Willistown Township, Chester County, Pennsylvania",

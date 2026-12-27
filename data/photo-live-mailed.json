@@ -5159,7 +5159,17 @@
   },
   "p_cb318bef83fdb411f9c5ed2d": {
    "last": "2026-12-27",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "827cdbc1-c547-4932-a688-914a63ee8095",
+     "tree_id": "crd_012",
+     "tree_name": "Roath Park Lake Pedunculate Oak",
+     "city": "Cardiff",
+     "city_slug": "cardiff",
+     "display_name": null,
+     "live": "2026-12-27"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "c32d2dce-0959-4761-8158-bd1bc8913fc2",

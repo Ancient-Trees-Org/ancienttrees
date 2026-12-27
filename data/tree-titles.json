@@ -21095,16 +21095,16 @@
 "ja": "Grand-Préの古いフランスの柳",
 "ko": "Grand-Pré의 오래된 프랑스 버드나무"
 },
-"gra_001": {
-"en": "The Cypress of San Juan de la Cruz",
-"es": "El ciprés de San Juan de la Cruz",
-"nl": "De cipres van San Juan de la Cruz",
-"de": "Die Zypresse des heiligen Johannes vom Kreuz",
-"fr": "Le cyprès de San Juan de la Cruz",
-"it": "Il cipresso di San Juan de la Cruz",
-"pt": "O cipreste de San Juan de la Cruz",
-"ja": "San Juan de la Cruzのイトスギ",
-"ko": "San Juan de la Cruz 사이프러스"
+"gtm_001": {
+"en": "The Grantham Oak",
+"nl": "De Grantham-eik",
+"de": "Die Grantham-Eiche",
+"fr": "Le chêne de Grantham",
+"es": "El roble de Grantham",
+"it": "La quercia di Grantham",
+"pt": "O carvalho de Grantham",
+"ja": "グランサムのオーク",
+"ko": "그랜섬 참나무"
 },
 "gra_002": {
 "en": "The Sequoias of the Generalife's Upper Gardens",
@@ -61790,6 +61790,17 @@
 "pt": "Oude eik van Sieverdink",
 "ja": "Oude eik van Sieverdink",
 "ko": "Oude eik van Sieverdink"
+},
+"wup_001": {
+"en": "The Sunken Lane Yew of Weston-under-Penyard",
+"nl": "De taxus aan de holle weg van Weston-under-Penyard",
+"de": "Die Eibe am Hohlweg von Weston-under-Penyard",
+"fr": "L'if du chemin creux de Weston-under-Penyard",
+"es": "El tejo del camino hundido de Weston-under-Penyard",
+"it": "Il tasso della strada incassata di Weston-under-Penyard",
+"pt": "O teixo do caminho fundo de Weston-under-Penyard",
+"ja": "ウェストン・アンダー・ペニヤードの切り通しのイチイ",
+"ko": "웨스턴언더페니어드 오솔길의 주목"
 },
 "wvh_001": {
 "en": "Tettenhall Yews",

@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-27 reader judge: the Grantham Oak and a root-spilling yew at Weston-under-Penyard go live, a winter view of the Roath Park oak
+
+- **Grantham, The Grantham Oak (gtm_001)**, new one-tree place: a reader sent the whole bare oak beside Belton Lane, with the photo's own GPS (confirmed pin), and a photograph of South Kesteven District Council's board at the tree. The board is taken as true: at least 500 years, over 7 m round, possibly a sapling in 1461, the wartime aircraft factory beside it, and the 2018 to 2019 root protection. All of it is in the story, and the full board text is in `verify_notes`. The board photo is in the gallery as a sign. The id moved from `gra` to `gtm` because Granada already uses `gra`.
+- **Weston-under-Penyard, The Sunken Lane Yew (wup_001)**, new one-tree place near Ross-on-Wye: a huge many-stemmed yew whose roots pour down the washed-out bank of a sunken lane into Penyard Wood. The location came with no `location_kind`, so the pin is approximate. The girth (6.25 m) and age (700 to 1,000 years) are given as a visitor's. Their note is left out of the notes because it is mostly copied from the Ancient Yew Group's website (`left` in data/reader-text-notes.json). A child stands among the roots (`people_shown`). It is the only photograph, so it leads.
+- **Cardiff, Roath Park Lake Pedunculate Oak (crd_012)**: a winter view from the lakeside path, in the gallery behind the lead. It shows the same fork and hooked right limb as the lead, and the blind look agrees. A walker is in frame, so `people_shown`.
+- Titles for both new trees are in the eight app languages. Nothing else was waiting: no reports, note checks, reader edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-27 reader judge: the Kungsträdgården elms get their first photographs, four winter views of the Westbury Garden plane
 
 - **Stockholm, The Elms of Kungstradgarden (sto_003)**: a reader sent a sharp close-up of one old elm's bark with a straight cut across it, and a wide view of the elm group by the Karl XII statue. Both are on the page, the first photographs it has had (the Commons picture stays held). The approximate pin moved 177 m to the photo's GPS fix. The close-up leads for now. The blind look cannot match a close-up to the group view, so `lead_photo.py --swap` refused it. That question is in the digest through ask_hidde.

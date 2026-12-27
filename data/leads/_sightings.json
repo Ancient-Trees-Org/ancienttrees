@@ -25603,9 +25603,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-27"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-27: looking up at a huge yew on a bank of red earth, its roots pouring down the slope in a mass of ribbed coils, several thick stems rising into a wide spreading crown, a child standing among the roots at the left, daylight, colour. Live as weston-under-penyard/wup_001 under the closed list.",
+   "seen": "2026-12-27",
+   "judged": "2026-12-27",
+   "published_as": "weston-under-penyard/wup_001"
   },
   {
    "sighting_id": "c305bd52-a9c9-4698-b4cc-bed3bceebdaf",
@@ -25638,9 +25640,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-27"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-27: the whole oak in winter, a vast bare dome of branches over a short thick trunk, on a green ringed by posts and rope beside Belton Lane, red-brick houses behind and a church spire far off on the right, overcast daylight, colour. Live as grantham/gtm_001 under the closed list.",
+   "seen": "2026-12-27",
+   "judged": "2026-12-27",
+   "published_as": "grantham/gtm_001"
   }
  ]
 }

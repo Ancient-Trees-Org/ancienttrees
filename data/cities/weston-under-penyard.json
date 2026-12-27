@@ -1,0 +1,77 @@
+{
+  "city": "Weston-under-Penyard",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Weston-under-Penyard is a village in south Herefordshire, just east of Ross-on-Wye, at the foot of the wooded Penyard hill. A sunken track leaves the edge of the village and climbs into Penyard Wood, and on its bank grows an old yew whose roots spill down the bare earth in thick coils. A visitor sent it to us in December 2026.",
+  "meta_description": "The old yew on the sunken lane to Penyard Wood at Weston-under-Penyard, Herefordshire: where it stands and what we know about it.",
+  "hero_tree_id": "wup_001",
+  "oldest_tree_id": "wup_001",
+  "trees": [
+    {
+      "id": "wup_001",
+      "name": "The Sunken Lane Yew of Weston-under-Penyard",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "700 to 1,000 years, by a visitor's estimate",
+      "age_min": 700,
+      "age_max": 1000,
+      "age_basis": "source",
+      "location": {
+        "address": "Sunken lane from Weston-under-Penyard up to Penyard Wood, Herefordshire",
+        "latitude": 51.9053821813545,
+        "longitude": -2.53893939631442,
+        "neighbourhood": "Weston-under-Penyard"
+      },
+      "how_to_recognise": "On the bank of the sunken track up to Penyard Wood: a broad yew of several stems whose bare roots spill down the red earth bank in thick coils.",
+      "access": "Free. A public right of way runs up the track past it towards Penyard Wood.",
+      "verified_sources": [
+        "A reader's photograph and their account of where it stands, sent through the Ancient Trees app on 2026-12-27"
+      ],
+      "story": "The bank under this yew has washed away, and its roots now pour down the slope of a sunken lane in thick red coils. It grows on the track that climbs from the edge of Weston-under-Penyard, near Ross-on-Wye, into Penyard Wood. It is about six and a quarter metres round, as a visitor measured it, and 700 to 1,000 years old by a visitor's estimate.",
+      "found_by_reader": {
+        "sighting_id": "11ce69bd-8647-48fa-bf8f-edb83dcb4014",
+        "date": "2026-12-27"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "11ce69bd-8647-48fa-bf8f-edb83dcb4014",
+        "date": "2026-12-27",
+        "note": "Location sent with the tree in the app, of unknown origin (no location_kind); not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (11ce69bd-8647-48fa-bf8f-edb83dcb4014), location_kind None. Photograph viewed: looking up at a huge yew on a bank of red earth, its roots pouring down the slope in a mass of ribbed coils, several thick stems rising into a wide spreading crown, a child standing among the roots at the left, daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m. The reader's own figures: name 'Ancient Yew Tree near Penyard Woods, Weston-under-Penyard, Herefordshire', species 'European Yew', age '700-1000 years old', girth 625 cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/wup_001-sunken-lane-yew-of-weston-under-penyard.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_ba7c1e72d16db243f33ac193",
+        "sighting_id": "11ce69bd-8647-48fa-bf8f-edb83dcb4014",
+        "taken_month": 1,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": true,
+        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: looking up at a huge yew on a bank of red earth, its roots pouring down the slope in a mass of ribbed coils, several thick stems rising into a wide spreading crown, a child standing among the roots at the left, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The sunken lane yew at Weston-under-Penyard near Ross-on-Wye: where it stands, how old it may be, and how to reach it.",
+  "question_answer": "The yew grows on the bank of the sunken track that climbs from the edge of Weston-under-Penyard into Penyard Wood, near Ross-on-Wye in Herefordshire. A public right of way runs up the track past it.",
+  "question_context": "Weston-under-Penyard lies on the road from Ross-on-Wye to Gloucester, a couple of miles east of Ross, under the wooded hill of Penyard. Old lanes in this red-soiled corner of Herefordshire have been worn down by centuries of feet, hooves and rain until they run between high banks, and one of them leaves the edge of the village and climbs into Penyard Wood. On its bank grows a European yew, Taxus baccata, of several stems. The earth has washed out from beneath it, so that its roots now hang down the slope in a mass of ribbed coils, still joined to the trunk above. A visitor who sent it to us in December 2026 measured it at about six and a quarter metres round and puts it at 700 to 1,000 years old. Yews are notoriously hard to date, since old ones hollow and lose the rings that would tell, so treat any age as a range. A public right of way runs up the track past the tree. If you know more about it, its girth, its age or its story, tell us on its page and we will add it.",
+  "faq": [
+    {
+      "q": "Where is the Weston-under-Penyard yew?",
+      "a": "On the bank of the sunken track that climbs from the edge of Weston-under-Penyard into Penyard Wood, near Ross-on-Wye in Herefordshire."
+    },
+    {
+      "q": "How old is it?",
+      "a": "A visitor puts it at 700 to 1,000 years old. No published age for it is known to us, and old yews are hard to date."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. A public right of way runs up the track past it, free at any time. Please stay off its exposed roots."
+    }
+  ]
+}

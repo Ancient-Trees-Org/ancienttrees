@@ -1,0 +1,97 @@
+{
+  "city": "Grantham",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Grantham is a market town in south Lincolnshire, on the River Witham and the old Great North Road. On a green beside Belton Lane, among houses built after the war, grows the Grantham Oak, a pedunculate oak the district council calls the town's oldest resident, at least 500 years old and more than seven metres round. A visitor sent it to us in December 2026.",
+  "meta_description": "The Grantham Oak on Belton Lane, at least 500 years old: where Grantham's oldest resident stands and what the town tells about it.",
+  "hero_tree_id": "gtm_001",
+  "oldest_tree_id": "gtm_001",
+  "trees": [
+    {
+      "id": "gtm_001",
+      "name": "The Grantham Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "at least 500 years",
+      "age_min": 500,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Belton Lane, opposite Harrowby Mill, Grantham, Lincolnshire",
+        "latitude": 52.9242033333333,
+        "longitude": -0.629155,
+        "neighbourhood": "Harrowby"
+      },
+      "how_to_recognise": "The huge bare-crowned oak on the green beside Belton Lane, its roots kept clear by a ring of wooden posts and rope, with the council's green information board in front of it.",
+      "access": "Free. It stands on an open green beside Belton Lane; the posts and rope keep cars and feet off its roots.",
+      "verified_sources": [
+        "Board at the tree by South Kesteven District Council with the Woodland Trust (funded by players of People's Postcode Lottery), 'Welcome to the Grantham Oak: Grantham's oldest resident', photographed by a reader 2026-12-27",
+        "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-27"
+      ],
+      "story": "The Grantham Oak may already have been growing when the town was attacked in the Wars of the Roses in 1461. South Kesteven District Council calls it Grantham's oldest resident, a pedunculate oak thought to be at least 500 years old, more than seven metres round, and probably the longest living thing in town. It is on the Woodland Trust's Ancient Tree Inventory and has been nominated for England's Tree of the Year.\n\nA map of 1835 already shows Belton Lane, the road it stands beside, with Harrowby Mill across from it; in 1905 there were open fields on both sides, and in the Second World War a factory of the Ministry of Aircraft Production stood next to it. The houses around it were built in 1948. In 2018 a utility company stored heavy materials and dug trenches under its crown, and the Woodland Trust and the council stepped in with a root survey, then posts and rope 7 metres out, and in 2019 a ground protection layer so cars can pass without crushing its roots.",
+      "found_by_reader": {
+        "sighting_id": "c305bd52-a9c9-4698-b4cc-bed3bceebdaf",
+        "date": "2026-12-27"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c305bd52-a9c9-4698-b4cc-bed3bceebdaf",
+        "moved_m": 0,
+        "date": "2026-12-27",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (c305bd52-a9c9-4698-b4cc-bed3bceebdaf), location_kind photo. Photograph viewed: the whole oak in winter, a vast bare dome of branches over a short thick trunk, on a green ringed by posts and rope beside Belton Lane, red-brick houses behind and a church spire far off on the right, overcast daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m. The reader's own figures: name 'The Grantham Oak', species 'Pedunculate Oak', age '500', girth None cm. Board at the tree (South Kesteven District Council, Woodland Trust), read from the reader's second photograph: 'The Grantham Oak is perhaps the most impressive tree in town, thought to be at least 500 years old (and probably the longest living thing in town)!' Tree facts: ancient native pedunculate or English oak (Quercus robur), girth of over 7 m; unusual to find so old an oak in an urban setting; Grantham is the home town of the Woodland Trust; previously nominated in the hunt for England's Tree of the Year; recorded on the Woodland Trust's Ancient Tree Inventory. Historical facts: may have been a sapling when the town was attacked during the Wars of the Roses in 1461; population 2,340 in 1630, over 44,000 in 2019; WW1 soldiers marched along Belton Lane to the camp at Belton Park; Harrowby Mill across the road worked until about the turn of the century. Next to a wartime factory run by the Ministry of Aircraft Production, now demolished; an 1835 map shows Belton Lane and Harrowby Mill; a 1905 map shows open fields east and west. Apprentices of the building firm Fosters built the surrounding housing in 1948. Protection: in autumn 2018 a utility company set up heavy materials under the canopy and dug trenches; root radar survey December 2018, posts and rope 7 m out; March 2019 ground protection surface on the wider canopy area. Girth left out of girth_cm: the board says only 'over 7 m'.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gtm_001-grantham-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_0269a2d39a8dcafcbaa473a2",
+        "sighting_id": "c305bd52-a9c9-4698-b4cc-bed3bceebdaf",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: the whole oak in winter, a vast bare dome of branches over a short thick trunk, on a green ringed by posts and rope beside Belton Lane, red-brick houses behind and a church spire far off on the right, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gtm_001-the-grantham-oak-c305bd52-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_0269a2d39a8dcafcbaa473a2",
+          "sighting_id": "c305bd52-a9c9-4698-b4cc-bed3bceebdaf-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Grantham Oak on Belton Lane: where Grantham's oldest tree stands, how old it is, and how to find it.",
+  "question_answer": "The Grantham Oak stands on a green beside Belton Lane in Grantham, Lincolnshire, opposite the old Harrowby Mill. It is a pedunculate oak thought to be at least 500 years old, free to see from the lane at any time.",
+  "question_context": "Grantham grew up on the River Witham in south Lincolnshire, where the old Great North Road crossed it, and for most of its history the land east of the river was fields. One tree there has outlasted all of it. The Grantham Oak, a pedunculate oak more than seven metres round, stands on Belton Lane, a road already on a map of 1835, opposite Harrowby Mill, which was still grinding at the turn of the twentieth century. South Kesteven District Council's board beside it calls it Grantham's oldest resident and puts it at least 500 years old, so it may have been a sapling when the town was attacked in the Wars of the Roses in 1461. In 1905 it stood among open fields; in the Second World War a factory of the Ministry of Aircraft Production stood beside it, and in 1948 the houses that now surround it were built. After a utility company stored materials and dug trenches under its crown in 2018, the council and the Woodland Trust surveyed its roots and ringed it with posts and rope, and in 2019 laid a protective surface so cars no longer crush them.",
+  "faq": [
+    {
+      "q": "Where is the Grantham Oak?",
+      "a": "On a green beside Belton Lane in Grantham, Lincolnshire, opposite the old Harrowby Mill, behind a ring of wooden posts and rope."
+    },
+    {
+      "q": "How old is the Grantham Oak?",
+      "a": "The district council's board at the tree puts it at least 500 years old, which makes it probably the longest living thing in Grantham."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands on an open green beside the lane and is free to see at any time; please keep outside the rope, which protects its roots."
+    }
+  ]
+}

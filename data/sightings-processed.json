@@ -14526,12 +14526,24 @@
    "pin_checked": "2026-12-27"
   },
   "11ce69bd-8647-48fa-bf8f-edb83dcb4014": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-27"
   },
   "c305bd52-a9c9-4698-b4cc-bed3bceebdaf": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-27"
+  },
+  "827cdbc1-c547-4932-a688-914a63ee8095": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "crd_012",
+   "city_slug": "cardiff",
+   "file": "crd_012-roath-park-lake-pedunculate-oak-827cdbc1.jpg",
+   "reason": "The whole oak from the lakeside path in winter sun, bare crown of twisting moss-green limbs, Roath Park Lake behind; a man walking past at the left edge. Same tree as the page's lead, so it goes in the gallery. Species seen: an oak: deeply furrowed bark, crooked angular limbs, a few dry brown oak le",
+   "lat": 51.5101465,
+   "lon": -3.1737793,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

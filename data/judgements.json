@@ -314,6 +314,84 @@
    "agreed": null
   },
   {
+   "id": "sight:827cdbc1-c547-4932-a688-914a63ee8095",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "Roath Park Lake Pedunculate Oak",
+   "city": "Cardiff",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "photo": "out/sightings/827cdbc1-c547-4932-a688-914a63ee8095.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 12,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak (Quercus robur)"
+   },
+   "verdict": "publish",
+   "reason": "Same oak as the page's lead (same fork into two leaders and hooked right limb; blind look agrees). Winter view from the lakeside path with a walker at the edge, so into the gallery behind the lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:11ce69bd-8647-48fa-bf8f-edb83dcb4014",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "Ancient Yew Tree near Penyard Woods, Weston-under-Penyard, Herefordshire",
+   "city": null,
+   "species": "European Yew",
+   "photo": "p_ba7c1e72d16db243f33ac193/11CE69BD-8647-48FA-BF8F-EDB83DCB4014.jpg",
+   "reader_note": "This wonderful, characterful tree is located on a sunken road on the edge of the village of Weston-under-Penyard, leading into Penyard Woods. There is a public right of way leading up the track which makes accessing it very easy.\n\nFrom the Ancient Yew Group website entry:\n\n\"Roots flow down the bank and there appears to be a healthy root layer firmly joined to the main trunk. Soil has washed away from behind the root structure so the effect is quite impressive. Closer inspection revealed that the",
+   "reader_girth_cm": 625,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew"
+   },
+   "verdict": "publish",
+   "reason": "A huge many-stemmed yew on a sunken lane bank, its roots pouring down the washed-out earth; plainly worth the walk. Location of unknown origin, so an approximate pin. Live as weston-under-penyard/wup_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c305bd52-a9c9-4698-b4cc-bed3bceebdaf",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "The Grantham Oak",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_0269a2d39a8dcafcbaa473a2/C305BD52-A9C9-4698-B4CC-BED3BCEEBDAF.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "The whole Grantham Oak in winter beside Belton Lane, with the photo's own location; the council board at the tree, in their second photo, says at least 500 years and over 7 m round. Live as grantham/gtm_001, board in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",
