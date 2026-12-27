@@ -291,23 +291,28 @@ class MyTrees(private val account: Account) {
         return ok
     }
 
-    /** SightingSync.remove: the files first, then the row. */
+    /** Told when a tree of yours is removed, so the same photograph may be added again (PhotoSends). */
+    var onRemoved: (String) -> Unit = {}
+
+    /** SightingSync.remove: the public copy first, the one anybody with the address can open
+     *  (2026-12-23), then the private files, then the row. */
     suspend fun remove(id: String): Boolean {
         val was = byId(id) ?: return false
         all = all.filterNot { it.id == was.id }
         version++
         if (demoSeeded) return true
         val s = account.fresh() ?: run { all = (all + was).sortedByDescending { it.date }; return false }
-        val files = listOfNotNull(was.photo, was.sign) + was.extras
-        for (f in files) deleteObject("sightings", f, s.accessToken)
         // The shared copy lives at the private photo's own path (Collector.send uploads
         // both there); rebuilt from the row id it was lowercase against an uppercase file.
         was.photo?.let { deleteObject("shared-sightings", it, s.accessToken) }
+        val files = listOfNotNull(was.photo, was.sign) + was.extras
+        for (f in files) deleteObject("sightings", f, s.accessToken)
+        was.photo?.let { LargePhotos.deleteAll(it, s.accessToken) }
         val ok = Supa.delete("/rest/v1/sightings?id=eq.${enc(was.id)}", s.accessToken)
         if (!ok) {
             all = (all + was).sortedByDescending { it.date }
             version++
-        }
+        } else onRemoved(was.id)
         return ok
     }
 
@@ -340,9 +345,10 @@ class MyTrees(private val account: Account) {
         val was = byId(id) ?: return false
         if (was.extras.size >= MAX_EXTRAS || demoSeeded) return false
         val s = account.fresh() ?: return false
-        val path = Collector.extraPath(s.userId, was.id, was.extras.size + 1)
+        val path = Collector.freeExtraPath(s.userId, was.id, was.extras)
         val up = upload(path, jpeg, s.accessToken)
         if (!up) return false
+        LargePhotos.landed(jpeg, path)
         val extras = was.extras + path
         // The month of each, in step with the files (2026-11-20, Sightings.addExtra).
         val months = was.extras.indices.map { was.extraMonths.getOrNull(it) } + month
@@ -416,7 +422,10 @@ class MyTrees(private val account: Account) {
                 .put("updated_at", Collector.iso()).toString(),
             prefer = "return=minimal",
         ).ok
-        if (ok) deleteObject("sightings", was.extras[n], s.accessToken) else replace(was)
+        if (ok) {
+            deleteObject("sightings", was.extras[n], s.accessToken)
+            was.photo?.let { LargePhotos.deleteExtras(it, s.accessToken) }
+        } else replace(was)
         return ok
     }
 

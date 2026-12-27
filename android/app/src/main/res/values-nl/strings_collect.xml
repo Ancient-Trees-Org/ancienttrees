@@ -42,6 +42,11 @@
     <string name="cf_foot_rough">Onze speld voor deze is ruw: hij geeft de plek aan, niet de stam.</string>
     <string name="cf_you_found">Je hebt %1$s gevonden</string>
     <string name="cf_photo_added">Foto toegevoegd aan %1$s</string>
+    <string name="cf_photos_added">%1$d foto\'s toegevoegd aan %2$s</string>
+    <string name="cf_sending">Versturen…</string>
+    <string name="cf_sent">Verstuurd</string>
+    <string name="cf_waiting">Wachten op verbinding. Laat de app open, dan versturen we hem.</string>
+    <string name="cf_waiting_many">Wachten op verbinding. Laat de app open, dan versturen we ze.</string>
     <string name="cf_pin_thanks">Dank je voor de locatie. We controleren hem en verplaatsen onze speld.</string>
     <string name="cf_worth">Was het de tocht waard?</string>
     <string name="cf_worth_yes">Ja, de tocht waard</string>

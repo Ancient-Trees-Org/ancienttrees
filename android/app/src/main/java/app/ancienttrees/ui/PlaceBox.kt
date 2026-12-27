@@ -322,6 +322,11 @@ object AppSwitches {
     /** push_share: how many accounts in a hundred have them; which ones: Push.open. */
     var pushShare by mutableStateOf(0)
         private set
+    /** large_photos, large_photos_share: the 3000 pixel copy (account/LargePhotos.kt); starts OFF. */
+    var largePhotos by mutableStateOf(false)
+        private set
+    var largePhotosShare by mutableStateOf(0)
+        private set
     /** push_trees_share, push_trees_langs: who also hears about trees to visit (Push.trees). */
     var pushTreesShare by mutableStateOf(0)
         private set
@@ -372,6 +377,8 @@ object AppSwitches {
         pushShare = s.optInt("push_share", 0)
         pushTreesShare = s.optInt("push_trees_share", 0)
         pushTreesLangs = s.optJSONArray("push_trees_langs")?.let { a -> (0 until a.length()).map { a.getString(it) }.toSet() } ?: setOf("en")
+        largePhotos = s.optBoolean("large_photos", false)
+        largePhotosShare = s.optInt("large_photos_share", 0)
         push = "-push" in args || s.optBoolean("push", false)
         mailConsent = "-mailbox" in args || s.optBoolean("mail_consent", false)
     }

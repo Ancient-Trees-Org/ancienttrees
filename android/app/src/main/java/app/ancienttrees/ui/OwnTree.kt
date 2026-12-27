@@ -223,13 +223,16 @@ private fun OwnTreeInner(
             androidx.compose.foundation.layout.WindowInsets.navigationBars
                 .getBottom(androidx.compose.ui.platform.LocalDensity.current).toDp()
         }
-        val heroHeight = minOf(maxWidth * (4f / 3f), (maxHeight - navBottom) * 0.6f)
+        // The photograph's own shape (TreeDetail.swift heroFrame), 3:4 until it is known.
+        var shape by remember(s.photo) { mutableStateOf(ownPhotoShape(s.photo)) }
+        val own = ownHeroShape(if (s.demo != null) 0.75f else shape) ?: 0.75f
+        val heroHeight = minOf(maxWidth / own, (maxHeight - navBottom) * 0.6f)
         val scroll = rememberScrollState()
         // The photograph and the page, for the glass buttons and the soft top edge (Glass.kt).
         val ownGlass = dev.chrisbanes.haze.rememberHazeState()
         Column(Modifier.fillMaxSize().glassSource(ownGlass).verticalScroll(scroll)) {
             Box(Modifier.zIndex(0f).graphicsLayer { translationY = scroll.value * 0.5f }) {
-                OwnPhoto(s, mine, Modifier.fillMaxWidth().height(heroHeight), maxSide = 1600) {
+                OwnPhoto(s, mine, Modifier.fillMaxWidth().height(heroHeight), maxSide = 1600, onShape = { shape = it }) {
                     Box(Modifier.fillMaxWidth().height(heroHeight).background(brand.surfaceMuted))
                 }
             }

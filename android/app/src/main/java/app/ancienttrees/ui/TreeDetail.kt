@@ -414,7 +414,11 @@ private fun TreeDetailInner(
         val pageH = maxHeight
         // heroHeight: the lead's shape across the page, stopped at 60 percent of the screen.
         val frame = tree.photo?.frame
-        val heroHeight = if (frame != null && frame > 0) minOf(pageW / frame.toFloat(), pageH * 0.6f) else 300.dp
+        // Your own photograph where we have none keeps its own shape (TreeDetail.swift heroFrame).
+        val ownPath = if (tree.photo == null) actions.ownShots.firstOrNull { it.photo != null }?.photo else null
+        var ownShape by remember(ownPath) { mutableStateOf(ownPhotoShape(ownPath)) }
+        val shape = frame?.toFloat()?.takeIf { it > 0 } ?: if (ownPath != null) ownHeroShape(ownShape) else null
+        val heroHeight = if (shape != null) minOf(pageW / shape, pageH * 0.6f) else 300.dp
 
         // NO STRETCH OVER THE HERO (Airbnb's line, Hidde 2026-11-10): Android's
         // overscroll stays everywhere else, but it distorted the photograph here.
@@ -436,6 +440,7 @@ private fun TreeDetailInner(
                     // heroOwnShot: a tree of ours nobody else has photographed wears yours.
                     ownHero = if (tree.photo == null) actions.ownShots.firstOrNull { it.photo != null } else null,
                     myTrees = actions.myTrees,
+                    onOwnShape = { ownShape = it },
                     onOpenOwn = { viewerZoomed = false; ownViewerAt = 0 },
                     onPinchOwn = { viewerZoomed = true; ownViewerAt = 0 },
                 )
@@ -644,6 +649,7 @@ private fun Hero(
     onFullMap: () -> Unit,
     onAddPhoto: () -> Unit,
     ownHero: app.ancienttrees.account.OwnSighting? = null,
+    onOwnShape: (Float) -> Unit = {},
     myTrees: app.ancienttrees.account.MyTrees? = null,
     onOpenOwn: () -> Unit = {},
     onPinchOwn: () -> Unit = {},
@@ -773,7 +779,7 @@ private fun Hero(
                 .semantics { contentDescription = ownLabel },
         ) {
             // Your own photograph, as the iPhone's heroOwnShot: opens like ours do.
-            OwnPhoto(ownHero, myTrees, Modifier.fillMaxSize(), maxSide = 1600) {
+            OwnPhoto(ownHero, myTrees, Modifier.fillMaxSize(), maxSide = 1600, onShape = onOwnShape) {
                 Box(Modifier.fillMaxSize().background(brand.surfaceMuted))
             }
         } }

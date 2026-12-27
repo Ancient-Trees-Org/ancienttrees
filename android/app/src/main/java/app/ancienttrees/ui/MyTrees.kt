@@ -1073,7 +1073,7 @@ object OwnPhotoMemory {
  * arrives a moment later. Memory only (hard rule 11).
  */
 @Composable
-fun OwnPhoto(s: OwnSighting, mine: MyTrees, modifier: Modifier = Modifier, maxSide: Int = 900, none: @Composable () -> Unit) {
+fun OwnPhoto(s: OwnSighting, mine: MyTrees, modifier: Modifier = Modifier, maxSide: Int = 900, onShape: (Float) -> Unit = {}, none: @Composable () -> Unit) {
     val brand = Brand.colors
     s.demo?.let {
         StandIn(it, modifier)
@@ -1115,7 +1115,7 @@ fun OwnPhoto(s: OwnSighting, mine: MyTrees, modifier: Modifier = Modifier, maxSi
         }
         return
     }
-    PrivatePhoto(path, mine, modifier, maxSide)
+    PrivatePhoto(path, mine, modifier, maxSide, onShape)
 }
 
 /**
@@ -1123,13 +1123,25 @@ fun OwnPhoto(s: OwnSighting, mine: MyTrees, modifier: Modifier = Modifier, maxSi
  * network after Save, so the page you land on opened grey (2026-12-24). The iPhone
  * reads its own file.
  */
+/** What a photograph of yours is as wide as it is high, from any size already in memory. */
+internal fun ownPhotoShape(path: String?): Float? =
+    path?.let { p -> OWN_SIDES.firstNotNullOfOrNull { ownPhotos.get("$p@$it") } }?.let { it.width.toFloat() / it.height }
+
+private val OWN_SIDES = listOf(1600, 1200, 900, 600, 480, 300)
+
+/**
+ * The hero of your own photograph (TreeDetail.swift heroFrame): 3:2 for a wide one, its own
+ * shape below that, never narrower than 4:5. Width over height; null until it is known.
+ */
+fun ownHeroShape(shape: Float?): Float? = shape?.let { if (it >= 1.4f) 1.5f else maxOf(it, 0.8f) }
+
 internal fun keepOwnPhoto(path: String, bitmap: Bitmap) {
     ownPhotos.put("$path@1600", bitmap)
 }
 
 /** Your photograph from the private bucket, with your token, decoded to [maxSide]. */
 @Composable
-private fun PrivatePhoto(path: String, mine: MyTrees, modifier: Modifier, maxSide: Int) {
+private fun PrivatePhoto(path: String, mine: MyTrees, modifier: Modifier, maxSide: Int, onShape: (Float) -> Unit = {}) {
     val brand = Brand.colors
     val key = "$path@$maxSide"
     val bitmap by produceState(ownPhotos.get(key), key) {
@@ -1161,6 +1173,7 @@ private fun PrivatePhoto(path: String, mine: MyTrees, modifier: Modifier, maxSid
         }
     }
     val b = bitmap
+    LaunchedEffect(b) { if (b != null) onShape(b.width.toFloat() / b.height) }
     if (b != null) {
         Image(b.asImageBitmap(), null, contentScale = ContentScale.Crop, modifier = modifier)
     } else {

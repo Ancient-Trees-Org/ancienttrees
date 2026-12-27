@@ -42,6 +42,11 @@
     <string name="cf_foot_rough">Notre épingle pour celui-ci est approximative : elle marque le lieu, pas le tronc.</string>
     <string name="cf_you_found">Vous avez trouvé %1$s</string>
     <string name="cf_photo_added">Photo ajoutée à %1$s</string>
+    <string name="cf_photos_added">%1$d photos ajoutées à %2$s</string>
+    <string name="cf_sending">Envoi…</string>
+    <string name="cf_sent">Envoyé</string>
+    <string name="cf_waiting">En attente de connexion. Gardez l\'app ouverte et nous l\'enverrons.</string>
+    <string name="cf_waiting_many">En attente de connexion. Gardez l\'app ouverte et nous les enverrons.</string>
     <string name="cf_pin_thanks">Merci pour l\'emplacement. Nous allons le vérifier et déplacer notre épingle.</string>
     <string name="cf_worth">Le détour en valait-il la peine ?</string>
     <string name="cf_worth_yes">Oui, cela valait le détour</string>

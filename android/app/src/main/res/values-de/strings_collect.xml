@@ -42,6 +42,11 @@
     <string name="cf_foot_rough">Unsere Nadel für diesen ist ungenau: Sie markiert den Ort, nicht den Stamm.</string>
     <string name="cf_you_found">Du hast %1$s gefunden</string>
     <string name="cf_photo_added">Foto zu %1$s hinzugefügt</string>
+    <string name="cf_photos_added">%1$d Fotos zu %2$s hinzugefügt</string>
+    <string name="cf_sending">Wird gesendet…</string>
+    <string name="cf_sent">Gesendet</string>
+    <string name="cf_waiting">Warten auf Verbindung. Lass die App offen, dann senden wir es.</string>
+    <string name="cf_waiting_many">Warten auf Verbindung. Lass die App offen, dann senden wir sie.</string>
     <string name="cf_pin_thanks">Danke für den Standort. Wir prüfen ihn und versetzen unsere Nadel.</string>
     <string name="cf_worth">Hat sich der Weg gelohnt?</string>
     <string name="cf_worth_yes">Ja, der Weg hat sich gelohnt</string>

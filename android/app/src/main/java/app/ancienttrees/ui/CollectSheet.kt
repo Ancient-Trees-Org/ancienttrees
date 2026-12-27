@@ -17,6 +17,8 @@ package app.ancienttrees.ui
 
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.compose.foundation.background
+import app.ancienttrees.account.PhotoSends
+import androidx.compose.ui.draw.shadow
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -68,6 +70,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringArrayResource
@@ -137,6 +140,8 @@ data class CollectLaunch(
     val voted: Boolean = false,
     val compare: Boolean = false,
     val describe: Boolean = false,
+    /** The payoff with its photographs in one send state. */
+    val send: PhotoSends.State? = null,
 )
 
 private sealed class Stage {
@@ -161,6 +166,10 @@ class CollectHost(
     val askLocation: () -> Unit,
     /** Runs past the sheet's own life; false means it did not reach the account. */
     val send: (suspend () -> Boolean) -> Unit,
+    /** What is on its way, what arrived and what waits for a connection. */
+    val sends: PhotoSends,
+    /** The first time one has to wait, for when the payoff is gone already. */
+    val waits: () -> Unit,
     val ticked: (String) -> Unit,
     val openDraft: (Collector.Draft) -> Unit,
     val share: (Tree) -> Unit,
@@ -241,6 +250,9 @@ fun CollectSheet(
     var query by remember { mutableStateOf("") }
     var pinReported by remember { mutableStateOf(false) }
     var reading by remember { mutableStateOf(false) }
+    // The photographs just saved and the sighting they went as, for the payoff.
+    var sentPhotos by remember { mutableStateOf<List<ByteArray>>(emptyList()) }
+    var claimedId by remember { mutableStateOf<String?>(null) }
     val known = start.knownTree?.let { catalogue.byId[it] }
 
     LaunchedEffect(located, stage, origin) {
@@ -281,7 +293,10 @@ fun CollectSheet(
         host.ticked(t.id)
         val from = photoFrom()
         val note = fix.note
-        host.send { Collector.collect(host.account, t.id, t.name, image, h.lat, h.lng, more, d.date, d.basis, months, from, note) }
+        val id = Collector.newId()
+        claimedId = host.sends.start(id, PhotoSends.key(t.id, image), host.waits,
+            Collector.collecting({ PhotoSends.account }, id, t.id, t.name, image, h.lat, h.lng, more, d.date, d.basis, months, from, note))
+        sentPhotos = listOf(image) + more
         stage = Stage.Ticked(t.id)
     }
 
@@ -337,7 +352,14 @@ fun CollectSheet(
         val shotMonth = if (d.basis == Collector.PHOTO_DATE) Collector.month(d.date) else null
         val images = listOfNotNull(shot?.let { it to shotMonth }) +
             extras.mapIndexed { i, e -> e to extraMonths.getOrNull(i) }
-        host.send {
+        if (images.isNotEmpty() && s.extras.size + images.size <= MyTrees.MAX_EXTRAS) {
+            // One that cannot go now waits for the connection, as at a tree of ours.
+            val left = images.toMutableList()
+            host.sends.start(Collector.newId(), PhotoSends.key(s.id, images.first().first), host.waits) {
+                while (left.isNotEmpty() && store.addExtra(s.id, left.first().first, left.first().second)) left.removeAt(0)
+                left.isEmpty()
+            }
+        } else host.send {
             var ok = true
             for ((img, month) in images) ok = store.addExtra(s.id, img, month) && ok
             ok
@@ -522,6 +544,12 @@ fun CollectSheet(
             launch.compare && first != null -> { at = origin; shot = stand; stage = Stage.Compare(first.id) }
             launch.ticked && first != null -> {
                 at = origin; pinReported = CollectRules.isFar(origin.lat, origin.lng, first); shot = stand
+                if (launch.send != null) {
+                    newFind = false
+                    sentPhotos = listOf(R.drawable.hero_1, R.drawable.hero_2).mapNotNull { r ->
+                        runCatching { context.resources.openRawResource(r).use { it.readBytes() } }.getOrNull()
+                    }
+                }
                 stage = Stage.Ticked(first.id)
             }
             launch.describe -> { at = origin; shot = null; startDraft(force = true) }
@@ -675,7 +703,8 @@ fun CollectSheet(
                 else -> FitStep(onClose = { closeTapped() }) {
                     when (s) {
                         is Stage.Ticked -> catalogue.byId[s.id]?.let { t ->
-                            TickedStep(t, newFind, pinReported, host, launch.voted, onDone = onDismiss)
+                            TickedStep(t, newFind, sentPhotos, launch.send ?: claimedId?.let { host.sends.state(it) },
+                                pinReported, host, launch.voted, onDone = onDismiss)
                         }
                         Stage.Unsure -> UnsureStep(onDone = onDismiss)
                         is Stage.Compare -> catalogue.byId[s.id]?.let { t ->
@@ -1238,7 +1267,7 @@ private fun ColumnScope.UnsureStep(onDone: () -> Unit) {
 // MARK: - You found one of ours
 
 @Composable
-private fun ColumnScope.TickedStep(t: Tree, newFind: Boolean, pinReported: Boolean, host: CollectHost, voted: Boolean, onDone: () -> Unit) {
+private fun ColumnScope.TickedStep(t: Tree, newFind: Boolean, photos: List<ByteArray>, sendState: PhotoSends.State?, pinReported: Boolean, host: CollectHost, voted: Boolean, onDone: () -> Unit) {
     val brand = Brand.colors
     val scope = rememberCoroutineScope()
     val notes = remember { TreeNotes() }
@@ -1250,9 +1279,12 @@ private fun ColumnScope.TickedStep(t: Tree, newFind: Boolean, pinReported: Boole
     SheetIconTile(if (newFind) Sym.VerifiedFill else Sym.ImageFill)
     Spacer(Modifier.height(16.dp))
     // "You found the Wilhelminalinde", as English writes it mid-sentence (CollectSheet.midSentence).
-    SheetTitleText(if (newFind) stringResource(R.string.cf_you_found, CollectRules.midSentence(t.shownName)) else stringResource(R.string.cf_photo_added, t.shownName))
+    SheetTitleText(if (newFind) stringResource(R.string.cf_you_found, CollectRules.midSentence(t.shownName)) 
+        else if (photos.size > 1) stringResource(R.string.cf_photos_added, photos.size, CollectRules.midSentence(t.shownName))
+        else stringResource(R.string.cf_photo_added, CollectRules.midSentence(t.shownName)))
     val age = CollectRules.ageNeedsOld(t.age)?.let { needs -> if (needs) stringResource(R.string.cf_age_old, t.age!!.trim()) else t.age!!.trim() }
     SheetMessageText(listOfNotNull(t.shownCommonName.ifEmpty { null }, age).joinToString(", "))
+    if (sendState != null && photos.isNotEmpty()) SendRow(photos, sendState)
     if (pinReported) SheetFootnoteText(stringResource(R.string.cf_pin_thanks))
 
     val vote = if (voted) "up" else host.votes.vote(t.id)
@@ -1309,6 +1341,78 @@ private fun ColumnScope.TickedStep(t: Tree, newFind: Boolean, pinReported: Boole
         )
     }
 }
+
+/**
+ * EACH PHOTOGRAPH, AND WHETHER IT HAS GONE (CollectSheet.swift sendRow; Hidde, 2026-12-03,
+ * after a reader tapped Save again because nothing said his photograph had left the phone).
+ * Google Photos and WhatsApp show the state on the item itself: a spinner while it goes, a
+ * tick once it is there, a clock while it waits.
+ */
+@Composable
+private fun SendRow(photos: List<ByteArray>, state: PhotoSends.State) {
+    val brand = Brand.colors
+    Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+        modifier = Modifier.padding(top = 16.dp),
+    ) {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            for (photo in photos.take(4)) {
+                val picture by androidx.compose.runtime.produceState<android.graphics.Bitmap?>(null, photo) {
+                    value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { thumb(photo, 240) }
+                }
+                Box(Modifier.size(64.dp)) {
+                    val shape = RoundedCornerShape(12.dp)
+                    picture?.let {
+                        androidx.compose.foundation.Image(
+                            it.asImageBitmap(), null,
+                            contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+                            modifier = Modifier.fillMaxSize().clip(shape),
+                        )
+                    } ?: Box(Modifier.fillMaxSize().background(brand.surfaceMuted, shape))
+                    SendBadge(state, Modifier.align(Alignment.BottomEnd).padding(4.dp))
+                }
+            }
+        }
+        Text(
+            stringResource(when (state) {
+                PhotoSends.State.SENDING -> R.string.cf_sending
+                PhotoSends.State.SENT -> R.string.cf_sent
+                PhotoSends.State.WAITING -> if (photos.size > 1) R.string.cf_waiting_many else R.string.cf_waiting
+            }),
+            fontSize = 13.sp, lineHeight = 18.sp, color = brand.inkSoft, textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+            modifier = Modifier.testTag("collect-send-state"),
+        )
+    }
+}
+
+/** Fixed colours: the disc is white in light and dark alike. */
+@Composable
+private fun SendBadge(state: PhotoSends.State, modifier: Modifier) {
+    val dark = Color(0xFF262626)
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = modifier
+            .size(22.dp)
+            .shadow(2.dp, CircleShape)
+            .background(if (state == PhotoSends.State.SENT) Brand.colors.moss else Color.White, CircleShape),
+    ) {
+        when (state) {
+            PhotoSends.State.SENDING -> androidx.compose.material3.CircularProgressIndicator(color = dark, strokeWidth = 1.5.dp, modifier = Modifier.size(12.dp))
+            PhotoSends.State.SENT -> Icon(Sym.CheckBold, null, tint = Color.White, modifier = Modifier.size(15.dp))
+            PhotoSends.State.WAITING -> Icon(Sym.ScheduleSemibold, null, tint = dark, modifier = Modifier.size(16.dp))
+        }
+    }
+}
+
+/** [jpeg] decoded no smaller than [side] on its short side, for a tile. */
+private fun thumb(jpeg: ByteArray, side: Int): android.graphics.Bitmap? = runCatching {
+    val o = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    android.graphics.BitmapFactory.decodeByteArray(jpeg, 0, jpeg.size, o)
+    var sample = 1
+    while (minOf(o.outWidth, o.outHeight) / (sample * 2) >= side) sample *= 2
+    android.graphics.BitmapFactory.decodeByteArray(jpeg, 0, jpeg.size, android.graphics.BitmapFactory.Options().apply { inSampleSize = sample })
+}.getOrNull()
 
 /** WorthTheTripAsk (Kit/WorthIt.swift): the thumbs stay, the chosen one filled. */
 @Composable

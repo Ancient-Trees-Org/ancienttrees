@@ -50,6 +50,11 @@
 
     <string name="cf_you_found">You found %1$s</string>
     <string name="cf_photo_added">Photo added to %1$s</string>
+    <string name="cf_photos_added">%1$d photos added to %2$s</string>
+    <string name="cf_sending">Sending…</string>
+    <string name="cf_sent">Sent</string>
+    <string name="cf_waiting">Waiting for a connection. Keep the app open and we\'ll send it.</string>
+    <string name="cf_waiting_many">Waiting for a connection. Keep the app open and we\'ll send them.</string>
     <string name="cf_pin_thanks">Thank you for the location. We will check it and move our pin.</string>
     <string name="cf_worth">Was it worth the trip?</string>
     <string name="cf_worth_yes">Yes, worth the trip</string>

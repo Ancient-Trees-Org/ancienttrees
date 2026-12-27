@@ -62,6 +62,7 @@ GLYPHS = {
     "Check": ("check", False, 400, False),  # checkmark
     "FilterList": ("filter_list", False, 600, False),  # line.3.horizontal.decrease
     "CheckSemibold": ("check", False, 600, False),
+    "ScheduleSemibold": ("schedule", False, 600, False),  # clock, semibold: a photo that waits (2026-12-27)
     "CheckCircleFill": ("check_circle", True, 400, False),  # checkmark.circle.fill
     "Close": ("close", False, 600, False),  # xmark (always semibold or bold on the iPhone)
     "Add": ("add", False, 400, False),  # plus

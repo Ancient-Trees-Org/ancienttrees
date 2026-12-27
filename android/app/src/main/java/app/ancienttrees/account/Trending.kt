@@ -16,10 +16,11 @@ object Trending {
     const val COUNT = 9
     const val DAYS = 30
 
-    suspend fun load(token: String?, tree: (String) -> Tree?): List<Tree> {
+    /** Null when the server did not answer, so the shelf asks again. */
+    suspend fun load(token: String?, tree: (String) -> Tree?): List<Tree>? {
         val body = JSONObject().put("days", DAYS).put("n", COUNT * 2).toString()
         val r = Supa.send("/rest/v1/rpc/trending_trees", token = token, body = body)
-        if (!r.ok) return emptyList()
+        if (!r.ok) return null
         val ids = runCatching {
             val a = JSONArray(r.body)
             (0 until a.length()).mapNotNull { a.optJSONObject(it)?.optString("tree_id")?.takeIf(String::isNotEmpty) }

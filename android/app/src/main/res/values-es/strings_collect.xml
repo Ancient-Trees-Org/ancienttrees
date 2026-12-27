@@ -42,6 +42,11 @@
     <string name="cf_foot_rough">Nuestro pin de este es aproximado: marca el lugar, no el tronco.</string>
     <string name="cf_you_found">Has encontrado %1$s</string>
     <string name="cf_photo_added">Foto añadida a %1$s</string>
+    <string name="cf_photos_added">%1$d fotos añadidas a %2$s</string>
+    <string name="cf_sending">Enviando…</string>
+    <string name="cf_sent">Enviado</string>
+    <string name="cf_waiting">Esperando conexión. Deja la app abierta y la enviaremos.</string>
+    <string name="cf_waiting_many">Esperando conexión. Deja la app abierta y las enviaremos.</string>
     <string name="cf_pin_thanks">Gracias por la ubicación. La comprobaremos y moveremos nuestro pin.</string>
     <string name="cf_worth">¿Mereció la pena el viaje?</string>
     <string name="cf_worth_yes">Sí, mereció la pena</string>

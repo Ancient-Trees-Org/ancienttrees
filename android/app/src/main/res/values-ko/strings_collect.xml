@@ -50,6 +50,11 @@
 
     <string name="cf_you_found">%1$s을(를) 찾았어요</string>
     <string name="cf_photo_added">%1$s에 사진을 추가했어요</string>
+    <string name="cf_photos_added">%2$s에 사진 %1$d장을 추가했어요</string>
+    <string name="cf_sending">보내는 중…</string>
+    <string name="cf_sent">보냈어요</string>
+    <string name="cf_waiting">연결을 기다리고 있어요. 앱을 열어 두면 보내 드릴게요.</string>
+    <string name="cf_waiting_many">연결을 기다리고 있어요. 앱을 열어 두면 보내 드릴게요.</string>
     <string name="cf_pin_thanks">위치를 알려 주셔서 고마워요. 확인한 뒤 핀을 옮길게요.</string>
     <string name="cf_worth">찾아갈 만했나요?</string>
     <string name="cf_worth_yes">네, 찾아갈 만했어요</string>

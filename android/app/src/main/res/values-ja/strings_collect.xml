@@ -42,6 +42,11 @@
     <string name="cf_foot_rough">この木のピンはおおよそです。場所を示していて、幹ではありません。</string>
     <string name="cf_you_found">%1$sを見つけました</string>
     <string name="cf_photo_added">%1$sに写真を追加しました</string>
+    <string name="cf_photos_added">%2$sに写真を%1$d枚追加しました</string>
+    <string name="cf_sending">送信中…</string>
+    <string name="cf_sent">送信しました</string>
+    <string name="cf_waiting">接続を待っています。アプリを開いたままにすると送信します。</string>
+    <string name="cf_waiting_many">接続を待っています。アプリを開いたままにすると送信します。</string>
     <string name="cf_pin_thanks">位置情報をありがとう。確認してピンを移動します。</string>
     <string name="cf_worth">行った甲斐はありましたか？</string>
     <string name="cf_worth_yes">はい、行った甲斐がありました</string>

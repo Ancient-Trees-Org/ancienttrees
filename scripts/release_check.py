@@ -225,6 +225,11 @@ def android_stages():
         # Hidde, 2026-12-08: "is die meegenomen", the swipe up on a pin's card.
         stage("android-card-swipe", "a swipe up on a tapped pin's card opens the tree",
               py("scripts/android_walk.py", "--no-build", "--only", "CardSwipeWalk"), 10 * MIN),
+        # As ios-other-walks: until 2026-12-27 these ran on GitHub only, never in this check.
+        stage("android-other-walks", "the walks each bug report left behind, and a save on the real test account",
+              py("scripts/android_walk.py", "--no-build", "--only", "SendWaitsWalk", "NoSignalWalk", "SaveFailsWalk",
+                 "PushWalk", "SnackOnCardWalk", "PinOverSheetWalk", "PinchPhotoWalk", "ShareOwnPhotoWalk", "SheetGoesWalk",
+                 "AddTileWalk", "BarIconsWalk", "LongWordsWalk", "UsedLinkWalk", "TagBreakTest", "SignedInRoundTrip"), 60 * MIN),
     ]
 
 

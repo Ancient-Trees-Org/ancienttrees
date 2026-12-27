@@ -210,17 +210,29 @@ fun DiscoverScreen(
     // placeholder of its final shape, never again after (CONVENTIONS.md "A row
     // that loads from the server", 2026-11-29; Home.swift).
     var visitorsLoaded by remember { mutableStateOf(false) }
-    LaunchedEffect(signedIn) {
-        if (holdLoading) return@LaunchedEffect
+    // A ROW THAT DID NOT ARRIVE IS ASKED AGAIN when Discover comes back in front, on the
+    // app's return and when the connection does (Home.swift, 2026-12-20); one that did,
+    // once per account and once per catalogue.
+    var returns by remember { mutableIntStateOf(0) }
+    androidx.lifecycle.compose.LifecycleEventEffect(androidx.lifecycle.Lifecycle.Event.ON_RESUME) { if (visitorsLoaded) returns++ }
+    val online = app.ancienttrees.account.Connection.back
+    var visitorRowsFor by remember { mutableStateOf<Boolean?>(null) }
+    LaunchedEffect(signedIn, covered, returns, online) {
+        if (holdLoading || (visitorRowsFor == signedIn && visitorRows.isNotEmpty())) return@LaunchedEffect
         visitorRows = NewFromVisitors.load(token()) { NewFromVisitors.known(it) { id -> catalogue.tree(id) } }
+        visitorRowsFor = signedIn
         visitorsLoaded = true
     }
     // Trending this month, from the server (account/Trending.kt).
     var trending by remember { mutableStateOf<List<Tree>>(emptyList()) }
     var trendingLoaded by remember { mutableStateOf(false) }
-    LaunchedEffect(catalogue.version) {
-        if (holdLoading) return@LaunchedEffect
-        trending = Trending.load(null) { catalogue.tree(it) }
+    var trendingFor by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(catalogue.version, covered, returns, online) {
+        if (holdLoading || trendingFor == catalogue.version) return@LaunchedEffect
+        Trending.load(null) { catalogue.tree(it) }?.takeIf { it.isNotEmpty() }?.let {
+            trending = it
+            trendingFor = catalogue.version
+        }
         trendingLoaded = true
     }
     LaunchedEffect(openCollection) { openCollection?.let { act.openPage(DiscoverPage.Collection(it.second)) } }

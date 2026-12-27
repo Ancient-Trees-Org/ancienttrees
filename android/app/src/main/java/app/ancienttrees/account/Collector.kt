@@ -135,17 +135,22 @@ object Collector {
     }
 
     /** A camera file as a JPEG no longer than 1600 on its long side, upright. */
-    suspend fun downsized(raw: ByteArray): ByteArray? = withContext(Dispatchers.Default) {
+    suspend fun downsized(raw: ByteArray): ByteArray? =
+        withContext(Dispatchers.Default) { shrink(raw, MAX_SIDE) }?.also { LargePhotos.keep(raw, it) }
+
+    /** [raw] no longer than [max] on its long side, upright; null when it is not [worth] it. */
+    internal fun shrink(raw: ByteArray, max: Int, worth: (Int, Int) -> Boolean = { _, _ -> true }): ByteArray? =
         runCatching {
             val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
             BitmapFactory.decodeByteArray(raw, 0, raw.size, bounds)
+            if (!worth(bounds.outWidth, bounds.outHeight)) return@runCatching null
             var sample = 1
-            while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= MAX_SIDE) sample *= 2
+            while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= max) sample *= 2
             var bmp = BitmapFactory.decodeByteArray(raw, 0, raw.size, BitmapFactory.Options().apply { inSampleSize = sample })
                 ?: return@runCatching null
             val side = maxOf(bmp.width, bmp.height)
-            if (side > MAX_SIDE) {
-                val s = MAX_SIDE.toFloat() / side
+            if (side > max) {
+                val s = max.toFloat() / side
                 bmp = Bitmap.createScaledBitmap(bmp, (bmp.width * s).toInt(), (bmp.height * s).toInt(), true)
             }
             val turn = when (ExifInterface(ByteArrayInputStream(raw)).getAttributeInt(
@@ -164,7 +169,6 @@ object Collector {
                 out.toByteArray()
             }
         }.getOrNull()
-    }
 
     /** The day as the `visited` table keeps it. */
     fun day(now: Date = Date()): String = SimpleDateFormat("yyyy-MM-dd", Locale.ROOT).format(now)
@@ -229,11 +233,19 @@ object Collector {
     /** Sightings.extraFile: the further photographs beside the first, private like the sign. */
     fun extraPath(userId: String, id: String, n: Int) = "$userId/$id-extra-$n.jpg"
 
+    /**
+     * The first number none of [taken] has. Counting them gave a photograph the file of one
+     * still there once an earlier one was removed, so it wrote over it (2026-12-27).
+     */
+    fun freeExtraPath(userId: String, id: String, taken: List<String>): String =
+        (1..taken.size + 1).map { extraPath(userId, id, it) }.first { it !in taken }
+
     /** A new sighting's id, upper case as the iPhone's UUID().uuidString writes it. */
     fun newId(): String = UUID.randomUUID().toString().uppercase()
 
-    private suspend fun upload(bucket: String, path: String, jpeg: ByteArray, token: String): Boolean =
+    internal suspend fun upload(bucket: String, path: String, jpeg: ByteArray, token: String): Boolean =
         withContext(Dispatchers.IO) {
+            Supa.testAnswer?.invoke("/storage/v1/object/$bucket/$path")?.let { return@withContext it.ok }
             runCatching {
                 val c = URL("${Supa.URL_BASE}/storage/v1/object/$bucket/$path").openConnection() as HttpURLConnection
                 c.requestMethod = "POST"
@@ -283,6 +295,10 @@ object Collector {
         photoFrom: String? = null,
         /** The Fix note this coordinate carries; only its kind is sent. */
         fixNote: String = "",
+        /** Asked when the row landed: false on a retry, which is the same sighting again. */
+        first: () -> Boolean = { true },
+        /** True only when every further photograph landed too, so a retry brings the rest. */
+        whole: Boolean = false,
     ): Boolean {
         val s = account.fresh() ?: return false
         // -signed-in's stand-in (Account.useStandIn): the iPhone keeps the row on the
@@ -294,11 +310,13 @@ object Collector {
             if (!upload("sightings", path, jpeg, s.accessToken)) return false
             stored = path
             upload("shared-sightings", path, jpeg, s.accessToken)
+            LargePhotos.landed(jpeg, path)
         }
         // Each one that landed with its month, in step (2026-11-20).
         val landed = extras.mapIndexedNotNull { i, data ->
             val path = extraPath(s.userId, id, i + 1)
             (path to extraMonths.getOrNull(i)).takeIf { upload("sightings", path, data, s.accessToken) }
+                ?.also { LargePhotos.landed(data, path) }
         }
         val extrasStored = landed.map { it.first }
         val full = row(s.userId, id, treeId, name, lat, lng, stored, taken = taken, status = status,
@@ -321,11 +339,11 @@ object Collector {
         // A NEW sighting, not a row changed afterwards (Sightings.record and .commit). The
         // name, note and coordinates of somebody's own tree are deliberately not sent;
         // whether the photograph came from the camera or the camera roll is (2026-12-03).
-        if (ok && storedPath == null) Measure.event("sighting_recorded", mapOf(
+        if (ok && storedPath == null && first()) Measure.event("sighting_recorded", mapOf(
             "known_tree" to if (treeId == null) "no" else "yes",
             "photo" to if (jpeg == null) "none" else (photoFrom ?: "unknown"),
         ))
-        return ok
+        return ok && (!whole || landed.size == extras.size)
     }
 
     /** The tick: one `visited` row, today. */
@@ -344,10 +362,13 @@ object Collector {
 
     /**
      * CollectSheet.claim: the photograph on one of our trees, filed WHERE THE
-     * PHONE STOOD, and the tick. True only when the row and the tick both landed.
+     * PHONE STOOD, and the tick. The answer is work PhotoSends may run again: true only
+     * when every photograph, the row and the tick landed. The same [id] each time, so a
+     * second try writes over the first instead of beside it.
      */
-    suspend fun collect(
-        account: Account,
+    fun collecting(
+        account: () -> Account?,
+        id: String,
         treeId: String,
         name: String,
         jpeg: ByteArray,
@@ -359,10 +380,16 @@ object Collector {
         extraMonths: List<Int?> = emptyList(),
         photoFrom: String? = null,
         fixNote: String = "",
-    ): Boolean {
-        if (!send(account, newId(), treeId, name, lat, lng, jpeg, extras, taken,
-                takenBasis = takenBasis, extraMonths = extraMonths, photoFrom = photoFrom, fixNote = fixNote)) return false
-        return tick(account, treeId)
+    ): suspend () -> Boolean {
+        var up = false
+        var told = false
+        return work@{
+            val account = account() ?: return@work false
+            up = up || send(account, id, treeId, name, lat, lng, jpeg, extras, taken,
+                takenBasis = takenBasis, extraMonths = extraMonths, photoFrom = photoFrom, fixNote = fixNote,
+                first = { !told.also { told = true } }, whole = true)
+            up && tick(account, treeId)
+        }
     }
 
     /**

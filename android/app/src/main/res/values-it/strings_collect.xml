@@ -42,6 +42,11 @@
     <string name="cf_foot_rough">Il nostro segnaposto per questo è approssimativo: indica il luogo, non il tronco.</string>
     <string name="cf_you_found">Hai trovato %1$s</string>
     <string name="cf_photo_added">Foto aggiunta a %1$s</string>
+    <string name="cf_photos_added">%1$d foto aggiunte a %2$s</string>
+    <string name="cf_sending">Invio in corso…</string>
+    <string name="cf_sent">Inviato</string>
+    <string name="cf_waiting">In attesa di connessione. Tieni aperta l\'app e la invieremo.</string>
+    <string name="cf_waiting_many">In attesa di connessione. Tieni aperta l\'app e le invieremo.</string>
     <string name="cf_pin_thanks">Grazie per la posizione. La controlleremo e sposteremo il nostro segnaposto.</string>
     <string name="cf_worth">Ne è valsa la pena?</string>
     <string name="cf_worth_yes">Sì, ne è valsa la pena</string>

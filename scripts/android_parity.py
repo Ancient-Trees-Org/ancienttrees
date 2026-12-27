@@ -63,7 +63,7 @@ FRAMES = {name: list(args) for name, args, _ in appsweep.screens(appsweep.pick_s
 PORTED = ["map", "map-full", "map-bar", "map-pin", "search", "tree", "tree-nophoto", "photo-viewer", "signin",
           "explore", "collection-tab", "collection-tab-full", "own-tree", "own-tree-only", "profile", "profile-signed-in",
           "profile-edit", "signin-email", "refused", "people", "early-adopter", "early-adopter-sheet",
-          "collect-intro", "collect-away", "collect-place", "collect-identify", "collect-ticked", "collect-voted",
+          "collect-intro", "collect-away", "collect-place", "collect-identify", "collect-ticked", "collect-send-waiting", "collect-voted",
           "collect-compare", "collect-describe", "city", "city-map-full", "place-pin", "species", "collection", "visitors", "stats", "species-pick",
           "directions", "contribute", "feedback", "notifications", "push-ask"]
 

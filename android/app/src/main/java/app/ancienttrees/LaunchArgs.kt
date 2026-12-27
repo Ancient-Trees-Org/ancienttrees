@@ -81,6 +81,8 @@ data class LaunchArgs(val args: List<String>, val testSession: String? = null) {
             voted = "-collect-voted" in args,
             compare = "-collect-compare" in args,
             describe = "-collect-describe" in args,
+            // -collect-send=sending|sent|waiting, beside -collect-ticked (Launch.collectSend).
+            send = value("-collect-send")?.let { v -> app.ancienttrees.account.PhotoSends.State.entries.firstOrNull { it.name.equals(v, ignoreCase = true) } },
         )
 
     /** -signed-in: the sweep's stand-in for an account, debug builds only; nothing is sent without a real one. */

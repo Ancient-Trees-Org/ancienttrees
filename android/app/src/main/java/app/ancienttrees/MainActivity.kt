@@ -332,6 +332,25 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     val saves = remember { Saves(account) }
     // My trees' server half (account/MyTrees.kt): your own finds, tips and profile, memory only.
     val myTrees = remember { app.ancienttrees.account.MyTrees(account) }
+    // What is on its way to the account (account/PhotoSends.kt): the payoff shows it, and it
+    // tries again when the connection or the app comes back.
+    val sends = app.ancienttrees.account.PhotoSends.shared
+    val waitingText = androidx.compose.ui.res.stringResource(R.string.cf_waiting)
+    androidx.compose.runtime.DisposableEffect(account) {
+        app.ancienttrees.account.PhotoSends.account = account
+        sends.landed = { scope.launch { myTrees.load(force = true) } }
+        myTrees.onRemoved = { sends.removed(it) }
+        val stop = app.ancienttrees.account.Connection.watch(context.applicationContext)
+        onDispose { stop() }
+    }
+    val online = app.ancienttrees.account.Connection.back
+    LaunchedEffect(online) { if (online > 0) sends.retry() }
+    LaunchedEffect(account.state is SignIn.SignedOut) {
+        if (account.state is SignIn.SignedOut) { sends.forget(); app.ancienttrees.account.LargePhotos.forget() }
+    }
+    LaunchedEffect(account.state is SignIn.SignedIn, app.ancienttrees.ui.AppSwitches.largePhotos, online) {
+        app.ancienttrees.account.LargePhotos.refresh(context, account)
+    }
     // Which of our trees this phone has, in the same frame as the catalogue itself:
     // a tree of yours goes from your pin to ours with no moment without either.
     val mappedIds = remember(catalogue) { catalogue?.byId?.keys }
@@ -832,7 +851,11 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     var refreshing by remember { mutableStateOf(false) }
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
         if (!resumedOnce) { resumedOnce = true; return@LifecycleEventEffect }
-        scope.launch { app.ancienttrees.ui.AppSwitches.refresh(launch.args) }
+        sends.retry()
+        scope.launch {
+            app.ancienttrees.ui.AppSwitches.refresh(launch.args)
+            app.ancienttrees.account.LargePhotos.refresh(context, account)
+        }
         if (account.session != null && !profiles.meLoaded) {
             scope.launch { profiles.load(account.session?.userId, account.fresh()?.accessToken) }
         }
@@ -1828,6 +1851,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                         needsSignIn = { then -> pendingAfterSignIn = then; asking = true },
                         askLocation = { if (refused) recovering = true else { askedFromButton = true; askLocation() } },
                         send = { job -> scope.launch { if (!job()) collectFailed = true else myTrees.load(force = true) } },
+                        sends = sends,
+                        // The payoff says it itself while it is up.
+                        waits = { if (collectStart == null) snack = app.ancienttrees.ui.Snack(waitingText, icon = Sym.ScheduleSemibold) },
                         ticked = { id ->
                             // A new tick is a tree seen, the strongest kind; the ask waits two
                             // seconds so the payoff card lands first (CollectSheet.swift).

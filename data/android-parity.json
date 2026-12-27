@@ -661,11 +661,11 @@
     ]
   },
   "collect-ticked": {
-    "status": "in-progress",
+    "status": "parity",
     "differences": [
-      "The App Store style review ask two seconds after a new tick is not ported (session 8).",
-      "Owed from iOS 2026-12-03 (bug ESC-2026-12-03-adding-photos-to-a-tree-we-map-on-iphone): the payoff shows each photograph with its send state (spinner, moss tick, clock) and one line, \"Sending…\", \"Sent\" or \"Waiting for a connection. We'll send them automatically.\"; the title says \"N photos added to\" for several; the same photograph of the same tree is saved once; unsent photos retry when the connection returns and when the app comes back (CollectSheet.sendRow, Sightings.sendState, SightingSync.retryUnsent, ConnectionWatch)."
-    ]
+      "Under the title each photograph shows its send state (spinner, moss tick, clock) and one line, as on the iPhone (PhotoSends.kt, 2026-12-27). The iPhone keeps an unsent photograph on the phone and sends it days later; Android stores nothing a person did on the phone (hard rule 11, Hidde 2026-11-26: \"NOOIT IETS LOKAALS OPSLAAN\"), so it retries for as long as the app is open and the waiting line says to keep the app open."
+    ],
+    "owner": null
   },
   "collect-voted": {
     "status": "parity",
@@ -984,9 +984,8 @@
   "own-tree": {
     "status": "parity",
     "differences": [
-      "Since 2026-11-30 the ⋯ menu is the iPhone's Edit tree (EditTree.kt, one screen for photos, pin, name, species, age, girth, text and Remove), with the iPhone's Cancel/Save bar in Android's full-screen dialog form (SheetNavBar) and Material's outlined fields (FormField). Merge with another tree, the iPhone's second line, is not in it yet (own-tree still needs the server fold, Sightings.fold: tree_id and name on the sighting).",
-      "Naming the species uses the map's species picker, not SpeciesChooser (species-pick, not ported).",
-      "The hero keeps a 3:4 portrait shape for every photograph; the iPhone takes the photograph's own shape."
+      "The ⋯ menu is the iPhone's Edit tree (EditTree.kt, one screen for photos, pin, name, species, age, girth, text and Remove) and Merge with another tree, with the iPhone's Cancel/Save bar in Android's full-screen dialog form (SheetNavBar) and Material's outlined fields (FormField).",
+      "Until the photograph has loaded once the hero stands at 3:4, then it takes the photograph's own shape: the iPhone reads its own file, Android fetches it (2026-12-27)."
     ],
     "spacing_allowed": [
       {
@@ -1427,10 +1426,11 @@
     ]
   },
   "collect-send-waiting": {
-    "status": "not-ported",
+    "status": "parity",
     "differences": [
-      "New iOS frame 2026-12-03: the payoff with its photographs waiting for a connection (-collect-send=waiting). See collect-ticked."
-    ]
+      "The line says \"Keep the app open and we'll send it\" where the iPhone says it goes automatically: see collect-ticked."
+    ],
+    "owner": null
   },
   "stats": {
     "status": "parity",
