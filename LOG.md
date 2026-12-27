@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-27 third night attempt: nothing shipped, two candidates checked and left out
+
+- No product change. Pulled, no claims standing, `leads.py --ready` 0. The 474 "awaiting a writer" in prepare.py is almost all stale research files or duplicates of live ids.
+- bos_046 (Bagheera Fountain Beech): I merged it, then preflight failed. Its slug is in REMOVED_TREE_SLUGS, so it was retired on purpose. I reverted the merge. Its research file still lists it, so the next run should not retry it. Move it to data/leads/boston.json or delete the entry.
+- wxf_001 (Wexford pollard lime): the pin is in Bunclody, not Wexford town. It needs a verify pass to restate the place, and own research is paused. The record is a register line only, with nothing to tell. Left alone.
+- Nothing else on the ladder is open to a run (own research paused, enrichment only outside the kept set).
+
 ## 2026-12-27 second night attempt: nothing to write, nothing shipped
 
 - No product change. Pulled, no claims standing, health.py clear, `leads.py --ready` 0. `passcheck.py --pending` holds three unpublished verified trees: bos_046 (the Bagheera Fountain Beech, flagged: in decline since 2019, no later word on whether it still stands, so I left it unpublished), a Taiwan file with only a notes row, and wxf_001 (Wexford pollard lime, needs a story). Every other file listed is stale or a duplicate of a live id.
