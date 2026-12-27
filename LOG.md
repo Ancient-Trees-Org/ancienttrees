@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: a strawberry tree in Waterlow Park goes live
+
+- New in London: The Strawberry Tree of Lauderdale House (lon_094), sent from the app with the photograph's own location, so the pin is confirmed. It is a wide evergreen dome on several twisting stems in the garden by Lauderdale House. A man stands under it, so the photo is marked as showing people and leads only until a photo without people comes in. Titles are written in the app's eight languages.
+- Nothing else was waiting: no copyright notices, reports, note checks, readers' edits or feedback. reader_backlog --unjudged was empty at the start and at the end.
+
 ## 2026-12-27, makers, fourth round (session, with Hidde)
 
 The Makers tab on the local press map now has 505 people, 372 of them with a published address. 68 names are new: 27 day-trip accounts, 18 city accounts, 10 news writers, 13 on folklore, families, photography, apps and the small countries.

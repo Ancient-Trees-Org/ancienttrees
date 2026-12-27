@@ -542,6 +542,34 @@
    "agreed": null
   },
   {
+   "id": "lead:7c552d79-9302-421f-b006-c1fe7c0313f3",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "Strawberry Tree in London",
+   "city": null,
+   "species": "Strawberry Tree",
+   "photo": "p_e8dba228047f1ba460227fd8/7C552D79-9302-421F-B006-C1FE7C0313F3.jpg",
+   "reader_note": "Age unknown multi-stemmed specimen \nNear Lauderdale House Waterlow Park \nNear Highgate Cemetery \nN65HD ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Strawberry Tree"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the whole strawberry tree, a wide evergreen dome on several twisting red-brown stems in the walled garden by Lauderdale House, Waterlow Park; photo GPS, so a confirmed pin. Somewhat special: unusual spread and old stems for its species. Live as london/lon_094; a person stands under it, so people_shown and it leads only until a photo without people comes in.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

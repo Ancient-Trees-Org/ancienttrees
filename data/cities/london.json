@@ -3532,6 +3532,54 @@
           "season_seen": "bare"
         }
       ]
+    },
+    {
+      "id": "lon_094",
+      "name": "The Strawberry Tree of Lauderdale House",
+      "species": "Strawberry Tree (Arbutus unedo)",
+      "location": {
+        "address": "Garden by Lauderdale House, Waterlow Park, Highgate Hill, London N6",
+        "latitude": 51.56898,
+        "longitude": -0.143347166666667,
+        "neighbourhood": "Highgate, North London"
+      },
+      "story": "A strawberry tree grown far wider than it is tall, its crown resting on several twisting red-brown stems, in the garden beside Lauderdale House in Waterlow Park, Highgate. Strawberry trees flower in late autumn and winter, the same months their red fruit ripens. Sir Sydney Waterlow gave the park and the house to the public in 1889 as \"a garden for the gardenless\".",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-27, with a photograph of the tree taken in December 2026 and the photograph's own location (sighting 7c552d79-9302-421f-b006-c1fe7c0313f3)",
+        "https://en.wikipedia.org/wiki/Waterlow_Park (Waterlow Park, Highgate: given to the public with Lauderdale House by Sir Sydney Waterlow in 1889, 'a garden for the gardenless')"
+      ],
+      "access": "Free. In Waterlow Park, a public park open daily from morning until dusk.",
+      "how_to_recognise": "In the walled garden by Lauderdale House, beside a round stone basin and a bench: a broad dome of glossy evergreen leaves on several twisting red-brown stems, low enough to walk under.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7c552d79-9302-421f-b006-c1fe7c0313f3",
+        "moved_m": 0,
+        "date": "2026-12-27",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "7c552d79-9302-421f-b006-c1fe7c0313f3",
+        "date": "2026-12-27"
+      },
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (7c552d79-9302-421f-b006-c1fe7c0313f3). Photograph viewed: the whole tree in its evergreen dome, wider than it is tall, on several twisting red-brown stems, small pale flowers in the crown, a brick-walled garden with a round stone basin and a bench in front; a man stands under the crown holding a book, for scale; winter daylight, colour. Published under the closed list for a reader's tree (a photograph with the photo's own GPS, and somewhat special: a strawberry tree of unusual spread on several old stems). Not on any register within 100 m and no encyclopaedia article within 300 m (corroborate.py). No tree of ours stands near. Species from the reader; bark, leaves and winter flowers fit Arbutus unedo. The reader's own figures: name 'Strawberry Tree in London', species 'Strawberry Tree', age none, girth none; their note names Lauderdale House, Waterlow Park and Highgate Cemetery nearby, which fits the pin.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lon_094-strawberry-tree-lauderdale-house.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "people_shown": true,
+        "sign_subject": false,
+        "source": "contributor",
+        "contributor_user_id": "p_e8dba228047f1ba460227fd8",
+        "sighting_id": "7c552d79-9302-421f-b006-c1fe7c0313f3",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-27, through the app); viewed and approved on 2026-12-27. A person stands under the crown; it leads until a photograph of the tree without people comes in. Not an open licence: ask before reuse elsewhere."
+      }
     }
   ]
 }

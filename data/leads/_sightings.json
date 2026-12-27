@@ -25784,9 +25784,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-27"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-27: the whole tree in its evergreen dome, wider than it is tall, on several twisting red-brown stems, small pale flowers in the crown, a brick-walled garden with a round stone basin and a bench in front; a man stands under the crown holding a book, for scale; winter daylight, colour. Live as london/lon_094 under the closed list.",
+   "seen": "2026-12-27",
+   "judged": "2026-12-27",
+   "published_as": "london/lon_094"
   }
  ]
 }
