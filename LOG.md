@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run, fourth attempt: same finding, nothing shipped
+
+- Pulled, no claims, 0 READY leads, health.py green, no reader backlog. Verified-but-unpublished is still only bos_046 (a flagged lead in decline), Taiwan and Wexford (lead files not ready). Enrichment offers only cities outside the kept set. Own research paused. Shipped 0 trees; nothing broken.
+
 ## 2026-12-27 night run, third attempt: ladder still empty, nothing shipped
 
 - Pulled, no claims standing, 0 READY leads, health.py green, reader backlog empty. The verified-but-unpublished list holds only bos_046 (a held lead: the tree is in decline and may be gone, no post-2019 word), Taiwan and Wexford (one each, need a story but the lead files are not ready). Own research is paused, pagegaps names only species pages, which the Google cut keeps off the web, and recognise --stuck is empty. No code-audit BUG rows open. Shipped 0 trees.
