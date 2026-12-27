@@ -1269,10 +1269,9 @@
    "location_precision": "approximate",
    "girth_cm": 406,
    "age_note": "about 331 years by the cemetery's girth measurement (160 inches)",
-   "status": "waiting: which trunk is the ol' girl. The trustee's attached photos (2026-12-10) show the marker oak and the savanna; his Drive links IMG_1279/1280/1281 still need a sign-in (retried 2026-12-11 afternoon: still the sign-in page). Three of his photos are in chi_003's gallery (IMG_1287 added 2026-12-11 afternoon, it had been received and left out). IMG_1250 (Drive, a 932x1081 PNG with no camera data, a summer oak in leaf) is held: it looks like a screenshot or a video still, so his next reply asks whether he took it. Our 12-11 reply has gone; the next one carries both questions",
+   "status": "waiting: which trunk is the ol' girl. Asked in our mail of 2026-12-27 (IMG_1279 by the fence, or IMG_1280 with the low, wide branches). IMG_1279, 1280 and 1281 are in chi_003's gallery since 2026-12-27. IMG_1280 and 1281 are the same oak from two distances, so probably his fourth (144 inches, about 298 years, \"taken from two different angles\"), not the ol' girl; he has not confirmed it. When he does, that oak can have its own page too. IMG_1250 is held until he says whether he took it (asked the same day)",
    "pending_photos": [
-    {"file": "out/mail-photos/unionridgecemetery/drive/IMG_1250.bin", "why": "possibly not his (screenshot or video still); ask", "since": "2026-12-11"},
-    {"file": "drive:IMG_1279, IMG_1280, IMG_1281", "why": "Drive sign-in; ask him to set the links to anyone with the link, or attach", "since": "2026-12-10"}
+    {"file": "out/mail-photos/unionridgecemetery/drive/IMG_1250.bin", "why": "possibly not his (screenshot or video still); ask", "since": "2026-12-11"}
    ],
    "sources": [
     "Union Ridge Cemetery, measurements by one of its trustees, sent to Ancient Trees by mail on 2026-12-10",

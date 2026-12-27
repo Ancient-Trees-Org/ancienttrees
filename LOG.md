@@ -11,6 +11,10 @@
 - Note check on ist_026, flagged `given`: everything it says (the plaque, the teahouse garden, the stream) is already on the page, so it was closed `holds`.
 - No copyright notices, reports, reader edits or other leads were waiting. `reader_backlog.py --unjudged` was empty at start and end. Titles applied in the app's eight languages. qa, preflight and i18ncheck are clean.
 
+## 2026-12-27 session with Hidde: a third photograph from the Union Ridge trustee's Drive links
+
+- The savanna of Union Ridge Cemetery (chicago/chi_003) shows IMG_1281 too, which Hidde could open now: the oak with the low, wide branches from closer by, trunk in full. It is the same tree as IMG_1280, so probably the trustee's fourth oak (144 inches, about 298 years). A page of its own waits until he says which oak is which, asked in today's mail.
+
 ## 2026-12-27 reader judge: a monumental tree in a Beykoz village teahouse goes live (ist_026)
 
 - New on the map: The Monumental Tree of Mahmut Şevket Paşa (istanbul/ist_026). It is a big tree, bare in winter, in the garden of the village teahouse in Mahmut Şevket Paşa, Beykoz. A plaque on it says "ANIT AĞAÇ" (protected monumental tree). The pin is confirmed from the photograph's own location. The reader's whole view of the tree leads and their trunk-and-plaque photograph is in the gallery. Species is left open for readers. The age (about 300 years) and girth (5 m) are given as the visitor's. Istanbul now has 26 trees, and its counts in the meta and FAQ follow.
