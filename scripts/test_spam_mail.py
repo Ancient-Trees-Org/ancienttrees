@@ -78,8 +78,21 @@ def test_the_page():
         assert value == "only sales, 1" and not odd
 
 
+def test_a_second_ignored_sender_keeps_the_first():
+    was = s.IGNORED
+    with tempfile.TemporaryDirectory() as d:
+        s.IGNORED = os.path.join(d, "ignored.json")
+        try:
+            s.ignore("One@x.com")
+            s.ignore("two@x.com")
+            assert s.ignored() == {"one@x.com", "two@x.com"}
+        finally:
+            s.IGNORED = was
+
+
 if __name__ == "__main__":
     test_who_gets_a_line()
     test_our_own_footer_in_a_quote_is_no_sales_mail()
     test_the_page()
+    test_a_second_ignored_sender_keeps_the_first()
     print("test_spam_mail: ok")

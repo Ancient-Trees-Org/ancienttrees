@@ -141,8 +141,11 @@ def ignored():
 def ignore(address):
     """Hidde, 2026-12-24, on one sender: "negeren vanaf nu"."""
     os.makedirs(os.path.dirname(IGNORED), exist_ok=True)
+    # Read before opening: "w" empties the file, so each new sender used to
+    # wipe the ones before it (2026-12-27).
+    keep = sorted(ignored() | {address.strip().lower()})
     with open(IGNORED, "w", encoding="utf-8") as fh:
-        json.dump(sorted(ignored() | {address.strip().lower()}), fh, indent=1)
+        json.dump(keep, fh, indent=1)
 
 
 def to_show(got, last_look):
