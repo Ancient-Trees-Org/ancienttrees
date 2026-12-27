@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 session with Hidde: two more photographs of the Union Ridge oaks
+
+- The savanna of Union Ridge Cemetery (chicago/chi_003) shows two more of its old oaks, bare in November, from the trustee's Drive links that Hidde could open. IMG_1281 still asks for access. Which photograph shows the oldest oak is asked in the draft reply.
+
 ## 2026-12-27 reader judge: winter photographs lead two York trees
 
 - Two new photographs of York trees are live, both sharp and bare in winter, from the same reader. They now lead their pages, and our earlier photographs moved to the galleries:
