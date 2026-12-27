@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-27, makers, third round (session, with Hidde)
+
+The Makers tab on the local press map now has 437 people, and 308 of them have a published address (135 of 349 before). It also says who we have mailed before.
+
+- Addresses found for 103 people already on the list; 36 more have a contact form. Every address was read back on the page it came from, a handful by a second reader because the site refused our script. Everybody still without one is marked as searched, so nobody looks again.
+- 88 new names, 70 with an address and 18 with a contact form. The rest of the search is close to dry: link letters, big-tree makers and writers on maps are mostly on file.
+- Not checked: contact forms were seen, never sent. Follower numbers were mostly read once.
+- The list is private (data/outreach-creators.json, in the private store). Nobody was written to.
+
 ## 2026-12-27 reader judge: a winter photograph in the Cut-Leaved Hornbeam's gallery
 
 - A reader's winter photograph of the Cut-Leaved Hornbeam in York Museum Gardens (york/yor_002, sighting 499629aa) is now in the tree's gallery. The summer photograph in full leaf is still the lead. Both looks matched the trunk (the long low limb off the hollow, split trunk), and the blind look agreed. Filed as `bare` for the Seasons row. Applied with sightings_publish.py.

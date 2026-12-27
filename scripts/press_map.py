@@ -411,10 +411,17 @@ def reach_number(text):
     return round(float(n) * {"M": 1e6, "K": 1e3}[m.group(2)]) if m.group(2) else int(re.sub(r"[.,]", "", n))
 
 
+def mailed_elsewhere(row):
+    """The date in `already_mailed`, or "" (the searches also leave true, false and null there)."""
+    m = re.match(r"\d{4}-\d\d-\d\d", str(row.get("already_mailed") or ""))
+    return m.group(0) if m else ""
+
+
 def creators():
     """Newsletter writers and people with a large following of their own (data/outreach-creators.json, private;
     BRIEF_PRESS.md 3c), best fit first, then reach. Whether we wrote to them comes from the send log and the
-    lists on hold, never from the row alone: `mailed` a date, `ready` in a press list."""
+    lists on hold: `mailed` a date, `ready` in a press list. A mail that went to another address of theirs is a
+    date in the row's `already_mailed`; the log cannot find that one (four of them, 2026-12-27)."""
     try:
         with open(os.path.join(ROOT, "data", "outreach-creators.json"), encoding="utf-8") as f:
             rows = json.load(f)["people"]
@@ -446,7 +453,7 @@ def creators():
                     "fit": r.get("fit") or 3, "url": link, "contact": contact, "doubt": r.get("doubt") or "",
                     "example": {"title": ex.get("title") or "", "url": ex.get("url") or ""},
                     "published": r.get("published") or "", "written": r.get("sent") or "",
-                    "mailed": sent.get(to, "") if to else "", "ready": bool(to) and to in held})
+                    "mailed": sent.get(to, "") if to and to in sent else mailed_elsewhere(r), "ready": bool(to) and to in held})
     out.sort(key=lambda c: (c["fit"], -c["reach"], c["name"]))
     return out
 

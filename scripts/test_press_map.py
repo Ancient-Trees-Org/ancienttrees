@@ -57,9 +57,9 @@ def main():
     # Makers: best fit first, then reach; what we sent comes from the log; a no stays a no.
     with tempfile.TemporaryDirectory() as tmp:
         os.makedirs(os.path.join(tmp, "data"))
-        people = [{"name": "Big", "country": "US/Canada", "fit": 2, "reach": "909K+ readers (2026)", "example": "Old oak (2026-12-01), https://b.com/oak", "contact": "reply to the newsletter"},
+        people = [{"name": "Big", "country": "US/Canada", "fit": 2, "reach": "909K+ readers (2026)", "example": "Old oak (2026-12-01), https://b.com/oak", "contact": "reply to the newsletter", "already_mailed": "2026-10-16"},
                   {"name": "Trees", "country": "US", "fit": 1, "reach_n": 20000, "contact": "me@trees.com"},
-                  {"name": "Held", "country": "UK", "fit": 1, "reach_n": 90000, "contact": "held@b.com"},
+                  {"name": "Held", "country": "UK", "fit": 1, "reach_n": 90000, "contact": "held@b.com", "already_mailed": False},
                   {"name": "No", "country": "GB", "fit": 1, "contact": "no@paper.com"},
                   {"name": "Wrote", "country": "NL", "fit": 3, "published": "2026-12-25", "contact": "no@paper.com"},
                   {"name": "Gone", "country": "GB", "fit": 1, "status": "dropped"}]
@@ -74,7 +74,8 @@ def main():
     assert made[0]["country"] == "GB" and made[2]["country"] == "US" and made[2]["reach"] == 909000
     assert made[2]["example"] == {"title": "Old oak (2026-12-01)", "url": "https://b.com/oak"}
     assert x.reach_number("79,000+ readers") == 79000 and x.reach_number("3.35M") == 3350000 and not x.reach_number(None)
-    assert made[1]["mailed"] == "2026-12-01" and made[0]["ready"] and not made[2]["mailed"]
+    assert made[1]["mailed"] == "2026-12-01" and made[0]["ready"] and not made[0]["mailed"]
+    assert made[2]["mailed"] == "2026-10-16"       # sent to another address of theirs
     import private_store
     mine, theirs = {"people": [{"name": "A", "fit": 1}]}, {"people": [{"name": "A"}, {"name": "B"}]}
     both = json.loads(private_store.merged("data/outreach-creators.json", json.dumps(mine), json.dumps(theirs)))
