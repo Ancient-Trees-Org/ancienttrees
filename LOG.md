@@ -11,6 +11,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 night run, third attempt: nothing to ship, shelf checked again
+
+No claims stood and `leads.py --ready` was 0. The only verified-unpublished tree that looked ready, bos_046 (Bagheera Fountain Beech), is on REMOVED_TREE_SLUGS (preflight refuses it), so it stays out; the rest of the shelf is duplicates under other ids or already published. Own research is paused, so no new verify pass. The iOS failure of 2026-12-26 is a hosted runner that was never acquired (`look` job), the other three jobs passed: infrastructure, not code. Nothing shipped.
+
 ## 2026-12-27 night run, second attempt: nothing to ship, nothing claimed
 
 No claims stood, 0 READY leads, own research paused. Answered the iOS health flag (run 52005424646: only the `look` job was cancelled, the other three passed). The `--pending` list holds no story-ready tree: the files are stale or sit within 50 m of a live tree under another id (cardiff, croatia, cyprus, grazalema and others) and need a by-hand duplicate check before any write. Still open for a session: those duplicate checks, and enrichment (23 gaps in 9 cities).
