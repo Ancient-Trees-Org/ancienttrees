@@ -83,7 +83,7 @@ class Push(unittest.TestCase):
         self.assertEqual(got[0][1], "like")
         self.assertEqual(plan(settings(), likes=[ev(), ev(who_id="u2")])[0][2], {"n": 2})
         many = plan(settings(), likes=[ev(), ev(who_id="u2"), ev(who_id="u3")])[0]
-        self.assertEqual(P.message(many, "nl", {})["title"], "Ann B. en 2 anderen vinden je foto's leuk")
+        self.assertEqual(P.message(many, "nl", {})["title"], "Likes van Ann B. en 2 anderen")
 
     def test_a_note_shows_what_was_written(self):
         note = ev() | {"said": "We zaten hier  als\nkind " + "onder de takken " * 20}
@@ -148,16 +148,18 @@ class Push(unittest.TestCase):
 
     def test_the_news_survives_the_cut(self):
         """The same lesson for the rest (2026-12-27). One reader in ten has a name of 18 characters or
-        more, the longest 29. A language joins "push_langs" only once its titles without a name fit."""
+        more, the longest 29. Every language, also those not in "push_langs" yet."""
         shared = ev("AJ") | {"tree_id": "dub_005", "tree_name": "The Provost's Plane"}
         self.assertEqual(P.message(plan(settings(), posts=[shared])[0], "en", {})["body"], "The Provost's Plane, Dublin")
-        with open(os.path.join(P.ROOT, "data", "app-switches.json"), encoding="utf-8") as fh:
-            langs = P.json.load(fh)["push_langs"]
-        for lang in langs:
+        for lang in P.TEXT:
             top = P.push_trees.TITLE_MAX.get(lang, 38)
             for key, text in P.TEXT[lang].items():
-                if "{who}" not in text:
-                    self.assertLessEqual(len(P.words(lang, key, n=12).rstrip(".。")), top, (lang, key))
+                # Without a name it fits whole; with a long one at most its last letters go. The
+                # two with "and 3 others" fall back to the count, below.
+                said = P.words(lang, key, who="N" * 18, n=12).rstrip(".。")
+                if key not in P.COUNTED:
+                    self.assertLessEqual(P.width(said, lang), top + 5 * ("{who}" in text), (lang, key, said))
+        self.assertEqual(P.words("es", "like", who=None), "A un visitante le gusta tu foto.")
         for key, short in P.COUNTED.items():
             said = lambda who: P.message(("reactions", key, {"who": who, "n": 3}, None, None, {}), "en", {})["title"]
             self.assertTrue(said("Anna").startswith("Anna and 3 others"))
@@ -304,6 +306,16 @@ class Push(unittest.TestCase):
         self.assertEqual(self.run_main(True, sent, wrote), 0)
         self.assertEqual(len({t for t, _ in sent}), 3)
         self.assertTrue(all(m["title"] and m["body"] and m["link"] for _, m in sent))
+
+    def test_our_own_phones_are_not_counted(self):
+        real, P.is_ours = P.is_ours, lambda u: True
+        try:
+            sent, wrote = [], []
+            self.run_main(True, sent, wrote)
+        finally:
+            P.is_ours = real
+        self.assertTrue(sent)
+        self.assertFalse([w for w in wrote if "push_sent" in str(w)])
 
     def test_trees_have_a_switch_of_their_own(self):
         # Hidde, 2026-12-22: the messages about people for everybody, trees for a few first.

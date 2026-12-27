@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 session: notification titles that fit in all nine languages, and the first numbers
+
+- The titles that were too long in Dutch, German, French, Spanish, Italian, Portuguese, Japanese and Korean are rewritten; the test measures every language with an 18-character name. Still switched off (`push_langs` is English), and no native speaker has read them.
+- push_report.py: our own phones counted as sent but never as opened. From now on they are in neither; rows before this day still hold about nine of ours.
+
 ## 2026-12-27 reader judge: a monumental tree in a Beykoz village teahouse goes live (ist_026)
 
 - New on the map: The Monumental Tree of Mahmut Şevket Paşa (istanbul/ist_026). It is a big tree, bare in winter, in the garden of the village teahouse in Mahmut Şevket Paşa, Beykoz. A plaque on it says "ANIT AĞAÇ" (protected monumental tree). The pin is confirmed from the photograph's own location. The reader's whole view of the tree leads and their trunk-and-plaque photograph is in the gallery. Species is left open for readers. The age (about 300 years) and girth (5 m) are given as the visitor's. Istanbul now has 26 trees, and its counts in the meta and FAQ follow.

@@ -95,84 +95,84 @@ TEXT = {
            "follower_more": "{who} and {n} others started following you.",
            "saw": "New photo of a tree you saved.", "saws": "{n} new photos of trees you saved."},
     "nl": {"visitor": "Een bezoeker",
-           "tree": "Je boom staat op de kaart.", "trees": "{n} bomen die je toevoegde staan op de kaart.",
+           "tree": "Je boom staat op de kaart.", "trees": "{n} bomen van jou staan op de kaart.",
            "like": "{who} vindt je foto leuk.", "likes": "{n} mensen vinden je foto's leuk.",
            "note": "{who} schreef bij je boom.", "notes": "{n} nieuwe notities bij je bomen.",
            "mixed": "Nieuwe likes en notities.",
            "follower": "{who} volgt je nu.", "followers": "{n} mensen volgen je nu.",
-           "post": "{who} deelde een boom.", "posts": "{n} nieuwe foto's van mensen die je volgt.",
-           "like_more": "{who} en {n} anderen vinden je foto's leuk.",
+           "post": "{who} deelde een boom.", "posts": "{n} nieuwe foto's van wie je volgt.",
+           "like_more": "Likes van {who} en {n} anderen.",
            "follower_more": "{who} en {n} anderen volgen je nu.",
-           "saw": "Nieuwe foto van je bewaarde boom.", "saws": "{n} nieuwe foto's van bomen die je bewaarde."},
+           "saw": "Nieuwe foto van je bewaarde boom.", "saws": "{n} nieuwe foto's van bewaarde bomen."},
     "de": {"visitor": "Ein Besucher",
            "tree": "Dein Baum ist auf der Karte.", "trees": "{n} Bäume von dir sind auf der Karte.",
            "like": "{who} gefällt dein Foto.", "likes": "{n} Personen gefallen deine Fotos.",
-           "note": "{who} hat eine Notiz hinterlassen.", "notes": "{n} neue Notizen zu deinen Bäumen.",
+           "note": "{who} schrieb eine Notiz.", "notes": "{n} neue Notizen zu deinen Bäumen.",
            "mixed": "Neue Likes und Notizen.",
            "follower": "{who} folgt dir jetzt.", "followers": "{n} Personen folgen dir jetzt.",
-           "post": "{who} hat einen Baum geteilt.", "posts": "{n} neue Fotos von Personen, denen du folgst.",
-           "like_more": "{who} und {n} anderen gefallen deine Fotos.",
-           "follower_more": "{who} und {n} andere folgen dir jetzt.",
+           "post": "{who} teilt einen Baum.", "posts": "{n} Fotos von Leuten, denen du folgst.",
+           "like_more": "Likes von {who} und {n} anderen.",
+           "follower_more": "{who} und {n} andere folgen dir.",
            "saw": "Neues Foto eines gespeicherten Baums.", "saws": "{n} neue Fotos von gespeicherten Bäumen."},
     "fr": {"visitor": "Un visiteur",
-           "tree": "Votre arbre est sur la carte.", "trees": "{n} arbres que vous avez ajoutés sont sur la carte.",
+           "tree": "Votre arbre est sur la carte.", "trees": "{n} de vos arbres sont sur la carte.",
            "like": "{who} aime votre photo.", "likes": "{n} personnes aiment vos photos.",
            "note": "{who} a laissé une note.", "notes": "{n} nouvelles notes sur vos arbres.",
            "mixed": "Nouveaux j'aime et nouvelles notes.",
-           "follower": "{who} a commencé à vous suivre.", "followers": "{n} personnes ont commencé à vous suivre.",
-           "post": "{who} a partagé un arbre.", "posts": "{n} nouvelles photos des personnes que vous suivez.",
+           "follower": "{who} vous suit désormais.", "followers": "{n} personnes vous suivent désormais.",
+           "post": "{who} a partagé un arbre.", "posts": "{n} photos de vos abonnements.",
            "like_more": "{who} et {n} autres aiment vos photos.",
            "follower_more": "{who} et {n} autres vous suivent.",
-           "saw": "Nouvelle photo d'un arbre enregistré.", "saws": "{n} nouvelles photos de vos arbres enregistrés."},
+           "saw": "Nouvelle photo d'un arbre enregistré.", "saws": "{n} photos de vos arbres enregistrés."},
     "es": {"visitor": "Un visitante",
-           "tree": "Tu árbol está en el mapa.", "trees": "{n} árboles que añadiste están en el mapa.",
+           "tree": "Tu árbol está en el mapa.", "trees": "{n} árboles tuyos están en el mapa.",
            "like": "A {who} le gusta tu foto.", "likes": "A {n} personas les gustan tus fotos.",
            "note": "{who} dejó una nota.", "notes": "{n} notas nuevas en tus árboles.",
            "mixed": "Nuevos me gusta y notas.",
-           "follower": "{who} ha empezado a seguirte.", "followers": "{n} personas han empezado a seguirte.",
-           "post": "{who} compartió un árbol.", "posts": "{n} fotos nuevas de personas a las que sigues.",
-           "like_more": "A {who} y a {n} más les gustan tus fotos.",
-           "follower_more": "{who} y {n} más han empezado a seguirte.",
-           "saw": "Nueva foto de un árbol que guardaste.", "saws": "{n} fotos nuevas de árboles que guardaste."},
+           "follower": "{who} ahora te sigue.", "followers": "{n} personas ahora te siguen.",
+           "post": "{who} compartió un árbol.", "posts": "{n} fotos nuevas de quienes sigues.",
+           "like_more": "Me gusta de {who} y {n} más.",
+           "follower_more": "{who} y {n} más ahora te siguen.",
+           "saw": "Nueva foto de un árbol que guardaste.", "saws": "{n} fotos nuevas de árboles guardados."},
     "it": {"visitor": "Un visitatore",
-           "tree": "Il tuo albero è sulla mappa.", "trees": "{n} alberi che hai aggiunto sono sulla mappa.",
+           "tree": "Il tuo albero è sulla mappa.", "trees": "{n} dei tuoi alberi sono sulla mappa.",
            "like": "A {who} piace la tua foto.", "likes": "A {n} persone piacciono le tue foto.",
            "note": "{who} ha lasciato una nota.", "notes": "{n} nuove note sui tuoi alberi.",
            "mixed": "Nuovi mi piace e nuove note.",
-           "follower": "{who} ha iniziato a seguirti.", "followers": "{n} persone hanno iniziato a seguirti.",
-           "post": "{who} ha condiviso un albero.", "posts": "{n} nuove foto dalle persone che segui.",
-           "like_more": "A {who} e ad altri {n} piacciono le tue foto.",
-           "follower_more": "{who} e altri {n} hanno iniziato a seguirti.",
-           "saw": "Nuova foto di un tuo albero salvato.", "saws": "{n} nuove foto di alberi che hai salvato."},
+           "follower": "{who} ora ti segue.", "followers": "{n} persone ora ti seguono.",
+           "post": "Albero condiviso da {who}.", "posts": "{n} nuove foto dalle persone che segui.",
+           "like_more": "Mi piace di {who} e altri {n}.",
+           "follower_more": "{who} e altri {n} ora ti seguono.",
+           "saw": "Nuova foto di un tuo albero salvato.", "saws": "{n} nuove foto di alberi salvati."},
     "pt": {"visitor": "Um visitante",
-           "tree": "A tua árvore está no mapa.", "trees": "{n} árvores que adicionaste estão no mapa.",
+           "tree": "A tua árvore está no mapa.", "trees": "{n} árvores tuas estão no mapa.",
            "like": "{who} gostou da tua foto.", "likes": "{n} pessoas gostaram das tuas fotos.",
            "note": "{who} deixou uma nota.", "notes": "{n} notas novas nas tuas árvores.",
            "mixed": "Novos gostos e notas.",
            "follower": "{who} começou a seguir-te.", "followers": "{n} pessoas começaram a seguir-te.",
            "post": "{who} partilhou uma árvore.", "posts": "{n} fotos novas de pessoas que segues.",
-           "like_more": "{who} e mais {n} gostaram das tuas fotos.",
+           "like_more": "Gostos de {who} e mais {n}.",
            "follower_more": "{who} e mais {n} começaram a seguir-te.",
-           "saw": "Nova foto de uma árvore que guardaste.", "saws": "{n} fotos novas de árvores que guardaste."},
+           "saw": "Nova foto de uma árvore que guardaste.", "saws": "{n} fotos novas de árvores guardadas."},
     "ja": {"visitor": "訪問者",
            "tree": "あなたの木が地図に載りました。", "trees": "追加した木{n}本が地図に載りました。",
-           "like": "{who}さんがあなたの写真にいいねしました。", "likes": "{n}人があなたの写真にいいねしました。",
+           "like": "{who}さんがいいねしました。", "likes": "{n}人があなたの写真にいいねしました。",
            "note": "{who}さんがメモを残しました。", "notes": "あなたの木に新しいメモが{n}件あります。",
            "mixed": "新しいいいねとメモがあります。",
-           "follower": "{who}さんがあなたをフォローしました。", "followers": "{n}人があなたをフォローしました。",
-           "post": "{who}さんが木をシェアしました。", "posts": "フォロー中の人の新しい写真が{n}枚あります。",
-           "like_more": "{who}さんと他{n}人があなたの写真にいいねしました。",
-           "follower_more": "{who}さんと他{n}人があなたをフォローしました。",
+           "follower": "{who}さんがフォローしました。", "followers": "{n}人があなたをフォローしました。",
+           "post": "{who}さんが木をシェアしました。", "posts": "フォロー中の人の新しい写真{n}枚。",
+           "like_more": "{who}さんと他{n}人がいいねしました。",
+           "follower_more": "{who}さんと他{n}人がフォローしました。",
            "saw": "保存した木の新しい写真があります。", "saws": "保存した木の新しい写真が{n}枚あります。"},
     "ko": {"visitor": "방문자",
            "tree": "추가한 나무가 지도에 올라갔어요.", "trees": "추가한 나무 {n}그루가 지도에 올라갔어요.",
-           "like": "{who}님이 회원님의 사진에 하트를 눌렀어요.", "likes": "{n}명이 회원님의 사진에 하트를 눌렀어요.",
+           "like": "{who}님이 사진에 하트를 눌렀어요.", "likes": "{n}명이 사진에 하트를 눌렀어요.",
            "note": "{who}님이 메모를 남겼어요.", "notes": "추가한 나무에 새 메모가 {n}개 있어요.",
            "mixed": "사진과 나무에 새 하트와 메모가 있어요.",
-           "follower": "{who}님이 회원님을 팔로우하기 시작했어요.", "followers": "{n}명이 회원님을 팔로우하기 시작했어요.",
-           "post": "{who}님이 나무를 공유했어요.", "posts": "팔로우하는 사람들의 새 사진이 {n}장 있어요.",
-           "like_more": "{who}님 외 {n}명이 회원님의 사진에 하트를 눌렀어요.",
-           "follower_more": "{who}님 외 {n}명이 회원님을 팔로우하기 시작했어요.",
+           "follower": "{who}님이 팔로우하기 시작했어요.", "followers": "{n}명이 회원님을 팔로우하기 시작했어요.",
+           "post": "{who}님이 나무를 공유했어요.", "posts": "팔로우하는 사람들의 새 사진 {n}장.",
+           "like_more": "{who}님 외 {n}명이 하트를 눌렀어요.",
+           "follower_more": "{who}님 외 {n}명이 팔로우해요.",
            "saw": "저장한 나무의 새 사진이 있어요.", "saws": "저장한 나무의 새 사진이 {n}장 있어요."},
 }
 
@@ -180,10 +180,20 @@ TEXT = {
 COUNTED = {"like_more": "likes", "follower_more": "followers"}  # the same news without a name
 
 
+def width(text, lang):
+    """How long a title is on the phone, in the units of TITLE_MAX: in Japanese and
+    Korean a Latin letter or a space takes half the room of a sign of their own."""
+    if push_trees.short(lang) not in ("ja", "ko"):
+        return len(text)
+    return sum(1 if unicodedata.east_asian_width(c) in "WF" else 0.5 for c in text)
+
+
 def words(lang, key, **kw):
     table = TEXT.get((lang or "en").replace("_", "-").split("-")[0].lower(), TEXT["en"])
     if kw.get("who", "") is None:
         kw["who"] = table["visitor"]
+        if not table[key].startswith("{who}"):  # "A un visitante", in the middle of the line
+            kw["who"] = kw["who"][:1].lower() + kw["who"][1:]
         if table is TEXT["ja"]:  # no "san" behind "a visitor"
             return table[key].replace("{who}さん", table["visitor"]).format(**kw)
         if table is TEXT["ko"]:  # nor "nim", and the particle after it follows the last sound
@@ -365,7 +375,7 @@ def message(item, lang, names, miles=False, form=""):
             body += ", " + place
     title = words(lang, key, **args).rstrip(".。")
     # A long name pushes "liked" off the line: then the count alone. Only "your photos" may fall off.
-    if key in COUNTED and len(title) > push_trees.TITLE_MAX.get(tag["lang"], 38) + (0 if tag["lang"] in ("ja", "ko") else 12):
+    if key in COUNTED and width(title, tag["lang"]) > push_trees.TITLE_MAX.get(tag["lang"], 38) + (0 if tag["lang"] in ("ja", "ko") else 12):
         title = words(lang, COUNTED[key], n=args["n"] + 1).rstrip(".。")
     return {"title": title, "body": body,
             "link": link or "/activity", "kind": kind, "image": None} | tag
@@ -638,13 +648,17 @@ def trees_share():
         return json.load(fh).get("push_trees_share") or 0
 
 
+def is_ours(user):
+    with open(os.path.join(ROOT, "data", "our-accounts.json"), encoding="utf-8") as fh:
+        return hashlib.sha1(user.encode()).hexdigest() in {a["sha1"] for a in json.load(fh)["accounts"]}
+
+
 def hears_trees(user, share):
     """The same number an account has in push_state (supabase/push.sql): ours always, and raising it only adds."""
     if share >= 100:
         return True
-    with open(os.path.join(ROOT, "data", "our-accounts.json"), encoding="utf-8") as fh:
-        if hashlib.sha1(user.encode()).hexdigest() in {a["sha1"] for a in json.load(fh)["accounts"]}:
-            return True
+    if is_ours(user):
+        return True
     return int(hashlib.md5(("push share " + user).encode()).hexdigest()[:7], 16) % 100 < share
 
 
@@ -747,6 +761,7 @@ def main(argv):
             for it in items:
                 claim.update(it[5])
             _req(f"/rest/v1/push_settings?user_id=eq.{u}", "PATCH", claim, "return=minimal")
+        own = is_ours(u)  # push_report.py leaves our own taps out, so our own sends too
         for it in items:
             count[it[0]] = count.get(it[0], 0) + 1
             # Drawn by chance per message, never per tree or kind, or the tree is measured and not the form.
@@ -756,7 +771,7 @@ def main(argv):
                 if not m:  # a tree without words in this language
                     continue
                 answer = by[p["platform"]](p["token"], m)
-                if answer == "ok":
+                if answer == "ok" and not own:
                     row = (m["kind"], m["what"], m["lang"], p["platform"], m["tree"], m["form"])
                     went[row] = went.get(row, 0) + 1
                 elif answer == "gone":
