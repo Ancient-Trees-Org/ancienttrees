@@ -2,30 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-16T08:41:19+00:00",
-   "date": "2026-10-16",
-   "run_id": "38875288498",
-   "minutes": 18.6,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 99,
-   "denials": 1,
-   "denials_source": "permission_denials: Bash(cat ; import ; ? ; EOF)",
-   "ended": "success",
-   "tokens": 198169,
-   "claims_held": [],
-   "commits": 8,
-   "cities_touched": 1,
-   "cities": [
-    {
-     "city": "london",
-     "trees": 0
-    }
-   ],
-   "trees": 0,
-   "logged": true
-  },
-  {
    "started": "2026-10-16T14:17:10+00:00",
    "date": "2026-10-16",
    "run_id": "38914467160",
@@ -11262,6 +11238,59 @@
    "trees": 1,
    "logged": true,
    "other_files": 25
+  },
+  {
+   "started": "2026-12-27T20:52:27+00:00",
+   "date": "2026-12-27",
+   "run_id": "52169415977",
+   "minutes": 23.5,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 124,
+   "denials": 3,
+   "denials_source": "permission_denials: Bash(cd ; curl | sed | tr ...), Bash(cd ; for ; do ; head ...), Bash(for ; do ; done ; head)",
+   "ended": "success",
+   "tokens": 2171416,
+   "claims_held": [],
+   "commits": 12,
+   "cities_touched": 8,
+   "cities": [
+    {
+     "city": "bryn-coed",
+     "trees": 0
+    },
+    {
+     "city": "buxted",
+     "trees": 0
+    },
+    {
+     "city": "calvert",
+     "trees": 0
+    },
+    {
+     "city": "cannock-chase",
+     "trees": 0
+    },
+    {
+     "city": "carmarthen",
+     "trees": 0
+    },
+    {
+     "city": "castle-howard",
+     "trees": 0
+    },
+    {
+     "city": "castlemaine",
+     "trees": 0
+    },
+    {
+     "city": "new-york",
+     "trees": 0
+    }
+   ],
+   "trees": 0,
+   "logged": true,
+   "other_files": 17
   }
  ],
  "schedule_changes": [
