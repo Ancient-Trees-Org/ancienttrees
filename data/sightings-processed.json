@@ -14562,6 +14562,24 @@
    "date": "2026-12-27",
    "tree_id": "sto_003",
    "reason": "duplicate: the same reader's own earlier photograph from the same spot by the statue (0a6294f1 extra 1) is already in the page's gallery; this frame is nearly identical, same bare elms, same pavilion, lamps and benches"
+  },
+  "5218807d-e9f6-46f3-b1d1-219d76a058fd": {
+   "outcome": "published",
+   "date": "2026-12-27",
+   "tree_id": "dub_005",
+   "city_slug": "dublin",
+   "file": "dub_005-the-provost-s-plane.jpg",
+   "reason": "A big plane trunk seen from below through tall iron railings, low wide limbs branching at about head height, granite college buildings with chimneys behind. Grey December light but sharp and in colour. The tree had no photograph; this one leads its page. Species seen: Maple-like palmate leaves, a fe",
+   "lat": 53.3436,
+   "lon": -6.2587,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
+  },
+  "214a198e-4e60-42a4-b841-a118dea36a22": {
+   "outcome": "held",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: our own UI-test account again ('Demo', the test phone's Amsterdam point), the same shrine camphor picture as before, not the Totteridge yew. Test data, nothing published, no mail."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

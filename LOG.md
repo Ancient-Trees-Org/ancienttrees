@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: the first photograph of the Provost's Plane, Dublin
+
+- **Dublin, The Provost's Plane (dub_005)**: a reader sent the tree's first photograph. It looks up the thick plane trunk through the railings of the Provost's garden at Trinity, with low wide limbs and granite college buildings behind. The light is grey December but the picture is sharp and in colour. It now leads the page and is filed as `turning` for the Seasons row. The pin stayed as it was, because the reader's coordinate was our own pin and not a GPS fix.
+- **Held**: another "Demo" upload from our own UI-test account for the Totteridge Yew (lon_001), the same shrine camphor with the test phone's Amsterdam point. Held `wrong_tree` as test data. No page change and no mail.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tree titles. The 12 `mine` lead rows in _sightings.json were left alone, as before. `reader_backlog.py --unjudged` was 0 at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean.
+
 ## 2026-12-27 reader judge: a repeat photograph of the Kungstradgarden elms left off
 
 - **Stockholm, The Elms of Kungstradgarden (sto_003)**: the reader who sent our first photographs of these elms sent another winter view from the statue. It is nearly the same frame as their earlier photograph, which is already in the gallery: the same bare crowns, the pavilion, the lamps and the benches. The blind look matched it limb for limb. Left off as `duplicate` (verdict `reject`). No mail goes out and the page has not changed.

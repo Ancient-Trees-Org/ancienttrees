@@ -209,10 +209,18 @@
       "access": "Free, campus grounds generally open to visitors during daylight hours",
       "transport": "Luas Green Line to Trinity, or Pearse Street DART station, both a short walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/dub_005-the-provost-s-plane.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1201,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_2b760ccfef19d83856c999e0",
+        "sighting_id": "5218807d-e9f6-46f3-b1d1-219d76a058fd",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: A big plane trunk seen from below through tall iron railings, low wide limbs branching at about head height, granite college buildings with chimneys behind. Grey December light but sharp and in colour. The tree had no photograph; this one leads its page. Species seen: Maple-like palmate leaves, a few hanging seed balls, flaking grey-brown bark: a London plane. Fits the description: A very thick old plane trunk standing behind the railing and wall of a walled college garden, granite buildings behind, sent from the spot of our pin at the Provost's garden of Trinity College.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Trinity's own two published sources disagree on planting date (a 1760 image versus an early-1800s planting recorded on an 1892 tree map), so age is presented as a range rather than a single figure. Pin moved about 260m to the Provost's House building itself (OpenStreetMap has it individually named at No. 1 Grafton Street, an exact match to TCD's own stated address), from a looser campus-area estimate. The tree stands in the walled courtyard behind this building rather than at its front door, so kept at `approximate` rather than `confirmed`.",

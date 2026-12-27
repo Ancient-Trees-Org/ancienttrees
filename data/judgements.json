@@ -436,6 +436,28 @@
    "agreed": null
   },
   {
+   "id": "sight:5218807d-e9f6-46f3-b1d1-219d76a058fd",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Provost's Plane",
+   "city": "Dublin",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/5218807d-e9f6-46f3-b1d1-219d76a058fd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Reader's photograph of the Provost's Plane, the trunk through the railings of Trinity's Provost's garden; the tree's first photograph, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",
