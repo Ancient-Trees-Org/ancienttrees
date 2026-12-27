@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run (window 21:50 UTC): nothing to do, said plainly
+
+No product change. Rung 1: the one waiting photograph (d6eca36e, Totteridge Yew) was already rejected by the reader judge as our UI-test account's upload; my own verdict matched and was dropped in the rebase. Rung 2: health.py is green. Own research is paused, READY is empty, the next enrichment batch (7 cities) is off the roster and so off limits during recovery, reader_words and recognise --stuck have nothing waiting, and no code-audit BUG row is open. Nothing was written or published. Cost: session work, 0 agent tokens.
+
 ## 2026-12-27 reader judge: one test upload rejected, nothing else waiting
 
 - No product change. The only queued photograph (d6eca36e, sent for the Totteridge Yew lon_001) was another "Demo" upload from our own UI-test account: the same shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
