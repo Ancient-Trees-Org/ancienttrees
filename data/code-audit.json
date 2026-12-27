@@ -2390,8 +2390,10 @@
    "file": "site/src/pages/auth.astro",
    "summary": "The link in the app's sign-in mail, opened in a browser, signed people in on the website and left the app at its sign-in screen; the code in the same mail was used up too",
    "first_seen": "2026-12-27",
-   "status": "open",
-   "found_by": "review"
+   "status": "fixed",
+   "found_by": "review",
+   "test": "scripts/pagecheck.py walk_app_mail_link()",
+   "fixed_in": "216938032"
   }
  ]
 }
