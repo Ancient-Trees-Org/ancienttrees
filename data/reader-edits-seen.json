@@ -3150,6 +3150,25 @@
     "species": "English Oak"
    }
   },
+  "5a629f8b-1bdd-4b40-951a-a71ea72374b9": {
+   "seen_at": "2026-12-27T20:42:45",
+   "tree": "xalapa/xal_002",
+   "values": {
+    "age": "200",
+    "girth_cm": 700,
+    "lat": 19.522142,
+    "lng": -96.928313,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Montezuma Cypress in Xalapa-Enríquez",
+    "note": "016fe9ef5b07a3fb",
+    "species": "Montezuma Cypress"
+   }
+  },
   "5c28f26f-fce6-422c-91f8-b8d87e6c8c61": {
    "seen_at": "2026-12-23T15:42:18",
    "tree": "volta-reno/vre_001",
