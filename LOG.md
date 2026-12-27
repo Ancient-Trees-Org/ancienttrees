@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-27, makers, fourth round (session, with Hidde)
+
+The Makers tab on the local press map now has 505 people, 372 of them with a published address. 68 names are new: 27 day-trip accounts, 18 city accounts, 10 news writers, 13 on folklore, families, photography, apps and the small countries.
+
+- Four addresses doubted in a sample were checked and hold; two of them only show once the page runs in a browser. The same browser view confirmed six addresses that round three had left out.
+- Used up: independent news writers with an address (UK, Canada, France, Spain, Netherlands, Japan), Japanese outing accounts, app tips, gardening. Day-trip accounts still gave the most.
+- Not checked: contact forms were seen, never sent; most follower numbers were read once. Nobody was written to. The list is private.
+
 ## 2026-12-27 night run, fourth attempt: same finding, nothing shipped
 
 - Pulled, no claims, 0 READY leads, health.py green, no reader backlog. Verified-but-unpublished is still only bos_046 (a flagged lead in decline), Taiwan and Wexford (lead files not ready). Enrichment offers only cities outside the kept set. Own research paused. Shipped 0 trees; nothing broken.
