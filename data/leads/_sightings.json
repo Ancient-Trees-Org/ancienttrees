@@ -25541,6 +25541,37 @@
    "seen": "2026-12-27",
    "judged": "2026-12-27",
    "published_as": "mysuru/mys_001"
+  },
+  {
+   "sighting_id": "7c3ab911-2013-4cca-a7a9-17047acb6ba2",
+   "user_id": "p_21d7ce197280a385f71075e3",
+   "mine": false,
+   "name": "An Oak tree on Insel Werder",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "no idea",
+   "girth_cm": 450,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 52.3795271,
+   "longitude": 12.9416211,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_21d7ce197280a385f71075e3/7C3AB911-2013-4CCA-A7A9-17047ACB6BA2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-27"
   }
  ]
 }
