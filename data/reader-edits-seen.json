@@ -4874,6 +4874,25 @@
     "species": "White Willow"
    }
   },
+  "8fc724b5-1861-4c99-b549-ef24f98cb9e8": {
+   "seen_at": "2026-12-27T18:44:52",
+   "tree": "liberia-costa-rica/lcr_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 10.626518,
+    "lng": -85.439139,
+    "months": [
+     12,
+     12,
+     null,
+     null
+    ],
+    "name": "Earpod Tree in Liberia",
+    "note": null,
+    "species": "Earpod Tree"
+   }
+  },
   "9135a485-9170-4fef-9cae-c1e3a92eef6d": {
    "seen_at": "2026-12-25T08:11:21",
    "tree": "adelaide/ads_014",
