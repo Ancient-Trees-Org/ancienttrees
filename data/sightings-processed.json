@@ -14596,6 +14596,12 @@
   "7c552d79-9302-421f-b006-c1fe7c0313f3": {
    "outcome": "published",
    "date": "2026-12-27"
+  },
+  "607c362f-1390-4103-bb14-31139e4bd508": {
+   "outcome": "rejected",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: test data from our own UI-test account (mine, named Demo, coordinate the test phone's default point in Amsterdam, 358 km from the pin), sent for the Totteridge Yew. Photograph viewed: a great broadleaf camphor with a burred, forked trunk on a grassy mound behind a wooden rail fence, a"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

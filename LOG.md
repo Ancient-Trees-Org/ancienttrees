@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: nothing from readers, one test upload turned away
+
+- No reader's tree, photograph, report, note check, edit or feedback was waiting. reader_backlog --unjudged was empty at the start and at the end.
+- The one queued photograph was another "Demo" upload from our own UI-test account for the Totteridge Yew (the same Japanese camphor picture, sent from the test phone's default point in Amsterdam). Rejected as wrong_subject; nothing went up, no mail.
+
 ## 2026-12-27 reader judge: a strawberry tree in Waterlow Park goes live
 
 - New in London: The Strawberry Tree of Lauderdale House (lon_094), sent from the app with the photograph's own location, so the pin is confirmed. It is a wide evergreen dome on several twisting stems in the garden by Lauderdale House. A man stands under it, so the photo is marked as showing people and leads only until a photo without people comes in. Titles are written in the app's eight languages.
