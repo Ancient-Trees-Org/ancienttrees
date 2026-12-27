@@ -32,7 +32,7 @@ The Makers tab on the local press map went from 155 to 349 people, 194 of them n
 
 ## 2026-12-27 session with Hidde: a pin has to be put somewhere before it counts
 
-- **The Poplar of Laan van Insulinde** (heemstede/hms_001) has its right street, name and pin, in all languages; the old address redirects. Placed from the photograph beside the PDOK aerial image, so it stays approximate.
+- **The Poplar of Laan van Insulinde** (heemstede/hms_001) has its right street, name and pin, in all languages; the old address redirects. Placed from the photograph beside the PDOK aerial image; Hidde confirmed the spot, so the pin is confirmed.
 - **A fault in adding a tree**: when a photo carries no location the map opens near the phone, and "The tree is here" could be pressed without moving it. 1.0.9 opens on the region since 17 December (feedback 2423), but zooming in and pressing again still gave the phone's own spot.
 - **Next builds, iPhone and Android**: until the map was moved, an address picked or the arrow tapped, the button is quiet and reads "Move the map to the tree" (PinStart.mayPlace). Unit tests on both; the add walk green on iPhone SE (iOS 18), iPhone 17 and a small Android phone.
 - The other live hand-placed pins were checked against OpenStreetMap; none needed moving on what we know.

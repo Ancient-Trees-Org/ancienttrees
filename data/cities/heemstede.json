@@ -45,14 +45,14 @@
         "date": "2026-12-15"
       },
       "curation_status": "flagged",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
         "kind": "photograph matched to an aerial image",
         "sighting_id": "793c38f4-eda7-40b5-9cec-14c659a6ed61",
         "date": "2026-12-27",
-        "note": "The photograph's planted street island, dark-roofed terrace and orange-roofed house match one spot on the PDOK aerial photograph. It stays approximate until the sender confirms it."
+        "note": "The photograph's planted street island, dark-roofed terrace and orange-roofed house match one spot on the PDOK aerial photograph. Hidde confirmed the spot on 2026-12-27."
       },
-      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 793c38f4), location placed by hand on a street green by Borneostraat, Heemstede (OpenStreetMap reverse lookup). Photograph viewed: the whole tree from the street green: a short, massive trunk with burrs and ivy at its foot splitting low into many upright stems that rise together into a tall narrow crown, bare in winter, brick terraced houses and parked cars around it, daylight, colour. Long edge 1600 px, no overlay. Species judged from the photograph: the tall, narrow, fastigiate crown of upright stems is a Lombardy poplar's; a reader may correct it. No register entry within 100 m and no article. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader gave no name, species, age or girth. 2026-12-27: pin corrected by laying the photograph beside the PDOK aerial image: planted triangular island between the two arms of Laan van Insulinde at Timorstraat, terrace with dark roofs on the right, house with an orange roof on the left, long upright shadow of one tall tree on the island.",
+      "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting 793c38f4), location placed by hand on a street green by Borneostraat, Heemstede (OpenStreetMap reverse lookup). Photograph viewed: the whole tree from the street green: a short, massive trunk with burrs and ivy at its foot splitting low into many upright stems that rise together into a tall narrow crown, bare in winter, brick terraced houses and parked cars around it, daylight, colour. Long edge 1600 px, no overlay. Species judged from the photograph: the tall, narrow, fastigiate crown of upright stems is a Lombardy poplar's; a reader may correct it. No register entry within 100 m and no article. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader gave no name, species, age or girth. 2026-12-27: pin corrected by laying the photograph beside the PDOK aerial image: planted triangular island between the two arms of Laan van Insulinde at Timorstraat, terrace with dark roofs on the right, house with an orange roof on the left, long upright shadow of one tall tree on the island. Hidde confirmed the spot the same day.",
       "photo": {
         "url": "https://ancienttrees.app/photos/hms_001-poplar-of-borneostraat.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
