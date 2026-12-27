@@ -2303,25 +2303,34 @@ def quiet_ambassadors_line(today):
     return "**Quiet ambassadors:** %s." % "; ".join(rows) if rows else ""
 
 
-def ambassador_yes_by_mail(subs, doc=None):
-    """[(day, 1)] for everyone who said yes to our invitation by mail.
+def new_ambassador_days(doc=None):
+    """[(day, person)] for everyone's first day as an ambassador: the one count
+    behind the tile on top of the digest page and the row in its day table.
 
-    Hidde, 2026-12-24: the page said no new requests while two people had said
-    yes that morning ("kun je dat soort informatie niet aan elkaar laten
-    rijmen?"). A yes by mail has no submissions row; it is a badge granted to
-    somebody we invited. One who also pressed the button counts once."""
-    import people
+    Hidde, 2026-12-27: the page said two new ambassadors on top and one ask in
+    the table ("ik heb wel vaker het idee dat die getallen bovenin en in de
+    lijst niet overeenkomen"). The table counted button presses plus a yes to
+    our own invitation, so somebody who said yes in another mail was missed.
+    People, not places: one person with four places counts once, on the first."""
     if doc is None:
         try:
             doc = json.load(open(os.path.join(ROOT, "data", "ambassadors.json"), encoding="utf-8"))
         except Exception:
             return []
-    code = lambda u: people.ref(u) if u else None  # noqa: E731
-    asked = {code(r.get("user_id")) for r in subs if r.get("kind") == "ambassador"}
-    invited = {(code(i.get("user_id")), i.get("place_slug")) for i in doc.get("invited") or []}
-    return [(str(a.get("since") or ""), 1) for a in doc.get("ambassadors") or []
-            if a.get("since") and (code(a.get("user_id")), a.get("place_slug")) in invited
-            and code(a.get("user_id")) not in asked]
+    first = {}
+    for a in doc.get("ambassadors") or []:
+        if a.get("since"):
+            p = ambassador_person(a)
+            first[p] = min(first.get(p, a["since"]), a["since"])
+    return sorted((s, p) for p, s in first.items())
+
+
+def ambassador_person(a):
+    """One key per person, whether the badge hangs on an account, on a mail
+    address, or on both."""
+    hm = a.get("address_hmac")
+    return str(a.get("linked_user_id") or a.get("user_id")
+               or (hm[0] if isinstance(hm, list) and hm else hm) or id(a))
 
 
 def ambassador_requests_section(today):
@@ -2410,7 +2419,7 @@ DAY_GROUPS = (
                   "New accounts")),
     ("Using", ("iPhone app phones", "Android app phones", "Trees opened in the app", "Saves", "Trees collected")),
     ("Giving", ("New trees added", "Website photos", "iPhone photos", "Android photos", "Tree notes",
-                "Photo likes", "Ambassador asks")),
+                "Photo likes", "New ambassadors")),
     ("Telling us", ("Feedback", "Correction on a tree", "Pin moved", "Report on a tree",
                     "Could not tell which tree", "Collected far from our pin", "Worth-it votes",
                     "App Store reviews", "Play Store reviews")),
@@ -2564,7 +2573,7 @@ def day_by_day_section(today):
         "Android first opens",
         "iPhone deletions", "iPhone app phones", "Android app phones", "Trees opened in the app", "Trees collected",
         "New trees added") + tuple(k for k in FEEDBACK_KINDS if k != "Play Store reviews") + (
-        "Worth-it votes", "Ambassador asks", "Website photos", "iPhone photos",
+        "Worth-it votes", "New ambassadors", "Website photos", "iPhone photos",
         "Android photos", "Tree notes", "Photo likes",
         "App Store reviews", "Play Store reviews"))
     totals = {}  # a row whose week is not the sum of its days
@@ -2644,8 +2653,6 @@ def day_by_day_section(today):
                     and not is_ours(r.get("user_id")) and not is_mail(r)
                     and not (r.get("why") or "").startswith("vote undone")]
             fill("New trees added", ((r["created_at"], 1) for r in subs if r.get("kind") in ("tree", "city")))
-            fill("Ambassador asks", [(r["created_at"], 1) for r in subs if r.get("kind") == "ambassador"]
-                 + ambassador_yes_by_mail(subs))
             feedback = [r for r in subs if r.get("kind") not in ("tree", "city", "ambassador")
                         and not is_vote(r)]
             # One row per kind, in the table itself (Hidde, 2026-11-24: "can
@@ -2659,6 +2666,7 @@ def day_by_day_section(today):
             fill("Worth-it votes", ((r["created_at"], 1) for r in vote_rows(key, since[:10])))
         except Exception as e:
             print("day_by_day submissions: %s" % str(e)[:100])
+    fill("New ambassadors", ((day, 1) for day, _p in new_ambassador_days()))
     # Three tries: a reset connection left this row empty (2026-12-09).
     try:
         import asc_downloads

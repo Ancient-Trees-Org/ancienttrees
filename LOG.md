@@ -6,6 +6,11 @@
 - scripts/laptop_backup.py left out commits that were never pushed (the Plus payments branch among them) and loose files in other worktrees. Both go in every night now, as one git bundle plus the files; what counts as "on GitHub" is asked of GitHub itself, so a branch deleted there still goes in. How to restore: the top of the script.
 - Run through the real nightly job and opened again: 186 commits, 38 branches, stashes and worktrees. Test: scripts/test_laptop_backup.py restores into a fresh clone.
 
+## 2026-12-27 session with Hidde: the digest counts ambassadors the same on top and in the table
+
+- The tile said two new ambassadors on 26 December, the day table one ask: a yes given in another mail thread was missed. Both now read one count (`new_ambassador_days()`), people and not places, and the row is called "New ambassadors". Test: scripts/test_new_ambassador_days.py.
+- "Open for you" no longer lists Manistee; that question was answered on 26 December.
+
 ## 2026-12-27 morning package: an ambassador's inline answers in Istanbul, and the Jaedong pine's way in
 
 - **Four Istanbul trees carry the ambassador's own descriptions** (ist_017, ist_021, ist_022, ist_024), word for word. They were written between the lines of our "New on the Istanbul list" mail, so the reply scan kept only the first word and closed row 3120 with nothing to do. The two Bathonea oaks' access lines now say who manages the land and that respectful visits are possible.
@@ -562,7 +567,6 @@ Rung 5 (enrichment; rungs 1 to 4 clear: reader backlog empty, the two waiting ph
 - **Retired ver_010 (the cedar of Piazza Indipendenza, Verona)**: L'Arena and Verona Sera report the city felled it on 19 August 2026, at risk of collapse, a paulownia to replace it. Reader tip 1490 had put it on the map in November from older pictures. Verona is at 11 trees; question_meta now says "ten more"; the tip's row carries `photo_unused: retired`.
 - **Enrichment pass (cambridge, mexico-city, verona, verify agent, ~97k tokens)**: mex_011 El Sargento gained girth 1250 cm (Universidad Veracruzana article). ver_009's location_site was refused by enrich.py (it needs a source URL), so nothing was added there. The other 12 gaps are recorded as dead ends for 90 days.
 - Rung 2: health.py exits 1 on the iOS run only, which never got a macOS runner (capacity). Not a code fault, nothing to fix. Web errors orange for one new type. Rung 1: reader_backlog is empty. The Augusta sycamore lead (248d0fa1) was the reader judge's and is held `not_theirs` by it.
-
 
 ## 2026-12-25 reader judge: Augusta note checks
 

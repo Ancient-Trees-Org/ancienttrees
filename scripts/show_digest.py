@@ -648,14 +648,11 @@ def north_star_html(today):
         # People, not places (Hidde, 2026-12-10: "gaat het meer om de persoon
         # dan de plaatsen"): one person with four places, held once under the
         # account and once under the mail grant linked to it, counted 8 times.
-        def person(a):
-            hm = a.get("address_hmac")
-            return (a.get("linked_user_id") or a.get("user_id")
-                    or (hm[0] if isinstance(hm, list) and hm else hm) or id(a))
-        first, places, names = {}, {}, {}
+        person = daily_digest.ambassador_person
+        first = {p: day for day, p in daily_digest.new_ambassador_days({"ambassadors": amb})}
+        places, names = {}, {}
         for a in amb:
             p, s = person(a), a.get("since") or ""
-            first[p] = min(first.get(p, s), s)
             if s == yday.isoformat():
                 pl = a.get("place_name") or a.get("place_slug")
                 if pl and pl not in places.setdefault(p, []):
@@ -664,7 +661,7 @@ def north_star_html(today):
                     names[p] = a["display_name"]
         vals = [sum(1 for s in first.values() if s < c) for c in cuts]
         new = ["%s (%s)" % (names.get(p, "a reader"), ", ".join(pl))
-               for p, pl in places.items() if first[p] == yday.isoformat()]
+               for p, pl in places.items() if first.get(p) == yday.isoformat()]
         return tile("Ambassadors", vals, ("New yesterday: " + "; ".join(new)) if new else "")
 
     def account_tile():
