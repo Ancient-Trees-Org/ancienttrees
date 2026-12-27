@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 night run, second attempt: Atlanta and Arezzo enriched
+
+- Finished the claimed pass (Bristlecone, Arezzo, Argyroupoli, Aruba, Atlanta): 8 trees got facts. Seven Atlanta champions (atl_002, 005, 006, 007, 008, 010, 011) now carry the Trees Atlanta Champion Tree Program record with girth and height from its 2026 list; arz_001 carries its MASAF record (570 cm, 24 m). Claim released, preflight 0 problems.
+- Left open: atl_001, atl_003, atl_004, atl_009 (no single matching row), all access lines and pins. atl_012, atl_013 and agy_001 were never searched for lack of time, yet enrich.py --apply recorded all 33 gaps as 90-day dead ends, so they are hidden until then. READY leads: 0. Own research paused; no tree added.
+
 ## 2026-12-27 night run: one enrichment pass, two access lines
 
 - Rungs 1 and 2 were clear (no reader backlog, health.py green). Took rung 5: enrichment of London, Aihole, Akaroa, Albuquerque, Alerce Costero, Algiers, Alstonville, Alum Creek and Ames.
