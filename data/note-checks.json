@@ -1550,6 +1550,16 @@
    "outcome": "holds",
    "what": "already on the page: the story and intro say it is reported to be the largest Compton oak in the US, from the International Oak Society",
    "closed": "2026-12-26"
+  },
+  "p_5643f9daf574aef8396f769d|ist_026": {
+   "tree_id": "ist_026",
+   "city": "istanbul",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-27T18:25:47.589046+00:00",
+   "flagged": "2026-12-27T18:37:45",
+   "status": "open"
   }
  }
 }
