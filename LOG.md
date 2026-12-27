@@ -11,6 +11,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 night run, second attempt: nothing to ship, nothing claimed
+
+No claims stood, 0 READY leads, own research paused. Answered the iOS health flag (run 52005424646: only the `look` job was cancelled, the other three passed). The `--pending` list holds no story-ready tree: the files are stale or sit within 50 m of a live tree under another id (cardiff, croatia, cyprus, grazalema and others) and need a by-hand duplicate check before any write. Still open for a session: those duplicate checks, and enrichment (23 gaps in 9 cities).
+
 ## 2026-12-27 night run: nothing to fix, nothing new to write
 
 Rung 1: no reader backlog; one new note on mys_001 ("Grandeur") read and left standing. Rung 2: health.py flagged iOS and smoke, and neither is a code fault. The iOS run of 12-26 20:38 failed only because its `look` job was never given a macOS runner ("not acquired ... even after multiple attempts"); `test`, `floor` and `floor-look` all passed, and the earlier run was green. Smoke shows "skipped" because it skips pushes by the bot, and Build and deploy is green. prepare.py: 0 READY leads, own research paused, so no tree was written. Enrichment has 23 open gaps in 9 cities (seoul+aihole+akaroa+albuquerque+alerce-costero+algiers+alstonville+alum-creek+ames), not started in this run.
