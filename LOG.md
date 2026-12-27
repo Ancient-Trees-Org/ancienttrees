@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-27 reader judge: a Seoul reader's reply, two pins and an access line
+
+- **Jogyesa Pagoda Tree pin moved** (seoul/seo_008). The reader of the Susong-dong pine (seo_010) answered our "is that right?" mail: yes, it is another tree, and it stands about 10 m from the pagoda tree. Our two pins were about 100 m apart. The pine's GPS fix agrees with the national monument point (Wikidata Q12601128) to within 36 m. The pagoda tree's pin had moved 71 m south-west on 2026-12-26, to where the reader's phone placed their photograph. So the pagoda tree now stands 10 m from the pine, on the line back to its first sourced point, and is marked approximate. `pin_source` and `verify_notes` record why.
+- **Jaedong Lacebark Pine kept, access corrected** (seoul/seo_004). The same reader went there, could not find the tree, and suggested we remove it. Korean Wikipedia places it inside the Constitutional Court's grounds, still Natural Monument No. 8, with no record that it died, so it stays. Our access line said it could be seen from the street, which their visit contradicts. It now says the tree is behind the court's gate and to ask there, and the Seoul FAQ no longer counts it among the trees seen from public streets. Still open: whether the court lets visitors in without permission. If it does not, the tree fails hard rule 10 and comes off. A session with a browser can settle it.
+- Mail reply 3155 is closed `handled`. Nothing else was waiting: no copyright notices, queued photographs, reports, note checks, reader edits or tips. The 12 `mine` lead rows were left alone. `reader_backlog.py --unjudged` was 0 at the start and at the end. Preflight: 0 problems. qa source checks: nothing to fix. i18ncheck: clean (Seoul has no overlay).
+
 ## 2026-12-26 reader judge: one Plus answer, nothing else waiting
 
 - Plus answer 43 asks for a way to mark a tree as seen without posting a photo. That idea was already in PRODUCT_TODO.md "Ideas from readers" with Hidde's 2026-12-21 call: the photo stays the proof of a visit, and he will look again when more readers ask. This is the second reader to ask, so I noted it on that line and closed the answer `handled`.
