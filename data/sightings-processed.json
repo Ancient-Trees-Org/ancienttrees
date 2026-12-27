@@ -14446,6 +14446,12 @@
    "lon": -1.0818943776842,
    "extras": 0,
    "pin_checked": "2026-12-27"
+  },
+  "6f0f74a4-5575-461d-bf97-8b6445069a9f": {
+   "outcome": "held",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_tree: test data from our own UI-test account (Demo, the test phone's Amsterdam point); the photograph is a broadleaved camphor on a mound at a Japanese shrine, not the hollow propped yew of St Andrew's, Totteridge"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

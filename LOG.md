@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: one test photograph held, nothing else waiting
+
+- No product change. The only queued photograph (6f0f74a4, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point). It is the same shrine camphor picture as before. Held as `wrong_tree` test data through sightings_publish.py. The page did not change and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was 0 at the start and at the end. The qa source checks found nothing to fix and preflight showed 0 problems.
+
 ## 2026-12-27 session with Hidde: two more photographs of the Union Ridge oaks
 
 - The savanna of Union Ridge Cemetery (chicago/chi_003) shows two more of its old oaks, bare in November, from the trustee's Drive links that Hidde could open. IMG_1281 still asks for access. Which photograph shows the oldest oak is asked in the draft reply.
