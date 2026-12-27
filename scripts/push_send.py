@@ -80,7 +80,9 @@ UTC = datetime.timezone.utc
 # the line under it (Hidde, 2026-12-17: "deze zou ik al andersom doen"): the
 # person first, as Mastodon and Bluesky write it, and short, because Android cuts
 # a title to one line. CONVENTIONS.md "Asking for notifications".
-# {who} is a public name or "visitor".
+# {who} is a public name or "visitor". A saved tree's title has no person in it: with one,
+# an iPhone cut "photographed a tree you saved" before "saved", and a tree in Dublin read as
+# one near Baarn (Hidde, 2026-12-27).
 TEXT = {
     "en": {"visitor": "A visitor",
            "tree": "Your tree is on the map.", "trees": "{n} trees you added are on the map.",
@@ -91,7 +93,7 @@ TEXT = {
            "post": "{who} shared a tree.", "posts": "{n} new photos from people you follow.",
            "like_more": "{who} and {n} others liked your photos.",
            "follower_more": "{who} and {n} others started following you.",
-           "saw": "{who} photographed a tree you saved.", "saws": "{n} new photos of trees you saved."},
+           "saw": "New photo of a tree you saved.", "saws": "{n} new photos of trees you saved."},
     "nl": {"visitor": "Een bezoeker",
            "tree": "Je boom staat op de kaart.", "trees": "{n} bomen die je toevoegde staan op de kaart.",
            "like": "{who} vindt je foto leuk.", "likes": "{n} mensen vinden je foto's leuk.",
@@ -101,7 +103,7 @@ TEXT = {
            "post": "{who} deelde een boom.", "posts": "{n} nieuwe foto's van mensen die je volgt.",
            "like_more": "{who} en {n} anderen vinden je foto's leuk.",
            "follower_more": "{who} en {n} anderen volgen je nu.",
-           "saw": "{who} fotografeerde een boom die je bewaarde.", "saws": "{n} nieuwe foto's van bomen die je bewaarde."},
+           "saw": "Nieuwe foto van je bewaarde boom.", "saws": "{n} nieuwe foto's van bomen die je bewaarde."},
     "de": {"visitor": "Ein Besucher",
            "tree": "Dein Baum ist auf der Karte.", "trees": "{n} Bäume von dir sind auf der Karte.",
            "like": "{who} gefällt dein Foto.", "likes": "{n} Personen gefallen deine Fotos.",
@@ -111,7 +113,7 @@ TEXT = {
            "post": "{who} hat einen Baum geteilt.", "posts": "{n} neue Fotos von Personen, denen du folgst.",
            "like_more": "{who} und {n} anderen gefallen deine Fotos.",
            "follower_more": "{who} und {n} andere folgen dir jetzt.",
-           "saw": "{who} fotografierte einen gespeicherten Baum.", "saws": "{n} neue Fotos von gespeicherten Bäumen."},
+           "saw": "Neues Foto eines gespeicherten Baums.", "saws": "{n} neue Fotos von gespeicherten Bäumen."},
     "fr": {"visitor": "Un visiteur",
            "tree": "Votre arbre est sur la carte.", "trees": "{n} arbres que vous avez ajoutés sont sur la carte.",
            "like": "{who} aime votre photo.", "likes": "{n} personnes aiment vos photos.",
@@ -121,7 +123,7 @@ TEXT = {
            "post": "{who} a partagé un arbre.", "posts": "{n} nouvelles photos des personnes que vous suivez.",
            "like_more": "{who} et {n} autres aiment vos photos.",
            "follower_more": "{who} et {n} autres vous suivent.",
-           "saw": "{who} a photographié un arbre enregistré.", "saws": "{n} nouvelles photos de vos arbres enregistrés."},
+           "saw": "Nouvelle photo d'un arbre enregistré.", "saws": "{n} nouvelles photos de vos arbres enregistrés."},
     "es": {"visitor": "Un visitante",
            "tree": "Tu árbol está en el mapa.", "trees": "{n} árboles que añadiste están en el mapa.",
            "like": "A {who} le gusta tu foto.", "likes": "A {n} personas les gustan tus fotos.",
@@ -131,7 +133,7 @@ TEXT = {
            "post": "{who} compartió un árbol.", "posts": "{n} fotos nuevas de personas a las que sigues.",
            "like_more": "A {who} y a {n} más les gustan tus fotos.",
            "follower_more": "{who} y {n} más han empezado a seguirte.",
-           "saw": "{who} fotografió un árbol que guardaste.", "saws": "{n} fotos nuevas de árboles que guardaste."},
+           "saw": "Nueva foto de un árbol que guardaste.", "saws": "{n} fotos nuevas de árboles que guardaste."},
     "it": {"visitor": "Un visitatore",
            "tree": "Il tuo albero è sulla mappa.", "trees": "{n} alberi che hai aggiunto sono sulla mappa.",
            "like": "A {who} piace la tua foto.", "likes": "A {n} persone piacciono le tue foto.",
@@ -141,7 +143,7 @@ TEXT = {
            "post": "{who} ha condiviso un albero.", "posts": "{n} nuove foto dalle persone che segui.",
            "like_more": "A {who} e ad altri {n} piacciono le tue foto.",
            "follower_more": "{who} e altri {n} hanno iniziato a seguirti.",
-           "saw": "{who} ha fotografato un tuo albero salvato.", "saws": "{n} nuove foto di alberi che hai salvato."},
+           "saw": "Nuova foto di un tuo albero salvato.", "saws": "{n} nuove foto di alberi che hai salvato."},
     "pt": {"visitor": "Um visitante",
            "tree": "A tua árvore está no mapa.", "trees": "{n} árvores que adicionaste estão no mapa.",
            "like": "{who} gostou da tua foto.", "likes": "{n} pessoas gostaram das tuas fotos.",
@@ -151,7 +153,7 @@ TEXT = {
            "post": "{who} partilhou uma árvore.", "posts": "{n} fotos novas de pessoas que segues.",
            "like_more": "{who} e mais {n} gostaram das tuas fotos.",
            "follower_more": "{who} e mais {n} começaram a seguir-te.",
-           "saw": "{who} fotografou uma árvore que guardaste.", "saws": "{n} fotos novas de árvores que guardaste."},
+           "saw": "Nova foto de uma árvore que guardaste.", "saws": "{n} fotos novas de árvores que guardaste."},
     "ja": {"visitor": "訪問者",
            "tree": "あなたの木が地図に載りました。", "trees": "追加した木{n}本が地図に載りました。",
            "like": "{who}さんがあなたの写真にいいねしました。", "likes": "{n}人があなたの写真にいいねしました。",
@@ -161,7 +163,7 @@ TEXT = {
            "post": "{who}さんが木をシェアしました。", "posts": "フォロー中の人の新しい写真が{n}枚あります。",
            "like_more": "{who}さんと他{n}人があなたの写真にいいねしました。",
            "follower_more": "{who}さんと他{n}人があなたをフォローしました。",
-           "saw": "あなたが保存した木を{who}さんが撮影しました。", "saws": "保存した木の新しい写真が{n}枚あります。"},
+           "saw": "保存した木の新しい写真があります。", "saws": "保存した木の新しい写真が{n}枚あります。"},
     "ko": {"visitor": "방문자",
            "tree": "추가한 나무가 지도에 올라갔어요.", "trees": "추가한 나무 {n}그루가 지도에 올라갔어요.",
            "like": "{who}님이 회원님의 사진에 하트를 눌렀어요.", "likes": "{n}명이 회원님의 사진에 하트를 눌렀어요.",
@@ -171,7 +173,7 @@ TEXT = {
            "post": "{who}님이 나무를 공유했어요.", "posts": "팔로우하는 사람들의 새 사진이 {n}장 있어요.",
            "like_more": "{who}님 외 {n}명이 회원님의 사진에 하트를 눌렀어요.",
            "follower_more": "{who}님 외 {n}명이 회원님을 팔로우하기 시작했어요.",
-           "saw": "저장한 나무를 {who}님이 촬영했어요.", "saws": "저장한 나무의 새 사진이 {n}장 있어요."},
+           "saw": "저장한 나무의 새 사진이 있어요.", "saws": "저장한 나무의 새 사진이 {n}장 있어요."},
 }
 
 
@@ -354,6 +356,10 @@ def message(item, lang, names, miles=False, form=""):
     said = trees[0].get("said") if trees else None
     known_as = [((names.get(t.get("tree_id")) or {}).get(short)) or t.get("tree_name") for t in trees]
     body = cut(said) if said else ", ".join(dict.fromkeys(n for n in known_as if n))
+    if key == "saw" and body:  # saved for a journey, perhaps: say where it stands
+        place = (push_trees.trees().get(trees[0].get("tree_id")) or {}).get("place", "").split(",")[0]
+        if place and not push_trees.says(body, place):
+            body += ", " + place
     return {"title": words(lang, key, **args).rstrip(".。"), "body": body,
             "link": link or "/activity", "kind": kind, "image": None} | tag
 
@@ -410,7 +416,7 @@ def gather(users, oldest):
     posts = _in(f"/rest/v1/feed?select=tree_id,tree_name,url,user_id,added_at&hidden=is.false&added_at=gt.{at}&order=added_at",
                 "user_id", {r["followee"] for r in i_follow})
     # Their saved trees: a new photograph of one.
-    saves = _in("/rest/v1/saves?select=user_id,tree_id&order=user_id,tree_id", "user_id", users)
+    saves = _in("/rest/v1/saves?select=user_id,tree_id,created_at&order=user_id,tree_id", "user_id", users)
     shots = _in(f"/rest/v1/feed?select=tree_id,tree_name,url,user_id,added_at&kind=eq.photo&hidden=is.false&added_at=gt.{at}&order=added_at",
                 "tree_id", {r["tree_id"] for r in saves})
     blocks = {(r["blocker"], r["blocked"]) for r in
@@ -456,11 +462,12 @@ def gather(users, oldest):
     mine_to_follow = {(r["follower"], r["followee"]) for r in i_follow}
     keepers = {}
     for r in saves:
-        keepers.setdefault(r["tree_id"], []).append(r["user_id"])
+        keepers.setdefault(r["tree_id"], []).append((r["user_id"], r["created_at"]))
         got[r["user_id"]]["kept"].append(r["tree_id"])
     for r in shots:
-        for u in keepers.get(r["tree_id"], ()):
-            if heard(u, r["user_id"]):
+        for u, kept_at in keepers.get(r["tree_id"], ()):
+            # What was on the page when they saved it is no news to them (2026-12-27).
+            if heard(u, r["user_id"]) and when(r["added_at"]) > when(kept_at):
                 got[u]["saved"].append({"tree_id": r["tree_id"], "tree_name": r["tree_name"], "url": r["url"],
                                         "who": people.get(r["user_id"]), "who_id": r["user_id"],
                                         "followed": r["user_id"] in people and (u, r["user_id"]) in mine_to_follow,

@@ -129,18 +129,45 @@ class Push(unittest.TestCase):
 
     def test_a_saved_tree_photographed(self):
         m = P.message(plan(settings(), saved=[ev("Sanne")])[0], "nl", {"x_001": {"nl": "De treurceder"}})
-        self.assertEqual((m["title"], m["body"]), ("Sanne fotografeerde een boom die je bewaarde", "De treurceder"))
+        self.assertEqual((m["title"], m["body"]), ("Nieuwe foto van je bewaarde boom", "De treurceder"))
         self.assertEqual(plan(settings(), saved=[ev(), ev(who_id="u2")])[0][1], "saws")
         # Somebody they follow: told once, under that switch.
         pal = ev() | {"followed": True}
         self.assertEqual([g[0] for g in plan(settings(), posts=[ev()], saved=[pal])], ["following"])
         self.assertEqual([g[0] for g in plan(settings(following=False), posts=[ev()], saved=[pal])], ["saved"])
 
+    def test_a_saved_tree_far_away_never_reads_as_near_by(self):
+        """Hidde, 2026-12-27, in Baarn: "Tall Fig 9178 photographed a tree you saved" was cut before
+        "saved" on his iPhone, and nothing said Dublin."""
+        dublin = ev("Tall Fig 9178") | {"tree_id": "dub_005", "tree_name": "The Provost's Plane"}
+        m = P.message(plan(settings(), saved=[dublin])[0], "en", {})
+        self.assertEqual((m["title"], m["body"]), ("New photo of a tree you saved", "The Provost's Plane, Dublin"))
+        for lang in P.TEXT:  # whole on one line of an iPhone, whoever took it
+            title = P.message(plan(settings(), saved=[dublin])[0], lang, {})["title"]
+            self.assertLessEqual(len(title), P.push_trees.TITLE_MAX.get(lang, 38), (lang, title))
+
+    def test_a_photo_from_before_the_save_is_no_news(self):
+        def fake(path, column, ids, step=80):
+            table = path.split("/rest/v1/")[1].split("?")[0]
+            if table == "saves":
+                return [{"user_id": "me", "tree_id": "old", "created_at": "2026-12-27T15:35:17.86+00:00"},
+                        {"user_id": "me", "tree_id": "new", "created_at": "2026-12-27T14:00:00+00:00"}]
+            if table == "feed" and "kind=eq.photo" in path:
+                return [{"tree_id": t, "tree_name": t, "url": "/", "user_id": "pal", "added_at": "2026-12-27T14:26:46+00:00"} for t in ("old", "new")]
+            return []
+        real, P._in = P._in, fake
+        try:
+            got = P.gather(["me"], BEFORE)["me"]
+        finally:
+            P._in = real
+        self.assertEqual([x["tree_id"] for x in got["saved"]], ["new"])
+        self.assertEqual(got["kept"], ["old", "new"])  # both still count as saved
+
     def test_gather_finds_what_they_saved_and_added(self):
         def fake(path, column, ids, step=80):
             table = path.split("/rest/v1/")[1].split("?")[0]
             if table == "saves":
-                return [{"user_id": "me", "tree_id": "u1"}]
+                return [{"user_id": "me", "tree_id": "u1", "created_at": BEFORE}]
             if table == "sightings":
                 return [{"id": "s1", "user_id": "me", "tree_id": "own", "added": True}]
             if table == "profiles":

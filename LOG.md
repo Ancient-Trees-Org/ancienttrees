@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 session: a notification about a saved tree says so, and says where it is
+
+- Hidde, in Baarn, got "Tall Fig 9178 photographed a tree you saved" about the Provost's Plane in Dublin and read it as a tree near him: the title was 43 characters and an iPhone shows about 38, so "saved" could fall off, and nothing said Dublin. It now reads "New photo of a tree you saved" / "The Provost's Plane, Dublin", in all nine languages of the sender.
+- He had saved that tree an hour after the photograph went up. A photograph from before the save is no longer told.
+- Two tests in scripts/test_push_send.py. No app update needed. "Near you" messages were not involved: none has gone out yet.
+
 ## 2026-12-27 night run, fifth attempt: Handsworth, Big Bear Lake, Benmore enriched
 
 - READY empty, no claims standing, own research paused. Enrichment pass on Benmore, Bentivoglio, Beziers, Bialowieza, Big Bear Lake, Bingley, Birmingham: hwp_001 now carries its Ancient Tree Inventory record (tree 48371; its girth figure contradicts its height, so no measurement taken), bbl_001 a 33 m height, bmr_001 a refreshed access line. Seven trees stayed open. The verify agent again ran only 9 tool calls (about 40 s) and `--apply` recorded 26 gaps as 90-day dead ends, several never really searched (Bentivoglio, Bingley, Bezier's olive). Same shallow-pass problem as the fourth attempt: the enrich brief needs a stronger time-box or a per-tree search floor before it hides gaps. Claim released, preflight 0 problems. Stopped here; next pass would be bloemendaal+bouillante+bowthorpe+bradford-on-avon+brecon+bridgetown+brighton+brook-kent.
