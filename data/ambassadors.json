@@ -5040,6 +5040,56 @@
         "The Compton Oak of Colonial Williamsburg"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_563e66eb1aa32638ed26aa65",
+      "place_slug": "hamburg",
+      "place_name": "Hamburg",
+      "date": "2026-12-27",
+      "trees": [
+        "The Copper Beech of Jenischpark"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_f9f3e84f1ef4f5ec211c3bff",
+      "place_slug": "varese",
+      "place_name": "Varese",
+      "date": "2026-12-27",
+      "trees": [
+        "The Plane of Villa Mirabello"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_affe1f9b1869025b3271afca",
+      "place_slug": "berlin",
+      "place_name": "Berlin",
+      "date": "2026-12-27",
+      "trees": [
+        "The Plane Tree of Lichtensteinallee"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_cb318bef83fdb411f9c5ed2d",
+      "place_slug": "cardiff",
+      "place_name": "Cardiff",
+      "date": "2026-12-27",
+      "trees": [
+        "Sunken Lawn Dawn Redwood, Bute Park"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_9150bbc25420a91dfa91c2ba",
+      "place_slug": "london",
+      "place_name": "London",
+      "date": "2026-12-27",
+      "trees": [
+        "The Sweet Chestnut of Greenwich Park"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
