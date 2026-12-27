@@ -5803,19 +5803,15 @@
    ]
   },
   "p_40a09a3a1ced0026380e32c1": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-27",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "b08261ba-1832-4846-888a-190bc5709166",
      "tree_id": "nyc_015",
-     "tree_name": "The Kansas Hawthorn of the Lily Pool",
-     "city": "New York",
-     "city_slug": "new-york",
-     "display_name": null,
-     "live": "2026-12-27"
+     "mailed": "2026-12-27"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
