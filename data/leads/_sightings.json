@@ -25682,6 +25682,76 @@
    "seen": "2026-12-27",
    "judged": "2026-12-27",
    "published_as": "vojens/voj_001"
+  },
+  {
+   "sighting_id": "b623bb7e-8e12-474a-aab5-8a666488bc68",
+   "user_id": "p_8c52e21253b2eed7a5eefa74",
+   "mine": false,
+   "name": "Weeping Beech at Tørning Mølle",
+   "unsure_among": null,
+   "species": "Weeping Beech",
+   "age": "197",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Tree in the park at the historic mill at Tørning Mølle",
+   "latitude": 55.2373620348763,
+   "longitude": 9.3740601708385,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_8c52e21253b2eed7a5eefa74/B623BB7E-8E12-474A-AAB5-8A666488BC68.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b623bb7e-8e12-474a-aab5-8a666488bc68-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 80,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-27"
+  },
+  {
+   "sighting_id": "697a7021-11e7-4661-a702-010ab92b30a6",
+   "user_id": "p_563e66eb1aa32638ed26aa65",
+   "mine": false,
+   "name": "The Nørresø Beech",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 55.1453695,
+   "longitude": 10.3855216666667,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_563e66eb1aa32638ed26aa65/697A7021-11E7-4661-A702-010AB92B30A6.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/697a7021-11e7-4661-a702-010ab92b30a6-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-27"
   }
  ]
 }

@@ -2875,6 +2875,23 @@
     "species": "Rubber Fig"
    }
   },
+  "543e385c-81ee-4220-b99c-5ec993b5ec35": {
+   "seen_at": "2026-12-27T14:19:48",
+   "tree": "vojens/voj_001",
+   "values": {
+    "age": "227",
+    "girth_cm": null,
+    "lat": 55.237375,
+    "lng": 9.374065,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Sweet Chestnut",
+    "note": "505a853f3f91fbbd",
+    "species": "Sweet Chestnut"
+   }
+  },
   "5448d534-dcde-45d8-bc09-d6c316ef2ac0": {
    "seen_at": "2026-12-12T11:07:02",
    "tree": "velletri/vlt_001",
