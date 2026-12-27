@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-27, makers, second round (session, with Hidde)
+
+The Makers tab on the local press map went from 155 to 349 people, 194 of them new, in 25 countries: newsletter writers, link letters and accounts with a following of their own. Every row says how big they are (when a number could be read), an example, how to reach them and what to doubt. Six who already wrote about us were added and carry the date.
+
+- New per country: US 66, UK 23, Japan 13, Italy, France and Germany 10 each, Netherlands 8, Australia 7, Canada and Ireland 6 each, the other fifteen 1 to 5.
+- Dry: Austria and Croatia gave nothing worth keeping; American news explainers rarely pass on other people's finds, link letters do.
+- Not checked: most follower numbers come from search results or their own pages and were not read a second time. Instagram shows no activity date without an account, so that gap from round one stays open. The map was looked at in a separate Chrome window, not in Hidde's own, whose extension was not connected.
+- The list itself is private (data/outreach-creators.json, in the private store). Nobody was written to.
+
 ## 2026-12-27 session with Hidde: the automatic iPhone rerun no longer ends a newer run
 
 - Nothing changed for readers. The first automatic rerun (ios-again.yml) worked, but it asked for an older run again and that cancelled run 1505, the test of a newer change. scripts/ci_no_mac.py now leaves an old run alone when a newer one exists; a test in scripts/test_ci_no_mac.py holds it.
