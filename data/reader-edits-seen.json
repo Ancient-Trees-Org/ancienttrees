@@ -4139,6 +4139,22 @@
     "species": "Myrtle Beech"
    }
   },
+  "7c3ab911-2013-4cca-a7a9-17047acb6ba2": {
+   "seen_at": "2026-12-27T09:33:35",
+   "tree": "werder-havel/wer_001",
+   "values": {
+    "age": "no idea",
+    "girth_cm": 450,
+    "lat": 52.379527,
+    "lng": 12.941621,
+    "months": [
+     12
+    ],
+    "name": "An Oak tree on Insel Werder",
+    "note": null,
+    "species": "Pedunculate Oak"
+   }
+  },
   "7c5a5865-9794-42a4-a6d6-0bb5bfd8f6c4": {
    "seen_at": "2026-12-02T07:51:51",
    "tree": "glenmoore/gle_002",
