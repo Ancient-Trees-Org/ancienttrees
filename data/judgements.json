@@ -65,6 +65,28 @@
    "agreed": null
   },
   {
+   "id": "sight:ae1385f2-81dd-4a8c-a2b8-feb082d4b85b",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Himalayan Cedar of Yanaka",
+   "city": "Tokyo",
+   "species": "Himalayan Cedar (Cedrus deodara)",
+   "photo": "out/sightings/ae1385f2-81dd-4a8c-a2b8-feb082d4b85b.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 17,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Himalayan Cedar (Cedrus deodara)"
+   },
+   "verdict": "publish",
+   "reason": "Looked at all four photographs: the whole deodara at the Yanaka street junction by the old wooden houses and temple gate, plainly our tree; lead on tok_012, which had none, plus trunk, base and the ward's Landscape Important Tree plaque (2018) in the gallery; plaque read into the story.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

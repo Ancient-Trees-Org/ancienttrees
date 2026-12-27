@@ -11,6 +11,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 reader judge: the Yanaka cedar gets its first photographs
+
+New on the site: tokyo/tok_012, The Himalayan Cedar of Yanaka, had no photograph and now leads with a reader's daylight shot of the whole tree at its street junction (sighting ae1385f2, sent through the app). Their three further photographs (looking up the stems, the base, the ward's plaque) are in the gallery, the plaque marked as a sign. The plaque says Taito ward designated it a Landscape Important Tree on 20 March 2018. That is now a sentence in the story, in English and Japanese, and a source line, with the plaque's text in `verify_notes`. The pin stays as it was: confirmed, 17 m from the photograph's point. No copyright notices, reports, note checks, edits, feedback or readers' words were open. The 12 leads with status `lead` and no hold all date from September and October and are our own account's photographs (`mine`) or old retired entries, so this run did not judge them again. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-27 reader judge: a banyan in Mysuru goes live
 
 New on the site: mysuru/mys_001, The Banyan of Central Mysuru. It is an Indian banyan on a curtain of aerial roots beside an open parking ground, sent through the app (sighting b132716d). The photograph was viewed and is the lead. The pin was placed by hand, so it is approximate. The reader's 3 m girth is in the story as theirs. A new one-tree place with intro, question texts, three FAQ and its eight app titles. No register or encyclopaedia entry nearby. India is out of focus for our own research, not for a reader's tree. No copyright notices, reports, note checks, edits, feedback or readers' words were open. `reader_backlog.py --unjudged` is empty at the start and at the end.

@@ -4544,6 +4544,41 @@
    },
    "tree": "chattahoochee-national-forest/gnp_001"
   },
+  "ae1385f2-81dd-4a8c-a2b8-feb082d4b85b": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "tok_012-the-himalayan-cedar-of-yanaka-ae1385f2-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-27",
+     "file": "tok_012-the-himalayan-cedar-of-yanaka-ae1385f2-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-27",
+     "file": "tok_012-the-himalayan-cedar-of-yanaka-ae1385f2-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the forked upper stems, one main trunk splitting into several upright leaders",
+     "in_new": "centre, looking straight up the trunk",
+     "in_old": "centre, the leaders rising above the wires"
+    },
+    "2": {
+     "cannot_tell_why": "sign"
+    },
+    "3": {
+     "feature": "the low skirt of drooping cedar sprays around the base of the trunk, below three upright stems",
+     "in_new": "the bushy green skirt filling the lower frame, stems above",
+     "in_old": "the bushy lower growth at the trunk's foot, bottom centre"
+    }
+   },
+   "tree": "tokyo/tok_012"
+  },
   "ae685cbf-6c8f-4f8b-b347-dc2c55d5707f": {
    "extras": {
     "1": {

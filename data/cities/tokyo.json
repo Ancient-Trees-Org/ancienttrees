@@ -555,20 +555,74 @@
       "verified_sources": [
         "https://t-navi.city.taito.lg.jp/spot/1122",
         "https://journeytotrees.com/2020/02/23/kyoju007/",
-        "https://tms-media.jp/posts/20647/"
+        "https://tms-media.jp/posts/20647/",
+        "Plaque at the tree by Taito ward (Landscape Important Tree, designated 2018-03-20), photographed by a reader 2026-12-27"
       ],
       "access": "Free, no gate at all: the tree stands on public land at a small triangular street junction in Yanaka, beside what was a bakery, and is visible and reachable at any hour.",
       "transport": "Nippori Station (JR Yamanote Line / Keisei Line), roughly a 10 minute walk through the Yanaka Ginza area",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "This Himalayan cedar began as a pot plant. Around 1926 the grandfather of the Mikado bread shop grew it in a container and watered it with the water left over from rinsing rice. When it outgrew the pot he planted it on the corner by the shop. It is now twenty metres tall and four metres round, and it fills the whole junction.\n\nTaito ward has protected it since 2006 and gives its age as 90 years, while a survey in 2020 recorded 100. A typhoon in October 2019 tore off about a third of the crown and closed the road for days. The ward has pruned it since, and by September 2024 it had been braced against storms.",
+      "story": "This Himalayan cedar began as a pot plant. Around 1926 the grandfather of the Mikado bread shop grew it in a container and watered it with the water left over from rinsing rice. When it outgrew the pot he planted it on the corner by the shop. It is now twenty metres tall and four metres round, and it fills the whole junction.\n\nTaito ward has protected it since 2006 and gives its age as 90 years, while a survey in 2020 recorded 100. A typhoon in October 2019 tore off about a third of the crown and closed the road for days. The ward has pruned it since, and by September 2024 it had been braced against storms. On 20 March 2018 the ward also designated it a Landscape Important Tree.",
+      "verify_notes": "Plaque on the trunk, photographed by a reader 2026-12-27: '景観重要樹木 / ヒマラヤスギ / 平成30年3月20日 指定 / 台東区' (Landscape Important Tree, Himalayan cedar, designated 20 March 2018 (Heisei 30), Taito ward). The story's 2006 protection comes from the sources above; the plaque's 2018 designation under the Landscape Act reads as a separate, later listing.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/tok_012-the-himalayan-cedar-of-yanaka.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+        "sighting_id": "ae1385f2-81dd-4a8c-a2b8-feb082d4b85b",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The whole cedar in daylight, rising from a small street junction between low old wooden houses and a temple gate, the multi-stemmed crown above the overhead wires; the tree is the subject and nobody is in frame. Species seen: Drooping blue-green needle sprays, layered cedar habit, grey furrowed bark on several upright stems: Cedrus deodara. Fits the description: A big cedar, about twenty metres tall, filling a small triangular junction of low wooden houses on an open street, with a temple gate and stone pillar beside it, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
-      "how_to_recognise": "You can recognise it by the size, twenty metres tall and four metres round, filling a small triangular junction of low wooden houses. It stands on the open street at the door of the old Mikado bread shop in Yanaka."
+      "how_to_recognise": "You can recognise it by the size, twenty metres tall and four metres round, filling a small triangular junction of low wooden houses. It stands on the open street at the door of the old Mikado bread shop in Yanaka.",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tok_012-the-himalayan-cedar-of-yanaka-ae1385f2-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+          "sighting_id": "ae1385f2-81dd-4a8c-a2b8-feb082d4b85b-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tok_012-the-himalayan-cedar-of-yanaka-ae1385f2-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+          "sighting_id": "ae1385f2-81dd-4a8c-a2b8-feb082d4b85b-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tok_012-the-himalayan-cedar-of-yanaka-ae1385f2-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bdfac487c7d7061ea2245601",
+          "sighting_id": "ae1385f2-81dd-4a8c-a2b8-feb082d4b85b-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     },
     {
       "id": "tok_013",
