@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run, third attempt: same state, nothing shipped
+
+No product change. No claims standing, READY 0, health.py green, pagegaps only species pages (cut from Google), recognise --stuck empty, enrich next still the off-roster batch. Nothing written or published. Cost: session work, 0 agent tokens.
+
 ## 2026-12-27 night run, second attempt: still nothing on the ladder
 
 No product change. Pulled, no claims standing, leads.py --ready is 0, health.py green, nothing over 24h from readers. The write shelf is stale or duplicate files: of the verified-not-published files only boston-common (1 written), taiwan (1) and wexford (1) are real, the rest sit within 50 m of a live tree or claim a live id, so they are not written. Own research is paused and enrichment's next batch is off the roster. Cost: session work, 0 agent tokens.
