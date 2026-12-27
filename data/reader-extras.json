@@ -3701,6 +3701,23 @@
    },
    "tree": "hillerod/hlr_001"
   },
+  "8fc724b5-1861-4c99-b549-ef24f98cb9e8": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "lcr_001-the-earpod-tree-at-the-liberia-crossroads-8fc724b5-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the bust on its white plinth against the base of the trunk",
+     "in_new": "centre, at the foot of the trunk",
+     "in_old": "centre, at the foot of the trunk"
+    }
+   },
+   "tree": "liberia-costa-rica/lcr_001"
+  },
   "8fcb5cde-944b-4d35-a9bd-79412712a8db": {
    "extras": {
     "1": {

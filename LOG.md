@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: an earpod tree in the middle of a Liberia street crossing goes live (lcr_001)
+
+- New on the map: The Earpod Tree at the Liberia Crossroads (liberia-costa-rica/lcr_001), Guanacaste, Costa Rica. It is a great guanacaste that stands on an island where two streets meet, with a small bust on a white plinth at its foot. The pin is confirmed from the phone's own location, and both of the reader's photographs are up (the wider view leads). It is a new one-tree place, so it has a tree page but no place page. Age and size are left open for readers. A web search found nothing on this street tree or on whom the bust shows, so the story names neither.
+- Note check on ist_026, flagged `given`: everything it says (the plaque, the teahouse garden, the stream) is already on the page, so it was closed `holds`.
+- No copyright notices, reports, reader edits or other leads were waiting. `reader_backlog.py --unjudged` was empty at start and end. Titles applied in the app's eight languages. qa, preflight and i18ncheck are clean.
+
 ## 2026-12-27 reader judge: a monumental tree in a Beykoz village teahouse goes live (ist_026)
 
 - New on the map: The Monumental Tree of Mahmut Şevket Paşa (istanbul/ist_026). It is a big tree, bare in winter, in the garden of the village teahouse in Mahmut Şevket Paşa, Beykoz. A plaque on it says "ANIT AĞAÇ" (protected monumental tree). The pin is confirmed from the photograph's own location. The reader's whole view of the tree leads and their trunk-and-plaque photograph is in the gallery. Species is left open for readers. The age (about 300 years) and girth (5 m) are given as the visitor's. Istanbul now has 26 trees, and its counts in the meta and FAQ follow.

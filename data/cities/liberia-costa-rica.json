@@ -1,0 +1,92 @@
+{
+  "city": "Liberia, Costa Rica",
+  "country": "Costa Rica",
+  "status": "needs_curation",
+  "intro": "Liberia is the capital of Guanacaste, the dry northwestern province of Costa Rica, named after the guanacaste or earpod tree that is also the country's national tree. A visitor sent us one of the town's own: a great earpod standing in the middle of a street crossing, the roads parted around it and a small bust on a white plinth at its foot.",
+  "meta_description": "An earpod tree, Costa Rica's national tree, standing in the middle of a street crossing in Liberia, Guanacaste: where it is and what we know.",
+  "hero_tree_id": "lcr_001",
+  "oldest_tree_id": "lcr_001",
+  "trees": [
+    {
+      "id": "lcr_001",
+      "name": "The Earpod Tree at the Liberia Crossroads",
+      "species": "Earpod Tree (Enterolobium cyclocarpum)",
+      "location": {
+        "address": "In the middle of a street crossing, Liberia, Guanacaste",
+        "latitude": 10.6265182841735,
+        "longitude": -85.4391390392012,
+        "neighbourhood": "Liberia"
+      },
+      "story": "This earpod tree, the guanacaste that gave its name to the province and is Costa Rica's national tree, stands in the middle of a street crossing in Liberia, with the roads parted around it. A small bust on a white plinth stands at its foot.",
+      "how_to_recognise": "A huge pale trunk on an island where two residential streets meet, forking low into a wide feathery crown over the roofs, a bust on a white plinth against its base and power lines running past.",
+      "access": "Free. It stands in the street itself; seen from the pavements around it.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-27, with two photographs of the tree taken in December 2026 and the phone's own location (sighting 8fc724b5-1861-4c99-b549-ef24f98cb9e8)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "8fc724b5-1861-4c99-b549-ef24f98cb9e8",
+        "date": "2026-12-27"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "8fc724b5-1861-4c99-b549-ef24f98cb9e8",
+        "moved_m": 0,
+        "date": "2026-12-27",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader (8fc724b5-1861-4c99-b549-ef24f98cb9e8, through the app, location_kind device). Photographs viewed: the whole tree from the street, a massive pale trunk forking low into a broad crown of fine bipinnate leaves, standing on the corner where two streets meet, a bust on a white plinth at its foot, houses and power lines around; sunny daylight, colour. The second photograph shows the same trunk and bust from closer. The reader named it 'Earpod Tree in Liberia', species 'Earpod Tree'; the foliage fits Enterolobium cyclocarpum. No register entry or article within 300 m (corroborate.py); a web search found the park guanacaste of central Liberia but nothing on this street tree or whom the bust shows, so neither is named. Published under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lcr_001-earpod-tree-of-the-liberia-crossroads.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "season_seen": "green",
+        "people_shown": false,
+        "sign_subject": false,
+        "source": "contributor",
+        "contributor_user_id": "p_fa3bbdd0008f37ec3c406fa8",
+        "sighting_id": "8fc724b5-1861-4c99-b549-ef24f98cb9e8",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-27, through the app); viewed and approved on 2026-12-27: the whole tree at the street crossing. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lcr_001-the-earpod-tree-at-the-liberia-crossroads-8fc724b5-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_fa3bbdd0008f37ec3c406fa8",
+          "sighting_id": "8fc724b5-1861-4c99-b549-ef24f98cb9e8-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The earpod tree in the middle of a street crossing in Liberia, Guanacaste, Costa Rica: where it stands and what we know about it.",
+  "question_answer": "The Earpod Tree at the Liberia Crossroads stands in the middle of a street crossing in Liberia, the capital of Guanacaste province in northwestern Costa Rica. It can be seen free from the pavements around it.",
+  "question_context": "A visitor sent us this tree from Liberia, the capital of Guanacaste in northwestern Costa Rica. It is an earpod tree, Enterolobium cyclocarpum, which Costa Ricans call the guanacaste: the tree gave the province its name and has been the national tree since 1959. Earpods grow fast and wide in the dry lowlands of the Pacific side, and old ones spread crowns far broader than they are tall. This one stands in the street itself, on an island where two residential streets meet, so the traffic goes round it rather than the tree making way. Its pale trunk forks low into a crown that shades the crossing and the roofs on either side, and a small bust on a white plinth stands against its base. We do not yet know whom the bust shows, how old the tree is or how big it has grown. If you know, tell us on the tree's page and we will add it. The pin is where the visitor stood to photograph it.",
+  "faq": [
+    {
+      "q": "Can I visit the earpod tree at the Liberia crossroads?",
+      "a": "Yes. It stands in the middle of a street crossing in Liberia and can be seen free from the pavements around it."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "An earpod tree, Enterolobium cyclocarpum, known in Costa Rica as the guanacaste. It gave Guanacaste province its name and is the country's national tree."
+    },
+    {
+      "q": "How old is it?",
+      "a": "We do not know yet. If you know its age or girth, tell us on the tree's page and we will add it."
+    }
+  ]
+}

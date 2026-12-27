@@ -595,6 +595,34 @@
    "agreed": null
   },
   {
+   "id": "lead:8fc724b5-1861-4c99-b549-ef24f98cb9e8",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "Earpod Tree in Liberia",
+   "city": null,
+   "species": "Earpod Tree",
+   "photo": "p_fa3bbdd0008f37ec3c406fa8/8FC724B5-1861-4C99-B549-EF24F98CB9E8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Earpod Tree"
+   },
+   "verdict": "publish",
+   "reason": "A great earpod tree standing in the middle of a street crossing in Liberia, Costa Rica, a bust at its foot; whole tree in daylight, exact phone GPS fix. Live as liberia-costa-rica/lcr_001 with both photographs.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",
