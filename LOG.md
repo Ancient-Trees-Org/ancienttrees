@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-27 night run: one enrichment pass, two access lines
+
+- Rungs 1 and 2 were clear (no reader backlog, health.py green). Took rung 5: enrichment of London, Aihole, Akaroa, Albuquerque, Alerce Costero, Algiers, Alstonville, Alum Creek and Ames.
+- Two access lines improved: akr_001 (Montgomery Park totara: easy 10-minute return walk, no dogs, parking directions from DOC) and alg_001 (Tarzan Tree: paid entry to the Jardin d'Essai du Hamma, hours to check). The agent also found akr_001's NZ Tree Register record (CR/1424, girth 819 cm, height 19.8 m) but it was not applied, because the brief listed no register gap for that tree. Worth a later look.
+- The agent ran out of its time-box before reaching lon_094, abq_001, aln_001, acw_001 and amw_001, yet enrich.py --apply recorded all 25 briefed gaps as 90-day dead ends. Those five trees were never examined and their gaps are hidden for 90 days. Preflight is at 0 problems.
+- No more rungs taken this window; no tree added.
+
 ## 2026-12-27 reader judge: nothing from readers, one test upload turned away
 
 - No reader's tree, photograph, report, note check, edit or feedback was waiting. reader_backlog --unjudged was empty at the start and at the end.
