@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-27 session with Hidde: the red iPhone and Android tests repaired
+
+- Nothing a visitor sees changed. All four faults were in the tests or in GitHub.
+- **iPhone, notifications**: the test helper closed the page it had just opened, because it only looked for a sheet (Kit/LaunchSheet.swift now counts pushed pages too; the same helper opens Privacy). **iPhone, ambassador seat**: the walk asked about a button below the screen's edge; it scrolls first, and pulls the city's list to the full page itself. Full run 51935283472 green, both iOS versions.
+- **iPhone, no Mac at GitHub**: at least three red runs of 24 and 25 December had jobs that never got a machine. ios-again.yml with scripts/ci_no_mac.py asks for those jobs again, two more times at most; a failed test stays red.
+- **Android**: Android itself sometimes never opened or closed a screen and the test waited for ever. Every walk now opens the app through Launches.kt (`openApp`, `walkRule`), and CI runs scripts/android_walk.py, ButtonWalk screen by screen, signed out and signed in beside each other. Only a hang inside Android's own opening or closing is walked once more, with a note; a second failure is red. All 32 ButtonWalk screens passed on CI without a second try (run 51936309304).
+- That run's one failure came from the new test clock: the share walk slept while the app was drawing the card. Repaired, passed twice on the emulator; the run on main has to confirm it.
+- My trees, where CI hung on 25 December, was walked on the emulator signed in and signed out: no fault in the app found.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
