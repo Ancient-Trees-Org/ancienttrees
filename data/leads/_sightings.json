@@ -25821,9 +25821,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-27"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-27: the whole tree, bare in winter, a thick leaning trunk opening into a tall crown of upright limbs, standing in the railed garden of the Beykoz municipality's village teahouse (signboard 'Koy Kahvesi, Mahmut Sevket Pasa') with a low white building behind; overcast daylight, colour. A second photograph shows the mossy trunk in a round brick-capped bed with a brass plaque reading 'ANIT AGAC'; the two smaller lines under it are too blurred to read. Live as istanbul/ist_026 under the closed list.",
+   "seen": "2026-12-27",
+   "judged": "2026-12-27",
+   "published_as": "istanbul/ist_026"
   }
  ]
 }

@@ -3,9 +3,9 @@
   "country": "Turkey",
   "status": "needs_curation",
   "intro": "Istanbul's most storied trees were not supposed to be the ones that survived. The plane that watched Mehmed the Conqueror ride into the fallen city in 1453 stood in Topkapı Palace's first courtyard until 1928. Dolmabahçe's palace planes were felled for canker disease in 2022. What lived through centuries instead turns out to be humbler: trees inside a university's working forest, a bazaar entrance with a poet living under it since 1964, a plane a 2017 storm knocked flat that gardeners nursed back upright. Istanbul's oldest tree, at roughly 1,300 years, predates the Ottoman conquest by seven centuries.",
-  "meta_description": "Istanbul's oldest tree is a 1,300 year old plane in a university forest. Twenty-four more, from a poet's bazaar tree to a storm survivor, still stand.",
+  "meta_description": "Istanbul's oldest tree is a 1,300 year old plane in a university forest. Twenty-five more, from a poet's bazaar tree to a storm survivor, still stand.",
   "question_answer": "The oldest tree in Istanbul is an Oriental plane growing inside Istanbul University-Cerrahpaşa's forestry research forest in Bahçeköy, Sarıyer, estimated at 1,300 to 1,400 years old. Its trunk measures 4.5 metres across, hollowed out enough that only the outer layer of wood is still doing the work of keeping it alive.",
-  "question_meta": "Istanbul's oldest tree is a 1,300-1,400 year old plane in a Bahçeköy forest. Its story, location, and twenty-four more remarkable trees across the city.",
+  "question_meta": "Istanbul's oldest tree is a 1,300-1,400 year old plane in a Bahçeköy forest. Its story, location, and twenty-five more remarkable trees across the city.",
   "question_context": "Istanbul's claim to its oldest tree comes from an unlikely source: a survey of a university's own working forest rather than a palace garden or a mosque courtyard, the places most of the city's other famous old trees grow. Istanbul University-Cerrahpaşa's Faculty of Forestry maintains an education and research forest in Bahçeköy, on the edge of Belgrad Forest, and when its own foresters dated the Oriental planes growing inside it, they found the oldest at somewhere between 1,300 and 1,400 years, predating the 1453 Ottoman conquest by seven centuries and the university itself by well over a millennium. Sources differ on the exact figure: Hürriyet Daily News quotes forestry academic Süleyman Çoban's estimate of 1,300 years, while Turkish wire coverage of the same survey rounds up to 1,400, with a trunk roughly 4.5 metres across either way. Two more officially protected monumental trees share the same forest, an octopus-shaped plane and a double-trunked specimen roughly half the age. None of the three has a plaque you would notice from the forest road. Getting there: no direct metro; bus from Sarıyer or a taxi from Hacıosman station (M2 line).",
   "faq": [
     {
@@ -18,11 +18,11 @@
     },
     {
       "q": "Are Istanbul's ancient trees free to visit?",
-      "a": "Twenty-three of the twenty-five are free; the Topkapı courtyard plane and the Topkapı yew need a palace ticket. Most stand on open streets, in public parks, or on cemetery and forest land with no entry fee, though the Büyükada cypress requires a ferry ride to reach since the Princes' Islands have no bridge or airport."
+      "a": "Twenty-four of the twenty-six are free; the Topkapı courtyard plane and the Topkapı yew need a palace ticket. Most stand on open streets, in public parks, or on cemetery and forest land with no entry fee, though the Büyükada cypress requires a ferry ride to reach since the Princes' Islands have no bridge or airport."
     },
     {
       "q": "Where do Istanbul's ancient trees cluster?",
-      "a": "Plane trees dominate, a legacy of the Ottoman belief that the empire's founder Osman I dreamed of a plane tree growing from his chest before founding the dynasty. Three of the twenty-five trees on this list grow inside a single protected forest in Bahçeköy."
+      "a": "Plane trees dominate, a legacy of the Ottoman belief that the empire's founder Osman I dreamed of a plane tree growing from his chest before founding the dynasty. Three of the twenty-six trees on this list grow inside a single protected forest in Bahçeköy."
     }
   ],
   "trees": [
@@ -1113,6 +1113,77 @@
         "sighting_id": "a2901909-5cbc-4a06-92fd-c80e6904d13e",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-07, through the app); viewed and approved on 2026-12-07: a view straight up from between four tall straight trunks with thick red-brown fibrous bark leaning in towards each other, a green canopy touched with yellow above, thin climbing stems across the gap, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "ist_026",
+      "name": "The Monumental Tree of Mahmut Şevket Paşa",
+      "species": "species not established",
+      "age_estimate": "about 300 years, by a visitor's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Garden of the village teahouse (Köy Kahvesi), Mahmut Şevket Paşa, Beykoz, Istanbul",
+        "latitude": 41.1519138333333,
+        "longitude": 29.1892533333333,
+        "neighbourhood": "Beykoz"
+      },
+      "story": "A brass plaque on its trunk marks this tree as an anıt ağaç, one of Turkey's protected monumental trees. It stands in the garden of the village teahouse of Mahmut Şevket Paşa, beside the stream that runs through the village, in the forested north of Beykoz on Istanbul's Asian side. A visitor puts it at about 300 years old and five metres round.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-27, with two photographs of the tree taken in December 2026 and the photograph's own location (sighting 36558599-f93e-43ca-9935-b05ddfe8c658)",
+        "Plaque at the tree, 'ANIT AĞAÇ' (monumental tree), photographed by a reader 2026-12-27",
+        "Signboard of the Beykoz municipality's village teahouse, 'Beykoz Belediyesi Köy Kahvesi, Mahmut Şevket Paşa', photographed by a reader 2026-12-27"
+      ],
+      "access": "Free. In the garden of the village teahouse, a public café; the tree can also be seen from the street over the railings.",
+      "how_to_recognise": "Behind the railings of the Köy Kahvesi in the village centre: a thick, leaning, mossy grey trunk in a round brick-capped bed, a small brass plaque on it, rising above the café's roof into a tall crown.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "36558599-f93e-43ca-9935-b05ddfe8c658",
+        "moved_m": 0,
+        "date": "2026-12-27",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "found_by_reader": {
+        "sighting_id": "36558599-f93e-43ca-9935-b05ddfe8c658",
+        "date": "2026-12-27"
+      },
+      "verify_notes": "2026-12-27 reader judge: sent by a reader (36558599-f93e-43ca-9935-b05ddfe8c658, through the app). Photograph viewed: the whole tree, bare in winter, a thick leaning trunk opening into a tall crown of upright limbs, standing in the railed garden of the Beykoz municipality's village teahouse (signboard 'Koy Kahvesi, Mahmut Sevket Pasa') with a low white building behind; overcast daylight, colour. A second photograph shows the mossy trunk in a round brick-capped bed with a brass plaque reading 'ANIT AGAC'; the two smaller lines under it are too blurred to read. Plaque at its foot: 'ANIT AĞAÇ' (two smaller lines below, unreadable in the photograph; no figure taken from them). No register entry or article within 300 m (corroborate.py). Nearest tree of ours is ist_019, 834 m away in the forest by a stream, a different trunk. Published under the closed list for a reader's tree. The reader's own figures: name 'The Mahmut Şevket Paşa ‘anıt ağaç’', age '300 years', girth 500 cm; species not given, and the bare winter crown does not settle it (bark suggests ash or walnut), so readers are asked.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ist_026-monumental-tree-mahmut-sevket-pasa.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1171,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "source": "contributor",
+        "contributor_user_id": "p_5643f9daf574aef8396f769d",
+        "sighting_id": "36558599-f93e-43ca-9935-b05ddfe8c658",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-27, through the app); viewed and approved on 2026-12-27: the whole tree in the teahouse garden. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ist_026-the-monumental-tree-of-mahmut-evket-pa-a-36558599-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1130,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_5643f9daf574aef8396f769d",
+          "sighting_id": "36558599-f93e-43ca-9935-b05ddfe8c658-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "bare"
+        }
+      ]
     }
   ]
 }

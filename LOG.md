@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: a monumental tree in a Beykoz village teahouse goes live (ist_026)
+
+- New on the map: The Monumental Tree of Mahmut Şevket Paşa (istanbul/ist_026). It is a big tree, bare in winter, in the garden of the village teahouse in Mahmut Şevket Paşa, Beykoz. A plaque on it says "ANIT AĞAÇ" (protected monumental tree). The pin is confirmed from the photograph's own location. The reader's whole view of the tree leads and their trunk-and-plaque photograph is in the gallery. Species is left open for readers. The age (about 300 years) and girth (5 m) are given as the visitor's. Istanbul now has 26 trees, and its counts in the meta and FAQ follow.
+- The plaque's two small lines are too blurred to read, so no figure was taken from them. The nearest tree of ours, ist_019, stands 834 m away by a forest stream: a different trunk.
+- Nothing else waited: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was empty at start and end. Titles in the app's eight languages applied. qa, preflight and i18ncheck are clean.
+
 ## 2026-12-27 session: a notification about a saved tree says so, and says where it is
 
 - Hidde, in Baarn, got "Tall Fig 9178 photographed a tree you saved" about the Provost's Plane in Dublin and read it as a tree near him: the title was 43 characters and an iPhone shows about 38, so "saved" could fall off, and nothing said Dublin. It now reads "New photo of a tree you saved" / "The Provost's Plane, Dublin", in all nine languages of the sender.

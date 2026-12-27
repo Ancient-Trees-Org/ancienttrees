@@ -1405,6 +1405,23 @@
    },
    "tree": "ottawa/ott_027"
   },
+  "36558599-f93e-43ca-9935-b05ddfe8c658": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "ist_026-the-monumental-tree-of-mahmut-evket-pa-a-36558599-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the thick trunk leaning right then bending upright, swollen at its foot",
+     "in_new": "the whole frame, the trunk rising from the brick-capped bed in front of the white building",
+     "in_old": "the trunk in the middle, rising behind the café's railings in front of the same white building"
+    }
+   },
+   "tree": "istanbul/ist_026"
+  },
   "36e8a880-dc48-4f47-8fdf-e60c4bbe6a1a": {
    "extras": {
     "1": {

@@ -570,6 +570,31 @@
    "agreed": null
   },
   {
+   "id": "lead:36558599-f93e-43ca-9935-b05ddfe8c658",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "The Mahmut Şevket Paşa ‘anıt ağaç’",
+   "city": null,
+   "species": null,
+   "photo": "p_5643f9daf574aef8396f769d/36558599-F93E-43CA-9935-B05DDFE8C658.jpg",
+   "reader_note": "This is presumably the oldest tree in the village of Mahmut Şevket Paşa nearest Istanbul. It has a sign on it saying ‘ancient tree’ in Turkish, and is protected. It’s located in the garden of the main teahouse just by the river which runs through the center of the village.",
+   "reader_girth_cm": 500,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A big old tree, protected as an anit agac by the plaque on its trunk, in the garden of the village teahouse of Mahmut Sevket Pasa, Beykoz; whole-tree photograph and the photo's own location. Live as istanbul/ist_026 with the trunk-and-plaque photograph in its gallery; species left open for readers.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",
