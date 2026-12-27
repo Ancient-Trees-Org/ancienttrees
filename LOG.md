@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: two winter photographs and an edit on the Wilderness Park tree (Lincoln, Nebraska)
+
+- lne_001: the reader who added it sent two more photographs from a December visit. One looks up the trunk with the crown bare, and the same high fork shows as in their summer lead. It went in the gallery, and the summer photograph in leaf keeps the lead. The blind look could not tell, and nothing spoke against it: 9 m from the pin, same reader. The other photograph shows them posing at the trunk. It went in the gallery as `people_subject` and stays off the Feed.
+- They also edited their tree: species now Bur Oak (Quercus macrocarpa), girth 500 cm. Taken in as their word. The story, intro, question text and FAQ were rewritten to match, and they state the species and girth as the visitor's. verify_notes records our doubt: the leaflets in the summer crown would not fit an oak, though they may belong to neighbouring trees. The page invites a photo of a fallen leaf or an acorn. The tree stays `flagged`.
+- No reports, note checks or feedback were open. `--unjudged` was empty at the start and at the end.
+
 ## 2026-12-27 session: the weekly mail's buttons open the app
 
 - Hidde: "Is a tree missing?" in the weekly mail took him to the website, and so did the Plus question's "Tell us". Cause: the website keeps /contribute and /feed out of the app on purpose (the first is also the copyright form), and neither app had a screen for them. In the code for both phones now: the first opens the add sheet (signed out it asks to sign in first), the second the Plus question. Links in mails already sent work too. Reaches people with the next app version.

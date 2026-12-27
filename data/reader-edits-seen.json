@@ -6603,20 +6603,19 @@
    }
   },
   "b6c42a88-4f55-4e46-89f5-1acdf5703851": {
-   "edit_since": "2026-12-27T20:06:50",
-   "seen_at": "2026-11-30T09:56:21",
+   "seen_at": "2026-12-27T20:10:07",
    "tree": "lincoln-nebraska/lne_001",
    "values": {
     "age": null,
-    "girth_cm": null,
+    "girth_cm": 500,
     "lat": 40.705242,
     "lng": -96.689238,
     "months": [
      7
     ],
-    "name": "American Elm",
+    "name": "Bur Oak",
     "note": null,
-    "species": "American Elm"
+    "species": "Bur Oak"
    }
   },
   "b730acca-9b47-4ce7-9ebc-5ca8499ac7ac": {

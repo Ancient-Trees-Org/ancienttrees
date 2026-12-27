@@ -5790,6 +5790,21 @@
      "mailed": "2026-12-27"
     }
    ]
+  },
+  "p_d88e3226c3bf7ee8f1c8aa41": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "58cef0a6-0a72-48ee-b3bc-fc82d55ea86e",
+     "tree_id": "lne_001",
+     "tree_name": "The Tall Trunk of Wilderness Park",
+     "city": "Lincoln, Nebraska",
+     "city_slug": "lincoln-nebraska",
+     "display_name": null,
+     "live": "2026-12-27"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

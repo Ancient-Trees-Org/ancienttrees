@@ -623,6 +623,28 @@
    "agreed": null
   },
   {
+   "id": "sight:58cef0a6-0a72-48ee-b3bc-fc82d55ea86e",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Tall Trunk of Wilderness Park",
+   "city": "Lincoln, Nebraska",
+   "species": "Unknown species (pinnate-leaved, to be confirmed)",
+   "photo": "out/sightings/58cef0a6-0a72-48ee-b3bc-fc82d55ea86e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Unknown species (pinnate-leaved, to be confirmed)"
+   },
+   "verdict": "publish",
+   "reason": "Same reader's winter view up the same trunk (same high fork, 9 m from the pin) into the gallery behind their summer lead; their posed photograph at the trunk from the same visit in the gallery too, kept off the Feed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

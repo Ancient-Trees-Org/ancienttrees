@@ -2274,6 +2274,23 @@
    },
    "tree": "gavardo/gav_001"
   },
+  "58cef0a6-0a72-48ee-b3bc-fc82d55ea86e": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "lne_001-the-tall-trunk-of-wilderness-park-58cef0a6-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the thick single trunk with deep criss-crossing ridges in grey bark",
+     "in_new": "the whole trunk base behind the person, centre",
+     "in_old": "the lower trunk filling the bottom of the frame"
+    }
+   },
+   "tree": "lincoln-nebraska/lne_001"
+  },
   "59a9368d-2efb-4034-936b-3dd4f9a3d3fd": {
    "extras": {
     "1": {
