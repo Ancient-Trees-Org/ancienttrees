@@ -107,6 +107,14 @@ struct LibrarySheet: UIViewControllerRepresentable {
         /// When each of them was taken, in the same order, nil where its file
         /// does not say (2026-11-20: an extra carried no date of its own).
         var extraDates: [Date?] = []
+        /// Where each of them was taken, in the same order, nil where its file
+        /// does not say.
+        var extraPlaces: [CLLocationCoordinate2D?] = []
+        /// WHERE THE TREE STANDS. Photographs chosen together are of one tree,
+        /// so the first of them that says where it was taken answers for all.
+        /// Until 2026-12-27 only the lead's place was read, and a lead without
+        /// one asked "Where does it stand?" while the next photograph knew.
+        var place: CLLocationCoordinate2D? { coordinate ?? extraPlaces.lazy.compactMap { $0 }.first }
         /// The month each extra was taken, for `Sightings.record`.
         var extraMonths: [Int?] { extraDates.map(Sightings.month(of:)) }
 
@@ -123,15 +131,17 @@ struct LibrarySheet: UIViewControllerRepresentable {
         /// After their no: the others, the first of them leading, or nil.
         func withoutScreenshots() -> Picked? {
             let dates = [taken] + extraDates
+            let places = [coordinate] + extraPlaces
             let kept = ([image] + extras).enumerated().filter { ScreenshotBars.trimmed($0.element) == nil }
             guard let first = kept.first else { return nil }
             var p = self
             p.image = first.element
-            // The place belongs to the first one chosen; another has not told us its own.
-            if first.offset != 0 { p.coordinate = nil }
+            // Each keeps its own place: the one left out takes its place with it.
+            p.coordinate = first.offset < places.count ? places[first.offset] : nil
             p.taken = first.offset < dates.count ? dates[first.offset] : nil
             p.extras = kept.dropFirst().map(\.element)
             p.extraDates = kept.dropFirst().map { $0.offset < dates.count ? dates[$0.offset] : nil }
+            p.extraPlaces = kept.dropFirst().map { $0.offset < places.count ? places[$0.offset] : nil }
             return p
         }
     }
@@ -212,14 +222,17 @@ struct LibrarySheet: UIViewControllerRepresentable {
                 // this file exists to avoid.
                 var more: [UIImage] = []
                 var dates: [Date?] = []
+                var places: [CLLocationCoordinate2D?] = []
                 for r in rest {
                     if let p = await Self.read(r, side: side) {
                         more.append(p.image)
                         dates.append(p.taken)
+                        places.append(p.coordinate)
                     }
                 }
                 picked?.extras = more
                 picked?.extraDates = dates
+                picked?.extraPlaces = places
                 await MainActor.run {
                     parent.onPicked(picked)
                 }

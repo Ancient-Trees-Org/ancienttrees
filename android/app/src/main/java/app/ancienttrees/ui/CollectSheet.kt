@@ -435,7 +435,7 @@ fun CollectSheet(
             // Each further one with the month its own file says (2026-11-20).
             val rest = all.drop(1).mapNotNull { p -> Collector.downsized(p.raw)?.let { it to Collector.month(p.taken) } }
             reading = false
-            if (first != null && firstJpeg != null) picked(firstJpeg, first, rest.map { it.first }, rest.map { it.second })
+            if (first != null && firstJpeg != null) picked(firstJpeg, Collector.placed(first, all.drop(1)), rest.map { it.first }, rest.map { it.second })
         }
     }
     // The sheet's own launcher only where no root takes the pick (previews, tests).

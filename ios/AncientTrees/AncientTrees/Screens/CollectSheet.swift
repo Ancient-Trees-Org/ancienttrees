@@ -711,17 +711,17 @@ struct CollectSheet: View {
         fromLibrary = true
         // From the tree's own page a missing coordinate is no reason to ask
         // where it stands: the person told us which tree it is.
-        if p.coordinate == nil, let t = known {
+        if p.place == nil, let t = known {
             settle(p.image, at: (t.lat, t.lng), fix: .placed)
             return
         }
         let route = Self.route(cameraShot: false,
                                locationKnown: location.known,
-                               photoHasCoordinate: p.coordinate != nil)
+                               photoHasCoordinate: p.place != nil)
         // The binding rather than a force unwrap: `route` only says settle when
         // there IS a coordinate, and a crash is a poor way to find out that
         // stopped being true.
-        if case .settle(let fix) = route, let c = p.coordinate {
+        if case .settle(let fix) = route, let c = p.place {
             settle(p.image, at: (c.latitude, c.longitude), fix: fix)
         } else {
             placing = .init(latitude: (droppedAt ?? origin).lat, longitude: (droppedAt ?? origin).lng)

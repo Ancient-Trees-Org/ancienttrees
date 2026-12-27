@@ -30,6 +30,18 @@ class CollectorTest {
         assertEquals(51.5, Collector.place(doubleArrayOf(51.5, -0.1))!![0], 0.0)
     }
 
+    // Chosen together, one tree: the first photograph that knows its place answers
+    // (ScreenshotBarsTests theNextPhotographGivesThePlaceTheFirstLacks).
+    @Test fun theNextPhotographGivesThePlaceTheFirstLacks() {
+        val none = Collector.Picked(ByteArray(0), null, null, noon)
+        val sydney = Collector.Picked(ByteArray(0), -33.86, 151.21, null)
+        val ede = Collector.Picked(ByteArray(0), 52.0, 5.0, null)
+        assertEquals(-33.86, Collector.placed(none, listOf(none, sydney)).lat!!, 0.0)
+        assertEquals(noon, Collector.placed(none, listOf(sydney)).taken)
+        assertEquals(52.0, Collector.placed(ede, listOf(sydney)).lat!!, 0.0)
+        assertEquals(null, Collector.placed(none, listOf(none)).lat)
+    }
+
     // Audit, 2026-11-20: a library photo without a date was filed at the moment it
     // was picked, unmarked, so a summer photo picked in November read as autumn.
     @Test fun aPickedMomentIsMarkedAsAFallback() {

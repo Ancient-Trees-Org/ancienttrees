@@ -100,6 +100,15 @@ object Collector {
     fun place(latLong: DoubleArray?): DoubleArray? =
         latLong?.takeIf { it.size >= 2 && !(it[0] == 0.0 && it[1] == 0.0) }
 
+    /** Photographs chosen together are of one tree: when the first does not say where
+     *  it was taken, the next one that does answers for all (LibraryPicker.swift
+     *  `place`, 2026-12-27). */
+    fun placed(first: Picked, rest: List<Picked>): Picked {
+        if (first.lat != null && first.lng != null) return first
+        val knows = rest.firstOrNull { it.lat != null && it.lng != null } ?: return first
+        return first.copy(lat = knows.lat, lng = knows.lng)
+    }
+
     /** A library file read with its own GPS and date, when the picker left them in. */
     suspend fun read(context: Context, uri: Uri): Picked? = withContext(Dispatchers.IO) {
         runCatching {
