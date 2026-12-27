@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: one test upload rejected, nothing else waiting
+
+- No product change. The only queued photograph (d6eca36e, sent for the Totteridge Yew lon_001) was another "Demo" upload from our own UI-test account: the same shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
+- No copyright notices, reports, note checks, reader edits, feedback, tips or titles were open. Hidde's 12 own-account leads from September and October were left as before. `--unjudged` was empty at the start and at the end. qa source checks, preflight (0 problems) clean.
+
 ## 2026-12-27 reader judge: the Águilas fig's planting year from a visitor's note
 
 The visitor who sent the Centenary Fig (aguilas/agu_001) left a note under it, which was flagged for species and for a fact. Their species is the same as ours (Ficus macrophylla). Their planting year, 1915, now stands on the page as a visitor's figure beside the council's 1913, in the age and the story. A quick search found no source for 1915. The note check is closed `fixed`. No answer was put under the note, because nothing on the page was wrong. No reader trees, photographs, reports, reader edits, feedback or copyright notices were waiting. reader_backlog --unjudged was empty at start and end. qa, preflight and i18ncheck are clean.
