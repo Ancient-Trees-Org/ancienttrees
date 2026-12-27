@@ -382,13 +382,16 @@ object Collector {
         fixNote: String = "",
     ): suspend () -> Boolean {
         var up = false
+        var ticked = false
         var told = false
         return work@{
             val account = account() ?: return@work false
             up = up || send(account, id, treeId, name, lat, lng, jpeg, extras, taken,
                 takenBasis = takenBasis, extraMonths = extraMonths, photoFrom = photoFrom, fixNote = fixNote,
                 first = { !told.also { told = true } }, whole = true)
-            up && tick(account, treeId)
+            // The tick does not wait for the photograph: you stood there either way.
+            ticked = ticked || tick(account, treeId)
+            up && ticked
         }
     }
 

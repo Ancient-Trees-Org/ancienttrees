@@ -1065,6 +1065,8 @@ private val ownPhotos = object : LruCache<String, Bitmap>(64 * 1024 * 1024) {
  *  from the account when looked at again. */
 object OwnPhotoMemory {
     fun trim(level: Int) = ownPhotos.trimToSize(keepAfterTrim(level, ownPhotos.size()))
+    /** A new photograph took this file's name: the old picture must not show for it. */
+    fun forget(path: String) { for (side in OWN_SIDES) ownPhotos.remove("$path@$side") }
 }
 
 /**

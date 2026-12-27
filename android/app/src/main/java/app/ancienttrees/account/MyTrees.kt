@@ -349,6 +349,7 @@ class MyTrees(private val account: Account) {
         val up = upload(path, jpeg, s.accessToken)
         if (!up) return false
         LargePhotos.landed(jpeg, path)
+        app.ancienttrees.ui.OwnPhotoMemory.forget(path)
         val extras = was.extras + path
         // The month of each, in step with the files (2026-11-20, Sightings.addExtra).
         val months = was.extras.indices.map { was.extraMonths.getOrNull(it) } + month

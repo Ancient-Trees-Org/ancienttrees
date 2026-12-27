@@ -32,9 +32,6 @@ class PhotoSends(private val scope: CoroutineScope, var landed: () -> Unit = {})
 
     fun state(id: String): State = states[id] ?: State.WAITING
 
-    /** The sighting this photograph of this tree already is, or null for a new one. */
-    fun already(key: String): String? = saved[key]
-
     /**
      * Send [work] as [id]. The same photograph again ([key]) is the one already on its
      * way: its id comes back, nothing new is written, and one that waits tries at once.
