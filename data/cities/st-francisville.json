@@ -46,7 +46,37 @@
         "url": "https://www.fws.gov/refuge/Cat-Island/"
       },
       "location_precision": "approximate",
-      "pin_source": "Google Maps place 'QG7F+QH Cat Island Cypress, St Francisville' from the reader's link, plus code recovered to 30.76444,-91.47606 (cell about 14 m); not cross-checked against a second coordinate (no OSM node, Atlas Obscura page gave none). Tree is the end point of the 0.75 mile Big Cypress Trail so the pin is probably on it, but kept approximate"
+      "pin_source": "Google Maps place 'QG7F+QH Cat Island Cypress, St Francisville' from the reader's link, plus code recovered to 30.76444,-91.47606 (cell about 14 m); not cross-checked against a second coordinate (no OSM node, Atlas Obscura page gave none). Tree is the end point of the 0.75 mile Big Cypress Trail so the pin is probably on it, but kept approximate",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/stf_001-the-cat-island-bald-cypress.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_b77973521a91442a4fc7204e",
+        "sighting_id": "091caad4-37b6-4370-903d-7ff20fc686d2",
+        "note": "Photographed by a reader and sent through the app (2026-12-26); a viewing pass approved it on 2026-12-27: The Cat Island champion itself: two massive bald cypress trunks fused at the base on deep fluted buttresses, a dark hollow opening between them, cypress knees round its foot, bare in winter. The page had no photograph; this one fills the frame from the trail. Species seen: fluted, buttressed grey trunk with cypress knees in the leaf litter, fine bare twigs and Spanish moss: bald cypress. Fits the description: a trunk that looks like two trees grown together with buttresses deep enough to hide in, exactly what the recognition line names.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/stf_001-the-cat-island-bald-cypress-091caad4-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_b77973521a91442a4fc7204e",
+          "sighting_id": "091caad4-37b6-4370-903d-7ff20fc686d2-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ],
   "faq": [

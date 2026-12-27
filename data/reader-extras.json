@@ -205,6 +205,23 @@
    },
    "tree": "hasselt/has_001"
   },
+  "091caad4-37b6-4370-903d-7ff20fc686d2": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "stf_001-the-cat-island-bald-cypress-091caad4-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the dark hollow opening between the two fused buttressed trunks, the right trunk rising straight and the left forking into a broad crown",
+     "in_new": "centre, at the foot of the tree in the middle distance",
+     "in_old": "centre, filling the lower half of the frame"
+    }
+   },
+   "tree": "st-francisville/stf_001"
+  },
   "094b9a62-a6ef-4dac-aa96-6626c74a32a2": {
    "extras": {
     "1": {

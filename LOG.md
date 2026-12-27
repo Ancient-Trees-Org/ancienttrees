@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-27 reader judge: the Cat Island cypress gets its first photographs
+
+- **The Cat Island Bald Cypress has a photograph now** (st-francisville/stf_001, the national champion). A reader sent two from the app. Both show the two fused trunks on deep buttresses with the hollow between them, which is what the recognition line describes. The close frame leads and the wider view of the same visit is in the gallery. The tree is bare (winter). The pin stays as it was, because the reader's coordinate was our own pin echoed back. The reader got the "on the page" mail.
+- Nothing else was waiting: no reports, note checks, edits, feedback or copyright notices, and `reader_backlog.py --unjudged` was empty at the start and at the end. The 12 leads in _sightings.json still marked `lead` are all Hidde's own (`mine`), so they are not reader work.
+
 ## 2026-12-27 reader judge: a Seoul reader's reply, two pins and an access line
 
 - **Jogyesa Pagoda Tree pin moved** (seoul/seo_008). The reader of the Susong-dong pine (seo_010) answered our "is that right?" mail: yes, it is another tree, and it stands about 10 m from the pagoda tree. Our two pins were about 100 m apart. The pine's GPS fix agrees with the national monument point (Wikidata Q12601128) to within 36 m. The pagoda tree's pin had moved 71 m south-west on 2026-12-26, to where the reader's phone placed their photograph. So the pagoda tree now stands 10 m from the pine, on the line back to its first sourced point, and is marked approximate. `pin_source` and `verify_notes` record why.

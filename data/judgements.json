@@ -18,6 +18,28 @@
    "agreed": null
   },
   {
+   "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Cat Island Bald Cypress",
+   "city": "St. Francisville",
+   "species": "Bald Cypress (Taxodium distichum)",
+   "photo": "out/sightings/091caad4-37b6-4370-903d-7ff20fc686d2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bald Cypress (Taxodium distichum)"
+   },
+   "verdict": "publish",
+   "reason": "The national champion itself: two fused buttressed trunks with the hollow between them, as the recognition line says. First photograph on the page, leads; the wider view of the same send in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",
