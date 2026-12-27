@@ -645,6 +645,28 @@
    "agreed": null
   },
   {
+   "id": "sight:9b4c47d7-361e-446f-befd-9e1a4eee4b4f",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Adlestrop churchyard yew",
+   "city": "Adlestrop",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/9b4c47d7-361e-446f-befd-9e1a4eee4b4f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "the whole yew beside the tower with its curved seat and the stone lean-to shed, as the recognition line says; first photograph of this tree, now its lead, the shed view in the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

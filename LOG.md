@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: first photographs of the Adlestrop churchyard yew
+
+- adl_001 had no photograph. A reader sent two from a winter visit: the whole yew beside the church tower, and the trunk with its curved seat beside the stone lean-to shed. Both match the recognition line. The whole view leads, the shed view is in the gallery. The pin stays as it was: the app sent back our own pin, not a GPS fix.
+- Rejected another "Demo" upload from our own UI-test account for the Totteridge Yew. It was the shrine camphor picture again, sent from the test phone's Amsterdam point (`wrong_subject`). Nothing went up and no mail went out.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were open. `--unjudged` was empty at the start and at the end. Hidde's 12 own-account leads from September and October were left as before.
+
 ## 2026-12-27 session with Hidde: First find shows in the Feed's grid on both phones
 
 - The gold-sealed "First find" stood only in the one-by-one look. The Feed opens on the grid, so most people never saw it; the website's grid already had it. Now both looks carry it on iPhone and Android, at the size it has in a collection. With the next version of each app.

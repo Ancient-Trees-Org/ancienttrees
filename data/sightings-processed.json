@@ -14622,6 +14622,24 @@
    "lon": -96.68933,
    "extras": 1,
    "pin_checked": "2026-12-27"
+  },
+  "9b4c47d7-361e-446f-befd-9e1a4eee4b4f": {
+   "outcome": "published",
+   "date": "2026-12-27",
+   "tree_id": "adl_001",
+   "city_slug": "adlestrop",
+   "file": "adl_001-the-adlestrop-churchyard-yew.jpg",
+   "reason": "The whole yew in daylight, a broad dark evergreen crown beside the church tower, curved wooden seat at its foot and the churchyard wall behind; the second photograph of the same send shows the stone lean-to shed against the trunk. The tree has no photograph yet. Species seen: dense dark flat-needled",
+   "lat": 51.94,
+   "lon": -1.6466,
+   "extras": 1,
+   "pin_checked": "2026-12-27"
+  },
+  "69ad2226-580d-44df-9cce-40ce6a86338e": {
+   "outcome": "rejected",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account ('Demo', the test phone's Amsterdam point) sent the same shrine camphor picture for the Totteridge Yew again; test data, not a yew."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

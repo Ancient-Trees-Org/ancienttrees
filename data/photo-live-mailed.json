@@ -5832,5 +5832,20 @@
    }
   ],
   "sent": []
+ },
+ "p_1eaf350dff657d921ad0f41c": {
+  "last": null,
+  "pending": [
+   {
+    "sighting_id": "9b4c47d7-361e-446f-befd-9e1a4eee4b4f",
+    "tree_id": "adl_001",
+    "tree_name": "The Adlestrop churchyard yew",
+    "city": "Adlestrop",
+    "city_slug": "adlestrop",
+    "display_name": null,
+    "live": "2026-12-27"
+   }
+  ],
+  "sent": []
  }
 }

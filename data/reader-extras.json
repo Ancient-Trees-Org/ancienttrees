@@ -4086,6 +4086,23 @@
    },
    "tree": "beziers/bez_001"
   },
+  "9b4c47d7-361e-446f-befd-9e1a4eee4b4f": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "adl_001-the-adlestrop-churchyard-yew-9b4c47d7-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the curved wooden seat round the trunk at its foot, by the churchyard wall",
+     "in_new": "the seat at the trunk's base, centre, beside the stone lean-to shed",
+     "in_old": "the seat under the crown at the foot of the wall, left of centre"
+    }
+   },
+   "tree": "adlestrop/adl_001"
+  },
   "9c8d024b-96ba-4a22-abea-504a5d5e4a34": {
    "extras": {
     "1": {
