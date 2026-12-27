@@ -1,5 +1,54 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
  "written": "2026-12-27",
- "queue": []
+ "queue": [
+  {
+   "sighting_id": "b08261ba-1832-4846-888a-190bc5709166",
+   "user_id": "p_40a09a3a1ced0026380e32c1",
+   "tree_id": "nyc_015",
+   "city_slug": "new-york",
+   "city": "New York",
+   "tree_name": "The Kansas Hawthorn of the Lily Pool",
+   "match": "app",
+   "distance_m": 0,
+   "mine": false,
+   "location_kind": null,
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "Kansas Hawthorn (Crataegus coccinioides)",
+   "recognise": "You can recognise it in October by the dark crimson haws and scarlet leaves on a small thorny tree, 35 feet tall on a trunk 20 inches through. It stands across from the Lily Pool by the conservatory.",
+   "tree_girth_cm": 160,
+   "tree_height_m": 10.7,
+   "story": "In 1985 this was named the largest Kansas hawthorn in the United States. The species usually stops at about 6 metres, and this one has reached 10.7. It is also one of only two trees in New York City on the state's register of champion trees.\n\nRochester's parks department gave it to the Brooklyn Botanic Garden in 1912, soon after the garden opened. The species is a small thorny tree from the Midwest. In October its leaves turn scarlet and orange and it is covered in dark crimson fruit.",
+   "name": "The Kansas Hawthorn of the Lily Pool",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": null,
+   "photo_path": "p_40a09a3a1ced0026380e32c1/B08261BA-1832-4846-888A-190BC5709166.jpg",
+   "long_edge": 1600,
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 40.6669,
+   "longitude": -73.9625,
+   "file": "out/sightings/b08261ba-1832-4846-888a-190bc5709166.jpg",
+   "light": {
+    "verdict": "OK: daylight, colour, subject separated",
+    "brightness": 134.6,
+    "contrast": 76.2,
+    "colour": 0.2,
+    "blown": 0.02,
+    "dark": 0.0,
+    "subject": 132.7,
+    "subject_colour": 0.2
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
