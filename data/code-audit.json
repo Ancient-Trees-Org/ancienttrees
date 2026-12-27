@@ -2426,9 +2426,10 @@
    "file": "ios/AncientTrees/AncientTrees/Kit/WebLink.swift",
    "summary": "The weekly mail's Add a tree and Tell us open the website instead of the app",
    "first_seen": "2026-12-27",
-   "status": "open",
+   "status": "fixed",
    "found_by": "hidde",
-   "test": "MailButtonsWalk and WebLinkTests.testTheWeeklyMailsButtonsOpenTheApp (iPhone), WebLinkTest.theWeeklyMailsButtonsOpenTheApp (Android)"
+   "test": "MailButtonsWalk and WebLinkTests.testTheWeeklyMailsButtonsOpenTheApp (iPhone), WebLinkTest.theWeeklyMailsButtonsOpenTheApp (Android)",
+   "fixed_in": "b5f354ac1"
   }
  ]
 }
