@@ -21095,16 +21095,16 @@
 "ja": "Grand-Préの古いフランスの柳",
 "ko": "Grand-Pré의 오래된 프랑스 버드나무"
 },
-"gtm_001": {
-"en": "The Grantham Oak",
-"nl": "De Grantham-eik",
-"de": "Die Grantham-Eiche",
-"fr": "Le chêne de Grantham",
-"es": "El roble de Grantham",
-"it": "La quercia di Grantham",
-"pt": "O carvalho de Grantham",
-"ja": "グランサムのオーク",
-"ko": "그랜섬 참나무"
+"gra_001": {
+"en": "The Cypress of San Juan de la Cruz",
+"nl": "De cipres van San Juan de la Cruz",
+"de": "Die Zypresse von San Juan de la Cruz",
+"fr": "Le cyprès de San Juan de la Cruz",
+"es": "El ciprés de San Juan de la Cruz",
+"it": "Il cipresso di San Juan de la Cruz",
+"pt": "O cipreste de San Juan de la Cruz",
+"ja": "サン・フアン・デ・ラ・クルスのイトスギ",
+"ko": "산 후안 데 라 크루스의 사이프러스"
 },
 "gra_002": {
 "en": "The Sequoias of the Generalife's Upper Gardens",
@@ -21743,6 +21743,17 @@
 "pt": "O carvalho de Guillotin (Chêne à Guillotin)",
 "ja": "Guillotinのオーク（Chêne à Guillotin）",
 "ko": "Guillotin 참나무 (Chêne à Guillotin)"
+},
+"gtm_001": {
+"en": "The Grantham Oak",
+"nl": "De Grantham-eik",
+"de": "Die Grantham-Eiche",
+"fr": "Le chêne de Grantham",
+"es": "El roble de Grantham",
+"it": "La quercia di Grantham",
+"pt": "O carvalho de Grantham",
+"ja": "グランサムのオーク",
+"ko": "그랜섬 참나무"
 },
 "gtn_001": {
 "en": "Gerichtslinde Gottingen",

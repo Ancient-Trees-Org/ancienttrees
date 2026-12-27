@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 reader judge: a winter view of the Champion Planes of New Square, Dublin
+
+- **Dublin, The Champion Planes of New Square (dub_006)**: a reader sent a bare December view of both burred oriental planes in Trinity's New Square, 20 m from our pin. It is the same pair as our summer photograph: the squat, swollen right-hand trunk splits low into many limbs in both. The blind look could not match a single trunk because both photographs show the pair; nothing speaks against it, so it went up. It now leads the page, and our Commons photograph moved to the gallery. Filed as `bare` for the Seasons row.
+- Titles in the eight app languages for gra_001 (The Cypress of San Juan de la Cruz), which `tree_titles.py --todo` still listed.
+- Nothing else was waiting: no reports, note checks, reader edits, feedback or copyright notices. The 12 status-`lead` rows in data/leads/_sightings.json are our own account's photos from September and October (`mine`, never auto-published) and stay as they are. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-27 reader judge: the Grantham Oak and a root-spilling yew at Weston-under-Penyard go live, a winter view of the Roath Park oak
 
 - **Grantham, The Grantham Oak (gtm_001)**, new one-tree place: a reader sent the whole bare oak beside Belton Lane, with the photo's own GPS (confirmed pin), and a photograph of South Kesteven District Council's board at the tree. The board is taken as true: at least 500 years, over 7 m round, possibly a sapling in 1461, the wartime aircraft factory beside it, and the 2018 to 2019 root protection. All of it is in the story, and the full board text is in `verify_notes`. The board photo is in the gallery as a sign. The id moved from `gra` to `gtm` because Granada already uses `gra`.

@@ -244,13 +244,18 @@
       "access": "Free, campus grounds generally open to visitors during daylight hours",
       "transport": "Luas Green Line to Trinity, or Pearse Street DART station, both a short walk",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Platanus_orientalis-Trinity_College_Dublin.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Yair Haklai, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/dub_006-the-champion-planes-of-new-square-4d17dc86.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 4032,
-        "height": 1908,
-        "taken_month": 8
+        "width": 1201,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_2b760ccfef19d83856c999e0",
+        "sighting_id": "4d17dc86-7a1f-4193-bc34-d56ee8c011ee",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: A winter view of the pair of old oriental planes in New Square, Trinity College Dublin: both burred trunks fill the frame in daylight, taken 20 m from our pin and sent for this tree. Species seen: plane: heavily burred mottled trunks, bare zigzag twigs, a few brown plane leaves left. Fits the description: two huge burred plane trunks side by side on a lawn bed, the left one tall with a broad base, the right one squat and swollen, splitting into many limbs; the pair the recognition line names. Beside the photographs on the page: Both photographs show the same pair: a taller left trunk and a shorter, lumpy, heavily burred right trunk standing a few metres apart in a mulched bed on a lawn, college buildings behind. Ours is in summer leaf, the reader's bare in December.. The same trunk by: the right-hand trunk of the pair: short, swollen and covered in burrs, dividing into many limbs low down. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "ai_generated",
       "notes": "Photo viewed directly: shows two large, burred-trunk plane trees standing together in a campus quadrangle. That resolves the earlier open question (the caption alone didn't tie it to New Square rather than the campus's other notable plane, the Provost's Plane, dub_005): the Provost's Plane is a single tree, so a photographed pair can only be this entry. Approved. Species corrected 2026-07-26 from London Plane to Oriental Plane: both the approved photo's own Commons filename ('Platanus_orientalis-Trinity_College_Dublin.jpg') and an independent field identification in GBIF's Heritage Trees of Ireland dataset (CC-BY 4.0, 2009 survey, two Platanus orientalis records 15m apart matching this exact pair) agree on the species, against the original ai_generated field. Pin tightened to the midpoint of those two GBIF-surveyed points.",
@@ -260,7 +265,18 @@
       "official_register": {
         "name": "Heritage Trees of Ireland (Tree Council of Ireland / National Biodiversity Data Centre, Dataset 27), no. 411, 412",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Platanus_orientalis-Trinity_College_Dublin.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Yair Haklai, via Wikimedia Commons",
+          "status": "approved",
+          "width": 4032,
+          "height": 1908,
+          "taken_month": 8
+        }
+      ]
     },
     {
       "id": "dub_007",

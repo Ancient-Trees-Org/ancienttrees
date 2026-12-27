@@ -3806,7 +3806,17 @@
   },
   "p_2b760ccfef19d83856c999e0": {
    "last": "2026-12-06",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "4d17dc86-7a1f-4193-bc34-d56ee8c011ee",
+     "tree_id": "dub_006",
+     "tree_name": "The Champion Planes of New Square",
+     "city": "Dublin",
+     "city_slug": "dublin",
+     "display_name": null,
+     "live": "2026-12-27"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "3d6a6a78-0674-4c6c-814c-6fa5bf2364a3",

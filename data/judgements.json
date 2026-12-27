@@ -392,6 +392,28 @@
    "agreed": null
   },
   {
+   "id": "sight:4d17dc86-7a1f-4193-bc34-d56ee8c011ee",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Champion Planes of New Square",
+   "city": "Dublin",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/4d17dc86-7a1f-4193-bc34-d56ee8c011ee.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 20,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "A winter view of both burred oriental planes in New Square, sent for this tree 20 m from our pin; same pair as our photograph (the squat right-hand trunk splitting low); added and leads the page, ours to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",
