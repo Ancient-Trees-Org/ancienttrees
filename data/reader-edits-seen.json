@@ -3638,6 +3638,23 @@
     "species": "Shumard Oak"
    }
   },
+  "697a7021-11e7-4661-a702-010ab92b30a6": {
+   "seen_at": "2026-12-27T14:28:53",
+   "tree": "brahetrolleborg/bht_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 55.14537,
+    "lng": 10.385522,
+    "months": [
+     12,
+     12
+    ],
+    "name": "The Nørresø Beech",
+    "note": null,
+    "species": "European Beech"
+   }
+  },
   "69a3368c-706a-4745-9b9c-a2a36eaeb9a5": {
    "seen_at": "2026-12-12T12:51:52",
    "tree": "santiago-de-compostela/sdc_001",
@@ -6514,6 +6531,23 @@
     "name": "Olive in Madrid",
     "note": "bf6edebfc9222f3d",
     "species": "Olive"
+   }
+  },
+  "b623bb7e-8e12-474a-aab5-8a666488bc68": {
+   "seen_at": "2026-12-27T14:28:53",
+   "tree": "vojens/voj_002",
+   "values": {
+    "age": "197",
+    "girth_cm": null,
+    "lat": 55.237362,
+    "lng": 9.37406,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Weeping Beech at Tørning Mølle",
+    "note": "505a853f3f91fbbd",
+    "species": "Weeping Beech"
    }
   },
   "b6c42a88-4f55-4e46-89f5-1acdf5703851": {
