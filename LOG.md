@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-27 reader judge: two Danish beeches go live, and the Vojens chestnut's location is corrected
+
+- **Vojens, The Weeping Beech of Tørning Mølle (voj_002)**: sent by the same reader as the chestnut. It is a big weeping beech in winter, and the pin is the photo's own GPS (confirmed). It stands 80 m from the chestnut. Its marker post, read from the second photo, says "10. Hængebøg (Fagus silvatica pendula) 1830", so the story dates it to 1830. The marker photo is in the gallery as a sign.
+- **Correction on a live page (rung 3)**: the earlier run wrote that the Christiansdal Sweet Chestnut (voj_001) stands about 1 km east of Tørning Mill, on the ground of the power plant. That was wrong. OpenStreetMap puts Tørning Mølle (museum, buildings, parking) right on both pins, and the hamlet there is called Christiansdal. The hydro plant is the one 1.2 km east. The chestnut's address, access line, story, the place intro, meta, question texts and FAQ now say it stands in the park round Tørning Mølle. The tree's name stays as it was.
+- **Brahetrolleborg, The Nørresø Beech (bht_002)**: sent by the reader of the Retrenching Oak. It is an old beech that splits low into many stems, with a swollen, scarred trunk, standing among slim young trees in Sølyst Skov at the east end of Nørresø. The pin is the photo's own GPS (confirmed). The access line says we do not know whether a path passes it. Their trunk close-up is in the gallery, matched to the lead by the torn limb stub. The place texts now cover both trees.
+- Titles are done in the eight app languages. Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was 0 at the start and the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean.
+
 ## 2026-12-27 reader judge: a sweet chestnut from 1800 at Christiansdal, near Vojens in Denmark, goes live
 
 - **Vojens, The Christiansdal Sweet Chestnut (voj_001)**, a new one-tree place in South Jutland. A reader sent a sharp winter photo of the whole tree. Its long limbs have bent down to the ground and coil along it. The pin is the photo's own GPS (confirmed), on Tørningvej at Christiansdal, about 1 km east of Tørning Mill. The reader's second photo shows marker post 13 at its foot, "Ægte Kastanie (Castanea sativa) 1800". The marker is taken as true: the story dates the tree to 1800. The marker photo is in the gallery as a sign. The story's Christiansdal facts come from VisitSønderjylland.

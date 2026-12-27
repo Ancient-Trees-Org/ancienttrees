@@ -486,6 +486,62 @@
    "agreed": null
   },
   {
+   "id": "lead:b623bb7e-8e12-474a-aab5-8a666488bc68",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "Weeping Beech at Tørning Mølle",
+   "city": null,
+   "species": "Weeping Beech",
+   "photo": "p_8c52e21253b2eed7a5eefa74/B623BB7E-8E12-474A-AAB5-8A666488BC68.jpg",
+   "reader_note": "Tree in the park at the historic mill at Tørning Mølle",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Weeping Beech"
+   },
+   "verdict": "publish",
+   "reason": "Live as vojens/voj_002: a big weeping beech in winter with its numbered marker post (no. 10, 1830), photographed at the tree with the photo's own GPS fix, in the park round Tørning Mølle 80 m from our chestnut there. Sign photo in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:697a7021-11e7-4661-a702-010ab92b30a6",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "The Nørresø Beech",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_563e66eb1aa32638ed26aa65/697A7021-11E7-4661-A702-010AB92B30A6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Live as brahetrolleborg/bht_002: an old many-stemmed beech with a swollen, scarred trunk standing out among slim young trees in Sølyst Skov by Nørresø, photo's own GPS fix; trunk close-up in the gallery. Access line says we do not know whether a path passes it.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

@@ -25714,9 +25714,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-27"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-27: the whole weeping beech in winter, a thick mossy trunk leaning slightly and forking into crooked limbs, long bare hanging branches all round, a red marker post at its foot, woods behind, low daylight, colour. Live as vojens/voj_002 under the closed list.",
+   "seen": "2026-12-27",
+   "judged": "2026-12-27",
+   "published_as": "vojens/voj_002"
   },
   {
    "sighting_id": "697a7021-11e7-4661-a702-010ab92b30a6",
@@ -25749,9 +25751,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-27"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-27: the whole old beech in winter woodland, a short thick grey trunk splitting low into many stems that spread into a broad bare crown, slender younger trees all round, daylight, colour. Live as brahetrolleborg/bht_002 under the closed list.",
+   "seen": "2026-12-27",
+   "judged": "2026-12-27",
+   "published_as": "brahetrolleborg/bht_002"
   }
  ]
 }

@@ -2,19 +2,19 @@
   "city": "Brahetrolleborg",
   "country": "Denmark",
   "status": "needs_curation",
-  "intro": "Brahetrolleborg is a parish in the south of Funen, in Faaborg-Midtfyn, named after the manor that began in 1172 as the Cistercian abbey of Holme. Out in its fields, on the verge of a narrow country lane, stands a lone old oak whose broken top still rises inside the lower crown it grew after. A visitor sent us its photographs in winter and summer.",
-  "meta_description": "The retrenching oak of Brahetrolleborg on Funen: a lone old oak by a country lane, its broken top inside a new lower crown.",
-  "question_meta": "The remarkable tree of Brahetrolleborg on Funen: a lone old pedunculate oak on a country lane, its old top broken.",
-  "question_answer": "A lone old pedunculate oak on the verge of a country lane in the fields of Brahetrolleborg parish, south Funen, its splintered old top standing inside a lower, rounder crown.",
-  "question_context": "Brahetrolleborg is a manor and parish in the south of Funen, in Faaborg-Midtfyn Municipality, in rolling farmland and woods between Odense and Faaborg. The manor began as a Cistercian abbey, known from 1172 as Holme Kloster; after the Reformation it became a noble seat, was renamed Rantzausholm in 1568 and has been called Brahetrolleborg since 1667. Its main building dates back to the fifteenth century. A few kilometres south-east of the manor, a narrow lane bends between fields, and on its grass verge stands a lone pedunculate oak. Its trunk is short, thick and deeply furrowed, and at the top of it the pale, splintered stub of the old crown still stands up among the branches. The tree has lost its highest limbs and grown a new, lower and rounder crown around the break. Old oaks often do this, shrinking as they age so that a smaller crown is easier for the trunk to carry; tree people call it retrenchment, and it is one of the ways an oak can go on living for centuries. A visitor sent us photographs of it in full summer leaf and bare in winter.",
+  "intro": "Brahetrolleborg is a parish in the south of Funen, in Faaborg-Midtfyn, named after the manor that began in 1172 as the Cistercian abbey of Holme. Out in its fields, on the verge of a narrow country lane, stands a lone old oak whose broken top still rises inside the lower crown it grew after, and in Sølyst Skov, the wood at the east end of the lake Nørresø, an old beech splits low into many stems. A visitor sent us both.",
+  "meta_description": "Two old trees of Brahetrolleborg on Funen: a retrenching oak by a country lane and a many-stemmed beech in the wood by Nørresø.",
+  "question_meta": "The remarkable trees of Brahetrolleborg on Funen: a lone old oak on a country lane and an old beech by the lake Nørresø.",
+  "question_answer": "A lone old pedunculate oak on the verge of a country lane in the fields of Brahetrolleborg parish, south Funen, its splintered old top standing inside a lower, rounder crown; and an old many-stemmed beech in Sølyst Skov at the east end of Nørresø.",
+  "question_context": "Brahetrolleborg is a manor and parish in the south of Funen, in Faaborg-Midtfyn Municipality, in rolling farmland and woods between Odense and Faaborg. The manor began as a Cistercian abbey, known from 1172 as Holme Kloster; after the Reformation it became a noble seat, was renamed Rantzausholm in 1568 and has been called Brahetrolleborg since 1667. Its main building dates back to the fifteenth century. A few kilometres south-east of the manor, a narrow lane bends between fields, and on its grass verge stands a lone pedunculate oak. Its trunk is short, thick and deeply furrowed, and at the top of it the pale, splintered stub of the old crown still stands up among the branches. The tree has lost its highest limbs and grown a new, lower and rounder crown around the break. Old oaks often shrink like this as they age, so that a smaller crown is easier for the trunk to carry; tree people call it retrenchment. In Sølyst Skov, the wood at the east end of Nørresø, the lake just east of the manor, stands an old beech: a short, swollen grey trunk that splits low into many stems among slim young trees.",
   "faq": [
     {
-      "q": "What is the remarkable tree at Brahetrolleborg?",
-      "a": "A lone old pedunculate oak on a country lane in the fields of the parish, its broken old top standing inside the lower crown it grew after."
+      "q": "What are the remarkable trees at Brahetrolleborg?",
+      "a": "A lone old pedunculate oak on a country lane in the fields of the parish, its broken old top standing inside the lower crown it grew after, and an old many-stemmed beech in Sølyst Skov by Nørresø."
     },
     {
       "q": "Is it free to visit?",
-      "a": "Yes. It stands on the verge of a public lane and is seen from the road; the fields around it are farmland."
+      "a": "Yes. The oak stands on the verge of a public lane and is seen from the road; the beech is in a wood, and Danish woods are open to walkers by day on their roads and paths."
     },
     {
       "q": "When is the best time to see it?",
@@ -115,6 +115,71 @@
           "sighting_id": "2359f9e1-be59-4d7c-83dc-1d738d6100cd-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
           "season_seen": "bare"
+        }
+      ]
+    },
+    {
+      "id": "bht_002",
+      "name": "The Nørresø Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "location": {
+        "address": "Sølyst Skov, at the east end of Nørresø, Brahetrolleborg parish, Faaborg-Midtfyn, Funen, Denmark",
+        "latitude": 55.1453695,
+        "longitude": 10.3855216666667,
+        "neighbourhood": "Sølyst Skov, Funen"
+      },
+      "how_to_recognise": "An old beech among slim young trees: a short, swollen grey trunk with two dark round holes high on it and a torn stub of a broken limb, splitting low into many stems.",
+      "access": "In Sølyst Skov, the wood at the east end of Nørresø; we do not know whether a path passes it. Danish woods are open to walkers by day on their roads and paths.",
+      "verified_sources": [
+        "https://nominatim.openstreetmap.org/search?q=N%C3%B8rres%C3%B8 (OpenStreetMap: Nørresø, lake in Faaborg-Midtfyn; the wood at this spot is Sølyst Skov)",
+        "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-27"
+      ],
+      "story": "An old beech that splits low into many stems, standing among slim young trees in Sølyst Skov, the wood at the east end of Nørresø. The lake lies just east of Brahetrolleborg manor in the south of Funen.",
+      "found_by_reader": {
+        "sighting_id": "697a7021-11e7-4661-a702-010ab92b30a6",
+        "date": "2026-12-27"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "697a7021-11e7-4661-a702-010ab92b30a6",
+        "moved_m": 0,
+        "date": "2026-12-27",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (697a7021-11e7-4661-a702-010ab92b30a6), location_kind photo. Photograph viewed: the whole old beech in winter woodland, a short thick grey trunk splitting low into many stems that spread into a broad bare crown, slender younger trees all round, daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. The reader's own figures: name 'The Nørresø Beech', species 'European Beech', age 'None', girth None cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bht_002-n-rres-beech.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+        "sighting_id": "697a7021-11e7-4661-a702-010ab92b30a6",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: the whole old beech in winter woodland, a short thick grey trunk splitting low into many stems that spread into a broad bare crown, slender younger trees all round, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bht_002-the-n-rres-beech-697a7021-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_563e66eb1aa32638ed26aa65",
+          "sighting_id": "697a7021-11e7-4661-a702-010ab92b30a6-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

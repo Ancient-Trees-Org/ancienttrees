@@ -2,8 +2,8 @@
   "city": "Vojens",
   "country": "Denmark",
   "status": "needs_curation",
-  "intro": "Vojens is a town in South Jutland, in Haderslev Municipality, and east of it the Tørning valley holds Tørning Mill and, a kilometre on, Christiansdal, whose small hydroelectric plant once lit half of Haderslev. Beside Tørningvej there grows a sweet chestnut dating from 1800, whose long limbs have come down to the ground and coil along it. A visitor sent it to us in December 2026.",
-  "meta_description": "The sweet chestnut at Christiansdal near Vojens, from 1800: where it stands by Tørningvej and what is known about it.",
+  "intro": "Vojens is a town in South Jutland, in Haderslev Municipality, and east of it, in the Tørning valley, stands the old mill of Tørning Mølle on Tørningvej. In the park round the mill, numbered marker posts name the old trees, and two of them came to us from a visitor in December 2026: a sweet chestnut of 1800 whose long limbs have come down to the ground and coil along it, and a weeping beech of 1830.",
+  "meta_description": "Two old trees at Tørning Mølle near Vojens: a sweet chestnut from 1800 and a weeping beech from 1830, and where they stand.",
   "hero_tree_id": "voj_001",
   "oldest_tree_id": "voj_001",
   "trees": [
@@ -16,19 +16,20 @@
       "age_max": 227,
       "age_basis": "source",
       "location": {
-        "address": "Christiansdal, Tørningvej, near Vojens, Haderslev Municipality",
+        "address": "Tørning Mølle, Tørningvej, Christiansdal, near Vojens, Haderslev Municipality",
         "latitude": 55.2377406,
         "longitude": 9.3729861,
         "neighbourhood": "Christiansdal"
       },
       "how_to_recognise": "A short, mossy chestnut trunk with a red wooden marker post at its foot, number 13, its long twisting limbs reaching out low over the ground, one of them coiled like a snake before it rises again.",
-      "access": "At Christiansdal on Tørningvej, east of Tørning Mill, on the ground round the old power plant, which belongs to the Danish Nature Agency.",
+      "access": "In the park round Tørning Mølle, the old mill on Tørningvej, by marker post number 13.",
       "verified_sources": [
         "Marker post at the tree, number 13: 'Ægte Kastanie (Castanea sativa) 1800', photographed by a reader 2026-12-27",
         "https://www.visitsonderjylland.com/tourist/information/guided-trip-industrial-pearl-christiansdal-gdk1118967 (VisitSønderjylland: Christiansdal hydroelectric plant, about 1.2 km east of Tørning Mill, supplied about half of Haderslev's electricity in the 19th century; run by Tørning Mill since 2017, building owned by the Danish Nature Agency)",
+        "https://nominatim.openstreetmap.org/search?q=T%C3%B8rning%20M%C3%B8lle (OpenStreetMap: Tørning Mølle, museum on Tørningvej, Christiansdal, Haderslev Municipality; the tree's pin lies inside its grounds)",
         "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-27"
       ],
-      "story": "This sweet chestnut has stood at Christiansdal since 1800, and several of its great limbs have come down to the ground, coiled along it and turned up again, so the tree spreads far wider than its trunk suggests. It is number 13 among the marked trees here, a southern European species far north of its home.\n\nChristiansdal lies on Tørningvej, about a kilometre east of Tørning Mill near Vojens in South Jutland. It is best known for its small hydroelectric plant, which in the nineteenth century supplied about half of Haderslev's electricity and is now kept running by Tørning Mill.",
+      "story": "This sweet chestnut has stood at Tørning Mølle since 1800, and several of its great limbs have come down to the ground, coiled along it and turned up again, so the tree spreads far wider than its trunk suggests. It is number 13 among the marked trees in the park round the old mill, a southern European species far north of its home.\n\nTørning Mølle lies on Tørningvej near Vojens in South Jutland, and about 1.2 km east of it stands the small Christiansdal hydroelectric plant, which in the nineteenth century supplied about half of Haderslev's electricity and is now kept running by the mill. A weeping beech of 1830, number 10, grows about 80 metres from the chestnut.",
       "found_by_reader": {
         "sighting_id": "543e385c-81ee-4220-b99c-5ec993b5ec35",
         "date": "2026-12-27"
@@ -77,23 +78,94 @@
           "sign_subject": true
         }
       ]
+    },
+    {
+      "id": "voj_002",
+      "name": "The Weeping Beech of Tørning Mølle",
+      "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+      "age_estimate": "about 196 years (from 1830)",
+      "age_min": 196,
+      "age_max": 197,
+      "age_basis": "source",
+      "location": {
+        "address": "Tørning Mølle, Tørningvej, Christiansdal, near Vojens, Haderslev Municipality",
+        "latitude": 55.2373620348763,
+        "longitude": 9.3740601708385,
+        "neighbourhood": "Tørning Mølle"
+      },
+      "how_to_recognise": "A big weeping beech with a thick, mossy trunk that forks into crooked limbs, its long thin branches hanging down all round, and a red wooden marker post at its foot, number 10.",
+      "access": "In the park round Tørning Mølle, the old mill on Tørningvej, by marker post number 10.",
+      "verified_sources": [
+        "Marker post at the tree, number 10: 'Hængebøg (Fagus silvatica pendula) 1830', photographed by a reader 2026-12-27",
+        "https://nominatim.openstreetmap.org/search?q=T%C3%B8rning%20M%C3%B8lle (OpenStreetMap: Tørning Mølle, museum on Tørningvej, Christiansdal, Haderslev Municipality, at this spot)",
+        "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-27"
+      ],
+      "story": "This weeping beech has grown at Tørning Mølle since 1830. It is the hanging form of the common beech, whose branches fall towards the ground instead of rising, and it is number 10 among the marked trees in the park round the old mill on Tørningvej, near Vojens in South Jutland. The sweet chestnut of 1800, number 13, stands about 80 metres away.",
+      "found_by_reader": {
+        "sighting_id": "b623bb7e-8e12-474a-aab5-8a666488bc68",
+        "date": "2026-12-27"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b623bb7e-8e12-474a-aab5-8a666488bc68",
+        "moved_m": 0,
+        "date": "2026-12-27",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (b623bb7e-8e12-474a-aab5-8a666488bc68), location_kind photo. Photograph viewed: the whole weeping beech in winter, a thick mossy trunk leaning slightly and forking into crooked limbs, long bare hanging branches all round, a red marker post at its foot, woods behind, low daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. The reader's own figures: name 'Weeping Beech at Tørning Mølle', species 'Weeping Beech', age '197', girth None cm. Marker post at its foot, read from the reader's second photograph: '10. Hængebøg (Fagus silvatica pendula) 1830', with a QR code; who put it up is not on the post. Taken as true (CLAUDE.md, 2026-12-23): 1830 as its year. Reader's age '197' agrees within a year.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/voj_002-weeping-beech-of-t-rning-m-lle.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_8c52e21253b2eed7a5eefa74",
+        "sighting_id": "b623bb7e-8e12-474a-aab5-8a666488bc68",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "season_seen": "bare",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); viewed and approved on 2026-12-27: the whole weeping beech in winter, a thick mossy trunk leaning slightly and forking into crooked limbs, long bare hanging branches all round, a red marker post at its foot, woods behind, low daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/voj_002-the-weeping-beech-of-t-rning-m-lle-b623bb7e-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_8c52e21253b2eed7a5eefa74",
+          "sighting_id": "b623bb7e-8e12-474a-aab5-8a666488bc68-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        }
+      ]
     }
   ],
-  "question_meta": "The old sweet chestnut at Christiansdal near Vojens: where it stands, how old it is, and how to find it.",
-  "question_answer": "The Christiansdal Sweet Chestnut stands by Tørningvej at Christiansdal, about a kilometre east of Tørning Mill near Vojens in South Jutland. Its marker post dates it to 1800, which makes it about 225 years old.",
-  "question_context": "Sweet chestnut is a tree of southern Europe, grown in Denmark mostly where an estate or a garden once planted it, so an old one this far north is worth the detour. At Christiansdal, in the Tørning valley east of Vojens in Haderslev Municipality, one has grown since 1800. Its short, mossy trunk throws out long limbs that have bent down to the ground, run along it in twists and turned up again, so the tree covers far more ground than its trunk would suggest. A red wooden marker post at its foot gives it the number 13, its Danish name, ægte kastanie, and the year 1800. Christiansdal itself is best known for its small hydroelectric plant, about 1.2 kilometres east of Tørning Mill, which in the nineteenth century supplied about half of Haderslev's electricity. Tørning Mill has run the plant since 2017, and the Danish Nature Agency owns the building. The chestnut stands close by, beside Tørningvej, and in autumn its spiny husks cover the ground under it.",
+  "question_meta": "The old trees of Tørning Mølle near Vojens: a sweet chestnut from 1800 and a weeping beech from 1830, and how to find them.",
+  "question_answer": "The oldest tree we know near Vojens is the Christiansdal Sweet Chestnut, in the park round Tørning Mølle on Tørningvej in South Jutland. Its marker post dates it to 1800, which makes it about 225 years old; a weeping beech of 1830 stands about 80 metres away.",
+  "question_context": "Sweet chestnut is a tree of southern Europe, grown in Denmark mostly where an estate or a garden once planted it, so an old one this far north is worth the detour. In the park round Tørning Mølle, the old mill on Tørningvej in the Tørning valley east of Vojens, in Haderslev Municipality, one has grown since 1800. Its short, mossy trunk throws out long limbs that have bent down to the ground, run along it in twists and turned up again, so the tree covers far more ground than its trunk would suggest. A red wooden marker post at its foot gives it the number 13, its Danish name, ægte kastanie, and the year 1800. About 80 metres away grows a weeping beech, the hanging form of the common beech, whose post gives it the number 10 and the year 1830. The mill also runs the small Christiansdal hydroelectric plant, about 1.2 kilometres east, which in the nineteenth century supplied about half of Haderslev's electricity. In autumn the chestnut's spiny husks cover the ground under it.",
   "faq": [
     {
       "q": "Where is the Christiansdal Sweet Chestnut?",
-      "a": "At Christiansdal on Tørningvej, about a kilometre east of Tørning Mill near Vojens, by marker post number 13."
+      "a": "In the park round Tørning Mølle on Tørningvej near Vojens, by marker post number 13."
     },
     {
-      "q": "How old is it?",
-      "a": "The marker post at its foot dates it to 1800, so it is about 225 years old."
+      "q": "How old are the trees at Tørning Mølle?",
+      "a": "Their marker posts date the sweet chestnut to 1800, about 225 years old, and the weeping beech to 1830, about 196 years old."
     },
     {
-      "q": "Can I visit it?",
-      "a": "It stands on the ground round the old Christiansdal power plant, which belongs to the Danish Nature Agency; the tree is beside the path, by its marker post."
+      "q": "Can I visit them?",
+      "a": "Both stand in the park round the old mill, each by its numbered marker post, about 80 metres apart."
     }
   ]
 }

@@ -2818,6 +2818,23 @@
    },
    "tree": "reelig-glen/rlg_001"
   },
+  "697a7021-11e7-4661-a702-010ab92b30a6": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "bht_002-the-n-rres-beech-697a7021-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the torn stub of a broken limb on the right of the trunk, below two round holes",
+     "in_new": "right of the trunk at mid-height, the two holes above it",
+     "in_old": "right side of the trunk just below the fork, two dark knots above it"
+    }
+   },
+   "tree": "brahetrolleborg/bht_002"
+  },
   "69a3368c-706a-4745-9b9c-a2a36eaeb9a5": {
    "extras": {
     "1": {
@@ -4933,6 +4950,21 @@
     }
    },
    "tree": "madrid/mad_022"
+  },
+  "b623bb7e-8e12-474a-aab5-8a666488bc68": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "voj_002-the-weeping-beech-of-t-rning-m-lle-b623bb7e-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    }
+   },
+   "tree": "vojens/voj_002"
   },
   "b724f1db-2429-4905-a291-fa1bf50132cd": {
    "extras": {

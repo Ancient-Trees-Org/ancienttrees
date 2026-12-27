@@ -5948,6 +5948,17 @@
 "ja": "ブラーエトロレボーの樹冠を縮めるオーク",
 "ko": "브라에트롤레보르의 수관을 줄이는 참나무"
 },
+"bht_002": {
+"en": "The Nørresø Beech",
+"nl": "De beuk van Nørresø",
+"de": "Die Buche am Nørresø",
+"fr": "Le hêtre de Nørresø",
+"es": "El haya de Nørresø",
+"it": "Il faggio di Nørresø",
+"pt": "A faia de Nørresø",
+"ja": "ノーレセーのブナ",
+"ko": "뇌레쇠의 너도밤나무"
+},
 "bib_001": {
 "en": "The Oak of Bierbaum (die dicke Oachn)",
 "nl": "De eik van Bierbaum (die dicke Oachn)",
@@ -59975,6 +59986,17 @@
 "pt": "O castanheiro de Christiansdal",
 "ja": "クリスチャンスダールのヨーロッパグリ",
 "ko": "크리스티안스달의 유럽밤나무"
+},
+"voj_002": {
+"en": "The Weeping Beech of Tørning Mølle",
+"nl": "De treurbeuk van Tørning Mølle",
+"de": "Die Hängebuche von Tørning Mølle",
+"fr": "Le hêtre pleureur de Tørning Mølle",
+"es": "El haya llorona de Tørning Mølle",
+"it": "Il faggio pendulo di Tørning Mølle",
+"pt": "A faia-chorona de Tørning Mølle",
+"ja": "トーニング・ミュレのシダレブナ",
+"ko": "퇴르닝 묄레의 처진너도밤나무"
 },
 "vop_001": {
 "en": "The Opatovice Pine",
