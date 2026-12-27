@@ -11,6 +11,13 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 night shift (Mac): the red iPhone run had no failed test, GitHub had no Mac for one part
+
+- Nothing changed for readers. The evening list was empty and Android is green on main.
+- iOS run 52005424646 was red only because its `look` job never got a machine ("not acquired by Runner"); the other three jobs passed. Only that job was asked for again, and it was running at 10:25, so the light was not green yet at the time of writing. It was not run on the Mac.
+- The lasting fix (ios-again.yml, scripts/ci_no_mac.py) is on the local branch `ci-green`, not on main and not pushed; another session was working in that worktree, so it was left alone.
+- The Mac most likely slept from about 04:00 to 10:25, past the 06:45 stop, so no simulator work was done. The morning package and the press machine still read "running" at 10:25, and the 05:30 watcher had started no second try.
+
 ## 2026-12-27 reader judge: the Perth ambassador names Nora Hughes Park for two Morley tuarts
 
 - The ambassador of Perth sent two suggested edits (reports 1000245 and 1000246). Both descriptions are now the story of per_012 (The Tuart by the Picnic Shelter) and per_011 (The Many-Stemmed Tuart of Morley), word for word: the park is named as Nora Hughes Park (City of Bayswater). The address and access lines of both trees name the park too. Nothing was kept back. No overlay carries these trees. Both reports closed `changed`.
