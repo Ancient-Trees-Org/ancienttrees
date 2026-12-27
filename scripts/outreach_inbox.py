@@ -405,8 +405,8 @@ def main():
     # INBOX AND SPAM. Added 2026-11-19: Boomzorg's editor asked for an
     # interview on 11-02 and again on 11-12, and both mails sat in Gmail's
     # Spam, as did 30 other replies from people we wrote to (Londonist, the
-    # Irish Wildlife Trust, Biorama...). Mail to info@ reaches Gmail through
-    # ImprovMX's forwarding, which Gmail trusts less. This reader looked at
+    # Irish Wildlife Trust, Biorama...). Mail to info@ then reached Gmail through
+    # ImprovMX's forwarding, which Gmail trusts less (Workspace since 2026-11-23). This reader looked at
     # INBOX only, so nobody saw them, and Gmail deletes spam after 30 days.
     # The same sender filter applies in both folders; still readonly.
     ids = []

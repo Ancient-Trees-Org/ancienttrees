@@ -12,7 +12,7 @@ TransIP the same day, with a DMARC record beside it).
 So (until 2026-11-16): when RESEND_SMTP_* is set, mail left through Resend;
 otherwise through OUTREACH_SMTP_* exactly as before, so a machine without the
 new key keeps working. Today the rule picks per mail and either route stands
-in for the other. Gmail is still the inbox (replies arrive through ImprovMX), and a
+in for the other. Gmail is still the inbox (Google Workspace since 2026-11-23), and a
 mail sent through Resend never lands in Gmail's Sent folder by itself, which
 outreach_inbox.py reads to know what was answered. keep_copy() puts it there.
 

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 session: ImprovMX is off the privacy page
+
+- ImprovMX mailed that it removes ancienttrees.app after 30 days without use. That is right: incoming mail has gone straight to Google Workspace since 2026-11-23, and the only MX record is Google's. Its request to point the MX records back must not be followed.
+- The privacy page no longer names ImprovMX (Hidde: "Yes, clean it up"), and neither does data/privacy-map.json. Outdated notes in four mail scripts corrected; no code changed.
+- For Hidde: the SPF record in Cloudflare still lets ImprovMX send as us. Change it to `v=spf1 include:_spf.google.com ~all`. Not urgent.
+
 ## 2026-12-27 reader judge: two Danish beeches go live, and the Vojens chestnut's location is corrected
 
 - **Vojens, The Weeping Beech of Tørning Mølle (voj_002)**: sent by the same reader as the chestnut. It is a big weeping beech in winter, and the pin is the photo's own GPS (confirmed). It stands 80 m from the chestnut. Its marker post, read from the second photo, says "10. Hængebøg (Fagus silvatica pendula) 1830", so the story dates it to 1830. The marker photo is in the gallery as a sign.

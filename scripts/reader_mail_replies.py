@@ -220,8 +220,8 @@ def main(argv):
         print("reader_mail_replies: inbox check skipped (%s)" % e.__class__.__name__)
     since = (datetime.date.today() - datetime.timedelta(days=DAYS)).strftime("%d-%b-%Y")
     found = []
-    # Spam too (2026-11-19): readers' replies reach Gmail through ImprovMX's
-    # forwarding and some land in Spam (Old Knobbley, a "Your tree is on
+    # Spam too (2026-11-19): readers' replies then reached Gmail through ImprovMX's
+    # forwarding and some landed in Spam (Old Knobbley, a "Your tree is on
     # Ancient Trees" reply), where this reader never looked.
     for mid in folder_ids(imap, since):
         _, hdr = imap.fetch(mid, "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT MESSAGE-ID DATE)])")

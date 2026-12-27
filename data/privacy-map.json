@@ -221,7 +221,6 @@
     "Google": "Analytics after consent, sign-in with Google, the mail inbox; the on-device translation model on Android (ML Kit, 2026-12-04), which may send Google anonymous performance figures, never the text; delivers notifications on Android (Firebase Cloud Messaging, only its messaging library, no Analytics; Hidde, 2026-12-17, \"Ja, via Google\")",
     "Apple": "sign-in with Apple, MetricKit crash reports; delivers notifications on iPhone (APNs)",
     "Resend": "outgoing mail (scripts/mailer.py)",
-    "ImprovMX": "forwarding info@ to the inbox",
     "GitHub": "site hosting (GitHub Pages) and the encrypted weekly backup (db-backup.yml)",
     "Cloudflare": "between visitors and the site, keeps out automated copying (since 2026-12-10)",
     "OpenFreeMap": "map tiles",

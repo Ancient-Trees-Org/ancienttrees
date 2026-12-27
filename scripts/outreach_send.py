@@ -43,7 +43,7 @@ his app password; the machine never stores them):
   OUTREACH_SMTP_PASS  an app password, never his real one
   OUTREACH_FROM       e.g. "Hidde, Ancient Trees <info@ancienttrees.app>"
                       info@ is the only address that exists on the domain
-                      (ImprovMX forwarding, live 2026-09-03); press@ and
+                      (Google Workspace since 2026-11-23); press@ and
                       hello@ bounce, so a reply to one of those is lost.
                       Gmail only sends AS an address it has verified under
                       "Send mail as", so this stays the Gmail address until
