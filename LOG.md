@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run, second attempt: still nothing on the ladder
+
+No product change. Pulled, no claims standing, leads.py --ready is 0, health.py green, nothing over 24h from readers. The write shelf is stale or duplicate files: of the verified-not-published files only boston-common (1 written), taiwan (1) and wexford (1) are real, the rest sit within 50 m of a live tree or claim a live id, so they are not written. Own research is paused and enrichment's next batch is off the roster. Cost: session work, 0 agent tokens.
+
 ## 2026-12-27 night run (window 21:50 UTC): nothing to do, said plainly
 
 No product change. Rung 1: the one waiting photograph (d6eca36e, Totteridge Yew) was already rejected by the reader judge as our UI-test account's upload; my own verdict matched and was dropped in the rebase. Rung 2: health.py is green. Own research is paused, READY is empty, the next enrichment batch (7 cities) is off the roster and so off limits during recovery, reader_words and recognise --stuck have nothing waiting, and no code-audit BUG row is open. Nothing was written or published. Cost: session work, 0 agent tokens.
