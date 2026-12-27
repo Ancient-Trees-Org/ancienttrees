@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run, third attempt: Auckland, Azores enriched
+
+- Finished the claimed pass (Auckland, Ayutthaya, Azores, Bagnolo San Vito, Balloch): 3 trees got facts. akl_007 carries its NZ Tree Register record (AR/1253) and a 14 m height; azo_003 a 52 m height from the park owner's page (owner's claim, not a register figure); azo_006 its heritage register id (DGPC-98150003). Seven trees stayed open (several sources returned 403, no PDF tool here); 22 gaps recorded as dead ends. Claim released, preflight 0 problems. No READY leads; own research paused.
+
 ## 2026-12-27 night run, second attempt: Atlanta and Arezzo enriched
 
 - Finished the claimed pass (Bristlecone, Arezzo, Argyroupoli, Aruba, Atlanta): 8 trees got facts. Seven Atlanta champions (atl_002, 005, 006, 007, 008, 010, 011) now carry the Trees Atlanta Champion Tree Program record with girth and height from its 2026 list; arz_001 carries its MASAF record (570 cm, 24 m). Claim released, preflight 0 problems.

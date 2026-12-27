@@ -311,11 +311,13 @@
       "how_to_recognise": "You can recognise it by the size of the crown, which looks like a small wood from outside. It stands immediately east of the path as you enter Dove-Myer Robinson Park, across a strip of grass.",
       "verified_sources": [
         "https://www.tripideas.nz/place/giant-pohutukawa",
-        "https://en.wikipedia.org/wiki/Parnell_Rose_Gardens"
+        "https://en.wikipedia.org/wiki/Parnell_Rose_Gardens",
+        "https://www.treeregister.nz/tree/view/1253",
+        "https://www.treeregister.nz/tree/view/1253 (height 14.00 m, laser; register notes no measurement for over ten years; its girth of 990 cm was taken at 0.1 m above ground, a base figure, so left out)"
       ],
       "official_register": {
-        "name": "Auckland Unitary Plan Schedule 10 Notable Trees (Auckland Council, CC BY 4.0)",
-        "url": "https://data-aucklandcouncil.opendata.arcgis.com/ (Notable Trees Overlay; schedule_id 87, id akl_317, 'Pohutukawa, Kanuka', position verified)"
+        "name": "NZ Tree Register, Notable Trees Trust (AR/1253, The Kilbryde Pōhutukawa)",
+        "url": "https://www.treeregister.nz/tree/view/1253"
       },
       "access": "Free, in a public park. The tree is just east of the path as you come in, across a strip of grass, and Parnell railway station is nearby.",
       "best_time": {
@@ -345,7 +347,8 @@
         "height": 1024,
         "taken_month": 2,
         "taken_month_basis": "the observation's date, 2022-02-06"
-      }
+      },
+      "height_m": 14
     }
   ]
 }
