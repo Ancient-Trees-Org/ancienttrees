@@ -192,3 +192,40 @@ final class MailHeartWalk: XCTestCase {
                        "signed in, the mail's heart asked to sign in")
     }
 }
+
+/// THE WEEKLY MAIL'S TWO BUTTONS (Hidde, 2026-12-27: "de knop is a tree missing
+/// brengt me niet naar de app maar naar de website", "zelfde als plus tell us").
+final class MailButtonsWalk: XCTestCase {
+    private func open(_ path: String, _ args: [String] = []) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = ["-no-wall", "-no-cover", "-no-location-ask", "-no-review-prompt"] + args
+        app.launch()
+        _ = app.staticTexts.firstMatch.waitForExistence(timeout: 30)
+        sleep(5)
+        app.open(URL(string: "https://ancienttrees.app" + path + "utm_source=weekly&utm_medium=email&utm_campaign=2026-12-25&utm_content="
+                     + (path.hasPrefix("/contribute") ? "add" : "plus"))!)
+        return app
+    }
+
+    private func shot(_ app: XCUIApplication, _ name: String) {
+        sleep(1)
+        let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a)
+    }
+
+    func testAddATreeOpensTheAddSheet() {
+        let app = open("/contribute?", ["-signed-in"])
+        XCTAssertTrue(app.descendants(matching: .any)["spot-sheet"].firstMatch.waitForExistence(timeout: 20), "the mail's Add a tree opened nothing")
+        shot(app, "mail-add")
+    }
+
+    func testAddATreeSignedOutAsksToSignIn() {
+        let app = open("/contribute?")
+        XCTAssertTrue(app.descendants(matching: .any)["signin-sheet"].waitForExistence(timeout: 20), "signed out, the mail's Add a tree asked nothing")
+    }
+
+    func testTellUsOpensThePlusQuestion() {
+        let app = open("/nl/feed?plus=mail&")
+        XCTAssertTrue(app.descendants(matching: .any)["plus-sheet"].firstMatch.waitForExistence(timeout: 20), "the mail's Tell us opened nothing")
+        shot(app, "mail-plus")
+    }
+}

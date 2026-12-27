@@ -570,6 +570,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
     // has a screen for (WebLink.kt, the iPhone's ContentView.open). Read once the
     // catalogue is there, so a tree's path can be told from a city's.
     var collectionLink by remember { mutableStateOf<Pair<Long, String>?>(null) }
+    var plusFromMail by remember { mutableStateOf(false) }
     LaunchedEffect(link, catalogue != null) {
         val uri = link ?: return@LaunchedEffect
         // Read first, cleared after: clearing changes this effect's key and
@@ -607,6 +608,16 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             is app.ancienttrees.feed.LinkTarget.Collection -> { nav.tab = 1; collectionLink = System.nanoTime() to target.slug }
             is app.ancienttrees.feed.LinkTarget.Person -> routes.openPerson(target.id)
             is app.ancienttrees.feed.LinkTarget.Map -> { nav.clear(0); nav.tab = 0 }
+            // The weekly mail's two buttons. Adding waits for the server's word on who is
+            // signed in, as the heart above does, so nobody signed in is asked to sign in.
+            is app.ancienttrees.feed.LinkTarget.Add -> {
+                androidx.compose.runtime.snapshotFlow { account.state }.first { it !is SignIn.Checking }
+                openCollect()
+            }
+            is app.ancienttrees.feed.LinkTarget.Plus -> if (app.ancienttrees.ui.AppSwitches.plusAsk) {
+                Measure.event("plus-open", mapOf("from" to "mail"))
+                plusFromMail = true
+            }
             // A shared tree (Route.shared): your own opens as your tree, anybody
             // else's read only (SharedTreeView.swift).
             is app.ancienttrees.feed.LinkTarget.Shared ->
@@ -1808,6 +1819,23 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 onDismiss = { feedbackFromReview = false },
                 feedbackMode = true,
             )
+        }
+        // "Tell us" in the weekly mail (ContentView's RootSheet.plus).
+        if (plusFromMail) CompositionLocalProvider(
+            app.ancienttrees.ui.LocalPlaceHost provides app.ancienttrees.ui.PlaceHost(
+                signedIn = signedIn,
+                email = (account.state as? SignIn.SignedIn)?.email,
+                token = { account.fresh()?.accessToken },
+                signIn = { reason, then ->
+                    signInReason = reason
+                    pendingAfterSignIn = then
+                    asking = true
+                },
+                openPerson = { },
+                myPlaces = emptyList(),
+            ),
+        ) {
+            app.ancienttrees.ui.PlusQuestionSheet(city = "", openedFrom = "mail") { plusFromMail = false }
         }
         app.ancienttrees.ui.Lingering(collectStart) { start ->
             if (cat != null) {

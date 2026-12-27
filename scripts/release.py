@@ -326,6 +326,10 @@ Before you submit it (RELEASE_CHECKLIST.md, "Every build"):
        fingers on its photograph. It opens full screen, zoomed in. Say this to
        him by name when you hand him the build; take it out once he has tried it.
   Anything off: escaped.py --add, and no submit.
+  ONCE THIS VERSION IS LIVE in the App Store and its 7 days are over: the weekly
+  mail's "Add a tree" and "Tell us" (Hidde, 2026-12-27). Put the three entries
+  written out in LOG.md, "2026-12-27 session: the weekly mail's buttons", at the
+  top of site/public/.well-known/apple-app-site-association, then take this out.
   At submit: Version Release -> "Release update over 7-day period using phased release".""")
     return 0
 

@@ -19,6 +19,10 @@ sealed class LinkTarget {
     data class Shared(val id: String) : LinkTarget()
     data class Person(val id: String) : LinkTarget()
     data object Map : LinkTarget()
+    /** "Add a tree" in the weekly mail: the add button's own sheet. */
+    data object Add : LinkTarget()
+    /** "Tell us" in the weekly mail: the Plus question. */
+    data object Plus : LinkTarget()
 }
 
 object WebLink {
@@ -83,6 +87,10 @@ object WebLink {
         }
         if (parts.firstOrNull() in LANGUAGES) parts = parts.drop(1)
         val first = parts.firstOrNull() ?: return null
+        // The weekly mail's two buttons (Kit/WebLink.swift). Only the mail's own links:
+        // /contribute is also the copyright form, and the feed itself stays on the web.
+        if (parts == listOf("contribute") && query["utm_source"] == "weekly" && query["utm_content"] == "add") return LinkTarget.Add
+        if (parts == listOf("feed") && query["plus"] == "mail") return LinkTarget.Plus
         // The feed's address of an app-only tree: its city's map, or /explore, with its card.
         fragment?.removePrefix("tree=")?.takeIf { fragment.startsWith("tree=") && it.isNotEmpty() }?.let {
             return LinkTarget.TreeAt(it)

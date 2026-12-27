@@ -1,5 +1,16 @@
 # LOG
 
+## 2026-12-27 session: the weekly mail's buttons open the app
+
+- Hidde: "Is a tree missing?" in the weekly mail took him to the website, and so did the Plus question's "Tell us". Cause: the website keeps /contribute and /feed out of the app on purpose (the first is also the copyright form), and neither app had a screen for them. In the code for both phones now: the first opens the add sheet (signed out it asks to sign in first), the second the Plus question. Links in mails already sent work too. Reaches people with the next app version.
+- **Still to do, once that iPhone version is live and its 7 days are over** (release.py prints it): put these three at the top of `components` in site/public/.well-known/apple-app-site-association. Not before: an older app would open and then show nothing. Android needs no second step, an older app hands the link back to the browser.
+
+```json
+{"/": "/contribute", "?": {"utm_source": "weekly", "utm_content": "add"}},
+{"/": "/feed", "?": {"plus": "mail"}},
+{"/": "/??/feed", "?": {"plus": "mail"}},
+```
+
 ## 2026-12-27 session: notification titles that fit in all nine languages, and the first numbers
 
 - The titles that were too long in Dutch, German, French, Spanish, Italian, Portuguese, Japanese and Korean are rewritten; the test measures every language with an 18-character name. Still switched off (`push_langs` is English), and no native speaker has read them.
