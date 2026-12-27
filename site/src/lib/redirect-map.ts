@@ -73,6 +73,8 @@ const RENAMED_TREE_SLUGS: [string, string, string][] = [
   // kti_001 (2026-12-27): merged with the Tuahu Kauri on its reader's advice and
   // carries that name, the one the track and the walking guides use.
   ["katikati", "kaimai-kauri-above-katikati", "kti_001"],
+  // hms_001 (2026-12-27): renamed after the street it stands on.
+  ["heemstede", "poplar-of-borneostraat", "hms_001"],
   // mcm_001 (2026-12-16): a reader named it; the historical marker and the
   // Tennessee Urban Forestry Council's registry call it the Birthing Tree.
   ["mcminnville", "great-oak-of-mcminnville", "mcm_001"],

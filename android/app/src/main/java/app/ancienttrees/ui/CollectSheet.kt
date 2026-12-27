@@ -629,11 +629,16 @@ fun CollectSheet(
                     trees = trees,
                     onMove = { placing = it },
                     onUserMove = { placeMoved = true },
+                    mayPlace = PinStart.mayPlace(dropped = start.droppedAt != null, moved = placeMoved),
                     // Never asked is not refused: the first tap asks (RecentreButton.recentre).
                     // ALLOWED BUT NO FIX YET (ESC-2026-11-28, a reader in Ferrara with
                     // location on): the arrow asked again for a permission already given,
                     // so nothing moved; with permission the map's own locator goes to you.
-                    onLocate = { if (located || locationAllowed(context)) true else { host.askLocation(); false } },
+                    onLocate = { 
+                        // The arrow says "here", as on the iPhone; without a fix it said nothing yet.
+                        if (located) placeMoved = true
+                        if (located || locationAllowed(context)) true else { host.askLocation(); false }
+                    },
                     // No fix and nowhere dropped: the start is the Dam-square guess, so the
                     // map opens on a country (Google Maps' unknown-place scale), not a street
                     // in Amsterdam a reader in Italy cannot pan away from.
@@ -853,6 +858,8 @@ private fun PlaceStep(
     onLocate: () -> Boolean,
     onConfirm: () -> Unit,
     onClose: () -> Unit,
+    /** The person has put the pin somewhere (PinStart.mayPlace). */
+    mayPlace: Boolean,
     /** A street around a spot we know; a country when the start is only the Dam-square guess. */
     spanMetres: Double = 400.0,
 ) {
@@ -863,6 +870,7 @@ private fun PlaceStep(
     var wide by remember { mutableStateOf(PinStart.tooWide(spanMetres)) }
     var zoomIn by remember { mutableIntStateOf(0) }
     var typing by remember { mutableStateOf(false) }
+    val ready = wide || mayPlace
     Column(Modifier.fillMaxSize()) {
         CloseRow(onClose)
         Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -904,12 +912,15 @@ private fun PlaceStep(
                     .fillMaxWidth()
                     .height(48.dp)
                     .clip(RoundedCornerShape(50))
-                    .clickable(role = Role.Button) { if (wide) zoomIn++ else onConfirm() }
+                    .clickable(enabled = ready, role = Role.Button) { if (wide) zoomIn++ else onConfirm() }
                     // The ripple stays inside the shape (Airbnb's line, 2026-11-10).
-                    .background(brand.moss, RoundedCornerShape(50))
+                    .background(if (ready) brand.moss else brand.surfaceMuted, RoundedCornerShape(50))
                     .testTag("collect-place-confirm"),
             ) {
-                Text(stringResource(if (wide) R.string.cf_zoom_to_tree else R.string.cf_tree_is_here), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.onMoss)
+                Text(
+                    stringResource(if (wide) R.string.cf_zoom_to_tree else if (ready) R.string.cf_tree_is_here else R.string.cf_move_to_tree),
+                    fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = if (ready) brand.onMoss else brand.inkSoft,
+                )
             }
         }
     }

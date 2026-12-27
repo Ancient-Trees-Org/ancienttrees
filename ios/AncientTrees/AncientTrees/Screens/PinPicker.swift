@@ -43,6 +43,9 @@ struct PinPicker: View {
     /// up with the keyboard and lies over the suggestions on a small phone
     /// (2026-12-17), so the screen leaves it out until the keyboard goes.
     var isTyping: Binding<Bool>? = nil
+    /// The person said where: a finger on the map, the locate arrow, an address
+    /// or coordinates. Never a flight of ours (PinStart.mayPlace).
+    var onPersonMoved: () -> Void = {}
 
     @State private var region: MKCoordinateRegion?
     @State private var moveTo: (token: UUID, region: MKCoordinateRegion)?
@@ -53,7 +56,7 @@ struct PinPicker: View {
         ZStack(alignment: .top) {
             // A finger on the map is done typing.
             TreeMap(trees: trees,
-                    onUserMove: { typing = false },
+                    onUserMove: { typing = false; onPersonMoved() },
                     focus: start,
                     spanMeters: spanMeters,
                     declutter: false,
@@ -175,6 +178,7 @@ struct PinPicker: View {
             let c = item.placemark.coordinate
             toStreet(c)
             coordinate = c
+            onPersonMoved()
         }
     }
 
@@ -190,6 +194,7 @@ struct PinPicker: View {
         search.results = []
         toStreet(c)
         coordinate = c
+        onPersonMoved()
     }
 
     /// Dead centre, hanging from its point like a map pin rather than sitting

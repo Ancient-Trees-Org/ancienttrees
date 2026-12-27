@@ -19,6 +19,7 @@
     <string name="cf_place_reason">사진에 촬영 위치가 없어요. 장소나 주소를 검색한 다음, 핀이 나무 위에 오도록 지도를 움직이세요.</string>
     <string name="cf_tree_is_here">나무가 여기 있어요</string>
     <string name="cf_zoom_to_tree">나무까지 확대하기</string>
+    <string name="cf_move_to_tree">지도를 나무까지 옮기기</string>
 
     <string name="cf_tap_to_compare">어느 것인지 모르겠나요? %1$s을(를) 탭해서 비교해 보세요.</string>
     <string name="cf_blurb_yours">전에 바로 이곳에 나무를 추가하셨어요. 같은 나무라면 사진이 그 나무에 함께 추가돼요.</string>

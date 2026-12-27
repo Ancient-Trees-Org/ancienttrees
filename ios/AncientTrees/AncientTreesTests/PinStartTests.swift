@@ -24,6 +24,13 @@ struct PinStartTests {
         #expect(!PinStart.tooWide(PinStart.streetMetres))
     }
 
+    /// The map opens near the phone; one press used to file the tree there (2026-12-27).
+    @Test func whereThePhoneIsIsNotAnAnswerUntilThePinWasMoved() {
+        #expect(!PinStart.mayPlace(dropped: false, moved: false))
+        #expect(PinStart.mayPlace(dropped: false, moved: true))
+        #expect(PinStart.mayPlace(dropped: true, moved: false), "a pin they dropped is their answer")
+    }
+
     @Test func noFixOpensOnTheProfilesCountry() {
         let o = PinStart.opening(lat: PinStart.guess.lat, lng: PinStart.guess.lng, known: false,
                                  codes: ["IT", "NL"], trees: trees)

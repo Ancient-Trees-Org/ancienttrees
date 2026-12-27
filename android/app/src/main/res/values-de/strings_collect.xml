@@ -15,6 +15,7 @@
     <string name="cf_place_reason">Dein Foto verrät nicht, wo es aufgenommen wurde. Such einen Ort oder eine Adresse und verschieb die Karte, bis die Markierung auf dem Baum sitzt.</string>
     <string name="cf_tree_is_here">Der Baum steht hier</string>
     <string name="cf_zoom_to_tree">Zum Baum heranzoomen</string>
+    <string name="cf_move_to_tree">Karte zum Baum verschieben</string>
     <string name="cf_tap_to_compare">Nicht sicher, welcher? Tippe auf %1$s zum Vergleichen.</string>
     <string name="cf_blurb_yours">Du hast genau hier schon einmal einen Baum hinzugefügt. Ist es derselbe, kommt dein Foto dazu.</string>
     <string name="cf_blurb_far">Keiner unserer Bäume ist nahe deinem Foto eingezeichnet. Das sind die nächsten auf unserer Karte. Ist es einer davon, liegt unsere Nadel daneben, und dein Foto hilft uns, sie zu korrigieren.</string>

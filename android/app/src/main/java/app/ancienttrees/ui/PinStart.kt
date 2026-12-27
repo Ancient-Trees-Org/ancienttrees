@@ -26,6 +26,12 @@ object PinStart {
     const val WIDEST_PIN_METRES = 3_000.0
     fun tooWide(metres: Double): Boolean = metres > WIDEST_PIN_METRES
 
+    /**
+     * The map opens where the phone is, which is not an answer: the pin counts once the
+     * person has put it somewhere (PinStart.swift mayPlace; Hidde, 2026-12-27).
+     */
+    fun mayPlace(dropped: Boolean, moved: Boolean): Boolean = dropped || moved
+
     /** How wide the screen's map is, west to east, in metres. */
     fun across(b: app.ancienttrees.feed.ViewBox): Double {
         val deg = (b.east - b.west).let { if (it < 0) it + 360 else it }

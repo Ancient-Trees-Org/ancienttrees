@@ -9,8 +9,8 @@
    "android": "nothing to do: no behaviour changed",
    "status": "one-sided",
    "why": "Dead code removal on one platform; the map's behaviour is the same on all three"
-   },
-   {
+  },
+  {
    "what": "A tapped pin never zooms the map, the map stays still unless the pin would stand out of sight, and the list rises from the foot when the card is let go",
    "since": "2026-12-24",
    "web": "the pin already keeps the zoom (map-card-js.ts); its card is Airbnb's, with no list to bring back",
@@ -823,6 +823,15 @@
    "android": "WebLink.kt: the same (in the next build)",
    "status": "open",
    "owed": "ios and android: written and tested here, reaches phones with the next app builds"
+  },
+  {
+   "what": "Adding a tree, the pin can only be put down after the map was moved",
+   "since": "2026-12-27",
+   "web": "no such step: the contribute page asks for the place in words",
+   "ios": "PinStart.mayPlace, CollectSheet place step (in the next build)",
+   "android": "the same (in the next build)",
+   "status": "one-sided",
+   "why": "The website has no map in its add form, so there is no pin to leave unmoved"
   }
  ]
 }

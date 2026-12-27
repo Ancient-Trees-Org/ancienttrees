@@ -725,6 +725,16 @@ class FlowWalk {
         },
         // It opens on the region (feedback 2423): the button zooms in first, then places.
         Step("zoom-in-first") { waitFor(words(R.string.cf_zoom_to_tree)); tap("collect-place-confirm") },
+        // Where the phone is is not an answer: the pin waits until the map was moved.
+        Step("move-the-map") {
+            waitFor(words(R.string.cf_move_to_tree))
+            // The system's own swipe: a Compose one does not reach the map's view.
+            val ui = androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
+            val m = ui.targetContext.resources.displayMetrics
+            android.os.ParcelFileDescriptor.AutoCloseInputStream(ui.uiAutomation.executeShellCommand(
+                "input swipe ${m.widthPixels / 2} ${m.heightPixels * 6 / 10} ${m.widthPixels * 3 / 10} ${m.heightPixels * 45 / 100} 400",
+            )).use { it.readBytes() }
+        },
         Step("the-tree-is-here") { waitFor(words(R.string.cf_tree_is_here)); tap("collect-place-confirm") },
     )
 

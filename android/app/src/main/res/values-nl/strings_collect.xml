@@ -15,6 +15,7 @@
     <string name="cf_place_reason">Je foto zegt niet waar hij is gemaakt. Zoek een plaats of adres en sleep de kaart tot de pin op de boom staat.</string>
     <string name="cf_tree_is_here">De boom staat hier</string>
     <string name="cf_zoom_to_tree">Zoom in op de boom</string>
+    <string name="cf_move_to_tree">Schuif de kaart naar de boom</string>
     <string name="cf_tap_to_compare">Weet je niet welke? Tik op %1$s om te vergelijken.</string>
     <string name="cf_blurb_yours">Je hebt hier eerder een boom toegevoegd. Is het dezelfde, dan komt je foto erbij.</string>
     <string name="cf_blurb_far">Geen van onze bomen staat vlak bij je foto op de kaart. Dit zijn de dichtstbijzijnde. Is het er een van, dan klopt onze speld niet en helpt je foto ons die te verbeteren.</string>

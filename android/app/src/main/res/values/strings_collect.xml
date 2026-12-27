@@ -19,6 +19,7 @@
     <string name="cf_place_reason">Your photograph does not say where it was taken, so search for a place or address, then drag the map until the pin sits on the tree.</string>
     <string name="cf_tree_is_here">The tree is here</string>
     <string name="cf_zoom_to_tree">Zoom in to the tree</string>
+    <string name="cf_move_to_tree">Move the map to the tree</string>
 
     <string name="cf_tap_to_compare">Not sure which? Tap %1$s to compare.</string>
     <string name="cf_blurb_yours">You added a tree right here before. If this is the same one, your photo goes with it.</string>

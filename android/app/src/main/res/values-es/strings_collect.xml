@@ -15,6 +15,7 @@
     <string name="cf_place_reason">Tu foto no dice dónde se hizo, así que busca un lugar o una dirección y arrastra el mapa hasta que el marcador quede sobre el árbol.</string>
     <string name="cf_tree_is_here">El árbol está aquí</string>
     <string name="cf_zoom_to_tree">Acercar al árbol</string>
+    <string name="cf_move_to_tree">Mover el mapa hasta el árbol</string>
     <string name="cf_tap_to_compare">¿No sabes cuál? Toca %1$s para comparar.</string>
     <string name="cf_blurb_yours">Ya añadiste un árbol justo aquí. Si es el mismo, tu foto va con él.</string>
     <string name="cf_blurb_far">Ninguno de nuestros árboles está marcado cerca de tu foto. Estos son los más cercanos en nuestro mapa. Si es uno de ellos, nuestro pin está mal y tu foto nos ayuda a corregirlo.</string>

@@ -1004,6 +1004,12 @@ reads "Zoom in to the tree" and zooms to the spot under the pin; then it reads
 https://lists.openstreetmap.org/pipermail/rails-dev/2024-March/030390.html ; that
 its prompt is itself the zoom button is from memory.
 
+**And it waits until the map was moved (2026-12-27).** A photo without a
+location opens the map near the phone, and one press confirmed that spot as the tree's. Until a finger, an address, the
+locate arrow or a dropped pin has said where, the button is quiet and reads "Move
+the map to the tree". Reference: our own Move the pin (PlacePin), which has only
+let you send after 5 m since it was built. `PinStart.mayPlace`, both phones.
+
 ---
 
 ## Recording what you found, when the database may or may not know it

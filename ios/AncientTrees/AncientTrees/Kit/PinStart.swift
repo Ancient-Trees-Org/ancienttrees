@@ -29,6 +29,12 @@ enum PinStart {
     static let widestPinMetres = 3_000.0
     static func tooWide(_ metres: Double) -> Bool { metres > widestPinMetres }
 
+    /// THE MAP OPENS WHERE THE PHONE IS, WHICH IS NOT AN ANSWER (Hidde, 2026-12-27):
+    /// one press on "The tree is here" filed the tree where the phone was. So the pin counts once
+    /// the person has put it somewhere: a finger on the map, an address, the locate
+    /// arrow, or a pin they dropped before this step. PlacePin asks the same.
+    static func mayPlace(dropped: Bool, moved: Bool) -> Bool { dropped || moved }
+
     /// True when the point is the no-fix default, not a place anybody chose.
     static func isGuess(_ lat: Double, _ lng: Double) -> Bool {
         Geo.km((lat, lng), guess) < 0.05

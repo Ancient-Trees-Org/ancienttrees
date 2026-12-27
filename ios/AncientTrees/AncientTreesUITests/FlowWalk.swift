@@ -249,7 +249,16 @@ final class FlowWalk: XCTestCase {
                     let placed = XCTNSPredicateExpectation(
                         predicate: NSPredicate(format: "label != %@", zoom), object: b)
                     XCTAssertEqual(XCTWaiter().wait(for: [placed], timeout: 10), .completed,
-                                   "the button zoomed in but never offered to place the tree")
+                                   "the button zoomed in but the map stayed wide")
+                    XCTAssertFalse(b.isEnabled, "the tree could be put down where the phone is, the map never moved")
+                },
+                Step(name: "move-the-map") {
+                    let b = $0.buttons["collect-place"].firstMatch
+                    let from = $0.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0.6))
+                    from.press(forDuration: 0.1, thenDragTo: $0.coordinate(withNormalizedOffset: .init(dx: 0.3, dy: 0.45)))
+                    let ready = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: b)
+                    XCTAssertEqual(XCTWaiter().wait(for: [ready], timeout: 10), .completed,
+                                   "the map was moved and the tree still cannot be placed")
                 },
                 Step(name: "the-tree-is-here") { Self.tap($0, "collect-place") },
             ]),

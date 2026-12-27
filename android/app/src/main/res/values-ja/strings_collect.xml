@@ -15,6 +15,7 @@
     <string name="cf_place_reason">写真に撮影場所の情報がありません。場所や住所を検索し、ピンが木の上に来るまで地図を動かしてください。</string>
     <string name="cf_tree_is_here">木はここです</string>
     <string name="cf_zoom_to_tree">木まで拡大する</string>
+    <string name="cf_move_to_tree">地図を木まで動かす</string>
     <string name="cf_tap_to_compare">わからない場合は %1$s をタップして比べてください。</string>
     <string name="cf_blurb_yours">以前この場所に木を追加しています。同じ木なら、写真はその木に加わります。</string>
     <string name="cf_blurb_far">写真の近くに登録された木はありません。地図上で最も近い木を表示しています。このどれかなら、私たちのピンがずれているので、あなたの写真が修正の助けになります。</string>

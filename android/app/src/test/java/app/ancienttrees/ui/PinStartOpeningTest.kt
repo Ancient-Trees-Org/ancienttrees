@@ -26,6 +26,13 @@ class PinStartOpeningTest {
         assertTrue(!PinStart.tooWide(PinStart.STREET_METRES))
     }
 
+    /** The map opens near the phone; one press used to file the tree there (2026-12-27). */
+    @Test fun whereThePhoneIsIsNotAnAnswerUntilThePinWasMoved() {
+        assertTrue(!PinStart.mayPlace(dropped = false, moved = false))
+        assertTrue(PinStart.mayPlace(dropped = false, moved = true))
+        assertTrue("a pin they dropped is their answer", PinStart.mayPlace(dropped = true, moved = false))
+    }
+
     @Test fun theWidthOfTheScreenIsMeasured() {
         assertEquals(400.0, PinStart.across(boxAround(51.16, 0.96, 400.0)), 5.0)
         assertEquals(100_000.0, PinStart.across(boxAround(51.16, 0.96, 100_000.0)), 1_000.0)

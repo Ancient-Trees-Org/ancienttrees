@@ -141,6 +141,8 @@ struct CollectSheet: View {
     @State private var placeWide = false
     @State private var placeZoomIn = 0
     @State private var placeTyping = false
+    /// The person has put the pin somewhere (PinStart.mayPlace).
+    @State private var placeMoved = false
     /// How tall the sheet stands, which is a property of the STEP rather than
     /// of the flow. See presentationDetents below.
     @State private var detent: PresentationDetent = .height(210)
@@ -693,6 +695,7 @@ struct CollectSheet: View {
             }
             shot = image
             placing = .init(latitude: (droppedAt ?? origin).lat, longitude: (droppedAt ?? origin).lng)
+            placeMoved = false
             withAnimation(.snappy) { stage = .place }
         }
     }
@@ -722,6 +725,7 @@ struct CollectSheet: View {
             settle(p.image, at: (c.latitude, c.longitude), fix: fix)
         } else {
             placing = .init(latitude: (droppedAt ?? origin).lat, longitude: (droppedAt ?? origin).lng)
+            placeMoved = false
             withAnimation(.snappy) { stage = .place }
         }
     }
@@ -986,20 +990,23 @@ struct CollectSheet: View {
                           coordinate: Binding(get: { placing ?? .init(latitude: open.lat,
                                                                      longitude: open.lng) },
                                               set: { placing = $0 }),
-                          wide: $placeWide, zoomIn: placeZoomIn, isTyping: $placeTyping)
+                          wide: $placeWide, zoomIn: placeZoomIn, isTyping: $placeTyping,
+                          onPersonMoved: { placeMoved = true })
 
+                let ready = placeWide || PinStart.mayPlace(dropped: droppedAt != nil, moved: placeMoved)
                 if !placeTyping { Button {
                     if placeWide { placeZoomIn += 1; return }
                     guard let c = placing, let image = shot else { return }
                     settle(image, at: (c.latitude, c.longitude), fix: .placed)
                 } label: {
-                    Text(placeWide ? "Zoom in to the tree" : "The tree is here")
+                    Text(placeWide ? "Zoom in to the tree" : ready ? "The tree is here" : "Move the map to the tree")
                         .font(.brand(16, .bold))
                         .frame(maxWidth: .infinity).frame(height: 48)
-                        .background(Brand.moss, in: .capsule)
-                        .foregroundStyle(Brand.onMoss)
+                        .background(ready ? Brand.moss : Brand.surfaceMuted, in: .capsule)
+                        .foregroundStyle(ready ? Brand.onMoss : Brand.inkSoft)
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(FullInk())
+                .disabled(!ready)
                 .padding(.horizontal, 20)
                 .padding(.bottom, 20)
                 .accessibilityIdentifier("collect-place-confirm") }
@@ -1893,5 +1900,13 @@ struct FlowRow: Layout {
             x += size.width + spacing
             lineHeight = max(lineHeight, size.height)
         }
+    }
+}
+
+/// `.plain` fades a disabled button a second time, and over a map the words
+/// "Move the map to the tree" could not be read (2026-12-27).
+private struct FullInk: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label.opacity(configuration.isPressed ? 0.7 : 1)
     }
 }
