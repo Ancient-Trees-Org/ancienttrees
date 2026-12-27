@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 session with Hidde: the nightly laptop backup carries the work that is not on GitHub
+
+- Nothing a visitor sees changed. After he switched Claude accounts Hidde asked whether code was lost: none was.
+- scripts/laptop_backup.py left out commits that were never pushed (the Plus payments branch among them) and loose files in other worktrees. Both go in every night now, as one git bundle plus the files; what counts as "on GitHub" is asked of GitHub itself, so a branch deleted there still goes in. How to restore: the top of the script.
+- Run through the real nightly job and opened again: 186 commits, 38 branches, stashes and worktrees. Test: scripts/test_laptop_backup.py restores into a fresh clone.
+
 ## 2026-12-27 morning package: an ambassador's inline answers in Istanbul, and the Jaedong pine's way in
 
 - **Four Istanbul trees carry the ambassador's own descriptions** (ist_017, ist_021, ist_022, ist_024), word for word. They were written between the lines of our "New on the Istanbul list" mail, so the reply scan kept only the first word and closed row 3120 with nothing to do. The two Bathonea oaks' access lines now say who manages the land and that respectful visits are possible.
