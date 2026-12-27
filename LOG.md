@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 night run: notes read, nothing else to take
+
+- No product change. Rung 1: five new tree notes read (xal_002, agu_001, adl_001, ist_026, lon_094), none on the closed hide list, marked seen. `note_checks.py --scan` found no new doubt or fact, and the reader backlog is empty. Rung 2: health.py is clear.
+- prepare.py: 0 READY leads and own research is paused. `enrich.py --next` only offers seven cities outside the kept set (castlemorton, castlepollard, cat-tien, cathedral-grove, chattahoochee, chiang-mai, christchurch), which recovery mode excludes, so I took none of them. No shell commands were refused.
+- For Hidde: the adl_001 note says the pin sits near a private manor house and the tree is in the churchyard. The reader judge should check that pin.
+
 ## 2026-12-27 reader judge: a fourth test upload rejected, nothing else waiting
 
 - No product change. The only queued photograph (5830620a, sent for the Totteridge Yew lon_001) was the fourth "Demo" upload from our own UI-test account, the same shrine camphor picture from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py; nothing went up, no mail went out.
