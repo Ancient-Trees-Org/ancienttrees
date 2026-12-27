@@ -125,10 +125,13 @@ struct ContentView: View {
         /// because SwiftUI honours one sheet modifier per view, which is the
         /// whole reason this enum exists.
         case spot
+        /// The Plus question, from the weekly mail's "Tell us".
+        case plus
         var id: String {
             switch self {
             case .signIn(let r): "signin-" + r.id
             case .spot: "spot-collect"
+            case .plus: "plus-mail"
             }
         }
     }
@@ -269,6 +272,18 @@ struct ContentView: View {
             TreeSource.mark("link"); navigator.push = route
             if case .tree = route, let photo = WebLink.like(comps) { heartFromMail(photo) }
         case .map: tab = 0
+        case .add:
+            // A cold start may still be restoring the session: waited for, so
+            // nobody signed in is asked to sign in.
+            Task { @MainActor in
+                _ = await account.freshToken()
+                navigator.collectNearby = true
+            }
+        case .plus:
+            if AppSwitches.shared.plusAsk {
+                Measure.event("plus-open", ["from": "mail"])
+                rootSheet = .plus
+            }
         case .none: break
         }
     }
@@ -934,6 +949,8 @@ struct ContentView: View {
                 switch which {
                 case .signIn(let reason):
                     SignInSheet(reason: reason)
+                case .plus:
+                    PlusQuestionSheet(city: "", openedFrom: "mail")
                 case .spot:
                     // The tree the camera was opened from lasts exactly
                     // as long as this sheet. Without the reset, tapping

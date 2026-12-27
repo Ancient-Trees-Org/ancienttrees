@@ -623,6 +623,100 @@
    "agreed": null
   },
   {
+   "id": "sight:58cef0a6-0a72-48ee-b3bc-fc82d55ea86e",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Tall Trunk of Wilderness Park",
+   "city": "Lincoln, Nebraska",
+   "species": "Unknown species (pinnate-leaved, to be confirmed)",
+   "photo": "out/sightings/58cef0a6-0a72-48ee-b3bc-fc82d55ea86e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 9,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Unknown species (pinnate-leaved, to be confirmed)"
+   },
+   "verdict": "publish",
+   "reason": "Same reader's winter view up the same trunk (same high fork, 9 m from the pin) into the gallery behind their summer lead; their posed photograph at the trunk from the same visit in the gallery too, kept off the Feed.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:9b4c47d7-361e-446f-befd-9e1a4eee4b4f",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Adlestrop churchyard yew",
+   "city": "Adlestrop",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/9b4c47d7-361e-446f-befd-9e1a4eee4b4f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "the whole yew beside the tower with its curved seat and the stone lean-to shed, as the recognition line says; first photograph of this tree, now its lead, the shed view in the gallery",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:5a629f8b-1bdd-4b40-951a-a71ea72374b9",
+   "seen": "2026-12-27",
+   "kind": "a tree we do not map",
+   "tree": "Montezuma Cypress in Xalapa-Enríquez",
+   "city": null,
+   "species": "Montezuma Cypress",
+   "photo": "p_b21b1a471219a6cf05cfddd3/5A629F8B-1BDD-4B40-951A-A71EA72374B9.jpg",
+   "reader_note": "Tamaño del tronco y edad, buena salud y a un par de metros de la calle.",
+   "reader_girth_cm": 700,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Montezuma Cypress"
+   },
+   "verdict": "publish",
+   "reason": "Four daylight photographs of an old Montezuma cypress with a vast fluted trunk beside Avenida Venustiano Carranza, Xalapa, seen from the street behind a fence; GPS from the photo. Live as xalapa/xal_002, led by the reader's view without people.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b08261ba-1832-4846-888a-190bc5709166",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Kansas Hawthorn of the Lily Pool",
+   "city": "New York",
+   "species": "Kansas Hawthorn (Crataegus coccinioides)",
+   "photo": "out/sightings/b08261ba-1832-4846-888a-190bc5709166.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Kansas Hawthorn (Crataegus coccinioides)"
+   },
+   "verdict": "publish",
+   "reason": "Sharp daylight photograph of the gnarled double-trunked hawthorn on the lawn across from the Lily Pool, conservatory behind; species and setting match our record. First photograph of the tree, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

@@ -53,6 +53,16 @@ class WebLinkTest {
         assertNull(WebLink.like(mapOf("like" to "x),or=(1")))
     }
 
+    @Test fun theWeeklyMailsButtonsOpenTheApp() {
+        val q = mapOf("utm_source" to "weekly", "utm_medium" to "email", "utm_campaign" to "2026-12-25")
+        assertEquals(LinkTarget.Add, p("/contribute", q + ("utm_content" to "add")))
+        assertEquals(LinkTarget.Plus, p("/feed", q + mapOf("plus" to "mail", "utm_content" to "plus")))
+        assertEquals(LinkTarget.Plus, p("/nl/feed", q + mapOf("plus" to "mail", "utm_content" to "plus")))
+        // The copyright form and the feed itself stay on the website.
+        assertNull(p("/contribute", mapOf("kind" to "copyright")))
+        assertNull(p("/nl/feed", q + ("utm_content" to "all")))
+    }
+
     @Test fun theWeeklyMailSaysWhichPartWasTapped() {
         val q = mapOf("utm_source" to "weekly", "utm_content" to "country-all", "utm_campaign" to "2026-12-25")
         assertEquals(mapOf("issue" to "2026-12-25", "spot" to "country-all"), WebLink.mail(q))

@@ -635,6 +635,9 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
         Box(if (p.likeId != null) photoMod.doubleTapHeart(p.likeId!!) { open() } else photoMod.clickable(role = Role.Button) { open() }) {
             p.photoUrl?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
             if (p.place.isNotEmpty()) TagPill(p.place, Modifier.align(Alignment.BottomStart).padding(6.dp))
+            // First find on a tree somebody added, at a collection tile's size, clear
+            // of the save beside it (FeedView.tile; Hidde, 2026-12-27).
+            if (p.isNewTree) FirstFindPill(Modifier.align(Alignment.TopStart).padding(start = 6.dp, top = 6.dp, end = 44.dp), oneLine = true)
             // The save, as on every card: the tree's (not before the check).
             if (p.checked) Box(Modifier.align(Alignment.TopEnd).padding(6.dp)) { SaveMark(known ?: FeedPosts.stub(p), onPhoto = true) }
         }

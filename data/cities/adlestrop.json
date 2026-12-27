@@ -53,14 +53,37 @@
       "transport": "Adlestrop village near Moreton-in-Marsh (nearest mainline station, roughly 6 km); car or taxi.",
       "how_to_recognise": "You can recognise it by the two ivy-covered trunks joined near the ground, with a curved seat round the south side. It stands by the west wall of the churchyard, west of the tower, beside a stone lean-to shed.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/adl_001-the-adlestrop-churchyard-yew.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_1eaf350dff657d921ad0f41c",
+        "sighting_id": "9b4c47d7-361e-446f-befd-9e1a4eee4b4f",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The whole yew in daylight, a broad dark evergreen crown beside the church tower, curved wooden seat at its foot and the churchyard wall behind; the second photograph of the same send shows the stone lean-to shed against the trunk. The tree has no photograph yet. Species seen: dense dark flat-needled evergreen crown, red-brown flaking limbs, a yew. Fits the description: big old yew west of the tower by the churchyard wall, curved seat round the trunk, stone lean-to shed beside it, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "location_precision": "approximate",
       "curation_status": "flagged",
-      "verify_notes": "AYG: ancient yew unrecorded until Lin Carter found it in 2012; Tim Hills recorded a male yew of two trunks joined near the ground, girth 20 ft 9 in (633 cm at 5 cm; 2012, Hills; repeated 2017 Norton), larger fragment 14 ft 1 in, smaller 10 ft 4 in, ivy-covered. Hills judges the two trunks look like sections of a once larger tree. AYG classifies girth 5-7 m as ancient, likely age above 500 years (AYG's own banding: derived age, broad). Site file dated 2024 and girth grid 2017 give recent revisits (alive). Church: tower 14th/15th century, rest 1750-1764. Source: AYG only (specialist register, three separate recorders), flagged 'one source'. Ground held by the Parochial Church Council; open churchyard. Position AYG grid SP24302690 converted; approximate. Girth is the whole-tree girth near the ground at 5 cm, so it overstates a normal 1.5 m girth: state as 'near the ground'. Ancient Yew Group girth grid for Gloucestershire: https://ancient-yew.org/wp-content/uploads/2024/11/Gloucestershire-girth-grid-v2.pdf"
+      "verify_notes": "AYG: ancient yew unrecorded until Lin Carter found it in 2012; Tim Hills recorded a male yew of two trunks joined near the ground, girth 20 ft 9 in (633 cm at 5 cm; 2012, Hills; repeated 2017 Norton), larger fragment 14 ft 1 in, smaller 10 ft 4 in, ivy-covered. Hills judges the two trunks look like sections of a once larger tree. AYG classifies girth 5-7 m as ancient, likely age above 500 years (AYG's own banding: derived age, broad). Site file dated 2024 and girth grid 2017 give recent revisits (alive). Church: tower 14th/15th century, rest 1750-1764. Source: AYG only (specialist register, three separate recorders), flagged 'one source'. Ground held by the Parochial Church Council; open churchyard. Position AYG grid SP24302690 converted; approximate. Girth is the whole-tree girth near the ground at 5 cm, so it overstates a normal 1.5 m girth: state as 'near the ground'. Ancient Yew Group girth grid for Gloucestershire: https://ancient-yew.org/wp-content/uploads/2024/11/Gloucestershire-girth-grid-v2.pdf",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/adl_001-the-adlestrop-churchyard-yew-9b4c47d7-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_1eaf350dff657d921ad0f41c",
+          "sighting_id": "9b4c47d7-361e-446f-befd-9e1a4eee4b4f-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }

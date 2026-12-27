@@ -21,6 +21,10 @@ public enum WebLink {
         case route(Route)
         /// /explore: the map tab itself, which is not a Route.
         case map
+        /// "Add a tree" in the weekly mail: the add button's own sheet.
+        case add
+        /// "Tell us" in the weekly mail: the Plus question.
+        case plus
         /// The home page, an unknown path, or a page the app has no screen for.
         case none
     }
@@ -106,6 +110,12 @@ public enum WebLink {
         }
         if let first = parts.first, languages.contains(first) { parts.removeFirst() }
         guard let first = parts.first else { return .none }
+        // THE WEEKLY MAIL'S TWO BUTTONS (Hidde, 2026-12-27: "brengt me niet naar
+        // de app maar naar de website"). Only the mail's own links: /contribute
+        // is also the copyright form, and /feed a page the app leaves to the web.
+        let asked = { (n: String) in comps.queryItems?.first(where: { $0.name == n })?.value }
+        if parts == ["contribute"], asked("utm_source") == "weekly", asked("utm_content") == "add" { return .add }
+        if parts == ["feed"], asked("plus") == "mail" { return .plus }
         // The feed's address of a tree without a page: the map, or its city's
         // map, with its card (Android the same).
         if let f = comps.fragment, f.hasPrefix("tree="), f.count > 5, first == "explore" || lookup.isCity(first) {

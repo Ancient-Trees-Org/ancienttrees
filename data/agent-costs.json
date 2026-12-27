@@ -1,6 +1,16 @@
 {
   "note": "Token cost per agent pass, as each pass reported it. Recorded so the daily retro has something to measure instead of an impression. 'trees' is what reached data/cities, not what the pass drafted.",
   "days": {
+    "2026-12-27": [
+      {
+        "date": "2026-12-27",
+        "kind": "verify",
+        "target": "enrich: istanbul+bryn-coed+buxted+cahuzac-sur-vere+cairns+cairo+caldas-da-rainha+calvert+camaldoli+canberra",
+        "tokens": 86808,
+        "trees": 0,
+        "note": "Enrichment pass on 15 trees, 3 improved (cvq_001 register, bxt_001 register and height, bco_001 access); 25 gaps recorded as dead ends. No new trees."
+      }
+    ],
     "2026-12-20": [
       {
         "date": "2026-12-20",

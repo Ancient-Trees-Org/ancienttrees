@@ -2,21 +2,21 @@
   "city": "Lincoln, Nebraska",
   "country": "United States",
   "status": "needs_curation",
-  "intro": "Lincoln is Nebraska's capital, and on its southern edge Wilderness Park keeps a long strip of woodland along the creek. On one of its trails a visitor photographed a tall tree with deeply ridged bark and a high crown of small leaflets. They know it as an American elm; its leaves make us doubt that, so we are asking visitors to tell us what it is.",
-  "meta_description": "A tall, deep-barked tree on the Wilderness Park trail in Lincoln, Nebraska, sent by a visitor: where it stands and what we still ask.",
+  "intro": "Lincoln is Nebraska's capital, and on its southern edge Wilderness Park keeps a long strip of woodland along the creek.On one of its trails stands a tall oak with deeply ridged bark and a trunk that rises clean before it forks high up. The visitor who added it knows it as a bur oak and measured it at about five metres round, wider than a person's outstretched arms.",
+  "meta_description": "A tall bur oak on the Wilderness Park trail in Lincoln, Nebraska, about five metres round: where it stands and how to find it.",
   "hero_tree_id": "lne_001",
   "oldest_tree_id": "lne_001",
-  "question_meta": "A tall, deep-barked tree on the Wilderness Park trail in Lincoln, Nebraska, sent by a visitor: where it stands and what we still ask.",
+  "question_meta": "A tall bur oak on the Wilderness Park trail in Lincoln, Nebraska, about five metres round: where it stands and how to find it.",
   "question_answer": "The tree stands beside the Wilderness Park Trail in Wilderness Park, Lincoln, Nebraska. The park is free and open in daylight.",
-  "question_context": "A visitor walking the trails of Wilderness Park, the long strip of woodland on Lincoln's southern edge, sent us a photograph of this tree taken straight up its trunk. The trunk is thick and deeply furrowed, its grey bark broken into long ridges that cross and rejoin like plaited rope, and it rises a long way before it forks into a high, light crown. Against the sky each leaf shows as a row of small rounded leaflets. The visitor knows it as an American elm, but an elm has single leaves, not rows of leaflets, and the leaves and bark look to us more like a locust or a Kentucky coffeetree. Rather than guess, we ask: if you pass it, look at a fallen leaf and tell us what you think it is. We have no age or girth for it yet. The park is free and open in daylight; the tree stands beside the trail where our pin is.",
+  "question_context": "A visitor walking the trails of Wilderness Park, the long strip of woodland on Lincoln's southern edge, sent us this tree, first in summer and again in December. The trunk is thick and deeply furrowed, its grey bark broken into long ridges that cross and rejoin like plaited rope, and it rises a long way before it forks into a high crown: one heavy limb runs out level to one side while the leader bends the other way. The visitor who added it knows it as a bur oak, the oak of the prairie edge, and measured the trunk at about five metres round; in their winter photograph it is wider than their outstretched arms. We have no age for it. The park is free and open in daylight, and the tree stands beside the trail where our pin is. If you pass it and know more, a fallen leaf or an acorn, tell us on the page.",
   "faq": [
     {
       "q": "Where is this tree?",
       "a": "Beside the Wilderness Park Trail in Wilderness Park, Lincoln, at the pin."
     },
     {
-      "q": "Is it an American elm?",
-      "a": "The visitor thinks so. Its pinnate leaves make us doubt it; tell us on the page if you know."
+      "q": "What kind of tree is it?",
+      "a": "The visitor who added it knows it as a bur oak, about five metres round as they measured it."
     },
     {
       "q": "Is it free to visit?",
@@ -27,7 +27,7 @@
     {
       "id": "lne_001",
       "name": "The Tall Trunk of Wilderness Park",
-      "species": "Unknown species (pinnate-leaved, to be confirmed)",
+      "species": "Bur Oak (Quercus macrocarpa)",
       "location": {
         "address": "Wilderness Park Trail, Wilderness Park, Lincoln, Nebraska",
         "latitude": 40.7052416666667,
@@ -36,7 +36,7 @@
       },
       "how_to_recognise": "Beside the trail: a single thick trunk with deep, criss-crossing ridges in its grey bark, rising clean for a long way before it forks into a high, airy crown of small leaflets.",
       "access": "Free. On a trail in Wilderness Park, a public city park open in daylight.",
-      "story": "A tall tree beside a trail in Wilderness Park, the long strip of woodland on Lincoln's southern edge. A visitor knows it as an American elm, but its leaves are made of many small leaflets, which points to a locust or a coffeetree.",
+      "story": "A tall oak beside a trail in Wilderness Park, the long strip of woodland on Lincoln's southern edge. The visitor who added it knows it as a bur oak, about five metres round as they measured it, and its trunk rises clean a long way before it forks into a high crown.",
       "verified_sources": [],
       "found_by_reader": {
         "sighting_id": "b6c42a88-4f55-4e46-89f5-1acdf5703851",
@@ -51,7 +51,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-11-18 reader judge: sent by a reader (b6c42a88-4f55-4e46-89f5-1acdf5703851, 2026-11-15, through the app). Photograph viewed: looking straight up a thick, deeply furrowed trunk into a high crown of small pinnate leaflets against blue sky, daylight, colour. Pinnate leaves, so probably not an elm. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'American Elm', species 'American Elm', age 'None'. Every figure on the page that is not in verified_sources is stated as theirs.",
+      "verify_notes": "2026-11-18 reader judge: sent by a reader (b6c42a88-4f55-4e46-89f5-1acdf5703851, 2026-11-15, through the app). Photograph viewed: looking straight up a thick, deeply furrowed trunk into a high crown of small pinnate leaflets against blue sky, daylight, colour. Pinnate leaves, so probably not an elm. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'American Elm', species 'American Elm', age 'None'. Every figure on the page that is not in verified_sources is stated as theirs. 2026-12-27 reader judge: the reader who added it edited their tree: species American elm to bur oak, girth 500 cm (their measurement). Taken in as their word (BRIEF_READER_JUDGE.md, edits to a reader's own tree). Our summer photograph's crown looks like small pinnate leaflets, which would not fit an oak; the crown may belong to neighbouring trees. A leaf or acorn photo would settle it. Their winter photos of the same visit show the trunk wider than their outstretched arms, which fits 5 m.",
       "photo": {
         "url": "https://ancienttrees.app/photos/lne_001-tall-trunk-of-wilderness-park.jpg",
         "taken_month": 7,
@@ -65,7 +65,42 @@
         "contributor_user_id": "p_d88e3226c3bf7ee8f1c8aa41",
         "sighting_id": "b6c42a88-4f55-4e46-89f5-1acdf5703851",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-15, through the app); viewed and approved on 2026-11-18: looking straight up a thick, deeply furrowed trunk into a high crown of small pinnate leaflets against blue sky, daylight, colour. Pinnate leaves, so probably not an elm. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lne_001-the-tall-trunk-of-wilderness-park-58cef0a6.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_d88e3226c3bf7ee8f1c8aa41",
+          "sighting_id": "58cef0a6-0a72-48ee-b3bc-fc82d55ea86e",
+          "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The same reader's winter view straight up the trunk: deeply ridged grey bark rising clean to one high fork, bare crown against blue sky, daylight and colour. Sharp. It goes in the gallery; their summer photograph of the same trunk in leaf keeps the lead. Species seen: bare winter crown of fine twigs, thick trunk with deep criss-crossing ridges in grey bark. Fits the description: a single thick trunk with deep criss-crossing ridges rising clean a long way before it forks into a high crown, beside a woodland trail, as the recognition line says. Beside the photographs on the page: Both are upward views of one straight thick trunk with the same deep criss-crossing bark; in both it forks high into one heavy limb running out level to the left and a leader that kinks to the right, with a smaller limb out to the right below the kink. Bare in December, in leaf in July. Sent by the same reader, 9 m from the pin their first photograph set.. The same trunk by: the high fork: one heavy limb running out level to the left and the leader kinking to the right. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
+          "people_shown": false
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lne_001-the-tall-trunk-of-wilderness-park-58cef0a6-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_d88e3226c3bf7ee8f1c8aa41",
+          "sighting_id": "58cef0a6-0a72-48ee-b3bc-fc82d55ea86e-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-27 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "people_subject": true,
+          "people_shown": true,
+          "season_seen": "bare"
+        }
+      ],
+      "girth_cm": 500
     }
   ]
 }

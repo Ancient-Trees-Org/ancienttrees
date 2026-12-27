@@ -1,5 +1,60 @@
 # LOG
 
+## 2026-12-27 night run (third attempt): enrichment of nine small places, three trees deepened
+
+Nothing ready to write, no reader backlog. Finished the claimed enrichment pass (Cape Neddick to Castleboro, 10 trees). Castle Howard car park oaks (cah_001, cah_002): access now says parking is free except at Christmas, from the estate's own page. Carmarthen ginkgo (cmt_001): November colour best_time. Nothing else closed; 25 gaps recorded as dead ends for 90 days. Preflight clean. No new trees.
+
+Same attempt, Castlemaine (3 trees): the Royal Oak (cmn_001) and the Guildford Big Tree (cmn_003) now link the National Trust Victoria register page and carry a height (22 m and 32 m). The register's diameter has no measuring height, so no girth. Its 200-year age for the Guildford tree conflicts with the National Trust's 530+, so no age was set. The stone pine's register page covers a stand of about five trees, not this trunk, so it was left out. No season set: the phenology files use northern months and Castlemaine is at 37°S. Claims released.
+
+## 2026-12-27 night run (second attempt): Cannock Chase enrichment, one tree deepened
+
+Nothing was ready to write (leads.py --ready was 0, no claims stood, health.py green, own research paused). I took rung 5 enrichment: Cannock Chase, 4 trees. The Great Yew of Shugborough (cnk_001) now has a girth of 373 cm (2001) and the Ancient Yew Group record. Its access line now carries the National Trust ticket price and hours, and it has a September to November fruit best_time. The record is a recording society's page, not an authority's, so Hidde may want it dropped as a register link. The other three trees (cnk_002 Groot Tree, cnk_003 Treebeard Oak, cnk_004 Plaited Birch) found no pin, register record or measurement; 8 gaps are recorded as dead ends for 90 days. cnk_003's OpenStreetMap node is the stepping stones, not the tree. cnk_004 has no sources at all. Preflight is clean. No new trees.
+
+Same attempt, Canterbury (4 plane trees): the pass closed nothing. The plane file marks no striking season, the local society's page gives no girth or height and places three trees only loosely, and Overpass refused with a 406. The 14 gaps are recorded as dead ends for 90 days. Claim released.
+
+## 2026-12-27 reader judge: first photograph of the Kansas Hawthorn of the Lily Pool (nyc_015)
+
+- nyc_015 in Brooklyn Botanic Garden had no photograph. A reader sent a sharp winter one: the small, gnarled hawthorn with its twisted double trunk and garden label, on the lawn across from the Lily Pool with the conservatory behind it. That fits the species and the recognition line, so it leads the page (season: bare). The pin stays: the app sent back our own pin, not a GPS fix.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were open, and no further photographs. `--unjudged` was empty at the start and at the end. Hidde's 12 own-account leads from September and October were left as before.
+
+## 2026-12-27 night run: enrichment pass, three trees deepened
+
+Rungs 1 and 2 were clear: the one waiting reader photograph (nyc_015) belongs to the reader judge, and health.py was green. Own research is paused and nothing was ready to write, so I took rung 5 enrichment: ten cities (Istanbul to Canberra), 15 trees. One verify agent closed gaps on three: the National Trust register page for Caesar of Calvert (cvq_001), the Ancient Yew Group record and a 14 m height for the Buxted yew (bxt_001), and Natural Lands' opening hours for the Bryn Coed oak (bco_001). I dropped the Buxted best_time the agent proposed, because nobody confirmed the tree fruits. The other 25 gaps are recorded as dead ends for 90 days. Preflight is clean. No new trees, no refused commands.
+
+## 2026-12-27 reader judge: an ahuehuete on Avenida Venustiano Carranza, Xalapa, goes live (xal_002)
+
+- A new tree from the reader who sent the Río Sedeño sycamore: an old Montezuma cypress with a huge fluted trunk, a couple of metres from Avenida Venustiano Carranza. It is behind a chain-link fence but seen from the street. Four daylight photographs came with a GPS fix from the photo, so the pin is confirmed. The age (about 200 years) and the girth (about 7 m) are theirs. No register entry or article within 300 m.
+- All four photographs are up. Their first frame had a man sitting at the foot of the trunk, so their view of the tree without people leads (the trunk-blind agent agreed it is the same tree). The man's frame and two views up the stems are in the gallery. The Xalapa intro now names both trees. Titles are in the app's eight languages.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were open. `--unjudged` was empty at the start and at the end.
+
+## 2026-12-27 reader judge: first photographs of the Adlestrop churchyard yew
+
+- adl_001 had no photograph. A reader sent two from a winter visit: the whole yew beside the church tower, and the trunk with its curved seat beside the stone lean-to shed. Both match the recognition line. The whole view leads, the shed view is in the gallery. The pin stays as it was: the app sent back our own pin, not a GPS fix.
+- Rejected another "Demo" upload from our own UI-test account for the Totteridge Yew. It was the shrine camphor picture again, sent from the test phone's Amsterdam point (`wrong_subject`). Nothing went up and no mail went out.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were open. `--unjudged` was empty at the start and at the end. Hidde's 12 own-account leads from September and October were left as before.
+
+## 2026-12-27 session with Hidde: First find shows in the Feed's grid on both phones
+
+- The gold-sealed "First find" stood only in the one-by-one look. The Feed opens on the grid, so most people never saw it; the website's grid already had it. Now both looks carry it on iPhone and Android, at the size it has in a collection. With the next version of each app.
+- Looked at on an iPhone SE in French and Portuguese (the longest words), an iPhone 17 in English, and a narrow Android in English, French and Portuguese: it stays clear of the save button.
+
+## 2026-12-27 reader judge: two winter photographs and an edit on the Wilderness Park tree (Lincoln, Nebraska)
+
+- lne_001: the reader who added it sent two more photographs from a December visit. One looks up the trunk with the crown bare, and the same high fork shows as in their summer lead. It went in the gallery, and the summer photograph in leaf keeps the lead. The blind look could not tell, and nothing spoke against it: 9 m from the pin, same reader. The other photograph shows them posing at the trunk. It went in the gallery as `people_subject` and stays off the Feed.
+- They also edited their tree: species now Bur Oak (Quercus macrocarpa), girth 500 cm. Taken in as their word. The story, intro, question text and FAQ were rewritten to match, and they state the species and girth as the visitor's. verify_notes records our doubt: the leaflets in the summer crown would not fit an oak, though they may belong to neighbouring trees. The page invites a photo of a fallen leaf or an acorn. The tree stays `flagged`.
+- No reports, note checks or feedback were open. `--unjudged` was empty at the start and at the end.
+
+## 2026-12-27 session: the weekly mail's buttons open the app
+
+- Hidde: "Is a tree missing?" in the weekly mail took him to the website, and so did the Plus question's "Tell us". Cause: the website keeps /contribute and /feed out of the app on purpose (the first is also the copyright form), and neither app had a screen for them. In the code for both phones now: the first opens the add sheet (signed out it asks to sign in first), the second the Plus question. Links in mails already sent work too. Reaches people with the next app version.
+- **Still to do, once that iPhone version is live and its 7 days are over** (release.py prints it): put these three at the top of `components` in site/public/.well-known/apple-app-site-association. Not before: an older app would open and then show nothing. Android needs no second step, an older app hands the link back to the browser.
+
+```json
+{"/": "/contribute", "?": {"utm_source": "weekly", "utm_content": "add"}},
+{"/": "/feed", "?": {"plus": "mail"}},
+{"/": "/??/feed", "?": {"plus": "mail"}},
+```
+
 ## 2026-12-27 session: notification titles that fit in all nine languages, and the first numbers
 
 - The titles that were too long in Dutch, German, French, Spanish, Italian, Portuguese, Japanese and Korean are rewritten; the test measures every language with an 18-character name. Still switched off (`push_langs` is English), and no native speaker has read them.
@@ -10,6 +65,10 @@
 - New on the map: The Earpod Tree at the Liberia Crossroads (liberia-costa-rica/lcr_001), Guanacaste, Costa Rica. It is a great guanacaste that stands on an island where two streets meet, with a small bust on a white plinth at its foot. The pin is confirmed from the phone's own location, and both of the reader's photographs are up (the wider view leads). It is a new one-tree place, so it has a tree page but no place page. Age and size are left open for readers. A web search found nothing on this street tree or on whom the bust shows, so the story names neither.
 - Note check on ist_026, flagged `given`: everything it says (the plaque, the teahouse garden, the stream) is already on the page, so it was closed `holds`.
 - No copyright notices, reports, reader edits or other leads were waiting. `reader_backlog.py --unjudged` was empty at start and end. Titles applied in the app's eight languages. qa, preflight and i18ncheck are clean.
+
+## 2026-12-27 session with Hidde: a third photograph from the Union Ridge trustee's Drive links
+
+- The savanna of Union Ridge Cemetery (chicago/chi_003) shows IMG_1281 too, which Hidde could open now: the oak with the low, wide branches from closer by, trunk in full. It is the same tree as IMG_1280, so probably the trustee's fourth oak (144 inches, about 298 years). A page of its own waits until he says which oak is which, asked in today's mail.
 
 ## 2026-12-27 reader judge: a monumental tree in a Beykoz village teahouse goes live (ist_026)
 

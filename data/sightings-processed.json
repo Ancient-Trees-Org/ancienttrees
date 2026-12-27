@@ -14610,6 +14610,52 @@
   "8fc724b5-1861-4c99-b549-ef24f98cb9e8": {
    "outcome": "published",
    "date": "2026-12-27"
+  },
+  "58cef0a6-0a72-48ee-b3bc-fc82d55ea86e": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "lne_001",
+   "city_slug": "lincoln-nebraska",
+   "file": "lne_001-the-tall-trunk-of-wilderness-park-58cef0a6.jpg",
+   "reason": "The same reader's winter view straight up the trunk: deeply ridged grey bark rising clean to one high fork, bare crown against blue sky, daylight and colour. Sharp. It goes in the gallery; their summer photograph of the same trunk in leaf keeps the lead. Species seen: bare winter crown of fine twigs",
+   "lat": 40.70528,
+   "lon": -96.68933,
+   "extras": 1,
+   "pin_checked": "2026-12-27"
+  },
+  "9b4c47d7-361e-446f-befd-9e1a4eee4b4f": {
+   "outcome": "published",
+   "date": "2026-12-27",
+   "tree_id": "adl_001",
+   "city_slug": "adlestrop",
+   "file": "adl_001-the-adlestrop-churchyard-yew.jpg",
+   "reason": "The whole yew in daylight, a broad dark evergreen crown beside the church tower, curved wooden seat at its foot and the churchyard wall behind; the second photograph of the same send shows the stone lean-to shed against the trunk. The tree has no photograph yet. Species seen: dense dark flat-needled",
+   "lat": 51.94,
+   "lon": -1.6466,
+   "extras": 1,
+   "pin_checked": "2026-12-27"
+  },
+  "69ad2226-580d-44df-9cce-40ce6a86338e": {
+   "outcome": "rejected",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account ('Demo', the test phone's Amsterdam point) sent the same shrine camphor picture for the Totteridge Yew again; test data, not a yew."
+  },
+  "5a629f8b-1bdd-4b40-951a-a71ea72374b9": {
+   "outcome": "published",
+   "date": "2026-12-27"
+  },
+  "b08261ba-1832-4846-888a-190bc5709166": {
+   "outcome": "published",
+   "date": "2026-12-27",
+   "tree_id": "nyc_015",
+   "city_slug": "new-york",
+   "file": "nyc_015-the-kansas-hawthorn-of-the-lily-pool.jpg",
+   "reason": "A sharp daylight photograph of a small, gnarled hawthorn with a twisted double trunk on a mulched lawn, its garden label on the trunk, the Lily Pool and the glass conservatory right behind it. The page has no photograph, so this one leads. Species seen: small tree with a short, twisted, fluted doubl",
+   "lat": 40.6669,
+   "lon": -73.9625,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

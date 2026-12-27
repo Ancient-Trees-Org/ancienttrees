@@ -85,6 +85,16 @@ final class WebLinkTests: XCTestCase {
         XCTAssertNil(like(tree + "?like=x),or=(1"))
     }
 
+    func testTheWeeklyMailsButtonsOpenTheApp() {
+        let from = "utm_source=weekly&utm_medium=email&utm_campaign=2026-12-25&utm_content="
+        XCTAssertEqual(parse("https://ancienttrees.app/contribute?" + from + "add"), .add)
+        XCTAssertEqual(parse("https://ancienttrees.app/feed?plus=mail&" + from + "plus"), .plus)
+        XCTAssertEqual(parse("https://ancienttrees.app/nl/feed?plus=mail&" + from + "plus"), .plus)
+        // The copyright form and the feed itself stay on the website.
+        XCTAssertEqual(parse("https://ancienttrees.app/contribute?kind=copyright"), WebLink.Target.none)
+        XCTAssertEqual(parse("https://ancienttrees.app/nl/feed?" + from + "all"), WebLink.Target.none)
+    }
+
     func testTheWeeklyMailSaysWhichPartWasTapped() {
         let mail = { (q: String) in WebLink.mail(URLComponents(string: "https://ancienttrees.app/paris?" + q)!) }
         XCTAssertEqual(mail("utm_source=weekly&utm_medium=email&utm_content=country-all&utm_campaign=2026-12-25"),

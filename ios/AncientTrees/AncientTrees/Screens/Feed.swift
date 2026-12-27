@@ -355,12 +355,21 @@ struct FeedView: View {
                     .overlay(alignment: .bottomLeading) {
                         if !p.place.isEmpty { TagPill(text: p.place).padding(6) }
                     }
+                    // First find on a tree somebody added, at the size it has on a
+                    // tile in a collection; the website's grid had it, the
+                    // phones' did not (Hidde, 2026-12-27). 44 at the end: the
+                    // save's 32 disc, its 6 from the edge and 6 between them. One
+                    // line: French and Portuguese step down a little instead.
+                    .overlay(alignment: .topLeading) {
+                        if p.isNewTree { FirstFindPill().lineLimit(1).minimumScaleFactor(0.8).padding(6).padding(.trailing, 38) }
+                    }
                     .clipShape(.rect(cornerRadius: 12, style: .continuous))
                     .contentShape(.rect)
             }
             .buttonStyle(.plain)
             .modifier(DoubleTapLike(id: p.likeId))
-            .accessibilityLabel(p.place.isEmpty ? p.tree_name : "\(p.tree_name), \(p.place)")
+            .accessibilityLabel([p.tree_name, p.place, p.isNewTree ? String(localized: "First find", comment: "label on a tree you found first") : ""]
+                .filter { !$0.isEmpty }.joined(separator: ", "))
             .accessibilityIdentifier("feed-tile")
             // The website's /visitors tile (Hidde, 2026-11-19 and 11-20): the
             // save on the photograph's top right, over the link and not in it,

@@ -14,7 +14,10 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -43,9 +46,11 @@ import app.ancienttrees.R
  * seal is gold with a white tick and glints now and then. CONVENTIONS.md
  * "First find". [large] is the size beside a tree's name; [feed] the Feed's, FeedPill's
  * 12 semibold and 9 by 5, so it matches the place pill below it (FirstFindPill(feed:)).
+ * [oneLine] keeps a long language on one line beside the save on a Feed tile, a step smaller
+ * (minimumScaleFactor on the iPhone).
  */
 @Composable
-fun FirstFindPill(modifier: Modifier = Modifier, large: Boolean = false, feed: Boolean = false) {
+fun FirstFindPill(modifier: Modifier = Modifier, large: Boolean = false, feed: Boolean = false, oneLine: Boolean = false) {
     val brand = Brand.colors
     val label = stringResource(R.string.profile_approved)
     Row(
@@ -58,7 +63,10 @@ fun FirstFindPill(modifier: Modifier = Modifier, large: Boolean = false, feed: B
         verticalAlignment = Alignment.CenterVertically,
     ) {
         FirstFindSeal(if (feed) 15.dp else if (large) 14.dp else 12.dp)
-        Text(label, fontSize = if (feed) 12.sp else if (large) 11.sp else 10.sp, fontWeight = FontWeight.SemiBold,
+        if (oneLine) BasicText(label, maxLines = 1, softWrap = false,
+            style = LocalTextStyle.current.merge(color = brand.onMoss, fontWeight = FontWeight.SemiBold, lineHeight = 12.sp),
+            autoSize = TextAutoSize.StepBased(minFontSize = 8.sp, maxFontSize = 10.sp, stepSize = 0.25.sp))
+        else Text(label, fontSize = if (feed) 12.sp else if (large) 11.sp else 10.sp, fontWeight = FontWeight.SemiBold,
             color = brand.onMoss, maxLines = 2, lineHeight = if (feed) 14.sp else if (large) 13.sp else 12.sp)
     }
 }

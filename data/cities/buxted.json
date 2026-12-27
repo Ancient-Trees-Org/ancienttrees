@@ -45,7 +45,8 @@
       "verified_sources": [
         "A reader's photograph through the app, 2026-12-16 (sighting 00e9f047-d288-4b3b-afa2-464ff77ce2b9)",
         "https://www.ancient-yew.org/yew_trees/buxted-316/ (Ancient Yew Group, tree 316: ancient female yew just northeast of the church, 795 cm at the ground in March 2015, five hollowing main branches on props, earliest mention a painting of 1829)",
-        "https://ancient-yew.org/yew_tree_database/buxted (Ancient Yew Group site record: St Margaret the Queen, Buxted Park, public access, grid ref TQ48602303, church built about 1250)"
+        "https://ancient-yew.org/yew_tree_database/buxted (Ancient Yew Group site record: St Margaret the Queen, Buxted Park, public access, grid ref TQ48602303, church built about 1250)",
+        "https://www.ancient-yew.org/yew_trees/buxted-316/"
       ],
       "found_by_reader": {
         "sighting_id": "00e9f047-d288-4b3b-afa2-464ff77ce2b9",
@@ -73,7 +74,12 @@
         "taken_month": 11,
         "taken_month_basis": "the photograph's own date",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-12-16, through the app); viewed and approved on 2026-12-16: the many-stemmed yew from under its crown: several fluted, hollowing trunks grown apart around a pale shattered dead stump, a long limb resting on a horizontal prop, gravestones and a chest tomb behind, sunlit daylight, colour. Not an open licence: ask before reuse elsewhere."
-      }
+      },
+      "official_register": {
+        "name": "Ancient Yew Group, Ancient Yew database (tree 316)",
+        "url": "https://www.ancient-yew.org/yew_trees/buxted-316/"
+      },
+      "height_m": 14
     }
   ]
 }

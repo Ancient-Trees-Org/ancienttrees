@@ -5790,6 +5790,28 @@
      "mailed": "2026-12-27"
     }
    ]
+  },
+  "p_d88e3226c3bf7ee8f1c8aa41": {
+   "last": "2026-12-27",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "58cef0a6-0a72-48ee-b3bc-fc82d55ea86e",
+     "tree_id": "lne_001",
+     "mailed": "2026-12-27"
+    }
+   ]
+  },
+  "p_40a09a3a1ced0026380e32c1": {
+   "last": "2026-12-27",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "b08261ba-1832-4846-888a-190bc5709166",
+     "tree_id": "nyc_015",
+     "mailed": "2026-12-27"
+    }
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
@@ -5818,6 +5840,21 @@
     "city_slug": "derby",
     "display_name": null,
     "live": "2026-11-17"
+   }
+  ],
+  "sent": []
+ },
+ "p_1eaf350dff657d921ad0f41c": {
+  "last": null,
+  "pending": [
+   {
+    "sighting_id": "9b4c47d7-361e-446f-befd-9e1a4eee4b4f",
+    "tree_id": "adl_001",
+    "tree_name": "The Adlestrop churchyard yew",
+    "city": "Adlestrop",
+    "city_slug": "adlestrop",
+    "display_name": null,
+    "live": "2026-12-27"
    }
   ],
   "sent": []

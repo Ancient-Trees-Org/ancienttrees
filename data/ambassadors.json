@@ -5153,6 +5153,16 @@
         "The Christiansdal Sweet Chestnut"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_fa3bbdd0008f37ec3c406fa8",
+      "place_slug": "liberia-costa-rica",
+      "place_name": "Liberia, Costa Rica",
+      "date": "2026-12-27",
+      "trees": [
+        "The Earpod Tree at the Liberia Crossroads"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
@@ -7088,7 +7098,8 @@
         "ist_022",
         "ist_023",
         "ist_024",
-        "ist_025"
+        "ist_025",
+        "ist_026"
       ],
       "since": "2026-11-21",
       "mailed": [
@@ -7122,7 +7133,11 @@
           "ist_022",
           "ist_023",
           "ist_024",
-          "ist_025"
+          "ist_025",
+          "ist_026"
+        ],
+        "p_4f64496a1aa7d576bbdb483e": [
+          "ist_026"
         ]
       }
     },

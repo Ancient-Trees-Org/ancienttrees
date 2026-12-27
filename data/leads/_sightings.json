@@ -25865,6 +25865,47 @@
    "seen": "2026-12-27",
    "published_as": "liberia-costa-rica/lcr_001",
    "judged": "2026-12-27"
+  },
+  {
+   "sighting_id": "5a629f8b-1bdd-4b40-951a-a71ea72374b9",
+   "user_id": "p_b21b1a471219a6cf05cfddd3",
+   "mine": false,
+   "name": "Montezuma Cypress in Xalapa-Enríquez",
+   "unsure_among": null,
+   "species": "Montezuma Cypress",
+   "age": "200",
+   "girth_cm": 700,
+   "girth_hugs": null,
+   "note": "Tamaño del tronco y edad, buena salud y a un par de metros de la calle.",
+   "latitude": 19.5221416666667,
+   "longitude": -96.9283133333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_b21b1a471219a6cf05cfddd3/5A629F8B-1BDD-4B40-951A-A71EA72374B9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/5a629f8b-1bdd-4b40-951a-a71ea72374b9-extra-1.jpg",
+    "out/sightings/5a629f8b-1bdd-4b40-951a-a71ea72374b9-extra-2.jpg",
+    "out/sightings/5a629f8b-1bdd-4b40-951a-a71ea72374b9-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "an old Montezuma cypress with a vast fluted trunk beside Avenida Venustiano Carranza, seen from the street behind a fence; four daylight photographs, GPS from the photo. Live.",
+   "seen": "2026-12-27",
+   "judged": "2026-12-27",
+   "published_as": "xalapa/xal_002"
   }
  ]
 }

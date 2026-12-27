@@ -26,7 +26,8 @@
       "verified_sources": [
         "Plaque at the tree, photographed by the reader: planted 26 May 1863 to celebrate the marriage of the Prince and Princess of Wales, the oldest existing planting in the Castlemaine Botanical Gardens",
         "https://www.nationaltrust.org.au/?p=114797 (National Trust of Australia, Victoria: Castlemaine's English Oak crowned 2021 Victorian Tree of the Year; planted 1863, one of the largest and oldest known English oaks in Victoria)",
-        "https://monumentaustralia.org.au/themes/people/imperial/display/100034-prince-and-princess-of-wales (Monument Australia: the 1863 planting plaque in the Castlemaine Botanical Gardens)"
+        "https://monumentaustralia.org.au/themes/people/imperial/display/100034-prince-and-princess-of-wales (Monument Australia: the 1863 planting plaque in the Castlemaine Botanical Gardens)",
+        "https://trusttrees.org.au/tree/VIC/Castlemaine/Castlemaine_Botanic_Gardens_Walker_Street_4"
       ],
       "access": "Free, in the Castlemaine Botanical Gardens, a public park open every day.",
       "curation_status": "flagged",
@@ -43,8 +44,8 @@
         "date": "2026-11-21"
       },
       "official_register": {
-        "name": "National Trust of Australia (Victoria), 2021 Victorian Tree of the Year",
-        "url": "https://www.nationaltrust.org.au/?p=114797"
+        "name": "National Trust of Australia (Victoria) Register of Significant Trees",
+        "url": "https://trusttrees.org.au/tree/VIC/Castlemaine/Castlemaine_Botanic_Gardens_Walker_Street_4"
       },
       "verify_notes": "2026-11-21 reader judge: sent by a reader through the app (sighting de314993-8df5-496c-897d-b262d6f0d3cd), photograph's own location. Photograph viewed: the whole oak in full leaf from the path, a short massive trunk opening into long low limbs that reach over the playground, blue sky, daylight, colour; two further pictures show the 1863 planting plaque and the National Trust 2021 Victorian Tree of the Year plaque (Quercus robur) at its foot. The reader wrote 20 May 1863; the plaque and Monument Australia give 26 May, which the page uses, quoting the reader's note as theirs. Age 163 years from the documented planting. Published under the closed list for a reader's tree.",
       "photo": {
@@ -87,7 +88,8 @@
           "sighting_id": "de314993-8df5-496c-897d-b262d6f0d3cd-extra-2",
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "height_m": 22
     },
     {
       "id": "cmn_002",
@@ -204,10 +206,11 @@
         "Interpretive sign at the tree (sources named: National Trust (Victoria), Vic Roads, Shire of Newstead Heritage Study), photographed by a reader 2026-12-13: State significance on the National Trust's Register of Significant Trees; already an ancient giant in the 1840s; roads re-routed 1990, powerlines moved 1991",
         "https://www.nationaltrust.org.au/?p=120158 (National Trust of Australia, Victoria: Guildford's river red gum, 2023 Victorian Tree of the Year; estimated more than 530 years old, 32 metres tall, near Guildford on the Midland Highway)",
         "https://trusttrees.org.au/tree/VIC/Guildford/Fryers_Street (National Trust Significant Tree Register: Fryers Street, Guildford)",
-        "https://www.mountalexander.vic.gov.au/Council/News-and-updates/Guildford-Big-Tree (Mount Alexander Shire Council: Guildford Big Tree, Fryers Street)"
+        "https://www.mountalexander.vic.gov.au/Council/News-and-updates/Guildford-Big-Tree (Mount Alexander Shire Council: Guildford Big Tree, Fryers Street)",
+        "https://trusttrees.org.au/tree/VIC/Guildford/Fryers_Street"
       ],
       "official_register": {
-        "name": "National Trust of Australia (Victoria), Significant Tree Register; 2023 Victorian Tree of the Year",
+        "name": "National Trust of Australia (Victoria) Register of Significant Trees",
         "url": "https://trusttrees.org.au/tree/VIC/Guildford/Fryers_Street"
       },
       "curation_status": "flagged",

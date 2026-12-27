@@ -50,7 +50,7 @@
         "https://www.ancient-yew.org/yew_tree_database/shugborough/",
         "https://www.nationaltrust.org.uk/visit/shropshire-staffordshire/shugborough-estate"
       ],
-      "access": "Paid entry. National Trust Shugborough Estate, entry through the Milford Gates only. On a sample date in November 2026 the garden and parkland were open 09:00 to 16:00; check the Trust's page for current hours and prices. Dogs on leads.",
+      "access": "Paid entry. National Trust Shugborough Estate, entry through the Milford Gates only. The Trust lists Park and Gardens tickets at 12 pounds for an adult (13.20 with Gift Aid) and the garden and parkland open 09:00 to 16:00 on the sample date 27 December 2026; check the Trust's page for current hours and prices. Dogs on leads.",
       "transport": "Train to Stafford, then a bus towards Milford; the National Trust gives 10 to 30 minutes by bus from Stafford. From Wolverhampton this is a day out rather than a quick trip.",
       "how_to_recognise": "You can recognise it as the huge yew that grows sideways in a tangle of rooted branches instead of a single tall trunk. It stands by the Temple just north of the house, on the north side of the lawn called The Flat.",
       "location_precision": "approximate",
@@ -62,7 +62,20 @@
         "attribution": null,
         "status": "missing"
       },
-      "paid_entry": true
+      "paid_entry": true,
+      "official_register": {
+        "name": "Ancient Yew Group Yew Tree Database",
+        "url": "https://www.ancient-yew.org/yew_trees/shugborough-2001/"
+      },
+      "best_time": {
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "label": "red arils on this female yew, the only part that is not poisonous",
+        "kind": "fruit"
+      }
     },
     {
       "id": "cnk_002",
