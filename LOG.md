@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-27 reader judge: the Kungsträdgården elms get their first photographs, four winter views of the Westbury Garden plane
+
+- **Stockholm, The Elms of Kungstradgarden (sto_003)**: a reader sent a sharp close-up of one old elm's bark with a straight cut across it, and a wide view of the elm group by the Karl XII statue. Both are on the page, the first photographs it has had (the Commons picture stays held). The approximate pin moved 177 m to the photo's GPS fix. The close-up leads for now. The blind look cannot match a close-up to the group view, so `lead_photo.py --swap` refused it. That question is in the digest through ask_hidde.
+- **Bradford on Avon, The Plane of Westbury Garden (bfa_001)**: four winter photographs from one reader went into the gallery. These are the whole lower tree with its hooked limb (part of a face at the edge, so `people_shown`), the twin fused stems, a limb over the Avon and the crown with seed balls. The first two match our trunk in both looks. The last two show no trunk to compare, and nothing speaks against them.
+- Nothing else was waiting: no reports, note checks, reader edits, feedback, copyright notices or unjudged trees (`reader_backlog.py --unjudged` is empty at start and end). The twelve old leads from 2026-09/10, most of them from our own account, were left as earlier runs left them.
+- For Hidde: may the wide view of the Kungsträdgården elms lead over the bark close-up? (in the digest)
+
 ## 2026-12-27, makers, third round (session, with Hidde)
 
 The Makers tab on the local press map now has 437 people, and 308 of them have a published address (135 of 349 before). It also says who we have mailed before.

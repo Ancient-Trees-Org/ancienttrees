@@ -42,21 +42,34 @@
       },
       "verify_notes": "2026-12-15 reader judge: sent by a reader through the app (sighting a039e7c5), location photo. Photograph viewed: the whole bare London plane on the river wall, its short trunk splitting into many great stems, the Avon and the old mill buildings behind, overcast daylight, colour. Long edge 1600 px, no overlay. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'London Plane in Bradford-On-Avon', species 'London Plane', age '150-250 years', girth None cm; stated as theirs. No register entry within 100 m. Town Bridge and Westbury Garden per OpenStreetMap reverse lookup of the photo's GPS. The reader's note dates the garden to 1749 citing the Bradford on Avon Museum; not confirmed by us, so not in the story (it stands as their note).",
       "photo": {
-        "url": "https://ancienttrees.app/photos/bfa_001-plane-of-westbury-garden.jpg",
+        "url": "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-9f51429c.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1200,
-        "height": 1600,
-        "source": "contributor",
-        "contributor_user_id": "p_b8a9f9498ee0e37cb3d2b9f3",
-        "sighting_id": "a039e7c5-9e41-494e-80c0-34a237f0fa79",
+        "width": 1600,
+        "height": 1200,
         "taken_month": 12,
-        "taken_month_basis": "the photograph's own date",
-        "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: the whole bare London plane on the river wall, its short trunk splitting into many great stems, the Avon and the old mill buildings behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
-        "season_seen": "bare"
+        "source": "contributor",
+        "contributor_user_id": "p_3af5aee219c28817d315d8b1",
+        "sighting_id": "9f51429c-c159-4b9f-a707-02590a5f333a",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The two great fused stems at the base, mossy and burred, the bridge and river behind. Species seen: burred, plated plane bark on the twin stems. Fits the description: the short trunk splitting at once into great stems, on the river wall by the Town Bridge. Beside the photographs on the page: The same twin-stemmed base, left stem upright and right stem leaning out, as at the foot of pages 2 and 3; river and bridge behind as on the page.. The same trunk by: two massive stems fused at the base with a deep cleft, the right one leaning out. A blind look agreed, by: two massive stems fused at the base with a deep V cleft between them, the left stem broad and upright, the right stem slightly narrower and leaning out to the right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bfa_001-plane-of-westbury-garden.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_b8a9f9498ee0e37cb3d2b9f3",
+          "sighting_id": "a039e7c5-9e41-494e-80c0-34a237f0fa79",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Photographed by a reader and sent through the app (2026-12-15); viewed and approved on 2026-12-15: the whole bare London plane on the river wall, its short trunk splitting into many great stems, the Avon and the old mill buildings behind, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "bare"
+        },
         {
           "url": "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-a039e7c5-x1.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -84,6 +97,49 @@
           "contributor_user_id": "p_b8a9f9498ee0e37cb3d2b9f3",
           "sighting_id": "b2e3d80d-5ce2-4da8-8b7b-d451363dfc50",
           "note": "Photographed by a reader and sent through the app (2026-12-19); a viewing pass approved it on 2026-12-19: The same plane from the bank by the Town Bridge in bright winter sun: two massive plated stems from the base with a thinner stem between them, the right stem's long side limb hooking upward beside a street lamp, the bridge and the stone buildings behind. A good photograph; our lead, from the river side, shows the whole tree with its setting better, so this one goes in the gallery. Species seen: mottled cream and grey flaking bark on the upper limbs, hanging round seed balls, broad open crown: a plane. Fits the description: a short trunk splitting almost at once into several great stems, limbs reaching out, on the river wall a few steps from the Town Bridge. Beside the photographs on the page: Same habit: two thick plated stems splitting near the ground with a thin middle stem, a broad bare crown; the right stem's long side limb that kinks up into a hook is in the new photograph and in the page's second photograph, taken from nearly the same spot. Height and spread fit.. The same trunk by: the right stem's long sideways limb that bends up at its end into a hooked crook, with a thinner upright stem between the two main stems. A blind look agreed, by: two massive stems from the base, the right stem throwing one long limb out sideways to the right that bends up at its end into a hooked crook, with a thinner upright stem rising between the two.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-8d235e6d.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_3af5aee219c28817d315d8b1",
+          "sighting_id": "8d235e6d-4df0-4c6d-9691-79dc6a53fcf7",
+          "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The whole lower tree on the river wall beside the Town Bridge in winter, the hooked low limb to the right; part of a face at the right edge. Species seen: plated, flaking plane bark at the base, bare crown with seed balls. Fits the description: a massive short trunk on the river wall by the Town Bridge, limbs reaching out over the Avon. Beside the photographs on the page: Same massive multi-stemmed plane on the railinged river wall; the low limb that runs out sideways and hooks upward matches pages 2 and 3; the bridge arches behind as in page 3.. The same trunk by: the low limb that runs out sideways from the trunk and turns sharply up into a hooked elbow. A blind look agreed, by: a heavy limb leaves the trunk low down, runs out sideways almost level and then turns sharply up into a crooked, hooked elbow.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-08eabbcd.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_3af5aee219c28817d315d8b1",
+          "sighting_id": "08eabbcd-050b-4871-bebf-9665d53952b6",
+          "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: A long limb of the plane arching out over the Avon towards the Town Bridge and its chapel; the trunk only a strip at the right edge. Species seen: hanging bare plane twigs with seed balls. Fits the description: long limbs hanging out over the Avon beside the Town Bridge, as the recognition line says. Beside the photographs on the page: Only one limb and a sliver of trunk; nothing in the trunk to match, nothing that conflicts. GPS 31 m from our pin... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bfa_001-the-plane-of-westbury-garden-475df843.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_3af5aee219c28817d315d8b1",
+          "sighting_id": "475df843-6e99-4791-99a8-1569ca78575c",
+          "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: Looking up into the bare crown, plane seed balls hanging against the sky. Species seen: bare plane twigs with hanging seed balls. Fits the description: the crown of a large plane at the spot, GPS 18 m from our pin. Beside the photographs on the page: Crown only, no trunk to match; nothing conflicts... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }

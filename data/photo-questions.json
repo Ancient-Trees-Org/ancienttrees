@@ -227,6 +227,14 @@
    "answer": "Yes, do it all",
    "answered": "2026-12-23",
    "yes": true
+  },
+  {
+   "tree": "stockholm/sto_003",
+   "photo": "0a6294f1-bc90-46b4-8ace-0677698fa5c8",
+   "kind": "same_tree",
+   "question": "One reader sent both: a bark close-up, which now leads, and a wide view of the elm group by the Karl XII statue, now in the gallery. The blind look cannot match a close-up, so the swap is refused. May the wide view lead?",
+   "asked": "2026-12-27",
+   "answer": null
   }
  ]
 }

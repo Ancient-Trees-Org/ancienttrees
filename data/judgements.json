@@ -204,6 +204,116 @@
    "agreed": null
   },
   {
+   "id": "sight:0a6294f1-bc90-46b4-8ace-0677698fa5c8",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Elms of Kungstradgarden",
+   "city": "Stockholm",
+   "species": "Wych Elm (Ulmus glabra)",
+   "photo": "out/sightings/0a6294f1-bc90-46b4-8ace-0677698fa5c8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 177,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Wych Elm (Ulmus glabra)"
+   },
+   "verdict": "publish",
+   "reason": "A sharp close-up of an old elm trunk in Kungstradgarden with a straight cut across the bark, and a wide view of the elm group by the Karl XII statue from the same send. Both now on sto_003; the pin moved 177 m to the photo's GPS fix. The close-up leads for now because the blind look cannot match it to the wide view; asked Hidde whether the wide view may lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:8d235e6d-4df0-4c6d-9691-79dc6a53fcf7",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Westbury Garden",
+   "city": "Bradford on Avon",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/8d235e6d-4df0-4c6d-9691-79dc6a53fcf7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Same trunk as our photographs: the low limb that hooks sharply upward, and the blind look agrees. A winter view of the whole lower tree by the Town Bridge. Part of a face shows at the edge, so it is in the gallery and does not lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:9f51429c-c159-4b9f-a707-02590a5f333a",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Westbury Garden",
+   "city": "Bradford on Avon",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/9f51429c-c159-4b9f-a707-02590a5f333a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Same trunk as our photographs: the two great fused stems at the base, and the blind look agrees. Now in the gallery of bfa_001.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:08eabbcd-050b-4871-bebf-9665d53952b6",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Westbury Garden",
+   "city": "Bradford on Avon",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/08eabbcd-050b-4871-bebf-9665d53952b6.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 31,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "A long limb of the plane reaching over the Avon towards the Town Bridge, taken 31 m from our pin. The trunk is out of frame, so neither look could match it, and nothing speaks against it. In the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:475df843-6e99-4791-99a8-1569ca78575c",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Plane of Westbury Garden",
+   "city": "Bradford on Avon",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/475df843-6e99-4791-99a8-1569ca78575c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 18,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "A view up into the bare crown with the plane's seed balls, taken 18 m from our pin. No trunk to match and nothing speaks against it. In the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

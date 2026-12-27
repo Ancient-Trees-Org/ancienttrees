@@ -14464,6 +14464,66 @@
    "lon": -1.08701516996837,
    "extras": 0,
    "pin_checked": "2026-12-27"
+  },
+  "0a6294f1-bc90-46b4-8ace-0677698fa5c8": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "sto_003",
+   "city_slug": "stockholm",
+   "file": "sto_003-the-elms-of-kungstradgarden-0a6294f1.jpg",
+   "reason": "A sharp close-up of a big elm trunk in Kungstradgarden, a red church and the cafe pavilion behind it; a straight horizontal cut runs across the bark. Close-up, so it goes behind any lead; the photo's own GPS lies 177 m from our approximate pin, within the row of elms. Species seen: deeply ridged, in",
+   "lat": 59.3302083333333,
+   "lon": 18.0721361666667,
+   "extras": 1,
+   "pin_checked": "2026-12-27"
+  },
+  "8d235e6d-4df0-4c6d-9691-79dc6a53fcf7": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "bfa_001",
+   "city_slug": "bradford-on-avon",
+   "file": "bfa_001-the-plane-of-westbury-garden-8d235e6d.jpg",
+   "reason": "The whole lower tree on the river wall beside the Town Bridge in winter, the hooked low limb to the right; part of a face at the right edge. Species seen: plated, flaking plane bark at the base, bare crown with seed balls. Fits the description: a massive short trunk on the river wall by the Town Bri",
+   "lat": 51.347012252418,
+   "lon": -2.25156416614976,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
+  },
+  "9f51429c-c159-4b9f-a707-02590a5f333a": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "bfa_001",
+   "city_slug": "bradford-on-avon",
+   "file": "bfa_001-the-plane-of-westbury-garden-9f51429c.jpg",
+   "reason": "The two great fused stems at the base, mossy and burred, the bridge and river behind. Species seen: burred, plated plane bark on the twin stems. Fits the description: the short trunk splitting at once into great stems, on the river wall by the Town Bridge. Beside the photographs on the page: The sam",
+   "lat": 51.347012252418,
+   "lon": -2.25156416614976,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
+  },
+  "08eabbcd-050b-4871-bebf-9665d53952b6": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "bfa_001",
+   "city_slug": "bradford-on-avon",
+   "file": "bfa_001-the-plane-of-westbury-garden-08eabbcd.jpg",
+   "reason": "A long limb of the plane arching out over the Avon towards the Town Bridge and its chapel; the trunk only a strip at the right edge. Species seen: hanging bare plane twigs with seed balls. Fits the description: long limbs hanging out over the Avon beside the Town Bridge, as the recognition line says",
+   "lat": 51.3469937897868,
+   "lon": -2.25152816634362,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
+  },
+  "475df843-6e99-4791-99a8-1569ca78575c": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "bfa_001",
+   "city_slug": "bradford-on-avon",
+   "file": "bfa_001-the-plane-of-westbury-garden-475df843.jpg",
+   "reason": "Looking up into the bare crown, plane seed balls hanging against the sky. Species seen: bare plane twigs with hanging seed balls. Fits the description: the crown of a large plane at the spot, GPS 18 m from our pin. Beside the photographs on the page: Crown only, no trunk to match; nothing conflicts.",
+   "lat": 51.3468261683132,
+   "lon": -2.2513939427062,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
