@@ -414,6 +414,28 @@
    "agreed": null
   },
   {
+   "id": "sight:a6eb4aad-e797-4f78-8161-af82ca2f1eb8",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Elms of Kungstradgarden",
+   "city": "Stockholm",
+   "species": "Wych Elm (Ulmus glabra)",
+   "photo": "out/sightings/a6eb4aad-e797-4f78-8161-af82ca2f1eb8.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 30,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Wych Elm (Ulmus glabra)"
+   },
+   "verdict": "reject",
+   "reason": "duplicate: nearly the same frame from the same spot as this reader's earlier photograph already in the gallery; the blind look matched it limb for limb",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

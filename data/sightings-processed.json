@@ -14556,6 +14556,12 @@
    "lon": -6.25487104001643,
    "extras": 0,
    "pin_checked": "2026-12-27"
+  },
+  "a6eb4aad-e797-4f78-8161-af82ca2f1eb8": {
+   "outcome": "rejected",
+   "date": "2026-12-27",
+   "tree_id": "sto_003",
+   "reason": "duplicate: the same reader's own earlier photograph from the same spot by the statue (0a6294f1 extra 1) is already in the page's gallery; this frame is nearly identical, same bare elms, same pavilion, lamps and benches"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

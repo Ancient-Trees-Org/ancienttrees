@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: a repeat photograph of the Kungstradgarden elms left off
+
+- **Stockholm, The Elms of Kungstradgarden (sto_003)**: the reader who sent our first photographs of these elms sent another winter view from the statue. It is nearly the same frame as their earlier photograph, which is already in the gallery: the same bare crowns, the pavilion, the lamps and the benches. The blind look matched it limb for limb. Left off as `duplicate` (verdict `reject`). No mail goes out and the page has not changed.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tree titles. The 12 `mine` lead rows in _sightings.json were left alone, as before. `reader_backlog.py --unjudged` was 0 at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems.
+
 ## 2026-12-27 reader judge: a winter view of the Champion Planes of New Square, Dublin
 
 - **Dublin, The Champion Planes of New Square (dub_006)**: a reader sent a bare December view of both burred oriental planes in Trinity's New Square, 20 m from our pin. It is the same pair as our summer photograph: the squat, swollen right-hand trunk splits low into many limbs in both. The blind look could not match a single trunk because both photographs show the pair; nothing speaks against it, so it went up. It now leads the page, and our Commons photograph moved to the gallery. Filed as `bare` for the Seasons row.
