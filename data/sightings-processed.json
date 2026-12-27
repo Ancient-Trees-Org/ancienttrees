@@ -14658,8 +14658,10 @@
    "pin_checked": "2026-12-27"
   },
   "a09c3efc-58ce-4e75-ba04-c924a1461279": {
-   "outcome": "lead",
-   "date": "2026-12-27"
+   "outcome": "published",
+   "date": "2026-12-27",
+   "tree_id": "agu_001",
+   "city_slug": "aguilas"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

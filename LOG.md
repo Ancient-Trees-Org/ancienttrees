@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 reader judge: the Centenary Fig of Águilas live
+
+One new reader's tree, live: a Moreton Bay fig in Plaza de España, Águilas, Murcia (aguilas/agu_001, a new one-tree place). It came in with four daylight photographs. Murcia Today (2023) gives two Ficus macrophylla on the square's north side, from council plantings in 1913. The reader's pin was placed by hand about 400 m from the square, so it does not fit the photographs. The pin now stands on the north side of the square, approximate, because which of the two north-side figs this is is still open. All four photographs are on the page. The whole-tree view with fewer people leads; the blind look agreed it is the same tree. Titles done in eight languages, place names resolved. No reports, note checks, reader edits, feedback or copyright notices were open. reader_backlog --unjudged was empty at start and end. qa, preflight and i18ncheck are clean.
+
 ## 2026-12-27 night run (third attempt): enrichment of nine small places, three trees deepened
 
 Nothing ready to write, no reader backlog. Finished the claimed enrichment pass (Cape Neddick to Castleboro, 10 trees). Castle Howard car park oaks (cah_001, cah_002): access now says parking is free except at Christmas, from the estate's own page. Carmarthen ginkgo (cmt_001): November colour best_time. Nothing else closed; 25 gaps recorded as dead ends for 90 days. Preflight clean. No new trees.

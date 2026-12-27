@@ -4350,6 +4350,43 @@
    },
    "tree": "daylesford/dyl_001"
   },
+  "a09c3efc-58ce-4e75-ba04-c924a1461279": {
+   "extras": {
+    "1": {
+     "date": "2026-12-27",
+     "file": "agu_001-the-centenary-fig-of-plaza-de-espa-a-a09c3efc-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-27",
+     "file": "agu_001-the-centenary-fig-of-plaza-de-espa-a-a09c3efc-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-27",
+     "file": "agu_001-the-centenary-fig-of-plaza-de-espa-a-a09c3efc-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the black signpost standing at the foot of the fused-root trunk",
+     "in_new": "centre, at the base of the trunk",
+     "in_old": "left of the trunk, foreground"
+    },
+    "2": {
+     "feature": "the black signpost standing at the foot of the fused-root trunk",
+     "in_new": "centre, at the base of the trunk",
+     "in_old": "left of the trunk, foreground"
+    },
+    "3": {
+     "feature": "the black signpost standing at the foot of the fused-root trunk",
+     "in_new": "centre, at the base of the trunk, far off",
+     "in_old": "left of the trunk, foreground"
+    }
+   },
+   "tree": "aguilas/agu_001"
+  },
   "a0a706df-1db0-43cb-a96a-143f7a28eb5c": {
    "extras": {
     "1": {
