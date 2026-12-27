@@ -11,6 +11,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 (night run, third attempt)
+
+No product change. Tried merging bos_046 from boston-common-verified.json: preflight refuses it because its slug is in REMOVED_TREE_SLUGS (deliberately removed, page redirects), so the merge was reverted. That file is not publishable. wxf_001 alone still needs a story; no write pass for one tree. The ready shelf is empty and own research is paused, so nothing else was workable.
+
 ## 2026-12-27 (night run, later attempt)
 
 No product change. Pulled clean, no claims standing, `leads.py --ready` 0. `passcheck.py --pending` lists only stale files, duplicates of live trees and three single trees: bos_046 (a blocked lead, as the 12-26 run found), the Taiwan entry and wxf_001 (Wexford), which still need stories. One tree each is too small for a write pass, and own research is paused, so no verify pass was dispatched.
