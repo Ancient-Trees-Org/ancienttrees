@@ -11,6 +11,10 @@
 - [2026-08](archive/LOG-2026-08.md)
 - [2026-07](archive/LOG-2026-07.md)
 
+## 2026-12-27 (night run, later attempt)
+
+No product change. Pulled clean, no claims standing, `leads.py --ready` 0. `passcheck.py --pending` lists only stale files, duplicates of live trees and three single trees: bos_046 (a blocked lead, as the 12-26 run found), the Taiwan entry and wxf_001 (Wexford), which still need stories. One tree each is too small for a write pass, and own research is paused, so no verify pass was dispatched.
+
 ## 2026-12-27 (night run, window from 06:12 UTC)
 
 Rung 1: reader backlog empty. One new tree note (an emoji on the Cat Island cypress), kept and marked read. Rung 2: health red only for the iOS app run 52005424646. Its `look` job never got a macOS runner (capacity), while floor, test and floor-look passed. Recorded with `health.py --answer`. Own research is paused and no write pass was ready (0 leads), so I did nothing else this window. No trees were added.
