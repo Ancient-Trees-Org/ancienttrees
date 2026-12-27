@@ -183,7 +183,7 @@ The Makers tab on the local press map now has 437 people, and 308 of them have a
 
 - **No, it reads what it is given.** Tested in Apple's real picker on iOS 18.6 and 26.5: a JPEG and a HEIC with a place both arrive with it, one without asks "Where does it stand?".
 - **One gap found and closed, iPhone and Android, with the next builds:** with several photographs chosen together only the first one's place was read. Now the first of them that has a place answers.
-- **The cause we cannot fix in code:** Apple's picker has a Location switch under Options. Switched off once, it stays off for our app, also after closing it, and every later photograph then arrives without its place. Of the 52 iPhone sends placed by hand in builds 48 to 53, 47 had their date but no place, which fits this and equally fits a camera with location off or a forwarded photograph. Nothing in the file says which.
+- **The cause we cannot fix in code:** Apple's picker has a Location switch under Options. Switched off once, it stays off for our app, also after closing or reinstalling it, and every later photograph then arrives without its place. Of the 52 iPhone sends placed by hand in builds 48 to 53, 47 had their date but no place, which fits this and equally fits a camera with location off or a forwarded photograph. Nothing in the file says which.
 
 ## 2026-12-27 reader judge: a winter photograph for the Marylebone Elm
 
