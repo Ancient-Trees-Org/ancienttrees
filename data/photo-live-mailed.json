@@ -2331,7 +2331,17 @@
   },
   "p_1930a537941dd45cebc49579": {
    "last": "2026-12-27",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "499629aa-0a33-4508-9193-b17cfcfcd084",
+     "tree_id": "yor_002",
+     "tree_name": "The Cut-Leaved Hornbeam",
+     "city": "York",
+     "city_slug": "york",
+     "display_name": null,
+     "live": "2026-12-27"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "145ff4d3-da0a-437e-8295-38c085728740",

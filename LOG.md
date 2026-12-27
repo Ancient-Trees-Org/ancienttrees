@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: a winter photograph in the Cut-Leaved Hornbeam's gallery
+
+- A reader's winter photograph of the Cut-Leaved Hornbeam in York Museum Gardens (york/yor_002, sighting 499629aa) is now in the tree's gallery. The summer photograph in full leaf is still the lead. Both looks matched the trunk (the long low limb off the hollow, split trunk), and the blind look agreed. Filed as `bare` for the Seasons row. Applied with sightings_publish.py.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, tips or mailed words. The 12 older own-account (`mine`) leads in _sightings.json were left as before. `reader_backlog.py --unjudged` was 0 at the start and at the end. The qa source checks, preflight (0 problems) and i18ncheck are clean.
+
 ## 2026-12-27 reader judge: one test photograph held, nothing else waiting
 
 - No product change. The only queued photograph (6f0f74a4, sent for the Totteridge Yew lon_001) came from our own UI-test account again ("Demo", the test phone's Amsterdam point). It is the same shrine camphor picture as before. Held as `wrong_tree` test data through sightings_publish.py. The page did not change and no mail went out.

@@ -182,6 +182,28 @@
    "agreed": null
   },
   {
+   "id": "sight:499629aa-0a33-4508-9193-b17cfcfcd084",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Cut-Leaved Hornbeam",
+   "city": "York",
+   "species": "Hornbeam (Carpinus betulus 'Incisa')",
+   "photo": "out/sightings/499629aa-0a33-4508-9193-b17cfcfcd084.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Hornbeam (Carpinus betulus 'Incisa')"
+   },
+   "verdict": "publish",
+   "reason": "Same trunk as our photographs (the long low limb off the hollow, split trunk; the blind look agrees). A good winter photograph, now in the gallery of yor_002 behind the summer lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

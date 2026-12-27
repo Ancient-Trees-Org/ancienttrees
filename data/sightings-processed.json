@@ -14452,6 +14452,18 @@
    "date": "2026-12-27",
    "tree_id": "lon_001",
    "reason": "wrong_tree: test data from our own UI-test account (Demo, the test phone's Amsterdam point); the photograph is a broadleaved camphor on a mound at a Japanese shrine, not the hollow propped yew of St Andrew's, Totteridge"
+  },
+  "499629aa-0a33-4508-9193-b17cfcfcd084": {
+   "outcome": "added",
+   "date": "2026-12-27",
+   "tree_id": "yor_002",
+   "city_slug": "york",
+   "file": "yor_002-the-cut-leaved-hornbeam-499629aa.jpg",
+   "reason": "The Cut-Leaved Hornbeam in winter from the bed side: the hollow, split twisted trunk with flared roots and the long low limb sweeping out level to the left, the twin-stemmed yew and the old stone wall behind. A good daylight photograph of this tree; the summer photograph in full leaf stays the lead ",
+   "lat": 53.961011891731,
+   "lon": -1.08701516996837,
+   "extras": 0,
+   "pin_checked": "2026-12-27"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
