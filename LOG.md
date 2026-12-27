@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run, second attempt: still nothing on the ladder
+
+- Pulled, no claims standing, 0 READY leads (only 2 verified trees need a story: Taiwan, Wexford; the rest of the 474 "awaiting a writer" are stale or duplicates of live trees). health.py green, reader backlog empty. Enrichment offers only long-tail cities outside the kept set, recognise and pagegaps have nothing real. Own research stays paused. Shipped 0 trees; nothing broken.
+
 ## 2026-12-27 session: ImprovMX is off the privacy page
 
 - ImprovMX mailed that it removes ancienttrees.app after 30 days without use. That is right: incoming mail has gone straight to Google Workspace since 2026-11-23, and the only MX record is Google's. Its request to point the MX records back must not be followed.
