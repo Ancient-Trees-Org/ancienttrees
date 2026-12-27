@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 session with Hidde: the whole elm group leads in Kungsträdgården
+
+- Stockholm, sto_003: the wide view of the elm group leads, the bark close-up is in the gallery.
+- New rule, with a test: when one reader sends a close-up and a whole view, the whole view leads and Hidde is not asked.
+
 ## 2026-12-27 night run, fourth attempt: Barmstedt enriched
 
 - Rung 1 and 2 clear (health.py green, reader backlog empty). Enrichment pass on Balmerino, Bangor, Bar, Bardolino, Barmstedt, Belton, Bengaluru: bms_001 (Barmstedt oak) now carries Naturdenkmal 01/03 Kreis Pinneberg and a 675 cm girth (2011, via de.wikipedia, no district page found). The verify agent ran only about three lookups (45 s) and searched nothing for the other nine trees; Bar's hours page returned 403. `enrich.py --apply` still recorded 27 gaps as 90-day dead ends, including ones never searched (Balmerino, Bangor, Bardolino, Belton, four Bengaluru trees), so they are hidden until then. Claim released, preflight 0 problems. Window not used further.

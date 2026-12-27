@@ -34,7 +34,10 @@ a part of the tree seen in both photographs, and the trunk-blind agent, who
 sees only the --compare sheet, must agree. A lead that shows no trunk (a sign,
 a bark close-up: "sign", "close_up" or "night" in place of the part) has
 nothing to compare; then the blind look goes against the other photographs, or
-is not asked when there are none. Bands and a picture another tree
+is not asked when there are none. Photographs of the same send are never
+compared with each other: a reader's view of the whole tree or group leads over
+their own close-up, without a question to Hidde (2026-12-27, the elms of
+Kungstradgarden: "Ja, zet vooraan", "en onthou dat"). Bands and a picture another tree
 shows are refused (photo_checks.py).
 
 --list reads the lead's own note, so it only names trees to LOOK at; the
@@ -77,6 +80,11 @@ def is_unique(p):
 
 
 NO_TRUNK = ("close_up", "sign", "night")
+
+
+def send(p):
+    """The send a photograph came in: a further one carries its first one's id."""
+    return re.sub(r"-extra-\d+$", "", p.get("sighting_id") or "")
 
 
 def _files(city, tree_id, cities=None):
@@ -122,8 +130,12 @@ def swap_problem(city, tree_id, new, others, anchor):
         problem = sp._anchor_problem(said, "in_new", "in_old", "a swap")
         if problem:
             return problem
-    elif not others:
-        return None
+    else:
+        # One reader, one send: their wide view and their close-up are one
+        # visit to one tree, and a blind look can never match bark to a crown.
+        others = [x for x in others if not (send(new) and send(x) == send(new))]
+        if not others:
+            return None
     blind = sp.blind_answer(blind_key(url))
     if not blind:
         return "no blind look yet: lead_photo.py --compare, then the trunk-blind agent on that sheet only"

@@ -1262,6 +1262,18 @@ def check_a_replaced_lead_is_the_same_tree():
     return []
 
 
+def check_one_readers_whole_view_leads():
+    """A reader's whole view may lead over their own close-up without a blind
+    look, and only then: scripts/test_same_send_lead.py. 2026-12-27, sto_003."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_same_send_lead.py")],
+                       capture_output=True, text=True, cwd=root, timeout=120)
+    if r.returncode:
+        return ["scripts/test_same_send_lead.py fails: " + (r.stdout + r.stderr).strip()[-400:]]
+    return []
+
+
 def check_a_new_photo_is_the_same_trunk():
     """A reader's photograph joins a tree's page only on a feature of the tree
     itself, never its setting, and with a blind second look agreeing:
@@ -6851,6 +6863,7 @@ def main():
         check_notifications_say_what_is_true,
         check_a_readers_lead_is_never_lost,
         check_a_replaced_lead_is_the_same_tree,
+        check_one_readers_whole_view_leads,
         check_a_new_photo_is_the_same_trunk,
         check_a_run_without_a_machine_is_no_verdict,
         check_a_photo_that_became_its_own_tree_has_its_own_mail,
