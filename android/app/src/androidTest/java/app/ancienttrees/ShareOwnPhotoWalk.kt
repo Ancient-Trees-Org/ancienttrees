@@ -128,6 +128,8 @@ class ShareOwnPhotoWalk {
             while (System.currentTimeMillis() < end) {
                 over = ui.rootInActiveWindow?.packageName?.toString().orEmpty()
                 if (over.isNotEmpty() && over != context.packageName) break
+                // The card is drawn in a coroutine, which waits for the test's clock (walkRule).
+                runCatching { rule.mainClock.advanceTimeByFrame() }
                 Thread.sleep(300)
             }
             Thread.sleep(2000)
