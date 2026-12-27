@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 second night attempt: nothing to write, nothing shipped
+
+- No product change. Pulled, no claims standing, health.py clear, `leads.py --ready` 0. `passcheck.py --pending` holds three unpublished verified trees: bos_046 (the Bagheera Fountain Beech, flagged: in decline since 2019, no later word on whether it still stands, so I left it unpublished), a Taiwan file with only a notes row, and wxf_001 (Wexford pollard lime, needs a story). Every other file listed is stale or a duplicate of a live id.
+- Own research is paused and `enrich.py --next` offers only cities outside the kept set. No dispatch made. Taking the rest of the window would mean work outside the rules.
+
 ## 2026-12-27 night run: notes read, nothing else to take
 
 - No product change. Rung 1: five new tree notes read (xal_002, agu_001, adl_001, ist_026, lon_094), none on the closed hide list, marked seen. `note_checks.py --scan` found no new doubt or fact, and the reader backlog is empty. Rung 2: health.py is clear.
