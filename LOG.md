@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-27 reader judge: a third test upload rejected, nothing else waiting
+
+- No product change. The only queued photograph (72b64966, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account: the same shrine camphor picture from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out. The test phone keeps sending this picture for lon_001; whoever runs that UI test may want it to stop uploading for real.
+- No copyright notices, reports, note checks, reader edits, feedback or tips were open. `--unjudged` empty at start and end; qa source checks and preflight (0 problems) clean.
+
 ## 2026-12-27 night run, fourth attempt: same state, nothing shipped
 
 No product change. No claims, READY 0, health.py green, reader backlog empty (lon_001 waits for the reader judge). prepare.py's 474 "awaiting a writer" are stale or duplicate research files (passcheck --pending). Own research paused. 0 agent tokens.
