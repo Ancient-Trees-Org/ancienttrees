@@ -5478,6 +5478,25 @@
     "species": "Blue Atlas Cedar"
    }
   },
+  "a09c3efc-58ce-4e75-ba04-c924a1461279": {
+   "seen_at": "2026-12-27T21:49:00",
+   "tree": "aguilas/agu_001",
+   "values": {
+    "age": "1915",
+    "girth_cm": null,
+    "lat": 37.405375,
+    "lng": -1.586385,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Ficus de hoja de magnolio",
+    "note": "aae6a07e099efc8f",
+    "species": "Ficus de hoja de magnolio"
+   }
+  },
   "a0a706df-1db0-43cb-a96a-143f7a28eb5c": {
    "seen_at": "2026-12-08T06:10:34",
    "tree": "kotohira/kth_002",
