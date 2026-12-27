@@ -4,7 +4,9 @@
 
 - Hidde, in Baarn, got "Tall Fig 9178 photographed a tree you saved" about the Provost's Plane in Dublin and read it as a tree near him: the title was 43 characters and an iPhone shows about 38, so "saved" could fall off, and nothing said Dublin. It now reads "New photo of a tree you saved" / "The Provost's Plane, Dublin", in all nine languages of the sender.
 - He had saved that tree an hour after the photograph went up. A photograph from before the save is no longer told.
-- Two tests in scripts/test_push_send.py. No app update needed. "Near you" messages were not involved: none has gone out yet.
+- The same three questions put to every other message, with readers' real names (one in ten has 18 characters or more; the test had used "Sanne"): what somebody shared before you followed them is no longer told; "shared a tree" says where the tree stands; likes and new followers go by count when a long name would push the news off the line; "New likes and notes for you" replaces a title that never fitted.
+- Several titles in the other languages are still too long. They are switched off, and the test refuses a language in `push_langs` until its titles without a name fit.
+- Tests in scripts/test_push_send.py. No app update needed. "Near you" messages were not involved: none has gone out yet.
 
 ## 2026-12-27 night run, fifth attempt: Handsworth, Big Bear Lake, Benmore enriched
 

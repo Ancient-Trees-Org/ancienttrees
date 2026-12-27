@@ -146,6 +146,23 @@ class Push(unittest.TestCase):
             title = P.message(plan(settings(), saved=[dublin])[0], lang, {})["title"]
             self.assertLessEqual(len(title), P.push_trees.TITLE_MAX.get(lang, 38), (lang, title))
 
+    def test_the_news_survives_the_cut(self):
+        """The same lesson for the rest (2026-12-27). One reader in ten has a name of 18 characters or
+        more, the longest 29. A language joins "push_langs" only once its titles without a name fit."""
+        shared = ev("AJ") | {"tree_id": "dub_005", "tree_name": "The Provost's Plane"}
+        self.assertEqual(P.message(plan(settings(), posts=[shared])[0], "en", {})["body"], "The Provost's Plane, Dublin")
+        with open(os.path.join(P.ROOT, "data", "app-switches.json"), encoding="utf-8") as fh:
+            langs = P.json.load(fh)["push_langs"]
+        for lang in langs:
+            top = P.push_trees.TITLE_MAX.get(lang, 38)
+            for key, text in P.TEXT[lang].items():
+                if "{who}" not in text:
+                    self.assertLessEqual(len(P.words(lang, key, n=12).rstrip(".。")), top, (lang, key))
+        for key, short in P.COUNTED.items():
+            said = lambda who: P.message(("reactions", key, {"who": who, "n": 3}, None, None, {}), "en", {})["title"]
+            self.assertTrue(said("Anna").startswith("Anna and 3 others"))
+            self.assertEqual(said("N" * 29), P.TEXT["en"][short].format(n=4).rstrip("."))
+
     def test_a_photo_from_before_the_save_is_no_news(self):
         def fake(path, column, ids, step=80):
             table = path.split("/rest/v1/")[1].split("?")[0]
@@ -340,19 +357,21 @@ class Push(unittest.TestCase):
             "photo_likes": [{"photo_id": "s1", "user_id": u, "created_at": AFTER} for u in ("pal", "foe", "me")],
             "tree_notes": [{"tree_id": "x_001", "user_id": u, "body": "Wat een boom", "created_at": AFTER} for u in ("shy", "me")],
             "blocks": [{"blocker": "me", "blocked": "foe"}],
-            "profiles": [{"user_id": "pal", "display_name": "Pal"}, {"user_id": "foe", "display_name": "Foe"}],
+            "profiles": [{"user_id": "pal", "display_name": "Pal"}, {"user_id": "foe", "display_name": "Foe"},
+                         {"user_id": "late", "display_name": "Late"}],  # followed after they shared: no news
         }
 
         def fake(path, column, ids, step=80):
             table = path.split("/rest/v1/")[1].split("?")[0]
             if table == "follows":
                 return ([{"follower": "foe", "followee": "me", "created_at": AFTER}] if column == "followee" else
-                        [{"follower": "me", "followee": "pal"}, {"follower": "me", "followee": "shy"}])
+                        [{"follower": "me", "followee": u, "created_at": at} for u, at in
+                         (("pal", BEFORE), ("shy", BEFORE), ("late", "2099-01-01T00:00:00+00:00"))])
             if table == "feed":
                 if column == "sighting_id":
                     return [{"sighting_id": "s1", "tree_id": "x_001", "tree_name": "Cedar", "url": "/x/cedar"}]
                 return [{"user_id": u, "tree_id": "x_001", "tree_name": "Cedar", "url": "/x/cedar", "added_at": AFTER}
-                        for u in ("pal", "shy")]
+                        for u in ("pal", "shy", "late")]
             return [r for r in rows.get(table, [])]
         real, P._in = P._in, fake
         try:
