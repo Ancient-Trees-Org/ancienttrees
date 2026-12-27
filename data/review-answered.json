@@ -188,6 +188,10 @@
     "2026-12-26": {
       "note": "iOS run 52005424646: only the look job failed, 'job was not acquired by runner' (macOS capacity); floor, test and floor-look green. Not a code fault; next scheduled run decides.",
       "at": "2026-12-26T22:58:56+00:00"
+    },
+    "2026-12-27": {
+      "note": "iOS app run 52005424646: only the look job failed, 'not acquired by Runner of type hosted' (macOS capacity), floor, test and floor-look passed; infrastructure, not the app",
+      "at": "2026-12-27T06:15:14+00:00"
     }
   }
 }
