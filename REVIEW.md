@@ -27,6 +27,12 @@ Last 24 hours: reader-judge data commits (Cat Island cypress stf_001 gets a read
 - NOTE, the same page has no em dashes or banned words, carries its reader photographs without a name (reader licence line, no attribution), and the hero and gallery are still served from the Supabase storage host rather than ancienttrees.app (the session brief's "2 photographs not on our own domain"; the daily photos.yml vendors them). No rule broken.
 - Story reads fine: opens on the DNA surprise, every sentence sourced, ends on access, not on what is unknown.
 
+App half (six iPhone SE collect-flow screenshots: describe, identify, intro, place, send-waiting, ticked):
+- NOTE APP, collect-send-waiting.png: the title says "2 photos added to the Wilhelminalinde" while both thumbnails carry a clock and the line under them says "Waiting for a connection. We'll send them automatically." The headline states a thing that has not happened yet ("promising what is not there"); something like "2 photos saved to send" would agree with the body. Judgement on wording for a session.
+- NOTE APP, collect-describe.png: the top third of the screen above "A tree in Amsterdam" is blank white (no photograph, no placeholder), so the title floats mid-screen with the first field pushed down; if that is the no-photo state in the sweep it reads as a missing image. Check the real state with a photograph.
+- NOTE APP, collect-identify.png: "A new tree?" sheet is mostly empty white between the collapsed "Or is it one of ours?" row and the button; a person sees no hint what the collapsed row holds (the 325 m neighbour). Probably the sweep's collapsed state, not a contradiction.
+- No contradictions on collect-intro (Add a tree copy matches its two buttons), collect-place (copy matches the pin and the "Zoom in to the tree" button) or collect-ticked.
+
 
 Last 24 hours: reader-judge data commits (Bartonville btv_001, Katikati merge, pins, mail replies) plus digest and log files. Yesterday's two meta-description WARNs are fixed in the build (Lyon plane now "132-year-old", Cathedral Grove now "An 800-year-old").
 
