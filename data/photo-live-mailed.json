@@ -4899,45 +4899,8 @@
    ]
   },
   "p_3af5aee219c28817d315d8b1": {
-   "last": "2026-12-15",
-   "pending": [
-    {
-     "sighting_id": "8d235e6d-4df0-4c6d-9691-79dc6a53fcf7",
-     "tree_id": "bfa_001",
-     "tree_name": "The Plane of Westbury Garden",
-     "city": "Bradford on Avon",
-     "city_slug": "bradford-on-avon",
-     "display_name": null,
-     "live": "2026-12-27"
-    },
-    {
-     "sighting_id": "9f51429c-c159-4b9f-a707-02590a5f333a",
-     "tree_id": "bfa_001",
-     "tree_name": "The Plane of Westbury Garden",
-     "city": "Bradford on Avon",
-     "city_slug": "bradford-on-avon",
-     "display_name": null,
-     "live": "2026-12-27"
-    },
-    {
-     "sighting_id": "08eabbcd-050b-4871-bebf-9665d53952b6",
-     "tree_id": "bfa_001",
-     "tree_name": "The Plane of Westbury Garden",
-     "city": "Bradford on Avon",
-     "city_slug": "bradford-on-avon",
-     "display_name": null,
-     "live": "2026-12-27"
-    },
-    {
-     "sighting_id": "475df843-6e99-4791-99a8-1569ca78575c",
-     "tree_id": "bfa_001",
-     "tree_name": "The Plane of Westbury Garden",
-     "city": "Bradford on Avon",
-     "city_slug": "bradford-on-avon",
-     "display_name": null,
-     "live": "2026-12-27"
-    }
-   ],
+   "last": "2026-12-27",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "250352cb-0989-4b19-aaed-fad29c3376d9",
@@ -4953,6 +4916,26 @@
      "sighting_id": "2b546a34-8cea-4eb6-b337-2ebbd9be3c3c",
      "tree_id": "wsh_001",
      "mailed": "2026-12-15"
+    },
+    {
+     "sighting_id": "8d235e6d-4df0-4c6d-9691-79dc6a53fcf7",
+     "tree_id": "bfa_001",
+     "mailed": "2026-12-27"
+    },
+    {
+     "sighting_id": "9f51429c-c159-4b9f-a707-02590a5f333a",
+     "tree_id": "bfa_001",
+     "mailed": "2026-12-27"
+    },
+    {
+     "sighting_id": "08eabbcd-050b-4871-bebf-9665d53952b6",
+     "tree_id": "bfa_001",
+     "mailed": "2026-12-27"
+    },
+    {
+     "sighting_id": "475df843-6e99-4791-99a8-1569ca78575c",
+     "tree_id": "bfa_001",
+     "mailed": "2026-12-27"
     }
    ]
   },
@@ -5773,19 +5756,15 @@
    ]
   },
   "p_289b11f32deecbe9169bef8a": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-27",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "0a6294f1-bc90-46b4-8ace-0677698fa5c8",
      "tree_id": "sto_003",
-     "tree_name": "The Elms of Kungstradgarden",
-     "city": "Stockholm",
-     "city_slug": "stockholm",
-     "display_name": null,
-     "live": "2026-12-27"
+     "mailed": "2026-12-27"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
