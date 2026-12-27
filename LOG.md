@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-27 morning package: an ambassador's inline answers in Istanbul, and the Jaedong pine's way in
+
+- **Four Istanbul trees carry the ambassador's own descriptions** (ist_017, ist_021, ist_022, ist_024), word for word. They were written between the lines of our "New on the Istanbul list" mail, so the reply scan kept only the first word and closed row 3120 with nothing to do. The two Bathonea oaks' access lines now say who manages the land and that respectful visits are possible.
+- **The Jaedong Lacebark Pine stays** (seoul/seo_004), which settles the question left open this morning. The Constitutional Court's own entry rules (article 5, in force 2024-07-01) let people in to see this tree with a sign-in form of its own, so the access line now says how. Opening days were not found.
+- Still open: scripts/reader_mail_replies.py drops everything written below the first quoted line of a reply.
+
 ## 2026-12-27 session with Hidde: the red iPhone and Android tests repaired
 
 - Nothing a visitor sees changed. All four faults were in the tests or in GitHub.
