@@ -2331,7 +2331,26 @@
   },
   "p_1930a537941dd45cebc49579": {
    "last": "2026-11-25",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "de8c6bcf-58a8-4741-a5f9-82f3be583d58",
+     "tree_id": "yor_008",
+     "tree_name": "The Minster London Plane",
+     "city": "York",
+     "city_slug": "york",
+     "display_name": null,
+     "live": "2026-12-27"
+    },
+    {
+     "sighting_id": "b23ec989-4290-4972-9ee6-f4044509ac35",
+     "tree_id": "yor_007",
+     "tree_name": "The Minster Yard Beech",
+     "city": "York",
+     "city_slug": "york",
+     "display_name": null,
+     "live": "2026-12-27"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "145ff4d3-da0a-437e-8295-38c085728740",

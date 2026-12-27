@@ -138,6 +138,50 @@
    "agreed": null
   },
   {
+   "id": "sight:de8c6bcf-58a8-4741-a5f9-82f3be583d58",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Minster London Plane",
+   "city": "York",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/de8c6bcf-58a8-4741-a5f9-82f3be583d58.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 52,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Winter photograph of the Minster London Plane alone on the Dean's Park lawn, sharp, nobody in front of it; leads its page, our autumn view moves to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b23ec989-4290-4972-9ee6-f4044509ac35",
+   "seen": "2026-12-27",
+   "kind": "photo of a tree we map",
+   "tree": "The Minster Yard Beech",
+   "city": "York",
+   "species": "European Beech (Fagus sylvatica)",
+   "photo": "out/sightings/b23ec989-4290-4972-9ee6-f4044509ac35.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 28,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech (Fagus sylvatica)"
+   },
+   "verdict": "publish",
+   "reason": "Winter photograph of the Minster Yard Beech from root to crown beside the white house in the cobbled yard; leads its page, our two earlier photographs move to the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "lead:0e6eb1a6-704c-4f34-8ef4-d263e3e89e7d",
    "seen": "2026-12-26",
    "kind": "a tree we do not map",

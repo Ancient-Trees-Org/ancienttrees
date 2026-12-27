@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-27 reader judge: winter photographs lead two York trees
+
+- Two new photographs of York trees are live, both sharp and bare in winter, from the same reader. They now lead their pages, and our earlier photographs moved to the galleries:
+  - The Minster London Plane (yor_008): the whole tree alone on the Dean's Park lawn, nobody in front of it.
+  - The Minster Yard Beech (yor_007): from root to crown, beside the white house in the cobbled yard.
+- My look matched each to our tree. For the plane, the knobbly trunk forks the same way at head height. For the beech, the same white house and chimney stand behind it. The blind look said `cannot_tell` for both, without seeing two trees. The photos lie 52 m and 28 m from our pins, so nothing spoke against them and both went up.
+- The script moved yor_008's pin 52 m to where the photo was taken and marked it `confirmed`. The photograph is taken right at the trunk.
+- No reports, note checks, reader edits, feedback, tips or copyright notices were open. `reader_backlog.py --unjudged` was empty at the start and the end.
+- Still untouched: the 12 own-account leads from September and October in data/leads/_sightings.json.
+
 ## 2026-12-27 reader judge: a winter photograph for the Marylebone Elm
 
 - The one photograph waiting, of the Marylebone Elm in London (lon_014), is now in that tree's gallery behind the lead. It is a low view up the trunk at the pavement edge, bare in winter, taken 9 m from our pin. Neither my look nor the blind look could match a feature of the trunk itself, because our photographs show it backlit or from across the road. Nothing spoke against it, and someone is crossing in the frame, so it went in the gallery and not as the lead. Filed as `bare`.

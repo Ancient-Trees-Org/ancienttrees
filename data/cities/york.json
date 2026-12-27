@@ -410,20 +410,34 @@
       "curation_status": "flagged",
       "verify_notes": "2026-11-21 session: sent by a reader (bee85803-fdec-48c4-84bb-e5b061af1994, through the app). Photograph viewed: looking straight up a pale, smooth beech trunk that forks into several stems under a full green crown, daylight, colour. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry or encyclopaedia article within 300 m. The reader's own figures: name 'The Minster Beech', species 'European Beech', age '150-190 years'. Every figure on the page is stated as theirs. 2026-11-21: the York ambassador had named the same tree by mail on 19 Nov (what3words sheep.film.falls, about 10 m from the reader's pin) with Paul Wood's Street Tree no. 12 as its published source; folded into this entry, pin now confirmed by the ambassador's square.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/yor_007-minster-beech.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/yor_007-the-minster-yard-beech-b23ec989.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1600,
-        "height": 1200,
-        "taken_month": 11,
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
         "source": "contributor",
-        "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
-        "sighting_id": "bee85803-fdec-48c4-84bb-e5b061af1994",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-21, through the app); viewed and approved on 2026-11-21: looking straight up a pale, smooth beech trunk that forks into several stems under a full green crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
-        "season_seen": "green"
+        "contributor_user_id": "p_1930a537941dd45cebc49579",
+        "sighting_id": "b23ec989-4290-4972-9ee6-f4044509ac35",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The Minster Yard Beech in winter, sharp and in daylight, the whole tree from the root flare to the top of the crown beside the white house in the cobbled yard; it shows the tree better than our close-up up the trunk and our view from behind the railings. Species seen: beech: smooth pale grey bark, fine dense twigging in a broad domed bare crown. Fits the description: a tall beech with a smooth pale trunk forking into several stout stems under a broad dense crown, standing in the Minster Yard by the white houses. Beside the photographs on the page: Same tall smooth grey beech with stems rising close together from one trunk, the same white house with its brick chimney stack and dark roof directly behind and to the right, as in our view from beyond the railings; our other photo looks straight up the same pale forking trunk.. The same trunk by: the tall smooth trunk dividing into several close upright stems with a broad domed crown. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/yor_007-minster-beech.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 11,
+          "source": "contributor",
+          "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
+          "sighting_id": "bee85803-fdec-48c4-84bb-e5b061af1994",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-21, through the app); viewed and approved on 2026-11-21: looking straight up a pale, smooth beech trunk that forks into several stems under a full green crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "green"
+        },
         {
           "url": "https://ancienttrees.app/photos/yor_007-the-minster-yard-beech-bfc1e32d.jpg",
           "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -446,8 +460,8 @@
       "species": "London Plane (Platanus x acerifolia)",
       "location": {
         "address": "Dean's Park, north side of York Minster, York",
-        "latitude": 53.9631198,
-        "longitude": -1.081726,
+        "latitude": 53.962793,
+        "longitude": -1.082294,
         "neighbourhood": "City centre"
       },
       "how_to_recognise": "On the open lawn of Dean's Park, off the path from the Minster: a plane standing on its own in the grass, its short, dark, knobbly trunk splitting at head height into a crown much wider than it is tall.",
@@ -458,30 +472,47 @@
         "sighting_id": "edc354c1-8f72-43fc-99b8-3b1921a03b2e",
         "date": "2026-11-23"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "sighting_id": "edc354c1-8f72-43fc-99b8-3b1921a03b2e",
-        "date": "2026-11-23",
-        "note": "The coordinate the app sent with the photograph, location kind not recorded; treated as approximate, not a GPS fix. It may be where the reader stood, a few metres from the trunk."
+        "kind": "reader GPS fix",
+        "sighting_id": "de8c6bcf-58a8-4741-a5f9-82f3be583d58",
+        "moved_m": 52,
+        "date": "2026-12-27",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-11-23 reader judge: sent by a reader (edc354c1-8f72-43fc-99b8-3b1921a03b2e, through the app) as a photograph of yor_007, the Minster Yard beech, by the same reader who added that tree; it shows a different tree, so judged as new (other_tree). Photograph viewed: a big London plane on the lawn of Dean's Park, its short thick trunk flaring into the grass and splitting at head height into wide limbs, bare but for the last leaves, the Minster's tower at the left, a stone arcade at the right, fallen plane leaves over the grass, overcast daylight, colour. Published under the closed list for a reader's tree. The reader's own figures: name 'Minster London Plane', species 'London Plane', girth 325 cm; every figure on the page is stated as theirs.",
       "photo": {
-        "url": "https://ancienttrees.app/photos/yor_008-minster-london-plane.jpg",
-        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "url": "https://ancienttrees.app/photos/yor_008-the-minster-london-plane-de8c6bcf.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
         "status": "approved",
-        "width": 1600,
-        "height": 1200,
-        "taken_month": 11,
-        "taken_month_basis": "the day it was sent, which agrees with what it shows: autumn leaf-fall, plane leaves on the lawn",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
         "source": "contributor",
-        "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
-        "sighting_id": "edc354c1-8f72-43fc-99b8-3b1921a03b2e",
-        "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: a big London plane on the lawn of Dean's Park, its short thick trunk flaring into the grass and splitting at head height into wide limbs, bare but for the last leaves, the Minster's tower at the left, a stone arcade at the right, fallen plane leaves over the grass, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
-        "season_seen": "bare"
-      }
+        "contributor_user_id": "p_1930a537941dd45cebc49579",
+        "sighting_id": "de8c6bcf-58a8-4741-a5f9-82f3be583d58",
+        "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-27: The Minster London Plane alone on the Dean's Park lawn in winter, sharp and in daylight, the whole tree in frame with nobody in front of it; a fuller view of the trunk than our autumn lead. Species seen: plane: mottled, knobbly bark low down, broad spreading bare crown of many forking limbs. Fits the description: a lone plane on open lawn with a short, dark, knobbly trunk that splits at about head height into a crown much wider than tall, the stone arcade and the Minster library building behind. Beside the photographs on the page: Same short, dark, swollen trunk splitting into several big limbs at head height, same wide, low crown, standing alone on the lawn; the arcade of arches stands behind it in both. Ours is a wider autumn view from the path, this one is close in winter.. The same trunk by: the short swollen trunk dividing at head height into four or five big upright limbs. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/yor_008-minster-london-plane.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 11,
+          "taken_month_basis": "the day it was sent, which agrees with what it shows: autumn leaf-fall, plane leaves on the lawn",
+          "source": "contributor",
+          "contributor_user_id": "p_01ea1753df5e9ff4dabdde36",
+          "sighting_id": "edc354c1-8f72-43fc-99b8-3b1921a03b2e",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-11-23, through the app); viewed and approved on 2026-11-23: a big London plane on the lawn of Dean's Park, its short thick trunk flaring into the grass and splitting at head height into wide limbs, bare but for the last leaves, the Minster's tower at the left, a stone arcade at the right, fallen plane leaves over the grass, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+          "season_seen": "bare"
+        }
+      ]
     }
   ]
 }
