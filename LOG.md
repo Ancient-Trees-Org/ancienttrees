@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-27 night run (second attempt): Cannock Chase enrichment, one tree deepened
+
+Nothing was ready to write (leads.py --ready was 0, no claims stood, health.py green, own research paused). I took rung 5 enrichment: Cannock Chase, 4 trees. The Great Yew of Shugborough (cnk_001) now has a girth of 373 cm (2001) and the Ancient Yew Group record. Its access line now carries the National Trust ticket price and hours, and it has a September to November fruit best_time. The record is a recording society's page, not an authority's, so Hidde may want it dropped as a register link. The other three trees (cnk_002 Groot Tree, cnk_003 Treebeard Oak, cnk_004 Plaited Birch) found no pin, register record or measurement; 8 gaps are recorded as dead ends for 90 days. cnk_003's OpenStreetMap node is the stepping stones, not the tree. cnk_004 has no sources at all. Preflight is clean. No new trees.
+
 ## 2026-12-27 reader judge: first photograph of the Kansas Hawthorn of the Lily Pool (nyc_015)
 
 - nyc_015 in Brooklyn Botanic Garden had no photograph. A reader sent a sharp winter one: the small, gnarled hawthorn with its twisted double trunk and garden label, on the lawn across from the Lily Pool with the conservatory behind it. That fits the species and the recognition line, so it leads the page (season: bare). The pin stays: the app sent back our own pin, not a GPS fix.
