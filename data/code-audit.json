@@ -2394,6 +2394,18 @@
    "found_by": "review",
    "test": "scripts/pagecheck.py walk_app_mail_link()",
    "fixed_in": "216938032"
+  },
+  {
+   "id": "ESC-2026-12-27-push-about-a-saved-tree-in-dublin-read-a",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "scripts/push_send.py",
+   "summary": "Push about a saved tree in Dublin read as a tree near by: title cut before 'saved', no place, and the photo was older than the save",
+   "first_seen": "2026-12-27",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/test_push_send.py test_a_saved_tree_far_away_never_reads_as_near_by, test_a_photo_from_before_the_save_is_no_news",
+   "fixed_in": "197224fd1"
   }
  ]
 }
