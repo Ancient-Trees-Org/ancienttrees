@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28, mail: one mailbox under two spellings counts as one person
+
+- A first mail went to somebody we had already written with, because the address on their site carries a +tag and every check compared addresses letter by letter. `mailer.plain()` now drops the tag (and the dots at Gmail); the never-twice check, the week's rest and the do-not-contact list in outreach_send.py read it. scripts/test_mail_twice.py.
+
+
 ## 2026-12-28 session: what live Android phones tell us, and the sign-in that asked for a used code
 
 - **Fixed, in the next Android build: signed in through the mail's link, and then asked for a code after all.** The mail app opened the link in its own window, which made a second copy of the app. That one was signed in; the first still stood on Check your email, and the code was spent. 8 of the 37 phones that used the link in two weeks. A link now goes to the copy that is open (`OneWindow.kt`, OneWindowWalk fails without it: 2 copies).

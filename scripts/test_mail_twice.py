@@ -100,6 +100,11 @@ def main():
     expect("older than 36 hours", send(msg("old@example.org", "Fixed, thanks to you"))[0], "sent")
     # a send is noted on the shared list at once
     expect("noted after sending", send(msg("new@example.org", "Hello"))[1], ["new@example.org"])
+    GMAIL = "@" + "gmail.com"
+    # one mailbox under two spellings is one person (2026-12-28)
+    expect("plus tag", mailer.plain("Jane.Doe+site.questions" + GMAIL), "janedoe" + GMAIL)
+    expect("dots kept elsewhere", mailer.plain("jane.doe+x@example.org"), "jane.doe@example.org")
+    expect("two people stay two", mailer.plain("jane@example.org") == mailer.plain("john@example.org"), False)
     if fails:
         sys.exit(f"test_mail_twice: {fails} failed")
     print("test_mail_twice: ok")
