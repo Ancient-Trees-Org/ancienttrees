@@ -35,6 +35,16 @@ class AccountTest {
         assertTrue(!Account.refused(Supa.Reply(400, "<html>Log in to the wifi</html>")))
     }
 
+    /** A reader was told "Nothing was deleted" over an account that was gone (2026-12-28). */
+    @Test fun nothingWasDeletedOnlyWhenTheServerStillHasTheAccount() {
+        assertEquals(Deletion.KEPT, Account.stillThere(Supa.Reply(200, """{"id":"u1"}""")))
+        assertEquals(Deletion.GONE, Account.stillThere(Supa.Reply(403, """{"code":403,"error_code":"user_not_found"}""")))
+        // No signal, a server that is down, a spent token, a hotel's login page.
+        for (r in listOf(Supa.Reply(0, ""), Supa.Reply(500, "{}"), Supa.Reply(403, """{"error_code":"bad_jwt"}"""),
+            Supa.Reply(200, "<html>"), Supa.Reply(200, "{}")))
+            assertEquals("$r", Deletion.UNCLEAR, Account.stillThere(r))
+    }
+
     @Test fun theCallbackFragmentIsRead() {
         val f = Account.fragment("access_token=a%2Bb&refresh_token=r1&expires_in=3600&type=magiclink")
         assertEquals("a+b", f["access_token"])

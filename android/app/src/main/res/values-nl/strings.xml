@@ -45,6 +45,7 @@
     <string name="delete_body">We verwijderen je e-mailadres en je collectie. Dit kun je niet ongedaan maken.</string>
     <string name="delete">Verwijderen</string>
     <string name="delete_failed">Dat lukte niet. Er is niets verwijderd. Probeer het opnieuw, of mail info@ancienttrees.app en we doen het handmatig.</string>
+    <string name="delete_unclear">We kregen geen duidelijk antwoord, dus we weten niet of je account is verwijderd. Probeer het opnieuw, of mail info@ancienttrees.app en we kijken het na.</string>
     <string name="cancel">Annuleren</string>
     <string name="problem_not_email">Dat lijkt geen e-mailadres.</string>
     <string name="problem_send">Dat lukte nu niet. Probeer het over een minuut opnieuw.</string>
