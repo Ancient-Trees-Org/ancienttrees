@@ -236,14 +236,8 @@
     <string name="collect_title">%1$s sammeln</string>
     <string name="share_tree">Diesen Baum teilen</string>
     <string name="report_problem">Ein Problem melden</string>
-    <string name="menu_wrong">Hier stimmt etwas nicht</string>
-    <string name="menu_pin">Die Markierung ist an der falschen Stelle</string>
-    <string name="menu_which">Ich wusste nicht, welcher Baum es war</string>
-    <string name="menu_gone">Dieser Baum ist weg</string>
     <string name="opening_wrong">Hier stimmt etwas nicht:</string>
     <string name="opening_pin">Die Markierung ist an der falschen Stelle.</string>
-    <string name="opening_which">Ich wusste nicht, welcher Baum es war.</string>
-    <string name="opening_gone">Dieser Baum ist weg.</string>
     <string name="worth_cast">Du findest %1$s den Besuch wert. Zum Zurücknehmen tippen</string>
     <string name="worth_ask">Ja, %1$s war den Besuch wert</string>
     <string name="save_tree">%1$s speichern</string>

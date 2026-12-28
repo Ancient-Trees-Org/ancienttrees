@@ -535,7 +535,11 @@ private fun block(host: PeopleHost, p: Profiles.Profile, scope: kotlinx.coroutin
 @Composable
 private fun RefreshableWhen(on: Boolean, refreshing: Boolean, onRefresh: () -> Unit, content: @Composable () -> Unit) {
     if (on) {
-        PullToRefreshBox(isRefreshing = refreshing, onRefresh = onRefresh, modifier = Modifier.fillMaxSize()) { content() }
+        val state = androidx.compose.material3.pulltorefresh.rememberPullToRefreshState()
+        PullToRefreshBox(
+            isRefreshing = refreshing, onRefresh = onRefresh, modifier = Modifier.fillMaxSize(), state = state,
+            indicator = { PullSpinner(state, refreshing, Modifier.align(Alignment.TopCenter)) },
+        ) { content() }
     } else {
         content()
     }

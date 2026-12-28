@@ -427,6 +427,234 @@
    "agreed": null
   },
   {
+   "id": "sight:ddb8998a-6735-4391-8fe7-f4b4f4ca731c",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Peace Oak of Vroonstalledries",
+   "city": "Ghent",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/ddb8998a-6735-4391-8fe7-f4b4f4ca731c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 42,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The Peace Oak itself, bare in winter beside the war memorial with the Sint-Catharina church behind; sharp, daylight, closes the tree's photo gap; leads the page",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:tip-3238",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "California Pepper Tree",
+   "city": "Petaluma",
+   "species": null,
+   "photo": "p_582b5f9fd57bec439d07e6e1/92995d3b-9159-45dc-95bf-142709aab0bc.jpg",
+   "reader_note": "One of the town's Heritage Trees",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_public: a striking burled California pepper tree; the reader's mail reply gives only Eighth Street (no number) and says it is on private property, and the photograph shows a fenced private garden. Standard not_public mail asks whether it can be seen from a street or path.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:363263d5-80e2-45fb-8f75-ecfe66b7f9b2",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/363263d5-80e2-45fb-8f75-ecfe66b7f9b2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 24,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The oak's whole lower trunk and long side limb with its Heritage Toronto plaque, winter daylight; now the page's first photograph (lead).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:177c900d-9dd1-49c9-b07c-8a3251785323",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/177c900d-9dd1-49c9-b07c-8a3251785323.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The same trunk by its hollow-capped burr, with the Heritage Toronto plaque in front; in the gallery. The plaque was read into the story and verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:38916123-a68e-4c05-adad-1eb190cc2d82",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/38916123-a68e-4c05-adad-1eb190cc2d82.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "Looking up the same trunk, the hollow-capped burr at the foot of the frame, into the bare crown; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:cf30f24f-4511-4a13-aba3-91b8753cfcab",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/cf30f24f-4511-4a13-aba3-91b8753cfcab.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The same trunk by its burr, with its leaning companion and the gazebo between; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c4e0577f-4b80-4153-acdf-25c0732307c1",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "No Face tree",
+   "city": null,
+   "species": null,
+   "photo": "p_a30725b92f30d3f70303155e/C4E0577F-4B80-4153-ACDF-25C0732307C1.jpg",
+   "reader_note": "It is wearing a No Face  costume ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A park tree in Kew Gardens with No Face painted into an oval scar on its trunk; visible spectacle with a GPS fix at the tree. Live as toronto/tro_014, species left unknown.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2a387568-8157-4127-bb02-14220b10c47d",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Stanmer Churchyard Yew",
+   "city": "Brighton",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/2a387568-8157-4127-bb02-14220b10c47d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Whole hollow yew in daylight, same split trunk and low limb as our held photograph (blind look agrees); now the lead of bhm_003",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:11a8c46a-19cd-4f58-8caa-5453dcbb71ef",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Centenary Fig of Plaza de España",
+   "city": "Águilas",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/11a8c46a-19cd-4f58-8caa-5453dcbb71ef.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "The council's plaque at the fig, read: Ficus centenario, planted 1915; in the gallery as a sign photograph, and its facts now lead the page's age and story",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:7698f3b3-6688-411b-97e6-bdc7cc25546c",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "Southern Red Oak in Mountain Brook",
+   "city": null,
+   "species": "Southern Red Oak",
+   "photo": "p_a39bb19b68081dab8573d63f/7698F3B3-6688-411B-97E6-BDC7CC25546C.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 550,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Red Oak"
+   },
+   "verdict": "hold",
+   "reason": "not_public: a big Southern red oak in a private garden at a house in Mountain Brook (swing, fenced pen, mown lawn, about 40 m from either street); the standard reply asks whether it can be seen from the street",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

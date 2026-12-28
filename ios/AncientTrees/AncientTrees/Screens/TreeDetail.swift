@@ -727,7 +727,10 @@ struct TreeDetail: View {
         // Suggest an edit's screen, sign-in and Pending check, hung on a background
         // view so the page's own modifier chain stays short enough to type-check.
         .background { suggestHost }
-        .sheet(isPresented: $reporting) {
+        // Captured by name, so the page draws again when it changes: read only inside
+        // the closure, the first sheet on a page was built with the empty value from
+        // before the tap and the report opened blank (TreeMenuWalk, 2026-12-28).
+        .sheet(isPresented: $reporting) { [reportOpening] in
             ContributeView(about: tree, opening: reportOpening)
         }
         .fullScreenCover(isPresented: $placing) {
@@ -737,7 +740,7 @@ struct TreeDetail: View {
                      onPlaced: live.map { m in { c in sightings.update(m.id, at: (c.latitude, c.longitude)) } })
                 .environment(account)
         }
-        .fullScreenCover(isPresented: $editingTree, onDismiss: { editAt = nil }) {
+        .fullScreenCover(isPresented: $editingTree, onDismiss: { editAt = nil }) { [editAt] in // as the report's
             if let m = editable {
                 EditTree(sighting: m, catalogue: catalogue, nearbySpecies: nearbySpecies, onRemove: {
                     sightings.remove(m.id)
@@ -3358,18 +3361,13 @@ struct TreeDetail: View {
             }
             .accessibilityIdentifier("ours-menu-suggest")
         }
+        // TWO CHOICES, never a list of faults (Hidde, 2026-12-28: "suggest an edit",
+        // "somethings wrong", "die onderverdeling is wel lekker rustig"). Which fault it
+        // is, is asked under Getting there, or told in their own words here.
         Button { report("Something here is wrong:") } label: {
-            Label("Something is wrong here", systemImage: "exclamationmark.bubble")
+            Label("Something's wrong", systemImage: "flag")
         }
-        Button { report("The pin is in the wrong place.") } label: {
-            Label("The pin is in the wrong place", systemImage: "mappin.slash")
-        }
-        Button { report("I could not tell which tree it was.") } label: {
-            Label("I could not tell which tree", systemImage: "questionmark.circle")
-        }
-        Button { report("This tree is gone.") } label: {
-            Label("This tree is gone", systemImage: "xmark.seal")
-        }
+        .accessibilityIdentifier("ours-menu-wrong")
     }
 
     /// Off this page: down into its card on the map (TreeRise), else the

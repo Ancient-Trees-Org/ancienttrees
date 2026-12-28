@@ -238,14 +238,8 @@
     <string name="collect_title">Collect %1$s</string>
     <string name="share_tree">Share this tree</string>
     <string name="report_problem">Report a problem</string>
-    <string name="menu_wrong">Something is wrong here</string>
-    <string name="menu_pin">The pin is in the wrong place</string>
-    <string name="menu_which">I could not tell which tree</string>
-    <string name="menu_gone">This tree is gone</string>
     <string name="opening_wrong">Something here is wrong:</string>
     <string name="opening_pin">The pin is in the wrong place.</string>
-    <string name="opening_which">I could not tell which tree it was.</string>
-    <string name="opening_gone">This tree is gone.</string>
     <string name="worth_cast">You found %1$s worth the visit. Tap to undo</string>
     <string name="worth_ask">Yes, %1$s was worth the visit</string>
     <string name="save_tree">Save %1$s</string>

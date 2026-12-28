@@ -61,7 +61,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
@@ -322,13 +321,8 @@ fun DiscoverScreen(
         runCatching { list.scrollToItem(keyIndex(deck, visitorRows, catalogue, to, trending.size)) }
     }
 
-    var refreshing by remember { mutableStateOf(false) }
     Box(Modifier.fillMaxSize().background(brand.ground).testTag("explore-home")) {
-        PullToRefreshBox(
-            isRefreshing = refreshing,
-            onRefresh = { scope.launch { refreshing = true; refresh(); refreshing = false } },
-            modifier = Modifier.fillMaxSize(),
-        ) {
+        PullRefresh(onRefresh = refresh, under = with(density) { headerPx.toDp() }) {
             LazyColumn(
                 state = list,
                 contentPadding = PaddingValues(top = with(density) { headerPx.toDp() } + 6.dp),
@@ -351,6 +345,7 @@ fun DiscoverScreen(
             modifier = Modifier
                 .offset { androidx.compose.ui.unit.IntOffset(0, headerShift) }
                 .onSizeChanged { headerPx = it.height }
+                .testTag("discover-header")
                 .fillMaxWidth()
                 .background(brand.ground)
                 .statusBarsPadding()

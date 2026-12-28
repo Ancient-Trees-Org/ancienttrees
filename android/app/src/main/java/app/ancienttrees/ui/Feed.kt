@@ -388,7 +388,7 @@ fun FeedScreen(
 
     Box(Modifier.fillMaxSize().background(brand.ground)) {
     if (headerPx == 0) Spacer(Modifier.fillMaxSize())
-    else if (grid) PullRefresh(onRefresh = { restart() }) {
+    else if (grid) PullRefresh(onRefresh = { restart() }, under = with(density) { headerPx.toDp() }) {
         // The website's /visitors masonry (ios FeedView.tiles): two columns 12
         // apart, each photograph whole at its own shape, the place on it, the
         // save top right, the name and the byline with the heart under it.
@@ -431,7 +431,7 @@ fun FeedScreen(
             }
             item(key = "end", span = full) { endItem() }
         }
-    } else PullRefresh(onRefresh = { restart() }) {
+    } else PullRefresh(onRefresh = { restart() }, under = with(density) { headerPx.toDp() }) {
         LazyColumn(
             state = list,
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = listTop - 20.dp, bottom = 100.dp),
@@ -458,6 +458,7 @@ fun FeedScreen(
             Modifier
                 .offset { androidx.compose.ui.unit.IntOffset(0, headerShift) }
                 .onSizeChanged { headerPx = it.height }
+                .testTag("feed-header")
                 .fillMaxWidth()
                 .background(brand.ground)
                 .statusBarsPadding()

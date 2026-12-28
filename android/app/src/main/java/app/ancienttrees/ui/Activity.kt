@@ -339,15 +339,34 @@ private fun ActivityRow(r: ActivityStore.Row, catalogue: Catalogue, act: Discove
     }
 }
 
-/** Pull to refresh on a pushed page (Material's PullToRefreshBox), the iPhone's .refreshable. */
+/**
+ * Pull to refresh (Material's PullToRefreshBox), the iPhone's .refreshable. [under]: how tall the
+ * header pinned over the list is; the spinner comes out from under it. Without that it turned
+ * behind the header on Discover and the Feed and a pull showed nothing (Hidde on his Samsung,
+ * 2026-12-28: "bij android kan je de feed niet vernieuwen").
+ */
 @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
-fun PullRefresh(onRefresh: suspend () -> Unit, content: @Composable () -> Unit) {
+fun PullRefresh(onRefresh: suspend () -> Unit, under: androidx.compose.ui.unit.Dp = 0.dp, content: @Composable () -> Unit) {
     val scope = androidx.compose.runtime.rememberCoroutineScope()
     var refreshing by androidx.compose.runtime.remember { mutableStateOf(false) }
+    val state = androidx.compose.material3.pulltorefresh.rememberPullToRefreshState()
     androidx.compose.material3.pulltorefresh.PullToRefreshBox(
+        state = state,
+        indicator = {
+            PullSpinner(state, refreshing, Modifier.align(Alignment.TopCenter).padding(top = under).testTag("pull-spinner"))
+        },
         isRefreshing = refreshing,
         onRefresh = { scope.launch { refreshing = true; try { onRefresh() } finally { refreshing = false } } },
         modifier = Modifier.fillMaxSize(),
     ) { content() }
 }
+
+/** Material's spinner in our own colours: its default disc is lilac. */
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@Composable
+fun PullSpinner(state: androidx.compose.material3.pulltorefresh.PullToRefreshState, refreshing: Boolean, modifier: Modifier) =
+    androidx.compose.material3.pulltorefresh.PullToRefreshDefaults.Indicator(
+        state = state, isRefreshing = refreshing, modifier = modifier,
+        containerColor = Brand.colors.surface, color = Brand.colors.moss,
+    )
