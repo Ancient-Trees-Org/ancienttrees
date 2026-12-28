@@ -8,7 +8,7 @@
 
 ## 2026-12-28 session: the welcome and sign-in mails say less
 
-- **Written, NOT live yet: supabase/functions/send-email/index.ts still has to be deployed in the Supabase dashboard.** The welcome mail now says only "Tap the button to confirm your email." (Hidde: the rest may go); the line about opening the map is gone too. Both mails say "If the button does not work, use this code:".
+- **LIVE since 2026-12-28, about 20:48** (supabase/functions/send-email/index.ts, deployed in the dashboard and read back identical to the file; the version before it is 15e6a14c6). A real sign-in mail to Hidde went out through it without an error. The welcome mail now says only "Tap the button to confirm your email." (Hidde: the rest may go); the line about opening the map is gone too. Both mails say "If the button does not work, use this code:".
 - **The code stays.** Since the button moved to the top on 23 December, 318 phones asked for a mail; 227 typed the code and 27 came back through the button.
 - **Six digits waits for Android build 17.** Build 16, on 395 phones in the last four days, refuses a code shorter than eight, so changing it now would lock those people out.
 
