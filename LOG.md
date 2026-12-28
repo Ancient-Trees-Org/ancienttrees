@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 session with Hidde: a photograph opens at itself on the iPhone
+
+- **Tapping or pinching a photograph on a tree's page now opens that photograph** (Hidde: "dan open die de eerste foto uit de galerij niet de exacte foto die ik klik"). On the iPhone the first opening on a page always showed number one, after swiping to another photograph; a Seasons tile went the same way. The viewer was handed the number from before the tap.
+- Seen failing first ("1 of 8" for photographs 2 and 3 of the Arbol del Tule), then right. New walk PhotoOpensItselfWalk on both phones, in CI and in the release check, where the iPhone's PinchPhotoWalk was missing too.
+- The website was right already: 51 photographs opened on three live pages, desktop and phone width, each the one tapped.
+- Goes out with the next iPhone build.
+
 ## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
 
 - **Dunsfold, The Giant Sequoias by the Dunsfold Stones (dnf_002):** a reader sent a photograph of tall giant sequoias rising behind a ring of standing stones north-east of the village. The photograph's own GPS gives a confirmed pin. The reader called it a redwood; the photograph shows giant sequoia (wellingtonia). We found no register entry or article for it, so the story is two sentences. The access line says we do not know whether a public path passes it (Hidde, 2026-12-07: "we horen het wel"). Dunsfold's intro and question answer no longer say the yew is its only tree. Titles are in the app's eight languages.
