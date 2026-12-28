@@ -241,6 +241,19 @@ def since(rows, at, now, tz, field="created_at"):
     return [r for r in rows if when(r[field]) > when(at)]
 
 
+# NOTHING THEY KNOW ALREADY. Three times in two days a message told somebody what they knew (a photo from
+# before they saved the tree, a post from before they followed, a follower seen in Activity). So every kind
+# says here how they could know already and what stops it; a new kind without a line fails the tests.
+KNOWN_ALREADY = {
+    "tree": "told once per tree (told_trees); live before the phone was registered is not news",
+    "reactions": "hearts seen in Activity (unseen); notes are not in Activity, so not known to be seen",
+    "followers": "seen in Activity (unseen)",
+    "following": "shared before they followed (gather); seen in the Feed is NOT known, we keep no moment for it",
+    "saved": "older than the save (gather); seen on the tree's page is NOT known",
+    "nearby": "saved, added, visited or told before (push_trees.pick, skip)",
+}
+
+
 def unseen(rows, s):
     """Without what stood in Activity when they last opened it: hearts and
     followers, the two that list shows (supabase/follow-activity.sql). Hidde,
@@ -452,7 +465,7 @@ def gather(users, oldest):
         {r["user_id"] for r in likes + notes + posts + shots} | {r["follower"] for r in follows_me})}
 
     got = {u: {"trees": [], "likes": [], "notes": [], "followers": [], "posts": [],
-               "saved": [], "kept": [], "own": []} for u in users}
+               "saved": [], "kept": [], "own": [], "been": []} for u in users}
 
     def heard(u, other):
         return u != other and (u, other) not in blocks
@@ -502,6 +515,9 @@ def gather(users, oldest):
     for r in mine:
         if r.get("tree_id"):
             got[r["user_id"]]["own"].append(r["tree_id"])
+    # A tree they ticked off is no suggestion (2026-12-28: 17 such trees at 4 of 43 accounts, none sent yet).
+    for r in _in("/rest/v1/visited?select=user_id,tree_id&order=user_id,tree_id", "user_id", users):
+        got[r["user_id"]]["been"].append(r["tree_id"])
     return got
 
 
@@ -755,7 +771,7 @@ def main(argv):
         hears = [p for p in phones[u] if push_trees.short(p["lang"]) in langs]  # phones told about trees
         if not items and not held_out(u) and hears and not braked and hears_trees(u, share):
             place = (s["place_lat"], s["place_lng"]) if s.get("place_lat") is not None else None
-            tree, note = push_trees.turn(s, now, seen[u], {"place": place, "saved": g["kept"], "own": g["own"], "tz": tz}, world, when,
+            tree, note = push_trees.turn(s, now, seen[u], {"place": place, "saved": g["kept"], "own": g["own"], "been": g["been"], "tz": tz}, world, when,
                                           say=lambda got: message(("nearby", got["kind"], got, None, None, None), hears[0]["lang"], names))
             if tree:
                 if tree["kind"] in ("ask", "first") and tree.get("bare"):

@@ -28,8 +28,8 @@ def world(*trees, new=(), opens=None):
     return {"trees": {t["id"]: t for t in trees}, "new": {i: NOON - datetime.timedelta(days=3) for i in new}, "opens": opens or {}}
 
 
-def pick(w, told=(), now=NOON, place=HOME, saved=(), own=()):
-    got = T.pick({"place": place, "saved": list(saved), "own": list(own)}, [list(x) for x in told], now, w)
+def pick(w, told=(), now=NOON, place=HOME, saved=(), own=(), been=()):
+    got = T.pick({"place": place, "saved": list(saved), "own": list(own), "been": list(been)}, [list(x) for x in told], now, w)
     return got and (got["kind"], got["id"])
 
 
@@ -91,6 +91,13 @@ class Which(unittest.TestCase):
     def test_the_first_is_a_gift_old_and_close(self):
         self.assertEqual(pick(world(tree("young", 2), tree("old", 8, age=400), tree("far", 60, age=900))), ("gift", "old"))
         self.assertEqual(pick(world(tree("far", 90))), ("gift", "far"))
+
+    def test_a_tree_they_visited_is_never_a_suggestion(self):
+        w = world(tree("been", 2, age=600), tree("next", 9, age=400))
+        self.assertEqual(pick(w), ("gift", "been"))
+        self.assertEqual(pick(w, been=["been"]), ("gift", "next"))
+        both = pick(w, been=["been", "next"])
+        self.assertNotIn(both and both[1], ("been", "next"))
 
     def test_the_order_and_never_the_same_kind_twice(self):
         trees = [tree("new", 20), tree("pop", 12), tree("old", 5, age=500), tree("tale", 3)]

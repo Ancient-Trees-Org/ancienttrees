@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session with Hidde: no suggestion of a tree you already visited
+
+- **Live with this commit: "tree near you" notifications leave out trees you ticked off.** They left out what you saved, added or were told before, not what you visited: 17 trees at 4 of the 43 accounts with a phone. Nobody got one (two suggestions sent so far). Found by asking of every kind of notification how somebody could know the news already (Hidde: "is deze fout nog op andere meldingen van toepassing").
+- That question is now a list in push_send.py (`KNOWN_ALREADY`), one line per kind; a new kind without a line fails the tests.
+- Left as it is: a tree shared by somebody you follow, and a new photograph of a tree you saved, can still come after you saw it in the Feed or on the page. We do not keep when somebody opened those, and nobody has reported it.
+
 ## 2026-12-28 session: the weekly mail counts how often it is opened
 
 - **From the issue of 2027-01-01 `weekly_mail.py --report` says how often the mail was opened**, as one total per issue (Hidde: "Ja, bouw het totaal in"). No person, account or address goes with it; the two earlier issues cannot be counted afterwards.
