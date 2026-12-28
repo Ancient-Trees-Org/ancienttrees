@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: one more Demo test upload rejected
+
+- No product change. The only queued photograph (c9b30317, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It was the same Japanese shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, new feedback or tips. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks found nothing to fix.
+
 ## 2026-12-28 reader judge: the Stanmer Churchyard Yew has a photograph again
 
 - **The Stanmer Churchyard Yew (Brighton, bhm_003) has a live photograph again: a reader's.** It shows the whole hollow trunk in daylight, among the gravestones. Our iNaturalist photograph had been held because it could not show which of the two yews it was. The reader's photograph shows the same trunk: pale twisted deadwood on the left, a fluted living column on the right, and the long low limb arching down. The trunk-blind agent agreed. Its sheet was built by hand, because our held photograph was not on the comparison sheet. The reader's photograph now leads the page. The pin stayed approximate, because the reader's coordinate was our own pin echoed back.
