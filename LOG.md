@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: the No Face tree in Toronto is a river birch
+
+- **Toronto, tro_014 (the No Face Tree of Kew Gardens):** the reader who added it set its species to River Birch in Edit tree; it now reads "River Birch (Betula nigra)" instead of an unknown broadleaf. The dark, scaly lower trunk in their photograph fits an older river birch. Their Pending clears with the deploy.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, feedback or tips, and `reader_backlog.py --unjudged` was empty at the start and the end. The 12 old leads without a hold in data/leads/_sightings.json date from September and October and are our own account's sightings, not readers'; left as they were.
+
 ## 2026-12-28 session: the rulebook is short again
 
 - No product change. CLAUDE.md went from 18,417 words to about 2,400 (Hidde: "Put it live"). The full rules stand word for word in nine files in rules/, and the night run, the reader judge and the daily review are told which to read. A push that takes a file over its word limit is refused.
