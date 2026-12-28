@@ -11,7 +11,7 @@ Every script check named in this file or in rules/ is a ratchet: removing one ne
 | Before you touch | Read |
 |---|---|
 | night runs, picking work, supply order, press and outreach sourcing | rules/runs.md |
-| anything a reader sent, notes, mail to readers, ambassadors | rules/readers.md (the judge also: BRIEF_READER_JUDGE.md) |
+| anything a reader sent, notes, ambassadors | rules/readers.md (the judge also: BRIEF_READER_JUDGE.md) |
 | pages, sitemap, noindex, redirects, anything for Google | rules/google.md |
 | finding, verifying, choosing or writing a tree, registers, tree fields | rules/research.md |
 | a photograph, anywhere | rules/photos.md |
@@ -19,7 +19,7 @@ Every script check named in this file or in rules/ is a ratchet: removing one ne
 | building or changing anything on web, iPhone or Android | rules/building.md |
 | tests, releases, crashes, checks | rules/qa.md |
 | the daily digest | rules/digest.md |
-| a press or outreach mail | OUTREACH_STRATEGY.md, BRIEF_PRESS.md |
+| any mail, sent or read | rules/mail.md (press and outreach also: OUTREACH_STRATEGY.md, BRIEF_PRESS.md) |
 
 ## What this is
 
@@ -67,6 +67,7 @@ The window is the job: go back to the shelf until 25 minutes remain. One command
 
 - **Change nothing structural about pages, sitemap, noindex or redirects until a week after the January 2027 core update.** Verdict: end of March 2027.
 - A web page exists only where a reader gave something. Everything else is on the map and in the app only. No translated place or tree pages, no park pages, no question pages, no new page types.
+- Google is offered only pages with a photograph somebody gave us: a tree with one, a place with three such trees, a country with twenty. The rest stays live for people and Bing.
 - A new tree of our own goes to the app first. Only reader content, or data/app-first-released.json, gives it a page.
 - The switches in scripts/findable.py, scripts/thin_pages.py and site/src/lib/ are the truth. Flipping one is Hidde's.
 

@@ -598,8 +598,8 @@ jobs:
           prompt: |
             You are running the autonomous research workflow for the Ancient Trees
             project. Read CLAUDE.md in the repository root, then rules/runs.md,
-            rules/google.md and rules/research.md in full, and rules/photos.md
-            before you judge any photograph. Execute "Step 0: pick the work" in
+            rules/google.md, rules/mail.md and rules/research.md in full, and
+            rules/photos.md before you judge any photograph. Execute "Step 0: pick the work" in
             rules/runs.md exactly as written (RULINGS.md holds the reasoning;
             read a section of it only when a rule's edge is unclear).
 

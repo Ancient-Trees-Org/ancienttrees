@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 session: the Google and mail rules cleaned up
+
+- No product change. Both files now hold only what is true today, checked against the code (Hidde: "Put them live"). The night run and the reader judge read rules/mail.md too. The other files in rules/ still carry replaced rules.
+
 ## 2026-12-28 session: tonight's release check walks the first tree too
 
 - `release_check.py` names its walks one by one, and FirstTreeWalk (new today) and ListRisesWalk (2026-12-24) were not on the list. Both are now. The check for iPhone 1.0.10 is scheduled for 23:00 tonight on Hidde's yes; the first tree is on main, so its condition is met.

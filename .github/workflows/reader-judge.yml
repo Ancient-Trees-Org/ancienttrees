@@ -261,8 +261,8 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           allowed_bots: "github-actions[bot]"
           prompt: |
-            First read rules/readers.md, rules/research.md and rules/photos.md
-            in full: they are the rules you judge by. Then
+            First read rules/readers.md, rules/research.md, rules/photos.md and
+            rules/mail.md in full: they are the rules you judge by. Then
             read BRIEF_READER_JUDGE.md in the repository root and do what it
             says, for every reader's tree and photograph waiting for a verdict,
             every open report on one of our trees, every open note check
