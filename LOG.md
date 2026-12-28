@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 reader judge: the Powerscourt fir gets its first photograph
+
+- **The Tallest Tree in Ireland (Powerscourt, enk_001) has a photograph now**: a reader's view up the fir among the tall Douglas firs of the River Walk, sent from its page. It leads, since the page had none. Our pin stays where it was (the photo carried our coordinate, not a fix). Their "on the page" mail is queued in data/photo-live-mailed.json and goes with the next two-hourly flush; this machine has no mail credentials.
+- A photograph sent for the Santo Amaro olives in Lisbon showed no tree at all (a blurred blank), so it was rejected; the page keeps its photograph.
+- Two new notes read: a playful one on the No Face tree in Toronto, and the Ghent Peace Oak note, whose planting date from the monument was already in the story and verify_notes. Nothing to hide.
+- No open reports, note checks, reader edits, copyright notices or feedback. The 12 waiting leads in data/leads/_sightings.json are all our own account's and stay leads. reader_backlog.py --unjudged empty at start and end.
+
 ## 2026-12-28 session: the night agent is off
 
 - **The night run on GitHub no longer starts an agent** (Hidde). Mail, photographs, approved batches and the deploy run on every two hours. The reader judge now reads the notes under our trees too, and a note left unread for 12 hours wakes it.
