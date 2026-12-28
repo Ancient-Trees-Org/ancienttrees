@@ -65,7 +65,8 @@ struct TreePlaceHeader: View {
                     .tapUnlessDragged(onOpen)
                     .accessibilityIdentifier("place-why")
             }
-            if let onAddCloser { closer(onAddCloser) }
+            // The largest letters on a small phone leave no room for it above the tab bar.
+            if let onAddCloser, !(typeSize.isAccessibilitySize && UIScreen.main.bounds.height < 700) { closer(onAddCloser) }
         }
         .dynamicTypeSize(...DynamicTypeSize.accessibility1)
         .fixedSize(horizontal: false, vertical: true)
@@ -115,7 +116,7 @@ struct TreePlaceHeader: View {
                     VStack(alignment: .leading, spacing: 1) {
                         if !tree.shownCommonName.isEmpty { Text(tree.shownCommonName).lineLimit(1) }
                         let under = [age ?? "", near ?? ""].filter { !$0.isEmpty }
-                        if !under.isEmpty { Text(under.joined(separator: " · ")).lineLimit(1) }
+                        if !under.isEmpty { Text(under.joined(separator: " · ")).lineLimit(typeSize.isAccessibilitySize ? 2 : 1) }
                     }
                 }
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)

@@ -520,7 +520,9 @@ fun MapTab(
     // tapped pin's own card, its sentence and the ask under it (MapTab.swift firstCover).
     val farAway = stringResource(R.string.far_away)
     fun firstCover(o: app.ancienttrees.feed.FirstTree.Offer): Float = with(density) {
-        (PinTap.COVER_DP + (if (o.why == null) 0 else 52) + (if (o.far) 60 else 0)).dp.toPx()
+        // Bigger letters make a taller card (measured at the largest on the iPhone: 460).
+        val big = fontScale.coerceIn(1f, 1.6f)
+        (PinTap.COVER_DP + (big - 1) * 70 + big * ((if (o.why == null) 0 else 52) + (if (o.far) 60 else 0))).dp.toPx()
     }
     // The map goes out to you and the tree, and only then does its card rise. Never over
     // something somebody is already doing (MapTab.swift show).
@@ -1075,6 +1077,9 @@ internal fun TreePlaceHeader(
     val marks = LocalTreeMarks.current
     val shape = RoundedCornerShape(22.dp)
     val large = LocalDensity.current.fontScale > 1.5f
+    // Stops growing here, as the iPhone's card does (dynamicTypeSize up to accessibility1).
+    val capped = LocalDensity.current.let { androidx.compose.ui.unit.Density(it.density, minOf(it.fontScale, 1.6f)) }
+    androidx.compose.runtime.CompositionLocalProvider(LocalDensity provides capped) {
     Column(
         Modifier
             .onSizeChanged { pinCardHeight[tab] = it.height }
@@ -1158,7 +1163,9 @@ internal fun TreePlaceHeader(
                     .testTag("place-why"),
             )
         }
-        if (onAddCloser != null) CloserRow(onAddCloser)
+        // The largest letters on a small phone leave no room for it above the tab bar.
+        if (onAddCloser != null && !(large && androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < 700)) CloserRow(onAddCloser)
+    }
     }
 }
 
@@ -1207,7 +1214,7 @@ private fun PlaceMeta(parts: List<String>) {
         val fits = remember(line, constraints.maxWidth, style) { measurer.measure(line, style, maxLines = 1).size.width <= constraints.maxWidth }
         Column {
             for (t in if (fits) listOf(line) else listOf(parts.first(), parts.drop(1).joinToString(" · ")).filter { it.isNotEmpty() }) {
-                androidx.compose.foundation.text.BasicText(t, style = style, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                androidx.compose.foundation.text.BasicText(t, style = style, maxLines = if (LocalDensity.current.fontScale > 1.5f) 2 else 1, overflow = TextOverflow.Ellipsis)
             }
         }
     }

@@ -1106,7 +1106,9 @@ struct MapTab: View {
     /// How much of the map the card that opens by itself covers, the tab bar
     /// included: the tapped pin's own card, its sentence and the ask under it.
     private func firstCover(_ o: FirstTree.Offer) -> CGFloat {
-        TreePlaceHeader.cover + (o.why == nil ? 0 : 52) + (o.far ? 60 : 0)
+        // Bigger letters make a taller card (460 measured at the size it stops growing).
+        let big = min(max(UIFontMetrics(forTextStyle: .subheadline).scaledValue(for: 100) / 100, 1), 1.7)
+        return TreePlaceHeader.cover + (big - 1) * 70 + big * ((o.why == nil ? 0 : 52) + (o.far ? 60 : 0))
     }
 
     /// The map goes out to you and the tree, and only then does its card rise.
