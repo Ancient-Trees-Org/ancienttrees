@@ -605,6 +605,56 @@
    "agreed": null
   },
   {
+   "id": "sight:11a8c46a-19cd-4f58-8caa-5453dcbb71ef",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Centenary Fig of Plaza de España",
+   "city": "Águilas",
+   "species": "Moreton Bay Fig (Ficus macrophylla)",
+   "photo": "out/sightings/11a8c46a-19cd-4f58-8caa-5453dcbb71ef.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Moreton Bay Fig (Ficus macrophylla)"
+   },
+   "verdict": "publish",
+   "reason": "The council's plaque at the fig, read: Ficus centenario, planted 1915; in the gallery as a sign photograph, and its facts now lead the page's age and story",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:7698f3b3-6688-411b-97e6-bdc7cc25546c",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "Southern Red Oak in Mountain Brook",
+   "city": null,
+   "species": "Southern Red Oak",
+   "photo": "p_a39bb19b68081dab8573d63f/7698F3B3-6688-411B-97E6-BDC7CC25546C.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 550,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Red Oak"
+   },
+   "verdict": "hold",
+   "reason": "not_public: a big Southern red oak in a private garden at a house in Mountain Brook (swing, fenced pen, mown lawn, about 40 m from either street); the standard reply asks whether it can be seen from the street",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

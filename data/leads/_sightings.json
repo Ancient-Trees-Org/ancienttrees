@@ -26129,9 +26129,12 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-28"
+   "status": "held",
+   "why": "not_public: photograph viewed 2026-12-28: a big Southern red oak standing alone on a mown lawn, a straight dark furrowed trunk opening into a wide crown, last brown leaves, overcast daylight, colour; the reader gives 550 cm girth, so it is special. It stands in somebody's garden (see not_public_evidence), and hard rule 10 lets a tree at a home ship only when it is clearly seen from public ground. The standard reply asks whether it can be seen from the street; a yes puts it live with the pin on the viewing spot.",
+   "seen": "2026-12-28",
+   "hold": "not_public",
+   "judged": "2026-12-28",
+   "not_public_evidence": "The photograph's own GPS (device fix) lands on a house plot in Shady Brook Estates, Mountain Brook, about 40 m from Camellia Lane and from Caldwell Mill Road; the photograph shows a private garden around the tree: a rope swing hanging from a low limb, a fenced pen and a bench on a mown lawn, taken from inside it. Nothing shows it can be seen from either street."
   }
  ]
 }

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 reader judge: the Águilas fig's plaque read, a garden oak in Mountain Brook held
+
+- Águilas (agu_001, the Centenary Fig of Plaza de España): the reader who added the fig sent a photograph of the council's plaque at its foot. It went in the gallery as a sign photograph (`sign_subject`, never the lead). Following the rule that a sign at the tree is taken as true, its facts are now on the page: popular name Ficus centenario, planted in 1915, one of the town's emblems. The age is now "about 111 years; planted in 1915" (basis source), the plaque is listed in `verified_sources`, and its Spanish text is in `verify_notes`. The 1913 date from Murcia Today, which is about the square's four ficus, moved to `verify_notes`. The intro, meta, question texts and the age FAQ follow the plaque. The tree has no translations.
+- Mountain Brook, Alabama (lead 7698f3b3): a big Southern red oak, 550 cm round by the reader's measure. The phone's GPS fix lands on a house plot about 40 m from Camellia Lane and from Caldwell Mill Road, and the photo shows a private garden (rope swing, fenced pen, mown lawn). Nothing shows it can be seen from the street, so it is held `not_public` under hard rule 10, with `not_public_evidence`. The standard not_public reply is queued (row 3242) and asks whether it can be seen from the street. A yes puts it live with the pin on the viewing spot.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and the end. Preflight: 0 problems. qa source checks and i18ncheck: clean.
+
 ## 2026-12-28 night run (second attempt): enrichment over six cities
 
 - Finished the earlier attempt's six standing enrich claims (cusop, daintree, darmstadt, dartington, dartmoor, darwin), then released them. Three gaps closed: Daintree fig has a concrete access line (prices and hours from the centre's own page), the Dartington yew has the Ancient Yew Group record (tree 401) and a September to November best time, the Darmstadt chestnut has a May best time. The other 14 gaps are recorded as dead ends for 90 days (no girth at 1.3 m found; Cusop's yew could not be told from four recorded yews; Meavy and Darwin had no usable figure). Preflight 0 problems. One verify agent, about 86k tokens.

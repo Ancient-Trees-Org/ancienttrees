@@ -14961,8 +14961,22 @@
    "reason": "wrong_subject: our own UI-test account's 'Demo' upload again, the same Japanese shrine camphor picture, sent for the Totteridge Yew from the test phone's Amsterdam point. Test data, not this yew."
   },
   "7698f3b3-6688-411b-97e6-bdc7cc25546c": {
-   "outcome": "lead",
-   "date": "2026-12-28"
+   "outcome": "held",
+   "date": "2026-12-28",
+   "judged": "2026-12-28",
+   "why": "not_public: a private garden at a house, not shown to be visible from the street"
+  },
+  "11a8c46a-19cd-4f58-8caa-5453dcbb71ef": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "agu_001",
+   "city_slug": "aguilas",
+   "file": "agu_001-the-centenary-fig-of-plaza-de-espa-a-11a8c46a.jpg",
+   "reason": "The council's plaque at the fig's foot (Ayuntamiento de Águilas): Ficus macrophylla, popular name Ficus centenario, planted in 1915. A sign photograph, so it goes in the gallery behind the lead. Species seen: the plaque names Ficus macrophylla, Moreton Bay fig. Fits the description: the plaque names",
+   "lat": 37.40437,
+   "lon": -1.5816,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
