@@ -2,7 +2,7 @@
 // Our titles are descriptions we wrote in English ("The Oak of Baarn"), so a Dutch phone
 // reads "De eik van Baarn". data/tree-titles.json holds them, each with the English it
 // was made from: a title edited since is not served, and the phone's own translator
-// covers it until scripts/tree_titles.py has a new one. Place names are never translated.
+// covers it until scripts/tree_titles.py has a new one.
 import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
