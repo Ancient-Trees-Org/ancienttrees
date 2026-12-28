@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 reader judge: the Stow door yews get a sunlit lead
+
+- **A reader's photograph of the north door yews of St Edward's, Stow-on-the-Wold (stw_001) now leads its page**: both trunks framing the arched door in sun with their full summer crown, no people. My look and the blind look matched it on the trunks themselves (the right trunk's swollen base, the left trunk's root flare); the three earlier photographs sit in the gallery. Filed as summer (`green`); the photo mail is handled by flush_mail.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers to their trees, new notes, feedback or unjudged trees (backlog empty at start and end). The 12 leads still marked `lead` are all our own photographs (`mine`), which are never auto-published.
+- Not this run's work, for the next session: health.py is red on the iOS app workflow (failed 4h ago), and web errors show one new type ("undefined has no property 'useCache'").
+
 ## 2026-12-28 session: the reader, research, photo and digest rules cleaned up
 
 - **A third shorter, same rules**: what replaced what, quotes and dates went to archive/rules-before-2026-12-28/evening/. The word limits went down with them.

@@ -699,6 +699,28 @@
    "agreed": null
   },
   {
+   "id": "sight:5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The north door yews of St Edward's, Stow-on-the-Wold",
+   "city": "Stow-on-the-Wold",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Added to stw_001 and leads it: the two north door yews framing the church's arched door in sun with their full crown, sharp and without people; same trunks as the page's photographs by my look and the blind look (the right trunk's swollen base, the left trunk's root flare).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",
