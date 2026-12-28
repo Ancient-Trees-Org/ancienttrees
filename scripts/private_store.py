@@ -166,7 +166,22 @@ def remote(paths=None):
 
 
 PAGE = 40
-SNAPSHOT = os.path.join(ROOT, "out", "private-store-pulled.json")
+
+
+def snapshot_path(root):
+    """What THIS folder pulled last, never another folder's.
+
+    2026-12-28: the morning round's worktree has `out` as a symlink to the main
+    folder's, so its pull wrote the main folder's snapshot. The main folder then
+    took its own older press lists for edits made since the pull and pushed them
+    over 98 repaired ones. A folder with a borrowed `out` keeps its own file."""
+    out = os.path.join(root, "out")
+    if os.path.islink(out):
+        return os.path.join(root, "_scratch_private-store-pulled.json")
+    return os.path.join(out, "private-store-pulled.json")
+
+
+SNAPSHOT = snapshot_path(ROOT)
 
 
 def _hash(text):
@@ -284,9 +299,16 @@ def push(only=None):
         # Only what changed on disk since the last pull can need writing.
         mine = {p: c for p, c in mine.items() if snap.get(p) != _hash(c)}
         theirs = remote(mine.keys()) if mine else {}
-    rows, on_disk = [], {}
+    rows, on_disk, old = [], {}, 0
     for path, content in mine.items():
         body = merged(path, content, theirs.get(path))
+        # A folder that never pulled cannot know that its copy is the newer
+        # one: a batch or a preview is replaced whole, so there the store keeps
+        # its own (2026-12-28). The logs are merged line by line and still go.
+        whole = path.startswith("drafts/batches/") or path.endswith(".md")
+        if snap is None and only is None and whole and theirs.get(path) not in (None, content):
+            old += 1
+            continue
         on_disk[path] = content
         if body != theirs.get(path):
             rows.append({"path": path, "content": body})
@@ -301,6 +323,8 @@ def push(only=None):
     if snap is not None and on_disk:
         snap.update({p: _hash(c) for p, c in on_disk.items()})
         _save_snapshot(snap)
+    if old:
+        print(f"private_store: left {old} file(s) as they are in Supabase; nothing was pulled in this folder yet")
     print(f"private_store: pushed {len(rows)} changed file(s)")
 
 

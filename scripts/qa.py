@@ -1219,14 +1219,17 @@ def check_a_mail_link_opens():
     2026-12-28: 715 press mails waiting for January linked to tree pages the
     Google cut had removed four days earlier. Runs scripts/test_press_links.py
     (no network), which sends a batch through outreach_send.py with a dead link
-    in it. Removing this check needs Hidde."""
+    in it, and scripts/test_private_store.py: the repaired lists stay repaired
+    when another folder pushes its older copy. Removing this check needs Hidde."""
     import subprocess
     root = Path(__file__).resolve().parent.parent
-    r = subprocess.run([sys.executable, str(root / "scripts" / "test_press_links.py")],
-                       capture_output=True, text=True, cwd=root, timeout=120)
-    if r.returncode:
-        return ["scripts/test_press_links.py fails: " + (r.stdout + r.stderr).strip()[-400:]]
-    return []
+    out = []
+    for t in ("test_press_links.py", "test_private_store.py"):
+        r = subprocess.run([sys.executable, str(root / "scripts" / t)],
+                           capture_output=True, text=True, cwd=root, timeout=120)
+        if r.returncode:
+            out.append("scripts/%s fails: %s" % (t, (r.stdout + r.stderr).strip()[-400:]))
+    return out
 
 
 def check_nothing_mailed_is_lost():
