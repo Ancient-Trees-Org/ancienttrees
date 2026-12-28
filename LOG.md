@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: a wide view of the Old Jarrah Tree goes in its gallery
+
+- **Perth, per_005 The Old Jarrah Tree: one more reader photograph is now in the gallery.** It looks across the car park to the fenced tree, with the bleached dead spar above the regrown crown, taken 73 m from our pin. The trunk is hidden at that distance, so the blind look answered "cannot tell". Nothing in the frame conflicts and its GPS fits, so under the 2026-12-20 rule it goes up. It sits behind the trunk lead, because a car-park view shows the tree less well.
+- Nothing else was open: no reports, note checks, reader edits, feedback or copyright notices. `reader_backlog.py --unjudged` was empty at the start and at the end. Preflight, qa and i18ncheck are clean.
+
 ## 2026-12-28 reader judge: the Old Jarrah Tree in Perth gets its photographs and its sign
 
 - **Perth, per_005 The Old Jarrah Tree: a reader's whole view of the tree is now the lead photograph.** Before, the page had only a held iNaturalist photo. The dead, beak-shaped top matches, and the blind look agreed. The two photos of its sign are in the gallery (`sign_subject`).

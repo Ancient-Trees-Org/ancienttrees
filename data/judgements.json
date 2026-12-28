@@ -127,6 +127,28 @@
    "agreed": null
   },
   {
+   "id": "sight:d28af519-121d-4bb5-8439-33070d6a1bdf",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Jarrah Tree",
+   "city": "Perth",
+   "species": "Jarrah (Eucalyptus marginata)",
+   "photo": "out/sightings/d28af519-121d-4bb5-8439-33070d6a1bdf.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 73,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Jarrah (Eucalyptus marginata)"
+   },
+   "verdict": "publish",
+   "reason": "A wide view across the car park to the Old Jarrah's dead spar and regrown crown; same tree, no conflict, into the gallery behind the trunk lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",
