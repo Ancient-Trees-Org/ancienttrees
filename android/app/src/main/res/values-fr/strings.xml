@@ -237,14 +237,8 @@
     <string name="collect_title">Collectionner %1$s</string>
     <string name="share_tree">Partager cet arbre</string>
     <string name="report_problem">Signaler un problème</string>
-    <string name="menu_wrong">Quelque chose ne va pas ici</string>
-    <string name="menu_pin">Le repère est mal placé</string>
-    <string name="menu_which">Je ne savais pas quel arbre c’était</string>
-    <string name="menu_gone">Cet arbre a disparu</string>
     <string name="opening_wrong">Quelque chose ne va pas ici :</string>
     <string name="opening_pin">Le repère est mal placé.</string>
-    <string name="opening_which">Je ne savais pas quel arbre c’était.</string>
-    <string name="opening_gone">Cet arbre a disparu.</string>
     <string name="worth_cast">Vous avez trouvé que %1$s valait la visite. Touchez pour annuler</string>
     <string name="worth_ask">Oui, %1$s valait la visite</string>
     <string name="save_tree">Enregistrer %1$s</string>

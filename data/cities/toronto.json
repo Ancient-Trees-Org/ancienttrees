@@ -2,9 +2,9 @@
   "city": "Toronto",
   "country": "Canada",
   "status": "needs_curation",
-  "intro": "These eight span twenty kilometres of Toronto, several outings rather than one afternoon. The oldest is Zhelevo, a red oak in Etobicoke that predates European settlement of the Humber River, saved when the city bought and demolished the house beside it. The official tree, in Kew Gardens, has one limb sagging to the grass. A coronation oak from 1937 anchors a ring of maples on the waterfront, Big Red holds a corner in Long Branch, a Turkish hazel survives a private nut farm, and six maples in Lambton were planted by grieving mothers on Remembrance Day, 1919.",
-  "meta_description": "Toronto's oldest tree is Zhelevo, a 300-year red oak the city bought a house to save. Eight trees, from Kew Gardens to a WWI remembrance planting.",
-  "question_meta": "Toronto's oldest tree is Zhelevo, a roughly 300-year red oak in Etobicoke the city bought a house to save. Where it stands, and seven more to see.",
+  "intro": "These trees span twenty kilometres of Toronto, several outings rather than one afternoon. The oldest is Zhelevo, a red oak in Etobicoke that predates European settlement of the Humber River, saved when the city bought and demolished the house beside it. The official tree, in Kew Gardens, has one limb sagging to the grass. A coronation oak from 1937 anchors a ring of maples on the waterfront, Big Red holds a corner in Long Branch, a Turkish hazel survives a private nut farm, and six maples in Lambton were planted by grieving mothers on Remembrance Day, 1919.",
+  "meta_description": "Toronto's oldest tree is Zhelevo, a 300-year red oak the city bought a house to save. Trees from Kew Gardens to a WWI remembrance planting.",
+  "question_meta": "Toronto's oldest tree is Zhelevo, a roughly 300-year red oak in Etobicoke the city bought a house to save. Where it stands, and more to see.",
   "question_answer": "The oldest tree in Toronto is Zhelevo, a red oak on Coral Gable Drive in Etobicoke, at roughly three hundred years old with an honest band running from 250 to 320. It predates the European settlement of the Humber River area, which began in 1793, and stood near the old Toronto Carrying Place Trail between Lake Ontario and Lake Simcoe. Its trunk measures nearly five metres round and its crown, at 24 metres, used to tower over the private house beside it, until Toronto City Council voted in 2020 to buy that property and demolish the house instead, after a public campaign of more than 1,300 donors got there first. The city is building a public parkette on the lot now, due to open in spring 2027; until then the tree is visible from the street rather than walk-up. Toronto's official tree, the red oak in Kew Gardens, is close behind at roughly 220 years, a title the city gave it in 2022 for its own reasons rather than for age: its trunk measures 5.3 metres round, the crown reaches roughly 36 metres, and arborists read a diameter of 169 centimetres as an age of about 220 years, with an honest band running from 200 to 260. Nobody has cored either tree, so both bands are the answer rather than a hedge.",
   "question_context": "Ontario has no government register of remarkable trees. What it has instead is the Ontario Heritage Tree Program run by Forests Ontario, a nomination-based designation, and that is where all but one tree on this page come from (the dawn redwood in Kew Gardens was found by a visitor); each was then checked against independent sources, a city page, a local historical society or a newspaper. Most ages here come off a tape measure and an assumed growth rate, with three exceptions: the King's Oak was planted on 12 May 1937 and the Lambton Park maples on 11 November 1919, both birthdays known to the day, and Zhelevo's age follows several newspapers' converged estimate of roughly 300 years rather than the register's own older figure of 250. Two figures on this page disagree and both are recorded rather than reconciled: Forests Canada puts Big Red at 24 metres tall, a 2024 local report at 33. Two cautions about precision: the five heritage trees in Echo Valley Park share a single map coordinate, which is why the Turkish hazel here is marked approximate, and the six Lambton Park maples share one register coordinate the same way.",
   "faq": [
@@ -46,19 +46,28 @@
         "longitude": -79.2978,
         "neighbourhood": "The Beaches"
       },
-      "story": "Toronto has an official tree, and since 2022 it is this northern red oak. The trunk is 5.3 metres round, the tree is about 36 metres tall, and one long low limb comes all the way down to the grass.\n\nArborists worked out its age from the thickness of the trunk at roughly 220 years, somewhere between 200 and 260. It has never been cored. Joseph Williams farmed this land from the 1850s and ran amusement grounds under the tree, and the city bought it in 1907.",
+      "story": "Toronto has an official tree, and since 2022 it is this northern red oak. The trunk is 5.3 metres round, the tree is about 36 metres tall, and one long low limb comes all the way down to the grass.\n\nIt sprouted in the early 1800s, around the time the British Crown and the Mississaugas signed Treaty 13 in 1805, and bore its first acorns in the 1850s. Arborists worked out its age from the thickness of the trunk at roughly 220 years, somewhere between 200 and 260. It has never been cored. Joseph Williams and Jane Henry farmed the land beside it, and in 1879 their family turned it into the Canadian Kew Gardens, with camping, picnics and amusements for visitors to the beaches. The city bought it in 1907.",
       "verified_sources": [
         "https://beachmetro.com/2023/05/20/in-my-opinion-residents-can-celebrate-the-great-red-oak-in-kew-gardens-at-may-25-heritage-toronto-plaque-unveiling/",
         "https://www.toronto.ca/business-economy/partnerships-sponsorships-donations/donate/heritage-red-oak-tree/",
-        "Ontario Heritage Tree Program (Forests Canada/OUFC) register entry HT-2021-255-266"
+        "Ontario Heritage Tree Program (Forests Canada/OUFC) register entry HT-2021-255-266",
+        "Plaque at the tree by Heritage Toronto (2022), photographed by a reader 2026-12-28 (sighting 177c900d)"
       ],
       "access": "Free, public park, open daylight hours",
       "transport": "Streetcar (504 King or 501 Queen) to Kew Beach; Woodbine subway station + 15 min walk",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_a30725b92f30d3f70303155e",
+        "sighting_id": "363263d5-80e2-45fb-8f75-ecfe66b7f9b2",
+        "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The oak's whole lower trunk and its long side limb, bare in winter daylight, with the Heritage Toronto plaque and a boulder at its foot on the path side; the leaning second oak stands behind it. Species seen: deeply furrowed grey-brown oak bark, a massive single trunk with burls, a few dry oak leaves hanging in a bare winter crown. Fits the description: the biggest trunk in the park with one long limb reaching far out sideways, and the Heritage Toronto plaque standing beside it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "The biggest tree in the park, with one long low limb sagging all the way to the grass over a native plant garden. A Heritage Toronto plaque stands beside it.",
       "curation_status": "flagged",
@@ -73,7 +82,52 @@
         ],
         "label": "mid to late October, when the oak turns a rich red",
         "kind": "autumn colour"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak-177c900d.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_a30725b92f30d3f70303155e",
+          "sighting_id": "177c900d-9dd1-49c9-b07c-8a3251785323",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The oak's trunk from the other side, with the Heritage Toronto plaque titled Kew Gardens Red Oak in the foreground; winter, bare. Species seen: deeply furrowed oak bark on a massive single trunk, dry oak leaves on the grass. Fits the description: the big single trunk with the Heritage Toronto plaque beside it, the plaque naming it the Kew Gardens Red Oak. Beside the photographs on the page: one massive straight furrowed trunk with a flared base, the same plaque on its stand beside it, seen from the side away from the path. The same trunk by: a large rounded burr with a dark hollow at its top on the trunk's flank a few metres up. A blind look agreed, by: a large rounded burr swelling out of the right flank of the single trunk, a few metres up, with a dark hollow at its upper edge, above a flared, buttressed base.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak-38916123.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_a30725b92f30d3f70303155e",
+          "sighting_id": "38916123-a68e-4c05-adad-1eb190cc2d82",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: Looking straight up the oak's trunk into its bare crown of heavy forking limbs. Species seen: furrowed oak bark, crooked heavy limbs, a few dry oak leaves still hanging. Fits the description: the biggest trunk, rising into a broad crown of heavy limbs. Beside the photographs on the page: the same single furrowed trunk seen from below, dividing into heavy limbs. The same trunk by: a large rounded burr with a dark hollow cap on the trunk's flank below where it divides. A blind look agreed, by: a single large, rounded burl bulging from the right side of the trunk, a few metres up, below where the trunk divides.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak-cf30f24f.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_a30725b92f30d3f70303155e",
+          "sighting_id": "cf30f24f-4511-4a13-aba3-91b8753cfcab",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The oak's whole trunk into its crown, with its leaning companion trunk to the right and the park's gazebo between them; winter, bare. Species seen: deeply furrowed oak bark, heavy forking limbs, dry oak leaves still hanging. Fits the description: the biggest trunk in the park, rising straight into heavy limbs, the leaning second oak beside it. Beside the photographs on the page: the same straight furrowed trunk with a flared base, the same crooked leaning companion beside it, seen from the gazebo side. The same trunk by: a large rounded burr with a dark hollow on the trunk's right flank about a third of the way up. A blind look agreed, by: a large rounded burr on the right flank of the single straight, deeply furrowed trunk at about a third of its height, with a second, sinuously leaning companion trunk standing a few metres to its right.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ],
+      "verify_notes": "2026-12-28 reader judge: Heritage Toronto plaque at its foot, read from a reader's photograph (sighting 177c900d): 'KEW GARDENS RED OAK. This red oak (Quercus rubra) is likely the oldest tree in Kew Gardens. Estimates suggest it sprouted in the early 1800s and produced its first acorns in the 1850s. Kew Gardens is close to the eastern boundary of the land covered by Treaty 13 signed in 1805 by the British Crown and the Mississaugas at the head of Lake Ontario. This tree took root around the time the treaty was created. Before colonization, this part of the waterfront was a forest that contained many red oaks and natural creeks. When this red oak was still young, the neighbouring land was farmed by Joseph Williams and Jane Henry. In 1879 the family turned this property into the Canadian Kew Gardens, which offered camping, picnicking, and amusements for tourists attracted by the beaches. The family sold the land to the City of Toronto in 1907 and it became a public park. Red oaks are native to Southern Ontario ... they can live to around 500 years old ... This oak's great size and age have made it a local landmark. Forests Ontario Heritage Tree HT-2021-255-266. HERITAGE TORONTO 2022.' The photo caption's measurements are too small to read."
     },
     {
       "id": "tro_002",
@@ -600,6 +654,53 @@
         "url": "https://services5.arcgis.com/aGI9Mx1pvNKY7ehV/arcgis/rest/services/Heritage_Tree_Map_V2_WFL1/FeatureServer/2 (record HT-2014-99-105, Lat/Long fields, about 20 m from the previous pin)",
         "date": "2026-12-25",
         "moved_m": 21
+      }
+    },
+    {
+      "id": "tro_014",
+      "name": "The No Face Tree of Kew Gardens",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Kew Gardens, lake end, 2075 Queen St E, Toronto",
+        "latitude": 43.6669444657054,
+        "longitude": -79.2990008020097,
+        "neighbourhood": "The Beaches"
+      },
+      "how_to_recognise": "On the lawn at the lake end of Kew Gardens, a single straight tree with ridged grey bark and a white painted mask inside an oval scar on its trunk, at about head height.",
+      "access": "Free, in a public park, open at all hours.",
+      "story": "Somebody has painted No Face, the masked spirit from Studio Ghibli's film Spirited Away, into an oval scar on the trunk of this park tree in Kew Gardens. It stands about 150 metres from the Kew Gardens Red Oak, towards the lake.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "c4e0577f-4b80-4153-acdf-25c0732307c1",
+        "date": "2026-12-28"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c4e0577f-4b80-4153-acdf-25c0732307c1",
+        "moved_m": 0,
+        "date": "2026-12-28",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-28 reader judge: sent by a reader through the app (c4e0577f-4b80-4153-acdf-25c0732307c1). Photograph viewed: a straight park tree with ridged grey bark, a white No Face mask painted inside an oval scar on its trunk at about head height, bare winter park and the lake path behind, daylight, colour. Species not settled from the bark alone (ash or another broadleaf); given as unknown. No register entry or article within 300 m (corroborate.py). Special for what a walker sees: the painted face in the scar. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tro_014-no-face-tree-of-kew-gardens.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_a30725b92f30d3f70303155e",
+        "sighting_id": "c4e0577f-4b80-4153-acdf-25c0732307c1",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-28, through the app); viewed and approved on 2026-12-28: a straight park tree with ridged grey bark, a white No Face mask painted inside an oval scar on its trunk at about head height, bare winter park and the lake path behind, daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

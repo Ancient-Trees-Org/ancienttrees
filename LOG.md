@@ -6,6 +6,60 @@
 - Later openings: the map opens wide enough that some trees are in view, instead of always four kilometres.
 - iPhone, fixed on the way: the "Location off" chip stood half behind the list at the foot of the map.
 - One rule in one place (site/src/lib/first-tree-rule.ts, feed /api/first-tree/), one list of answers both phones must give (data/first-tree-cases.json), a walk on each. Nine languages, Korean included. `"on": false` in data/first-tree.json switches it off without a new version.
+## 2026-12-28 reader judge: the Petaluma pepper tree's reply, still held, now as private ground
+
+- Petaluma, California (lead tip-3238, a huge burled California pepper tree): the reader answered our "where does it stand" mail (feedback 3243). They gave the street, Eighth Street, with no house number, and said the tree is on private property. The photograph shows it inside a fenced garden. Eighth Street runs well over a kilometre, so no honest pin can be placed, and nothing shows the tree can be seen from the street. The city's heritage register page still returns 403. The hold changes from `no_location` to `not_public`, with `not_public_evidence` (their words and the fenced garden). The standard not_public question was queued on row 3238 (`--again`): can it be seen from a street or path? A yes, with the spot, puts it live with the pin there. Feedback 3243 is closed `handled`.
+- Nothing else was waiting: no copyright notices, sightings, reports, note checks, reader edits or tips. `reader_backlog.py --unjudged` was empty at the start and the end. Preflight: 0 problems. qa source checks: clean.
+
+## 2026-12-28 reader judge: the Águilas fig's plaque read, a garden oak in Mountain Brook held
+
+- Águilas (agu_001, the Centenary Fig of Plaza de España): the reader who added the fig sent a photograph of the council's plaque at its foot. It went in the gallery as a sign photograph (`sign_subject`, never the lead). Following the rule that a sign at the tree is taken as true, its facts are now on the page: popular name Ficus centenario, planted in 1915, one of the town's emblems. The age is now "about 111 years; planted in 1915" (basis source), the plaque is listed in `verified_sources`, and its Spanish text is in `verify_notes`. The 1913 date from Murcia Today, which is about the square's four ficus, moved to `verify_notes`. The intro, meta, question texts and the age FAQ follow the plaque. The tree has no translations.
+- Mountain Brook, Alabama (lead 7698f3b3): a big Southern red oak, 550 cm round by the reader's measure. The phone's GPS fix lands on a house plot about 40 m from Camellia Lane and from Caldwell Mill Road, and the photo shows a private garden (rope swing, fenced pen, mown lawn). Nothing shows it can be seen from the street, so it is held `not_public` under hard rule 10, with `not_public_evidence`. The standard not_public reply is queued (row 3242) and asks whether it can be seen from the street. A yes puts it live with the pin on the viewing spot.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and the end. Preflight: 0 problems. qa source checks and i18ncheck: clean.
+
+## 2026-12-28 night run (second attempt): enrichment over six cities
+
+- Finished the earlier attempt's six standing enrich claims (cusop, daintree, darmstadt, dartington, dartmoor, darwin), then released them. Three gaps closed: Daintree fig has a concrete access line (prices and hours from the centre's own page), the Dartington yew has the Ancient Yew Group record (tree 401) and a September to November best time, the Darmstadt chestnut has a May best time. The other 14 gaps are recorded as dead ends for 90 days (no girth at 1.3 m found; Cusop's yew could not be told from four recorded yews; Meavy and Darwin had no usable figure). Preflight 0 problems. One verify agent, about 86k tokens.
+- READY list empty and own research paused, so no write pass. lon_001 is the reader judge's.
+
+## 2026-12-28 reader judge: one more Demo test upload rejected
+
+- No product change. The only queued photograph (c9b30317, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It was the same Japanese shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, new feedback or tips. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks found nothing to fix.
+
+## 2026-12-28 night run (17:12 window): one enrichment answer, nothing else for this runner
+
+Rung 1: one reader photograph waiting (lon_001), left to the reader judge (nothing late in reader_backlog). Rung 2: health.py red on the iOS CI run (Mac night shift's job) and the live sign-in check being 27h old (`gh workflow run livecheck.yml` refused with HTTP 403 from this runner); the web error `useCache` is one page, one report, below the red threshold. Rung 5: enrichment pass over nine proven cities (10 trees). Closed one gap: Crowhurst Yew got its Ancient Yew Group register record and an 854 cm girth (1999). Dropped the Conjoux lime measurement because its only source cites monumentaltrees.com. The other 23 gaps are recorded as dead ends for 90 days. Preflight 0 problems. Tokens about 82k, one verify agent.
+
+## 2026-12-28 reader judge: the Stanmer Churchyard Yew has a photograph again
+
+- **The Stanmer Churchyard Yew (Brighton, bhm_003) has a live photograph again: a reader's.** It shows the whole hollow trunk in daylight, among the gravestones. Our iNaturalist photograph had been held because it could not show which of the two yews it was. The reader's photograph shows the same trunk: pale twisted deadwood on the left, a fluted living column on the right, and the long low limb arching down. The trunk-blind agent agreed. Its sheet was built by hand, because our held photograph was not on the comparison sheet. The reader's photograph now leads the page. The pin stayed approximate, because the reader's coordinate was our own pin echoed back.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
+## 2026-12-28 reader judge: Toronto's official tree gets its first photographs, and a No Face tree in Kew Gardens
+
+- **The Kew Gardens Red Oak (Toronto, tro_001) has photographs now, four from one reader.** Before, it had none. The lead shows the whole lower trunk with its long side limb and the Heritage Toronto plaque. The gallery holds the trunk behind the plaque, a view up into the bare crown, and the trunk beside its leaning companion with the gazebo between them. Both looks matched all three gallery photographs by the burr with a dark hollow on the trunk's flank. The pin was already confirmed and stayed.
+- **The plaque was read and used.** The story now says the oak sprouted in the early 1800s, around the signing of Treaty 13 in 1805, and bore its first acorns in the 1850s. It also says Joseph Williams and Jane Henry farmed the land beside it, and their family opened it as the Canadian Kew Gardens in 1879. The plaque's text is in verify_notes, and the plaque is in verified_sources. Its register number matches ours (HT-2021-255-266).
+- **New tree: the No Face Tree of Kew Gardens (tro_014)**, from the same reader. It stands about 150 m from the oak, towards the lake. Somebody painted the masked spirit from Spirited Away into an oval scar on its trunk. It is live with the reader's photograph and their GPS fix. The species is left as unknown broadleaf for readers to name. Its titles are in eight languages.
+- The Toronto intro, meta and question_meta still counted eight or nine trees. The numbers are taken out, so preflight passes.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
+## 2026-12-28 session with Hidde: pulling down refreshes visibly on Android, and the three dots offer two choices
+
+- **Android: pulling down on the Feed and on Discover shows its spinner** (Hidde on his Samsung: "bij android kan je de feed niet vernieuwen", "op discover gebeurt er ook iets raars"). It did refresh, but the spinner turned behind the header that stays on top. It now comes out from under it, white with our green instead of Material's lilac. Test: PullToRefreshWalk.
+- **iPhone and Android: the three dots on a tree page hold Suggest an edit and Something's wrong** (Hidde: "die onderverdeling is wel lekker rustig"). The four separate faults that stood there are gone from the menu; under Getting there the row Something's wrong still asks which fault. Test on both: TreeMenuWalk. That test found the iPhone's report opening blank the first time, where it should start with "Something here is wrong:" as Android does; fixed, and the same slip taken out of Edit tree's opening field.
+- **Notifications are proven on a real Android phone**: Google's push arrived on Hidde's Samsung and looked right to him.
+## 2026-12-28 reader judge: a California pepper tree in Petaluma waits for its street
+
+- **A reader sent a striking California pepper tree from Petaluma, California** (tip-3238): an enormous burled, knotted trunk under hanging leaves, a bench at its foot. They call it one of the town's Heritage Trees. It is worth a page, but it came with no GPS fix and no coordinate, only "West Side". Petaluma's heritage tree register could not be opened (the city site refuses scripts) and no web source names this tree, so it cannot be placed honestly. It is held as `no_location`. The standard friendly mail asking for the street or address goes at the next knock. With their answer it goes live.
+- Nothing else was waiting: no copyright notices, photographs in the queue, reports, note checks, reader edits, feedback, tips or readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
+## 2026-12-28 reader judge: the Peace Oak of Wondelgem gets its first photograph and its planting day
+
+- **The Peace Oak of Vroonstalledries (Ghent, gnt_006) has a photograph now**, the first on its page. A reader sent it: the bare oak in winter light, the war memorial in front of it and the Sint-Catharina church behind, just as the recognition line describes it. It leads the page. The pin is confirmed, so it was not moved.
+- **The same reader's note gave the planting day from the monument at the tree: 10 October 1920.** It is in the story in English and Dutch, and in verify_notes. Their note also says the tree has been pruned hard, maybe because of a fungus they saw high on the trunk. That stays their observation, in their note. The note check is closed `fixed`.
+- Our own UI-test account sent its "Demo" camphor photograph for the Totteridge Yew again. Rejected as `wrong_subject`, as in earlier runs. No lead and no mail.
+- Nothing else was waiting: no copyright notices, reports, reader edits, feedback or tips. The 12 old `lead` rows in _sightings.json are our own account's from September and October. Their photographs are not on disk, so they were left as in earlier runs. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
 
 ## 2026-12-28 reader judge: a winter photograph of the Arbour Oak in Wollaton Park
 

@@ -2,8 +2,8 @@
   "city": "Águilas",
   "country": "Spain",
   "status": "needs_curation",
-  "intro": "Águilas is a fishing and resort town on the coast of Murcia in south-east Spain, built around a bay below its castle. At the heart of it lies Plaza de España, the square of the town hall and the church of San José, laid out in the nineteenth century. On its north side stand two Moreton Bay figs, Australian giants planted in 1913, whose roots spill over their beds and whose crowns shade the square.",
-  "meta_description": "The century-old Moreton Bay fig of Plaza de España in Águilas, Murcia: planted in 1913, where it stands and how to recognise it.",
+  "intro": "Águilas is a fishing and resort town on the coast of Murcia in south-east Spain, built around a bay below its castle. At the heart of it lies Plaza de España, the square of the town hall and the church of San José, laid out in the nineteenth century. On its north side stand two Moreton Bay figs, Australian giants whose roots spill over their beds and whose crowns shade the square; one of them, the Centenario, was planted in 1915.",
+  "meta_description": "The century-old Moreton Bay fig of Plaza de España in Águilas, Murcia: planted in 1915, where it stands and how to recognise it.",
   "hero_tree_id": "agu_001",
   "oldest_tree_id": "agu_001",
   "trees": [
@@ -11,9 +11,9 @@
       "id": "agu_001",
       "name": "The Centenary Fig of Plaza de España",
       "species": "Moreton Bay Fig (Ficus macrophylla)",
-      "age_estimate": "over 100 years; four ficus were planted in the square in 1913 (1915 by a reader's estimate)",
-      "age_min": 100,
-      "age_max": null,
+      "age_estimate": "about 111 years; planted in 1915",
+      "age_min": 111,
+      "age_max": 111,
       "age_basis": "source",
       "location": {
         "address": "North side of Plaza de España, Águilas, Murcia",
@@ -21,12 +21,13 @@
         "longitude": -1.5816,
         "neighbourhood": "El Hornillo"
       },
-      "story": "Águilas council minutes of December 1912 proposed buying four ficus trees for the town's main square, and in 1913 four were planted, two of which never took; a visitor gives 1915 as this fig's planting year. The two Moreton Bay figs that stand on the north side of Plaza de España today are more than a century old, and this is one of them. Its trunk is a mass of grey roots fused together and poured over a raised bed, under a crown that shades the square. The town has the figs inspected from a lifting platform twice a year.",
+      "story": "Planted in 1915, the Centenario is one of the emblems of Águilas and of Plaza de España, a tree the town holds in great affection. Council minutes of December 1912 had proposed buying four ficus trees for the main square. The two Moreton Bay figs on the square's north side are more than a century old, and this is one of them. Its trunk is a mass of grey roots fused together and poured over a raised bed, under a crown that shades the square. The town has the figs inspected from a lifting platform twice a year.",
       "how_to_recognise": "At the edge of the paved square on its north side: a huge fig whose trunk is a column of fused grey roots spilling over a raised sandy bed, a black signpost to the church of San José and the castle standing at its foot.",
       "access": "Free. In Plaza de España, the town's main public square, open at all hours.",
       "verified_sources": [
         "https://murciatoday.com/aguilas_ficus_trees_pass_their_annual_check_up_2244054-a.html (Murcia Today, 2023-09-22: two Ficus macrophylla on the north side of Plaza de España; council minute of 13 December 1912 proposing four ficus, four planted in 1913, two of which failed; one over 100 years old; inspected twice a year)",
-        "Sent by a visitor through the Ancient Trees app on 2026-12-27, with four photographs of the tree taken in December 2026 (sighting a09c3efc-58ce-4e75-ba04-c924a1461279)"
+        "Sent by a visitor through the Ancient Trees app on 2026-12-27, with four photographs of the tree taken in December 2026 (sighting a09c3efc-58ce-4e75-ba04-c924a1461279)",
+        "Plaque at the tree by the Ayuntamiento de Águilas, photographed by a reader 2026-12-27 (sighting 11a8c46a-19cd-4f58-8caa-5453dcbb71ef): Ficus macrophylla, popular name Ficus centenario, planted in 1915"
       ],
       "found_by_reader": {
         "sighting_id": "a09c3efc-58ce-4e75-ba04-c924a1461279",
@@ -40,7 +41,7 @@
         "note": "The reader placed a pin on the map in the app; not a GPS fix. The photographs show the paved Plaza de España, so the pin stands on the square's north side, where the two Moreton Bay figs grow."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (sighting a09c3efc-58ce-4e75-ba04-c924a1461279, location_kind placed). Four photographs viewed: the fig's trunk of fused, poured roots on a raised sandy bed at the edge of the paved square, a black signpost at its foot, the crown above, people walking past on the right, daylight, colour. The other three show the whole tree from the paved street, a broad dome of glossy leaves with rust-brown undersides (Ficus macrophylla), palms beside it, people small. The reader named it 'Ficus de hoja de magnolio', gave 1915 as its planting year and 'Centenary Ficus' as its popular name. Murcia Today (2023) gives two Ficus macrophylla on the north side of the square and council records of four ficus planted in 1913; which of the two north-side figs this is is not settled, so the pin is approximate between them (OpenStreetMap trees at the square's corners). Published under the closed list for a reader's tree. 2026-12-27 note check: the reader's note names the species as the magnolia-leaved or Australian giant fig (Ficus macrophylla, the same as ours), its popular name as the Centenary Ficus and its planting year as 1915; Murcia Today's council minutes give 1913 for the square's ficus, so the page gives both. A web search found no source for 1915; one article calls the exact planting date unknown.",
+      "verify_notes": "2026-12-27 reader judge: sent by a reader through the app (sighting a09c3efc-58ce-4e75-ba04-c924a1461279, location_kind placed). Four photographs viewed: the fig's trunk of fused, poured roots on a raised sandy bed at the edge of the paved square, a black signpost at its foot, the crown above, people walking past on the right, daylight, colour. The other three show the whole tree from the paved street, a broad dome of glossy leaves with rust-brown undersides (Ficus macrophylla), palms beside it, people small. The reader named it 'Ficus de hoja de magnolio', gave 1915 as its planting year and 'Centenary Ficus' as its popular name. Murcia Today (2023) gives two Ficus macrophylla on the north side of the square and council records of four ficus planted in 1913; which of the two north-side figs this is is not settled, so the pin is approximate between them (OpenStreetMap trees at the square's corners). Published under the closed list for a reader's tree. 2026-12-27 note check: the reader's note names the species as the magnolia-leaved or Australian giant fig (Ficus macrophylla, the same as ours), its popular name as the Centenary Ficus and its planting year as 1915; Murcia Today's council minutes give 1913 for the square's ficus, so the page gives both. A web search found no source for 1915; one article calls the exact planting date unknown. 2026-12-28 reader judge: a reader photographed the council's plaque at its foot. Plaque: 'Nombre popular: Ficus centenario. Este ficus fue plantado en 1915. Árbol emblemático de la ciudad y uno de los símbolos de esta Plaza, cuenta con el inmenso cariño y admiración todos los ciudadanos aguileños.' Taken as true (a sign at the tree): 1915 now leads the age. Murcia Today (2023) gives 1913 as the year four ficus were planted in the square; that differs and stays here.",
       "photo": {
         "url": "https://ancienttrees.app/photos/agu_001-the-centenary-fig-of-plaza-de-espa-a-a09c3efc-x3.jpg",
         "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
@@ -113,13 +114,27 @@
           "season_seen": "green",
           "sign_subject": false,
           "people_shown": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/agu_001-the-centenary-fig-of-plaza-de-espa-a-11a8c46a.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 720,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_88f8610e96c63f42e1ad7375",
+          "sighting_id": "11a8c46a-19cd-4f58-8caa-5453dcbb71ef",
+          "note": "Photographed by a reader and sent through the app (2026-12-27); a viewing pass approved it on 2026-12-28: The council's plaque at the fig's foot (Ayuntamiento de Águilas): Ficus macrophylla, popular name Ficus centenario, planted in 1915. A sign photograph, so it goes in the gallery behind the lead. Species seen: the plaque names Ficus macrophylla, Moreton Bay fig. Fits the description: the plaque names the tree as the Ficus centenario of this square, the name our page carries. Beside the photographs on the page: the new photograph shows only the plaque lying on the sandy bed, no trunk; the bed's sand matches the raised sandy bed under the fig on the page.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     }
   ],
-  "question_meta": "The Centenary Fig of Plaza de España in Águilas, a Moreton Bay fig planted in 1913: its history, where it stands and how to find it.",
+  "question_meta": "The Centenary Fig of Plaza de España in Águilas, a Moreton Bay fig planted in 1915: its history, where it stands and how to find it.",
   "question_answer": "The Centenary Fig stands on the north side of Plaza de España, the main square of Águilas in Murcia. The square is public and free at all hours.",
-  "question_context": "Plaza de España is the centre of Águilas, the square of the town hall and the church of San José, with cafes and terraces around its garden. In December 1912 the town council proposed buying forty-two acacias and four ficus trees, and in 1913 four ficus were planted in the square. Two of them failed to take. The two Moreton Bay figs that grow on the north side today are Ficus macrophylla, a tree of the east coast of Australia that grows huge in a warm climate, and one of them is more than a century old. Their trunks are columns of grey roots fused together, spilling over raised beds at the edge of the paving, and their crowns of glossy leaves, rust-brown underneath, spread over the square. The figs on the south side are rubber figs, planted around the 1940s. The town has its figs checked twice a year by a crew on a lifting platform, and dead or unsafe branches are pruned. A visitor sent us this one with four photographs; we would welcome a measurement of its trunk.",
+  "question_context": "Plaza de España is the centre of Águilas, the square of the town hall and the church of San José, with cafes and terraces around its garden. In December 1912 the town council proposed buying forty-two acacias and four ficus trees for the square. The Centenario was planted in 1915, and the town calls it one of the symbols of the square. The two Moreton Bay figs that grow on the north side today are Ficus macrophylla, a tree of the east coast of Australia that grows huge in a warm climate, and one of them is more than a century old. Their trunks are columns of grey roots fused together, spilling over raised beds at the edge of the paving, and their crowns of glossy leaves, rust-brown underneath, spread over the square. The figs on the south side are rubber figs, planted around the 1940s. The town has its figs checked twice a year by a crew on a lifting platform, and dead or unsafe branches are pruned. A visitor sent us this one with four photographs; we would welcome a measurement of its trunk.",
   "faq": [
     {
       "q": "Can I visit the Centenary Fig of Plaza de España?",
@@ -127,7 +142,7 @@
     },
     {
       "q": "How old is the fig in Plaza de España in Águilas?",
-      "a": "More than a century. Four ficus were planted in the square in 1913, and two of them took."
+      "a": "It was planted in 1915, so it is more than a century old. The town calls it the Centenario, one of the emblems of Águilas."
     },
     {
       "q": "How do I recognise it?",

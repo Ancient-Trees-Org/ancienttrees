@@ -235,14 +235,8 @@
     <string name="collect_title">%1$sを集める</string>
     <string name="share_tree">この木を共有</string>
     <string name="report_problem">問題を報告</string>
-    <string name="menu_wrong">ここに問題がある</string>
-    <string name="menu_pin">ピンの位置が違う</string>
-    <string name="menu_which">どの木かわからなかった</string>
-    <string name="menu_gone">この木はもうありません</string>
     <string name="opening_wrong">ここに問題があります：</string>
     <string name="opening_pin">ピンの位置が違います。</string>
-    <string name="opening_which">どの木かわかりませんでした。</string>
-    <string name="opening_gone">この木はもうありません。</string>
     <string name="worth_cast">%1$sに「訪れる価値あり」と評価しました。タップで取り消し</string>
     <string name="worth_ask">はい、%1$sは訪れる価値がありました</string>
     <string name="save_tree">%1$sを保存</string>

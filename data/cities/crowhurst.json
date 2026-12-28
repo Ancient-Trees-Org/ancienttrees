@@ -24,7 +24,8 @@
       "story": "A legend says the Reeve of the Saxon King Harold was hanged from this yew for refusing to reveal where Harold's treasure lay. Estimates of its age run from 1,300 to 4,000 years. Railings and steel wires keep it from collapsing. It stands in the churchyard of St George's at Crowhurst in East Sussex; the Crowhurst yew in Surrey is another tree.",
       "how_to_recognise": "A huge split yew trunk behind black iron railings beside the path, with a wooden information board on the fence.",
       "verified_sources": [
-        "https://en.wikipedia.org/wiki/Crowhurst,_East_Sussex"
+        "https://en.wikipedia.org/wiki/Crowhurst,_East_Sussex",
+        "https://www.ancient-yew.org/yew_trees/crowhurst-sussex-388/"
       ],
       "found_by_reader": {
         "sighting_id": "7ff97b69-76b5-4905-80c2-7c7e901c31c0",
@@ -93,7 +94,11 @@
           "sighting_id": "7ff97b69-76b5-4905-80c2-7c7e901c31c0-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
-      ]
+      ],
+      "official_register": {
+        "name": "Ancient Yew Group database (Crowhurst, Sussex, tree 388)",
+        "url": "https://www.ancient-yew.org/yew_trees/crowhurst-sussex-388/"
+      }
     }
   ],
   "question_meta": "The Crowhurst Yew: where it stands and what is known about it.",

@@ -1577,6 +1577,19 @@
    "outcome": "fixed",
    "what": "species matches ours; the visitor's planting year 1915 added beside the council's 1913 in age and story",
    "closed": "2026-12-27"
+  },
+  "p_0bbc2c501b4d6b44de83cfd5|gnt_006": {
+   "tree_id": "gnt_006",
+   "city": "ghent",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-28T15:09:42.548006+00:00",
+   "flagged": "2026-12-28T15:13:50",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "planting day from the monument at the tree (10 October 1920) put in the story in English and Dutch and in verify_notes; the pruning and fungus stay the visitor's own observation in their note",
+   "closed": "2026-12-28"
   }
  }
 }

@@ -229,7 +229,7 @@
         "longitude": 3.711244,
         "neighbourhood": "Wondelgem"
       },
-      "story": "Wondelgem planted this northern red oak in 1920 as a peace tree, two years after the end of the First World War. It stands between the 17th-century church of Sint-Catharina and the memorial to the village's dead.\n\nThe green is a dries, common ground that belonged to the whole parish. Along the hedge are the stations of a pilgrimage route that was put up in 1915, in the middle of the war. In late October the oak turns scarlet and then rust brown.",
+      "story": "Wondelgem planted this northern red oak on 10 October 1920 as a peace tree, two years after the end of the First World War. It stands between the 17th-century church of Sint-Catharina and the memorial to the village's dead.\n\nThe green is a dries, common ground that belonged to the whole parish. Along the hedge are the stations of a pilgrimage route that was put up in 1915, in the middle of the war. In late October the oak turns scarlet and then rust brown.",
       "verified_sources": [
         "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/300260",
         "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/26940",
@@ -238,13 +238,22 @@
       "access": "Free, on a public village green (dries) beside the parish churchyard, open at all times",
       "transport": "In the Wondelgem district of Ghent, roughly 4 to 5 km north of the historic centre. De Lijn buses connect Wondelgem to central Ghent.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/gnt_006-the-peace-oak-of-vroonstalledries.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "source": "contributor",
+        "contributor_user_id": "p_0bbc2c501b4d6b44de83cfd5",
+        "sighting_id": "ddb8998a-6735-4391-8fe7-f4b4f4ca731c",
+        "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The Peace Oak itself, bare in winter, in daylight: one straight trunk rising behind the stone war memorial on the green, the brick baroque front of the Sint-Catharina church and its churchyard gate to the right, a bird's nest in the crown. Sharp, the tree is the subject; the page had no photograph. Species seen: bare broadleaf with a smooth grey upright trunk and a wide, open crown with a few brown leaves left; nothing contradicts a northern red oak. Fits the description: a large oak on an open green between the church and the stone war memorial, exactly as the recognition line puts it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Two register entries used together: the tree itself (object 300260, 'Opgaande Amerikaanse eik als vredesboom bij oorlogsgedenkteken') and the adjacent listed church (object 26940, 'Parochiekerk Sint-Catharina met kerkhof'), both agentschap Onroerend Erfgoed, CC BY-SA 4.0. Register: the Northern Red Oak ('Amerikaanse eik') was planted in 1920 between the Sint-Catharina parish church and a stone war memorial on the Vroonstalledries, as a peace tree commemorating the First World War. Single written source strictly on the tree itself; the church entry corroborates the site (a 17th-century church with its churchyard, on the village green called a 'dries', hedge-enclosed, with 1915 pilgrimage-route stations against the hedge) rather than the tree specifically, so flagged as thin on independent corroboration for the tree. Deelgemeente is Wondelgem, not the Oostakker area a similarly-worded nearby register entry (300258, a chestnut peace tree) sits in; do not conflate the two. Age is a documented planting year (1920), giving a precise age rather than an estimate. No girth recorded by the source. Site is a public churchyard/village green, which this project's access rules treat as open ground in practice. A 2026 Stad Gent news item on the Vroonstalledries heritage-management renovation (agreed with the Flemish Heritage Agency in 2023) independently confirms the park and its monumental trees, this one included, are standing and actively maintained; added as a third source.",
+      "verify_notes": "2026-12-28: a visitor's note under the tree reads the monument just in front of it as giving the planting date, 10 October 1920 (taken as true, CLAUDE.md 'A sign at the tree'). The same note says the tree has been pruned hard, possibly because of a bracket fungus they saw at an estimated 13 to 15 m; that stays their observation, in their note.",
       "location_precision": "confirmed",
       "how_to_recognise": "The large oak on the open green between the Sint-Catharina church and the stone war memorial.",
       "best_time": {

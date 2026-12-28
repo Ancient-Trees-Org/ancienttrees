@@ -235,14 +235,8 @@
     <string name="collect_title">%1$s 수집하기</string>
     <string name="share_tree">이 나무 공유</string>
     <string name="report_problem">문제 신고</string>
-    <string name="menu_wrong">잘못된 점이 있어요</string>
-    <string name="menu_pin">핀 위치가 틀렸어요</string>
-    <string name="menu_which">어느 나무인지 알 수 없었어요</string>
-    <string name="menu_gone">이 나무는 이제 없어요</string>
     <string name="opening_wrong">잘못된 점이 있어요:</string>
     <string name="opening_pin">핀 위치가 틀렸어요.</string>
-    <string name="opening_which">어느 나무인지 알 수 없었어요.</string>
-    <string name="opening_gone">이 나무는 이제 없어요.</string>
     <string name="worth_cast">%1$s이(가) 찾아갈 만했다고 평가했어요. 탭하면 취소돼요</string>
     <string name="worth_ask">네, %1$s은(는) 찾아갈 만했어요</string>
     <string name="save_tree">%1$s 저장</string>
