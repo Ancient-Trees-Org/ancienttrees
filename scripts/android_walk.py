@@ -188,7 +188,9 @@ def keep_evidence():
     try:
         STUCK.mkdir(parents=True, exist_ok=True)
         name = time.strftime("%Y-%m-%d-%H%M%S")
-        (STUCK / f"{name}.log").write_text(adb("logcat", "-d", "-t", "8000", timeout=60).stdout)
+        # adbd writes the command it was given, the test account's session with it.
+        log = [x for x in adb("logcat", "-d", "-t", "8000", timeout=60).stdout.splitlines() if "AT_SESSION" not in x]
+        (STUCK / f"{name}.log").write_text("\n".join(log))
         adb("shell", "screencap", "-p", "/data/local/tmp/stuck.png", timeout=45)
         adb("pull", "/data/local/tmp/stuck.png", str(STUCK / f"{name}.png"), timeout=45)
         print(f"note: out of time; the screen and the log at that moment: {STUCK / name}.*", flush=True)

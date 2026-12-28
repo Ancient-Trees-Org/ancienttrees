@@ -132,7 +132,7 @@ def test_a_walk_out_of_time_leaves_its_screen_and_log():
         asked.append(a)
         if "instrument" in a:
             raise w.subprocess.TimeoutExpired("adb", timeout)
-        return w.subprocess.CompletedProcess(a, 0, "the log", "")
+        return w.subprocess.CompletedProcess(a, 0, "adbd: -e AT_SESSION secret\nthe log", "")
     was = w.adb, w.alive, w.STUCK
     with tempfile.TemporaryDirectory() as d:
         w.adb, w.alive, w.STUCK = adb, (lambda: True), pathlib.Path(d)
