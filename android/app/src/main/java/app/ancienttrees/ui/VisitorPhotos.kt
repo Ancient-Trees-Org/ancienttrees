@@ -16,6 +16,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.shownCity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -192,7 +193,7 @@ fun VisitorPhotosPage(catalogue: Catalogue, act: DiscoverActions, onBack: () -> 
                             .testTag("visitor-tile"),
                     ) {
                         RemoteImage(it.shot.card, null, Modifier.fillMaxSize())
-                        TagPill(it.tree.city, Modifier.align(Alignment.BottomStart).padding(6.dp))
+                        TagPill(it.tree.shownCity, Modifier.align(Alignment.BottomStart).padding(6.dp))
                         // The card save, as VisitorPhotos.swift (Hidde, 2026-11-19).
                         Box(Modifier.align(Alignment.TopEnd).padding(6.dp)) { SaveMark(it.tree, onPhoto = true) }
                     }

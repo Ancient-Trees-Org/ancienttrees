@@ -12,6 +12,9 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.shownCity
+import app.ancienttrees.feed.shownCountry
 import androidx.compose.ui.platform.testTag
 import android.content.Context
 import android.content.Intent
@@ -514,7 +517,7 @@ private fun LazyListScope.discoverContent(
                 Shelf(Modifier.trimBottom(VISITOR_LINE_ROOM)) {
                     items(fresh, key = { it.first.sightingId }) { (row, tree, shot) ->
                         Column(verticalArrangement = Arrangement.spacedBy(7.dp)) {
-                            Tile(tree, tree.city, Modifier.width(TILE_WIDTH).testTag("visitor-tile"), shot = shot, saveable = true) { TreeSource.mark("discover/visitors"); act.openTree(tree) }
+                            Tile(tree, tree.shownCity, Modifier.width(TILE_WIDTH).testTag("visitor-tile"), shot = shot, saveable = true) { TreeSource.mark("discover/visitors"); act.openTree(tree) }
                             // The tree's name, then who and when (Home.swift, 2026-11-20).
                             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                                 VisitorTitle(tree.shownName, TILE_WIDTH, Modifier.height(36.dp).clickable { TreeSource.mark("discover/visitors"); act.openTree(tree) })
@@ -535,7 +538,7 @@ private fun LazyListScope.discoverContent(
         Section(stringResource(R.string.discover_cities), seeAll = { open(DiscoverPage.Index(IndexKind.CITIES)) }) {
             Shelf(Modifier.padding(bottom = 4.dp)) {
                 items(deck.cities.take(14), key = { it.slug }) { city ->
-                    PlaceCard(city.name, treeCount(city.count), c.faceOfCity(city.slug)) {
+                    PlaceCard(PlaceShown.name(city.name), treeCount(city.count), c.faceOfCity(city.slug)) {
                         TreeSource.tapped("cities")
                         act.openPlace(SearchHit.City(city.slug, city.name, 0.0, 0.0))
                     }
@@ -596,7 +599,7 @@ private fun LazyListScope.discoverContent(
             Section(stringResource(R.string.discover_countries), seeAll = { open(DiscoverPage.Index(IndexKind.COUNTRIES)) }) {
                 Shelf(Modifier.padding(bottom = 4.dp)) {
                     items(deck.countries.take(14), key = { it.name }) { k ->
-                        PlaceCard(k.name, treeCount(k.count), k.photo) { TreeSource.tapped("countries"); act.openPlace(SearchHit.Country(k.name)) }
+                        PlaceCard(PlaceShown.country(k.name), treeCount(k.count), k.photo) { TreeSource.tapped("countries"); act.openPlace(SearchHit.Country(k.name)) }
                     }
                 }
             }
@@ -734,7 +737,7 @@ private fun TrendRow(rank: Int, t: Tree, onOpen: () -> Unit) {
             Column(verticalArrangement = Arrangement.spacedBy(2.dp), modifier = Modifier.weight(1f)) {
                 Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 16.sp, color = brand.ink,
                     maxLines = if (large) 3 else 1, overflow = TextOverflow.Ellipsis)
-                Text(t.city, fontSize = 15.sp, color = brand.inkSoft, maxLines = if (large) 2 else 1, overflow = TextOverflow.Ellipsis)
+                Text(t.shownCity, fontSize = 15.sp, color = brand.inkSoft, maxLines = if (large) 2 else 1, overflow = TextOverflow.Ellipsis)
             }
         }
         // The iPhone's More button: 44 wide, laid out as 24 (Home.swift trendRow,
@@ -791,13 +794,13 @@ private fun LazyListScope.block(key: String, first: Boolean = false, content: @C
 
 /** The tag on a tree tile: its city, and the distance within a day trip (Hidde, 2026-10-10). */
 private fun tagFor(t: Tree, origin: Here, located: Boolean): String {
-    if (!located) return t.city
+    if (!located) return t.shownCity
     val d = Geo.km(origin.lat, origin.lng, t.lat, t.lng)
-    if (d > 30) return t.city
+    if (d > 30) return t.shownCity
     // A no-break space before the dot, so a line that must wrap breaks after it and
     // the dot stays with the place, as on the iPhone (build 45 pass 3: the second
     // line began "· 8.8 km"). The distance itself never splits from its unit.
-    return "${t.city} · " + Units.label(d).replace(' ', ' ')
+    return "${t.shownCity} · " + Units.label(d).replace(' ', ' ')
 }
 
 @Composable
@@ -1235,7 +1238,7 @@ private fun AmbassadorWantedRow(
             Icon(Sym.Verified, null, tint = moss, modifier = Modifier.size(16.dp))
         }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
-            Text(stringResource(R.string.discover_ambassador_wanted, place), fontSize = 14.sp, fontWeight = FontWeight.Bold, color = brand.ink)
+            Text(stringResource(R.string.discover_ambassador_wanted, PlaceShown.name(place)), fontSize = 14.sp, fontWeight = FontWeight.Bold, color = brand.ink)
             if (asked) Text(stringResource(R.string.discover_request_sent), fontSize = 12.sp, color = brand.inkSoft)
         }
     }
@@ -1254,7 +1257,7 @@ private fun AmbassadorWantedRow(
             )
         } else {
             BrandSheet(
-                title = stringResource(R.string.discover_amb_title, place),
+                title = stringResource(R.string.discover_amb_title, PlaceShown.name(place)),
                 icon = Sym.Verified,
                 message = stringResource(R.string.discover_amb_message),
                 points = listOf(
@@ -1404,18 +1407,18 @@ private fun IndexPage(kind: IndexKind, c: Catalogue, act: DiscoverActions, onBac
             when (kind) {
                 IndexKind.CITIES -> {
                     val all = c.byCity.map { (slug, ts) -> Triple(slug, ts[0], ts.size) }
-                        .filter { matches(it.second.city) || matches(it.second.country) }
+                        .filter { matches(it.second.city) || matches(it.second.country) || matches(it.second.shownCity) || matches(it.second.shownCountry) }
                         .sortedByDescending { it.third }
                     items(all, key = { it.first }) { (slug, t, n) ->
-                        IndexRow(t.city, t.country, n) { act.openPlace(SearchHit.City(slug, t.city, t.lat, t.lng)) }
+                        IndexRow(t.shownCity, t.shownCountry, n) { act.openPlace(SearchHit.City(slug, t.city, t.lat, t.lng)) }
                     }
                 }
                 IndexKind.COUNTRIES -> {
                     val all = c.byCountry.map { (name, ts) -> Triple(name, ts.size, ts.map { it.citySlug }.toSet().size) }
-                        .filter { matches(it.first) }
+                        .filter { matches(it.first) || matches(PlaceShown.country(it.first)) }
                         .sortedByDescending { it.second }
                     items(all, key = { it.first }) { (name, n, places) ->
-                        IndexRow(name, pluralPlaces(places), n) { act.openPlace(SearchHit.Country(name)) }
+                        IndexRow(PlaceShown.country(name), pluralPlaces(places), n) { act.openPlace(SearchHit.Country(name)) }
                     }
                 }
                 IndexKind.SPECIES -> {
@@ -1427,13 +1430,13 @@ private fun IndexPage(kind: IndexKind, c: Catalogue, act: DiscoverActions, onBac
                 // The islands in the website's order (IndexPages.swift islands).
                 IndexKind.ISLANDS -> {
                     val all = c.islands.mapNotNull { slug -> c.trees(slug).firstOrNull()?.let { Triple(slug, it, c.trees(slug).size) } }
-                        .filter { matches(it.second.city) || matches(it.second.country) }
+                        .filter { matches(it.second.city) || matches(it.second.country) || matches(it.second.shownCity) || matches(it.second.shownCountry) }
                     items(all, key = { it.first }) { (slug, t, n) ->
-                        IndexRow(t.city, t.country, n) { act.openPlace(SearchHit.City(slug, t.city, t.lat, t.lng)) }
+                        IndexRow(t.shownCity, t.shownCountry, n) { act.openPlace(SearchHit.City(slug, t.city, t.lat, t.lng)) }
                     }
                 }
                 IndexKind.OLDEST -> {
-                    val all = c.trees.filter { (it.ageMin ?: 0) > 0 && (matches(it.name) || matches(it.city)) }
+                    val all = c.trees.filter { (it.ageMin ?: 0) > 0 && (matches(it.name) || matches(it.city) || matches(it.shownCity)) }
                         .sortedByDescending { it.ageMin ?: 0 }.take(120)
                     items(all, key = { it.id }) { t -> TreeCard(t, { act.openTree(t) }, Modifier.padding(bottom = 6.dp)) }
                 }

@@ -373,7 +373,7 @@ fun TreeMapView(
     LaunchedEffect(ready, placeLabel) {
         val style = ready?.second ?: return@LaunchedEffect
         hideOwnName(style, holder, placeLabel)
-        placeLabel?.let { style.addImage(PLACE_ICON, placeNameBitmap(context, it.name, holder.styleDark == true)) }
+        placeLabel?.let { style.addImage(PLACE_ICON, placeNameBitmap(context, it.shown, holder.styleDark == true)) }
         (style.getLayer(LAYER_PLACE) as? SymbolLayer)?.setProperties(
             PropertyFactory.iconOffset(arrayOf(0f, if (placeLabel?.overOneTree == true) -32f else 0f)))
         style.getSourceAs<GeoJsonSource>(SOURCE_PLACE)?.setGeoJson(
@@ -833,7 +833,10 @@ private fun singlePins(without: String?): Expression = Expression.all(
  * style's layers that would write the same name a second time.
  */
 data class PlaceLabel(
+    /** Our English name, the one the style's own label carries (hideOwnName). */
     val name: String,
+    /** The same in the phone's language, as it is drawn (PlaceShown). */
+    val shown: String,
     val at: Here,
     val own: List<String>,
     /** The place holds one tree, so its middle is that tree: the name stands above the pin (world-js.ts). */

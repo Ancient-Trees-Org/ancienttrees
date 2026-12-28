@@ -155,6 +155,43 @@ object SpeciesShown {
     }
 }
 
+/**
+ * A place in the app's language: Copenhagen in, Kopenhagen out on a Dutch phone
+ * (Hidde, 2026-12-28, "Ja, bouwen"; Airbnb and AllTrails, CONVENTIONS.md "A place's
+ * name in the reader's language"; SpeciesSearch.swift PlaceShown). The feed carries
+ * the names on its city facets (browse.json `names`, data/place-names.json). Printed
+ * only: the English name stays the key that is grouped by, stored and sent, so a row
+ * from the server (a post's place, an ambassador's) is looked up by it too. No name in
+ * the language, or a snapshot from before the field, prints the English one.
+ */
+object PlaceShown {
+    @Volatile private var rows: Map<String, Map<String, String>> = emptyMap()
+    /** A test's language; the app always follows the phone (SpeciesShown.language). */
+    @Volatile private var pinned: String? = null
+    private val language: String get() = pinned ?: SpeciesShown.language
+
+    /** Called once per catalogue; the language is read when a screen asks, as for species. */
+    fun load(cities: List<Facet>, language: String? = null) {
+        rows = cities.filter { it.names.isNotEmpty() }.associate { it.name to it.names }
+        pinned = language
+    }
+
+    /** Our English place name in, the printed name out. */
+    fun name(english: String): String = rows[english]?.get(language)?.takeIf { it.isNotBlank() } ?: english
+
+    /** "Denmark" in, "Denemarken" out: the phone's own list of countries. */
+    fun country(english: String): String {
+        val lang = language
+        if (lang == "en") return english
+        val code = app.ancienttrees.ui.PinStart.code(english) ?: return english
+        return java.util.Locale("", code).getDisplayCountry(java.util.Locale(lang)).ifEmpty { english }
+    }
+}
+
+/** The place as a screen prints it (PlaceShown). Never a key: group, store and send `city`. */
+val Tree.shownCity: String get() = PlaceShown.name(city)
+val Tree.shownCountry: String get() = PlaceShown.country(country)
+
 /** The species as a screen prints it (SpeciesShown). Never a key: group, filter and save by commonName. */
 val Tree.shownCommonName: String get() = SpeciesShown.name(commonName)
 

@@ -22,6 +22,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.shownCity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -221,7 +222,7 @@ fun ContributeSheet(
                         Header(stringResource(R.string.about_this_tree))
                         Column(group.then(cell), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                             Text(about.name, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = brand.ink)
-                            Text(about.city, fontSize = 13.sp, color = brand.inkSoft)
+                            Text(about.shownCity, fontSize = 13.sp, color = brand.inkSoft)
                         }
                         Spacer(Modifier.height(20.dp))
                         Field(where, { where = it }, stringResource(R.string.where_really))

@@ -4,6 +4,8 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.shownCity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -276,7 +278,7 @@ private fun PopularPhoto(p: ProfileStats.Popular, t: Tree, open: () -> Unit) {
         }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
-            Text(t.city, fontSize = 13.sp, color = brand.inkSoft)
+            Text(t.shownCity, fontSize = 13.sp, color = brand.inkSoft)
         }
         Row(Modifier.padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             Icon(Sym.HeartFill, null, tint = brand.moss, modifier = Modifier.size(18.dp))
@@ -352,7 +354,7 @@ private fun Oldest(trees: List<Tree>, next: Pair<Tree, Double>?, open: (Tree) ->
         trees.forEachIndexed { i, t ->
             if (i > 0) Line()
             TreeRow(
-                t, listOfNotNull(t.cardAge, t.city),
+                t, listOfNotNull(t.cardAge, t.shownCity),
                 Modifier.clickable(role = Role.Button) { open(t) }.testTag(if (i == 0) "stats-oldest" else "stats-oldest-${i + 1}"),
                 if (trees.size > 1) i + 1 else null,
             )
@@ -415,7 +417,7 @@ private fun FindSpecies(k: ProfileStats.Kind, host: PeopleHost, mine: Boolean, o
     ) {
         val slide = LocalSheetClose.current
         Box(Modifier.padding(top = 18.dp).statsBox()) {
-            TreeRow(t, listOfNotNull(near?.let { EmptyPlace.distance(it.second) }, t.city), Modifier.clickable(role = Role.Button) { slide { tapped("find-tree", mine); close(); host.openTree(t) } }.testTag("species-find-tree"))
+            TreeRow(t, listOfNotNull(near?.let { EmptyPlace.distance(it.second) }, t.shownCity), Modifier.clickable(role = Role.Button) { slide { tapped("find-tree", mine); close(); host.openTree(t) } }.testTag("species-find-tree"))
         }
     }
 }
@@ -474,7 +476,7 @@ private fun LooksAfter(places: List<ProfileStats.Looks>) {
             Row(Modifier.fillMaxWidth().padding(14.dp).semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Icon(Sym.VerifiedFill, null, tint = brand.moss, modifier = Modifier.size(32.dp))
                 Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Text(p.place, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink)
+                    Text(PlaceShown.name(p.place), fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 15.sp, color = brand.ink)
                     monthOf(p.since)?.let { Text(stringResource(R.string.stats_since, it), fontSize = 13.sp, color = brand.inkSoft) }
                 }
             }

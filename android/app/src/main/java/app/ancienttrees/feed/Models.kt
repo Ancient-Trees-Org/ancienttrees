@@ -232,6 +232,8 @@ data class Facet(
     val name: String,
     val face: String?,
     val aka: List<String> = emptyList(),
+    /** Cities only: the name per app language where it differs from ours, for printing (PlaceShown). */
+    val names: Map<String, String> = emptyMap(),
     val popularity: Int = 0,
     /** Cities only: the people named as its ambassadors, and whether an unnamed one holds the seat. */
     val ambassadors: List<CityAmbassador> = emptyList(),
@@ -290,6 +292,7 @@ data class Catalogue(
     init {
         // A catalogue without the species dictionary (a copy, a test) keeps the names it had.
         if (directory.isNotEmpty()) SpeciesShown.load(directory)
+        browse?.cities?.takeIf { it.isNotEmpty() }?.let { PlaceShown.load(it) }
     }
 
     // The iPhone's indexes (Kit/Catalogue.swift), built once per catalogue.

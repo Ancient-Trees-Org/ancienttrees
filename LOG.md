@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 session: the apps say Kopenhagen to a Dutch reader
+
+- **iPhone and Android print a place, and its country, in the phone's language** (Hidde: "Ja, bouwen"): on the tree page, the tiles, the feed, badges, notifications, the map and the search. Searching works on both names. Android is on main, for the version after build 18. The iPhone part is finished on branch place-names-apps and goes in after 1.1.1.
+- **901 of our 1,395 places have another name in at least one of the eight languages.** They come from Wikidata, read by eye, with the wrong ones corrected by hand (scripts/place_names.py). No name known means the English one.
+- The English name stays what we store, group and send. The title of a reader's own tree ("A tree in Copenhagen") keeps the words it was saved with. American states stay English.
+- The website is unchanged: its translated pages are parked.
+- A new check refuses a screen that prints the English name (qa `check_the_apps_print_places_in_the_readers_language()`).
+
 ## 2026-12-28 reader judge: the Stow door yews get a sunlit lead
 
 - **A reader's photograph of the north door yews of St Edward's, Stow-on-the-Wold (stw_001) now leads its page**: both trunks framing the arched door in sun with their full summer crown, no people. My look and the blind look matched it on the trunks themselves (the right trunk's swollen base, the left trunk's root flare); the three earlier photographs sit in the gallery. Filed as summer (`green`); the photo mail is handled by flush_mail.

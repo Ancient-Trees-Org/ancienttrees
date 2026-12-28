@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28: the apps print a place under the name its reader uses
+
+Hidde walked through the Dutch Android app, saw every city label in English while the map under it said the Dutch name, and asked whether the others translate them. Airbnb and AllTrails do. "Ja, bouwen", for the two apps. This lifts the rule of 2026-12-14 that city and place names are never translated. Only what is printed changes: the English name stays the key that is stored, sent and grouped by, and the website stays as it is. The country beside a city went along, or a Dutch phone would read "Kopenhagen, Denmark". What a phone already stored for a tree of your own ("A tree in Copenhagen") keeps its words.
+
 ## 2026-12-28: three checks lighter, and the reader, research, photo and digest rules say only what holds today
 
 After hearing which checks cost more than they found, Hidde said: "Pas ze aan". The iPhone button test left GitHub (16 of its last 30 runs red, at least 9 only because no Mac was free) for a half a night on his own Mac (scripts/ios_buttons.py); the fresh-eyes review went from daily to weekly, as one list the Mac's night shift works off (scripts/review_due.py); a soft or heavy photograph is named on that list and no longer red, one that does not load is. No check was removed.

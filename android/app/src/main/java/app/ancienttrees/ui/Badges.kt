@@ -5,6 +5,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -66,7 +67,7 @@ fun AmbassadorBadge(
         ) {
             Icon(Sym.VerifiedFill, null, tint = brand.moss, modifier = Modifier.size((size + 2).dp))
             Text(
-                ambassadorLabel(places.map { it.placeName }, compact), color = brand.moss, fontSize = size.sp,
+                ambassadorLabel(places.map { PlaceShown.name(it.placeName) }, compact), color = brand.moss, fontSize = size.sp,
                 fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis,
             )
         }

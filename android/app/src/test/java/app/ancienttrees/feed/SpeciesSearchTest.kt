@@ -143,4 +143,31 @@ class SpeciesSearchTest {
         val row = """{"version":"v1","count":1,"trees":[{"id":"a1","name":"The Oak","titles":{"nl":"De eik"},"species":"Oak","lat":52.1,"lng":5.2,"city":"Baarn","city_slug":"baarn","country":"Netherlands","story":"Old.","url":"/baarn/oak"}]}"""
         assertEquals("De eik", FeedParser.trees(row).rows.single().shownName("nl"))
     }
+
+    // Hidde's walk through the Dutch app, 2026-12-28: the map said Kopenhagen, the
+    // photograph Copenhagen. The key stays English, whatever is printed, and a feed
+    // from before `names` opens and prints the English one.
+    @Test fun aDutchPhonePrintsThePlaceInDutchAndKeepsTheKey() {
+        val feed = """{"version":"v1","collections":[],"countries":[],"cities":[
+            {"slug":"copenhagen","name":"Copenhagen","aka":["Kopenhagen"],"names":{"nl":"Kopenhagen","ja":"コペンハーゲン"}},
+            {"slug":"baarn","name":"Baarn"}]}"""
+        val cities = FeedParser.browse(feed).cities
+        try {
+            PlaceShown.load(cities, "nl")
+            assertEquals("Kopenhagen", PlaceShown.name("Copenhagen"))
+            assertEquals("Baarn", PlaceShown.name("Baarn"))
+            assertEquals("Nowhere we map", PlaceShown.name("Nowhere we map"))
+            assertEquals("Denemarken", PlaceShown.country("Denmark"))
+            assertEquals("Copenhagen", cities.first().name)
+            assertEquals("Kopenhagen, Denemarken", app.ancienttrees.ui.ShareCard.place("Copenhagen", "Denmark"))
+            PlaceShown.load(cities, "ja")
+            assertEquals("コペンハーゲン", PlaceShown.name("Copenhagen"))
+            PlaceShown.load(cities, "fr")
+            assertEquals("Copenhagen", PlaceShown.name("Copenhagen"))
+            PlaceShown.load(cities, "en")
+            assertEquals("Copenhagen, Denmark", app.ancienttrees.ui.ShareCard.place("Copenhagen", "Denmark"))
+        } finally {
+            PlaceShown.load(emptyList())
+        }
+    }
 }

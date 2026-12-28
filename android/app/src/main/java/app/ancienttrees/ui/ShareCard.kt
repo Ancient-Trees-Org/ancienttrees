@@ -12,6 +12,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
 import android.content.ClipData
 import android.content.Context
 import android.content.Intent
@@ -66,7 +67,7 @@ object ShareCard {
 
     /** "Heemstede, Netherlands", and only "Singapore" where city and country are one. */
     fun place(city: String, country: String?): String =
-        if (country.isNullOrEmpty() || country == city) city else "$city, $country"
+        if (country.isNullOrEmpty() || country == city) PlaceShown.name(city) else "${PlaceShown.name(city)}, ${PlaceShown.country(country)}"
 
     /** The card, never null: a tree whose photograph has gone missing still gets one, with its species mark. */
     fun render(context: Context, photo: Bitmap?, name: String, place: String?, species: String? = null): Bitmap {

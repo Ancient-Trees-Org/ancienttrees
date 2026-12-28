@@ -15,6 +15,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -163,7 +164,7 @@ private fun PersonRow(name: String, profile: String?, place: String, last: Boole
             Text(name, fontFamily = BrandFace, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, color = brand.ink)
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    stringResource(R.string.amb_role, place) + if (last) " · " else "",
+                    stringResource(R.string.amb_role, PlaceShown.name(place)) + if (last) " · " else "",
                     fontFamily = BrandFace, fontSize = 12.sp, color = brand.inkSoft,
                 )
                 if (last) AmbassadorSeat(place, seated = true, link = true)
@@ -221,8 +222,8 @@ private fun AmbassadorSeat(place: String, seated: Boolean, link: Boolean) {
             Text(
                 when {
                     asked -> stringResource(R.string.discover_request_sent)
-                    seated -> stringResource(R.string.amb_become_a, place)
-                    else -> stringResource(R.string.amb_become_the, place)
+                    seated -> stringResource(R.string.amb_become_a, PlaceShown.name(place))
+                    else -> stringResource(R.string.amb_become_the, PlaceShown.name(place))
                 },
                 fontFamily = BrandFace,
                 fontWeight = FontWeight.Medium,
@@ -246,7 +247,7 @@ private fun AmbassadorSeat(place: String, seated: Boolean, link: Boolean) {
             )
         } else {
             BrandSheet(
-                title = if (seated) stringResource(R.string.amb_title_seated, place) else stringResource(R.string.discover_amb_title, place),
+                title = if (seated) stringResource(R.string.amb_title_seated, PlaceShown.name(place)) else stringResource(R.string.discover_amb_title, PlaceShown.name(place)),
                 icon = Sym.Verified,
                 message = stringResource(R.string.discover_amb_message),
                 points = listOf(
