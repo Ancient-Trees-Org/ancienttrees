@@ -20,7 +20,8 @@ The first five are bundled: at most one of each kind a day. The sources behind
 each kind: CONVENTIONS.md "Asking for notifications".
 
 THE CAPS: two a day in total, nothing between 21:00 and 9:00 on the phone's
-clock. What does not go now waits and is bundled with what comes after.
+clock. What does not go now waits and is bundled with what comes after. A heart
+or a follower somebody already saw in Activity while it waited is not sent.
 
 Never: marketing, a name whose profile is private, anybody who is blocked.
 
@@ -240,6 +241,14 @@ def since(rows, at, now, tz, field="created_at"):
     return [r for r in rows if when(r[field]) > when(at)]
 
 
+def unseen(rows, s):
+    """Without what stood in Activity when they last opened it: hearts and
+    followers, the two that list shows (supabase/follow-activity.sql). Hidde,
+    2026-12-28: a follower he had seen in the app the evening before."""
+    at = s.get("activity_seen_at")
+    return [r for r in rows if not at or when(r["created_at"]) > when(at)]
+
+
 def plan(s, tz, now, trees, likes, notes, followers, posts, told_today=(), saved=()):
     """What this account is told now: [(kind, key, args, title, link, claim)],
     most important first, inside the caps. Pure, so it is tested without a server.
@@ -268,7 +277,7 @@ def plan(s, tz, now, trees, likes, notes, followers, posts, told_today=(), saved
             out.append(("tree", "trees", {"n": len(fresh)}, fresh[:3], "/activity", claim))
 
     if s.get("reactions", True) and "reactions" not in told_today:
-        l, n = since(likes, s["reactions_at"], now, tz), since(notes, s["reactions_at"], now, tz)
+        l, n = unseen(since(likes, s["reactions_at"], now, tz), s), since(notes, s["reactions_at"], now, tz)
         people = len({r.get("who_id") for r in l})
         claim = {"reactions_at": stamp}
         if l and n:
@@ -286,7 +295,7 @@ def plan(s, tz, now, trees, likes, notes, followers, posts, told_today=(), saved
                        ("reactions", "likes", {"n": people}, None, "/activity", claim))
 
     if s.get("followers", True) and "followers" not in told_today:
-        f = since(followers, s["followers_at"], now, tz)
+        f = unseen(since(followers, s["followers_at"], now, tz), s)
         claim = {"followers_at": stamp}
         if len(f) == 1:
             out.append(("followers", "follower", {"who": f[0]["who"]}, None, "/activity", claim))
@@ -725,6 +734,8 @@ def main(argv):
     seen = {u: max((p["updated_at"] for p in phones[u]), key=when) for u in awake}
     got, names = gather(awake, oldest), titles()
     world = {"trees": push_trees.trees(), "new": just_added(now), "opens": push_trees.popular()}
+    for r in _in("/rest/v1/profiles?select=user_id,activity_seen_at&activity_seen_at=not.is.null&order=user_id", "user_id", awake):
+        settings[r["user_id"]]["activity_seen_at"] = r["activity_seen_at"]
     miles = {r["user_id"]: r["units"] == "mi" for r in _in(
         "/rest/v1/profiles?select=user_id,units&units=not.is.null&order=user_id", "user_id", awake)}
     count, gone, failed, went = {}, 0, 0, {}

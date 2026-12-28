@@ -69,6 +69,44 @@ class Push(unittest.TestCase):
         old = ev(at="2026-12-16T10:00:00+00:00")
         self.assertEqual(plan(settings(), likes=[old], notes=[old], followers=[old], posts=[old]), [])
 
+    def test_what_they_saw_in_activity_is_not_told_again(self):
+        # Hidde, 2026-12-28: Jill followed him at 18:07, the day's two were gone, he saw it
+        # in Activity at 21:49 and the notification still came at 9:01 the next morning.
+        s = settings(activity_seen_at="2026-12-18T11:00:00.5+00:00")
+        late = ev(who="Bo", at="2026-12-18T11:30:00+00:00", who_id="u2")
+        self.assertEqual(plan(s, likes=[ev()], followers=[ev()]), [])
+        got = plan(s, likes=[ev(), late], followers=[ev(), late])
+        self.assertEqual([(g[1], g[2]["who"]) for g in got], [("like", "Bo"), ("follower", "Bo")])
+        # Activity does not list notes or shared trees: those still go.
+        self.assertEqual([g[1] for g in plan(s, likes=[ev()], notes=[ev()], posts=[ev()])], ["note", "post"])
+
+    def test_the_run_reads_when_activity_was_opened(self):
+        from unittest import mock
+        now = datetime.datetime.now(P.UTC)
+        ago = lambda h: (now - datetime.timedelta(hours=h)).isoformat()
+        tz = next(z for z in ("UTC", "Asia/Tokyo", "America/New_York", "Pacific/Auckland") if not P.quiet(now, z))
+        for opened, told in ((ago(1), 0), (ago(3), 1), (None, 1)):
+            sent = []
+
+            def req(path, method="GET", body=None, prefer=None):
+                if method != "GET":
+                    return None
+                if "push_tokens" in path:
+                    return [{"token": "t", "user_id": "me", "platform": "ios", "lang": "en", "tz": tz, "updated_at": ago(1)}]
+                if "push_settings" in path:
+                    return [settings(user_id="me", **{k: ago(9) for k in ("saved_at", "nearby_at", "reactions_at", "followers_at", "following_at")})]
+                if "activity_seen_at" in path:
+                    return [{"user_id": "me", "activity_seen_at": opened}] if opened else []
+                if "follows?" in path and "followee=in" in path:
+                    return [{"follower": "jill", "followee": "me", "created_at": ago(2)}]
+                return []
+            with mock.patch.object(P, "_req", req), mock.patch.object(P, "switched_on", lambda: True), \
+                    mock.patch.object(P, "trees_share", lambda: 0), mock.patch.object(P, "is_ours", lambda u: False), \
+                    mock.patch.dict(os.environ, {"SUPABASE_SERVICE_KEY": "x"}), mock.patch("builtins.print"), \
+                    mock.patch.object(P, "senders", lambda: {"ios": lambda t, m: sent.append(m) or "ok"}):
+                self.assertEqual(P.main(["--send"]), 0)
+            self.assertEqual(len(sent), told, opened)
+
     def test_each_switch_stops_only_its_own(self):
         kinds = dict(tree_live="tree", reactions="reactions", followers="followers", following="following",
                      saved_photo="saved")
