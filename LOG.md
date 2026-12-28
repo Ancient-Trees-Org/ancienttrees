@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 session: the night agent is off
+
+- **The night run on GitHub no longer starts an agent** (Hidde). Mail, photographs, approved batches and the deploy run on every two hours. The reader judge now reads the notes under our trees too, and a note left unread for 12 hours wakes it.
+- **No new trees of our own** unless there is a press appointment. Readers' trees and tips go on as before.
+
 ## 2026-12-28 session: the Google and mail rules cleaned up
 
 - No product change. Both files now hold only what is true today, checked against the code (Hidde: "Put them live"). The night run and the reader judge read rules/mail.md too. The other files in rules/ still carry replaced rules.

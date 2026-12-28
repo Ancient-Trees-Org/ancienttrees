@@ -166,24 +166,13 @@ SUPPLY_PAUSED = False
 # already verified on the shelf, reader work, outreach and depth go on.
 # False lifts it.
 OWN_RESEARCH_PAUSED = True
-# Open again for these countries only (Hidde, 2026-12-10: "zwitserland en
-# noorwegen en zweden doen daar is money", "en luxemburg"): rich countries
-# with thin coverage (Zurich 6 trees, Basel/Bern/Lucerne/Lugano none, Norway
-# 7), filled before big-name press there. Their new trees also get web
-# pages (data/app-first-released.json), as the UK's did before the Guardian.
-# Australia joined 2026-12-11 (Hidde: "Alleen Australië", after the country
-# table showed 871 new phones in 30 days against 123 trees and almost no
-# press). App first as usual: its new trees are in the app at once, web
-# pages only when a reader adds to them.
-# Canada joined the same day (Hidde: "ja open canada"): 318 new phones in 30
-# days, 8 per million people against Australia's 32, and 71 trees with 11
-# photographs, mostly Ottawa. App first, like Australia.
-# New Zealand joined 2026-12-15 (Hidde: "new zealand only has 25 trees - is
-# there room for a potential run ? if so do it in a diffrerent chat"): about
-# 91 new phones in 30 days for 5.2 million people, and a press list on hold
-# until there is more to show. App first, like Australia and Canada.
-RESEARCH_OPEN_COUNTRIES = {"Switzerland", "Norway", "Sweden", "Luxembourg", "Australia", "Canada",
-                           "New Zealand"}
+# Opened per country, only for a press appointment there (Hidde, 2026-12-28: "er
+# hoeven wat mij betreft geen nieuwe bomen bij tenzij we weer een pers afspraak
+# hebben", "ik wil vooral meer lezerfotos en het natuurlijk laten vullen"). It
+# held Switzerland, Norway, Sweden, Luxembourg, Australia, Canada and New
+# Zealand from 2026-12-10 to 2026-12-28. Add the country, e.g. {"Canada"}, and a
+# session runs the pass; take it out after the piece. App first as usual.
+RESEARCH_OPEN_COUNTRIES = set()
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

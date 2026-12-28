@@ -45,8 +45,8 @@ Google demoted the site on 2026-09-28 for scaled content. It is algorithmic: Man
 - **Pace: 25 a day** (`PACE_HARD_CAP`; preflight and `preflight.py --pace` at the push). A reader's tree and an app-only tree never count, so today it guards the day app first ends.
 - Findable means a photograph, a confirmed pin, or a small named site (`location_site`, at most 50 m, never a park or campus) plus a recognition line. The rule lives once, in scripts/findable.py. What binds today is that a tree can be told apart: photograph, confirmed pin or recognition line.
 - When a place grows, its intro and meta grow with it.
-- Focus countries: `FOCUS_COUNTRIES` in passcheck.py. Where our own research is open: `RESEARCH_OPEN_COUNTRIES` in findable.py.
+- Focus countries: `FOCUS_COUNTRIES` in passcheck.py. No new trees of our own without a press appointment (rules/runs.md rung 5).
 
-### Enrichment, on the kept set only
+### Enrichment
 
-`python3 scripts/enrich.py --next`, `--brief <city>[+<city>...]`, `--apply` (data/index-kept.json; it refuses a measurement or access line without a source). Per tree, in order: photograph, measurements with the register link, visiting facts, a real best_time, a recognition line. The night run may approve photographs after looking at the pixels, the exposure score and what settles the trunk, otherwise `held`; the digest lists each approval with its reversal command.
+No standing passes since 2026-12-28 (rules/runs.md rung 5). For a session that needs it: `python3 scripts/enrich.py --next`, `--brief <city>`, `--apply` (data/index-kept.json; it refuses a measurement or access line without a source).

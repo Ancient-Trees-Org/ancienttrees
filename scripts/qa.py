@@ -1118,20 +1118,24 @@ def check_notes_are_read_before_they_are_marked_read():
     Found 2026-10-25: the knock ran `tree_notes.py --new --seen` into the
     Actions log, so every note was marked read and no run ever saw one; Hidde:
     "fix the tree notes bug so the night run actually reads new notes". The
-    knock may count them (--waiting); --seen belongs to the agent at rung 1,
-    and the night run's work gate must still count unread notes as work.
+    knock may count them (--waiting); --seen belongs to the agent that read them:
+    the reader judge since 2026-12-28, when Hidde stopped the night run. Its
+    brief must read them and its poll must wake it for one left waiting.
     Removing this check needs Hidde.
     """
     root = Path(__file__).resolve().parent.parent
     flow = (root / ".github/workflows/nightly.yml").read_text(encoding="utf-8")
-    gate = root / "scripts/claude_gate.py"
     out = []
     if re.search(r"^\s*python3 scripts/tree_notes\.py[^\n]*--seen", flow, re.M):
         out.append(".github/workflows/nightly.yml marks tree notes read in a shell step; only the "
                    "run that read them may (rung 1, tree_notes.py --new then --seen).")
-    if not gate.exists() or "unread_notes()" not in gate.read_text(encoding="utf-8"):
-        out.append("scripts/claude_gate.py no longer counts unread notes as work, so a note could "
-                   "wait for a slot (Hidde, 2026-10-25).")
+    brief = (root / "BRIEF_READER_JUDGE.md").read_text(encoding="utf-8")
+    if "tree_notes.py --new" not in brief or "--seen" not in brief:
+        out.append("BRIEF_READER_JUDGE.md no longer has the judge read new notes on trees "
+                   "(tree_notes.py --new, then --seen), and nobody else does.")
+    if "tree_notes.unread()" not in (root / "scripts/reader_poll.py").read_text(encoding="utf-8"):
+        out.append("scripts/reader_poll.py no longer wakes the judge for a note left unread, so "
+                   "one could wait for days (Hidde, 2026-10-25).")
     return out
 
 

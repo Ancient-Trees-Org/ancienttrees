@@ -40,6 +40,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # the four slots come back by restoring the set below.
 # SLOT_HOURS = {0, 1, 6, 7, 12, 13, 18, 19}
 SLOT_HOURS = {0, 1}
+# OFF SINCE 2026-12-28 (Hidde: "volgens mij kan de nachtrun dan helemaal
+# stoppen"). Readers' work is the reader judge's, notes included; press, mail
+# and tests are the Mac's; and no trees of our own are added without a press
+# appointment, so the window had nothing left (about 20 starts in two days,
+# most of them "nothing to ship"). Every cheap step of the knock runs on.
+# True brings the slot above back.
+AGENT_ON = False
 SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
 READER_WORK_STARTS_WINDOW = False
 
@@ -98,6 +105,9 @@ def unread_notes():
 
 
 def main():
+    if not AGENT_ON:
+        print("claude gate: skip, the night agent is off (AGENT_ON, Hidde 2026-12-28); the cheap steps ran")
+        return 1
     reasons = []
     hour = datetime.datetime.now(datetime.timezone.utc).hour
     if hour in SLOT_HOURS:
@@ -106,12 +116,14 @@ def main():
     # (reader-judge.yml, within about 15 minutes), so they no longer start a
     # night window: two agents judged the same rows (Hidde, 2026-11-24, "Alleen
     # 1 en 2"). What slips past the judge turns red in reader_backlog.py after
-    # 24 hours and is rung-2 work in the next fixed slot. Notes on trees stay:
-    # only the night run reads them. READER_WORK_STARTS_WINDOW = True undoes it.
-    checks = [("unread note(s) on trees", unread_notes())]
+    # 24 hours and is rung-2 work in the next fixed slot. Notes on trees are the
+    # judge's too since 2026-12-28 (one plain note started a whole window).
+    # READER_WORK_STARTS_WINDOW = True undoes both.
+    checks = []
     if READER_WORK_STARTS_WINDOW:
         checks = [("app photograph(s) in the queue", sighting_queue()),
-                  ("submission(s) sent since the last knock", fresh_submissions())] + checks
+                  ("submission(s) sent since the last knock", fresh_submissions()),
+                  ("unread note(s) on trees", unread_notes())]
     for label, n in checks:
         if n is None:
             reasons.append("could not read %s, so looking" % label.split("(s)")[0].strip())

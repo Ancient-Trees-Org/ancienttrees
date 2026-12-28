@@ -48,13 +48,13 @@ DECISIONS.md / RULINGS.md  the why                        REVIEW.md         fres
 
 ## Step 0: pick the work (the ladder)
 
-Take the first rung that applies; append what you did to LOG.md, newest first. Commands and exceptions per rung: rules/runs.md, which the night run reads in full.
+Take the first rung that applies; append what you did to LOG.md, newest first. Commands and exceptions per rung: rules/runs.md. The night agent on GitHub is off since 2026-12-28, so this is a session's order.
 
-1. **What readers sent.** The reader judge owns photographs, trees, reports and feedback. The night run takes only notes on trees and what `python3 scripts/reader_backlog.py` calls late.
+1. **What readers sent.** The reader judge owns photographs, trees, reports, feedback and notes. A session takes what `python3 scripts/reader_backlog.py` calls late.
 2. **Something is broken.** `python3 scripts/health.py` exits 1: site, CI, app crashes, web errors, open BUG rows, a red cell in the quality line. Dive in unasked. A reader who says something does not work is a bug, never Hidde's call.
 3. **Something published is wrong**: a fallen tree, a wrong pin, a false fact.
 4. **Outreach.** One mail batch as a draft when none waits for his word, then sourcing contacts. Nothing is sent without his yes. No new press mail before 2027-01-05 unless he lets a list out by name. The night run does nothing with Reddit.
-5. **Trees.** Our own research is paused except in the countries in `RESEARCH_OPEN_COUNTRIES` (scripts/findable.py). A reader's or ambassador's tip is always finished. Writing what is already verified goes on.
+5. **Trees.** No new trees of our own unless there is a press appointment; the map fills with what readers send, so work on getting more reader photographs. A reader's or ambassador's tip is always finished.
 6. **Registers**, licence first.
 7. **Photos and depth** on published places with demand.
 8. **Recognition lines**: `python3 scripts/recognise.py --stuck`.
