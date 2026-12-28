@@ -299,6 +299,13 @@ export const EDIT_TREE_JS = `
     }).catch(function() { done(false); });
   }
 
+  // A file goes with its large copy, when there is one (sightings-large).
+  function dropFile(p, s) {
+    ['sightings', 'sightings-large'].forEach(function(b) {
+      fetch(SB + '/storage/v1/object/' + b + '/' + p, { method: 'DELETE', headers: headers(s) }).catch(function() {});
+    });
+  }
+
   // One photograph: large, Taken in, and Delete for a further one.
   var viewing = null;
   dlg.addEventListener('click', function(e) {
@@ -344,7 +351,7 @@ export const EDIT_TREE_JS = `
         row.extra_photos = files.length ? files : null;
         row.extra_photo_months = anyMonth ? ms : null;
         var s = session();
-        if (s && gone) fetch(SB + '/storage/v1/object/sightings/' + gone, { method: 'DELETE', headers: headers(s) }).catch(function() {});
+        if (s && gone) dropFile(gone, s);
         photoDlg.close();
         paintPhotos();
       });
@@ -371,6 +378,7 @@ export const EDIT_TREE_JS = `
                      'Content-Type': 'image/jpeg', 'x-upsert': 'true' }
         }).then(function(r) {
           if (!r.ok) throw new Error('upload');
+          if (window.atSendLarge) window.atSendLarge(blob, path, SB, KEY, s.access_token);
           var ms = (row.extra_photo_months || []).slice(0, files.length);
           while (ms.length < files.length) ms.push(null);
           var d = taken ? new Date(taken) : null;
@@ -401,7 +409,7 @@ export const EDIT_TREE_JS = `
       }).then(function(r) {
         if (!r.ok) throw new Error(r.status);
         [gone.photo, gone.sign_photo].concat(gone.extra_photos || []).filter(Boolean).forEach(function(p) {
-          fetch(SB + '/storage/v1/object/sightings/' + p, { method: 'DELETE', headers: headers(s) }).catch(function() {});
+          dropFile(p, s);
         });
         // And the lead's public copy (2026-12-23: it stayed).
         if (gone.photo) fetch(SB + '/storage/v1/object/shared-sightings/' + gone.photo, { method: 'DELETE', headers: headers(s) }).catch(function() {});

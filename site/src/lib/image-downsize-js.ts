@@ -18,6 +18,8 @@
 // should do by default, and the one place a geotag would have been useful,
 // deciding which of two trunks a picture shows, is answered by which page the
 // person was standing on when they pressed the button.
+import { switchOn } from "./switches";
+
 export const DOWNSIZE_JS = `
 <script>
 // A SCREENSHOT OF A PHOTOGRAPH (Hidde, 2026-12-20). Two opposite edges carry plain
@@ -98,7 +100,13 @@ window.atDownsize = function(file, maxEdge, done, tree) {
     c.height = Math.round(h * scale);
     c.getContext("2d").drawImage(src, 0, 0, c.width, c.height);
     if (release) release();
-    function send(x) { x.toBlob(function(b) { done(b); }, "image/jpeg", 0.8); }
+    function send(x) {
+      x.toBlob(function(b) {
+        // Only the whole photograph has a large twin: one cut out of a screenshot is all there is.
+        if (b && x === c && maxEdge < 3000 && side >= 2000) b.atLarge = file;
+        done(b);
+      }, "image/jpeg", 0.8);
+    }
     var r = tree && window.atPhotoBetweenBands(c);
     if (!r) { send(c); return; }
     window.atAskOwnPhoto(function(yes) {
@@ -121,6 +129,22 @@ window.atDownsize = function(file, maxEdge, done, tree) {
   };
   img.onerror = function() { URL.revokeObjectURL(url); done(null); };
   img.src = url;
+};
+// A LARGE COPY BESIDE IT, as the apps keep one (Hidde, 2026-12-28: "Waarom zetten
+// we het niet gewoon aan voor al onze accounts overal?"; Kit/LargePhotos.swift).
+// Called once the small file has landed, at the same path in the private bucket
+// sightings-large (supabase/large-photos.sql). Nobody waits for it and a failure
+// says nothing. Not over mobile data, where the browser tells us so.
+window.atSendLarge = function(blob, path, base, key, token) {
+  var file = blob && blob.atLarge, net = navigator.connection || {};
+  if (!file || !${switchOn("large_photos")} || net.saveData || net.type === "cellular") return;
+  blob.atLarge = null;
+  window.atDownsize(file, 3000, function(big) {
+    if (big) fetch(base + "/storage/v1/object/sightings-large/" + path, {
+      method: "POST", body: big,
+      headers: { "apikey": key, "Authorization": "Bearer " + token, "Content-Type": "image/jpeg", "x-upsert": "true" }
+    }).catch(function() {});
+  });
 };
 // THE DAY IT WAS TAKEN, read before the re-encode above throws the EXIF away
 // (Hidde, 2026-11-19: "het gat dat de tijd niet wordt opgeslagen van input").

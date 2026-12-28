@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { DATA } from "./data-dir";
 
-export type SwitchName = "plus_ask" | "android_review_question" | "signin_wall" | "mail_consent" | "apple_sheet" | "push";
+export type SwitchName = "plus_ask" | "android_review_question" | "signin_wall" | "mail_consent" | "apple_sheet" | "push" | "large_photos";
 
 let cached: Record<string, unknown> | null = null;
 

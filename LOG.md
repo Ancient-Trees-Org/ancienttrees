@@ -7,7 +7,8 @@
 - **Checked first:** the test account sent a 3.3 MB photograph, read it back whole, was refused in somebody else's folder, and removed it.
 - **Can the storage take it:** yes. 2,974 files, 2.54 GB today; 43 photographs a day over the last two weeks, at 2.9 MB about 4 GB a month, of the 100 GB in the plan. Nothing downloads the large copies yet.
 - **Privacy page:** says every photograph is kept "in a larger size as well".
-- **Still small:** photographs sent through the website (it shrinks to 1,600). Next. The storage warning at 70% follows too.
+- **The website too:** a photograph sent from a tree page, the add form or Edit now goes with its large copy (`atSendLarge` in image-downsize-js.ts), except over mobile data where the browser says so. Removing a photograph or a tree removes its large copy. Tested in Chrome: 3024 by 4032 went as 1200 by 1600 and 2250 by 3000; a small original gets no second file.
+- **Follows:** the storage warning at 70%.
 ## 2026-12-28 reader judge: the No Face tree in Toronto is a river birch
 
 - **Toronto, tro_014 (the No Face Tree of Kew Gardens):** the reader who added it set its species to River Birch in Edit tree; it now reads "River Birch (Betula nigra)" instead of an unknown broadleaf. The dark, scaly lower trunk in their photograph fits an older river birch. Their Pending clears with the deploy.
