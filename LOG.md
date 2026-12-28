@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 reader judge: a first photograph for the Cathays Cemetery deodar, two winter photos in Madrid
+
+- The Cathays Cemetery deodar in Cardiff (crd_009) has its first photograph: the whole tree in its round bed, with the fresh wound of the limb lost this year that the recognition line names. The publish script moved the pin 249 m to the photo's coordinate and called it confirmed; I put it back on the Cardiff Parks register grid reference (ST 18243 78634), approximate as before, because the app sent no location kind with it (older build) and the register places the tree behind the chapels.
+- Into the gallery, behind the leads: a winter photo of the Botanic Garden cypress (mad_005; two visitors stand in front of the trunk, so not the lead) and a bare view up the Caucasian zelkova's crown (mad_006). The blind look could not match a trunk on either and nothing speaks against them.
+- Nothing else waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. The 12 `lead` rows in _sightings.json without a hold are all from September and October, our own account's photos or ones already looked at, not readers waiting. reader_backlog --unjudged was empty at the start and the end. preflight 0 problems, i18ncheck clean, qa source checks clean.
+
 ## 2026-12-28 New from visitors shows the best photograph of a visit, not the newest (Hidde)
 
 - The Old Jarrah of Perth stood in New from visitors as a car park with the tree at the back, while the same reader's photograph of the whole trunk led its page. The Feed shows one post per person, tree and 24 hours and took the newest. scripts/feed_publish.py now keeps the one highest on the tree's page (lead first, one without people before one with) and hides the visit's others in the Feed only; the page keeps every photograph. Website and both apps read the same feed. Posts from before today stay as they were, so nobody loses hearts. Tests in scripts/test_feed_publish.py.
