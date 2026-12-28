@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night, late attempt: nothing on the shelf
+
+- No product change. Pulled, no claims standing, `leads.py --ready` 0, own research paused. Merged bos_046 again from the research file and preflight refused it again (slug in REMOVED_TREE_SLUGS); reverted. Its entry in data/research/boston-common-verified.json keeps tempting runs: delete it. Everything else in `passcheck.py --pending` is stale or a duplicate of a live id. Shipped 0 trees; nothing broken.
+
 ## 2026-12-28 morning package: the Old Jarrah Tree in Armadale has its exact spot
 
 - **Perth, the Old Jarrah Tree:** the pin moved 51 m to the walled bed in the carpark and is confirmed. The Perth ambassador marked the bed on an aerial view, and OpenStreetMap has the tree by name about 3 m from there. The access line says it stands in a walled bed. It is out of data/pin-doubts.json, which is empty now.
