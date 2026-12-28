@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 reader judge: Toronto's official tree gets its first photographs, and a No Face tree in Kew Gardens
+
+- **The Kew Gardens Red Oak (Toronto, tro_001) has photographs now, four from one reader.** Before, it had none. The lead shows the whole lower trunk with its long side limb and the Heritage Toronto plaque. The gallery holds the trunk behind the plaque, a view up into the bare crown, and the trunk beside its leaning companion with the gazebo between them. Both looks matched all three gallery photographs by the burr with a dark hollow on the trunk's flank. The pin was already confirmed and stayed.
+- **The plaque was read and used.** The story now says the oak sprouted in the early 1800s, around the signing of Treaty 13 in 1805, and bore its first acorns in the 1850s. It also says Joseph Williams and Jane Henry farmed the land beside it, and their family opened it as the Canadian Kew Gardens in 1879. The plaque's text is in verify_notes, and the plaque is in verified_sources. Its register number matches ours (HT-2021-255-266).
+- **New tree: the No Face Tree of Kew Gardens (tro_014)**, from the same reader. It stands about 150 m from the oak, towards the lake. Somebody painted the masked spirit from Spirited Away into an oval scar on its trunk. It is live with the reader's photograph and their GPS fix. The species is left as unknown broadleaf for readers to name. Its titles are in eight languages.
+- The Toronto intro, meta and question_meta still counted eight or nine trees. The numbers are taken out, so preflight passes.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
 ## 2026-12-28 session with Hidde: pulling down refreshes visibly on Android, and the three dots offer two choices
 
 - **Android: pulling down on the Feed and on Discover shows its spinner** (Hidde on his Samsung: "bij android kan je de feed niet vernieuwen", "op discover gebeurt er ook iets raars"). It did refresh, but the spinner turned behind the header that stays on top. It now comes out from under it, white with our green instead of Material's lilac. Test: PullToRefreshWalk.

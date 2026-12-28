@@ -470,6 +470,119 @@
    "agreed": null
   },
   {
+   "id": "sight:363263d5-80e2-45fb-8f75-ecfe66b7f9b2",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/363263d5-80e2-45fb-8f75-ecfe66b7f9b2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 24,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The oak's whole lower trunk and long side limb with its Heritage Toronto plaque, winter daylight; now the page's first photograph (lead).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:177c900d-9dd1-49c9-b07c-8a3251785323",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/177c900d-9dd1-49c9-b07c-8a3251785323.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The same trunk by its hollow-capped burr, with the Heritage Toronto plaque in front; in the gallery. The plaque was read into the story and verify_notes.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:38916123-a68e-4c05-adad-1eb190cc2d82",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/38916123-a68e-4c05-adad-1eb190cc2d82.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "Looking up the same trunk, the hollow-capped burr at the foot of the frame, into the bare crown; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:cf30f24f-4511-4a13-aba3-91b8753cfcab",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Kew Gardens Red Oak",
+   "city": "Toronto",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/cf30f24f-4511-4a13-aba3-91b8753cfcab.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 5,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The same trunk by its burr, with its leaning companion and the gazebo between; in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c4e0577f-4b80-4153-acdf-25c0732307c1",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "No Face tree",
+   "city": null,
+   "species": null,
+   "photo": "p_a30725b92f30d3f70303155e/C4E0577F-4B80-4153-ACDF-25C0732307C1.jpg",
+   "reader_note": "It is wearing a No Face  costume ",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A park tree in Kew Gardens with No Face painted into an oval scar on its trunk; visible spectacle with a GPS fix at the tree. Live as toronto/tro_014, species left unknown.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

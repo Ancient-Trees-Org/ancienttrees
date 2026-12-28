@@ -14886,8 +14886,60 @@
    "date": "2026-12-28"
   },
   "c4e0577f-4b80-4153-acdf-25c0732307c1": {
-   "outcome": "lead",
-   "date": "2026-12-28"
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "tro_014",
+   "city_slug": "toronto",
+   "file": "tro_014-no-face-tree-of-kew-gardens.jpg",
+   "reason": "new reader tree, live as toronto/tro_014"
+  },
+  "363263d5-80e2-45fb-8f75-ecfe66b7f9b2": {
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "tro_001",
+   "city_slug": "toronto",
+   "file": "tro_001-the-kew-gardens-red-oak.jpg",
+   "reason": "The oak's whole lower trunk and its long side limb, bare in winter daylight, with the Heritage Toronto plaque and a boulder at its foot on the path side; the leaning second oak stands behind it. Species seen: deeply furrowed grey-brown oak bark, a massive single trunk with burls, a few dry oak leave",
+   "lat": 43.6692024403354,
+   "lon": -79.2976675385464,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "177c900d-9dd1-49c9-b07c-8a3251785323": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "tro_001",
+   "city_slug": "toronto",
+   "file": "tro_001-the-kew-gardens-red-oak-177c900d.jpg",
+   "reason": "The oak's trunk from the other side, with the Heritage Toronto plaque titled Kew Gardens Red Oak in the foreground; winter, bare. Species seen: deeply furrowed oak bark on a massive single trunk, dry oak leaves on the grass. Fits the description: the big single trunk with the Heritage Toronto plaque",
+   "lat": 43.6693900839221,
+   "lon": -79.2977370256982,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "38916123-a68e-4c05-adad-1eb190cc2d82": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "tro_001",
+   "city_slug": "toronto",
+   "file": "tro_001-the-kew-gardens-red-oak-38916123.jpg",
+   "reason": "Looking straight up the oak's trunk into its bare crown of heavy forking limbs. Species seen: furrowed oak bark, crooked heavy limbs, a few dry oak leaves still hanging. Fits the description: the biggest trunk, rising into a broad crown of heavy limbs. Beside the photographs on the page: the same si",
+   "lat": 43.6693900839221,
+   "lon": -79.2977370256982,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "cf30f24f-4511-4a13-aba3-91b8753cfcab": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "tro_001",
+   "city_slug": "toronto",
+   "file": "tro_001-the-kew-gardens-red-oak-cf30f24f.jpg",
+   "reason": "The oak's whole trunk into its crown, with its leaning companion trunk to the right and the park's gazebo between them; winter, bare. Species seen: deeply furrowed oak bark, heavy forking limbs, dry oak leaves still hanging. Fits the description: the biggest trunk in the park, rising straight into h",
+   "lat": 43.6693900839221,
+   "lon": -79.2977370256982,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
