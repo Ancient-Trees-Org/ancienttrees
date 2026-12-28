@@ -119,6 +119,7 @@ class CardSwipeWalk {
         val top = risen()
         assertTrue("the open page is not the risen one over the map", top != null && top.top <= 1f && kotlin.math.abs(top.left) < 1f)
         shoot("rise-top")
+        barClearsTheSystem("risen")
 
         // A pull down from the page's top takes it back into the card, same tree.
         Thread.sleep(800)
@@ -132,6 +133,36 @@ class CardSwipeWalk {
         Thread.sleep(500)
         scenario!!.onActivity { it.onBackPressedDispatcher.onBackPressed() }
         assertTrue("the system back did not bring the tree's card back", cardBack(6_000))
+    }
+
+    /** The page's three buttons end 6 dp above the phone's own navigation, not over it. On the
+     *  iPhone the page from a pin had lost that room (Hidde, 2026-12-28; ios TreeBarStaysWalk). */
+    private fun barClearsTheSystem(how: String) {
+        rule.waitForIdle()
+        val bar = rule.onAllNodes(hasTestTag("tree-take-me-there"), useUnmergedTree = true).fetchSemanticsNodes()
+            .first { it.boundsInWindow.height > 0f }.boundsInWindow
+        var floor = 0f; var inset = 0; var dp = 1f
+        scenario!!.onActivity {
+            val v = it.window.decorView
+            inset = androidx.core.view.ViewCompat.getRootWindowInsets(v)!!
+                .getInsets(androidx.core.view.WindowInsetsCompat.Type.navigationBars()).bottom
+            floor = (v.height - inset).toFloat(); dp = v.resources.displayMetrics.density
+        }
+        android.util.Log.i("AncientTrees", "BAR $how: ${(floor - bar.bottom) / dp} dp above the navigation (${inset / dp} dp)")
+        assertTrue("$how: the buttons end ${(floor - bar.bottom) / dp} dp above the navigation, not 6",
+            kotlin.math.abs((floor - bar.bottom) / dp - 6f) < 1f)
+    }
+
+    // The same page opened on its own, as from a list or a link.
+    @Test fun thePagesButtonsStandAboveTheNavigation() {
+        val intent = Intent(ApplicationProvider.getApplicationContext(), MainActivity::class.java)
+            .putExtra("args", arrayOf("-no-wall", "-at=52.3731,4.8922", "-AppleLocale=en_NL", "-no-location-ask",
+                "-no-cover", "-no-review-prompt", "-open=tree:ams_001"))
+        scenario = openApp(intent)
+        rule.waitUntil(60_000) { rule.onAllNodes(hasTestTag("tree-take-me-there")).fetchSemanticsNodes().isNotEmpty() }
+        Thread.sleep(1_000)
+        shoot("page")
+        barClearsTheSystem("page")
     }
 
     @Test fun aSwipeUpOnAPinsCardOpensItsTree() {

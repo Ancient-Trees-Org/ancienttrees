@@ -4,6 +4,7 @@
 
 - **iPhone, in the next version:** a tree page opened from a map pin had its three buttons (Save, Take me there, Collect) 6 points above the screen's edge, over the home bar; the same page from a list has them at 40. Hidde saw it on other people's phones. The page that rises from the card now gets that room back, and scrolling ends as high too.
 - Tested on iPhone 17 Pro (iOS 26.5) and the SE (iOS 18.6, which has no home bar and did not change). New test `TreeBarStaysWalk`, also in the release check.
+- **Android did not have this** (Hidde asked): from a pin and on its own the buttons stand 6 above the navigation, with the gesture bar and with the three buttons, on Android 17. CardSwipeWalk now measures it.
 ## 2026-12-28 session with Hidde: a photograph opens at itself on the iPhone
 
 - **Tapping or pinching a photograph on a tree's page now opens that photograph** (Hidde: "dan open die de eerste foto uit de galerij niet de exacte foto die ik klik"). On the iPhone the first opening on a page always showed number one, after swiping to another photograph; a Seasons tile went the same way. The viewer was handed the number from before the tap.
