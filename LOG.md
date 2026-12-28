@@ -3,6 +3,7 @@
 ## 2026-12-28 session: Android build 17 is made, not uploaded
 
 - **Build 17 (0.1.1) is ready for Google Play** (Hidde: "Maak build 17 klaar"): `ancient-trees-0.1.1-17.aab`, signed with the upload key, with today's 5,720 trees. Release notes in ten languages: drafts/play-release-notes-17.md. For Hidde: a round on a real Android phone (the mail's link, the camera, adding a tree, two fingers on a photograph), then the upload to 20%.
+- **Added to build 17 the same afternoon** (Hidde: "di emeenemen in de build?", "nog andere kleine dingen?"): the notifications question after saving and after adding a tree; the name of a searched country with one tree stands above its pin, not across it; a species without a name in the reader's language shows its Latin, not the English, as the website does. The last two are still owed on the iPhone (data/map-parity.json).
 - Checked on this exact version: unit tests, the signature, nothing more asked of a phone than build 16, and opened on Android 17 (`android_release_walk.py`), which now signs in our test account through a real sign-in link, because a fresh install starts at the sign-in screen.
 - Once Play has released it: 17 in data/android-releases.json and `android_requirements.py --record 17`.
 ## 2026-12-28 reader judge: a reader's winter photographs now lead the Prague plane, the Tisbury yew's pin nudged
@@ -33,8 +34,8 @@
 
 - **Whoever saves or adds a first tree is asked right then, about that tree** ("Hear when somebody photographs this tree", "Hear when your tree is on the map"), once each, also when they closed the first question. In eight languages. The question after the first tree page stays.
 - Why: from 25 to 27 December 264 people saw the one question, 195 closed it, 39 said yes, and it never came back.
-- The account keeps which question was shown (supabase/push.sql, `asked_why`). Until Hidde pastes that file the app asks once, as today.
-- Owed: the same on Android (data/android-parity.json).
+- The account keeps which question was shown (supabase/push.sql, `asked_why`). Pasted: the server answered with it on 2026-12-28.
+- On Android too, in build 17 (account/Push.kt Why; PushWalk a_saved_tree_asks_once_more, a_brand_new_tree_asks).
 
 ## 2026-12-28 reader judge: a first photograph for the Cathays Cemetery deodar, two winter photos in Madrid
 

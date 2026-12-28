@@ -97,7 +97,8 @@ object SpeciesSearch {
  * Hidde, 2026-12-14, a Dutch Play review: the story came in Dutch, the species
  * above it said "Pedunculate Oak", and the chooser found "zomereik" and printed
  * the English. DISPLAY ONLY: every key, group, filter and saved value stays our
- * English common name (hard rule 9). No name in the language prints the English.
+ * English common name (hard rule 9). No name in the language prints the Latin, right in
+ * every language, as the website does (tree-lang.ts speciesMap).
  */
 object SpeciesShown {
     @Volatile private var rows: List<SpeciesNameRow> = emptyList()
@@ -127,6 +128,12 @@ object SpeciesShown {
         val out = HashMap<String, String>()
         if (lang != "en") {
             val all = rows
+            // A few species are on file twice, once under their Latin; only that row may hold the name.
+            val underLatin = all.mapNotNull { r -> r.s[lang]?.let { r.c to it } }.toMap()
+            for (genus in listOf(true, false)) for (r in all) if (r.isGenus == genus && r.l.isNotBlank()) {
+                val latin = r.l.replace(Regex("\\s+spp?\\.$"), "")
+                out[r.c] = underLatin[latin] ?: latin
+            }
             for (r in all) if (r.isGenus) r.s[lang]?.let { out[r.c] = it }
             for (r in all) if (!r.isGenus) r.s[lang]?.let { out[r.c] = it }
         }
@@ -141,7 +148,10 @@ object SpeciesShown {
     fun species(value: String): String {
         val open = value.indexOf('(')
         if (open < 0) return name(value)
-        return name(value.substring(0, open).trim()) + " " + value.substring(open)
+        val shown = name(value.substring(0, open).trim())
+        // The Latin stood in for a missing name: once is enough.
+        if (shown == value.substring(open + 1).substringBefore(')').replace(Regex("\\s+spp?\\.$"), "").trim()) return shown
+        return shown + " " + value.substring(open)
     }
 }
 

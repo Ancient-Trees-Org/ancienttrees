@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">Dein Baum ist auf der Karte</string>
     <string name="push_sample_own_body">Die alte Eiche an der Kirche</string>
     <string name="push_sample_now">jetzt</string>
+    <string name="push_ask_saved_title">Erfahre, wenn jemand diesen Baum fotografiert</string>
+    <string name="push_ask_added_title">Erfahre, wenn dein Baum auf der Karte ist</string>
+    <string name="push_ask_also_trees">Du kannst auch von Likes und besonderen Bäumen in der Nähe erfahren.</string>
+    <string name="push_ask_also_likes">Du kannst auch erfahren, wenn jemandem dein Foto gefällt.</string>
+    <string name="push_notify_me">Benachrichtigen</string>
+    <string name="push_sample_saved_title">Neues Foto eines gespeicherten Baums</string>
     <string name="perm_push_title">Mitteilungen in den Einstellungen einschalten</string>
     <string name="perm_push_body">Öffne die Einstellungen und schalte Mitteilungen ein.</string>
     <string name="perm_push_path">Einstellungen › Apps › Ancient Trees › Mitteilungen</string>

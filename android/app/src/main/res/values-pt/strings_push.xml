@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">A tua árvore está no mapa</string>
     <string name="push_sample_own_body">O velho carvalho junto à igreja</string>
     <string name="push_sample_now">agora</string>
+    <string name="push_ask_saved_title">Fica a saber quando alguém fotografar esta árvore</string>
+    <string name="push_ask_added_title">Fica a saber quando a tua árvore estiver no mapa</string>
+    <string name="push_ask_also_trees">Também podes saber dos gostos e de árvores especiais perto de ti.</string>
+    <string name="push_ask_also_likes">Também podes saber quando alguém gostar da tua foto.</string>
+    <string name="push_notify_me">Avisar-me</string>
+    <string name="push_sample_saved_title">Nova foto de uma árvore que guardaste</string>
     <string name="perm_push_title">Ativa as notificações nas Definições</string>
     <string name="perm_push_body">Abre as Definições e ativa as notificações.</string>
     <string name="perm_push_path">Definições › Apps › Ancient Trees › Notificações</string>

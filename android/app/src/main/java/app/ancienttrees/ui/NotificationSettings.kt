@@ -65,14 +65,14 @@ private fun pushLang(context: Context): String = context.resources.configuration
  * (MainActivity's location question reads it the same way).
  */
 @Composable
-private fun rememberPushPermission(account: Account, onRefused: () -> Unit): () -> Unit {
+private fun rememberPushPermission(account: Account, why: Push.Why? = null, onRefused: () -> Unit): () -> Unit {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var askedAt by remember { mutableLongStateOf(0L) }
     val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { yes ->
         val shown = System.currentTimeMillis() - askedAt > 400
         Push.look(context)
-        if (yes || shown) Measure.event("push-allowed", mapOf("yes" to if (yes) "yes" else "no"))
+        if (yes || shown) Measure.event("push-allowed", mapOf("yes" to if (yes) "yes" else "no", "why" to (why?.id ?: "settings")))
         if (yes) scope.launch { Push.register(context, account, pushLang(context)) }
         else if (!shown) onRefused()
     }
@@ -169,7 +169,7 @@ private fun promise(): String =
  * on screen. On a phone before Android 13 notifications are already on, so nothing is asked.
  */
 @Composable
-fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Boolean, treeOpen: Boolean, args: List<String>) {
+fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Boolean, treeOpen: Boolean, args: List<String>, testSession: Boolean = false) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     if (!AppSwitches.push) return
@@ -180,6 +180,7 @@ fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Bool
         if (Push.faked && "-pushnew" in args) Push.arrived()
         Push.fakedDenied = "-pushdenied" in args
         Push.fakedTrees = "-push-trees" in args
+        Push.muted = testSession
     }
     LaunchedEffect(signedIn, signedOut) {
         Push.look(context)
@@ -190,36 +191,71 @@ fun PushHost(account: Account, signedIn: Boolean, signedOut: Boolean, busy: Bool
         Push.look(context)
         if (signedIn) scope.launch { Push.refresh(context, account, pushLang(context)) }
     }
-    var asking by remember { mutableStateOf("-pushask" in args) }
+    // -pushask=saved, -pushask=added: that question at once, for a picture of it (Push.swift shows).
+    val shows = remember(args) {
+        when {
+            "-pushask=saved" in args -> Push.Pending(Push.Why.SAVED, "The Totteridge Yew", "London")
+            "-pushask=added" in args -> Push.Pending(Push.Why.ADDED, "Plane in Amsterdam")
+            else -> null
+        }
+    }
+    var asking by remember { mutableStateOf("-pushask" in args || shows != null) }
+    // Which of the three it is, and the tree it is about, kept while it is up.
+    var now by remember { mutableStateOf(shows?.why ?: Push.Why.FIRST) }
+    var about by remember { mutableStateOf(shows) }
     // The first tree page closed: now they know what they say yes to (PushAsk in Kit/Push.swift).
     var hadTree by remember { mutableStateOf(false) }
     LaunchedEffect(treeOpen) {
         if (treeOpen) hadTree = true else if (hadTree) { hadTree = false; Push.leftATree() }
     }
-    val ready = !busy && !treeOpen && Push.arrivedAt == null && signedIn && Push.open(context) && Push.mayAsk && !Push.allowed && Push.permission != null
-    LaunchedEffect(ready) {
-        if (!ready) return@LaunchedEffect
-        // The map first; a sheet opened meanwhile cancels this (Kit/Push.swift PushAsk).
+    // After a save it comes over the tree's page; the general one waits until that page is closed.
+    val due = if (busy || !signedIn || !Push.open(context) || Push.allowed || Push.permission == null) null
+        else Push.due(Push.mayAsk, Push.askedWhy, Push.pending?.why)?.takeIf { it != Push.Why.FIRST || (!treeOpen && Push.arrivedAt == null) }
+    LaunchedEffect(due) {
+        val why = due ?: return@LaunchedEffect
+        if (asking) return@LaunchedEffect
+        // Somebody who told Android no is not asked for another moment, as on the iPhone.
+        if (why != Push.Why.FIRST && saidNo(context)) return@LaunchedEffect
+        // The map, or the save itself, first; a sheet opened meanwhile cancels this (Kit/Push.swift PushAsk).
         kotlinx.coroutines.delay(1500)
+        now = why
+        about = Push.pending.takeIf { why != Push.Why.FIRST }
         asking = true
     }
-    val allow = rememberPushPermission(account) {}
+    val allow = rememberPushPermission(account, now) {}
     if (!asking) return
-    LaunchedEffect(Unit) { Push.asked(account) }
+    LaunchedEffect(Unit) { Push.asked(account, now) }
     BrandSheet(
         icon = Sym.Bell,
-        title = stringResource(R.string.push_ask_title),
-        message = promise(),
+        title = stringResource(when (now) {
+            Push.Why.FIRST -> R.string.push_ask_title
+            Push.Why.SAVED -> R.string.push_ask_saved_title
+            Push.Why.ADDED -> R.string.push_ask_added_title
+        }),
+        message = when {
+            now == Push.Why.FIRST -> promise()
+            now == Push.Why.SAVED && Push.trees(context) -> stringResource(R.string.push_ask_also_trees)
+            else -> stringResource(R.string.push_ask_also_likes)
+        },
         onDismiss = { asking = false },
         buttons = listOf(
-            SheetButton(stringResource(R.string.push_continue), SheetKind.PRIMARY, tag = "push-yes") { asking = false; allow() },
+            SheetButton(stringResource(if (now == Push.Why.FIRST) R.string.push_continue else R.string.push_notify_me), SheetKind.PRIMARY, tag = "push-yes") { asking = false; allow() },
         ),
-    ) { PushSample() }
+    ) { PushSample(about) }
 }
 
-/** What one looks like (Kit/Push.swift PushSample); push_send.py's "near" and "near_by". */
+/** Android's own question got a no: it says so itself until the second one. */
+private fun saidNo(context: Context): Boolean {
+    var c: Context? = context
+    while (c is android.content.ContextWrapper && c !is android.app.Activity) c = c.baseContext
+    val p = Push.permission ?: return false
+    return (c as? android.app.Activity)?.shouldShowRequestPermissionRationale(p) == true
+}
+
+/** What one looks like (Kit/Push.swift PushSample); push_send.py's "near" and "near_by".
+ *  [about]: the tree just saved or added, or null for the general question. */
 @Composable
-private fun PushSample() {
+private fun PushSample(about: Push.Pending?) {
     val brand = Brand.colors
     val trees = Push.trees(LocalContext.current)
     Row(
@@ -232,12 +268,17 @@ private fun PushSample() {
         Image(painterResource(R.drawable.app_icon), null, Modifier.size(38.dp).clip(RoundedCornerShape(9.dp)))
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Row {
-                Text(stringResource(if (trees) R.string.push_sample_title else R.string.push_sample_own_title), fontSize = 15.sp, fontWeight = FontWeight.SemiBold,
+                Text(stringResource(when {
+                    about?.why == Push.Why.SAVED -> R.string.push_sample_saved_title
+                    about != null || !trees -> R.string.push_sample_own_title
+                    else -> R.string.push_sample_title
+                }), fontSize = 15.sp, fontWeight = FontWeight.SemiBold,
                     color = brand.ink, modifier = Modifier.weight(1f).alignByBaseline())
                 Text(stringResource(R.string.push_sample_now), fontSize = 12.sp, color = brand.inkSoft,
                     modifier = Modifier.padding(start = 8.dp).alignByBaseline())
             }
-            Text(stringResource(if (trees) R.string.push_sample_body else R.string.push_sample_own_body), fontSize = 14.sp, color = brand.ink)
+            Text(about?.let { if (it.place.isEmpty()) it.tree else "${it.tree}, ${it.place}" }
+                ?: stringResource(if (trees) R.string.push_sample_body else R.string.push_sample_own_body), fontSize = 14.sp, color = brand.ink)
         }
     }
 }

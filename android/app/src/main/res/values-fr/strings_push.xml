@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">Votre arbre est sur la carte</string>
     <string name="push_sample_own_body">Le vieux chêne près de l\'église</string>
     <string name="push_sample_now">maintenant</string>
+    <string name="push_ask_saved_title">Soyez averti quand quelqu\'un photographie cet arbre</string>
+    <string name="push_ask_added_title">Soyez averti quand votre arbre est sur la carte</string>
+    <string name="push_ask_also_trees">Vous pouvez aussi être averti des j\'aime et des arbres remarquables près de vous.</string>
+    <string name="push_ask_also_likes">Vous pouvez aussi être averti quand quelqu\'un aime votre photo.</string>
+    <string name="push_notify_me">M\'avertir</string>
+    <string name="push_sample_saved_title">Nouvelle photo d\'un arbre enregistré</string>
     <string name="perm_push_title">Activez les notifications dans les paramètres</string>
     <string name="perm_push_body">Ouvrez les paramètres et activez les notifications.</string>
     <string name="perm_push_path">Paramètres › Applications › Ancient Trees › Notifications</string>

@@ -12,6 +12,8 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -162,6 +164,54 @@ class PushWalk {
         InstrumentationRegistry.getInstrumentation().uiAutomation
             .performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK)
         rule.waitUntilAtLeastOneExists(hasTestTag("push-yes"), 10_000)
+    }
+
+    private fun back() = InstrumentationRegistry.getInstrumentation().uiAutomation
+        .performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK)
+
+    private fun tapSave() = rule.onAllNodes(hasTestTag("tree-save-top") or hasTestTag("tree-save")).onFirst().performClick()
+
+    private fun shoot(name: String) {
+        val ui = InstrumentationRegistry.getInstrumentation().uiAutomation
+        ui.executeShellCommand("mkdir -p /data/local/tmp/walk").close()
+        android.os.ParcelFileDescriptor.AutoCloseInputStream(ui.executeShellCommand("screencap -p /data/local/tmp/walk/$name.png")).use { it.readBytes() }
+    }
+
+    /** A tree saved: asked over its page, about that tree, and not at the next save
+     *  (ios PushWalk testASavedTreeAsksOnceMore; Hidde, 2026-12-28). */
+    @Test fun a_saved_tree_asks_once_more() {
+        kotlinx.coroutines.runBlocking { Push.faked = true; Push.signedOut(context) }
+        launch("-tab=0", "-pushfirst", "-pushnew", "-pushdenied", "-open=tree:lis_001")
+        rule.waitUntilAtLeastOneExists(hasTestTag("tree-page"), 30_000)
+        rule.waitUntil(30_000) { Push.askedWhy != null }
+        tapSave()
+        rule.waitUntilAtLeastOneExists(hasTestTag("push-yes"), 10_000)
+        rule.waitUntilAtLeastOneExists(hasText(context.getString(R.string.push_ask_saved_title)), 5_000)
+        shoot("push-ask-saved")
+        back()
+        rule.waitUntilDoesNotExist(hasTestTag("push-yes"), 10_000)
+        // Off or on again, whichever the stand-in account made of the first: never a second question.
+        tapSave(); Thread.sleep(1_000); tapSave()
+        Thread.sleep(4_000)
+        rule.onNodeWithTag("push-yes").assertDoesNotExist()
+        back()
+        Thread.sleep(4_000)
+        rule.onNodeWithTag("push-yes").assertDoesNotExist()
+    }
+
+    /** A tree added: once "Added to your trees" is put away, the question about that tree. */
+    @Test fun a_brand_new_tree_asks() {
+        kotlinx.coroutines.runBlocking { Push.faked = true; Push.signedOut(context) }
+        launch("-pushfirst", "-pushnew", "-pushdenied", "-collect", "-collect-describe")
+        rule.waitUntilAtLeastOneExists(hasTestTag("draft-save"), 30_000)
+        rule.onNodeWithTag("draft-save").performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("saved-done"), 20_000)
+        Thread.sleep(3_000)
+        rule.onNodeWithTag("push-yes").assertDoesNotExist()
+        rule.onNodeWithTag("saved-done").performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("push-yes"), 10_000)
+        rule.waitUntilAtLeastOneExists(hasText(context.getString(R.string.push_ask_added_title)), 5_000)
+        shoot("push-ask-added")
     }
 
     @Test fun the_question_can_be_put_away() {

@@ -71,6 +71,20 @@ class PushTest {
         assertFalse(Push.stillNew(null, 1_000L))
     }
 
+    /** Three moments, each once; a server that does not keep them yet asks only the general
+     *  one (PushTests.swift testWhichQuestionComes). */
+    @Test fun whichQuestionComes() {
+        val first = Push.Why.FIRST; val saved = Push.Why.SAVED; val added = Push.Why.ADDED
+        assertEquals(first, Push.due(true, emptySet(), null))
+        assertEquals("what was just done goes first", saved, Push.due(true, emptySet(), saved))
+        assertEquals("closed once, asked once more", added, Push.due(false, setOf("first"), added))
+        assertNull(Push.due(false, setOf("first", "saved"), saved))
+        assertNull("after any question the general one never comes", Push.due(false, setOf("saved"), null))
+        assertNull(Push.due(false, null, saved))
+        assertEquals(setOf("first"), Push.asked(JSONObject("""{"asked":["first"]}""")))
+        assertNull(Push.asked(JSONObject("{}")))
+    }
+
     @Test fun theServersAnswer() {
         val (on, ask) = Push.parse(JSONObject("""{"tree_live":true,"reactions":false,"ask":true}"""))
         assertEquals(mapOf(Push.Kind.TREE_LIVE to true, Push.Kind.REACTIONS to false,
