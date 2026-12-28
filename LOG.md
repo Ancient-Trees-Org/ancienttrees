@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session: New from visitors in the apps shows the tree, never its sign
+
+- **Discover on iPhone and Android, also in the versions people already have:** the tile shows the same photograph the Feed shows for what somebody sent. A sign or people posing never stand for a tree there. It comes with the app's data, so no new version is needed. Checked on all 1,331 sendings (site/src/lib/send-frame.ts; qa `check_a_visitors_tile_shows_the_tree()`).
+- **For Hidde: paste supabase/visitors-skip-signs.sql.** The list then also skips what the Feed hides, so somebody's better photograph of the same visit keeps its place in front.
+- The first tree that opens by itself was meant to skip trees led by a sign or a small tree, but the build dropped those marks; it reads them now.
+
 ## 2026-12-28 session: why no large photograph ever arrived, and the next iPhone version is 1.1.1
 
 - **The switch never reached a phone.** `switches()` in site/src/lib/switches.ts names what /api/version.json sends, and `large_photos` was not in it. So since 12-23 the large copy worked for nobody, our own accounts included, and "on for everybody" earlier tonight did nothing in the apps. Found by reading the live file after the deploy. Fixed; `check_every_switch_reaches_the_phones()` in qa.py fails the push when an app reads a switch we never send, and it fails on yesterday's code.

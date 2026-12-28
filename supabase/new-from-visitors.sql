@@ -54,6 +54,7 @@ as $$
     left join storage.objects o on o.bucket_id = 'sightings' and o.name = s.photo
     left join public.profiles p on p.user_id = s.user_id
     where s.status = 'published' and s.tree_id is not null and s.photo is not null
+      and not exists (select 1 from public.feed f where f.key = lower(s.id::text) and f.hidden)
       and encode(digest(s.user_id::text, 'sha1'), 'hex') <> all (array[
         'cc6a542385091392e455911c0d7e351bf0148a4b',
         'ef98f5dbe51e86e6236031d19bdce2364272c6b6',

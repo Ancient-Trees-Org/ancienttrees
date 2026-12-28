@@ -2503,6 +2503,16 @@
    "found_by": "hidde",
    "test": "PullToRefreshWalk",
    "fixed_in": "e1cbb0bf4"
+  },
+  {
+   "id": "ESC-2026-12-28-new-from-visitors-on-discover-shows-a-si",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "site/src/lib/app-feed.ts",
+   "summary": "New from visitors on Discover shows a sign instead of the tree",
+   "first_seen": "2026-12-28",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }
