@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 session: Android build 19, not sent to Google yet
+
+- **A sign-in link no longer opens a second copy of the app when what opened it closes itself at once.** Build 17 repaired the ordinary case; the full check of build 18 went red once in 106 walks and that was this gap, made to fail every time and then fixed (OneWindow.kt, a second walk in OneWindowWalk).
+- **Build 19 is build 18 plus only this.** Build 18 was uploaded as a draft and taken out again, nothing was sent. The draft in Google Play holds the release notes. For Hidde: drag `ancient-trees-0.1.1-19.aab` into it once the full online check is green, then 20%.
+- Place names in the reader's language are not in build 19; they come in the version after it.
+- New from visitors: his SQL is in, the list from the server holds no known sign photograph, and the app data on the site has the fix.
+
 ## 2026-12-28 reader judge: the 500-year-old Pitau Road pōhutukawa in Mount Maunganui
 
 - **New tree in Tauranga: The Pitau Road Pohutukawa (tauranga/tgr_004), now the place's oldest and its hero.** It is a huge, sprawling pōhutukawa on a public grass reserve in Mount Maunganui, its limbs propped on wooden poles. The board at the tree was read in full and used as plain fact: about 500 years old, rākau tapu to Ngāi Te Rangi and Ngāti Pukenga, the last pōhutukawa on the Maunganui sand bar older than European settlement, hahunga at its foot, Cyclone Bola in 1988, propped since the mid-1990s, a 29 m spread and 15 m height in 2008. All four of the reader's photographs are live: the whole tree leads, and the board, the propped limbs and the sprawling base are in the gallery. Tauranga's intro, meta, question texts and FAQ now count four trees. Titles are in the eight app languages.
