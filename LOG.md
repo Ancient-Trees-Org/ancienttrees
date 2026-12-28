@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session: deleting an account no longer says "Nothing was deleted" over an account that is gone
+
+- **iPhone, Android and the website now ask the server whether the account still exists** before saying anything (a reader got the error while the account was gone). Three answers: it is deleted; nothing was deleted, only when the server still has it; or "we got no clear answer", with try again and our address. Eight app languages.
+- What caused that reader's error is not proven: deleting works on the server in all three clients' own request forms. Tests: FailureTests.swift, AccountTest.kt, pagecheck.py `walk_delete_account()` (before every deploy). The new message was looked at on the iPhone, not on Android.
+- The website gets it with the next deploy. For Hidde: the phones get it with the next builds; Android build 17 was made before this fix.
+
 ## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
 
 - **Dunsfold, The Giant Sequoias by the Dunsfold Stones (dnf_002):** a reader sent a photograph of tall giant sequoias rising behind a ring of standing stones north-east of the village. The photograph's own GPS gives a confirmed pin. The reader called it a redwood; the photograph shows giant sequoia (wellingtonia). We found no register entry or article for it, so the story is two sentences. The access line says we do not know whether a public path passes it (Hidde, 2026-12-07: "we horen het wel"). Dunsfold's intro and question answer no longer say the yew is its only tree. Titles are in the app's eight languages.
