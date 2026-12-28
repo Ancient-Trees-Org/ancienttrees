@@ -2860,6 +2860,22 @@
     "species": "Ginkgo"
    }
   },
+  "52ceb8b6-3376-431c-9e8f-bfc3e33ab508": {
+   "seen_at": "2026-12-28T08:37:47",
+   "tree": "jeonju/jju_001",
+   "values": {
+    "age": "600",
+    "girth_cm": null,
+    "lat": 35.817,
+    "lng": 127.152144,
+    "months": [
+     12
+    ],
+    "name": "Ginkgo",
+    "note": null,
+    "species": "Ginkgo"
+   }
+  },
   "52cebc79-9956-4ad7-a4d4-385e546e7786": {
    "seen_at": "2026-12-20T20:43:41",
    "tree": "east-hampton/ehp_007",
