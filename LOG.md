@@ -1,5 +1,18 @@
 # LOG
 
+## 2026-12-28 session (Mac): the main folder is level with GitHub again
+
+- **The Mac's main folder is current** (it was 17 commits ahead and 734 behind), so the digest page can be built from it again: 27 December, `digest_state.py --check` clean.
+- **Nothing was lost.** All 17 commits were on main already under other ids. Brought along from the unsaved changes: what Hidde has seen (digest, photographs, sightings), one pitch check, corrections in android-parity.json and crash-fixes.json, one release check, the preview list, and the log entry below this one. Left out because main is newer: DATA.md and four rows of judgements.json.
+- **Still only on the Mac, unsaved on purpose:** his newer voice notes (HIS_VOICE.md, PITCH_VOICE.md), the sent and closed marks on old drafts, and 270 loose drafts and mock-ups.
+- **Why it drifted:** the press work of 24 and 25 December was committed in the main folder and put on main from another one. Every night the update met its own commits in another wording, stopped, and said nothing.
+- **The repair:** `scripts/main_folder.py` replaces `git pull` in the four night tasks. It recognises a commit that is on main already and leaves it out, and when it really cannot update, it says so in one line that the tasks pass on. Replayed on this very case: the pull stops, the script is level in a second (scripts/test_main_folder.py).
+- **Safety copy** of everything as it stood: ~/Developer/Ancienttrees-safety-2026-12-28 and the local branch safety/main-folder-2026-12-28, which holds private drafts and is never pushed.
+
+## 2026-12-27 session: the second Supabase Disk IO warning (mail of 12-24), no action needed
+
+Read in the dashboard (Settings, Infrastructure): the Disk IO balance was 93% on 12-24, 81% on 12-25 (the week's lowest day figure) and 99% on 12-27; on 12-14 it was 61%. These are day figures, a short dip inside a day does not show. CPU went from 36% and 31% on 12-24 and 12-25 to 7%. Probable cause, not proven: the big press search, whose lists grew the private store from 17 to 28.5 MB. The database went from 85 to 253 MB since 12-14, mostly the place search lists (places, place_keys, 1.2 million rows); that search is not among the heaviest queries. Nothing changed. Next warning: look at that balance first, act when it stays under about 50%.
+
 ## 2026-12-28 session with Hidde: no notification about what you already saw in Activity
 
 - **Live with this commit: a like or a new follower you already saw in Activity no longer comes as a notification afterwards** (iPhone and Android, no new build needed). Hidde: "ik kreeg vannochtend de pushmelding dat jill me ging voglen terwijl ik dat gisteravond al zelf had gezien in de app".

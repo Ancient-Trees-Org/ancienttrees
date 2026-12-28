@@ -376,7 +376,7 @@
     "status": "parity",
     "differences": [],
     "notes": [
-      "Continue with Apple is the iPhone's dark pill, first, Apple's logo at the leading edge, then Google and email, 10 apart. Apple goes through Supabase's Apple OAuth redirect in a Custom Tab (Account.openApple), returning on ancienttrees://auth-callback, so an account made with Apple on an iPhone opens here. A first Apple sign-in on Android gets a generated profile name, as the website's redirect fallback does: the redirect carries no name."
+      "Google first and dark, then email, then Apple last, as Android apps that offer Apple place it (Airbnb); the iPhone keeps Apple first (SignIn.kt:248-254). Apple goes through Supabase's Apple OAuth redirect in a Custom Tab (Account.openApple), returning on ancienttrees://auth-callback, so an account made with Apple on an iPhone opens here. A first Apple sign-in on Android gets a generated profile name, as the website's redirect fallback does: the redirect carries no name. (Corrected 2026-12-04, platform audit: this row said Apple came first.)"
     ],
     "owner": null,
     "spacing_allowed": [
@@ -451,8 +451,6 @@
       "The map tiles may still be loading in the Android frame (screenshot timing, not layout).",
       "Your own trees show as species pins on the map, not as your photograph in the pin (TreeMapView has no own-photo pin yet; map session's piece).",
       "Tapping your own pin shows our card without your photograph on it (TreePlaceBody has no ownPhoto yet).",
-      "The gear, your name and photo, Find people and the follower counts open the account sheet until Profile, ProfileEditor and People are ported (android-parity-7-profile).",
-      "The ambassador and early-adopter tags under the name are not drawn yet (Badges.kt comes with the profile session).",
       "Signed out on a small phone the sheet stays at half rather than the card stop.",
       "The mission's location-off chip is not drawn when the location is unknown."
     ],
@@ -1422,7 +1420,7 @@
       "The Feed is tab 4 on both phones, so My trees stays 2 and the camera 3 for every caller and launch argument (TabBar.Item.tag, ui/TabBar.kt TabItem.tab).",
       "The words are translated on Android (Novedades, Novità, Feed, Fil, フィード); the iPhone app carries the same words since 2026-12-04 (Localizable.xcstrings); both follow the phone's language.",
       "2026-11-26, design v4 (Hidde approved): both phones open zoomed out (masonry), People you may know after six photographs, Find people top right, save on the photo and heart on the byline. The iPhone's tab bar took Polarsteps' option 3 (22 pt glyph, 10 pt semibold word, grey pill); Android keeps its own docked bar by the 2026-11-17 ruling, so that change is iOS only. Android draws the masonry with LazyVerticalStaggeredGrid (each tile into the shorter column, as iOS's own columns do).",
-      "2026-11-26 walk fixes on both phones: checked posts only, Following and Near you lead with People you may know and a location card, the bell moved to the Feed in one header disc, the photo viewer slides, bigger bylines, My trees newest upload first, an ambassador's badge opens the place. The light and dark setting was 'Appearance' on the iPhone and 'Theme' on Android then; both now say 'Dark mode' (build 45 pass 3). The iPhone also fixed Back reloading lists and a dead Share your profile row; Android's PageStack keeps its tabs composed and shares through an Intent, so neither applied there."
+      "2026-11-26 walk fixes on both phones: checked posts only, Following and Near you lead with People you may know and a location card, the bell sits on My trees beside the gear on both phones (corrected 2026-12-04, platform audit: this row said it moved to the Feed), the photo viewer slides, bigger bylines, My trees newest upload first, an ambassador's badge opens the place. The light and dark setting was 'Appearance' on the iPhone and 'Theme' on Android then; both now say 'Dark mode' (build 45 pass 3). The iPhone also fixed Back reloading lists and a dead Share your profile row; Android's PageStack keeps its tabs composed and shares through an Intent, so neither applied there."
     ]
   },
   "collect-send-waiting": {

@@ -2,6 +2,14 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "edit-route",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "/Users/hidde/Developer/Ancienttrees/.claude/worktrees/suggest-edit-route/out/tmp/serve.py"
+      ],
+      "port": 8829
+    },
+    {
       "name": "about-noike",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
@@ -68,16 +76,7 @@
     },
     {
       "name": "inspect",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": [
-        "-m",
-        "http.server",
-        "8766",
-        "--bind",
-        "127.0.0.1",
-        "--directory",
-        "/private/tmp/claude-501/-Users-hidde-Documents-Ancienttrees/preview/inspect"
-      ],
+      "url": "http://127.0.0.1:8766",
       "port": 8766
     },
     {
@@ -338,17 +337,80 @@
     },
     {
       "name": "morning",
+      "url": "http://127.0.0.1:8827",
+      "port": 8827
+    },
+    {
+      "name": "mail-consent",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
         "-m",
         "http.server",
-        "8827",
-        "--bind",
-        "127.0.0.1",
+        "8828",
         "--directory",
-        "/Users/hidde/Developer/Ancienttrees/out"
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-08-mail-consent"
       ],
-      "port": 8827
+      "port": 8828
+    },
+    {
+      "name": "first-launch",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8829",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-08-first-launch"
+      ],
+      "port": 8829
+    },
+    {
+      "name": "note-answer",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8830",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-08-note-answer"
+      ],
+      "port": 8830
+    },
+    {
+      "name": "play-link",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8831",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-10-play-link"
+      ],
+      "port": 8831
+    },
+    {
+      "name": "new-dot",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8832",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-14-new-dot"
+      ],
+      "port": 8832
+    },
+    {
+      "name": "tree-page-1214",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8833",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-14-tree-page"
+      ],
+      "port": 8833
     },
     {
       "name": "own-tree-page",
@@ -361,6 +423,18 @@
         "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-06-own-tree-page"
       ],
       "port": 8826
+    },
+    {
+      "name": "mail-push-share",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8834",
+        "--directory",
+        "/Users/hidde/Developer/Ancienttrees/drafts/design-2026-12-17-mail-push-share"
+      ],
+      "port": 8834
     }
   ]
 }

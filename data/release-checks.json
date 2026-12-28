@@ -144,6 +144,19 @@
    "finished": "2026-12-15T23:27:51"
   },
   {
+   "run": "2026-12-13-1936-android",
+   "platform": "android",
+   "commit": "ea2a951f4",
+   "ready": false,
+   "passed": 14,
+   "stages": 15,
+   "failed": [],
+   "not_run": [
+    "android-buttons"
+   ],
+   "finished": "2026-12-13T19:56:19"
+  },
+  {
    "run": "2026-12-13-0107-android",
    "platform": "android",
    "commit": "f8d5ee135",

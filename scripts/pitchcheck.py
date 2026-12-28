@@ -52,6 +52,14 @@ TICS = [
      "you are arguing with an alternative the reader never had in mind. Say "
      "what it IS."),
 
+    # ASKING FROM FEAR. Hidde, 2026-12-04, on the Plus page's "Help keep
+    # Ancient Trees going": "Dat is echt een soort bedelen ... Het moet uit
+    # kracht komen, niet uit angst." Plus is introduced, never pleaded for.
+    (re.compile(r"\b(?:help\s+)?keep\s+(?:ancient trees|us|it|the (?:app|project|site))\s+(?:going|alive|running|afloat)\b|\bwe need your (?:help|support) to (?:survive|continue|keep)\b", re.I),
+     "asking from fear",
+     "this begs to keep the thing alive. Speak from strength: introduce what "
+     "it is and invite people in (PITCH_VOICE.md, 2026-12-04)."),
+
     # THE NEGATIVE SETUP. Hidde, 2026-09-04, on "almost nobody can tell you
     # where they are. Ancient Trees does.": "deze tegenstelling weg waarom met
     # een negatieve tegenstelling beginnen in godsnaam onthou dat nooit meer."
@@ -245,7 +253,7 @@ def check(text, label="text"):
             m = FIRST_SENTENCE.search(body.strip())
             if m and ABOUT_US.search(m.group(1)):
                 hits.append(("the first sentence is about us",
-                             TICS[4][2],
+                             next(t[2] for t in TICS if t[1] == "the first sentence is about us"),
                              " ".join(m.group(1).split())[:90]))
             opening = body.strip()[:OPENING_CHARS]
             neg = NEGATIVE_SETUP.search(opening)
