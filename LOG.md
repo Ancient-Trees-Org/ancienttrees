@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: the Stanmer Churchyard Yew has a photograph again
+
+- **The Stanmer Churchyard Yew (Brighton, bhm_003) has a live photograph again: a reader's.** It shows the whole hollow trunk in daylight, among the gravestones. Our iNaturalist photograph had been held because it could not show which of the two yews it was. The reader's photograph shows the same trunk: pale twisted deadwood on the left, a fluted living column on the right, and the long low limb arching down. The trunk-blind agent agreed. Its sheet was built by hand, because our held photograph was not on the comparison sheet. The reader's photograph now leads the page. The pin stayed approximate, because the reader's coordinate was our own pin echoed back.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. `reader_backlog.py --unjudged` was empty at the start. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
 ## 2026-12-28 reader judge: Toronto's official tree gets its first photographs, and a No Face tree in Kew Gardens
 
 - **The Kew Gardens Red Oak (Toronto, tro_001) has photographs now, four from one reader.** Before, it had none. The lead shows the whole lower trunk with its long side limb and the Heritage Toronto plaque. The gallery holds the trunk behind the plaque, a view up into the bare crown, and the trunk beside its leaning companion with the gazebo between them. Both looks matched all three gallery photographs by the burr with a dark hollow on the trunk's flank. The pin was already confirmed and stayed.

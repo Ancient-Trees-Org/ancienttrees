@@ -163,13 +163,17 @@
       "access": "Free, public churchyard within Stanmer Park, generally open in daylight hours",
       "transport": "Falmer railway station, 20-25 min walk through the park; bus routes to Stanmer village",
       "photo": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681927482/medium.jpg",
-        "license": "CC0",
-        "attribution": "no rights reserved, via iNaturalist",
-        "status": "held",
-        "note": "Hollow churchyard yew among gravestones, geotag 16 m, but two yews grow together here and the frame does not show which one is the larger",
-        "width": 375,
-        "height": 500
+        "url": "https://ancienttrees.app/photos/bhm_003-the-stanmer-churchyard-yew-2a387568.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_453207196f99b0068bd4e636",
+        "sighting_id": "2a387568-8157-4127-bb02-14220b10c47d",
+        "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The whole ancient hollow yew in Stanmer churchyard in daylight: the trunk filling the middle of the frame, gravestones and the flint wall behind. The same trunk as our held iNaturalist photograph, now with a sharp, full frame from the reader at the tree. Species seen: flat dark green needles in two ranks on drooping sprays, reddish flaking bark, deeply fluted hollow trunk. Fits the description: a massive hollow churchyard yew, split into pale dead heartwood and a fluted living column, among gravestones in a churchyard with a flint wall, as the story and recognition line describe. Beside the photographs on the page: Trunk: the same split hollow bole, pale twisted deadwood on the left and a deeply fluted red living column on the right. Habit: one massive low trunk with a long low limb arching out to the left and bending down. Height and setting: the same churchyard with two gravestones to the left and one to the right, flint wall behind; the reader stood a little further back.. The same trunk by: the hollow trunk split into pale twisted deadwood on the left and a fluted red living column on the right, with the long low limb arching down on the left. A blind look agreed, by: a hollow yew trunk split into a pale, bare, twisted mass of dead heartwood on the left and a reddish, deeply fluted living column on the right, with a long low limb arching out to the left and bending down at an elbow.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "location_precision": "approximate",
@@ -190,6 +194,12 @@
       "location_site": {
         "name": "Stanmer churchyard (two old yews on the north side of the church)",
         "radius_m": 50.0
+      },
+      "photo_replaced": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681927482/medium.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved, via iNaturalist",
+        "status": "held"
       }
     },
     {

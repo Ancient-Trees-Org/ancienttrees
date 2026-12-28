@@ -583,6 +583,28 @@
    "agreed": null
   },
   {
+   "id": "sight:2a387568-8157-4127-bb02-14220b10c47d",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Stanmer Churchyard Yew",
+   "city": "Brighton",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/2a387568-8157-4127-bb02-14220b10c47d.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Whole hollow yew in daylight, same split trunk and low limb as our held photograph (blind look agrees); now the lead of bhm_003",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

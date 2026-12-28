@@ -5920,6 +5920,21 @@
      "mailed": "2026-12-28"
     }
    ]
+  },
+  "p_453207196f99b0068bd4e636": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "2a387568-8157-4127-bb02-14220b10c47d",
+     "tree_id": "bhm_003",
+     "tree_name": "The Stanmer Churchyard Yew",
+     "city": "Brighton",
+     "city_slug": "brighton",
+     "display_name": null,
+     "live": "2026-12-28"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
