@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session: the welcome and sign-in mails say less
+
+- **Written, NOT live yet: supabase/functions/send-email/index.ts still has to be deployed in the Supabase dashboard.** The welcome mail now says only "Tap the button to confirm your email." (Hidde: the rest may go); the line about opening the map is gone too. Both mails say "If the button does not work, use this code:".
+- **The code stays.** Since the button moved to the top on 23 December, 318 phones asked for a mail; 227 typed the code and 27 came back through the button.
+- **Six digits waits for Android build 17.** Build 16, on 395 phones in the last four days, refuses a code shorter than eight, so changing it now would lock those people out.
+
 ## 2026-12-28 reader judge: the Powerscourt fir gets its first photograph
 
 - **The Tallest Tree in Ireland (Powerscourt, enk_001) has a photograph now**: a reader's view up the fir among the tall Douglas firs of the River Walk, sent from its page. It leads, since the page had none. Our pin stays where it was (the photo carried our coordinate, not a fix). Their "on the page" mail is queued in data/photo-live-mailed.json and goes with the next two-hourly flush; this machine has no mail credentials.

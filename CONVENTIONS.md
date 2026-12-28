@@ -4983,7 +4983,7 @@ Slack, Notion and Medium mail a link to their own domain, which the phone opens 
 
 Slack, Notion and Airbnb's websites show a code field after sending a sign-in mail, so the code works on whichever device reads the mail. The field carries `autocomplete="one-time-code"` and `inputmode="numeric"`. Built 2026-12-15 (Hidde: "en doe ook gelijk web"): SignInCode.astro, in the dialog and on /account; the last digit sends, a wrong code keeps the step.
 
-**Six digits is the convention** (Apple, Google and Slack, from memory; Supabase's own default), ours are eight. Hidde, 2026-12-15: "6 getallen lijkt me ook prima". Both apps and the website take six to eight from iPhone 1.0.8 and Android build 17 on; Android build 15 and 16 refuse fewer than eight. So the length changes once those are out of use: Supabase (Authentication, Email, Email OTP length) and `code_length` in data/app-switches.json in the same hour.
+**Six digits is the convention** (Apple, Google and Slack, from memory; Supabase's own default), ours are eight. Hidde, 2026-12-15: "6 getallen lijkt me ook prima". Both apps and the website take six to eight from iPhone 1.0.8 and Android build 17 on; Android build 15 and 16 refuse fewer than eight. So the length changes once those are out of use: Supabase (Authentication, Email, Email OTP length) and `code_length` in data/app-switches.json in the same hour. On 2026-12-28 build 16 was still on 395 phones in four days and build 17 not in Google Play: too early.
 
 ## Autofill hints on an email field (2026-12-13, read)
 
