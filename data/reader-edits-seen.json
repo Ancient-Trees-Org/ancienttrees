@@ -9444,6 +9444,22 @@
     "species": null
    }
   },
+  "f5368251-d2a4-4e65-9006-4b3d599c68f8": {
+   "seen_at": "2026-12-28T13:56:57",
+   "tree": "dunsfold/dnf_002",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.13665,
+    "lng": -0.55707,
+    "months": [
+     12
+    ],
+    "name": "Redwood tree in Dunsfold",
+    "note": null,
+    "species": "Redwood tree (Sequoioideae sp.)"
+   }
+  },
   "f5ad3167-1b81-4a1b-af0d-ce40d41c983e": {
    "seen_at": "2026-12-09T14:12:34",
    "tree": "london/lon_058",
