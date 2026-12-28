@@ -84,7 +84,7 @@
    "web": "scripts/signedin_walk.py step_signin_form()",
    "web_when": "daily",
    "ios": "ios/AncientTrees/AncientTreesUITests/SignInFormWalk.swift (the send stubbed with -stub=/auth/v1/otp; the mail link itself no machine can follow)",
-   "android": "android/app/src/androidTest/java/app/ancienttrees/SignInFormWalk.kt (the send stubbed with Supa.testAnswer; the mail link itself no machine can follow)"
+   "android": "android/app/src/androidTest/java/app/ancienttrees/SignInFormWalk.kt (the send stubbed with Supa.testAnswer; the mail link itself no machine can follow) and OneWindowWalk.kt (a link opened from another app lands in the copy that is open)"
   },
   {
    "route": "Signed in, a save reaches the server and comes back after a reload",

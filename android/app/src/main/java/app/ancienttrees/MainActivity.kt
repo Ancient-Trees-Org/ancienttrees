@@ -132,6 +132,8 @@ class MainActivity : ComponentActivity() {
             // Until the cover's photograph is unpacked, a second at most (CoverPhoto).
             .setKeepOnScreenCondition { app.ancienttrees.ui.CoverPhoto.holdsSplash() }
         super.onCreate(savedInstanceState)
+        // A link opened inside the mail app's own window goes to the app that is already open.
+        if (savedInstanceState == null && OneWindow.sendHome(this)) return
         enableEdgeToEdge()
         // Play's "update now" screen, only below the build the server names (account/UpdateGate.kt).
         updateGate = app.ancienttrees.account.UpdateGate(this, runCatching {

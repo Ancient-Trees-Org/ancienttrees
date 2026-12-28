@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 session: what live Android phones tell us, and the sign-in that asked for a used code
+
+- **Fixed, in the next Android build: signed in through the mail's link, and then asked for a code after all.** The mail app opened the link in its own window, which made a second copy of the app. That one was signed in; the first still stood on Check your email, and the code was spent. 8 of the 37 phones that used the link in two weeks. A link now goes to the copy that is open (`OneWindow.kt`, OneWindowWalk fails without it: 2 copies).
+- Android's live builds 15 and 16, two weeks: no crash, no freeze on screen by our count or Google's; one hang of 6 s (Google's sheet over the wall), fixed on main since 12-23.
+- The refused codes (113 on 22 phones) had a second cause, the refused digits staying in the field, fixed on main since 12-17. Both wait for build 17.
+- `tap_unanswered` on your own tree (20 on 11 phones) is a false alarm of build 16: the tap opened the tree's page, and the watch waited for a card. Main shows the card.
+- Android ends the app in the background on 155 of 581 phones (build 16), never on screen. The tab, page and chosen tree come back; build 17 holds fewer maps, so compare there.
+
 ## 2026-12-28 session: the weekly mail counts how often it is opened
 
 - **From the issue of 2027-01-01 `weekly_mail.py --report` says how often the mail was opened**, as one total per issue (Hidde: "Ja, bouw het totaal in"). No person, account or address goes with it; the two earlier issues cannot be counted afterwards.

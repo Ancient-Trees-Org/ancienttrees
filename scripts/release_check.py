@@ -231,7 +231,7 @@ def android_stages():
         stage("android-other-walks", "the walks each bug report left behind, and a save on the real test account",
               py("scripts/android_walk.py", "--no-build", "--limit", "1500", "--only", "SendWaitsWalk", "NoSignalWalk", "SaveFailsWalk",
                  "PushWalk", "SnackOnCardWalk", "PinOverSheetWalk", "PinchPhotoWalk", "ShareOwnPhotoWalk", "SheetGoesWalk",
-                 "AddTileWalk", "BarIconsWalk", "LongWordsWalk", "UsedLinkWalk", "TagBreakTest", "SignedInRoundTrip"), 60 * MIN),
+                 "AddTileWalk", "BarIconsWalk", "LongWordsWalk", "UsedLinkWalk", "OneWindowWalk", "TagBreakTest", "SignedInRoundTrip"), 60 * MIN),
     ]
 
 
