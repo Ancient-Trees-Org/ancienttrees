@@ -149,6 +149,34 @@
    "agreed": null
   },
   {
+   "id": "lead:52ceb8b6-3376-431c-9e8f-bfc3e33ab508",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "Ginkgo",
+   "city": null,
+   "species": "Ginkgo",
+   "photo": "p_4cef9cc924cda2551f970823/52CEB8B6-3376-431C-9E8F-BFC3E33AB508.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ginkgo"
+   },
+   "verdict": "publish",
+   "reason": "Live as jeonju/jju_001: the bare 600-year-old ginkgo on Eunhaeng-ro in Jeonju Hanok Village, forked trunk in a wooden fence with an inscribed stone; age from Jeonju city's Hanok Village site and Jeonbuk Ilbo; hand-placed pin, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

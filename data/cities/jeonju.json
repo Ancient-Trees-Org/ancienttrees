@@ -1,0 +1,80 @@
+{
+  "city": "Jeonju",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Jeonju is a city in North Jeolla, in the south-west of South Korea, known for its hanok village, a quarter of hundreds of tiled wooden houses. On Eunhaeng-ro, Ginkgo Road, which runs through the village from north to south, stands a ginkgo that the city puts at about 600 years old. A visitor sent us its photograph on a winter evening, the tree bare above the lit shops.",
+  "meta_description": "The 600-year-old ginkgo on Eunhaeng-ro in Jeonju Hanok Village, South Korea: where it stands and how to find it.",
+  "hero_tree_id": "jju_001",
+  "oldest_tree_id": "jju_001",
+  "trees": [
+    {
+      "id": "jju_001",
+      "name": "The 600-Year-Old Ginkgo of Jeonju Hanok Village",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 600 years",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "33-7 Eunhaeng-ro, Jeonju Hanok Village, Wansan-gu, Jeonju",
+        "latitude": 35.8170002026464,
+        "longitude": 127.152144350819,
+        "neighbourhood": "Jeonju Hanok Village"
+      },
+      "story": "This ginkgo has stood for about 600 years on Eunhaeng-ro, Ginkgo Road, which runs north to south through Jeonju's hanok village of tiled wooden houses. Beside it is a small alley gallery that the people of the lane made themselves.",
+      "how_to_recognise": "On the stone-paved street among tiled hanok roofs: a thick ginkgo trunk forking low into two great limbs, ringed by a low wooden fence, with a tall inscribed standing stone in front of it.",
+      "access": "Free. On a public street in the hanok village, open at all hours.",
+      "verified_sources": [
+        "https://hanok.jeonju.go.kr/contents/en_feel (Jeonju city, Hanok Village site: 'the 600-year-old ginkgo tree (33-7, Eunhaeng-ro)')",
+        "https://www.jjan.kr/article/20221108580333 (Jeonbuk Ilbo, 2022-11-08: the 600-year-old ginkgo that guards Jeonju Hanok Village, and the Eunhaeng-ro alley gallery beside it made by the lane's residents)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "52ceb8b6-3376-431c-9e8f-bfc3e33ab508",
+        "date": "2026-12-28"
+      },
+      "curation_status": "flagged",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "52ceb8b6-3376-431c-9e8f-bfc3e33ab508",
+        "date": "2026-12-28",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "verify_notes": "2026-12-28 reader judge: sent by a reader through the app (sighting 52ceb8b6-3376-431c-9e8f-bfc3e33ab508), named 'Ginkgo', species 'Ginkgo', age '600', no girth, no note, pin placed by hand. Photograph viewed: the whole bare ginkgo at dusk on a stone-paved street, a thick trunk forking into two great limbs, a low wooden fence round its foot, an inscribed standing stone in front, tiled hanok roofs and lit shopfronts beside it, colour, two passers-by small and far off on the right. Two sources name a 600-year-old ginkgo at 33-7 Eunhaeng-ro (Jeonju city's Hanok Village site; Jeonbuk Ilbo 2022). Other pages tie a ginkgo planted by Woldang Choi Dam to the Choi clan head house, and a city page lists a 580-year-old Choi family ginkgo at 36-15 Pungnam-dong 3-ga; whether that is this tree is not settled, so it is left out of the story. The inscribed stone in the photograph is too small to read at this size. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/jju_001-600-year-old-ginkgo-of-jeonju-hanok-village.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_4cef9cc924cda2551f970823",
+        "sighting_id": "52ceb8b6-3376-431c-9e8f-bfc3e33ab508",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-28); viewed and approved on 2026-12-28: the whole bare ginkgo at dusk on a stone-paved street, a thick trunk forking into two great limbs, a low wooden fence round its foot, an inscribed standing stone in front, tiled hanok roofs and lit shopfronts beside it, colour, two passers-by small and far off on the right. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "The oldest tree in Jeonju Hanok Village: a ginkgo of about 600 years on Eunhaeng-ro. Where it stands and how to find it.",
+  "question_answer": "The best-known old tree of Jeonju Hanok Village is a ginkgo of about 600 years at 33-7 Eunhaeng-ro, on the street through the middle of the village. It stands in the open and is free to see at any hour.",
+  "question_context": "Jeonju's hanok village is a quarter of tiled wooden houses in the centre of the city, and one of the streets through it, Eunhaeng-ro, carries the Korean word for ginkgo in its name. Halfway along it, at number 33-7, stands a ginkgo that Jeonju's own Hanok Village site and the local paper, Jeonbuk Ilbo, both put at about 600 years old. That makes it older than the houses around it. The tree stands on the street itself, inside a low wooden fence, with a tall inscribed stone in front of it, and its thick trunk forks low into two great limbs that spread over the roofs on either side. Beside it is a small alley gallery that the people of the lane made themselves, Jeonbuk Ilbo reports. Ginkgos are the oldest living kind of tree, with no close relatives left, and in autumn the leaves turn a clear yellow before they fall. A visitor sent us the photograph on this page on a December evening, with the tree bare and the shopfronts lit beneath it. There is no ticket: the street is open at all hours.",
+  "faq": [
+    {
+      "q": "How old is the ginkgo in Jeonju Hanok Village?",
+      "a": "About 600 years, according to Jeonju city's Hanok Village site and Jeonbuk Ilbo."
+    },
+    {
+      "q": "Where does it stand?",
+      "a": "At 33-7 Eunhaeng-ro, on the street that runs north to south through Jeonju Hanok Village, inside a low wooden fence with an inscribed stone in front."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands on a public street in the hanok village, free and open at all hours."
+    }
+  ]
+}

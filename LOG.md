@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: the 600-year-old ginkgo of Jeonju Hanok Village is live
+
+- New place Jeonju (South Korea), one tree: jju_001, The 600-Year-Old Ginkgo of Jeonju Hanok Village, from a reader's app photograph (sighting 52ceb8b6): the bare forked ginkgo at dusk inside its wooden fence on Eunhaeng-ro, an inscribed stone in front. The age of about 600 years comes from Jeonju city's Hanok Village site (33-7 Eunhaeng-ro) and Jeonbuk Ilbo (2022). The pin was placed by hand, so it is approximate. The story is two sentences of sourced fact. A planting by Woldang Choi Dam is left out because no source ties it to this tree. Titles in all eight app languages; Jeonju's names in other languages looked up.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits or feedback. `reader_backlog.py --unjudged` was 0 at the start and the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck: clean.
+
 ## 2026-12-28 daily digest session (Mac): the deploy runs again
 
 - The site had not been updated since the evening of 27 December. d94a62d7d replaced the Android function `Collector.collect` by `Collector.collecting`, and qa's `check_a_photo_is_a_visit_on_every_surface()` still looked for the old name, so every deploy stopped at qa. The app itself was right: a photograph still ticks its tree. The check now reads `collecting` and wants the work to be done only once the tick landed. Tried with the tick removed, commented out, ignored in the answer, and the function renamed: each one is caught.
