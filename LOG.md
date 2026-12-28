@@ -1,11 +1,9 @@
 # LOG
 
-<<<<<<< HEAD
 ## 2026-12-28 session with Hidde: the buttons on a tree page no longer drop onto the iPhone's home bar
 
 - **iPhone, in the next version:** a tree page opened from a map pin had its three buttons (Save, Take me there, Collect) 6 points above the screen's edge, over the home bar; the same page from a list has them at 40. Hidde saw it on other people's phones. The page that rises from the card now gets that room back, and scrolling ends as high too.
 - Tested on iPhone 17 Pro (iOS 26.5) and the SE (iOS 18.6, which has no home bar and did not change). New test `TreeBarStaysWalk`, also in the release check.
-=======
 ## 2026-12-28 session with Hidde: a photograph opens at itself on the iPhone
 
 - **Tapping or pinching a photograph on a tree's page now opens that photograph** (Hidde: "dan open die de eerste foto uit de galerij niet de exacte foto die ik klik"). On the iPhone the first opening on a page always showed number one, after swiping to another photograph; a Seasons tile went the same way. The viewer was handed the number from before the tap.
@@ -17,7 +15,6 @@
 - **iPhone, Android and the website now ask the server whether the account still exists** before saying anything (a reader got the error while the account was gone). Three answers: it is deleted; nothing was deleted, only when the server still has it; or "we got no clear answer", with try again and our address. Eight app languages.
 - What caused that reader's error is not proven: deleting works on the server in all three clients' own request forms. Tests: FailureTests.swift, AccountTest.kt, pagecheck.py `walk_delete_account()` (before every deploy). The new message was looked at on the iPhone, not on Android.
 - The website gets it with the next deploy. For Hidde: the phones get it with the next builds; Android build 17 was made before this fix.
->>>>>>> origin/main
 
 ## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
 
