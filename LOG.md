@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 night run (window 06:13 UTC): nothing to do on the ladder, no changes
+
+- Rung 1: reader backlog clear (0 trees without a verdict, nothing over 24h). Rung 2: health.py exit clear; only note is one orange web error type (`__alhWeb` ReferenceError in inline script, below the 3-page threshold). Rungs 3 to 4: nothing wrong published, press quiet until 2027-01-05.
+- Rung 5: own research is paused; `enrich.py --next` offers 7 cities that are not on the kept roster, so enrichment is out under the Google recovery rules. 0 READY leads to write. pagegaps: 7 species gaps only, and species pages are cut under THE GOOGLE CUT, so not written.
+- No trees, claims or commits made besides this entry.
+
 ## 2026-12-28 night: Android brought level with the iPhone, whole release check green (16 of 16)
 
 - **Android, on main, in the next version:** each photograph says whether it was sent; one without a connection waits and goes by itself; several at once, with a retry; the tick no longer waits for the photograph; Trending and New from visitors ask again after a failed load; your own photograph stands in its own shape. Fixed on the way: a newly added photograph could overwrite an earlier one. Nothing uploaded.
