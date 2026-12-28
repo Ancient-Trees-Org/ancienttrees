@@ -4,12 +4,13 @@
     "CLAUDE.md": 3000,
     "rules/building.md": 1650,
     "rules/digest.md": 1350,
-    "rules/google.md": 2200,
+    "rules/google.md": 850,
     "rules/photos.md": 1500,
     "rules/privacy.md": 750,
     "rules/qa.md": 1350,
-    "rules/readers.md": 3150,
+    "rules/readers.md": 2250,
     "rules/research.md": 2650,
-    "rules/runs.md": 3000
+    "rules/runs.md": 2850,
+    "rules/mail.md": 800
   }
 }

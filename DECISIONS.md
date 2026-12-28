@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28: the Google and mail rules say only what holds today
+
+Hidde saw the list of what went out and said: "Put them live". rules/google.md went from 2,168 to 802 words, and the mail rules, spread over readers.md and runs.md, now stand in rules/mail.md. Out: the October cuts the Google cut replaced, the Gmail and Resend split, old page counts and stories. In: the 2026-12-24 decision that Google is offered only pages with a photograph somebody gave us, which the rulebook never got. No switch changed. The old text is whole in archive/rules-before-2026-12-28/.
+
 ## 2026-12-28: the first tree opens by itself, on both phones
 
 PRODUCT_TODO 22: people who allowed their location still left without opening a tree. Hidde was shown two ways on 21 December: A, only zoom out until trees are in view; B, zoom out and open the card of the best tree. He chose B ("B: uitzoomen, en de mooiste boom gaat vanzelf open lijkt me goed"). A week later the card had become AllTrails' small one, he saw it again on that, clickable, and said "ja voer dit door bij android en ios ben met beide met een release bezig lijkt me mooi". So: both phones, in the next versions. The website is not in that yes and stays as it is. The sign-in wall stays, and no trees are added per village for it. The first-choice photographs were all looked at: 69 trees are never the first (data/first-tree.json `never`), because their picture does not make somebody want to go; a photograph marked `tree_small` or `sign_subject` never is either. The rule and what other apps do: CONVENTIONS.md "The first tree opens by itself".
