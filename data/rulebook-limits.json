@@ -3,13 +3,13 @@
   "words": {
     "CLAUDE.md": 3000,
     "rules/building.md": 1650,
-    "rules/digest.md": 1350,
+    "rules/digest.md": 750,
     "rules/google.md": 800,
-    "rules/photos.md": 1500,
+    "rules/photos.md": 1100,
     "rules/privacy.md": 750,
     "rules/qa.md": 1350,
-    "rules/readers.md": 2250,
-    "rules/research.md": 2650,
+    "rules/readers.md": 1500,
+    "rules/research.md": 1800,
     "rules/runs.md": 2550,
     "rules/mail.md": 800
   }
