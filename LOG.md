@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 night: Android brought level with the iPhone, whole release check green (16 of 16)
+
+- **Android, on main, in the next version:** each photograph says whether it was sent; one without a connection waits and goes by itself; several at once, with a retry; the tick no longer waits for the photograph; Trending and New from visitors ask again after a failed load; your own photograph stands in its own shape. Fixed on the way: a newly added photograph could overwrite an earlier one. Nothing uploaded.
+- One difference from the iPhone: Android asks you to keep the app open while a photograph waits, because nothing is stored on the phone.
+- **The daily button walk's hang on `visitors` (run 52112947732) was the emulator, not the app:** its graphics driver never answered while a map was being made and the previous map was not yet freed. The walks free the old map first, a dead driver is recognised in half a minute, and a walk out of time keeps its screen and log (out/android-walk-stuck). The emulator draws on the Mac's graphics chip and is restarted when Android in it dies.
+- **The red Android spacing check (runs 52156908210, 52165452841):** a word on a visitor's photograph is only compared with a word on a photograph. GitHub's own dump judged again has no fault.
+- Not covered: a real Android phone; `visitors` signed in shows no photographs to the stand-in account, so only its back button is tapped.
+
 ## 2026-12-28 night, seventh attempt: still nothing to ship
 
 - No product change. No claims, `leads.py --ready` 0, health.py rung 2 clear, `recognise.py --stuck` empty, `passcheck.py --pending` only stale files and id collisions (bos_046 still there). The open code-audit row (Perth count, Android) waits on Hidde. Shipped 0 trees; nothing broken.
