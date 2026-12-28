@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run (second attempt): nothing to do on the ladder
+
+- Shipped no trees. Checked and found: no claims standing, no READY leads, health.py clear (no BLOCKER), reader backlog empty, recognise --stuck empty, pagegaps only species pages (under the Google cut, so not worth writing). Own research is paused, so no verify pass. 473 trees await a writer but none are READY.
+
 ## 2026-12-28 session with Hidde: the web error on the quality line was not ours
 
 - `ReferenceError: Can't find variable: __alhWeb`: one report in 90 days, line 1 of the Canterbury plane's page, an iPhone. The name is in none of the page's scripts, ours or Google's, and another site's developers trace the same message to an in-app browser that calls a bridge it did not inject. scripts/web_errors.py now leaves it out by that exact name; a missing variable of our own still counts. Test in scripts/test_web_errors.py. The Web light is green.
