@@ -3900,9 +3900,11 @@ def check_photo_fields_reach_the_site():
     # sign_subject: the same for a sign or plaque (Hidde, 2026-12-18).
     # people_shown: somebody you notice stands in it; never leads over a photo
     # of the tree without people, stays in the Feed (Hidde, 2026-12-24).
+    # tree_small: something else fills the frame; last choice for the Feed
+    # among one visit's photographs (Hidde, 2026-12-28).
     bookkeeping = {"sighting_id", "held_reason", "caption", "commons_file",
                    "approved_by", "approved_on", "live_first_on", "permission", "taken_month_basis",
-                   "lead_since", "people_subject", "sign_subject", "people_shown"}
+                   "lead_since", "people_subject", "sign_subject", "people_shown", "tree_small"}
     seen = {}
     for path in sorted(glob.glob(os.path.join("data", "cities", "*.json"))):
         with open(path, encoding="utf-8") as fh:

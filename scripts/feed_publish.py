@@ -204,6 +204,7 @@ def best_frame(main, pics):
               and p.get("contributor_user_id") == main.get("contributor_user_id")] or [main]
     lead_first = [p for p in frames if p is pics[0]]
     fit = [p for p in lead_first + [main] + frames if shows_the_tree(p)]
+    fit.sort(key=lambda p: bool(p.get("tree_small")))  # stable: page order otherwise
     # A file too small for a tile gives way to a sharp frame of the same send;
     # when it is all there is, it stays: a reader's photograph is never refused.
     return next((p for p in fit if (p.get("width") or SHARP) >= SHARP), fit[0] if fit else None)
@@ -227,9 +228,11 @@ def same_visit(a, b, sent):
 def best_of_visit(posts, pics, sent):
     """The posts of one tree that stay, and the ones a better photograph of
     the same visit stands for. `pics` is the page's order, lead first; a
-    photograph with somebody in it comes after one without."""
+    photograph with somebody in it comes after one without, and one where the
+    tree stands small (`tree_small`) after every other."""
     place = {id(p): i for i, p in enumerate(pics)}
-    order = sorted(posts, key=lambda r: (bool(r["_photo"].get("people_shown")),
+    order = sorted(posts, key=lambda r: (bool(r["_photo"].get("tree_small")),
+                                         bool(r["_photo"].get("people_shown")),
                                          place.get(id(r["_photo"]), len(pics)),
                                          # one photograph, two rows: the one hearts hang on
                                          not r.get("sighting_id")))

@@ -137,6 +137,28 @@ def test_the_best_photograph_stands_for_a_visit_not_the_newest():
     assert list(fp.collect(city(t), mine=set(), ok={"lead": "2026-12-27", "carpark": "2026-12-28"}, sent=sent)) == ["lead"]
 
 
+def test_a_photo_with_the_tree_far_off_is_the_visits_last_choice():
+    # The lead is somebody else's, so page order alone would pick the car park.
+    t = tree("a_017", photo=photo("theirs", who="p_b"),
+             photos=[photo("carpark", tree_small=True), photo("trunk", people_shown=True)])
+    ok = {k: "2026-12-28" for k in ("theirs", "carpark", "trunk")}
+    assert set(fp.collect(city(t), mine=set(), ok=ok)) == {"theirs", "trunk"}
+    # Alone it keeps its card, and within one send the closer frame is shown.
+    t = tree("a_018", photos=[photo("s18", tree_small=True)])
+    assert "s18" in fp.collect(city(t), mine=set(), ok={"s18": "2026-12-28"})
+    t = tree("a_019", photos=[photo("s19", tree_small=True), photo("s19-extra-1")])
+    assert fp.collect(city(t), mine=set(), ok={})["s19"]["_photo"]["sighting_id"] == "s19-extra-1"
+
+
+def test_the_judge_is_asked_when_the_words_say_far_off():
+    import sightings_publish as sp
+    assert sp.SMALL_WORD.search("A wide view across the car park to the fenced Old Jarrah")
+    assert not sp.SMALL_WORD.search("The whole Old Jarrah from the carpark side in daylight")
+    entry = {"tree_id": "x", "tree_name": "X", "user_id": "u", "sighting_id": "s"}
+    assert sp.photo_block(entry, 1, 1, "", "2026-12-28", tree_small=True)["tree_small"] is True
+    assert "tree_small" not in sp.photo_block(entry, 1, 1, "", "2026-12-28")
+
+
 def test_a_later_visit_and_another_person_keep_their_post():
     t = tree("a_015", photo=photo("lead"), photos=[photo("later"), photo("other", who="p_b")])
     ok = {k: "2026-12-28" for k in ("lead", "later", "other")}
