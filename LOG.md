@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run (third attempt): still nothing to do on the ladder
+
+- Shipped no trees. Pulled, no claims standing, 0 READY leads, health.py clear, reader backlog empty, reader_words and recognise --stuck empty. The "awaiting a writer" shelf (473) is stale files or duplicates of live trees (passcheck --pending). The one open BUG row (Perth count, Android) waits on Hidde's answer. enrich --next names 7 cities off the roster, not dispatched under the kept-set rule.
+
 ## 2026-12-28 night run (second attempt): nothing to do on the ladder
 
 - Shipped no trees. Checked and found: no claims standing, no READY leads, health.py clear (no BLOCKER), reader backlog empty, recognise --stuck empty, pagegaps only species pages (under the Google cut, so not worth writing). Own research is paused, so no verify pass. 473 trees await a writer but none are READY.
