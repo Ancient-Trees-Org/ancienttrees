@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run (fourth attempt): ladder walked again, nothing to ship
+
+- Pulled, no claims standing, 0 READY leads, health.py green, reader_words nothing waiting, recognise --stuck empty. The only open code-audit row is the Perth tree count (ESC-2026-12-15), left open until the reader confirms. Own research is paused, so no new trees. Nothing added.
+
 ## 2026-12-28 night run (third attempt): same finding, nothing to ship
 
 - Pulled, no claims standing, 0 READY leads, health.py green, `passcheck.py --pending` still only stale files and duplicates of live trees, pagegaps species gaps are not built under the Google cut. Own research paused. Nothing added.
