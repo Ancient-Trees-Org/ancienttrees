@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run (later attempt): still nothing to ship, ladder walked
+
+- No claims standing; leads.py --ready 0; every `passcheck.py --pending` entry is stale or a duplicate of a live tree under another id; health.py green; reader backlog empty; reader_words nothing waiting; recognise --stuck empty; enrich pass of this morning already dead-ended its gaps. Own research is paused, so no new trees. Nothing added.
+
 ## 2026-12-28 night run (09:15 UTC): nothing to improve; readers and health clear
 
 - Rung 1 and 2 clear (reader backlog empty, health.py green). Own research paused, 0 READY leads, so rung 5 enrichment: one verify pass on Castlemorton, Castlepollard and Cathedral Grove (3 trees). No register record, measurement or evidenced pin found; 7 gaps recorded as dead ends for 90 days (`enrich.py --done`). No trees added. ~73k tokens.
