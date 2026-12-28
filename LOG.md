@@ -19,6 +19,10 @@
 - Two new notes read: a playful one on the No Face tree in Toronto, and the Ghent Peace Oak note, whose planting date from the monument was already in the story and verify_notes. Nothing to hide.
 - No open reports, note checks, reader edits, copyright notices or feedback. The 12 waiting leads in data/leads/_sightings.json are all our own account's and stay leads. reader_backlog.py --unjudged empty at start and end.
 
+## 2026-12-28 session: our own iPhone test no longer sends a photograph as if it were a reader's
+
+- **The "Demo" photograph for the Totteridge Yew** came from our own iPhone test: GitHub signs in for real, and the demo tree was sent along. Demo trees now never leave the simulator, with a test. Android never sent them.
+
 ## 2026-12-28 session: the night agent is off
 
 - **The night run on GitHub no longer starts an agent** (Hidde). Mail, photographs, approved batches and the deploy run on every two hours. The reader judge now reads the notes under our trees too, and a note left unread for 12 hours wakes it.

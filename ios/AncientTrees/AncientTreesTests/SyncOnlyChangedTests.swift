@@ -31,6 +31,11 @@ struct SyncOnlyChangedTests {
         return s.all[0]
     }
 
+    @Test func demoTreesAreNeverSent() {
+        #expect(!SightingSync.sends(["AncientTrees", "-signed-in", "-mine-demo"]))
+        #expect(SightingSync.sends(["AncientTrees", "-signed-in"]))
+    }
+
     @Test func aTreeTheAccountHasNeverConfirmedIsSent() {
         let dir = folder(); defer { try? FileManager.default.removeItem(at: dir) }
         let s = Sightings(folder: dir)
