@@ -597,8 +597,10 @@ jobs:
           allowed_bots: "github-actions[bot]"
           prompt: |
             You are running the autonomous research workflow for the Ancient Trees
-            project. Read CLAUDE.md in the repository root and execute "Step 0: pick
-            the work" exactly as written (RULINGS.md holds the reasoning;
+            project. Read CLAUDE.md in the repository root, then rules/runs.md,
+            rules/google.md and rules/research.md in full, and rules/photos.md
+            before you judge any photograph. Execute "Step 0: pick the work" in
+            rules/runs.md exactly as written (RULINGS.md holds the reasoning;
             read a section of it only when a rule's edge is unclear).
 
             Begin every run with: python3 scripts/prepare.py. It stocks the staging
@@ -691,7 +693,7 @@ jobs:
             nothing" is never the end of a window while that command names a
             target. On 2026-10-02 fifteen continuations in a row ended that way.
 
-            WHICH trees is CLAUDE.md's call and not this prompt's: read the
+            WHICH trees is rules/runs.md's call and not this prompt's: read the
             order in "Supply, cheapest first" and take the first
             lane that has anything in it. `city_queue.py --next` and
             prepare.py's "ready to write" line between them say which lanes are
@@ -749,9 +751,9 @@ jobs:
             line onto main and the trees were lost with the runner.
 
             WHAT KIND OF WORK, and this prompt deliberately does not say. Read
-            CLAUDE.md's "Google recovery mode" and "Supply, cheapest first" and
+            rules/google.md and "Supply, cheapest first" in rules/runs.md and
             follow them; they are the ONLY place the course lives. Strategy lives in
-            CLAUDE.md and CITY_QUEUE.md, and this prompt carries only what is
+            rules/ and CITY_QUEUE.md, and this prompt carries only what is
             true of THIS RUNNER and nothing else knows.
 
             Runner facts, which are the reason this prompt exists at all:
@@ -762,7 +764,7 @@ jobs:
               So a viewing pass is a lane you may take: `photo_fetch.py --zero
               --out <dir> --per-tree 3` downloads and exposure-scores the
               candidates, you READ the files it wrote and judge them against
-              the Cadiz standard in CLAUDE.md, and `photo_verdicts.py` applies
+              the Cadiz standard in rules/photos.md, and `photo_verdicts.py` applies
               what you decided. The two honesty rules are untouched and they
               are the whole point: look at the actual pixels before approving
               anything, and never approve a photograph that might be of a

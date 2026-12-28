@@ -94,6 +94,17 @@ if ! out=$(python3 scripts/personalcheck.py "${base:-origin/main}" "${local_sha:
     exit 1
 fi
 
+# THE RULEBOOK STAYS SHORT (2026-12-28). It grew from 5,000 words to 18,417 in
+# eleven weeks, every ruling added beside the one it replaced.
+if ! out=$(python3 scripts/rulebookcheck.py 2>&1); then
+    echo ""
+    echo "pre-push: the rulebook is over its limit"
+    echo "$out" | sed 's/^/  /'
+    echo ""
+    echo "Nothing was pushed."
+    exit 1
+fi
+
 # PITCH COPY, checked before it can leave (2026-09-04). The nudge hook puts the
 # calibration in front of a first draft; this is the net under it, because the
 # draft that reaches a stranger is the one in a file. Narrow on purpose:

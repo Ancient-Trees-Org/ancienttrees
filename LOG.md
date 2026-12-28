@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 session: the rulebook is short again
+
+- No product change. CLAUDE.md went from 18,417 words to about 2,400 (Hidde: "Put it live"). The full rules stand word for word in nine files in rules/, and the night run, the reader judge and the daily review are told which to read. A push that takes a file over its word limit is refused.
+- Still to do: take replaced rules out of those files, Google and mail first.
+
 ## 2026-12-28 session: the country link comes up under a short story
 
 - **Website, desktop:** on a tree page with nothing else under the story (no nearby trees, no year, a wide photograph), "Trees in the United Kingdom" and its like stand right below the story instead of under the taller column beside it (Hidde, on the Dunsfold sequoias). Phones and all other tree pages are unchanged.
