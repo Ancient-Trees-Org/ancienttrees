@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 session: our own iPhone test no longer sends a photograph as if it were a reader's
+
+- **The "Demo" photograph for the Totteridge Yew** came from our own iPhone test: GitHub signs in for real, and the demo tree was sent along. Demo trees now never leave the simulator, with a test. Android never sent them.
+
 ## 2026-12-28 session: the night agent is off
 
 - **The night run on GitHub no longer starts an agent** (Hidde). Mail, photographs, approved batches and the deploy run on every two hours. The reader judge now reads the notes under our trees too, and a note left unread for 12 hours wakes it.
