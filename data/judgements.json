@@ -180,6 +180,93 @@
    "agreed": null
   },
   {
+   "id": "sight:82056610-9587-435f-a266-946cb5396908",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Queen's Park Champion Wych Elm",
+   "city": "Brighton",
+   "species": "Wych Elm (Ulmus glabra)",
+   "photo": "out/sightings/82056610-9587-435f-a266-946cb5396908.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 69,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Wych Elm (Ulmus glabra)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the elm bare in winter on the park lawn, a stout flared trunk forking low into pollarded stems. Neither look can match a trunk feature to our summer photo and nothing speaks against it, so it is in the gallery and the pin follows its GPS.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:2d9b44a9-c8e4-4955-bd6a-04ce88ed6445",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Himalayan Spruce of the Plaza de Murillo",
+   "city": "Madrid",
+   "species": "Morinda Spruce (Picea smithiana)",
+   "photo": "out/sightings/2d9b44a9-c8e4-4955-bd6a-04ce88ed6445.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 26,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Morinda Spruce (Picea smithiana)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: a dense columnar conifer behind the Murillo statue, not our open weeping Morinda spruce (both looks). It went live as a tree of its own, madrid/mad_023.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ce81a756-bcdd-4d1a-84e2-681988fc7271",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Bald Cypresses of the Crystal Palace Pond",
+   "city": "Madrid",
+   "species": "Bald Cypress (Taxodium distichum)",
+   "photo": "out/sightings/ce81a756-bcdd-4d1a-84e2-681988fc7271.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 23,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Bald Cypress (Taxodium distichum)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: bald cypresses bare in winter, standing in the Retiro pond with buttressed bases at the waterline, the group our page maps. In the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2d9b44a9-c8e4-4955-bd6a-04ce88ed6445",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Madrid",
+   "species": null,
+   "photo": "p_f4256ac164eadc8da4b08338/2D9B44A9-C8E4-4955-BD6A-04CE88ED6445.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Photograph viewed: a tall dense conifer column in the Plaza de Murillo, standing out above the statue and the Prado facade. Live as madrid/mad_023, pin approximate, species left as conifer.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

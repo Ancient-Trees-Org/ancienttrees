@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 reader judge: three photographs, one new Madrid tree, one pin report
+
+- New on the site: madrid/mad_023, the Conifer by the Murillo Statue. It came in as a photograph of the Himalayan spruce (mad_014), but both looks saw a different tree: a dense column, where the spruce in our Commons photograph is open and drooping. It stands as a tree of its own with an approximate pin, the species left as conifer, the Spanish overlay entry, eight titles, and Madrid's counts moved to 23 in English and Spanish. If a source shows it is the Morinda spruce itself and our Commons photograph (geotagged about 20 m off) shows another tree, fold it into mad_014. The reader's question mail goes by itself (tree_approved).
+- Into the gallery, behind the lead: a winter photo of the Queen's Park elm (bhm_005) and the bald cypresses in the Retiro pond (mad_004). Neither look could match a trunk and nothing speaks against them. The elm's pin moved 69 m to the photo's location. The pin report on the same elm (1000247, moved 97 m by hand) is closed with the standard pin thank-you: the photo's location stays, per "GPS beats a hand-moved pin".
+- Nothing waiting: no copyright notices, note checks, edits or feedback. reader_backlog --unjudged empty at start and end. preflight 0 problems, i18ncheck clean, qa source clean.
+
 ## 2026-12-28 night run, second attempt: enrichment, six cities
 
 - Finished the earlier attempt's standing claim (Cimadolmo, Ciudad Victoria, Cobham, Coeur d'Alene, Colchester, Coldwaltham). Two access lines closed from the owners' own pages: cob_001 (Cobham Hall open Sundays) and cls_003 (Colchester Castle Park hours). 26 gaps dead-ended for 90 days (coe_001's booklet is an image-only PDF). READY leads: 0. preflight 0 problems. Cost: verify pass ~85k tokens.
