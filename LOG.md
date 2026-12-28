@@ -8,6 +8,15 @@
 - **Can the storage take it:** yes. 2,974 files, 2.54 GB today; 43 photographs a day over the last two weeks, at 2.9 MB about 4 GB a month, of the 100 GB in the plan. Nothing downloads the large copies yet.
 - **Privacy page:** says every photograph is kept "in a larger size as well".
 - **Still small:** photographs sent through the website (it shrinks to 1,600). Next. The storage warning at 70% follows too.
+## 2026-12-28 reader judge: the No Face tree in Toronto is a river birch
+
+- **Toronto, tro_014 (the No Face Tree of Kew Gardens):** the reader who added it set its species to River Birch in Edit tree; it now reads "River Birch (Betula nigra)" instead of an unknown broadleaf. The dark, scaly lower trunk in their photograph fits an older river birch. Their Pending clears with the deploy.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, feedback or tips, and `reader_backlog.py --unjudged` was empty at the start and the end. The 12 old leads without a hold in data/leads/_sightings.json date from September and October and are our own account's sightings, not readers'; left as they were.
+
+## 2026-12-28 session: the rulebook is short again
+
+- No product change. CLAUDE.md went from 18,417 words to about 2,400 (Hidde: "Put it live"). The full rules stand word for word in nine files in rules/, and the night run, the reader judge and the daily review are told which to read. A push that takes a file over its word limit is refused.
+- Still to do: take replaced rules out of those files, Google and mail first.
 
 ## 2026-12-28 session: the country link comes up under a short story
 
