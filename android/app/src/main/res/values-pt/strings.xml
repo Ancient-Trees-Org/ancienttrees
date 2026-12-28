@@ -236,14 +236,8 @@
     <string name="collect_title">Colecionar %1$s</string>
     <string name="share_tree">Partilhar esta árvore</string>
     <string name="report_problem">Comunicar um problema</string>
-    <string name="menu_wrong">Há aqui algo errado</string>
-    <string name="menu_pin">O pin está no sítio errado</string>
-    <string name="menu_which">Não percebi qual era a árvore</string>
-    <string name="menu_gone">Esta árvore desapareceu</string>
     <string name="opening_wrong">Há aqui algo errado:</string>
     <string name="opening_pin">O pin está no sítio errado.</string>
-    <string name="opening_which">Não percebi qual era a árvore.</string>
-    <string name="opening_gone">Esta árvore desapareceu.</string>
     <string name="worth_cast">Achaste que %1$s valeu a visita. Toca para desfazer</string>
     <string name="worth_ask">Sim, %1$s valeu a visita</string>
     <string name="save_tree">Guardar %1$s</string>

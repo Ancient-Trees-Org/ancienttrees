@@ -1031,23 +1031,19 @@ private fun TopButtons(glassState: dev.chrisbanes.haze.HazeState?, tree: Tree, o
                             modifier = Modifier.testTag("ours-menu-suggest"),
                         )
                     }
-                    val items = listOf(
-                        Triple(R.string.menu_wrong, R.string.opening_wrong, Sym.Feedback),
-                        Triple(R.string.menu_pin, R.string.opening_pin, Sym.LocationOff),
-                        Triple(R.string.menu_which, R.string.opening_which, Sym.Help),
-                        Triple(R.string.menu_gone, R.string.opening_gone, Sym.Cancel),
+                    // TWO CHOICES, never a list of faults (Hidde, 2026-12-28: "suggest an edit",
+                    // "somethings wrong", "die onderverdeling is wel lekker rustig"). Which fault it
+                    // is, is asked under Getting there, or told in their own words here.
+                    val opens = stringResource(R.string.opening_wrong)
+                    DropdownMenuItem(
+                        text = { MenuText(stringResource(R.string.something_wrong), brand.ink) },
+                        leadingIcon = { Icon(Sym.FlagSemibold, null, tint = brand.ink, modifier = Modifier.size(20.dp)) },
+                        onClick = {
+                            menu = false
+                            onReport(opens)
+                        },
+                        modifier = Modifier.testTag("ours-menu-wrong"),
                     )
-                    for ((label, opening, icon) in items) {
-                        val opens = stringResource(opening)
-                        DropdownMenuItem(
-                            text = { MenuText(stringResource(label), brand.ink) },
-                            leadingIcon = { Icon(icon, null, tint = brand.ink, modifier = Modifier.size(20.dp)) },
-                            onClick = {
-                                menu = false
-                                onReport(opens)
-                            },
-                        )
-                    }
                 }
             }
         }

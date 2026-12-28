@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session with Hidde: pulling down refreshes visibly on Android, and the three dots offer two choices
+
+- **Android: pulling down on the Feed and on Discover shows its spinner** (Hidde on his Samsung: "bij android kan je de feed niet vernieuwen", "op discover gebeurt er ook iets raars"). It did refresh, but the spinner turned behind the header that stays on top. It now comes out from under it, white with our green instead of Material's lilac. Test: PullToRefreshWalk.
+- **iPhone and Android: the three dots on a tree page hold Suggest an edit and Something's wrong** (Hidde: "die onderverdeling is wel lekker rustig"). The four separate faults that stood there are gone from the menu; under Getting there the row Something's wrong still asks which fault. Test on both: TreeMenuWalk. That test found the iPhone's report opening blank the first time, where it should start with "Something here is wrong:" as Android does; fixed, and the same slip taken out of Edit tree's opening field.
+- **Notifications are proven on a real Android phone**: Google's push arrived on Hidde's Samsung and looked right to him.
+
 ## 2026-12-28 reader judge: a winter photograph of the Arbour Oak in Wollaton Park
 
 - **A reader's photograph of the Arbour Oak (Nottingham, ntm_001) is in its gallery now**: the whole bare tree with its limbs spread far over the leaf litter. The reader's snow photograph that already leads the page stays in front. It shows the trunk closer and in better light.

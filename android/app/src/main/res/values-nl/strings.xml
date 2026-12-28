@@ -236,14 +236,8 @@
     <string name="collect_title">%1$s verzamelen</string>
     <string name="share_tree">Deze boom delen</string>
     <string name="report_problem">Een probleem melden</string>
-    <string name="menu_wrong">Hier klopt iets niet</string>
-    <string name="menu_pin">De pin staat op de verkeerde plek</string>
-    <string name="menu_which">Ik wist niet welke boom het was</string>
-    <string name="menu_gone">Deze boom is weg</string>
     <string name="opening_wrong">Hier klopt iets niet:</string>
     <string name="opening_pin">De pin staat op de verkeerde plek.</string>
-    <string name="opening_which">Ik wist niet welke boom het was.</string>
-    <string name="opening_gone">Deze boom is weg.</string>
     <string name="worth_cast">Je vond %1$s de moeite waard. Tik om ongedaan te maken</string>
     <string name="worth_ask">Ja, %1$s was de moeite waard</string>
     <string name="save_tree">%1$s opslaan</string>

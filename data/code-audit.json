@@ -2491,6 +2491,16 @@
    "found_by": "hidde",
    "test": "AncientTreesUITests/TreeBarStaysWalk",
    "fixed_in": "bdff08257"
+  },
+  {
+   "id": "ESC-2026-12-28-android-pulling-down-on-the-feed-or-disc",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "android/app/src/main/java/app/ancienttrees/ui/Activity.kt",
+   "summary": "Android: pulling down on the Feed or Discover showed nothing: the refresh spinner turned behind the pinned header",
+   "first_seen": "2026-12-28",
+   "status": "open",
+   "found_by": "hidde"
   }
  ]
 }
