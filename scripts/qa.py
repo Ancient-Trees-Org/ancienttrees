@@ -1214,6 +1214,17 @@ def check_notifications_say_what_is_true():
     return out + push_trees.faults()
 
 
+def check_the_first_tree_is_one_rule():
+    """The tree that opens by itself on a new phone is picked by one sum, written
+    in Swift, Kotlin and TypeScript (Hidde, 2026-12-28); each answers
+    data/first-tree-cases.json, the phones in their own tests and the website's
+    here (scripts/test_first_tree.py, no network)."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    r = subprocess.run([sys.executable, str(root / "scripts/test_first_tree.py")], capture_output=True, text=True, cwd=root, timeout=60)
+    return ["scripts/test_first_tree.py fails: %s" % (r.stdout + r.stderr).strip()[-400:]] if r.returncode else []
+
+
 def check_a_mail_link_opens():
     """A link to our own site in an outreach mail opens, or the mail is held.
 
@@ -6882,6 +6893,7 @@ def main():
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
         check_a_mail_link_opens,
+        check_the_first_tree_is_one_rule,
         check_nothing_mailed_is_lost,
         check_notifications_say_what_is_true,
         check_a_readers_lead_is_never_lost,
