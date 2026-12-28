@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 session with Hidde: the buttons on a tree page no longer drop onto the iPhone's home bar
+
+- **iPhone, in the next version:** a tree page opened from a map pin had its three buttons (Save, Take me there, Collect) 6 points above the screen's edge, over the home bar; the same page from a list has them at 40. Hidde saw it on other people's phones. The page that rises from the card now gets that room back, and scrolling ends as high too.
+- Tested on iPhone 17 Pro (iOS 26.5) and the SE (iOS 18.6, which has no home bar and did not change). New test `TreeBarStaysWalk`, also in the release check.
+
 ## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
 
 - **Dunsfold, The Giant Sequoias by the Dunsfold Stones (dnf_002):** a reader sent a photograph of tall giant sequoias rising behind a ring of standing stones north-east of the village. The photograph's own GPS gives a confirmed pin. The reader called it a redwood; the photograph shows giant sequoia (wellingtonia). We found no register entry or article for it, so the story is two sentences. The access line says we do not know whether a public path passes it (Hidde, 2026-12-07: "we horen het wel"). Dunsfold's intro and question answer no longer say the yew is its only tree. Titles are in the app's eight languages.

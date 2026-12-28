@@ -2464,6 +2464,17 @@
    "first_seen": "2026-12-28",
    "status": "open",
    "found_by": "reader"
+  },
+  {
+   "id": "ESC-2026-12-28-tree-page-opened-from-a-map-pin-on-iphon",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeRise.swift",
+   "summary": "Tree page opened from a map pin on iPhone: its three buttons stood 6 points above the screen's edge, over the home indicator, instead of 40",
+   "first_seen": "2026-12-28",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "AncientTreesUITests/TreeBarStaysWalk"
   }
  ]
 }

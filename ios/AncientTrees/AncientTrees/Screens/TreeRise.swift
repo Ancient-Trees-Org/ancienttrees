@@ -140,6 +140,13 @@ struct TreeRiseLayer: View {
                 // Rounded while it rides over the map, square at the top.
                 let corner = 16 * min(1, (top ?? geo.size.height) / 40)
                 TreeDetail(tree: t, mine: rise.mine, catalogue: catalogue, origin: origin)
+                    // THE HOME INDICATOR'S ROOM, GIVEN BACK (Hidde, 2026-12-28, seen
+                    // on other people's iPhones: the three buttons drop too low
+                    // and stay there). This layer ignores the safe area, so the
+                    // page's bar stood 6 above the screen's edge, over the
+                    // indicator, where the same page from a list has it at 40.
+                    .safeAreaPadding(.bottom, UIApplication.shared.connectedScenes
+                        .compactMap { ($0 as? UIWindowScene)?.keyWindow?.safeAreaInsets.bottom }.first ?? 0)
                     .environment(pull)
                     .onAppear { wire() }
                     // The page's own toolbar would bring the map's navigation
