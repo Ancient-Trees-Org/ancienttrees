@@ -1,0 +1,4529 @@
+{
+"a-coruna": {
+"pt": "Corunha",
+"fr": "La Corogne",
+"ja": "ア・コルーニャ",
+"ko": "라코루냐"
+},
+"aachen": {
+"nl": "Aken",
+"es": "Aquisgrán",
+"it": "Aquisgrana",
+"fr": "Aix-la-Chapelle",
+"ja": "アーヘン",
+"ko": "아헨"
+},
+"aarhus": {
+"ja": "オーフス",
+"ko": "오르후스"
+},
+"abarkuh": {
+"it": "Abarqu",
+"fr": "Abarkouh",
+"ja": "アバルクーフ"
+},
+"aberford": {},
+"achnacarry": {
+"ja": "アクナキャリー"
+},
+"adare": {
+"ja": "アデア"
+},
+"adelaide": {
+"es": "Adelaida",
+"fr": "Adélaïde",
+"ja": "アデレード",
+"ko": "애들레이드"
+},
+"adlestrop": {},
+"aga": {
+"ja": "阿賀",
+"ko": "아가"
+},
+"agrigento": {
+"de": "Agrigent",
+"fr": "Agrigente",
+"ja": "アグリジェント",
+"ko": "아그리젠토"
+},
+"aguas-de-moura": {
+"nl": "Águas de Moura",
+"pt": "Águas de Moura"
+},
+"aguilas": {
+"ja": "アギラス",
+"ko": "아길라스"
+},
+"aihole": {},
+"aizuwakamatsu": {
+"de": "Aizu-Wakamatsu",
+"ja": "会津若松",
+"ko": "아이즈와카마쓰"
+},
+"akaroa": {
+"ja": "アカロア",
+"ko": "아카로아"
+},
+"albersdorf": {},
+"albuquerque": {
+"ja": "アルバカーキ",
+"ko": "앨버커키"
+},
+"alerce-costero": {},
+"algiers": {
+"de": "Algier",
+"es": "Argel",
+"it": "Algeri",
+"pt": "Argel",
+"fr": "Alger",
+"ja": "アルジェ",
+"ko": "알제"
+},
+"alicante": {
+"ja": "アリカンテ",
+"ko": "알리칸테"
+},
+"alishan": {
+"ja": "阿里山",
+"ko": "아리산"
+},
+"alkmaar": {
+"ja": "アルクマール",
+"ko": "알크마르"
+},
+"allentown": {
+"ja": "アレンタウン",
+"ko": "앨런타운"
+},
+"allouville-bellefosse": {
+"ja": "アルヴィル＝ベルフォス"
+},
+"alpujarras": {},
+"alstonville": {},
+"altrier": {},
+"alum-creek": {},
+"amerongen": {
+"ja": "アメロンゲン"
+},
+"amersfoort": {
+"ja": "アメルスフォールト",
+"ko": "아메르스포르트"
+},
+"ames": {
+"ja": "エイムズ",
+"ko": "에임스"
+},
+"amsterdam": {
+"es": "Ámsterdam",
+"pt": "Amesterdão",
+"ja": "アムステルダム",
+"ko": "암스테르담"
+},
+"amt-neuhaus": {
+"ja": "アムト・ノイハウス"
+},
+"ancient-bristlecone-pine-forest": {},
+"angra-do-heroismo": {
+"ja": "アングラ・ド・エロイズモ",
+"ko": "앙그라두에로이즈무"
+},
+"ann-arbor": {
+"ja": "アナーバー",
+"ko": "앤아버"
+},
+"antwerp": {
+"es": "Amberes",
+"it": "Anversa",
+"pt": "Antuérpia",
+"fr": "Anvers",
+"ja": "アントウェルペン",
+"ko": "안트베르펜"
+},
+"anuradhapura": {
+"ja": "アヌラダープラ",
+"ko": "아누라다푸라"
+},
+"aosta": {
+"fr": "Aoste",
+"ja": "アオスタ",
+"ko": "아오스타"
+},
+"apeldoorn": {
+"ja": "アペルドールン",
+"ko": "아펠도른"
+},
+"apollo-bay": {
+"ja": "アポロ・ベイ",
+"ko": "아폴로베이"
+},
+"aracena": {
+"ja": "アラセーナ山地"
+},
+"arambol": {
+"ja": "アランボール"
+},
+"ardkinglas": {
+"ja": "アードキングラス"
+},
+"arendal": {},
+"arezzo": {
+"ja": "アレッツォ",
+"ko": "아레초"
+},
+"argoules": {},
+"argyroupoli": {
+"it": "Argiroupoli",
+"pt": "Argiroupoli",
+"fr": "Argiroupoli"
+},
+"arita": {
+"ja": "有田",
+"ko": "아리타"
+},
+"armagh": {
+"ja": "アーマー",
+"ko": "아마"
+},
+"arnhem": {
+"de": "Arnheim",
+"ja": "アーネム",
+"ko": "아른험"
+},
+"aruba": {
+"ja": "アルバ",
+"ko": "아루바"
+},
+"asago": {
+"ja": "朝来",
+"ko": "아사고"
+},
+"ashbrittle": {},
+"asheville": {
+"ja": "アシュヴィル",
+"ko": "애슈빌"
+},
+"aspromonte": {
+"ja": "アスプロモンテ"
+},
+"assen": {
+"ja": "アッセン",
+"ko": "아선"
+},
+"assisi": {
+"es": "Asís",
+"pt": "Assis",
+"fr": "Assise",
+"ja": "アッシジ",
+"ko": "아시시"
+},
+"astbury": {},
+"atami": {
+"ja": "熱海",
+"ko": "아타미"
+},
+"athens": {
+"nl": "Athene",
+"de": "Athen",
+"es": "Atenas",
+"it": "Atene",
+"pt": "Atenas",
+"fr": "Athènes",
+"ja": "アテネ",
+"ko": "아테네"
+},
+"athens-georgia": {},
+"atlanta": {
+"ja": "アトランタ",
+"ko": "애틀랜타"
+},
+"aubers": {},
+"auckland": {
+"ja": "オークランド",
+"ko": "오클랜드"
+},
+"austin": {
+"ja": "オースティン",
+"ko": "오스틴"
+},
+"avondale": {},
+"ayutthaya": {},
+"azeitao": {
+"nl": "Azeitão",
+"de": "Azeitão",
+"es": "Azeitão",
+"pt": "Azeitão",
+"fr": "Azeitão",
+"ja": "アゼイタン"
+},
+"baarn": {
+"ja": "バールン",
+"ko": "바른"
+},
+"bad-blumau": {
+"ja": "ブルマウ温泉"
+},
+"bad-homburg": {
+"ja": "バート・ホンブルク",
+"ko": "바트홈부르크"
+},
+"bad-staffelstein": {
+"ja": "バート・シュタッフェルシュタイン"
+},
+"bagnolo-san-vito": {
+"ja": "バニョーロ・サン・ヴィート",
+"ko": "바뇰로산비토"
+},
+"baldenhain": {},
+"balfron": {},
+"bali": {
+"ja": "バリ島",
+"ko": "발리섬"
+},
+"ballyseedy-wood": {},
+"balmerino": {
+"ja": "バルメリーノ"
+},
+"baltimore": {
+"it": "Baltimora",
+"ja": "ボルティモア",
+"ko": "볼티모어"
+},
+"bamberg": {
+"ja": "バンベルク",
+"ko": "밤베르크"
+},
+"bangkok": {
+"pt": "Banguecoque",
+"ja": "バンコク",
+"ko": "방콕"
+},
+"bangor-maine": {},
+"bansko": {
+"ja": "バンスコ",
+"ko": "반스코"
+},
+"bar": {
+"ja": "バール",
+"ko": "바르"
+},
+"barcelona": {
+"it": "Barcellona",
+"fr": "Barcelone",
+"ja": "バルセロナ",
+"ko": "바르셀로나"
+},
+"bardolino": {
+"ja": "バルドリーノ",
+"ko": "바르돌리노"
+},
+"bargischow": {},
+"bari": {
+"ja": "バーリ",
+"ko": "바리"
+},
+"barmstedt": {
+"ja": "バルムシュテット"
+},
+"bartonville": {},
+"basel": {
+"nl": "Bazel",
+"es": "Basilea",
+"it": "Basilea",
+"pt": "Basileia",
+"fr": "Bâle",
+"ja": "バーゼル",
+"ko": "바젤"
+},
+"bataszek": {
+"ja": "バータセク"
+},
+"batenburg": {},
+"bath": {
+"ja": "バース",
+"ko": "바스"
+},
+"baton-rouge": {
+"ja": "バトン・ルージュ",
+"ko": "배턴루지"
+},
+"bedomin": {},
+"beechworth": {
+"ja": "ビーチワース"
+},
+"beijing": {
+"nl": "Peking",
+"de": "Peking",
+"es": "Pekín",
+"it": "Pechino",
+"pt": "Pequim",
+"fr": "Pékin",
+"ja": "北京",
+"ko": "베이징"
+},
+"belfast": {
+"ja": "ベルファスト",
+"ko": "벨파스트"
+},
+"belgrade": {
+"nl": "Belgrado",
+"de": "Belgrad",
+"es": "Belgrado",
+"it": "Belgrado",
+"pt": "Belgrado",
+"ja": "ベオグラード",
+"ko": "베오그라드"
+},
+"beltingham": {},
+"benevento": {
+"de": "Benevent",
+"fr": "Bénévent",
+"ja": "ベネヴェント",
+"ko": "베네벤토"
+},
+"bengaluru": {
+"nl": "Bangalore",
+"es": "Bangalore",
+"it": "Bangalore",
+"pt": "Bangalore",
+"ja": "ベンガルール",
+"ko": "벵갈루루"
+},
+"benmore": {},
+"bentivoglio": {
+"ja": "ベンティヴォーリオ"
+},
+"berga-elster": {},
+"bergamo": {
+"es": "Bérgamo",
+"pt": "Bérgamo",
+"fr": "Bergame",
+"ja": "ベルガモ",
+"ko": "베르가모"
+},
+"bergen": {
+"ja": "ベルゲン",
+"ko": "베르겐"
+},
+"berlin": {
+"nl": "Berlijn",
+"es": "Berlín",
+"pt": "Berlim",
+"ja": "ベルリン",
+"ko": "베를린"
+},
+"bettws-newydd": {},
+"beziers": {
+"ja": "ベジエ",
+"ko": "베지에"
+},
+"bialowieza": {
+"ja": "ビャウォヴィエジャ",
+"ko": "비아워비에자"
+},
+"biei": {
+"ja": "美瑛",
+"ko": "비에이"
+},
+"big-bear-lake": {
+"es": "Lago Big Bear",
+"it": "Lago Big Bear",
+"fr": "Lac Big Bear",
+"ja": "ビッグ・ベア湖"
+},
+"bilbao": {
+"pt": "Bilbau",
+"ja": "ビルバオ",
+"ko": "빌바오"
+},
+"bingley": {},
+"bioul": {},
+"birkenes": {},
+"birmingham": {
+"ja": "バーミンガム",
+"ko": "버밍엄"
+},
+"birmingham-alabama": {},
+"birr": {
+"ja": "バー"
+},
+"bisceglie": {
+"ja": "ビシェーリエ",
+"ko": "비셸리에"
+},
+"bloemendaal": {
+"ja": "ブルメンダール",
+"ko": "블루멘달"
+},
+"boise": {
+"ja": "ボイシ",
+"ko": "보이시"
+},
+"bojnice": {
+"ja": "ボイニツェ",
+"ko": "보이니체"
+},
+"bologna": {
+"es": "Bolonia",
+"pt": "Bolonha",
+"fr": "Bologne",
+"ja": "ボローニャ",
+"ko": "볼로냐"
+},
+"bonnerue": {},
+"borculo": {
+"ja": "ボルクロ"
+},
+"bordeaux": {
+"es": "Burdeos",
+"pt": "Bordéus",
+"ja": "ボルドー",
+"ko": "보르도"
+},
+"borrowdale": {
+"ja": "ボローデール"
+},
+"bosaca": {},
+"boston": {
+"ja": "ボストン",
+"ko": "보스턴"
+},
+"bouillante": {
+"ja": "ブイヤント"
+},
+"boulder": {},
+"brac": {
+"ja": "ブラチ島",
+"ko": "브라치섬"
+},
+"bracon": {},
+"bradford-on-avon": {
+"ja": "ブラッドフォード・オン・エイヴォン",
+"ko": "브래드퍼드온에이번"
+},
+"braga": {
+"ja": "ブラガ",
+"ko": "브라가"
+},
+"brahetrolleborg": {},
+"bratislava": {
+"ja": "ブラチスラヴァ",
+"ko": "브라티슬라바"
+},
+"brecon": {
+"ja": "ブレコン",
+"ko": "브레콘"
+},
+"breda": {
+"fr": "Bréda",
+"ja": "ブレダ",
+"ko": "브레다"
+},
+"bregenz": {
+"fr": "Brégence",
+"ja": "ブレゲンツ",
+"ko": "브레겐츠"
+},
+"breukelen": {
+"ja": "ブリューケレン",
+"ko": "브뢰컬런"
+},
+"bridgetown": {
+"ja": "ブリッジタウン",
+"ko": "브리지타운"
+},
+"brielow": {},
+"brighton": {
+"ja": "ブライトン",
+"ko": "브라이턴"
+},
+"brisbane": {
+"ja": "ブリスベン",
+"ko": "브리즈번"
+},
+"bristol": {
+"ja": "ブリストル",
+"ko": "브리스틀"
+},
+"brno": {
+"de": "Brünn",
+"ja": "ブルノ",
+"ko": "브르노"
+},
+"broadwindsor": {
+"ja": "ブロードウィンザー"
+},
+"bruges": {
+"nl": "Brugge",
+"de": "Brügge",
+"es": "Brujas",
+"ja": "ブルージュ",
+"ko": "브뤼주"
+},
+"brunswick-georgia": {},
+"brussels": {
+"nl": "Brussel",
+"de": "Brüssel",
+"es": "Bruselas",
+"it": "Bruxelles",
+"pt": "Bruxelas",
+"fr": "Bruxelles",
+"ja": "ブリュッセル",
+"ko": "브뤼셀"
+},
+"bucaco": {
+"pt": "Buçaco"
+},
+"bucharest": {
+"nl": "Boekarest",
+"de": "Bukarest",
+"es": "Bucarest",
+"it": "Bucarest",
+"pt": "Bucareste",
+"fr": "Bucarest",
+"ja": "ブカレスト",
+"ko": "부쿠레슈티"
+},
+"budapest": {
+"nl": "Boedapest",
+"ja": "ブダペスト",
+"ko": "부다페스트"
+},
+"buenos-aires": {
+"ja": "ブエノスアイレス",
+"ko": "부에노스아이레스"
+},
+"buffalo": {
+"ja": "バッファロー",
+"ko": "버펄로"
+},
+"bulat-pestivien": {},
+"bunratty": {},
+"busan": {
+"ja": "釜山",
+"ko": "부산"
+},
+"buxted": {
+"ja": "バックステッド",
+"ko": "벅스티드"
+},
+"bygland": {},
+"cabeza-del-buey": {},
+"cadiz": {
+"nl": "Cádiz",
+"de": "Cádiz",
+"es": "Cádiz",
+"it": "Cadice",
+"pt": "Cádis",
+"fr": "Cadix",
+"ja": "カディス",
+"ko": "카디스"
+},
+"cagliari": {
+"ja": "カリャリ",
+"ko": "칼리아리"
+},
+"cahuzac-sur-vere": {},
+"cairns": {
+"ja": "ケアンズ",
+"ko": "케언스"
+},
+"cairo": {
+"nl": "Caïro",
+"de": "Kairo",
+"fr": "Le Caire",
+"ja": "カイロ",
+"ko": "카이로"
+},
+"cajvana": {},
+"caldas-da-rainha": {
+"ja": "カルダス・ダ・ライーニャ"
+},
+"calgary": {
+"ja": "カルガリー",
+"ko": "캘거리"
+},
+"calvert": {},
+"calvos": {},
+"camaldoli": {
+"ja": "カマルドリ"
+},
+"cambridge": {
+"ja": "ケンブリッジ",
+"ko": "케임브리지"
+},
+"canberra": {
+"pt": "Camberra",
+"ja": "キャンベラ",
+"ko": "캔버라"
+},
+"canicosa-de-la-sierra": {},
+"cannock-chase": {
+"ja": "キャノック・チェイス"
+},
+"canterbury": {
+"ja": "カンタベリー",
+"ko": "캔터베리"
+},
+"cape-neddick": {},
+"cape-town": {
+"nl": "Kaapstad",
+"de": "Kapstadt",
+"es": "Ciudad del Cabo",
+"it": "Città del Capo",
+"pt": "Cidade do Cabo",
+"fr": "Le Cap",
+"ja": "ケープタウン",
+"ko": "케이프타운"
+},
+"capeni": {},
+"cara": {},
+"cardiff": {
+"ja": "カーディフ",
+"ko": "카디프"
+},
+"carmarthen": {
+"ja": "カーマーゼン",
+"ko": "카마던"
+},
+"casargo": {
+"ja": "カザルゴ"
+},
+"cascais": {
+"ja": "カスカイス",
+"ko": "카스카이스"
+},
+"caserta": {
+"fr": "Caserte",
+"ja": "カゼルタ",
+"ko": "카세르타"
+},
+"cassano-dadda": {
+"ja": "カッサーノ・ダッダ"
+},
+"castelbuono": {
+"ja": "カステルブオーノ"
+},
+"castellammare-di-stabia": {
+"ja": "カステッランマーレ・ディ・スタービア",
+"ko": "카스텔람마레디스타비아"
+},
+"castellon-de-la-plana": {
+"de": "Castelló de la Plana",
+"pt": "Castelló de la Plana",
+"fr": "Castelló de la Plana",
+"ja": "カステリョン・デ・ラ・プラナ",
+"ko": "카스테욘데라플라나"
+},
+"castle-donington": {
+"ja": "キャッスル・ドニントン",
+"ko": "캐슬 도닝턴"
+},
+"castle-howard": {
+"es": "Castillo de Howard",
+"it": "Castello di Howard",
+"fr": "Château Howard",
+"ja": "カースル・ハワード"
+},
+"castlecomer": {},
+"castlemaine": {
+"ja": "キャッスルメイン"
+},
+"castlemorton": {},
+"castlepollard": {},
+"castlewellan": {
+"ja": "キャッスルウェラン"
+},
+"cat-tien-national-park": {
+"nl": "Nationaal park Cát Tiên",
+"de": "Nationalpark Cát Tiên",
+"es": "Parque nacional Cat Tien",
+"it": "Parco nazionale di Cat Tien",
+"pt": "Parque Nacional de Cat Tien",
+"fr": "Parc national de Cat Tien",
+"ja": "カッティエン国立公園",
+"ko": "깟띠엔 국립공원"
+},
+"catania": {
+"pt": "Catânia",
+"fr": "Catane",
+"ja": "カターニア",
+"ko": "카타니아"
+},
+"cathedral-grove": {},
+"cazorla": {
+"ja": "シエラ・デ・カソルラ"
+},
+"cedar-breaks-national-monument": {
+"it": "Monumento nazionale di Cedar Breaks",
+"ja": "シーダーブレイクス国定公園"
+},
+"cerro-veronese": {
+"ja": "チェッロ・ヴェロネーゼ"
+},
+"ceska-lipa": {
+"nl": "Česká Lípa",
+"de": "Česká Lípa",
+"es": "Česká Lípa",
+"it": "Česká Lípa",
+"pt": "Česká Lípa",
+"fr": "Česká Lípa",
+"ja": "チェスカー・リーパ",
+"ko": "체스카리파"
+},
+"cesky-krumlov": {
+"nl": "Český Krumlov",
+"de": "Český Krumlov",
+"es": "Český Krumlov",
+"it": "Český Krumlov",
+"pt": "Český Krumlov",
+"fr": "Český Krumlov",
+"ja": "チェスキー・クルムロフ",
+"ko": "체스키크룸로프"
+},
+"chadds-ford": {},
+"chapel-hill-north-carolina": {},
+"charleston": {
+"ja": "チャールストン",
+"ko": "찰스턴"
+},
+"charlwood": {
+"ja": "チャールウッド",
+"ko": "샤를우드"
+},
+"chatenay-malabry": {
+"nl": "Châtenay-Malabry",
+"de": "Châtenay-Malabry",
+"es": "Châtenay-Malabry",
+"it": "Châtenay-Malabry",
+"pt": "Châtenay-Malabry",
+"fr": "Châtenay-Malabry",
+"ja": "シャトネ＝マラブリー",
+"ko": "샤트네말라브리"
+},
+"chattanooga": {
+"ja": "チャタヌーガ",
+"ko": "채터누가"
+},
+"chiang-mai": {
+"ja": "チェンマイ",
+"ko": "치앙마이"
+},
+"chicago": {
+"ja": "シカゴ",
+"ko": "시카고"
+},
+"chikubushima": {
+"ja": "竹生島"
+},
+"chilcompton": {},
+"chirk": {
+"ja": "チャーク",
+"ko": "처크"
+},
+"christchurch": {
+"ja": "クライストチャーチ",
+"ko": "크라이스트처치"
+},
+"cimadolmo": {
+"ja": "チマドルモ",
+"ko": "치마돌모"
+},
+"cincinnati": {
+"ja": "シンシナティ",
+"ko": "신시내티"
+},
+"cinovec": {},
+"ciudad-victoria": {
+"ja": "シウダービクトリア",
+"ko": "시우다드빅토리아"
+},
+"cleveland": {
+"ja": "クリーブランド",
+"ko": "클리블랜드"
+},
+"clonegal": {},
+"clonfert": {},
+"coeur-dalene": {
+"ja": "コー・ダリーン",
+"ko": "코달레인"
+},
+"cofton-hackett": {},
+"cogne": {
+"ja": "コーニュ"
+},
+"coimbra": {
+"es": "Coímbra",
+"ja": "コインブラ",
+"ko": "코임브라"
+},
+"colchester": {
+"ja": "コルチェスター",
+"ko": "콜체스터"
+},
+"coldwaltham": {},
+"colindres": {
+"ja": "コリンドレス"
+},
+"college-station": {},
+"collm": {},
+"coln-rogers": {},
+"cologne": {
+"nl": "Keulen",
+"de": "Köln",
+"es": "Colonia",
+"it": "Colonia",
+"pt": "Colónia",
+"ja": "ケルン",
+"ko": "쾰른"
+},
+"colorado-springs": {
+"ja": "コロラドスプリングス",
+"ko": "콜로라도스프링스"
+},
+"columbia-missouri": {},
+"combe-florey": {},
+"como": {
+"fr": "Côme",
+"ja": "コモ",
+"ko": "코모"
+},
+"compton-dundon": {},
+"concoret": {},
+"connemara": {
+"ja": "コネマラ"
+},
+"coos-bay": {},
+"copenhagen": {
+"nl": "Kopenhagen",
+"de": "Kopenhagen",
+"es": "Copenhague",
+"it": "Copenaghen",
+"pt": "Copenhaga",
+"fr": "Copenhague",
+"ja": "コペンハーゲン",
+"ko": "코펜하겐"
+},
+"coppell": {},
+"coppenbrugge": {
+"ja": "コッペンブリュッゲ"
+},
+"cordoba": {
+"nl": "Córdoba",
+"de": "Córdoba",
+"es": "Córdoba",
+"it": "Cordova",
+"pt": "Córdova",
+"fr": "Cordoue",
+"ja": "コルドバ",
+"ko": "코르도바"
+},
+"corfu": {
+"nl": "Korfoe",
+"de": "Korfu",
+"es": "Corfú",
+"it": "Corfù",
+"fr": "Corfou",
+"ja": "コルフ島",
+"ko": "코르푸섬"
+},
+"corhampton": {},
+"corigliano-d-otranto": {
+"ja": "コリリアーノ・ドトラント"
+},
+"cork": {
+"ja": "コーク",
+"ko": "코크"
+},
+"coromandel-forest-park": {},
+"courtown": {},
+"craigends": {},
+"cranleigh": {
+"ja": "クランリー",
+"ko": "크랜레"
+},
+"crecy-en-ponthieu": {
+"ja": "クレシー＝アン＝ポンティユー",
+"ko": "크레시앙퐁티외"
+},
+"cremines": {
+"nl": "Crémines",
+"de": "Crémines",
+"es": "Crémines",
+"it": "Crémines",
+"pt": "Crémines",
+"fr": "Crémines"
+},
+"crete": {
+"nl": "Kreta",
+"de": "Kreta",
+"es": "Creta",
+"it": "Creta",
+"pt": "Creta",
+"fr": "Crète",
+"ja": "クレタ島",
+"ko": "크레타"
+},
+"curacao": {
+"es": "Curazao",
+"pt": "Curaçau",
+"ja": "キュラソー",
+"ko": "퀴라소"
+},
+"curinga": {
+"ja": "クリンガ"
+},
+"curraghchase": {},
+"cusop": {},
+"cyprus": {
+"de": "Zypern",
+"es": "Chipre",
+"it": "Cipro",
+"pt": "Chipre",
+"fr": "Chypre",
+"ja": "キプロス",
+"ko": "키프로스"
+},
+"daintree": {},
+"dallas": {
+"ja": "ダラス",
+"ko": "댈러스"
+},
+"darmstadt": {
+"ja": "ダルムシュタット",
+"ko": "다름슈타트"
+},
+"dartington": {
+"ja": "ダーティントン"
+},
+"dartmoor": {
+"ja": "ダートムーア",
+"ko": "다트무어"
+},
+"daruvar": {
+"ja": "ダルヴァル"
+},
+"darwin": {
+"ja": "ダーウィン",
+"ko": "다윈"
+},
+"daylesford": {
+"ja": "デイレスフォード"
+},
+"deblin": {
+"nl": "Dęblin",
+"de": "Dęblin",
+"it": "Dęblin",
+"pt": "Dęblin",
+"fr": "Dęblin",
+"ja": "デンブリン"
+},
+"defynnog": {},
+"delft": {
+"ja": "デルフト",
+"ko": "델프트"
+},
+"delhi": {
+"pt": "Deli",
+"ja": "デリー",
+"ko": "델리"
+},
+"den-bosch": {
+"de": "Herzogenbusch",
+"es": "Bolduque",
+"it": "'s-Hertogenbosch",
+"pt": "'s-Hertogenbosch",
+"fr": "Bois-le-Duc",
+"ja": "スヘルトーヘンボス",
+"ko": "스헤르토헨보스"
+},
+"den-hout": {},
+"dengfeng": {
+"ja": "登封",
+"ko": "덩펑"
+},
+"denver": {
+"ja": "デンバー",
+"ko": "덴버"
+},
+"derby": {
+"ja": "ダービー"
+},
+"derby-derbyshire": {},
+"deventer": {
+"ja": "デーフェンテル",
+"ko": "데벤터르"
+},
+"devonport-tasmania": {
+"ja": "デボンポート",
+"ko": "데본포트"
+},
+"dinder": {},
+"divonne-les-bains": {
+"ja": "ディボンヌ"
+},
+"djanet": {},
+"doneraile": {
+"ja": "ドナラル"
+},
+"doornenburg": {
+"ja": "ドールネンブルク"
+},
+"dordrecht": {
+"ja": "ドルトレヒト",
+"ko": "도르드레흐트"
+},
+"dorking": {
+"ja": "ドーキング",
+"ko": "도킹"
+},
+"doveridge": {
+"ja": "ダヴリッジ"
+},
+"dresden": {
+"es": "Dresde",
+"it": "Dresda",
+"fr": "Dresde",
+"ja": "ドレスデン",
+"ko": "드레스덴"
+},
+"drnava": {},
+"dubinne": {},
+"dublin": {
+"es": "Dublín",
+"ja": "ダブリン",
+"ko": "더블린"
+},
+"dubrovnik": {
+"ja": "ドゥブロヴニク",
+"ko": "두브로브니크"
+},
+"dujiangyan": {
+"ja": "都江堰",
+"ko": "두장옌"
+},
+"duleek": {
+"ja": "デュリーク"
+},
+"dunedin": {
+"ja": "ダニーデン",
+"ko": "더니딘"
+},
+"dunkeld": {
+"ja": "ダンケルド",
+"ko": "던켈드"
+},
+"dunsfold": {
+"ja": "ダンスフォールド"
+},
+"eagle-wisconsin": {},
+"ede": {
+"ja": "エーデ",
+"ko": "에더"
+},
+"edinburgh": {
+"es": "Edimburgo",
+"it": "Edimburgo",
+"pt": "Edimburgo",
+"fr": "Édimbourg",
+"ja": "エディンバラ",
+"ko": "에든버러"
+},
+"edmonton": {
+"ja": "エドモントン",
+"ko": "에드먼턴"
+},
+"edwinstowe": {
+"ja": "エドウィンストウ",
+"ko": "에드윈스토우"
+},
+"effeltrich": {
+"ja": "エッフェルトリヒ"
+},
+"eichigt": {},
+"eindhoven": {
+"ja": "アイントホーフェン",
+"ko": "에인트호번"
+},
+"ekero": {
+"ko": "에케뢰"
+},
+"el-hierro": {
+"ja": "エル・イエロ島",
+"ko": "엘이에로섬"
+},
+"elleholm": {},
+"emmen": {
+"ja": "エメン",
+"ko": "에먼"
+},
+"emo": {},
+"enniskerry": {
+"ja": "エニスケリー"
+},
+"enschede": {
+"ja": "エンスヘデ",
+"ko": "엔스헤더"
+},
+"eraul": {},
+"essaouira": {
+"es": "Esauira",
+"ja": "エッサウィラ",
+"ko": "에사우이라"
+},
+"estavayer-le-lac": {},
+"estry": {},
+"etoy": {},
+"eutin": {
+"ja": "オイティーン",
+"ko": "오이틴"
+},
+"exeter": {
+"ja": "エクセター",
+"ko": "엑서터"
+},
+"exton": {
+"ja": "エクストン"
+},
+"faaborg": {
+"ko": "포보르"
+},
+"faerder": {},
+"fara-in-sabina": {
+"ja": "ファーラ・イン・サビーナ",
+"ko": "파라인사비나"
+},
+"farndon": {
+"ja": "ファーンドン"
+},
+"farnham": {
+"ja": "ファーナム",
+"ko": "판햄"
+},
+"felsomocsolad": {},
+"ferrara": {
+"fr": "Ferrare",
+"ja": "フェラーラ",
+"ko": "페라라"
+},
+"feternes": {
+"nl": "Féternes",
+"de": "Féternes",
+"es": "Féternes",
+"it": "Féternes",
+"pt": "Féternes",
+"fr": "Féternes"
+},
+"fish-lake-utah": {},
+"flagstaff": {
+"ja": "フラッグスタッフ",
+"ko": "플래그스태프"
+},
+"fleringen": {},
+"flinders-ranges": {},
+"florence": {
+"de": "Florenz",
+"es": "Florencia",
+"it": "Firenze",
+"pt": "Florença",
+"ja": "フィレンツェ",
+"ko": "피렌체"
+},
+"florence-county-wisconsin": {},
+"florence-court": {
+"ja": "フローレンス・コート"
+},
+"florianopolis": {
+"ja": "フロリアノーポリス",
+"ko": "플로리아노폴리스"
+},
+"fond-du-lac": {
+"ja": "フォン・ドゥ・ラク",
+"ko": "폰더랙"
+},
+"fontainebleau": {
+"ja": "フォンテーヌブロー",
+"ko": "퐁텐블로"
+},
+"fonte-colombo": {},
+"fontenay-abbey": {},
+"forest-of-dean": {
+"es": "Bosque de Dean",
+"it": "Foresta di Dean",
+"pt": "Floresta de Dean",
+"fr": "Forêt de Dean",
+"ja": "ディーンの森"
+},
+"foresta-umbra": {},
+"formentera": {
+"ja": "フォルメンテラ島",
+"ko": "포르멘테라섬"
+},
+"formigine": {
+"ja": "フォルミージネ",
+"ko": "포르미지네"
+},
+"fort-lauderdale": {
+"ja": "フォート・ローダーデイル",
+"ko": "포트로더데일"
+},
+"fort-worth": {
+"ja": "フォート・ワース",
+"ko": "포트워스"
+},
+"fortaleza": {
+"ja": "フォルタレザ",
+"ko": "포르탈레자"
+},
+"fortingall": {
+"ja": "フォーティンゴール"
+},
+"francistown": {
+"ja": "フランシスタウン",
+"ko": "프랜시스타운"
+},
+"frankfurt": {
+"es": "Fráncfort",
+"it": "Francoforte",
+"fr": "Francfort",
+"ja": "フランクフルト",
+"ko": "프랑크푸르트"
+},
+"franklin-tennessee": {},
+"freiburg": {
+"es": "Friburgo de Brisgovia",
+"it": "Friburgo in Brisgovia",
+"fr": "Fribourg-en-Brisgau",
+"ja": "フライブルク",
+"ko": "프라이부르크"
+},
+"fribourg": {
+"de": "Freiburg im Üechtland",
+"es": "Friburgo",
+"it": "Friburgo",
+"pt": "Friburgo",
+"ja": "フリブール",
+"ko": "프리부르"
+},
+"friedewald": {},
+"frogn": {
+"ja": "フロン"
+},
+"frydlant": {
+"nl": "Frýdlant",
+"es": "Frýdlant",
+"it": "Frýdlant",
+"pt": "Frýdlant",
+"fr": "Frýdlant",
+"ja": "フリードラント",
+"ko": "프리들란트"
+},
+"fujikawaguchiko": {
+"ja": "富士河口湖",
+"ko": "후지카와구치코"
+},
+"fukuoka": {
+"ja": "福岡",
+"ko": "후쿠오카"
+},
+"fukutsu": {
+"ja": "福津",
+"ko": "후쿠쓰"
+},
+"fulufjallet": {},
+"galenbeck": {},
+"galway": {
+"ja": "ゴールウェイ",
+"ko": "골웨이"
+},
+"garmen": {
+"ja": "グルメン"
+},
+"gavardo": {
+"ja": "ガヴァルド",
+"ko": "가바르도"
+},
+"gdansk": {
+"nl": "Gdańsk",
+"de": "Danzig",
+"it": "Danzica",
+"fr": "Gdańsk",
+"ja": "グダニスク",
+"ko": "그단스크"
+},
+"geashill": {},
+"geelong": {
+"ja": "ジーロング",
+"ko": "질롱"
+},
+"geetbets": {},
+"geneva": {
+"nl": "Genève",
+"de": "Genf",
+"es": "Ginebra",
+"it": "Ginevra",
+"pt": "Genebra",
+"fr": "Genève",
+"ja": "ジュネーヴ",
+"ko": "제네바"
+},
+"genoa": {
+"nl": "Genua",
+"de": "Genua",
+"es": "Génova",
+"it": "Genova",
+"pt": "Génova",
+"fr": "Gênes",
+"ja": "ジェノヴァ",
+"ko": "제노바"
+},
+"george-town": {
+"ja": "ジョージタウン",
+"ko": "조지타운"
+},
+"gettysburg": {
+"ja": "ゲティスバーグ",
+"ko": "게티즈버그"
+},
+"ghent": {
+"nl": "Gent",
+"de": "Gent",
+"es": "Gante",
+"it": "Gand",
+"pt": "Gante",
+"fr": "Gand",
+"ja": "ヘント",
+"ko": "헨트"
+},
+"ghisonaccia": {},
+"giessen": {
+"nl": "Gießen",
+"de": "Gießen",
+"es": "Gießen",
+"it": "Gießen",
+"pt": "Gießen",
+"fr": "Gießen",
+"ja": "ギーセン",
+"ko": "기센"
+},
+"giethoorn": {
+"ko": "힛호른"
+},
+"gifu": {
+"ja": "岐阜",
+"ko": "기후"
+},
+"gilgandra": {
+"ja": "ギルガンドラ"
+},
+"girona": {
+"it": "Gerona",
+"fr": "Gérone",
+"ja": "ジローナ",
+"ko": "지로나"
+},
+"gjerdrum": {
+"ja": "イエルドルム"
+},
+"glasgow": {
+"ja": "グラスゴー",
+"ko": "글래스고"
+},
+"glastonbury": {
+"ja": "グラストンベリー",
+"ko": "글래스턴베리"
+},
+"glen-affric": {
+"ja": "アフリック峡谷"
+},
+"glen-ellen": {
+"ja": "グレン・エレン"
+},
+"glenmoore": {},
+"glenveagh": {
+"ja": "グレンベアー国立公園"
+},
+"gliniak": {},
+"goliad": {},
+"goll-woods": {},
+"gonzales-texas": {},
+"goose-island-state-park": {
+"fr": "Parc d'État de Goose Island"
+},
+"goostrey": {},
+"gornja-stubica": {
+"ja": "ゴルニャ・ストゥビツァ"
+},
+"gort": {
+"ja": "ゴート"
+},
+"gothenburg": {
+"nl": "Göteborg",
+"de": "Göteborg",
+"es": "Gotemburgo",
+"it": "Göteborg",
+"pt": "Gotemburgo",
+"fr": "Göteborg",
+"ja": "ヨーテボリ",
+"ko": "예테보리"
+},
+"gottingen": {
+"nl": "Göttingen",
+"de": "Göttingen",
+"es": "Gotinga",
+"it": "Gottinga",
+"pt": "Göttingen",
+"fr": "Göttingen",
+"ja": "ゲッティンゲン",
+"ko": "괴팅겐"
+},
+"gran-canaria": {
+"pt": "Grã Canária",
+"fr": "Grande Canarie",
+"ja": "グラン・カナリア島",
+"ko": "그란카나리아섬"
+},
+"granada": {
+"fr": "Grenade",
+"ja": "グラナダ",
+"ko": "그라나다"
+},
+"grand-pre": {},
+"granit": {},
+"grantham": {
+"ja": "グランサム",
+"ko": "그랜섬"
+},
+"graz": {
+"ja": "グラーツ",
+"ko": "그라츠"
+},
+"grazalema": {},
+"great-smoky-mountains": {
+"es": "Grandes Montañas Humeantes",
+"ja": "グレート・スモーキー山脈",
+"ko": "그레이트스모키산맥"
+},
+"grenada": {
+"es": "Granada",
+"pt": "Granada",
+"fr": "Grenade",
+"ja": "グレナダ",
+"ko": "그레나다"
+},
+"gresford": {
+"ja": "グレスフォード",
+"ko": "그레스포드"
+},
+"grimstad": {},
+"groningen": {
+"es": "Groninga",
+"it": "Groninga",
+"pt": "Groninga",
+"fr": "Groningue",
+"ja": "フローニンゲン",
+"ko": "흐로닝언"
+},
+"groton": {},
+"guaiba": {
+"nl": "Guaíba",
+"de": "Guaíba",
+"es": "Guaíba",
+"it": "Guaíba",
+"pt": "Guaíba",
+"fr": "Guaíba",
+"ja": "グァイーバ"
+},
+"guerneville": {},
+"guernica": {
+"de": "Gernika",
+"ja": "ゲルニカ",
+"ko": "게르니카"
+},
+"guidonia-montecelio": {
+"ja": "グイドーニア・モンテチェーリオ",
+"ko": "구이도니아몬테첼리오"
+},
+"guimaraes": {
+"nl": "Guimarães",
+"de": "Guimarães",
+"es": "Guimarães",
+"it": "Guimarães",
+"pt": "Guimarães",
+"fr": "Guimarães",
+"ja": "ギマランイス",
+"ko": "기마랑이스"
+},
+"gumeli": {
+"nl": "Gümeli",
+"de": "Gümeli"
+},
+"gutau": {},
+"gwytherin": {},
+"haarlem": {
+"ja": "ハールレム",
+"ko": "하를럼"
+},
+"haarlemmermeer": {
+"ja": "ハーレマーメール",
+"ko": "하를레메르메이르"
+},
+"hainich-national-park": {
+"nl": "Nationaal Park Hainich",
+"de": "Nationalpark Hainich",
+"es": "Parque nacional Hainich",
+"it": "Parco nazionale di Hainich",
+"fr": "Parc national de Hainich",
+"ja": "ハイニヒ国立公園"
+},
+"halifax": {
+"ja": "ハリファックス",
+"ko": "핼리팩스"
+},
+"hallstatt": {
+"ja": "ハルシュタット",
+"ko": "할슈타트"
+},
+"hamburg": {
+"it": "Amburgo",
+"fr": "Hambourg",
+"ja": "ハンブルク",
+"ko": "함부르크"
+},
+"hampton-virginia": {},
+"hanoi": {
+"es": "Hanói",
+"pt": "Hanói",
+"fr": "Hanoï",
+"ja": "ハノイ",
+"ko": "하노이"
+},
+"harderwijk": {
+"ja": "ハルデルウェイク",
+"ko": "하르데르베이크"
+},
+"hasselt": {
+"ja": "ハッセルト",
+"ko": "하셀트"
+},
+"hatley": {},
+"havelock-north": {},
+"hawling": {},
+"hazelwood-sligo": {
+"ja": "ヘイズルウッド"
+},
+"heede": {},
+"heemstede": {
+"ja": "ヘームステーデ",
+"ko": "헤임스테더"
+},
+"heerlen": {
+"ja": "ヘールレン",
+"ko": "헤이를런"
+},
+"heidelberg": {
+"ja": "ハイデルベルク",
+"ko": "하이델베르크"
+},
+"heinkenszand": {},
+"hel": {
+"ja": "ヘル",
+"ko": "헬"
+},
+"helmond": {
+"ja": "ヘルモント",
+"ko": "헬몬트"
+},
+"helsinki": {
+"pt": "Helsínquia",
+"ja": "ヘルシンキ",
+"ko": "헬싱키"
+},
+"henrykow-lubanski": {},
+"hervey-bay": {
+"ja": "ハービー・ベイ",
+"ko": "허비 베이"
+},
+"hethersett": {
+"ja": "ヘザーセット",
+"ko": "헤더셋"
+},
+"higashi-hiroshima": {
+"ja": "東広島",
+"ko": "히가시히로시마"
+},
+"higashiagatsuma": {
+"ja": "東吾妻",
+"ko": "히가시아가쓰마"
+},
+"higashimiyoshi": {
+"ja": "東みよし",
+"ko": "히가시미요시"
+},
+"higashine": {
+"ja": "東根",
+"ko": "히가시네"
+},
+"higashiomi": {
+"ja": "東近江",
+"ko": "히가시오미"
+},
+"highworth": {},
+"hillerod": {
+"ja": "ヒレレズ",
+"ko": "힐레뢰드"
+},
+"hilo": {
+"ja": "ヒロ",
+"ko": "힐로"
+},
+"hilvarenbeek": {},
+"hilversum": {
+"ja": "ヒルフェルスム",
+"ko": "힐베르쉼"
+},
+"himi": {
+"ja": "氷見",
+"ko": "히미"
+},
+"hiroshima": {
+"ja": "広島",
+"ko": "히로시마"
+},
+"hniszow": {},
+"ho-chi-minh-city": {
+"nl": "Ho Chi Minhstad",
+"de": "Ho-Chi-Minh-Stadt",
+"es": "Ciudad Ho Chi Minh",
+"it": "Ho Chi Minh",
+"pt": "Cidade de Ho Chi Minh",
+"fr": "Hô Chi Minh-Ville",
+"ja": "ホーチミン",
+"ko": "호찌민"
+},
+"hobart": {
+"ja": "ホバート",
+"ko": "호바트"
+},
+"hochneukirchen-gschaidt": {},
+"hochosterwitz": {},
+"hoi-an": {
+"ja": "ホイアン",
+"ko": "호이안"
+},
+"hokuto": {
+"ja": "北杜",
+"ko": "호쿠토"
+},
+"hollywood-wicklow": {},
+"holmestrand": {},
+"hong-kong": {
+"nl": "Hongkong",
+"de": "Hongkong",
+"ja": "香港",
+"ko": "홍콩"
+},
+"hoor": {
+"ko": "회르"
+},
+"hoorn": {
+"ja": "ホールン",
+"ko": "호른"
+},
+"horaiji": {
+"ja": "鳳来寺"
+},
+"horn-bremen": {},
+"horni-bradlo": {
+"nl": "Horní Bradlo",
+"es": "Horní Bradlo",
+"it": "Horní Bradlo",
+"pt": "Horní Bradlo",
+"fr": "Horní Bradlo"
+},
+"horsens": {
+"ja": "ホーセンス",
+"ko": "호르센스"
+},
+"horta": {
+"ja": "オルタ",
+"ko": "오르타"
+},
+"horten": {},
+"houston": {
+"ja": "ヒューストン",
+"ko": "휴스턴"
+},
+"howrah": {
+"ja": "ハウラー",
+"ko": "하우라"
+},
+"hradek-u-susice": {},
+"hronsek": {
+"ja": "フロンセク"
+},
+"humboldt-redwoods-state-park": {
+"pt": "Parque estadual de Humboldt Redwoods",
+"fr": "Parc d'État de Humboldt Redwoods"
+},
+"humlebaek": {
+"ja": "フムレベーク"
+},
+"huntsville-alabama": {},
+"hvar": {
+"ja": "フヴァル島",
+"ko": "흐바르섬"
+},
+"ibigawa": {
+"ja": "揖斐川",
+"ko": "이비가와"
+},
+"ibiza": {
+"ja": "イビサ島",
+"ko": "이비사섬"
+},
+"ichinohe": {
+"ja": "一戸",
+"ko": "이치노헤"
+},
+"iga": {
+"ja": "伊賀",
+"ko": "이가"
+},
+"iheya": {
+"ja": "伊平屋",
+"ko": "이헤야"
+},
+"iida": {
+"ja": "飯田",
+"ko": "이다"
+},
+"ilha-grande": {
+"ja": "グランデ島",
+"ko": "일랴그란지섬"
+},
+"imer": {
+"ja": "イメール"
+},
+"imperia": {
+"pt": "Impéria",
+"ja": "インペリア",
+"ko": "임페리아"
+},
+"inderoy": {},
+"indianapolis": {
+"es": "Indianápolis",
+"pt": "Indianápolis",
+"ja": "インディアナポリス",
+"ko": "인디애나폴리스"
+},
+"inistioge": {},
+"innimond": {
+"ja": "アンニモン"
+},
+"innsbruck": {
+"ja": "インスブルック",
+"ko": "인스브루크"
+},
+"inverness": {
+"ja": "インヴァネス",
+"ko": "인버네스"
+},
+"ipswich": {
+"ja": "イプスウィッチ",
+"ko": "입스위치"
+},
+"ise": {
+"ja": "伊勢",
+"ko": "이세"
+},
+"islamorada": {
+"ja": "イスラモラダ"
+},
+"isole-tremiti": {
+"de": "Tremiti-Inseln",
+"es": "Islas Tremiti",
+"pt": "Ilhas Tremiti",
+"fr": "Îles Tremiti",
+"ja": "トレーミティ諸島",
+"ko": "트레미티 제도"
+},
+"isparta": {
+"ja": "ウスパルタ",
+"ko": "이스파르타"
+},
+"istanbul": {
+"es": "Estambul",
+"pt": "Istambul",
+"ja": "イスタンブール",
+"ko": "이스탄불"
+},
+"itchen-abbas": {},
+"ito": {
+"ja": "伊東",
+"ko": "이토"
+},
+"itoshiro": {},
+"ivy-hatch": {},
+"iwaki": {
+"ja": "いわき",
+"ko": "이와키"
+},
+"iwata": {
+"ja": "磐田",
+"ko": "이와타"
+},
+"jachymov": {
+"nl": "Jáchymov",
+"de": "Jáchymov",
+"es": "Jáchymov",
+"it": "Jáchymov",
+"pt": "Jáchymov",
+"fr": "Jáchymov",
+"ja": "ヤーヒモフ"
+},
+"jacksonville": {
+"ja": "ジャクソンヴィル",
+"ko": "잭슨빌"
+},
+"jalhay": {},
+"jarvselja": {},
+"jauze": {
+"nl": "Jauzé",
+"de": "Jauzé",
+"es": "Jauzé",
+"it": "Jauzé",
+"pt": "Jauzé",
+"fr": "Jauzé"
+},
+"jeonju": {
+"ja": "全州",
+"ko": "전주"
+},
+"jericoacoara": {},
+"jihlava": {
+"ja": "イフラヴァ",
+"ko": "이흘라바"
+},
+"johnstown-castle": {},
+"kaga": {
+"ja": "加賀",
+"ko": "가가"
+},
+"kagoshima": {
+"ja": "鹿児島",
+"ko": "가고시마"
+},
+"kamakura": {
+"ja": "鎌倉",
+"ko": "가마쿠라"
+},
+"kanagi": {
+"ja": "金木",
+"ko": "가나기"
+},
+"kanazawa": {
+"ja": "金沢",
+"ko": "가나자와"
+},
+"kandy": {
+"ja": "キャンディ",
+"ko": "캔디"
+},
+"kanker": {},
+"kansas-city": {
+"ja": "カンザス・シティ",
+"ko": "캔자스시티"
+},
+"kantang": {},
+"karamea": {
+"ja": "カラメア"
+},
+"kasama": {
+"ja": "笠間",
+"ko": "가사마"
+},
+"kastela": {
+"ja": "カシュテラ",
+"ko": "카슈텔라"
+},
+"kasukabe": {
+"ja": "春日部",
+"ko": "가스카베"
+},
+"katikati": {
+"ja": "カティカティ"
+},
+"kauai": {
+"ja": "カウアイ島",
+"ko": "카우아이섬"
+},
+"kaunas": {
+"ja": "カウナス",
+"ko": "카우나스"
+},
+"kawatana": {},
+"kawazu": {
+"ja": "河津",
+"ko": "가와즈"
+},
+"kefalonia": {
+"es": "Cefalonia",
+"it": "Cefalonia",
+"pt": "Cefalónia",
+"fr": "Céphalonie",
+"ja": "ケファロニア島",
+"ko": "케팔로니아섬"
+},
+"kemble": {
+"ja": "ケンブル"
+},
+"kennett-square": {
+"ja": "ケネットスクエア",
+"ko": "케넷 스퀘어"
+},
+"keren": {
+"ja": "ケレン",
+"ko": "케렌"
+},
+"kerikeri": {
+"ja": "ケリケリ",
+"ko": "케리케리"
+},
+"key-west": {
+"es": "Cayo Hueso",
+"ja": "キーウェスト",
+"ko": "키웨스트"
+},
+"khao-yai": {
+"ja": "カオヤイ",
+"ko": "카오야이"
+},
+"killarney": {
+"ja": "キラーニー",
+"ko": "킬라니"
+},
+"kilmacurragh": {},
+"kimotsuki": {
+"ja": "肝付",
+"ko": "기모쓰키"
+},
+"kingley-vale": {},
+"kings-canyon-national-park": {
+"de": "Kings Canyon",
+"es": "Parque nacional Cañón de los Reyes",
+"it": "Parco nazionale di Kings Canyon",
+"pt": "Parque Nacional de Kings Canyon",
+"fr": "Parc national de Kings Canyon",
+"ja": "キングズ・キャニオン国立公園",
+"ko": "킹스 캐니언 국립공원"
+},
+"kingston-st-mary": {},
+"kintai": {},
+"kisantu": {},
+"kitakata": {
+"ja": "喜多方",
+"ko": "기타카타"
+},
+"kitamoto": {
+"ja": "北本",
+"ko": "기타모토"
+},
+"ko-pha-ngan": {
+"de": "Ko Pha-ngan",
+"it": "Ko Phangan",
+"ja": "パナガン島",
+"ko": "팡안섬"
+},
+"kochi": {
+"es": "Cochín",
+"pt": "Cochim",
+"fr": "Cochin",
+"ja": "コーチ",
+"ko": "코치"
+},
+"koenigslutter": {},
+"komjatice": {},
+"kopcany": {
+"ja": "コプツァニ"
+},
+"koriyama": {
+"ja": "郡山",
+"ko": "고리야마"
+},
+"kos": {
+"es": "Cos",
+"pt": "Cós",
+"ja": "コス島",
+"ko": "코스섬"
+},
+"kotel": {},
+"kotohira": {
+"ja": "琴平",
+"ko": "고토히라"
+},
+"kotor": {
+"ja": "コトル",
+"ko": "코토르"
+},
+"kozaki": {
+"ja": "神崎",
+"ko": "고자키"
+},
+"kozy": {
+"ja": "コジ"
+},
+"krabi": {
+"ja": "クラビー",
+"ko": "끄라비"
+},
+"krakow": {
+"nl": "Krakau",
+"de": "Krakau",
+"es": "Cracovia",
+"it": "Cracovia",
+"pt": "Cracóvia",
+"fr": "Cracovie",
+"ja": "クラクフ",
+"ko": "크라쿠프"
+},
+"krasnystaw": {
+"ja": "クラスニスタフ",
+"ko": "크라스니스타프"
+},
+"kremnica": {
+"ja": "クレムニツァ",
+"ko": "크렘니차"
+},
+"krka-national-park": {
+"nl": "Nationaal Park Krka",
+"de": "Nationalpark Krka",
+"es": "Parque nacional Krka",
+"pt": "Parque Nacional Krka",
+"fr": "Parc national de Krka",
+"ja": "クルカ国立公園"
+},
+"krodsherad": {
+"ja": "クロツヘラ"
+},
+"ksiaz": {},
+"kumamoto": {
+"ja": "熊本",
+"ko": "구마모토"
+},
+"kununurra": {
+"ja": "カナナラ"
+},
+"kvam": {},
+"kvinnherad": {},
+"kyoto": {
+"es": "Kioto",
+"pt": "Quioto",
+"ja": "京都",
+"ko": "교토"
+},
+"la-adrada": {},
+"la-crosse": {
+"ja": "ラクロス",
+"ko": "라크로스"
+},
+"la-crosse-florida": {},
+"la-lande-patry": {},
+"la-morra": {
+"ja": "ラ・モッラ"
+},
+"la-palma": {
+"ja": "ラ・パルマ島",
+"ko": "라팔마섬"
+},
+"la-salle": {
+"ja": "ラ・サル",
+"ko": "라살"
+},
+"la-tene": {},
+"lafayette-louisiana": {
+"ja": "ラファイエット",
+"ko": "라페이엣"
+},
+"lake-waikaremoana": {
+"es": "Waikaremoana",
+"it": "Lago Waikaremoana",
+"fr": "Lac Waikaremoana",
+"ja": "ワイカレモアナ湖"
+},
+"lampang": {
+"ja": "ランパン",
+"ko": "람빵"
+},
+"lancaster": {},
+"lanercost": {},
+"langwarrin": {
+"ja": "ラングワーリン"
+},
+"lansing": {
+"ja": "ランシング",
+"ko": "랜싱"
+},
+"lanzarote": {
+"ja": "ランサローテ島",
+"ko": "란사로테섬"
+},
+"larvik": {},
+"las-vegas": {
+"ja": "ラスベガス",
+"ko": "라스베이거스"
+},
+"lausanne": {
+"es": "Lausana",
+"it": "Losanna",
+"pt": "Lausana",
+"ja": "ローザンヌ",
+"ko": "로잔"
+},
+"le-guerno": {},
+"le-porge": {},
+"leamington-spa": {
+"ja": "ロイヤル・レミントン・スパ",
+"ko": "로열레밍턴스파"
+},
+"lebec": {
+"ja": "レベック"
+},
+"lecce": {
+"ja": "レッチェ",
+"ko": "레체"
+},
+"leeds": {
+"ja": "リーズ",
+"ko": "리즈"
+},
+"leesburg": {
+"ja": "リーズバーグ"
+},
+"leeuwarden": {
+"fr": "Leuvarde",
+"ja": "レーワルデン",
+"ko": "레이우아르던"
+},
+"leggett": {
+"ja": "レゲット"
+},
+"leiden": {
+"it": "Leida",
+"fr": "Leyde",
+"ja": "ライデン",
+"ko": "레이던"
+},
+"leipzig": {
+"it": "Lipsia",
+"ja": "ライプツィヒ",
+"ko": "라이프치히"
+},
+"leliceni": {},
+"les-clayes-sous-bois": {},
+"lesaka": {
+"es": "Lesaca",
+"ja": "レサカ"
+},
+"letenye": {},
+"leuven": {
+"de": "Löwen",
+"es": "Lovaina",
+"it": "Lovanio",
+"pt": "Lovaina",
+"fr": "Louvain",
+"ja": "ルーヴェン",
+"ko": "뢰번"
+},
+"lewes": {
+"ja": "ルイス",
+"ko": "루이스"
+},
+"lexington-kentucky": {},
+"liberia-costa-rica": {},
+"liernu": {},
+"lightning-ridge": {
+"ja": "ライトニング・リッジ"
+},
+"lima": {
+"ja": "リマ",
+"ko": "리마"
+},
+"limmersdorf": {},
+"lincoln-nebraska": {},
+"linderhof": {},
+"linton-herefordshire": {},
+"lipany": {
+"ja": "リパニ"
+},
+"lisbon": {
+"nl": "Lissabon",
+"de": "Lissabon",
+"es": "Lisboa",
+"pt": "Lisboa",
+"ja": "リスボン",
+"ko": "리스본"
+},
+"liskiava": {},
+"lismore": {
+"ja": "リズモア"
+},
+"liverpool": {
+"ja": "リヴァプール",
+"ko": "리버풀"
+},
+"livorno": {
+"fr": "Livourne",
+"ja": "リヴォルノ",
+"ko": "리보르노"
+},
+"ljubljana": {
+"es": "Liubliana",
+"it": "Lubiana",
+"pt": "Liubliana",
+"ja": "リュブリャナ",
+"ko": "류블랴나"
+},
+"llanerfyl": {},
+"llanfihangel-nant-melan": {},
+"llangernyw": {},
+"lo": {},
+"lodsworth": {
+"ja": "ロッズワース"
+},
+"lodz": {
+"ja": "ウッチ",
+"ko": "우치"
+},
+"logan-canyon": {
+"ja": "ローガン渓谷"
+},
+"logan-ohio": {},
+"lohja": {
+"ja": "ロホヤ",
+"ko": "로흐야"
+},
+"london": {
+"nl": "Londen",
+"es": "Londres",
+"it": "Londra",
+"pt": "Londres",
+"fr": "Londres",
+"ja": "ロンドン",
+"ko": "런던"
+},
+"long-beach-mississippi": {},
+"longwood": {
+"ja": "ロングウッド"
+},
+"los-angeles": {
+"es": "Los Ángeles",
+"ja": "ロサンゼルス",
+"ko": "로스앤젤레스"
+},
+"lough-gur": {},
+"lough-key": {},
+"loughcrew": {},
+"lozorno": {},
+"lubeck": {
+"it": "Lubecca",
+"ja": "リューベック",
+"ko": "뤼베크"
+},
+"lucca": {
+"fr": "Lucques",
+"ja": "ルッカ",
+"ko": "루카"
+},
+"lucerne": {
+"nl": "Luzern",
+"de": "Luzern",
+"es": "Lucerna",
+"it": "Lucerna",
+"pt": "Lucerna",
+"ja": "ルツェルン",
+"ko": "루체른"
+},
+"lue": {},
+"luis-correia": {},
+"lulin": {},
+"lumbini": {
+"ja": "ルンビニ",
+"ko": "룸비니"
+},
+"lummen": {},
+"lun": {},
+"luxembourg-city": {
+"nl": "Luxemburg",
+"de": "Luxemburg",
+"es": "Luxemburgo",
+"it": "Lussemburgo",
+"pt": "Luxemburgo",
+"fr": "Luxembourg-Ville",
+"ja": "ルクセンブルク",
+"ko": "룩셈부르크"
+},
+"lyon": {
+"it": "Lione",
+"ja": "リヨン",
+"ko": "리옹"
+},
+"lytchett-matravers": {
+"ja": "リチェット・マトラヴァーズ"
+},
+"lytham": {},
+"maastricht": {
+"ja": "マーストリヒト",
+"ko": "마스트리흐트"
+},
+"machov": {},
+"macon": {},
+"macugnaga": {
+"ja": "マクニャーガ"
+},
+"madeira": {
+"it": "Madera",
+"fr": "Madère",
+"ja": "マデイラ島",
+"ko": "마데이라"
+},
+"madrid": {
+"ja": "マドリード",
+"ko": "마드리드"
+},
+"maebashi": {
+"ja": "前橋",
+"ko": "마에바시"
+},
+"magescq": {},
+"magliano-in-toscana": {
+"ja": "マリアーノ・イン・トスカーナ",
+"ko": "말리아노인토스카나"
+},
+"maibara": {
+"ja": "米原",
+"ko": "마이바라"
+},
+"maidstone": {
+"ja": "メードストン",
+"ko": "메이드스톤"
+},
+"mainau": {
+"ja": "マイナウ"
+},
+"malacky": {
+"ja": "マラツキ",
+"ko": "말라츠키"
+},
+"malaga": {
+"nl": "Málaga",
+"de": "Málaga",
+"es": "Málaga",
+"pt": "Málaga",
+"ja": "マラガ",
+"ko": "말라가"
+},
+"mallorca": {
+"it": "Maiorca",
+"pt": "Maiorca",
+"fr": "Majorque",
+"ja": "マヨルカ島",
+"ko": "마요르카섬"
+},
+"malmo": {
+"ja": "マルメ",
+"ko": "말뫼"
+},
+"malsfeld": {
+"ja": "マールスフェルト"
+},
+"malta": {
+"fr": "Malte",
+"ja": "マルタ",
+"ko": "몰타"
+},
+"mamhilad": {
+"ja": "マンヒラッド"
+},
+"manaccan": {},
+"manchester": {
+"es": "Mánchester",
+"ja": "マンチェスター",
+"ko": "맨체스터"
+},
+"mandrem": {},
+"mangaluru": {
+"nl": "Mangalore",
+"es": "Mangalore",
+"it": "Mangalore",
+"pt": "Mangalor",
+"fr": "Mangalore",
+"ja": "マンガロール",
+"ko": "망갈로르"
+},
+"manistee": {
+"ja": "マニスティー"
+},
+"maria-aurora": {
+"es": "María Aurora"
+},
+"market-bosworth": {},
+"martina-franca": {
+"ja": "マルティーナ・フランカ",
+"ko": "마르티나 프랑카"
+},
+"martinique": {
+"es": "Martinica",
+"it": "Martinica",
+"pt": "Martinica",
+"ja": "マルティニーク",
+"ko": "마르티니크"
+},
+"martinsville-new-jersey": {},
+"matamata": {
+"ja": "マタマタ"
+},
+"matera": {
+"ja": "マテーラ",
+"ko": "마테라"
+},
+"matsumae": {
+"ja": "松前",
+"ko": "마쓰마에"
+},
+"maui": {
+"ja": "マウイ",
+"ko": "마우이섬"
+},
+"maxaranguape": {},
+"mbissel": {},
+"mcely": {},
+"mcminnville": {
+"ja": "マクミンビル",
+"ko": "맥민빌"
+},
+"meadville": {
+"ja": "ミードヴィル"
+},
+"meares-island": {
+"it": "Isola Meares"
+},
+"melbourne": {
+"ja": "メルボルン",
+"ko": "멜버른"
+},
+"melykut": {},
+"mendaza": {
+"ja": "メンダサ"
+},
+"menorca": {
+"it": "Minorca",
+"pt": "Minorca",
+"fr": "Minorque",
+"ja": "メノルカ島",
+"ko": "미노르카 섬"
+},
+"merley": {
+"ja": "マーリー",
+"ko": "메를리"
+},
+"messina": {
+"es": "Mesina",
+"fr": "Messine",
+"ja": "メッシーナ",
+"ko": "메시나"
+},
+"mexico-city": {
+"nl": "Mexico-Stad",
+"de": "Mexiko-Stadt",
+"es": "Ciudad de México",
+"it": "Città del Messico",
+"pt": "Cidade do México",
+"fr": "Mexico",
+"ja": "メキシコシティ",
+"ko": "멕시코시티"
+},
+"meycauayan": {
+"ja": "メイカウアヤン",
+"ko": "메이카유안"
+},
+"miami": {
+"ja": "マイアミ",
+"ko": "마이애미"
+},
+"middle-brother-national-park": {
+"nl": "Nationaal park Middle Brother",
+"de": "Middle-Brother-Nationalpark",
+"it": "Parco nazionale di Middle Brother",
+"fr": "Parc national Middle Brother"
+},
+"midhurst": {
+"ja": "ミッドハースト"
+},
+"miedzyzdroje": {
+"nl": "Międzyzdroje",
+"de": "Międzyzdroje",
+"es": "Międzyzdroje",
+"it": "Międzyzdroje",
+"pt": "Międzyzdroje",
+"fr": "Międzyzdroje",
+"ja": "ミエンジズドロイェ",
+"ko": "미엥지즈드로예"
+},
+"miharu": {
+"ja": "三春",
+"ko": "미하루"
+},
+"milan": {
+"nl": "Milaan",
+"de": "Mailand",
+"es": "Milán",
+"it": "Milano",
+"pt": "Milão",
+"ja": "ミラノ",
+"ko": "밀라노"
+},
+"millena": {},
+"milton-keynes": {
+"ja": "ミルトン・キーンズ",
+"ko": "밀턴케인스"
+},
+"milwaukee": {
+"ja": "ミルウォーキー",
+"ko": "밀워키"
+},
+"minamialps": {
+"ja": "南アルプス"
+},
+"minamiaso": {
+"ja": "南阿蘇",
+"ko": "미나미아소"
+},
+"minneapolis": {
+"ja": "ミネアポリス",
+"ko": "미니애폴리스"
+},
+"mirano": {
+"ja": "ミラーノ",
+"ko": "미라노"
+},
+"miriam-vale": {
+"ja": "ミリアム・ベール"
+},
+"mistley": {
+"ja": "ミストリー"
+},
+"mito": {
+"ja": "水戸",
+"ko": "미토"
+},
+"miyazaki": {
+"ja": "宮崎",
+"ko": "미야자키"
+},
+"mobile": {
+"ja": "モービル",
+"ko": "모빌"
+},
+"modena": {
+"es": "Módena",
+"pt": "Módena",
+"fr": "Modène",
+"ja": "モデナ",
+"ko": "모데나"
+},
+"monchique": {},
+"monroe-wisconsin": {},
+"monte-faito": {},
+"monterey": {
+"ja": "モントレー",
+"ko": "몬터레이"
+},
+"montreal": {
+"nl": "Montréal",
+"it": "Montréal",
+"fr": "Montréal",
+"ja": "モントリオール",
+"ko": "몬트리올"
+},
+"morioka": {
+"ja": "盛岡",
+"ko": "모리오카"
+},
+"moss-vale": {},
+"motosu": {
+"ja": "本巣",
+"ko": "모토스"
+},
+"mottisfont": {
+"ja": "モッティスフォント"
+},
+"mountrath": {},
+"mouriscas": {},
+"msecke-zehrovice": {
+"nl": "Mšecké Žehrovice",
+"de": "Mšecké Žehrovice",
+"es": "Mšecké Žehrovice",
+"it": "Mšecké Žehrovice",
+"pt": "Mšecké Žehrovice",
+"fr": "Mšecké Žehrovice"
+},
+"mudeford": {},
+"muhltal": {
+"ja": "ミュールタール"
+},
+"mumbai": {
+"es": "Bombay",
+"pt": "Bombaim",
+"fr": "Bombay",
+"ja": "ムンバイ",
+"ko": "뭄바이"
+},
+"munich": {
+"nl": "München",
+"de": "München",
+"es": "Múnich",
+"it": "Monaco di Baviera",
+"pt": "Munique",
+"ja": "ミュンヘン",
+"ko": "뮌헨"
+},
+"munsterland": {},
+"muxika": {
+"es": "Múgica",
+"pt": "Múgica",
+"ja": "ムシカ"
+},
+"myjava": {
+"ja": "ミヤヴァ",
+"ko": "미야바"
+},
+"mysuru": {
+"nl": "Mysore",
+"es": "Mysore",
+"it": "Mysore",
+"pt": "Mysore",
+"fr": "Mysore",
+"ja": "マイソール",
+"ko": "마이소르"
+},
+"nagano": {
+"ja": "長野",
+"ko": "나가노"
+},
+"nagasaki": {
+"ja": "長崎",
+"ko": "나가사키"
+},
+"nagi": {
+"ja": "奈義",
+"ko": "나기"
+},
+"nago": {
+"ja": "名護",
+"ko": "나고"
+},
+"nagoya": {
+"pt": "Nagoia",
+"ja": "名古屋",
+"ko": "나고야"
+},
+"nairobi": {
+"pt": "Nairóbi",
+"ja": "ナイロビ",
+"ko": "나이로비"
+},
+"nanjing": {
+"es": "Nankín",
+"it": "Nanchino",
+"pt": "Nanquim",
+"fr": "Nankin",
+"ja": "南京",
+"ko": "난징"
+},
+"nantes": {
+"ja": "ナント",
+"ko": "낭트"
+},
+"naples": {
+"nl": "Napels",
+"de": "Neapel",
+"es": "Nápoles",
+"it": "Napoli",
+"pt": "Nápoles",
+"ja": "ナポリ",
+"ko": "나폴리"
+},
+"nara": {
+"ja": "奈良",
+"ko": "나라"
+},
+"narita": {
+"ja": "成田",
+"ko": "나리타"
+},
+"nashville": {
+"ja": "ナッシュヴィル",
+"ko": "내슈빌"
+},
+"nassjo": {
+"ja": "ネッシェー",
+"ko": "네셰"
+},
+"navajas": {},
+"nave": {},
+"nedvedice": {
+"nl": "Nedvědice",
+"de": "Nedvědice",
+"es": "Nedvědice",
+"it": "Nedvědice",
+"pt": "Nedvědice",
+"fr": "Nedvědice"
+},
+"nether-alderley": {},
+"neudrossenfeld": {
+"ja": "ノイドロッセンフェルト"
+},
+"neuenrade": {
+"ja": "ノイエンラーデ"
+},
+"nevern": {},
+"new-forest": {
+"ja": "ニューフォレスト"
+},
+"new-orleans": {
+"es": "Nueva Orleans",
+"pt": "Nova Orleães",
+"fr": "La Nouvelle-Orléans",
+"ja": "ニューオーリンズ",
+"ko": "뉴올리언스"
+},
+"new-plymouth": {
+"ja": "ニュー・プリマス",
+"ko": "뉴플리머스"
+},
+"new-york": {
+"es": "Nueva York",
+"pt": "Nova Iorque",
+"ja": "ニューヨーク",
+"ko": "뉴욕"
+},
+"newlands-corner": {},
+"ngahinapouri": {},
+"ngatapa": {},
+"niagara-falls": {
+"nl": "Niagarawatervallen",
+"de": "Niagarafälle",
+"es": "Cataratas del Niágara",
+"it": "Cascate del Niagara",
+"pt": "Cataratas do Niágara",
+"fr": "Chutes du Niagara",
+"ja": "ナイアガラの滝",
+"ko": "나이아가라 폭포"
+},
+"nice": {
+"de": "Nizza",
+"es": "Niza",
+"it": "Nizza",
+"ja": "ニース",
+"ko": "니스"
+},
+"nichinan-tottori": {
+"ja": "日南町"
+},
+"nicorps": {},
+"niedenstein": {
+"ja": "ニーデンシュタイン"
+},
+"nihonmatsu": {
+"ja": "二本松",
+"ko": "니혼마쓰"
+},
+"nijmegen": {
+"es": "Nimega",
+"it": "Nimega",
+"pt": "Nimega",
+"fr": "Nimègue",
+"ja": "ナイメーヘン",
+"ko": "네이메헌"
+},
+"nikaho": {
+"ja": "にかほ",
+"ko": "니카호"
+},
+"nishio": {
+"ja": "西尾",
+"ko": "니시오"
+},
+"nisia-floresta": {},
+"norfolk-island": {
+"nl": "Norfolkeiland",
+"de": "Norfolkinsel",
+"es": "Isla Norfolk",
+"it": "Isola Norfolk",
+"pt": "Ilha Norfolk",
+"fr": "Île Norfolk",
+"ja": "ノーフォーク島",
+"ko": "노퍽섬"
+},
+"norre-lyndelse": {
+"ja": "ノーレ・リュンデルセ"
+},
+"north-berwick": {
+"ja": "ノース・ベリック",
+"ko": "노스베릭"
+},
+"north-vancouver": {
+"ja": "ノース・バンクーバー",
+"ko": "노스밴쿠버"
+},
+"norwich": {
+"ja": "ノリッジ",
+"ko": "노리치"
+},
+"noto": {
+"ja": "ノート",
+"ko": "노토"
+},
+"nottingham": {
+"ja": "ノッティンガム",
+"ko": "노팅엄"
+},
+"nova-ves-pod-plesi": {},
+"novato": {
+"ja": "ノバト"
+},
+"novi-ligure": {
+"ja": "ノーヴィ・リーグレ",
+"ko": "노비리구레"
+},
+"nuenen": {
+"ja": "ニュエネン",
+"ko": "뉘넌"
+},
+"numata": {
+"ja": "沼田",
+"ko": "누마타"
+},
+"nuremberg": {
+"nl": "Neurenberg",
+"de": "Nürnberg",
+"es": "Núremberg",
+"it": "Norimberga",
+"ja": "ニュルンベルク",
+"ko": "뉘른베르크"
+},
+"nyingchi": {
+"ja": "ニンティ",
+"ko": "린즈"
+},
+"oahu": {
+"ja": "オアフ島",
+"ko": "오아후섬"
+},
+"oakland": {
+"ja": "オークランド",
+"ko": "오클랜드"
+},
+"oakville": {
+"ja": "オークヴィル",
+"ko": "오크빌"
+},
+"oberndorf-bei-salzburg": {
+"ja": "オーベルンドルフ・バイ・ザルツブルク"
+},
+"odawara": {
+"ja": "小田原",
+"ko": "오다와라"
+},
+"ofunato": {
+"ja": "大船渡",
+"ko": "오후나토"
+},
+"ogi": {
+"ja": "小城",
+"ko": "오기"
+},
+"oguni": {
+"ja": "小国",
+"ko": "오구니"
+},
+"okinawa": {
+"ja": "沖縄",
+"ko": "오키나와"
+},
+"oklahoma-city": {
+"ja": "オクラホマシティ",
+"ko": "오클라호마시티"
+},
+"okuizumo": {
+"ja": "奥出雲",
+"ko": "오쿠이즈모"
+},
+"oldbridge": {},
+"omishima": {
+"ja": "大三島"
+},
+"ondategi": {
+"es": "Ondátegui"
+},
+"ongaonga": {},
+"oostkapelle": {},
+"opotiki": {
+"ja": "オポティキ"
+},
+"orchha": {
+"ja": "オールチャー"
+},
+"orebic": {},
+"orkland": {},
+"orlando": {
+"ja": "オーランド",
+"ko": "올랜도"
+},
+"ormond-beach": {
+"ja": "オーモンド・ビーチ",
+"ko": "오몬드 비치"
+},
+"oroville": {
+"ja": "オーロヴィル",
+"ko": "오로빌"
+},
+"osaka": {
+"ja": "大阪",
+"ko": "오사카"
+},
+"oslo": {
+"ja": "オスロ",
+"ko": "오슬로"
+},
+"oss": {
+"ja": "オス",
+"ko": "오스"
+},
+"oswestry": {
+"ja": "オズウェストリ",
+"ko": "오스웨스트리"
+},
+"ota": {
+"ja": "太田",
+"ko": "오타"
+},
+"otama": {
+"ja": "大玉",
+"ko": "오타마"
+},
+"otari-wiltons-bush": {
+"ja": "オータリ＝ウィルトン・ブッシュ"
+},
+"otorohanga": {
+"ja": "オトロハンガ"
+},
+"otoyo": {
+"ja": "大豊",
+"ko": "오토요"
+},
+"otsu": {
+"ja": "大津",
+"ko": "오쓰"
+},
+"ottawa": {
+"ja": "オタワ",
+"ko": "오타와"
+},
+"overton-on-dee": {},
+"oxford": {
+"ja": "オックスフォード",
+"ko": "옥스퍼드"
+},
+"oyodo": {
+"ja": "大淀",
+"ko": "오요도"
+},
+"padua": {
+"it": "Padova",
+"pt": "Pádua",
+"fr": "Padoue",
+"ja": "パドヴァ",
+"ko": "파도바"
+},
+"pahi": {},
+"painswick": {
+"ja": "ペインスウィック"
+},
+"pajuris": {},
+"palagiano": {
+"ja": "パラジャーノ"
+},
+"palazzolo-acreide": {
+"ja": "パラッツォーロ・アクレイデ"
+},
+"palermo": {
+"fr": "Palerme",
+"ja": "パレルモ",
+"ko": "팔레르모"
+},
+"palm-beach": {
+"ja": "パームビーチ",
+"ko": "팜비치"
+},
+"palma-de-mallorca": {
+"nl": "Palma",
+"de": "Palma",
+"it": "Palma di Maiorca",
+"pt": "Palma de Maiorca",
+"fr": "Palma",
+"ja": "パルマ・デ・マヨルカ",
+"ko": "팔마데마요르카"
+},
+"palo-alto": {
+"ja": "パロアルト",
+"ko": "팰로앨토"
+},
+"pamplona": {
+"fr": "Pampelune",
+"ja": "パンプローナ",
+"ko": "팜플로나"
+},
+"paris": {
+"nl": "Parijs",
+"es": "París",
+"it": "Parigi",
+"ja": "パリ",
+"ko": "파리"
+},
+"parma": {
+"fr": "Parme",
+"ja": "パルマ",
+"ko": "파르마"
+},
+"paros": {
+"ja": "パロス島",
+"ko": "파로스섬"
+},
+"parry-kauri-park": {},
+"passo-manghen": {},
+"patagonia-arizona": {
+"ja": "パタゴニア"
+},
+"peel-forest": {},
+"pelham": {
+"ja": "ペルハム"
+},
+"pemberton": {
+"ja": "ペンバートン"
+},
+"penacova": {
+"ja": "ピナコーヴァ"
+},
+"pennant-melangell": {},
+"perouges": {
+"ja": "ペルージュ"
+},
+"perth": {
+"ja": "パース",
+"ko": "퍼스"
+},
+"peruc": {},
+"perugia": {
+"pt": "Perúgia",
+"fr": "Pérouse",
+"ja": "ペルージャ",
+"ko": "페루자"
+},
+"perusic": {},
+"peterborough": {
+"ja": "ピーターバラ",
+"ko": "피터버러"
+},
+"pfungstadt": {
+"ja": "プフングシュタット"
+},
+"philadelphia": {
+"es": "Filadelfia",
+"it": "Filadelfia",
+"pt": "Filadélfia",
+"fr": "Philadelphie",
+"ja": "フィラデルフィア",
+"ko": "필라델피아"
+},
+"pianello": {
+"ja": "ピアネッロ"
+},
+"pisa": {
+"fr": "Pise",
+"ja": "ピサ",
+"ko": "피사"
+},
+"pisz-forest": {
+"de": "Johannisburger Heide",
+"it": "Puszcza Piska"
+},
+"pittsburgh": {
+"ja": "ピッツバーグ",
+"ko": "피츠버그"
+},
+"platteville": {
+"ja": "プラットヴィル"
+},
+"plunge": {
+"nl": "Plungė",
+"de": "Plungė",
+"es": "Plungė",
+"it": "Plungė",
+"fr": "Plungė",
+"ja": "プルンゲ",
+"ko": "플룽게"
+},
+"poggio-renatico": {
+"ja": "ポッジョ・レナーティコ"
+},
+"polchow": {
+"nl": "Pölchow",
+"de": "Pölchow",
+"es": "Pölchow",
+"it": "Pölchow",
+"pt": "Pölchow",
+"fr": "Pölchow"
+},
+"poleski-national-park": {},
+"port-renfrew": {},
+"portalegre": {
+"ja": "ポルタレグレ",
+"ko": "포르탈레그르"
+},
+"portici": {
+"ja": "ポルティチ",
+"ko": "포르티치"
+},
+"portland": {
+"ja": "ポートランド",
+"ko": "포틀랜드"
+},
+"porto": {
+"ja": "ポルト",
+"ko": "포르투"
+},
+"portumna": {
+"ja": "ポータムナ"
+},
+"potsdam": {
+"ja": "ポツダム",
+"ko": "포츠담"
+},
+"powelltown": {},
+"poynette": {},
+"poznan": {
+"de": "Posen",
+"ja": "ポズナン",
+"ko": "포즈난"
+},
+"prague": {
+"nl": "Praag",
+"de": "Prag",
+"es": "Praga",
+"it": "Praga",
+"pt": "Praga",
+"ja": "プラハ",
+"ko": "프라하"
+},
+"prescott": {
+"ja": "プレスコット",
+"ko": "프레스콧"
+},
+"prety": {},
+"priekule": {},
+"princeton-new-jersey": {},
+"providence": {
+"ja": "プロヴィデンス",
+"ko": "프로비던스"
+},
+"przybudki": {},
+"pula": {
+"it": "Pola",
+"ja": "プーラ",
+"ko": "풀라"
+},
+"pureora-forest-park": {},
+"quebec-city": {
+"nl": "Québec",
+"de": "Québec",
+"es": "Quebec",
+"it": "Québec",
+"pt": "Quebec",
+"fr": "Québec",
+"ja": "ケベック",
+"ko": "퀘벡"
+},
+"queenstown": {
+"ja": "クイーンズタウン",
+"ko": "퀸스타운"
+},
+"quito": {
+"ja": "キト",
+"ko": "키토"
+},
+"rab": {
+"ja": "ラブ島",
+"ko": "라브섬"
+},
+"radomsko": {
+"ja": "ラドムスコ",
+"ko": "라돔스코"
+},
+"raelingen": {
+"ja": "ラーリンゲン"
+},
+"raesfeld": {},
+"ramsau-am-dachstein": {
+"ja": "ラムサウ",
+"ko": "람자우암다흐슈타인"
+},
+"ramsau-bei-berchtesgaden": {
+"ja": "ラムサウ"
+},
+"rannee": {},
+"rannoch-moor": {},
+"raudone": {
+"ja": "ラウドネー"
+},
+"reaumont": {
+"nl": "Réaumont",
+"de": "Réaumont",
+"es": "Réaumont",
+"it": "Réaumont",
+"pt": "Réaumont",
+"fr": "Réaumont"
+},
+"redditch": {
+"ja": "レディッチ",
+"ko": "레디치"
+},
+"regensburg": {
+"es": "Ratisbona",
+"it": "Ratisbona",
+"pt": "Ratisbona",
+"fr": "Ratisbonne",
+"ja": "レーゲンスブルク",
+"ko": "레겐스부르크"
+},
+"renavas": {},
+"reyersviller": {},
+"reykjavik": {
+"de": "Reykjavík",
+"es": "Reikiavik",
+"it": "Reykjavík",
+"pt": "Reykjavík",
+"ja": "レイキャヴィーク",
+"ko": "레이캬비크"
+},
+"rhemes-notre-dame": {
+"ja": "レーム＝ノートル＝ダム",
+"ko": "렘노트르담"
+},
+"rhenen": {
+"ja": "レーネン"
+},
+"richard-bong-state-recreation-area": {},
+"riga": {
+"ja": "リーガ",
+"ko": "리가"
+},
+"rimov": {
+"nl": "Římov",
+"de": "Římov",
+"es": "Římov",
+"it": "Římov",
+"pt": "Římov",
+"fr": "Římov"
+},
+"rio-de-janeiro": {
+"es": "Río de Janeiro",
+"ja": "リオデジャネイロ",
+"ko": "리우데자네이루"
+},
+"rio-frio": {},
+"ripon": {
+"ja": "リポン",
+"ko": "리펀"
+},
+"riverside": {
+"ja": "リヴァーサイド",
+"ko": "리버사이드"
+},
+"robenhausen": {},
+"rogalin": {
+"ja": "ロガリン"
+},
+"rome": {
+"de": "Rom",
+"es": "Roma",
+"it": "Roma",
+"pt": "Roma",
+"ja": "ローマ",
+"ko": "로마"
+},
+"ronda": {
+"ja": "ロンダ",
+"ko": "론다"
+},
+"roosendaal": {
+"ja": "ローゼンダール",
+"ko": "로센달"
+},
+"rostrevor": {},
+"rothenburg-ob-der-tauber": {
+"ja": "ローテンブルク・オプ・デア・タウバー",
+"ko": "로텐부르크오프데어타우버"
+},
+"rotterdam": {
+"es": "Róterdam",
+"pt": "Roterdão",
+"ja": "ロッテルダム",
+"ko": "로테르담"
+},
+"rouen": {
+"es": "Ruan",
+"pt": "Ruão",
+"ja": "ルーアン",
+"ko": "루앙"
+},
+"rubiana": {
+"ja": "ルビアーナ",
+"ko": "루비아나"
+},
+"rudy": {},
+"rumskulla": {},
+"runa": {},
+"rungis": {
+"ja": "ランジス"
+},
+"runnymede": {
+"ja": "ラニーミード",
+"ko": "러니미드"
+},
+"russell": {
+"ja": "ラッセル"
+},
+"ruvo-di-puglia": {},
+"rye": {
+"ja": "ライ",
+"ko": "라이"
+},
+"s-gravenvoeren": {},
+"sachsenbrunn": {
+"ja": "ザクセンブルン",
+"ko": "작센브룬"
+},
+"sacramento": {
+"ja": "サクラメント",
+"ko": "새크라멘토"
+},
+"safety-harbor": {
+"ko": "세이프티하버"
+},
+"sakegawa": {
+"ja": "鮭川",
+"ko": "사케가와"
+},
+"sakurai": {
+"ja": "桜井",
+"ko": "사쿠라이"
+},
+"salamanca": {
+"fr": "Salamanque",
+"ja": "サラマンカ",
+"ko": "살라망카"
+},
+"salem-massachusetts": {
+"ja": "セイラム",
+"ko": "세일럼"
+},
+"salem-oregon": {},
+"salt-lake-city": {
+"ja": "ソルトレイクシティ",
+"ko": "솔트레이크시티"
+},
+"salzburg": {
+"it": "Salisburgo",
+"fr": "Salzbourg",
+"ja": "ザルツブルク",
+"ko": "잘츠부르크"
+},
+"sambeek": {},
+"samoens": {
+"ja": "サモエン"
+},
+"san-antonio": {
+"ja": "サン・アントニオ",
+"ko": "샌안토니오"
+},
+"san-diego": {
+"ja": "サン・ディエゴ",
+"ko": "샌디에고"
+},
+"san-francisco": {
+"pt": "São Francisco",
+"ja": "サンフランシスコ",
+"ko": "샌프란시스코"
+},
+"san-jose": {
+"es": "San José",
+"ja": "サンノゼ",
+"ko": "산호세"
+},
+"san-pietro-in-amantea": {
+"ja": "サン・ピエトロ・イン・アマンテーア"
+},
+"san-quirico-d-orcia": {
+"ja": "サン・クイーリコ・ドルチャ",
+"ko": "산퀴리코도르차"
+},
+"sankt-vith": {
+"fr": "Saint-Vith",
+"ja": "ザンクト・フィート",
+"ko": "장크트피트"
+},
+"sanremo": {
+"es": "San Remo",
+"ja": "サンレーモ",
+"ko": "산레모"
+},
+"santa-barbara": {
+"es": "Santa Bárbara",
+"pt": "Santa Bárbara",
+"ja": "サンタ・バーバラ",
+"ko": "샌타바버라"
+},
+"santa-cruz": {
+"ja": "サンタ・クルーズ",
+"ko": "샌타크루즈"
+},
+"santa-cruz-de-tenerife": {
+"fr": "Santa Cruz de Ténérife",
+"ja": "サンタ・クルス・デ・テネリフェ",
+"ko": "산타크루스데테네리페"
+},
+"santa-fe": {
+"ja": "サンタ・フェ",
+"ko": "샌타페이"
+},
+"santa-maria-del-tule": {
+"ja": "サンタ・マリア・デル・トゥーレ"
+},
+"santalfio": {
+"ja": "サンタルフィオ"
+},
+"santiago-de-compostela": {
+"it": "Santiago di Compostela",
+"fr": "Saint-Jacques-de-Compostelle",
+"ja": "サンティアゴ・デ・コンポステーラ",
+"ko": "산티아고데콤포스텔라"
+},
+"sao-bras-de-alportel": {
+"ja": "サン・ブラース・デ・アルポルテル"
+},
+"sao-paulo": {
+"nl": "São Paulo",
+"de": "São Paulo",
+"es": "São Paulo",
+"it": "San Paolo",
+"pt": "São Paulo",
+"fr": "São Paulo",
+"ja": "サンパウロ",
+"ko": "상파울루"
+},
+"sapporo": {
+"ja": "札幌",
+"ko": "삿포로"
+},
+"sarcedo": {
+"ja": "サルチェード"
+},
+"sardinia": {
+"nl": "Sardinië",
+"de": "Sardinien",
+"es": "Cerdeña",
+"it": "Sardegna",
+"pt": "Sardenha",
+"fr": "Sardaigne",
+"ja": "サルデーニャ",
+"ko": "사르데냐"
+},
+"sarospatak": {
+"ja": "シャーロシュパタク",
+"ko": "샤로슈퍼터크"
+},
+"saulkrasti": {
+"ja": "サウルクラスティ"
+},
+"savannah": {
+"ja": "サヴァンナ",
+"ko": "서배너"
+},
+"savernake-forest": {
+"it": "Foresta di Savernake",
+"ja": "サヴァーネークの森"
+},
+"scarborough": {
+"ja": "スカーブラ",
+"ko": "스카버러"
+},
+"scheessel": {
+"nl": "Scheeßel",
+"de": "Scheeßel",
+"es": "Scheeßel",
+"it": "Scheeßel",
+"pt": "Scheeßel",
+"fr": "Scheeßel",
+"ja": "シェーセル"
+},
+"schenklengsfeld": {
+"ja": "シェンクレングスフェルト"
+},
+"schlagsdorf": {},
+"schlettau": {
+"ja": "シュレッタウ"
+},
+"scottsdale": {
+"ja": "スコッツデール",
+"ko": "스코츠데일"
+},
+"seattle": {
+"ja": "シアトル",
+"ko": "시애틀"
+},
+"sebastopol": {
+"ja": "セバストポル"
+},
+"sedona": {
+"ja": "セドナ",
+"ko": "세도나"
+},
+"seferihisar": {
+"ja": "セェフェリヒサール"
+},
+"segovia": {
+"pt": "Segóvia",
+"fr": "Ségovie",
+"ja": "セゴビア",
+"ko": "세고비아"
+},
+"segrie": {},
+"seja": {},
+"senica": {
+"ja": "セニツァ",
+"ko": "세니차"
+},
+"senonches": {},
+"seoul": {
+"nl": "Seoel",
+"es": "Seúl",
+"it": "Seul",
+"pt": "Seul",
+"fr": "Séoul",
+"ja": "ソウル",
+"ko": "서울"
+},
+"sequoia-national-park": {
+"de": "Sequoia-Nationalpark",
+"es": "Parque nacional de las Secuoyas",
+"it": "Parco nazionale di Sequoia",
+"pt": "Parque Nacional da Sequoia",
+"fr": "Parc national de Sequoia",
+"ja": "セコイア国立公園",
+"ko": "세쿼이아 국립공원"
+},
+"serenbe": {},
+"serra-san-bruno": {
+"ja": "セッラ・サン・ブルーノ",
+"ko": "세라산브루노"
+},
+"setubal": {
+"nl": "Setúbal",
+"de": "Setúbal",
+"es": "Setúbal",
+"it": "Setúbal",
+"pt": "Setúbal",
+"fr": "Setúbal",
+"ja": "セトゥーバル",
+"ko": "세투발"
+},
+"seville": {
+"nl": "Sevilla",
+"de": "Sevilla",
+"es": "Sevilla",
+"it": "Siviglia",
+"pt": "Sevilha",
+"fr": "Séville",
+"ja": "セビリア",
+"ko": "세비야"
+},
+"shanghai": {
+"es": "Shanghái",
+"pt": "Xangai",
+"fr": "Shanghaï",
+"ja": "上海",
+"ko": "상하이"
+},
+"sheffield": {
+"ja": "シェフィールド",
+"ko": "셰필드"
+},
+"shikokuchuo": {
+"ja": "四国中央",
+"ko": "시코쿠추오"
+},
+"shimizu": {
+"ja": "清水",
+"ko": "시미즈"
+},
+"shingu": {
+"ja": "新宮",
+"ko": "신구"
+},
+"shinkamigoto": {
+"ja": "新上五島"
+},
+"shiwa": {
+"ja": "紫波",
+"ko": "시와"
+},
+"shokawa": {},
+"sila": {},
+"silale": {
+"ja": "シラレ"
+},
+"siliqua": {},
+"silton": {
+"ja": "シルトン"
+},
+"simsbury": {
+"ja": "シムズベリー"
+},
+"singapore": {
+"de": "Singapur",
+"es": "Singapur",
+"pt": "Singapura",
+"fr": "Singapour",
+"ja": "シンガポール",
+"ko": "싱가포르"
+},
+"sintra": {
+"ja": "シントラ",
+"ko": "신트라"
+},
+"siquijor": {
+"ja": "シキホール島",
+"ko": "시키호르섬"
+},
+"sittard-geleen": {
+"ja": "シッタート・ヘレーン",
+"ko": "시타르트헬레인"
+},
+"skibbereen": {
+"ja": "スキバリーン",
+"ko": "스키버린"
+},
+"sliven": {
+"de": "Sliwen",
+"ja": "スリヴェン",
+"ko": "슬리벤"
+},
+"sofia": {
+"es": "Sofía",
+"pt": "Sófia",
+"ja": "ソフィア",
+"ko": "소피아"
+},
+"sogndal": {},
+"solingen": {
+"ja": "ゾーリンゲン",
+"ko": "졸링겐"
+},
+"solon-springs": {},
+"soreze": {
+"ja": "ソレーズ"
+},
+"sorrento": {
+"de": "Sorrent",
+"fr": "Sorrente",
+"ja": "ソレント",
+"ko": "소렌토"
+},
+"split": {
+"it": "Spalato",
+"ja": "スプリト",
+"ko": "스플리트"
+},
+"spokane": {
+"ja": "スポケーン",
+"ko": "스포캔"
+},
+"spoleto": {
+"fr": "Spolète",
+"ja": "スポレート",
+"ko": "스폴레토"
+},
+"squamish": {
+"ja": "スコーミッシュ",
+"ko": "스쿼미시"
+},
+"sremski-karlovci": {
+"ja": "スレムスキ・カルロヴツィ",
+"ko": "스렘스키카를로브치"
+},
+"st-albans": {
+"ja": "セント・オールバンズ",
+"ko": "세인트올번스"
+},
+"st-augustine": {
+"ja": "セイント・オーガスティン",
+"ko": "세인트오거스틴"
+},
+"st-francisville": {
+"fr": "Saint Francisville",
+"ja": "セイント・フランシスヴィル"
+},
+"st-georgen-im-attergau": {},
+"st-louis": {
+"ja": "セイント・ルイス",
+"ko": "세인트루이스"
+},
+"st-peter-port": {
+"fr": "Saint-Pierre-Port",
+"ja": "セント・ピーター・ポート",
+"ko": "세인트피터포트"
+},
+"stanislaus-national-forest": {
+"es": "Bosque nacional Stanislaus",
+"pt": "Floresta Nacional de Stanislaus",
+"fr": "Forêt nationale de Stanislaus",
+"ja": "スタニスラウス国有林"
+},
+"stanton-upon-hine-heath": {},
+"stary-smokovec": {
+"ja": "スターリー・スモコヴェツ"
+},
+"stedham": {},
+"stelmuze": {
+"ja": "スタルムジェー"
+},
+"stockholm": {
+"es": "Estocolmo",
+"it": "Stoccolma",
+"pt": "Estocolmo",
+"ja": "ストックホルム",
+"ko": "스톡홀름"
+},
+"store-heddinge": {},
+"stoutenburg": {},
+"stow-on-the-wold": {
+"ja": "ストーン・オン・ザ・ウォルド",
+"ko": "스토온더월드"
+},
+"strasbourg": {
+"nl": "Straatsburg",
+"de": "Straßburg",
+"es": "Estrasburgo",
+"it": "Strasburgo",
+"pt": "Estrasburgo",
+"ja": "ストラスブール",
+"ko": "스트라스부르"
+},
+"strata-florida": {},
+"stratfield-saye": {
+"ja": "ストラスフィールド・セイ"
+},
+"stratford-upon-avon": {
+"ja": "ストラトフォード＝アポン＝エイヴォン",
+"ko": "스트랫퍼드어폰에이번"
+},
+"strokestown": {
+"ja": "ストロークスタウン"
+},
+"stuttgart": {
+"it": "Stoccarda",
+"pt": "Estugarda",
+"ja": "シュトゥットガルト",
+"ko": "슈투트가르트"
+},
+"sukhothai": {
+"ko": "수코타이"
+},
+"sulechow": {
+"ja": "スレフフ",
+"ko": "술레후프"
+},
+"sunderland-massachusetts": {},
+"suzuka": {
+"ja": "鈴鹿",
+"ko": "스즈카"
+},
+"swaraj-dweep": {},
+"sydney": {
+"es": "Sídney",
+"ja": "シドニー",
+"ko": "시드니"
+},
+"syracuse": {
+"de": "Syrakus",
+"es": "Siracusa",
+"it": "Siracusa",
+"pt": "Siracusa",
+"ja": "シラクサ",
+"ko": "시라쿠사"
+},
+"taasinge": {},
+"taipei": {
+"de": "Taipeh",
+"es": "Taipéi",
+"pt": "Taipé",
+"ja": "台北",
+"ko": "타이베이"
+},
+"takachiho": {
+"ja": "高千穂",
+"ko": "다카치호"
+},
+"takahagi": {
+"ja": "高萩",
+"ko": "다카하기"
+},
+"takayama": {
+"ja": "高山",
+"ko": "다카야마"
+},
+"takeo": {
+"ja": "武雄",
+"ko": "다케오"
+},
+"taketa": {
+"ja": "竹田",
+"ko": "다케타"
+},
+"takua-pa": {},
+"talbot": {},
+"tallahassee": {
+"ja": "タラハシー",
+"ko": "탤러해시"
+},
+"tallinn": {
+"es": "Tallin",
+"ja": "タリン",
+"ko": "탈린"
+},
+"tamboril": {
+"nl": "Tamboríl",
+"ja": "タンボリル"
+},
+"tampa": {
+"ja": "タンパ",
+"ko": "탬파"
+},
+"tandridge": {
+"ja": "タンドリッジ"
+},
+"tangier": {
+"nl": "Tanger",
+"de": "Tanger",
+"es": "Tánger",
+"it": "Tangeri",
+"pt": "Tânger",
+"fr": "Tanger",
+"ja": "タンジェ",
+"ko": "탕헤르"
+},
+"tangmere": {
+"ja": "タンメア",
+"ko": "탱미어"
+},
+"tannay": {
+"ja": "タネー"
+},
+"taormina": {
+"fr": "Taormine",
+"ja": "タオルミーナ",
+"ko": "타오르미나"
+},
+"tarragona": {
+"fr": "Tarragone",
+"ja": "タラゴナ",
+"ko": "타라고나"
+},
+"tata": {
+"ja": "タタ",
+"ko": "터터"
+},
+"tatobity": {},
+"taunggyi": {
+"ja": "タウンジー",
+"ko": "타웅지"
+},
+"tauranga": {
+"ja": "タウランガ",
+"ko": "타우랑가"
+},
+"tavira": {
+"ja": "タヴィラ",
+"ko": "타비라"
+},
+"te-araroa": {
+"ja": "テ・アラロア"
+},
+"telavi": {
+"de": "Telawi",
+"ja": "テラヴィ",
+"ko": "텔라비"
+},
+"teleci": {
+"nl": "Telecí",
+"de": "Telecí",
+"es": "Telecí",
+"it": "Telecí",
+"pt": "Telecí",
+"fr": "Telecí"
+},
+"telgte": {
+"ja": "テルクテ"
+},
+"tenerife": {
+"de": "Teneriffa",
+"fr": "Ténérife",
+"ja": "テネリフェ",
+"ko": "테네리페섬"
+},
+"tewkesbury": {
+"ja": "チュークスベリ",
+"ko": "튜크스베리"
+},
+"thalmassing": {
+"ja": "タールマッシンク"
+},
+"the-hague": {
+"nl": "Den Haag",
+"de": "Den Haag",
+"es": "La Haya",
+"it": "L'Aia",
+"pt": "Haia",
+"fr": "La Haye",
+"ja": "デン・ハーグ",
+"ko": "헤이그"
+},
+"thessaloniki": {
+"es": "Salónica",
+"it": "Salonicco",
+"pt": "Salonica",
+"fr": "Thessalonique",
+"ja": "テッサロニキ",
+"ko": "테살로니키"
+},
+"thomasville": {
+"ja": "トマスビル",
+"ko": "토머스빌"
+},
+"thredbo": {
+"ja": "スレドボ"
+},
+"tilaran": {
+"ko": "틸라란"
+},
+"tilburg": {
+"fr": "Tilbourg",
+"ja": "ティルブルフ",
+"ko": "틸뷔르흐"
+},
+"tillamook": {
+"ja": "ティラムック",
+"ko": "틸라무크"
+},
+"toba": {
+"ja": "鳥羽",
+"ko": "도바"
+},
+"toblach": {
+"it": "Dobbiaco",
+"ja": "ドッビアーコ",
+"ko": "도비아코"
+},
+"toga": {},
+"tokyo": {
+"nl": "Tokio",
+"de": "Tokio",
+"es": "Tokio",
+"pt": "Tóquio",
+"ja": "東京",
+"ko": "도쿄"
+},
+"tolpuddle": {
+"ja": "トルパドル"
+},
+"tombeboeuf": {},
+"toodyay": {},
+"torna-hallestad": {},
+"toronto": {
+"ja": "トロント",
+"ko": "토론토"
+},
+"toul": {
+"ja": "トゥール",
+"ko": "툴"
+},
+"toulouse": {
+"it": "Tolosa",
+"ja": "トゥールーズ",
+"ko": "툴루즈"
+},
+"tranekaer": {},
+"trate": {},
+"trencianske-stankovce": {},
+"trento": {
+"nl": "Trente",
+"de": "Trient",
+"fr": "Trente",
+"ja": "トレント",
+"ko": "트렌토"
+},
+"trephina-gorge": {},
+"tricase": {
+"ja": "トリカーゼ"
+},
+"trieste": {
+"nl": "Triëst",
+"de": "Triest",
+"ja": "トリエステ",
+"ko": "트리에스테"
+},
+"trollskogen": {},
+"trowutta": {},
+"tsagarada": {},
+"tsitsikamma": {},
+"tsuruoka": {
+"ja": "鶴岡",
+"ko": "쓰루오카"
+},
+"tuatapere": {},
+"tucson": {
+"ja": "トゥーソン",
+"ko": "투손"
+},
+"tullamore": {
+"ja": "タラモア",
+"ko": "털러모어"
+},
+"tulsa": {
+"ja": "タルサ",
+"ko": "털사"
+},
+"turin": {
+"nl": "Turijn",
+"es": "Turín",
+"it": "Torino",
+"pt": "Turim",
+"ja": "トリノ",
+"ko": "토리노"
+},
+"turku": {
+"ja": "トゥルク",
+"ko": "투르쿠"
+},
+"uda": {
+"ja": "宇陀",
+"ko": "우다"
+},
+"ueda": {
+"ja": "上田",
+"ko": "우에다"
+},
+"ueki": {
+"ja": "植木",
+"ko": "우에키"
+},
+"ullensvang": {},
+"ulricehamn": {},
+"ulverston": {
+"ja": "ウルバーストン",
+"ko": "울버스턴"
+},
+"unnan": {
+"ja": "雲南",
+"ko": "운난"
+},
+"untermerzbach": {
+"ja": "ウンターメルツバッハ"
+},
+"urvaste": {},
+"utrecht": {
+"ja": "ユトレヒト",
+"ko": "위트레흐트"
+},
+"uzovska-panica": {},
+"valdemarpils": {},
+"valencia": {
+"pt": "Valência",
+"fr": "Valence",
+"ja": "バレンシア",
+"ko": "발렌시아"
+},
+"valentin-tineo": {},
+"vales": {},
+"valgrisenche": {
+"ja": "ヴァルグリゼンケ"
+},
+"valley-forge": {
+"ja": "バレーフォージ",
+"ko": "밸리 포지"
+},
+"vallombrosa": {},
+"valsavarenche": {
+"ja": "ヴァルサヴァランシュ"
+},
+"vancouver": {
+"ja": "バンクーバー",
+"ko": "밴쿠버"
+},
+"vancouver-washington": {},
+"varese": {
+"fr": "Varèse",
+"ja": "ヴァレーゼ",
+"ko": "바레세"
+},
+"vassununga": {},
+"vaughan": {
+"ja": "ヴォーン",
+"ko": "본"
+},
+"veliki-preslav": {
+"de": "Weliki Preslaw",
+"ja": "プレスラフ",
+"ko": "벨리키프레슬라프"
+},
+"velke-borove": {},
+"velke-opatovice": {
+"nl": "Velké Opatovice",
+"de": "Velké Opatovice",
+"es": "Velké Opatovice",
+"it": "Velké Opatovice",
+"pt": "Velké Opatovice",
+"fr": "Velké Opatovice"
+},
+"velp": {},
+"venice": {
+"nl": "Venetië",
+"de": "Venedig",
+"es": "Venecia",
+"it": "Venezia",
+"pt": "Veneza",
+"fr": "Venise",
+"ja": "ヴェネツィア",
+"ko": "베네치아"
+},
+"venlo": {
+"ja": "フェンロー",
+"ko": "펜로"
+},
+"venon": {},
+"vepriai": {},
+"vernole": {
+"ja": "ヴェルノレ"
+},
+"verona": {
+"fr": "Vérone",
+"ja": "ヴェローナ",
+"ko": "베로나"
+},
+"veryn": {},
+"verzy": {},
+"vico-del-gargano": {
+"ja": "ヴィーコ・デル・ガルガーノ"
+},
+"victoria": {
+"ja": "ビクトリア",
+"ko": "빅토리아"
+},
+"vienna": {
+"nl": "Wenen",
+"de": "Wien",
+"es": "Viena",
+"pt": "Viena",
+"fr": "Vienne",
+"ja": "ウィーン",
+"ko": "빈"
+},
+"vieques": {
+"ja": "ビエケス島",
+"ko": "비에케스섬"
+},
+"vigeois": {
+"ja": "ヴィジョワ"
+},
+"vilafant": {
+"ja": "ビラファント"
+},
+"viljandi": {
+"ja": "ヴィリャンディ",
+"ko": "빌리안디"
+},
+"villafranca-del-bierzo": {
+"ja": "ビジャフランカ・デル・ビエルソ"
+},
+"villeneuve": {},
+"vilnius": {
+"es": "Vilna",
+"ja": "ヴィルニュス",
+"ko": "빌뉴스"
+},
+"vir": {},
+"viroflay": {
+"ja": "ヴィロフレー"
+},
+"vojens": {
+"ja": "ヴォイエンス"
+},
+"vorden": {
+"ja": "フォルデン"
+},
+"waipoua-forest": {
+"es": "Bosque de Waipoua",
+"fr": "Forêt de Waipoua",
+"ja": "ワイポウアの森"
+},
+"walpole": {},
+"wanaka": {
+"ja": "ワナカ",
+"ko": "와나카"
+},
+"wantisden": {},
+"waremme": {
+"nl": "Borgworm",
+"ja": "ワレム"
+},
+"warlingham": {
+"ja": "ワーリンハム",
+"ko": "워링햄"
+},
+"warsaw": {
+"nl": "Warschau",
+"de": "Warschau",
+"es": "Varsovia",
+"it": "Varsavia",
+"pt": "Varsóvia",
+"fr": "Varsovie",
+"ja": "ワルシャワ",
+"ko": "바르샤바"
+},
+"warwick": {
+"ja": "ウォリック",
+"ko": "워릭"
+},
+"washington-dc": {
+"ja": "ワシントンD.C.",
+"ko": "워싱턴 D.C."
+},
+"waterford": {
+"ja": "ウォーターフォード",
+"ko": "워터퍼드"
+},
+"wellfleet": {
+"ja": "ウェルフリート",
+"ko": "월플리트"
+},
+"wellington": {
+"ja": "ウェリントン",
+"ko": "웰링턴"
+},
+"wellington-somerset": {},
+"werder-havel": {},
+"wessobrunn": {
+"ja": "ヴェッソブルン"
+},
+"westerham": {
+"ja": "ウェスターハム",
+"ko": "웨스터햄"
+},
+"westerlo": {
+"ja": "ウェスターロ",
+"ko": "베스테를로"
+},
+"weston-under-penyard": {},
+"westonbirt": {
+"fr": "Arboretum national Westonbirt"
+},
+"whanganui": {
+"ja": "ワンガヌイ",
+"ko": "왕거누이"
+},
+"willistown": {},
+"wilmington-delaware": {},
+"wimborne-st-giles": {},
+"windsor": {
+"ja": "ウィンザー",
+"ko": "윈저"
+},
+"winston-salem": {
+"ja": "ウィンストン＝セイラム",
+"ko": "윈스턴세일럼"
+},
+"winterswijk": {
+"ja": "ヴィンテルスヴェイク",
+"ko": "빈테르스베이크"
+},
+"wojslawice": {},
+"woking": {
+"ja": "ウォキング",
+"ko": "워킹"
+},
+"wolfheze": {
+"ja": "ウォルフヘゼ"
+},
+"wollongong": {
+"ja": "ウロンゴン",
+"ko": "울런공"
+},
+"wolverhampton": {
+"ja": "ウォルヴァーハンプトン",
+"ko": "울버햄프턴"
+},
+"woodside": {
+"ja": "ウッドサイド"
+},
+"woolland": {},
+"wootton-fitzpaine": {},
+"worthing": {
+"ja": "ワージング",
+"ko": "워딩"
+},
+"wrexham": {
+"ja": "レクサム",
+"ko": "렉섬"
+},
+"wroclaw": {
+"nl": "Wrocław",
+"de": "Breslau",
+"es": "Breslavia",
+"it": "Breslavia",
+"pt": "Breslávia",
+"fr": "Wrocław",
+"ja": "ヴロツワフ",
+"ko": "브로츠와프"
+},
+"wuppertal": {
+"ja": "ヴッパータール",
+"ko": "부퍼탈"
+},
+"wye-mills-maryland": {},
+"wyndham": {
+"ja": "ウィンダム"
+},
+"xalapa": {
+"ja": "ハラパ",
+"ko": "할라파"
+},
+"yabu": {
+"ja": "養父",
+"ko": "야부"
+},
+"yakushima": {
+"ja": "屋久島",
+"ko": "야쿠섬"
+},
+"yamanashi-city": {
+"ja": "山梨市"
+},
+"yangpyeong": {
+"ja": "楊平",
+"ko": "양평"
+},
+"yangshuo": {
+"ja": "陽朔",
+"ko": "양숴"
+},
+"yarpole": {},
+"yellowstone": {
+"de": "Yellowstone-Nationalpark",
+"es": "Parque Nacional Yellowstone",
+"it": "Parco nazionale di Yellowstone",
+"pt": "Parque Nacional de Yellowstone",
+"fr": "Parc national de Yellowstone",
+"ja": "イエローストーン国立公園",
+"ko": "옐로스톤 국립공원"
+},
+"york": {
+"pt": "Iorque",
+"ja": "ヨーク",
+"ko": "요크"
+},
+"yosemite-national-park": {
+"de": "Yosemite-Nationalpark",
+"es": "Parque nacional de Yosemite",
+"it": "Parco nazionale di Yosemite",
+"pt": "Parque Nacional de Yosemite",
+"fr": "Parc national de Yosemite",
+"ja": "ヨセミテ国立公園",
+"ko": "요세미티 국립공원"
+},
+"yoshida": {},
+"ypres": {
+"nl": "Ieper",
+"de": "Ypern",
+"ja": "イーペル",
+"ko": "이퍼르"
+},
+"yungaburra": {},
+"yvignac-la-tour": {},
+"zaanstad": {
+"ja": "ザーンスタット",
+"ko": "잔스타트"
+},
+"zadar": {
+"it": "Zara",
+"ja": "ザダル",
+"ko": "자다르"
+},
+"zafferana-etnea": {
+"ja": "ザッフェラーナ・エトネーア"
+},
+"zakynthos": {
+"es": "Zacinto",
+"it": "Zante",
+"pt": "Zaquintos",
+"fr": "Zante",
+"ja": "ザキントス島",
+"ko": "자킨토스"
+},
+"zaragoza": {
+"de": "Saragossa",
+"it": "Saragozza",
+"pt": "Saragoça",
+"fr": "Saragosse",
+"ja": "サラゴサ",
+"ko": "사라고사"
+},
+"zeddam": {},
+"zehdenick": {
+"ja": "ツェーデニック"
+},
+"zierenberg": {
+"ja": "ツィーレンベルク"
+},
+"zilina": {
+"ja": "ジリナ",
+"ko": "질리나"
+},
+"zurich": {
+"nl": "Zürich",
+"de": "Zürich",
+"es": "Zúrich",
+"it": "Zurigo",
+"pt": "Zurique",
+"ja": "チューリッヒ",
+"ko": "취리히"
+},
+"zwolle": {
+"ja": "ズヴォレ",
+"ko": "즈볼러"
+},
+"zywiec": {
+"ja": "ジヴィエツ",
+"ko": "지비에츠"
+}
+}

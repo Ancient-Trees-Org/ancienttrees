@@ -37,6 +37,15 @@ export function citySearchNames(): Record<string, string[]> {
   return data.search_names ?? {};
 }
 
+/** Slug -> the city's name per app language, only where it differs from ours,
+ * for PRINTING in the two apps (Hidde, 2026-12-28; data/place-names.json, made
+ * and checked by scripts/place_names.py). Not citySearchNames() above: that one
+ * says every name somebody may type, without saying whose language it is. */
+export function cityShownNames(): Record<string, Record<string, string>> {
+  const f = path.join(DATA, "place-names.json");
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf-8")) : {};
+}
+
 /** Throws if any city name/slug in the given list is published under its
  * local spelling when English uses another (e.g. shipping "Padova" instead
  * of "Padua"). Call once at build time over every city about to render. */
