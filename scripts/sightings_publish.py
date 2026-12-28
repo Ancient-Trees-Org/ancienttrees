@@ -252,7 +252,7 @@ def credit_name(display_name):
 
 
 def photo_block(entry, width, height, reason, today, fname=None, season_seen=None, people_subject=False,
-                sign_subject=False, people_shown=False):
+                sign_subject=False, people_shown=False, tree_small=False):
     """The photo dict the tree gets. Pure, so it can be tested without a file."""
     # NO NAME ON IT (Hidde, 2026-09-04: "laten we niet mensen hun naam noemen,
     # laten we alleen hun fotos gebruiken als ze goed zijn, het kan mensen
@@ -300,6 +300,10 @@ def photo_block(entry, width, height, reason, today, fname=None, season_seen=Non
         # Somebody you notice stands in it: stays in the Feed, but never leads
         # over a photograph of the tree without people (Hidde, 2026-12-24).
         **({"people_shown": True} if people_shown else {}),
+        # The tree stands small or half hidden and something else fills the
+        # frame: never leads, and the Feed takes any other photograph of the
+        # visit first (Hidde, 2026-12-28, the Old Jarrah behind a car park).
+        **({"tree_small": True} if tree_small else {}),
         "source": "contributor",
         "contributor_user_id": people.ref(entry["user_id"]),
         "sighting_id": entry["sighting_id"],
@@ -1299,6 +1303,12 @@ PEOPLE_WORD = re.compile(r"\b(person|people|man|men|woman|women|child|children|b
                          r"somebody|someone)\b", re.I)
 
 
+# A tree far off, named in a verdict's words (Hidde, 2026-12-28).
+SMALL_WORD = re.compile(r"\b(wide view|in the distance|at this distance|from afar|far away|small in the frame|"
+                        r"across the (car ?park|parking|street|road|square|water|river|lake)|"
+                        r"cars|parked car|car park (in front|fills))\b", re.I)
+
+
 def without_people(photo):
     """True for a photograph that shows the tree and nobody you notice."""
     return bool((photo or {}).get("url")) and not any(
@@ -1312,7 +1322,7 @@ def current_lead(entry):
 
 
 def mark_subject(entry, **flags):
-    """Write people_subject / people_shown / sign_subject on a photograph already on the page."""
+    """Write people_subject / people_shown / sign_subject / tree_small on a photograph already on the page."""
     flags = {k: True for k, v in flags.items() if v}
     path = os.path.join(ROOT, "data", "cities", f"{entry['city_slug']}.json")
     city = load(path, {"trees": []})
@@ -1726,6 +1736,21 @@ def main():
             verdict = "strip"
             print(f"  PEOPLE  {entry['tree_id']} {entry['tree_name'][:40]}: somebody stands in it, "
                   f"into the gallery behind the lead without people")
+        # THE TREE FILLS THE PICTURE (Hidde, 2026-12-28, the Old Jarrah as a
+        # car park with a tree at the back). The judge says so whenever the
+        # words point at a view from far off.
+        small = r.get("tree_small")
+        if small is None and not vouch and SMALL_WORD.search(" ".join(
+                str(r.get(x) or "") for x in ("reason", "description_seen"))):
+            print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: your words name a view from "
+                  f"far off; add tree_small true (something else fills the frame: cars, a street, a "
+                  f"lawn) or false (the tree does). Left in the queue.")
+            continue
+        small = bool(small)
+        if small and verdict == "add" and not current_lead(entry).get("tree_small"):
+            verdict = "strip"
+            print(f"  SMALL   {entry['tree_id']} {entry['tree_name'][:40]}: the tree stands far off, "
+                  f"into the gallery behind the lead")
         if withheld(entry):
             print(f"  REFUSED {entry['tree_id']} {entry['tree_name'][:40]}: this reader asked "
                   f"for none of their photographs on the site (data/photos-withheld.json).")
@@ -1748,7 +1773,7 @@ def main():
         if extra and in_strip(entry):
             # Already where `add` would put it (live first at the knock): the
             # verdict only closes the entry, and writes what the photo shows.
-            mark_subject(entry, people_subject=posed, sign_subject=sign, people_shown=shown)
+            mark_subject(entry, people_subject=posed, sign_subject=sign, people_shown=shown, tree_small=small)
             done[sid] = {"outcome": "added", "date": today, "tree_id": entry["tree_id"],
                          "city_slug": entry["city_slug"], "file": in_strip(entry), "reason": reason[:300],
                          "lat": entry.get("latitude"), "lon": entry.get("longitude")}
@@ -1789,7 +1814,7 @@ def main():
             print(f"  {sid}: could not write the image ({e.__class__.__name__}: {str(e)[:80]})")
             continue
         block = photo_block(entry, w, h, reason, today, fname=fname, season_seen=look,
-                            people_subject=posed, sign_subject=sign, people_shown=shown)
+                            people_subject=posed, sign_subject=sign, people_shown=shown, tree_small=small)
         old_url = apply_to_city(entry, block, as_extra=verdict == "add", as_strip=verdict == "strip")
         dropped = drop_vendored(old_url) if old_url and old_url != block["url"] else 0
         done[sid] = {"outcome": "added" if extra else "published", "date": today,

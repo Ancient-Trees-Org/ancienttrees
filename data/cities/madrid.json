@@ -285,7 +285,23 @@
         "url": null
       },
       "girth_cm": 405,
-      "height_m": 32
+      "height_m": 32,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mad_005-the-cypress-of-the-royal-botanic-garden-33e7ab80.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "33e7ab80-b6c9-4168-8116-a2280bddecd3",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: Our Royal Botanic Garden cypress in winter sun: the pale, deeply fluted trunk splitting into many upright stems under a dense conical crown, beside the terrace steps and its label stand. Two visitors stand in front, so it goes behind our lead in the gallery. Species seen: Columnar dark-green cypress foliage, pale fibrous fluted trunk. Fits the description: A very tall Mediterranean cypress far above the people and shrubs around it, on the terrace edge with steps and a railing, the oldest-looking tree in view. Beside the photographs on the page: Both show one tall cypress with a pale grey fluted trunk that breaks low into several upright stems under a dense conical crown, beside a gravel path edged with stone blocks; ours is from further down the path in summer, theirs close up in winter sun. No conflict in habit, height or trunk.. The same trunk by: pale fluted trunk dividing into many upright stems just above head height. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mad_006",
@@ -336,7 +352,23 @@
         "url": null
       },
       "girth_cm": 485,
-      "height_m": 33
+      "height_m": 33,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mad_006-the-caucasian-elm-of-the-botanic-garden-b5c530d4.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "b5c530d4-cd80-47de-a1db-25a5a64fe2f1",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: A winter view up into the Caucasian zelkova: a short pale smooth trunk fanning into dozens of upright stems, the broom shape typical of Zelkova carpinifolia. A view up the crown that cannot be matched trunk for trunk with our summer lead, so it goes in the gallery behind it. Species seen: Smooth pale grey bark, short trunk breaking into many tight upright stems in a broom-shaped crown, bare in winter: a zelkova. Fits the description: A big old zelkova whose crown fills the frame, the many-stemmed upright habit our recognition line implies. Beside the photographs on the page: Theirs is a bare winter crown seen from close below, ours a summer view from far off with the trunk hidden behind shrubs. Both show one tall tree with a pale trunk and an upright oval-to-broom crown; nothing conflicts, nothing on the trunk can be matched... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mad_007",

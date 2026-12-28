@@ -22,6 +22,13 @@ first that shows the tree (best_frame). A send that holds only a sign
 never another person's photograph under this one's name. Its row is written
 hidden, or feed() would go on showing the unjudged share for 14 days.
 
+THE BEST PHOTOGRAPH STANDS FOR A VISIT, NEVER THE NEWEST (Hidde, 2026-12-28,
+the Old Jarrah of Perth: a car park with the tree at the back, while the
+same reader's photograph of the whole trunk led its page). feed() shows one
+post per person, tree and 24 hours, and takes the newest; so here the visit's
+other posts are hidden and the one that stands highest on the tree's page, the
+lead first, is what feed() finds (best_of_visit; posts from BEST_SINCE on).
+
 Each row carries the tree's name, place, pin and page, and a copy of the
 picture (800 px wide) in the public `feed` bucket, so a tile needs nothing
 from the build. A row whose photograph or tree is gone from the data (a
@@ -197,9 +204,50 @@ def best_frame(main, pics):
               and p.get("contributor_user_id") == main.get("contributor_user_id")] or [main]
     lead_first = [p for p in frames if p is pics[0]]
     fit = [p for p in lead_first + [main] + frames if shows_the_tree(p)]
+    fit.sort(key=lambda p: bool(p.get("tree_small")))  # stable: page order otherwise
     # A file too small for a tile gives way to a sharp frame of the same send;
     # when it is all there is, it stays: a reader's photograph is never refused.
     return next((p for p in fit if (p.get("width") or SHARP) >= SHARP), fit[0] if fit else None)
+
+
+# Older posts stay as they were: a hidden post takes the hearts it got off its
+# reader's profile (supabase/profile-stats.sql), and nobody scrolls there.
+BEST_SINCE = "2026-12-28"
+
+
+def same_visit(a, b, sent):
+    """Two posts of one person at one tree within 24 hours, by the moment they
+    were sent; by the day of the verdict while one has no row yet."""
+    try:
+        x, y = (datetime.datetime.fromisoformat(sent[k["key"]].replace("Z", "+00:00")) for k in (a, b))
+        return abs(x - y) < datetime.timedelta(hours=24)
+    except (KeyError, AttributeError, ValueError):
+        return bool(a.get("_day")) and a.get("_day") == b.get("_day")
+
+
+def best_of_visit(posts, pics, sent):
+    """The posts of one tree that stay, and the ones a better photograph of
+    the same visit stands for. `pics` is the page's order, lead first; a
+    photograph with somebody in it comes after one without, and one where the
+    tree stands small (`tree_small`) after every other."""
+    place = {id(p): i for i, p in enumerate(pics)}
+    order = sorted(posts, key=lambda r: (bool(r["_photo"].get("tree_small")),
+                                         bool(r["_photo"].get("people_shown")),
+                                         place.get(id(r["_photo"]), len(pics)),
+                                         # one photograph, two rows: the one hearts hang on
+                                         not r.get("sighting_id")))
+    stay, rest = [], []
+    for r in order:
+        who = r["_photo"].get("contributor_user_id")
+        best = next((s for s in stay if who and s["_photo"].get("contributor_user_id") == who
+                     and same_visit(s, r, sent)), None)
+        if best is None or (sent.get(r["key"]) or r.get("_day") or "")[:10] < BEST_SINCE:
+            stay.append(r)
+            continue
+        if r["kind"] == "tree":  # the visit that added the tree still says so
+            best["kind"] = "tree"
+        rest.append(r)
+    return stay, rest
 
 
 def picture_name(key, photo):
@@ -209,9 +257,12 @@ def picture_name(key, photo):
     return key.replace(":", "-") + (f"-x{m.group(1)}" if m else "") + ".jpg"
 
 
-def collect(places=None, mine=None, ok=None, off=None):
+def collect(places=None, mine=None, ok=None, off=None, sent=None):
     """{key: row} for everything that belongs in the feed today. `off`, a dict,
-    receives the judged sends that show no tree, for their hidden rows."""
+    receives the judged sends that get no post (no tree in them, or a better
+    photograph of the same visit), for their hidden rows. `sent` is {key: when
+    it was sent}, from the rows already on the server."""
+    sent = sent or {}
     off = {} if off is None else off
     mine = ours() if mine is None else mine
     ok = judged() if ok is None else ok
@@ -256,6 +307,9 @@ def collect(places=None, mine=None, ok=None, off=None):
                 (rows if shot else off)[sid] = dict(
                                  base, key=sid, kind="photo", sighting_id=sid, _photo=shot or p,
                                  _day=ok.get(sid) or p.get("live_first_on") or note_day(p))
+            _, rest = best_of_visit([r for r in rows.values() if r["tree_id"] == t["id"]], pics, sent)
+            for r in rest:
+                off[r["key"]] = rows.pop(r["key"])
     return rows
 
 
@@ -344,21 +398,26 @@ def main():
     if args.small:
         key = people.service_key()
         return backfill_small(key) if key else 0
+    key = people.service_key()
+    have = {}
+    if key:
+        try:
+            have = existing(key)
+        except urllib.error.HTTPError as e:
+            print(f"feed table unreadable ({e.code}); is supabase/feed.sql pasted? nothing written")
+            return 0
     off = {}
-    rows = collect(off=off)
+    rows = collect(off=off, sent={k: r.get("published_at") for k, r in have.items()})
     kinds = {}
     for r in rows.values():
         kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
-    print(f"feed: {len(rows)} rows belong ({kinds}), {len(off)} send(s) show no tree")
-    key = people.service_key()
+    print(f"feed: {len(rows)} rows belong ({kinds}), {len(off)} send(s) get no post of their own")
     if args.dry or not key:
+        if key:
+            gone = [r for k, r in off.items() if k in have and not have[k].get("hidden")]
+            print(f"would hide {len(gone)}: " + ", ".join(sorted({r["tree_id"] for r in gone})))
         if not key:
             print("no SUPABASE_SERVICE_KEY: nothing written")
-        return 0
-    try:
-        have = existing(key)
-    except urllib.error.HTTPError as e:
-        print(f"feed table unreadable ({e.code}); is supabase/feed.sql pasted? nothing written")
         return 0
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
     new, failed, waiting = [], 0, []
@@ -432,7 +491,7 @@ def main():
                  headers={"Prefer": "resolution=merge-duplicates,return=minimal"})
     except urllib.error.HTTPError as e:
         print(f"feed: trees not written ({e.code}); is supabase/feed-live.sql pasted?")
-    # A judged send that shows no tree gets a hidden row: without one feed()
+    # A judged send without a post gets a hidden row: without one feed()
     # takes it for a share nobody looked at and shows it all the same.
     quiet = []
     for k, r in off.items():

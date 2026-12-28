@@ -7,6 +7,20 @@
 - The account keeps which question was shown (supabase/push.sql, `asked_why`). Until Hidde pastes that file the app asks once, as today.
 - Owed: the same on Android (data/android-parity.json).
 
+## 2026-12-28 reader judge: a first photograph for the Cathays Cemetery deodar, two winter photos in Madrid
+
+- The Cathays Cemetery deodar in Cardiff (crd_009) has its first photograph: the whole tree in its round bed, with the fresh wound of the limb lost this year that the recognition line names. The publish script moved the pin 249 m to the photo's coordinate and called it confirmed; I put it back on the Cardiff Parks register grid reference (ST 18243 78634), approximate as before, because the app sent no location kind with it (older build) and the register places the tree behind the chapels.
+- Into the gallery, behind the leads: a winter photo of the Botanic Garden cypress (mad_005; two visitors stand in front of the trunk, so not the lead) and a bare view up the Caucasian zelkova's crown (mad_006). The blind look could not match a trunk on either and nothing speaks against them.
+- Nothing else waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. The 12 `lead` rows in _sightings.json without a hold are all from September and October, our own account's photos or ones already looked at, not readers waiting. reader_backlog --unjudged was empty at the start and the end. preflight 0 problems, i18ncheck clean, qa source checks clean.
+
+## 2026-12-28 A photograph with the tree far off never goes first (Hidde: "dat het niet nog een keer gebeurt")
+
+- The fix below picked the best photograph by the order on the tree's page, which says nothing when somebody else's photograph leads. The reader judge now marks a photograph where something else fills the frame (`tree_small`), and the script asks for it when the judge's own words point that way. Such a photograph stays in the gallery, never leads beside a better one, and is the Feed's last choice of a visit. The Feed's tests (test_feed_publish.py, test_posed_lead.py) ran nowhere by themselves; qa.py now runs them on every push.
+
+## 2026-12-28 New from visitors shows the best photograph of a visit, not the newest (Hidde)
+
+- The Old Jarrah of Perth stood in New from visitors as a car park with the tree at the back, while the same reader's photograph of the whole trunk led its page. The Feed shows one post per person, tree and 24 hours and took the newest. scripts/feed_publish.py now keeps the one highest on the tree's page (lead first, one without people before one with) and hides the visit's others in the Feed only; the page keeps every photograph. Website and both apps read the same feed. Posts from before today stay as they were, so nobody loses hearts. Tests in scripts/test_feed_publish.py.
+
 ## 2026-12-28 reader judge: three photographs, one new Madrid tree, one pin report
 
 - New on the site: madrid/mad_023, the Conifer by the Murillo Statue. It came in as a photograph of the Himalayan spruce (mad_014), but both looks saw a different tree: a dense column, where the spruce in our Commons photograph is open and drooping. It stands as a tree of its own with an approximate pin, the species left as conifer, the Spanish overlay entry, eight titles, and Madrid's counts moved to 23 in English and Spanish. If a source shows it is the Morinda spruce itself and our Commons photograph (geotagged about 20 m off) shows another tree, fold it into mad_014. The reader's question mail goes by itself (tree_approved).

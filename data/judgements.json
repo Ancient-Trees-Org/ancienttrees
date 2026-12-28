@@ -267,6 +267,72 @@
    "agreed": null
   },
   {
+   "id": "sight:7b6bf1da-d77b-4d08-854f-38b49caae4dc",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "Cathays Cemetery Deodar",
+   "city": "Cardiff",
+   "species": "Himalayan Cedar (Cedrus deodara)",
+   "photo": "out/sightings/7b6bf1da-d77b-4d08-854f-38b49caae4dc.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 249,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Himalayan Cedar (Cedrus deodara)"
+   },
+   "verdict": "publish",
+   "reason": "Lead photograph for crd_009, the Cathays Cemetery deodar: the whole tree in its round bed, with the fresh wound of the lost limb the recognition line names. The register's pin kept; the photo's coordinate was 249 m off with no location kind.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:33e7ab80-b6c9-4168-8116-a2280bddecd3",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Cypress of the Royal Botanic Garden",
+   "city": "Madrid",
+   "species": "Mediterranean Cypress (Cupressus sempervirens)",
+   "photo": "out/sightings/33e7ab80-b6c9-4168-8116-a2280bddecd3.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 25,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mediterranean Cypress (Cupressus sempervirens)"
+   },
+   "verdict": "publish",
+   "reason": "Gallery photograph for mad_005: the same pale fluted cypress trunk dividing into upright stems on the terrace; two visitors stand in front, so it sits behind our lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:b5c530d4-cd80-47de-a1db-25a5a64fe2f1",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Caucasian Elm of the Botanic Garden",
+   "city": "Madrid",
+   "species": "Caucasian Elm (Zelkova carpinifolia)",
+   "photo": "out/sightings/b5c530d4-cd80-47de-a1db-25a5a64fe2f1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 14,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Caucasian Elm (Zelkova carpinifolia)"
+   },
+   "verdict": "publish",
+   "reason": "Gallery photograph for mad_006: a bare winter view up the broom-shaped zelkova crown; no trunk to match against our summer lead and nothing against it, so the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",
