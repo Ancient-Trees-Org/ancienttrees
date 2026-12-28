@@ -19,6 +19,19 @@ Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-28
+
+Last 24 hours: reader-judge and data commits (Perth per_005 Old Jarrah Tree gets a reader's photographs, a sign read into the fields and story, a confirmed pin), Android check scripts, logs. No site code changed. Built page checked: perth/old-jarrah-tree.html. Monday duties: a spot check only (see the end).
+
+- WARN, perth/old-jarrah-tree.html meta description opens "A 1500-year-old Jarrah in Armadale, Perth." while the page's own `age_estimate` says "over 1,500 years by the sign at the tree; 400 to 800 years by the heritage register" and the story gives both. The snippet takes the first number in `age_estimate` (site/src/lib/tree-copy.ts, the same parser as the 12-26 findings), drops "over", and states as plain fact the one figure the register's 400 to 800 contradicts (Verify: "never sharpen a vague source"; hard rule 2). Suggested: when `age_estimate` carries two sources or a range, leave the age out of the description or say "A heritage-listed Jarrah".
+- NOTE, same page: no em dashes in the built HTML, reader photographs carry no name, sign text is stated as plain fact per the 2026-12-23 sign ruling. `age_max` 1500 with `age_min` 400 is consistent with the text. Nothing else wrong.
+
+App half (six iPhone SE screenshots: collect-voted, collection-tab, collection, contribute, directions): nothing a person would trip on. "You found the Wilhelminalinde / Lime, 128 years old" agrees with its thumbs and note field; the Profile sheet empty state ("You can add any tree you photograph") matches its Camera and Your photos buttons; the sign-in sheet under "Tell us" has its Apple, Google and email buttons and an unticked mail opt-in; "Open directions in" says where to change it. 
+- NOTE APP, collection.png: the collection title truncates to "Europe's Ancient Oaks You Can Actuall..." in the nav bar; the full title is not visible anywhere on this first screen, so the screen's heading is cut. Wording or layout for a session.
+- NOTE APP, collection.png intro ends "Start with Berlin's oldest living thing, older than the city itself": a superlative that needs its source on the collection (hard rule 8); not checkable from the screenshot.
+
+Monday corpus and copy: scanned site/src for stale claims ("two independent sources", "free forever", "no accounts", "always free"): none. Did not read the 47 commits touching UI strings in the last 7 days line by line; no copy WARNs raised this week.
+
 ## 2026-12-27
 
 Last 24 hours: reader-judge data commits (Cat Island cypress stf_001 gets a reader's photograph and gallery shot, Seoul pin and access fixes, mail replies), digests and logs. No code changed. Built page checked: st-francisville/cat-island-bald-cypress.html.
