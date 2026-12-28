@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28: the night agent stops, and no new trees of our own without a press appointment
+
+After hearing that readers' work had moved to the reader judge and that the night run on GitHub was started about twenty times in two days, mostly to write that there was nothing to do: "er hoeven wat mij betreft geen nieuwe bomen bij tenzij we weer een pers afspraak hebben", "ik wil vooral meer lezerfotos en het natuurlijk laten vullen", "volgens mij kan de nachtrun dan helemaal stoppen". So `AGENT_ON = False` (claude_gate.py), `RESEARCH_OPEN_COUNTRIES` empty (findable.py; this ends the seven countries opened between 2026-12-10 and 12-15), and the notes on trees are the reader judge's. The knock keeps every step without an agent. A country opens again for a press appointment, in a session.
+
 ## 2026-12-28: the Google and mail rules say only what holds today
 
 Hidde saw the list of what went out and said: "Put them live". rules/google.md went from 2,168 to 802 words, and the mail rules, spread over readers.md and runs.md, now stand in rules/mail.md. Out: the October cuts the Google cut replaced, the Gmail and Resend split, old page counts and stories. In: the 2026-12-24 decision that Google is offered only pages with a photograph somebody gave us, which the rulebook never got. No switch changed. The old text is whole in archive/rules-before-2026-12-28/.

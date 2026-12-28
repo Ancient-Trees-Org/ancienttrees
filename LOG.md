@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 session: the night agent is off
+
+- **The night run on GitHub no longer starts an agent** (Hidde). Mail, photographs, approved batches and the deploy run on every two hours. The reader judge now reads the notes under our trees too, and a note left unread for 12 hours wakes it.
+- **No new trees of our own** unless there is a press appointment. Readers' trees and tips go on as before.
+
 ## 2026-12-28 session: New from visitors in the apps shows the tree, never its sign
 
 - **Discover on iPhone and Android, also in the versions people already have:** the tile shows the same photograph the Feed shows for what somebody sent. A sign or people posing never stand for a tree there. It comes with the app's data, so no new version is needed. Checked on all 1,331 sendings (site/src/lib/send-frame.ts; qa `check_a_visitors_tile_shows_the_tree()`).

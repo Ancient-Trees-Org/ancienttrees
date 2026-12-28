@@ -697,7 +697,10 @@ def backup_lanes():
         print("  already verified on the shelf, finish readers' and ambassadors' tips (passcheck.py")
         print("  --claim <place> --tip \"<whose>\"), then depth on trees readers touched:")
         print("    python3 scripts/reader_words.py      mailed words onto their pages")
-        print("    python3 scripts/enrich.py --next     photo, measurements, best_time, recognition")
+        from findable import RESEARCH_OPEN_COUNTRIES
+        if RESEARCH_OPEN_COUNTRIES:
+            print("    OPEN for a press appointment: " + ", ".join(sorted(RESEARCH_OPEN_COUNTRIES))
+                  + " (passcheck.py --claim <place> --country <country>)")
         print("    python3 scripts/recognise.py --stuck")
         print("    open SPEED and CODE rows in data/code-audit.json (rung 10)")
         return

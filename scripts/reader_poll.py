@@ -25,6 +25,9 @@ import urllib.request
 SUPA = "https://caimvxiyrtifilimlkqw.supabase.co"
 
 
+NOTE_WAITS_HOURS = 12
+
+
 def get(path, key):
     import supa_page  # a table read pages past Supabase's 1,000 cap (2026-11-30)
     if supa_page.wants_paging(path):
@@ -105,6 +108,12 @@ def main():
         import note_checks
         notes = get("/rest/v1/tree_notes?select=body&hidden=eq.false&updated_at=gte." + since, key)
         n += len([r for r in notes if note_checks.kinds(r.get("body"))])
+        # Every other note is read at the judge's next run; one that still waits
+        # after 12 hours wakes it (2026-12-28, when the night run stopped).
+        import tree_notes
+        old = (datetime.datetime.now(datetime.timezone.utc)
+               - datetime.timedelta(hours=NOTE_WAITS_HOURS)).strftime("%Y-%m-%dT%H:%M:%S")
+        n += len([1 for _k, r in tree_notes.unread() if (r.get("updated_at") or "") < old])
         # A reader who edits a tree they added after it went live (Hidde,
         # 2026-11-30, Edit tree): any change to an approved sighting wakes the
         # run; its work step counts the real edits (scripts/reader_edits.py)

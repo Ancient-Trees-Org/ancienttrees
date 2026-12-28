@@ -268,6 +268,8 @@ jobs:
             every open report on one of our trees, every open note check
             (python3 scripts/note_checks.py --open) and every edit a reader
             made to their own live tree (python3 scripts/reader_edits.py --scan).
+            Read the new notes under our trees too (python3 scripts/tree_notes.py
+            --new, then --seen).
             Start and end with python3 scripts/reader_backlog.py --unjudged:
             every tree it names still needs a verdict, also when no other
             list carries it.
