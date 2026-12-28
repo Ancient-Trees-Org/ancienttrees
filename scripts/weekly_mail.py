@@ -20,7 +20,8 @@ What is in it:
   by Claude from the contact sheets (BRIEF_WEEKLY_MAIL.md); without a usable
   pick the most hearted and saved ones, so a failed agent never stops the mail;
 - two near them: within NEAR_KM of a tree they saved, visited or photographed,
-  else in the country on their profile, else that block is left out;
+  else in the country on their profile, else that block is left out; never one
+  they added, saved or visited themselves (2026-12-28);
 - how to add a tree, every week (Hidde, 2026-12-22);
 - the Plus question, every week (Hidde, 2026-12-17: "gewoon elke keer"), to
   everybody who gets the mail, product updates on or not (Hidde, 2026-12-18);
@@ -292,8 +293,11 @@ def km(a, b):
     return 12742 * math.asin(math.sqrt(h))
 
 
-def second_block(fit, spots, iso, names):
-    """("near"|"country", two trees) for one person, or None."""
+def second_block(fit, spots, iso, names, known=()):
+    """("near"|"country", two trees) for one person, or None. `known`: the trees
+    they added, saved or visited. Their own new tree stands at no distance from
+    itself, so it came first as "near you" (9 of 162 blocks in the first two issues)."""
+    fit = [t for t in fit if t["id"] not in known]
     if spots:
         near = []
         for t in fit:
@@ -469,22 +473,25 @@ def off_link(token, lang):
 
 
 def read_people(key, trees):
-    """Everybody with the weekly mail on: {id: {lang, iso, spots, product}}."""
+    """Everybody with the weekly mail on: {id: {lang, iso, spots, known, product}}."""
     yes = {r["user_id"]: r for r in api("/rest/v1/mail_consent?select=user_id,product&weekly=is.true", key) or []}
     words = {}
     for r in api("/rest/v1/mail_consent_log?select=user_id,words,at&topic=eq.weekly&turned_on=is.true&order=at.asc", key) or []:
         words[r["user_id"]] = r["words"] or words.get(r["user_id"])
     prof = {p["user_id"]: p.get("country") for p in api("/rest/v1/profiles?select=user_id,country", key) or []}
-    spots = {}
+    spots, known = {}, {}
     for table in ("saves", "visited"):
         for r in api(f"/rest/v1/{table}?select=user_id,tree_id", key) or []:
             t = trees.get(r["tree_id"])
+            known.setdefault(r["user_id"], set()).add(r["tree_id"])
             if r["user_id"] in yes and t and t["lat"] is not None:
                 spots.setdefault(r["user_id"], []).append((t["lat"], t["lng"]))
+    for r in api("/rest/v1/sightings?select=user_id,tree_id&tree_id=not.is.null", key) or []:
+        known.setdefault(r["user_id"], set()).add(r["tree_id"])
     for r in api("/rest/v1/sightings?select=user_id,lat,lng&lat=not.is.null", key) or []:
         if r["user_id"] in yes and r.get("lng") is not None:
             spots.setdefault(r["user_id"], []).append((float(r["lat"]), float(r["lng"])))
-    return {u: dict(lang=lang_of(words.get(u)), iso=prof.get(u), spots=spots.get(u) or [], product=bool(r["product"]))
+    return {u: dict(lang=lang_of(words.get(u)), iso=prof.get(u), spots=spots.get(u) or [], known=known.get(u) or set(), product=bool(r["product"]))
             for u, r in yes.items()}
 
 
@@ -621,7 +628,7 @@ def send(D, key, day):
             why = brake.check()
             if why:
                 break
-            p["block"] = second_block(D["fit"], p["spots"], p["iso"], D["names"])
+            p["block"] = second_block(D["fit"], p["spots"], p["iso"], D["names"], p["known"])
             p["plus"], p["off"] = True, off_link(tokens[uid], p["lang"])
             draw_for(D, D["best"] + (p["block"][1] if p["block"] else []))
             subject, doc, text = render(D, p)
@@ -850,7 +857,7 @@ def main(argv=None):
         import collections
         folk = read_people(key, all_trees())
         print(len(folk), "people", dict(collections.Counter(p["lang"] for p in folk.values())))
-        kinds = collections.Counter((second_block(D["fit"], p["spots"], p["iso"], D["names"]) or ("none",))[0] for p in folk.values())
+        kinds = collections.Counter((second_block(D["fit"], p["spots"], p["iso"], D["names"], p["known"]) or ("none",))[0] for p in folk.values())
         print("second block", dict(kinds))
         return 0
     if a.send:

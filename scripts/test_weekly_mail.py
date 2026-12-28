@@ -101,6 +101,15 @@ ok("no pick at all still gives six", len(w.choose(ts, {})[0]) == 6 and len(w.cho
 names = {"GB": {"en": "United Kingdom", "nl": "Verenigd Koninkrijk"}, "IT": {"en": "Italy", "nl": "Italië"}}
 far = [tree(1, lat=10, lng=10), tree(2, lat=10.1, lng=10), tree(3, lat=51.1), tree(4, lat=51.2)]
 ok("near wins over country", w.second_block(far, [(51, 0)], "GB", names) == ("near", [far[2], far[3]]))
+near3 = far + [tree(5, lat=51.05)]
+own = {near3[4]["id"]}
+ok("their own new tree is not near them", w.second_block(near3, [(51.05, 0)], "GB", names, own) == ("near", [far[2], far[3]]))
+ok("nor in their country", near3[4] not in (w.second_block(near3, [], "GB", names, own) or (0, []))[1])
+rows_ = {"mail_consent?": [{"user_id": "u", "product": False}], "saves?": [{"user_id": "u", "tree_id": "s"}],
+         "visited?": [{"user_id": "u", "tree_id": "v"}], "user_id,tree_id&tree_id=": [{"user_id": "u", "tree_id": "o"}]}
+real_api, w.api = w.api, lambda path, *a, **k: next((v for q, v in rows_.items() if q in path), [])
+ok("what they saved, visited or added is known", w.read_people("k", {})["u"]["known"] == {"s", "v", "o"})
+w.api = real_api
 ok("nobody's country without two trees", w.second_block(far, [], "IT", names) is None)
 ok("country when nothing is near", w.second_block(far, [(0, 0)], "GB", names)[0] == "country")
 ok("nothing known, no block", w.second_block(far, [], None, names) is None)

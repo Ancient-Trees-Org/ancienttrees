@@ -211,6 +211,7 @@ komoot Pioneer convention: a badge per place, earned by what the person did. **A
 - Two triggers: after about three exchanges on a detail, name in one sentence what it does for the goals; when Hidde corrects something, record it before the next reply as a check first, a read file second, a memory note last. A lesson seen on two days becomes a build check.
 - Search evidence is a run's to act on: build or retarget a page for a real Search Console query within an existing contract. Check the built site first; a query matching an existing page is a ranking problem.
 - Walk the user's timeline before building anything that accumulates: first minute, day seven and thirty, second device, the gap, the failure.
+- **Never tell somebody what they already know** (Hidde, 2026-12-28, Jill's follow told the morning after he had seen it): every mail or notification answers how the receiver could know it already (they added, saved or visited the tree, or saw it in Activity) and leaves that out, with a test. `KNOWN_ALREADY` in push_send.py, `known` in weekly_mail.py, `theirs()` in ambassador.py.
 - **Merge your own work**: verify, merge to main, push, log it as live. Never hand Hidde git plumbing (`scripts/handoffcheck.py`). FOR HIDDE is only for what genuinely needs him.
 - LOG.md is his catch-up channel: lead with what changed in the product, keep breakage separate, say plainly when a run did nothing useful.
 

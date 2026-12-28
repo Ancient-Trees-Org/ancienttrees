@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 session with Hidde: two mails that told people about their own tree
+
+- **The weekly mail's "near you" no longer shows a tree the receiver added, saved or visited.** Their own new tree stands at no distance from itself, so it came first: 9 of the 162 personal blocks in the issues of 18 and 25 December held a tree they knew.
+- **The mail to ambassadors about new trees in their place leaves out trees with their own photograph.** 3 of the 17 sent with a known receiver named a tree they had added themselves; 14 more stood waiting and are dropped, the 26 about other people's trees still go.
+- Found by Hidde asking whether the lesson of Jill's notification was applied everywhere. It is a rule in CLAUDE.md now, with tests for the notifications and both mails.
+- Left: "your tree is on the map" still comes as a notification and as a mail, as decided on 2026-12-17.
+
 ## 2026-12-28 session: the Android tests on GitHub are green again on main
 
 - **Green on main** (run 52271069540: build, release bundle, walk and spacing), red on every push since the evening of 12-27. Nothing in the app was wrong or changed.

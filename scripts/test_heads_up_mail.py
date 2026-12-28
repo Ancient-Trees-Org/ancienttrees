@@ -77,4 +77,15 @@ with tempfile.TemporaryDirectory() as root:
     ambassador.heads_up(True)
     ambassador.heads_up(True)
     assert got == ["cher@example.org", "second@example.org"], got
+    # Their own tree is not told to them, only to the other ambassador (2026-12-28).
+    with open(os.path.join(root, "data", "cities", "baarn.json"), "w") as fh:
+        json.dump({"city": "Baarn", "trees": [{"id": "t1", "name": "Old"}, {"id": "t2", "name": "The Beech"},
+                                              {"id": "t3", "name": "Mine", "photo": {"contributor_user_id": "p_cher"}}]}, fh)
+    ambassador._tree_urls = lambda: {"t1": "/baarn/old", "t2": "/baarn/beech", "t3": "/baarn/mine"}
+    got.clear()
+    ambassador.heads_up(True)
+    ambassador.heads_up(True)
+    assert got == ["second@example.org"], got
+    with open(ambassador.FILE) as fh:
+        assert not json.load(fh)["told"]["baarn"]["owed"], "nothing stays waiting"
 print("heads-up mail: ok")

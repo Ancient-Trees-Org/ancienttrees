@@ -1196,6 +1196,13 @@ def _person(e):
     return people.ref(uid) if uid else "mail:" + str(e.get("display_name"))
 
 
+def theirs(tree, person):
+    """A tree with this person's own photograph is no news to them: they added
+    it or stood there, and the congratulation or photo mail told them already
+    (2026-12-28, 3 of 17 of these mails named the receiver's own tree)."""
+    return person in {p.get("contributor_user_id") for p in [tree.get("photo") or {}, *(tree.get("photos") or [])]}
+
+
 def note_new_trees(rec, live, ambassadors):
     """Write each new live tree down as owed to EVERY ambassador of the place.
     Until 2026-12-21 the place alone remembered what was told, so the first
@@ -1255,6 +1262,11 @@ def heads_up(send):
             print(f"heads-up {slug}: {sum(t not in urls for t in new)} new tree(s) not on the site yet, next knock")
         note_new_trees(rec, [tid for tid in new if tid in urls],
                        [x for x in doc["ambassadors"] if x["place_slug"] == slug])
+        own = {t["id"] for t in city.get("trees") or [] if t.get("id") and theirs(t, person)}
+        if own & set(rec["owed"].get(person, [])):
+            rec["owed"][person] = [tid for tid in rec["owed"][person] if tid not in own]
+            if not rec["owed"][person]:
+                del rec["owed"][person]
         live = [tid for tid in rec["owed"].get(person, []) if tid in trees and tid in urls]
         if not live:
             continue
