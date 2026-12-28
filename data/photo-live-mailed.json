@@ -3891,50 +3891,33 @@
    ]
   },
   "p_a30725b92f30d3f70303155e": {
-   "last": "2026-11-30",
-   "pending": [
-    {
-     "sighting_id": "363263d5-80e2-45fb-8f75-ecfe66b7f9b2",
-     "tree_id": "tro_001",
-     "tree_name": "The Kew Gardens Red Oak",
-     "city": "Toronto",
-     "city_slug": "toronto",
-     "display_name": null,
-     "live": "2026-12-28"
-    },
-    {
-     "sighting_id": "177c900d-9dd1-49c9-b07c-8a3251785323",
-     "tree_id": "tro_001",
-     "tree_name": "The Kew Gardens Red Oak",
-     "city": "Toronto",
-     "city_slug": "toronto",
-     "display_name": null,
-     "live": "2026-12-28"
-    },
-    {
-     "sighting_id": "38916123-a68e-4c05-adad-1eb190cc2d82",
-     "tree_id": "tro_001",
-     "tree_name": "The Kew Gardens Red Oak",
-     "city": "Toronto",
-     "city_slug": "toronto",
-     "display_name": null,
-     "live": "2026-12-28"
-    },
-    {
-     "sighting_id": "cf30f24f-4511-4a13-aba3-91b8753cfcab",
-     "tree_id": "tro_001",
-     "tree_name": "The Kew Gardens Red Oak",
-     "city": "Toronto",
-     "city_slug": "toronto",
-     "display_name": null,
-     "live": "2026-12-28"
-    }
-   ],
+   "last": "2026-12-28",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "ce4c5494-56a0-4303-8b8c-2cf49f8ff25c",
      "tree_id": "tro_008",
      "mailed": "2026-11-30"
+    },
+    {
+     "sighting_id": "363263d5-80e2-45fb-8f75-ecfe66b7f9b2",
+     "tree_id": "tro_001",
+     "mailed": "2026-12-28"
+    },
+    {
+     "sighting_id": "177c900d-9dd1-49c9-b07c-8a3251785323",
+     "tree_id": "tro_001",
+     "mailed": "2026-12-28"
+    },
+    {
+     "sighting_id": "38916123-a68e-4c05-adad-1eb190cc2d82",
+     "tree_id": "tro_001",
+     "mailed": "2026-12-28"
+    },
+    {
+     "sighting_id": "cf30f24f-4511-4a13-aba3-91b8753cfcab",
+     "tree_id": "tro_001",
+     "mailed": "2026-12-28"
     }
    ]
   },
