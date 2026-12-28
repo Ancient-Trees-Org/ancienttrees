@@ -1,5 +1,7 @@
 package app.ancienttrees
 
+import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.shownCity
 import app.ancienttrees.ui.Sym
 
 import android.Manifest
@@ -1171,8 +1173,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 onBack = onBack,
                 onHeart = { heart(tree) },
                 onCollect = { collect(tree) },
-                onShare = { share(context, tree, "tree", "${tree.name}, ${tree.city}.") },
-                onSharePhoto = { share(context, tree, "photo", "${tree.name}, ${tree.city}.") },
+                onShare = { share(context, tree, "tree", "${tree.name}, ${tree.shownCity}.") },
+                onSharePhoto = { share(context, tree, "photo", "${tree.name}, ${tree.shownCity}.") },
                 onGo = { hit -> goOnMap(hit) },
                 onOpenTree = { openTree(it) },
                 onNeedsSignIn = { then ->
@@ -1654,8 +1656,8 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                                         val me = account.session?.userId
                                         if (me == null) emptyList()
                                         else if (app.ancienttrees.account.DemoPeople.on(launch.args)) app.ancienttrees.account.DemoPeople.suggestions.map {
-                                            it.profile to (if (it.ambassador) context.getString(R.string.people_ambassador_of, it.place)
-                                                else context.getString(R.string.people_photographed_n, it.count ?: 0, it.place))
+                                            it.profile to (if (it.ambassador) context.getString(R.string.people_ambassador_of, PlaceShown.name(it.place))
+                                                else context.getString(R.string.people_photographed_n, it.count ?: 0, PlaceShown.name(it.place)))
                                         }
                                         else profiles.morePhotographers(emptyList(), 12,account.fresh()?.accessToken).orEmpty()
                                             .filter { it.userId != me && it.displayName.isNotEmpty() && it.userId.lowercase() !in following }
@@ -1927,7 +1929,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                             }
                         },
                         openDraft = { draft = it },
-                        share = { t -> share(context, t, "collect", "${t.name}, ${t.city}.") },
+                        share = { t -> share(context, t, "collect", "${t.name}, ${t.shownCity}.") },
                         pickPhotos = { pending, back ->
                             choosing = pending
                             sheetPick = back

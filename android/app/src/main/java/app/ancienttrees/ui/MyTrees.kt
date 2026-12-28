@@ -10,6 +10,8 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.shownCity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.draw.rotate
 import android.graphics.Bitmap
@@ -768,12 +770,12 @@ private fun LaneContent(
                 Grid(Modifier.padding(top = 2.dp), shown.map<TimelineItem, @Composable () -> Unit> { item ->
                     @Composable {
                         when (item) {
-                            is TimelineItem.Mine -> CollectedTile(cityOf(item), Modifier.clickable { actions.openMine(item.s.id) }, pending = item.s.awaitsLook) {
+                            is TimelineItem.Mine -> CollectedTile(cityOf(item)?.let(PlaceShown::name), Modifier.clickable { actions.openMine(item.s.id) }, pending = item.s.awaitsLook) {
                                 OwnPhoto(item.s, mine, Modifier.fillMaxSize(), maxSide = 480) { Named(item.s.name) }
                             }
                             // A tip sent through the website's form, not yet answered (Submission.Sent.status .sent on iOS).
-                            is TimelineItem.Sent -> CollectedTile(item.t.city, pending = item.t.outcome !in setOf("changed", "holds", "open_question")) { Named(item.t.title) }
-                            is TimelineItem.Ours -> CollectedTile(item.t.city, Modifier.clickable { actions.openTree(item.t) }.semantics { contentDescription = item.t.shownName }, approved = item.t.id in mine.approved) {
+                            is TimelineItem.Sent -> CollectedTile(PlaceShown.name(item.t.city), pending = item.t.outcome !in setOf("changed", "holds", "open_question")) { Named(item.t.title) }
+                            is TimelineItem.Ours -> CollectedTile(item.t.shownCity, Modifier.clickable { actions.openTree(item.t) }.semantics { contentDescription = item.t.shownName }, approved = item.t.id in mine.approved) {
                                 OursPicture(item.t, shots[item.t.id], mine)
                             }
                         }
@@ -789,7 +791,7 @@ private fun LaneContent(
                 val tiles: List<@Composable () -> Unit> = list.map { t ->
                     @Composable {
                         Box {
-                            CollectedTile(t.city, Modifier.clickable { actions.openTree(t) }.semantics { contentDescription = t.shownName }) {
+                            CollectedTile(t.shownCity, Modifier.clickable { actions.openTree(t) }.semantics { contentDescription = t.shownName }) {
                                 OursPicture(t, shots[t.id], mine)
                             }
                             // THE FILLED BOOKMARK, top right as on every card (Hidde, 2026-11-29:
@@ -826,7 +828,7 @@ private fun Grid(modifier: Modifier, tiles: List<@Composable () -> Unit>) {
 
 /** CollectedTile: a photograph in a 3:4 tile, its city on a tag, nothing else. */
 @Composable
-private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved: Boolean = false, pending: Boolean = false, picture: @Composable () -> Unit) {
+private fun CollectedTile(shownCity: String?, modifier: Modifier = Modifier, approved: Boolean = false, pending: Boolean = false, picture: @Composable () -> Unit) {
     Box(
         Modifier
             .fillMaxWidth()
@@ -835,7 +837,7 @@ private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved
             .then(modifier),
     ) {
         picture()
-        if (!city.isNullOrEmpty()) TagPill(city, Modifier.align(Alignment.BottomStart).padding(6.dp))
+        if (!shownCity.isNullOrEmpty()) TagPill(shownCity, Modifier.align(Alignment.BottomStart).padding(6.dp))
         // A tree you added that we took into the map (Hidde, 2026-11-12).
         if (approved) FirstFindPill(Modifier.align(Alignment.TopStart).padding(6.dp))
         else if (pending) PendingPill(Modifier.align(Alignment.TopStart).padding(6.dp))
@@ -1024,7 +1026,7 @@ private fun SampleCollection(trees: List<Tree>, mine: MyTrees, want: Boolean) {
                     .rotate(side * 9f)
                     .shadow(8.dp, TILE),
             ) {
-                CollectedTile(if (i == 1) trees[i].city else null) { OursPicture(trees[i], null, mine) }
+                CollectedTile(if (i == 1) trees[i].shownCity else null) { OursPicture(trees[i], null, mine) }
                 // The button they will meet on every photograph (SaveMark).
                 if (i == 1 && want) Box(Modifier.align(Alignment.TopEnd).padding(8.dp)) { SaveDisc(true) }
                 else if (i == 1) Icon(Sym.VerifiedFill, null, tint = brand.moss, modifier = Modifier.align(Alignment.TopEnd).padding(6.dp).size(30.dp)

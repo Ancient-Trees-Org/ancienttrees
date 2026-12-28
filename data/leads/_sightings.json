@@ -26136,6 +26136,84 @@
    "hold": "not_public",
    "judged": "2026-12-28",
    "not_public_evidence": "The photograph's own GPS (device fix) lands on a house plot in Shady Brook Estates, Mountain Brook, about 40 m from Camellia Lane and from Caldwell Mill Road; the photograph shows a private garden around the tree: a rope swing hanging from a low limb, a fenced pen and a bench on a mown lawn, taken from inside it. Nothing shows it can be seen from either street."
+  },
+  {
+   "sighting_id": "f2c8ea15-68de-469e-b5cd-5ebe0636cc30",
+   "user_id": "p_74e23b576bb807a57c489ef1",
+   "mine": false,
+   "name": "Un árbol en Cancún",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 21.1594081562202,
+   "longitude": -86.8433034339673,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_74e23b576bb807a57c489ef1/F2C8EA15-68DE-469E-B5CD-5EBE0636CC30.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/f2c8ea15-68de-469e-b5cd-5ebe0636cc30-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photographs viewed 2026-12-28: a fig's crown over thick reddish columns of fused aerial roots, more roots hanging from the limbs, undergrowth in front, daylight, colour; a second photograph of the same send shows a long grey limb dropping curtains of brown aerial roots to the ground beside a paved pavement. Live as cancun/cun_001 under the closed list.",
+   "seen": "2026-12-28",
+   "judged": "2026-12-28",
+   "published_as": "cancun/cun_001"
+  },
+  {
+   "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675",
+   "user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+   "mine": false,
+   "name": "The Pitau Road Pohutukawa",
+   "unsure_among": null,
+   "species": "Pohutukawa",
+   "age": "Around 500 years old",
+   "girth_cm": 1445,
+   "girth_hugs": null,
+   "note": "The Pitau Road Pohutukawa. A huge and spectacular sprawling pre-european tree. Early european settlers found several skeletons placed at the base in ceremonial positions. In 1988 during Cyclone Bola the road side half fell over but was left in place and propped with wooden posts. most of the wooden posts have now broken and several trials are underway to promote natural propping of limbs resting on the ground and aerial roots encouraged to grown down to tge ground to become natural supports. Thi",
+   "latitude": -37.6409766,
+   "longitude": 176.1861115,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/FDE36F4F-A94D-40B5-BACB-8596BF14F675.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/fde36f4f-a94d-40b5-bacb-8596bf14f675-extra-1.jpg",
+    "out/sightings/fde36f4f-a94d-40b5-bacb-8596bf14f675-extra-2.jpg",
+    "out/sightings/fde36f4f-a94d-40b5-bacb-8596bf14f675-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photographs viewed 2026-12-28: the whole tree from across Pitau Road: a vast low dome of dark-green pohutukawa crown, wider than the apartment blocks behind it, a few early red flowers, a tangle of limbs and hanging roots underneath, the grass reserve and a path in front, daylight, colour. The board at the tree read and used. Live as tauranga/tgr_004 under the closed list.",
+   "seen": "2026-12-28",
+   "judged": "2026-12-28",
+   "published_as": "tauranga/tgr_004"
   }
  ]
 }

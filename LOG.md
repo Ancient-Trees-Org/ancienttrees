@@ -1,5 +1,62 @@
 # LOG
 
+## 2026-12-28 reader judge: the 500-year-old Pitau Road pōhutukawa in Mount Maunganui
+
+- **New tree in Tauranga: The Pitau Road Pohutukawa (tauranga/tgr_004), now the place's oldest and its hero.** It is a huge, sprawling pōhutukawa on a public grass reserve in Mount Maunganui, its limbs propped on wooden poles. The board at the tree was read in full and used as plain fact: about 500 years old, rākau tapu to Ngāi Te Rangi and Ngāti Pukenga, the last pōhutukawa on the Maunganui sand bar older than European settlement, hahunga at its foot, Cyclone Bola in 1988, propped since the mid-1990s, a 29 m spread and 15 m height in 2008. All four of the reader's photographs are live: the whole tree leads, and the board, the propped limbs and the sprawling base are in the gallery. Tauranga's intro, meta, question texts and FAQ now count four trees. Titles are in the eight app languages.
+- The pin is where the reader moved it onto the tree (report 1000250, 31 m from the app's first spot, which they said lay in the property next door). It is approximate because it was placed by hand. This is the same reader's third live tree in Tauranga, so the congratulation mail carries the ambassador question.
+- **Bug from that reader (feedback 3249):** moving the pin of your own tree that is not live yet only sends us a correction. The pin in your collection stays put. Filed as ESC-2026-12-28-moving-the-pin-of-a-tree-in-your-own-col (ios PlacePin.swift, and the same in Android's PlacePin.kt), with a reader line. Their wish for aerial photography on the map is in their words for Hidde. PRODUCT_TODO.md already lists satellite view under DON'T because it needs a paid tile provider.
+- A "Demo" photograph from our own account, sent for the Totteridge Yew from Amsterdam, was rejected. It shows a camphor-type tree, not the yew. Plus answer 44 was only an address with no request, so it was closed.
+- No copyright notices, note checks, reader edits or new notes. The backlog was empty at the start and at the end.
+
+## 2026-12-28 reader judge: a hanging-root fig in Cancún
+
+- **New place, Cancún (Mexico), with one reader's tree: The Hanging-Root Fig of Supermanzana 32 (cancun/cun_001).** It is a banyan-type fig whose limbs let down curtains of aerial roots that have fused into columns. It stands beside a residential street in downtown Cancún, a block west of Avenida La Costa, and can be seen from the pavement. The pin was placed by hand, so it is approximate, and the species is given as the genus (Ficus sp.). Both of the reader's photographs are live. Titles are in the eight app languages, and the place names were looked up.
+- The first photograph leads and the sharper second view sits in the gallery. I meant to make the second view the lead, but the blind look could not match the two frames on any one feature, so the swap did not go through. Nothing speaks against them being one tree.
+- The photo file was renamed so its name no longer ends in "-32": qa read that as a size suffix.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers, new notes or feedback. The backlog was empty at the start and at the end.
+
+## 2026-12-28 session: the apps say Kopenhagen to a Dutch reader
+
+- **iPhone and Android print a place, and its country, in the phone's language** (Hidde: "Ja, bouwen"): on the tree page, the tiles, the feed, badges, notifications, the map and the search. Searching works on both names. Android is on main, for the version after build 18. The iPhone part is finished on branch place-names-apps and goes in after 1.1.1.
+- **901 of our 1,395 places have another name in at least one of the eight languages.** They come from Wikidata, read by eye, with the wrong ones corrected by hand (scripts/place_names.py). No name known means the English one.
+- The English name stays what we store, group and send. The title of a reader's own tree ("A tree in Copenhagen") keeps the words it was saved with. American states stay English.
+- The website is unchanged: its translated pages are parked.
+- A new check refuses a screen that prints the English name (qa `check_the_apps_print_places_in_the_readers_language()`).
+
+## 2026-12-28 reader judge: the Stow door yews get a sunlit lead
+
+- **A reader's photograph of the north door yews of St Edward's, Stow-on-the-Wold (stw_001) now leads its page**: both trunks framing the arched door in sun with their full summer crown, no people. My look and the blind look matched it on the trunks themselves (the right trunk's swollen base, the left trunk's root flare); the three earlier photographs sit in the gallery. Filed as summer (`green`); the photo mail is handled by flush_mail.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers to their trees, new notes, feedback or unjudged trees (backlog empty at start and end). The 12 leads still marked `lead` are all our own photographs (`mine`), which are never auto-published.
+- Not this run's work, for the next session: health.py is red on the iOS app workflow (failed 4h ago), and web errors show one new type ("undefined has no property 'useCache'").
+
+## 2026-12-28 session: the reader, research, photo and digest rules cleaned up
+
+- **A third shorter, same rules**: what replaced what, quotes and dates went to archive/rules-before-2026-12-28/evening/. The word limits went down with them.
+- **The iPhone fix for the "Demo" photograph is on main**: the test that used to send it ran and nothing arrived.
+
+## 2026-12-28 session: three checks lighter (Hidde)
+
+- **The iPhone button test** runs at night on the Mac, one half a night, and rests when the app did not change. On GitHub it was red 16 of 30 times, at least 9 of them because no Mac was free.
+- **The fresh-eyes review** comes once a week as one list, and the Mac's night shift works it off.
+- **The photo check** names a small or heavy photograph on that list; only one that does not load is red.
+
+## 2026-12-28 session: the welcome and sign-in mails say less
+
+- **LIVE since 2026-12-28, about 20:48** (supabase/functions/send-email/index.ts, deployed in the dashboard and read back identical to the file; the version before it is 15e6a14c6). A real sign-in mail to Hidde went out through it without an error. The welcome mail now says only "Tap the button to confirm your email." (Hidde: the rest may go); the line about opening the map is gone too. Both mails say "If the button does not work, use this code:".
+- **The code stays.** Since the button moved to the top on 23 December, 318 phones asked for a mail; 227 typed the code and 27 came back through the button.
+- **Six digits waits for Android build 17.** Build 16, on 395 phones in the last four days, refuses a code shorter than eight, so changing it now would lock those people out.
+
+## 2026-12-28 reader judge: the Powerscourt fir gets its first photograph
+
+- **The Tallest Tree in Ireland (Powerscourt, enk_001) has a photograph now**: a reader's view up the fir among the tall Douglas firs of the River Walk, sent from its page. It leads, since the page had none. Our pin stays where it was (the photo carried our coordinate, not a fix). Their "on the page" mail is queued in data/photo-live-mailed.json and goes with the next two-hourly flush; this machine has no mail credentials.
+- A photograph sent for the Santo Amaro olives in Lisbon showed no tree at all (a blurred blank), so it was rejected; the page keeps its photograph.
+- Two new notes read: a playful one on the No Face tree in Toronto, and the Ghent Peace Oak note, whose planting date from the monument was already in the story and verify_notes. Nothing to hide.
+- No open reports, note checks, reader edits, copyright notices or feedback. The 12 waiting leads in data/leads/_sightings.json are all our own account's and stay leads. reader_backlog.py --unjudged empty at start and end.
+
+## 2026-12-28 session: our own iPhone test no longer sends a photograph as if it were a reader's
+
+- **The "Demo" photograph for the Totteridge Yew** came from our own iPhone test: GitHub signs in for real, and the demo tree was sent along. Demo trees now never leave the simulator, with a test. Android never sent them.
+
 ## 2026-12-28 session: the night agent is off
 
 - **The night run on GitHub no longer starts an agent** (Hidde). Mail, photographs, approved batches and the deploy run on every two hours. The reader judge now reads the notes under our trees too, and a note left unread for 12 hours wakes it.

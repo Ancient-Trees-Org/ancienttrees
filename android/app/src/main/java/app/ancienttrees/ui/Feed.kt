@@ -14,6 +14,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
 import androidx.compose.foundation.background
 import androidx.compose.foundation.lazy.items
 import androidx.compose.ui.semantics.selected
@@ -534,14 +535,14 @@ private fun FeedPost(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             .aspectRatio(4f / 5f)
             .clip(POST_SHAPE)
             .background(brand.surfaceMuted)
-            .semantics { contentDescription = if (p.place.isEmpty()) p.treeName else "${p.treeName}, ${p.place}" }
+            .semantics { contentDescription = if (p.place.isEmpty()) p.treeName else "${p.treeName}, ${PlaceShown.name(p.place)}" }
             .testTag("feed-photo")
         Box(if (p.likeId != null) photoMod.doubleTapHeart(p.likeId!!) { open() } else photoMod.clickable(role = Role.Button) { open() }) {
             p.photoUrl?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
             // First find, the tag the same tree wears in a collection and on a profile
             // (Hidde, 2026-11-30), at the place pill's size so the two corners match.
             if (p.isNewTree) FirstFindPill(Modifier.align(Alignment.TopStart).padding(10.dp), feed = true)
-            if (p.place.isNotEmpty()) FeedPill(p.place, Modifier.align(Alignment.BottomStart).padding(10.dp))
+            if (p.place.isNotEmpty()) FeedPill(PlaceShown.name(p.place), Modifier.align(Alignment.BottomStart).padding(10.dp))
             // One card in two sizes (2026-11-26): the save top right on the photograph, as on every tree card.
             if (p.checked) Box(Modifier.align(Alignment.TopEnd).padding(6.dp)) { SaveMark(tree, onPhoto = true) }
         }
@@ -631,11 +632,11 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             .aspectRatio(ratio)
             .clip(RoundedCornerShape(12.dp))
             .background(brand.surfaceMuted)
-            .semantics { contentDescription = if (p.place.isEmpty()) p.treeName else "${p.treeName}, ${p.place}" }
+            .semantics { contentDescription = if (p.place.isEmpty()) p.treeName else "${p.treeName}, ${PlaceShown.name(p.place)}" }
             .testTag("feed-tile")
         Box(if (p.likeId != null) photoMod.doubleTapHeart(p.likeId!!) { open() } else photoMod.clickable(role = Role.Button) { open() }) {
             p.photoUrl?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
-            if (p.place.isNotEmpty()) TagPill(p.place, Modifier.align(Alignment.BottomStart).padding(6.dp))
+            if (p.place.isNotEmpty()) TagPill(PlaceShown.name(p.place), Modifier.align(Alignment.BottomStart).padding(6.dp))
             // First find on a tree somebody added, at a collection tile's size, clear
             // of the save beside it (FeedView.tile; Hidde, 2026-12-27).
             if (p.isNewTree) FirstFindPill(Modifier.align(Alignment.TopStart).padding(start = 6.dp, top = 6.dp, end = 44.dp), oneLine = true)

@@ -14977,6 +14977,55 @@
    "lon": -1.5816,
    "extras": 0,
    "pin_checked": "2026-12-28"
+  },
+  "fc7289bf-d47a-4645-b025-0719b63e9f82": {
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "enk_001",
+   "city_slug": "enniskerry",
+   "file": "enk_001-the-tallest-tree-in-ireland-powerscourt.jpg",
+   "reason": "A view up a tall conifer trunk among tall firs in wet winter woodland with rhododendron below, sent from this tree's page; our page has no photograph, so this leads. Upright, daylight, sharp. Species seen: tall straight conifer trunk with thick, furrowed reddish-brown bark, drooping branchlets in th",
+   "lat": 53.17121,
+   "lon": -6.19726,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "25556ff7-b8d1-4c2a-89b9-2d58e3c7690a": {
+   "outcome": "rejected",
+   "date": "2026-12-28",
+   "tree_id": "lis_001",
+   "reason": "wrong_subject: no tree in frame, the whole picture is a blurred beige gradient (camera against a surface or a finger), nothing to recognise"
+  },
+  "5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "stw_001",
+   "city_slug": "stow-on-the-wold",
+   "file": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-5c38b8d6.jpg",
+   "reason": "The two north door yews of St Edward's framing the arched oak door, in sunlight with their full crown; sharp, daylight, colour, nobody in frame. Species seen: yew: flat dark green needle sprays, fluted reddish trunks with buttressed root flare. Fits the description: two yew trunks pressed against ei",
+   "lat": 51.930187,
+   "lon": -1.723858,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "f2c8ea15-68de-469e-b5cd-5ebe0636cc30": {
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "cun_001",
+   "city_slug": "cancun",
+   "pin_checked": "2026-12-28"
+  },
+  "fde36f4f-a94d-40b5-bacb-8596bf14f675": {
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "tgr_004",
+   "city_slug": "tauranga"
+  },
+  "b0c60170-ccb2-4a82-9d51-ea89201b38f2": {
+   "outcome": "rejected",
+   "date": "2026-12-28",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: a test upload from our own account named 'Demo', sent from Amsterdam; it shows a huge camphor-like broadleaf on a grassy mound behind a wooden fence, not the hollow propped yew in Totteridge churchyard. Our own photos are never published."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

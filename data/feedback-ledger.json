@@ -970,6 +970,12 @@
    "status": "handled",
    "what": "Street given without a number and the tree is on private ground: lead held not_public, standard question whether it can be seen from the street sent"
   },
+  "3249": {
+   "bug": "ESC-2026-12-28-moving-the-pin-of-a-tree-in-your-own-col",
+   "date": "2026-12-28",
+   "status": "bug",
+   "what": "pin move on an own pending tree filed as a bug; the corrected pin used for the tree going live; the aerial-map wish sits under DON'T in PRODUCT_TODO.md (satellite tiles, paid provider) and is his to read"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
@@ -1086,6 +1092,11 @@
    "date": "2026-12-26",
    "status": "handled",
    "what": "second ask to mark a tree visited without a photo; added to the existing idea in PRODUCT_TODO.md"
+  },
+  "plus:44": {
+   "date": "2026-12-28",
+   "status": "handled",
+   "what": "an address typed with no ask; nothing to do"
   },
   "plus:9": {
    "date": "2026-11-27",

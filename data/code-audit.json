@@ -2515,6 +2515,17 @@
    "found_by": "hidde",
    "test": "scripts/qa.py check_a_visitors_tile_shows_the_tree()",
    "fixed_in": "b6908c84d"
+  },
+  {
+   "id": "ESC-2026-12-28-moving-the-pin-of-a-tree-in-your-own-col",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/PlacePin.swift",
+   "summary": "Moving the pin of a tree in your own collection that is not live yet only sends us a correction; the pin in the collection stays where it was (feedback 3249, the Pitau Road Pohutukawa)",
+   "first_seen": "2026-12-28",
+   "status": "open",
+   "found_by": "reader",
+   "reader_line": "when you move the pin of a tree you added, the pin in your collection now moves with it"
   }
  ]
 }

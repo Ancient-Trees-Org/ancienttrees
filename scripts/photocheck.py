@@ -34,6 +34,7 @@ itself, so the check always looks at what readers sent last.
   python3 scripts/photocheck.py                 site/dist, served locally
   python3 scripts/photocheck.py --live          https://ancienttrees.app
   python3 scripts/photocheck.py --live --notes  also print the near misses
+  python3 scripts/photocheck.py --live --report the daily run: soft and heavy are named, only BROKEN is red
 
 Exit 0 when every photograph passes, 1 when one does not, 2 when no browser
 could start. Needs Playwright, as pagecheck.py does (pip install
@@ -209,7 +210,13 @@ def measure_map_card(browser, base, screen):
         ctx.close()
 
 
-def run(base, notes):
+def verdict(fails, report):
+    """1 is red. With --report only a photograph that did not load is: a small or
+    heavy one is named and goes on the weekly list (Hidde, 2026-12-28)."""
+    return int(any(kind == "BROKEN" or not report for _, _, kind, _, _ in fails))
+
+
+def run(base, notes, report=False):
     from playwright.sync_api import sync_playwright
     fails, near, seen = [], [], set()
     with sync_playwright() as pw:
@@ -274,7 +281,7 @@ def run(base, notes):
         print("\nphotocheck: %d photograph(s) would look wrong on %s:" % (len(fails), base))
         for path, scr, kind, src, why in fails:
             print("  %-6s %-7s %s\n                 %s\n                 %s" % (kind, scr, path, src, why))
-        return 1
+        return verdict(fails, report)
     print("\nphotocheck: %d photographs measured, all sharp and right-sized on %s" % (counted, base))
     return 0
 
@@ -285,16 +292,17 @@ def main():
     ap.add_argument("--base", help="check this origin instead of site/dist")
     ap.add_argument("--dist", default=str(DIST))
     ap.add_argument("--notes", action="store_true", help="also print near misses")
+    ap.add_argument("--report", action="store_true", help="name soft and heavy ones, red only when one did not load")
     a = ap.parse_args()
     if a.live or a.base:
-        return run((a.base or LIVE).rstrip("/"), a.notes)
+        return run((a.base or LIVE).rstrip("/"), a.notes, a.report)
     dist = Path(a.dist)
     if not (dist / "index.html").exists():
         print("photocheck: no built site at %s (run astro build first)" % dist)
         return 1
     server, base = serve(dist)
     try:
-        return run(base, a.notes)
+        return run(base, a.notes, a.report)
     finally:
         server.shutdown()
 

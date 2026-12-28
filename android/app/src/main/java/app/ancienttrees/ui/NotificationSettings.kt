@@ -7,6 +7,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
 import android.content.Context
 import android.content.Intent
 import android.provider.Settings
@@ -277,7 +278,7 @@ private fun PushSample(about: Push.Pending?) {
                 Text(stringResource(R.string.push_sample_now), fontSize = 12.sp, color = brand.inkSoft,
                     modifier = Modifier.padding(start = 8.dp).alignByBaseline())
             }
-            Text(about?.let { if (it.place.isEmpty()) it.tree else "${it.tree}, ${it.place}" }
+            Text(about?.let { if (it.place.isEmpty()) it.tree else "${it.tree}, ${PlaceShown.name(it.place)}" }
                 ?: stringResource(if (trees) R.string.push_sample_body else R.string.push_sample_own_body), fontSize = 14.sp, color = brand.ink)
         }
     }

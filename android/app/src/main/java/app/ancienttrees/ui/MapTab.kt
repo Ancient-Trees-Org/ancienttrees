@@ -8,6 +8,8 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.shownCity
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -366,7 +368,14 @@ fun MapTab(
     // THE PLACE'S NAME ON THE MAP while the search holds (MapTab.swift
     // placeLabelSpot; Hidde, 2026-12-17, "Ja, bouw het"): the country's mainland
     // box when it has one, else the middle 96 percent of the place's trees.
-    val placeLabel = remember(focusPlace, placeTrees, placeTitle) {
+    // The name in the phone's language, for every line that prints it; the English one
+    // stays with what is sent (PlaceBox) and with the map's own label (MapTab.swift).
+    val placeShown = when (focusPlace) {
+        is FocusPlace.City -> PlaceShown.name(placeTitle)
+        is FocusPlace.Country -> PlaceShown.country(placeTitle)
+        else -> placeTitle
+    }
+    val placeLabel = remember(focusPlace, placeTrees, placeTitle, placeShown) {
         val p = focusPlace ?: return@remember null
         if (placeTitle.isEmpty()) return@remember null
         val box = (p as? FocusPlace.Country)?.let { catalogue?.focus(it.name) }
@@ -375,13 +384,13 @@ fun MapTab(
             is FocusPlace.State -> PlaceLabel.STATE
             is FocusPlace.City -> PlaceLabel.CITY
         }
-        if (box != null) return@remember PlaceLabel(placeTitle, Here((box.south + box.north) / 2, (box.west + box.east) / 2), own)
+        if (box != null) return@remember PlaceLabel(placeTitle, placeShown, Here((box.south + box.north) / 2, (box.west + box.east) / 2), own)
         if (placeTrees.isEmpty()) return@remember null
         val lats = placeTrees.map { it.lat }.sorted()
         val lngs = placeTrees.map { it.lng }.sorted()
         val lo = ((placeTrees.size - 1) * 0.02).toInt()
         val hi = kotlin.math.ceil((placeTrees.size - 1) * 0.98).toInt()
-        PlaceLabel(placeTitle, Here((lats[lo] + lats[hi]) / 2, (lngs[lo] + lngs[hi]) / 2), own, overOneTree = placeTrees.size == 1)
+        PlaceLabel(placeTitle, placeShown, Here((lats[lo] + lats[hi]) / 2, (lngs[lo] + lngs[hi]) / 2), own, overOneTree = placeTrees.size == 1)
     }
     val filtered = remember(trees, filters, marks.collected, marks.saved) {
         if (!filters.isOn) trees else trees.filter { filters.keeps(it, marks.collected, marks.saved) }
@@ -687,7 +696,7 @@ fun MapTab(
                     if (t == null && d != null) {
                         DroppedPinHeader(d, onClose = { clearDropped() })
                     } else if (t == null) {
-                        CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeTitle)
+                        CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeShown)
                     } else {
                         TreePlaceHeader(
                             t, onOpen = { openCard(t) }, onClose = { selected = null }, own = ownOf(t), mine = myTrees, tab = 0,
@@ -742,7 +751,7 @@ fun MapTab(
                                     Eyebrow(stringResource(R.string.map_nearest), Modifier.padding(vertical = 6.dp))
                                     PlainResultRow(
                                         name = n.name,
-                                        sub = "${far(Geo.km(focus.lat, focus.lng, n.lat, n.lng))} · ${n.city}",
+                                        sub = "${far(Geo.km(focus.lat, focus.lng, n.lat, n.lng))} · ${n.shownCity}",
                                         icon = Sym.Park,
                                         inset = 0,
                                         onClick = { onOpen(n) },
@@ -780,7 +789,7 @@ fun MapTab(
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 SearchField(
-                    place = if (focusPlace == null) null else placeTitle,
+                    place = if (focusPlace == null) null else placeShown,
                     onOpen = { searching = true },
                     onClear = {
                         focusPlace = null
@@ -1198,7 +1207,7 @@ private fun CloserRow(onAdd: () -> Unit) {
 /** "500 m", "op 36 km", or the place where we do not know how far it is (MapTab.swift nearLine). */
 private fun firstNear(o: app.ancienttrees.feed.FirstTree.Offer, farAway: String): String? {
     // The name says the place already as often as not.
-    val km = o.km ?: return o.tree.city.takeIf { !o.tree.name.contains(it, ignoreCase = true) }
+    val km = o.km ?: return o.tree.shownCity.takeIf { !o.tree.name.contains(o.tree.city, ignoreCase = true) && !o.tree.shownName.contains(it, ignoreCase = true) }
     val d = if (km < 10) Geo.short(km, Units.now) else EmptyPlace.distance(km)
     return if (o.far) String.format(farAway, d) else d
 }

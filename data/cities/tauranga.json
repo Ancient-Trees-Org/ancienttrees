@@ -2,12 +2,16 @@
   "city": "Tauranga",
   "country": "New Zealand",
   "status": "needs_curation",
-  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand, and readers have sent us three of its trees. On Moffats Road in Bethlehem, seen over the gate of a private garden, stands what the New Zealand Tree Register calls the tallest known Monterey cypress in the world, 50.9 metres high. In Faulkner Park a bald cypress rises above the tree ferns, and in Tutarawānanga, Yatton Park, the city's arboretum, a tall Queensland kauri stands right behind the park's sign.",
-  "meta_description": "Three trees in Tauranga from readers: the world's tallest known Monterey cypress, a Queensland kauri in Yatton Park and a bald cypress in Faulkner Park.",
-  "question_meta": "The oldest tree we map in Tauranga is the Bernadene macrocarpa, planted around 1892 and the tallest known Monterey cypress in the world.",
-  "question_answer": "The oldest tree we map in Tauranga is the Monterey cypress at Bernadene on Moffats Road in Bethlehem, planted around 1892 according to the New Zealand Tree Register, which also calls it the tallest known of its kind in the world at 50.9 metres. It stands in a private garden but is easily seen from the road. The Queensland kauri in Yatton Park is about 160 years old by a visitor's estimate, and the bald cypress in Faulkner Park about 80.",
-  "question_context": "All three trees we map in Tauranga came to us from readers, with photographs. The oldest with a published date is the Monterey cypress at Bernadene, on Moffats Road in Bethlehem on the city's western edge. The New Zealand Tree Register records it as planted with others around 1892 by Gordon Cummings, measured by laser at 50.9 metres in 2002 and 562 centimetres round in 1989, and names it the tallest known Monterey cypress in the world; in its home on the California coast the species usually stays between 6 and 21 metres. The garden is private, so it is seen from the road. The Queensland kauri stands in Yatton Park, an arboretum whose Māori name, Tutarawānanga, is on the blue council sign directly in front of the tree. It is a cousin of New Zealand's own kauri, in the same genus, Agathis, and its reader puts it at about 160 years old. In Faulkner Park a bald cypress from the swamps of the southern United States grows in damp ground east of the main entrance among tree ferns; its reader puts it at about 80 years old. Unusually for a conifer it drops its needles in autumn.",
+  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand, and readers have sent us four of its trees. On Pitau Road in Mount Maunganui stands a pōhutukawa of about 500 years, sacred to the local iwi, its sprawling limbs propped on poles. On Moffats Road in Bethlehem, seen over the gate of a private garden, rises what the New Zealand Tree Register calls the tallest known Monterey cypress in the world. Yatton Park has a tall Queensland kauri and Faulkner Park a bald cypress.",
+  "meta_description": "Four trees in Tauranga from readers: the 500-year-old Pitau Road pōhutukawa, the tallest known Monterey cypress, a Queensland kauri and a bald cypress.",
+  "question_meta": "The oldest tree we map in Tauranga is the Pitau Road pōhutukawa in Mount Maunganui, estimated at about 500 years old.",
+  "question_answer": "The oldest tree we map in Tauranga is the pōhutukawa on Pitau Road in Mount Maunganui, estimated at about 500 years old by the board beside it, which calls it one of the oldest in Aotearoa and the last on the Maunganui sand bar older than European settlement. The Monterey cypress at Bernadene in Bethlehem was planted around 1892 and is the tallest known of its kind in the world at 50.9 metres.",
+  "question_context": "All four trees we map in Tauranga came to us from readers, with photographs. The oldest is the pōhutukawa on Pitau Road in Mount Maunganui, rākau tapu to Ngāi Te Rangi and Ngāti Pukenga. The board at the tree puts it at about 500 years, tells that the ground around it was used for hahunga, preparing the remains of the dead, and that its limbs have been propped on wooden poles since a split in the mid-1990s. The Monterey cypress at Bernadene, on Moffats Road in Bethlehem, was planted around 1892 according to the New Zealand Tree Register, which measured it at 50.9 metres in 2002 and names it the tallest known of its species; the garden is private, so it is seen from the road. The Queensland kauri in Tutarawānanga, Yatton Park, stands right behind the park's blue sign, about 160 years old by its reader's estimate. In Faulkner Park a bald cypress grows in damp ground among tree ferns, about 80 by its reader's estimate, and drops its needles in autumn.",
   "faq": [
+    {
+      "q": "Where is the Pitau Road pōhutukawa?",
+      "a": "On the grass reserve beside Pitau Road in Mount Maunganui, Tauranga, free to visit at any hour. Its low crown spreads about 29 metres over limbs propped on tall wooden poles, with a board beside it."
+    },
     {
       "q": "Can you visit the tallest Monterey cypress in Tauranga?",
       "a": "It stands in the private garden of Bernadene, 168 Moffats Road, Bethlehem, so you see it from the road: the tallest dark crown behind the brick gate pillars with the Bernadene name plate."
@@ -25,8 +29,8 @@
       "a": "In autumn, roughly April and May in New Zealand, when its needles turn rust-brown before they fall. Bald cypress is one of the few conifers that loses its leaves."
     }
   ],
-  "hero_tree_id": "tgr_003",
-  "oldest_tree_id": "tgr_003",
+  "hero_tree_id": "tgr_004",
+  "oldest_tree_id": "tgr_004",
   "trees": [
     {
       "id": "tgr_001",
@@ -211,6 +215,102 @@
           "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
           "sighting_id": "4ba5f6ff-00b2-4ff8-b1be-64c55e880098-extra-1",
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-17 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "tgr_004",
+      "name": "The Pitau Road Pohutukawa",
+      "species": "Pohutukawa (Metrosideros excelsa)",
+      "age_estimate": "about 500 years, by the board at the tree",
+      "age_basis": "source",
+      "location": {
+        "address": "Pitau Road, Mount Maunganui, Tauranga",
+        "latitude": -37.641253,
+        "longitude": 176.186175,
+        "neighbourhood": "Mount Maunganui"
+      },
+      "how_to_recognise": "On the grass reserve beside Pitau Road: a huge low dome of pōhutukawa crown over a tangle of limbs lying on the ground, held up by tall wooden poles, with the 'Pitau Road Pōhutukawa' board standing beside it.",
+      "access": "Free, on a public grass reserve beside Pitau Road, open at all hours.",
+      "story": "Early European settlers found several skeletons at the foot of this pōhutukawa, placed in a kneeling ceremonial position. Tauranga Moana kaumātua Kihi Ngatai of Ngāi Te Rangi tells that the ground around it was used for hahunga, preparing the remains of the dead for their final resting place. It is rākau tapu, a sacred tree, to Ngāi Te Rangi and Ngāti Pukenga. At an estimated 500 years old it is thought to be one of the oldest pōhutukawa in Aotearoa, and it is the last one on the Maunganui sand bar older than European settlement.\n\nWhen Cyclone Bola broke off branches in March 1988, the iwi would not let the council trim them, out of respect for the tree. After a major split in the mid-1990s it was propped up on tall wooden poles. Pōhutukawa grow roots from their branches that take hold where a limb touches the ground, and arborists are guiding this so that the tree may one day carry itself and the props can go. In 2008 its crown spread 29 metres; a visitor measured it at about 14 metres round.",
+      "height_m": 15,
+      "verified_sources": [
+        "Interpretation board 'Pitau Road Pōhutukawa' at the tree, photographed by a reader 2026-12-28; the board does not show who put it up, and its text speaks of the local iwi Ngāi Te Rangi and Ngāti Pukenga and of 'Council' (age about 500 years; last pre-European pōhutukawa on the Maunganui sand bar; hahunga; skeletons found by early settlers; Cyclone Bola 1988; propped mid-1990s; 2008: 29 m spread, 15 m high)",
+        "Reader's photographs and note, sent to Ancient Trees 2026-12-28 through the app (fde36f4f-a94d-40b5-bacb-8596bf14f675): Pitau Road, Mount Maunganui"
+      ],
+      "found_by_reader": {
+        "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675",
+        "date": "2026-12-28"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675",
+        "date": "2026-12-28",
+        "note": "Moved onto the tree by the reader who added it (report 1000250), 31 m from where the app first put it, which lay in the private property next door."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-28 reader judge: sent by a reader (fde36f4f-a94d-40b5-bacb-8596bf14f675, through the app). Photographs viewed: the whole tree from across Pitau Road: a vast low dome of dark-green pohutukawa crown, wider than the apartment blocks behind it, a few early red flowers, a tangle of limbs and hanging roots underneath, the grass reserve and a path in front, daylight, colour. Further photographs: the interpretation board, a view up through the propped limbs and hanging roots, and the great limbs sprawling over the ground. Published under the closed list for a reader's tree. The reader's own figures: name 'The Pitau Road Pohutukawa', species 'Pohutukawa', age 'Around 500 years old', girth 1445 cm (in the story as theirs, not in girth_cm). Interpretation board at the tree, read from the reader's photograph: 'PITAU ROAD POHUTUKAWA. At an estimated 500 years old, this rakau tapu is thought to be one of the oldest in Aotearoa. It is the last remaining Pohutukawa pre dating European settlement on the Maunganui \"sand bar\" and has significance to local iwi Ngai Te Rangi and Ngati Pukenga. Tauranga Moana kaumatua Kihi Ngatai of Ngai Te Rangi tells of the area surrounding this tree being used for the preparation of the tupapaku for burial. This process, known to Maori as hahunga, prepares the remains of the dead for their final resting place. Early European settlers reported the finding of several skeletons placed at the base of the tree in a kneeling ceremonial position. During March 1988 Cyclone Bola caused much damage throughout the country. Several branches from the pohutukawa broke away. Local iwi Ngai Te Rangi and Ngati Pukenga would not allow Council to trim back the broken branches in a sign of respect to the trees historical and tapu status. Weathering the storm: In the mid-1990s, a major split out failure in the pohutukawa resulted in a propping system being installed to stabilise the remaining tree. This support aided the trees recovery from the damage. The large wooden poles, still in place today, prevent the tree from collapsing. One of the unique characteristics of the Metrosideros genus, including Pohutukawa, is the ability to form roots from the branches. The Pohutukawa forms large aerial root masses that take root when the branches bend down to touch the ground. By managing this process, arborists hope that in time the tree will be self-supporting and all artificial supports can be removed.' Figures on the board: 1969, 26.2 m spread, 16.4 m high; 2008, 29 m spread, 15 m high. (Macrons as on the board.) Height 15 m from the board's 2008 figure. Pin: the reader moved it 31 m onto the tree after sending (report 1000250) and wrote that the first spot lay in the property next door; taken as the tree's own reader's move, approximate.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tgr_004-pitau-road-pohutukawa.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 900,
+        "source": "contributor",
+        "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+        "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-28, through the app); viewed and approved on 2026-12-28: the whole tree from across Pitau Road: a vast low dome of dark-green pohutukawa crown, wider than the apartment blocks behind it, a few early red flowers, a tangle of limbs and hanging roots underneath, the grass reserve and a path in front, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tgr_004-the-pitau-road-pohutukawa-fde36f4f-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+          "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "sign_subject": true
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tgr_004-the-pitau-road-pohutukawa-fde36f4f-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 900,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+          "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/tgr_004-the-pitau-road-pohutukawa-fde36f4f-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 900,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+          "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
     }

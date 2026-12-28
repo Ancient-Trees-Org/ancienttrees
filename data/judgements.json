@@ -655,6 +655,125 @@
    "agreed": null
   },
   {
+   "id": "sight:fc7289bf-d47a-4645-b025-0719b63e9f82",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Tallest Tree in Ireland, Powerscourt",
+   "city": "Enniskerry",
+   "species": "Douglas Fir (Pseudotsuga menziesii)",
+   "photo": "out/sightings/fc7289bf-d47a-4645-b025-0719b63e9f82.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Douglas Fir (Pseudotsuga menziesii)"
+   },
+   "verdict": "publish",
+   "reason": "A tall conifer with furrowed reddish bark among tall firs on the River Walk, sent from this tree's page; the page had no photograph, so it leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:25556ff7-b8d1-4c2a-89b9-2d58e3c7690a",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Olive Trees of Santo Amaro",
+   "city": "Lisbon",
+   "species": "Olive (Olea europaea)",
+   "photo": "out/sightings/25556ff7-b8d1-4c2a-89b9-2d58e3c7690a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive (Olea europaea)"
+   },
+   "verdict": "hold",
+   "reason": "wrong_subject: no tree in frame, a blurred beige blank; rejected, the page keeps its photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The north door yews of St Edward's, Stow-on-the-Wold",
+   "city": "Stow-on-the-Wold",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Added to stw_001 and leads it: the two north door yews framing the church's arched door in sun with their full crown, sharp and without people; same trunks as the page's photographs by my look and the blind look (the right trunk's swollen base, the left trunk's root flare).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:f2c8ea15-68de-469e-b5cd-5ebe0636cc30",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "Un árbol en Cancún",
+   "city": null,
+   "species": null,
+   "photo": "p_74e23b576bb807a57c489ef1/F2C8EA15-68DE-469E-B5CD-5EBE0636CC30.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as cancun/cun_001: a banyan-type fig whose limbs drop curtains of aerial roots that have fused into columns, beside a residential street in Supermanzana 32, seen from the pavement. Somewhat special in its street; hand-placed pin, so approximate; species as the genus.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:fde36f4f-a94d-40b5-bacb-8596bf14f675",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "The Pitau Road Pohutukawa",
+   "city": null,
+   "species": "Pohutukawa",
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/FDE36F4F-A94D-40B5-BACB-8596BF14F675.jpg",
+   "reader_note": "The Pitau Road Pohutukawa. A huge and spectacular sprawling pre-european tree. Early european settlers found several skeletons placed at the base in ceremonial positions. In 1988 during Cyclone Bola the road side half fell over but was left in place and propped with wooden posts. most of the wooden posts have now broken and several trials are underway to promote natural propping of limbs resting on the ground and aerial roots encouraged to grown down to tge ground to become natural supports. Thi",
+   "reader_girth_cm": 1445,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pohutukawa"
+   },
+   "verdict": "publish",
+   "reason": "Live as tauranga/tgr_004: a huge sprawling pohutukawa on a public reserve on Pitau Road, Mount Maunganui, propped on poles; the council-style board at the tree gives about 500 years, rakau tapu to Ngai Te Rangi and Ngati Pukenga, hahunga, Cyclone Bola, 2008 spread 29 m, height 15 m. Pin as the reader moved it onto the tree, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",
