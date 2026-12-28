@@ -9,7 +9,6 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.isRoot
-import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTouchInput
@@ -27,7 +26,7 @@ import java.io.File
 
 @RunWith(AndroidJUnit4::class)
 class FirstTreeWalk {
-    @get:Rule val rule = createEmptyComposeRule()
+    @get:Rule val rule = walkRule()
     private var scenario: ActivityScenario<MainActivity>? = null
 
     @After fun close() { scenario?.close() }
@@ -40,7 +39,7 @@ class FirstTreeWalk {
         file.writeText("""{"near":3,"far":30,"trees":{"ams_032":[2,"One sentence about it."],"ams_041":[1]},"zones":{"$zone":"ams_032"}}""")
         val intent = Intent(context, MainActivity::class.java)
             .putExtra("args", arrayOf("-no-wall", "-AppleLocale=en_NL", "-no-location-ask", "-no-cover", "-no-review-prompt", "-tab=0", "-first-file=${file.path}") + more)
-        scenario = ActivityScenario.launch(intent)
+        scenario = openApp(intent)
     }
 
     private fun shows(tag: String) = rule.onAllNodes(hasTestTag(tag)).fetchSemanticsNodes().isNotEmpty()
