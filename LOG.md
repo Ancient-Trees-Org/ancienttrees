@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 night shift (Mac): Android tests red on main, read but not repaired
+
+- No product change. The evening list was empty and the iPhone tests are green. The release check held the Mac until 07:00, so no emulator or build was started.
+- **Android spacing check, red twice on 12-27 (runs 52156908210 and 52165452841): a false pairing, not a layout fault.** On `explore` it reads "London right" 169 off. The iPhone's "London" is the Trending row under The Totteridge Yew; Android has that row too (240.0 against 241.7), and a second "London" on a reader's photo tile lower down (`visitor-tile`), which the check paired instead. Next: `scripts/android_spacing.py` must not pair a word inside a visitor tile with one outside it, with a test. Red for as long as that photo is on Discover.
+- **Daily button walk, signed out (run 52112947732): cause unknown.** Failed on screen `visitors` after about 17 silent minutes, "the app process ended mid-walk". Rerun that screen on the emulator when the Mac is free. The branch keuring-2026-12-27 restarts an emulator whose Android died (e60be97ca, not on main); whether that covers this was not tested.
+- The main folder on the Mac cannot pull: `scripts/test_laptop_backup.py` lies there untracked, identical to the one on main. Left alone beside other sessions' unsaved changes.
+
 ## 2026-12-28 night, sixth attempt: still nothing to ship
 
 - No product change. Pulled, no claims standing, `leads.py --ready` 0, health.py rung 2 clear (web error `__alhWeb` is orange only), reader inbox empty, `reader_words.py` 0 notes waiting (3 mail sentences wait for senders' yes), `recognise.py --stuck` empty, `enrich.py --next` names only cities off the kept set. The one open code-audit row (Perth count, Android) waits on Hidde's word. Shipped 0 trees; nothing broken.
