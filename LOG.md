@@ -1,5 +1,18 @@
 # LOG
 
+<!-- archive-index -->
+
+**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
+
+- [2026-12](archive/LOG-2026-12.md)
+- [2026-11](archive/LOG-2026-11.md)
+- [2026-10](archive/LOG-2026-10.md)
+- [2026-09](archive/LOG-2026-09.md)
+- [2026-08](archive/LOG-2026-08.md)
+- [2026-07](archive/LOG-2026-07.md)
+
+So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
+<!-- archive-index -->
 ## 2026-12-28 reader judge: two test uploads turned away, a Glasgow no recorded
 
 - No product change. Two items were waiting, and both were test data.
@@ -471,19 +484,6 @@ Read in the dashboard (Settings, Infrastructure): the Disk IO balance was 93% on
 - **Perth, the Old Jarrah Tree:** the pin moved 51 m to the walled bed in the carpark and is confirmed. The Perth ambassador marked the bed on an aerial view, and OpenStreetMap has the tree by name about 3 m from there. The access line says it stands in a walled bed. It is out of data/pin-doubts.json, which is empty now.
 - The photo on its Wikipedia page is CC BY 2.5, so it stays off the page (no CC 1.0 to 3.0).
 
-<!-- archive-index -->
-
-**Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
-
-- [2026-12](archive/LOG-2026-12.md)
-- [2026-11](archive/LOG-2026-11.md)
-- [2026-10](archive/LOG-2026-10.md)
-- [2026-09](archive/LOG-2026-09.md)
-- [2026-08](archive/LOG-2026-08.md)
-- [2026-07](archive/LOG-2026-07.md)
-
-So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
-<!-- archive-index -->
 ## 2026-12-28 fifth night attempt: nothing shipped
 
 - No product change. Rung 1: reader backlog clear, no new tree notes, reader_words has nothing waiting (3 mailed sentences wait for the sender's yes). Rung 2: health.py has no red; one orange web error type ("Can't find variable: __alhWeb", inline script), under the red threshold. `recognise.py --stuck` empty. `passcheck.py --pending`: new-zealand, norway, wisconsin, wales-yews and us-photo-batch-1 are all stale files of live trees; no unpublished verified tree on the shelf, so no write pass. Enrichment's next batch is outside the kept roster, so left alone. Shipped 0 trees.
