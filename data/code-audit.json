@@ -2472,8 +2472,10 @@
    "file": "ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift",
    "summary": "A photograph on a tree's page opened full screen on the first of the gallery, not on the one tapped or pinched (swiped hero, Seasons tile): the viewer was handed the picture's number from before the tap",
    "first_seen": "2026-12-28",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "ios/AncientTrees/AncientTreesUITests/PhotoOpensItselfWalk.swift",
+   "fixed_in": "b3f20bade"
   }
  ]
 }
