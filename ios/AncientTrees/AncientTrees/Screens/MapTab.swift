@@ -312,7 +312,7 @@ struct MapTab: View {
     /// middle 96 percent as the camera frames a place, so one tree far out
     /// does not pull the name away from the place. A country with the
     /// website's mainland box (map_focus) is named in that box's middle.
-    private var placeLabelSpot: (name: String, at: CLLocationCoordinate2D, own: [String])? {
+    private var placeLabelSpot: (name: String, at: CLLocationCoordinate2D, own: [String], overOneTree: Bool)? {
         guard let place = focusPlace, !placeTitle.isEmpty else { return nil }
         let own = switch place {
         case .city: MapLayers.cityNames
@@ -321,14 +321,14 @@ struct MapTab: View {
         }
         if case .country(let name) = focusPlace, let f = catalogue.facets.focus(country: name) {
             return (placeTitle, CLLocationCoordinate2D(latitude: (f.sw.lat + f.ne.lat) / 2,
-                                                       longitude: (f.sw.lng + f.ne.lng) / 2), own)
+                                                       longitude: (f.sw.lng + f.ne.lng) / 2), own, false)
         }
         let ts = placeTrees
         guard !ts.isEmpty else { return nil }
         let lats = ts.map(\.lat).sorted(), lngs = ts.map(\.lng).sorted()
         let lo = Int(Double(ts.count - 1) * 0.02), hi = Int((Double(ts.count - 1) * 0.98).rounded(.up))
         return (placeTitle, CLLocationCoordinate2D(latitude: (lats[lo] + lats[hi]) / 2,
-                                                   longitude: (lngs[lo] + lngs[hi]) / 2), own)
+                                                   longitude: (lngs[lo] + lngs[hi]) / 2), own, ts.count == 1)
     }
 
     /// The grey card, then the nearest tree we hold to the map's centre.

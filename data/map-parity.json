@@ -783,10 +783,9 @@
    "what": "The name of a searched country with one tree stands above its pin, not across it",
    "since": "2026-12-21",
    "web": "world-js.ts: atPlaceLabel lifted 32 px when the country holds one tree",
-   "ios": "TreeMap.swift placeLabel and MapTab.swift placeLabelSpot: the middle of one tree is the tree, so the name lies over the pin",
-   "android": "TreeMapView.kt placeLabel: the same",
-   "status": "open",
-   "owed": "ios: lift the name above the pin when the place holds one tree, with the next app build (Android has it in build 17)"
+   "ios": "TreeMap.swift placeLabel overOneTree, from MapTab.swift placeLabelSpot: lifted 32 when the place holds one tree (2026-12-28, the build after 53)",
+   "android": "TreeMapView.kt placeLabel overOneTree: the same 32, build 17",
+   "status": "done"
   },
   {
    "what": "A searched country is named in the map's own language (Deutschland on /de/explore)",
@@ -801,10 +800,9 @@
    "what": "A tree's title and species on a map card, in the list under it and in the species filter are in the reader's language",
    "since": "2026-12-21",
    "web": "tree-lang.ts: the translated page's own title, else data/tree-titles.json; species from species-names.json `shown`, else what our translated pages call it, else the Latin",
-   "ios": "SpeciesSearch.swift SpeciesShown and Tree.shownName, since 2026-12-14; a species without a name in the language stays English",
-   "android": "the same as the iPhone",
-   "status": "open",
-   "owed": "ios: the Latin instead of the English where we hold no name in the language, as the website does since 2026-12-21 (Android has it in build 17)"
+   "ios": "SpeciesSearch.swift SpeciesShown and Tree.shownName, since 2026-12-14; the Latin where we hold no name in the language since 2026-12-28 (the build after 53)",
+   "android": "the same as the iPhone, build 17",
+   "status": "done"
   },
   {
    "what": "The Want to visit message stands 16 above a chosen pin's card, and the location button steps aside meanwhile",
@@ -837,7 +835,7 @@
    "what": "The first tree opens by itself: after the answer to the location question the map goes out to you and the best tree near you, and its card opens once with the distance, one sentence why, and far away the ask for a tree closer by",
    "since": "2026-12-28",
    "web": "not yet: Hidde's yes of 2026-12-28 was for the two phones; the feed they read (/api/first-tree) is there",
-   "ios": "Kit/FirstTree.swift, MapTab.swift and TreeMap.swift together (in the next build); with the location refused the pin is aimed clear of the \"Location off\" chip",
+   "ios": "Kit/FirstTree.swift, MapTab.swift and TreeMap.swift together (in the next build); with the location refused the pin is aimed clear of the \"Location off\" chip; with the largest letters the tree is aimed clear of the taller card, and on a small phone the ask is left out",
    "android": "feed/FirstTree.kt, MapTab.kt and TreeMapView.kt: the same as the iPhone (in the next build)",
    "status": "open",
    "owed": "web: his word, then the locate button on the maps (branch claude/dreamy-cray-a2bf91 has it built on the old card)"

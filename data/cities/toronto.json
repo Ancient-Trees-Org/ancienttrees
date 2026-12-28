@@ -659,7 +659,7 @@
     {
       "id": "tro_014",
       "name": "The No Face Tree of Kew Gardens",
-      "species": "Unknown species (broadleaf, to be confirmed)",
+      "species": "River Birch (Betula nigra)",
       "location": {
         "address": "Kew Gardens, lake end, 2075 Queen St E, Toronto",
         "latitude": 43.6669444657054,
@@ -683,7 +683,7 @@
         "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-28 reader judge: sent by a reader through the app (c4e0577f-4b80-4153-acdf-25c0732307c1). Photograph viewed: a straight park tree with ridged grey bark, a white No Face mask painted inside an oval scar on its trunk at about head height, bare winter park and the lake path behind, daylight, colour. Species not settled from the bark alone (ash or another broadleaf); given as unknown. No register entry or article within 300 m (corroborate.py). Special for what a walker sees: the painted face in the scar. Published under the closed list for a reader's tree (Hidde, 2026-11-17).",
+      "verify_notes": "2026-12-28 reader judge: sent by a reader through the app (c4e0577f-4b80-4153-acdf-25c0732307c1). Photograph viewed: a straight park tree with ridged grey bark, a white No Face mask painted inside an oval scar on its trunk at about head height, bare winter park and the lake path behind, daylight, colour. Species not settled from the bark alone (ash or another broadleaf); given as unknown. No register entry or article within 300 m (corroborate.py). Special for what a walker sees: the painted face in the scar. Published under the closed list for a reader's tree (Hidde, 2026-11-17). 2026-12-28: the reader who added it set the species to River Birch in Edit tree; their tree, their word (the dark scaly plates of the lower trunk fit an older river birch).",
       "photo": {
         "url": "https://ancienttrees.app/photos/tro_014-no-face-tree-of-kew-gardens.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",

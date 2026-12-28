@@ -4683,6 +4683,7 @@ a.td-species:hover b { text-decoration: underline; }
   border-bottom: 1px solid var(--cream-dark); color: var(--ink); font-size: 15.5px; font-weight: 600; text-decoration: none; }
 .td-more-rows a:hover { text-decoration: underline; }
 .td-more-rows svg.ic { width: 14px; height: 14px; color: var(--ink-light); }
+.tree-page .td-lists-up { display: none; }
 
 /* Sources, small and on as few lines as they need. */
 .tree-page .tree-sources { margin: 2rem 0 0; font-size: 13px; line-height: 1.55; color: var(--ink-mid); }
@@ -4775,6 +4776,9 @@ body:has(.tree-page) { padding-bottom: calc(70px + env(safe-area-inset-bottom));
      as on a phone. */
   .td-more-rows { display: flex; gap: 28px; margin: 14px 0 0; border: 0; }
   .td-more-rows a { min-height: 44px; gap: 5px; border: 0; font-size: 15px; }
+  /* Nothing else under the story: the lists stand right below it. */
+  .tree-page .td-lists-up { display: flex; margin-top: 20px; }
+  .tree-page .td-lists-low { display: none; }
   /* Sources on the page's own two columns: what it is at the left, the list
      at the right, one source a line. */
   .tree-page .tree-sources { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--cream-dark); font-size: 14px;

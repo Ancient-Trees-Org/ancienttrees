@@ -79,6 +79,28 @@ final class SpeciesSearchTests: XCTestCase {
         XCTAssertEqual(Array(hits.prefix(2)), ["Pedunculate Oak", "Aleppo Oak"])
     }
 
+    // No name in the language: the Latin, once, as the website and Android
+    // print it (2026-12-28). A word a reader typed that is no species of ours
+    // stays theirs. The same rows as Android's SpeciesSearchTest.
+    func testWithoutANameInTheLanguageTheLatinStands() throws {
+        let json = #"""
+        [{"c":"Adriatic Oak","l":"Quercus dalechampii"},
+         {"c":"Fig","l":"Ficus sp.","g":true},
+         {"c":"Persian Ironwood","l":"Parrotia persica"},
+         {"c":"Parrotia persica","l":"Parrotia persica","s":{"nl":"Perzisch ijzerhout"}}]
+        """#
+        let rows = try JSONDecoder().decode([SpeciesNameRow].self, from: Data(json.utf8))
+        defer { SpeciesShown.load([], language: "en") }
+        SpeciesShown.load(rows, language: "nl")
+        XCTAssertEqual(SpeciesShown.name("Adriatic Oak"), "Quercus dalechampii")
+        XCTAssertEqual(SpeciesShown.species("Adriatic Oak (Quercus dalechampii)"), "Quercus dalechampii")
+        XCTAssertEqual(SpeciesShown.species("Fig (Ficus sp.)"), "Ficus")
+        XCTAssertEqual(SpeciesShown.name("Persian Ironwood"), "Perzisch ijzerhout")
+        XCTAssertEqual(SpeciesShown.name("some old tree"), "some old tree")
+        SpeciesShown.load(rows, language: "en")
+        XCTAssertEqual(SpeciesShown.species("Adriatic Oak (Quercus dalechampii)"), "Adriatic Oak (Quercus dalechampii)")
+    }
+
     // A Dutch Play review, 2026-12-14 ("De vertalingen kunnen beter"): "zomereik"
     // found the tree and the row printed "Pedunculate Oak". On a Dutch phone the
     // row prints Zomereik and answers as a name; the value kept stays English.
@@ -94,7 +116,7 @@ final class SpeciesSearchTests: XCTestCase {
         SpeciesShown.load(rows, language: "nl")
         XCTAssertEqual(SpeciesShown.name("Pedunculate Oak"), "Zomereik")
         XCTAssertEqual(SpeciesShown.name("Sweet Chestnut"), "Tamme kastanje")
-        XCTAssertEqual(SpeciesShown.name("London Plane"), "London Plane")
+        XCTAssertEqual(SpeciesShown.name("London Plane"), "Platanus x hispanica")
         XCTAssertEqual(SpeciesShown.species("Pedunculate Oak (Quercus robur)"), "Zomereik (Quercus robur)")
         XCTAssertEqual(SpeciesSearch.hit(common: "Pedunculate Oak", latin: "Quercus robur",
                                          other: ["Zomereik"], SpeciesSearch.fold("zomer")), .name)

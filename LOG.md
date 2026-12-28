@@ -6,6 +6,34 @@
 - Later openings: the map opens wide enough that some trees are in view, instead of always four kilometres.
 - iPhone, fixed on the way: the "Location off" chip stood half behind the list at the foot of the map.
 - One rule in one place (site/src/lib/first-tree-rule.ts, feed /api/first-tree/), one list of answers both phones must give (data/first-tree-cases.json), a walk on each. Nine languages, Korean included. `"on": false` in data/first-tree.json switches it off without a new version.
+## 2026-12-28 session: large copies of readers' photographs, on for everybody
+
+- **What changed for people:** nothing they see. From now on the iPhone app (1.0.9 and later) keeps a 3,000 pixel copy of every new photograph beside the 1,600 one, sent over wifi. Android does the same once build 17 is in Google Play. Hidde: "Waarom zetten we het niet gewoon aan voor al onze accounts overal?", after the Stanmer yew came in too small for the opening screen.
+- **It stood still for five days for no good reason:** on for our own accounts only since 12-23, waiting for a test nobody was told about, so the bucket was empty.
+- **Checked first:** the test account sent a 3.3 MB photograph, read it back whole, was refused in somebody else's folder, and removed it.
+- **Can the storage take it:** yes. 2,974 files, 2.54 GB today; 43 photographs a day over the last two weeks, at 2.9 MB about 4 GB a month, of the 100 GB in the plan. Nothing downloads the large copies yet.
+- **Privacy page:** says every photograph is kept "in a larger size as well".
+- **The website too:** a photograph sent from a tree page, the add form or Edit now goes with its large copy (`atSendLarge` in image-downsize-js.ts), except over mobile data where the browser says so. Removing a photograph or a tree removes its large copy. Tested in Chrome: 3024 by 4032 went as 1200 by 1600 and 2250 by 3000; a small original gets no second file.
+- **Follows:** the storage warning at 70%.
+## 2026-12-28 reader judge: the No Face tree in Toronto is a river birch
+
+- **Toronto, tro_014 (the No Face Tree of Kew Gardens):** the reader who added it set its species to River Birch in Edit tree; it now reads "River Birch (Betula nigra)" instead of an unknown broadleaf. The dark, scaly lower trunk in their photograph fits an older river birch. Their Pending clears with the deploy.
+- Nothing else waited: no copyright notices, queued photographs, reports, note checks, feedback or tips, and `reader_backlog.py --unjudged` was empty at the start and the end. The 12 old leads without a hold in data/leads/_sightings.json date from September and October and are our own account's sightings, not readers'; left as they were.
+
+## 2026-12-28 session: the rulebook is short again
+
+- No product change. CLAUDE.md went from 18,417 words to about 2,400 (Hidde: "Put it live"). The full rules stand word for word in nine files in rules/, and the night run, the reader judge and the daily review are told which to read. A push that takes a file over its word limit is refused.
+- Still to do: take replaced rules out of those files, Google and mail first.
+
+## 2026-12-28 session: the country link comes up under a short story
+
+- **Website, desktop:** on a tree page with nothing else under the story (no nearby trees, no year, a wide photograph), "Trees in the United Kingdom" and its like stand right below the story instead of under the taller column beside it (Hidde, on the Dunsfold sequoias). Phones and all other tree pages are unchanged.
+
+## 2026-12-28 session: the iPhone caught up with Android on two map and name points
+
+- **iPhone, for the build after 53:** the name of a country with one tree stands above its pin instead of over it (looked at on the simulator: Malta above, the Netherlands unchanged), and a species without a name in the phone's language shows its Latin instead of English. Android has both since build 17; the two open rows in data/map-parity.json are closed.
+- **The angry taps on build 53 (34 on 22 phones, 4%):** the "more" on a long story was the suspect and is cleared. On the simulator one tap opens it, on the word and in the text, from a pin and on the tree's own page. Many of the taps are quick back, tab or pin taps, which PostHog counts as angry at three within a second of each other. No fault proven, nothing changed.
+
 ## 2026-12-28 reader judge: the Petaluma pepper tree's reply, still held, now as private ground
 
 - Petaluma, California (lead tip-3238, a huge burled California pepper tree): the reader answered our "where does it stand" mail (feedback 3243). They gave the street, Eighth Street, with no house number, and said the tree is on private property. The photograph shows it inside a fenced garden. Eighth Street runs well over a kilometre, so no honest pin can be placed, and nothing shows the tree can be seen from the street. The city's heritage register page still returns 403. The hold changes from `no_location` to `not_public`, with `not_public_evidence` (their words and the fenced garden). The standard not_public question was queued on row 3238 (`--again`): can it be seen from a street or path? A yes, with the spot, puts it live with the pin there. Feedback 3243 is closed `handled`.

@@ -58,7 +58,8 @@ public struct SpeciesNameRow: Codable, Hashable, Sendable {
 /// DISPLAY ONLY. Every key, group, filter and saved value stays our English
 /// common name, so a species keeps one name (hard rule 9) and a Dutch phone
 /// and an English one file the same tree the same way. A species without a
-/// name in the language prints the English, as before.
+/// name in the language prints the Latin, right in every language, as the
+/// website (tree-lang.ts speciesMap) and Android do (2026-12-28).
 public enum SpeciesShown {
     // Behind a lock: a catalogue is built off the main thread while screens
     // read, and a dictionary swapped under a reader is a crash.
@@ -80,6 +81,16 @@ public enum SpeciesShown {
     static func load(_ rows: [SpeciesNameRow], language: String = SpeciesShown.language) {
         var out: [String: String] = [:]
         if language != "en" {
+            // A few species are on file twice, once under their Latin; only
+            // that row may hold the name.
+            var underLatin: [String: String] = [:]
+            for r in rows { if let n = r.s?[language] { underLatin[r.c] = n } }
+            for genus in [true, false] {
+                for r in rows where r.isGenus == genus && !r.l.isEmpty {
+                    let latin = bareLatin(r.l)
+                    out[r.c] = underLatin[latin] ?? latin
+                }
+            }
             for r in rows where r.isGenus { if let n = r.s?[language] { out[r.c] = n } }
             for r in rows where !r.isGenus { if let n = r.s?[language] { out[r.c] = n } }
         }
@@ -92,8 +103,17 @@ public enum SpeciesShown {
     /// "Pedunculate Oak (Quercus robur)" in, "Zomereik (Quercus robur)" out.
     public static func species(_ value: String) -> String {
         guard let open = value.firstIndex(of: "(") else { return name(value) }
-        let common = value[..<open].trimmingCharacters(in: .whitespaces)
-        return name(common) + " " + value[open...]
+        let shown = name(value[..<open].trimmingCharacters(in: .whitespaces))
+        // The Latin stood in for a missing name: once is enough.
+        let inside = value[value.index(after: open)...].prefix { $0 != ")" }
+        if shown == bareLatin(String(inside)) { return shown }
+        return shown + " " + value[open...]
+    }
+
+    /// "Ficus sp." in, "Ficus" out.
+    private static func bareLatin(_ latin: String) -> String {
+        latin.replacingOccurrences(of: #"\s+spp?\.$"#, with: "", options: .regularExpression)
+            .trimmingCharacters(in: .whitespaces)
     }
 }
 

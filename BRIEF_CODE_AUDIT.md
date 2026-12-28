@@ -14,7 +14,7 @@ You review; you never fix. Write only REVIEW.md, data/code-audit.json and one li
   - Website: `git log --since=7.days --stat -- site/src` and the diffs. The scripts a visitor runs live as template strings in site/src/lib/*-js.ts and site/src/lib/map*.ts; read them as JavaScript.
 - A full sweep (the workflow says FULL SWEEP: yes, when the last one is 28 or more days old): the whole iPhone app (ios/AncientTrees/AncientTrees/Screens and Kit), the whole Android app (android/app/src/main/java) and the website's scripts (site/src/lib/*-js.ts, site/src/lib/map*.ts, site/src/components), largest files first.
 - data/code-audit.json first: anything already listed is not reported again, unless it was marked fixed and is back (then it is a regression, say so).
-- The corpus that sets the standard: CLAUDE.md (What this is, How to work, Design-time checks, hard rules), PRODUCT_COPY.md. For an interaction, grep CONVENTIONS.md's `^## ` headings and read only the matching entry.
+- The corpus that sets the standard: CLAUDE.md, rules/building.md, rules/privacy.md, PRODUCT_COPY.md. For an interaction, grep CONVENTIONS.md's `^## ` headings and read only the matching entry.
 
 ## What to look for
 

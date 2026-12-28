@@ -180,6 +180,8 @@ const districtOnly = districtShown && parkLink
   ? districtShown.split(/,\s*/).filter((x) => x.toLowerCase() !== parkLink.name.toLowerCase()).join(", ") || null
   : districtShown;
 const noPhoto = !(photo && photo.url);
+// Only the lists follow the story: no year, no nearby trees, a wide picture.
+const listsUp = !tall && !p.seasonHtml && p.nearby.length === 0 && p.more.length > 0;
 const nearNotesJson = JSON.stringify((p.nearNotes ?? []).slice(0, 12));
 // THE SEASONS ROW (Hidde, 2026-10-31; CONVENTIONS.md "A tree's photographs by
 // season, and the empty season as an ask"). Deciduous trees outside the
@@ -368,6 +370,14 @@ const OWN_WORDS = new Set(["tdy_001"]);
       {storyLong && <button type="button" class="td-story-more" data-more={U.readMore} data-less={U.readLess} hidden>{U.readMore}</button>}
     </div>
 
+    {/* Nothing else to stand under the story: the lists come up to it on a
+        desktop, where the taller column beside it left a hole above them
+        (Hidde, 2026-12-28). A phone keeps them at the foot; CSS shows one. */}
+    {listsUp && (
+      <nav class="td-more-rows td-lists-up" aria-label={U.discoverMore}>
+        {p.more.map((c) => <a href={c.href}>{c.label}<Fragment set:html={icon("caret-right", "bold")} /></a>)}
+      </nav>
+    )}
   </div>
 
     {/* A block of its own since 2026-12-17: on a desktop it stands beside the
@@ -483,7 +493,7 @@ const OWN_WORDS = new Set(["tdy_001"]);
 
   <div class="td-foot">
     {(p.nearby.length > 0 || p.more.length > 0) && (
-      <section class="td-section td-nearby">
+      <section class:list={["td-section", "td-nearby", { "td-lists-low": listsUp }]}>
         {p.nearby.length > 0 && <h2>{U.nearbyTrees}</h2>}
         {p.nearby.length > 0 && (
           <div class="td-near">
