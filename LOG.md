@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session: two new opening photographs, iPhone and Android
+
+- **What changed for people** (iPhone 1.0.10, Android 17): the opening screen shows three photographs in turn. New are the Stanmer Churchyard Yew, a reader's photograph from today and Hidde's own pick, and the Lietzensee Plane in Berlin (CC0, cut from an 8,368 pixel original). The camphor by the fence stays; the camphor with the roots is gone. A new person sees the yew first.
+- The yew is 1,600 pixels high where a big iPhone draws 2,868, so it is a little soft up close, no more than the 1,500 pixel camphor it replaces. Lightened, because it measured 62 of 255.
+- Looked at on the iPhone 17 Pro simulator, all three, and Hidde chose the yew's crop there. Android builds and its cover tests pass; its screen was not looked at.
+
 ## 2026-12-28 session: tonight's release check walks the first tree too
 
 - `release_check.py` names its walks one by one, and FirstTreeWalk (new today) and ListRisesWalk (2026-12-24) were not on the list. Both are now. The check for iPhone 1.0.10 is scheduled for 23:00 tonight on Hidde's yes; the first tree is on main, so its condition is met.

@@ -53,9 +53,10 @@ import kotlin.concurrent.thread
  * last is a device setting (data/cross-device.json hero.index.v1).
  */
 internal object Heroes {
-    private val names = listOf(R.drawable.hero_1, R.drawable.hero_2)
+    private val names = listOf(R.drawable.hero_1, R.drawable.hero_2, R.drawable.hero_3)
     /** The credit a licence obliges us to show; none for CC0 or Unsplash. */
-    // hero_3, General Sherman (CC BY-SA 2.0), out on 2026-12-08: CC 1.0 to 3.0 are off.
+    // General Sherman (CC BY-SA 2.0) went on 2026-12-08: CC 1.0 to 3.0 are off. hero_2, a
+    // reader's Stanmer yew, and hero_3, the Lietzensee plane (CC0), since 2026-12-28.
     private val credits = emptyMap<Int, String>()
     private var current: Int? = null
 

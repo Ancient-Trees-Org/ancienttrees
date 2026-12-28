@@ -59,8 +59,16 @@ import UIKit
 // All three lifted in the midtones (gamma 0.78, out/tmp/hero_lift.py) on the
 // same day: they measured 87 to 95 of 255 and read dark (Hidde). An
 // adaptation, which CC BY-SA allows under the same licence.
+//
+// THREE AGAIN, 2026-12-28 (Hidde: "Ja, zet ze erin"; the yew is his pick):
+//   hero-2  the Stanmer Churchyard Yew (bhm_003), sent by a reader through the
+//           app; the terms let us edit it and use it to tell people about us.
+//           1200 x 1600, so lifted a little soft, as sharp as the Unsplash
+//           camphor (1200 x 1500) it replaced. Gamma 0.66: it measured 62.
+//   hero-3  the Lietzensee Plane, Berlin (ber_016), Leonhard Lenz on Wikimedia
+//           Commons, CC0, cut from a 5584 x 8368 original. Gamma 0.85.
 public enum Heroes {
-    public static let names = ["hero-1", "hero-2"]
+    public static let names = ["hero-1", "hero-2", "hero-3"]
 
     /// The credit a licence obliges us to show, per photograph; nil where the
     /// licence asks for none (our own, Unsplash).
