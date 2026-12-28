@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 session: tonight's release check walks the first tree too
+
+- `release_check.py` names its walks one by one, and FirstTreeWalk (new today) and ListRisesWalk (2026-12-24) were not on the list. Both are now. The check for iPhone 1.0.10 is scheduled for 23:00 tonight on Hidde's yes; the first tree is on main, so its condition is met.
+- The red iOS run of 17:30 was GitHub without a free Mac for one job; its tests passed.
+
 ## 2026-12-28 The first tree opens by itself, for the next iPhone and Android versions
 
 - **iPhone and Android, in the next versions:** after the answer to the location question the map goes out until you and the best tree near you are both in view, and that tree's small card opens: how far, and one sentence why it is special. Further than 30 km it also asks whether you know a tree closer by. Refused: the nicest tree of your country. Closed, it does not come back. The website does not change.

@@ -150,7 +150,7 @@ def ios_stages():
                    refuse_location=SMALL_OLD[1]), 25 * MIN),
         stage("ios-other-walks", "the walks each bug report left behind",
               xcode("test-without-building", SMALL_OLD, only=[
-                  f"{ui}/{w}" for w in ("TreeBarStaysWalk", "BackKeepsPlaceWalk", "CardSwipeUpWalk", "SnackOnCardWalk", "CountryStaysWalk",
+                  f"{ui}/{w}" for w in ("FirstTreeWalk", "ListRisesWalk", "TreeBarStaysWalk", "BackKeepsPlaceWalk", "CardSwipeUpWalk", "SnackOnCardWalk", "CountryStaysWalk",
                                         "FeedRefreshWalk", "LocationAskWalk", "PersonProfileWalk",
                                         "ShareProfileWalk", "ShareOwnPhotoWalk", "PinchPhotoWalk", "PhotoOpensItselfWalk", "TreeMenuWalk", "TreeCardDragWalk", "UndoWalk",
                                         "WantRemoveWalk", "AddTileWalk", "AmbassadorAskWalk",
