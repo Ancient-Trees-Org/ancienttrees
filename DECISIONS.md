@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28: the notifications question gets two more moments
+
+Until now an account was asked once, after the first tree page (2026-12-17, 2026-12-23), and never again. Three days of the first version with it: of 264 people 195 closed our question without reaching Apple's, 39 said yes. Hidde, on the proposal to ask once more right after saving or adding a tree: "ja en eventueel een derde kans?", and "na het uploaden van een boom". So three moments, each at most once per account: the first tree page as before, the first tree you save ("Hear when somebody photographs this tree") and the first tree you add ("Hear when your tree is on the map"). What was just done goes before the general question, which never comes after either. The account keeps which were shown (`push_settings.asked_why`); a server without that column behaves as before. Judge it on yeses per new person, by `why` on the push-allowed event.
+
 ## 2026-12-27: opens of the weekly mail are counted, as a total
 
 Hidde, on reading that opens were left out "on purpose" (a session's choice, never his): "waarom de fuck niet". Offered the total per issue or a count per person, he chose: "Ja, bouw het totaal in". So one number per issue, never who opened it; a count per person needs his word. `seen_pixel()` in scripts/weekly_mail.py.

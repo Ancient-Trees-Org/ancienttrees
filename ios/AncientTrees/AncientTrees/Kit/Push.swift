@@ -6,8 +6,9 @@
 // THE CONVENTION. Apple: ask in a context that makes the reason clear, never at
 // launch. So our own sheet
 // comes first, once somebody is signed in, and Apple's question only after
-// "Continue": closing ours must not spend the one chance iOS gives. Shown once
-// per account, kept on the account (asked_at). One yes turns every kind on.
+// a tap on its button: closing ours must not spend the one chance iOS gives. Three
+// moments, each once per account and kept on the account (asked_why): the first tree
+// page, a saved tree, a tree you added (Why below). One yes turns every kind on.
 //
 // NOTHING IS KEPT ON THE PHONE (hard rule 11). The switches live on the
 // account; the phone's code (Apple's device token) is asked for again at every
@@ -91,6 +92,39 @@ final class Push: NSObject {
     nonisolated static func within(_ bucket: Int, _ share: Int) -> Bool { bucket < share }
     /// The server's word on whether to ask this account at all.
     private(set) var mayAsk = false
+    /// The moments this account was asked at. Nil: the server does not keep them yet
+    /// (supabase/push.sql before 2026-12-28), and then only the general question comes.
+    private(set) var askedWhy: Set<String>?
+    /// What was just saved or added, waiting for its question. In memory only.
+    private(set) var pending: Pending?
+    struct Pending: Equatable { let why: Why; let tree: String; let place: String }
+
+    /// WHEN WE ASK (Hidde, 2026-12-28: "ja en eventueel een derde kans", "na het uploaden
+    /// van een boom"). Of 264 people 74% closed the one question and it never came back,
+    /// while 5 of 16 who had already saved or added a tree said yes, against 25 of 239.
+    enum Why: String { case first, saved, added }
+
+    /// Which question may come now; what was just done goes before the general one.
+    nonisolated static func due(ask: Bool, asked: Set<String>?, pending: Why?) -> Why? {
+        if let pending, let asked, !asked.contains(pending.rawValue) { return pending }
+        return ask ? .first : nil
+    }
+    var due: Why? { Self.due(ask: mayAsk, asked: askedWhy, pending: pending?.why) }
+
+    /// A tree was saved or added by hand (never by a sync).
+    func did(_ why: Why, _ tree: String, _ place: String = "") {
+        guard askedWhy?.contains(why.rawValue) == false, status == .notDetermined else { return }
+        // The test account's walk saves trees for real (SignedInRoundTrip): no question over it.
+        guard ProcessInfo.processInfo.environment["AT_TEST_SESSION"] == nil else { return }
+        pending = Pending(why: why, tree: tree, place: place)
+    }
+    /// -pushask=saved, -pushask=added: that question at once, for a picture of it.
+    static let shows: Pending? = ProcessInfo.processInfo.arguments.lazy
+        .compactMap { $0.hasPrefix("-pushask=") ? Why(rawValue: String($0.dropFirst(9))) : nil }.first
+        .map { $0 == .saved ? .init(why: $0, tree: "The Totteridge Yew", place: "London") : .init(why: $0, tree: "Plane in Amsterdam", place: "") }
+    /// The save was taken back before its question came.
+    func undid(_ why: Why) { if pending?.why == why { pending = nil } }
+
     /// What iOS says about this app's notifications.
     private(set) var status: UNAuthorizationStatus = .notDetermined
     /// A tapped notification waiting for the catalogue (ContentView opens it).
@@ -132,11 +166,11 @@ final class Push: NSObject {
         guard AppSwitches.shared.push else { return }
         status = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
         if Self.faked && ProcessInfo.processInfo.arguments.contains("-pushdenied") { status = .denied }
-        if Self.faked { if on == nil { on = Dictionary(uniqueKeysWithValues: Kind.allCases.map { ($0, true) }); mayAsk = Self.first }; return }
+        if Self.faked { if on == nil { on = Dictionary(uniqueKeysWithValues: Kind.allCases.map { ($0, true) }); mayAsk = Self.first; askedWhy = [] }; return }
         // Signed out, also when the session ended while the app was closed: quiet.
-        guard account.isSignedIn else { on = nil; mayAsk = false; bucket = 100; UIApplication.shared.unregisterForRemoteNotifications(); return }
+        guard account.isSignedIn else { on = nil; mayAsk = false; askedWhy = nil; pending = nil; bucket = 100; UIApplication.shared.unregisterForRemoteNotifications(); return }
         guard let access = await account.freshToken() else { return }
-        if let got = await Self.state(access) { on = got.on; mayAsk = got.ask; bucket = got.bucket; held = got.held }
+        if let got = await Self.state(access) { on = got.on; mayAsk = got.ask; bucket = got.bucket; held = got.held; askedWhy = got.asked }
         if allowed && open { UIApplication.shared.registerForRemoteNotifications() }
     }
 
@@ -166,7 +200,7 @@ final class Push: NSObject {
         if !(await call("set_push_place", body)) { told = .unknown }
     }
 
-    private static func state(_ access: String) async -> (on: [Kind: Bool], ask: Bool, bucket: Int, held: Bool)? {
+    private static func state(_ access: String) async -> (on: [Kind: Bool], ask: Bool, bucket: Int, held: Bool, asked: Set<String>?)? {
         let r = Supa.request("/rest/v1/rpc/push_state", token: access, body: [String: Any]())
         guard let (data, resp) = try? await Net.data(for: r),
               (resp as? HTTPURLResponse)?.statusCode == 200,
@@ -174,9 +208,10 @@ final class Push: NSObject {
         return parse(j)
     }
 
-    nonisolated static func parse(_ j: [String: Any]) -> (on: [Kind: Bool], ask: Bool, bucket: Int, held: Bool) {
+    nonisolated static func parse(_ j: [String: Any]) -> (on: [Kind: Bool], ask: Bool, bucket: Int, held: Bool, asked: Set<String>?) {
         (Dictionary(uniqueKeysWithValues: Kind.allCases.map { ($0, (j[$0.rawValue] as? Bool) ?? true) }),
-         (j["ask"] as? Bool) ?? false, (j["bucket"] as? Int) ?? 100, (j["held"] as? Bool) ?? false)
+         (j["ask"] as? Bool) ?? false, (j["bucket"] as? Int) ?? 100, (j["held"] as? Bool) ?? false,
+         (j["asked"] as? [String]).map(Set.init))
     }
 
     /// One switch: shown at once, put back when the account refuses.
@@ -196,19 +231,23 @@ final class Push: NSObject {
               : String(localized: "Hear when your tree is on the map, or when somebody likes your photo.", comment: "the question before iOS asks to allow notifications")
     }
 
-    /// Our own question was on screen: this account is not asked again.
-    func asked() async {
+    /// Our own question was on screen: this account is not asked for this reason again,
+    /// and after any question the general one never comes.
+    func asked(_ why: Why) async {
         mayAsk = false
-        Measure.event("push-asked")
-        if !Self.faked { _ = await call("push_asked", [:]) }
+        // A server that does not keep the moments yet takes no reason either.
+        let keeps = askedWhy != nil
+        askedWhy?.insert(why.rawValue)
+        Measure.event("push-asked", ["why": why.rawValue])
+        if !Self.faked { _ = await call("push_asked", keeps ? ["p_why": why.rawValue] : [:]) }
     }
 
     /// Apple's question. True when notifications are allowed afterwards.
     @discardableResult
-    func allow() async -> Bool {
+    func allow(_ why: Why? = nil) async -> Bool {
         let yes = (try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound])) ?? false
         status = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
-        Measure.event("push-allowed", ["yes": yes ? "yes" : "no"])
+        Measure.event("push-allowed", ["yes": yes ? "yes" : "no", "why": why?.rawValue ?? "settings"])
         if yes { UIApplication.shared.registerForRemoteNotifications() }
         return yes
     }
@@ -228,7 +267,7 @@ final class Push: NSObject {
     /// session is gone by now; iOS itself stops delivering as well, so a phone
     /// without signal goes quiet too.
     func signedOut() {
-        on = nil; mayAsk = false; bucket = 100; held = false; tapped = nil; told = .unknown; arrivedAt = nil
+        on = nil; mayAsk = false; askedWhy = nil; pending = nil; bucket = 100; held = false; tapped = nil; told = .unknown; arrivedAt = nil
         UIApplication.shared.unregisterForRemoteNotifications()
         guard let t = token else { return }
         token = nil
@@ -362,8 +401,9 @@ final class PushDelegate: NSObject, UIApplicationDelegate {
     }
 }
 
-/// OUR QUESTION, on the root, once per account, when nothing else is up: for who just
-/// signed in after the first tree page they close, else at their next opening, which is
+/// OUR QUESTION, on the root, when nothing else is up: right after a tree was saved or
+/// added (Push.Why, each once per account), and in general once: for who just signed in
+/// after the first tree page they close, else at their next opening, which is
 /// also when an account from before is asked (Hidde, 2026-12-23; it came right after the
 /// wall and the location question). Of new people 77% open a tree in their first hour and
 /// 7% save, collect or add one. Ten of the thirteen apps we read ask in the first session; our own screen first is Strava's,
@@ -376,19 +416,25 @@ struct PushAsk: ViewModifier {
     @State private var shown = false
     /// How long the sheet gets to appear before the ask is given up.
     private static let mustAppearWithin: Duration = .milliseconds(1500)
+    /// Which of the three it is, kept while it is up.
+    @State private var now = Push.shows?.why ?? .first
 
-    private var ready: Bool {
-        !busy && !treeOpen && Push.shared.arrivedAt == nil && Push.shared.open && Push.shared.mayAsk && Push.shared.status == .notDetermined
+    /// The question that may come now. After a save it comes over the tree's page; the
+    /// general one waits until that page is closed.
+    private var due: Push.Why? {
+        guard !busy, Push.shared.open, Push.shared.status == .notDetermined, let why = Push.shared.due else { return nil }
+        return why != .first || (!treeOpen && Push.shared.arrivedAt == nil) ? why : nil
     }
 
     func body(content: Content) -> some View {
         content
             .onChange(of: treeOpen) { was, now in if was && !now { Push.shared.leftATree() } }
-            .task(id: ready) {
-                guard ready else { return }
-                // The map first; a sheet opened meanwhile cancels this.
+            .task(id: due) {
+                guard let why = due, !asking else { return }
+                // The map, or the save itself, first; a sheet opened meanwhile cancels this.
                 try? await Task.sleep(for: .seconds(1.5))
                 guard !Task.isCancelled else { return }
+                now = why
                 shown = false
                 asking = true
                 try? await Task.sleep(for: Self.mustAppearWithin)
@@ -398,16 +444,31 @@ struct PushAsk: ViewModifier {
             .sheet(isPresented: $asking) {
                 BrandSheet(
                     icon: "bell",
-                    title: String(localized: "News about your trees", comment: "title of the question before iOS asks to allow notifications"),
-                    message: Push.shared.promise,
+                    title: title,
+                    message: message,
                     buttons: [
-                        .primary(String(localized: "Continue", comment: "button: go on to iOS's own question"), id: "push-yes") {
+                        .primary(now == .first ? String(localized: "Continue", comment: "button: go on to iOS's own question")
+                                 : String(localized: "Notify me", comment: "button: yes, turn on notifications; iOS's own question follows"), id: "push-yes") {
                             asking = false
-                            Task { await Push.shared.allow() }
+                            Task { await Push.shared.allow(now) }
                         },
-                    ], extra: { PushSample() })
-                .onAppear { shown = true; Task { await Push.shared.asked() } }
+                    ], extra: { PushSample(about: now == .first ? nil : Push.shared.pending ?? Push.shows) })
+                .onAppear { shown = true; Task { await Push.shared.asked(now) } }
             }
+    }
+
+    private var title: String {
+        switch now {
+        case .first: String(localized: "News about your trees", comment: "title of the question before iOS asks to allow notifications")
+        case .saved: String(localized: "Hear when somebody photographs this tree", comment: "title of the question about notifications, right after saving a tree")
+        case .added: String(localized: "Hear when your tree is on the map", comment: "title of the question about notifications, right after adding a tree")
+        }
+    }
+    private var message: String {
+        if now == .first { return Push.shared.promise }
+        return now == .saved && Push.shared.trees
+            ? String(localized: "You can also hear about likes and special trees near you.")
+            : String(localized: "You can also hear when somebody likes your photo.")
     }
 }
 
@@ -415,12 +476,23 @@ struct PushAsk: ViewModifier {
 /// the sender's: push_trees.py's about a real tree for who hears about trees, push_send.py's
 /// "tree" for everybody else.
 private struct PushSample: View {
+    /// The tree just saved or added, or nil for the general question.
+    var about: Push.Pending?
     private var title: String {
+        if about?.why == .saved { return String(localized: "New photo of a tree you saved", comment: "sample notification, as scripts/push_send.py writes it") }
+        if about != nil { return String(localized: "Your tree is on the map", comment: "sample notification, as scripts/push_send.py writes it") }
+        return general
+    }
+    private var general: String {
         Push.shared.trees
             ? String(localized: "Near you: the Totteridge Yew", comment: "sample notification; a real tree of ours in your own country, as scripts/push_trees.py writes it")
             : String(localized: "Your tree is on the map", comment: "sample notification, as scripts/push_send.py writes it")
     }
     private var line: String {
+        if let a = about { return a.place.isEmpty ? a.tree : "\(a.tree), \(a.place)" }
+        return sample
+    }
+    private var sample: String {
         Push.shared.trees
             ? String(localized: "It is thought to be the oldest tree in London.", comment: "sample notification; that same tree's line in data/push-trees.json")
             : String(localized: "The old oak by the church", comment: "sample notification: the tree somebody added")

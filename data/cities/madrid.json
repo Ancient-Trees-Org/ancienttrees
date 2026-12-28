@@ -4,9 +4,9 @@
   "face_tree_id": "mad_010",
   "status": "needs_curation",
   "intro": "Madrid's most remarkable trees are almost all immigrants, brought in by royal gardeners testing whether foreign species could survive freezing winters and scorching, dry summers. A Mexican swamp cypress has outlasted every native tree in the city's most famous park. A Himalayan cedar, an Atlas Mountains cedar, and a Caucasus elm all found the Madrid plateau survivable enough to grow for centuries. Even the city's oldest documented holm oak, one of the few genuinely native species here, grows wild in what was once a royal hunting ground. The region's Catalogue of Singular Trees protects most of them.",
-  "meta_description": "Madrid's remarkable trees are mostly foreign transplants: a Mexican cypress, a Himalayan cedar, a Caucasus elm. Twenty-two, and where to find them.",
+  "meta_description": "Madrid's remarkable trees are mostly foreign transplants: a Mexican cypress, a Himalayan cedar, a Caucasus elm. Twenty-three, and where to find them.",
   "question_answer": "Madrid's oldest dated tree is an olive in Retiro Park, which the city council dates to 1396, about 627 years old. It grew in Carabaña, south-east of the city, and has stood in the Retiro since April 2023. The oldest tree that has grown in Madrid all its life is probably the Ahuehuete, a Montezuma cypress in the Parterre garden, though its age is disputed: legend says it was planted in 1633, while city arborists suggest 200 years or less.",
-  "question_meta": "Madrid's oldest tree is an olive of 1396 in Retiro Park, planted there in 2023; the disputed Mexican cypress of the Parterre and twenty more trees.",
+  "question_meta": "Madrid's oldest tree is an olive of 1396 in Retiro Park, planted there in 2023; the disputed Mexican cypress of the Parterre and twenty-one more trees.",
   "question_context": "The Ahuehuete of the Parterre carries two irreconcilable stories about its own age. Guidebooks and the sign at its base repeat a long-standing claim that it was planted in 1633, during the creation of the Retiro as a royal hunting estate under the Count-Duke of Olivares, which would make it close to 400 years old. Specialists, including technicians from Madrid's own city council, are skeptical: the Parterre garden itself was laid out in 1714, replacing whatever vegetation existed before, and some estimates place the tree's planting after 1814, closer to two centuries old rather than four. Montezuma cypresses are native to Mexican wetlands and can live for millennia in the right conditions, so age alone cannot settle the question from the tree's condition. What is not disputed is the species: a swamp cypress from a country most Madrid residents have never associated with their own most famous park, thriving on the plateau for at least two centuries. Since 2023 the Retiro also holds an olive the city council dates to 1396, now its oldest tree. Getting there: Puerta de Alcala, then a five minute walk into the Parterre garden.",
   "faq": [
     {
@@ -227,6 +227,20 @@
           "note": "Photographed by a reader and sent through the app (2026-11-16); in the strip since 2026-11-17, live first (CONVENTIONS.md 2026-10-24), the look that may make it the lead still to come. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
           "live_first_on": "2026-11-17",
           "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/mad_004-the-bald-cypresses-of-the-crystal-palace-pond-ce81a756.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "ce81a756-bcdd-4d1a-84e2-681988fc7271",
+          "note": "Photographed by a reader and sent through the app (2026-12-25); a viewing pass approved it on 2026-12-28: Bald cypresses standing in the water of the Retiro pond in winter, buttressed bases at the waterline, the ensemble our page maps; which trunk of the group cannot be matched, and nothing speaks against it (23 m from our pin). Species seen: bare deciduous conifers with strongly flared buttressed bases standing in water, fine twig sprays. Fits the description: trunks standing in the pond itself, not on the bank. Beside the photographs on the page: New: two bare cypresses in the pond, the larger with a flared base at the waterline, backlit. Old 1: a cypress in full leaf in the same pond, trunk hidden by hanging foliage. Old 2: a bare slim cypress in the pond before the Palacio de Cristal. Same kind of trees in the same pond; which trunk cannot be told... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
         }
       ]
     },
@@ -271,7 +285,23 @@
         "url": null
       },
       "girth_cm": 405,
-      "height_m": 32
+      "height_m": 32,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mad_005-the-cypress-of-the-royal-botanic-garden-33e7ab80.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "people_shown": true,
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "33e7ab80-b6c9-4168-8116-a2280bddecd3",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: Our Royal Botanic Garden cypress in winter sun: the pale, deeply fluted trunk splitting into many upright stems under a dense conical crown, beside the terrace steps and its label stand. Two visitors stand in front, so it goes behind our lead in the gallery. Species seen: Columnar dark-green cypress foliage, pale fibrous fluted trunk. Fits the description: A very tall Mediterranean cypress far above the people and shrubs around it, on the terrace edge with steps and a railing, the oldest-looking tree in view. Beside the photographs on the page: Both show one tall cypress with a pale grey fluted trunk that breaks low into several upright stems under a dense conical crown, beside a gravel path edged with stone blocks; ours is from further down the path in summer, theirs close up in winter sun. No conflict in habit, height or trunk.. The same trunk by: pale fluted trunk dividing into many upright stems just above head height. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mad_006",
@@ -322,7 +352,23 @@
         "url": null
       },
       "girth_cm": 485,
-      "height_m": 33
+      "height_m": 33,
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mad_006-the-caucasian-elm-of-the-botanic-garden-b5c530d4.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+          "sighting_id": "b5c530d4-cd80-47de-a1db-25a5a64fe2f1",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: A winter view up into the Caucasian zelkova: a short pale smooth trunk fanning into dozens of upright stems, the broom shape typical of Zelkova carpinifolia. A view up the crown that cannot be matched trunk for trunk with our summer lead, so it goes in the gallery behind it. Species seen: Smooth pale grey bark, short trunk breaking into many tight upright stems in a broom-shaped crown, bare in winter: a zelkova. Fits the description: A big old zelkova whose crown fills the frame, the many-stemmed upright habit our recognition line implies. Beside the photographs on the page: Theirs is a bare winter crown seen from close below, ours a summer view from far off with the trunk hidden behind shrubs. Both show one tall tree with a pale trunk and an upright oval-to-broom crown; nothing conflicts, nothing on the trunk can be matched... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "mad_007",
@@ -1037,6 +1083,48 @@
           "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-24 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "mad_023",
+      "name": "The Conifer by the Murillo Statue",
+      "species": "Conifer (Pinophyta)",
+      "location": {
+        "address": "Plaza de Murillo, by the statue of Murillo at the south end of the Museo del Prado, 28014 Madrid",
+        "latitude": 40.412359256335,
+        "longitude": -3.69190438650892,
+        "neighbourhood": "Paseo del Prado"
+      },
+      "story": "A tall conifer stands in the Plaza de Murillo, between the south end of the Prado and the Royal Botanic Garden, rising behind the bronze statue of the painter Bartolomé Esteban Murillo.",
+      "how_to_recognise": "A tall, dense column of dark needles behind the bronze statue of Murillo, its short stiff branches hiding the trunk all the way up; the Himalayan spruce in the same square is open and drooping instead.",
+      "verified_sources": [],
+      "access": "Free, in a public square, open at all hours.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mad_023-conifer-by-the-murillo-statue.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_f4256ac164eadc8da4b08338",
+        "sighting_id": "2d9b44a9-c8e4-4955-bd6a-04ce88ed6445",
+        "people_shown": false,
+        "sign_subject": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-28, through the app); viewed and approved on 2026-12-28: one tall, dense columnar conifer, short stiff branches packed to the tip, rising behind the bronze statue of Murillo on its plinth with the Prado's south facade behind, clear daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "found_by_reader": {
+        "sighting_id": "2d9b44a9-c8e4-4955-bd6a-04ce88ed6445",
+        "date": "2026-12-28"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "2d9b44a9-c8e4-4955-bd6a-04ce88ed6445",
+        "date": "2026-12-28",
+        "note": "The app sent no location kind with this photograph, so the pin is where the reader was, a few tens of metres from the tree; approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-28 reader judge: sent as a photograph of mad_014 (the Himalayan spruce of the Plaza de Murillo, 2d9b44a9-c8e4-4955-bd6a-04ce88ed6445). Both looks, ours and the blind one, see another tree: a dense column of short stiff branches against the open, weeping crown in our Commons photograph (File:Picea del Himalaya.jpg, geotagged 40.412728,-3.691669, about 20 m from our pin). Species left as conifer: fir or spruce, not settled from the photograph. If a source shows this is the Morinda spruce itself and the Commons photograph another tree, fold it into mad_014 (duplicate_of). Photograph viewed: one tall, dense columnar conifer, short stiff branches packed to the tip, rising behind the bronze statue of Murillo on its plinth with the Prado's south facade behind, clear daylight, colour. Published under the closed list for a reader's tree."
     }
   ]
 }

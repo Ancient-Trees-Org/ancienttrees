@@ -2450,7 +2450,8 @@
    "file": "android/app/src/main/java/app/ancienttrees/OneWindow.kt",
    "summary": "Android: the sign-in link opened from a mail app made a second copy of the app; that one was signed in, and the first still asked for a code the link had already used (8 of the 22 phones whose code was refused in two weeks, of 37 that came in through the link)",
    "first_seen": "2026-12-28",
-   "status": "open",
+   "status": "fixed",
+   "fixed_in": "bcca6ce78",
    "found_by": "review",
    "test": "android/app/src/androidTest/java/app/ancienttrees/OneWindowWalk.kt, OneWindowTest.kt"
   }

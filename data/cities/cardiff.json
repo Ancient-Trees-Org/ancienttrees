@@ -469,10 +469,21 @@
       "how_to_recognise": "You can recognise it by the round bed ringed by tarmac it grows in, and by the gap where a major limb came off its north-east side in 2026. It stands directly behind the twin chapels.",
       "story": "For most of its life this cedar went by the wrong name. Cardiff's tree records long called it a Cedar of Lebanon, until the surveyor measured its needles, 2 to 3.6 centimetres long, and found a deodar, the Himalayan cedar.\n\nIt stands in a round bed ringed by tarmac directly behind the twin chapels of Cathays Cemetery, which opened in 1859. The survey puts the tree at about 163 years old in 2020, working from a trunk 4.28 metres round just above the ground, and says that age is consistent with planting when the cemetery was laid out. That is the survey's reasoning rather than a planting record, so the range stays broad, somewhere between 140 and 190 years.\n\nIf the survey is right, the deodar has stood behind those chapels for almost the whole life of the cemetery, through a century and a half of Cardiff burying its dead. At 16 metres it is not tall. What it has is the spot.\n\nIt has not come through untouched. In 2026 it lost a major limb on its north-east side, and the gap is now part of how you will know it. The identification rests on that one survey, so treat it as the surveyor's call. If you know your cedars and disagree, tell us.\n\nWhile you are here, follow the curving path north-west of the chapels to an Austrian pine, 4.10 metres round and 21 metres tall, the Glamorgan champion of its kind in 2020.",
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/crd_009-cathays-cemetery-deodar.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_cb318bef83fdb411f9c5ed2d",
+        "sighting_id": "7b6bf1da-d77b-4d08-854f-38b49caae4dc",
+        "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The Cathays Cemetery deodar in its round bed ringed by tarmac, the whole tree in frame in daylight, with the fresh pale wound where the major limb came off low on the trunk, exactly as the recognition line describes. First photograph this tree has had. Species seen: Cedar with short tufted bluish-green needles on drooping sprays, broad layered crown, dark ridged bark: a deodar. Fits the description: Big multi-limbed cedar in a round planted bed edged by a tarmac path in a cemetery, headstones behind, a freshly cut stub where a large limb came off.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+      },
+      "pin_source": {
+        "kind": "register grid reference",
+        "note": "Cardiff Parks tree table grid reference ST 18243 78634, converted to WGS84. A reader's photograph of 2026-12-28 (sighting 7b6bf1da) shows this tree, but its coordinate came without a location kind (older app build) and lay 249 m from the register's spot, so the register's pin was kept."
       }
     },
     {

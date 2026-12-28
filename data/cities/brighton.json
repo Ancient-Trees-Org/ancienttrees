@@ -241,8 +241,8 @@
       "girth_cm": 389,
       "location": {
         "address": "Queen's Park, in the dog exercise area just above the playground, Brighton",
-        "latitude": 50.8248,
-        "longitude": -0.1268,
+        "latitude": 50.825382,
+        "longitude": -0.126441,
         "neighbourhood": "Queen's Park"
       },
       "story": "The thickest wych elm recorded in Sussex stands in a dog exercise area above a playground. It was 3.89 metres round and 23 metres tall when it was measured in June 2020, and the Tree Register lists it as the county champion.\n\nThe Friends of Queen's Park think it is about 200 years old. Wych elm is the only elm truly native to Britain. Most of England lost its big elms to Dutch elm disease within a generation, but Brighton kept many, and there are more in this corner of the park that are 100 to 150 years old or older.",
@@ -264,7 +264,30 @@
         "height": 1024
       },
       "curation_status": "flagged",
-      "location_precision": "approximate"
+      "location_precision": "confirmed",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bhm_005-the-queen-s-park-champion-wych-elm-82056610.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_118bbdcc945959a2a7172801",
+          "sighting_id": "82056610-9587-435f-a266-946cb5396908",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: A big pale-barked elm in winter on the lawn of Queen's Park, a short flared trunk forking low into upright stems with pollard knuckles; neither look can match a trunk feature to our summer photograph, whose crown hides the fork, and nothing speaks against it (69 m from an approximate pin). Species seen: bare elm: grey finely ridged bark, pollarded heads with dense twiggy regrowth, open-grown habit. Fits the description: a heavy open-grown elm on the grass of the park, thicker in the trunk than the trees behind it. Beside the photographs on the page: New: winter, a stout flared trunk forking at about head height into two or three upright stems, burry growth at the fork, pollarded tips. Old: summer, a short flared pale trunk splitting into about two stems above head height, the fork hidden by leaf. Same build and setting, no conflict, no trunk feature visible in both... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ],
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "82056610-9587-435f-a266-946cb5396908",
+        "moved_m": 69,
+        "date": "2026-12-28",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
+      }
     },
     {
       "id": "bhm_006",

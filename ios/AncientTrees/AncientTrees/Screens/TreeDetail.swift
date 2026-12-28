@@ -626,8 +626,10 @@ struct TreeDetail: View {
             }
         }
         .sheet(isPresented: Binding(get: { savedName != nil }, set: { if !$0 { savedName = nil } }), onDismiss: {
-            // The system share sheet, once this one is gone.
+            // The system share sheet, once this one is gone; without it, the question
+            // about hearing when this tree is on the map (Kit/Push.swift Why).
             if shareAfterSave { shareAfterSave = false; shareMine() }
+            else { Push.shared.did(.added, tree.shownName) }
         }) {
             BrandSheet(
                 // The name under the title, not in it: a tree not yet named

@@ -1,11 +1,11 @@
 {
   "_note": "Spanish overlay for Madrid, hand-written 2026-08-22. The English page takes 98 impressions and zero clicks over the window, so the Spanish title and meta description are the whole bet: they are written around 'arboles singulares', the legal category Spain and the Comunidad de Madrid actually use, rather than a literal rendering of 'ancient trees'. Text only: every coordinate, photo, licence and pin stays in data/cities/madrid.json.",
   "city": "Madrid",
-  "title": "Árboles singulares de Madrid: 22, del Retiro al Prado",
-  "meta_description": "Los 22 árboles más notables de Madrid, casi todos forasteros: el ahuehuete de El Retiro, un cedro del Himalaya, un olmo del Cáucaso. Dónde están y qué ver.",
+  "title": "Árboles singulares de Madrid: 23, del Retiro al Prado",
+  "meta_description": "Los 23 árboles más notables de Madrid, casi todos forasteros: el ahuehuete de El Retiro, un cedro del Himalaya, un olmo del Cáucaso. Dónde están y qué ver.",
   "intro": "Los árboles más notables de Madrid son casi todos forasteros, traídos por jardineros reales que querían saber qué especies aguantaban los inviernos helados y los veranos secos de la meseta. Un ciprés mexicano ha sobrevivido a todos los árboles autóctonos del parque más famoso de la ciudad. Un cedro del Himalaya, un cedro del Atlas y un olmo del Cáucaso llevan aquí uno o dos siglos. Hasta la encina más antigua documentada, de las pocas autóctonas de la lista, creció en lo que era un coto real de caza. El Catálogo Regional de Árboles Singulares protege a la mayoría.",
   "question_title": "¿Cuál es el árbol más antiguo de Madrid? (edad discutida)",
-  "question_meta": "El árbol más antiguo de Madrid es un olivo de 1396 en el Retiro, plantado allí en 2023; el discutido ciprés mexicano del Parterre y veinte árboles más.",
+  "question_meta": "El árbol más antiguo de Madrid es un olivo de 1396 en el Retiro, plantado allí en 2023; el discutido ciprés mexicano del Parterre y veintiún árboles más.",
   "question_answer": "El árbol más antiguo de Madrid por fecha es un olivo del Retiro que el Ayuntamiento data en 1396, con unos 627 años. Creció en Carabaña, al sureste de la ciudad, y está en el parque desde abril de 2023. El más antiguo de los que han crecido siempre en Madrid es probablemente el Ahuehuete, un ciprés de Moctezuma del Jardín del Parterre, aunque su edad está en disputa: la leyenda dice que se plantó en 1633 y los técnicos municipales apuntan a unos 200 años o menos.",
   "question_context": "El Ahuehuete del Parterre arrastra dos versiones de su propio nacimiento que no pueden ser ciertas a la vez. Las guías y el cartel que tiene a los pies repiten una afirmación antigua: que se plantó en 1633, durante la creación del Retiro como finca real de recreo bajo el Conde-Duque de Olivares, lo que le daría cerca de 400 años. Los especialistas, entre ellos técnicos del propio Ayuntamiento, dudan: el Jardín del Parterre se trazó en 1714, sustituyendo a lo que hubiera antes, y algunas estimaciones sitúan la plantación después de 1814, más cerca de dos siglos que de cuatro. Los ahuehuetes son originarios de los humedales mexicanos y pueden vivir milenios en las condiciones adecuadas, así que el estado del árbol por sí solo no zanja nada. Lo que nadie discute es la especie: un ciprés de pantano llegado de un país que casi ningún madrileño asocia con su parque más famoso, creciendo en la meseta desde hace al menos dos siglos. Desde 2023 el Retiro tiene además un olivo que el Ayuntamiento data en 1396, hoy su árbol más antiguo. Cómo llegar: Puerta de Alcalá y cinco minutos a pie hasta el Parterre.",
   "faq": [
@@ -200,6 +200,13 @@
       "access": "Gratuito, en el parque del Retiro, abierto todos los días.",
       "how_to_recognise": "Un olivo bajo y ancho, solo en un césped dentro de un cordón sobre postes cortos, con el tronco corto, hueco y muy acanalado bajo una copa densa de color gris plata.",
       "story": "El Ayuntamiento de Madrid data este olivo en 1396, lo que lo convierte en el árbol más antiguo del Retiro, con unos 627 años. Creció en Carabaña, un pueblo a orillas del Tajuña al sureste de la ciudad, y un vivero familiar de allí lo vendió a Madrid para Un Árbol por Europa, una iniciativa europea de plantación de árboles. Está en el parque desde abril de 2023; según un visitante, sus raíces se prepararon durante dos años antes del traslado. El vivero admite 40 o 50 años arriba o abajo en su edad. Su tronco mide unos tres metros de perímetro, según midió un visitante."
+    },
+    "mad_023": {
+      "name": "La conífera junto a la estatua de Murillo",
+      "species": "Conífera (Pinophyta)",
+      "access": "Gratuito, en una plaza pública, abierta a todas horas.",
+      "how_to_recognise": "Una columna alta y densa de agujas oscuras detrás de la estatua de bronce de Murillo, con ramas cortas y rígidas que tapan el tronco hasta arriba; la picea del Himalaya de la misma plaza es abierta y colgante.",
+      "story": "Una conífera alta se alza en la Plaza de Murillo, entre el extremo sur del Prado y el Real Jardín Botánico, detrás de la estatua de bronce del pintor Bartolomé Esteban Murillo."
     }
   }
 }

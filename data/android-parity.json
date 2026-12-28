@@ -1064,6 +1064,20 @@
     ],
     "owner": null
   },
+  "push-ask-saved": {
+    "status": "in-progress",
+    "differences": [
+      "Not on Android yet (2026-12-28): the question right after a tree is saved (Kit/Push.swift Why). Android asks once, after the first tree page. Owed before Android's next release; the server already keeps the moments for both."
+    ],
+    "owner": null
+  },
+  "push-ask-added": {
+    "status": "in-progress",
+    "differences": [
+      "Not on Android yet (2026-12-28): the question right after a tree is added (Kit/Push.swift Why). Android asks once, after the first tree page. Owed before Android's next release; the server already keeps the moments for both."
+    ],
+    "owner": null
+  },
   "push-ask": {
     "status": "parity",
     "differences": [
