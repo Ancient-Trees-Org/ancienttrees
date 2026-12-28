@@ -5,6 +5,12 @@
 - **The night run on GitHub no longer starts an agent** (Hidde). Mail, photographs, approved batches and the deploy run on every two hours. The reader judge now reads the notes under our trees too, and a note left unread for 12 hours wakes it.
 - **No new trees of our own** unless there is a press appointment. Readers' trees and tips go on as before.
 
+## 2026-12-28 session: New from visitors in the apps shows the tree, never its sign
+
+- **Discover on iPhone and Android, also in the versions people already have:** the tile shows the same photograph the Feed shows for what somebody sent. A sign or people posing never stand for a tree there. It comes with the app's data, so no new version is needed. Checked on all 1,331 sendings (site/src/lib/send-frame.ts; qa `check_a_visitors_tile_shows_the_tree()`).
+- **For Hidde: paste supabase/visitors-skip-signs.sql.** The list then also skips what the Feed hides, so somebody's better photograph of the same visit keeps its place in front.
+- The first tree that opens by itself was meant to skip trees led by a sign or a small tree, but the build dropped those marks; it reads them now.
+
 ## 2026-12-28 session: the Google and mail rules cleaned up
 
 - No product change. Both files now hold only what is true today, checked against the code (Hidde: "Put them live"). The night run and the reader judge read rules/mail.md too. The other files in rules/ still carry replaced rules.

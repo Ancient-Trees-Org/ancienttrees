@@ -5255,6 +5255,51 @@ def check_every_photo_has_its_own_heart():
     return problems
 
 
+def visitors_tile_faults(feed_trees, data_trees):
+    """Where the app feed gives a sending's id to another photograph than the
+    Feed would show for it. `data_trees` is {id: tree} from data/cities."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import feed_publish
+    name = lambda u: (u or "").split("?")[0].rsplit("/", 1)[-1]
+    out = []
+    for t in feed_trees:
+        shots = t.get("photos") or ([t["photo"]] if t.get("photo") else [])
+        tree = data_trees.get(t.get("id")) or {}
+        shown = {name(s.get("url")) for s in shots}
+        pics = [p for p in [tree.get("photo") or {}] + list(tree.get("photos") or []) if name(p.get("url")) in shown]
+        got = {s["sighting"]: name(s.get("url")) for s in shots if s.get("sighting")}
+        seen = set()
+        for p in pics:
+            sid = (p.get("sighting_id") or "")
+            if p.get("source") != "contributor" or not feed_publish.UUID.match(sid) or sid in seen:
+                continue
+            seen.add(sid)
+            best = feed_publish.best_frame(p, pics)
+            want = name(best.get("url")) if best else None
+            if got.get(sid.lower()) != want:
+                out.append("%s: New from visitors in the apps shows %s for a sending, the Feed shows %s"
+                           % (t.get("id"), got.get(sid.lower()), want))
+    return out
+
+
+def check_a_visitors_tile_shows_the_tree():
+    """The apps' New from visitors shows the photograph the Feed would, never a
+    sign (Hidde, 2026-12-28; site/src/lib/send-frame.ts), and the queries
+    behind it skip what the Feed hides. Removing this needs Hidde."""
+    problems = []
+    for f, n in (("supabase/new-from-visitors.sql", 1), ("supabase/visitor-photos.sql", 2),
+                 ("supabase/visitors-skip-signs.sql", 2)):
+        if (ROOT / f).read_text().count("f.key = lower(s.id::text) and f.hidden") != n:
+            problems.append("%s: no longer leaves out what the Feed hides" % f)
+    feed = DIST / "api" / "trees.json"
+    if feed.exists():
+        doc = json.loads(feed.read_text(encoding="utf-8"))
+        data = {t.get("id"): t for path in (ROOT / "data" / "cities").glob("*.json")
+                for t in json.loads(path.read_text(encoding="utf-8")).get("trees", [])}
+        problems += visitors_tile_faults(doc.get("trees", []) if isinstance(doc, dict) else doc, data)
+    return problems
+
+
 def check_the_story_folds_alike():
     """A tree's story folds at the same length on the website, iPhone and
     Android: the numbers in data/story-fold.json (Hidde, 2026-12-22)."""
@@ -6978,6 +7023,7 @@ def main():
         check_the_count_on_the_bell_is_one_look,
         check_every_reader_photo_has_an_owner,
         check_every_photo_has_its_own_heart,
+        check_a_visitors_tile_shows_the_tree,
         check_an_age_is_never_cut_inside_a_number,
         check_one_tree_card,
         check_map_parity_ledger,

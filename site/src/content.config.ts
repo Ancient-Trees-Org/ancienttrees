@@ -54,6 +54,12 @@ const photoFields = z
     // would send photo_takedown.py back to Supabase every night to ask about
     // an account that is already gone.
     unlinked: z.boolean().nullable().optional(),
+    // What the judge saw: a sign, people posing, or the tree small in the
+    // frame. Never the picture that stands for the tree (lib/send-frame.ts,
+    // lib/first-tree.ts, which read them stripped until 2026-12-28).
+    sign_subject: z.boolean().nullable().optional(),
+    people_subject: z.boolean().nullable().optional(),
+    tree_small: z.boolean().nullable().optional(),
   })
   .partial();
 

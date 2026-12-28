@@ -17,6 +17,7 @@
 // every tree so an app can say "we know the park, not the trunk" exactly where
 // the website says it, and a photo carries its licence and attribution so an
 // app cannot show the picture while dropping the credit the licence demands.
+import { sendingIds } from "./send-frame";
 import { ageShort } from "./age-short";
 import { ageFact, ageKnown } from "./tree-facts";
 import { ui } from "./i18n";
@@ -178,7 +179,8 @@ export interface FeedPhoto {
   season: Season | null;
   /** The sightings row a visitor's photograph came from (bare uuid), else
    * null. New from visitors shows the tile with the photograph that row is,
-   * not the tree's lead (Hidde, 2026-11-15). */
+   * not the tree's lead (Hidde, 2026-11-15). On the one photograph that
+   * stands for the sending, never a sign (send-frame.ts, 2026-12-28). */
   sighting: string | null;
   /** The heart on this very picture (photoLikeIds, images.ts), null for a
    * photograph no reader sent. `by` names the sender and is shared by every
@@ -199,6 +201,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
       const shots = usablePhotos(t);
       const p = shots[0] ?? null;
       const likes = photoLikeIds(shots);
+      const sends = sendingIds(shots);
       out.push({
         id: t.id,
         name: t.name,
@@ -256,7 +259,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
         // No `register`: the official register is shown on the website only,
         // in the tree's sources (Hidde, 2026-10-08: remove from the app).
         ...(trips.get(t.id) ? { day_trip: trips.get(t.id) } : {}),
-        photo: resolvePhoto(p, loc.latitude, colourMonths(t), undefined, likes[0]),
+        photo: resolvePhoto(p, loc.latitude, colourMonths(t), undefined, likes[0], sends[0]),
         // MORE THAN ONE PHOTOGRAPH (2026-09-12). Sent only when there IS more
         // than one, so 3000-odd single-photograph trees pay nothing for a
         // feature they do not use, and it carries the FULL set, lead first, so
@@ -270,7 +273,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
         // show and how to credit it, one city wore two faces and four
         // photographs disagreed across the two surfaces.
         ...(shots.length > 1
-          ? { photos: shots.map((x, i) => resolvePhoto(x, loc.latitude, colourMonths(t), heroFrame(p), likes[i])).filter(Boolean) }
+          ? { photos: shots.map((x, i) => resolvePhoto(x, loc.latitude, colourMonths(t), heroFrame(p), likes[i], sends[i])).filter(Boolean) }
           : {}),
         ...(p?.url && isSeasonal(t, loc.latitude) ? { seasonal: true as const } : {}),
         // A mini pin when the map is zoomed out (lib/map.ts miniPin).
@@ -293,7 +296,7 @@ export function feedTrees(cities: CityEntry[]): FeedTree[] {
  *  website does the same with coverSizes. */
 const WIDER_THAN_FRAME = 1.2;
 
-function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: number[], frame?: number, like?: string | null): FeedPhoto | null {
+function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: number[], frame?: number, like?: string | null, sending?: string | null): FeedPhoto | null {
   const dims = photoDims(p);
   const wide = !!(frame && dims.width && dims.width / dims.height / frame > WIDER_THAN_FRAME);
   return p?.url
@@ -346,9 +349,7 @@ function resolvePhoto(p: ReturnType<typeof usablePhoto>, lat: number, colour?: n
       // taken in the tree's best months (Hidde, 2026-10-13).
       taken_month: (p as any).taken_month ?? null,
       season: seasonOfShot(p as any, lat, colour),
-      sighting: (p as any).source === "contributor"
-        ? (String((p as any).sighting_id ?? "").toLowerCase().match(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/)?.[0] ?? null)
-        : null,
+      sighting: sending ?? null,
       // Whose photograph this is, asked of the server by this id (the app's
       // photo credit, Hidde 2026-11-17; supabase/reader-names.sql).
       by: readerPhotoId(p),

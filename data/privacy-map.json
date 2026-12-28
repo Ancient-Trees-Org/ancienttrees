@@ -82,6 +82,9 @@
     "visitor-photos.sql": {
       "phrase": "new photographs from visitors"
     },
+    "visitors-skip-signs.sql": {
+      "phrase": "new photographs from visitors"
+    },
     "feed.sql": {
       "phrase": "new photographs from visitors"
     },
