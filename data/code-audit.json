@@ -2511,8 +2511,10 @@
    "file": "site/src/lib/app-feed.ts",
    "summary": "New from visitors on Discover shows a sign instead of the tree",
    "first_seen": "2026-12-28",
-   "status": "open",
-   "found_by": "hidde"
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "scripts/qa.py check_a_visitors_tile_shows_the_tree()",
+   "fixed_in": "b6908c84d"
   }
  ]
 }
