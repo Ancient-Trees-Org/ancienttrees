@@ -37,6 +37,9 @@ import UIKit
 /// four strings and the shape is the part that must not drift.
 enum Permission: String, Identifiable {
     case location
+    /// Location refused, met at the camera while adding a tree (Hidde, 2026-12-28):
+    /// the same switch, said for this task, with placing it by hand as the way on.
+    case treePlace
     case camera
     case photos
     case notifications
@@ -47,6 +50,7 @@ enum Permission: String, Identifiable {
     var title: String {
         switch self {
         case .location: return String(localized: "Ancient Trees works best with your location turned on")
+        case .treePlace: return String(localized: "Put the tree in the right place")
         case .camera:   return String(localized: "Ancient Trees needs the camera to photograph a tree")
         case .photos:   return String(localized: "Ancient Trees needs your photos to place a tree on the map")
         case .notifications: return String(localized: "Turn on notifications in Settings")
@@ -58,6 +62,8 @@ enum Permission: String, Identifiable {
         switch self {
         case .location:
             return String(localized: "You will see the old trees nearest you and how far each one is, and the map opens where you are standing.")
+        case .treePlace:
+            return String(localized: "With your location on, the tree lands on the map where you take the photo.")
         case .camera:
             return String(localized: "You can photograph the tree in front of you and add it to your collection. You can still pick a photograph you already took.")
         case .photos:
@@ -81,6 +87,7 @@ enum Permission: String, Identifiable {
     var decline: String? {
         switch self {
         case .location: return String(localized: "Keep location off")
+        case .treePlace: return String(localized: "Place it on the map myself")
         case .camera:   return String(localized: "Choose a photo instead")
         case .photos:   return String(localized: "Keep photos off")
         case .notifications: return nil
@@ -90,7 +97,7 @@ enum Permission: String, Identifiable {
     /// The row to look for once Settings opens.
     var path: String {
         switch self {
-        case .location: return String(localized: "Settings › Apps › Ancient Trees › Location")
+        case .location, .treePlace: return String(localized: "Settings › Apps › Ancient Trees › Location")
         case .camera:   return String(localized: "Settings › Apps › Ancient Trees › Camera")
         case .photos:   return String(localized: "Settings › Apps › Ancient Trees › Photos")
         case .notifications: return String(localized: "Settings › Apps › Ancient Trees › Notifications")
@@ -100,6 +107,7 @@ enum Permission: String, Identifiable {
     var identifier: String {
         switch self {
         case .location: return "permission-recovery-location"
+        case .treePlace: return "permission-recovery-tree-place"
         case .camera:   return "permission-recovery-camera"
         case .photos:   return "permission-recovery-photos"
         case .notifications: return "permission-recovery-notifications"
@@ -107,18 +115,28 @@ enum Permission: String, Identifiable {
     }
 }
 
+extension Permission {
+    /// The step before the camera when a new tree's place would be lost: location
+    /// refused, and nothing else says where it stands. Apple's guideline 5.1.1(iv)
+    /// forbids making it a wall, so its second button places the tree by hand. A
+    /// photo from the library never gets it: that phone may be at home by now.
+    static func treePlaceStep(denied: Bool, placeKnown: Bool) -> Bool { denied && !placeKnown }
+}
+
 struct PermissionRecovery: View {
     let permission: Permission
     /// Run when the second button is tapped, for the case where that button is
     /// a route on rather than a refusal. Nil means it only dismisses.
     var onDecline: (() -> Void)? = nil
+    /// Run as Settings opens, so the screen can carry on once they are back.
+    var onSettings: (() -> Void)? = nil
     @Environment(\.dismiss) private var dismiss
 
     /// The one sheet (Kit/BrandSheet.swift, 2026-10-10): it had its own
     /// title weight, a fourth green button and a fixed height of 340.
     private var icon: String {
         switch permission {
-        case .location: "location"
+        case .location, .treePlace: "location"
         case .camera: "camera"
         case .photos: "photo.on.rectangle"
         case .notifications: "bell"
@@ -131,11 +149,12 @@ struct PermissionRecovery: View {
             title: permission.title,
             message: permission.body,
             buttons: [
-                .primary(String(localized: "Open Settings"), id: "permission-open-settings") {
+                .primary(permission == .treePlace ? String(localized: "Turn on location") : String(localized: "Open Settings"), id: "permission-open-settings") {
                     if let u = URL(string: permission == .notifications
                         ? UIApplication.openNotificationSettingsURLString : UIApplication.openSettingsURLString) {
                         UIApplication.shared.open(u)
                     }
+                    onSettings?()
                     dismiss()
                 },
             ] + (permission.decline.map { [.quiet($0, id: "permission-decline") { dismiss(); onDecline?() }] } ?? []),

@@ -153,6 +153,9 @@
     <string name="perm_loc_body">Vous verrez les vieux arbres les plus proches et leur distance, et la carte s\'ouvre là où vous êtes.</string>
     <string name="perm_loc_decline">Laisser la position désactivée</string>
     <string name="perm_loc_path">Paramètres › Applications › Ancient Trees › Autorisations › Position</string>
+    <string name="perm_tree_title">Placez l\'arbre au bon endroit</string>
+    <string name="perm_tree_body">Avec la localisation activée, l\'arbre apparaît sur la carte là où vous prenez la photo.</string>
+    <string name="perm_tree_decline">Le placer moi-même sur la carte</string>
     <string name="perm_cam_title">Ancient Trees a besoin de l\'appareil photo pour photographier un arbre</string>
     <string name="perm_cam_body">Vous pouvez photographier l\'arbre devant vous et l\'ajouter à votre collection. Vous pouvez aussi choisir une photo déjà prise.</string>
     <string name="perm_cam_decline">Choisir plutôt une photo</string>

@@ -153,6 +153,9 @@
     <string name="perm_loc_body">Du siehst die alten Bäume in deiner Nähe und wie weit jeder entfernt ist, und die Karte öffnet sich dort, wo du stehst.</string>
     <string name="perm_loc_decline">Standort aus lassen</string>
     <string name="perm_loc_path">Einstellungen › Apps › Ancient Trees › Berechtigungen › Standort</string>
+    <string name="perm_tree_title">Setz den Baum an die richtige Stelle</string>
+    <string name="perm_tree_body">Mit eingeschaltetem Standort landet der Baum dort auf der Karte, wo du das Foto machst.</string>
+    <string name="perm_tree_decline">Selbst auf der Karte platzieren</string>
     <string name="perm_cam_title">Ancient Trees braucht die Kamera, um einen Baum zu fotografieren</string>
     <string name="perm_cam_body">Du kannst den Baum vor dir fotografieren und deiner Sammlung hinzufügen. Du kannst auch ein Foto wählen, das du schon gemacht hast.</string>
     <string name="perm_cam_decline">Stattdessen ein Foto wählen</string>

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session with Hidde: location off is told before the camera, on both phones
+
+- Somebody whose location is off and who photographs a new tree went to the map afterwards without a word about why. Now a step comes first: "Put the tree in the right place", with "Turn on location" and "Place it on the map myself". Back from Settings with location on, the camera opens by itself.
+- Not a wall, because Apple's guideline 5.1.1(iv) forbids that. Not for photos from the library: the phone may be somewhere else by then.
+- On Android the camera used to open together with the location question; the question now comes first. The phone's own location switch being off gets the same step. In the next version of both apps.
+
 ## 2026-12-28, mail: one mailbox under two spellings counts as one person
 
 - A first mail went to somebody we had already written with, because the address on their site carries a +tag and every check compared addresses letter by letter. `mailer.plain()` now drops the tag (and the dots at Gmail); the never-twice check, the week's rest and the do-not-contact list in outreach_send.py read it. scripts/test_mail_twice.py.

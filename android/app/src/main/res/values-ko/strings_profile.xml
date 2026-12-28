@@ -152,6 +152,9 @@
     <string name="perm_loc_body">가까운 곳의 오래된 나무와 그곳까지의 거리를 볼 수 있고, 지도가 지금 있는 곳에서 열려요.</string>
     <string name="perm_loc_decline">위치 켜지 않기</string>
     <string name="perm_loc_path">설정 › 앱 › Ancient Trees › 권한 › 위치</string>
+    <string name="perm_tree_title">나무를 정확한 위치에 표시하세요</string>
+    <string name="perm_tree_body">위치를 켜면 사진을 찍은 곳에 나무가 지도에 표시돼요.</string>
+    <string name="perm_tree_decline">직접 지도에 표시하기</string>
     <string name="perm_cam_title">나무 사진을 찍으려면 카메라 접근 권한이 필요해요</string>
     <string name="perm_cam_body">눈앞의 나무를 찍어 컬렉션에 추가할 수 있어요. 이미 찍은 사진을 고를 수도 있어요.</string>
     <string name="perm_cam_decline">대신 사진 선택하기</string>

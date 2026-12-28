@@ -153,6 +153,9 @@
     <string name="perm_loc_body">You will see the old trees nearest you and how far each one is, and the map opens where you are standing.</string>
     <string name="perm_loc_decline">Keep location off</string>
     <string name="perm_loc_path">Settings › Apps › Ancient Trees › Permissions › Location</string>
+    <string name="perm_tree_title">Put the tree in the right place</string>
+    <string name="perm_tree_body">With your location on, the tree lands on the map where you take the photo.</string>
+    <string name="perm_tree_decline">Place it on the map myself</string>
     <string name="perm_cam_title">Ancient Trees needs the camera to photograph a tree</string>
     <string name="perm_cam_body">You can photograph the tree in front of you and add it to your collection. You can still pick a photograph you already took.</string>
     <string name="perm_cam_decline">Choose a photo instead</string>
