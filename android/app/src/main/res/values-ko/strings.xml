@@ -45,6 +45,7 @@
     <string name="delete_body">이메일 주소와 컬렉션이 삭제돼요. 되돌릴 수 없어요.</string>
     <string name="delete">삭제</string>
     <string name="delete_failed">처리하지 못했어요. 아무것도 삭제되지 않았어요. 다시 시도하거나 info@ancienttrees.app으로 메일을 보내 주시면 직접 처리해 드릴게요.</string>
+    <string name="delete_unclear">명확한 응답을 받지 못해 계정이 삭제되었는지 알 수 없어요. 다시 시도하거나 info@ancienttrees.app으로 메일을 보내 주시면 확인해 드릴게요.</string>
     <string name="cancel">취소</string>
     <string name="problem_not_email">올바른 이메일 주소가 아닌 것 같아요.</string>
     <string name="problem_send">지금은 보내지 못했어요. 잠시 후 다시 시도하세요.</string>

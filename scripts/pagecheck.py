@@ -1085,6 +1085,60 @@ def walk_stays_signed_in(browser, base):
                 pass
 
 
+def walk_delete_account(browser, base):
+    """What Settings says after Delete account is what the server knows (a
+    reader, 2026-12-28, was told it failed over an account that was gone)."""
+    import json
+    cors = {"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*"}
+    user = {"id": "00000000-0000-0000-0000-000000000000", "email": "walk@example.org"}
+    gone = {"code": 403, "error_code": "user_not_found"}
+    bad = []
+    for what, delete, after, want, signed_in in (
+            ("the delete's answer got lost", None, (403, gone), "Your account is deleted", False),
+            ("the server refused and still has it", 500, (200, user), "Deletion failed", True),
+            ("no answer at all", None, None, "No clear answer", True)):
+        ctx = browser.new_context(viewport={"width": 375, "height": 740})
+        try:
+            _pretend_account(ctx, [])
+            tried = []
+
+            def reply(route, status, body):
+                route.fulfill(status=status, content_type="application/json", headers=cors, body=json.dumps(body))
+
+            def on_delete(route):
+                if route.request.method == "OPTIONS":
+                    return reply(route, 200, {})
+                tried.append(1)
+                return route.abort() if delete is None else reply(route, delete, {})
+
+            def on_user(route):
+                if not tried or route.request.method == "OPTIONS":
+                    return reply(route, 200, user)
+                return route.abort() if after is None else reply(route, *after)
+            ctx.route("**/rest/v1/rpc/delete_user", on_delete)
+            ctx.route("**/auth/v1/user", on_user)
+            ctx.route("**/storage/v1/**", lambda route: reply(route, 200, {}))
+            page = ctx.new_page()
+            page.goto(base + "/account/settings", wait_until="domcontentloaded", timeout=LOAD_MS)
+            page.wait_for_function("() => window.atCollection && window.atRenew", timeout=10000)
+            page.wait_for_timeout(1000)
+            page.locator("#del-open").click()
+            page.locator("#del-confirm").fill("DELETE")
+            page.locator("#del-acct").click()
+            try:
+                page.get_by_text(want).first.wait_for(state="visible", timeout=6000)
+            except Exception:
+                bad.append("%s: the page did not say '%s'" % (what, want))
+            kept = page.evaluate("() => !!localStorage.getItem('ancienttrees_session')")
+            if kept != signed_in:
+                bad.append("%s: %s" % (what, "still signed in" if kept else "signed out"))
+        except Exception as e:
+            bad.append("%s: the walk stopped: %s" % (what, str(e).splitlines()[0][:160]))
+        finally:
+            ctx.close()
+    return bad
+
+
 def walk_app_mail_link(browser, base):
     """The link in the app's sign-in mail goes back to the app (2026-12-27).
     The page used to spend it at once and signed people in on the website,
@@ -1227,6 +1281,14 @@ def run_hand_walks(browser, base, failures):
         print("  FAIL  stays signed in: %s" % one)
     if not what:
         print("  ok    stays signed in: an open tab, two tabs, sign out here only")
+    what = walk_delete_account(browser, base)
+    if what:
+        what = walk_delete_account(browser, base)
+    for one in what:
+        failures.append(("/account/settings", "delete account", "phone", one))
+        print("  FAIL  delete account: %s" % one)
+    if not what:
+        print("  ok    delete account: gone, still there and no answer each say so")
     what = walk_open_in_app(browser, base)
     if what:
         what = walk_open_in_app(browser, base)

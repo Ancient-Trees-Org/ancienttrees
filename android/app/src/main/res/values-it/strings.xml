@@ -45,6 +45,7 @@
     <string name="delete_body">Elimineremo il tuo indirizzo email e la tua collezione. L\'operazione non può essere annullata.</string>
     <string name="delete">Elimina</string>
     <string name="delete_failed">Non ha funzionato. Non è stato eliminato nulla. Riprova, oppure scrivi a info@ancienttrees.app e lo faremo a mano.</string>
+    <string name="delete_unclear">Non abbiamo ricevuto una risposta chiara, quindi non sappiamo se il tuo account è stato eliminato. Riprova, oppure scrivi a info@ancienttrees.app e controlleremo.</string>
     <string name="cancel">Annulla</string>
     <string name="problem_not_email">Non sembra un indirizzo email.</string>
     <string name="problem_send">Non siamo riusciti a inviarlo adesso. Riprova tra un minuto.</string>

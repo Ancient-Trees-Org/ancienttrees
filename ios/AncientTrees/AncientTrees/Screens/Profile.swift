@@ -65,7 +65,7 @@ struct ProfileView: View {
     @State private var confirmingSignOut = false   // -signoutask: launchSheet below
     /// A second tap used to start a second upload of everything. See below.
     @State private var signingOut = false
-    @State private var deleteFailed = false
+    @State private var deletion: Account.Deletion?
     @State private var showingAccount = false
     @State private var showingLegal = false
     /// The maps app Take me there opens, empty while nobody has answered. Same
@@ -714,10 +714,15 @@ struct ProfileView: View {
                     .disabled(!mayDelete)
                     .opacity(mayDelete ? 1 : 0.5)
                     .accessibilityIdentifier("delete-confirm-button")
-                if deleteFailed {
+                if deletion == .kept {
                     Text("That did not work. Nothing was deleted. Try again, or write to info@ancienttrees.app and we will do it by hand.")
                         .font(.footnote).foregroundStyle(Brand.dangerText)
                         .fixedSize(horizontal: false, vertical: true)
+                } else if deletion == .unclear {
+                    Text("We got no clear answer, so we do not know whether your account was deleted. Try again, or write to info@ancienttrees.app and we will check.")
+                        .font(.footnote).foregroundStyle(Brand.dangerText)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("delete-unclear")
                 }
             }
             .padding(20)
@@ -733,7 +738,7 @@ struct ProfileView: View {
                     buttons: [
                         .destructive(String(localized: "Delete", comment: "button: delete the account"), id: "delete-final") {
                             confirmingDelete = false
-                            Task { deleteFailed = !(await account.deleteAccount()) }
+                            Task { deletion = await account.deleteAccount() }
                         },
                         .secondary(String(localized: "Cancel"), id: "delete-cancel") { confirmingDelete = false },
                     ])
