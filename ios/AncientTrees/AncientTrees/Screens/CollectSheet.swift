@@ -130,6 +130,8 @@ struct CollectSheet: View {
     @State private var library = false
     /// Which permission the recovery sheet is explaining, nil when it is shut.
     @State private var refused: Permission?
+    /// They left for Settings from the location step: back with it on, the camera opens.
+    @State private var awaitingLocation = false
     @State private var fix: Fix = .device
     /// When the photograph was taken, when the photograph says. Nil for the
     /// camera path, where it is now by definition.
@@ -501,7 +503,12 @@ struct CollectSheet: View {
             // The camera's second button is the route on rather than a refusal,
             // so declining here opens the library and the task still finishes.
             PermissionRecovery(permission: which,
-                               onDecline: which == .camera ? { openLibrary(forSign: forSign) } : nil)
+                               onDecline: which == .camera ? { openLibrary(forSign: forSign) }
+                                   : which == .treePlace ? { openCamera(placeMyself: true) } : nil,
+                               onSettings: which == .treePlace ? { awaitingLocation = true } : nil)
+        }
+        .onChange(of: location.denied) { _, denied in
+            if !denied, awaitingLocation { openCamera() }
         }
         .fullScreenCover(isPresented: $library) {
             LibraryPicker(limit: forSign ? 1 : 1 + Sightings.maxExtras) { p in
@@ -841,7 +848,7 @@ struct CollectSheet: View {
             : String(localized: "Your photograph does not say where it was taken, so search for a place or address, then drag the map until the pin sits on the tree.")
     }
 
-    private func openCamera(forSign: Bool = false) {
+    private func openCamera(forSign: Bool = false, placeMyself: Bool = false) {
         // Sign in before the camera, never after the photograph (Hidde,
         // 2026-10-12). ContentView already asks before this sheet opens; this
         // catches a session that ended while it was up.
@@ -852,7 +859,15 @@ struct CollectSheet: View {
         // observation, not at launch). The fix arrives while the camera is
         // open; if it does not, `route` asks for the pin instead of guessing.
         if !location.known && !location.denied { location.ask() }
-        if CameraPicker.isRefused { refused = .camera } else { camera = true }
+        awaitingLocation = false
+        if CameraPicker.isRefused {
+            refused = .camera
+        } else if !placeMyself, Permission.treePlaceStep(denied: location.denied,
+                                                         placeKnown: forSign || known != nil || droppedAt != nil) {
+            refused = .treePlace
+        } else {
+            camera = true
+        }
     }
 
     private func openLibrary(forSign: Bool = false) {

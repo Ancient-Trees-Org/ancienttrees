@@ -48,6 +48,8 @@ struct CollectView: View {
     @State private var photoCamera = false
     @State private var photoLibrary = false
     @State private var photoRefused: Permission?
+    /// As CollectSheet: back from Settings with location on, the camera opens.
+    @State private var awaitingLocation = false
     @State private var pendingShot: UIImage?
     @State private var pendingPicked: LibraryPicker.Picked?
     /// OPENS ON YOUR OWN TREES, not on the wishlist (Hidde, 2026-08-26: "ik
@@ -442,7 +444,12 @@ struct CollectView: View {
         }
         .sheet(item: $photoRefused) { which in
             PermissionRecovery(permission: which,
-                               onDecline: which == .camera ? { photoLibrary = true } : nil)
+                               onDecline: which == .camera ? { photoLibrary = true }
+                                   : which == .treePlace ? { photoCamera = true } : nil,
+                               onSettings: which == .treePlace ? { awaitingLocation = true } : nil)
+        }
+        .onChange(of: location.denied) { _, denied in
+            if !denied, awaitingLocation { addPhoto(library: false) }
         }
     }
 
@@ -1225,7 +1232,14 @@ struct CollectView: View {
         let open = {
             if library { photoLibrary = true; return }
             if !location.known && !location.denied { location.ask() }
-            if CameraPicker.isRefused { photoRefused = .camera } else { photoCamera = true }
+            awaitingLocation = false
+            if CameraPicker.isRefused {
+                photoRefused = .camera
+            } else if Permission.treePlaceStep(denied: location.denied, placeKnown: false) {
+                photoRefused = .treePlace
+            } else {
+                photoCamera = true
+            }
         }
         if account.isSignedIn { open() } else { nudge.require(.addTree, from: "my_trees", then: open) }
     }

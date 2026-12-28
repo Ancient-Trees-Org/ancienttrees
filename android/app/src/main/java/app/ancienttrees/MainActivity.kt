@@ -478,6 +478,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         choosing = app.ancienttrees.ui.PendingPick(about = t.name, knownTree = t.id)
         library()
     }
+    val locationStep = app.ancienttrees.ui.rememberLocationStep()
     /** My trees' empty state: the camera or the library straight away, no tree in mind. */
     fun addAny(fromLibrary: Boolean) {
         if (!signedInNow()) {
@@ -491,8 +492,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             choosing = app.ancienttrees.ui.PendingPick()
             library()
         } else {
-            addingAny = true
-            runCatching { camera.launch(shot) }.onFailure { addingAny = false }
+            locationStep.before(launch.at != null) {
+                addingAny = true
+                runCatching { camera.launch(shot) }.onFailure { addingAny = false }
+            }
         }
     }
     fun collect(t: Tree) {

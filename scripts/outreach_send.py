@@ -202,8 +202,9 @@ def main():
     day_cap = DAILY_CAP
     if batch.get("daily_cap") and batch.get("daily_cap_ok"):
         day_cap = int(batch["daily_cap"])
-    already = {s["to"].lower() for s in sent_log["sent"]}
+    already = {mailer.plain(s["to"]) for s in sent_log["sent"]}
     dnc = {a.lower().strip() for a in sent_log.get("do_not_contact", [])}
+    dnc |= {mailer.plain(a) for a in dnc if not a.startswith("@")}
 
 
     held = why_held(batch)
@@ -316,11 +317,11 @@ def main():
         # because the point is that somebody thought about it rather than
         # typed past a guard. The reason is stored with the send, so the log
         # says why every repeat happened.
-        if to.lower() in already:
+        if mailer.plain(to) in already:
             why = (m.get("resend_reason") or "").strip()
             if len(why.split()) < 5:
                 prior = next((s2.get("date") for s2 in reversed(sent_log["sent"])
-                              if (s2.get("to") or "").lower() == to.lower()), "?")
+                              if mailer.plain(s2.get("to")) == mailer.plain(to)), "?")
                 results.append(
                     f"SKIP  {label}: {to} was already mailed on {prior}. To write "
                     f"again on purpose, add a resend_reason of at least five "
@@ -348,7 +349,7 @@ def main():
         # batch on purpose. An entry here is permanent and beats every other
         # rule in this file, including a deliberate re-send. Domains are
         # allowed ("@example.org") for an organisation that asks as a whole.
-        if to.lower() in dnc or ("@" + to.lower().split("@")[-1]) in dnc:
+        if to.lower() in dnc or mailer.plain(to) in dnc or ("@" + to.lower().split("@")[-1]) in dnc:
             results.append(f"SKIP  {label}: {to} is on the do-not-contact list, "
                            f"which is never overridden")
             continue

@@ -553,12 +553,21 @@ struct WhenPermissionIsRefused {
     /// than our own page (2026-08-30). Somebody who lands at the top of Settings
     /// with no path is four steps from the switch and knows none of them.
     @Test func everyExplanationSaysWhereTheSettingIs() {
-        for which in [Permission.location, .camera, .photos] {
+        for which in [Permission.location, .treePlace, .camera, .photos] {
             #expect(which.path.hasPrefix("Settings"))
             #expect(which.path.contains("Ancient Trees"))
             #expect(!which.title.localizedCaseInsensitiveContains("denied"),
                     "the title blamed the person instead of naming what the app cannot do")
         }
+    }
+
+    /// The location step goes before the camera only when the tree's place would be
+    /// lost (Hidde, 2026-12-28), and never blocks: its second button is the way on.
+    @Test func theLocationStepComesOnlyWhenNothingSaysWhereTheTreeStands() {
+        #expect(Permission.treePlaceStep(denied: true, placeKnown: false))
+        #expect(!Permission.treePlaceStep(denied: true, placeKnown: true))
+        #expect(!Permission.treePlaceStep(denied: false, placeKnown: false))
+        #expect(Permission.treePlace.decline != nil)
     }
 
     /// A photograph's own coordinate survives a refused location perfectly well,

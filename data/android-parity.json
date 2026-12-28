@@ -1102,7 +1102,8 @@
   "refused": {
     "status": "parity",
     "differences": [
-      "The path line names Android's own Settings path (Settings › Apps › Ancient Trees › Permissions › Location), and Open Settings lands on the app's own page there (forced)."
+      "The path line names Android's own Settings path (Settings › Apps › Ancient Trees › Permissions › Location), and Open Settings lands on the app's own page there (forced).",
+      "The location step before the camera also comes when the phone's own location switch is off, and then opens that switch's page with no path line; iOS reports that switch as a refusal, so there it is the same case (forced)."
     ],
     "owner": null
   },

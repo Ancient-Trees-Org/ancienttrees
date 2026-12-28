@@ -117,6 +117,16 @@ class CollectRulesTest {
         assertTrue(CollectRules.isFar(lat, lng, km1))
     }
 
+    // Hidde, 2026-12-28: location off is told before the camera, never as a wall.
+    @org.junit.Test fun locationOffIsToldBeforeTheCameraButNotRightAfterANo() {
+        val camera = CollectRules.LocationStep.CAMERA
+        val sheet = CollectRules.LocationStep.SHEET
+        org.junit.Assert.assertEquals(camera, CollectRules.locationStep(allowed = true, switchedOn = true, justAnswered = true))
+        org.junit.Assert.assertEquals(camera, CollectRules.locationStep(allowed = false, switchedOn = true, justAnswered = true))
+        org.junit.Assert.assertEquals(sheet, CollectRules.locationStep(allowed = false, switchedOn = true, justAnswered = false))
+        org.junit.Assert.assertEquals(sheet, CollectRules.locationStep(allowed = true, switchedOn = false, justAnswered = true))
+    }
+
     // Report 2026-11-28: location on, the place step opened on Amsterdam.
     @org.junit.Test fun aPlaceStepOpenedBeforeTheFixMovesToThePersonWhenItArrives() {
         org.junit.Assert.assertTrue(CollectRules.followFix(onPlaceStep = true, openedBlind = true, located = true, movedByHand = false))

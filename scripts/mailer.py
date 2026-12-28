@@ -117,16 +117,27 @@ def note_sent(to, subject):
         print(f"mailer: could not note the send on the shared list ({type(e).__name__})")
 
 
+def plain(addr):
+    """One mailbox, one spelling: without a +tag, and without dots at Gmail.
+    2026-12-28: somebody we had already written with got a first mail at
+    their address with a +tag, because every check compared the address letter by letter."""
+    name, at, dom = (addr or "").strip().lower().partition("@")
+    name = name.split("+")[0] or name
+    if dom in ("gmail.com", "googlemail.com"):
+        name = name.replace(".", "")
+    return name + at + dom
+
+
 def last_sent(addr, days=RECENT_DAYS):
     """The latest logged mail to this address within `days`, or None. A missing
     log answers None: the routes that send pull it first (nightly.yml)."""
-    addr = (addr or "").strip().lower()
+    addr = plain(addr)
     try:
         sent = json.load(open(SENT_LOG, encoding="utf-8")).get("sent", [])
     except (OSError, ValueError):
         return None
     since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
-    hits = [s for s in sent if (s.get("to") or "").strip().lower() == addr and (s.get("date") or "") >= since]
+    hits = [s for s in sent if plain(s.get("to")) == addr and (s.get("date") or "") >= since]
     return max(hits, key=lambda s: s.get("date") or "") if hits else None
 
 
