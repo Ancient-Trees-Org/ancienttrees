@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run, fourth attempt: housekeeping only
+
+- No product change. Pulled, no claims standing, `leads.py --ready` 0, health.py rung 2 clear (one orange web error type, not rung 2). Deleted the bos_046 entry from data/research/boston-common-verified.json: the tree was removed in July 2026 and its record sits in data/leads/boston.json, so `passcheck.py --pending` no longer offers it. What is left is Taiwan and wxf_001 (pin in Bunclody, needs a verify pass, own research paused). Shipped 0 trees; nothing broken.
+
 ## 2026-12-28 night run, third attempt: nothing to do, no changes
 
 - Claims none, READY 0, health clear. `passcheck.py --pending`: the one unmerged entry, wxf_001, is held because its pin is in Bunclody and not Wexford town, so it needs a verify pass and own research is paused. The rest are stale or duplicate files. recognise --stuck none; pagegaps only species, which are cut. No dispatch.
