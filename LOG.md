@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run (fourth attempt): same finding, nothing to do on the ladder
+
+- Shipped no trees. Pulled, no claims standing, 0 READY leads, health.py clear, reader backlog empty. `passcheck.py --pending` minus the stale files lists only duplicates of live trees and id clashes (alpujarras-rediam, bristol, canada-east-dec24, cardiff, coimbra, cordoba-rediam, croatia-central-dalmatia), so the 473 "awaiting a writer" are not writable. Own research stays paused. Not done: folding those duplicates into leads and deleting stale research files, which is cleanup for a session with time.
+
 ## 2026-12-28 night run (third attempt): still nothing to do on the ladder
 
 - Shipped no trees. Pulled, no claims standing, 0 READY leads, health.py clear, reader backlog empty, reader_words and recognise --stuck empty. The "awaiting a writer" shelf (473) is stale files or duplicates of live trees (passcheck --pending). The one open BUG row (Perth count, Android) waits on Hidde's answer. enrich --next names 7 cities off the roster, not dispatched under the kept-set rule.
