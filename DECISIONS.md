@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28: the first tree opens by itself, on both phones
+
+PRODUCT_TODO 22: people who allowed their location still left without opening a tree. Hidde was shown two ways on 21 December: A, only zoom out until trees are in view; B, zoom out and open the card of the best tree. He chose B ("B: uitzoomen, en de mooiste boom gaat vanzelf open lijkt me goed"). A week later the card had become AllTrails' small one, he saw it again on that, clickable, and said "ja voer dit door bij android en ios ben met beide met een release bezig lijkt me mooi". So: both phones, in the next versions. The website is not in that yes and stays as it is. The sign-in wall stays, and no trees are added per village for it. The first-choice photographs were all looked at: 69 trees are never the first (data/first-tree.json `never`), because their picture does not make somebody want to go; a photograph marked `tree_small` or `sign_subject` never is either. The rule and what other apps do: CONVENTIONS.md "The first tree opens by itself".
+
 ## 2026-12-28: the notifications question gets two more moments
 
 Until now an account was asked once, after the first tree page (2026-12-17, 2026-12-23), and never again. Three days of the first version with it: of 264 people 195 closed our question without reaching Apple's, 39 said yes. Hidde, on the proposal to ask once more right after saving or adding a tree: "ja en eventueel een derde kans?", and "na het uploaden van een boom". So three moments, each at most once per account: the first tree page as before, the first tree you save ("Hear when somebody photographs this tree") and the first tree you add ("Hear when your tree is on the map"). What was just done goes before the general question, which never comes after either. The account keeps which were shown (`push_settings.asked_why`); a server without that column behaves as before. Judge it on yeses per new person, by `why` on the push-allowed event.
