@@ -9900,6 +9900,25 @@
     "species": "Scots Pine"
    }
   },
+  "fde36f4f-a94d-40b5-bacb-8596bf14f675": {
+   "seen_at": "2026-12-28T21:17:08",
+   "tree": "tauranga/tgr_004",
+   "values": {
+    "age": "Around 500 years old",
+    "girth_cm": 1445,
+    "lat": -37.640977,
+    "lng": 176.186112,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "The Pitau Road Pohutukawa",
+    "note": "292759997123e730",
+    "species": "Pohutukawa"
+   }
+  },
   "fe8fc7e4-9e16-48b5-96c0-e8c2af7a020b": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "toronto/tro_007",

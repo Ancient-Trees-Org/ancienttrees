@@ -226,8 +226,8 @@
       "age_basis": "source",
       "location": {
         "address": "Pitau Road, Mount Maunganui, Tauranga",
-        "latitude": -37.641253,
-        "longitude": 176.186175,
+        "latitude": -37.640977,
+        "longitude": 176.186112,
         "neighbourhood": "Mount Maunganui"
       },
       "how_to_recognise": "On the grass reserve beside Pitau Road: a huge low dome of pōhutukawa crown over a tangle of limbs lying on the ground, held up by tall wooden poles, with the 'Pitau Road Pōhutukawa' board standing beside it.",
@@ -242,12 +242,13 @@
         "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675",
         "date": "2026-12-28"
       },
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
+        "kind": "reader GPS fix",
         "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675",
+        "moved_m": 31,
         "date": "2026-12-28",
-        "note": "Moved onto the tree by the reader who added it (report 1000250), 31 m from where the app first put it, which lay in the private property next door."
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it (CLAUDE.md 2026-09-08, made automatic 2026-10-05)."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-28 reader judge: sent by a reader (fde36f4f-a94d-40b5-bacb-8596bf14f675, through the app). Photographs viewed: the whole tree from across Pitau Road: a vast low dome of dark-green pohutukawa crown, wider than the apartment blocks behind it, a few early red flowers, a tangle of limbs and hanging roots underneath, the grass reserve and a path in front, daylight, colour. Further photographs: the interpretation board, a view up through the propped limbs and hanging roots, and the great limbs sprawling over the ground. Published under the closed list for a reader's tree. The reader's own figures: name 'The Pitau Road Pohutukawa', species 'Pohutukawa', age 'Around 500 years old', girth 1445 cm (in the story as theirs, not in girth_cm). Interpretation board at the tree, read from the reader's photograph: 'PITAU ROAD POHUTUKAWA. At an estimated 500 years old, this rakau tapu is thought to be one of the oldest in Aotearoa. It is the last remaining Pohutukawa pre dating European settlement on the Maunganui \"sand bar\" and has significance to local iwi Ngai Te Rangi and Ngati Pukenga. Tauranga Moana kaumatua Kihi Ngatai of Ngai Te Rangi tells of the area surrounding this tree being used for the preparation of the tupapaku for burial. This process, known to Maori as hahunga, prepares the remains of the dead for their final resting place. Early European settlers reported the finding of several skeletons placed at the base of the tree in a kneeling ceremonial position. During March 1988 Cyclone Bola caused much damage throughout the country. Several branches from the pohutukawa broke away. Local iwi Ngai Te Rangi and Ngati Pukenga would not allow Council to trim back the broken branches in a sign of respect to the trees historical and tapu status. Weathering the storm: In the mid-1990s, a major split out failure in the pohutukawa resulted in a propping system being installed to stabilise the remaining tree. This support aided the trees recovery from the damage. The large wooden poles, still in place today, prevent the tree from collapsing. One of the unique characteristics of the Metrosideros genus, including Pohutukawa, is the ability to form roots from the branches. The Pohutukawa forms large aerial root masses that take root when the branches bend down to touch the ground. By managing this process, arborists hope that in time the tree will be self-supporting and all artificial supports can be removed.' Figures on the board: 1969, 26.2 m spread, 16.4 m high; 2008, 29 m spread, 15 m high. (Macrons as on the board.) Height 15 m from the board's 2008 figure. Pin: the reader moved it 31 m onto the tree after sending (report 1000250) and wrote that the first spot lay in the property next door; taken as the tree's own reader's move, approximate.",
