@@ -32,6 +32,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.windowInsetsBottomHeight
 import androidx.compose.material3.Icon
@@ -144,21 +145,24 @@ private fun RowScope.BarItem(title: String, glyph: ImageVector?, on: Boolean, ro
 /** TabBar.swift TreePlus: the tree, a disc with a plus bottom right cut out of its crown, the pair centred as one. */
 @Composable
 private fun TreePlus(tint: androidx.compose.ui.graphics.Color) {
-    androidx.compose.foundation.layout.Box(Modifier.size(width = 34.dp, height = 26.dp)) {
+    // The iPhone's numbers: a 28 tree, the cut 20 across and the plus 17, both 11 right and
+    // 5 down of the tree's middle, the pair moved 3.6 left. Two under the slot's 26 at the edges.
+    androidx.compose.foundation.layout.Box(Modifier.size(width = 35.dp, height = 26.dp)) {
         Icon(
             Sym.TreeFill, contentDescription = null, tint = tint,
-            modifier = Modifier.size(26.dp)
+            modifier = Modifier.offset(y = (-1).dp).requiredSize(28.dp)
                 .graphicsLayer { compositingStrategy = androidx.compose.ui.graphics.CompositingStrategy.Offscreen }
                 .drawWithContent {
                     drawContent()
                     drawCircle(
                         androidx.compose.ui.graphics.Color.Black, radius = 10.dp.toPx(),
-                        center = androidx.compose.ui.geometry.Offset(24.5.dp.toPx(), 17.5.dp.toPx()),
+                        center = androidx.compose.ui.geometry.Offset(25.dp.toPx(), 19.dp.toPx()),
                         blendMode = androidx.compose.ui.graphics.BlendMode.Clear,
                     )
                 },
         )
-        Icon(Sym.AddCircleFill, contentDescription = null, tint = tint,
-            modifier = Modifier.offset(x = 14.5.dp, y = 7.5.dp).size(20.dp))
+        // Material's bold disc fills 22 of its 24: 19 draws the iPhone's 17.5.
+        Icon(Sym.AddCircleBold, contentDescription = null, tint = tint,
+            modifier = Modifier.offset(x = 15.5.dp, y = 8.5.dp).requiredSize(19.dp))
     }
 }

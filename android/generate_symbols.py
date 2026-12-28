@@ -10,8 +10,11 @@ checkmark.seal.fill). Lucide has no filled twins. One set, never mixed, and
 every glyph comes from it: nothing here is drawn by hand. Back, share and
 the overflow menu take Android's form (Airbnb's line, DECISIONS.md 2026-11-10).
 
-TWO EXCEPTIONS, both from Phosphor (DECISIONS.md 2026-11-12): `tree` fill for the iPhone's `tree.fill`
-(2026-12-22), and the iPhone's `mappin`, a round head
+TWO EXCEPTIONS (DECISIONS.md 2026-11-12). The iPhone's `tree.fill` on the Add tab is Apple's own
+drawing, for Apple's phones only; Mapbox's Maki `park` (CC0, no licence file needed) is the open
+one nearest to it, a lobed crown on a solid trunk (Hidde, 2026-12-28, "het icoontje van de boom en
+plus teken voor ios veel mooier"; compared beside Phosphor's tree, which stood here since 12-22,
+Material's nature, Fluent's and MDI's). And the iPhone's `mappin`, a round head
 on a needle (PinPicker.swift:57), has no twin in Material Symbols, whose pins
 are teardrops and a thumbtack (`keep`, which stood in until then and read as a
 different thing). It comes from Phosphor 2.1.1, `map-pin-simple` fill, the set
@@ -42,6 +45,9 @@ GH_URL = ("https://cdn.jsdelivr.net/gh/google/material-design-icons@{c}/symbols/
           "materialsymbolsrounded/{file}_24px.svg")
 # The one glyph from another set (see the docstring): Phosphor at the website's version.
 PH_VERSION = "2.1.1"
+# Mapbox's Maki (CC0), at a pinned version, on a 15 grid.
+MAKI_VERSION = "8.2.0"
+MAKI_URL = "https://cdn.jsdelivr.net/npm/@mapbox/maki@{v}/icons/{name}.svg"
 PH_URL = "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@{v}/assets/{weight}/{name}.svg"
 
 # Kotlin name: (Material Symbols name, filled, weight, mirrors in right-to-left)
@@ -68,6 +74,7 @@ GLYPHS = {
     "Add": ("add", False, 400, False),  # plus
     "AddCircle": ("add_circle", False, 400, False),  # plus.circle
     "AddCircleFill": ("add_circle", True, 400, False),  # plus.circle.fill
+    "AddCircleBold": ("add_circle", True, 700, False),  # plus.circle.fill .bold, on the Add tab's tree
     "Search": ("search", False, 400, False),  # magnifyingglass
     "SearchSemibold": ("search", False, 600, False),
     "Map": ("map", False, 400, False),  # map
@@ -173,7 +180,7 @@ GLYPHS = {
     "Sparkle": ("auto_awesome", True, 400, False,
                 {"src": "gh", "part": 1, "centre": (9.0, 12.0), "reach": 6.575}),
     "Building": ("domain", False, 400, False),  # building.2
-    "TreeFill": ("tree", True, 400, False, {"src": "phosphor"}),  # tree.fill, the Add tab (2026-12-22): Material's park is a conifer
+    "TreeFill": ("park", True, 400, False, {"src": "maki"}),  # tree.fill, the Add tab: Material's park is a conifer (docstring)
     "MapPin": ("map-pin-simple", True, 400, False, {"src": "phosphor"}),  # mappin: Phosphor's round head on a needle, the one glyph from outside the set (docstring)
     "CloseBold": ("close", False, 700, False),  # xmark .bold
     # The in-app camera's switch between back and front (2026-12-02), as the
@@ -273,7 +280,23 @@ def fetch_phosphor(name, fill):
     return [normalise(p) for p in paths]
 
 
+def fetch_maki(name):
+    path = CACHE / "maki" / f"{name}.svg"
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["curl", "-sfm", "20", "-o", str(path), MAKI_URL.format(v=MAKI_VERSION, name=name)], check=True)
+    svg = re.sub(r"&#x[9aA];", " ", path.read_text())
+    if 'viewBox="0 0 15 15"' not in svg:
+        raise ValueError(f"{name}: unexpected viewBox")
+    paths = re.findall(r'<path[^>]* d="([^"]+)"', svg)
+    if not paths:
+        raise ValueError(f"{name}: no path")
+    return [normalise(p) for p in paths]
+
+
 def fetch(name, fill, weight, src="npm"):
+    if src == "maki":
+        return fetch_maki(name)
     if src == "phosphor":
         return fetch_phosphor(name, fill)
     if src == "gh":
@@ -320,7 +343,8 @@ def main():
             ds = [parts[opts["part"]].strip()]
         args = ", ".join(f'"{d}"' for d in ds)
         how = (", flipped" if opts.get("flip") else "") + (", from Google's repository" if src == "gh" else "") \
-            + (f", Phosphor {PH_VERSION} (MIT), from outside the set" if src == "phosphor" else "")
+            + (f", Phosphor {PH_VERSION} (MIT), from outside the set" if src == "phosphor" else "") \
+            + (f", Mapbox Maki {MAKI_VERSION} (CC0), from outside the set" if src == "maki" else "")
         lines.append(f'    /** {name}{" filled" if fill else ""}, weight {weight}{how}. */')
         if "centre" in opts:
             cx, cy = opts["centre"]
@@ -328,7 +352,7 @@ def main():
             lines.append(f'    val {kt}: ImageVector by lazy {{ symbolPart("{kt}", {k:.4f}f, {(12 - cx) * k:.4f}f, '
                          f'{(12 - cy) * k:.4f}f, {args}) }}')
         elif opts or src == "gh":
-            port = {"gh": "24f", "phosphor": "256f"}.get(src, "960f")
+            port = {"gh": "24f", "phosphor": "256f", "maki": "15f"}.get(src, "960f")
             lines.append(f'    val {kt}: ImageVector by lazy {{ symbolTurned("{kt}", {str(mirror).lower()}, {port}, '
                          f'{str(bool(opts.get("flip"))).lower()}, {float(opts.get("rotate", 0))}f, {args}) }}')
         else:
