@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run (third attempt): same finding, nothing to ship
+
+- Pulled, no claims standing, 0 READY leads, health.py green, `passcheck.py --pending` still only stale files and duplicates of live trees, pagegaps species gaps are not built under the Google cut. Own research paused. Nothing added.
+
 ## 2026-12-28 night run (later attempt): still nothing to ship, ladder walked
 
 - No claims standing; leads.py --ready 0; every `passcheck.py --pending` entry is stale or a duplicate of a live tree under another id; health.py green; reader backlog empty; reader_words nothing waiting; recognise --stuck empty; enrich pass of this morning already dead-ended its gaps. Own research is paused, so no new trees. Nothing added.
