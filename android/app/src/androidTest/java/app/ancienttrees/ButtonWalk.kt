@@ -104,7 +104,9 @@ class ButtonWalk {
                         // cannot free it, and every screen after it hung too, 65 minutes each. The
                         // process ends here with the main thread's place in the log, and
                         // scripts/android_walk.py walks this screen once more in a fresh one.
-                        if (test.stackTrace.any { it.className.startsWith("androidx.test.core.app.") }) {
+                        // THE SAME WHEN THE EMULATOR'S GRAPHICS DRIVER NEVER ANSWERS (2026-12-28):
+                        // the visitors screen sat its whole 20 minutes in a map being made.
+                        if (test.stackTrace.any { it.className.startsWith("androidx.test.core.app.") } || stuckInMapDriver()) {
                             val main = android.os.Looper.getMainLooper().thread.stackTrace.firstOrNull()
                             android.util.Log.e("ButtonWalkStall", "STUCK IN ANDROID at: $step | main thread at $main")
                             Thread.sleep(500)

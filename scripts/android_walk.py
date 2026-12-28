@@ -178,7 +178,7 @@ class Out:
 
 
 REVIVED = "the emulator stopped answering and was restarted"
-STUCK = ROOT / "out" / "android-walk-stuck"
+STUCK_DIR = ROOT / "out" / "android-walk-stuck"
 
 
 def keep_evidence():
@@ -186,14 +186,14 @@ def keep_evidence():
     2026-12-28): one screen of thirty-two sat twenty minutes, was stopped, and by the
     time anybody looked the phone's log had rolled past it. Never fails a walk itself."""
     try:
-        STUCK.mkdir(parents=True, exist_ok=True)
+        STUCK_DIR.mkdir(parents=True, exist_ok=True)
         name = time.strftime("%Y-%m-%d-%H%M%S")
         # adbd writes the command it was given, the test account's session with it.
         log = [x for x in adb("logcat", "-d", "-t", "8000", timeout=60).stdout.splitlines() if "AT_SESSION" not in x]
-        (STUCK / f"{name}.log").write_text("\n".join(log))
+        (STUCK_DIR / f"{name}.log").write_text("\n".join(log))
         adb("shell", "screencap", "-p", "/data/local/tmp/stuck.png", timeout=45)
-        adb("pull", "/data/local/tmp/stuck.png", str(STUCK / f"{name}.png"), timeout=45)
-        print(f"note: out of time; the screen and the log at that moment: {STUCK / name}.*", flush=True)
+        adb("pull", "/data/local/tmp/stuck.png", str(STUCK_DIR / f"{name}.png"), timeout=45)
+        print(f"note: out of time; the screen and the log at that moment: {STUCK_DIR / name}.*", flush=True)
     except (OSError, subprocess.TimeoutExpired) as e:
         print(f"note: out of time, and nothing could be kept of it: {type(e).__name__}", flush=True)
 
@@ -396,7 +396,7 @@ def run_all(session, a):
                 why = ("the emulator was restarted" if REVIVED in got else
                        "Android never gave the window focus (emulator, app idle)" if focus else
                        "the test rule's clock recomposed off the main thread (test, not app)" if clock else
-                       "Android hung opening or closing the screen, " + stuck if stuck else
+                       "Android or the emulator's graphics driver hung at a screen, " + stuck if stuck else
                        "Android never finished the launch (emulator)")
                 print(f"note: ButtonWalk {screen} {t}: {why}; once more")
                 if REVIVED not in got and not alive():

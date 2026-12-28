@@ -126,6 +126,7 @@ def test_our_own_time_limit_is_said_and_never_called_a_crash():
 
 
 def test_a_walk_out_of_time_leaves_its_screen_and_log():
+    assert isinstance(w.STUCK_DIR, pathlib.Path)  # once shadowed by the STUCK marker below it
     asked = []
 
     def adb(*a, timeout=0, **kw):
@@ -133,14 +134,14 @@ def test_a_walk_out_of_time_leaves_its_screen_and_log():
         if "instrument" in a:
             raise w.subprocess.TimeoutExpired("adb", timeout)
         return w.subprocess.CompletedProcess(a, 0, "adbd: -e AT_SESSION secret\nthe log", "")
-    was = w.adb, w.alive, w.STUCK
+    was = w.adb, w.alive, w.STUCK_DIR
     with tempfile.TemporaryDirectory() as d:
-        w.adb, w.alive, w.STUCK = adb, (lambda: True), pathlib.Path(d)
+        w.adb, w.alive, w.STUCK_DIR = adb, (lambda: True), pathlib.Path(d)
         try:
             got = INSTRUMENT(["shell", "am", "instrument"], 5)
             kept = [f.read_text() for f in pathlib.Path(d).glob("*.log")]
         finally:
-            w.adb, w.alive, w.STUCK = was
+            w.adb, w.alive, w.STUCK_DIR = was
     assert kept == ["the log"], kept
     assert "no answer in 5 s" in got
     # Kept before the app is stopped, or there is nothing left to see.
@@ -156,6 +157,14 @@ def test_every_walk_opens_the_app_the_same_way():
         text = f.read_text()
         assert "createEmptyComposeRule(" not in text, f"{f.name}: use walkRule()"
         assert "ActivityScenario.launch" not in text, f"{f.name}: use openApp()"
+
+
+def test_the_old_map_is_gone_before_the_next_and_a_dead_driver_ends_the_walk():
+    """2026-12-28: maps piling up hung the emulator's graphics driver, twenty minutes a time."""
+    launches = (WALKS / "Launches.kt").read_text()
+    closed = launches.split("fun waitUntilClosed()")[1].split("\nfun openApp")[0]
+    assert "freeOldMaps()" in closed.split("private fun freeOldMaps")[0]
+    assert "stuckInMapDriver()" in (WALKS / "ButtonWalk.kt").read_text()
 
 
 if __name__ == "__main__":
