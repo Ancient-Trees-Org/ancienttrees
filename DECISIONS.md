@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28: the first tree opens by itself, on both phones
+
+PRODUCT_TODO 22: people who allowed their location still left without opening a tree. Hidde was shown two ways on 21 December: A, only zoom out until trees are in view; B, zoom out and open the card of the best tree. He chose B ("B: uitzoomen, en de mooiste boom gaat vanzelf open lijkt me goed"). A week later the card had become AllTrails' small one, he saw it again on that, clickable, and said "ja voer dit door bij android en ios ben met beide met een release bezig lijkt me mooi". So: both phones, in the next versions. The website is not in that yes and stays as it is. The sign-in wall stays, and no trees are added per village for it. The first-choice photographs were all looked at: 69 trees are never the first (data/first-tree.json `never`), because their picture does not make somebody want to go; a photograph marked `tree_small` or `sign_subject` never is either. The rule and what other apps do: CONVENTIONS.md "The first tree opens by itself".
+
 ## 2026-12-28: the rulebook is short again, and stays short
 
 CLAUDE.md was cut to working rules on 2026-10-12 and had grown back to 18,417 words. Hidde agreed to cut it again if it would not hurt the quality of the work, saw the draft, and said: "Put it live". CLAUDE.md now carries what every session needs; the full rules moved word for word to nine files in rules/, read before the work they cover. The one text changed in the move is the place-page minimum, which said two trees and is three since the Google cut. `scripts/rulebookcheck.py` refuses a push that takes a file over its word limit. Still to do: take the replaced rules out of rules/, Google and mail first. Open: the text says the night run's week budget is 1,400 minutes, the code says 8,000 (raised 2026-10-01).

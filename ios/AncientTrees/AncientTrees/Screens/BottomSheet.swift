@@ -460,7 +460,7 @@ struct BottomSheet<Header: View, Content: View>: View {
             .safeAreaInsets.top ?? 0
     }
 
-    private static var homeIndicatorDepth: CGFloat {
+    static var homeIndicatorDepth: CGFloat {
         UIApplication.shared.connectedScenes
             .compactMap { $0 as? UIWindowScene }
             .flatMap(\.windows)

@@ -29,6 +29,18 @@ written down; treat those as weaker and re-check before leaning on them.
 
 ---
 
+## The first tree opens by itself (2026-12-21, looked up; small card 2026-12-28)
+
+After the phone's location question the map goes out to you and the best tree near you, and that tree's card opens by itself, once. iPhone and Android; the website not yet.
+
+- **What others do.** We found no app that opens a pin on its map by itself. The nearest are Geocaching (2017, one recommended first cache for a newcomer) and komoot (a highlighted route under the map). AllTrails and Google Maps open on the map with a list. So this is a choice of Hidde's ("B: uitzoomen, en de mooiste boom gaat vanzelf open lijkt me goed", 2026-12-21; on the small card, 2026-12-28: "ja voer dit door bij android en ios"), built from parts we have: the tapped pin's own card, the locate button's zoom.
+- **When.** On the answer to the phone's own location question, never later. Nothing about it is stored anywhere (hard rule 11).
+- **Which tree.** The lowest (km + 3) / quality, the number sent in `/api/first-tree/<lang>.json` (site/src/lib/first-tree-rule.ts). The phones only divide, and data/first-tree-cases.json holds them to the same answers. A refusal gets the nicest tree of the country the clock stands in, with the place instead of the distance.
+- **What the card adds.** The distance in the line under the name, and one sentence why this tree is special. Beyond 30 km a row under a thin line, "Know a special tree closer by?", with Add a tree in green words: a side step, not a full button.
+- **Letting go.** Down, the cross or a finger on the map: the ordinary map, and it does not come back.
+- **Counting.** Its own event (`first_tree`), never counted as an opened tree; its page opens as `map/first`. Baseline, 28 December 2026: 66% of signed-in iPhones on 1.0.9 opened a tree, 72% with a tree within 15 km, about 55% further away.
+- **Off switch.** `"on": false` in data/first-tree.json: no feed, and the phones do nothing.
+
 ## A filter behind an icon, and one badge on a profile (2026-12-23, looked up)
 
 - **The list opens in its own layer**, a sheet from the bottom on a phone, not a row that is always open: Baymard's tests of filters on phones (https://baymard.com/learn/ecommerce-filter-ui). The icon stands at the end of the row it works on.

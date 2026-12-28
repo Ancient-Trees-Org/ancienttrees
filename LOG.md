@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 The first tree opens by itself, for the next iPhone and Android versions
+
+- **iPhone and Android, in the next versions:** after the answer to the location question the map goes out until you and the best tree near you are both in view, and that tree's small card opens: how far, and one sentence why it is special. Further than 30 km it also asks whether you know a tree closer by. Refused: the nicest tree of your country. Closed, it does not come back. The website does not change.
+- Later openings: the map opens wide enough that some trees are in view, instead of always four kilometres.
+- iPhone, fixed on the way: the "Location off" chip stood half behind the list at the foot of the map.
+- One rule in one place (site/src/lib/first-tree-rule.ts, feed /api/first-tree/), one list of answers both phones must give (data/first-tree-cases.json), a walk on each. Nine languages, Korean included. `"on": false` in data/first-tree.json switches it off without a new version.
 ## 2026-12-28 session: large copies of readers' photographs, on for everybody
 
 - **What changed for people:** nothing they see. From now on the iPhone app (1.0.9 and later) keeps a 3,000 pixel copy of every new photograph beside the 1,600 one, sent over wifi. Android does the same once build 17 is in Google Play. Hidde: "Waarom zetten we het niet gewoon aan voor al onze accounts overal?", after the Stanmer yew came in too small for the opening screen.

@@ -26,6 +26,11 @@ struct TreePlaceHeader: View {
     /// My trees (Hidde, 2026-10-20: the pin step "ook voor mijn eigen bomen").
     var ownPhoto: UIImage? = nil
     var isOwn = false
+    /// The card that opened by itself (Kit/FirstTree.swift): how far away, one
+    /// sentence why, and, when it is far, the ask for a tree closer by.
+    var near: String? = nil
+    var why: String? = nil
+    var onAddCloser: (() -> Void)? = nil
     let onOpen: () -> Void
     let onClose: () -> Void
     @Environment(Saved.self) private var saved
@@ -44,10 +49,26 @@ struct TreePlaceHeader: View {
     }
 
     var body: some View {
-        ZStack(alignment: .trailing) {
-            card
-            buttons
+        VStack(alignment: .leading, spacing: 0) {
+            ZStack(alignment: .trailing) {
+                card
+                buttons
+            }
+            .fixedSize(horizontal: false, vertical: true)
+            if let why {
+                Text(why)
+                    .font(.subheadline).foregroundStyle(Brand.ink)
+                    .lineLimit(4).fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 14).padding(.top, 2).padding(.bottom, 14)
+                    .contentShape(.rect)
+                    .tapUnlessDragged(onOpen)
+                    .accessibilityIdentifier("place-why")
+            }
+            // The largest letters on a small phone leave no room for it above the tab bar.
+            if let onAddCloser, !(typeSize.isAccessibilitySize && UIScreen.main.bounds.height < 700) { closer(onAddCloser) }
         }
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
         .fixedSize(horizontal: false, vertical: true)
         .background {
             RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Brand.surface)
@@ -91,10 +112,11 @@ struct TreePlaceHeader: View {
                 // One line where it fits, else the age under the species, never
                 // a line that ends in the dot. A tree you added may have neither.
                 ViewThatFits(in: .horizontal) {
-                    Text([tree.shownCommonName, age ?? ""].filter { !$0.isEmpty }.joined(separator: " · ")).lineLimit(1)
+                    Text([tree.shownCommonName, age ?? "", near ?? ""].filter { !$0.isEmpty }.joined(separator: " · ")).lineLimit(1)
                     VStack(alignment: .leading, spacing: 1) {
                         if !tree.shownCommonName.isEmpty { Text(tree.shownCommonName).lineLimit(1) }
-                        if let age { Text(age).lineLimit(1) }
+                        let under = [age ?? "", near ?? ""].filter { !$0.isEmpty }
+                        if !under.isEmpty { Text(under.joined(separator: " · ")).lineLimit(typeSize.isAccessibilitySize ? 2 : 1) }
                     }
                 }
                 .font(.subheadline).foregroundStyle(Brand.inkSoft)
@@ -113,6 +135,26 @@ struct TreePlaceHeader: View {
         .accessibilityAddTraits(.isButton)
         .accessibilityAction(.default, onOpen)
         .accessibilityIdentifier("place-card")
+    }
+
+    /// A side step, so words in green rather than a full button.
+    private func closer(_ add: @escaping () -> Void) -> some View {
+        VStack(spacing: 0) {
+            Divider().padding(.horizontal, 14)
+            HStack(spacing: 12) {
+                Text("Know a special tree closer by?")
+                    .foregroundStyle(Brand.inkSoft)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                Text("Add a tree")
+                    .fontWeight(.semibold).foregroundStyle(Brand.moss)
+                    .fixedSize()
+                    .frame(minHeight: 44).contentShape(.rect)
+                    .sheetTap(add)
+                    .accessibilityIdentifier("first-tree-add")
+            }
+            .font(.subheadline)
+            .padding(.horizontal, 14).padding(.vertical, 8)
+        }
     }
 
     /// The photograph, or the species drawn: the card's own empty tile has words

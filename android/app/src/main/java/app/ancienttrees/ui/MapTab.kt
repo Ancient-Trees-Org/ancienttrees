@@ -177,6 +177,12 @@ fun MapTab(
     launch: MapLaunch,
     showDot: Boolean,
     onUseMyLocation: () -> Unit,
+    /** The tree that opens by itself, once, after the location question (feed/FirstTree.kt). */
+    first: app.ancienttrees.feed.FirstTree.Offer? = null,
+    /** The origin is the country of the phone's clock (FirstTree.home). */
+    atHome: Boolean = false,
+    /** Nothing in front of the map: a first tree never opens behind a page, a sheet or another tab. */
+    inFront: Boolean = true,
     onNeedsSignIn: (then: () -> Unit) -> Unit,
     onOpen: (Tree) -> Unit,
     onCollect: (Tree) -> Unit,
@@ -208,6 +214,12 @@ fun MapTab(
     val marks = LocalTreeMarks.current
     val sheet = remember { SheetState(launch.sheet) }
     var selected by remember { mutableStateOf<Tree?>(null) }
+    // That tree's card while it is the one shown: it has the distance and the one
+    // sentence. Another pin, or letting go, ends it (MapTab.swift opened).
+    var opened by remember { mutableStateOf<app.ancienttrees.feed.FirstTree.Offer?>(null) }
+    fun openedAs(t: Tree) = opened?.takeIf { it.tree.id == t.id }
+    var together by remember { mutableStateOf<app.ancienttrees.map.Together?>(null) }
+    LaunchedEffect(selected?.id) { if (selected?.id != opened?.tree?.id) opened = null }
     val riseScope = rememberCoroutineScope()
     // Your own tree selects too, the same step as ours (MapTab.swift, 2026-10-20);
     // its page is a page of its own, so nothing rises under its card.
@@ -218,7 +230,8 @@ fun MapTab(
     }
     if (rise != null && selected != null) SideEffect { if (!rise.standing && rise.top == null) rise.cardTop = sheet.topPx }
     fun openCard(t: Tree) {
-        TreeSource.mark("map/pin")
+        // Counted apart from a pin somebody chose.
+        TreeSource.mark(if (openedAs(t) == null) "map/pin" else "map/first")
         ownOf(t)?.let { onMine(it.id); return }
         if (rise == null) { onOpen(t); return }
         rise.tree = t
@@ -503,6 +516,44 @@ fun MapTab(
     }
     val navBottom = WindowInsets.navigationBars.getBottom(density).toFloat()
 
+    // How much of the map the card that opens by itself covers, the bars included: the
+    // tapped pin's own card, its sentence and the ask under it (MapTab.swift firstCover).
+    val farAway = stringResource(R.string.far_away)
+    fun firstCover(o: app.ancienttrees.feed.FirstTree.Offer): Float = with(density) {
+        // Bigger letters make a taller card (measured at the largest on the iPhone: 460).
+        val big = fontScale.coerceIn(1f, 1.6f)
+        (PinTap.COVER_DP + (big - 1) * 70 + big * ((if (o.why == null) 0 else 52) + (if (o.far) 60 else 0))).dp.toPx()
+    }
+    // The map goes out to you and the tree, and only then does its card rise. Never over
+    // something somebody is already doing (MapTab.swift show).
+    val inFrontNow by androidx.compose.runtime.rememberUpdatedState(inFront)
+    LaunchedEffect(first) {
+        val o = first ?: return@LaunchedEffect
+        fun free() = inFrontNow && selected == null && dropped == null && !searching && focusPlace == null &&
+            !MapMoved.sent && System.currentTimeMillis() - o.at < 6_000
+        // A moment on your own place first, or the two moves read as one jump.
+        if (o.you != null) kotlinx.coroutines.delay(500)
+        if (!free()) return@LaunchedEffect
+        // Not known where you are: the "Location off" chip (44, 12 off the sheet) stands over the map there.
+        val chip = if (o.you == null) with(density) { 56.dp.toPx() } else 0f
+        together = app.ancienttrees.map.Together(o.tree.id, o.you, Here(o.tree.lat, o.tree.lng), firstCover(o) + chip) {
+            free().also { yes ->
+                if (yes) {
+                    opened = o
+                    selected = o.tree
+                    app.ancienttrees.account.Measure.event("first_tree", mapOf(
+                        "tree" to o.tree.id, "away" to app.ancienttrees.feed.FirstTree.band(o.km),
+                        "answer" to if (o.you == null) "denied" else "allowed",
+                    ))
+                }
+            }
+        }
+    }
+    // Wide enough for a few trees (FirstTree.span), worked out once per place.
+    val openingSpan = remember(catalogue?.version, (origin.lat * 100).toInt(), (origin.lng * 100).toInt()) {
+        app.ancienttrees.feed.FirstTree.span(origin, trees)
+    }
+
     Box(Modifier.fillMaxSize()) {
         TreeMapView(
             trees = mapTrees,
@@ -552,6 +603,9 @@ fun MapTab(
             },
             onTapEmpty = { if (dropped != null) clearDropped() },
             dropped = dropped,
+            openingSpan = openingSpan,
+            atHome = atHome,
+            together = together,
             modifier = Modifier.fillMaxSize().graphicsLayer { translationY = sheet.parallax() },
         )
 
@@ -635,7 +689,12 @@ fun MapTab(
                     } else if (t == null) {
                         CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeTitle)
                     } else {
-                        TreePlaceHeader(t, onOpen = { openCard(t) }, onClose = { selected = null }, own = ownOf(t), mine = myTrees, tab = 0)
+                        TreePlaceHeader(
+                            t, onOpen = { openCard(t) }, onClose = { selected = null }, own = ownOf(t), mine = myTrees, tab = 0,
+                            near = openedAs(t)?.let { firstNear(it, farAway) },
+                            why = openedAs(t)?.why,
+                            onAddCloser = if (openedAs(t)?.far == true) onAddTree else null,
+                        )
                     }
                     // THE IPHONE AS IT SHIPS (Hidde, 2026-11-12, "maak hem verder af"):
                     // MapTab.swift's header stacks the count or the place row and the
@@ -1000,6 +1059,13 @@ internal fun TreePlaceHeader(
     mine: app.ancienttrees.account.MyTrees? = null,
     /** The tab this card stands on, for the snackbar over it (pinCardHeight). */
     tab: Int,
+    /**
+     * The card that opened by itself (feed/FirstTree.kt): how far away, one sentence
+     * why, and, when it is far, the ask for a tree closer by.
+     */
+    near: String? = null,
+    why: String? = null,
+    onAddCloser: (() -> Unit)? = null,
 ) {
     androidx.compose.runtime.DisposableEffect(tab) { onDispose { pinCardHeight.remove(tab) } }
     // The tapped pin has its answer once this card has had a frame.
@@ -1011,7 +1077,10 @@ internal fun TreePlaceHeader(
     val marks = LocalTreeMarks.current
     val shape = RoundedCornerShape(22.dp)
     val large = LocalDensity.current.fontScale > 1.5f
-    Box(
+    // Stops growing here, as the iPhone's card does (dynamicTypeSize up to accessibility1).
+    val capped = LocalDensity.current.let { androidx.compose.ui.unit.Density(it.density, minOf(it.fontScale, 1.6f)) }
+    androidx.compose.runtime.CompositionLocalProvider(LocalDensity provides capped) {
+    Column(
         Modifier
             .onSizeChanged { pinCardHeight[tab] = it.height }
             .fillMaxWidth()
@@ -1021,66 +1090,120 @@ internal fun TreePlaceHeader(
             .background(brand.surface, shape)
             .testTag("place-header"),
     ) {
-        Row(
-            verticalAlignment = Alignment.Top,
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(shape)
-                .clickable(role = Role.Button, onClick = onOpen)
-                .testTag("place-card")
-                .padding(8.dp)
-                .padding(end = 42.dp),
-        ) {
-            Box(Modifier.size(96.dp).clip(RoundedCornerShape(14.dp)).background(leafTile())) {
-                val mark: @Composable () -> Unit = {
-                    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                        SpeciesMark(tree.species, Color.White.copy(alpha = 0.9f), Modifier.size(52.dp))
+        Box {
+            Row(
+                verticalAlignment = Alignment.Top,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(if (why == null && onAddCloser == null) shape else RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp))
+                    .clickable(role = Role.Button, onClick = onOpen)
+                    .testTag("place-card")
+                    .padding(8.dp)
+                    .padding(end = 42.dp),
+            ) {
+                Box(Modifier.size(96.dp).clip(RoundedCornerShape(14.dp)).background(leafTile())) {
+                    val mark: @Composable () -> Unit = {
+                        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                            SpeciesMark(tree.species, Color.White.copy(alpha = 0.9f), Modifier.size(52.dp))
+                        }
+                    }
+                    val photo = tree.photo
+                    when {
+                        own != null && mine != null -> OwnPhoto(own, mine, Modifier.fillMaxSize(), maxSide = 400, none = mark)
+                        photo != null -> RemoteImage(photo.card, null, Modifier.fillMaxSize(), fallback = {})
+                        else -> mark()
+                    }
+                    // The tick of the "Collected" tag, whose word has no room here.
+                    if (tree.id in marks.collected) {
+                        val seen = stringResource(R.string.seen_it_done)
+                        Box(
+                            Modifier.align(Alignment.BottomStart).padding(6.dp).size(22.dp).background(Color.White, CircleShape)
+                                .semantics { contentDescription = seen }.testTag("tree-card-seen"),
+                            contentAlignment = Alignment.Center,
+                        ) { Icon(Sym.CheckCircleFill, null, tint = brand.canopy, modifier = Modifier.size(22.dp)) }
                     }
                 }
-                val photo = tree.photo
-                when {
-                    own != null && mine != null -> OwnPhoto(own, mine, Modifier.fillMaxSize(), maxSide = 400, none = mark)
-                    photo != null -> RemoteImage(photo.card, null, Modifier.fillMaxSize(), fallback = {})
-                    else -> mark()
-                }
-                // The tick of the "Collected" tag, whose word has no room here.
-                if (tree.id in marks.collected) {
-                    val seen = stringResource(R.string.seen_it_done)
-                    Box(
-                        Modifier.align(Alignment.BottomStart).padding(6.dp).size(22.dp).background(Color.White, CircleShape)
-                            .semantics { contentDescription = seen }.testTag("tree-card-seen"),
-                        contentAlignment = Alignment.Center,
-                    ) { Icon(Sym.CheckCircleFill, null, tint = brand.canopy, modifier = Modifier.size(22.dp)) }
+                Column(Modifier.weight(1f).padding(top = 3.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                    Text(
+                        tree.shownName,
+                        fontFamily = BrandFace,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 18.sp,
+                        lineHeight = 22.sp,
+                        color = brand.ink,
+                        maxLines = if (large) 5 else 3,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                    PlaceMeta(listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge, near))
                 }
             }
-            Column(Modifier.weight(1f).padding(top = 3.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                Text(
-                    tree.shownName,
-                    fontFamily = BrandFace,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 18.sp,
-                    lineHeight = 22.sp,
-                    color = brand.ink,
-                    maxLines = if (large) 5 else 3,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                PlaceMeta(listOfNotNull(tree.shownCommonName.ifEmpty { null }, tree.shownAgeShort?.ifEmpty { null } ?: tree.cardAge))
-            }
+            val close = stringResource(R.string.close)
+            Box(
+                contentAlignment = Alignment.Center,
+                modifier = Modifier.align(Alignment.TopEnd).size(56.dp).clip(CircleShape)
+                    .clickable(role = Role.Button, onClick = onClose)
+                    .semantics { contentDescription = close }
+                    .testTag("place-close"),
+            ) { Icon(Sym.Close, null, tint = brand.ink, modifier = Modifier.size(24.dp)) }
+            if (own == null) Box(Modifier.align(Alignment.BottomEnd)) { SaveMark(tree, onPhoto = false, onCard = true) }
         }
-        val close = stringResource(R.string.close)
-        Box(
-            contentAlignment = Alignment.Center,
-            modifier = Modifier.align(Alignment.TopEnd).size(56.dp).clip(CircleShape)
-                .clickable(role = Role.Button, onClick = onClose)
-                .semantics { contentDescription = close }
-                .testTag("place-close"),
-        ) { Icon(Sym.Close, null, tint = brand.ink, modifier = Modifier.size(24.dp)) }
-        if (own == null) Box(Modifier.align(Alignment.BottomEnd)) { SaveMark(tree, onPhoto = false, onCard = true) }
+        if (why != null) {
+            Text(
+                why,
+                fontSize = 15.sp,
+                lineHeight = 20.sp,
+                color = brand.ink,
+                maxLines = 4,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = onOpen)
+                    .padding(start = 14.dp, end = 14.dp, top = 2.dp, bottom = 14.dp)
+                    .testTag("place-why"),
+            )
+        }
+        // The largest letters on a small phone leave no room for it above the tab bar.
+        if (onAddCloser != null && !(large && androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < 700)) CloserRow(onAddCloser)
+    }
     }
 }
 
-/** Species and age on one line where they fit, else under each other, never a line that ends in the dot. */
+/** A tree closer by than the far one that opened: a side step, so words in green rather than a full button. */
+@Composable
+private fun CloserRow(onAdd: () -> Unit) {
+    val brand = Brand.colors
+    Column {
+        Box(Modifier.padding(horizontal = 14.dp).fillMaxWidth().height(1.dp).background(brand.hairline))
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 8.dp),
+        ) {
+            Text(stringResource(R.string.first_tree_closer), fontSize = 15.sp, lineHeight = 20.sp, color = brand.inkSoft, modifier = Modifier.weight(1f))
+            Box(
+                contentAlignment = Alignment.Center,
+                modifier = Modifier
+                    .height(44.dp)
+                    .clip(RoundedCornerShape(10.dp))
+                    .clickable(role = Role.Button, onClick = onAdd)
+                    .testTag("first-tree-add"),
+            ) {
+                Text(stringResource(R.string.cf_add_tree), fontSize = 15.sp, fontWeight = FontWeight.SemiBold, color = brand.moss, maxLines = 1)
+            }
+        }
+    }
+}
+
+/** "500 m", "op 36 km", or the place where we do not know how far it is (MapTab.swift nearLine). */
+private fun firstNear(o: app.ancienttrees.feed.FirstTree.Offer, farAway: String): String? {
+    // The name says the place already as often as not.
+    val km = o.km ?: return o.tree.city.takeIf { !o.tree.name.contains(it, ignoreCase = true) }
+    val d = if (km < 10) Geo.short(km, Units.now) else EmptyPlace.distance(km)
+    return if (o.far) String.format(farAway, d) else d
+}
+
+/** Species, age and distance on one line where they fit, else the species over the rest, never a line that ends in the dot. */
 @Composable
 private fun PlaceMeta(parts: List<String>) {
     if (parts.isEmpty()) return
@@ -1090,8 +1213,8 @@ private fun PlaceMeta(parts: List<String>) {
     androidx.compose.foundation.layout.BoxWithConstraints(Modifier.fillMaxWidth()) {
         val fits = remember(line, constraints.maxWidth, style) { measurer.measure(line, style, maxLines = 1).size.width <= constraints.maxWidth }
         Column {
-            for (t in if (fits) listOf(line) else parts) {
-                androidx.compose.foundation.text.BasicText(t, style = style, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            for (t in if (fits) listOf(line) else listOf(parts.first(), parts.drop(1).joinToString(" · ")).filter { it.isNotEmpty() }) {
+                androidx.compose.foundation.text.BasicText(t, style = style, maxLines = if (LocalDensity.current.fontScale > 1.5f) 2 else 1, overflow = TextOverflow.Ellipsis)
             }
         }
     }

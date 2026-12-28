@@ -830,6 +830,24 @@
    "android": "the same (in the next build)",
    "status": "one-sided",
    "why": "The website has no map in its add form, so there is no pin to leave unmoved"
+  },
+  {
+   "what": "The first tree opens by itself: after the answer to the location question the map goes out to you and the best tree near you, and its card opens once with the distance, one sentence why, and far away the ask for a tree closer by",
+   "since": "2026-12-28",
+   "web": "not yet: Hidde's yes of 2026-12-28 was for the two phones; the feed they read (/api/first-tree) is there",
+   "ios": "Kit/FirstTree.swift, MapTab.swift and TreeMap.swift together (in the next build); with the location refused the pin is aimed clear of the \"Location off\" chip; with the largest letters the tree is aimed clear of the taller card, and on a small phone the ask is left out",
+   "android": "feed/FirstTree.kt, MapTab.kt and TreeMapView.kt: the same as the iPhone (in the next build)",
+   "status": "open",
+   "owed": "web: his word, then the locate button on the maps (branch claude/dreamy-cray-a2bf91 has it built on the old card)"
+  },
+  {
+   "what": "A later opening shows a map wide enough to hold some trees, instead of always four kilometres",
+   "since": "2026-12-28",
+   "web": "/explore opens on the whole map and the locate button goes to you",
+   "ios": "FirstTree.span, MapTab.swift openingSpan (in the next build)",
+   "android": "FirstTree.span, TreeMapView.kt openingSpan: the same as the iPhone (in the next build)",
+   "status": "one-sided",
+   "why": "The website's map does not open on where you are: it asks nothing by itself"
   }
  ]
 }

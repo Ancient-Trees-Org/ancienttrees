@@ -192,7 +192,7 @@ fun MapSheet(
             // The fitted card counts from the floating bar's depth, which is measured
             // from the edge already (map-pin's place row within 1 of the iPhone's).
             SheetHeight.CARD ->
-                if (cardFits && contentHeight > 0) minOf(headerBottom + contentHeight + barPx, visible * 0.6f)
+                if (cardFits && contentHeight > 0) minOf(headerBottom + contentHeight + barPx, visible * 0.72f)
                 else with(density) { SheetStops.CARD.toPx() } + homeLift
             SheetHeight.HALF -> fitHalf
             SheetHeight.FULL -> page
