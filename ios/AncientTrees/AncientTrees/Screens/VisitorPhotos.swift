@@ -137,7 +137,7 @@ struct VisitorPhotosView: View {
                     .clipShape(Self.tileShape)
                     .contentShape(.rect)
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel("\(it.tree.shownName), \(it.tree.city)")
+                    .accessibilityLabel("\(it.tree.shownName), \(it.tree.shownCity)")
             }
             .buttonStyle(.plain)
             .doubleTapHeart(it.row.sighting_id.uuidString.lowercased())

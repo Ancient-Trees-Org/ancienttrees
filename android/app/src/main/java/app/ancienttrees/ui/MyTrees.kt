@@ -828,7 +828,7 @@ private fun Grid(modifier: Modifier, tiles: List<@Composable () -> Unit>) {
 
 /** CollectedTile: a photograph in a 3:4 tile, its city on a tag, nothing else. */
 @Composable
-private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved: Boolean = false, pending: Boolean = false, picture: @Composable () -> Unit) {
+private fun CollectedTile(shownCity: String?, modifier: Modifier = Modifier, approved: Boolean = false, pending: Boolean = false, picture: @Composable () -> Unit) {
     Box(
         Modifier
             .fillMaxWidth()
@@ -837,7 +837,7 @@ private fun CollectedTile(city: String?, modifier: Modifier = Modifier, approved
             .then(modifier),
     ) {
         picture()
-        if (!city.isNullOrEmpty()) TagPill(city, Modifier.align(Alignment.BottomStart).padding(6.dp))
+        if (!shownCity.isNullOrEmpty()) TagPill(shownCity, Modifier.align(Alignment.BottomStart).padding(6.dp))
         // A tree you added that we took into the map (Hidde, 2026-11-12).
         if (approved) FirstFindPill(Modifier.align(Alignment.TopStart).padding(6.dp))
         else if (pending) PendingPill(Modifier.align(Alignment.TopStart).padding(6.dp))

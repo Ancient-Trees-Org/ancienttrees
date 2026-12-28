@@ -1354,7 +1354,7 @@ struct TreeDetail: View {
                         Measure.event("share_tapped", ["where": "your_photo"])
                         let words = ownRow != nil
                             ? String(localized: "I put this tree on the map.")
-                            : String(localized: "My photo of \(tree.shownName) in \(tree.city) is on Ancient Trees.")
+                            : String(localized: "My photo of \(tree.shownName) in \(tree.shownCity) is on Ancient Trees.")
                         var items: [Any] = [words, url]
                         if let photo = sightings.thumbnail(shot, maxPixel: 1600) {
                             items.append(ShareCard.render(photo: photo, name: tree.shownName,

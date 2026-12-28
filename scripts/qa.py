@@ -5759,7 +5759,7 @@ def check_the_apps_print_places_in_the_readers_language():
             problems.append("/api/browse.json: only %d places carry their names, so the apps print English ones" % len(named))
     printed = re.compile(
         r"""(?:\bText|TagPill|FeedPill|CollectedTile|IndexRow|PlaceLink|placeButton)\((?:text: |kind: [^,]+, city: )?(?:\w+\.)*(?:city|placeName|place_name)\s*[,)]"""
-        r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·) (?:\\\(|\$\{)\w+\.city[)}]""")
+        r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·| in) (?:\\\(|\$\{)(?:\w+\.)+city[)}]""")
     for base, ext in (("ios/AncientTrees/AncientTrees", "*.swift"), ("android/app/src/main/java", "*.kt")):
         for f in sorted((ROOT / base).rglob(ext)):
             for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):

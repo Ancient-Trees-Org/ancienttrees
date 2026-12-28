@@ -533,7 +533,7 @@ struct HomeView: View {
             .buttonStyle(.plain)
             .opensTree(from: "discover/trending")
             .accessibilityElement(children: .combine)
-            .accessibilityLabel(String(localized: "\(rank). \(t.shownName), \(t.city)"))
+            .accessibilityLabel(String(localized: "\(rank). \(t.shownName), \(t.shownCity)"))
             Menu {
                 Button {
                     guard account.isSignedIn else { nudge.require(.general); return }
