@@ -75,7 +75,7 @@ QUESTIONS = {
 }
 SURFACE = {"web": "WEB", "ios": "APP"}
 
-FRESH_EYES_DAYS = 1    # review.yml, twice a day
+FRESH_EYES_DAYS = 7    # review.yml, by due date (scripts/review_due.py)
 CODE_REVIEW_DAYS = 7   # BRIEF_CODE_AUDIT.md, due every seven days
 DEPLOY_ORANGE_H = 12
 DEPLOY_RED_H = 24
@@ -464,8 +464,8 @@ def photos_cell():
     newest readers' tree pages measured on a 3x phone and a 2x laptop
     (scripts/photocheck.py; Hidde, 2026-11-18: "can you make some sort of
     test for photo quality i have to find it out always"). Red when the last
-    finished run failed: a soft, oversized or broken photograph stays so
-    until somebody fixes it, so one red run is already the answer."""
+    finished run failed: a photograph that does not load. Soft and heavy ones
+    go on the weekly list (review.yml; Hidde, 2026-12-28)."""
     rows = runs("photos-live.yml", limit=5)
     if rows is None:
         return "grey", "photo check unknown"
@@ -474,7 +474,7 @@ def photos_cell():
     if not done:
         return "grey", "photo check has no finished run yet (unknown)"
     if done[0]["conclusion"] != "success":
-        return "red", ("photographs look soft, oversized or broken on the live site "
+        return "red", ("photographs do not load on the live site "
                        "(photos-live.yml; python3 scripts/photocheck.py --live names them)")
     return "green", ""
 

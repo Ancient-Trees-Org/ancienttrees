@@ -4,7 +4,11 @@ name: Fresh-eyes review
 # 2026-07-29). A separate, empty context reviews the last day's work against
 # the recorded corpus, because the builder cannot see its own blind spots:
 # the dead check-in button shipped through a builder who verified his own
-# work thoroughly. One run per day, findings only, never fixes.
+# work thoroughly. Findings only, never fixes.
+#
+# WEEKLY since 2026-12-28 (Hidde), by due date (scripts/review_due.py): the
+# daily one repeated findings nobody had picked up. The crons still ask twice a
+# day, for the code and compliance reviews too. nacht-qa on the Mac works the list off.
 
 on:
   schedule:
@@ -51,7 +55,7 @@ jobs:
   review:
     runs-on: ubuntu-latest
     # 100 since 2026-11-04: when the code review is due it follows the daily one.
-    timeout-minutes: 100
+    timeout-minutes: 130
     env:
       ASTRO_TELEMETRY_DISABLED: "1"
     steps:
@@ -60,19 +64,14 @@ jobs:
         with:
           fetch-depth: 0
 
-      # Has today already been reviewed? The second cron exists only to catch
-      # a morning that died on the usage allowance, so when the morning worked
-      # this ends the job in a few seconds rather than reviewing the same day
-      # twice and writing a second entry nobody asked for.
-      - name: Was today already reviewed
+      # Not due: the fresh-eyes half ends in a few seconds.
+      - name: Is the weekly review due
         id: already
         run: |
-          TODAY=$(date -u +%F)
-          if grep -qE "^## $TODAY" REVIEW.md 2>/dev/null; then
-            echo "REVIEW.md already carries an entry for $TODAY"
-            echo "done=yes" >> "$GITHUB_OUTPUT"
-          else
+          if python3 scripts/review_due.py; then
             echo "done=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "done=yes" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Setup Node
@@ -120,11 +119,21 @@ jobs:
           mkdir -p /tmp/appshots
           gh run download "$ID" --pattern 'appsweep-*' --dir /tmp/appshots \
             || echo "the newest green run kept no screenshots" > /tmp/appshots-note.txt
-          python3 scripts/pick_app_screens.py --dir /tmp/appshots --count 6 \
+          python3 scripts/pick_app_screens.py --dir /tmp/appshots --count 12 --day $(date -u +%-V) \
             > /tmp/appshots-list.txt 2>/tmp/appshots-note.txt || true
           echo "reviewing these app screens:"; cat /tmp/appshots-list.txt || true
 
-      - name: Review the last day with fresh eyes
+      - name: Fetch what the photo check named
+        if: steps.already.outputs.done != 'yes'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ID=$(gh run list --workflow=photos-live.yml --status=completed -L 1 --json databaseId -q '.[0].databaseId')
+          gh run view "$ID" --log | cut -f3- | grep -A2 -E " (SOFT|HEAVY|BROKEN) +(phone|desktop)" > /tmp/photo-notes.txt || true
+          cat /tmp/photo-notes.txt
+
+      - name: Review the last week with fresh eyes
         if: steps.already.outputs.done != 'yes'
         uses: anthropics/claude-code-action@v1
         with:
@@ -146,10 +155,15 @@ jobs:
             1. Read CLAUDE.md, every file in rules/, PRODUCT_IA.md, PRINCIPLES.md, DECISIONS.md,
                SEO_GEO_BLUEPRINT.md and TONE_OF_VOICE.md. That corpus is the
                standard; your taste is not.
-            2. Look at what changed in the last 24 hours:
-               `git log --since="24 hours ago" --stat` and the diffs of the
-               most substantial commits (`git show <sha>`). Skim REVIEW.md so
-               you do not repeat yesterday's findings.
+            2. Look at what changed in the last seven days:
+               `git log --since="7 days ago" --stat` and the diffs of the
+               most substantial commits (`git show <sha>`). Read the
+               previous entry in REVIEW.md: a finding of it that still stands
+               goes in yours once, marked STILL OPEN, and is not described
+               again. This is the week's one list, so put the worst first.
+               /tmp/photo-notes.txt names photographs that look soft or heavy
+               on the live site: one NOTE per page, only when a visitor would
+               see it.
             3. Inspect the BUILT product in site/dist (it is already built):
                open the changed pages' HTML plus a random sample of 5 others.
                Read them as a visitor would: does the page contradict itself,
@@ -158,8 +172,8 @@ jobs:
                dashes, banned words, superlative collisions, missing photo
                licences, private locations)?
             4. THE APP, the same eyes on the other surface. Read
-               /tmp/appshots-list.txt: it names six screenshots of the app,
-               rotated by date so every screen is seen inside four nights. Open
+               /tmp/appshots-list.txt: it names twelve screenshots of the app,
+               rotated by week. Open
                each one with Read and LOOK at it. If the file is missing or
                empty, read /tmp/appshots-note.txt, say in one line that the app
                half could not run and why, and carry on with the web half.
@@ -193,7 +207,7 @@ jobs:
                nothing, write the dated heading with the single line
                "Nothing found." Honesty over volume: three real findings
                beat fifteen nitpicks, and style preferences are not findings.
-            6. On Mondays (UTC), one extra duty (Hidde, 2026-07-29): audit
+            6. One extra duty (Hidde, 2026-07-29): audit
                the corpus documents themselves (CLAUDE.md, rules/, PRINCIPLES.md,
                PRODUCT_IA.md, BACKLOG.md, GO_TO_MARKET.md, DECISIONS.md) for
                rot: stale snapshots, sentences superseded by later decisions,
@@ -201,7 +215,7 @@ jobs:
                DECISIONS.md, and instructions no run can still execute. Write
                each as a NOTE with a concrete removal or move suggestion.
                Suggest only; corpus edits are decided in session.
-            6b. On Mondays (UTC), a second extra duty, and it is a READING
+            6b. A second extra duty, and it is a READING
                rather than a checking (Hidde, 2026-09-24: "hoe zorgen we dat je
                nooit meer spelfouten maakt als je copy live zet... het gaat non
                stop fout", and on the cadence, "elke nacht is mss wat veel 1
@@ -255,7 +269,7 @@ jobs:
           # overshooting. The commit-the-web-half-first rule above is the part
           # that matters, because a cap is a cap and one day will be busier
           # than this one.
-          claude_args: "--max-turns 220 --allowedTools \"Bash(git:*),Bash(python3:*),Bash(cat:*),Read,Write,Edit,Glob,Grep\""
+          claude_args: "--max-turns 300 --allowedTools \"Bash(git:*),Bash(python3:*),Bash(cat:*),Read,Write,Edit,Glob,Grep\""
 
       # The CODE behind both surfaces, weekly by due date rather than by
       # weekday (Hidde, 2026-11-04: weekly runs that miss a Monday must not

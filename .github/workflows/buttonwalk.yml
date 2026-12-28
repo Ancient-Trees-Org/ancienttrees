@@ -4,20 +4,15 @@ name: iOS every button answers
 # button on every main screen, signed out and signed in, tapped by a finger,
 # must change something. Hidde, 2026-11-08, after Discover's ambassador seat
 # ignored his tap on build 40 and no test had noticed. A fresh launch per
-# button makes it too slow for ios.yml's suite, so it runs here: once a day,
-# on a push that touches the walk, and on dispatch.
+# button makes it too slow for ios.yml's suite. ONLY BY HAND here since
+# 2026-12-28 (Hidde): GitHub often had no Mac free, so red said nothing. It runs
+# at night on his Mac now, scripts/ios_buttons.py from nacht-qa.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'ios/AncientTrees/AncientTreesUITests/ButtonWalk.swift'
-      - '.github/workflows/buttonwalk.yml'
-  schedule:
-    - cron: '20 2 * * *'
 
 concurrency:
   group: buttonwalk-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name != 'schedule' }}
+  cancel-in-progress: true
 
 jobs:
   walk:

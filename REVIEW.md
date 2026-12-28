@@ -1,7 +1,7 @@
 # REVIEW — the fresh-eyes findings
 
-Written daily by the Fresh-eyes review workflow (06:10 UTC): a separate,
-empty context reads the last day's changes and the built site against the
+Written weekly by the Fresh-eyes review workflow (review.yml): a separate,
+empty context reads the last week's changes and the built site against the
 corpus, and writes findings here, newest first. It never fixes anything.
 
 Severities: **BLOCKER** (the site is wrong or broken; runs treat as rung 2),

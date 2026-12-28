@@ -1453,6 +1453,7 @@ def check_the_quality_line_stays_in_the_digest():
         (".github/workflows/uptime.yml", "ancienttrees.app", "the outside site-up check"),
         (".github/workflows/page-speed.yml", "page_speed.py --if-due", "the weekly page speed measure"),
         (".github/dependabot.yml", "package-ecosystem: \"npm\"", "security updates for the site's libraries"),
+        (".github/workflows/review.yml", "scripts/review_due.py", "the weekly fresh-eyes review"),
         (".github/workflows/review.yml", "-ge 7 ]", "the code review due after seven days, not on a weekday"),
         ("scripts/quality.py", "compliance_cell(today)", "the weekly compliance review and the privacy page check"),
         (".github/workflows/review.yml", "BRIEF_COMPLIANCE.md", "the weekly compliance review"),

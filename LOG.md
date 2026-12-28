@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session: three checks lighter (Hidde)
+
+- **The iPhone button test** runs at night on the Mac, one half a night, and rests when the app did not change. On GitHub it was red 16 of 30 times, at least 9 of them because no Mac was free.
+- **The fresh-eyes review** comes once a week as one list, and the Mac's night shift works it off.
+- **The photo check** names a small or heavy photograph on that list; only one that does not load is red.
+
 ## 2026-12-28 session: the welcome and sign-in mails say less
 
 - **Written, NOT live yet: supabase/functions/send-email/index.ts still has to be deployed in the Supabase dashboard.** The welcome mail now says only "Tap the button to confirm your email." (Hidde: the rest may go); the line about opening the map is gone too. Both mails say "If the button does not work, use this code:".
