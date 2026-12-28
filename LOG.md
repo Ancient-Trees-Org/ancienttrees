@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 session: the iPhone caught up with Android on two map and name points
+
+- **iPhone, for the build after 53:** the name of a country with one tree stands above its pin instead of over it (looked at on the simulator: Malta above, the Netherlands unchanged), and a species without a name in the phone's language shows its Latin instead of English. Android has both since build 17; the two open rows in data/map-parity.json are closed.
+- **The angry taps on build 53 (34 on 22 phones, 4%):** the "more" on a long story was the suspect and is cleared. On the simulator one tap opens it, on the word and in the text, from a pin and on the tree's own page. Many of the taps are quick back, tab or pin taps, which PostHog counts as angry at three within a second of each other. No fault proven, nothing changed.
+
 ## 2026-12-28 reader judge: the Petaluma pepper tree's reply, still held, now as private ground
 
 - Petaluma, California (lead tip-3238, a huge burled California pepper tree): the reader answered our "where does it stand" mail (feedback 3243). They gave the street, Eighth Street, with no house number, and said the tree is on private property. The photograph shows it inside a fenced garden. Eighth Street runs well over a kilometre, so no honest pin can be placed, and nothing shows the tree can be seen from the street. The city's heritage register page still returns 403. The hold changes from `no_location` to `not_public`, with `not_public_evidence` (their words and the fenced garden). The standard not_public question was queued on row 3238 (`--again`): can it be seen from a street or path? A yes, with the spot, puts it live with the pin there. Feedback 3243 is closed `handled`.
