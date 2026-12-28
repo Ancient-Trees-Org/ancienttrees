@@ -26247,6 +26247,37 @@
    "seen": "2026-12-28",
    "hold": "wrong_subject",
    "judged": "2026-12-28"
+  },
+  {
+   "sighting_id": "d6b4bd27-55e7-490d-b510-39b208fca0b2",
+   "user_id": "p_2448241466ccb6b6bfbed516",
+   "mine": false,
+   "name": "Kludeegen - the Rag Oak",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": "up to 400 years old ",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "stands as a historic healing tree in Leestrup Forest, Denmark.\n• Folklore and Ritual: Historically used as a \"wise\" or sacred healing tree, people believed it could cure illnesses—especially rickets in children. The ritual involved crawling through a natural opening in the fused trunk and leaving behind a piece of cloth (klud) from the affected body part.\n• Location: It is situated in Leestrup Forest (between Præstø and Faxe in southern Zealand) on private estate land, accessible via paths durin",
+   "latitude": 55.17813,
+   "longitude": 12.0469638333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 9,
+   "photo": "p_2448241466ccb6b6bfbed516/D6B4BD27-55E7-490D-B510-39B208FCA0B2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-28"
   }
  ]
 }
