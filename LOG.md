@@ -18,6 +18,10 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-28 fifth night attempt: nothing shipped
+
+- No product change. Rung 1: reader backlog clear, no new tree notes, reader_words has nothing waiting (3 mailed sentences wait for the sender's yes). Rung 2: health.py has no red; one orange web error type ("Can't find variable: __alhWeb", inline script), under the red threshold. `recognise.py --stuck` empty. `passcheck.py --pending`: new-zealand, norway, wisconsin, wales-yews and us-photo-batch-1 are all stale files of live trees; no unpublished verified tree on the shelf, so no write pass. Enrichment's next batch is outside the kept roster, so left alone. Shipped 0 trees.
+
 ## 2026-12-28 fourth night attempt: nothing shipped
 
 - No product change. Pulled, no claims standing, `leads.py --ready` 0, own research paused. Re-checked the only pending trees: bos_046 is on REMOVED_TREE_SLUGS (retired on purpose), wxf_001's pin is in Bunclody, not Wexford town, so it needs a verify pass first (research is paused), the Taiwan file holds only a notes row. Everything else in `passcheck.py --pending` is stale or a duplicate of a live id. Shipped 0 trees; nothing broken.
