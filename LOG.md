@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run (09:15 UTC): nothing to improve; readers and health clear
+
+- Rung 1 and 2 clear (reader backlog empty, health.py green). Own research paused, 0 READY leads, so rung 5 enrichment: one verify pass on Castlemorton, Castlepollard and Cathedral Grove (3 trees). No register record, measurement or evidenced pin found; 7 gaps recorded as dead ends for 90 days (`enrich.py --done`). No trees added. ~73k tokens.
+
 ## 2026-12-28 session (Mac): the main folder is level with GitHub again
 
 - **The Mac's main folder is current** (it was 17 commits ahead and 734 behind), so the digest page can be built from it again: 27 December, `digest_state.py --check` clean.
