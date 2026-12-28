@@ -1,0 +1,82 @@
+{
+  "city": "Præstø",
+  "country": "Denmark",
+  "status": "needs_curation",
+  "intro": "Præstø is a small harbour town on Præstø Fjord in southern Zealand. North of it, in Leestrup Forest roughly halfway to Faxe, stands Kludeegen, the rag oak: an old healing tree that, by local folklore, cures anyone who crawls through the opening in its trunk and leaves a piece of clothing behind. Visitors still hang strips of cloth on it. The forest is private, open on its roads and paths by day.",
+  "meta_description": "Kludeegen, the rag oak in Leestrup Forest north of Præstø: an old healing tree hung with cloth, its folklore, and how to find it.",
+  "hero_tree_id": "pst_001",
+  "oldest_tree_id": "pst_001",
+  "trees": [
+    {
+      "id": "pst_001",
+      "name": "Kludeegen, the Rag Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "up to 400 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": 400,
+      "age_basis": "source",
+      "location": {
+        "address": "Leestrup Skov, near Præstøvej, Leestrup, Faxe Municipality",
+        "latitude": 55.17813,
+        "longitude": 12.046964,
+        "neighbourhood": "Leestrup Skov"
+      },
+      "how_to_recognise": "An old oak among beeches, its trunk hung all over with strips of cloth and old clothing, a great split cavity halfway up, and a fallen trunk draped in cloth lying at its foot.",
+      "access": "In Leestrup Forest, which is privately owned with the estate: keep to the roads and paths, in daylight.",
+      "verified_sources": [
+        "https://www.visitdenmark.com/denmark/plan-your-trip/baekkeskov-and-kludeegen-the-rag-oak-gdk1128399 (VisitDenmark, by South Zealand & Møn: Kludeegen, an old oak in Leestrup Forest roughly halfway between Præstø and Faxe, known as a healing tree, a sacred tree or a wise tree; by folklore it heals anyone who crawls through an opening in the tree and hangs up a piece of clothing from the ill part of the body; forest and estate privately owned, stay on roads and paths in daylight)",
+        "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-28"
+      ],
+      "story": "By local folklore this oak heals anyone who crawls through the opening in its trunk and hangs up a piece of clothing from the part of the body that is ill, and visitors still leave strips of cloth on it. That is where its name comes from: Kludeegen, the rag oak. It is also known as a healing tree, a sacred tree or a wise tree. It stands in Leestrup Forest, roughly halfway between Præstø and Faxe in southern Zealand; by a visitor's estimate it is up to 400 years old.",
+      "found_by_reader": {
+        "sighting_id": "d6b4bd27-55e7-490d-b510-39b208fca0b2",
+        "date": "2026-12-28"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "d6b4bd27-55e7-490d-b510-39b208fca0b2",
+        "moved_m": 0,
+        "date": "2026-12-28",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-28 reader judge: sent by a reader through the app (d6b4bd27-55e7-490d-b510-39b208fca0b2), location_kind photo. Photograph viewed: the whole lower trunk of an old oak in a beech wood, a great split cavity halfway up, strips of cloth and clothing tied and hung all over the bark, a fallen trunk draped in cloth at its foot, green woods behind, daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. VisitDenmark places Kludeegen in Leestrup Forest and gives the address Præstøvej 156, Leestrup, 4640 Faxe, its map point about 400 m south of the photograph's fix; the fix is kept as the tree's spot. Age: the reader's 'up to 400 years old'; one Dendron yearbook caption seen in a search speaks of about 1,400 years but may mean another oak, so it is not used. The reader's note also links the cure to rickets in children; no source found for that, left out. The reader's own figures: name 'Kludeegen - the Rag Oak', species 'Oak', girth None cm.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/pst_001-kludeegen-the-rag-oak.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_2448241466ccb6b6bfbed516",
+        "sighting_id": "d6b4bd27-55e7-490d-b510-39b208fca0b2",
+        "taken_month": 9,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "season_seen": "green",
+        "note": "Photographed by a reader and sent through the app (2026-12-28); viewed and approved on 2026-12-28: the whole lower trunk of an old oak in a beech wood, a great split cavity halfway up, strips of cloth and clothing tied and hung all over the bark, a fallen trunk draped in cloth at its foot, green woods behind, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "Kludeegen, the rag oak near Præstø in southern Zealand: why people hang cloth on it, how old it may be and how to reach it.",
+  "question_answer": "The best-known old tree near Præstø is Kludeegen, the rag oak, in Leestrup Forest roughly halfway between Præstø and Faxe. By local folklore it heals anyone who crawls through the opening in its trunk and leaves a piece of clothing behind, and visitors still hang cloth on it.",
+  "question_context": "Denmark has a long tradition of healing trees, old trees with a hole or a split in the trunk that the sick crawled through in the hope of being cured. Kludeegen, the rag oak, in Leestrup Forest north of Præstø in southern Zealand, is one of them. Local folklore holds that the tree heals anyone who crawls through an opening in it and then hangs up a piece of clothing from the part of the body that is ill, and that is how it got its name: klud is Danish for a rag. It is also called a sacred tree or a wise tree. Visitors still tie strips of cloth and old clothing to its bark, and a fallen trunk at its foot is draped in them too. The oak stands roughly halfway between Præstø and Faxe, not far from the manor of Bækkeskov north of Præstø Fjord. The forest and the estate are privately owned, so keep to the roads and paths and come in daylight. By a visitor's estimate it is up to 400 years old; we know of no measurement of its girth yet.",
+  "faq": [
+    {
+      "q": "Where is Kludeegen, the rag oak?",
+      "a": "In Leestrup Forest, roughly halfway between Præstø and Faxe in southern Zealand."
+    },
+    {
+      "q": "Why do people hang cloth on the rag oak?",
+      "a": "By local folklore the tree heals anyone who crawls through the opening in its trunk and hangs up a piece of clothing from the part of the body that is ill."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. The forest is privately owned, so keep to the roads and paths and come in daylight."
+    }
+  ]
+}

@@ -148,6 +148,16 @@ class TestReaderPin(unittest.TestCase):
         t = self.tree()
         self.assertIsNone(pub.move_pin(t, None, None, "sid", None, "2026-10-05"))
 
+    def test_the_adders_own_move_stands(self):
+        # Pitau Road, 2026-12-28: the reader moved the pin off the camera's
+        # spot onto their own tree; the photo's fix must not move it back.
+        t = self.tree()
+        t["pin_source"] = {"kind": "reader's hand-placed pin", "moved_by_adder": True}
+        line = pub.move_pin(t, 64.1476, -21.9418, "sid", None, "2026-12-28")
+        self.assertTrue(line.startswith("NOT MOVED"))
+        self.assertEqual(t["location"]["latitude"], 64.1474)
+        self.assertEqual(t["location_precision"], "approximate")
+
 
 class TestOneRoute(unittest.TestCase):
     """A photograph of another tree than the one it was sent for becomes a

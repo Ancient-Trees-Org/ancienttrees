@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-28 reader judge: Kludeegen, the Rag Oak, live near Præstø; the Pitau Road pin given back to its reader
+
+- New place, Præstø (Denmark): Kludeegen, the Rag Oak (praesto/pst_001). It is an old oak in Leestrup Forest hung with cloth. The pin comes from the photograph's own GPS. VisitDenmark confirms it as a folk healing tree, and that the private forest is open on its roads and paths in daylight. The age is the reader's "up to 400 years", given as theirs. The reader's typed text reads as a chatbot summary, so it is kept off as a note (`left`). Its rickets claim has no source and is left out. Titles are in eight languages.
+- The Pitau Road pōhutukawa (tauranga/tgr_004): the reader who added it had dragged the pin onto the trunk. An automatic pin pass in the previous run moved it back to the photograph's fix, which is the camera's spot across the road in the property next door. The reader reported the pin as wrong again (report 1000252, the chip alone). Their pin is restored, approximate, hand-placed, and the report is closed with the standard pin thank-you. Fix: `move_pin()` in sightings_publish.py now leaves a pin that carries `moved_by_adder` alone. Test in test_sightings.py.
+- Their note under the tree has been read. The new facts (a protected tree in the City Plan, most props now broken) are in verify_notes.
+- Not mine, but red: two TestSameTree tests in scripts/test_sightings.py already fail on main (anchor and cannot_tell_why rules that came after the tests).
+- No copyright notices, note checks, reader edits or other reports. The backlog was empty at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean.
+
 ## 2026-12-28 reader judge: a third Demo upload turned away
 
 - Nothing changed in the product. The only item waiting was test data.

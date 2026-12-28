@@ -26275,9 +26275,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-28"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-28: the whole lower trunk of an old oak in a beech wood, a great split cavity halfway up, strips of cloth and clothing tied and hung all over the bark, a fallen trunk draped in cloth at its foot, green woods behind, daylight, colour. Live as praesto/pst_001 under the closed list.",
+   "seen": "2026-12-28",
+   "judged": "2026-12-28",
+   "published_as": "praesto/pst_001"
   }
  ]
 }
