@@ -1731,27 +1731,8 @@
    ]
   },
   "p_d5b6b02503ae50c0b89c742a": {
-   "last": "2026-11-24",
-   "pending": [
-    {
-     "sighting_id": "b2b1344b-cea1-4c1a-9a5d-f3a616725256",
-     "tree_id": "prg_002",
-     "tree_name": "The Plane of Karlovo namesti",
-     "city": "Prague",
-     "city_slug": "prague",
-     "display_name": null,
-     "live": "2026-12-28"
-    },
-    {
-     "sighting_id": "ffe3508c-745a-4dca-9b44-0f4027c3409b",
-     "tree_id": "prg_002",
-     "tree_name": "The Plane of Karlovo namesti",
-     "city": "Prague",
-     "city_slug": "prague",
-     "display_name": null,
-     "live": "2026-12-28"
-    }
-   ],
+   "last": "2026-12-28",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "54dc7d2a-aaf6-4158-8784-3f3c256942a3",
@@ -1782,6 +1763,16 @@
      "sighting_id": "2fabeea6-e1e1-49fb-aba4-07fddea81246",
      "tree_id": "sev_009",
      "mailed": "2026-11-24"
+    },
+    {
+     "sighting_id": "b2b1344b-cea1-4c1a-9a5d-f3a616725256",
+     "tree_id": "prg_002",
+     "mailed": "2026-12-28"
+    },
+    {
+     "sighting_id": "ffe3508c-745a-4dca-9b44-0f4027c3409b",
+     "tree_id": "prg_002",
+     "mailed": "2026-12-28"
     }
    ]
   },
