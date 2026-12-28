@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night, seventh attempt: still nothing to ship
+
+- No product change. No claims, `leads.py --ready` 0, health.py rung 2 clear, `recognise.py --stuck` empty, `passcheck.py --pending` only stale files and id collisions (bos_046 still there). The open code-audit row (Perth count, Android) waits on Hidde. Shipped 0 trees; nothing broken.
+
 ## 2026-12-28 night shift (Mac): Android tests red on main, read but not repaired
 
 - No product change. The evening list was empty and the iPhone tests are green. The release check held the Mac until 07:00, so no emulator or build was started.
