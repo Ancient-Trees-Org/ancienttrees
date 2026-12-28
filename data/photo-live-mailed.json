@@ -5933,19 +5933,15 @@
    ]
   },
   "p_88f8610e96c63f42e1ad7375": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-28",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "11a8c46a-19cd-4f58-8caa-5453dcbb71ef",
      "tree_id": "agu_001",
-     "tree_name": "The Centenary Fig of Plaza de España",
-     "city": "Águilas",
-     "city_slug": "aguilas",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-28"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
