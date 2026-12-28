@@ -5889,6 +5889,17 @@
      "mailed": "2026-12-28"
     }
    ]
+  },
+  "p_0bbc2c501b4d6b44de83cfd5": {
+   "last": "2026-12-28",
+   "pending": [],
+   "sent": [
+    {
+     "sighting_id": "ddb8998a-6735-4391-8fe7-f4b4f4ca731c",
+     "tree_id": "gnt_006",
+     "mailed": "2026-12-28"
+    }
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -5,6 +5,17 @@
 - **Android: pulling down on the Feed and on Discover shows its spinner** (Hidde on his Samsung: "bij android kan je de feed niet vernieuwen", "op discover gebeurt er ook iets raars"). It did refresh, but the spinner turned behind the header that stays on top. It now comes out from under it, white with our green instead of Material's lilac. Test: PullToRefreshWalk.
 - **iPhone and Android: the three dots on a tree page hold Suggest an edit and Something's wrong** (Hidde: "die onderverdeling is wel lekker rustig"). The four separate faults that stood there are gone from the menu; under Getting there the row Something's wrong still asks which fault. Test on both: TreeMenuWalk. That test found the iPhone's report opening blank the first time, where it should start with "Something here is wrong:" as Android does; fixed, and the same slip taken out of Edit tree's opening field.
 - **Notifications are proven on a real Android phone**: Google's push arrived on Hidde's Samsung and looked right to him.
+## 2026-12-28 reader judge: a California pepper tree in Petaluma waits for its street
+
+- **A reader sent a striking California pepper tree from Petaluma, California** (tip-3238): an enormous burled, knotted trunk under hanging leaves, a bench at its foot. They call it one of the town's Heritage Trees. It is worth a page, but it came with no GPS fix and no coordinate, only "West Side". Petaluma's heritage tree register could not be opened (the city site refuses scripts) and no web source names this tree, so it cannot be placed honestly. It is held as `no_location`. The standard friendly mail asking for the street or address goes at the next knock. With their answer it goes live.
+- Nothing else was waiting: no copyright notices, photographs in the queue, reports, note checks, reader edits, feedback, tips or readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
+## 2026-12-28 reader judge: the Peace Oak of Wondelgem gets its first photograph and its planting day
+
+- **The Peace Oak of Vroonstalledries (Ghent, gnt_006) has a photograph now**, the first on its page. A reader sent it: the bare oak in winter light, the war memorial in front of it and the Sint-Catharina church behind, just as the recognition line describes it. It leads the page. The pin is confirmed, so it was not moved.
+- **The same reader's note gave the planting day from the monument at the tree: 10 October 1920.** It is in the story in English and Dutch, and in verify_notes. Their note also says the tree has been pruned hard, maybe because of a fungus they saw high on the trunk. That stays their observation, in their note. The note check is closed `fixed`.
+- Our own UI-test account sent its "Demo" camphor photograph for the Totteridge Yew again. Rejected as `wrong_subject`, as in earlier runs. No lead and no mail.
+- Nothing else was waiting: no copyright notices, reports, reader edits, feedback or tips. The 12 old `lead` rows in _sightings.json are our own account's from September and October. Their photographs are not on disk, so they were left as in earlier runs. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
 
 ## 2026-12-28 reader judge: a winter photograph of the Arbour Oak in Wollaton Park
 

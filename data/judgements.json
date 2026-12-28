@@ -427,6 +427,49 @@
    "agreed": null
   },
   {
+   "id": "sight:ddb8998a-6735-4391-8fe7-f4b4f4ca731c",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Peace Oak of Vroonstalledries",
+   "city": "Ghent",
+   "species": "Northern Red Oak (Quercus rubra)",
+   "photo": "out/sightings/ddb8998a-6735-4391-8fe7-f4b4f4ca731c.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 42,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Northern Red Oak (Quercus rubra)"
+   },
+   "verdict": "publish",
+   "reason": "The Peace Oak itself, bare in winter beside the war memorial with the Sint-Catharina church behind; sharp, daylight, closes the tree's photo gap; leads the page",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:tip-3238",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "California Pepper Tree",
+   "city": "Petaluma",
+   "species": null,
+   "photo": "p_582b5f9fd57bec439d07e6e1/92995d3b-9159-45dc-95bf-142709aab0bc.jpg",
+   "reader_note": "One of the town's Heritage Trees",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "no_location: a striking burled California pepper tree, but no GPS fix and only 'West Side, Petaluma' given; the city heritage register is not readable online and no source names it. Reader asked for the street (standard no_location mail).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",
