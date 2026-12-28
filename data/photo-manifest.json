@@ -2290,6 +2290,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bhm_005-the-queen-s-park-champion-wych-elm-82056610.jpg": {
+   "base": "bhm_005-the-queen-s-park-champion-wych-elm-82056610",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/473476603/large.jpg": {
    "base": "bne_004-the-banyan-tree-of-city-botanic-gardens",
    "widths": [
@@ -2910,6 +2916,12 @@
   },
   "https://ancienttrees.app/photos/crd_008-bute-park-wellingtonia-303fdd1b.jpg": {
    "base": "crd_008-bute-park-wellingtonia-303fdd1b",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/crd_009-cathays-cemetery-deodar.jpg": {
+   "base": "crd_009-cathays-cemetery-deodar",
    "widths": [
     500
    ]
@@ -10167,14 +10179,32 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mad_004-the-bald-cypresses-of-the-crystal-palace-pond-ce81a756.jpg": {
+   "base": "mad_004-the-bald-cypresses-of-the-crystal-palace-pond-ce81a756",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cipr%C3%A9s_del_Real_Jard%C3%ADn_Bot%C3%A1nico.jpg": {
    "base": "mad_005-the-cypress-of-the-royal-botanic-garden",
    "widths": [
     500
    ]
   },
+  "https://ancienttrees.app/photos/mad_005-the-cypress-of-the-royal-botanic-garden-33e7ab80.jpg": {
+   "base": "mad_005-the-cypress-of-the-royal-botanic-garden-33e7ab80",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/61/Olmo_C%C3%A1ucaso_en_Real_Jard%C3%ADn_Bot%C3%A1nico.jpg": {
    "base": "mad_006-the-caucasian-elm-of-the-botanic-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mad_006-the-caucasian-elm-of-the-botanic-garden-b5c530d4.jpg": {
+   "base": "mad_006-the-caucasian-elm-of-the-botanic-garden-b5c530d4",
    "widths": [
     500
    ]
@@ -10265,6 +10295,12 @@
   },
   "https://ancienttrees.app/photos/mad_022-the-olive-of-1396-in-the-retiro-b5cadb4d-x1.jpg": {
    "base": "mad_022-the-olive-of-1396-in-the-retiro-b5cadb4d-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mad_023-conifer-by-the-murillo-statue.jpg": {
+   "base": "mad_023-conifer-by-the-murillo-statue",
    "widths": [
     500
    ]
@@ -13691,8 +13727,20 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/prg_002-the-plane-of-karlovo-namesti-b2b1344b.jpg": {
+   "base": "prg_002-the-plane-of-karlovo-namesti-b2b1344b",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/6f/Platanus_hispanica%2C_Charles_Square%2C_Prague_01.jpg": {
    "base": "prg_002-the-plane-of-karlovo-namesti",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/prg_002-the-plane-of-karlovo-namesti-ffe3508c.jpg": {
+   "base": "prg_002-the-plane-of-karlovo-namesti-ffe3508c",
    "widths": [
     500
    ]

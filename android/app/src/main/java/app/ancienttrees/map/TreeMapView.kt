@@ -350,6 +350,8 @@ fun TreeMapView(
         val style = ready?.second ?: return@LaunchedEffect
         hideOwnName(style, holder, placeLabel)
         placeLabel?.let { style.addImage(PLACE_ICON, placeNameBitmap(context, it.name, holder.styleDark == true)) }
+        (style.getLayer(LAYER_PLACE) as? SymbolLayer)?.setProperties(
+            PropertyFactory.iconOffset(arrayOf(0f, if (placeLabel?.overOneTree == true) -32f else 0f)))
         style.getSourceAs<GeoJsonSource>(SOURCE_PLACE)?.setGeoJson(
             FeatureCollection.fromFeatures(
                 placeLabel?.let { listOf(Feature.fromGeometry(Point.fromLngLat(it.at.lng, it.at.lat))) }.orEmpty(),
@@ -763,7 +765,13 @@ private fun singlePins(without: String?): Expression = Expression.all(
  * The searched place's name on the map (TreeMapView placeLabel). [own] are the
  * style's layers that would write the same name a second time.
  */
-data class PlaceLabel(val name: String, val at: Here, val own: List<String>) {
+data class PlaceLabel(
+    val name: String,
+    val at: Here,
+    val own: List<String>,
+    /** The place holds one tree, so its middle is that tree: the name stands above the pin (world-js.ts). */
+    val overOneTree: Boolean = false,
+) {
     companion object {
         val COUNTRY = listOf("label_country_1", "label_country_2", "label_country_3")
         val STATE = listOf("label_state")

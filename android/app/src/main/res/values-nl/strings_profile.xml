@@ -153,6 +153,9 @@
     <string name="perm_loc_body">Je ziet de oude bomen het dichtst bij je en hoe ver elke boom is, en de kaart opent waar je staat.</string>
     <string name="perm_loc_decline">Locatie uit laten</string>
     <string name="perm_loc_path">Instellingen › Apps › Ancient Trees › Rechten › Locatie</string>
+    <string name="perm_tree_title">Zet de boom op de juiste plek</string>
+    <string name="perm_tree_body">Met je locatie aan komt de boom op de kaart waar je de foto maakt.</string>
+    <string name="perm_tree_decline">Zelf op de kaart zetten</string>
     <string name="perm_cam_title">Ancient Trees heeft de camera nodig om een boom te fotograferen</string>
     <string name="perm_cam_body">Je kunt de boom voor je fotograferen en aan je collectie toevoegen. Je kunt ook een foto kiezen die je al maakte.</string>
     <string name="perm_cam_decline">Kies liever een foto</string>

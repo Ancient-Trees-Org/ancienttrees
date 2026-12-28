@@ -1967,6 +1967,8 @@ sentence. "Your photograph does not say where it was taken" is true of a
 screenshot and false of somebody who refused the library, and the second person
 cannot act on the first sentence.
 
+**While adding a tree, the same sheet comes before the camera (Hidde, 2026-12-28:** "een mandatory step ... van allow locations, dat we weten waar de boom staat"**).** Location off and a photo of a new tree is taken: "Put the tree in the right place", with "Turn on location" and "Place it on the map myself". It comes every time, and it is not a wall: App Store guideline 5.1.1(iv) forbids forcing consent and names this case ("if a user declines to share Location, offer the ability to manually enter an address"). Back from Settings with location on, the camera opens by itself. Not after a no given a second ago, not on a tree whose place is known, and never for a library photo: that phone may be at home by now (the Heemstede tree). Android asks with its own question while it still may, and has the same sheet for the phone's own location switch. `Permission.treePlaceStep` (iOS), `rememberLocationStep` (Android).
+
 Read and driven 2026-08-30:
 - Apple Maps on iOS 26.5, location revoked via `simctl privacy revoke`
 - https://developers.apple.com/design/human-interface-guidelines/patterns/accessing-private-data/

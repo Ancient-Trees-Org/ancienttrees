@@ -368,7 +368,7 @@ fun MapTab(
         val lngs = placeTrees.map { it.lng }.sorted()
         val lo = ((placeTrees.size - 1) * 0.02).toInt()
         val hi = kotlin.math.ceil((placeTrees.size - 1) * 0.98).toInt()
-        PlaceLabel(placeTitle, Here((lats[lo] + lats[hi]) / 2, (lngs[lo] + lngs[hi]) / 2), own)
+        PlaceLabel(placeTitle, Here((lats[lo] + lats[hi]) / 2, (lngs[lo] + lngs[hi]) / 2), own, overOneTree = placeTrees.size == 1)
     }
     val filtered = remember(trees, filters, marks.collected, marks.saved) {
         if (!filters.isOn) trees else trees.filter { filters.keeps(it, marks.collected, marks.saved) }

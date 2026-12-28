@@ -478,6 +478,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
         choosing = app.ancienttrees.ui.PendingPick(about = t.name, knownTree = t.id)
         library()
     }
+    val locationStep = app.ancienttrees.ui.rememberLocationStep()
     /** My trees' empty state: the camera or the library straight away, no tree in mind. */
     fun addAny(fromLibrary: Boolean) {
         if (!signedInNow()) {
@@ -491,8 +492,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             choosing = app.ancienttrees.ui.PendingPick()
             library()
         } else {
-            addingAny = true
-            runCatching { camera.launch(shot) }.onFailure { addingAny = false }
+            locationStep.before(launch.at != null) {
+                addingAny = true
+                runCatching { camera.launch(shot) }.onFailure { addingAny = false }
+            }
         }
     }
     fun collect(t: Tree) {
@@ -555,6 +558,9 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                     scope.launch { if (t.id !in saves.hearts) toggleHeart(t.id) }
                 })
             }
+            // The question about hearing of this tree (Push.Why), or none after all.
+            if (adding) app.ancienttrees.account.Push.did(app.ancienttrees.account.Push.Why.SAVED, t.shownName, t.city)
+            else app.ancienttrees.account.Push.undid(app.ancienttrees.account.Push.Why.SAVED)
             // After the snack, so a quick no replaces it and never the other way round.
             scope.launch { toggleHeart(t.id) }
         } else {
@@ -1835,6 +1841,7 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
                 it.page is app.ancienttrees.ui.Page.TreePage || it.page is app.ancienttrees.ui.Page.Mine || it.page is app.ancienttrees.ui.Page.Shared
             },
             args = launch.args,
+            testSession = launch.testSession != null,
         )
         app.ancienttrees.ui.ReviewAskHost(review, launch.args) { feedbackFromReview = true }
         app.ancienttrees.ui.LingeringIf(feedbackFromReview) {

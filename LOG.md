@@ -1,9 +1,30 @@
 # LOG
 
+## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
+
+- **Dunsfold, The Giant Sequoias by the Dunsfold Stones (dnf_002):** a reader sent a photograph of tall giant sequoias rising behind a ring of standing stones north-east of the village. The photograph's own GPS gives a confirmed pin. The reader called it a redwood; the photograph shows giant sequoia (wellingtonia). We found no register entry or article for it, so the story is two sentences. The access line says we do not know whether a public path passes it (Hidde, 2026-12-07: "we horen het wel"). Dunsfold's intro and question answer no longer say the yew is its only tree. Titles are in the app's eight languages.
+- No other trees, photographs, reports, note checks, edits or copyright notices were waiting. `--unjudged` was empty at the start and at the end.
+## 2026-12-28 session: Android build 17 is made, not uploaded
+
+- **Build 17 (0.1.1) is ready for Google Play** (Hidde: "Maak build 17 klaar"): `ancient-trees-0.1.1-17.aab`, signed with the upload key, with today's 5,720 trees. Release notes in ten languages: drafts/play-release-notes-17.md. For Hidde: a round on a real Android phone (the mail's link, the camera, adding a tree, two fingers on a photograph), then the upload to 20%.
+- **Added to build 17 the same afternoon** (Hidde: "di emeenemen in de build?", "nog andere kleine dingen?"): the notifications question after saving and after adding a tree; the name of a searched country with one tree stands above its pin, not across it; a species without a name in the reader's language shows its Latin, not the English, as the website does. The last two are still owed on the iPhone (data/map-parity.json).
+- Checked on this exact version: unit tests, the signature, nothing more asked of a phone than build 16, and opened on Android 17 (`android_release_walk.py`), which now signs in our test account through a real sign-in link, because a fresh install starts at the sign-in screen.
+- Once Play has released it: 17 in data/android-releases.json and `android_requirements.py --record 17`.
+## 2026-12-28 reader judge: a reader's winter photographs now lead the Prague plane, the Tisbury yew's pin nudged
+
+- **Prague, The Plane of Karlovo namesti (prg_002):** one reader sent two photographs from one visit. Their wide winter view, with the New Town Hall behind, now leads the page. The old Commons summer photograph moved to the gallery. Their second photograph shows the hollow base and the limb along the ground that gives the tree its nickname, and went into the gallery. The blind look confirmed the close one by that limb. For the wide one it could find no shared feature to compare, but also nothing against a match, and the photograph was sent for this tree at its spot. Seasons filed as turning and bare.
+- **Tisbury Yew (tsb_001):** a reader moved the hand-placed pin 5 m (report 1000248). It now sits where they put it, still approximate, and they got the standard pin thank-you.
+- No reader trees were waiting, and there were no copyright notices, note checks or edits. `--unjudged` was empty at the start and at the end. The 12 owner-account leads in _sightings.json from September and October stay where they are, as our own photographs.
+
+## 2026-12-28 session with Hidde: location off is told before the camera, on both phones
+
+- Somebody whose location is off and who photographs a new tree went to the map afterwards without a word about why. Now a step comes first: "Put the tree in the right place", with "Turn on location" and "Place it on the map myself". Back from Settings with location on, the camera opens by itself.
+- Not a wall, because Apple's guideline 5.1.1(iv) forbids that. Not for photos from the library: the phone may be somewhere else by then.
+- On Android the camera used to open together with the location question; the question now comes first. The phone's own location switch being off gets the same step. In the next version of both apps.
+
 ## 2026-12-28, mail: one mailbox under two spellings counts as one person
 
 - A first mail went to somebody we had already written with, because the address on their site carries a +tag and every check compared addresses letter by letter. `mailer.plain()` now drops the tag (and the dots at Gmail); the never-twice check, the week's rest and the do-not-contact list in outreach_send.py read it. scripts/test_mail_twice.py.
-
 
 ## 2026-12-28 session: what live Android phones tell us, and the sign-in that asked for a used code
 
@@ -17,8 +38,8 @@
 
 - **Whoever saves or adds a first tree is asked right then, about that tree** ("Hear when somebody photographs this tree", "Hear when your tree is on the map"), once each, also when they closed the first question. In eight languages. The question after the first tree page stays.
 - Why: from 25 to 27 December 264 people saw the one question, 195 closed it, 39 said yes, and it never came back.
-- The account keeps which question was shown (supabase/push.sql, `asked_why`). Until Hidde pastes that file the app asks once, as today.
-- Owed: the same on Android (data/android-parity.json).
+- The account keeps which question was shown (supabase/push.sql, `asked_why`). Pasted: the server answered with it on 2026-12-28.
+- On Android too, in build 17 (account/Push.kt Why; PushWalk a_saved_tree_asks_once_more, a_brand_new_tree_asks).
 
 ## 2026-12-28 reader judge: a first photograph for the Cathays Cemetery deodar, two winter photos in Madrid
 

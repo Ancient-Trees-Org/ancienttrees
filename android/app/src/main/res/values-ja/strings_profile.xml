@@ -152,6 +152,9 @@
     <string name="perm_loc_body">近くの古木とそれぞれの距離が表示され、地図は今いる場所から開きます。</string>
     <string name="perm_loc_decline">位置情報をオフのままにする</string>
     <string name="perm_loc_path">設定 › アプリ › Ancient Trees › 権限 › 位置情報</string>
+    <string name="perm_tree_title">木を正しい場所に置きましょう</string>
+    <string name="perm_tree_body">位置情報をオンにすると、写真を撮った場所が地図上の木の位置になります。</string>
+    <string name="perm_tree_decline">自分で地図に置く</string>
     <string name="perm_cam_title">木を撮影するにはカメラが必要です</string>
     <string name="perm_cam_body">目の前の木を撮影してコレクションに加えられます。撮影済みの写真を選ぶこともできます。</string>
     <string name="perm_cam_decline">代わりに写真を選ぶ</string>

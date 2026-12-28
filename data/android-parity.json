@@ -1065,16 +1065,16 @@
     "owner": null
   },
   "push-ask-saved": {
-    "status": "in-progress",
+    "status": "parity",
     "differences": [
-      "Not on Android yet (2026-12-28): the question right after a tree is saved (Kit/Push.swift Why). Android asks once, after the first tree page. Owed before Android's next release; the server already keeps the moments for both."
+      "No cross: a docked short sheet on Android closes by swipe, back or a tap beside it, as every BrandSheet there does (ui/BrandSheet.kt SheetCloseButton, m3.material.io/components/bottom-sheets)."
     ],
     "owner": null
   },
   "push-ask-added": {
-    "status": "in-progress",
+    "status": "parity",
     "differences": [
-      "Not on Android yet (2026-12-28): the question right after a tree is added (Kit/Push.swift Why). Android asks once, after the first tree page. Owed before Android's next release; the server already keeps the moments for both."
+      "No cross: a docked short sheet on Android closes by swipe, back or a tap beside it, as every BrandSheet there does (ui/BrandSheet.kt SheetCloseButton, m3.material.io/components/bottom-sheets)."
     ],
     "owner": null
   },
@@ -1102,7 +1102,8 @@
   "refused": {
     "status": "parity",
     "differences": [
-      "The path line names Android's own Settings path (Settings › Apps › Ancient Trees › Permissions › Location), and Open Settings lands on the app's own page there (forced)."
+      "The path line names Android's own Settings path (Settings › Apps › Ancient Trees › Permissions › Location), and Open Settings lands on the app's own page there (forced).",
+      "The location step before the camera also comes when the phone's own location switch is off, and then opens that switch's page with no path line; iOS reports that switch as a refusal, so there it is the same case (forced)."
     ],
     "owner": null
   },

@@ -30,6 +30,13 @@ object CollectRules {
     fun followFix(onPlaceStep: Boolean, openedBlind: Boolean, located: Boolean, movedByHand: Boolean): Boolean =
         onPlaceStep && openedBlind && located && !movedByHand
 
+    /** What follows the location question that goes before the camera (ui rememberLocationStep). */
+    enum class LocationStep { CAMERA, SHEET }
+
+    /** Somebody who said no a second ago goes on and places the tree by hand; the sheet is for a no from before. */
+    fun locationStep(allowed: Boolean, switchedOn: Boolean, justAnswered: Boolean): LocationStep =
+        if ((allowed && switchedOn) || (!allowed && justAnswered)) LocationStep.CAMERA else LocationStep.SHEET
+
     /** Where a coordinate came from (CollectSheet.Fix), written into the record. */
     enum class Fix(val note: String) {
         DEVICE("GPS, standing at the tree"),

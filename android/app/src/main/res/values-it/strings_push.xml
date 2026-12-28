@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">Il tuo albero è sulla mappa</string>
     <string name="push_sample_own_body">La vecchia quercia vicino alla chiesa</string>
     <string name="push_sample_now">ora</string>
+    <string name="push_ask_saved_title">Scopri quando qualcuno fotografa questo albero</string>
+    <string name="push_ask_added_title">Scopri quando il tuo albero è sulla mappa</string>
+    <string name="push_ask_also_trees">Puoi sapere anche dei mi piace e degli alberi speciali vicino a te.</string>
+    <string name="push_ask_also_likes">Puoi sapere anche quando a qualcuno piace la tua foto.</string>
+    <string name="push_notify_me">Avvisami</string>
+    <string name="push_sample_saved_title">Nuova foto di un tuo albero salvato</string>
     <string name="perm_push_title">Attiva le notifiche in Impostazioni</string>
     <string name="perm_push_body">Apri Impostazioni e attiva le notifiche.</string>
     <string name="perm_push_path">Impostazioni › App › Ancient Trees › Notifiche</string>

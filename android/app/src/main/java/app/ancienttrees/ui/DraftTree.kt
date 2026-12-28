@@ -188,12 +188,18 @@ fun DraftTree(
                     }.getOrNull()
                 }
             }
+            // Put away without sharing: the question about hearing when this tree is on the
+            // map (TreeDetail.swift; account/Push.kt Why).
+            fun putAway() {
+                justSaved = false
+                app.ancienttrees.account.Push.did(app.ancienttrees.account.Push.Why.ADDED, name)
+            }
             BrandSheet(
                 title = stringResource(R.string.cf_added_title),
-                onDismiss = { justSaved = false },
+                onDismiss = { putAway() },
                 buttons = listOf(
                     SheetButton(stringResource(R.string.cf_share_yours), SheetKind.PRIMARY, Sym.ShareSemibold, tag = "saved-share") { justSaved = false; shareTick++ },
-                    SheetButton(stringResource(R.string.cf_done), SheetKind.QUIET, tag = "saved-done") { justSaved = false },
+                    SheetButton(stringResource(R.string.cf_done), SheetKind.QUIET, tag = "saved-done") { putAway() },
                 ),
                 extra = {
                     // Smaller under large text, so Share stays in sight on a short screen.

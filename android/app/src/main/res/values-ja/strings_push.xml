@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">あなたの木が地図に載りました</string>
     <string name="push_sample_own_body">神社の大きなクスノキ</string>
     <string name="push_sample_now">今</string>
+    <string name="push_ask_saved_title">この木の写真が増えたらお知らせします</string>
+    <string name="push_ask_added_title">あなたの木が地図に載ったらお知らせします</string>
+    <string name="push_ask_also_trees">いいねや近くの特別な木もお知らせします。</string>
+    <string name="push_ask_also_likes">写真にいいねがついたときもお知らせします。</string>
+    <string name="push_notify_me">お知らせを受け取る</string>
+    <string name="push_sample_saved_title">保存した木の新しい写真があります</string>
     <string name="perm_push_title">設定で通知をオンにする</string>
     <string name="perm_push_body">設定を開き、通知をオンにしてください。</string>
     <string name="perm_push_path">設定 › アプリ › Ancient Trees › 通知</string>

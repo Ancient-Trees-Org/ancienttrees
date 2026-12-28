@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">Je boom staat op de kaart</string>
     <string name="push_sample_own_body">De oude eik bij de kerk</string>
     <string name="push_sample_now">nu</string>
+    <string name="push_ask_saved_title">Krijg een seintje als iemand deze boom fotografeert</string>
+    <string name="push_ask_added_title">Krijg een seintje als je boom op de kaart staat</string>
+    <string name="push_ask_also_trees">Je kunt ook horen over likes en bijzondere bomen in de buurt.</string>
+    <string name="push_ask_also_likes">Je kunt ook horen wanneer iemand je foto leuk vindt.</string>
+    <string name="push_notify_me">Ja, laat het me weten</string>
+    <string name="push_sample_saved_title">Nieuwe foto van je bewaarde boom</string>
     <string name="perm_push_title">Zet meldingen aan in Instellingen</string>
     <string name="perm_push_body">Open Instellingen en zet meldingen aan.</string>
     <string name="perm_push_path">Instellingen › Apps › Ancient Trees › Meldingen</string>

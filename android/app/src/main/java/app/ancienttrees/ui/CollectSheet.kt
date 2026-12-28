@@ -467,13 +467,15 @@ fun CollectSheet(
         if (viaRoot != null) viaRoot(PendingPick.of(start)) { takeIn(it) } else ownLibrary()
     }
 
+    val locationStep = rememberLocationStep()
     fun openCamera() {
         if (!host.signedIn) {
             host.needsSignIn { }
             return
         }
-        if (!located) host.askLocation()
-        runCatching { camera.launch(file) }
+        locationStep.before(located || known != null || start.droppedAt != null) {
+            runCatching { camera.launch(file) }
+        }
     }
 
     fun openLibrary() {

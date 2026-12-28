@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">내 나무가 지도에 올라갔어요</string>
     <string name="push_sample_own_body">마을 어귀의 오래된 느티나무</string>
     <string name="push_sample_now">지금</string>
+    <string name="push_ask_saved_title">누군가 이 나무를 찍으면 알려 드려요</string>
+    <string name="push_ask_added_title">내 나무가 지도에 올라가면 알려 드려요</string>
+    <string name="push_ask_also_trees">하트와 주변의 특별한 나무 소식도 받아 볼 수 있어요.</string>
+    <string name="push_ask_also_likes">누군가 내 사진에 하트를 누를 때도 알려 드려요.</string>
+    <string name="push_notify_me">알림 받기</string>
+    <string name="push_sample_saved_title">저장한 나무의 새 사진이 있어요</string>
     <string name="perm_push_title">설정에서 알림을 켜세요</string>
     <string name="perm_push_body">설정을 열고 알림을 켜세요.</string>
     <string name="perm_push_path">설정 › 앱 › Ancient Trees › 알림</string>

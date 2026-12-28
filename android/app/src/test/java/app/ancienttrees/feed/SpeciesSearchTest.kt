@@ -69,6 +69,29 @@ class SpeciesSearchTest {
         }
     }
 
+    // No name in the language: the Latin, once, as the website prints it (tree-lang.ts;
+    // 2026-12-28). A word a reader typed that is no species of ours stays theirs.
+    @Test fun withoutANameInTheLanguageTheLatinStands() {
+        val rows = listOf(
+            SpeciesNameRow("Adriatic Oak", "Quercus dalechampii"),
+            SpeciesNameRow("Fig", "Ficus sp.", g = true),
+            SpeciesNameRow("Persian Ironwood", "Parrotia persica"),
+            SpeciesNameRow("Parrotia persica", "Parrotia persica", s = mapOf("nl" to "Perzisch ijzerhout")),
+        )
+        try {
+            SpeciesShown.load(rows, "nl")
+            assertEquals("Quercus dalechampii", SpeciesShown.name("Adriatic Oak"))
+            assertEquals("Quercus dalechampii", SpeciesShown.species("Adriatic Oak (Quercus dalechampii)"))
+            assertEquals("Ficus", SpeciesShown.species("Fig (Ficus sp.)"))
+            assertEquals("Perzisch ijzerhout", SpeciesShown.name("Persian Ironwood"))
+            assertEquals("some old tree", SpeciesShown.name("some old tree"))
+            SpeciesShown.load(rows, "en")
+            assertEquals("Adriatic Oak (Quercus dalechampii)", SpeciesShown.species("Adriatic Oak (Quercus dalechampii)"))
+        } finally {
+            SpeciesShown.load(emptyList(), "en")
+        }
+    }
+
     // A LANGUAGE CHANGED WHILE THE APP RUNS (Hidde's Samsung, 2026-12-17): the per-app
     // Language setting keeps the process and the catalogue, and every species stayed in
     // the language the app had started in, Japanese titles over "European Yew".

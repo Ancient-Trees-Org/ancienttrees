@@ -17,6 +17,12 @@
     <string name="push_sample_own_title">Your tree is on the map</string>
     <string name="push_sample_own_body">The old oak by the church</string>
     <string name="push_sample_now">now</string>
+    <string name="push_ask_saved_title">Hear when somebody photographs this tree</string>
+    <string name="push_ask_added_title">Hear when your tree is on the map</string>
+    <string name="push_ask_also_trees">You can also hear about likes and special trees near you.</string>
+    <string name="push_ask_also_likes">You can also hear when somebody likes your photo.</string>
+    <string name="push_notify_me">Notify me</string>
+    <string name="push_sample_saved_title">New photo of a tree you saved</string>
     <string name="perm_push_title">Turn on notifications in Settings</string>
     <string name="perm_push_body">Open Settings and turn on notifications.</string>
     <string name="perm_push_path">Settings › Apps › Ancient Trees › Notifications</string>

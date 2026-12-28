@@ -3,7 +3,8 @@
 // server's half: supabase/push.sql and scripts/push_send.py.
 //
 // Our own question first, once somebody is signed in and nothing else is up, then
-// Android's; once per account, kept on the account. One yes turns every kind on. The switches live on the account
+// Android's. Three moments, each once per account and kept on the account (asked_why): the
+// first tree page, a saved tree, a tree you added (Why below). One yes turns every kind on. The switches live on the account
 // and the phone's code goes there at every launch: nothing is written here (hard rule 11).
 //
 // What Android forces: the code and the delivery are Google's (Firebase, only its
@@ -83,6 +84,34 @@ object Push {
         private set
     var mayAsk by mutableStateOf(false)
         private set
+    /** The moments this account was asked at; null while the server has not said (Push.swift askedWhy). */
+    var askedWhy by mutableStateOf<Set<String>?>(null)
+        private set
+    /** What was just saved or added, waiting for its question. In memory only. */
+    var pending by mutableStateOf<Pending?>(null)
+        private set
+    data class Pending(val why: Why, val tree: String, val place: String = "")
+
+    /** WHEN WE ASK (Push.swift Why; Hidde, 2026-12-28: "ja en eventueel een derde kans",
+     *  "na het uploaden van een boom"). */
+    enum class Why(val id: String) { FIRST("first"), SAVED("saved"), ADDED("added") }
+
+    /** Which question may come now; what was just done goes before the general one (pure, tested). */
+    fun due(ask: Boolean, asked: Set<String>?, pending: Why?): Why? =
+        if (pending != null && asked != null && pending.id !in asked) pending else if (ask) Why.FIRST else null
+
+    /** A real test session saves trees for real (SignedInRoundTrip): no question over it. */
+    var muted = false
+
+    /** A tree was saved or added by hand (never by a sync). */
+    fun did(why: Why, tree: String, place: String = "") {
+        val asked = askedWhy ?: return
+        if (why.id in asked || allowed || muted) return
+        pending = Pending(why, tree, place)
+    }
+    /** The save was taken back before its question came. */
+    fun undid(why: Why) { if (pending?.why == why) pending = null }
+
     /** This account's number, 0 to 99; -1 for our own accounts; 100: not known yet (Push.swift bucket). */
     var bucket by mutableStateOf(100)
         private set
@@ -165,7 +194,7 @@ object Push {
         if (!stillNew(arrivedAt, System.currentTimeMillis())) arrivedAt = null
         look(context)
         if (faked) {
-            if (on == null) { on = Kind.entries.associateWith { true }; mayAsk = fakedFirst }
+            if (on == null) { on = Kind.entries.associateWith { true }; mayAsk = fakedFirst; askedWhy = emptySet() }
             return
         }
         if (!available(context)) return
@@ -174,6 +203,7 @@ object Push {
         if (r.ok) runCatching { JSONObject(r.body) }.getOrNull()?.let { j ->
             parse(j).let { on = it.first; mayAsk = it.second; bucket = it.third }
             held = j.optBoolean("held", false)
+            askedWhy = asked(j)
         }
         if (allowed && open(context)) register(context, account, lang)
     }
@@ -181,6 +211,10 @@ object Push {
     /** push_state()'s answer (pure, tested): the switches, and whether we may ask. */
     fun parse(j: JSONObject): Triple<Map<Kind, Boolean>, Boolean, Int> =
         Triple(Kind.entries.associateWith { j.optBoolean(it.column, true) }, j.optBoolean("ask", false), j.optInt("bucket", 100))
+
+    /** The moments it was asked at; null from a server that does not keep them. */
+    fun asked(j: JSONObject): Set<String>? =
+        j.optJSONArray("asked")?.let { a -> (0 until a.length()).map(a::getString).toSet() }
 
     /** Google's code for this phone, handed to the account. */
     suspend fun register(context: Context, account: Account, lang: String) {
@@ -214,19 +248,24 @@ object Push {
         if (topic == Topic.TREES) { told = null; tellSpot(context, account) }
     }
 
-    /** Our own question was on screen: this account is not asked again. */
-    suspend fun asked(account: Account) {
+    /** Our own question was on screen: this account is not asked for this reason again,
+     *  and after any question the general one never comes. */
+    suspend fun asked(account: Account, why: Why) {
         mayAsk = false
-        Measure.event("push-asked")
+        // A server that does not keep the moments yet takes no reason either.
+        val keeps = askedWhy != null
+        askedWhy = askedWhy?.plus(why.id)
+        Measure.event("push-asked", mapOf("why" to why.id))
         if (faked) return
         val access = account.fresh()?.accessToken ?: return
-        Supa.send("/rest/v1/rpc/push_asked", token = access, body = "{}")
+        Supa.send("/rest/v1/rpc/push_asked", token = access,
+            body = (if (keeps) JSONObject().put("p_why", why.id) else JSONObject()).toString())
     }
 
     /** Signed out: this phone hears nothing more. Google drops the code as well, so
      *  it goes quiet even when our own server never heard. */
     suspend fun signedOut(context: Context) {
-        on = null; mayAsk = false; bucket = 100; held = false; tapped = null; told = null; arrivedAt = null; wasOut = true
+        on = null; mayAsk = false; askedWhy = null; pending = null; bucket = 100; held = false; tapped = null; told = null; arrivedAt = null; wasOut = true
         if (faked || !available(context)) return
         val t = token
         token = null
