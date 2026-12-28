@@ -1596,7 +1596,8 @@ def check_a_photo_is_a_visit_on_every_surface():
     iPhone: every sightings.record(...) that carries a tree id (not treeId: nil)
     sits after a saved.toggleVisited in the same function (CollectSheet.claim).
     Android: a sighting with a tree id is only ever sent through
-    Collector.collect, which ends in tick(); every direct Collector.send passes
+    Collector.collecting (Collector.collect until 2026-12-27), the work PhotoSends
+    runs, which is only done once tick() landed; every direct Collector.send passes
     null as the tree.
     """
     import re
@@ -1619,15 +1620,16 @@ def check_a_photo_is_a_visit_on_every_surface():
             for m in re.finditer(r"Collector\.send\(([^)]*)\)", text):
                 args = [a.strip() for a in m.group(1).split(",")]
                 if len(args) >= 3 and args[2] != "null":
-                    out.append("%s: Collector.send with a tree id skips the tick; use Collector.collect "
+                    out.append("%s: Collector.send with a tree id skips the tick; use Collector.collecting "
                                "(2026-11-12)" % p.relative_to(root))
         col = android / "app" / "ancienttrees" / "account" / "Collector.kt"
         if col.exists():
             t = col.read_text(encoding="utf-8")
-            body = t[t.find("suspend fun collect("):]
-            body = body[:body.find("\n    }\n")]
-            if "tick(" not in body:
-                out.append("android Collector.collect no longer ends in tick(), so a photograph "
+            start = t.find("fun collecting(")
+            body = t[start:t.find("\n    }\n", start)] if start >= 0 else ""
+            code = re.sub(r"//[^\n]*", "", body)
+            if not re.search(r"\bticked = ticked \|\| tick\(account, treeId\)\s+up && ticked\s", code):
+                out.append("android Collector.collecting no longer ends in tick(), so a photograph "
                            "of one of our trees is not collected (2026-11-12)")
     return out
 

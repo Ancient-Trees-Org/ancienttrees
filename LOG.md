@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 daily digest session (Mac): the deploy runs again
+
+- The site had not been updated since the evening of 27 December. d94a62d7d replaced the Android function `Collector.collect` by `Collector.collecting`, and qa's `check_a_photo_is_a_visit_on_every_surface()` still looked for the old name, so every deploy stopped at qa. The app itself was right: a photograph still ticks its tree. The check now reads `collecting` and wants the work to be done only once the tick landed. Tried with the tick removed, commented out, ignored in the answer, and the function renamed: each one is caught.
+- The Mac's main folder is still behind GitHub, so today's digest page was built from the clean worktree ochtend-2026-12-28. The draft to Mark (Perth) there was the version from before Mark's own photographs; the corrected one is in place.
+
 ## 2026-12-28 reader judge: another Demo test upload for the Totteridge Yew rejected
 
 - No product change. The only queued photograph (d1aef3a9, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account: the same Japanese shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
