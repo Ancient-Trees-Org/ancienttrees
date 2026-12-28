@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: the Petaluma pepper tree's reply, still held, now as private ground
+
+- Petaluma, California (lead tip-3238, a huge burled California pepper tree): the reader answered our "where does it stand" mail (feedback 3243). They gave the street, Eighth Street, with no house number, and said the tree is on private property. The photograph shows it inside a fenced garden. Eighth Street runs well over a kilometre, so no honest pin can be placed, and nothing shows the tree can be seen from the street. The city's heritage register page still returns 403. The hold changes from `no_location` to `not_public`, with `not_public_evidence` (their words and the fenced garden). The standard not_public question was queued on row 3238 (`--again`): can it be seen from a street or path? A yes, with the spot, puts it live with the pin there. Feedback 3243 is closed `handled`.
+- Nothing else was waiting: no copyright notices, sightings, reports, note checks, reader edits or tips. `reader_backlog.py --unjudged` was empty at the start and the end. Preflight: 0 problems. qa source checks: clean.
+
 ## 2026-12-28 reader judge: the Águilas fig's plaque read, a garden oak in Mountain Brook held
 
 - Águilas (agu_001, the Centenary Fig of Plaza de España): the reader who added the fig sent a photograph of the council's plaque at its foot. It went in the gallery as a sign photograph (`sign_subject`, never the lead). Following the rule that a sign at the tree is taken as true, its facts are now on the page: popular name Ficus centenario, planted in 1915, one of the town's emblems. The age is now "about 111 years; planted in 1915" (basis source), the plaque is listed in `verified_sources`, and its Spanish text is in `verify_notes`. The 1913 date from Murcia Today, which is about the square's four ficus, moved to `verify_notes`. The intro, meta, question texts and the age FAQ follow the plaque. The tree has no translations.

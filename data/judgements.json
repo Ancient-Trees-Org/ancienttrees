@@ -465,7 +465,7 @@
    "register": null,
    "measure": null,
    "verdict": "hold",
-   "reason": "no_location: a striking burled California pepper tree, but no GPS fix and only 'West Side, Petaluma' given; the city heritage register is not readable online and no source names it. Reader asked for the street (standard no_location mail).",
+   "reason": "not_public: a striking burled California pepper tree; the reader's mail reply gives only Eighth Street (no number) and says it is on private property, and the photograph shows a fenced private garden. Standard not_public mail asks whether it can be seen from a street or path.",
    "hidde": null,
    "agreed": null
   },
