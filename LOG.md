@@ -5,6 +5,10 @@
 - No product change. The only queued photograph (c9b30317, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It was the same Japanese shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
 - Nothing else was waiting: no copyright notices, reports, note checks, reader edits, new feedback or tips. `reader_backlog.py --unjudged` was empty at the start and the end. qa source checks found nothing to fix.
 
+## 2026-12-28 night run (17:12 window): one enrichment answer, nothing else for this runner
+
+Rung 1: one reader photograph waiting (lon_001), left to the reader judge (nothing late in reader_backlog). Rung 2: health.py red on the iOS CI run (Mac night shift's job) and the live sign-in check being 27h old (`gh workflow run livecheck.yml` refused with HTTP 403 from this runner); the web error `useCache` is one page, one report, below the red threshold. Rung 5: enrichment pass over nine proven cities (10 trees). Closed one gap: Crowhurst Yew got its Ancient Yew Group register record and an 854 cm girth (1999). Dropped the Conjoux lime measurement because its only source cites monumentaltrees.com. The other 23 gaps are recorded as dead ends for 90 days. Preflight 0 problems. Tokens about 82k, one verify agent.
+
 ## 2026-12-28 reader judge: the Stanmer Churchyard Yew has a photograph again
 
 - **The Stanmer Churchyard Yew (Brighton, bhm_003) has a live photograph again: a reader's.** It shows the whole hollow trunk in daylight, among the gravestones. Our iNaturalist photograph had been held because it could not show which of the two yews it was. The reader's photograph shows the same trunk: pale twisted deadwood on the left, a fluted living column on the right, and the long low limb arching down. The trunk-blind agent agreed. Its sheet was built by hand, because our held photograph was not on the comparison sheet. The reader's photograph now leads the page. The pin stayed approximate, because the reader's coordinate was our own pin echoed back.
