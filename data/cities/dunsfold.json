@@ -2,10 +2,10 @@
   "city": "Dunsfold",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Dunsfold's yew has concrete in it. The hollow trunk beside the south porch of the 13th-century church of St Mary and All Saints shows signs of being filled in, and yet growth from six places suggests it is renewing itself. In 1911 the Victoria County History called it probably one of the most ancient trees in Surrey. Visitors reach the churchyard through a small tunnel of yew, and it costs nothing.",
+  "intro": "Dunsfold's yew has concrete in it. The hollow trunk beside the south porch of the 13th-century church of St Mary and All Saints shows signs of being filled in, and yet growth from six places suggests it is renewing itself. In 1911 the Victoria County History called it probably one of the most ancient trees in Surrey. Visitors reach the churchyard through a small tunnel of yew, and it costs nothing. North-east of the village, a group of giant sequoias rises behind a ring of standing stones.",
   "meta_description": "The Dunsfold Yew in Surrey: a hollow trunk filled with concrete by the south porch of a 13th-century church, entered through a yew tunnel.",
   "question_meta": "Dunsfold's oldest tree is the concrete-filled yew at St Mary and All Saints, 7.52 m round; probably over 800 years old by girth, undated.",
-  "question_answer": "Dunsfold's oldest and only mapped tree is the Dunsfold Yew, a European Yew (Taxus baccata) close to the south porch of St Mary and All Saints in Surrey. It measured 7.52 metres near the ground in 1998. The Ancient Yew Group's size class says probably over 800 years, an estimate, and it has not been dated.",
+  "question_answer": "Dunsfold's oldest mapped tree is the Dunsfold Yew, a European Yew (Taxus baccata) close to the south porch of St Mary and All Saints in Surrey. It measured 7.52 metres near the ground in 1998. The Ancient Yew Group's size class says probably over 800 years, an estimate, and it has not been dated.",
   "question_context": "There are two age claims in this churchyard and they are about different things. The Victoria County History of 1911 thought the old yew probably one of the most ancient trees in the county, without saying how ancient. A plaque on a newer yew nearby says that a yew has stood close to the door for 700 years, which is a claim about the spot and not about either trunk. The survey's size class is the third voice, and it says probably over 800 years, from girth alone. The tape has been steady: 23 feet in 1903, 24 feet 6 inches at three feet in 1955, 24 feet 9 inches at the base in 1998, and 24 feet 8 inches near the ground in 2013, the newest dated evidence we have. The trunk has been infilled with concrete, which the survey worried was a weight on the tree. New growth from six points suggests the old yew is renewing itself. The church dates from the 13th century.",
   "hero_tree_id": "dnf_001",
   "oldest_tree_id": "dnf_001",
@@ -62,6 +62,53 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      }
+    },
+    {
+      "id": "dnf_002",
+      "name": "The Giant Sequoias by the Dunsfold Stones",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "location": {
+        "address": "Field with a ring of standing stones, north-east of Dunsfold, Surrey",
+        "latitude": 51.1366497666667,
+        "longitude": -0.557070252777778,
+        "neighbourhood": "Dunsfold"
+      },
+      "how_to_recognise": "A ring of tall pale standing stones on open grass, with a group of giant sequoias rising behind it; the tallest stands on the left of the ring, its spongy red-brown trunk at the foot of a dark, ropey crown.",
+      "access": "On open grass beside a ring of standing stones north-east of Dunsfold village. We do not know whether a public path passes it.",
+      "story": "A ring of standing stones in a field north-east of Dunsfold has a group of giant sequoias for a backdrop, the tallest of them rising well above the rest. Giant sequoias, the wellingtonias of Victorian estates, come from the Sierra Nevada of California, the largest trees on Earth by volume.",
+      "verified_sources": [],
+      "found_by_reader": {
+        "sighting_id": "f5368251-d2a4-4e65-9006-4b3d599c68f8",
+        "date": "2026-12-28"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "f5368251-d2a4-4e65-9006-4b3d599c68f8",
+        "moved_m": 0,
+        "date": "2026-12-28",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-28 reader judge: sent by a reader through the app (f5368251-d2a4-4e65-9006-4b3d599c68f8). Photograph viewed: a ring of tall standing stones on grass with a group of giant sequoias rising behind them, the tallest on the left with its reddish trunk at the foot, winter daylight, colour. Species from the photograph: ropey pendulous sprays, conical crowns and the spongy red-brown trunk of giant sequoia; the reader called it a redwood. No register entry or article within 300 m (corroborate.py). Published under the closed list for a reader's tree (Hidde, 2026-11-17). Whether a public path reaches the stones is not known; access says so (Hidde, 2026-12-07).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dnf_002-giant-sequoias-by-the-dunsfold-stones.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1600,
+        "height": 901,
+        "source": "contributor",
+        "contributor_user_id": "p_9035d4edea813c14e7765e95",
+        "sighting_id": "f5368251-d2a4-4e65-9006-4b3d599c68f8",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "green",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-28, through the app); viewed and approved on 2026-12-28: a ring of tall standing stones on grass with a group of giant sequoias rising behind them, the tallest on the left with its reddish trunk at the foot, winter daylight, colour. Not an open licence: ask before reuse elsewhere."
       }
     }
   ]

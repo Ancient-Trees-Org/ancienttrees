@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
+
+- **Dunsfold, The Giant Sequoias by the Dunsfold Stones (dnf_002):** a reader sent a photograph of tall giant sequoias rising behind a ring of standing stones north-east of the village. The photograph's own GPS gives a confirmed pin. The reader called it a redwood; the photograph shows giant sequoia (wellingtonia). We found no register entry or article for it, so the story is two sentences. The access line says we do not know whether a public path passes it (Hidde, 2026-12-07: "we horen het wel"). Dunsfold's intro and question answer no longer say the yew is its only tree. Titles are in the app's eight languages.
+- No other trees, photographs, reports, note checks, edits or copyright notices were waiting. `--unjudged` was empty at the start and at the end.
 ## 2026-12-28 session: Android build 17 is made, not uploaded
 
 - **Build 17 (0.1.1) is ready for Google Play** (Hidde: "Maak build 17 klaar"): `ancient-trees-0.1.1-17.aab`, signed with the upload key, with today's 5,720 trees. Release notes in ten languages: drafts/play-release-notes-17.md. For Hidde: a round on a real Android phone (the mail's link, the camera, adding a tree, two fingers on a photograph), then the upload to 20%.
