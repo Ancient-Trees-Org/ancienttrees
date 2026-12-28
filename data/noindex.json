@@ -8,7 +8,7 @@
   "question_pages": 0,
   "weak_trees": 0,
   "strict_cut": 388,
-  "reader_cut": 262,
+  "reader_cut": 261,
   "release_wait": 0
  },
  "google_only": [
@@ -618,7 +618,6 @@
   "/species/wych-elm",
   "/species/wych-elm-exoniensis",
   "/species/yellow-buckeye",
-  "/st-francisville/cat-island-bald-cypress",
   "/stuttgart/ash-at-schloss-solitude",
   "/stuttgart/hohenheim-love-plane",
   "/sweden",
@@ -1270,7 +1269,6 @@
   "/species/wych-elm",
   "/species/wych-elm-exoniensis",
   "/species/yellow-buckeye",
-  "/st-francisville/cat-island-bald-cypress",
   "/stuttgart/ash-at-schloss-solitude",
   "/stuttgart/hohenheim-love-plane",
   "/sweden",
@@ -1922,7 +1920,6 @@
   "/species/wych-elm": "2026-10-22",
   "/species/wych-elm-exoniensis": "2026-10-22",
   "/species/yellow-buckeye": "2026-11-29",
-  "/st-francisville/cat-island-bald-cypress": "2026-12-24",
   "/stuttgart/ash-at-schloss-solitude": "2026-12-24",
   "/stuttgart/hohenheim-love-plane": "2026-12-24",
   "/sweden": "2026-10-24",

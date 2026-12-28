@@ -294,6 +294,17 @@
    "app_normal": 0,
    "web": 3,
    "web_normal": 0
+  },
+  {
+   "day": "2026-12-27",
+   "country": "US",
+   "source": null,
+   "source_url": null,
+   "app": 27,
+   "app_normal": 5,
+   "web": 4,
+   "web_normal": 2,
+   "follows": "2026-12-25"
   }
  ],
  "alerts": [
