@@ -290,7 +290,7 @@ struct PersonProfileView: View {
                     case .tree(let tid):
                         if let t = catalogue.tree(tid) {
                             SheetLink(route: .tree(t.id)) {
-                                CollectedTile(kind: .ours(t), city: t.city, approved: approved.contains(t.id))
+                                CollectedTile(kind: .ours(t), city: t.shownCity, approved: approved.contains(t.id))
                                     .clipShape(Self.tileShape)
                             }
                             .accessibilityIdentifier("tree-card")

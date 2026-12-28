@@ -11,6 +11,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
@@ -257,10 +258,10 @@ private fun OwnTreeInner(
                     )
                     // placeLink: the city near it, tappable, or nothing when none is near.
                     if (place != null) {
-                        val see = stringResource(R.string.see_every_tree_in, place.first)
+                        val see = stringResource(R.string.see_every_tree_in, PlaceShown.name(place.first))
                         Box(Modifier.heightIn(min = 44.dp), contentAlignment = Alignment.CenterStart) {
                             Text(
-                                place.first,
+                                PlaceShown.name(place.first),
                                 fontSize = 15.sp,
                                 color = brand.ink,
                                 textDecoration = TextDecoration.Underline,

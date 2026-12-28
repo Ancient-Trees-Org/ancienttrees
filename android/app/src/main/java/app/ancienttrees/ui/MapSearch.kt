@@ -11,6 +11,8 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.shownCity
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -417,12 +419,12 @@ fun MapSearch(
                 val near = nearby
                 if (near.isNotEmpty()) {
                     item { Head(stringResource(R.string.feed_near)) }
-                    for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.shownName, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
+                    for (t in near) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.shownName, "${t.shownCommonName} · ${t.shownCity}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
                 item { Head(stringResource(R.string.search_places_worth)) }
                 for (c in index.cities.take(6)) {
                     item {
-                        ResultRow(c.name, "${c.country} · ${treesLabel(res, c.count)}", Sym.Building, query) {
+                        ResultRow(PlaceShown.name(c.name), "${PlaceShown.country(c.country)} · ${treesLabel(res, c.count)}", Sym.Building, query) {
                             pick(SearchHit.City(c.slug, c.name, c.lat, c.lng))
                         }
                     }
@@ -472,7 +474,7 @@ fun MapSearch(
                         item { Head(stringResource(R.string.search_nearest_tree)) }
                         item {
                             Box(Modifier.testTag("empty-place-nearest")) {
-                                PlainResultRow(n.first.shownName, stringResource(R.string.search_distance_from, EmptyPlace.distance(n.second), top.name, n.first.city), Sym.Park, onClick = { pick(SearchHit.OneTree(n.first)) })
+                                PlainResultRow(n.first.shownName, stringResource(R.string.search_distance_from, EmptyPlace.distance(n.second), top.name, n.first.shownCity), Sym.Park, onClick = { pick(SearchHit.OneTree(n.first)) })
                             }
                         }
                     }
@@ -507,7 +509,7 @@ fun MapSearch(
                 if (answer != null && after) elsewhere(answer, r.places.map { it.id })
                 if (showTrees && r.trees.isNotEmpty()) {
                     if (lane == Lane.TOP) item { Head(stringResource(R.string.search_lane_trees)) }
-                    for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.shownName, "${t.shownCommonName} · ${t.city}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
+                    for (t in r.trees) item { Box(Modifier.testTag("search-result-tree")) { ResultRow(t.shownName, "${t.shownCommonName} · ${t.shownCity}", Sym.Park, query) { pick(SearchHit.OneTree(t)) } } }
                 }
                 // Below everything of ours, as Spotify puts people under the music.
                 if (whoRows.isNotEmpty()) {
@@ -522,11 +524,11 @@ fun MapSearch(
 }
 
 private fun countryRow(res: Resources, k: CountryRow) =
-    PlaceRow("k:" + k.name, k.name, countrySub(res, k), Sym.Public, SearchHit.Country(k.name))
+    PlaceRow("k:" + k.name, PlaceShown.country(k.name), countrySub(res, k), Sym.Public, SearchHit.Country(k.name))
 private fun stateRow(res: Resources, c: Catalogue, st: app.ancienttrees.feed.USState) =
-    PlaceRow("s:" + st.name, st.name, "United States · ${treesLabel(res, st.cities.sumOf { c.trees(it).size })}", Sym.Public, SearchHit.State(st.name))
+    PlaceRow("s:" + st.name, st.name, "${PlaceShown.country("United States")} · ${treesLabel(res, st.cities.sumOf { c.trees(it).size })}", Sym.Public, SearchHit.State(st.name))
 private fun cityRow(res: Resources, city: CityRow) =
-    PlaceRow("c:" + city.slug, city.name, "${city.country} · ${treesLabel(res, city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng))
+    PlaceRow("c:" + city.slug, PlaceShown.name(city.name), "${PlaceShown.country(city.country)} · ${treesLabel(res, city.count)}", Sym.Building, SearchHit.City(city.slug, city.name, city.lat, city.lng))
 
 /** The row one of ours gets, the same as when our own search finds it. */
 private fun placeRow(res: Resources, c: Catalogue, idx: SearchIndex, hit: SearchHit): PlaceRow? = when (hit) {
@@ -739,15 +741,15 @@ private class RecentRow(val entry: RecentSearches.Entry, val name: String, val s
 private fun recentRows(res: Resources, c: Catalogue, idx: SearchIndex, rows: List<RecentSearches.Entry>): List<RecentRow> = rows.mapNotNull { e ->
     when (e.kind) {
         "city" -> idx.cities.firstOrNull { it.slug == e.ref }?.let {
-            RecentRow(e, it.name, "${it.country} · ${treesLabel(res, it.count)}", SearchHit.City(it.slug, it.name, it.lat, it.lng))
+            RecentRow(e, PlaceShown.name(it.name), "${PlaceShown.country(it.country)} · ${treesLabel(res, it.count)}", SearchHit.City(it.slug, it.name, it.lat, it.lng))
         }
-        "country" -> idx.countries.firstOrNull { it.name == e.ref }?.let { RecentRow(e, it.name, countrySub(res, it), SearchHit.Country(it.name)) }
+        "country" -> idx.countries.firstOrNull { it.name == e.ref }?.let { RecentRow(e, PlaceShown.country(it.name), countrySub(res, it), SearchHit.Country(it.name)) }
         "species" -> if (e.ref in c.speciesNames) {
             val sci = c.scientificName(e.ref)
             val n = treesLabel(res, c.treesOfSpecies(e.ref).size)
             RecentRow(e, e.ref, if (sci != null) "$sci · $n" else n, SearchHit.Species(e.ref))
         } else null
-        "tree" -> c.tree(e.ref)?.let { RecentRow(e, it.name, "${it.shownCommonName} · ${it.city}", SearchHit.OneTree(it)) }
+        "tree" -> c.tree(e.ref)?.let { RecentRow(e, it.name, "${it.shownCommonName} · ${it.shownCity}", SearchHit.OneTree(it)) }
         "place" -> {
             val p = e.ref.split(",").mapNotNull { it.toDoubleOrNull() }
             // The account keeps the English words; the row speaks the phone's language.

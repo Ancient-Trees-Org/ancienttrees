@@ -5737,6 +5737,36 @@ def check_a_readers_photo_never_moves_a_city_cover():
     return problems
 
 
+def check_the_apps_print_places_in_the_readers_language():
+    """Both apps print a place under the name its reader uses (Hidde,
+    2026-12-28, "Ja, bouwen", after the Dutch app's map said Kopenhagen and its
+    photograph Copenhagen): data/place-names.json, sent on the city facets of
+    browse.json, printed through PlaceShown. This refuses a fault in the file,
+    a feed without the names, and a screen that prints the English `city`.
+
+    Removing this needs Hidde."""
+    import place_names
+    rows = json.loads((ROOT / "data" / "place-names.json").read_text(encoding="utf-8"))
+    problems = ["data/place-names.json: " + f for f in place_names.faults(rows, place_names.places())]
+    for slug, lang, want in (("copenhagen", "nl", "Kopenhagen"), ("florence", "de", "Florenz"), ("paris", "ja", "パリ")):
+        if rows.get(slug, {}).get(lang) != want:
+            problems.append("data/place-names.json: %s should read %s in %s" % (slug, want, lang))
+    browse = DIST / "api" / "browse.json"
+    if browse.exists():
+        named = [c for c in json.loads(browse.read_text(encoding="utf-8")).get("cities", []) if c.get("names")]
+        if len(named) < 300:
+            problems.append("/api/browse.json: only %d places carry their names, so the apps print English ones" % len(named))
+    printed = re.compile(
+        r"""(?:\bText|TagPill|FeedPill|CollectedTile|IndexRow|PlaceLink|placeButton)\((?:text: |kind: [^,]+, city: )?(?:\w+\.)*(?:city|placeName|place_name)\s*[,)]"""
+        r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·) (?:\\\(|\$\{)\w+\.city[)}]""")
+    for base, ext in (("ios/AncientTrees/AncientTrees", "*.swift"), ("android/app/src/main/java", "*.kt")):
+        for f in sorted((ROOT / base).rglob(ext)):
+            for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                if printed.search(line) and not line.lstrip().startswith("//"):
+                    problems.append("%s:%d prints a place's English name; use shownCity or PlaceShown.name()" % (f.relative_to(ROOT), i))
+    return problems
+
+
 def check_one_place_card():
     """The place card (a city, a species, a collection, a country, a park:
     photograph, name, one line) is one function, placeCardHtml() in
@@ -7032,6 +7062,7 @@ def main():
         check_a_sql_file_names_real_columns,
         check_one_place_card,
         check_a_readers_photo_never_moves_a_city_cover,
+        check_the_apps_print_places_in_the_readers_language,
         check_one_place_head,
         check_one_map_script,
         check_readers_content_is_in_the_html,

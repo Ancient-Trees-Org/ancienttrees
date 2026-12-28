@@ -530,7 +530,7 @@ struct SuggestEdit: View {
                         editHeading("Where it stands")
                         editMap(lat: lat, lng: lng)
                         HStack {
-                            Text(tree.city).font(.subheadline).foregroundStyle(Brand.ink)
+                            Text(tree.shownCity).font(.subheadline).foregroundStyle(Brand.ink)
                             Spacer()
                             Button { placing = true } label: {
                                 Label("Move the pin", systemImage: "mappin.and.ellipse")

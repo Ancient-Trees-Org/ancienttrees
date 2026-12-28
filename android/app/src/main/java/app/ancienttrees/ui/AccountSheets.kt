@@ -5,6 +5,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.shownCity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
@@ -152,7 +153,7 @@ fun AccountSheet(
                                 Column(Modifier.weight(1f)) {
                                     Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, maxLines = 1,
                                         overflow = TextOverflow.Ellipsis)
-                                    Text("${t.shownCommonName} \u00B7 ${t.city}", style = MaterialTheme.typography.bodySmall,
+                                    Text("${t.shownCommonName} \u00B7 ${t.shownCity}", style = MaterialTheme.typography.bodySmall,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1,
                                         overflow = TextOverflow.Ellipsis)
                                 }

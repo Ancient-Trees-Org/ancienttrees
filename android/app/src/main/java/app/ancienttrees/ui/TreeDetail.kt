@@ -9,6 +9,8 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.shownCity
+import app.ancienttrees.feed.shownCountry
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -1087,10 +1089,10 @@ private fun Header(tree: Tree, votes: MyVotes, counts: VoteCounts, signedIn: Boo
         // under them where the two do not fit on one line, and the dot goes with the line.
         PlaceAndVerdict {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                PlaceLink(tree.city, Modifier.testTag("tree-city")) { actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng)) }
+                PlaceLink(tree.shownCity, Modifier.testTag("tree-city")) { actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng)) }
                 if (tree.country.isNotEmpty() && tree.country != tree.city) {
                     Text(", ", fontSize = 15.sp, color = brand.ink, maxLines = 1)
-                    PlaceLink(tree.country, Modifier.testTag("tree-country")) { actions.onGo(SearchHit.Country(tree.country)) }
+                    PlaceLink(tree.shownCountry, Modifier.testTag("tree-country")) { actions.onGo(SearchHit.Country(tree.country)) }
                 }
             }
             Text("·", fontSize = 15.sp, color = brand.inkSoft)
@@ -1404,7 +1406,7 @@ private fun YourPhotos(tree: Tree, actions: TreePageActions, onOpen: (Int) -> Un
         if (shots.first().published && share != null) {
             // Who added the tree says so; who only photographed it says that (TreeDetail.yourPhotos).
             val text = if (added) stringResource(R.string.tree_added_share_text)
-            else stringResource(R.string.tree_your_photo_share_text, tree.shownName, tree.city)
+            else stringResource(R.string.tree_your_photo_share_text, tree.shownName, tree.shownCity)
             SheetButtonView(SheetButton(stringResource(R.string.tree_your_photo_share), SheetKind.SECONDARY, icon = Sym.Share) { share(shots.first(), text) }, Modifier.testTag("tree-your-photo-share"))
         }
     }
@@ -1794,7 +1796,7 @@ private fun GettingThere(tree: Tree, kmAway: Double?, onPlace: () -> Unit, lastR
         val second = listOf(if (street.isEmpty() || district in street) "" else district, away).filter { it.isNotEmpty() }.joinToString(" · ")
         InfoRow(Sym.LocationOnSemibold) {
             Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
-                Text(street.ifEmpty { district.ifEmpty { tree.city } }, style = words)
+                Text(street.ifEmpty { district.ifEmpty { tree.shownCity } }, style = words)
                 if (second.isNotEmpty()) Text(second, fontSize = 13.sp, color = brand.inkSoft)
             }
         }
@@ -1999,10 +2001,10 @@ private fun WhereNext(tree: Tree, actions: TreePageActions) {
         }
         Column {
             Hairline()
-            if (near.isNotEmpty()) NextRow(stringResource(R.string.trees_in, tree.city), "tree-next-city") {
+            if (near.isNotEmpty()) NextRow(stringResource(R.string.trees_in, tree.shownCity), "tree-next-city") {
                 next("city"); actions.onGo(SearchHit.City(tree.citySlug, tree.city, tree.lat, tree.lng))
             }
-            if (country) NextRow(stringResource(R.string.trees_in, tree.country), "tree-next-country") {
+            if (country) NextRow(stringResource(R.string.trees_in, tree.shownCountry), "tree-next-country") {
                 next("country"); actions.onGo(SearchHit.Country(tree.country))
             }
         }

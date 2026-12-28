@@ -307,12 +307,22 @@ struct MapTab: View {
         }
     }
 
+    /// `placeTitle` in the phone's language, for every line that prints it; the
+    /// English one stays with what is sent (PlaceAsksBox) and with the map's own label.
+    private var placeShown: String {
+        switch focusPlace {
+        case .city: PlaceShown.name(placeTitle)
+        case .country: PlaceShown.country(placeTitle)
+        case .state, nil: placeTitle
+        }
+    }
+
     /// Where the searched place's name stands on the map (TreeMap
     /// placeLabel), while the search holds: the middle of its trees, the
     /// middle 96 percent as the camera frames a place, so one tree far out
     /// does not pull the name away from the place. A country with the
     /// website's mainland box (map_focus) is named in that box's middle.
-    private var placeLabelSpot: (name: String, at: CLLocationCoordinate2D, own: [String], overOneTree: Bool)? {
+    private var placeLabelSpot: (name: String, shown: String, at: CLLocationCoordinate2D, own: [String], overOneTree: Bool)? {
         guard let place = focusPlace, !placeTitle.isEmpty else { return nil }
         let own = switch place {
         case .city: MapLayers.cityNames
@@ -320,14 +330,14 @@ struct MapTab: View {
         case .country: MapLayers.countryNames
         }
         if case .country(let name) = focusPlace, let f = catalogue.facets.focus(country: name) {
-            return (placeTitle, CLLocationCoordinate2D(latitude: (f.sw.lat + f.ne.lat) / 2,
+            return (placeTitle, placeShown, CLLocationCoordinate2D(latitude: (f.sw.lat + f.ne.lat) / 2,
                                                        longitude: (f.sw.lng + f.ne.lng) / 2), own, false)
         }
         let ts = placeTrees
         guard !ts.isEmpty else { return nil }
         let lats = ts.map(\.lat).sorted(), lngs = ts.map(\.lng).sorted()
         let lo = Int(Double(ts.count - 1) * 0.02), hi = Int((Double(ts.count - 1) * 0.98).rounded(.up))
-        return (placeTitle, CLLocationCoordinate2D(latitude: (lats[lo] + lats[hi]) / 2,
+        return (placeTitle, placeShown, CLLocationCoordinate2D(latitude: (lats[lo] + lats[hi]) / 2,
                                                    longitude: (lngs[lo] + lngs[hi]) / 2), own, ts.count == 1)
     }
 
@@ -343,7 +353,7 @@ struct MapTab: View {
                     .padding(.top, 6).padding(.bottom, 6)
                 SheetLink(route: .tree(n.tree.id)) {
                     EmptyPlaceRow(name: n.tree.shownName,
-                                  sub: "\(EmptyPlace.distance(n.km, units.unit)) · \(n.tree.city)",
+                                  sub: "\(EmptyPlace.distance(n.km, units.unit)) · \(n.tree.shownCity)",
                                   icon: "tree", inset: 0)
                 }
                 .accessibilityIdentifier("empty-place-nearest")
@@ -528,7 +538,7 @@ struct MapTab: View {
         guard query.isEmpty else {
             let q = query.lowercased()
             return trees
-                .filter { $0.name.lowercased().contains(q) || $0.city.lowercased().contains(q)
+                .filter { $0.name.lowercased().contains(q) || $0.city.lowercased().contains(q) || $0.shownCity.lowercased().contains(q)
                           || $0.species.lowercased().contains(q) }
                 .filter { filters.keeps($0, month: month, collected: collected, favourites: favourites)
                             && filters.keepsDistance($0.distanceKm(from: focus.lat, focus.lng)) }
@@ -1098,7 +1108,7 @@ struct MapTab: View {
     private func nearLine(_ o: FirstTree.Offer) -> String? {
         let t = o.tree
         // The name says the place already as often as not.
-        guard let km = o.km else { return t.name.localizedCaseInsensitiveContains(t.city) ? nil : t.city }
+        guard let km = o.km else { return t.name.localizedCaseInsensitiveContains(t.city) || t.shownName.localizedCaseInsensitiveContains(t.shownCity) ? nil : t.shownCity }
         let d = km < 10 ? units.short(km: km) : EmptyPlace.distance(km, units.unit)
         return o.far ? String(localized: "\(d) away") : d
     }
@@ -1270,8 +1280,8 @@ struct MapTab: View {
              // the place's own trees (inReach). Same words as Android's
              // count_in_place.
              : !placeTitle.isEmpty
-                ? (inReach == 1 ? String(localized: "\(inReach) tree in \(placeTitle)")
-                                : String(localized: "\(inReach) trees in \(placeTitle)"))
+                ? (inReach == 1 ? String(localized: "\(inReach) tree in \(placeShown)")
+                                : String(localized: "\(inReach) trees in \(placeShown)"))
                 : (inReach == 1 ? String(localized: "\(inReach) tree") : String(localized: "\(inReach) trees")))
             // AIRBNB'S WEIGHT AND INK (Hidde, 2026-11-30, with Airbnb's "371
             // woningen" beside it: "maak ook de tekst niet zo dik"): medium,
@@ -1751,7 +1761,7 @@ struct MapTab: View {
                 // A place you picked keeps its name in the field, as Google
                 // Maps and Apple Maps do; the cross at the end leaves it
                 // (Hidde, 2026-11-04: "the cross sounds good build it").
-                Text(focusPlace == nil ? Search.placeholder : placeTitle)
+                Text(focusPlace == nil ? Search.placeholder : placeShown)
                     .font(SearchBar.text)
                     .foregroundStyle(focusPlace == nil ? Brand.inkSoft : Brand.ink)
                     .lineLimit(1)

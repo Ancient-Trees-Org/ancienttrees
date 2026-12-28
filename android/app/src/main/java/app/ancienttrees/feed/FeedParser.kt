@@ -157,6 +157,7 @@ object FeedParser {
             Facet(
                 o.text("slug"), o.need("name"), o.text("face"),
                 aka = o.strings("aka"),
+                names = o.optJSONObject("names")?.let { n -> n.keys().asSequence().associateWith { k -> n.optString(k) } }.orEmpty(),
                 popularity = o.number("popularity")?.toInt() ?: 0,
                 ambassadors = o.optJSONArray("ambassadors")?.let { a ->
                     (0 until a.length()).mapNotNull { i ->

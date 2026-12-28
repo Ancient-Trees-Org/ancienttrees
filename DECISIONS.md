@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28: the apps print a place under the name its reader uses
+
+Hidde walked through the Dutch Android app, saw every city label in English while the map under it said the Dutch name, and asked whether the others translate them. Airbnb and AllTrails do. "Ja, bouwen", for the two apps. This lifts the rule of 2026-12-14 that city and place names are never translated. Only what is printed changes: the English name stays the key that is stored, sent and grouped by, and the website stays as it is. The country beside a city went along, or a Dutch phone would read "Kopenhagen, Denmark". What a phone already stored for a tree of your own ("A tree in Copenhagen") keeps its words.
+
 ## 2026-12-28: the night agent stops, and no new trees of our own without a press appointment
 
 After hearing that readers' work had moved to the reader judge and that the night run on GitHub was started about twenty times in two days, mostly to write that there was nothing to do: "er hoeven wat mij betreft geen nieuwe bomen bij tenzij we weer een pers afspraak hebben", "ik wil vooral meer lezerfotos en het natuurlijk laten vullen", "volgens mij kan de nachtrun dan helemaal stoppen". So `AGENT_ON = False` (claude_gate.py), `RESEARCH_OPEN_COUNTRIES` empty (findable.py; this ends the seven countries opened between 2026-12-10 and 12-15), and the notes on trees are the reader judge's. The knock keeps every step without an agent. A country opens again for a press appointment, in a session.

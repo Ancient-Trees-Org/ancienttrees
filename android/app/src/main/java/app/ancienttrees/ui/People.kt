@@ -14,6 +14,8 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
+import app.ancienttrees.feed.shownCity
 import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
@@ -201,8 +203,8 @@ private fun FindPeopleInner(host: PeopleHost, source: PeopleSource, owner: Strin
     val ambassadorWord = stringResource(R.string.people_ambassador_of)
     val photographedOne = stringResource(R.string.people_photographed_1)
     val photographedMany = stringResource(R.string.people_photographed_n)
-    fun reasonAmbassador(place: String) = ambassadorWord.format(place)
-    fun reasonPhoto(n: Int, place: String) = if (n == 1) photographedOne.format(place) else photographedMany.format(n, place)
+    fun reasonAmbassador(place: String) = ambassadorWord.format(PlaceShown.name(place))
+    fun reasonPhoto(n: Int, place: String) = PlaceShown.name(place).let { if (n == 1) photographedOne.format(it) else photographedMany.format(n, it) }
     val anywhereOne = stringResource(R.string.people_photographed_any_1)
     val anywhereMany = stringResource(R.string.people_photographed_any_n)
     var loadingMore by remember { mutableStateOf(false) }
@@ -956,7 +958,7 @@ private fun GridTile(t: Tree, approved: Boolean, modifier: Modifier, onOpen: () 
         if (photo != null) RemoteImage(photo.card, null, Modifier.fillMaxSize())
         else Text(t.shownName, fontFamily = BrandFace, fontWeight = FontWeight.Bold, fontSize = 12.sp, color = brand.inkSoft,
             textAlign = TextAlign.Center, maxLines = 4, modifier = Modifier.align(Alignment.Center).padding(8.dp))
-        if (t.city.isNotEmpty()) TagPill(t.city, Modifier.align(Alignment.BottomStart).padding(6.dp))
+        if (t.city.isNotEmpty()) TagPill(t.shownCity, Modifier.align(Alignment.BottomStart).padding(6.dp))
         if (approved) FirstFindPill(Modifier.align(Alignment.TopStart).padding(6.dp))
     }
 }

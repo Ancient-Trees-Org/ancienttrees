@@ -1,5 +1,6 @@
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.PlaceShown
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -38,8 +39,7 @@ fun countriesOf(names: List<String>): List<Pair<String, Int>> =
     names.groupingBy { it }.eachCount().toList().sortedWith(compareByDescending<Pair<String, Int>> { it.second }.thenBy { it.first })
 
 /** The country in the phone's language. */
-private fun shown(name: String): String =
-    PinStart.code(name)?.let { Locale("", it).getDisplayCountry(Locale.getDefault()) }?.takeIf { it.isNotEmpty() } ?: name
+private fun shown(name: String): String = PlaceShown.country(name)
 
 /**
  * The countries behind one icon at the end of the tabs (CountryFilter.swift; Hidde, 2026-12-23:

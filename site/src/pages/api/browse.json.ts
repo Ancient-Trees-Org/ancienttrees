@@ -37,7 +37,7 @@ import { groupTreesByPark, parkGroupKey, parkTitle } from "../../lib/parks";
 import { FEED_LICENCE, feedVersion } from "../../lib/app-feed";
 import { namedAmbassadorsFor, placeHasAmbassador } from "../../lib/ambassadors";
 import { collectionEntries } from "../../lib/collection-rank";
-import { citySearchNames } from "../../lib/city-aliases";
+import { citySearchNames, cityShownNames } from "../../lib/city-aliases";
 import { cityPopularity } from "../../lib/popularity";
 import { favouriteCitySlugs, islandSlugs, COLLECTION_MONTHS, orderForSeason } from "../../lib/favourites";
 
@@ -72,6 +72,9 @@ export async function GET() {
   // via search-index.json; the app never got them. The list is an ANSWER, so
   // it travels in the feed rather than being copied into Swift.
   const searchNames = citySearchNames();
+  // The one name each language prints ("Kopenhagen"), which the search list
+  // above cannot say: the apps print it, the English name stays the key.
+  const shownNames = cityShownNames();
   const popularity = cityPopularity();
 
   const cityFacets = cities.map((c) => ({
@@ -80,6 +83,7 @@ export async function GET() {
     country: c.data.country,
     count: (treesBySlug.get(c.id) ?? []).length,
     ...(searchNames[c.id]?.length ? { aka: searchNames[c.id] } : {}),
+    ...(Object.keys(shownNames[c.id] ?? {}).length ? { names: shownNames[c.id] } : {}),
     // How visited the page is, so the app's empty search offers the places
     // people actually go to, the same as the website (lib/popularity.ts).
     ...(popularity.get(c.id) ? { popularity: popularity.get(c.id) } : {}),

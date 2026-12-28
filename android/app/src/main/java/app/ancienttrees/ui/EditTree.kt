@@ -11,6 +11,7 @@
 
 package app.ancienttrees.ui
 
+import app.ancienttrees.feed.shownCity
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.runtime.LaunchedEffect
@@ -570,7 +571,7 @@ fun SuggestEdit(
                     Heading(stringResource(R.string.et_where))
                     MapInset(lat, lng, side = null, height = 150.dp, modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)))
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(tree.city, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
+                        Text(tree.shownCity, fontSize = 15.sp, color = brand.ink, modifier = Modifier.weight(1f))
                         Row(
                             Modifier.heightIn(min = 44.dp).clickable(role = Role.Button) { placing = true }.testTag("suggest-move-pin"),
                             verticalAlignment = Alignment.CenterVertically,

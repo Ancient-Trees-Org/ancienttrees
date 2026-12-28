@@ -76,7 +76,7 @@ struct ContributeView: View {
                         Section {
                             VStack(alignment: .leading, spacing: 3) {
                                 Text(t.shownName).font(.callout.weight(.semibold))
-                                Text(t.city).font(.footnote).foregroundStyle(.secondary)
+                                Text(t.shownCity).font(.footnote).foregroundStyle(.secondary)
                             }
                         } header: {
                             Text("About this tree")

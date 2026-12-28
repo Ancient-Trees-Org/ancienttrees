@@ -133,7 +133,7 @@ struct VisitorPhotosView: View {
             NavigationLink(value: Route.tree(it.tree.id)) {
                 TreePhoto(url: it.shot.card) { Brand.surfaceMuted }
                     .frame(width: width, height: width * it.ratio)
-                    .overlay(alignment: .bottomLeading) { TagPill(text: it.tree.city).padding(6) }
+                    .overlay(alignment: .bottomLeading) { TagPill(text: it.tree.shownCity).padding(6) }
                     .clipShape(Self.tileShape)
                     .contentShape(.rect)
                     .accessibilityElement(children: .ignore)
