@@ -37,12 +37,14 @@ data/outreach-sent.json, so it blocks no other mail. Names come only from
 public profiles. Addresses are never printed.
 """
 import argparse
+import base64
 import datetime
 import html
 import io
 import json
 import math
 import os
+import secrets
 import sys
 import urllib.parse
 import urllib.request
@@ -61,6 +63,12 @@ AMS = ZoneInfo("Europe/Amsterdam")
 # Phosphor's heart-bold as a PNG (Gmail shows no SVG), beside the pictures in
 # the feed bucket, so a mail never waits for a deploy of the site.
 HEART = "https://caimvxiyrtifilimlkqw.supabase.co/storage/v1/object/public/feed/mail/heart.png"
+
+# Where an open is counted: the apps' own PostHog project (Kit/Measure.swift).
+PH_KEY = "phc_nSwWiqWesJZmLMypTZDaeR3MDpcpBwcMpWRy7eUSUpTm"
+PH_SEEN = "https://eu.i.posthog.com/e/"
+SEEN_BY = "weekly-mail"      # everybody's; daily_digest._ph_ours() keeps it out of the phones
+SEEN_SINCE = "2027-01-01"    # the first issue that carries it
 
 # HIDDE'S SWITCH: the first Friday that gets the mail, "YYYY-MM-DD" ("Ja, vanaf
 # morgen", 2026-12-17, with the line in DECISIONS.md). None stops it.
@@ -381,6 +389,20 @@ def button(text, href, quiet=False):
             f'padding:12px 32px;{HEAD}font-size:16px;line-height:22px;text-decoration:none">{e(text)}</a></p>')
 
 
+def seen_pixel(issue):
+    """One open of one issue, as a total (Hidde, 2026-12-27: "Ja, bouw het
+    totaal in"). Every mail tells PostHog the same thing, the issue's day: no
+    person, no account, no address. `r` is made up on the spot and kept
+    nowhere; it stands outside what PostHog records and only stops Gmail from
+    answering everybody out of one stored picture. PostHog answers with text,
+    not a picture, so the empty alt keeps a mail program from drawing a hole."""
+    event = {"api_key": PH_KEY, "event": "mail_seen", "distinct_id": SEEN_BY,
+             "properties": {"issue": issue, "$process_person_profile": False, "$geoip_disable": True, "$ip": None}}
+    data = base64.b64encode(json.dumps(event, separators=(",", ":")).encode()).decode()
+    url = PH_SEEN + "?" + urllib.parse.urlencode({"data": data, "ip": 0, "r": secrets.token_hex(6)})
+    return f'<img src="{e(url)}" width="1" height="1" alt="" style="display:block;width:1px;height:1px;border:0">'
+
+
 def render(D, person):
     """(subject, html, text). D is the issue; person {lang, block, iso, plus, off}."""
     lang = person["lang"]
@@ -435,7 +457,8 @@ def render(D, person):
            f'<div style="display:none;max-height:0;overflow:hidden">{e(pre)}{"&#847;&zwnj;&nbsp;" * 60}</div>'
            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{PAGE}"><tr><td class="page" align="center" style="padding:0">'
            f'<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px"><tr><td class="card" bgcolor="#FFFFFF" style="background:#FFFFFF;padding:32px 20px 40px">'
-           + "".join(out) + f'</td></tr><tr><td style="padding:28px 20px 48px;{BODY}font-size:13px;line-height:21px;text-align:center;color:{SOFT}">{foot}</td></tr></table></td></tr></table></body></html>')
+           + "".join(out) + f'</td></tr><tr><td style="padding:28px 20px 48px;{BODY}font-size:13px;line-height:21px;text-align:center;color:{SOFT}">{foot}</td></tr></table></td></tr></table>'
+           + (seen_pixel(D["seen"]) if D.get("seen") else "") + "</body></html>")
     day = "&utm_campaign=" + D["day"]
     return h1, doc.replace("&amp;utm_content=", e(day) + "&amp;utm_content="), "\n".join(text).replace("&utm_content=", day + "&utm_content=")
 
@@ -585,6 +608,7 @@ def send(D, key, day):
     except OSError as x:
         print(f"weekly mail: the unsubscribe page does not open ({x}); nothing sent, the next knock tries again")
         return 1
+    D["seen"] = day
     tokens = read_tokens(key)
     folk, mail = read_people(key, all_trees()), addresses(key)
     brake, n, failed = mail_brake.Brake(), 0, 0
@@ -681,6 +705,27 @@ def app_taps(day):
     return opens, acts
 
 
+def times_seen(day):
+    """How often the issue was opened in its seven days; None: not readable here."""
+    import daily_digest as dd
+    import posthog
+    key = posthog.read_key()
+    project = dd._ph_project(key)[0] if key else None
+    if not project:
+        return None
+    return int(dd._posthog(f"SELECT count() FROM events WHERE event = 'mail_seen' AND properties.issue = '{day}' "
+                           f"AND timestamp >= toDateTime('{day} 00:00:00') AND timestamp < toDateTime('{day} 00:00:00') + INTERVAL 8 DAY", key, project)[0][0])
+
+
+def seen_line(day, n):
+    if day < SEEN_SINCE:
+        return f"opened                 not counted before {SEEN_SINCE}"
+    if n is None:
+        return "opened                 not readable here"
+    return (f"opened                 about {n} times (a total: twice by one person is two, ours included; "
+            "Apple Mail also counts unread mails, blocked pictures count none)")
+
+
 def strangers(sent, ours=None):
     """Our own accounts get the mail too, and their hearts are not a result."""
     if ours is None:
@@ -710,8 +755,9 @@ def tally(sent, first, best, seen, off, plus, taps, week_end):
 
 
 def report(key, day):
-    """What one issue did in the seven days after it. No open or click
-    tracking: nobody is followed, the counts are what people did with the trees."""
+    """What one issue did in the seven days after it. Opens are one total per
+    issue (seen_pixel); nobody is followed, the rest is what people did with
+    the trees."""
     it, log = load(issue_file(day), None), load(SENT, {"sent": []})["sent"]
     sent = strangers([r for r in log if r["issue"] == day])
     if not it or not sent:
@@ -738,7 +784,12 @@ def report(key, day):
         app = app_lines(*app) if app else ["opened in the app       not readable here"]
     except Exception as x:  # noqa: BLE001
         app = [f"opened in the app       PostHog did not answer ({type(x).__name__})"]
-    return "\n".join([f"Weekly tree mail of {day}, seven days"] + tally(sent, first, it["best"], seen, off, plus, taps, end)
+    try:
+        seen_n = times_seen(day) if day >= SEEN_SINCE else None
+        opened = seen_line(day, seen_n)
+    except Exception as x:  # noqa: BLE001
+        opened = f"opened                 PostHog did not answer ({type(x).__name__})"
+    return "\n".join([f"Weekly tree mail of {day}, seven days", opened] + tally(sent, first, it["best"], seen, off, plus, taps, end)
                      + ["arrived on the website  " + spots_line(web) + " (everybody, counted since 2026-12-21)"] + app)
 
 
@@ -806,6 +857,8 @@ def main(argv=None):
         return send(D, key, day)
     p = dict(lang=a.lang, iso=a.country, block=second_block(D["fit"], [], a.country, D["names"]), plus=a.plus, off=off_link("preview", a.lang))
     draw_for(D, D["best"] + (p["block"][1] if p["block"] else []))
+    if a.test_to:
+        D["seen"] = "test-" + day   # counted apart, so a test never adds to an issue
     subject, doc, text = render(D, p)
     if a.test_to:
         import mailer

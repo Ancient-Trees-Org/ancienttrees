@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 session: the weekly mail counts how often it is opened
+
+- **From the issue of 2027-01-01 `weekly_mail.py --report` says how often the mail was opened**, as one total per issue (Hidde: "Ja, bouw het totaal in"). No person, account or address goes with it; the two earlier issues cannot be counted afterwards.
+- An invisible picture at the end of each sent mail tells PostHog the issue's day. It is an estimate: twice by one person is two, Apple Mail also counts unread mails, a program that blocks pictures counts none.
+- It is kept out of the phones in the digest (`excluded_installs`), and the privacy page says it.
+
 ## 2026-12-28 night run (fourth attempt): ladder walked again, nothing to ship
 
 - Pulled, no claims standing, 0 READY leads, health.py green, reader_words nothing waiting, recognise --stuck empty. The only open code-audit row is the Perth tree count (ESC-2026-12-15), left open until the reader confirms. Own research is paused, so no new trees. Nothing added.

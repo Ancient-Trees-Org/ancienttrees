@@ -1,10 +1,13 @@
 """Tests for scripts/weekly_mail.py: no network, nothing sent.
 python3 scripts/test_weekly_mail.py"""
+import base64
 import datetime
+import html
 import os
 import json
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -137,6 +140,19 @@ s, doc, text = w.render(D, dict(lang="en", iso="GB", block=None, plus=False, off
 ok("no block, no Plus when not for them", "New in" not in doc and "Plus" not in doc)
 s, doc, _ = w.render(D, dict(lang="en", iso="GB", block=("country", fit[:2]), plus=False, off="x"))
 ok("every tap says which issue and which part", all(x in doc for x in ("utm_campaign=2026-12-18&amp;utm_content=best", "utm_content=country", "utm_content=heart", "utm_content=all")) and doc.count("utm_content") == doc.count("utm_campaign"))
+ok("a page that is not sent counts nothing", "posthog" not in doc)
+D["seen"] = "2026-12-18"
+one, two = (w.render(D, dict(lang="en", iso="GB", block=("country", fit[:2]), plus=False, off=f"https://x/{who}"))[1] for who in ("ann", "bob"))
+D.pop("seen")
+pix = [urllib.parse.parse_qs(urllib.parse.urlparse(html.unescape(re.search(r'<img src="(https://eu[^"]+)"', d)[1])).query) for d in (one, two)]
+ok("an open says which issue and never who: two mails tell the same", pix[0]["data"] == pix[1]["data"] and json.loads(base64.b64decode(pix[0]["data"][0])) ==
+   dict(api_key=w.PH_KEY, event="mail_seen", distinct_id="weekly-mail", properties={"issue": "2026-12-18", "$process_person_profile": False, "$geoip_disable": True, "$ip": None}), pix)
+ok("each mail its own picture address, or Gmail counts one", pix[0]["r"] != pix[1]["r"])
+ok("the open sits at the end, once", one.count("eu.i.posthog.com") == 1 and one.endswith('border:0"></body></html>'))
+ok("the count goes to the app's own project", w.PH_KEY in (ROOT / "ios/AncientTrees/AncientTrees/Kit/Measure.swift").read_text())
+import daily_digest
+ok("the mail is never a phone in the digest", "'weekly-mail'" in daily_digest._ph_ours()[0])
+ok("the report says a total, and what was never counted", "about 60 times" in w.seen_line("2027-01-01", 60) and "not counted" in w.seen_line("2026-12-25", None))
 ok("the United Kingdom", "New in the United Kingdom" in doc)
 ok("a private person is a visitor and has no link", "A visitor" in doc and "u=u0" not in doc and "u=u2" not in doc)
 names.update(NL={"en": "Netherlands"}, LU={"en": "Luxembourg"})

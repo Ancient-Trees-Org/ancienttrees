@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-27: opens of the weekly mail are counted, as a total
+
+Hidde, on reading that opens were left out "on purpose" (a session's choice, never his): "waarom de fuck niet". Offered the total per issue or a count per person, he chose: "Ja, bouw het totaal in". So one number per issue, never who opened it; a count per person needs his word. `seen_pixel()` in scripts/weekly_mail.py.
+
 ## 2026-12-24: the lead photograph shows the tree, not people
 
 Hidde, on the yang na of the city pillar in Chiang Mai, whose page opened with a woman in front of the trunk: "ik vind dat het platform om bomen moet gaan kun je altijd een foto van de boom zonder mensen als hoofdfoto kiezen". Until now only a group or a pose as the subject gave way (2026-12-10), and a person for scale could lead ("this one is very cool!", the Tsagarada plane, 2026-11-28). Now any photograph with somebody you notice goes behind one that shows the tree without them. With nothing else on file it still leads: a tree with a person beats an empty page. All 487 trees with a gallery were looked at the same day.
