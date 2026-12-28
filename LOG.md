@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-28 session: large copies of readers' photographs, on for everybody
+
+- **What changed for people:** nothing they see. From now on the iPhone app (1.0.9 and later) keeps a 3,000 pixel copy of every new photograph beside the 1,600 one, sent over wifi. Android does the same once build 17 is in Google Play. Hidde: "Waarom zetten we het niet gewoon aan voor al onze accounts overal?", after the Stanmer yew came in too small for the opening screen.
+- **It stood still for five days for no good reason:** on for our own accounts only since 12-23, waiting for a test nobody was told about, so the bucket was empty.
+- **Checked first:** the test account sent a 3.3 MB photograph, read it back whole, was refused in somebody else's folder, and removed it.
+- **Can the storage take it:** yes. 2,974 files, 2.54 GB today; 43 photographs a day over the last two weeks, at 2.9 MB about 4 GB a month, of the 100 GB in the plan. Nothing downloads the large copies yet.
+- **Privacy page:** says every photograph is kept "in a larger size as well".
+- **Still small:** photographs sent through the website (it shrinks to 1,600). Next. The storage warning at 70% follows too.
+
 ## 2026-12-28 session: the country link comes up under a short story
 
 - **Website, desktop:** on a tree page with nothing else under the story (no nearby trees, no year, a wide photograph), "Trees in the United Kingdom" and its like stand right below the story instead of under the taller column beside it (Hidde, on the Dunsfold sequoias). Phones and all other tree pages are unchanged.
