@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 night run (window from 11:32 UTC): enrichment, five cities
+
+- Rungs 1 and 2 clear (reader backlog empty, health green); one new tree note (Perth, a carpark location line) read and left. Own research paused, so rung 5 enrichment: Chicago, Cat Tien, Chattahoochee, Chiang Mai, Christchurch.
+- Two trees improved: chc_007 (Duke of Edinburgh's Wellingtonia) gets its NZ Notable Trees Register record, girth 1040 cm and height 32 m; gnp_001 (Gennett Poplar) gets an autumn-colour best_time. The other 21 gaps were dead-ended for 90 days (no authority record, guides disagree on Doi Suthep fees, species have no striking season). preflight 0 problems. Cost: verify pass ~79k tokens.
+
 ## 2026-12-28 session with Hidde: two mails that told people about their own tree
 
 - **The weekly mail's "near you" no longer shows a tree the receiver added, saved or visited.** Their own new tree stands at no distance from itself, so it came first: 9 of the 162 personal blocks in the issues of 18 and 25 December held a tree they knew.
