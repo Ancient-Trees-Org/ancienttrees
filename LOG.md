@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 session: the Android tests on GitHub are green again on main
+
+- **Green on main** (run 52271069540: build, release bundle, walk and spacing), red on every push since the evening of 12-27. Nothing in the app was wrong or changed.
+- **The send walk** (SendWaitsWalk): on GitHub's 320 by 640 phone "This is the one" stands under the fold and the tap reached nothing. The test scrolls to it first, as FlowWalk does. The old test failed the same way on the Mac at that size; the new one passes there and at the phone's own size.
+- **Spacing:** the "London" false alarm was solved in the night (c0300f191, with its test). What stayed red was the waiting line, two lines on Android because it asks to keep the app open (hard rule 11). Allowed with that reason in data/android-parity.json, up to 20 points.
+- **A test phone that boots without network** (run 52263144678) is started once more by scripts/android_walk.py; without network after that the walk still ends red. Tested on a real emulator and in test_emulator_lock.py.
+- **The "visitors" screen of the daily button walk:** its repair (e2eb48e5a, the emulator's graphics driver hung while a map was made) landed after the walk that failed. A full walk with it is run 52271085110, still going when this was written.
+
 ## 2026-12-28 session (Mac): the dead links in the January press mails are repaired
 
 - **715 waiting press mails linked to a page that no longer exists** (658 on hold, 57 in press-closed-sites-2026-12-19, which waits for a decision; 488 different trees). The lists were written before the Google cut of 24 December took those pages away. A person was still taken on to the map after the 404, a mail filter or link preview only saw the 404.
