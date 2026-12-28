@@ -57,7 +57,23 @@
         "sighting_id": "tip-839",
         "note": "Photographed by a reader and sent through the website with an account; a viewing pass approved it on 2026-11-16: the whole oak in snow, trunk and crown readable, daylight and colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py).",
         "season_seen": "snow"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ntm_001-the-arbour-oak-of-wollaton-park-5236eb48.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_ce440fc8deea7e0d00767104",
+          "sighting_id": "5236eb48-6e66-4d88-802f-4c3ecbf981ac",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The whole Arbour Oak in winter, bare, under a grey sky: the short swollen pollard trunk splitting into a dozen heavy limbs that reach far out over the leaf litter, the chestnut paling fence and pines behind. Sharp, in daylight. It goes in the gallery behind the snow photograph that leads, which is also a reader's and shows the trunk closer under a blue sky. Species seen: bare winter oak: deeply fissured grey-brown bark, sinuous moss-covered limbs, twiggy rounded crown with clustered buds. Fits the description: a short swollen pollard trunk splitting just above head height into many heavy twisting limbs, a wooden paling fence and pines behind, on open ground under leaf litter, as the recognition line says. Beside the photographs on the page: Same short, massive bole with a rounded burr bulge on its left side at about chest height in both, the same spread of heavy limbs from just above head height, the same low limb sweeping out to the left, the same chestnut paling fence and pines behind. Winter bare in both; the page's photograph is in snow.. The same trunk by: a rounded burr bulge on the left side of the trunk at about chest height, just below where the limbs fan out. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ],
   "question_meta": "The Arbour Oak in Wollaton Park, Nottingham: a pollarded oak thought to date from the 1460s, where it stands and how to find it.",
