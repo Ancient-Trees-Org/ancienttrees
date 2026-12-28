@@ -178,6 +178,33 @@ class Out:
 
 
 REVIVED = "the emulator stopped answering and was restarted"
+STUCK = ROOT / "out" / "android-walk-stuck"
+
+
+def keep_evidence():
+    """What the phone showed and logged when a walk ran out of its time (release check,
+    2026-12-28): one screen of thirty-two sat twenty minutes, was stopped, and by the
+    time anybody looked the phone's log had rolled past it. Never fails a walk itself."""
+    try:
+        STUCK.mkdir(parents=True, exist_ok=True)
+        name = time.strftime("%Y-%m-%d-%H%M%S")
+        (STUCK / f"{name}.log").write_text(adb("logcat", "-d", "-t", "8000", timeout=60).stdout)
+        adb("shell", "screencap", "-p", "/data/local/tmp/stuck.png", timeout=45)
+        adb("pull", "/data/local/tmp/stuck.png", str(STUCK / f"{name}.png"), timeout=45)
+        print(f"note: out of time; the screen and the log at that moment: {STUCK / name}.*", flush=True)
+    except (OSError, subprocess.TimeoutExpired) as e:
+        print(f"note: out of time, and nothing could be kept of it: {type(e).__name__}", flush=True)
+
+
+def ended_early(got):
+    """Why the walk has no verdict of its own, in words; "" when it ended by itself.
+    Our own time limit is never called a crash of the app."""
+    out_of_time = re.search(r"shortMsg=(no answer in \d+ s)", got)
+    if out_of_time:
+        return f"{out_of_time.group(1)}: the walk ran out of its time and was stopped (no crash)"
+    if "Process crashed" in got or "INSTRUMENTATION_RESULT: shortMsg" in got:
+        return "the app process ended mid-walk (crash, or something stopped it)"
+    return ""
 
 
 def never_focused(got):
@@ -317,6 +344,7 @@ def instrument(cmd, timeout):
     except subprocess.TimeoutExpired as e:
         out = e.stdout.decode() if isinstance(e.stdout, bytes) else (e.stdout or "")
         if alive():
+            keep_evidence()
             try:
                 adb("shell", "am", "force-stop", PACKAGE, timeout=30)
             except subprocess.TimeoutExpired:
@@ -429,8 +457,8 @@ def main():
         failed += 1
     for m in re.finditer(r"INSTRUMENTATION_STATUS: stack=(.*?)(?=INSTRUMENTATION_STATUS)", r.stdout, re.S):
         print("   " + m.group(1).strip().splitlines()[0][:300])
-    if "Process crashed" in r.stdout or "INSTRUMENTATION_RESULT: shortMsg" in r.stdout:
-        print("the app process ended mid-walk (crash, or something stopped it)")
+    if ended_early(r.stdout):
+        print(ended_early(r.stdout))
         failed += 1
     print(f"frames: {OUT} ({len(list(OUT.glob('*.png')))})")
     return 1 if failed else 0

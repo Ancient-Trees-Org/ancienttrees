@@ -9,6 +9,7 @@ Run: python3 scripts/test_android_walk.py
 """
 import pathlib
 import sys
+import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import android_walk as w  # noqa: E402
@@ -114,6 +115,37 @@ def test_walks_on_a_phone_that_died_run_once_more_and_no_more():
     assert [c for _, c in w.results(w.walked(["am"], [], 1))] == ["0"] and len(asked) == 2
     asked = fake([w.REVIVED, block("X", "a", -2)])
     assert [c for _, c in w.results(w.walked(["am"], [], 1))] == ["-2"] and len(asked) == 2
+
+
+def test_our_own_time_limit_is_said_and_never_called_a_crash():
+    """Release check of 2026-12-28: a stopped walk read as a crash of the app."""
+    said = w.ended_early("\nINSTRUMENTATION_RESULT: shortMsg=no answer in 1200 s\n")
+    assert "1200 s" in said and "no crash" in said, said
+    assert "crash, or" in w.ended_early("INSTRUMENTATION_RESULT: shortMsg=Process crashed.\n")
+    assert w.ended_early("OK (1 test)") == ""
+
+
+def test_a_walk_out_of_time_leaves_its_screen_and_log():
+    asked = []
+
+    def adb(*a, timeout=0, **kw):
+        asked.append(a)
+        if "instrument" in a:
+            raise w.subprocess.TimeoutExpired("adb", timeout)
+        return w.subprocess.CompletedProcess(a, 0, "the log", "")
+    was = w.adb, w.alive, w.STUCK
+    with tempfile.TemporaryDirectory() as d:
+        w.adb, w.alive, w.STUCK = adb, (lambda: True), pathlib.Path(d)
+        try:
+            got = INSTRUMENT(["shell", "am", "instrument"], 5)
+            kept = [f.read_text() for f in pathlib.Path(d).glob("*.log")]
+        finally:
+            w.adb, w.alive, w.STUCK = was
+    assert kept == ["the log"], kept
+    assert "no answer in 5 s" in got
+    # Kept before the app is stopped, or there is nothing left to see.
+    order = [" ".join(a) for a in asked]
+    assert [i for i, a in enumerate(order) if "logcat" in a][0] < [i for i, a in enumerate(order) if "force-stop" in a][0]
 
 
 def test_every_walk_opens_the_app_the_same_way():
