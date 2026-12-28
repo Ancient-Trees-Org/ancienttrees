@@ -86,13 +86,18 @@
       "access": "Free, public park (Park na Karlove namesti), open at all times",
       "transport": "3 min walk from Karlovo namesti metro station (Line B)",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Platanus_hispanica%2C_Charles_Square%2C_Prague_01.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Yekaterina Borisova, via Wikimedia Commons",
+        "url": "https://ancienttrees.app/photos/prg_002-the-plane-of-karlovo-namesti-b2b1344b.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
         "status": "approved",
-        "width": 3072,
-        "height": 2304,
-        "taken_month": 9
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "season_seen": "turning",
+        "source": "contributor",
+        "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+        "sighting_id": "b2b1344b-cea1-4c1a-9a5d-f3a616725256",
+        "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The whole plane in its round railed bed on Charles Square, bare in late December with leaves still hanging, the New Town Hall tower behind; sharp, daylight, the tree fills the frame. A reader's own photograph of the tree, so it leads. Species seen: plane: mottled grey-buff bark, ball fruits hanging on bare twigs, broad spreading crown. Fits the description: a short, massive trunk over seven metres round splitting low into several stems, fenced in a circle in the park on the square. Beside the photographs on the page: Both show one huge plane with a short, very broad trunk splitting low into several leaning stems inside a round railing on a park lawn; the reader's is from the north-west in winter with the New Town Hall behind, ours in full leaf from another side. The ground-hugging limb is not readable from this angle. Nothing speaks against it and the photo was sent for this tree at its spot.. The same trunk by: the short, very broad trunk splitting low into several leaning stems. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "curation_status": "flagged",
       "notes": "Registered pamatny strom, protected since 7 October 1998. Girth (795 cm, 2004) and height (17 m, 2009) are confirmed by two independent sources. Age is flagged because sources disagree meaningfully: one gives a maximum estimate of 160-170 years, Czech Wikipedia gives approximately 190 years; stated here as the full 160-190 range rather than picking one.",
@@ -102,7 +107,32 @@
       "official_register": {
         "name": "Památné stromy (AOPK ČR, Ústřední seznam ochrany přírody), no. 104319",
         "url": null
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Platanus_hispanica%2C_Charles_Square%2C_Prague_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Yekaterina Borisova, via Wikimedia Commons",
+          "status": "approved",
+          "width": 3072,
+          "height": 2304,
+          "taken_month": 9
+        },
+        {
+          "url": "https://ancienttrees.app/photos/prg_002-the-plane-of-karlovo-namesti-ffe3508c.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_d5b6b02503ae50c0b89c742a",
+          "sighting_id": "ffe3508c-745a-4dca-9b44-0f4027c3409b",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The same plane bare from the other side, the hollow between the stems and the long limb running along the ground to the right; sharp, daylight. Goes in the gallery behind the wider view of the same visit. Species seen: plane: bare crown full of ball fruits, mottled bark on the stems. Fits the description: the limb that dips to the ground and curls back up, propped, beside a hollowed multi-stemmed trunk in a round railing. Beside the photographs on the page: Same visit as the new lead, same railed bed and the New Town Hall side of the square. Same squat hollowed base splitting into several stems and the same long limb leaving the base low on the right and running along the ground before curling up, in both; bare against full leaf.. The same trunk by: the long limb that leaves the base low on the right and runs along the ground before curling up. A blind look agreed, by: a low limb that leaves the base on the right and runs out almost along the ground in a snaking curve, beside a dark hollow between the stems of a short, very broad multi-stemmed trunk.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "prg_003",

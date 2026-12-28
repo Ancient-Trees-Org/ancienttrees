@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 reader judge: a reader's winter photographs now lead the Prague plane, the Tisbury yew's pin nudged
+
+- **Prague, The Plane of Karlovo namesti (prg_002):** one reader sent two photographs from one visit. Their wide winter view, with the New Town Hall behind, now leads the page. The old Commons summer photograph moved to the gallery. Their second photograph shows the hollow base and the limb along the ground that gives the tree its nickname, and went into the gallery. The blind look confirmed the close one by that limb. For the wide one it could find no shared feature to compare, but also nothing against a match, and the photograph was sent for this tree at its spot. Seasons filed as turning and bare.
+- **Tisbury Yew (tsb_001):** a reader moved the hand-placed pin 5 m (report 1000248). It now sits where they put it, still approximate, and they got the standard pin thank-you.
+- No reader trees were waiting, and there were no copyright notices, note checks or edits. `--unjudged` was empty at the start and at the end. The 12 owner-account leads in _sightings.json from September and October stay where they are, as our own photographs.
+
 ## 2026-12-28 session with Hidde: location off is told before the camera, on both phones
 
 - Somebody whose location is off and who photographs a new tree went to the map afterwards without a word about why. Now a step comes first: "Put the tree in the right place", with "Turn on location" and "Place it on the map myself". Back from Settings with location on, the camera opens by itself.
@@ -9,7 +15,6 @@
 ## 2026-12-28, mail: one mailbox under two spellings counts as one person
 
 - A first mail went to somebody we had already written with, because the address on their site carries a +tag and every check compared addresses letter by letter. `mailer.plain()` now drops the tag (and the dots at Gmail); the never-twice check, the week's rest and the do-not-contact list in outreach_send.py read it. scripts/test_mail_twice.py.
-
 
 ## 2026-12-28 session: what live Android phones tell us, and the sign-in that asked for a used code
 

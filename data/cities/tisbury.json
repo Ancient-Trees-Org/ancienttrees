@@ -35,8 +35,8 @@
       "girth_cm": 919,
       "location": {
         "address": "Churchyard of St John the Baptist, Church Street, Tisbury, Wiltshire",
-        "latitude": 51.0616887946965,
-        "longitude": -2.08147474708633,
+        "latitude": 51.061646,
+        "longitude": -2.081443,
         "neighbourhood": "Tisbury"
       },
       "story": "In 1892 a man was photographed standing inside the hollow trunk of this yew; in the mid-1900s the hollow was filled with concrete. The Ancient Yew Group calls it Wiltshire's oldest tree. It is a female yew on the north side of the church of St John the Baptist in Tisbury, 9.19 metres round just above the ground in 2012, and it was already written about in 1796. Estimates of its age run from over 1,000 years to the roughly 4,000 that David Bellamy reached with radiocarbon dating.",
@@ -57,8 +57,9 @@
       "pin_source": {
         "kind": "reader's hand-placed pin",
         "sighting_id": "753b3d32-ee75-48a2-be4b-c9afb66ef3d2",
-        "date": "2026-12-16",
-        "note": "The reader placed this pin on the map in the app; not a GPS fix. It falls in the churchyard on the north side of the church, where the Ancient Yew Group puts the yew."
+        "date": "2026-12-28",
+        "report": "1000248",
+        "note": "A reader moved the pin 5 m by hand on the map on 2026-12-28 (report 1000248). Earlier a reader placed it by hand on 2026-12-16. It falls in the churchyard on the north side of the church, where the Ancient Yew Group puts the yew."
       },
       "curation_status": "flagged",
       "verify_notes": "2026-12-16 reader judge: sent by a reader through the app (753b3d32-ee75-48a2-be4b-c9afb66ef3d2). Photograph viewed: the whole yew from the churchyard lawn, a broad dark dome of a crown down to the grass, a stone wall and a stone house behind, gravestones and a laurel to the right, daylight, colour. The reader gave the name 'European Yew' and an age of 4000. Pin hand-placed on the north side of St John the Baptist, Tisbury (Commons geotags of the church within 40 m). Ancient Yew Group tree 792: female, north of the church, 919 cm at about 15 cm where 7 nails are embedded (Peter Norton, March 2012); Mitchell 1959 945 cm at 5 ft; Tim Hills 1998 about 30 ft; 1892 photo with a man in the hollow (Lowe 1897); hollow filled with concrete mid-1900s; the hollow branch nearest the church is wired to the leader; twelve yews in the churchyard. Age: Wikipedia (Tisbury) over 1,000 years; List of superlative trees, Bellamy radiocarbon about 4,000. The photo's lone broad yew north of the church fits.",
