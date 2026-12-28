@@ -731,7 +731,7 @@ def main():
         # nothing. The file itself is the only honest witness to whether the
         # review happened, so ask it rather than the runs.
         stale = (datetime.date.today() - datetime.date.fromisoformat(date)).days
-        if stale >= 2:
+        if stale >= 9:  # weekly since 2026-12-28 (scripts/review_due.py)
             problems.append(
                 f"REVIEW.md's newest entry is {date}, {stale} days old, whatever "
                 f"colour the runs are. Nothing has reviewed the last {stale} days "

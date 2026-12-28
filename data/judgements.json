@@ -655,6 +655,50 @@
    "agreed": null
   },
   {
+   "id": "sight:fc7289bf-d47a-4645-b025-0719b63e9f82",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Tallest Tree in Ireland, Powerscourt",
+   "city": "Enniskerry",
+   "species": "Douglas Fir (Pseudotsuga menziesii)",
+   "photo": "out/sightings/fc7289bf-d47a-4645-b025-0719b63e9f82.jpg",
+   "reader_note": "Photograph sent from this tree’s page on the website. The position on this row is the tree’s own published coordinate, not a device fix, and is not evidence about the pin. Its date is the photograph’s own date.",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Douglas Fir (Pseudotsuga menziesii)"
+   },
+   "verdict": "publish",
+   "reason": "A tall conifer with furrowed reddish bark among tall firs on the River Walk, sent from this tree's page; the page had no photograph, so it leads.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:25556ff7-b8d1-4c2a-89b9-2d58e3c7690a",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Olive Trees of Santo Amaro",
+   "city": "Lisbon",
+   "species": "Olive (Olea europaea)",
+   "photo": "out/sightings/25556ff7-b8d1-4c2a-89b9-2d58e3c7690a.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Olive (Olea europaea)"
+   },
+   "verdict": "hold",
+   "reason": "wrong_subject: no tree in frame, a blurred beige blank; rejected, the page keeps its photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

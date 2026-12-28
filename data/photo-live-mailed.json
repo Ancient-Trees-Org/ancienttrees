@@ -5942,6 +5942,21 @@
      "mailed": "2026-12-28"
     }
    ]
+  },
+  "p_4742ea3ce47e72678734a89c": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "fc7289bf-d47a-4645-b025-0719b63e9f82",
+     "tree_id": "enk_001",
+     "tree_name": "The Tallest Tree in Ireland, Powerscourt",
+     "city": "Enniskerry",
+     "city_slug": "enniskerry",
+     "display_name": null,
+     "live": "2026-12-28"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {
