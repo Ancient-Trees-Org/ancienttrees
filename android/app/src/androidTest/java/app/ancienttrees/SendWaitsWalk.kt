@@ -12,6 +12,7 @@ import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -46,7 +47,11 @@ class SendWaitsWalk {
 
     private fun tap(tag: String) {
         rule.waitUntilAtLeastOneExists(hasTestTag(tag), 60_000)
-        rule.onAllNodes(hasTestTag(tag)).onFirst().performClick()
+        val node = rule.onAllNodes(hasTestTag(tag)).onFirst()
+        // Scrolled to first, as a finger does (FlowWalk.tap): on CI's 320 by 640 phone "This
+        // is the one" stands under the fold and the tap reached nothing (run 52237031101).
+        runCatching { node.performScrollTo() }
+        node.performClick()
     }
 
     @Test fun it_waits_and_goes_by_itself() {

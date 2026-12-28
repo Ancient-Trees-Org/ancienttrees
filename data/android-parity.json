@@ -1428,6 +1428,13 @@
     "differences": [
       "The line says \"Keep the app open and we'll send it\" where the iPhone says it goes automatically: see collect-ticked."
     ],
+    "spacing_allowed": [
+      {
+        "what": "collect-send-state height",
+        "within": 20,
+        "why": "One line more of words, not spacing: Android stores nothing on the phone (hard rule 11), so its sentence asks to keep the app open (64 characters for the iPhone's 55) and takes two lines of 18 where the iPhone's fits one, 325 of 354 points wide."
+      }
+    ],
     "owner": null
   },
   "stats": {

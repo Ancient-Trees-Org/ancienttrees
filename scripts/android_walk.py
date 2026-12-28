@@ -129,7 +129,7 @@ def revive():
     for line in ps.splitlines():
         pid, _, cmd = line.strip().partition(" ")
         if "qemu-system" in cmd and re.search(r"-port %s\b" % re.escape(port), cmd):
-            print(f"note: the emulator on {serial} stopped answering; restarting it")
+            print(f"note: restarting the emulator on {serial}", flush=True)
             os.kill(int(pid), 9)
             time.sleep(5)
             clear_stale_locks(cmd)
@@ -429,7 +429,7 @@ def main():
     # SIGNED IN FOR REAL (SignedInRoundTrip.kt): the test account, never a fake.
     session = test_session()
     print("signed-in round trip: " + ("on the test account" if session else "skipped, no service key"))
-    with emulator("android_walk"):
+    with emulator("android_walk", restart=revive):
         # A phone the walk before this one left hanging fails this one too.
         if not alive() and not revive():
             sys.exit("the emulator does not draw its screen and did not come back; no walk was run")

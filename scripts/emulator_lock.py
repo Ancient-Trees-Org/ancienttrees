@@ -106,7 +106,10 @@ def clear_locks(avd):
 
 
 @contextlib.contextmanager
-def emulator(who, wait_minutes=30):
+def emulator(who, wait_minutes=30, restart=None):
+    """[restart] starts the pinned emulator again, True once it has booted: tried once
+    for a phone that booted without network (CI, 2026-12-28, run 52263144678). One that
+    has none after that either still ends the walk."""
     LOCK.parent.mkdir(parents=True, exist_ok=True)
     f = open(LOCK, "a+")
     deadline = time.time() + wait_minutes * 60
@@ -130,7 +133,11 @@ def emulator(who, wait_minutes=30):
     f.flush()
     try:
         serial = pin_to_emulator()
-        if not comes_online(serial):
+        up = comes_online(serial)
+        if not up and restart:
+            print(f"note: {serial} booted without network; starting it once more", flush=True)
+            up = restart() and comes_online(serial)
+        if not up:
             sys.exit(f"{serial} has no network (no route out); every screen that loads trees would "
                      "fail for the emulator's sake. Cold-boot it: release_check.py --emulator does.")
         yield

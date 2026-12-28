@@ -9,6 +9,7 @@ uninstalled his Play copy of the app. These pin what `adb devices` may yield.
 import os
 import pathlib
 import sys
+import tempfile
 import unittest
 from unittest import mock
 
@@ -75,6 +76,32 @@ class JustStarted(unittest.TestCase):
         answers = [False, False, True]
         assert emulator_lock.comes_online("emulator-5554", 60, lambda _: answers.pop(0), lambda _: None)
         assert not emulator_lock.comes_online("emulator-5554", 0, lambda _: False, lambda _: None)
+
+    def walk(self, answers, restart):
+        """emulator() on a phone whose network answers [answers] in turn; True when the walk ran."""
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.object(emulator_lock, "LOCK", pathlib.Path(d) / "lock"), \
+                mock.patch.object(emulator_lock, "pin_to_emulator", return_value="emulator-5554"), \
+                mock.patch.object(emulator_lock, "comes_online", side_effect=answers):
+            with emulator_lock.emulator("test", restart=restart):
+                return True
+
+    def test_a_phone_that_booted_without_network_is_started_once_more(self):
+        # CI, 2026-12-28 (run 52263144678): no route out after a minute, no walk was run.
+        restart = mock.Mock(return_value=True)
+        self.assertTrue(self.walk([False, True], restart))
+        restart.assert_called_once()
+
+    def test_no_network_after_the_restart_still_ends_the_walk(self):
+        restart = mock.Mock(return_value=True)
+        with self.assertRaises(SystemExit):
+            self.walk([False, False], restart)
+        restart.assert_called_once()
+
+    def test_a_phone_with_network_is_never_restarted(self):
+        restart = mock.Mock()
+        self.assertTrue(self.walk([True], restart))
+        restart.assert_not_called()
 
 
 if __name__ == "__main__":
