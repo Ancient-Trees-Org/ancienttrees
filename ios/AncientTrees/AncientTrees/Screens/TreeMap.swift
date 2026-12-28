@@ -91,7 +91,9 @@ struct TreeMap: UIViewRepresentable {
     /// atPlaceLabel and Android's placeLabel draw the same.
     /// `own` are the style's layers that would write the same name a second
     /// time (MapLayers.cityNames and its neighbours).
-    var placeLabel: (name: String, at: CLLocationCoordinate2D, own: [String])? = nil
+    /// `overOneTree`: the place holds one tree, so its middle is that tree and
+    /// the name stands above the pin, not across it (world-js.ts atPlaceLabel).
+    var placeLabel: (name: String, at: CLLocationCoordinate2D, own: [String], overOneTree: Bool)? = nil
     /// A new token presses the map's own locate button: tapping the Map tab
     /// while on it (Hidde, 2026-11-22, "3 makes sense").
     var recentreToken: UUID? = nil
@@ -1106,7 +1108,10 @@ struct TreeMap: UIViewRepresentable {
         /// a red disc with the pin glyph on a short point, from SF Symbols.
         func mapView(_ mapView: MLNMapView, viewFor annotation: MLNAnnotation) -> MLNAnnotationView? {
             if let place = placePin, annotation === place {
-                return Self.placeLabelView(place.title ?? "")
+                let v = Self.placeLabelView(place.title ?? "")
+                // The website's and Android's 32.
+                if parent.placeLabel?.overOneTree == true { v.centerOffset = CGVector(dx: 0, dy: -32) }
+                return v
             }
             guard let pin = droppedPin, annotation === pin else { return nil }
             let v = MLNAnnotationView(reuseIdentifier: "dropped")
