@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-28 reader judge: a third Demo upload turned away
+
+- Nothing changed in the product. The only item waiting was test data.
+- Sighting 1384358e was another "Demo" photograph sent for the Totteridge Yew (lon_001) from our own UI-test account. It came from the test phone's Amsterdam point, 358 km from the tree, and showed the same Japanese shrine camphor picture. Rejected as `wrong_subject` through sightings_publish.py. No mail went out.
+- For Hidde: this is the third Demo upload today, so one of our app tests still uploads for real, also after the iPhone fix reached main.
+- Twelve leads in data/leads/_sightings.json still say `status: "lead"` with no hold (September and October, Nara, Kyushu, Amersfoort). All of them are our own account's photographs (`mine`), and several have been on pages since 2026-10-02. They are not reader work, so they were left alone.
+- No copyright notices, reports, note checks, reader edits, new notes, open feedback, readers' words or titles to translate. The backlog was empty at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean.
+
 ## 2026-12-28 reader judge: two test uploads turned away, a Glasgow no recorded
 
 - No product change. Two items were waiting, and both were test data.
