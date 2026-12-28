@@ -6,6 +6,10 @@
 - What happened: she followed him at 18:07, the day's two notifications had already gone, then came the quiet hours; he opened Activity at 21:49 and the notification still went out at 9:01. The sender never looked at when Activity was last opened, which we already keep for the bell.
 - Notes on your trees, shared trees and photographs of saved trees still come as before: Activity does not list them. The two a day and the quiet hours are unchanged. The privacy page's line on that moment says this use too.
 
+## 2026-12-28 night run (third attempt): still nothing to do on the ladder
+
+- Shipped no trees. Pulled, no claims standing, 0 READY leads, health.py clear, reader backlog empty, reader_words and recognise --stuck empty. The "awaiting a writer" shelf (473) is stale files or duplicates of live trees (passcheck --pending). The one open BUG row (Perth count, Android) waits on Hidde's answer. enrich --next names 7 cities off the roster, not dispatched under the kept-set rule.
+
 ## 2026-12-28 night run (second attempt): nothing to do on the ladder
 
 - Shipped no trees. Checked and found: no claims standing, no READY leads, health.py clear (no BLOCKER), reader backlog empty, recognise --stuck empty, pagegaps only species pages (under the Google cut, so not worth writing). Own research is paused, so no verify pass. 473 trees await a writer but none are READY.
