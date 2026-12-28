@@ -122,6 +122,36 @@ def test_a_file_too_small_for_a_tile_gives_way_to_a_sharp_frame_of_the_same_send
     assert fp.collect(city(t), mine=set(), ok={})["s12"]["_photo"] is tiny
 
 
+def test_the_best_photograph_stands_for_a_visit_not_the_newest():
+    # per_005, 2026-12-28: the car park view, sent last, was the card in New
+    # from visitors while the same reader's whole trunk led the tree's page.
+    t = tree("a_014", photo=photo("lead"), photos=[photo("sign", sign_subject=True), photo("carpark")])
+    ok, off = {k: "2026-12-28" for k in ("lead", "sign", "carpark")}, {}
+    rows = fp.collect(city(t), mine=set(), ok=ok, off=off)
+    assert list(rows) == ["lead"] and set(off) == {"sign", "carpark"}
+    # A post from before the rule keeps its place, and its hearts.
+    old = {k: "2026-12-01" for k in ok}
+    assert set(fp.collect(city(t), mine=set(), ok=old)) == {"lead", "carpark"}
+    # Sent within 24 hours counts, whatever day the judge looked.
+    sent = {"lead": "2026-12-27T23:30:00+00:00", "carpark": "2026-12-28T01:00:00+00:00"}
+    assert list(fp.collect(city(t), mine=set(), ok={"lead": "2026-12-27", "carpark": "2026-12-28"}, sent=sent)) == ["lead"]
+
+
+def test_a_later_visit_and_another_person_keep_their_post():
+    t = tree("a_015", photo=photo("lead"), photos=[photo("later"), photo("other", who="p_b")])
+    ok = {k: "2026-12-28" for k in ("lead", "later", "other")}
+    sent = {"lead": "2026-12-20T10:00:00+00:00", "later": "2026-12-28T10:00:00+00:00",
+            "other": "2026-12-20T10:00:00+00:00"}
+    assert set(fp.collect(city(t), mine=set(), ok=ok, sent=sent)) == {"lead", "later", "other"}
+
+
+def test_the_visit_that_added_a_tree_still_says_so():
+    t = tree("a_016", found_by_reader={"sighting_id": "first", "date": "2026-12-28"},
+             photo=photo("better"), photos=[photo("first")])
+    rows = fp.collect(city(t), mine=set(), ok={"better": "2026-12-28", "first": "2026-12-28"})
+    assert list(rows) == ["better"] and rows["better"]["kind"] == "tree"
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

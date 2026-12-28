@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 New from visitors shows the best photograph of a visit, not the newest (Hidde)
+
+- The Old Jarrah of Perth stood in New from visitors as a car park with the tree at the back, while the same reader's photograph of the whole trunk led its page. The Feed shows one post per person, tree and 24 hours and took the newest. scripts/feed_publish.py now keeps the one highest on the tree's page (lead first, one without people before one with) and hides the visit's others in the Feed only; the page keeps every photograph. Website and both apps read the same feed. Posts from before today stay as they were, so nobody loses hearts. Tests in scripts/test_feed_publish.py.
+
 ## 2026-12-28 reader judge: three photographs, one new Madrid tree, one pin report
 
 - New on the site: madrid/mad_023, the Conifer by the Murillo Statue. It came in as a photograph of the Himalayan spruce (mad_014), but both looks saw a different tree: a dense column, where the spruce in our Commons photograph is open and drooping. It stands as a tree of its own with an approximate pin, the species left as conifer, the Spanish overlay entry, eight titles, and Madrid's counts moved to 23 in English and Spanish. If a source shows it is the Morinda spruce itself and our Commons photograph (geotagged about 20 m off) shows another tree, fold it into mad_014. The reader's question mail goes by itself (tree_approved).
