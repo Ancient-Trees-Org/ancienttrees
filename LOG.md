@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-28 reader judge: the Union Ridge trustee's reply filed, his photographs wait for the Mac
+
+- No product change. The one open item was a mail reply from the Union Ridge Cemetery trustee (chicago/chi_003). It thanks us for the badge, says he took all his photographs himself, and carries four photographs of the oak he calls The Queen. His yes answers the question about IMG_1250, so both of its rows in data/mail-photos.json now say so. The attachments can only be read on the Mac, so the feedback row is closed `needs_hidde`.
+- For Hidde / a Mac session: run `outreach_inbox.py --read`, then put IMG_1250 and the four Queen photographs up with `mail_photos.py --set`. Which oak The Queen is may also settle which oak should get a page of its own.
+- Nothing else was open: no copyright notices, queued photographs, leads, reports, note checks, reader edits or tips. `reader_backlog.py --unjudged` was empty at the start and at the end.
+
 ## 2026-12-28 reader judge: a wide view of the Old Jarrah Tree goes in its gallery
 
 - **Perth, per_005 The Old Jarrah Tree: one more reader photograph is now in the gallery.** It looks across the car park to the fenced tree, with the bleached dead spar above the regrown crown, taken 73 m from our pin. The trunk is hidden at that distance, so the blind look answered "cannot tell". Nothing in the frame conflicts and its GPS fits, so under the 2026-12-20 rule it goes up. It sits behind the trunk lead, because a car-park view shows the tree less well.
