@@ -5609,6 +5609,27 @@ def check_every_route_has_a_test_or_says_so():
     return problems
 
 
+def check_every_switch_reaches_the_phones():
+    """A switch an app reads is one /api/version.json sends. large_photos stood
+    in data/app-switches.json and in both apps from 2026-12-23 to 12-28, and
+    switches() in site/src/lib/switches.ts left it out, so it worked for nobody
+    and said nothing.
+
+    Removing this needs Hidde."""
+    sent = set(re.findall(r"^    ([a-z_]+):", (ROOT / "site/src/lib/switches.ts").read_text(encoding="utf-8")
+                          .split("export function switches()")[-1], re.M))
+    problems = []
+    for f, pat in (("ios/AncientTrees/AncientTrees/Kit/AppSwitches.swift", r's\["([a-z_]+)"\]'),
+                   ("android/app/src/main/java/app/ancienttrees/ui/PlaceBox.kt", r'\bs\.opt[A-Za-z]+\("([a-z_]+)"')):
+        path = ROOT / f
+        read = set(re.findall(pat, path.read_text(encoding="utf-8"))) if path.exists() else set()
+        if not read:
+            problems.append("%s: no switches found, so this check looks at the wrong place" % f)
+        for k in sorted(read - sent):
+            problems.append("%s reads the switch %s, which switches() in site/src/lib/switches.ts never sends" % (f, k))
+    return problems
+
+
 def check_map_parity_ledger():
     """data/map-parity.json, the ledger of how the maps differ between the
     website, the iPhone and Android (scripts/mapparity.py makes a one-sided
@@ -6956,6 +6977,7 @@ def main():
         check_an_age_is_never_cut_inside_a_number,
         check_one_tree_card,
         check_map_parity_ledger,
+        check_every_switch_reaches_the_phones,
         check_every_route_has_a_test_or_says_so,
         check_a_sql_file_names_real_columns,
         check_one_place_card,
