@@ -177,7 +177,7 @@ def later(at, now):
 
 def turn(s, now, seen, person, world, when, say=None):
     """(pick or None, what to write on the account or None).
-    person: {place, saved, own, tz}; world: {trees, new, opens}. when reads a stamp."""
+    person: {place, saved, own, been, tz}; world: {trees, new, opens}. when reads a stamp."""
     at = due(s, when)
     if not s.get("nearby", True) or now < at:
         return None, None
@@ -230,7 +230,7 @@ def pick(person, told, now, world):
     # eight beside it and somebody in Baarn heard of Nijmegen instead (Hidde, 2026-12-22: "pretty far").
     heard = [cat[told[-1][1]]["at"]] if told and told[-1][1] in cat else []
     mute = set(person.get("mute") or ())  # what turn() found no words for just now
-    skip = ids | set(person.get("saved") or ()) | set(person.get("own") or ()) | mute
+    skip = ids | set(person.get("saved") or ()) | set(person.get("own") or ()) | set(person.get("been") or ()) | mute
     last_genus = next((cat[i]["genus"] for _, i, _ in reversed(told) if i in cat), None)
     anchors = [cat[i] for i in list(person.get("saved") or ()) + list(person.get("own") or ()) if i in cat]
     known = person.get("place")

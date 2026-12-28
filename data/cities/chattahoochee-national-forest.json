@@ -89,7 +89,15 @@
           "season_seen": "green",
           "people_shown": true
         }
-      ]
+      ],
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "label": "late October into November, when the tulip tree turns clear yellow",
+        "kind": "colour"
+      }
     }
   ],
   "question_meta": "The Gennett Poplar on Bear Creek in Georgia's Chattahoochee National Forest: a giant tulip tree, over 300 years old by one guide.",

@@ -1203,7 +1203,7 @@ def check_notifications_say_what_is_true():
     import subprocess
     root = Path(__file__).resolve().parent.parent
     out = []
-    for t in ("test_push_send.py", "test_push_trees.py", "test_push_learn.py"):  # the last: the brake (2026-12-21)
+    for t in ("test_push_send.py", "test_push_trees.py", "test_push_learn.py", "test_heads_up_mail.py", "test_weekly_mail.py"):  # the last: the brake (2026-12-21)
         r = subprocess.run([sys.executable, str(root / "scripts" / t)], capture_output=True,
                            text=True, cwd=root, timeout=120)
         if r.returncode:
@@ -1211,6 +1211,25 @@ def check_notifications_say_what_is_true():
     sys.path.insert(0, str(root / "scripts"))
     import push_trees
     return out + push_trees.faults()
+
+
+def check_a_mail_link_opens():
+    """A link to our own site in an outreach mail opens, or the mail is held.
+
+    2026-12-28: 715 press mails waiting for January linked to tree pages the
+    Google cut had removed four days earlier. Runs scripts/test_press_links.py
+    (no network), which sends a batch through outreach_send.py with a dead link
+    in it, and scripts/test_private_store.py: the repaired lists stay repaired
+    when another folder pushes its older copy. Removing this check needs Hidde."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    out = []
+    for t in ("test_press_links.py", "test_private_store.py"):
+        r = subprocess.run([sys.executable, str(root / "scripts" / t)],
+                           capture_output=True, text=True, cwd=root, timeout=120)
+        if r.returncode:
+            out.append("scripts/%s fails: %s" % (t, (r.stdout + r.stderr).strip()[-400:]))
+    return out
 
 
 def check_nothing_mailed_is_lost():
@@ -6861,6 +6880,7 @@ def main():
         check_fixed_bugs_reach_the_digest,
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
+        check_a_mail_link_opens,
         check_nothing_mailed_is_lost,
         check_notifications_say_what_is_true,
         check_a_readers_lead_is_never_lost,

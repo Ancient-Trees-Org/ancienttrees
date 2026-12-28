@@ -2,25 +2,6 @@
  "note": "One record per night run, written by the workflow's own Run health step, never by the run. A run cannot leave this empty by giving up, which is the entire point: on 2026-08-15 four runs ended after nine minutes of a sixty minute window and left no trace at all. 'denials' counts commands the allowlist refused; it read 4 to 25 until 2026-08-15 and has returned null since, because the SDK key it reads went away. Treat a null as a broken instrument, not a zero.",
  "runs": [
   {
-   "started": "2026-10-17T01:35:14+00:00",
-   "date": "2026-10-17",
-   "run_id": "38991457809",
-   "minutes": 8.0,
-   "minutes_basis": "measured",
-   "attempts": 4,
-   "turns": 64,
-   "denials": 0,
-   "denials_source": "permission_denials: no names in the record",
-   "ended": "success",
-   "tokens": 285550,
-   "claims_held": [],
-   "commits": 4,
-   "cities_touched": 0,
-   "cities": [],
-   "trees": 0,
-   "logged": true
-  },
-  {
    "started": "2026-10-17T02:36:51+00:00",
    "date": "2026-10-17",
    "run_id": "38995577657",
@@ -11295,6 +11276,43 @@
    "trees": 0,
    "logged": true,
    "other_files": 2
+  },
+  {
+   "started": "2026-12-28T11:32:20+00:00",
+   "date": "2026-12-28",
+   "run_id": "52285554226",
+   "minutes": 18.0,
+   "minutes_basis": "measured",
+   "attempts": 4,
+   "turns": 64,
+   "denials": 1,
+   "denials_source": "permission_denials: Bash(cd ; mkdir ; cat ; ? ...)",
+   "ended": "success",
+   "tokens": 818123,
+   "claims_held": [],
+   "commits": 4,
+   "cities_touched": 4,
+   "cities": [
+    {
+     "city": "chattahoochee-national-forest",
+     "trees": 0
+    },
+    {
+     "city": "christchurch",
+     "trees": 0
+    },
+    {
+     "city": "cobham-kent",
+     "trees": 0
+    },
+    {
+     "city": "colchester",
+     "trees": 0
+    }
+   ],
+   "trees": 0,
+   "logged": true,
+   "other_files": 6
   }
  ],
  "schedule_changes": [

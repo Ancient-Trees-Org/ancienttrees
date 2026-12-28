@@ -271,7 +271,8 @@
       "how_to_recognise": "You can recognise it by its plaque, \"Planted by The Duke of Edinburgh April 24 1869\", and by low branches that sweep the lawn. It stands about 25 metres north of another large sequoia.",
       "verified_sources": [
         "The plaque at the tree ('Planted by The Duke of Edinburgh April 24 1869'), photographed in https://www.inaturalist.org/observations/156508459",
-        "https://www.inaturalist.org/observations/342529176 (the tree on 2026-03-12)"
+        "https://www.inaturalist.org/observations/342529176 (the tree on 2026-03-12)",
+        "https://www.treeregister.nz/tree/view/1074"
       ],
       "access": "Free. It stands in the Christchurch Botanic Gardens, a public garden run by the city council.",
       "location_precision": "confirmed",
@@ -292,7 +293,13 @@
         "height": 1024,
         "taken_month": 4,
         "taken_month_basis": "the observation's date, 2023-04-25"
-      }
+      },
+      "official_register": {
+        "name": "New Zealand Notable Trees Register (CR/1074, Historic tree, international interest), no. CR/1074",
+        "url": "https://www.treeregister.nz/tree/view/1074"
+      },
+      "girth_cm": 1040,
+      "height_m": 32
     },
     {
       "id": "chc_008",

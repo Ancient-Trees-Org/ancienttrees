@@ -6429,9 +6429,6 @@
       "owed": {
         "p_cdc28055a82c5ea92ef49afc": [
           "par_082"
-        ],
-        "p_dd9b3b99b728a2210b311565": [
-          "par_082"
         ]
       }
     },
@@ -6878,15 +6875,7 @@
       ],
       "since": "2026-11-16",
       "mailed": [],
-      "owed": {
-        "p_3bb2d9b77f839015a3f92de9": [
-          "wtn_002",
-          "wtn_003",
-          "wtn_004",
-          "wtn_005",
-          "wtn_006"
-        ]
-      }
+      "owed": {}
     },
     "sydney": {
       "trees": [
@@ -7191,11 +7180,7 @@
       ],
       "since": "2026-11-21",
       "mailed": [],
-      "owed": {
-        "p_5ad3b6676edab0c30c98329c": [
-          "cmn_003"
-        ]
-      }
+      "owed": {}
     },
     "leamington-spa": {
       "trees": [
@@ -7981,8 +7966,7 @@
       "mailed": [],
       "owed": {
         "p_bbdee5b7a8f38ffa1b4a1176": [
-          "tgr_002",
-          "tgr_003"
+          "tgr_002"
         ]
       }
     },
@@ -8216,15 +8200,7 @@
       ],
       "since": "2026-12-15",
       "mailed": [],
-      "owed": {
-        "p_264eb67579e22a44975f68fa": [
-          "fwo_002",
-          "fwo_003",
-          "fwo_004",
-          "fwo_005",
-          "fwo_006"
-        ]
-      }
+      "owed": {}
     },
     "overton-on-dee": {
       "trees": [
@@ -8255,11 +8231,7 @@
       ],
       "since": "2026-12-20",
       "mailed": [],
-      "owed": {
-        "p_db04c8fdd8186832a156a36a": [
-          "seo_010"
-        ]
-      }
+      "owed": {}
     },
     "split": {
       "trees": [
@@ -8355,11 +8327,16 @@
         "chi_062",
         "chi_063",
         "chi_064",
-        "chi_065"
+        "chi_065",
+        "chi_066"
       ],
       "since": "2026-12-26",
       "mailed": [],
-      "owed": {}
+      "owed": {
+        "p_3979fe50e7e9b407bfb8d662": [
+          "chi_066"
+        ]
+      }
     }
   },
   "keep_ask": [

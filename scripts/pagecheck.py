@@ -645,6 +645,39 @@ def walk_country_arrival(browser, base):
             pass
 
 
+# A LINK TO A TREE WITHOUT A PAGE, ON ITS CITY'S MAP (Hidde, 2026-12-28, "Ja,
+# los dat op"): /krakow#tree=kra_002 showed Krakow and no tree, in every city,
+# from the Google cut of 12-24 on. The app's share link and the notifications
+# use that address. The tree comes from the feed, so it never goes stale.
+def walk_tree_on_city_map(browser, base, size):
+    ctx = browser.new_context(viewport={"width": size[0], "height": size[1]})
+    page = ctx.new_page()
+    try:
+        rows = ctx.request.get(base + "/api/trees.json", timeout=LOAD_MS).json()["trees"]
+        tree = next((t for t in rows if "#tree=" in t["url"] and not t["url"].startswith("/explore")), None)
+        if not tree:
+            return []  # no city with a page has a tree without one
+        page.goto(base + tree["url"], wait_until="commit", timeout=LOAD_MS)
+        try:
+            page.wait_for_function("""n => { const c = document.querySelector('.map-pop');
+              return c && c.offsetParent !== null && c.textContent.includes(n); }""", arg=tree["name"], timeout=25000)
+        except Exception:
+            return ["%s does not open the card of %s within 25 seconds" % (tree["url"], tree["name"])]
+        # And the map stays on it: the city's own frame must not take it back.
+        time.sleep(2)
+        at = page.evaluate("() => { const c = window.atMainMap.getCenter(); return [c.lat, c.lng, window.atMainMap.getZoom()]; }")
+        if abs(at[0] - tree["lat"]) > 0.02 or abs(at[1] - tree["lng"]) > 0.02 or at[2] < 13:
+            return ["%s opens the card, but the map stands at %.3f, %.3f, zoom %.1f" % ((tree["url"],) + tuple(at))]
+        return []
+    except Exception as e:
+        return ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # THE MINE VIEW with trees on it (mapPageScript({kind: "mine"}), 2026-11-30):
 # signed out, /account only shows an empty world. With SUPABASE_SERVICE_KEY the
 # walk signs the test account in (test_session.py, ours, private, left out of
@@ -1275,6 +1308,16 @@ def run_walk(browser, pw, base, failures):
             print("  FAIL  country arrival %s" % one)
     else:
         print("  ok    country arrival, on Australia from the start")
+    for size in ((1280, 800), (375, 812)):
+        name = "phone" if size[0] < 800 else "desktop"
+        what = walk_tree_on_city_map(browser, base, size)
+        if what:
+            what = walk_tree_on_city_map(browser, base, size)
+        for one in what:
+            failures.append(("/<city>#tree=", "a tree without a page on its city's map", name, one))
+            print("  FAIL  a tree on its city's map, %s: %s" % (name, one))
+        if not what:
+            print("  ok    a tree without a page opens on its city's map, %s" % name)
     for path, label, embedded in MAP_WALK:
         for size in WALK_WIDTHS:
             what = walk(browser, base, path, embedded, size)

@@ -119,9 +119,16 @@ def at(moment):
         return 1
     batches = [json.load(open(p)) for p in
                sorted(glob.glob(os.path.join(ROOT, "drafts", "batches", "*.json")))]
+    from outreach_send import dead_links, links_that_fail
+    by_name = {b.get("batch"): b for b in batches if b.get("status") == "approved_by_hidde"}
     for name, n, why in verdicts(batches, now):
+        # A mail with a link that does not open is held one by one, so the
+        # list goes and that mail does not: say so here (2026-12-28).
+        gone = {} if why else dead_links(by_name[name])
+        held = sum(1 for m in by_name[name]["mails"] if links_that_fail(m, gone)) if gone else 0
         print(f"{'GOES ' if not why else 'WAITS'} {name} ({n} mails)"
-              + (": " + "; ".join(why) if why else ""))
+              + (": " + "; ".join(why) if why else "")
+              + (f": but {held} held for a dead link ({', '.join(sorted(gone))})" if held else ""))
     return 0
 
 

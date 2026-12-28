@@ -8,6 +8,49 @@
 - `tap_unanswered` on your own tree (20 on 11 phones) is a false alarm of build 16: the tap opened the tree's page, and the watch waited for a card. Main shows the card.
 - Android ends the app in the background on 155 of 581 phones (build 16), never on screen. The tab, page and chosen tree come back; build 17 holds fewer maps, so compare there.
 - The first full run on GitHub was red on three tests, none of them the app's: the new walk's stand-in mail app stayed open in front of a later walk, the button walk tapped a heart hidden behind the Feed's header, and one hung screen waited out its twenty minutes. All three mended in the tests.
+## 2026-12-28 night run, second attempt: enrichment, six cities
+
+- Finished the earlier attempt's standing claim (Cimadolmo, Ciudad Victoria, Cobham, Coeur d'Alene, Colchester, Coldwaltham). Two access lines closed from the owners' own pages: cob_001 (Cobham Hall open Sundays) and cls_003 (Colchester Castle Park hours). 26 gaps dead-ended for 90 days (coe_001's booklet is an image-only PDF). READY leads: 0. preflight 0 problems. Cost: verify pass ~85k tokens.
+
+## 2026-12-28 night run (window from 11:32 UTC): enrichment, five cities
+
+- Rungs 1 and 2 clear (reader backlog empty, health green); one new tree note (Perth, a carpark location line) read and left. Own research paused, so rung 5 enrichment: Chicago, Cat Tien, Chattahoochee, Chiang Mai, Christchurch.
+- Two trees improved: chc_007 (Duke of Edinburgh's Wellingtonia) gets its NZ Notable Trees Register record, girth 1040 cm and height 32 m; gnp_001 (Gennett Poplar) gets an autumn-colour best_time. The other 21 gaps were dead-ended for 90 days (no authority record, guides disagree on Doi Suthep fees, species have no striking season). preflight 0 problems. Cost: verify pass ~79k tokens.
+
+## 2026-12-28 session with Hidde: two mails that told people about their own tree
+
+- **The weekly mail's "near you" no longer shows a tree the receiver added, saved or visited.** Their own new tree stands at no distance from itself, so it came first: 9 of the 162 personal blocks in the issues of 18 and 25 December held a tree they knew.
+- **The mail to ambassadors about new trees in their place leaves out trees with their own photograph.** 3 of the 17 sent with a known receiver named a tree they had added themselves; 14 more stood waiting and are dropped, the 26 about other people's trees still go.
+- Found by Hidde asking whether the lesson of Jill's notification was applied everywhere. It is a rule in CLAUDE.md now, with tests for the notifications and both mails.
+- Left: "your tree is on the map" still comes as a notification and as a mail, as decided on 2026-12-17.
+
+## 2026-12-28 session (Mac): a link to a tree without a page opens it on its city's map
+
+- **`/krakow#tree=kra_002` now opens the card of that tree** (Hidde: "Ja, los dat op"). Since the Google cut of 24 December such a link showed the city and no tree, in every city with a page; the app's share link and the notifications use it. The city's map only looked among its trees with a page; the others arrive a moment later, and now the link waits for them. Same card code as /explore.
+- The page check walks this before every deploy and hourly live, desktop and phone, with a tree from the feed (`walk_tree_on_city_map` in scripts/pagecheck.py). press_links.py accepts the city address again; the press mails keep /explore.
+
+## 2026-12-28 session: the Android tests on GitHub are green again on main
+
+- **Green on main** (run 52271069540: build, release bundle, walk and spacing), red on every push since the evening of 12-27. Nothing in the app was wrong or changed.
+- **The send walk** (SendWaitsWalk): on GitHub's 320 by 640 phone "This is the one" stands under the fold and the tap reached nothing. The test scrolls to it first, as FlowWalk does. The old test failed the same way on the Mac at that size; the new one passes there and at the phone's own size.
+- **Spacing:** the "London" false alarm was solved in the night (c0300f191, with its test). What stayed red was the waiting line, two lines on Android because it asks to keep the app open (hard rule 11). Allowed with that reason in data/android-parity.json, up to 20 points.
+- **A test phone that boots without network** (run 52263144678) is started once more by scripts/android_walk.py; without network after that the walk still ends red. Tested on a real emulator and in test_emulator_lock.py.
+- **The "visitors" screen of the daily button walk:** its repair (e2eb48e5a, the emulator's graphics driver hung while a map was made) landed after the walk that failed. The full walk with it, run 52271085110, is green, "visitors" signed out and in. The same driver or Android hang came once, on my-trees signed in; the walk ended it, ran that screen again and it passed.
+
+## 2026-12-28 session (Mac): the dead links in the January press mails are repaired
+
+- **715 waiting press mails linked to a page that no longer exists** (658 on hold, 57 in press-closed-sites-2026-12-19, which waits for a decision; 488 different trees). The lists were written before the Google cut of 24 December took those pages away. A person was still taken on to the map after the 404, a mail filter or link preview only saw the 404.
+- **Every one now opens the world map with that tree's card open** (`/explore#tree=<id>`); no other word in any mail changed, compared mail by mail. The previews of those lists follow; those of lists already sent stay as they were. Measured again: 0 dead links in the waiting press lists. Nothing was sent, no list was approved.
+- **It cannot come back unseen:** `scripts/press_links.py` gives the address of a tree (`--link`), checks (`--check`, `--waiting`) and repairs (`--fix`). The send holds a mail with a link that does not open, `outreach_continue.py --at` names it, and `press_markets.py --done` does not record a list that carries one. qa `check_a_mail_link_opens()`, scripts/test_press_links.py.
+- **The repair was undone once, and that is fixed too:** within minutes the main folder put 98 old lists back over the repaired ones in the private store. The morning round's worktree shares the main folder's `out/`, and with it the record of what was last pulled. Each folder keeps its own record now, and a folder that never pulled replaces nothing (scripts/private_store.py, scripts/test_private_store.py).
+- **Found, not fixed: a city map does not open the card of a tree without a page.** `/krakow#tree=kra_002` shows Krakow and no card, the same in eight cities (`openOnTree` in map-page-script.ts looks only at the trees with a page). The app's share links and the notifications use that form. The mails do not.
+- **Left alone:** two drafts that are not press link to /ottawa and /stockholm, which have no page now (archive-2026-10-28b, reply-daniel-tina-stockholm-2027-01); the send holds them. Six Japanese mails link to /ja, which now goes to the English home page, and say that part of the website is in Japanese.
+
+## 2026-12-28 session with Hidde: no suggestion of a tree you already visited
+
+- **Live with this commit: "tree near you" notifications leave out trees you ticked off.** They left out what you saved, added or were told before, not what you visited: 17 trees at 4 of the 43 accounts with a phone. Nobody got one (two suggestions sent so far). Found by asking of every kind of notification how somebody could know the news already (Hidde: "is deze fout nog op andere meldingen van toepassing").
+- That question is now a list in push_send.py (`KNOWN_ALREADY`), one line per kind; a new kind without a line fails the tests.
+- Left as it is: a tree shared by somebody you follow, and a new photograph of a tree you saved, can still come after you saw it in the Feed or on the page. We do not keep when somebody opened those, and nobody has reported it.
 
 ## 2026-12-28 session: the weekly mail counts how often it is opened
 

@@ -306,8 +306,17 @@ function initPins(p, c) {
                    properties: {id: r[0], cs: r[3], pr: r[4], sp: r[5], paid: r[6], mn: r[7]}});
     });
     applyCityFilters();
+    // A tree of this city without a page of its own is on this map as a
+    // neighbour, so a link to it can only open once these rows are in
+    // (Hidde, 2026-12-28: a link to a Krakow tree showed Krakow and no tree).
+    // Not when you have moved the map yourself meanwhile.
+    if (wantTree !== null && !wantOpened && !_touched) {
+      for (var wi = 0; wi < NEARBY.length; wi++) {
+        if (NEARBY[wi].properties.id === wantTree) { _touched = true; _openFeature(NEARBY[wi], false); break; }
+      }
+    }
   }).catch(function() {});
-  if (wantTree !== null) { openOnTree(wantTree); }
+  if (wantTree !== null) { wantOpened = openOnTree(wantTree); }
 }
 // NO "CITIES IN VIEW" ANY MORE (Hidde, 2026-11-20, shown the city map and
 // /explore zoomed out side by side: "B, bomen in beeld"). Zoomed out, the
@@ -441,6 +450,7 @@ var routeCoords = ${routeCoords};
 // the whole city around it, with this tree selected rather than a map that
 // forgets which tree you came from. Read now, acted on once the pins exist.
 var wantTree = location.hash.indexOf('#tree=') === 0 ? decodeURIComponent(location.hash.slice(6)) : null;
+var wantOpened = false;
 function addWalkLayer() {
   if (routeCoords.length < 2 || map.getSource('walk')) { return; }
   map.addSource('walk', {
@@ -663,6 +673,36 @@ function openOnTree(want) {
     }
   }
   return false;
+}
+// A tree's card opened by its feature, on every map: /explore's own trees
+// (world-js.ts) and, on a city's map, a tree without a page.
+function _openFeature(f, animate) {
+  var c = f.geometry.coordinates, shown = false;
+  function show() {
+    if (shown) { return; }
+    var card = T.card();
+    if (!card) { setTimeout(show, 200); return; }
+    shown = true;
+    card(f.properties, c);
+  }
+  var lift = 0;
+  try {
+    var mr = map.getContainer().getBoundingClientRect();
+    var st = window.atSheetTop ? window.atSheetTop() : null;
+    if (st !== null && st < mr.bottom) { lift = (mr.bottom - st) / 2; }
+  } catch (e) {}
+  var z = Math.max(map.getZoom(), 15);
+  if (animate) {
+    map.once('moveend', show);
+    setTimeout(show, 2000);
+    map.flyTo({center: c, zoom: z, offset: [0, -lift], duration: 1200});
+  } else {
+    map.jumpTo({center: c, zoom: z});
+    // On a city's map 'load' has often been by the time this runs, and it
+    // comes once; so not only that.
+    if (map.loaded()) { show(); } else { map.once('load', show); map.once('idle', show); setTimeout(show, 2000); }
+  }
+  return true;
 }
 // A tree picked in the search on this map (search-form.ts go(), data-pk
 // "tree"): one of this city's opens here; one of another city's opens that

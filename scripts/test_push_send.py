@@ -107,6 +107,12 @@ class Push(unittest.TestCase):
                 self.assertEqual(P.main(["--send"]), 0)
             self.assertEqual(len(sent), told, opened)
 
+    def test_every_kind_says_how_they_could_know_already(self):
+        kinds = {g[0] for g in plan(settings(), trees=[TREE], likes=[ev()])} | {"nearby"}
+        for one in ({"followers": [ev()]}, {"posts": [ev()]}, {"saved": [ev()]}):
+            kinds |= {g[0] for g in plan(settings(), **one)}
+        self.assertEqual(kinds, set(P.KNOWN_ALREADY))
+
     def test_each_switch_stops_only_its_own(self):
         kinds = dict(tree_live="tree", reactions="reactions", followers="followers", following="following",
                      saved_photo="saved")
@@ -406,6 +412,7 @@ class Push(unittest.TestCase):
             "feed_trees": [{"tree_id": "x_001", "tree_name": "Cedar", "url": "/x/cedar"}],
             "photo_likes": [{"photo_id": "s1", "user_id": u, "created_at": AFTER} for u in ("pal", "foe", "me")],
             "tree_notes": [{"tree_id": "x_001", "user_id": u, "body": "Wat een boom", "created_at": AFTER} for u in ("shy", "me")],
+            "visited": [{"user_id": "me", "tree_id": "x_009"}],
             "blocks": [{"blocker": "me", "blocked": "foe"}],
             "profiles": [{"user_id": "pal", "display_name": "Pal"}, {"user_id": "foe", "display_name": "Foe"},
                          {"user_id": "late", "display_name": "Late"}],  # followed after they shared: no news
@@ -428,6 +435,7 @@ class Push(unittest.TestCase):
             got = P.gather(["me"], BEFORE)["me"]
         finally:
             P._in = real
+        self.assertEqual(got["been"], ["x_009"])
         self.assertEqual([x["who"] for x in got["likes"]], ["Pal"])
         self.assertEqual([x["who"] for x in got["notes"]], [None])
         self.assertEqual(got["followers"], [])
