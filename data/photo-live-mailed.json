@@ -5859,19 +5859,15 @@
    ]
   },
   "p_118bbdcc945959a2a7172801": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-28",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "82056610-9587-435f-a266-946cb5396908",
      "tree_id": "bhm_005",
-     "tree_name": "The Queen's Park Champion Wych Elm",
-     "city": "Brighton",
-     "city_slug": "brighton",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-28"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
