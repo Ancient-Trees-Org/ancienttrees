@@ -14769,7 +14769,11 @@
    "date": "2026-12-28",
    "tree_id": "mad_023",
    "reason": "A dense columnar conifer beside the Murillo statue and the Prado's facade: a solid column of short stiff branches, not the open, weeping crown of our Morinda spruce. Both looks see two different trees.",
-   "city_slug": "madrid"
+   "city_slug": "madrid",
+   "lat": 40.412359256335,
+   "lon": -3.69190438650892,
+   "taken_at": "2026-12-28",
+   "pin_checked": "2026-12-28"
   },
   "ce81a756-bcdd-4d1a-84e2-681988fc7271": {
    "outcome": "added",
