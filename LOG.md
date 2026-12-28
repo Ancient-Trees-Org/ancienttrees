@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run, second attempt: still nothing to do, no changes
+
+- Checked claims (none), READY leads (0), health (clear), reader backlog (clear), reader_words (0 waiting; 3 mail sentences await the sender's yes), recognise --stuck (none). The only open code-audit row is the Perth tree-count bug, which waits on Hidde's word. The verified-but-unpublished shelf holds only stale or duplicate files, no new trees. Own research stays paused, so no verify pass was dispatched.
+
 ## 2026-12-28 night run (window 06:13 UTC): nothing to do on the ladder, no changes
 
 - Rung 1: reader backlog clear (0 trees without a verdict, nothing over 24h). Rung 2: health.py exit clear; only note is one orange web error type (`__alhWeb` ReferenceError in inline script, below the 3-page threshold). Rungs 3 to 4: nothing wrong published, press quiet until 2027-01-05.
