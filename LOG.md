@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 fourth night attempt: nothing shipped
+
+- No product change. Pulled, no claims standing, `leads.py --ready` 0, own research paused. Re-checked the only pending trees: bos_046 is on REMOVED_TREE_SLUGS (retired on purpose), wxf_001's pin is in Bunclody, not Wexford town, so it needs a verify pass first (research is paused), the Taiwan file holds only a notes row. Everything else in `passcheck.py --pending` is stale or a duplicate of a live id. Shipped 0 trees; nothing broken.
+
 ## 2026-12-27 third night attempt: nothing shipped, two candidates checked and left out
 
 - No product change. Pulled, no claims standing, `leads.py --ready` 0. The 474 "awaiting a writer" in prepare.py is almost all stale research files or duplicates of live ids.
