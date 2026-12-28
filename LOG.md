@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 reader judge: the Old Jarrah Tree in Perth gets its photographs and its sign
+
+- **Perth, per_005 The Old Jarrah Tree: a reader's whole view of the tree is now the lead photograph.** Before, the page had only a held iNaturalist photo. The dead, beak-shaped top matches, and the blind look agreed. The two photos of its sign are in the gallery (`sign_subject`).
+- **The sign has been read onto the page** ("largest jarrah tree in the metropolitan area", 74 ft high, 19 ft 9 in round, over 1,500 years old, by Armadale Shopping City): `height_m` 22.6, `girth_cm` 602. The story gives the sign's age beside the register's 400 to 800. The sign text is in `verify_notes`, and access now says the bed is fenced.
+- The fourth photo from the same visit shows the dark-barked eucalypt growing beside the jarrah. Both looks say it is another tree, so it is `other_tree`, then held as `not_special` (a judgement call, so it shows on Hidde's inspect page).
+- Nothing else was open: no reports, note checks, reader edits, feedback or copyright notices. `reader_backlog.py --unjudged` is empty at the start and at the end.
+
 ## 2026-12-28 night, seventh attempt: still nothing to ship
 
 - No product change. No claims, `leads.py --ready` 0, health.py rung 2 clear, `recognise.py --stuck` empty, `passcheck.py --pending` only stale files and id collisions (bos_046 still there). The open code-audit row (Perth count, Android) waits on Hidde. Shipped 0 trees; nothing broken.

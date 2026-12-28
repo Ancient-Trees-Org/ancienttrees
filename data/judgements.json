@@ -18,6 +18,115 @@
    "agreed": null
   },
   {
+   "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Jarrah Tree",
+   "city": "Perth",
+   "species": "Jarrah (Eucalyptus marginata)",
+   "photo": "out/sightings/51fe7a9a-4d70-4616-b0f8-11fc98344f83.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 56,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Jarrah (Eucalyptus marginata)"
+   },
+   "verdict": "hold",
+   "reason": "other_tree: a dark-barked full-crowned eucalypt, not the pale dead-topped jarrah; both looks agree. Filed as a lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:9f66cf6f-4265-4856-a29e-50a886739d72",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Jarrah Tree",
+   "city": "Perth",
+   "species": "Jarrah (Eucalyptus marginata)",
+   "photo": "out/sightings/9f66cf6f-4265-4856-a29e-50a886739d72.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 10,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Jarrah (Eucalyptus marginata)"
+   },
+   "verdict": "publish",
+   "reason": "Whole Old Jarrah in daylight, dead beak-shaped top matches; blind look agreed. Now the lead photograph of per_005.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:7ec636b4-0c1a-49af-b864-3f93630c6d02",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Jarrah Tree",
+   "city": "Perth",
+   "species": "Jarrah (Eucalyptus marginata)",
+   "photo": "out/sightings/7ec636b4-0c1a-49af-b864-3f93630c6d02.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Jarrah (Eucalyptus marginata)"
+   },
+   "verdict": "publish",
+   "reason": "The tree's sign with its lower trunk behind, GPS 6 m from the pin; in the gallery behind the lead. Sign read into the page: height, girth, age.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:e93c1127-a364-4d91-b78d-8a5328c131ef",
+   "seen": "2026-12-28",
+   "kind": "photo of a tree we map",
+   "tree": "The Old Jarrah Tree",
+   "city": "Perth",
+   "species": "Jarrah (Eucalyptus marginata)",
+   "photo": "out/sightings/e93c1127-a364-4d91-b78d-8a5328c131ef.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 6,
+   "current_photo": "held",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Jarrah (Eucalyptus marginata)"
+   },
+   "verdict": "publish",
+   "reason": "Close-up of the tree's sign by Armadale Shopping City; in the gallery behind the lead, its text on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "",
+   "city": "Perth",
+   "species": null,
+   "photo": "p_bf90bfc272642bdc75f51047/51FE7A9A-4D70-4616-B0F8-11FC98344F83.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": null,
+   "verdict": "hold",
+   "reason": "not_special: the ordinary eucalypt growing beside the Old Jarrah in the same carpark bed, photographed up into its crown on the same visit.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

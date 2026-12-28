@@ -14681,6 +14681,48 @@
    "date": "2026-12-27",
    "tree_id": "lon_001",
    "reason": "wrong_subject: our own UI-test account's 'Demo' upload again, the same Japanese shrine camphor picture, sent for the Totteridge Yew from the test phone's Amsterdam point. Test data, not this yew."
+  },
+  "9f66cf6f-4265-4856-a29e-50a886739d72": {
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "per_005",
+   "city_slug": "perth",
+   "file": "per_005-the-old-jarrah-tree-9f66cf6f.jpg",
+   "reason": "The whole Old Jarrah from the carpark side in daylight: the pale ringbarked trunk, the dead beak-shaped top, live side limbs, and its named sign on the fence. Species seen: massive smooth pale eucalypt trunk, narrow eucalypt leaves on the live limbs. Fits the description: most of the crown dead and ",
+   "lat": -32.1540394,
+   "lon": 116.0160801,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "51fe7a9a-4d70-4616-b0f8-11fc98344f83": {
+   "outcome": "held",
+   "date": "2026-12-28",
+   "tree_id": "per_005",
+   "reason": "A dark-barked, many-limbed eucalypt with a full live crown, seen from below; ours is a single pale trunk with a dead top. Both looks see two different trees."
+  },
+  "7ec636b4-0c1a-49af-b864-3f93630c6d02": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "per_005",
+   "city_slug": "perth",
+   "file": "per_005-the-old-jarrah-tree-7ec636b4.jpg",
+   "reason": "The Old Jarrah Tree sign on the fence with the lower trunk and root flare behind it; the sign is what the frame shows. Species seen: pale smooth eucalypt bark at the base, eucalypt leaves. Fits the description: fenced bed with the sign naming the Old Jarrah Tree, the tree that was the school's. Besi",
+   "lat": -32.154017,
+   "lon": 116.0161893,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "e93c1127-a364-4d91-b78d-8a5328c131ef": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "per_005",
+   "city_slug": "perth",
+   "file": "per_005-the-old-jarrah-tree-e93c1127.jpg",
+   "reason": "Close-up of the tree's sign by Armadale Shopping City, roots behind the fence. Species seen: pale eucalypt roots behind the sign. Fits the description: the sign naming the Old Jarrah Tree on the fence of its bed. Beside the photographs on the page: A sign close-up; only roots show behind it..",
+   "lat": -32.1540342872102,
+   "lon": 116.016139874067,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

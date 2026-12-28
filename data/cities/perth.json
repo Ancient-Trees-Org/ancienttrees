@@ -269,10 +269,12 @@
       "id": "per_005",
       "name": "The Old Jarrah Tree",
       "species": "Jarrah (Eucalyptus marginata)",
-      "age_estimate": "estimated 400 to 800 years",
+      "age_estimate": "over 1,500 years by the sign at the tree; 400 to 800 years by the heritage register",
       "age_min": 400,
-      "age_max": 800,
-      "girth_cm": null,
+      "age_max": 1500,
+      "age_basis": "source",
+      "girth_cm": 602,
+      "height_m": 22.6,
       "location": {
         "address": "Corner of Third Road and Church Avenue (near 206 Jull St), Armadale",
         "latitude": -32.154071,
@@ -282,21 +284,28 @@
       "verified_sources": [
         "https://en.wikipedia.org/wiki/Old_Jarrah_Tree",
         "https://www.mediastatements.wa.gov.au/Pages/Gallop/2003/02/State-Government-heritage-lists-jarrah-tree,-Armadale.aspx",
-        "https://inherit.dplh.wa.gov.au/public/inventory/details/6e3eaf7e-a3ca-4843-a21f-bad1f8e1da9e"
+        "https://inherit.dplh.wa.gov.au/public/inventory/details/6e3eaf7e-a3ca-4843-a21f-bad1f8e1da9e",
+        "Sign at the tree by Armadale Shopping City, photographed by a reader 2026-12-28"
       ],
-      "access": "Free and outdoors, beside the public carpark on the site of the former Armadale Primary School, which the tree served from 1904 until 1987. It stands in a walled bed between the parking rows, so you can see it well from the carpark but may not be able to walk up to the trunk.",
+      "verify_notes": "Sign on the fence at its foot (2026-12-28, reader sightings 7ec636b4, e93c1127): 'The Old Jarrah Tree. The largest jarrah tree in the metropolitan area. This heritage listed tree stands at 74ft high with a 19ft 9ins girth and is over 1,500 years old. Proudly maintained by Armadale Shopping City.' 74 ft = 22.6 m, 19 ft 9 in = 602 cm. The heritage register estimates 400 to 800 years; both ages are on the page.",
+      "access": "Free and outdoors, beside the public carpark on the site of the former Armadale Primary School, which the tree served from 1904 until 1987. It stands in a fenced bed between the parking rows, so you can see it well from the carpark but cannot walk up to the trunk.",
       "transport": "Armadale, on the Armadale train line. Roughly 35 to 40 minutes by train from Perth station plus a short walk, on one direct line.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "In 1997 vandals cut a ring through the bark of this jarrah, and that normally kills a tree. It put out new shoots along its northern side. Three quarters of the crown is dead or gone, but the tree is assessed as stable.\n\nAfter the attack, 1,147 people wrote to the state government asking for it to be protected. A conservation order came that November, and in 2003 the tree went onto the State Heritage Register, one of only three trees or groups of trees on it in all of Western Australia.\n\nThe register estimates its age at 400 to 800 years. From 1904 to 1987 it grew next to Armadale Primary School, and generations of children played under it.",
+      "story": "In 1997 vandals cut a ring through the bark of this jarrah, and that normally kills a tree. It put out new shoots along its northern side. Three quarters of the crown is dead or gone, but the tree is assessed as stable.\n\nAfter the attack, 1,147 people wrote to the state government asking for it to be protected. A conservation order came that November, and in 2003 the tree went onto the State Heritage Register, one of only three trees or groups of trees on it in all of Western Australia.\n\nIt is the largest jarrah in the Perth metropolitan area, 74 feet (22.6 m) high and 19 feet 9 inches (6 m) round, as the sign on its fence says. That sign puts it at over 1,500 years; the heritage register estimates 400 to 800. From 1904 to 1987 it grew next to Armadale Primary School, and generations of children played under it.",
       "photo": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74674110/medium.jpeg",
-        "license": "CC BY",
-        "attribution": "Em Lamond, via iNaturalist",
-        "status": "held",
-        "note": "Crown cut off at the top, and the upper trunk reads pale and smooth, not jarrah's stringy bark; cannot confirm species or tree.",
-        "width": 333,
-        "height": 500
+        "url": "https://ancienttrees.app/photos/per_005-the-old-jarrah-tree-9f66cf6f.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1204,
+        "height": 1600,
+        "taken_month": 12,
+        "season_seen": "green",
+        "source": "contributor",
+        "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+        "sighting_id": "9f66cf6f-4265-4856-a29e-50a886739d72",
+        "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The whole Old Jarrah from the carpark side in daylight: the pale ringbarked trunk, the dead beak-shaped top, live side limbs, and its named sign on the fence. Species seen: massive smooth pale eucalypt trunk, narrow eucalypt leaves on the live limbs. Fits the description: most of the crown dead and bare, living shoots on side limbs, fenced bed by the carpark, sign naming the Old Jarrah Tree. Beside the photographs on the page: Same single leaning pale trunk ending in a broken dead spar with a small hollow below its tip, and the same cut stub on the right where the live limb leaves; ours (held iNaturalist photo) is from a few metres further left.. The same trunk by: the broken dead top of the trunk, beak-shaped with a small hollow below its tip, and the limb stub on its right. A blind look agreed, by: a single massive pale grey trunk, dead at the top, ending in a broken snag shaped like a beak with a small dark hollow just below its tip, and a cut limb stub jutting to the right at about two thirds height.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "how_to_recognise": "You can recognise it by the damage: three quarters of the canopy gone, the trunk ringbarked in 1997, and fresh shoots along its northern side. It stands beside the carpark where the primary school used to be.",
       "official_register": {
@@ -308,7 +317,43 @@
         "date": "2026-12-28",
         "moved_m": 51,
         "note": "OSM maps this tree by name (natural=tree, Old Jarrah Tree, Armadale). An aerial view the Perth ambassador marked on 2026-12-27 shows the same walled bed in the carpark, about 3 m from the node. Replaces the hand-placed pin of reader report 1000121 (2026-11-22)."
-      }
+      },
+      "photo_replaced": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74674110/medium.jpeg",
+        "license": "CC BY",
+        "attribution": "Em Lamond, via iNaturalist",
+        "status": "held"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/per_005-the-old-jarrah-tree-7ec636b4.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1204,
+          "height": 1600,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+          "sighting_id": "7ec636b4-0c1a-49af-b864-3f93630c6d02",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: The Old Jarrah Tree sign on the fence with the lower trunk and root flare behind it; the sign is what the frame shows. Species seen: pale smooth eucalypt bark at the base, eucalypt leaves. Fits the description: fenced bed with the sign naming the Old Jarrah Tree, the tree that was the school's. Beside the photographs on the page: Only the lower trunk and root flare behind the sign; the dead top and limbs that mark ours are out of frame. Nothing speaks against it and the GPS is 6 m from our pin... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/per_005-the-old-jarrah-tree-e93c1127.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "sign_subject": true,
+          "source": "contributor",
+          "contributor_user_id": "p_bf90bfc272642bdc75f51047",
+          "sighting_id": "e93c1127-a364-4d91-b78d-8a5328c131ef",
+          "note": "Photographed by a reader and sent through the app (2026-12-28); a viewing pass approved it on 2026-12-28: Close-up of the tree's sign by Armadale Shopping City, roots behind the fence. Species seen: pale eucalypt roots behind the sign. Fits the description: the sign naming the Old Jarrah Tree on the fence of its bed. Beside the photographs on the page: A sign close-up; only roots show behind it... Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     },
     {
       "id": "per_006",
