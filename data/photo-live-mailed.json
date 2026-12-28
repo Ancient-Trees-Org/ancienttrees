@@ -5959,19 +5959,15 @@
    "sent": []
   },
   "p_5115be720cafafdb3001a27b": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-28",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a",
      "tree_id": "stw_001",
-     "tree_name": "The north door yews of St Edward's, Stow-on-the-Wold",
-     "city": "Stow-on-the-Wold",
-     "city_slug": "stow-on-the-wold",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-28"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
