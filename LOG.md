@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 session: the reader, research, photo and digest rules cleaned up
+
+- **A third shorter, same rules**: what replaced what, quotes and dates went to archive/rules-before-2026-12-28/evening/. The word limits went down with them.
+- **The iPhone fix for the "Demo" photograph is on main**: the test that used to send it ran and nothing arrived.
+
 ## 2026-12-28 session: three checks lighter (Hidde)
 
 - **The iPhone button test** runs at night on the Mac, one half a night, and rests when the app did not change. On GitHub it was red 16 of 30 times, at least 9 of them because no Mac was free.

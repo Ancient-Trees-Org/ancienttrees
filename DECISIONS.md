@@ -1,5 +1,11 @@
 # Decisions
 
+## 2026-12-28: three checks lighter, and the reader, research, photo and digest rules say only what holds today
+
+After hearing which checks cost more than they found, Hidde said: "Pas ze aan". The iPhone button test left GitHub (16 of its last 30 runs red, at least 9 only because no Mac was free) for a half a night on his own Mac (scripts/ios_buttons.py); the fresh-eyes review went from daily to weekly, as one list the Mac's night shift works off (scripts/review_due.py); a soft or heavy photograph is named on that list and no longer red, one that does not load is. No check was removed.
+
+The same evening, on the proposal to give the rest of the rulebook the turn Google and mail had: "mag van mij". rules/readers.md, research.md, photos.md and digest.md went from 7,628 to 4,973 words and their limits went down with them. No rule was meant to change. The old text, with every quote and date, is whole in archive/rules-before-2026-12-28/evening/.
+
 ## 2026-12-28: the night agent stops, and no new trees of our own without a press appointment
 
 After hearing that readers' work had moved to the reader judge and that the night run on GitHub was started about twenty times in two days, mostly to write that there was nothing to do: "er hoeven wat mij betreft geen nieuwe bomen bij tenzij we weer een pers afspraak hebben", "ik wil vooral meer lezerfotos en het natuurlijk laten vullen", "volgens mij kan de nachtrun dan helemaal stoppen". So `AGENT_ON = False` (claude_gate.py), `RESEARCH_OPEN_COUNTRIES` empty (findable.py; this ends the seven countries opened between 2026-12-10 and 12-15), and the notes on trees are the reader judge's. The knock keeps every step without an agent. A country opens again for a press appointment, in a session.
