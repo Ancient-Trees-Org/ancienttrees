@@ -2462,8 +2462,23 @@
    "file": "ios/AncientTrees/AncientTrees/Kit/Account.swift",
    "summary": "Deleting an account can end in 'That did not work. Nothing was deleted.' although the account is gone: the phones say it whenever no clean answer comes back (lost answer, or a refused session that also signs out) and never ask the server whether the account still exists; the website's network error does the same. A German reader mailed about it 2026-12-28; what caused that reader's error is not proven, the server deletes fine in all three clients' request forms",
    "first_seen": "2026-12-28",
-   "status": "open",
-   "found_by": "reader"
+   "status": "fixed",
+   "found_by": "reader",
+   "test": "ios/AncientTrees/AncientTreesTests/FailureTests.swift, android AccountTest.kt, scripts/pagecheck.py walk_delete_account()",
+   "reader_line": "deleting your account now tells you clearly whether it is gone",
+   "fixed_in": "d86f15e4e"
+  },
+  {
+   "id": "ESC-2026-12-28-a-photograph-on-a-tree-s-page-opened-ful",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/TreeDetail.swift",
+   "summary": "A photograph on a tree's page opened full screen on the first of the gallery, not on the one tapped or pinched (swiped hero, Seasons tile): the viewer was handed the picture's number from before the tap",
+   "first_seen": "2026-12-28",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "ios/AncientTrees/AncientTreesUITests/PhotoOpensItselfWalk.swift",
+   "fixed_in": "b3f20bade"
   },
   {
    "id": "ESC-2026-12-28-tree-page-opened-from-a-map-pin-on-iphon",

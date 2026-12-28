@@ -1,9 +1,23 @@
 # LOG
 
+<<<<<<< HEAD
 ## 2026-12-28 session with Hidde: the buttons on a tree page no longer drop onto the iPhone's home bar
 
 - **iPhone, in the next version:** a tree page opened from a map pin had its three buttons (Save, Take me there, Collect) 6 points above the screen's edge, over the home bar; the same page from a list has them at 40. Hidde saw it on other people's phones. The page that rises from the card now gets that room back, and scrolling ends as high too.
 - Tested on iPhone 17 Pro (iOS 26.5) and the SE (iOS 18.6, which has no home bar and did not change). New test `TreeBarStaysWalk`, also in the release check.
+=======
+## 2026-12-28 session with Hidde: a photograph opens at itself on the iPhone
+
+- **Tapping or pinching a photograph on a tree's page now opens that photograph** (Hidde: "dan open die de eerste foto uit de galerij niet de exacte foto die ik klik"). On the iPhone the first opening on a page always showed number one, after swiping to another photograph; a Seasons tile went the same way. The viewer was handed the number from before the tap.
+- Seen failing first ("1 of 8" for photographs 2 and 3 of the Arbol del Tule), then right. New walk PhotoOpensItselfWalk on both phones, in CI and in the release check, where the iPhone's PinchPhotoWalk was missing too.
+- The website was right already: 51 photographs opened on three live pages, desktop and phone width, each the one tapped.
+- Goes out with the next iPhone build.
+## 2026-12-28 session: deleting an account no longer says "Nothing was deleted" over an account that is gone
+
+- **iPhone, Android and the website now ask the server whether the account still exists** before saying anything (a reader got the error while the account was gone). Three answers: it is deleted; nothing was deleted, only when the server still has it; or "we got no clear answer", with try again and our address. Eight app languages.
+- What caused that reader's error is not proven: deleting works on the server in all three clients' own request forms. Tests: FailureTests.swift, AccountTest.kt, pagecheck.py `walk_delete_account()` (before every deploy). The new message was looked at on the iPhone, not on Android.
+- The website gets it with the next deploy. For Hidde: the phones get it with the next builds; Android build 17 was made before this fix.
+>>>>>>> origin/main
 
 ## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
 
@@ -12,6 +26,7 @@
 ## 2026-12-28 session: Android build 17 is made, not uploaded
 
 - **Build 17 (0.1.1) is ready for Google Play** (Hidde: "Maak build 17 klaar"): `ancient-trees-0.1.1-17.aab`, signed with the upload key, with today's 5,720 trees. Release notes in ten languages: drafts/play-release-notes-17.md. For Hidde: a round on a real Android phone (the mail's link, the camera, adding a tree, two fingers on a photograph), then the upload to 20%.
+- **The Add tab on Android wears a full tree with a bold plus, as on the iPhone** (Hidde: "ik vind het icoontje van de boom en plus teken voor ios veel mooier"). Apple's own drawing may only be used on Apple's phones, so it is the nearest open one, Mapbox Maki's park (CC0), at the iPhone's sizes. In build 17.
 - **Added to build 17 the same afternoon** (Hidde: "di emeenemen in de build?", "nog andere kleine dingen?"): the notifications question after saving and after adding a tree; the name of a searched country with one tree stands above its pin, not across it; a species without a name in the reader's language shows its Latin, not the English, as the website does. The last two are still owed on the iPhone (data/map-parity.json).
 - Checked on this exact version: unit tests, the signature, nothing more asked of a phone than build 16, and opened on Android 17 (`android_release_walk.py`), which now signs in our test account through a real sign-in link, because a fresh install starts at the sign-in screen.
 - Once Play has released it: 17 in data/android-releases.json and `android_requirements.py --record 17`.

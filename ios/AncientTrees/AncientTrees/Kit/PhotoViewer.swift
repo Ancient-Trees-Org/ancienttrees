@@ -103,7 +103,10 @@ struct PhotoViewer: View {
     var photos: [Photo] = []
     /// Which one to open on. A thumbnail must open AT ITS OWN PICTURE; opening
     /// every thumbnail on the first is the fault that makes a strip feel broken.
-    var startAt: Int = 0
+    /// A BINDING, for the reason `startZoomed` is one below: as a plain Int the
+    /// number arrived from before the tap, so the first opening on a page showed
+    /// the first photograph (Hidde, 2026-12-28; PhotoOpensItselfWalk).
+    var startAt: Binding<Int> = .constant(0)
     let title: String
     @Binding var isPresented: Bool
     /// A photograph on this phone rather than one of ours: your own, of a tree
@@ -317,7 +320,7 @@ struct PhotoViewer: View {
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("photo-viewer")
         .onAppear {
-            at = gallery.indices.contains(startAt) ? startAt : 0
+            at = gallery.indices.contains(startAt.wrappedValue) ? startAt.wrappedValue : 0
             if startZoomed.wrappedValue { scale = Self.doubleTapZoom; steady = scale; wantsOriginal = true }
         }
         .onChange(of: at) { _, now in onPage?(now) }

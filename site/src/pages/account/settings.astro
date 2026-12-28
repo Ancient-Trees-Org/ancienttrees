@@ -513,25 +513,37 @@ const crumbItems: [string, string | null][] = [
       headers: { "apikey": KEY, "Authorization": "Bearer " + cur.access_token,
                  "Content-Type": "application/json" }, body: "{}" })
       .then(function(r) {
-        if (r.ok) {
-          try { localStorage.removeItem("ancienttrees_session"); } catch (e) {}
-          // IN PLACE, for the same reason signing out is (above): sending
-          // somebody who has just deleted their account to the sign-in form is
-          // the wrong last word, and it is the same page they would have to
-          // read to understand what happened.
-          var gone = document.getElementById("set-out");
-          gone.textContent = "Your account is deleted, with everything it held. Nothing of yours is left here.";
-          signedOut();
-          if (window.atPaintNav) window.atPaintNav(false);
-        } else {
-          delBtn.disabled = false;
-          delBtn.textContent = "Deletion failed. Try again, or email us via the privacy page.";
-        }
+        if (r.ok) deleted();
+        else stillThere(cur);
       })
-      .catch(function() {
-        delBtn.disabled = false;
-        delBtn.textContent = "Deletion failed (network). Try again.";
-      });
+      .catch(function() { stillThere(cur); });
+  }
+
+  function deleted() {
+    try { localStorage.removeItem("ancienttrees_session"); } catch (e) {}
+    // IN PLACE, for the same reason signing out is (above): sending
+    // somebody who has just deleted their account to the sign-in form is
+    // the wrong last word, and it is the same page they would have to
+    // read to understand what happened.
+    var gone = document.getElementById("set-out");
+    gone.textContent = "Your account is deleted, with everything it held. Nothing of yours is left here.";
+    signedOut();
+    if (window.atPaintNav) window.atPaintNav(false);
+  }
+
+  // "FAILED" ONLY WHEN THE SERVER SAYS THE ACCOUNT IS STILL THERE (a reader,
+  // 2026-12-28, who got the error over an account that was gone). A lost answer
+  // is not a no, so ask whether the account exists. The apps do the same
+  // (Account.swift and Account.kt deleteAccount).
+  function stillThere(cur) {
+    function say(words) { delBtn.disabled = false; delBtn.textContent = words; }
+    fetch(SB + "/auth/v1/user", { headers: { "apikey": KEY, "Authorization": "Bearer " + cur.access_token } })
+      .then(function(r) { return r.json().then(function(j) {
+        if (j && j.error_code === "user_not_found") deleted();
+        else if (r.ok && j && j.id) say("Deletion failed. Try again, or email us via the privacy page.");
+        else say("No clear answer. Try again, or email us via the privacy page.");
+      }); })
+      .catch(function() { say("No clear answer. Try again, or email us via the privacy page."); });
   }
 })();
 </script>

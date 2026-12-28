@@ -47,6 +47,7 @@
     <string name="delete_body">We will delete your email address and your collection. You cannot undo this.</string>
     <string name="delete">Delete</string>
     <string name="delete_failed">That did not work. Nothing was deleted. Try again, or write to info@ancienttrees.app and we will do it by hand.</string>
+    <string name="delete_unclear">We got no clear answer, so we do not know whether your account was deleted. Try again, or write to info@ancienttrees.app and we will check.</string>
     <string name="cancel">Cancel</string>
     <string name="problem_not_email">That does not look like an email address.</string>
     <string name="problem_send">We could not send that just now. Try again in a minute.</string>

@@ -671,7 +671,7 @@ struct TreeDetail: View {
         }
         .fullScreenCover(isPresented: $showingPhoto) {
             if let p = tree.photo {
-                PhotoViewer(photo: p, photos: tree.shots, startAt: photoAt,
+                PhotoViewer(photo: p, photos: tree.shots, startAt: $photoAt,
                             title: tree.shownName, isPresented: $showingPhoto, authors: photoAuthors,
                             // Only where the tree has a page (the toolbar's rule).
                             shareURL: mine == nil ? URL(string: "https://ancienttrees.app" + tree.url) : nil,
