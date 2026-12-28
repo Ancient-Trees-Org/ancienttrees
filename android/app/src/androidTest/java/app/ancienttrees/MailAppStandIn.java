@@ -12,6 +12,8 @@ public class MailAppStandIn extends Activity {
         // No FLAG_ACTIVITY_NEW_TASK, as mail apps do it: the link lands in this window.
         startActivity(new Intent(Intent.ACTION_VIEW, getIntent().getData())
             .setClassName("app.ancienttrees.map", "app.ancienttrees.MainActivity"));
+        // Some close themselves the moment the link is away.
+        if (getIntent().getBooleanExtra("closes", false)) finish();
     }
 
     /** Gone once something stands over it, so no later walk meets it. */

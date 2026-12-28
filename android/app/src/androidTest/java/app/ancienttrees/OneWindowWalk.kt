@@ -37,7 +37,11 @@ class OneWindowWalk {
         return out
     }
 
-    @Test fun a_link_from_the_mail_app_reaches_the_app_that_is_open() {
+    @Test fun a_link_from_the_mail_app_reaches_the_app_that_is_open() = linkFromMail(closes = false)
+
+    @Test fun a_link_from_an_app_that_closes_itself_reaches_it_too() = linkFromMail(closes = true)
+
+    private fun linkFromMail(closes: Boolean) {
         scenario = openApp(Intent(context, MainActivity::class.java)
             .putExtra("args", arrayOf("-no-cover", "-no-location-ask", "-no-review-prompt")))
         val first = copies().single()
@@ -45,7 +49,8 @@ class OneWindowWalk {
         val link = Uri.parse("ancienttrees://auth-callback#error=access_denied&error_code=otp_expired")
         context.startActivity(Intent(Intent.ACTION_VIEW, link)
             .setClassName(InstrumentationRegistry.getInstrumentation().context.packageName, "app.ancienttrees.MailAppStandIn")
-            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+            .putExtra("closes", closes)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_MULTIPLE_TASK))
         // Asked softly: while the mail app is in front there is no screen of ours to look at.
         val said = hasText(context.getString(R.string.problem_link), substring = true)
         rule.waitUntil("the used link says so", 30_000) {
