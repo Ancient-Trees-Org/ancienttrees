@@ -199,6 +199,12 @@ enum SightingSync {
         return remoteUpdated > localSynced
     }
 
+    /// Demo trees (-mine-demo) stay on the simulator. CI signs in for real, so
+    /// ShareOwnPhotoWalk sent its "Demo" photograph of lon_001 to the live
+    /// database on every run and woke the reader judge (2026-12-27 and 28).
+    static func sends(_ arguments: [String]) -> Bool { !arguments.contains("-mine-demo") }
+    private static let sendsHere = sends(ProcessInfo.processInfo.arguments)
+
     /// Everything this phone holds, upserted. The one call that makes a
     /// collection made before signing in survive the first sign-in.
     static func pushAll(account: Account, sightings: Sightings) async {
@@ -267,7 +273,7 @@ enum SightingSync {
     static func push(session s: Session, sightings: Sightings,
                      sighting: Sightings.Sighting) async {
         // A draft is nobody's yet: it goes up when Save is pressed, not before.
-        guard sighting.draft != true else { return }
+        guard sighting.draft != true, sendsHere else { return }
         // On its way, for the payoff's send state and so the retry and the
         // catch-up never send it twice at once (Sightings.SendState).
         sightings.sendStarted(sighting.id)
