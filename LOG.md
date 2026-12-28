@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run, second attempt: enrichment, six cities
+
+- Finished the earlier attempt's standing claim (Cimadolmo, Ciudad Victoria, Cobham, Coeur d'Alene, Colchester, Coldwaltham). Two access lines closed from the owners' own pages: cob_001 (Cobham Hall open Sundays) and cls_003 (Colchester Castle Park hours). 26 gaps dead-ended for 90 days (coe_001's booklet is an image-only PDF). READY leads: 0. preflight 0 problems. Cost: verify pass ~85k tokens.
+
 ## 2026-12-28 night run (window from 11:32 UTC): enrichment, five cities
 
 - Rungs 1 and 2 clear (reader backlog empty, health green); one new tree note (Perth, a carpark location line) read and left. Own research paused, so rung 5 enrichment: Chicago, Cat Tien, Chattahoochee, Chiang Mai, Christchurch.
