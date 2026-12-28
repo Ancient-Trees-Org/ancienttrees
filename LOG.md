@@ -36,7 +36,7 @@ Read in the dashboard (Settings, Infrastructure): the Disk IO balance was 93% on
 
 - **Live with this commit: a like or a new follower you already saw in Activity no longer comes as a notification afterwards** (iPhone and Android, no new build needed). Hidde: "ik kreeg vannochtend de pushmelding dat jill me ging voglen terwijl ik dat gisteravond al zelf had gezien in de app".
 - What happened: she followed him at 18:07, the day's two notifications had already gone, then came the quiet hours; he opened Activity at 21:49 and the notification still went out at 9:01. The sender never looked at when Activity was last opened, which we already keep for the bell.
-- Notes on your trees, shared trees and photographs of saved trees still come as before: Activity does not list them. The two a day and the quiet hours are unchanged. The privacy page's line on that moment says this use too.
+- Notes on your trees, shared trees and photographs of saved trees still come as before: Activity does not list them. The two a day and the quiet hours are unchanged.
 
 ## 2026-12-28 night run (fourth attempt): same finding, nothing to do on the ladder
 
