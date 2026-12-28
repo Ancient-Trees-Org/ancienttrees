@@ -15,10 +15,9 @@ looked again. A dead link in a first mail wastes the contact.
 The site is asked, never the repository: a page exists once it is deployed.
 /api/trees.json carries the address of each tree's page, /api/gone.json says
 which tree an old address was. A tree without a page gets /explore#tree=<id>,
-the world map with its card open. Not /<city>#tree=<id>, which the feed gives
-for a city with a page: that map opens the card only of a tree with a page
-(openOnTree in map-page-script.ts reads those alone), so the reader lands on
-the city and has to look (seen in eight cities, 2026-12-28).
+the world map with its card open. /<city>#tree=<id>, which the feed gives for a
+city with a page, opens too since 2026-12-28; /explore is written because it
+also holds when a city loses its page.
 
 Three places refuse a dead link: outreach_send.py holds the mail,
 outreach_continue.py --at names it, and press_markets.py --done does not record
@@ -126,8 +125,8 @@ def problem(link, get=None):
         where = urllib.parse.urlparse(url).path.strip("/")
         if not known:
             return "no tree %s on the map" % tid
-        if where != "explore":
-            return "the map of /%s does not open the card of %s, /explore does" % (where, tid)
+        if where not in ("explore", re.split("[/#]", known.strip("/"))[0]):
+            return "the map of /%s does not hold %s, /explore does" % (where, tid)
     return None
 
 

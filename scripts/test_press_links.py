@@ -46,8 +46,8 @@ def test_links_are_read_as_written():
 
 def test_what_is_dead():
     fresh()
-    good = [S, S + "/bristol/kept-oak", S + "/explore#tree=bri_002", S + "/explore#tree=bed_001", S + "/moved"]
-    bad = [S + "/bristol/cut-oak", S + "/ottawa", S + "/explore#tree=xxx_009", S + "/bristol#tree=bri_002"]
+    good = [S, S + "/bristol/kept-oak", S + "/explore#tree=bri_002", S + "/bristol#tree=bri_002", S + "/explore#tree=bed_001", S + "/moved"]
+    bad = [S + "/bristol/cut-oak", S + "/ottawa", S + "/explore#tree=xxx_009", S + "/bristol#tree=bed_001"]
     assert sorted(L.dead("\n".join(good + bad))) == sorted(bad)
 
 

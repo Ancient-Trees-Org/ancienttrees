@@ -7,6 +7,11 @@
 - Found by Hidde asking whether the lesson of Jill's notification was applied everywhere. It is a rule in CLAUDE.md now, with tests for the notifications and both mails.
 - Left: "your tree is on the map" still comes as a notification and as a mail, as decided on 2026-12-17.
 
+## 2026-12-28 session (Mac): a link to a tree without a page opens it on its city's map
+
+- **`/krakow#tree=kra_002` now opens the card of that tree** (Hidde: "Ja, los dat op"). Since the Google cut of 24 December such a link showed the city and no tree, in every city with a page; the app's share link and the notifications use it. The city's map only looked among its trees with a page; the others arrive a moment later, and now the link waits for them. Same card code as /explore.
+- The page check walks this before every deploy and hourly live, desktop and phone, with a tree from the feed (`walk_tree_on_city_map` in scripts/pagecheck.py). press_links.py accepts the city address again; the press mails keep /explore.
+
 ## 2026-12-28 session: the Android tests on GitHub are green again on main
 
 - **Green on main** (run 52271069540: build, release bundle, walk and spacing), red on every push since the evening of 12-27. Nothing in the app was wrong or changed.

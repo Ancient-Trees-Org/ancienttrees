@@ -224,30 +224,7 @@ function _openTree(id, animate) {
     if (DATA.features[i].properties.id === id) { f = DATA.features[i]; break; }
   }
   if (!f || f.geometry.coordinates[0] === null) { return false; }
-  var c = f.geometry.coordinates, shown = false;
-  function show() {
-    if (shown) { return; }
-    var card = T.card();
-    if (!card) { setTimeout(show, 200); return; }
-    shown = true;
-    card(f.properties, c);
-  }
-  var lift = 0;
-  try {
-    var mr = map.getContainer().getBoundingClientRect();
-    var st = window.atSheetTop ? window.atSheetTop() : null;
-    if (st !== null && st < mr.bottom) { lift = (mr.bottom - st) / 2; }
-  } catch (e) {}
-  var z = Math.max(map.getZoom(), 15);
-  if (animate) {
-    map.once('moveend', show);
-    setTimeout(show, 2000);
-    map.flyTo({center: c, zoom: z, offset: [0, -lift], duration: 1200});
-  } else {
-    map.jumpTo({center: c, zoom: z});
-    if (map.loaded()) { show(); } else { map.once('load', show); }
-  }
-  return true;
+  return _openFeature(f, animate);
 }
 (function() {
   var m = /^#tree=(.+)$/.exec(location.hash);
