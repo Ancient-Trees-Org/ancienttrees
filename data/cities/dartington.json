@@ -39,7 +39,8 @@
       "verified_sources": [
         "https://www.ancient-yew.org/yew_trees/dartington-401/ (Ancient Yew Group, Dartington tree 401: a female yew west of the tower, Ancient 5m-7m, 655 cm at 15 cm in 2012, 658 cm close to the ground in 1999, earliest mention 1787 by R. Polwhele; 'One of the most knobbly yew boles to be seen')",
         "https://www.ancient-yew.org/yew_trees/dartington-402/ (Ancient Yew Group, Dartington tree 402: a fluted yew south-west of the church tower, 434 cm at 30 cm in 2008)",
-        "https://britishlistedbuildings.co.uk/101219690-tower-of-former-church-of-st-mary-immediately-west-of-dartington-hall-dartington (listed building: tower of the former church of St Mary, immediately west of Dartington Hall, SX 79780 62693)"
+        "https://britishlistedbuildings.co.uk/101219690-tower-of-former-church-of-st-mary-immediately-west-of-dartington-hall-dartington (listed building: tower of the former church of St Mary, immediately west of Dartington Hall, SX 79780 62693)",
+        "https://www.ancient-yew.org/yew_trees/dartington-401/"
       ],
       "access": "Free. The old churchyard round the tower stands in the grounds of Dartington Hall, open to visitors; check the estate's hours before you go.",
       "found_by_reader": {
@@ -88,7 +89,20 @@
         }
       ],
       "age_estimate": "ancient, by a visitor's estimate",
-      "age_basis": "source"
+      "age_basis": "source",
+      "official_register": {
+        "name": "Ancient Yew Group database (tree 401)",
+        "url": "https://www.ancient-yew.org/yew_trees/dartington-401/"
+      },
+      "best_time": {
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "label": "red arils on the female yew",
+        "kind": "fruit"
+      }
     }
   ]
 }
