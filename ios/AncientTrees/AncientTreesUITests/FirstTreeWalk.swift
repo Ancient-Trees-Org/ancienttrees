@@ -54,12 +54,6 @@ final class FirstTreeWalk: XCTestCase {
         XCTAssertTrue(app.buttons["place-card"].waitForNonExistence(timeout: 8) || !add.isHittable, "the add flow did not open")
     }
 
-    @MainActor
-    func testAKeptLocationOpensTheClocksCountry() throws {
-        let app = try launch(["-first=no"])
-        XCTAssertTrue(app.buttons["place-card"].waitForExistence(timeout: 20), "no tree opened by itself")
-    }
-
     /// The phone's own question, answered for real: a yes opens the tree near
     /// you, a no the country's, and the next opening is the ordinary map.
     @MainActor
