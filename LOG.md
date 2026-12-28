@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 reader judge: the 500-year-old Pitau Road pōhutukawa in Mount Maunganui
+
+- **New tree in Tauranga: The Pitau Road Pohutukawa (tauranga/tgr_004), now the place's oldest and its hero.** It is a huge, sprawling pōhutukawa on a public grass reserve in Mount Maunganui, its limbs propped on wooden poles. The board at the tree was read in full and used as plain fact: about 500 years old, rākau tapu to Ngāi Te Rangi and Ngāti Pukenga, the last pōhutukawa on the Maunganui sand bar older than European settlement, hahunga at its foot, Cyclone Bola in 1988, propped since the mid-1990s, a 29 m spread and 15 m height in 2008. All four of the reader's photographs are live: the whole tree leads, and the board, the propped limbs and the sprawling base are in the gallery. Tauranga's intro, meta, question texts and FAQ now count four trees. Titles are in the eight app languages.
+- The pin is where the reader moved it onto the tree (report 1000250, 31 m from the app's first spot, which they said lay in the property next door). It is approximate because it was placed by hand. This is the same reader's third live tree in Tauranga, so the congratulation mail carries the ambassador question.
+- **Bug from that reader (feedback 3249):** moving the pin of your own tree that is not live yet only sends us a correction. The pin in your collection stays put. Filed as ESC-2026-12-28-moving-the-pin-of-a-tree-in-your-own-col (ios PlacePin.swift, and the same in Android's PlacePin.kt), with a reader line. Their wish for aerial photography on the map is in their words for Hidde. PRODUCT_TODO.md already lists satellite view under DON'T because it needs a paid tile provider.
+- A "Demo" photograph from our own account, sent for the Totteridge Yew from Amsterdam, was rejected. It shows a camphor-type tree, not the yew. Plus answer 44 was only an address with no request, so it was closed.
+- No copyright notices, note checks, reader edits or new notes. The backlog was empty at the start and at the end.
+
 ## 2026-12-28 reader judge: a hanging-root fig in Cancún
 
 - **New place, Cancún (Mexico), with one reader's tree: The Hanging-Root Fig of Supermanzana 32 (cancun/cun_001).** It is a banyan-type fig whose limbs let down curtains of aerial roots that have fused into columns. It stands beside a residential street in downtown Cancún, a block west of Avenida La Costa, and can be seen from the pavement. The pin was placed by hand, so it is approximate, and the species is given as the genus (Ficus sp.). Both of the reader's photographs are live. Titles are in the eight app languages, and the place names were looked up.

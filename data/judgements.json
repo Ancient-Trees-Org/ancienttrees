@@ -746,6 +746,34 @@
    "agreed": null
   },
   {
+   "id": "lead:fde36f4f-a94d-40b5-bacb-8596bf14f675",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "The Pitau Road Pohutukawa",
+   "city": null,
+   "species": "Pohutukawa",
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/FDE36F4F-A94D-40B5-BACB-8596BF14F675.jpg",
+   "reader_note": "The Pitau Road Pohutukawa. A huge and spectacular sprawling pre-european tree. Early european settlers found several skeletons placed at the base in ceremonial positions. In 1988 during Cyclone Bola the road side half fell over but was left in place and propped with wooden posts. most of the wooden posts have now broken and several trials are underway to promote natural propping of limbs resting on the ground and aerial roots encouraged to grown down to tge ground to become natural supports. Thi",
+   "reader_girth_cm": 1445,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pohutukawa"
+   },
+   "verdict": "publish",
+   "reason": "Live as tauranga/tgr_004: a huge sprawling pohutukawa on a public reserve on Pitau Road, Mount Maunganui, propped on poles; the council-style board at the tree gives about 500 years, rakau tapu to Ngai Te Rangi and Ngati Pukenga, hahunga, Cyclone Bola, 2008 spread 29 m, height 15 m. Pin as the reader moved it onto the tree, approximate.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

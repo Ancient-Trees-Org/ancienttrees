@@ -7235,6 +7235,41 @@
    },
    "tree": "paris/par_079"
   },
+  "fde36f4f-a94d-40b5-bacb-8596bf14f675": {
+   "extras": {
+    "1": {
+     "date": "2026-12-28",
+     "file": "tgr_004-the-pitau-road-pohutukawa-fde36f4f-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-28",
+     "file": "tgr_004-the-pitau-road-pohutukawa-fde36f4f-x2.jpg",
+     "verdict": "published"
+    },
+    "3": {
+     "date": "2026-12-28",
+     "file": "tgr_004-the-pitau-road-pohutukawa-fde36f4f-x3.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "cannot_tell_why": "sign"
+    },
+    "2": {
+     "feature": "tall wooden props under limbs draped in hanging aerial roots",
+     "in_new": "the poles and the root curtains fill the left half",
+     "in_old": "the dark hanging roots and poles under the crown, centre right behind the parking signs"
+    },
+    "3": {
+     "feature": "massive limbs lying along the ground from the low central trunk",
+     "in_new": "across the whole frame, with poles behind",
+     "in_old": "the low limbs on the ground under the crown, left of centre behind the blue car"
+    }
+   },
+   "tree": "tauranga/tgr_004"
+  },
   "fdf8fb9e-0feb-4326-98bf-699bd2300e8c": {
    "extras": {
     "1": {

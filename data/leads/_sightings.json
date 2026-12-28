@@ -26209,9 +26209,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-28"
+   "status": "published",
+   "why": "Photographs viewed 2026-12-28: the whole tree from across Pitau Road: a vast low dome of dark-green pohutukawa crown, wider than the apartment blocks behind it, a few early red flowers, a tangle of limbs and hanging roots underneath, the grass reserve and a path in front, daylight, colour. The board at the tree read and used. Live as tauranga/tgr_004 under the closed list.",
+   "seen": "2026-12-28",
+   "judged": "2026-12-28",
+   "published_as": "tauranga/tgr_004"
   }
  ]
 }

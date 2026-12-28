@@ -15016,8 +15016,16 @@
    "pin_checked": "2026-12-28"
   },
   "fde36f4f-a94d-40b5-bacb-8596bf14f675": {
-   "outcome": "lead",
-   "date": "2026-12-28"
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "tgr_004",
+   "city_slug": "tauranga"
+  },
+  "b0c60170-ccb2-4a82-9d51-ea89201b38f2": {
+   "outcome": "rejected",
+   "date": "2026-12-28",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: a test upload from our own account named 'Demo', sent from Amsterdam; it shows a huge camphor-like broadleaf on a grassy mound behind a wooden fence, not the hollow propped yew in Totteridge churchyard. Our own photos are never published."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
