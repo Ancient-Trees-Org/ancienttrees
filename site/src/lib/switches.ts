@@ -37,13 +37,13 @@ export function codeLength(): number {
 }
 
 /** How many accounts in a hundred have notifications, 0 to 100; ours always (supabase/push.sql push_state). */
-export function pushShare(name: "push_share" | "push_trees_share" = "push_share"): number {
+export function pushShare(name: "push_share" | "push_trees_share" | "large_photos_share" = "push_share"): number {
   const n = load()[name];
   return typeof n === "number" ? Math.min(100, Math.max(0, Math.round(n))) : 0;
 }
 
 /** Every switch, for /api/version.json. */
-export function switches(): Record<SwitchName, boolean> & { code_length: number; push_share: number; push_trees_share: number; push_trees_langs: string[] } {
+export function switches(): Record<SwitchName, boolean> & { code_length: number; push_share: number; push_trees_share: number; push_trees_langs: string[]; large_photos_share: number } {
   return {
     plus_ask: switchOn("plus_ask"),
     android_review_question: switchOn("android_review_question"),
@@ -55,6 +55,10 @@ export function switches(): Record<SwitchName, boolean> & { code_length: number;
     // Who also hears about trees to visit, and in which phone languages (scripts/push_send.py).
     push_trees_share: pushShare("push_trees_share"),
     push_trees_langs: (load()["push_trees_langs"] as string[] | undefined) ?? ["en"],
+    // The 3,000 pixel copy of a photograph. Missing here until 2026-12-28, so the
+    // apps never heard of it and nobody's large copy was sent, ours neither.
+    large_photos: switchOn("large_photos"),
+    large_photos_share: pushShare("large_photos_share"),
     // A number, not a switch: how many digits the sign-in mail's code has.
     code_length: codeLength(),
   };
