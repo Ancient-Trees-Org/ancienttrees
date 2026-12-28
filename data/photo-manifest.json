@@ -151,6 +151,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/agu_001-the-centenary-fig-of-plaza-de-espa-a-11a8c46a.jpg": {
+   "base": "agu_001-the-centenary-fig-of-plaza-de-espa-a-11a8c46a",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/aih_001-galaganatha-temple-fig.jpg": {
    "base": "aih_001-galaganatha-temple-fig",
    "widths": [
@@ -2284,6 +2290,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bhm_003-the-stanmer-churchyard-yew-2a387568.jpg": {
+   "base": "bhm_003-the-stanmer-churchyard-yew-2a387568",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/523321879/large.jpg": {
    "base": "bhm_005-the-queen-s-park-champion-wych-elm",
    "widths": [
@@ -2850,6 +2862,18 @@
   },
   "https://ancienttrees.app/photos/can_008-grant-crescent-blue-gums.jpg": {
    "base": "can_008-grant-crescent-blue-gums",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cun_001-hanging-root-fig-cancun.jpg": {
+   "base": "cun_001-hanging-root-fig-cancun",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cun_001-the-hanging-root-fig-of-supermanzana-32-f2c8ea15-x1.jpg": {
+   "base": "cun_001-the-hanging-root-fig-of-supermanzana-32-f2c8ea15-x1",
    "widths": [
     500
    ]
@@ -4911,6 +4935,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dnf_002-giant-sequoias-by-the-dunsfold-stones.jpg": {
+   "base": "dnf_002-giant-sequoias-by-the-dunsfold-stones",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/ely_001-the-airport-oak-of-earlysville.jpg": {
    "base": "ely_001-the-airport-oak-of-earlysville",
    "widths": [
@@ -5194,6 +5224,12 @@
   },
   "https://ancienttrees.app/photos/emm_008-the-variegated-maple-of-coevorden-castle.jpg": {
    "base": "emm_008-the-variegated-maple-of-coevorden-castle",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/enk_001-the-tallest-tree-in-ireland-powerscourt.jpg": {
+   "base": "enk_001-the-tallest-tree-in-ireland-powerscourt",
    "widths": [
     500
    ]
@@ -6281,6 +6317,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gent_Muinkpark_Japanse_notenboom_-_180834_-_onroerenderfgoed.jpg": {
    "base": "gnt_002-the-ginkgo-of-muinkpark",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gnt_006-the-peace-oak-of-vroonstalledries.jpg": {
+   "base": "gnt_006-the-peace-oak-of-vroonstalledries",
    "widths": [
     500
    ]
@@ -12236,6 +12278,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ntm_001-the-arbour-oak-of-wollaton-park-5236eb48.jpg": {
+   "base": "ntm_001-the-arbour-oak-of-wollaton-park-5236eb48",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nvt_001-valley-oak-of-ohair-park.jpg": {
    "base": "nvt_001-valley-oak-of-ohair-park",
    "widths": [
@@ -15392,6 +15440,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-5c38b8d6.jpg": {
+   "base": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-5c38b8d6",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-52d9cf38.jpg": {
    "base": "stw_001-the-north-door-yews-of-st-edward-s-stow-on-the-wold-52d9cf38",
    "widths": [
@@ -16403,6 +16457,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak.jpg": {
+   "base": "tro_001-the-kew-gardens-red-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak-177c900d.jpg": {
+   "base": "tro_001-the-kew-gardens-red-oak-177c900d",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak-38916123.jpg": {
+   "base": "tro_001-the-kew-gardens-red-oak-38916123",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tro_001-the-kew-gardens-red-oak-cf30f24f.jpg": {
+   "base": "tro_001-the-kew-gardens-red-oak-cf30f24f",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/tro_007-dawn-redwood-of-kew-gardens.jpg": {
    "base": "tro_007-dawn-redwood-of-kew-gardens",
    "widths": [
@@ -16441,6 +16519,12 @@
   },
   "https://ancienttrees.app/photos/tro_009-low-armed-pine-near-ashbridges-bay.jpg": {
    "base": "tro_009-low-armed-pine-near-ashbridges-bay",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tro_014-no-face-tree-of-kew-gardens.jpg": {
+   "base": "tro_014-no-face-tree-of-kew-gardens",
    "widths": [
     500
    ]

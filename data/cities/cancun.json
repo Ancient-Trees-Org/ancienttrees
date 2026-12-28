@@ -1,0 +1,91 @@
+{
+  "city": "Cancún",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Cancún is a resort city on the Caribbean coast of Quintana Roo, in the north-east of the Yucatán Peninsula. Away from the hotel zone on its sandbar lies the downtown, laid out in numbered supermanzanas, blocks of houses and shops round leafy residential streets. In one of them, Supermanzana 32, a block from Avenida La Costa, a visitor found a fig that drops curtains of aerial roots from its limbs to the ground and sent us its photographs.",
+  "meta_description": "A fig with curtains of hanging aerial roots in downtown Cancún, Supermanzana 32: where it grows and how to recognise it.",
+  "hero_tree_id": "cun_001",
+  "oldest_tree_id": "cun_001",
+  "trees": [
+    {
+      "id": "cun_001",
+      "name": "The Hanging-Root Fig of Supermanzana 32",
+      "species": "Fig (Ficus sp.)",
+      "location": {
+        "address": "Residential street off Avenida La Costa, Supermanzana 32, Cancún, Quintana Roo",
+        "latitude": 21.1594081562202,
+        "longitude": -86.8433034339673,
+        "neighbourhood": "Supermanzana 32"
+      },
+      "story": "This fig lets down curtains of aerial roots from its long limbs, and where they have reached the ground they have thickened into columns like a grove of trunks. It grows beside a residential street in Supermanzana 32, in downtown Cancún, a block west of Avenida La Costa.",
+      "how_to_recognise": "Beside the pavement: a fig whose long grey limbs drop dense curtains of brown aerial roots to the ground, some of them fused into thick reddish columns.",
+      "access": "Beside a residential street in Supermanzana 32, seen from the pavement. Our pin is where the visitor put it on the map, so look along the street.",
+      "verified_sources": [
+        "Sent by a visitor through the Ancient Trees app on 2026-12-28, with two photographs of the tree taken in December 2026 (sighting f2c8ea15-68de-469e-b5cd-5ebe0636cc30)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "f2c8ea15-68de-469e-b5cd-5ebe0636cc30",
+        "date": "2026-12-28"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "f2c8ea15-68de-469e-b5cd-5ebe0636cc30",
+        "date": "2026-12-28",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-28 reader judge: sent by a reader through the app (sighting f2c8ea15-68de-469e-b5cd-5ebe0636cc30, location_kind placed), named 'Un árbol en Cancún', no species, age, girth or note given. Photographs viewed: a fig's crown over thick reddish columns of fused aerial roots, more roots hanging from the limbs, undergrowth in front, daylight, colour; a second photograph of the same send shows a long grey limb dropping curtains of brown aerial roots to the ground beside a paved pavement. The pin falls on an unnamed residential street in Supermanzana 32 (OpenStreetMap), about 110 m west of Avenida La Costa and 250 m north of the Catedral de la Santísima Trinidad; the second photograph shows the tree beside a paved pavement, so it is seen from public ground. No register entry within 100 m and no encyclopaedia article within 300 m (corroborate.py). Species left as the genus: a banyan-type fig, which one not settled from the photographs. Published under the closed list for a reader's tree: a spectacle of aerial roots, somewhat special in its street.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cun_001-hanging-root-fig-cancun.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_74e23b576bb807a57c489ef1",
+        "sighting_id": "f2c8ea15-68de-469e-b5cd-5ebe0636cc30",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-28, through the app); viewed and approved on 2026-12-28: thick reddish columns of fused aerial roots under the fig's crown, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cun_001-the-hanging-root-fig-of-supermanzana-32-f2c8ea15-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_74e23b576bb807a57c489ef1",
+          "sighting_id": "f2c8ea15-68de-469e-b5cd-5ebe0636cc30-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Hanging-Root Fig of Supermanzana 32 in downtown Cancún: a fig with curtains of aerial roots, where it grows and how to find it.",
+  "question_answer": "The Hanging-Root Fig grows beside a residential street in Supermanzana 32, downtown Cancún, a block west of Avenida La Costa. It can be seen from the pavement.",
+  "question_context": "Cancún is best known for the hotel zone on its long sandbar, but most of the city lives in the downtown on the mainland, laid out from the 1970s in numbered supermanzanas, blocks of houses, shops and small parks round quiet residential streets. Supermanzana 32 lies just north of the Catedral de la Santísima Trinidad, between Avenida La Costa and Calle Chetumal. On one of its residential streets grows a fig of the kind often called a banyan. Its long grey limbs reach out over the ground and let down aerial roots, thin brown strands at first that hang in dense curtains. Where they touch the soil they root and thicken, and over the years they fuse into reddish columns that hold the limbs up like a row of trunks. That is how such a fig spreads sideways and comes to look like a small grove rather than one tree. A visitor sent it to us with two photographs in December 2026. Which fig it is, how old and how wide it is we do not know yet, and a photograph of its leaves or a measurement of its spread would help us name it.",
+  "faq": [
+    {
+      "q": "Can I visit the Hanging-Root Fig of Supermanzana 32?",
+      "a": "Yes. It grows beside a residential street in Supermanzana 32, downtown Cancún, and can be seen from the pavement."
+    },
+    {
+      "q": "Where is it in Cancún?",
+      "a": "In the downtown, not the hotel zone: in Supermanzana 32, a block west of Avenida La Costa and a short walk north of the cathedral."
+    },
+    {
+      "q": "How do I recognise it?",
+      "a": "Look for a fig whose long grey limbs drop curtains of brown aerial roots to the ground, some fused into thick reddish columns."
+    }
+  ]
+}

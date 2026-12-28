@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 reader judge: a hanging-root fig in Cancún
+
+- **New place, Cancún (Mexico), with one reader's tree: The Hanging-Root Fig of Supermanzana 32 (cancun/cun_001).** It is a banyan-type fig whose limbs let down curtains of aerial roots that have fused into columns. It stands beside a residential street in downtown Cancún, a block west of Avenida La Costa, and can be seen from the pavement. The pin was placed by hand, so it is approximate, and the species is given as the genus (Ficus sp.). Both of the reader's photographs are live. Titles are in the eight app languages, and the place names were looked up.
+- The first photograph leads and the sharper second view sits in the gallery. I meant to make the second view the lead, but the blind look could not match the two frames on any one feature, so the swap did not go through. Nothing speaks against them being one tree.
+- The photo file was renamed so its name no longer ends in "-32": qa read that as a size suffix.
+- Nothing else waited: no copyright notices, reports, note checks, edits by readers, new notes or feedback. The backlog was empty at the start and at the end.
+
 ## 2026-12-28 session: the apps say Kopenhagen to a Dutch reader
 
 - **iPhone and Android print a place, and its country, in the phone's language** (Hidde: "Ja, bouwen"): on the tree page, the tiles, the feed, badges, notifications, the map and the search. Searching works on both names. Android is on main, for the version after build 18. The iPhone part is finished on branch place-names-apps and goes in after 1.1.1.

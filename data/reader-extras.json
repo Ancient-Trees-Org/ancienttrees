@@ -7005,6 +7005,23 @@
    },
    "tree": "lumbini/lmb_001"
   },
+  "f2c8ea15-68de-469e-b5cd-5ebe0636cc30": {
+   "extras": {
+    "1": {
+     "date": "2026-12-28",
+     "file": "cun_001-the-hanging-root-fig-of-supermanzana-32-f2c8ea15-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "aerial roots hanging in curtains from a long horizontal limb and fusing into columns",
+     "in_new": "the whole frame, roots hanging from the grey limb across the middle",
+     "in_old": "the right half, root columns under the limb at top right"
+    }
+   },
+   "tree": "cancun/cun_001"
+  },
   "f40ed7cf-13d6-4480-8959-a3675ead45a8": {
    "extras": {
     "1": {

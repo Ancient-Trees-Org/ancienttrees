@@ -26168,9 +26168,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-28"
+   "status": "published",
+   "why": "Photographs viewed 2026-12-28: a fig's crown over thick reddish columns of fused aerial roots, more roots hanging from the limbs, undergrowth in front, daylight, colour; a second photograph of the same send shows a long grey limb dropping curtains of brown aerial roots to the ground beside a paved pavement. Live as cancun/cun_001 under the closed list.",
+   "seen": "2026-12-28",
+   "judged": "2026-12-28",
+   "published_as": "cancun/cun_001"
   }
  ]
 }

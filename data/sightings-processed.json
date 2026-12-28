@@ -15009,8 +15009,10 @@
    "pin_checked": "2026-12-28"
   },
   "f2c8ea15-68de-469e-b5cd-5ebe0636cc30": {
-   "outcome": "lead",
-   "date": "2026-12-28"
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "cun_001",
+   "city_slug": "cancun"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
