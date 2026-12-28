@@ -26101,6 +26101,37 @@
    "seen": "2026-12-28",
    "judged": "2026-12-28",
    "published_as": "toronto/tro_014"
+  },
+  {
+   "sighting_id": "7698f3b3-6688-411b-97e6-bdc7cc25546c",
+   "user_id": "p_a39bb19b68081dab8573d63f",
+   "mine": false,
+   "name": "Southern Red Oak in Mountain Brook",
+   "unsure_among": null,
+   "species": "Southern Red Oak",
+   "age": null,
+   "girth_cm": 550,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 33.4544278653964,
+   "longitude": -86.7552483979462,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_a39bb19b68081dab8573d63f/7698F3B3-6688-411B-97E6-BDC7CC25546C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-28"
   }
  ]
 }
