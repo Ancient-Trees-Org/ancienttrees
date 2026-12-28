@@ -5814,46 +5814,30 @@
    ]
   },
   "p_bf90bfc272642bdc75f51047": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-28",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "9f66cf6f-4265-4856-a29e-50a886739d72",
      "tree_id": "per_005",
-     "tree_name": "The Old Jarrah Tree",
-     "city": "Perth",
-     "city_slug": "perth",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-28"
     },
     {
      "sighting_id": "7ec636b4-0c1a-49af-b864-3f93630c6d02",
      "tree_id": "per_005",
-     "tree_name": "The Old Jarrah Tree",
-     "city": "Perth",
-     "city_slug": "perth",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-28"
     },
     {
      "sighting_id": "e93c1127-a364-4d91-b78d-8a5328c131ef",
      "tree_id": "per_005",
-     "tree_name": "The Old Jarrah Tree",
-     "city": "Perth",
-     "city_slug": "perth",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-28"
     },
     {
      "sighting_id": "d28af519-121d-4bb5-8439-33070d6a1bdf",
      "tree_id": "per_005",
-     "tree_name": "The Old Jarrah Tree",
-     "city": "Perth",
-     "city_slug": "perth",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-28"
     }
-   ],
-   "sent": []
+   ]
   }
  },
  "p_65a5c90c9072f11a77218aba": {
