@@ -12,6 +12,9 @@
 ## 2026-12-27 session: the second Supabase Disk IO warning (mail of 12-24), no action needed
 
 Read in the dashboard (Settings, Infrastructure): the Disk IO balance was 93% on 12-24, 81% on 12-25 (the week's lowest day figure) and 99% on 12-27; on 12-14 it was 61%. These are day figures, a short dip inside a day does not show. CPU went from 36% and 31% on 12-24 and 12-25 to 7%. Probable cause, not proven: the big press search, whose lists grew the private store from 17 to 28.5 MB. The database went from 85 to 253 MB since 12-14, mostly the place search lists (places, place_keys, 1.2 million rows); that search is not among the heaviest queries. Nothing changed. Next warning: look at that balance first, act when it stays under about 50%.
+## 2026-12-28 session with Hidde: the Adlestrop yew's pin no longer sends people to a private house
+
+- adlestrop/adl_001: a visitor's note said the map led to a privately owned manor house while the tree is in the churchyard. The pin stood about 125 m east of the yew. It now stands inside the churchyard by the west wall, west of the tower, from the churchyard's outline in OpenStreetMap and the Ancient Yew Group's description. Still marked approximate.
 
 ## 2026-12-28 session with Hidde: no notification about what you already saw in Activity
 
