@@ -25839,6 +25839,58 @@
         }
       }
     },
+    "We got no clear answer, so we do not know whether your account was deleted. Try again, or write to info@ancienttrees.app and we will check.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir haben keine klare Antwort bekommen und wissen deshalb nicht, ob dein Konto gelöscht wurde. Versuch es noch einmal oder schreib an info@ancienttrees.app, dann sehen wir nach."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hemos recibido una respuesta clara, así que no sabemos si tu cuenta se ha eliminado. Inténtalo de nuevo o escribe a info@ancienttrees.app y lo comprobaremos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous n'avons pas reçu de réponse claire et ne savons donc pas si votre compte a été supprimé. Réessayez, ou écrivez à info@ancienttrees.app et nous vérifierons."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non abbiamo ricevuto una risposta chiara, quindi non sappiamo se il tuo account è stato eliminato. Riprova, oppure scrivi a info@ancienttrees.app e controlleremo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "はっきりした応答がなかったため、アカウントが削除されたかどうか分かりません。もう一度試すか、info@ancienttrees.app までご連絡ください。こちらで確認します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "명확한 응답을 받지 못해 계정이 삭제되었는지 알 수 없어요. 다시 시도하거나 info@ancienttrees.app으로 메일을 보내 주시면 확인해 드릴게요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We kregen geen duidelijk antwoord, dus we weten niet of je account is verwijderd. Probeer het opnieuw, of mail info@ancienttrees.app en we kijken het na."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não recebemos uma resposta clara, por isso não sabemos se a tua conta foi eliminada. Tenta de novo ou escreve para info@ancienttrees.app e verificamos."
+          }
+        }
+      }
+    },
     "That address can't receive mail.": {
       "localizations": {
         "de": {

@@ -9,6 +9,13 @@
    "android": "open: the sheet shows this button on an iPhone only"
   },
   {
+   "route": "Delete account says it is gone, still there, or that no clear answer came",
+   "web": "scripts/pagecheck.py walk_delete_account()",
+   "web_when": "deploy",
+   "ios": "ios/AncientTrees/AncientTreesTests/FailureTests.swift aDeleteWhoseAnswerGotLostIsStillADelete",
+   "android": "android/app/src/test/java/app/ancienttrees/account/AccountTest.kt nothingWasDeletedOnlyWhenTheServerStillHasTheAccount"
+  },
+  {
    "route": "Every page opens without crashing, hanging or a script error",
    "web": "scripts/pagecheck.py check()",
    "web_when": "deploy",

@@ -60,6 +60,7 @@ import app.ancienttrees.feed.shownName
 import app.ancienttrees.feed.SpeciesShown
 import app.ancienttrees.feed.shownCommonName
 import app.ancienttrees.account.Account
+import app.ancienttrees.account.Deletion
 import app.ancienttrees.account.Problem
 import app.ancienttrees.account.SignIn
 import kotlinx.coroutines.launch
@@ -81,7 +82,7 @@ fun AccountSheet(
 ) {
     val scope = rememberCoroutineScope()
     var confirm by remember { mutableStateOf<String?>(null) }
-    var failed by remember { mutableStateOf(false) }
+    var outcome by remember { mutableStateOf<Deletion?>(null) }
     var busy by remember { mutableStateOf(false) }
 
     AppSheet(onDismissRequest = onDismiss) {
@@ -104,8 +105,8 @@ fun AccountSheet(
                 "delete" -> {
                     SheetTitle(stringResource(R.string.delete_title))
                     Text(stringResource(R.string.delete_body), style = MaterialTheme.typography.bodyMedium)
-                    if (failed) {
-                        Text(stringResource(R.string.delete_failed), color = MaterialTheme.colorScheme.error,
+                    outcome?.line?.let {
+                        Text(stringResource(it), color = MaterialTheme.colorScheme.error,
                             style = MaterialTheme.typography.bodySmall)
                     }
                     Button(
@@ -114,14 +115,14 @@ fun AccountSheet(
                         onClick = {
                             busy = true
                             scope.launch {
-                                val ok = account.deleteAccount()
+                                val answer = account.deleteAccount()
                                 busy = false
-                                if (ok) onDismiss() else failed = true
+                                if (answer == Deletion.GONE) onDismiss() else outcome = answer
                             }
                         },
                         modifier = Modifier.fillMaxWidth(),
                     ) { Text(stringResource(R.string.delete)) }
-                    TextButton(onClick = { confirm = null; failed = false }, modifier = Modifier.fillMaxWidth()) {
+                    TextButton(onClick = { confirm = null; outcome = null }, modifier = Modifier.fillMaxWidth()) {
                         Text(stringResource(R.string.cancel))
                     }
                 }

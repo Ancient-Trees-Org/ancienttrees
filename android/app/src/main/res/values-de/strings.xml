@@ -45,6 +45,7 @@
     <string name="delete_body">Wir löschen deine E-Mail-Adresse und deine Sammlung. Das lässt sich nicht rückgängig machen.</string>
     <string name="delete">Löschen</string>
     <string name="delete_failed">Das hat nicht geklappt. Es wurde nichts gelöscht. Versuch es noch einmal oder schreib an info@ancienttrees.app, dann erledigen wir es von Hand.</string>
+    <string name="delete_unclear">Wir haben keine klare Antwort bekommen und wissen deshalb nicht, ob dein Konto gelöscht wurde. Versuch es noch einmal oder schreib an info@ancienttrees.app, dann sehen wir nach.</string>
     <string name="cancel">Abbrechen</string>
     <string name="problem_not_email">Das sieht nicht nach einer E-Mail-Adresse aus.</string>
     <string name="problem_send">Das ließ sich gerade nicht senden. Versuch es in einer Minute noch einmal.</string>

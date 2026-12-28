@@ -44,6 +44,14 @@ sealed class SignIn {
 }
 
 /** Problems a person can act on, as resource-free codes the screens word. */
+/**
+ * What came of deleting an account. "Nothing was deleted" is said only when the server
+ * says the account is still there (a reader, 2026-12-28, who got the error over an
+ * account that was gone): a lost answer is not a no, and a deleted account refuses its
+ * session too. The iPhone's Account.Deletion.
+ */
+enum class Deletion { GONE, KEPT, UNCLEAR }
+
 enum class Problem { NOT_AN_EMAIL, COULD_NOT_SEND, LINK_USED, GOOGLE_OFF, APPLE_OFF, NO_MAIL, TOO_SOON, NO_SIGNAL, CODE_SHORT, CODE_WRONG }
 
 class Account(context: Context) {
@@ -399,12 +407,14 @@ class Account(context: Context) {
      * is a tidy-up job, an account that will not delete is a broken promise.
      * qa.py check_a_deleted_account_keeps_its_photographs() holds it.
      */
-    suspend fun deleteAccount(): Boolean {
-        val s = fresh() ?: return false
+    suspend fun deleteAccount(): Deletion {
+        val s = fresh()?.takeIf { it.isFresh } ?: return Deletion.UNCLEAR
         Supa.send("/storage/v1/object/avatars/${s.userId}/avatar.jpg", method = "DELETE", token = s.accessToken)
         val ok = Supa.send("/rest/v1/rpc/delete_user", token = s.accessToken, body = "{}").ok
-        if (ok) clear()
-        return ok
+        val outcome = if (ok) Deletion.GONE
+            else stillThere(Supa.send("/auth/v1/user", method = "GET", token = s.accessToken))
+        if (outcome == Deletion.GONE) clear()
+        return outcome
     }
 
     fun dismissProblem() {
@@ -590,6 +600,16 @@ class Account(context: Context) {
                 email = user?.let { if (it.isNull("email")) null else it.optString("email") },
             )
         }.getOrNull()
+
+        /** /auth/v1/user's answer after a delete that did not say yes. */
+        fun stillThere(r: Supa.Reply): Deletion {
+            val j = runCatching { JSONObject(r.body) }.getOrNull() ?: return Deletion.UNCLEAR
+            return when {
+                r.code == 200 && j.optString("id").isNotEmpty() -> Deletion.KEPT
+                j.optString("error_code") == "user_not_found" -> Deletion.GONE
+                else -> Deletion.UNCLEAR
+            }
+        }
 
         /** "a=1&b=two" from a callback's fragment, decoded. */
         fun fragment(raw: String): Map<String, String> =

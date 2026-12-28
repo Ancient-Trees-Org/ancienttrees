@@ -84,6 +84,42 @@ struct WithTheNetworkTakenAway {
             #expect(!account.isSignedIn, "a refused refresh token left a dead session in place")
         }
 
+        /// A reader was told "Nothing was deleted" over an account that was gone
+        /// (2026-12-28). The delete got through and its answer did not.
+        @Test func aDeleteWhoseAnswerGotLostIsStillADelete() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.mode = .offline
+            Faults.stub("/auth/v1/user", status: 403, json: ["code": 403, "error_code": "user_not_found"])
+
+            let account = Account(restoring: session(freshness: 3600))
+            #expect(await account.deleteAccount() == .gone)
+            #expect(!account.isSignedIn, "the phone stayed signed in to an account that is gone")
+        }
+
+        @Test func nothingWasDeletedIsSaidOnlyWhenTheAccountIsStillThere() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("/rpc/delete_user", status: 500, json: [:])
+            Faults.stub("/auth/v1/user", json: ["id": "00000000-0000-0000-0000-0000000000ab"])
+
+            let account = Account(restoring: session(freshness: 3600))
+            #expect(await account.deleteAccount() == .kept)
+            #expect(account.isSignedIn)
+        }
+
+        /// No signal, and a session the server refuses: neither says the
+        /// account is still there.
+        @Test func aDeleteWithoutAnAnswerClaimsNothing() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.mode = .offline
+            let here = Account(restoring: session(freshness: 3600))
+            #expect(await here.deleteAccount() == .unclear)
+            #expect(here.isSignedIn)
+
+            Faults.mode = .expired
+            let refused = Account(restoring: session(freshness: 60))
+            #expect(await refused.deleteAccount() == .unclear)
+        }
+
         /// Signing out is for the phone in your hand (Hidde, 2026-12-20: "ik moet
         /// voor me gevoel vaak inloggen"). Without the scope Supabase ends every
         /// session of the account, the website's and the other phone's too.

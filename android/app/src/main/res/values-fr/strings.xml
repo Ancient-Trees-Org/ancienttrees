@@ -45,6 +45,7 @@
     <string name="delete_body">Nous supprimerons votre adresse e-mail et votre collection. C\'est irréversible.</string>
     <string name="delete">Supprimer</string>
     <string name="delete_failed">Cela n\'a pas fonctionné. Rien n\'a été supprimé. Réessayez, ou écrivez à info@ancienttrees.app et nous le ferons à la main.</string>
+    <string name="delete_unclear">Nous n\'avons pas reçu de réponse claire et ne savons donc pas si votre compte a été supprimé. Réessayez, ou écrivez à info@ancienttrees.app et nous vérifierons.</string>
     <string name="cancel">Annuler</string>
     <string name="problem_not_email">Cela ne ressemble pas à une adresse e-mail.</string>
     <string name="problem_send">Impossible de l\'envoyer pour l\'instant. Réessayez dans une minute.</string>

@@ -81,6 +81,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import app.ancienttrees.R
 import app.ancienttrees.account.Account
+import app.ancienttrees.account.Deletion
 import app.ancienttrees.account.Profiles
 import app.ancienttrees.feed.Geo
 import kotlinx.coroutines.launch
@@ -879,6 +880,13 @@ private fun SourcesSheet(onDismiss: () -> Unit) {
     }
 }
 
+/** The line under a delete that did not end in a clear yes. */
+internal val Deletion.line: Int? get() = when (this) {
+    Deletion.GONE -> null
+    Deletion.KEPT -> R.string.delete_failed
+    Deletion.UNCLEAR -> R.string.delete_unclear
+}
+
 /** What we hold, then the typed second ask (Hidde, 2026-08-31: "met twee keer vragen weet je het zeker"). */
 @Composable
 private fun DeleteAccountSheet(host: SettingsHost, onDismiss: () -> Unit) {
@@ -887,7 +895,7 @@ private fun DeleteAccountSheet(host: SettingsHost, onDismiss: () -> Unit) {
     val focus = LocalFocusManager.current
     var typed by remember { mutableStateOf("") }
     var confirming by remember { mutableStateOf(false) }
-    var failed by remember { mutableStateOf(false) }
+    var outcome by remember { mutableStateOf<Deletion?>(null) }
     val may = typed.trim().uppercase() == "DELETE"
     BarSheet(stringResource(R.string.delete_account), onDismiss, trailing = stringResource(R.string.done) to onDismiss) {
         Column(verticalArrangement = Arrangement.spacedBy(16.dp), modifier = Modifier.fillMaxWidth().padding(20.dp)) {
@@ -920,7 +928,7 @@ private fun DeleteAccountSheet(host: SettingsHost, onDismiss: () -> Unit) {
                     if (may) confirming = true
                 })
             }
-            if (failed) Text(stringResource(R.string.delete_failed), fontSize = 13.sp, color = brand.dangerText)
+            outcome?.line?.let { Text(stringResource(it), fontSize = 13.sp, color = brand.dangerText) }
             Spacer(Modifier.height(16.dp))
         }
     }
@@ -933,9 +941,9 @@ private fun DeleteAccountSheet(host: SettingsHost, onDismiss: () -> Unit) {
                 SheetButton(stringResource(R.string.delete), SheetKind.DESTRUCTIVE) {
                     confirming = false
                     scope.launch {
-                        val ok = host.account.deleteAccount()
-                        failed = !ok
-                        if (ok) { host.profiles.forgetLocally(); host.signedOut(); onDismiss() }
+                        val answer = host.account.deleteAccount()
+                        outcome = answer
+                        if (answer == Deletion.GONE) { host.profiles.forgetLocally(); host.signedOut(); onDismiss() }
                     }
                 },
                 SheetButton(stringResource(R.string.cancel), SheetKind.SECONDARY, tag = "delete-cancel") { confirming = false },

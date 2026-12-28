@@ -43,6 +43,7 @@
     <string name="delete_body">メールアドレスとコレクションを削除します。元に戻すことはできません。</string>
     <string name="delete">削除</string>
     <string name="delete_failed">うまくいきませんでした。何も削除されていません。もう一度試すか、info@ancienttrees.app までご連絡ください。手作業で対応します。</string>
+    <string name="delete_unclear">はっきりした応答がなかったため、アカウントが削除されたかどうか分かりません。もう一度試すか、info@ancienttrees.app までご連絡ください。こちらで確認します。</string>
     <string name="cancel">キャンセル</string>
     <string name="problem_not_email">メールアドレスの形式が正しくないようです。</string>
     <string name="problem_send">いま送信できませんでした。1分後にもう一度お試しください。</string>

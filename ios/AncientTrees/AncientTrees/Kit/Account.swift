@@ -724,8 +724,16 @@ public final class Account {
     /// the same delete_user() the website calls rather than a second path that
     /// could quietly drift out of step with it. The saves and visited tables
     /// cascade off auth.users, so the collection goes with the row.
-    public func deleteAccount() async -> Bool {
-        guard await refreshIfNeeded(), let s = session else { return false }
+    ///
+    /// "NOTHING WAS DELETED" ONLY WHEN THE SERVER SAYS THE ACCOUNT IS STILL
+    /// THERE (a reader, 2026-12-28, who got the error over an account that was
+    /// gone). A lost answer is not a no, and neither is a refused session: a
+    /// deleted account refuses its session too. So after anything but a yes we
+    /// ask whether the account exists. Android and the website do the same.
+    public enum Deletion: Sendable { case gone, kept, unclear }
+
+    public func deleteAccount() async -> Deletion {
+        guard await refreshIfNeeded(), let s = session else { return .unclear }
         // THE PROFILE PICTURE FIRST, and from here rather than from the SQL.
         //
         // Everything else this account owns hangs off auth.users with a
@@ -753,8 +761,19 @@ public final class Account {
         let ok = (try? await Net.data(for: r))
             .flatMap { ($0.1 as? HTTPURLResponse) }
             .map { (200..<300).contains($0.statusCode) } ?? false
-        if ok { signOut() }
-        return ok
+        let outcome = ok ? .gone : await Self.stillThere(s)
+        if outcome == .gone { signOut() }
+        return outcome
+    }
+
+    private static func stillThere(_ s: Session) async -> Deletion {
+        guard let (data, resp) = try? await Net.data(
+                for: Supa.request("/auth/v1/user", method: "GET", token: s.accessToken)),
+              let http = resp as? HTTPURLResponse,
+              let j = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
+        else { return .unclear }
+        if http.statusCode == 200, j["id"] is String { return .kept }
+        return j["error_code"] as? String == "user_not_found" ? .gone : .unclear
     }
 
     // MARK: - the one place a token response is read
