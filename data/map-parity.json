@@ -853,7 +853,7 @@
    "what": "A place's name is printed in the reader's language on the map, in the map's search and on the card (Kopenhagen on a Dutch phone); a search finds both names",
    "since": "2026-12-28",
    "web": "English pages only: the translated pages are parked, so there is no other language to print",
-   "ios": "PlaceShown in Kit/SpeciesSearch.swift, used by TreeMap.swift, MapTab.swift and MapSearch.swift",
+   "ios": "PlaceShown in Kit/SpeciesSearch.swift, used by TreeMap.swift, MapTab.swift and MapSearch.swift (branch place-names-apps, after 1.1.1)",
    "android": "PlaceShown in feed/SpeciesSearch.kt, used by TreeMapView.kt, MapTab.kt and MapSearch.kt: the same as the iPhone (after build 18)",
    "status": "one-sided",
    "why": "The names travel in the feed (browse.json), so a translated page can print them the day one returns"

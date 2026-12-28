@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 session: the apps say Kopenhagen to a Dutch reader
+
+- **iPhone and Android print a place, and its country, in the phone's language** (Hidde: "Ja, bouwen"): on the tree page, the tiles, the feed, badges, notifications, the map and the search. Searching works on both names. Android is on main, for the version after build 18. The iPhone part is finished on branch place-names-apps and goes in after 1.1.1.
+- **901 of our 1,395 places have another name in at least one of the eight languages.** They come from Wikidata, read by eye, with the wrong ones corrected by hand (scripts/place_names.py). No name known means the English one.
+- The English name stays what we store, group and send. The title of a reader's own tree ("A tree in Copenhagen") keeps the words it was saved with. American states stay English.
+- The website is unchanged: its translated pages are parked.
+- A new check refuses a screen that prints the English name (qa `check_the_apps_print_places_in_the_readers_language()`).
+
 ## 2026-12-28 session: three checks lighter (Hidde)
 
 - **The iPhone button test** runs at night on the Mac, one half a night, and rests when the app did not change. On GitHub it was red 16 of 30 times, at least 9 of them because no Mac was free.
