@@ -304,6 +304,20 @@ def ranked(doc, day=None):
     return ready + deeper, waiting
 
 
+def refuse_dead_links(batch):
+    """A list with a link of ours that does not open is not recorded as done
+    (2026-12-28). A round without a file (a dry one) passes."""
+    path = os.path.join(BATCHES, batch + ".json")
+    if not os.path.exists(path):
+        return
+    import press_links
+    gone = press_links.dead(press_links.read(path))
+    if gone:
+        raise SystemExit("not recorded, %s has links that do not open:\n%s\nRepair: python3 scripts/press_links.py --fix "
+                         "drafts/batches/%s.json, then build the preview again."
+                         % (batch, "\n".join("  %s  (%s)" % kv for kv in sorted(gone.items())), batch))
+
+
 def done(doc, mid, batch, note=None):
     for mk in doc["markets"]:
         if mk["id"] == mid:
@@ -680,6 +694,7 @@ def main(argv):
     if "--done" in argv:
         i = argv.index("--done")
         note = argv[argv.index("--note") + 1] if "--note" in argv else None
+        refuse_dead_links(argv[i + 2])
         save(done(doc, argv[i + 1], argv[i + 2], note))
         print("recorded", argv[i + 1], argv[i + 2])
         rebuild_map()

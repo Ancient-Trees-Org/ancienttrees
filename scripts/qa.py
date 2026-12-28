@@ -1213,6 +1213,22 @@ def check_notifications_say_what_is_true():
     return out + push_trees.faults()
 
 
+def check_a_mail_link_opens():
+    """A link to our own site in an outreach mail opens, or the mail is held.
+
+    2026-12-28: 715 press mails waiting for January linked to tree pages the
+    Google cut had removed four days earlier. Runs scripts/test_press_links.py
+    (no network), which sends a batch through outreach_send.py with a dead link
+    in it. Removing this check needs Hidde."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    r = subprocess.run([sys.executable, str(root / "scripts" / "test_press_links.py")],
+                       capture_output=True, text=True, cwd=root, timeout=120)
+    if r.returncode:
+        return ["scripts/test_press_links.py fails: " + (r.stdout + r.stderr).strip()[-400:]]
+    return []
+
+
 def check_nothing_mailed_is_lost():
     """What people mail us is never lost: every mailed photo gets an outcome
     per file, and their newest mail is not counted as answered by a reply of
@@ -6861,6 +6877,7 @@ def main():
         check_fixed_bugs_reach_the_digest,
         check_the_privacy_page_names_what_we_store,
         check_a_given_photo_records_the_yes,
+        check_a_mail_link_opens,
         check_nothing_mailed_is_lost,
         check_notifications_say_what_is_true,
         check_a_readers_lead_is_never_lost,

@@ -154,6 +154,22 @@ def why_held(batch, now=None):
     return why
 
 
+def dead_links(batch):
+    """{link: why} for the links to our own site in this batch's mails that do
+    not open (scripts/press_links.py). Asked at the moment of sending: a page
+    that existed when a list was written can be gone when it goes out (715
+    January press mails, 2026-12-28)."""
+    import press_links
+    return press_links.dead([m.get("body") or "" for m in batch.get("mails") or []])
+
+
+def links_that_fail(mail, gone):
+    """The links of one mail that `gone` (dead_links) names, as one line, or ''."""
+    import press_links
+    return "; ".join("%s %s" % (l, gone[l])
+                     for l in sorted(set(press_links.links(mail.get("body")))) if l in gone)
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
@@ -244,6 +260,7 @@ def main():
     # seven-day complaint share no longer holds it, every other stop does
     # (a complaint or 3 bounces on this run's own mail, the week's bounces).
     brake = mail_brake.Brake(week_complaints_ok=bool(batch.get("brake_week_complaints_ok")))
+    gone = dead_links(batch)
     routes_full = None  # set when a send found no route left: the rest waits
     for m in batch["mails"]:
         to = (m.get("to") or "").strip()
@@ -334,6 +351,14 @@ def main():
         if to.lower() in dnc or ("@" + to.lower().split("@")[-1]) in dnc:
             results.append(f"SKIP  {label}: {to} is on the do-not-contact list, "
                            f"which is never overridden")
+            continue
+        # A LINK THAT DOES NOT OPEN HOLDS THE MAIL, it never goes out with it
+        # (2026-12-28). HOLD, not SKIP: repaired with press_links.py --fix, the
+        # same batch sends it at the next round.
+        broken = links_that_fail(m, gone)
+        if broken:
+            results.append(f"HOLD  {label}: dead link, {broken}. Repair with "
+                           f"python3 scripts/press_links.py --fix {os.path.relpath(batch_path, ROOT)}")
             continue
         if sent_today >= day_cap and not m.get("in_reply_to"):
             results.append(f"HOLD  {label}: daily cap of {day_cap} reached, "

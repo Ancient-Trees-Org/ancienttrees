@@ -28,7 +28,7 @@ Only an address read on a live page of the outlet or the person, that page in `a
 
 ## 3. The mail
 
-His Guardian text, verbatim, English (copy it from drafts/batches/press-us-pa-2026-12-11.json): "Hi {first name}," or "Hi,", the intro, the Guardian line and link, the goal line, "Would it be interesting to talk?", "Thanks,\nHidde", and "P.S. One of the trees on the map is {tree name}, {one fact from our own story}:" plus the tree link. The P.S. tree is from that market, has a web page (curl -m 20 answers 200; an app-only tree has none), and the fact comes from our own story. No such tree: no P.S. Never a tree from another market.
+His Guardian text, verbatim, English (copy it from drafts/batches/press-us-pa-2026-12-11.json): "Hi {first name}," or "Hi,", the intro, the Guardian line and link, the goal line, "Would it be interesting to talk?", "Thanks,\nHidde", and "P.S. One of the trees on the map is {tree name}, {one fact from our own story}:" plus the tree link. The P.S. tree is from that market; its link is what `python3 scripts/press_links.py --link <tree id>` prints, never typed or built from the name (since 2026-12-24 most trees have no page of their own and open as a card on the map; a tree with a page goes first), and the fact comes from our own story. No such tree: no P.S. Never a tree from another market.
 
 ## 3b. Big fish first, no radio (Hidde, 2026-12-24, wins over anything above)
 
@@ -63,7 +63,7 @@ Under 300 characters, counted by a script, one of the two openers only:
 
 - `drafts/batches/press-<id lowercased>-<YYYY-MM-DD>.json` (e.g. press-be-2026-12-12, press-us-wa-2026-12-12): `{"batch", "status": "on_hold", "market": "<id>", "tz": "<IANA zone of the market's capital>", "notes", "mails": [...]}`; each mail `{outlet, to, address_source, subject: "Ancient Trees: old trees worth a detour", body, group: "press", language: "en", market, name (A only), why_them, linkedin_note, linkedin_url, no_opt_out_because: "Hidde, 2026-11-18: one-off press pitch to a journalist, 'hier hoeft geen afmeld ding onder dan ben je gelijk als spam'"}`.
 - `drafts/batch-press-<id>-<date>-preview.md`: the same as readable text, with "Could not read" and "Skipped" at the end.
-- Then: `python3 scripts/mailcheck.py <batch.json>` clean; `python3 scripts/outreach_send.py <batch.json>` (dry run, nothing refused); `python3 scripts/press_markets.py --done <id> <batch name>`; `python3 scripts/private_store.py push`. Commit only data/press-markets.json (never a batch or preview: they hold addresses).
+- Then: `python3 scripts/press_links.py --check <batch.json> <preview.md>` with 0 dead (`--fix` repairs; `--done` and the send refuse a list or mail with a dead link, 2026-12-28); `python3 scripts/mailcheck.py <batch.json>` clean; `python3 scripts/outreach_send.py <batch.json>` (dry run, nothing refused); `python3 scripts/press_markets.py --done <id> <batch name>`; `python3 scripts/private_store.py push`. Commit only data/press-markets.json (never a batch or preview: they hold addresses).
 - Never set status to approved_by_hidde. The digest page shows the list; it goes on his "ja".
 
 ## Rules

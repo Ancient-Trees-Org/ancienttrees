@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-28 session (Mac): the dead links in the January press mails are repaired
+
+- **715 waiting press mails linked to a page that no longer exists** (658 on hold, 57 in press-closed-sites-2026-12-19, which waits for a decision; 488 different trees). The lists were written before the Google cut of 24 December took those pages away. A person was still taken on to the map after the 404, a mail filter or link preview only saw the 404.
+- **Every one now opens the world map with that tree's card open** (`/explore#tree=<id>`); no other word in any mail changed, compared mail by mail. The previews of those lists follow; those of lists already sent stay as they were. Measured again: 0 dead links in the waiting press lists. Nothing was sent, no list was approved.
+- **It cannot come back unseen:** `scripts/press_links.py` gives the address of a tree (`--link`), checks (`--check`, `--waiting`) and repairs (`--fix`). The send holds a mail with a link that does not open, `outreach_continue.py --at` names it, and `press_markets.py --done` does not record a list that carries one. qa `check_a_mail_link_opens()`, scripts/test_press_links.py.
+- **Found, not fixed: a city map does not open the card of a tree without a page.** `/krakow#tree=kra_002` shows Krakow and no card, the same in eight cities (`openOnTree` in map-page-script.ts looks only at the trees with a page). The app's share links and the notifications use that form. The mails do not.
+- **Left alone:** two drafts that are not press link to /ottawa and /stockholm, which have no page now (archive-2026-10-28b, reply-daniel-tina-stockholm-2027-01); the send holds them. Six Japanese mails link to /ja, which now goes to the English home page, and say that part of the website is in Japanese.
+
 ## 2026-12-28 session with Hidde: no suggestion of a tree you already visited
 
 - **Live with this commit: "tree near you" notifications leave out trees you ticked off.** They left out what you saved, added or were told before, not what you visited: 17 trees at 4 of the 43 accounts with a phone. Nobody got one (two suggestions sent so far). Found by asking of every kind of notification how somebody could know the news already (Hidde: "is deze fout nog op andere meldingen van toepassing").
