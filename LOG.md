@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night run, third attempt: nothing to do, no changes
+
+- Claims none, READY 0, health clear. `passcheck.py --pending`: the one unmerged entry, wxf_001, is held because its pin is in Bunclody and not Wexford town, so it needs a verify pass and own research is paused. The rest are stale or duplicate files. recognise --stuck none; pagegaps only species, which are cut. No dispatch.
+
 ## 2026-12-28 night run, second attempt: still nothing to do, no changes
 
 - Checked claims (none), READY leads (0), health (clear), reader backlog (clear), reader_words (0 waiting; 3 mail sentences await the sender's yes), recognise --stuck (none). The only open code-audit row is the Perth tree-count bug, which waits on Hidde's word. The verified-but-unpublished shelf holds only stale or duplicate files, no new trees. Own research stays paused, so no verify pass was dispatched.
