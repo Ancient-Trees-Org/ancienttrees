@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 session: the country link comes up under a short story
+
+- **Website, desktop:** on a tree page with nothing else under the story (no nearby trees, no year, a wide photograph), "Trees in the United Kingdom" and its like stand right below the story instead of under the taller column beside it (Hidde, on the Dunsfold sequoias). Phones and all other tree pages are unchanged.
+
 ## 2026-12-28 session: the iPhone caught up with Android on two map and name points
 
 - **iPhone, for the build after 53:** the name of a country with one tree stands above its pin instead of over it (looked at on the simulator: Malta above, the Netherlands unchanged), and a species without a name in the phone's language shows its Latin instead of English. Android has both since build 17; the two open rows in data/map-parity.json are closed.
