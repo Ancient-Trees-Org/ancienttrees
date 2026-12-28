@@ -27,6 +27,53 @@ event on the list is unaffected.
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## Weekly analysis 2026-12-28
+
+Twenty-second weekly analysis. Reads 12-21 to 12-27 against 12-14 to 12-20, from the 12-27 daily entry. Google's 12-27 row and Apple's and Bing's 12-27 are not in yet, so Google and Bing use 12-21 to 12-26.
+
+**Scorecard**
+
+| Week | Google impr. | Google clicks | CTR | Bing impr. / clicks | Visitors (GA) | iPhone downloads | Android first opens | New accounts | Saves | Collected | Readers' contributions |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 12-07 to 12-13 | 373 | 43 | 12% | 1,210 / 48 | 127 | 172 | 598 | 807 | 130 | n/a | 180 |
+| 12-14 to 12-20 | 1,677 | 55 | 3.3% | 1,335 / 48 | 63 | 103 | 401 | 512 | 73 | 136 | 190 |
+| 12-21 to 12-27 | 1,425 (6 days) | 97 | 6.8% | 1,067 / 62 (6 days) | 186 | 538 (6 days) | 296 | 922 | 190 | 80 | 213 |
+
+Per day (12-21 to 12-27), new accounts 25 / 43 / 40 / 64 / 474 / 191 / 85; iPhone downloads 8 / 11 / 11 / 22 / 396 / 90 / -; visitors 11 / 7 / 13 / 11 / 81 / 41 / 22. The digest's "week before" columns (collected 165 against 136, saves 190 against 71) do not match the day-by-day sums (collected 80), so the collected row follows the day-by-day table for this week and the digest for last. Ratios: saves per new account 0.21 (0.14 before); trees opened per app phone-day about 3.1 (5,205 on 1,808 phone-days; the 12-25 and 12-26 days were 3.5 and 4.2); Google impressions in the week are 77% one day (12-26: 1,096 at position 7.9, 33 clicks). Device split and per-visit ratios are not in the entries, so none is claimed. Search-term events: "search-home" 231 ever, and yesterday's searched list has places we may lack (cambridge twice, barcelona, danderyd, dublin, newport, quebec, granby, burbank).
+
+**Outreach yield** (data/mail-yield.json, mailbox read true, built 12-28; week before last = 12-14)
+
+| Group | Mailed, week of 12-14 | Answered of those | Mailed, total | Answered, total | Rate | Linked |
+|---|---:|---:|---:|---:|---:|---:|
+| archive | 0 | 0 | 27 | 7 | 26% | 0 |
+| nature | 0 | 0 | 86 | 8 | 9% | 1 |
+| guide | 2 | 0 | 48 | 2 | 4% | 1 |
+| source | 0 | 0 | 64 | 9 | 14% | 0 |
+| press | 93 | 3 | 401 | 18 | 4% | 0 |
+| tourism | 0 | 0 | 20 | 6 | 30% | 0 |
+| garden | 0 | 0 | 97 | 11 | 11% | 0 |
+| society | 0 | 0 | 149 | 25 | 17% | 1 |
+| council | 0 | 0 | 61 | 10 | 16% | 0 |
+| other | 57 | 6 | 3,537 | 197 | 6% | 2 |
+
+The week of 12-14 sent 152 and 9 answered so far (5.9%, two of them automatic replies in press; still arriving). The week of 12-21 sent 130 (press 19, other 111) with 4 answers, too young to judge. All groups: 4,490 mailed, 293 answered (6.5%), five links, none new for nine weeks. Press stays at 18 answers and 0 links on 401 mails and is paused until 2027-01-05.
+
+**What moved:**
+1. 12-25 was a one-day spike on every front: 396 iPhone downloads (8 to 22 on the days around it), 474 new accounts (25 to 64), 81 visitors, 47 Google clicks. The cause is not in these numbers. By 12-27 accounts were 85, still above the 25 to 64 of the days before.
+2. Google: 97 clicks against 55, but 80 of them came on 12-25 and 12-26 (position 9.7 and 7.9); 12-21 to 12-24 were 3 to 6 clicks at position 12 to 24. Top queries stay brand ("ancient trees app" p1, "ancient trees" p5, "ancient tree" p10). Bing 62 clicks against 48 on fewer impressions (1,067 against 1,335 over six days); its index holds 6,128 pages, flat since 12-25.
+3. Quality of the wave is thinner than its size: saves per account 0.21 (up from 0.14) but collected fell to 80 in the week; trees opened per app phone-day rose only on the two peak days. Return per week: 12-07 phones 15% in week 2 (24% of 29 uploaders); 12-14 and 12-21 cohorts (580 and 909 phones) are not readable yet.
+4. Readers kept giving: 213 contributions (190 before), 84 new trees, 133 iPhone and 44 Android photos, 57 notes, 9 new ambassadors, 105 photo likes. 1,245 of 5,717 trees have a photograph of their own (+124). 626 people have uploaded (+61).
+5. Quality line: Android is red (build failure on main, one open bug found by a person and older than 7 days); web orange (one new error "Can't find variable: __alhWeb"); iOS green. Four fixes shipped, one the Dublin saved-tree push.
+
+**Suggestions, ranked:**
+1. **[run]** Find what caused 12-25 before it is forgotten. 396 iPhone downloads and 474 accounts in a day, with Google at position 9.7 from 24 the day before, looks like one outside mention or a store feature, and it would show where the next one is. Read the 12-25 beacon referrers, App Store source (search against referral) and the mail and press logs; if it was us, repeat it.
+2. **[sessie]** Fix Android red first. The Android build failure on main and the older bug found by a person stand against 296 Android first opens a week; the web error `__alhWeb` is a new type in live. Both are health-ladder rungs and cost the 12-25 cohort their second session if broken.
+3. **[run]** Read the 12-25 and 12-26 cohorts at day 7 and day 14 (PostHog): of about 665 new accounts, how many opened on a second day, saved, or sent a photo. Week 2 return stays 12 to 15% for all phones; a spike cohort that returns less would say the peak was curiosity, one that returns as much is a channel.
+4. **[run]** Search-term gaps: cambridge (twice, in one day), barcelona, danderyd, dublin, newport, quebec, granby. Check each against data/cities and leads (Sweden and the UK are focus countries); a search with no page is a lead for the app first, since Google recovery mode keeps new pages off the web.
+5. **[FOR HIDDE]** Outreach by group, restated because nothing has changed: "other" is 3,537 mails for 197 answers (6%) and 2 links; archive (26% of 27), tourism (30% of 20), society (17% of 149) and council (16% of 61) answer three to five times as often. With press paused until 01-05, source the next batch from those four groups.
+
+**Watch next week:** whether new accounts settle at 25 to 65 a day or at the 85 of 12-27; whether the 12-25 cohort comes back at 12 to 15% or better; Google's position for "ancient trees" (5 now) without the spike; answers to the week of 12-21's 130 mails; collected per week against 80 to 136.
+
 ## 2026-12-27 (previous UTC day)
 
 **Today: 12 tree submissions and a feedback report arrived yesterday (1152 submissions of every kind in all); 85 accounts were opened yesterday (3354 accounts in all).**
