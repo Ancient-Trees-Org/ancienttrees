@@ -53,6 +53,13 @@ def test_steady_noise_stays_quiet():
     assert not t["spreading"], t
 
 
+def test_an_in_app_browsers_missing_bridge_is_not_ours():
+    """2026-12-28: one iPhone's in-app browser lit the Web light orange."""
+    assert web_errors.is_foreign("ReferenceError: Can't find variable: __alhWeb")
+    assert web_errors.is_foreign("Uncaught ReferenceError: __alhWeb is not defined")
+    assert not web_errors.is_foreign("ReferenceError: Can't find variable: atCollection")
+
+
 def test_one_report_stays_orange():
     t = web_errors.group([row("Error: Na", "/", 3)], now=NOW)[0]
     assert t["new"] and not t["spreading"], t

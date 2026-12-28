@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 session with Hidde: the web error on the quality line was not ours
+
+- `ReferenceError: Can't find variable: __alhWeb`: one report in 90 days, line 1 of the Canterbury plane's page, an iPhone. The name is in none of the page's scripts, ours or Google's, and another site's developers trace the same message to an in-app browser that calls a bridge it did not inject. scripts/web_errors.py now leaves it out by that exact name; a missing variable of our own still counts. Test in scripts/test_web_errors.py. The Web light is green.
+
 ## 2026-12-28 reader judge: the 600-year-old ginkgo of Jeonju Hanok Village is live
 
 - New place Jeonju (South Korea), one tree: jju_001, The 600-Year-Old Ginkgo of Jeonju Hanok Village, from a reader's app photograph (sighting 52ceb8b6): the bare forked ginkgo at dusk inside its wooden fence on Eunhaeng-ro, an inscribed stone in front. The age of about 600 years comes from Jeonju city's Hanok Village site (33-7 Eunhaeng-ro) and Jeonbuk Ilbo (2022). The pin was placed by hand, so it is approximate. The story is two sentences of sourced fact. A planting by Woldang Choi Dam is left out because no source ties it to this tree. Titles in all eight app languages; Jeonju's names in other languages looked up.

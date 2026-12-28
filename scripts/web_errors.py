@@ -85,7 +85,11 @@ FOREIGN = re.compile(
     # Chrome 156, line 1, "self.7kkqy1i20pn7ve is not a function"). Nothing in
     # site/src names a property at random, so each load read as a new type and
     # lit the quality line orange nine times for one fault that is not ours.
-    r"|^(Uncaught )?TypeError: self\.[a-z0-9]{8,} is not a function$",
+    r"|^(Uncaught )?TypeError: self\.[a-z0-9]{8,} is not a function$"
+    # An in-app browser on the iPhone calling a bridge it did not inject
+    # (2026-12-28: one report, line 1 of the page; the name is in none of our
+    # scripts, and another site reports the same one from an in-app browser).
+    r"|^(Uncaught )?ReferenceError: (Can't find variable: __alhWeb|__alhWeb is not defined)$",
     re.I)
 
 
