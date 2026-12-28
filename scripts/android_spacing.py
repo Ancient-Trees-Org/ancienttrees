@@ -418,7 +418,7 @@ def android_nodes(xml_text, density, screen_h_dp):
     k = 160 / density
     out = []
 
-    def walk(node, clip, page):
+    def walk(node, clip, page, tile=False):
         b = BOUNDS.match(node.get("bounds", "")) if node.tag == "node" else None
         here, page_here = clip, page
         if b:
@@ -453,9 +453,10 @@ def android_nodes(xml_text, density, screen_h_dp):
                                 "w": round(x1 - x0, 1), "h": round(y1 - y0, 1),
                                 "cls": node.get("class", "").rsplit(".", 1)[-1],
                                 "clk": node.get("clickable") == "true",
-                                "s": page})
+                                "tile": tile, "s": page})
+        tile = tile or node.get("resource-id", "").endswith(VISITOR_TILE)
         for c in node:
-            walk(c, here, page_here)
+            walk(c, here, page_here, tile)
 
     walk(root, None, "fixed")
     return out
@@ -500,6 +501,15 @@ def name_of(e):
     return s if len(s) <= 40 else s[:37] + "..."
 
 
+VISITOR_TILE = "visitor-tile"
+
+
+def on_visitor_tile(e, els):
+    """An iPhone element standing on a visitor's photograph (its frame inside a tile's)."""
+    return any(t["id"] == VISITOR_TILE and t is not e and t["x"] - 1 <= e["x"] and t["y"] - 1 <= e["y"]
+               and e["x"] + e["w"] <= t["x"] + t["w"] + 1 and e["y"] + e["h"] <= t["y"] + t["h"] + 1 for t in els)
+
+
 def match(ios_els, and_nodes):
     """Pairs (ios, android), each element used once, in reading order."""
     # One element per frame and key on each side: a Button and the text inside
@@ -530,7 +540,11 @@ def match(ios_els, and_nodes):
                 if k[0] != kind:
                     continue
                 free = [n for n in index.get(k[1], []) if id(n) not in used
-                        and (kind == "id" or kinds_fit(e, n))]
+                        and (kind == "id" or kinds_fit(e, n))
+                        # A WORD ON A VISITOR'S PHOTOGRAPH IS LIVE DATA (2026-12-28): its city tag
+                        # "London" paired Trending's "London" once that row had scrolled away,
+                        # 169 apart, and main was red for as long as the photograph was new.
+                        and (kind == "id" or n.get("tile", False) == on_visitor_tile(e, ios_els))]
                 if free:
                     # The same words twice (a title and a gear behind the page):
                     # the one standing where this one stands; down a list, in order.
