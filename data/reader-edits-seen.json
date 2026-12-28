@@ -9380,6 +9380,23 @@
     "species": "Bodhi Tree"
    }
   },
+  "f2c8ea15-68de-469e-b5cd-5ebe0636cc30": {
+   "seen_at": "2026-12-28T20:39:19",
+   "tree": "cancun/cun_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 21.159408,
+    "lng": -86.843303,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Un árbol en Cancún",
+    "note": null,
+    "species": null
+   }
+  },
   "f2fc1760-9eaf-40e7-84c3-c0b294e94b16": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "east-hampton/ehp_001",
