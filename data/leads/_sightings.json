@@ -25973,6 +25973,37 @@
    "seen": "2026-12-28",
    "hold": "not_special",
    "judged": "2026-12-28"
+  },
+  {
+   "sighting_id": "52ceb8b6-3376-431c-9e8f-bfc3e33ab508",
+   "user_id": "p_4cef9cc924cda2551f970823",
+   "mine": false,
+   "name": "Ginkgo",
+   "unsure_among": null,
+   "species": "Ginkgo",
+   "age": "600",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 35.8170002026464,
+   "longitude": 127.152144350819,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_4cef9cc924cda2551f970823/52CEB8B6-3376-431C-9E8F-BFC3E33AB508.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-28"
   }
  ]
 }
