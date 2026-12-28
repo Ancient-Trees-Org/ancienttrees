@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: a California pepper tree in Petaluma waits for its street
+
+- **A reader sent a striking California pepper tree from Petaluma, California** (tip-3238): an enormous burled, knotted trunk under hanging leaves, a bench at its foot. They call it one of the town's Heritage Trees. It is worth a page, but it came with no GPS fix and no coordinate, only "West Side". Petaluma's heritage tree register could not be opened (the city site refuses scripts) and no web source names this tree, so it cannot be placed honestly. It is held as `no_location`. The standard friendly mail asking for the street or address goes at the next knock. With their answer it goes live.
+- Nothing else was waiting: no copyright notices, photographs in the queue, reports, note checks, reader edits, feedback, tips or readers' words. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
 ## 2026-12-28 reader judge: the Peace Oak of Wondelgem gets its first photograph and its planting day
 
 - **The Peace Oak of Vroonstalledries (Ghent, gnt_006) has a photograph now**, the first on its page. A reader sent it: the bare oak in winter light, the war memorial in front of it and the Sint-Catharina church behind, just as the recognition line describes it. It leads the page. The pin is confirmed, so it was not moved.
