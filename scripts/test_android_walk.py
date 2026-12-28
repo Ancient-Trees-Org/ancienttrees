@@ -39,6 +39,7 @@ def fake(answers):
         asked.append(cmd)
         return answers[len(asked) - 1]
     w.instrument = run
+    w.alive = lambda: True
     return asked
 
 
@@ -66,16 +67,19 @@ def test_a_failure_of_the_app_is_never_run_again():
 
 GONE = ("onError: commandError=true message=Attempt to invoke interface method 'boolean "
         "android.app.IActivityManager.startInstrumentation(...)' on a null object reference\n")
-INSTRUMENT = w.instrument
+INSTRUMENT, ALIVE = w.instrument, w.alive
 
 
 class Said:
+    returncode = 0
+
     def __init__(self, stdout):
         self.stdout = stdout
 
 
 def test_a_phone_whose_android_died_is_restarted():
     """2026-12-27: the shell still answered echo while Android was gone, and 21 screens failed."""
+    w.alive = ALIVE
     was = w.adb, w.revive
     revived = []
     try:
@@ -90,6 +94,26 @@ def test_a_phone_whose_android_died_is_restarted():
         assert w.REVIVED not in INSTRUMENT(["shell", "am", "instrument"], 1) and not revived
     finally:
         w.adb, w.revive = was
+
+
+def test_a_phone_that_no_longer_draws_is_not_alive():
+    """The display service hung: the activity manager answered, a screenshot never came."""
+    def adb(*a, **kw):
+        if "screencap" in a:
+            raise w.subprocess.TimeoutExpired("adb", 45)
+        return Said("0\n")
+    was, w.adb, w.alive = w.adb, adb, ALIVE
+    try:
+        assert not w.alive()
+    finally:
+        w.adb = was
+
+
+def test_walks_on_a_phone_that_died_run_once_more_and_no_more():
+    asked = fake([w.REVIVED, block("X", "a", 0)])
+    assert [c for _, c in w.results(w.walked(["am"], [], 1))] == ["0"] and len(asked) == 2
+    asked = fake([w.REVIVED, block("X", "a", -2)])
+    assert [c for _, c in w.results(w.walked(["am"], [], 1))] == ["-2"] and len(asked) == 2
 
 
 def test_every_walk_opens_the_app_the_same_way():

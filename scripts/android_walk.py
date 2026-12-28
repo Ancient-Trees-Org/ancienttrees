@@ -92,9 +92,13 @@ def alive():
     """ANDROID ITSELF answers, not only its shell (2026-12-27): on the map-pin screen the
     system behind the shell died, `echo` still said ok, so nobody restarted the emulator
     and twenty-one screens in a row failed on a phone that was gone. The current user
-    comes from the activity manager, the same service that starts a walk."""
+    comes from the activity manager, the same service that starts a walk.
+    And ITS SCREEN DRAWS (the night after): the display service hung, YouTube and the home
+    screen with it, while everything else answered. A screenshot takes half a second then,
+    or never comes."""
     try:
-        return adb("shell", "am", "get-current-user", timeout=30).stdout.strip().isdigit()
+        return (adb("shell", "am", "get-current-user", timeout=30).stdout.strip().isdigit()
+                and adb("shell", "screencap", "-p", "/dev/null", timeout=45).returncode == 0)
     except subprocess.TimeoutExpired:
         return False
 
@@ -283,7 +287,13 @@ def walked(head, which, timeout):
     """One instrumentation of [which]; the failed tests once more when Android hung."""
     got = instrument(head + which + [RUNNER], timeout)
     failed = [n for n, code in results(got) if code in ("-1", "-2")]
+    if REVIVED in got:
+        # What ran on the phone that died says nothing; all of it, once, on the new one.
+        print("note: the emulator was restarted; these walks once more", flush=True)
+        return instrument(head + which + [RUNNER], timeout)
     if failed and hung_in_android(got):
+        if not alive():
+            revive()
         print("note: Android never opened or closed a screen (stack in ActivityScenario); once more, "
               "in a fresh process: " + ", ".join(n.split(".")[-1] for n in failed), flush=True)
         got = without(got, set(failed)) + instrument(head + ["-e", "class", ",".join(failed), RUNNER], timeout)
@@ -359,6 +369,8 @@ def run_all(session, a):
                        "Android hung opening or closing the screen, " + stuck if stuck else
                        "Android never finished the launch (emulator)")
                 print(f"note: ButtonWalk {screen} {t}: {why}; once more")
+                if REVIVED not in got and not alive():
+                    revive()
                 got = instrument(one, PER_SCREEN)
             # Said as each screen ends, so a walk stopped by an outer limit still tells
             # what it had walked (release check of 2026-12-06: three hours, no word).
@@ -388,6 +400,9 @@ def main():
     session = test_session()
     print("signed-in round trip: " + ("on the test account" if session else "skipped, no service key"))
     with emulator("android_walk"):
+        # A phone the walk before this one left hanging fails this one too.
+        if not alive() and not revive():
+            sys.exit("the emulator does not draw its screen and did not come back; no walk was run")
         install(APKS / "debug" / "app-debug.apk")
         install(APKS / "androidTest" / "debug" / "app-debug-androidTest.apk")
         for perm in () if a.no_location else ("ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"):

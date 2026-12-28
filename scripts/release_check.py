@@ -220,14 +220,16 @@ def android_stages():
               # 16 screens, signed out and in, 1 to 12 minutes each: about 70 to 100 minutes
               # on the medium phone (the first night run ran out of its hour, 2026-12-06).
               py("scripts/android_walk.py", "--no-build", "--only", "ButtonWalk"), 180 * MIN),
+        # --limit under the stage's own time: a walk that stops answering then still has
+        # room for a restarted emulator and its one retry.
         stage("android-feed-tiles", "the feed's tiles open what they show",
-              py("scripts/android_walk.py", "--no-build", "--only", "FeedTileWalk"), 20 * MIN),
+              py("scripts/android_walk.py", "--no-build", "--limit", "480", "--only", "FeedTileWalk"), 20 * MIN),
         # Hidde, 2026-12-08: "is die meegenomen", the swipe up on a pin's card.
         stage("android-card-swipe", "a swipe up on a tapped pin's card opens the tree",
-              py("scripts/android_walk.py", "--no-build", "--only", "CardSwipeWalk"), 10 * MIN),
+              py("scripts/android_walk.py", "--no-build", "--limit", "220", "--only", "CardSwipeWalk"), 10 * MIN),
         # As ios-other-walks: until 2026-12-27 these ran on GitHub only, never in this check.
         stage("android-other-walks", "the walks each bug report left behind, and a save on the real test account",
-              py("scripts/android_walk.py", "--no-build", "--only", "SendWaitsWalk", "NoSignalWalk", "SaveFailsWalk",
+              py("scripts/android_walk.py", "--no-build", "--limit", "1500", "--only", "SendWaitsWalk", "NoSignalWalk", "SaveFailsWalk",
                  "PushWalk", "SnackOnCardWalk", "PinOverSheetWalk", "PinchPhotoWalk", "ShareOwnPhotoWalk", "SheetGoesWalk",
                  "AddTileWalk", "BarIconsWalk", "LongWordsWalk", "UsedLinkWalk", "TagBreakTest", "SignedInRoundTrip"), 60 * MIN),
     ]
@@ -341,7 +343,13 @@ def start_emulator():
     # the emulator that did boot that day: started with a window from the check, it ran
     # eight minutes without adb ever seeing it, twice.
     subprocess.Popen([str(emu), "-avd", AVD, "-no-snapshot-save", "-no-snapshot-load", "-no-boot-anim",
-                      "-no-window", "-no-audio", "-port", "5556", "-memory", "4096"],
+                      "-no-window", "-no-audio", "-port", "5556", "-memory", "4096",
+                      # The Mac's own graphics chip (2026-12-28). Left to itself, Android 37
+                      # draws on the processor (900% of it), and after twenty minutes to an
+                      # hour and a half its display service hung and took every stage after
+                      # it along, twice in one night. On the chip: 150%, and the walks that
+                      # had hung for an hour ran in three minutes.
+                      "-gpu", "host"],
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True,
                      cwd=str(emu.parent))
     end = time.time() + 8 * MIN

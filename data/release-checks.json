@@ -2,6 +2,19 @@
  "_about": "Every release check (scripts/release_check.py): when, which platform, which commit, ready or not. Newest first.",
  "runs": [
   {
+   "run": "2026-12-27-2229-android",
+   "platform": "android",
+   "commit": "136ecdfd2",
+   "ready": false,
+   "passed": 15,
+   "stages": 16,
+   "failed": [
+    "android-buttons"
+   ],
+   "not_run": [],
+   "finished": "2026-12-28T02:05:40"
+  },
+  {
    "run": "2026-12-27-2018-android",
    "platform": "android",
    "commit": "d94a62d7d",
