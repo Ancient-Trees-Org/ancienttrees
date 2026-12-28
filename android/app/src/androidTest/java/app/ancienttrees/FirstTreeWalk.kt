@@ -65,8 +65,10 @@ class FirstTreeWalk {
         start("-first=yes", "-at=51.35,3.55")
         opens()
         Thread.sleep(1_500)
+        // From the card's own sentence: a share of the screen misses the card on a tall phone.
+        val y = rule.onAllNodes(hasTestTag("place-why"), useUnmergedTree = true).onFirst().fetchSemanticsNode().boundsInRoot.top
         rule.onAllNodes(isRoot()).onFirst().performTouchInput {
-            swipe(Offset(width / 2f, height * 0.65f), Offset(width / 2f, height * 0.65f + 90 * density), 500)
+            swipe(Offset(width / 2f, y), Offset(width / 2f, y + 90 * density), 500)
         }
         rule.waitUntil(5_000) { !shows("place-why") }
         assertTrue("it came back by itself", staysAway(3_000))
