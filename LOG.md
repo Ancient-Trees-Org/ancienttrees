@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 reader judge: the Peace Oak of Wondelgem gets its first photograph and its planting day
+
+- **The Peace Oak of Vroonstalledries (Ghent, gnt_006) has a photograph now**, the first on its page. A reader sent it: the bare oak in winter light, the war memorial in front of it and the Sint-Catharina church behind, just as the recognition line describes it. It leads the page. The pin is confirmed, so it was not moved.
+- **The same reader's note gave the planting day from the monument at the tree: 10 October 1920.** It is in the story in English and Dutch, and in verify_notes. Their note also says the tree has been pruned hard, maybe because of a fungus they saw high on the trunk. That stays their observation, in their note. The note check is closed `fixed`.
+- Our own UI-test account sent its "Demo" camphor photograph for the Totteridge Yew again. Rejected as `wrong_subject`, as in earlier runs. No lead and no mail.
+- Nothing else was waiting: no copyright notices, reports, reader edits, feedback or tips. The 12 old `lead` rows in _sightings.json are our own account's from September and October. Their photographs are not on disk, so they were left as in earlier runs. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
 ## 2026-12-28 reader judge: a winter photograph of the Arbour Oak in Wollaton Park
 
 - **A reader's photograph of the Arbour Oak (Nottingham, ntm_001) is in its gallery now**: the whole bare tree with its limbs spread far over the leaf litter. The reader's snow photograph that already leads the page stays in front. It shows the trunk closer and in better light.

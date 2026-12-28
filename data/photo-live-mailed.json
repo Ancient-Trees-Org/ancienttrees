@@ -5889,6 +5889,21 @@
      "mailed": "2026-12-28"
     }
    ]
+  },
+  "p_0bbc2c501b4d6b44de83cfd5": {
+   "last": null,
+   "pending": [
+    {
+     "sighting_id": "ddb8998a-6735-4391-8fe7-f4b4f4ca731c",
+     "tree_id": "gnt_006",
+     "tree_name": "The Peace Oak of Vroonstalledries",
+     "city": "Ghent",
+     "city_slug": "ghent",
+     "display_name": null,
+     "live": "2026-12-28"
+    }
+   ],
+   "sent": []
   }
  },
  "p_65a5c90c9072f11a77218aba": {

@@ -14862,6 +14862,24 @@
    "lon": -1.20348986582543,
    "extras": 0,
    "pin_checked": "2026-12-28"
+  },
+  "ddb8998a-6735-4391-8fe7-f4b4f4ca731c": {
+   "outcome": "published",
+   "date": "2026-12-28",
+   "tree_id": "gnt_006",
+   "city_slug": "ghent",
+   "file": "gnt_006-the-peace-oak-of-vroonstalledries.jpg",
+   "reason": "The Peace Oak itself, bare in winter, in daylight: one straight trunk rising behind the stone war memorial on the green, the brick baroque front of the Sint-Catharina church and its churchyard gate to the right, a bird's nest in the crown. Sharp, the tree is the subject; the page had no photograph. ",
+   "lat": 51.088318,
+   "lon": 3.711159,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
+  },
+  "dbae325f-490e-400e-85dd-358814876a9f": {
+   "outcome": "rejected",
+   "date": "2026-12-28",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account's demo send again (named Demo, GPS in Amsterdam, 358 km off): a huge camphor on a grassy mound at a Japanese shrine with a wooden fence and stone lantern, not the hollow propped yew in Totteridge churchyard. Test data, no lead, no mail."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
