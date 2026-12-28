@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application>
-        <!-- OneWindowWalk's mail app: opens a link of ours inside its own window. -->
-        <activity android:name="app.ancienttrees.MailAppStandIn" android:exported="true" />
+        <!-- OneWindowWalk's mail app: opens a link of ours inside its own window. An affinity of
+             its own: ActivityScenario's helper screens live in the test package's, and sharing it
+             put this one in front of the app two walks later (SendWaitsWalk, CI 2026-12-28). -->
+        <activity android:name="app.ancienttrees.MailAppStandIn" android:exported="true" android:taskAffinity="" />
     </application>
 </manifest>

@@ -283,7 +283,7 @@ jobs:
           # call for all of them hung on My trees on 12-25 and took both walks' 65 minutes
           # with it. scripts/android_walk.py has walked it this way on the Mac since 11-27.
           # The dead taps' before and after pictures come out with it (night QA, 2026-12-10).
-          script: 'python3 ../scripts/android_walk.py --no-build --no-location --only "ButtonWalk#everyButtonAnswers${{ matrix.side }}"; s=$?; adb logcat -d -s ButtonWalk:* TestRunner:* AndroidRuntime:* AncientTrees:* > ../out/android-walk/logcat.txt || true; exit $s'
+          script: 'python3 ../scripts/android_walk.py --no-build --no-location --only "ButtonWalk#everyButtonAnswers${{ matrix.side }}"; s=$?; adb logcat -d -s ButtonWalk:* ButtonWalkStall:* TestRunner:* AndroidRuntime:* AncientTrees:* > ../out/android-walk/logcat.txt || true; exit $s'
 
       - name: Keep the walk's report
         if: always()

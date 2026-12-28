@@ -91,6 +91,7 @@ class ButtonWalk {
         val test = Thread.currentThread()
         watchdog = Thread {
             try {
+                var asked = 0L // the beat this watchdog itself set with its last interrupt
                 while (true) {
                     Thread.sleep(5_000)
                     if (System.currentTimeMillis() - beat > STALL_MS) {
@@ -106,7 +107,10 @@ class ButtonWalk {
                         // scripts/android_walk.py walks this screen once more in a fresh one.
                         // THE SAME WHEN THE EMULATOR'S GRAPHICS DRIVER NEVER ANSWERS (2026-12-28):
                         // the visitors screen sat its whole 20 minutes in a map being made.
-                        if (test.stackTrace.any { it.className.startsWith("androidx.test.core.app.") } || stuckInMapDriver()) {
+                        // OR WHEN THE INTERRUPT FREED NOTHING (CI, 2026-12-28): no beat since the
+                        // last one, so the test thread waits where no interrupt reaches it; the
+                        // city screen sat its whole 20 minutes that way.
+                        if (beat == asked || test.stackTrace.any { it.className.startsWith("androidx.test.core.app.") } || stuckInMapDriver()) {
                             val main = android.os.Looper.getMainLooper().thread.stackTrace.firstOrNull()
                             android.util.Log.e("ButtonWalkStall", "STUCK IN ANDROID at: $step | main thread at $main")
                             Thread.sleep(500)
@@ -114,6 +118,7 @@ class ButtonWalk {
                         }
                         stalls.add(step)
                         beat = System.currentTimeMillis()
+                        asked = beat
                         test.interrupt()
                     }
                 }
@@ -304,6 +309,9 @@ class ButtonWalk {
         return Target(tag, label)
     }
 
+    /** What the last [buttons] found behind the Feed's pinned header; the next swipe down brings it back. */
+    @Volatile private var underHeader: Set<Target> = emptySet()
+
     /** Every enabled control in the merged tree, with where it stands. */
     private fun buttons(): List<Pair<Target, Rect>> =
         runCatching {
@@ -317,8 +325,17 @@ class ButtonWalk {
                     // its full size, placed nowhere. Discover's "More trees near you" in Cadiz
                     // read as a dead tree-card most nights since 12-08; the tap fell where no
                     // tile is drawn. android.yml's walk on 320 dp showed the box.
-                    nodes.filter { SemanticsProperties.Disabled !in it.config && it.boundsInRoot.width > 0f && it.layoutInfo.isPlaced }
-                        .map { target(it) to it.boundsInWindow }
+                    // NOR UNDER THE FEED'S PINNED HEADER (CI, 2026-12-28): the posts scroll on
+                    // behind it, and a heart count at y 175 under a header down to 185 read as
+                    // dead; the header had the finger, as it would on a phone.
+                    val header = nodes.filter { (it.config.getOrNull(SemanticsProperties.TestTag) ?: "").startsWith("feed-layout-") }
+                        .maxOfOrNull { it.boundsInWindow.bottom } ?: 0f
+                    val (hidden, open) = nodes
+                        .filter { SemanticsProperties.Disabled !in it.config && it.boundsInRoot.width > 0f && it.layoutInfo.isPlaced }
+                        .partition { n -> n.boundsInWindow.center.y < header &&
+                            generateSequence(n.parent) { it.parent }.any { it.config.getOrNull(SemanticsProperties.TestTag) == "feed" } }
+                    underHeader = hidden.map { target(it) }.toSet()
+                    open.map { target(it) to it.boundsInWindow }
                 }
             }.getOrDefault(emptyList())
         }
@@ -354,7 +371,7 @@ class ButtonWalk {
 
     /** On screen but under the status bar: the next swipe up would only hide it further. */
     private fun underStatusBar(t: Target): Boolean =
-        buttons().any { (k, r) -> k == t && r.right > 0f && r.left < screen().right && r.center.y in 0f..statusBar() }
+        buttons().any { (k, r) -> k == t && r.right > 0f && r.left < screen().right && r.center.y in 0f..statusBar() } || t in underHeader
 
     /** A short drag down, bringing back what the last swipe up left under the status bar. */
     private fun nudgeDown() {

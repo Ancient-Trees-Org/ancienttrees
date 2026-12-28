@@ -165,6 +165,17 @@ def test_the_old_map_is_gone_before_the_next_and_a_dead_driver_ends_the_walk():
     closed = launches.split("fun waitUntilClosed()")[1].split("\nfun openApp")[0]
     assert "freeOldMaps()" in closed.split("private fun freeOldMaps")[0]
     assert "stuckInMapDriver()" in (WALKS / "ButtonWalk.kt").read_text()
+    assert "beat == asked" in (WALKS / "ButtonWalk.kt").read_text(), "a stall no interrupt frees ends the process"
+
+
+def test_a_stand_in_app_never_stays_in_front_of_the_next_walk():
+    """CI 2026-12-28: OneWindowWalk's mail app stayed open in the test package's own window
+    group, where ActivityScenario opens its helpers, and SendWaitsWalk never came back in front."""
+    manifest = (WALKS.parents[2] / "AndroidManifest.xml").read_text()
+    import re
+    for a in re.findall(r"<activity .*?/>", manifest, re.S):
+        assert 'android:taskAffinity=""' in a, a
+    assert "finish();" in (WALKS / "MailAppStandIn.java").read_text().split("onStop()")[-1]
 
 
 if __name__ == "__main__":

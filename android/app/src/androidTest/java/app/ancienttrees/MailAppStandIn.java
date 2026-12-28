@@ -13,4 +13,10 @@ public class MailAppStandIn extends Activity {
         startActivity(new Intent(Intent.ACTION_VIEW, getIntent().getData())
             .setClassName("app.ancienttrees.map", "app.ancienttrees.MainActivity"));
     }
+
+    /** Gone once something stands over it, so no later walk meets it. */
+    @Override protected void onStop() {
+        super.onStop();
+        finish();
+    }
 }

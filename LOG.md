@@ -7,6 +7,7 @@
 - The refused codes (113 on 22 phones) had a second cause, the refused digits staying in the field, fixed on main since 12-17. Both wait for build 17.
 - `tap_unanswered` on your own tree (20 on 11 phones) is a false alarm of build 16: the tap opened the tree's page, and the watch waited for a card. Main shows the card.
 - Android ends the app in the background on 155 of 581 phones (build 16), never on screen. The tab, page and chosen tree come back; build 17 holds fewer maps, so compare there.
+- The first full run on GitHub was red on three tests, none of them the app's: the new walk's stand-in mail app stayed open in front of a later walk, the button walk tapped a heart hidden behind the Feed's header, and one hung screen waited out its twenty minutes. All three mended in the tests.
 
 ## 2026-12-28 session: the weekly mail counts how often it is opened
 
