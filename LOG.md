@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 night run (second attempt): enrichment over six cities
+
+- Finished the earlier attempt's six standing enrich claims (cusop, daintree, darmstadt, dartington, dartmoor, darwin), then released them. Three gaps closed: Daintree fig has a concrete access line (prices and hours from the centre's own page), the Dartington yew has the Ancient Yew Group record (tree 401) and a September to November best time, the Darmstadt chestnut has a May best time. The other 14 gaps are recorded as dead ends for 90 days (no girth at 1.3 m found; Cusop's yew could not be told from four recorded yews; Meavy and Darwin had no usable figure). Preflight 0 problems. One verify agent, about 86k tokens.
+- READY list empty and own research paused, so no write pass. lon_001 is the reader judge's.
+
 ## 2026-12-28 reader judge: one more Demo test upload rejected
 
 - No product change. The only queued photograph (c9b30317, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It was the same Japanese shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
