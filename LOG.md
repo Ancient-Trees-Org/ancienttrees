@@ -1,9 +1,16 @@
 # LOG
 
+## 2026-12-28 reader judge: a winter photograph of the Arbour Oak in Wollaton Park
+
+- **A reader's photograph of the Arbour Oak (Nottingham, ntm_001) is in its gallery now**: the whole bare tree with its limbs spread far over the leaf litter. The reader's snow photograph that already leads the page stays in front. It shows the trunk closer and in better light.
+- Same trunk by my look: the burr on the left of the bole below the fork, the low limb sweeping left, the paling fence and pines behind. The blind look said cannot_tell: the two angles are too far apart for it to point at one feature. The photograph's position is 32 m from our pin, so nothing speaks against it. It went up under the 2026-12-20 rule.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback or tips. The 12 old `lead` rows in _sightings.json are from September and October and were left as in earlier runs. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks found nothing to fix, preflight had 0 problems and i18ncheck was clean.
+
 ## 2026-12-28 session with Hidde: the buttons on a tree page no longer drop onto the iPhone's home bar
 
 - **iPhone, in the next version:** a tree page opened from a map pin had its three buttons (Save, Take me there, Collect) 6 points above the screen's edge, over the home bar; the same page from a list has them at 40. Hidde saw it on other people's phones. The page that rises from the card now gets that room back, and scrolling ends as high too.
 - Tested on iPhone 17 Pro (iOS 26.5) and the SE (iOS 18.6, which has no home bar and did not change). New test `TreeBarStaysWalk`, also in the release check.
+
 ## 2026-12-28 session with Hidde: a photograph opens at itself on the iPhone
 
 - **Tapping or pinching a photograph on a tree's page now opens that photograph** (Hidde: "dan open die de eerste foto uit de galerij niet de exacte foto die ik klik"). On the iPhone the first opening on a page always showed number one, after swiping to another photograph; a Seasons tile went the same way. The viewer was handed the number from before the tap.
