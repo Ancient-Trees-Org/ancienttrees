@@ -37,7 +37,7 @@ final class PushWalk: XCTestCase {
         let banner = home.descendants(matching: .any)
             .matching(NSPredicate(format: "label CONTAINS 'The Athens olive'")).firstMatch
         XCTAssertTrue(banner.waitForExistence(timeout: 40), "no notification came")
-        banner.tap()
+        banner.tapWhenSettled()  // still sliding in on a large phone, the tap missed it (2026-12-28)
         XCTAssertTrue(app.wait(for: .runningForeground, timeout: 15), "the tap did not open the app")
         // Started by iOS, so without our arguments: the sign-in wall or the tree, never a crash.
         Thread.sleep(forTimeInterval: 8)
@@ -89,6 +89,45 @@ final class PushWalk: XCTestCase {
         XCTAssertFalse(yes.waitForExistence(timeout: 5), "asked over the tree page")
         back.tapWhenSettled()
         if !yes.waitForExistence(timeout: 12) { throw XCTSkip("iOS was answered on this phone before") }
+    }
+
+    /// Closed the first question, saved a tree: asked once more, over its page, and not at the
+    /// next save (Hidde, 2026-12-28). -pushfirst is an account that was never asked.
+    func testASavedTreeAsksOnceMore() throws {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushfirst", "-pushnew", "-tab=0", "-open=tree:lis_001"]
+        app.launch()
+        let yes = app.buttons["push-yes"].firstMatch, save = app.buttons["save-heart"].firstMatch
+        XCTAssertTrue(save.waitForExistence(timeout: 25), "no save button")
+        // What an earlier run on this phone saved is taken off first.
+        if save.label.hasPrefix("Saved") { save.tapWhenSettled(); Thread.sleep(forTimeInterval: 1) }
+        save.tapWhenSettled()
+        if !yes.waitForExistence(timeout: 12) { throw XCTSkip("iOS was answered on this phone before") }
+        XCTAssertTrue(app.staticTexts["Hear when somebody photographs this tree"].exists, "the general question came")
+        app.buttons["sheet-close"].firstMatch.tapWhenSettled()
+        XCTAssertTrue(yes.waitForNonExistence(timeout: 10), "the cross did not close it")
+        save.tapWhenSettled()
+        Thread.sleep(forTimeInterval: 1)
+        save.tapWhenSettled()
+        XCTAssertFalse(yes.waitForExistence(timeout: 6), "asked twice for a saved tree")
+        app.swipeFromLeftEdge()
+        XCTAssertFalse(yes.waitForExistence(timeout: 6), "the general question came after it")
+    }
+
+    /// A tree added: once "Added to your trees" is put away, the question about that tree.
+    func testABrandNewTreeAsks() throws {
+        let app = XCUIApplication()
+        app.launchArguments = base + ["-pushfirst", "-pushnew", "-collect", "-collect-describe"]
+        app.launch()
+        let send = app.buttons["draft-save"].firstMatch, done = app.buttons["saved-done"].firstMatch
+        XCTAssertTrue(send.waitForExistence(timeout: 25), "no draft page")
+        send.tapWhenSettled()
+        XCTAssertTrue(done.waitForExistence(timeout: 10), "Save did nothing")
+        let yes = app.buttons["push-yes"].firstMatch
+        XCTAssertFalse(yes.waitForExistence(timeout: 4), "two sheets at once")
+        done.tapWhenSettled()
+        if !yes.waitForExistence(timeout: 12) { throw XCTSkip("iOS was answered on this phone before") }
+        XCTAssertTrue(app.staticTexts["Hear when your tree is on the map"].exists, "the general question came")
     }
 
     /// Refused: the button says how to turn them on, and the cross closes it.

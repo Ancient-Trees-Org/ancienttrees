@@ -73,6 +73,8 @@ final class SweepFrames: XCTestCase {
         // Notifications (2026-12-17): the page in Settings and our question; -push holds the switch on.
         ("notifications", ["-tab=2", "-settings", "-notifications", "-signed-in", "-push"], nil),
         ("push-ask",     ["-tab=0", "-signed-in", "-push", "-pushask"], nil),
+        ("push-ask-saved", ["-tab=0", "-signed-in", "-push", "-push-trees", "-pushask", "-pushask=saved"], nil),
+        ("push-ask-added", ["-tab=0", "-signed-in", "-push", "-pushask", "-pushask=added"], nil),
         ("tree",         ["-tab=0", "-open=tree:ath_004"], nil),
         ("tree-nophoto", ["-tab=0", "-open=tree:vln_010"], nil),
         ("city",         ["-tab=0", "-open=city:aarhus"], nil),

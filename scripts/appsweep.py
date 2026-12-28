@@ -298,6 +298,8 @@ def screens(sub):
         # Notifications (2026-12-17): the page in Settings and our question.
         ("notifications", ["-tab=2", "-settings", "-notifications", "-signed-in", "-push", "-push-trees", "-mailbox"], 6),
         ("push-ask",      ["-tab=0", "-signed-in", "-push", "-pushask"], 6),
+        ("push-ask-saved", ["-tab=0", "-signed-in", "-push", "-push-trees", "-pushask", "-pushask=saved"], 6),
+        ("push-ask-added", ["-tab=0", "-signed-in", "-push", "-pushask", "-pushask=added"], 6),
         ("tree",          ["-tab=0", f'-open=tree:{sub["tree"]}'], 6),
         ("tree-nophoto",  ["-tab=0", f'-open=tree:{sub["tree_nophoto"]}'], 5),
         # A city opens on its map since 2026-10-17, so "city" is the map page

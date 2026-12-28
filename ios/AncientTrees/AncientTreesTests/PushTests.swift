@@ -62,6 +62,18 @@ final class PushTests: XCTestCase {
         XCTAssertFalse(Push.stillNew(nil, now: now), "an account from before waits for nothing")
     }
 
+    /// Three moments, each once; a server that does not keep them yet asks only the general one.
+    func testWhichQuestionComes() {
+        XCTAssertEqual(Push.due(ask: true, asked: [], pending: nil), .first)
+        XCTAssertEqual(Push.due(ask: true, asked: [], pending: .saved), .saved, "what was just done goes first")
+        XCTAssertEqual(Push.due(ask: false, asked: ["first"], pending: .added), .added, "closed once, asked once more")
+        XCTAssertNil(Push.due(ask: false, asked: ["first", "saved"], pending: .saved))
+        XCTAssertNil(Push.due(ask: false, asked: ["saved"], pending: nil), "after any question the general one never comes")
+        XCTAssertNil(Push.due(ask: false, asked: nil, pending: .saved))
+        XCTAssertEqual(Push.parse(["asked": ["first"]]).asked, ["first"])
+        XCTAssertNil(Push.parse([:]).asked)
+    }
+
     /// Opened for a few first: ours at 0, nobody before the server gave a number.
     func testAShareOfAccounts() {
         XCTAssertEqual(Push.parse(["bucket": 7]).bucket, 7)

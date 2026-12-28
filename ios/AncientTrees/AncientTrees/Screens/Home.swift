@@ -536,7 +536,9 @@ struct HomeView: View {
             .accessibilityLabel(String(localized: "\(rank). \(t.shownName), \(t.city)"))
             Menu {
                 Button {
-                    if account.isSignedIn { saved.toggleSaved(t.id) } else { nudge.require(.general) }
+                    guard account.isSignedIn else { nudge.require(.general); return }
+                    saved.toggleSaved(t.id)
+                    if saved.isSaved(t.id) { Push.shared.did(.saved, t.shownName, t.city) } else { Push.shared.undid(.saved) }
                 } label: {
                     saved.isSaved(t.id)
                         ? Label("Remove from Want to visit", systemImage: "bookmark.slash")

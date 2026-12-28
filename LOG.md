@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-28 session with Hidde: the notifications question comes at two better moments too (iPhone, next build)
+
+- **Whoever saves or adds a first tree is asked right then, about that tree** ("Hear when somebody photographs this tree", "Hear when your tree is on the map"), once each, also when they closed the first question. In eight languages. The question after the first tree page stays.
+- Why: from 25 to 27 December 264 people saw the one question, 195 closed it, 39 said yes, and it never came back.
+- The account keeps which question was shown (supabase/push.sql, `asked_why`). Until Hidde pastes that file the app asks once, as today.
+- Owed: the same on Android (data/android-parity.json).
+
 ## 2026-12-28 reader judge: three photographs, one new Madrid tree, one pin report
 
 - New on the site: madrid/mad_023, the Conifer by the Murillo Statue. It came in as a photograph of the Himalayan spruce (mad_014), but both looks saw a different tree: a dense column, where the spruce in our Commons photograph is open and drooping. It stands as a tree of its own with an approximate pin, the species left as conifer, the Spanish overlay entry, eight titles, and Madrid's counts moved to 23 in English and Spanish. If a source shows it is the Morinda spruce itself and our Commons photograph (geotagged about 20 m off) shows another tree, fold it into mad_014. The reader's question mail goes by itself (tree_approved).

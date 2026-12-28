@@ -66,10 +66,12 @@ struct SaveHeart: View {
             // AT ONCE, WITH UNDO (Hidde, 2026-10-10: "your suggestion sounds
             // ok"): a save you can put back is not a question.
             saved.toggleSaved(tree.id)
+            Push.shared.undid(.saved)
             navigator.snack = .init(text: String(localized: "Removed from Want to visit"), undo: .resave(tree.id))
         } else {
             saved.toggleSaved(tree.id)
             confirmAdded()
+            Push.shared.did(.saved, tree.shownName, tree.city)
         }
     }
 

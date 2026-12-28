@@ -55,6 +55,10 @@ create table if not exists public.push_settings (
   nearby_off_at timestamptz                    -- when "Tree suggestions" was last switched off (the brake, push_learn.py)
 );
 alter table public.push_settings add column if not exists nearby_off_at timestamptz;
+-- At which moments our question was shown, each at most once: first (after a first tree
+-- page), saved, added (Hidde, 2026-12-28, "ja en eventueel een derde kans"). Who was asked
+-- before this column keeps asked_at, so the general question never comes twice.
+alter table public.push_settings add column if not exists asked_why text[] not null default '{}';
 
 -- How many of each message went out, never to whom: no account, no phone. Beside
 -- the taps the app reports it says which ones are opened (scripts/push_report.py;
@@ -123,6 +127,7 @@ as $$
     'saved_photo', coalesce(s.saved_photo, true),
     'nearby', coalesce(s.nearby, true),
     'ask', s.asked_at is null,
+    'asked', to_json(coalesce(s.asked_why, '{}'::text[])),
     -- Opened for a few first (Hidde, 2026-12-21): the account's own number, 0 to 99,
     -- always the same; the app compares it with push_share (data/app-switches.json).
     -- -1: ours (the sha1 of data/our-accounts.json), so a share of 0 is us alone.
@@ -138,8 +143,10 @@ as $$
   where me.id is not null
 $$;
 
--- Our question was on screen: never again by itself, on any phone.
-create or replace function public.push_asked()
+-- Our question was on screen: never again for the same reason, on any phone. A build
+-- from before 2026-12-28 sends no reason, which is the general question.
+drop function if exists public.push_asked();
+create or replace function public.push_asked(p_why text default 'first')
 returns void
 language plpgsql
 security definer
@@ -147,8 +154,12 @@ set search_path = public
 as $$
 begin
   if auth.uid() is null then raise exception 'not signed in'; end if;
-  insert into public.push_settings (user_id, asked_at) values (auth.uid(), now())
-  on conflict (user_id) do update set asked_at = coalesce(push_settings.asked_at, now());
+  if p_why is null or p_why not in ('first', 'saved', 'added') then raise exception 'unknown moment'; end if;
+  insert into public.push_settings (user_id, asked_at, asked_why) values (auth.uid(), now(), array[p_why])
+  on conflict (user_id) do update set
+    asked_at = coalesce(push_settings.asked_at, now()),
+    asked_why = case when p_why = any(push_settings.asked_why) then push_settings.asked_why
+                     else push_settings.asked_why || p_why end;
 end
 $$;
 
@@ -272,13 +283,13 @@ create trigger push_tokens_gone after delete on public.push_tokens
 revoke all on function public.forget_push_place() from public, anon, authenticated;
 
 revoke all on function public.push_state() from public, anon;
-revoke all on function public.push_asked() from public, anon;
+revoke all on function public.push_asked(text) from public, anon;
 revoke all on function public.set_push(boolean, boolean, boolean, boolean, boolean, boolean) from public, anon;
 revoke all on function public.register_push(text, text, text, text) from public, anon;
 revoke all on function public.set_push_place(double precision, double precision) from public, anon;
 revoke all on function public.unregister_push(text) from public;
 grant execute on function public.push_state() to authenticated;
-grant execute on function public.push_asked() to authenticated;
+grant execute on function public.push_asked(text) to authenticated;
 grant execute on function public.set_push(boolean, boolean, boolean, boolean, boolean, boolean) to authenticated;
 grant execute on function public.register_push(text, text, text, text) to authenticated;
 grant execute on function public.set_push_place(double precision, double precision) to authenticated;
