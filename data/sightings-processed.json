@@ -14694,12 +14694,6 @@
    "extras": 0,
    "pin_checked": "2026-12-28"
   },
-  "51fe7a9a-4d70-4616-b0f8-11fc98344f83": {
-   "outcome": "held",
-   "date": "2026-12-28",
-   "tree_id": "per_005",
-   "reason": "A dark-barked, many-limbed eucalypt with a full live crown, seen from below; ours is a single pale trunk with a dead top. Both looks see two different trees."
-  },
   "7ec636b4-0c1a-49af-b864-3f93630c6d02": {
    "outcome": "added",
    "date": "2026-12-28",
@@ -14745,6 +14739,18 @@
   "52ceb8b6-3376-431c-9e8f-bfc3e33ab508": {
    "outcome": "published",
    "date": "2026-12-28"
+  },
+  "51fe7a9a-4d70-4616-b0f8-11fc98344f83": {
+   "outcome": "added",
+   "date": "2026-12-28",
+   "tree_id": "per_005",
+   "city_slug": "perth",
+   "file": "per_005-the-old-jarrah-tree-51fe7a9a.jpg",
+   "reason": "The Old Jarrah from the other side, looking up: the living dark-barked half of the tree with its long level limb, the bleached dead trunk close behind it and the bare dead branches low on the left. An earlier look read it as a neighbour; the wide view across the car park shows the living half and th",
+   "lat": -32.1543193,
+   "lon": 116.0166961,
+   "extras": 0,
+   "pin_checked": "2026-12-28"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

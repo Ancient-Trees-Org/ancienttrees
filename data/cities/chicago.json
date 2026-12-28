@@ -5,7 +5,7 @@
   "oldest_tree_id": "chi_003",
   "intro": "Chicago is a young city on old prairie, and its oldest trees are the prairie's survivors: bur oaks that stood here before the city had a name. One shaded the Midway while the 1893 World's Fair rose around it, and a Norwood Park savanna remnant may be older than the United States. The county's forest preserves hold ranked champions: a sycamore and a cottonwood both 41.5 metres tall, a walnut with a 31-metre crown, oaks of seven kinds. The famous zoo oak fell in 2023. Nearly all of them are free; the two golf-course champions generally need a green fee.",
   "meta_description": "Chicago's remarkable trees: prairie bur oaks older than the city, and Cook County's forest preserve champions, from 40-metre cottonwoods to white oaks.",
-  "question_meta": "Chicago's oldest trees are the bur oaks of Union Ridge Cemetery, estimated at 325 to 375 years. Their story, and 37 more remarkable trees.",
+  "question_meta": "Chicago's oldest trees are the bur oaks of Union Ridge Cemetery, estimated at 325 to 375 years. Their story, and 39 more remarkable trees.",
   "question_answer": "Chicago's oldest known trees are the bur oaks of the Union Ridge Cemetery savanna in Norwood Park, estimated by one expert survey at 325 to 375 years, older than the United States. The most storied is the bur oak on the Midway Plaisance in Hyde Park, which stood before the 1893 World's Fair was laid out around it.",
   "question_context": "Chicago's relationship with old trees is mostly a story of what the prairie kept. The city itself is young, incorporated in 1837, and it burned in 1871, so almost nothing planted stands out for age. What survives is what was already here: bur oaks, the prairie's fire-resistant veterans, in the few corners the city never quite got around to flattening. The best known of them, the bur oak at Lincoln Park Zoo that generations called Chicago's oldest tree, was cut down in May 2023 after it died, which quietly promoted the others. The Midway oak in Hyde Park carries a genuine dispute, one university account says it was planted for the 1893 fair, others say the fair was built around it, and its page gives both versions. The Union Ridge savanna's ages rest on girth, and the estimates disagree, which its page says. That honesty matters here more than in most cities, because the register Illinois keeps for its champion trees records size, not age, and so does the county's own; a champion is not automatically ancient.",
   "faq": [
@@ -220,40 +220,21 @@
           "season_seen": "bare"
         },
         {
-          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x5.jpg",
+          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x7.jpg",
           "license": "Provided by Union Ridge Cemetery by mail, with permission",
           "source": "mail",
           "attribution": null,
           "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
-          "note": "Shared by the same trustee as a Google Drive link in his mail of 2026-12-10 (IMG_1280.jpeg, taken 2026-11-30, no GPS in the file); downloaded by Hidde on 2026-12-27. Looked at before approval: a bare bur oak with very low, wide limbs reaching out over clipped yews and gravestones, the road behind, late afternoon, blue sky. Which of the nine old oaks this is, he has not said. Not an open licence: ask before reuse elsewhere.",
+          "width": 932,
+          "height": 1081,
+          "season_seen": "green",
+          "note": "IMG_1250, shared by the same trustee as a Google Drive link on 2026-12-10; held until he said on 2026-12-28 that he takes all the pictures himself. Looked at before approval: one of the savanna's oaks in full leaf, seen under the limbs of two others, gravestones and mown grass, daylight, colour. Not an open licence: ask before reuse elsewhere.",
           "permission": {
-            "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
-            "date": "2026-12-10",
+            "words": "I'd still love to give the ol' girl a page of her own. [...] could you attach it to a reply? (our mail, 2026-12-27) / I'm going to try sending you pictures [...] So this is the ol' girl, The Queen. [...] yes I do take all the pictures myself. (his mail, 2026-12-28)",
+            "date": "2026-12-28",
             "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
-            "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
-          },
-          "season_seen": "bare"
-        },
-        {
-          "url": "https://ancienttrees.app/photos/chi_003-the-bur-oak-savanna-of-union-ridge-cemetery-mail-x6.jpg",
-          "license": "Provided by Union Ridge Cemetery by mail, with permission",
-          "source": "mail",
-          "attribution": null,
-          "status": "approved",
-          "width": 1200,
-          "height": 1600,
-          "taken_month": 11,
-          "note": "Shared by the same trustee as a Google Drive link in his mail of 2026-12-10 (IMG_1281.jpeg, taken 2026-11-30, no GPS in the file); downloaded by Hidde on 2026-12-27, who said to put it up. Looked at before approval: the same oak as IMG_1280 (mail-x5), from closer by: the same low limbs, clipped yews, gravestone and parked cars; the whole furrowed trunk, the crown running out of the frame, daylight, colour. Probably his fourth oak (144 inches, about 298 years, \"taken from two different angles\"), read from the order of his mail and not confirmed by him. Not an open licence: ask before reuse elsewhere.",
-          "permission": {
-            "words": "Could you attach them to an email directly? Then I'd love to give the ol' girl and the marker tree pages of their own. (our mail, 2026-12-10) / I already shared the photos and am resending the last four. (his reply, 2026-12-10)",
-            "date": "2026-12-10",
-            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
-            "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
-          },
-          "season_seen": "bare"
+            "maker": "the sender: he takes all the pictures himself (his mail of 2026-12-28)"
+          }
         }
       ]
     },
@@ -2251,6 +2232,116 @@
             "date": "2026-12-10",
             "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
             "maker": "the sender: the cemetery trustee who wrote to us took them himself (\"the last picture I took\", his mail of 2026-12-09)"
+          },
+          "season_seen": "green"
+        }
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-09"
+      }
+    },
+    {
+      "id": "chi_066",
+      "name": "The Queen of Union Ridge",
+      "species": "Bur Oak (Quercus macrocarpa)",
+      "age_estimate": "about 331 years by the cemetery's girth measurement; expert guesses run from about 200 to 375",
+      "age_min": 300,
+      "age_max": 375,
+      "age_basis": "derived",
+      "girth_cm": 406,
+      "location": {
+        "address": "Union Ridge Cemetery, 6700 W Higgins Ave, Chicago, IL 60656",
+        "latitude": 41.981981,
+        "longitude": -87.79535,
+        "neighbourhood": "Norwood Park"
+      },
+      "story": "A 2016 news story asked whether this bur oak is the oldest tree in Chicago. The people who look after Union Ridge Cemetery call her the Queen, or simply the ol' girl. She measures 160 inches (4.06 m) round, more than any other oak here, and by that girth they put her at about 331 years. That would make her more than a century older than the city.\n\nNobody has counted her rings, and the experts disagree. In that same story one put the oldest oak here at 325 to 375 years, while Ed Hedborn of the Morton Arboretum thought the trees were closer to 200. She was already standing when the cemetery took its first burial in 1841, and eight more oaks over 200 years old stand around her in the original section.",
+      "how_to_recognise": "You can recognise her by her low, very wide crown: the trunk forks a few metres up and one long limb runs out almost level. She stands near the fence and the road, between clipped yews.",
+      "verified_sources": [
+        "Union Ridge Cemetery, measurements by one of its trustees, sent to Ancient Trees by mail on 2026-12-09, and the tree pointed out in his photographs on 2026-12-28",
+        "https://www.dnainfo.com/chicago/20160829/norwood-park/is-chicagos-oldest-tree-rooted-citys-oldest-operating-cemetery/"
+      ],
+      "access": "Free, cemetery grounds open to visitors during posted hours",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "GPS in the trustee's photograph",
+        "date": "2026-12-28",
+        "note": "GPS of his photograph taken right beside the trunk on 2026-06-27, accuracy about 8 m."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-28 session: the trustee's mail of 2026-12-09 names 'the first oak in the album' the queen of them all, the ol' girl to him, 160 inches round, about 331 years, and says the 2016 DNAinfo article is about this tree. On 2026-12-28 he sent four photographs of her. Two are the frames we had as IMG_1280 and IMG_1281 on chi_003 and had guessed to be his fourth oak (144 inches); his word settles it, and they moved here. He reads the article as a Morton arborist calling her Chicago's oldest; the article has Hedborn at 'closer to 200', so that is not on the page.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/chi_066-the-queen-of-union-ridge.jpg",
+        "license": "Provided by Union Ridge Cemetery by mail, with permission",
+        "source": "mail",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 11,
+        "note": "Shared by the same trustee as a Google Drive link in his mail of 2026-12-10 (IMG_1280.jpeg, taken 2026-11-30, no GPS in the file); downloaded by Hidde on 2026-12-27. Looked at before approval: a bare bur oak with very low, wide limbs reaching out over clipped yews and gravestones, the road behind, late afternoon, blue sky. Not an open licence: ask before reuse elsewhere. On 2026-12-28 he sent the same picture and named the tree: the ol' girl, The Queen.",
+        "permission": {
+          "words": "I'd still love to give the ol' girl a page of her own. [...] could you attach it to a reply? (our mail, 2026-12-27) / I'm going to try sending you pictures [...] So this is the ol' girl, The Queen. [...] yes I do take all the pictures myself. (his mail, 2026-12-28)",
+          "date": "2026-12-28",
+          "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+          "maker": "the sender: he takes all the pictures himself (his mail of 2026-12-28)"
+        },
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/chi_066-the-queen-of-union-ridge-x2.jpg",
+          "license": "Provided by Union Ridge Cemetery by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 11,
+          "note": "Shared by the same trustee as a Google Drive link in his mail of 2026-12-10 (IMG_1281.jpeg, taken 2026-11-30, no GPS in the file); downloaded by Hidde on 2026-12-27, who said to put it up. Looked at before approval: the same oak as IMG_1280 (mail-x5), from closer by: the same low limbs, clipped yews, gravestone and parked cars; the whole furrowed trunk, the crown running out of the frame, daylight, colour. Not an open licence: ask before reuse elsewhere. On 2026-12-28 he sent the same picture and named the tree: the ol' girl, The Queen.",
+          "permission": {
+            "words": "I'd still love to give the ol' girl a page of her own. [...] could you attach it to a reply? (our mail, 2026-12-27) / I'm going to try sending you pictures [...] So this is the ol' girl, The Queen. [...] yes I do take all the pictures myself. (his mail, 2026-12-28)",
+            "date": "2026-12-28",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender: he takes all the pictures himself (his mail of 2026-12-28)"
+          },
+          "season_seen": "bare"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/chi_066-the-queen-of-union-ridge-x3.jpg",
+          "license": "Provided by Union Ridge Cemetery by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 480,
+          "height": 640,
+          "taken_month": 9,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Sent by mail by the same trustee on 2026-12-28 (taken 2025-09-14, no GPS in the file), as The Queen. Looked at before approval: the whole oak in full leaf between clipped yews and gravestones, blue sky, daylight, colour. The same trunk as the lead by its low fork and the long level limb to the right; a blind look agreed. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "I'd still love to give the ol' girl a page of her own. [...] could you attach it to a reply? (our mail, 2026-12-27) / I'm going to try sending you pictures [...] So this is the ol' girl, The Queen. [...] yes I do take all the pictures myself. (his mail, 2026-12-28)",
+            "date": "2026-12-28",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender: he takes all the pictures himself (his mail of 2026-12-28)"
+          },
+          "season_seen": "green"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/chi_066-the-queen-of-union-ridge-x4.jpg",
+          "license": "Provided by Union Ridge Cemetery by mail, with permission",
+          "source": "mail",
+          "attribution": null,
+          "status": "approved",
+          "width": 480,
+          "height": 640,
+          "taken_month": 6,
+          "taken_month_basis": "the photograph's own date",
+          "note": "Sent by mail by the same trustee on 2026-12-28 (taken 2026-06-27, GPS 41.98198, -87.79535), as The Queen. Looked at before approval: the whole furrowed trunk from close by, its low fork and the underside of the crown in leaf, mown grass, daylight, colour. The same trunk as the lead by its low fork and the long level limb to the right; a blind look agreed. Not an open licence: ask before reuse elsewhere.",
+          "permission": {
+            "words": "I'd still love to give the ol' girl a page of her own. [...] could you attach it to a reply? (our mail, 2026-12-27) / I'm going to try sending you pictures [...] So this is the ol' girl, The Queen. [...] yes I do take all the pictures myself. (his mail, 2026-12-28)",
+            "date": "2026-12-28",
+            "basis": "photos sent in answer to our own ask for photos (Hidde, 2026-11-29)",
+            "maker": "the sender: he takes all the pictures himself (his mail of 2026-12-28)"
           },
           "season_seen": "green"
         }

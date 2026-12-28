@@ -1269,10 +1269,7 @@
    "location_precision": "approximate",
    "girth_cm": 406,
    "age_note": "about 331 years by the cemetery's girth measurement (160 inches)",
-   "status": "waiting: which trunk is the ol' girl. Asked in our mail of 2026-12-27 (IMG_1279 by the fence, or IMG_1280 with the low, wide branches). IMG_1279, 1280 and 1281 are in chi_003's gallery since 2026-12-27. IMG_1280 and 1281 are the same oak from two distances, so probably his fourth (144 inches, about 298 years, \"taken from two different angles\"), not the ol' girl; he has not confirmed it. When he does, that oak can have its own page too. IMG_1250 is held until he says whether he took it (asked the same day)",
-   "pending_photos": [
-    {"file": "out/mail-photos/unionridgecemetery/drive/IMG_1250.bin", "why": "possibly not his (screenshot or video still); ask", "since": "2026-12-11"}
-   ],
+   "status": "delivered chi_066 (2026-12-28, the trustee's mailed photographs)",
    "sources": [
     "Union Ridge Cemetery, measurements by one of its trustees, sent to Ancient Trees by mail on 2026-12-10",
     "https://www.dnainfo.com/chicago/20160829/norwood-park/is-chicagos-oldest-tree-rooted-citys-oldest-operating-cemetery/"

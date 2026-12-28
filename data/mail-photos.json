@@ -20,6 +20,11 @@
    "outcome": "declined",
    "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
+  "062f2ffb34e7ea1c": {
+   "date": "2026-12-28",
+   "outcome": "live",
+   "tree": "chicago/chi_066"
+  },
   "089a94450bf93b09": {
    "date": "2026-12-11",
    "outcome": "declined",
@@ -245,6 +250,11 @@
    "outcome": "declined",
    "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
   },
+  "6fc9fd67a81b7b7e": {
+   "date": "2026-12-28",
+   "outcome": "live",
+   "tree": "chicago/chi_066"
+  },
   "712e4c6620a1cdb5": {
    "date": "2026-12-11",
    "outcome": "declined",
@@ -284,6 +294,11 @@
    "date": "2026-12-26",
    "outcome": "declined",
    "why": "not a photo: Google's sign-in page saved in its place; the photo itself is tracked under its Drive link"
+  },
+  "887e69a61fb60ccb": {
+   "date": "2026-12-28",
+   "outcome": "live",
+   "tree": "chicago/chi_066"
   },
   "89d6b91223f1bd6c": {
    "date": "2026-12-18",
@@ -380,6 +395,11 @@
    "outcome": "declined",
    "why": "scan of the magazine page that carries the item about Ancient Trees, not a tree photo"
   },
+  "ad92159b9d33f54e": {
+   "date": "2026-12-28",
+   "outcome": "live",
+   "tree": "chicago/chi_066"
+  },
   "b844d8a342583da2": {
    "date": "2026-12-11",
    "outcome": "live",
@@ -462,8 +482,8 @@
   },
   "dfe4ac290f966c77": {
    "date": "2026-12-28",
-   "outcome": "waiting",
-   "why": "he answered yes 2026-12-28 (mail reply 3212: takes all the pictures himself); a Mac session puts IMG_1250 up"
+   "outcome": "live",
+   "tree": "chicago/chi_003"
   },
   "dffe59707f40d4cd": {
    "date": "2026-12-11",
@@ -507,8 +527,8 @@
   },
   "url-11272dc353d5aeca": {
    "date": "2026-12-28",
-   "outcome": "waiting",
-   "why": "he answered yes 2026-12-28 (mail reply 3212: takes all the pictures himself); a Mac session puts IMG_1250 up"
+   "outcome": "live",
+   "tree": "chicago/chi_003"
   },
   "url-4485a6f1d8ba2d78": {
    "date": "2026-12-11",

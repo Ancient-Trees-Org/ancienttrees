@@ -17,6 +17,10 @@
 ## 2026-12-28 night run (second attempt): nothing to do on the ladder
 
 - Shipped no trees. Checked and found: no claims standing, no READY leads, health.py clear (no BLOCKER), reader backlog empty, recognise --stuck empty, pagegaps only species pages (under the Google cut, so not worth writing). Own research is paused, so no verify pass. 473 trees await a writer but none are READY.
+## 2026-12-28 session with Hidde: The Queen of Union Ridge live in Chicago, and the Old Jarrah gets back a photograph we had held
+
+- New tree chicago/chi_066, The Queen of Union Ridge, the biggest bur oak of Union Ridge Cemetery: 160 inches (4.06 m) round, about 331 years by the cemetery's own girth reckoning. The trustee, our Chicago ambassador, sent four photographs and pointed her out. Two were frames we already had on the savanna's page (chi_003) and had guessed to be another oak; they moved here. The pin is the GPS of the photograph beside her trunk. IMG_1250, held until we knew who took it, is in the savanna's gallery now.
+- perth/per_005 The Old Jarrah Tree: the photograph held as "not_special, the ordinary eucalypt beside it" is the Old Jarrah itself from the other side. Hidde asked why it was not special. The wide view across the car park shows the living dark half, its long level limb and the bleached dead trunk as one tree. One blind look agreed, a second could not tell, nothing speaks against it, so it is in the gallery.
 
 ## 2026-12-28 session with Hidde: the web error on the quality line was not ours
 

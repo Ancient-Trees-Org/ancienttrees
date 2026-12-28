@@ -34,8 +34,8 @@
     "score": null,
     "note": "nothing measurable about Jarrah (Eucalyptus marginata)"
    },
-   "verdict": "hold",
-   "reason": "other_tree: a dark-barked full-crowned eucalypt, not the pale dead-topped jarrah; both looks agree. Filed as a lead.",
+   "verdict": "strip",
+   "reason": "Looked at again on Hidde's question (2026-12-28): the Old Jarrah itself from the other side, now in its gallery. Before: other_tree: a dark-barked full-crowned eucalypt, not the pale dead-topped jarrah; both looks agree. Filed as a lead.",
    "hidde": null,
    "agreed": null
   },
@@ -121,10 +121,10 @@
    ],
    "register": null,
    "measure": null,
-   "verdict": "hold",
-   "reason": "not_special: the ordinary eucalypt growing beside the Old Jarrah in the same carpark bed, photographed up into its crown on the same visit.",
-   "hidde": null,
-   "agreed": null,
+   "verdict": "strip",
+   "reason": "Looked at again on Hidde's question (2026-12-28): the Old Jarrah itself from the other side, now in its gallery. Before: not_special: the ordinary eucalypt growing beside the Old Jarrah in the same carpark bed, photographed up into its crown on the same visit.",
+   "hidde": "hoezo niet speciaal, is die niet oud denk je",
+   "agreed": false,
    "shown": [
     "2026-12-28"
    ]
