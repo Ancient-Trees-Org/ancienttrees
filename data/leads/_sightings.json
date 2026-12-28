@@ -26039,6 +26039,33 @@
    "seen": "2026-12-28",
    "judged": "2026-12-28",
    "published_as": "dunsfold/dnf_002"
+  },
+  {
+   "sighting_id": "tip-3238",
+   "user_id": "p_582b5f9fd57bec439d07e6e1",
+   "mine": false,
+   "name": "California Pepper Tree",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "One of the town's Heritage Trees",
+   "latitude": null,
+   "longitude": null,
+   "location_kind": null,
+   "near": "Petaluma",
+   "taken_month": null,
+   "photo": "p_582b5f9fd57bec439d07e6e1/92995d3b-9159-45dc-95bf-142709aab0bc.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": null,
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-28"
   }
  ]
 }
