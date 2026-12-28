@@ -95,6 +95,11 @@
    "outcome": "live",
    "tree": "edinburgh/edi_003"
   },
+  "3142080221df46dc": {
+   "date": "2026-12-28",
+   "outcome": "declined",
+   "why": "A screenshot of the Wikipedia photo of per_005, not the sender's own; CC BY 2.5, which we do not use"
+  },
   "31d463276f1d01e1": {
    "date": "2026-12-14",
    "outcome": "declined",
@@ -429,6 +434,11 @@
    "date": "2026-12-11",
    "outcome": "declined",
    "why": "logo or icon in an e-mail signature, not a photograph"
+  },
+  "cfd04f6d686ab49f": {
+   "date": "2026-12-28",
+   "outcome": "declined",
+   "why": "A Google Maps screenshot marking where per_005 stands; used to confirm the pin, never shown"
   },
   "d808c56331b83525": {
    "date": "2026-12-11",

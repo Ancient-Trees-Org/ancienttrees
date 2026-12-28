@@ -14656,6 +14656,31 @@
    "lon": -73.9625,
    "extras": 0,
    "pin_checked": "2026-12-27"
+  },
+  "a09c3efc-58ce-4e75-ba04-c924a1461279": {
+   "outcome": "published",
+   "date": "2026-12-27",
+   "tree_id": "agu_001",
+   "city_slug": "aguilas",
+   "pin_checked": "2026-12-27"
+  },
+  "d6eca36e-0889-4030-8183-b28fc1c0cc9c": {
+   "outcome": "rejected",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account's 'Demo' upload, the same Japanese shrine camphor picture as before, sent for the Totteridge Yew from the test phone's Amsterdam point. Test data, not this yew."
+  },
+  "72b64966-1222-465d-ba44-7d34d123ae33": {
+   "outcome": "rejected",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account's 'Demo' upload again, the same Japanese shrine camphor picture, sent for the Totteridge Yew from the test phone's Amsterdam point. Test data, not this yew."
+  },
+  "5830620a-2854-4da6-a0c5-00a1c2bbeb5a": {
+   "outcome": "rejected",
+   "date": "2026-12-27",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account's 'Demo' upload again, the same Japanese shrine camphor picture, sent for the Totteridge Yew from the test phone's Amsterdam point. Test data, not this yew."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

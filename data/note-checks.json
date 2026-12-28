@@ -1563,6 +1563,20 @@
    "outcome": "holds",
    "what": "already on the page: the plaque, the teahouse garden and the stream are in the story and fields",
    "closed": "2026-12-27"
+  },
+  "p_88f8610e96c63f42e1ad7375|agu_001": {
+   "tree_id": "agu_001",
+   "city": "aguilas",
+   "kinds": [
+    "species",
+    "given"
+   ],
+   "updated_at": "2026-12-27T21:46:55.674774+00:00",
+   "flagged": "2026-12-27T21:48:58",
+   "status": "closed",
+   "outcome": "fixed",
+   "what": "species matches ours; the visitor's planting year 1915 added beside the council's 1913 in age and story",
+   "closed": "2026-12-27"
   }
  }
 }

@@ -5163,6 +5163,38 @@
         "The Earpod Tree at the Liberia Crossroads"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_88f8610e96c63f42e1ad7375",
+      "place_slug": "aguilas",
+      "place_name": "Águilas",
+      "date": "2026-12-27",
+      "trees": [
+        "The Centenary Fig of Plaza de España"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_563e66eb1aa32638ed26aa65",
+      "place_slug": "brahetrolleborg",
+      "place_name": "Brahetrolleborg",
+      "date": "2026-12-28",
+      "trees": [
+        "The Nørresø Beech"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_a7aaeab75e7a1cbce6cd093a",
+      "place_slug": "santa-cruz-de-tenerife",
+      "place_name": "Santa Cruz de Tenerife",
+      "date": "2026-12-28",
+      "trees": [
+        "Moreton Bay Figs of Plaza de San Francisco",
+        "Dragon Tree of Plaza del Chicharro",
+        "Dragon Tree by the Iglesia de la Concepción"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
     }
   ],
   "requested": [
