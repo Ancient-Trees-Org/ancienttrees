@@ -1203,7 +1203,7 @@ def check_notifications_say_what_is_true():
     import subprocess
     root = Path(__file__).resolve().parent.parent
     out = []
-    for t in ("test_push_send.py", "test_push_trees.py", "test_push_learn.py"):  # the last: the brake (2026-12-21)
+    for t in ("test_push_send.py", "test_push_trees.py", "test_push_learn.py", "test_heads_up_mail.py", "test_weekly_mail.py"):  # the last: the brake (2026-12-21)
         r = subprocess.run([sys.executable, str(root / "scripts" / t)], capture_output=True,
                            text=True, cwd=root, timeout=120)
         if r.returncode:
