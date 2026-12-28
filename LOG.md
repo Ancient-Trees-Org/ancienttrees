@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 reader judge: another Demo test upload for the Totteridge Yew rejected
+
+- No product change. The only queued photograph (d1aef3a9, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account: the same Japanese shrine camphor picture, sent from the test phone's Amsterdam point. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
+- Nothing else was waiting: no copyright notices, reports, note checks, reader edits, feedback, tips or mailed words. `reader_backlog.py --unjudged` was 0 at the start and the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck: clean.
+
 ## 2026-12-28 night run, fourth attempt: housekeeping only
 
 - No product change. Pulled, no claims standing, `leads.py --ready` 0, health.py rung 2 clear (one orange web error type, not rung 2). Deleted the bos_046 entry from data/research/boston-common-verified.json: the tree was removed in July 2026 and its record sits in data/leads/boston.json, so `passcheck.py --pending` no longer offers it. What is left is Taiwan and wxf_001 (pin in Bunclody, needs a verify pass, own research paused). Shipped 0 trees; nothing broken.

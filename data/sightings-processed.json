@@ -14735,6 +14735,12 @@
    "lon": 116.0169217,
    "extras": 0,
    "pin_checked": "2026-12-28"
+  },
+  "d1aef3a9-4dc4-4cf5-b544-0cf2c264d292": {
+   "outcome": "rejected",
+   "date": "2026-12-28",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account's 'Demo' upload again, the same Japanese shrine camphor picture, sent for the Totteridge Yew from the test phone's Amsterdam point. Test data, not this yew."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
