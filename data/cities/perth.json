@@ -275,8 +275,8 @@
       "girth_cm": null,
       "location": {
         "address": "Corner of Third Road and Church Avenue (near 206 Jull St), Armadale",
-        "latitude": -32.15453,
-        "longitude": 116.016143,
+        "latitude": -32.154071,
+        "longitude": 116.016181,
         "neighbourhood": "Armadale"
       },
       "verified_sources": [
@@ -284,9 +284,9 @@
         "https://www.mediastatements.wa.gov.au/Pages/Gallop/2003/02/State-Government-heritage-lists-jarrah-tree,-Armadale.aspx",
         "https://inherit.dplh.wa.gov.au/public/inventory/details/6e3eaf7e-a3ca-4843-a21f-bad1f8e1da9e"
       ],
-      "access": "Free and outdoors, beside the public carpark on the site of the former Armadale Primary School, which the tree served from 1904 until 1987. We have not confirmed whether the ground immediately around the trunk is fenced, so treat it as a tree you can certainly see and may not be able to walk up to.",
+      "access": "Free and outdoors, beside the public carpark on the site of the former Armadale Primary School, which the tree served from 1904 until 1987. It stands in a walled bed between the parking rows, so you can see it well from the carpark but may not be able to walk up to the trunk.",
       "transport": "Armadale, on the Armadale train line. Roughly 35 to 40 minutes by train from Perth station plus a short walk, on one direct line.",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
       "story": "In 1997 vandals cut a ring through the bark of this jarrah, and that normally kills a tree. It put out new shoots along its northern side. Three quarters of the crown is dead or gone, but the tree is assessed as stable.\n\nAfter the attack, 1,147 people wrote to the state government asking for it to be protected. A conservation order came that November, and in 2003 the tree went onto the State Heritage Register, one of only three trees or groups of trees on it in all of Western Australia.\n\nThe register estimates its age at 400 to 800 years. From 1904 to 1987 it grew next to Armadale Primary School, and generations of children played under it.",
       "photo": {
@@ -304,11 +304,10 @@
         "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/6e3eaf7e-a3ca-4843-a21f-bad1f8e1da9e"
       },
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "report": "1000121",
-        "date": "2026-11-22",
-        "moved_m": 99,
-        "note": "Reader report 1000121: our pin was a rounded approximate; the reader placed it 99 m away by hand on the map. Kept approximate."
+        "kind": "OpenStreetMap node",
+        "date": "2026-12-28",
+        "moved_m": 51,
+        "note": "OSM maps this tree by name (natural=tree, Old Jarrah Tree, Armadale). An aerial view the Perth ambassador marked on 2026-12-27 shows the same walled bed in the carpark, about 3 m from the node. Replaces the hand-placed pin of reader report 1000121 (2026-11-22)."
       }
     },
     {

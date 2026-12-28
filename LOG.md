@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-28 morning package: the Old Jarrah Tree in Armadale has its exact spot
+
+- **Perth, the Old Jarrah Tree:** the pin moved 51 m to the walled bed in the carpark and is confirmed. The Perth ambassador marked the bed on an aerial view, and OpenStreetMap has the tree by name about 3 m from there. The access line says it stands in a walled bed. It is out of data/pin-doubts.json, which is empty now.
+- The photo on its Wikipedia page is CC BY 2.5, so it stays off the page (no CC 1.0 to 3.0).
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
