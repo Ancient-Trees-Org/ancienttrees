@@ -976,6 +976,11 @@
    "status": "bug",
    "what": "pin move on an own pending tree filed as a bug; the corrected pin used for the tree going live; the aerial-map wish sits under DON'T in PRODUCT_TODO.md (satellite tiles, paid provider) and is his to read"
   },
+  "3251": {
+   "date": "2026-12-28",
+   "status": "handled",
+   "what": "a no to the Glasgow ambassador question (lives elsewhere, was visiting); recorded as declined"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",

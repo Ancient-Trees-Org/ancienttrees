@@ -4365,7 +4365,11 @@
         "The Argyle Street Ash",
         "The Red Conifer by the Pond"
       ],
-      "note": "asked in the invitation; the badge waits for their yes"
+      "note": "asked in the invitation; the badge waits for their yes",
+      "closed": {
+        "date": "2026-12-28",
+        "why": "said by mail they live elsewhere and were only visiting"
+      }
     },
     {
       "user_id": "p_208e853a0292b8f518700a87",

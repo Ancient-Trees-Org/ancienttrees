@@ -15032,8 +15032,14 @@
    "reason": "wrong_subject: a test upload from our own account named 'Demo', sent from Amsterdam; it shows a huge camphor-like broadleaf on a grassy mound behind a wooden fence, not the hollow propped yew in Totteridge churchyard. Our own photos are never published."
   },
   "ded7c2f7-503b-4ff1-87d4-ecbcd4cda950": {
-   "outcome": "lead",
+   "outcome": "held",
    "date": "2026-12-28"
+  },
+  "cd6bcb17-8e9b-40ca-a005-76d1dc59dd8e": {
+   "outcome": "rejected",
+   "date": "2026-12-28",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: another Demo upload from our own UI-test account, the same Japanese shrine camphor picture sent for the Totteridge Yew from the test phone's Amsterdam point. Not the yew; test data, no lead."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

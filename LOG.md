@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-28 reader judge: two test uploads turned away, a Glasgow no recorded
+
+- No product change. Two items were waiting, and both were test data.
+- One was a "Demo" photograph sent for the Totteridge Yew (lon_001) from our own account, at the test phone's Amsterdam point. It was the same Japanese shrine camphor picture as before and was rejected as `wrong_subject`.
+- The other was a new "tree" (lead ded7c2f7): a pixel-art drawing of a house, sent from 37.4220,-122.0841, the Android emulator's default location. Held as `wrong_subject`. No mail went out for either.
+- For Hidde: the "Demo" upload arrived again after the iPhone fix reached main. An emulator now sends an upload too, so one of our app tests may still upload for real.
+- Suggested edit 1000251 on the Stanmer Churchyard Yew (Brighton) only blanked the age and girth, and gave no source or words. Both figures come from the council and the Ancient Yew Group, so it closed `holds`.
+- Mail reply 3251 was a no to the Glasgow ambassador invitation of 2026-12-20: the person lives elsewhere and was visiting. It is recorded with `--declined` and closed `handled`.
+- No copyright notices, note checks, reader edits or new notes. The backlog was empty at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean.
+
 ## 2026-12-28 session: Android build 19, not sent to Google yet
 
 - **A sign-in link no longer opens a second copy of the app when what opened it closes itself at once.** Build 17 repaired the ordinary case; the full check of build 18 went red once in 106 walks and that was this gap, made to fail every time and then fixed (OneWindow.kt, a second walk in OneWindowWalk).

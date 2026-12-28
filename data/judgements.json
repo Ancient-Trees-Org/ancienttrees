@@ -774,6 +774,31 @@
    "agreed": null
   },
   {
+   "id": "lead:ded7c2f7-503b-4ff1-87d4-ecbcd4cda950",
+   "seen": "2026-12-28",
+   "kind": "a tree we do not map",
+   "tree": "A tree I found",
+   "city": null,
+   "species": null,
+   "photo": "p_8ea62abeafbd65964b65d34d/DED7C2F7-503B-4FF1-87D4-ECBCD4CDA950.jpg",
+   "reader_note": "\n",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "hold",
+   "reason": "wrong_subject: a pixel-art drawing of a house, no tree, sent from the Android emulator's default location (test data)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:091caad4-37b6-4370-903d-7ff20fc686d2",
    "seen": "2026-12-27",
    "kind": "photo of a tree we map",

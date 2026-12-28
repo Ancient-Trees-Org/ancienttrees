@@ -26242,9 +26242,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-28"
+   "status": "held",
+   "why": "Photograph viewed 2026-12-28: a pixel-art drawing of a green house with a purple door and a yellow-green bush, no tree and no photograph. Its fix is 37.4220,-122.0841, the Android emulator's default location: test data.",
+   "seen": "2026-12-28",
+   "hold": "wrong_subject",
+   "judged": "2026-12-28"
   }
  ]
 }
