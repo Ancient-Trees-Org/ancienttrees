@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-28 night, sixth attempt: still nothing to ship
+
+- No product change. Pulled, no claims standing, `leads.py --ready` 0, health.py rung 2 clear (web error `__alhWeb` is orange only), reader inbox empty, `reader_words.py` 0 notes waiting (3 mail sentences wait for senders' yes), `recognise.py --stuck` empty, `enrich.py --next` names only cities off the kept set. The one open code-audit row (Perth count, Android) waits on Hidde's word. Shipped 0 trees; nothing broken.
+
 ## 2026-12-28 night, late attempt: nothing on the shelf
 
 - No product change. Pulled, no claims standing, `leads.py --ready` 0, own research paused. Merged bos_046 again from the research file and preflight refused it again (slug in REMOVED_TREE_SLUGS); reverted. Its entry in data/research/boston-common-verified.json keeps tempting runs: delete it. Everything else in `passcheck.py --pending` is stale or a duplicate of a live id. Shipped 0 trees; nothing broken.
