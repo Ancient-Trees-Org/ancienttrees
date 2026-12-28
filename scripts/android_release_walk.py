@@ -3,7 +3,7 @@
 
 R8 renames and strips; a class it removed wrongly shows up only when the screen
 that needs it opens. So this installs out/play/<the newest>.apk (made by
-`android_release.py --apk`), opens the app signed out, taps every tab and a
+`android_release.py --apk`), opens the app, signs in through a link as the mail carries it, taps every tab and a
 tree, and fails on a crash in logcat. Screenshots go to out/play/walk/.
 Launch arguments are read only by a debuggable build (LaunchArgs.kt), so the
 walk goes by finger, finding each control in the UI Automator tree.
@@ -11,6 +11,7 @@ walk goes by finger, finding each control in the UI Automator tree.
     python3 scripts/android_release_walk.py
 Exit 1 on a crash or a control it cannot find. Takes the emulator lock.
 """
+import os
 import pathlib
 import re
 import subprocess
@@ -18,6 +19,7 @@ import sys
 import time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import test_session  # noqa: E402
 from emulator_lock import emulator  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -57,6 +59,29 @@ def tap_text(*labels):
     return None
 
 
+def link_in():
+    """The sign-in wall stands before everything on a fresh install (2026-12-28): past it as a
+    person goes, through the mail's own link, made for our test account and never mailed or
+    printed. The app is open behind it, so this also walks OneWindow.kt on what R8 left."""
+    env = pathlib.Path.home() / ".ancienttrees-supabase.env"
+    key = os.environ.get("SUPABASE_SERVICE_KEY") or next(
+        (x.split("=", 1)[1].strip().strip('"') for x in (env.read_text().splitlines() if env.exists() else [])
+         if x.removeprefix("export ").startswith("SUPABASE_SERVICE_KEY=")), "")
+    if not key:
+        return "no SUPABASE_SERVICE_KEY, so nobody gets past the wall"
+    st, d = test_session.call("POST", "/auth/v1/admin/generate_link", key,
+                              {"type": "magiclink", "email": test_session.EMAIL})
+    if st != 200 or not isinstance(d, dict) or not d.get("hashed_token"):
+        return f"no sign-in link: {st}"
+    url = f"https://ancienttrees.app/auth?token_hash={d['hashed_token']}&type=magiclink"
+    adb("shell", f"am start -a android.intent.action.VIEW -d '{url}' {PKG}")
+    for _ in range(20):
+        time.sleep(1)
+        if 'text="Discover"' in tree():
+            return ""
+    return "the sign-in link did not open the app's tabs"
+
+
 def crashed():
     log = adb("logcat", "-d", "-b", "crash").stdout
     return [l for l in log.splitlines() if PKG in l or "FATAL EXCEPTION" in l]
@@ -79,7 +104,14 @@ def main():
         adb("shell", "pm", "grant", PKG, "android.permission.ACCESS_COARSE_LOCATION")
         adb("logcat", "-c", "-b", "all")
         adb("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-        time.sleep(12)
+        time.sleep(8)
+        if "Continue with email" in tree():
+            shot("0-wall")
+            why = link_in()
+            print("signed in through the mail's link" if not why else why)
+            if why:
+                failures.append(why)
+        time.sleep(4)
         shot("1-map")
         for i, labels in enumerate([("Discover",), ("My trees", "Profile", "You"), ("Map", "Explore")], start=2):
             hit = tap_text(*labels)
