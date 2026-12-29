@@ -6,6 +6,12 @@
 - **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
 - **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
 - **The register marks its dead trees** in a status number our file never explained. It does now.
+## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
+
+- **The Oak Avenue of Via Lame (Volta Reno) follows its reader's edited text.** Their note on the page now shows the new words. The story now says the avenue is more than two kilometres long and that a provision of 27 January 1943 first described it as an avenue of centuries-old oaks. It also says today's oaks were planted more than fifty years ago. The heritage line they no longer give is gone, and the age reads "more than 50 years, by a reader's estimate". Their Pending clears after the deploy.
+- Nothing else was waiting: no photographs in the queue, no reports, no note checks, no new notes, no feedback, no copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
+- The 12 leads in data/leads/_sightings.json that still read `lead` are all from Hidde's own account (`mine`). Those are never published by a run, so they were left as they are.
+
 ## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
 
 - **Nothing changed on the product.** Search only; no tree chosen, imported or published.
