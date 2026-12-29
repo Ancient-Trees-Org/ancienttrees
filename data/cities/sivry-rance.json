@@ -17,11 +17,11 @@
       "a": "It was 6.01 metres round when Wallonia's register last measured it, in 1993."
     }
   ],
-  "hero_tree_id": "svr_001",
-  "oldest_tree_id": "svr_001",
+  "hero_tree_id": "sfq_001",
+  "oldest_tree_id": "sfq_001",
   "trees": [
     {
-      "id": "svr_001",
+      "id": "sfq_001",
       "name": "L'Arbre des Quatre Frères",
       "species": "Sessile Oak (Quercus petraea)",
       "girth_cm": 601,
