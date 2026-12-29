@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 reader judge: a third signed tree at Stelle, and a twin-trunked red gum in Perth
+
+- **What changed in the product:** two readers' trees are live. Stelle now has three trees: a Douglas fir (sle_003) on the Waldlehrpfad Buchwedel, from the same reader as the beech and the cedar. Its trail sign reads "Douglasie 1897", the same year as the cedar's, and that sign gives its age (about 129 years). Perth has a river red gum in Brown's Lake Reserve, Bedford (per_015), which splits just above the ground into two great trunks. The reader measured it at about six metres round, and the page gives that figure as theirs. The park's name comes from OpenStreetMap.
+- Both have the phone's own GPS fix, so both pins are confirmed. Theirs are the lead photographs, and the fir's second photograph (looking up its trunk) is in the gallery. Stelle's intro, meta, question texts and FAQ now say three trees. Titles are in eight languages.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The open leads under our own account (Nara, Kyushu, Amersfoort) are `mine` and stay leads. The congratulation mails go by themselves after the deploy.
+
 ## 2026-12-29 session with Hidde: a second full read of the tree titles
 
 - **What changed in the apps:** about 1,020 tree titles corrected across the eight languages, after a second reader went through all 5,886 trees, this time place by place. Titles still in Czech, Finnish, Dutch or French are translated, a fruit or nut is a tree again (vijg, Kirsche), accents are back on Polish, Catalan and Czech names, and a park has one name within its place. Dutch still had a "kankereik".

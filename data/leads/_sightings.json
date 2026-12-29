@@ -26520,9 +26520,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: a big gum on open park lawn, its rough dark lower trunk splitting just above the ground into two stems that turn smooth and white higher up, a wide airy crown against blue sky, low evening sun, houses and palms beyond the lawn, two people far off at the left edge, daylight, colour. Live as perth/per_015 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "perth/per_015"
   },
   {
    "sighting_id": "2c73c843-7505-4de3-8781-c5cb4f552216",
@@ -26555,9 +26557,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: a straight, deeply furrowed red-brown trunk rising branchless far up among slimmer conifers and beeches in winter forest, a small wooden sign with a peaked roof on a post in front reading 'DOUGLASIE 1897', brown leaves on the ground, overcast daylight, colour. Live as stelle/sle_003 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "stelle/sle_003"
   }
  ]
 }
