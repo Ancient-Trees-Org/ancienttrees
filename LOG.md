@@ -9,6 +9,15 @@
 - **Thin**: the planes of Fužine, Ajdovščina, Ptuj and Bled rest on the official register alone, without a size or an age, and no recent proof of life. Napoleon's Oak has its story from a hikers' page only.
 - 16 leads with their reason in data/leads/_famous-slovenia.json, and the 391 trees of national importance with coordinates in data/research/slovenia-register-trees.json. Slovenia is closed again in findable.py. No press work, no mails. About 330k tokens, over the 300k planned.
 
+## 2026-12-29 session: photographs for the Singapore trees, from 5 to 13
+
+- **What changed in the product:** eight more trees in Singapore have a photograph, 13 of 34 instead of 5. The asked 17 was not reached: the open sources ran dry. New: the Terap Nasi and the Earpod Tree in Fort Canning, the Mangrove Apples of Chek Jawa, and in the Botanic Gardens the Sausage Tree, the Saga Tree, the West Indian Locust Tree, the Penaga Laut and the Marsh Pulai.
+- **How they were matched:** each beside the NParks register's own picture of that tree (looked at, never copied). Most of it came from one visitor's walk of August 2012 on Wikimedia, where every tree has its name in the title and a time; earlier sweeps missed it because those files carry no position. Least certain is the terap: matched on its side stem and on being taken three minutes before the Madras Thorn 55 metres away.
+- **Left out:** a tall tree by Corner House (33 m from the Kempas, 32 m from the Chengal Pasir, sign unreadable) and a wall of leaves that is probably the African Butter Tree. Both held in data/photo-queue.json. The Burmese Banyan has only a picture of hanging roots.
+- **For Hidde, one possible request:** the National Parks Board has a good picture of all 21 trees still without one, and its terms ask for written consent. One yes would cover them all. Nobody was written to.
+- **Still without a photograph, best known first:** the Kapok of Seah Im Road, the Banyan of Tiong Bahru Park, the Burmese Banyan, the Baobab, the Cannon Ball Tree, the Bodhi Tree of Pearl's Hill, the Tamalan of Fort Canning, the Mandela Tree, and 13 more in the Gardens.
+- Searched: Wikimedia by position, by category and by species name, and iNaturalist around every pin. Openverse (Flickr) refused us for the day and Wikimedia's text search was too busy, so those two are not exhausted.
+
 ## 2026-12-29 session: four British cities, 13 new trees in the app
 
 - **New in the app:** Birmingham from 1 to 6 trees, Leeds from 2 to 4, Liverpool from 4 to 8, Manchester from 5 to 7. Titles are in eight languages. They are app first, so no web page.

@@ -14497,7 +14497,7 @@
   "sgp_005": {
    "city": "Singapore",
    "name": "The Terap Nasi of the 14th Century Walk",
-   "checked": "2026-10-19",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -14523,6 +14523,16 @@
      "cats": "Category:CC-BY-SA-2.0 Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR Category:Singapore",
      "judged": "reject",
      "verdict": "A textile art puppet hung from a branch is the subject; no trunk, no crown, no identifiable tree."
+    },
+    {
+     "title": "File:Artocarpus elasticus Reinw. ex Blume - Bendo, Terap.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Artocarpus_elasticus_Reinw._ex_Blume_-_Bendo%2C_Terap.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Artocarpus_elasticus_Reinw._ex_Blume_-_Bendo,_Terap.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Elisa.rolle",
+     "taken": "2012-08-18",
+     "judged": "approve",
+     "verdict": "Labelled terap, taken 3 minutes before the Madras Thorn 55 m away on one walk through Fort Canning; the side stem hugging the trunk and the right limb match the NParks picture; crown fills the frame"
     }
    ]
   },
@@ -14536,9 +14546,20 @@
   "sgp_007": {
    "city": "Singapore",
    "name": "The Mangrove Apples of Chek Jawa",
-   "checked": "2026-10-19",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Singapore Pulau Ubin Chek Jawa 08.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Singapore_Pulau_Ubin_Chek_Jawa_08.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Singapore_Pulau_Ubin_Chek_Jawa_08.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Zairon",
+     "taken": "2015-11-06",
+     "judged": "approve",
+     "verdict": "The two mangrove apples in the water at high tide, outline and dipping branches the same as on the NParks picture of the pair"
+    }
+   ]
   },
   "sin_003": {
    "city": "Sintra",
@@ -29976,9 +29997,20 @@
   "sgp_010": {
    "city": "Singapore",
    "name": "The Earpod Tree of Fort Canning",
-   "checked": "2026-10-19",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Enterolobium cyclocarpum, Singapore.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Enterolobium_cyclocarpum%2C_Singapore.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Enterolobium_cyclocarpum,_Singapore.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Elisa.rolle",
+     "taken": "2012-08-18",
+     "judged": "approve",
+     "verdict": "Labelled earpod, taken at Fort Canning between the Keramat and the Battle Box on one timed walk; the long low left limbs and epiphytes match the NParks picture"
+    }
+   ]
   },
   "stg_001": {
    "city": "Strasbourg",
@@ -101298,7 +101330,7 @@
   "sgp_011": {
    "city": "Singapore",
    "name": "The Sausage Tree of the Sundial Garden",
-   "checked": "2026-10-19",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -101313,6 +101345,17 @@
      "source": "last-resort",
      "judged": "reject",
      "verdict": "Garden sculpture is the subject, no Sausage Tree"
+    },
+    {
+     "title": "iNat obs 37675068 (Kigelia africana)",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/59776390/original.jpeg",
+     "url": "https://www.inaturalist.org/observations/37675068#59776390",
+     "licence": "CC BY 4.0",
+     "author": "(c) Nasser Halaweh, some rights reserved (CC BY)",
+     "source": "inaturalist",
+     "taken": "2020-01-03",
+     "judged": "approve",
+     "verdict": "Whole sausage tree on its mulch circle, shelter behind and path at left as on the NParks picture; a fruit on the second photo"
     }
    ]
   },
@@ -101604,7 +101647,7 @@
   "sgp_016": {
    "city": "Singapore",
    "name": "The Saga Tree of the Tanglin Entrance",
-   "checked": "2026-10-19",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -101631,6 +101674,16 @@
      "source": "last-resort",
      "judged": "reject",
      "verdict": "Flower bed with frangipani, no Saga tree subject"
+    },
+    {
+     "title": "File:Adenanthera pavonina, SBG.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/41/Adenanthera_pavonina%2C_SBG.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Adenanthera_pavonina,_SBG.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Elisa.rolle",
+     "taken": "2012-08-17",
+     "judged": "approve",
+     "verdict": "Labelled saga, whole tree by the frangipanis and the lamp by the road as on the NParks picture; the best daylight view of it"
     }
    ]
   },
@@ -101821,6 +101874,15 @@
      "source": "last-resort",
      "judged": "reject",
      "verdict": "Flame lily flower close-up, no tree"
+    },
+    {
+     "title": "File:Clusiaceae Pentadesma butyracea 1.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Clusiaceae_Pentadesma_butyracea_1.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Clusiaceae_Pentadesma_butyracea_1.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "NasserHalaweh",
+     "judged": "hold",
+     "verdict": "Right species in the Gardens, no position; dark wall of leaves, neither trunk nor crown to match"
     }
    ]
   },
@@ -102128,9 +102190,21 @@
   "sgp_025": {
    "city": "Singapore",
    "name": "The West Indian Locust Tree of Corner House",
-   "checked": "2026-10-19",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "iNat obs 37739415 (Hymenaea courbaril)",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/59888979/original.jpeg",
+     "url": "https://www.inaturalist.org/observations/37739415#59888979",
+     "licence": "CC BY 4.0",
+     "author": "(c) Nasser Halaweh, some rights reserved (CC BY)",
+     "source": "inaturalist",
+     "taken": "2020-01-03",
+     "judged": "approve",
+     "verdict": "Same tall bare trunk and three-way fork under an umbrella crown as on the NParks picture"
+    }
+   ]
   },
   "sgp_026": {
    "city": "Singapore",
@@ -102249,6 +102323,15 @@
      "source": "last-resort",
      "judged": "hold",
      "verdict": "viewed 960px: tall straight smooth reddish trunk, low flared base, fine small-leaflet crown, consistent with Kempas; but no plank buttresses visible, plaque unreadable, geotag 32 m with Chengal Pasir "
+    },
+    {
+     "title": "File:Singapore Botanic Gardens (132237).jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Singapore_Botanic_Gardens_%28132237%29.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Singapore_Botanic_Gardens_(132237).jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Moheen Reeyad",
+     "judged": "hold",
+     "verdict": "Same tree as Jardines 5; 33 m from the kempas and 32 m from the chengal pasir, plaque unreadable at full size, crown does not settle it"
     }
    ],
    "last_resort": "2026-09-24"
@@ -112248,9 +112331,20 @@
   "sgp_029": {
    "city": "Singapore",
    "name": "The Penaga Laut of the Botany Centre",
-   "checked": "2026-10-19",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Calophyllum inophyllum, SBG.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Calophyllum_inophyllum%2C_SBG.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Calophyllum_inophyllum,_SBG.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Elisa.rolle",
+     "taken": "2012-08-17",
+     "judged": "approve",
+     "verdict": "Labelled penaga laut, whole crown rising between the Botany Centre buildings, which were built around this tree"
+    }
+   ]
   },
   "sgp_030": {
    "city": "Singapore",
@@ -112387,7 +112481,7 @@
   "sgp_033": {
    "city": "Singapore",
    "name": "The Marsh Pulai of Lawn H",
-   "checked": "2026-09-13",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -112416,17 +112510,6 @@
     },
     {
      "title": "iNat obs 37677394 (Alstonia pneumatophora)",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/59779964/medium.jpeg",
-     "url": "https://www.inaturalist.org/observations/37677394",
-     "licence": "CC BY",
-     "author": "(c) Nasser Halaweh, some rights reserved (CC BY)",
-     "source": "inaturalist",
-     "obs_location": "1.3086367336,103.8165826368",
-     "judged": "reject",
-     "verdict": "Tall pale trunk against a blown white sky (37 percent blown, saturation 38), the tree is distant and thin in the frame"
-    },
-    {
-     "title": "iNat obs 37677394 (Alstonia pneumatophora)",
      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/59779955/medium.jpeg",
      "url": "https://www.inaturalist.org/observations/37677394",
      "licence": "CC BY",
@@ -112435,6 +112518,17 @@
      "obs_location": "1.3086367336,103.8165826368",
      "judged": "hold",
      "verdict": "Right species and almost certainly the Gardens marsh pulai (the observer notes a tree left in place when the Gardens were developed), but the observation sits about 65 metres from our pin, the crown i"
+    },
+    {
+     "title": "iNat obs 37677394 (Alstonia pneumatophora)",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/59779964/original.jpeg",
+     "url": "https://www.inaturalist.org/observations/37677394#59779964",
+     "licence": "CC BY 4.0",
+     "author": "(c) Nasser Halaweh, some rights reserved (CC BY)",
+     "source": "inaturalist",
+     "taken": "2020-01-03",
+     "judged": "approve",
+     "verdict": "Whole tree beside the jamuju; same trunk, crown and conifer as the NParks picture, so the 66 m in the observation is phone drift (accuracy 42 m)"
     }
    ]
   },

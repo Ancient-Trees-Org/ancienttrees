@@ -224,10 +224,15 @@
       "access": "Free, public park, open 24 hours",
       "transport": "8 minute walk from Fort Canning MRT station (Downtown Line)",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Artocarpus_elasticus_Reinw._ex_Blume_-_Bendo%2C_Terap.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Elisa.rolle, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 2592,
+        "height": 3872,
+        "taken_month": 8
       },
       "curation_status": "flagged",
       "notes": "Age genuinely undocumented; NParks gives only girth growth since 2001 endorsement, so age_min/age_max are left at 0 rather than guessed. Three other terap heritage trees stand nearby on the same walk and one more on Canning Rise; this entry is specifically HT 2001-12.",
@@ -300,10 +305,15 @@
       "access": "Free, public boardwalk (Chek Jawa Wetlands, 7am-7pm daily), reached via a paid bumboat to Pulau Ubin",
       "transport": "Bumboat from Changi Point Ferry Terminal to Pulau Ubin, then a 20-25 minute walk or bike ride to the Chek Jawa boardwalk",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Singapore_Pulau_Ubin_Chek_Jawa_08.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Zairon, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 4579,
+        "height": 2897,
+        "taken_month": 11
       },
       "curation_status": "flagged",
       "notes": "Age undocumented by NParks for either tree; the pair's status as 'the only two mangrove trees in the Heritage Tree Register' is NParks' own register claim about its own designated trees. Coordinates are the midpoint of the two individually-surveyed trees (HT 2007-162 and HT 2007-163), roughly 20m apart at the same named location.",
@@ -413,10 +423,15 @@
       "location_precision": "confirmed",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Enterolobium_cyclocarpum%2C_Singapore.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Elisa.rolle, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3872,
+        "height": 2592,
+        "taken_month": 8
       },
       "how_to_recognise": "You can recognise it by its dark, coiled, ear-shaped seed pods and a 5.94 metre girth trunk. It stands on the path behind the Fort Wall, between the wall and Hotel Fort Canning.",
       "official_register": {
@@ -449,10 +464,15 @@
       "access": "Free entry daily; the Gardens are open 5am to 12 midnight (only the National Orchid Garden is ticketed)",
       "transport": "Botanic Gardens MRT (Circle/Downtown lines), about 10 minute walk",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59776390/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Nasser Halaweh, via iNaturalist",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 2048,
+        "height": 1366,
+        "taken_month": 1
       },
       "curation_status": "ai_generated",
       "location_precision": "confirmed",
@@ -637,10 +657,15 @@
       "access": "Free entry daily; the Gardens are open 5am to 12 midnight (only the National Orchid Garden is ticketed)",
       "transport": "Botanic Gardens MRT (Circle/Downtown lines), about 5-10 minute walk from the Tanglin Gate",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Adenanthera_pavonina%2C_SBG.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Elisa.rolle, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3872,
+        "height": 2592,
+        "taken_month": 8
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -941,10 +966,15 @@
       "curation_status": "flagged",
       "story": "The flowers of this tree smell of sour milk and the pods stink when they are bruised, but the flesh inside is sweet. Children in the Caribbean and tropical South America, where the tree comes from, have always eaten it. It also gives a resin called copal that was used in varnish for centuries.\n\nThe West Indian locust came to Singapore in 1875, though when this one was planted is not recorded. It is 32.8 metres tall and 3.63 metres round, and has been a heritage tree since 2014.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59888979/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Nasser Halaweh, via iNaturalist",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 1
       },
       "how_to_recognise": "You can recognise it by its smooth, pinkish brown bark cracking where the big branches leave the trunk, rising 32.8 metres. It stands on the lawn near Corner House."
     },
@@ -1072,10 +1102,15 @@
       "story": "The Botany Centre was designed around this tree so that it could stay where it was. It is a penaga laut, or Alexandrian laurel, native to Singapore's coast and now endangered in the wild here. NParks says it is more than a hundred years old. The trunk is 6.9 metres round.\n\nBird's nest ferns and a large tiger orchid grow on the branches. Climbing figs grow up the trunk, and oriental pied hornbills have been seen eating from them.",
       "how_to_recognise": "You can recognise it by the fissured dark bark and the ferns and orchid growing directly on its branches. It stands on Level 1 of the Botany Centre, opposite the auditorium, in a building built around it.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Calophyllum_inophyllum%2C_SBG.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Elisa.rolle, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3872,
+        "height": 2592,
+        "taken_month": 8
       }
     },
     {
@@ -1203,13 +1238,15 @@
       "story": "This tree was here before the Botanic Gardens. It is left over from the swamp forest that stood on this ground until the Gardens were founded in 1859. NParks says it is more than 160 years old, perhaps much older.\n\nIt is a marsh pulai, six metres round and nearly 32 metres tall. The species is critically endangered in Singapore, with an estimated 15 left in the wild in the two nature reserves. In a swamp it grows roots that stick up out of the mud to breathe. This one has none, because the soil here drains well.",
       "how_to_recognise": "You can recognise it by the pagoda-shaped crown and fluted trunk, six metres round, with no breathing roots despite the species usually growing them in swamp ground. It stands on Lawn H, beside the younger Jamuju planted in 1956.",
       "photo": {
-        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59779955/medium.jpeg",
-        "license": "CC BY",
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59779964/original.jpeg",
+        "license": "CC BY 4.0",
         "attribution": "Nasser Halaweh, via iNaturalist",
-        "status": "held",
-        "note": "Right species and almost certainly the Gardens marsh pulai (the observer notes a tree left in place when the Gardens were developed), but the observation sits about 65 metres from our pin, the crown i",
-        "width": 334,
-        "height": 500
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 1
       }
     },
     {

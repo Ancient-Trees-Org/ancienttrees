@@ -17910,6 +17910,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "photo",
+      "target": "singapore",
+      "tokens": 250000,
+      "trees": 8,
+      "note": "One session, no agents, estimate. 8 of 29 missing photographs found. Commons species categories and one uploader's timed walk did it; position searches gave one."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "slovenia",
       "tokens": 330000,
