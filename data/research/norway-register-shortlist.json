@@ -1,0 +1,9038 @@
+{
+"source": "Naturbase, Miljødirektoratet, faktaark/naturtyper, naturtype D12 (large old trees)",
+"licence": "NLOD",
+"fetched": "2026-12-29",
+"note": "20,571 records nationally, 237 natural monuments besides. This is only the shortlist whose text gives a girth of 4 m or more, read by script from free text, so a number can be a sum of stems or wrong: read the fact sheet before use. public_hint means the text mentions a church, park, school, path or the like. Kind: D1207 oak, D1208 elm, D1209 ash, D1210 lime, D1213 alder. Fact sheet: https://faktaark.naturbase.no/?id=<id>",
+"entries": [
+{
+"id": "BN00106171",
+"name": "Møglestumoen",
+"kommune": "Lillesand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 1200,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00091971",
+"name": "Østre Lysedal VII",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 1000,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00111088",
+"name": "Sebjørnsrudveien 6BI",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 1000,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00091938",
+"name": "Galbyveien 232",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 1000,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00091980",
+"name": "Ødegårdsveien 1 II",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 1000,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00091975",
+"name": "Ivar Becks vei 11 II",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 1000,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00112880",
+"name": "Norderhov kirke",
+"kommune": "Ringerike",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 1000,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00120671",
+"name": "Kjellengveien 6",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 1000,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00081215",
+"name": "Hovelsrud på Helgøya, eik på tunet",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 1000,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00092048",
+"name": "Østre Lysedal VI",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 1000,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00122332",
+"name": "Vollen",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 990,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00106500",
+"name": "Mollestadeika",
+"kommune": "Birkenes",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 950,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00046860",
+"name": "Brevik, eiker",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 860,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00112975",
+"name": "Nystrand 7",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 830,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00116313",
+"name": "Buerstad nord 15",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 830,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00122346",
+"name": "Ynglingeveien park (4)",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 810,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00020817",
+"name": "Øverlandseika",
+"kommune": "Seljord",
+"kind": null,
+"value": "B",
+"girth_cm": 800,
+"surveyed": 2000,
+"public_hint": false
+},
+{
+"id": "BN00123327",
+"name": "Levermyrveien 34",
+"kommune": "Grimstad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 800,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00095898",
+"name": "Brevik på Torsnes",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 800,
+"surveyed": 2025,
+"public_hint": false
+},
+{
+"id": "BN00118236",
+"name": "Haneholmveien VIII",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 780,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00087071",
+"name": "Tomsbakken 1",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 766,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00023358",
+"name": "Grendi",
+"kommune": "Bygland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 760,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00083313",
+"name": "Vikøy, Hægrehaugen",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 760,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00107024",
+"name": "Nes, eik 6 - \"Svineeika\"",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 750,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00019583",
+"name": "Hilleråsheia, lind",
+"kommune": "Lyngdal",
+"kind": null,
+"value": "A",
+"girth_cm": 750,
+"surveyed": 2000,
+"public_hint": false
+},
+{
+"id": "BN00104400",
+"name": "Jeløy v Nes vestre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 714,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00087967",
+"name": "Storeeika på Brattestø",
+"kommune": "Sveio",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 710,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00095323",
+"name": "Korseberg - Torsnesveien 228 - Østsiden",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 710,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00094920",
+"name": "Baugsåsen",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 708,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00096544",
+"name": "Østre Heieren, NØ for - Østsiden",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 705,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00070905",
+"name": "Borgestad",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 700,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00123610",
+"name": "Libakke 3",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 700,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00070904",
+"name": "Borgestad kirke N",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 700,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00081289",
+"name": "Sanderud, eik 2",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 700,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00108032",
+"name": "Isebakke",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 700,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00110280",
+"name": "Tresvika – V for",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 700,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00070521",
+"name": "Målsnes aust, eik 11",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 695,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00126931",
+"name": "Verket sør 18",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 694,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00118247",
+"name": "Ranvikskogen 40",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 693,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00077021",
+"name": "Tveiter sør III",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 690,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00083328",
+"name": "Vikøy, Teigen, eik",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 690,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00107199",
+"name": "Tangerås, bnr. 121/3, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 685,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00103712",
+"name": "Skorrberg",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 680,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00115202",
+"name": "Lund nedre, eik 1",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 680,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00081247",
+"name": "Hoel, storeika",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 675,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00051870",
+"name": "Kvestad",
+"kommune": "Ås",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 670,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00070345",
+"name": "Vestre Oppegård, 60 m S for eikerekke",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 663,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00091230",
+"name": "Eikestå",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 660,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00083334",
+"name": "Børve, eik 2",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 660,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00087153",
+"name": "Kroks-Rom",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 660,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00070910",
+"name": "Rødborge N",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 660,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00076902",
+"name": "Den gamle mester",
+"kommune": "Krødsherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 660,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00071400",
+"name": "Tomb landbruksskole sydøst v/beiteskog",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 651,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00108642",
+"name": "Nesheim KBS49",
+"kommune": "Stavanger",
+"kind": "D1203",
+"value": "A",
+"girth_cm": 650,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00122251",
+"name": "Helmerveien 25",
+"kommune": "Bærum",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 650,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00122345",
+"name": "Ynglingeveien park (3)",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 650,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00113277",
+"name": "Prestegårdsveien 2",
+"kommune": "Drangedal",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 650,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00115025",
+"name": "Ask, eik 1",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 650,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00102952",
+"name": "Moertunet sykehjem 2",
+"kommune": "Ås",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 650,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00106864",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 647,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00112989",
+"name": "Nystrand 4",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 640,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00024940",
+"name": "Storeika, Lilleås",
+"kommune": "Ullensvang",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 640,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00117297",
+"name": "Syverudeika",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 635,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00087060",
+"name": "Saltkopp",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 630,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00094077",
+"name": "Botner",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 620,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00106591",
+"name": "Håtveit",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 620,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00076894",
+"name": "Flesaker",
+"kommune": "Øvre Eiker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 610,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00121718",
+"name": "Vågen, eik 14",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 610,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00129053",
+"name": "Uskedalsvegen 320",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 610,
+"surveyed": 2022,
+"public_hint": false
+},
+{
+"id": "BN00104426",
+"name": "Jeløy v Renneflot",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 610,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00046317",
+"name": "Slependveien 23",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 610,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00104548",
+"name": "Jeløy v Jeløy kirke",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 608,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00079970",
+"name": "Seltangen, eik 1",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 608,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00111327",
+"name": "Eik 603",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 603,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00015869",
+"name": "Måren - Flætevika",
+"kommune": "Høyanger",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2002,
+"public_hint": false
+},
+{
+"id": "BN00077027",
+"name": "Tveiter nord VII",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00007928",
+"name": "Botne kirke 3",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00088574",
+"name": "Dømmesmoen V",
+"kommune": "Grimstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00081207",
+"name": "Hoel, eik 3 på mjøsstranda øst for brygga",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 600,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00070841",
+"name": "Øvre Gunstad",
+"kommune": "Jevnaker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00099686",
+"name": "Gutuholt SV, eik",
+"kommune": "Kviteseid",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00121452",
+"name": "Klemmetsrud N",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00087192",
+"name": "Karlsvika 7",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00111328",
+"name": "Eik 5",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00087057",
+"name": "Slagen kirke 2",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00092896",
+"name": "Omnes camping SV",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00036522",
+"name": "Gutuholt NV, Gotuholteika",
+"kommune": "Kviteseid",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00081256",
+"name": "Gimse, eik 5",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 600,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00081204",
+"name": "Ekenes, eik 1 i skogkant",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 600,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00124451",
+"name": "Gamle Drammensvei 93",
+"kommune": "Bærum",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00088021",
+"name": "Årsnes, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 600,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00081214",
+"name": "Ekeberg på Helgøya, eik ved villa",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 600,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00081233",
+"name": "Hegsvoll, stor eik i hage",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 600,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00090403",
+"name": "Vestgårdskilen øst 4",
+"kommune": "Færder",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 600,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00095066",
+"name": "Brevik",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 600,
+"surveyed": 2025,
+"public_hint": false
+},
+{
+"id": "BN00097590",
+"name": "Børkevegen 20, eik",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 600,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00094883",
+"name": "Baugsåsen",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 597,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00104500",
+"name": "Melløsparken sydvest",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 596,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00120030",
+"name": "Klæstad, eik 1",
+"kommune": "Gran",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 595,
+"surveyed": 2019,
+"public_hint": true
+},
+{
+"id": "BN00104415",
+"name": "Jeløy-Adventistkirken",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 594,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00116586",
+"name": "Vollebekk/Korsegården",
+"kommune": "Ås",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 590,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00070525",
+"name": "Målsnes aust, eik 2",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 590,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00018007",
+"name": "Hof kirke",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 590,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00070870",
+"name": "Hovholt",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 590,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00124581",
+"name": "Gommerud gård III",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 590,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00087980",
+"name": "Øygard, eik 1",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 590,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00112113",
+"name": "Nordre Gipø",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 580,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00116514",
+"name": "Nordre Gullaug II",
+"kommune": "Lier",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 580,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00070924",
+"name": "Bruset 1",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 580,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00113046",
+"name": "Nystrand 5",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 580,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00115064",
+"name": "Vedaneset eik",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 580,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00071422",
+"name": "Tomb kirke",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 579,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00099909",
+"name": "Mindresunde 1",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 575,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00078000",
+"name": "Nedre Åsenvei 10",
+"kommune": "Sandefjord",
+"kind": "D1211",
+"value": "B",
+"girth_cm": 575,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00087964",
+"name": "Teigahaugen, eik 1",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 570,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00129055",
+"name": "Steinslandsvegen 17/19",
+"kommune": "Samnanger",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 570,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00126340",
+"name": "Løebakken",
+"kommune": "Risør",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 570,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00070926",
+"name": "Bruset 3",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 570,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00071612",
+"name": "Vellene ved Sæle",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 570,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00120179",
+"name": "Bolvik",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 569,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00070504",
+"name": "Hella 3",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 567,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00104458",
+"name": "Melløs sydøst",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 566,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00014932",
+"name": "Åsgard",
+"kommune": "Alver",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 565,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00106635",
+"name": "Tinholt N II, Langeland",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 560,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00120666",
+"name": "Barkåkerveien 32",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 560,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00099717",
+"name": "Buanes, eik 1",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 560,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00077998",
+"name": "Øvre Åsenvei 4b",
+"kommune": "Sandefjord",
+"kind": "D1211",
+"value": "B",
+"girth_cm": 560,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00087062",
+"name": "Sem prestegård 3",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 560,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00117776",
+"name": "Bålerud hageområde 7",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 560,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00099830",
+"name": "Buanes, eik 6",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 560,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094016",
+"name": "Botner",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 558,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00093849",
+"name": "Festeeika",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 552,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00123119",
+"name": "Natvigeika",
+"kommune": "Arendal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00115132",
+"name": "Vikastorhaugen, eik 1",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00076875",
+"name": "Nedre Mørk",
+"kommune": "Lier",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00097390",
+"name": "Slettebakksveien v nr 90 A",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 550,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00019837",
+"name": "Waltersborg nord I",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00092788",
+"name": "Hagane II",
+"kommune": "Kragerø",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 550,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00076882",
+"name": "Skalstad",
+"kommune": "Drammen",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 550,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00127736",
+"name": "Buanes, eik 11",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00066462",
+"name": "Smørvika N",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00096212",
+"name": "Brevik, Torsnes",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2025,
+"public_hint": false
+},
+{
+"id": "BN00094555",
+"name": "Telemarkslunden",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00120696",
+"name": "Kappelanveien",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00097374",
+"name": "Tveit, Varaldsøy, eik 7",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00099871",
+"name": "Statsalmen",
+"kommune": "Sogndal",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00121496",
+"name": "Grav",
+"kommune": "Asker",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00095236",
+"name": "Haugsten - Østsiden",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00122331",
+"name": "Vollveien 2",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 550,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00070528",
+"name": "Målsnes vest, eik 1",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 548,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00115135",
+"name": "Kirkhus, eik 1",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 547,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00049534",
+"name": "Mjølkeeika, Tørvik ved Bergsvatnet",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 545,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00070489",
+"name": "Skrivareiki",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 545,
+"surveyed": 2009,
+"public_hint": true
+},
+{
+"id": "BN00115103",
+"name": "Vikagjelet sørvest",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 543,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00104571",
+"name": "Jeløy v Jeløy kirke",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 543,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00071388",
+"name": "Tomb landbruksskole nord v/Tomballéen",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 543,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00107155",
+"name": "Bjånes",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 542,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00119907",
+"name": "Lunder",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 541,
+"surveyed": 2016,
+"public_hint": true
+},
+{
+"id": "BN00119852",
+"name": "Røtne",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 540,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00112193",
+"name": "Beston IV",
+"kommune": "Asker",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 540,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00087990",
+"name": "Innstranda grendahus",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 540,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00085799",
+"name": "Solbergveien 72 S",
+"kommune": "Nesodden",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 540,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00093097",
+"name": "Jomfruland fyr",
+"kommune": "Kragerø",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 540,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00119928",
+"name": "Frøyrak",
+"kommune": "Bygland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 540,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00090194",
+"name": "Ekeberg 2",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 540,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00120680",
+"name": "Anton Jenssens gate 13",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 540,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00126698",
+"name": "Fjugstad 16",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 537,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00107284",
+"name": "Storslåttkjølen, gammelt furutre",
+"kommune": "Orkland",
+"kind": "D1219",
+"value": "A",
+"girth_cm": 532,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00105825",
+"name": "Jonstengata v/ toglinje",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 531,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00110170",
+"name": "Rødåsen S",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00103140",
+"name": "Krosby",
+"kommune": "Rakkestad",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 530,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00127737",
+"name": "Buanes, eik 9",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00107037",
+"name": "Strandebarmsvegen 425, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00120675",
+"name": "Kjellengveien 16",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00080030",
+"name": "Mosserødveien 38",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00087197",
+"name": "Sem prestegård 1",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00105544",
+"name": "Svinesmarka 1",
+"kommune": "Strand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00019157",
+"name": "Sønset I",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00090328",
+"name": "Tanum kirke S",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00076860",
+"name": "Holtnes nord",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00076881",
+"name": "Andorsrud I",
+"kommune": "Drammen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00088018",
+"name": "Skuteviksdalen, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 530,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00113004",
+"name": "Nystrand 6",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00122352",
+"name": "Jernbanegata 24",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00113274",
+"name": "Breidablikkvegen 20 S",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 530,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00070529",
+"name": "Målsnes vest, eik 2",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 527,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00121763",
+"name": "Bogsnes 48, eik 1",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 525,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00097384",
+"name": "Breimvegen v nr 15 B",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 525,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00126705",
+"name": "Fjugstad 23",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 525,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00120031",
+"name": "Klæstad, eik 2",
+"kommune": "Gran",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 525,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00090395",
+"name": "Gåsøyeika",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 525,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00117429",
+"name": "Holane LA182",
+"kommune": "Sandnes",
+"kind": "D1204",
+"value": "B",
+"girth_cm": 525,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00107014",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 521,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00117312",
+"name": "Selvik Øvre 2",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00104398",
+"name": "Jeløy Kurbad",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00115391",
+"name": "Store Rød",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00097417",
+"name": "Haukås, Varaldsøy, eik 3 på bruk 172/49",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00069051",
+"name": "Ryntvet, eik",
+"kommune": "Midt-Telemark",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00090186",
+"name": "Sollieveien 4",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00088029",
+"name": "Storeklubben, eik",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00015719",
+"name": "Teigen 1 (Presterødkilen)",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00106625",
+"name": "Skjerke",
+"kommune": "Bamble",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00081219",
+"name": "Store-Ree, eik",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00120663",
+"name": "Søndre Brekke 1",
+"kommune": "Tønsberg",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 520,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00104349",
+"name": "Melløs retning Ryggeveien",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 517,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00126688",
+"name": "Fjugstad 6",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 516,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00107132",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 515,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00051862",
+"name": "Kjerringjordet",
+"kommune": "Ås",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 515,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00108822",
+"name": "Rødsåsen S",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 515,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00094754",
+"name": "Tollefsrød",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 513,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00093834",
+"name": "Telemarkslunden",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 510,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00112974",
+"name": "Hovenga øst 23",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 510,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00106814",
+"name": "Dysvik sør haustingsskog, eik 8",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 510,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00116593",
+"name": "Herumveien 18",
+"kommune": "Ås",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 509,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00079963",
+"name": "Seltangen, eik 3",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 509,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00107078",
+"name": "Tangerås, bnr. 121/13, eik 4",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 507,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00125932",
+"name": "Falkensten bruk 37",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 506,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00122347",
+"name": "Alfred Øverlands vei (1)",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 505,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00070526",
+"name": "Målsnes aust, eik 3",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 505,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00081187",
+"name": "Mølstad østre, eik 3 i jordekant",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 505,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00104440",
+"name": "Jeløy Kurbad",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 501,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00093032",
+"name": "Øverland nordre",
+"kommune": "Seljord",
+"kind": "D1203",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00081229",
+"name": "Stange sentrum, eik 2",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00077026",
+"name": "Tveiter nord VI",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00115721",
+"name": "Botnekilveien 26",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00121426",
+"name": "Stokker III",
+"kommune": "Asker",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00087147",
+"name": "Karlsvika 4",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00095988",
+"name": "Femdal gård - S for Goenveien 4 - Kråkerøy",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00091320",
+"name": "Røisland",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00115061",
+"name": "Ytrenettland, eik 5",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00106871",
+"name": "Tangerås, bnr. 121/13, eik 2",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00007871",
+"name": "Ekeberghagen I",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00099682",
+"name": "Neset, eik",
+"kommune": "Siljan",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00081231",
+"name": "Jønsberg landbruksskole, eik 2",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00090138",
+"name": "Botne kirke 2",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00036487",
+"name": "Flåm Ø",
+"kommune": "Nome",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00099699",
+"name": "Kilen, Sud-Kilen",
+"kommune": "Kviteseid",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00012467",
+"name": "Løflaten",
+"kommune": "Voss",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00081237",
+"name": "Heidmannsgate 2, eik 1 i hage",
+"kommune": "Hamar",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00076443",
+"name": "Skjørten NØ",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2000,
+"public_hint": false
+},
+{
+"id": "BN00099660",
+"name": "Kilen, ask",
+"kommune": "Kviteseid",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00128436",
+"name": "Kverndammen S II",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00091223",
+"name": "Eikestå N",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00090283",
+"name": "Skjeggestad 10",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00111333",
+"name": "Vikaneset 1",
+"kommune": "Stad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00105428",
+"name": "Mostun",
+"kommune": "Stavanger",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00070906",
+"name": "Breidablikkveien I",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00095383",
+"name": "Vikaneveien 187 - Onsøy",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00122857",
+"name": "Heggenes Ø",
+"kommune": "Seljord",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00069618",
+"name": "Signebøen",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00088605",
+"name": "Dømmesmoen III",
+"kommune": "Grimstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00106621",
+"name": "Kiste VI",
+"kommune": "Siljan",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00080367",
+"name": "Hol",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00120185",
+"name": "Søndre Vestsidaveg 568",
+"kommune": "Notodden",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00108149",
+"name": "Remmendalen",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00092047",
+"name": "Ved Åsveien 38",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00126777",
+"name": "Gunnerødbrekka sørøst 1",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00075637",
+"name": "Bakker",
+"kommune": "Indre Østfold",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2003,
+"public_hint": false
+},
+{
+"id": "BN00087979",
+"name": "Kolltveit, bnr. 96/5, eik",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 500,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00070902",
+"name": "Borgestad kirke",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00087138",
+"name": "Gullerød 3",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00101453",
+"name": "Semsveien 54",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00111101",
+"name": "Heggedalsveien 268",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00069657",
+"name": "Kjeøya - parkeringen",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2009,
+"public_hint": true
+},
+{
+"id": "BN00103645",
+"name": "Heli nordre",
+"kommune": "Indre Østfold",
+"kind": "D1209",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00119590",
+"name": "Søm",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00081254",
+"name": "Gimse, eik 3",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00104876",
+"name": "Langåsen",
+"kommune": "Strand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00081238",
+"name": "Heidmannsgate 2, eik 2 i hage",
+"kommune": "Hamar",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00128428",
+"name": "Nordre Bjørntvedt I",
+"kommune": "Skien",
+"kind": "D1212",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2022,
+"public_hint": false
+},
+{
+"id": "BN00110195",
+"name": "Nystrandveien 121",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 500,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00081288",
+"name": "Sanderud, eik 1",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 500,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00105879",
+"name": "Tasken nordre vest",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 498,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00093823",
+"name": "Dyreveien - Værne Kloster",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 498,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00106777",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 497,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00040367",
+"name": "Midtstua",
+"kommune": "Solund",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 496,
+"surveyed": 1999,
+"public_hint": false
+},
+{
+"id": "BN00107046",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 495,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00081216",
+"name": "Brokshaugen, vestre eik",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 495,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00090380",
+"name": "Lahelle I",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 495,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00104480",
+"name": "Jeløy Kurbad",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 493,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00120181",
+"name": "Bolvik S II",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 492,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00094656",
+"name": "Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 492,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00093048",
+"name": "Lille Ulefoss",
+"kommune": "Nome",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 490,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00099843",
+"name": "Løyken, eik 1",
+"kommune": "Fjaler",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 490,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00087981",
+"name": "Indre Kolltveit, eik",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 490,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00106608",
+"name": "Kiste VII",
+"kommune": "Siljan",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 490,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00099736",
+"name": "Roteneset",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 490,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00110121",
+"name": "Arenfeldts vei",
+"kommune": "Kristiansand",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 490,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00070921",
+"name": "Melfall 1",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 490,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00090162",
+"name": "Ekeberg 3",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 490,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00104466",
+"name": "Jeløy v Kjellandsvik  øvre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 487,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00105781",
+"name": "Rødstad nordøst",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 487,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00115189",
+"name": "Vaulen nordaust, eik 1",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 486,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00094792",
+"name": "Botner",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 485,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00099861",
+"name": "Gjølmunna 1",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 485,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00001567",
+"name": "Storaska Frekhaug",
+"kommune": "Alver",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 484,
+"surveyed": 2002,
+"public_hint": false
+},
+{
+"id": "BN00099930",
+"name": "Vangsnes, eik 12",
+"kommune": "Vik",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 483,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00092067",
+"name": "Erikstadveien 168",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 481,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00096767",
+"name": "Vestengaten 18 - Ø for - Østsiden",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00122819",
+"name": "Breibukta",
+"kommune": "Kragerø",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00046856",
+"name": "Skjerpe, eik",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00019960",
+"name": "Kjønnerød",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00108657",
+"name": "Nesheim LA892",
+"kommune": "Stavanger",
+"kind": "D1204",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00117758",
+"name": "Bålerud hageområde 11",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00087943",
+"name": "Litle-Linga, Hovden vest, eik 2",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 480,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00087127",
+"name": "Langerød 4",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00046861",
+"name": "Nordre Torød",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00121544",
+"name": "Kyrkjeåsen, eik 2",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00106494",
+"name": "Neset S",
+"kommune": "Birkenes",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 480,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00019827",
+"name": "Søndre Holtung 1",
+"kommune": "Tønsberg",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00106503",
+"name": "Øvre Birkeland vest II",
+"kommune": "Birkenes",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00090399",
+"name": "Herstad",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00121548",
+"name": "Kyrkjeåsen, eik 6",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 480,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00087994",
+"name": "Brennavegen, eik 6",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 480,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00107536",
+"name": "Remmen I",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 479,
+"surveyed": 2022,
+"public_hint": false
+},
+{
+"id": "BN00081139",
+"name": "Eg på Helgøya, stor eik",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 478,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00126812",
+"name": "Borrehaugene 27",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 478,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00093967",
+"name": "Støtvikdalen",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 477,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00112101",
+"name": "Frogner",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 475,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00121685",
+"name": "\"Parken\", eik 24",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 475,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00113683",
+"name": "Eikeneset 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 475,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00090304",
+"name": "Søndre Eftang",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 475,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00018012",
+"name": "Lindset",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 474,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00111336",
+"name": "Eik 473",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 473,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00119912",
+"name": "Grimstad",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 471,
+"surveyed": 2016,
+"public_hint": true
+},
+{
+"id": "BN00094132",
+"name": "Ekeby",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 471,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00094027",
+"name": "Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 471,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00122855",
+"name": "Heggenes",
+"kommune": "Seljord",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00081145",
+"name": "Mjøshagen, eik 1 på stranda",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 470,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00120711",
+"name": "Kjørholtvegen 59 SV",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00121562",
+"name": "Bogsnes 8, eik",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00121684",
+"name": "Vågen, eik 1",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00088038",
+"name": "Tørvikbygd, bnr. 87/52, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 470,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00117593",
+"name": "Løkenes 2",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00104421",
+"name": "Kambo Ungerholt vest",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00116520",
+"name": "Nordre Gullaug I",
+"kommune": "Lier",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00090322",
+"name": "Tanum kirke SØ",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 470,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00127734",
+"name": "Buanes, eik 15",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00104584",
+"name": "Risør kommunehus",
+"kommune": "Risør",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 470,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00014939",
+"name": "Vabø",
+"kommune": "Alver",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 470,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00105491",
+"name": "Dale-m22",
+"kommune": "Sandnes",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00090154",
+"name": "Fløyveien 42",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00117764",
+"name": "Bålerud hageområde 14",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00019836",
+"name": "Våleveien",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 470,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00119864",
+"name": "Kihl Østre",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00090190",
+"name": "Ekelund 7",
+"kommune": "Holmestrand",
+"kind": "D1220",
+"value": "B",
+"girth_cm": 470,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00090439",
+"name": "Vestgården 3",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 470,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00107095",
+"name": "Nes, s.f. Flatesvik",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00117756",
+"name": "Bålerud hageområde 10",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 470,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00090416",
+"name": "Vestgården 18",
+"kommune": "Færder",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 468,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00118844",
+"name": "Midtstubakken",
+"kommune": "Solund",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 467,
+"surveyed": 1999,
+"public_hint": false
+},
+{
+"id": "BN00094059",
+"name": "Baugsåsen",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 467,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00107011",
+"name": "Gravdalsvegen 342",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 467,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00126711",
+"name": "Fjugstad 29",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 467,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00014929",
+"name": "Stallane",
+"kommune": "Alver",
+"kind": "D1210",
+"value": "B",
+"girth_cm": 465,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00094474",
+"name": "Feste søndre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 465,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00110964",
+"name": "Eikeli øst",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 465,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00094766",
+"name": "Åkerholme Værne Kloster",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 465,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00107166",
+"name": "Stend",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 465,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00111338",
+"name": "Eik 465",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 465,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00115058",
+"name": "Storeikjo, Hjortås",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 464,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00104502",
+"name": "Jeløy v Reier skole",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 464,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00093818",
+"name": "Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 462,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00076759",
+"name": "Egelunden, Grim",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00112065",
+"name": "Gimleveien 3",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 460,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00046364",
+"name": "Vøyen allè I",
+"kommune": "Bærum",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00084393",
+"name": "Østre Oppegård, 200 m Ø for åkerholme",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 460,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00000967",
+"name": "Hakestad",
+"kommune": "Ulvik",
+"kind": "D1208",
+"value": "C",
+"girth_cm": 460,
+"surveyed": 2001,
+"public_hint": false
+},
+{
+"id": "BN00099903",
+"name": "Gjølmunna 4",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00090260",
+"name": "Jønne",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00076744",
+"name": "Egelunden, Grim",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00106618",
+"name": "Tinholt S, Langeland",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 460,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00087991",
+"name": "Havn gård, eik 4",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 460,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00076960",
+"name": "Nordre Østenstad IV",
+"kommune": "Asker",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 460,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00090949",
+"name": "Eikeberg søndre",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 460,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00090494",
+"name": "Falkensten 5",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 460,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00099823",
+"name": "Buanes, eik 2",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00070861",
+"name": "Bjerketvet SØ",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00104491",
+"name": "Jeløy v Kjellandsvik  nedre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00102142",
+"name": "Uvdal Alpinpark V",
+"kommune": "Nore og Uvdal",
+"kind": "D1219",
+"value": "C",
+"girth_cm": 460,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00106977",
+"name": "Nedre Rommetveit, eik",
+"kommune": "Stord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00094387",
+"name": "Roer",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00112049",
+"name": "Øvre Smidsrødvei 7 B",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 460,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00121706",
+"name": "\"Parken\", eik 3",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00122856",
+"name": "Heggenes N",
+"kommune": "Seljord",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00121672",
+"name": "Valen gard, \"Parken\"",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 460,
+"surveyed": 2019,
+"public_hint": true
+},
+{
+"id": "BN00104649",
+"name": "Risør kirkegård",
+"kommune": "Risør",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 460,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00094500",
+"name": "Lyby",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 459,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00111324",
+"name": "Eik 458",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 458,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00125790",
+"name": "Rema 1000 Lystlunden 2",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 456,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00094513",
+"name": "Balke",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 456,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00111339",
+"name": "Eik 3",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 455,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00070364",
+"name": "Oppegård kirke, ved inngang",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 455,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00115440",
+"name": "Bredvik",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 455,
+"surveyed": 2017,
+"public_hint": true
+},
+{
+"id": "BN00106990",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 455,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00121726",
+"name": "Hamrabrekko 51, eik",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 455,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00106630",
+"name": "Nyhus",
+"kommune": "Midt-Telemark",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 455,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00124110",
+"name": "Tokerudkollen III",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 455,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00104570",
+"name": "Jeløy v Jeløy kirke",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 454,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00111683",
+"name": "Sunndalen 26",
+"kommune": "Kinn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 452,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00104488",
+"name": "Melløsparken sydvest",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 451,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00046258",
+"name": "Risfjellkastet S",
+"kommune": "Bærum",
+"kind": "D1202",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2007,
+"public_hint": false
+},
+{
+"id": "BN00089080",
+"name": "Møglestu N",
+"kommune": "Lillesand",
+"kind": "D1211",
+"value": "C",
+"girth_cm": 450,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00036486",
+"name": "Ytterbødalen N",
+"kommune": "Nome",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00092060",
+"name": "Vestbyveien 24 III",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00088546",
+"name": "Bjørnetrø II",
+"kommune": "Grimstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00108613",
+"name": "Naustvik LA883",
+"kommune": "Stavanger",
+"kind": "D1204",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00128427",
+"name": "Nordre Bjørntvedt II",
+"kommune": "Skien",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2022,
+"public_hint": false
+},
+{
+"id": "BN00113001",
+"name": "Hovenga øst 14",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00126898",
+"name": "Borre golfbane 5",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00124665",
+"name": "Evjebakken 8",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00070869",
+"name": "Klepp",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00067930",
+"name": "Den største eika",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2005,
+"public_hint": false
+},
+{
+"id": "BN00076991",
+"name": "Brendsrudvannet V",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00083314",
+"name": "Aksnes, Kjerringahaug sør, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00083726",
+"name": "Kongsgård skolesenter",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00129246",
+"name": "Storgata 12",
+"kommune": "Vestby",
+"kind": "D1210",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00126779",
+"name": "Bakkenteigen sørøst",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00071618",
+"name": "Hestenesøra v/Eikenes",
+"kommune": "Gloppen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00118965",
+"name": "Bjørumsaga",
+"kommune": "Bærum",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00105977",
+"name": "Tomb landbruksskole nord v/Tomballéen",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00124088",
+"name": "Kirkerudbakken",
+"kommune": "Bærum",
+"kind": "D1215",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00071291",
+"name": "Tufte",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00051871",
+"name": "Stensrud sør 1",
+"kommune": "Ås",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00107229",
+"name": "Hellersvika eik",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00112086",
+"name": "Holmsbrekkene 85",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00117319",
+"name": "Engebukta",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00124424",
+"name": "Krokvolden bussholdeplass",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00106640",
+"name": "Bruset",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00099656",
+"name": "Ramberg N",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00117313",
+"name": "Grønli",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00122348",
+"name": "Alfred Øverlands vei (2)",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00127732",
+"name": "Buanes, eik 13",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00122350",
+"name": "Fogdeveien 5",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00092802",
+"name": "Helgetveit, eik I",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00108626",
+"name": "Nesheim KBS56",
+"kommune": "Stavanger",
+"kind": "D1203",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00024999",
+"name": "Flatråkerskogen",
+"kommune": "Tysnes",
+"kind": "D1210",
+"value": "C",
+"girth_cm": 450,
+"surveyed": 2002,
+"public_hint": false
+},
+{
+"id": "BN00115924",
+"name": "Nedre Kile/Edveien 326 – 450m V for gården",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00116524",
+"name": "Bragernes kirke",
+"kommune": "Drammen",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00070907",
+"name": "Breidablikkveien II",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00087128",
+"name": "Aker gård sørøst I",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00036330",
+"name": "Nensethveien 2",
+"kommune": "Bamble",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00087190",
+"name": "Kaptein Hoffs gate",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00112092",
+"name": "Stalsbergveien 17",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00083734",
+"name": "Odins gate",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00122576",
+"name": "Økland aust 4",
+"kommune": "Tysnes",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00124170",
+"name": "Vøyenenga",
+"kommune": "Bærum",
+"kind": "D1215",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00115046",
+"name": "Ytrenettland, eik 13",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00104580",
+"name": "Sørlandets camping III",
+"kommune": "Risør",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00069727",
+"name": "Tobru",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 450,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00092890",
+"name": "Lunde kirke N, Lunde Øvre",
+"kommune": "Nome",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00103681",
+"name": "Bøhler Vestre",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00094503",
+"name": "Gamle e verket, dilling",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 450,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00090455",
+"name": "Tangen 11",
+"kommune": "Færder",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 449,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00094033",
+"name": "Grense Carlberg - Fredheim",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 449,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00126778",
+"name": "Gunnerørdbrekka sørøst 2",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 447,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00125661",
+"name": "Lystlunden 22",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 446,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00117324",
+"name": "Sjøl østre",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 445,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00121564",
+"name": "Onarheimshaugen, eik",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 445,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00119869",
+"name": "Kihl",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 445,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00125708",
+"name": "Lystlunden 69",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 445,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00094679",
+"name": "Vesleng",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 445,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00019854",
+"name": "Haga II",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 445,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00107204",
+"name": "Lunde, gnr. 18/4, eik 1",
+"kommune": "Stord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 444,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00126719",
+"name": "Fjugstad 37",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 444,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00111335",
+"name": "Eik 444",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 444,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00105748",
+"name": "Gammelsrød søndre v/gård",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 444,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00124268",
+"name": "Veritasveien 8",
+"kommune": "Bærum",
+"kind": "D1212",
+"value": "A",
+"girth_cm": 443,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00113093",
+"name": "Hovenga øst 21",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 443,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00094287",
+"name": "Nærum",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 442,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00104575",
+"name": "Jeløy-Adventistkirken",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 442,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00107142",
+"name": "Søre Neset, bnr. 45/6, eik 1",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 442,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00093886",
+"name": "Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 441,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094583",
+"name": "Grense Værne Kloster - Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 441,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00113299",
+"name": "Holla prestegård",
+"kommune": "Nome",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2017,
+"public_hint": true
+},
+{
+"id": "BN00112998",
+"name": "Refsalen",
+"kommune": "Kragerø",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00067475",
+"name": "Grilstad 1",
+"kommune": "Trondheim - Tråante",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00088886",
+"name": "Sudistog 2",
+"kommune": "Vinje",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 440,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00097410",
+"name": "Rieber-Mohns vei v nr 3",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00081181",
+"name": "Prestgarden, eik ute på åkeren",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 440,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00124442",
+"name": "Emma Hjorth IX",
+"kommune": "Bærum",
+"kind": "D1215",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00107443",
+"name": "Buer gård",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00110162",
+"name": "Bergsbygdavegen 536",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00112080",
+"name": "Gamle Hellavei 5",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 440,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00076889",
+"name": "Øvre Eik",
+"kommune": "Drammen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00091801",
+"name": "Eika, Grini",
+"kommune": "Bærum",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00083333",
+"name": "Børve, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00106639",
+"name": "Kiste II",
+"kommune": "Siljan",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00120674",
+"name": "Nedre Kjellelia",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 440,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00070923",
+"name": "Hanes 2",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 440,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00090187",
+"name": "Gjøgri IV",
+"kommune": "Holmestrand",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 440,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00067474",
+"name": "Grilstad 2",
+"kommune": "Trondheim - Tråante",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 440,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00112682",
+"name": "Follo Folkehøgskole",
+"kommune": "Vestby",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 440,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00115198",
+"name": "Nedre Boga, eik 1",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00094364",
+"name": "Telemarkslunden",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00091326",
+"name": "Susås",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00119951",
+"name": "Hedde",
+"kommune": "Bygland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00087179",
+"name": "Langerød 5",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00080149",
+"name": "Brages vei, Kongsgård",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00113562",
+"name": "Bakke, eik",
+"kommune": "Øvre Eiker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00094090",
+"name": "Oakhill",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00090156",
+"name": "Øvre Gausenvei",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 440,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00106031",
+"name": "Tomb landbruksskole sydøst v/beiteskog",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 439,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00094031",
+"name": "Storeng",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 439,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00112686",
+"name": "Sigurd Stenes vei 4",
+"kommune": "Vestby",
+"kind": "D1210",
+"value": "C",
+"girth_cm": 439,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094421",
+"name": "Grense Værne Kloster - Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 439,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00125915",
+"name": "Falkensten bruk 20",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 438,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00099718",
+"name": "Kalhagefjellet sør 8",
+"kommune": "Høyanger",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 438,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00093928",
+"name": "Balke",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 437,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094678",
+"name": "Evje",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 437,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00124030",
+"name": "Lupinveien 1A",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 436,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00067487",
+"name": "Austråttlunden",
+"kommune": "Ørland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 436,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00125881",
+"name": "Pauliveien Åkerkant 2",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 436,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00003325",
+"name": "Svardal",
+"kommune": "Kinn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 435,
+"surveyed": 1999,
+"public_hint": false
+},
+{
+"id": "BN00104546",
+"name": "Melløsparken sydvest",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 435,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00119870",
+"name": "Kihl",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 435,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00106832",
+"name": "Smøråsvegen, ask",
+"kommune": "Bergen",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 435,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00115444",
+"name": "Golfbanen",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 435,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00103790",
+"name": "Kjos",
+"kommune": "Indre Østfold",
+"kind": "D1209",
+"value": "C",
+"girth_cm": 435,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00112722",
+"name": "Vestby kirke",
+"kommune": "Vestby",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 435,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00112038",
+"name": "Kirkeveien 189",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 435,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00092038",
+"name": "Bjørnstad III",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 434,
+"surveyed": 2102,
+"public_hint": false
+},
+{
+"id": "BN00112363",
+"name": "Nedre Eikanger, ask",
+"kommune": "Alver",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 434,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00106808",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 433,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00092040",
+"name": "Garderveien 275 I",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 433,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00104380",
+"name": "Jeløy v Helgerødgata",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 433,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00105993",
+"name": "Gammelsrød søndre syd  v/ Taskenvei",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 433,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00126699",
+"name": "Fjugstad 17",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 433,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00104452",
+"name": "Jeløy v Vårli øvre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 432,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00099491",
+"name": "Kambo, Wankel",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 432,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00099771",
+"name": "Tjugum 1",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 431,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00126807",
+"name": "Borrehaugene 22",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 431,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00079000",
+"name": "Tveit prestegård",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00113301",
+"name": "Sofies gate 1",
+"kommune": "Drangedal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00069049",
+"name": "Norsjø sag V",
+"kommune": "Midt-Telemark",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00112916",
+"name": "Glemmen sykehjem",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2016,
+"public_hint": true
+},
+{
+"id": "BN00069062",
+"name": "Gimle",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00090336",
+"name": "Skrafskjær IV",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00070517",
+"name": "Målsnes aust, eik 14",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00073380",
+"name": "Eidet ved Gillsvann",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00080144",
+"name": "Øst for Kjerkeneset",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00122242",
+"name": "Asaveien 7 l",
+"kommune": "Bærum",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00120676",
+"name": "Kjellelia sør",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00070868",
+"name": "Hvalen",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00002744",
+"name": "Brunla",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 430,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00070934",
+"name": "Hegna, Lanna, Ulefoss",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00004149",
+"name": "Rein",
+"kommune": "Indre Fosen",
+"kind": null,
+"value": "C",
+"girth_cm": 430,
+"surveyed": 2002,
+"public_hint": false
+},
+{
+"id": "BN00113078",
+"name": "Singusdal 5",
+"kommune": "Drangedal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00124443",
+"name": "Emma Hjorth VIII",
+"kommune": "Bærum",
+"kind": "D1215",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00104456",
+"name": "Jeløy v Kjellandsvik  nedre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00110179",
+"name": "Melum gård Ø",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00046855",
+"name": "Skjerpe, lind",
+"kommune": "Færder",
+"kind": "D1203",
+"value": "B",
+"girth_cm": 430,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00126770",
+"name": "Vestmannrød 4",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00117323",
+"name": "Svelvik kirke",
+"kommune": "Drammen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00094452",
+"name": "Molvik",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00124146",
+"name": "Jar bane I",
+"kommune": "Bærum",
+"kind": "D1213",
+"value": "C",
+"girth_cm": 430,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00070909",
+"name": "Rødborge",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00090174",
+"name": "Botne kirke 4",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00123228",
+"name": "Auste Moland Kirke 1",
+"kommune": "Arendal",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 430,
+"surveyed": 2017,
+"public_hint": true
+},
+{
+"id": "BN00120689",
+"name": "Søndre Holtung 2",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 430,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00125126",
+"name": "Skogen I",
+"kommune": "Bamble",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00085779",
+"name": "Ekbo Ø",
+"kommune": "Nesodden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00120230",
+"name": "Eie",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00126773",
+"name": "Vestmannrød 7",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00091263",
+"name": "Frednesøya",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2019,
+"public_hint": true
+},
+{
+"id": "BN00097451",
+"name": "Våle prestegård",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00107238",
+"name": "Bjånes",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00077747",
+"name": "Breidablikkveien III",
+"kommune": "Skien",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 430,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00121546",
+"name": "Kyrkjeåsen, eik 4",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00110200",
+"name": "Sanda",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00083696",
+"name": "Sveigenes",
+"kommune": "Kvinesdal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00124691",
+"name": "Sandviksveien 132",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 430,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00106064",
+"name": "Meum sydøst v/ Meumveien",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 430,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00125590",
+"name": "Gamle brannstasjonen i Horten øst 7",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 429,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00094354",
+"name": "Gamle e verket, dilling",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 429,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00094466",
+"name": "Baugsåsen",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 429,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00094950",
+"name": "Feste",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 428,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00094402",
+"name": "Gamle e verket, dilling",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 428,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00070917",
+"name": "Borgestad, vest for",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 428,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00090276",
+"name": "Skjeggestad VI",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 427,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00084404",
+"name": "Søndre Oppegård i eplehage II",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 427,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00125594",
+"name": "Strandpromenaden 45 skog 1",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 426,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00093867",
+"name": "Storeng",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 426,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00108727",
+"name": "Askje LA865",
+"kommune": "Stavanger",
+"kind": "D1203",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00091258",
+"name": "Elset",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00120691",
+"name": "Nedre Sulutvedt",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 425,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00076862",
+"name": "Bjerkelund",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00041992",
+"name": "Østre Skoklefall gård",
+"kommune": "Nesodden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00111332",
+"name": "Eik 425",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00097461",
+"name": "Andebu kirke 1",
+"kommune": "Sandefjord",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00081259",
+"name": "Hoel øst, eik 3",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 425,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00011040",
+"name": "Rælingen bygdetun 1",
+"kommune": "Rælingen",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 425,
+"surveyed": 2016,
+"public_hint": true
+},
+{
+"id": "BN00122351",
+"name": "Borrehallen",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 425,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00104472",
+"name": "Jeløy v Ramberg nordre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00090457",
+"name": "Albyveien 12",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00123862",
+"name": "Brynsveien Lommedalsveien rundkjøring",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00092754",
+"name": "Øddebukta",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094035",
+"name": "Rød",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00091205",
+"name": "Gongeveien II",
+"kommune": "Bamble",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00115107",
+"name": "Ask sør, eik 3",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00119945",
+"name": "Bø",
+"kommune": "Bygland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00085805",
+"name": "St. Hansveien 27",
+"kommune": "Nesodden",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 425,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094493",
+"name": "Rød",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 424,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00096809",
+"name": "Vestre Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 424,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00099671",
+"name": "Kilen kapell N",
+"kommune": "Kviteseid",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 423,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00108737",
+"name": "Lund LA880",
+"kommune": "Stavanger",
+"kind": "D1204",
+"value": "A",
+"girth_cm": 423,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00094516",
+"name": "Botner",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 423,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094093",
+"name": "Molvik",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 422,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00112703",
+"name": "Øgården",
+"kommune": "Vestby",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 422,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094698",
+"name": "Oakhill",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 421,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00113087",
+"name": "Brenndalsskarven 34",
+"kommune": "Siljan",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 421,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00094897",
+"name": "Årevoll",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 421,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00090375",
+"name": "Vestgården 4",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00127270",
+"name": "Nordre Østensjø",
+"kommune": "Ås",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00106994",
+"name": "Nes, Store Eikjehaugen, eik 4",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00087995",
+"name": "Giskavollen, eik 2",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 420,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00123241",
+"name": "Auste Moland Kirke 3",
+"kommune": "Arendal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2017,
+"public_hint": true
+},
+{
+"id": "BN00046851",
+"name": "Nordre Føyn",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00087959",
+"name": "Skjeringastølen, eik",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00070936",
+"name": "Bakås, Eidsbygda",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00087935",
+"name": "Espenes, eik",
+"kommune": "Sveio",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00081251",
+"name": "Hoel øst, eik 1",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00087951",
+"name": "Vetletveit, bnr. 83/9, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00090325",
+"name": "Eikehaugen V",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00099765",
+"name": "Buanes, eik 3",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00087971",
+"name": "Litle-Linga, Hovden vest, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00076758",
+"name": "Egelunden, Grim",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00094391",
+"name": "Oakhill",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00096093",
+"name": "Kile Søndre - Ø for",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00106961",
+"name": "Buavåg, bnr. 51/2, eik 4",
+"kommune": "Sveio",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00081096",
+"name": "Rambjøra - eik III",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00113323",
+"name": "Jøntvedt midtre sør",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00087948",
+"name": "Havn gård, eik 3",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00106603",
+"name": "Kiste I",
+"kommune": "Siljan",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00127735",
+"name": "Buanes, eik 10",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00088894",
+"name": "Reine, nord for",
+"kommune": "Vinje",
+"kind": "D1219",
+"value": "C",
+"girth_cm": 420,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00115728",
+"name": "Midtre veien – 120m SV for Midtre veien 245",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00099654",
+"name": "Dalane, eik",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00046202",
+"name": "Pinsekirken",
+"kommune": "Bærum",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2022,
+"public_hint": true
+},
+{
+"id": "BN00071330",
+"name": "Oserød 1",
+"kommune": "Sandefjord",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00115028",
+"name": "Seltangen, eik 4",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00091292",
+"name": "Taje II",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00019958",
+"name": "Våle prestegård",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00101483",
+"name": "Johan Drengsrudsvei 54",
+"kommune": "Asker",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00122240",
+"name": "Helmerveien 5",
+"kommune": "Bærum",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00091299",
+"name": "Søve eika",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00119352",
+"name": "Bjerke Nord",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00123247",
+"name": "Auste Moland Kirke 9",
+"kommune": "Arendal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2017,
+"public_hint": true
+},
+{
+"id": "BN00112326",
+"name": "Ostereidet, eik 1",
+"kommune": "Alver",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 420,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00108641",
+"name": "Bø LA913",
+"kommune": "Stavanger",
+"kind": "D1204",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00095571",
+"name": "Vestre Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00120222",
+"name": "Torgerød øst 2",
+"kommune": "Kragerø",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00001048",
+"name": "Manger",
+"kommune": "Alver",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2007,
+"public_hint": true
+},
+{
+"id": "BN00120122",
+"name": "Røra II",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 420,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00083744",
+"name": "Leirkjerr",
+"kommune": "Lindesnes",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 420,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00113111",
+"name": "Hovenga øst 19",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 419,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00112372",
+"name": "Eidsnes, eik 4",
+"kommune": "Alver",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 419,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00115077",
+"name": "Vikastorhaugen nordaust",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 418,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00094417",
+"name": "Nærum",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 416,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00107182",
+"name": "Moldaåsen",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 416,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00081195",
+"name": "Ekenes, eik 3 i villahage",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 416,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00080035",
+"name": "Moeika",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00094922",
+"name": "Dramstad",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00117778",
+"name": "Bålerud hageområde 8",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00117307",
+"name": "Lærum mellom",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00106889",
+"name": "Nes, Store Eikjehaugen, eik 2",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00119905",
+"name": "Råde Prestegård",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2016,
+"public_hint": true
+},
+{
+"id": "BN00097408",
+"name": "Paradisalléen v nr 20",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00125715",
+"name": "Lystlunden 76",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00099734",
+"name": "Buanes, eik 7",
+"kommune": "Sunnfjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00126935",
+"name": "Golfkroa 4",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00081146",
+"name": "Mjøshagen, eik 2 på stranda",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 415,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00125916",
+"name": "Falkensten bruk 21",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00104478",
+"name": "Jeløy v Rambergveien",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00097422",
+"name": "Sandbrekkevegen v nr 13",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00093993",
+"name": "Roer",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 415,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00071389",
+"name": "Tomb landbruksskole nord v/Tomballéen",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 414,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00012439",
+"name": "Holmefjord gnr. 13/3 - gammal eik",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 414,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00106784",
+"name": "Tangerås, bnr. 121/3, eik 2",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 414,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00091973",
+"name": "Ved Åsveien 38",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 413,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00095744",
+"name": "Kjølberg Herregård - N",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 413,
+"surveyed": 2025,
+"public_hint": false
+},
+{
+"id": "BN00094083",
+"name": "Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 412,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00126805",
+"name": "Borrehaugene 20",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 412,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00094420",
+"name": "Oakhill",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 412,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00104566",
+"name": "Jeløy v Fuglevik",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 411,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00093894",
+"name": "Urstad søndre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 411,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00094138",
+"name": "Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 411,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00094703",
+"name": "Vesleng",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 411,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00092053",
+"name": "Garderveien 275 V",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 411,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00104509",
+"name": "Jeløy v Jeløy kirke",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 411,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00123870",
+"name": "Hamang terrasse 63 I",
+"kommune": "Bærum",
+"kind": "D1211",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00077729",
+"name": "Gjerpen prestegård",
+"kommune": "Skien",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00091987",
+"name": "Galbyveien 144 VIII",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00110991",
+"name": "Eikhaugen",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00080391",
+"name": "Vestre Bråte",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00124079",
+"name": "Bjørnsvikveien 4B",
+"kommune": "Bærum",
+"kind": "D1211",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00094335",
+"name": "Telemarkslunden",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00117464",
+"name": "Ombo Løland LA218",
+"kommune": "Stavanger",
+"kind": "D1202",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00090141",
+"name": "Fudske II",
+"kommune": "Holmestrand",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00090441",
+"name": "Vestgårdskilen øst 1",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00070494",
+"name": "Eitorn 14",
+"kommune": "Sogndal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00019829",
+"name": "Våle menighetshus",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00070912",
+"name": "Meen",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00088887",
+"name": "Sudistog 1",
+"kommune": "Vinje",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00097429",
+"name": "Gunvors veg, GID 9/3, eik",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00095101",
+"name": "Kjølberg Herregård - N",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2025,
+"public_hint": false
+},
+{
+"id": "BN00070908",
+"name": "Rødborge S",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00124074",
+"name": "Vøyen I",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00113318",
+"name": "Bondalsgate 13",
+"kommune": "Notodden",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00112095",
+"name": "Grindløkka skole",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00113677",
+"name": "Eikeneset 7",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00125640",
+"name": "Lystlunden 1",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00119934",
+"name": "Vassend, Ytre kilen",
+"kommune": "Bygland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00108744",
+"name": "Halsne LA918",
+"kommune": "Stavanger",
+"kind": "D1202",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00105625",
+"name": "Hovda 32",
+"kommune": "Hjelmeland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00090178",
+"name": "Skolegaten",
+"kommune": "Holmestrand",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00126458",
+"name": "From",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00108604",
+"name": "Tjul LA877",
+"kommune": "Stavanger",
+"kind": "D1203",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00076737",
+"name": "Egelunden, Grim",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00093814",
+"name": "Baugsåsen",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00105554",
+"name": "NV for Stemmen, Sandnes",
+"kommune": "Sandnes",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 410,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00081315",
+"name": "Forkerud, eik på jorde",
+"kommune": "Eidskog",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 410,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00094735",
+"name": "Dyreveien - Værne Kloster",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 409,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00116260",
+"name": "Lindsås",
+"kommune": "Åmli",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 408,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00113672",
+"name": "Eikeneset 5",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 408,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00094812",
+"name": "Nærum",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 408,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00126803",
+"name": "Borrehaugene 18",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 408,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00104459",
+"name": "Jeløy v Kjellandsvik  nedre",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 408,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00094862",
+"name": "Dramstad",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 408,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00115082",
+"name": "Hauge, eik 3",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 407,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00107061",
+"name": "Dysvik sør",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 407,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00112721",
+"name": "Hvitsten, Pensjonisthaven II",
+"kommune": "Vestby",
+"kind": "D1211",
+"value": "C",
+"girth_cm": 407,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00113652",
+"name": "Eikeneset 2",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 407,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00107117",
+"name": "Bua, eik 4",
+"kommune": "Sveio",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 406,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00094433",
+"name": "Dyreveien - Værne Kloster",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 406,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00112093",
+"name": "Knarbergveien 1 A",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 405,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00007893",
+"name": "Bringaker",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 405,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00116310",
+"name": "Buerstad nord 12",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00120665",
+"name": "Nordre Fritsø",
+"kommune": "Tønsberg",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 405,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00094711",
+"name": "Dyreveien - Værne Kloster",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00091303",
+"name": "Røisland Ø",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00121563",
+"name": "Bogsnes 8, ask",
+"kommune": "Kvinnherad",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00112046",
+"name": "Svensrødveien 24",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 405,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00124398",
+"name": "Krokvolden lekeplass",
+"kommune": "Bærum",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00018635",
+"name": "Mørkassel",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00070538",
+"name": "Eitrefjellet",
+"kommune": "Stad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00106904",
+"name": "Gravdelsvegen n.f. Gravdal, eik 2",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00104453",
+"name": "Melløsparken sydvest",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00076885",
+"name": "Lolland",
+"kommune": "Drammen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 405,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00094150",
+"name": "Telemarkslunden",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 404,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00126710",
+"name": "Fjugstad 28",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 404,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00094199",
+"name": "Grense Værne Kloster - Carlberg",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 404,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094147",
+"name": "Dyreveien - Værne Kloster",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 403,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00122667",
+"name": "Svartavatnet NV",
+"kommune": "Tysnes",
+"kind": "D1213",
+"value": "A",
+"girth_cm": 403,
+"surveyed": 2020,
+"public_hint": true
+},
+{
+"id": "BN00119880",
+"name": "Sørby",
+"kommune": "Råde",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 402,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00091338",
+"name": "Fritheim",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 402,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094406",
+"name": "Støtvikdalen",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 402,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00087055",
+"name": "Plassen",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 402,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00104396",
+"name": "Jeløy v Jeløy kirke",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 402,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00108647",
+"name": "Audbø LA890",
+"kommune": "Stavanger",
+"kind": "D1204",
+"value": "A",
+"girth_cm": 402,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00079962",
+"name": "Seltangen, eik 2",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 402,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00126810",
+"name": "Borrehaugene 25",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 401,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00091920",
+"name": "Bjørnstad II",
+"kommune": "Vestby",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 401,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00094403",
+"name": "Feste",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 401,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00094373",
+"name": "Noatun",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 401,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00128465",
+"name": "Rugtvedtkollen SV",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2022,
+"public_hint": false
+},
+{
+"id": "BN00090420",
+"name": "Brevik V",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00063000",
+"name": "Elserønningen vest",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2009,
+"public_hint": true
+},
+{
+"id": "BN00091203",
+"name": "Tyrivannet V II",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00090139",
+"name": "Botne kirke 1",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": true
+},
+{
+"id": "BN00081252",
+"name": "Gimse, eik 1",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00069685",
+"name": "Svingen",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00110947",
+"name": "Bøler nordre 2",
+"kommune": "Nordre Follo",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00116942",
+"name": "Godthåp",
+"kommune": "Drammen",
+"kind": "D1203",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00111205",
+"name": "Haugen",
+"kommune": "Rælingen",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00024944",
+"name": "Ulsnes, eik 1",
+"kommune": "Ullensvang",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00065454",
+"name": "Kjevik gård",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2008,
+"public_hint": true
+},
+{
+"id": "BN00096620",
+"name": "Grimstadveien 75, Ø",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00099683",
+"name": "Lårdal, Eik prestegård, Lind",
+"kommune": "Tokke",
+"kind": "D1210",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00109846",
+"name": "Børstad-Kluke",
+"kommune": "Hamar",
+"kind": "D1212",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00089073",
+"name": "Prestegården",
+"kommune": "Lillesand",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00090365",
+"name": "Skrafskjær II",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00095774",
+"name": "Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00000972",
+"name": "Oppheim",
+"kommune": "Ulvik",
+"kind": "D1208",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2001,
+"public_hint": false
+},
+{
+"id": "BN00124525",
+"name": "Granalleen 29",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00121421",
+"name": "Høvik sør",
+"kommune": "Asker",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00106634",
+"name": "Gurstad øvre",
+"kommune": "Midt-Telemark",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00111621",
+"name": "Rosæ 2",
+"kommune": "Froland",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00095464",
+"name": "Enhuus - S for Enhuus gård - Kråkerøy",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00125677",
+"name": "Lystlunden 38",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00096678",
+"name": "Vestre Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00112048",
+"name": "Sjøveien",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00107725",
+"name": "Kjeøya",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00091342",
+"name": "Paradisbukta leirsted I",
+"kommune": "Porsgrunn",
+"kind": "D1210",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00127205",
+"name": "Mørvikodden",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2022,
+"public_hint": true
+},
+{
+"id": "BN00113659",
+"name": "Eikeneset 6",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2008,
+"public_hint": false
+},
+{
+"id": "BN00096334",
+"name": "Bjørnevågen - Kråkerøy",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00090319",
+"name": "Anvik S",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2006,
+"public_hint": false
+},
+{
+"id": "BN00124244",
+"name": "Ekrekroken barnehage I",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00123644",
+"name": "Jar bane III",
+"kommune": "Bærum",
+"kind": "D1213",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00115051",
+"name": "Hamnarås, eik",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00076962",
+"name": "Nordre Østenstad II",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00076948",
+"name": "Bjerkåsveien I",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00129491",
+"name": "Vestre Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00083759",
+"name": "Leipsland",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00116237",
+"name": "Haugland 1",
+"kommune": "Vegårshei",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00090406",
+"name": "Veierland kirke",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00107162",
+"name": "Nes, Store Eikjehaugen, eik 6",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00120673",
+"name": "Kjellengveien 12 – 14",
+"kommune": "Tønsberg",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00093921",
+"name": "Oakhill",
+"kommune": "Moss",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00036489",
+"name": "Ytterbødalen N2",
+"kommune": "Nome",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00076444",
+"name": "Skjørten N",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2000,
+"public_hint": false
+},
+{
+"id": "BN00024943",
+"name": "Ulsnes, eik 3",
+"kommune": "Ullensvang",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00090278",
+"name": "Halle Mølle",
+"kommune": "Larvik",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00088637",
+"name": "Skippergada 24",
+"kommune": "Grimstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00126716",
+"name": "Fjugstad 34",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00112045",
+"name": "Ekebergveien 10",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00090183",
+"name": "Gjøgri I",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00096735",
+"name": "Tømmerhella - Kråkerøy",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00096179",
+"name": "Grimstadveien 75, Ø",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00071329",
+"name": "Stein",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00019830",
+"name": "Kleiva",
+"kommune": "Tønsberg",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00103582",
+"name": "Ramstadlia Ø",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00081226",
+"name": "Sakslund, eik 3 i hage",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00120141",
+"name": "Uniongata 8 V",
+"kommune": "Skien",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2018,
+"public_hint": true
+},
+{
+"id": "BN00099668",
+"name": "Falkum, nordre, ved elva",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00084850",
+"name": "Sykehuset, Eg",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00105474",
+"name": "Håland, Frafjord",
+"kommune": "Gjesdal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00112050",
+"name": "Sjølyst",
+"kommune": "Færder",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": true
+},
+{
+"id": "BN00124450",
+"name": "Høyrabben 3",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00070860",
+"name": "Bjerketvet V",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00108119",
+"name": "Rødsparken",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00096445",
+"name": "Vestre Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00096707",
+"name": "Grimstadveien 75, Ø",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00112679",
+"name": "Vestby sykehjem",
+"kommune": "Vestby",
+"kind": "D1209",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00051864",
+"name": "Nordbyenga",
+"kommune": "Ås",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00113309",
+"name": "Valleveien 910",
+"kommune": "Bamble",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00124319",
+"name": "Eikeli skole I",
+"kommune": "Bærum",
+"kind": "D1208",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": true
+},
+{
+"id": "BN00076741",
+"name": "Egelunden, Grim",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00123779",
+"name": "Eilins vei 19",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00091187",
+"name": "Taje I",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00115048",
+"name": "Grønevikneset",
+"kommune": "Kvinnherad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00084544",
+"name": "Risenga V",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00123210",
+"name": "Hestekjær N7",
+"kommune": "Arendal",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2017,
+"public_hint": false
+},
+{
+"id": "BN00088022",
+"name": "Svaneneset, gammal eik",
+"kommune": "Bjørnafjorden",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00096183",
+"name": "Vestre Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00108632",
+"name": "Hovda KBS63",
+"kommune": "Stavanger",
+"kind": "D1202",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00076949",
+"name": "Bjerkåsveien II",
+"kommune": "Asker",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00081222",
+"name": "Eik, flerstammet eik i hage, stamme 1",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00129492",
+"name": "Heieren (midtre)",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00113333",
+"name": "Drangedal kirke øst",
+"kommune": "Drangedal",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2017,
+"public_hint": true
+},
+{
+"id": "BN00106793",
+"name": "Paradis Eik 22",
+"kommune": "Bergen",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00069686",
+"name": "Kirkebøen N",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2009,
+"public_hint": true
+},
+{
+"id": "BN00096525",
+"name": "Vestre Heieren",
+"kommune": "Fredrikstad",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2023,
+"public_hint": false
+},
+{
+"id": "BN00069684",
+"name": "Signebøen Ø",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00084838",
+"name": "Hogstad, ved gården",
+"kommune": "Flekkefjord",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00084876",
+"name": "Gaupeskardet, Loga",
+"kommune": "Flekkefjord",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00124207",
+"name": "Lønnåskollen I",
+"kommune": "Bærum",
+"kind": "D1217",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00081255",
+"name": "Gimse, eik 4",
+"kommune": "Ringsaker",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00069700",
+"name": "Risum NØ",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2009,
+"public_hint": true
+},
+{
+"id": "BN00042178",
+"name": "Hammarsland",
+"kommune": "Etne",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2006,
+"public_hint": false
+},
+{
+"id": "BN00124575",
+"name": "Gommerud gård I",
+"kommune": "Bærum",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00106930",
+"name": "Nernes, eik 1",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00111343",
+"name": "Eikjeflaten, Randabygda",
+"kommune": "Stryn",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00083049",
+"name": "Alnes, søndre",
+"kommune": "Eidsvoll",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00120690",
+"name": "Holtunglia",
+"kommune": "Tønsberg",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00110183",
+"name": "Fjære gård",
+"kommune": "Skien",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00103637",
+"name": "Prestby",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00122380",
+"name": "Stordalsvatnet: Honsvik",
+"kommune": "Etne",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00012514",
+"name": "Totlundfurua",
+"kommune": "Tynset",
+"kind": "D1219",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00110199",
+"name": "Leerstang N",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00122342",
+"name": "Sandeveien 36",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2020,
+"public_hint": false
+},
+{
+"id": "BN00091954",
+"name": "Gamle Støttumvei 12A",
+"kommune": "Vestby",
+"kind": "USPES",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00110041",
+"name": "Skolandsveien 38",
+"kommune": "Lyngdal",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00117293",
+"name": "Liaveien",
+"kommune": "Holmestrand",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00076743",
+"name": "Egelunden, Grim",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00110870",
+"name": "Musli",
+"kommune": "Stange",
+"kind": "D1208",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00113332",
+"name": "Solberg skole",
+"kommune": "Drangedal",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2017,
+"public_hint": true
+},
+{
+"id": "BN00079083",
+"name": "Andøyakrysset",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00019155",
+"name": "Tungenesfurua",
+"kommune": "Austevoll",
+"kind": "D1219",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2002,
+"public_hint": false
+},
+{
+"id": "BN00091323",
+"name": "Lunde NV",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00084878",
+"name": "Gaupeskardet, Loga",
+"kommune": "Flekkefjord",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": false
+},
+{
+"id": "BN00081225",
+"name": "Sakslund, eik 2 i hage",
+"kommune": "Stange",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2011,
+"public_hint": true
+},
+{
+"id": "BN00103624",
+"name": "Ramstadlia (Blåveislia)",
+"kommune": "Indre Østfold",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00115978",
+"name": "Moen",
+"kommune": "Grimstad",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2016,
+"public_hint": false
+},
+{
+"id": "BN00126771",
+"name": "Vestmannrød 5",
+"kommune": "Horten",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2021,
+"public_hint": false
+},
+{
+"id": "BN00106913",
+"name": "Dysvik sør haustingsskog, eik 9",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2015,
+"public_hint": false
+},
+{
+"id": "BN00103732",
+"name": "Voll",
+"kommune": "Indre Østfold",
+"kind": "D1209",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00105445",
+"name": "Svinesmarka 3",
+"kommune": "Strand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2009,
+"public_hint": false
+},
+{
+"id": "BN00090179",
+"name": "Hvittingfossveien",
+"kommune": "Holmestrand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00106616",
+"name": "Løvsjøtoppen (eik)",
+"kommune": "Porsgrunn",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2013,
+"public_hint": true
+},
+{
+"id": "BN00110410",
+"name": "Makø – Skogen N for",
+"kommune": "Hvaler",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2013,
+"public_hint": false
+},
+{
+"id": "BN00121491",
+"name": "Nordre Ski sør",
+"kommune": "Asker",
+"kind": "D1209",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00093020",
+"name": "Enggrav, eik I",
+"kommune": "Nome",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00084822",
+"name": "Sykehuset, Eg",
+"kommune": "Kristiansand",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00120364",
+"name": "Eldhushaugen",
+"kommune": "Vik",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2018,
+"public_hint": false
+},
+{
+"id": "BN00079973",
+"name": "Finnbjørn, eik",
+"kommune": "Ullensvang",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+},
+{
+"id": "BN00122844",
+"name": "Bratsberg ask I",
+"kommune": "Hjartdal",
+"kind": "D1209",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2019,
+"public_hint": false
+},
+{
+"id": "BN00083335",
+"name": "Børve, eik 3",
+"kommune": "Kvam",
+"kind": "D1207",
+"value": "C",
+"girth_cm": 400,
+"surveyed": 2012,
+"public_hint": false
+},
+{
+"id": "BN00107641",
+"name": "Sponvika",
+"kommune": "Halden",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": true
+},
+{
+"id": "BN00076910",
+"name": "Veikåker vest II",
+"kommune": "Krødsherad",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": false
+},
+{
+"id": "BN00112175",
+"name": "Grønsand",
+"kommune": "Asker",
+"kind": "D1207",
+"value": "A",
+"girth_cm": 400,
+"surveyed": 2014,
+"public_hint": true
+},
+{
+"id": "BN00078002",
+"name": "Dølebakken 16B",
+"kommune": "Sandefjord",
+"kind": "D1207",
+"value": "B",
+"girth_cm": 400,
+"surveyed": 2010,
+"public_hint": false
+}
+]
+}
