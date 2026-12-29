@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "bgw_001",
+  "oldest_tree_id": "bgw_001",
+  "city": "Batak",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Batak is a town about 29 kilometres south of Pazardzhik. It is remembered for the massacre of 1876. The tree to walk to is the Walnut of Batak, a common walnut 3.7 metres round and 17 metres tall. On the state register it is about 139 years old. It is number 1754 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of October 2019.",
+  "meta_description": "The Walnut of Batak: 3.7 metres round and 17 metres tall, about 139 years old by the state register. In Batak, Bulgaria.",
+  "question_meta": "The old tree of Batak is the Walnut of Batak, 3.7 metres round and 17 metres tall.",
+  "question_answer": "The old tree of Batak is the Walnut of Batak, a common walnut 3.7 metres round and 17 metres tall. Free, on the main square beside the church.",
+  "question_context": "The Walnut of Batak is number 1754 on the state register of ancient trees. It was put at 100 years old when it was protected, and the register has added the years since, which makes about 139 now. Its size on that register is 3.7 metres round and 17 metres tall. On the aerial photograph of October 2019 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Walnut of Batak?",
+      "a": "About 139 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3.7 metres round and 17 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the main square beside the church."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bgw_001",
+      "name": "The Walnut of Batak",
+      "species": "Common Walnut (Juglans regia)",
+      "age_estimate": "about 139 years, by the state register",
+      "age_min": 139,
+      "age_max": 139,
+      "age_basis": "source",
+      "girth_cm": 370,
+      "height_m": 17,
+      "location": {
+        "address": "Batak, Bulgaria",
+        "latitude": 41.94361,
+        "longitude": 24.218083,
+        "neighbourhood": "Batak"
+      },
+      "story": "This walnut stands beside the church of the Assumption, close to the old church of Saint Nedelya. In 1876 the people of Batak barricaded themselves in that old church during the April Uprising, and almost all of them were killed. The town was built again around it. The walnut is 3.7 metres round and 17 metres tall, and the state register puts it at about 140 years.",
+      "how_to_recognise": "You can recognise it by the grey, furrowed trunk, 3.7 metres round. It stands beside the church of the Assumption, on the main square.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1754"
+      },
+      "access": "Free, on the main square beside the church.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1754, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2019 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of October 2019. Not struck off the state register when read on 2026-12-29. Register no. 1754: put at 100 years when protected, 139 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1754",
+        "https://www.wikidata.org/wiki/Q106633794"
+      ]
+    }
+  ]
+}

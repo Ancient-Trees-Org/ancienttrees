@@ -1,0 +1,92 @@
+{
+  "hero_tree_id": "ftv_001",
+  "oldest_tree_id": "ftv_002",
+  "city": "Fotinovo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Fotinovo is a village about 27 kilometres south of Kardzhali. It lies in the eastern Rhodopes, close to Greece. The tree to walk to is the Plane of Fotinovo Mosque, a plane 6.2 metres round and 15 metres tall. On the state register it is about 347 years old. There is a second one to see as well, the Oak of Fotinovo.",
+  "meta_description": "The Plane of Fotinovo Mosque: 6.2 metres round and 15 metres tall, about 347 years old by the state register. In Fotinovo, Bulgaria.",
+  "question_meta": "The old tree of Fotinovo is the Plane of Fotinovo Mosque, 6.2 metres round and 15 metres tall.",
+  "question_answer": "The old tree of Fotinovo is the Plane of Fotinovo Mosque, a plane 6.2 metres round and 15 metres tall. Free, beside the mosque and the village road.",
+  "question_context": "The Plane of Fotinovo Mosque is number 1077 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 347 now. Its size on that register is 6.2 metres round and 15 metres tall. On the aerial photograph of August 2021 a crown stands on the spot. The Oak of Fotinovo is 5.5 metres round and 22 metres tall and about 496 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Fotinovo Mosque?",
+      "a": "About 347 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.2 metres round and 15 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the mosque and the village road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ftv_001",
+      "name": "The Plane of Fotinovo Mosque",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 347 years, by the state register",
+      "age_min": 347,
+      "age_max": 347,
+      "age_basis": "source",
+      "girth_cm": 620,
+      "height_m": 15,
+      "location": {
+        "address": "Fotinovo, Bulgaria",
+        "latitude": 41.387081,
+        "longitude": 25.354638,
+        "neighbourhood": "Fotinovo"
+      },
+      "story": "The mosque of Fotinovo stands in the shade of this plane. It is 6.2 metres round and only 15 metres tall, with a crown wider than it is high, and the state register puts it at about 350 years.",
+      "how_to_recognise": "You can recognise it by the broad crown right behind the mosque, beside the main road through the village.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1077"
+      },
+      "access": "Free, beside the mosque and the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1077, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2021. Not struck off the state register when read on 2026-12-29. Register no. 1077: put at 300 years when protected, 347 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1077",
+        "https://www.wikidata.org/wiki/Q106632158"
+      ]
+    },
+    {
+      "id": "ftv_002",
+      "name": "The Oak of Fotinovo",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 496 years, by the state register",
+      "age_min": 496,
+      "age_max": 496,
+      "age_basis": "source",
+      "girth_cm": 550,
+      "height_m": 22,
+      "location": {
+        "address": "Fotinovo, Bulgaria",
+        "latitude": 41.374955,
+        "longitude": 25.296144,
+        "neighbourhood": "Fotinovo"
+      },
+      "story": "This oak was put at 450 years old when it was protected, and it stands alone on a bare slope above the road. It is 5.5 metres round and 22 metres tall.",
+      "how_to_recognise": "You can recognise it as the only big tree on the open slope above the road, 5.5 metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1192"
+      },
+      "access": "In open grassland, about forty metres from the road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1192, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2021. Not struck off the state register when read on 2026-12-29. Register no. 1192: put at 450 years when protected, 496 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1192",
+        "https://www.wikidata.org/wiki/Q106633649"
+      ]
+    }
+  ]
+}

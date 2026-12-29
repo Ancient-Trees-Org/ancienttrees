@@ -1,0 +1,92 @@
+{
+  "hero_tree_id": "rzg_001",
+  "oldest_tree_id": "rzg_001",
+  "city": "Razlog",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Razlog is a town about 34 kilometres south-east of Blagoevgrad. It lies between the Pirin, the Rila and the Rhodopes. The old tree here is Golyamata Mura, a Bosnian pine 6.15 metres round and 29 metres tall. The state register puts it at about 570 years. There is a second one to see as well, the Macedonian Pine of Razlog. It is number 880 on Bulgaria's state register of ancient trees.",
+  "meta_description": "Golyamata Mura: 6.15 metres round and 29 metres tall, about 570 years old by the state register. In Razlog, Bulgaria.",
+  "question_meta": "The old tree of Razlog is Golyamata Mura, 6.15 metres round and 29 metres tall.",
+  "question_answer": "The old tree of Razlog is Golyamata Mura, a Bosnian pine 6.15 metres round and 29 metres tall. Free, in the Pirin mountains, beside a path. A mountain walk, so go in summer.",
+  "question_context": "Golyamata Mura is number 880 on the state register of ancient trees. It was put at 520 years old when it was protected, and the register has added the years since, which makes about 570 now. Its size on that register is 6.15 metres round and 29 metres tall. We looked at an aerial photograph of November 2021, where trees stand close together, so the pin may be a few metres off. The Macedonian Pine of Razlog is 4.6 metres round and 32 metres tall and about 490 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is Golyamata Mura?",
+      "a": "About 570 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.15 metres round and 29 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the Pirin mountains, beside a path. A mountain walk, so go in summer."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rzg_001",
+      "name": "Golyamata Mura",
+      "species": "Bosnian Pine (Pinus heldreichii)",
+      "age_estimate": "about 570 years, by the state register",
+      "age_min": 570,
+      "age_max": 570,
+      "age_basis": "source",
+      "girth_cm": 615,
+      "height_m": 29,
+      "location": {
+        "address": "Razlog, Bulgaria",
+        "latitude": 41.811949,
+        "longitude": 23.392033,
+        "neighbourhood": "Razlog"
+      },
+      "story": "Golyamata mura, the great pine, stands high in the Pirin, right beside a mountain path. It is a Bosnian pine of 6.15 metres round and 29 metres tall, about 570 years old by the state register. Only the famous Baikushev's Pine, further south in the same mountains, is thicker.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.15 metres round, on the edge of the mountain path. The bark is grey and breaks into plates.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=880"
+      },
+      "access": "Free, in the Pirin mountains, beside a path. A mountain walk, so go in summer.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 880, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 880: put at 520 years when protected, 570 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=880",
+        "https://www.wikidata.org/wiki/Q106523636"
+      ]
+    },
+    {
+      "id": "rzg_002",
+      "name": "The Macedonian Pine of Razlog",
+      "species": "Macedonian Pine (Pinus peuce)",
+      "age_estimate": "about 490 years, by the state register",
+      "age_min": 490,
+      "age_max": 490,
+      "age_basis": "source",
+      "girth_cm": 460,
+      "height_m": 32,
+      "location": {
+        "address": "Razlog, Bulgaria",
+        "latitude": 41.819799,
+        "longitude": 23.352166,
+        "neighbourhood": "Razlog"
+      },
+      "story": "Macedonian pines grow only in the Balkans, and this is one of the oldest known in Bulgaria, at about 490 years by the state register. It is 4.6 metres round and 32 metres tall, high in the Pirin above Razlog.",
+      "how_to_recognise": "You can recognise it by the needles, in bunches of five, and the trunk, 4.6 metres round. It stands in mountain forest above Razlog.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=819"
+      },
+      "access": "In mountain forest in the Pirin, with no marked path to the tree.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 819, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of September 2018. Not struck off the state register when read on 2026-12-29. Register no. 819: put at 440 years when protected, 490 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=819",
+        "https://www.wikidata.org/wiki/Q106524899"
+      ]
+    }
+  ]
+}

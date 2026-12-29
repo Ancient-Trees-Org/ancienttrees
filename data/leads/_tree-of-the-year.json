@@ -2019,13 +2019,14 @@
       "lng": 22.663806,
       "gps_as_published": "N 42°15'5.69'', E 22°39'49.7''",
       "source_url": "https://www.treeoftheyear.org/previous-years/2018/Sekvojovce-z-Juchbunaru",
-      "status": "lead",
+      "status": "published",
       "nearest_published": {
         "id": "sof_003",
         "name": "The Oak of Pencho Slaveykov",
         "place": "Sofia",
         "km": 72.25
-      }
+      },
+      "tree_id": "bgs_001"
     },
     {
       "name": "Walnut Tree in Kvasice",

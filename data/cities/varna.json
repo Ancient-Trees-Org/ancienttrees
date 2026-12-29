@@ -1,0 +1,126 @@
+{
+  "hero_tree_id": "vrb_001",
+  "oldest_tree_id": "vrb_001",
+  "city": "Varna",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Varna is a city about 41 kilometres south of Dobrich. It is the largest Bulgarian city on the Black Sea. The tree to walk to is the Old Plane of Varna, a plane 7.7 metres round and 15 metres tall. On the state register it is about 1,057 years old. You can also see the Crooked Lime of Golden Sands and the Elm of Saints Constantine and Helena.",
+  "meta_description": "The Old Plane of Varna: 7.7 metres round and 15 metres tall, about 1,057 years old by the state register. In Varna, Bulgaria.",
+  "question_meta": "The old tree of Varna is the Old Plane of Varna, 7.7 metres round and 15 metres tall.",
+  "question_answer": "The old tree of Varna is the Old Plane of Varna, a plane 7.7 metres round and 15 metres tall. On open ground near a service road in the south of the city.",
+  "question_context": "The Old Plane of Varna is number 83 on the state register of ancient trees. It was put at 1,000 years old when it was protected, and the register has added the years since, which makes about 1,057 now. Its size on that register is 7.7 metres round and 15 metres tall. We looked at an aerial photograph of February 2024, where trees stand close together, so the pin may be a few metres off. The Crooked Lime of Golden Sands is 3 metres round and 8 metres tall and about 264 years old. The Elm of Saints Constantine and Helena is 4.9 metres round and 18 metres tall and about 341 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette.",
+  "faq": [
+    {
+      "q": "How old is the Old Plane of Varna?",
+      "a": "About 1,057 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.7 metres round and 15 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On open ground near a service road in the south of the city."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vrb_001",
+      "name": "The Old Plane of Varna",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 1,057 years, by the state register",
+      "age_min": 1057,
+      "age_max": 1057,
+      "age_basis": "source",
+      "girth_cm": 770,
+      "height_m": 15,
+      "location": {
+        "address": "Varna, Bulgaria",
+        "latitude": 43.17694,
+        "longitude": 27.904605,
+        "neighbourhood": "Varna"
+      },
+      "story": "Fire has damaged this trunk, and the crown still turns green every spring. It is 7.7 metres round and is held to be the oldest tree around Varna, from the time of the First Bulgarian Empire, more than a thousand years ago. The Škorpil brothers, who dug up much of the city's past, wrote about it. People come to touch it because it is said to heal.",
+      "how_to_recognise": "You can recognise it by the fire marks on the trunk, 7.7 metres round. It stands near the edge of a wood in the south of the city.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=83"
+      },
+      "access": "On open ground near a service road in the south of the city.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 83, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of February 2024. Not struck off the state register when read on 2026-12-29. Register no. 83: put at 1000 years when protected, 1057 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=83",
+        "https://www.wikidata.org/wiki/Q106523356",
+        "https://www.treeoftheyear.org/previous-years/2023/plane-tree"
+      ]
+    },
+    {
+      "id": "vrb_002",
+      "name": "The Crooked Lime of Golden Sands",
+      "species": "Lime (Tilia sp.)",
+      "age_estimate": "about 264 years, by the state register",
+      "age_min": 264,
+      "age_max": 264,
+      "age_basis": "source",
+      "girth_cm": 300,
+      "height_m": 8,
+      "location": {
+        "address": "Varna, Bulgaria",
+        "latitude": 43.280345,
+        "longitude": 28.042697,
+        "neighbourhood": "Varna"
+      },
+      "story": "Between the hotels of Golden Sands stands a lime of about 260 years that was here long before the beach resort. It is known as the Crooked Lime, three metres round and only eight metres tall. The resort was built from 1956.",
+      "how_to_recognise": "You can recognise it by the bent trunk and the low crown, only eight metres high. It stands between the hotels, a few steps from the road.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=55"
+      },
+      "access": "Free to see, on the ground between the hotels.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 55, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2023. Not struck off the state register when read on 2026-12-29. Register no. 55: put at 200 years when protected, 264 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=55",
+        "https://www.wikidata.org/wiki/Q106523343",
+        "https://bg.wikipedia.org/wiki/%D0%97%D0%BB%D0%B0%D1%82%D0%BD%D0%B8_%D0%BF%D1%8F%D1%81%D1%8A%D1%86%D0%B8"
+      ]
+    },
+    {
+      "id": "vrb_003",
+      "name": "The Elm of Saints Constantine and Helena",
+      "species": "Field Elm (Ulmus minor)",
+      "age_estimate": "about 341 years, by the state register",
+      "age_min": 341,
+      "age_max": 341,
+      "age_basis": "source",
+      "girth_cm": 490,
+      "height_m": 18,
+      "location": {
+        "address": "Varna, Bulgaria",
+        "latitude": 43.230888,
+        "longitude": 28.012265,
+        "neighbourhood": "Varna"
+      },
+      "story": "Elm disease has taken most of Europe's big elms, and this one is still here, 4.9 metres round and 18 metres tall. The state register puts it at about 340 years, long before there was a seaside resort here.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.9 metres round. It stands beside the steps that lead down to the beach.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1692"
+      },
+      "access": "Free, beside the steps to the beach.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1692, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2023. Not struck off the state register when read on 2026-12-29. Register no. 1692: put at 300 years when protected, 341 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1692",
+        "https://www.wikidata.org/wiki/Q106523766"
+      ]
+    }
+  ]
+}
