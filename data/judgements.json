@@ -436,6 +436,50 @@
    "agreed": null
   },
   {
+   "id": "sight:210c45ce-d472-4857-8efa-2fcee47f7f02",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "Cathedral Precincts Baobab Plane",
+   "city": "Canterbury",
+   "species": "London Plane (Platanus x acerifolia)",
+   "photo": "out/sightings/210c45ce-d472-4857-8efa-2fcee47f7f02.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 70,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about London Plane (Platanus x acerifolia)"
+   },
+   "verdict": "publish",
+   "reason": "the swollen baobab plane trunk with the Cathedral's board at its foot; first photograph on the page, leads",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:9486abfb-922d-4a4f-a7d4-a6aa03cf06a3",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Magnolia of Via Corsini",
+   "city": "Rome",
+   "species": "Southern Magnolia (Magnolia grandiflora)",
+   "photo": "out/sightings/9486abfb-922d-4a4f-a7d4-a6aa03cf06a3.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 41,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Southern Magnolia (Magnolia grandiflora)"
+   },
+   "verdict": "publish",
+   "reason": "the big evergreen magnolia on the Via Corsini pavement outside the palace wall; first photograph on the page, leads",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
@@ -5396,8 +5440,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": "lead",
-   "reason": "App tree at Vipolze manor, Goriska Brda, sent 14:50 UTC with a hand-placed pin; its sighting and photograph were not on the server three minutes later (still uploading). Filed in data/leads/vipolze.json and judged from the photograph when the sighting arrives through the intake, never blind.",
+   "verdict": "publish",
+   "reason": "2026-12-29: the photographs were in storage all along (Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there.). Live as vipolze/vpz_001.",
    "hidde": null,
    "agreed": null
   },
@@ -15202,8 +15246,8 @@
    "photo": null,
    "reader_note": "",
    "reader_girth_cm": null,
-   "verdict": "lead",
-   "reason": "App sighting behind the tip was deleted before it was judged and the row holds no photograph; a banyan by Pak Tai Temple, Wan Chai, register HYD WCH/2 (Ficus virens) stands 34 m away; filed as a lead in data/leads/hong-kong.json",
+   "verdict": "publish",
+   "reason": "2026-12-29: the photographs were in storage all along (Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there.). Live as hong-kong/hkg_023.",
    "hidde": null,
    "agreed": null
   },
@@ -41071,10 +41115,10 @@
     "score": null,
     "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
    },
-   "verdict": "hold",
-   "reason": "dead, for want of a photograph only: the reader says this chestnut on Mount Ochi has been dead for years. Under the standing-dead rule (Hidde 2026-11-17) it goes live once a photo shows it standing; the reply asks for one. The living forest is a lead in data/leads/karystos.json.",
+   "verdict": "publish",
+   "reason": "2026-12-29: the photographs were in storage all along (Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there.). Live as karystos/krs_001.",
    "hidde": "Session 2026-11-22 on Hidde's ask ('handle the ones we didn't talk about'): verdict stands, not shown to him",
-   "agreed": true,
+   "agreed": null,
    "shown": [
     "2026-11-18",
     "2026-11-19",

@@ -831,10 +831,17 @@
         "label": "May and June, when the cream-white flowers open and you smell it before you see it"
       },
       "photo": {
-        "url": null,
-        "license": null,
+        "url": "https://ancienttrees.app/photos/rom_017-the-magnolia-of-via-corsini.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
         "attribution": null,
-        "status": "missing"
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "source": "contributor",
+        "contributor_user_id": "p_fd723f9a40ded6eebff4ee0b",
+        "sighting_id": "9486abfb-922d-4a4f-a7d4-a6aa03cf06a3",
+        "note": "Photographed by a reader and sent through the app (2026-12-29); a viewing pass approved it on 2026-12-29: The whole magnolia in sunlight from across the street: a broad evergreen crown rising over the cobbled Via Corsini, its trunk inside a railed bed on the pavement, the palace wall and gate behind. The tree has no photograph yet, so this leads. Species seen: Southern Magnolia: large glossy dark evergreen leaves, dense rounded crown, smooth grey trunk. Fits the description: a very large magnolia on the pavement outside the palace wall rather than inside the garden, its crown over the street, as the recognition line says.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
       },
       "girth_cm": 290,
       "how_to_recognise": "On the pavement of Via Corsini outside the palace wall rather than inside the garden, 2.9 metres round with an 18-metre crown over the street.",
