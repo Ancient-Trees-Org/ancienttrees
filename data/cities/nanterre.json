@@ -1,0 +1,64 @@
+{
+  "city": "Nanterre",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Nanterre has a tree that grows wild only in California. It is called the California nutmeg, though it has nothing to do with the spice: it is a relative of the yew, and only its seeds look like nutmegs. The one in the Parc des Anciennes Mairies grows on several stems, 3.55 metres round together. It is 9 metres tall and wider than that. The park lies in the old centre and is free.",
+  "meta_description": "A California nutmeg, a rare relative of the yew, in the Parc des Anciennes Mairies in the old centre of Nanterre.",
+  "question_meta": "A California nutmeg, a rare relative of the yew, in the Parc des Anciennes Mairies in the old centre of Nanterre.",
+  "question_answer": "The tree to see in Nanterre is the California nutmeg in the Parc des Anciennes Mairies, 9 metres tall and 14 metres wide. Its age is not known.",
+  "question_context": "The register lists 33 entries in Nanterre. The California nutmeg is there for its rarity. It was measured in May 2014, when the stems came to 3.55 metres round together. In winter the park closes at 19:00, and at 18:00 on Sundays. From mid-March to mid-October it stays open until 20:00.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "Is it a real nutmeg?",
+      "a": "No. It is a relative of the yew. The seeds look like nutmegs."
+    },
+    {
+      "q": "When is the park open?",
+      "a": "From 7:00 to 20:00 from mid-March to mid-October. In winter until 19:00, and from 8:00 to 18:00 on Sundays."
+    },
+    {
+      "q": "Is it free?",
+      "a": "Yes."
+    }
+  ],
+  "hero_tree_id": "nnt_001",
+  "oldest_tree_id": "nnt_001",
+  "trees": [
+    {
+      "id": "nnt_001",
+      "name": "The California Nutmeg of Nanterre",
+      "species": "California Nutmeg (Torreya californica)",
+      "age_estimate": "not documented",
+      "girth_cm": 355,
+      "height_m": 9,
+      "location": {
+        "address": "Parc des Anciennes Mairies, 92000 Nanterre, France",
+        "latitude": 48.89136,
+        "longitude": 2.19774,
+        "neighbourhood": "Parc des Anciennes Mairies"
+      },
+      "story": "It is no nutmeg but a relative of the yew, and it grows wild only in California. The name comes from its seeds, which look like nutmegs. The one in Nanterre has several stems, 3.55 metres round together, and is 9 metres tall and 14 metres wide.",
+      "how_to_recognise": "You can recognise it by the flat, stiff, very sharp dark needles on a tree wider than it is tall. It stands by the paved entrance of the Parc des Anciennes Mairies.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1650",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park. Open 7:00 to 20:00 from mid-March to mid-October; in winter 7:00 to 19:00, and 8:00 to 18:00 on Sundays.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Multi-stemmed: the girth is of the whole stool.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

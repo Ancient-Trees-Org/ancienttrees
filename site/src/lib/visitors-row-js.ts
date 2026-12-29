@@ -46,20 +46,8 @@ export function visitorsRowJs(visitorWord: string, saveWord: string, savedWord: 
   // The tile is 180 to 200 px wide (.shelf-row-wide .shelf-card), as every
   // other shelf card on this page says. This said 72vw and 320 px until
   // 2026-12-20, so a laptop fetched the 800 px file (489 KB) for a 191 px tile.
-  // NO BACKSLASHES in this function: it sits inside a TypeScript template
-  // literal, which eats them, and the regex that matched feed paths reached
-  // the browser as a broken one, so the whole page script failed to parse and every
-  // deploy failed QA from 09:40 to 15:00 on 2026-12-02. Plain string
-  // methods instead.
-  function feedImg(u) {
-    var s = String(u || ''), src = esc(s);
-    var k = s.lastIndexOf('/feed/'), name = k < 0 ? '' : s.slice(k + 6);
-    if (s.indexOf('/object/public/feed/') < 0 || !name || name.indexOf('/') >= 0 || name.indexOf('?') >= 0)
-      return '<img src="' + src + '" alt="" loading="lazy">';
-    var small = esc(s.slice(0, k) + '/feed/s/' + name);
-    return '<img src="' + src + '" srcset="' + small + ' 400w, ' + src + ' 800w" sizes="(max-width: 800px) 180px, 200px"' +
-      ' alt="" loading="lazy" onerror="this.onerror=null;this.removeAttribute(&quot;srcset&quot;)">';
-  }
+  // The tag itself, and its second try, is nfvImg (visitors-page-js.ts).
+  function feedImg(u) { return nfvImg(u, '(max-width: 800px) 180px, 200px', 'loading="lazy"'); }
   function rpc(name, body, token) {
     return fetch(SB + '/rest/v1/rpc/' + name, {
       method: 'POST',
