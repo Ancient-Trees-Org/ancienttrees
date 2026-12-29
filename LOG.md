@@ -12,6 +12,15 @@
 - **Two sources for later** (OPEN_DATA_SURVEY.md): the national list of protected trees can be downloaded after all, and Malmö publishes every tree it manages, both free to use.
 - Sweden is closed again in findable.py. No press work, no mails. About 270k tokens by estimate, under the 300k.
 
+## 2026-12-29 session: Auckland and Wellington, 14 new trees in the app
+
+- **New in the app**: Auckland from 7 to 14 trees, Wellington from 1 to 8. All seven new Auckland trees stand in the centre, from Myers Park through Albert Park and the university to the Domain, so they make one walk. Six of the seven in Wellington stand between Parliament, the Botanic Garden and Plimmer Steps. App first, so no web page.
+- **The three best**: the ombu of Albert Park (cut down in the early 1970s, it grew back with ten trunks from a hollow base), the pōhutukawa of The Terrace (an office building was given a curved front to spare its branches), the Royal Pōhutukawa of Parliament (planted by the Prince of Wales in 1920, burned on one side in the occupation of 2022, recovered).
+- **Photographs**: 4 of the 14 have one (cork oak, bald cypress, Domain fig, Soundshell pōhutukawa). For the ombu and the Parliament pōhutukawa there were open pictures, but not certainly of this trunk.
+- **Not certain**: Plimmer's Oak is in poor health and its newest news is from 2023. The Selwyn Oak has no dated sign of life after 2010 beyond the cemetery's trail leaflet. The Waterloo Quadrant oak's age is the register's guess.
+- **Left out, in data/leads/_famous-new-zealand.json**: a 57 metre mountain ash in Central Park, Wellington (one source, from 2016), a sparse Sitka spruce, the Windsor and Boscobel oaks (no exact spot), the Glendowie fig and a small kauri of 1901. Dunedin and Hamilton were not reached.
+- New Zealand is closed again in findable.py. No press work, no mails. About 230k tokens by estimate.
+
 ## 2026-12-29 session: Bergen, Trondheim and Stavanger, 17 new trees in the app
 
 - **New in the app**: Bergen from 1 to 8 trees, Trondheim (6) and Stavanger (4) are new places. Titles in eight languages. App first, so no web page. Bergen's own text is rewritten round the new trees.
@@ -21,6 +30,7 @@
 - **Not certain**: most trees were last seen by a surveyor between 2010 and 2016. The Jutul pine rests on one source from 2009 and stands far from a road. Whether you may walk up to the Grilstad oak is not written anywhere. The Våland school oak is seen from the street. The Japanese and Korean titles were not read by native speakers.
 - **Left out**, with reasons in data/leads/_famous-norway.json: Bergen's thickest oak (5.25 metres, private garden), the protected limes of Rieber-Mohns vei (private), a big ash, the elms of Møllevegen and the hollow oaks on the island Fogn, which deserve a run of their own.
 - **New source for all of Norway**: the agency's descriptions of large old trees can be read per tree, open licence (OPEN_DATA_SURVEY.md). Norway is closed again in findable.py. No press work, no mails. About 210k tokens by estimate.
+
 ## 2026-12-29 session: four thin Canadian cities, 18 new trees in the app
 
 - **New in the app**: Calgary from 1 to 6 trees, Edmonton from 1 to 5, Halifax from 1 to 5, and Winnipeg is new with 5. App first, no web page. Titles in eight languages.
@@ -45,6 +55,7 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
+
 
 ## 2026-12-29 session: no address in what the workflows print
 

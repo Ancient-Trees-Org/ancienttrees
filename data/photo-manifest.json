@@ -743,6 +743,24 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/241881514/large.jpeg": {
+   "base": "akl_009-the-cork-oak-of-albert-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/61861779/large.jpeg": {
+   "base": "akl_013-the-bald-cypress-of-myers-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/418741527/large.jpeg": {
+   "base": "akl_014-the-moreton-bay-fig-of-auckland-domain",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/aug_001-ginkgo-of-old-government-house.jpg": {
    "base": "aug_001-ginkgo-of-old-government-house",
    "widths": [
@@ -16360,6 +16378,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/sto_020-the-three-stemmed-oak-of-vinsta-b6abde74-x1.jpg": {
+   "base": "sto_020-the-three-stemmed-oak-of-vinsta-b6abde74-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sto_020-three-stemmed-oak-of-vinsta.jpg": {
+   "base": "sto_020-three-stemmed-oak-of-vinsta",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/shd_001-the-root-beech-of-store-heddinge.jpg": {
    "base": "shd_001-the-root-beech-of-store-heddinge",
    "widths": [
@@ -19195,6 +19225,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/73708283/large.jpeg": {
    "base": "wlg_001-the-bucket-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wellington_Botanic_Garden_P%C5%8Dhutukawa.jpg": {
+   "base": "wlg_006-the-p-hutukawa-by-the-soundshell",
    "widths": [
     500
    ]

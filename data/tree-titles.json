@@ -692,6 +692,83 @@
 "ja": "パーネルのポフツカワ",
 "ko": "파넬 포후투카와"
 },
+"akl_008": {
+"en": "The Ombu of Albert Park",
+"nl": "De ombu van Albert Park",
+"de": "Der Ombu im Albert Park",
+"fr": "L'ombu d'Albert Park",
+"es": "El ombú de Albert Park",
+"it": "L'ombù di Albert Park",
+"pt": "O umbu de Albert Park",
+"ja": "アルバート・パークのオンブー",
+"ko": "앨버트 파크의 옴부나무"
+},
+"akl_009": {
+"en": "The Cork Oak of Albert Park",
+"nl": "De kurkeik van Albert Park",
+"de": "Die Korkeiche im Albert Park",
+"fr": "Le chêne-liège d'Albert Park",
+"es": "El alcornoque de Albert Park",
+"it": "La quercia da sughero di Albert Park",
+"pt": "O sobreiro de Albert Park",
+"ja": "アルバート・パークのコルクガシ",
+"ko": "앨버트 파크의 코르크참나무"
+},
+"akl_010": {
+"en": "The Coral Tree of Old Government House",
+"nl": "De koraalboom van Old Government House",
+"de": "Der Korallenbaum am Old Government House",
+"fr": "L'érythrine d'Old Government House",
+"es": "El árbol del coral de Old Government House",
+"it": "L'albero del corallo di Old Government House",
+"pt": "A eritrina de Old Government House",
+"ja": "旧総督公邸のデイゴ",
+"ko": "옛 총독 관저의 에리트리나"
+},
+"akl_011": {
+"en": "The Duke's Norfolk Pine",
+"nl": "De norfolkden van de hertog",
+"de": "Die Norfolk-Tanne des Herzogs",
+"fr": "Le pin de Norfolk du duc",
+"es": "La araucaria de Norfolk del duque",
+"it": "Il pino di Norfolk del duca",
+"pt": "A araucária de Norfolk do duque",
+"ja": "公爵のシマナンヨウスギ",
+"ko": "공작의 노퍽아라우카리아"
+},
+"akl_012": {
+"en": "The Waterloo Quadrant Oak",
+"nl": "De eik van Waterloo Quadrant",
+"de": "Die Eiche am Waterloo Quadrant",
+"fr": "Le chêne de Waterloo Quadrant",
+"es": "El roble de Waterloo Quadrant",
+"it": "La quercia di Waterloo Quadrant",
+"pt": "O carvalho de Waterloo Quadrant",
+"ja": "ウォータールー・クアドラントのオーク",
+"ko": "워털루 쿼드런트의 참나무"
+},
+"akl_013": {
+"en": "The Bald Cypress of Myers Park",
+"nl": "De moerascipres van Myers Park",
+"de": "Die Sumpfzypresse im Myers Park",
+"fr": "Le cyprès chauve de Myers Park",
+"es": "El ciprés de los pantanos de Myers Park",
+"it": "Il cipresso calvo di Myers Park",
+"pt": "O cipreste-calvo de Myers Park",
+"ja": "マイヤーズ・パークのラクウショウ",
+"ko": "마이어스 파크의 낙우송"
+},
+"akl_014": {
+"en": "The Moreton Bay Fig of Auckland Domain",
+"nl": "De Moreton Bay-vijg van Auckland Domain",
+"de": "Die Großblättrige Feige in der Auckland Domain",
+"fr": "Le figuier de Moreton Bay d'Auckland Domain",
+"es": "El ficus de Auckland Domain",
+"it": "Il ficus di Auckland Domain",
+"pt": "A figueira de Auckland Domain",
+"ja": "オークランド・ドメインのモートンベイイチジク",
+"ko": "오클랜드 도메인의 모턴베이무화과나무"
+},
 "akq_001": {
 "en": "The Lady of the Sycamore",
 "nl": "De Vrouwe van de Sycomoor",
@@ -64507,6 +64584,83 @@
 "pt": "A Bucket Tree, a árvore em forma de balde",
 "ja": "バケットツリー",
 "ko": "버킷 트리"
+},
+"wlg_002": {
+"en": "The Pōhutukawa of The Terrace",
+"nl": "De pōhutukawa van The Terrace",
+"de": "Der Pōhutukawa an The Terrace",
+"fr": "Le pōhutukawa de The Terrace",
+"es": "El pōhutukawa de The Terrace",
+"it": "Il pōhutukawa di The Terrace",
+"pt": "O pōhutukawa de The Terrace",
+"ja": "ザ・テラスのポフツカワ",
+"ko": "더 테라스의 포후투카와"
+},
+"wlg_003": {
+"en": "The Royal Pōhutukawa of Parliament",
+"nl": "De koninklijke pōhutukawa van het parlement",
+"de": "Der königliche Pōhutukawa am Parlament",
+"fr": "Le pōhutukawa royal du Parlement",
+"es": "El pōhutukawa real del Parlamento",
+"it": "Il pōhutukawa reale del Parlamento",
+"pt": "O pōhutukawa real do Parlamento",
+"ja": "国会議事堂のロイヤル・ポフツカワ",
+"ko": "국회의사당의 왕실 포후투카와"
+},
+"wlg_004": {
+"en": "The Duke's Pine at Parliament",
+"nl": "De norfolkden van de hertog bij het parlement",
+"de": "Die Norfolk-Tanne des Herzogs am Parlament",
+"fr": "Le pin du duc au Parlement",
+"es": "La araucaria del duque en el Parlamento",
+"it": "Il pino del duca al Parlamento",
+"pt": "A araucária do duque no Parlamento",
+"ja": "国会議事堂にある公爵のシマナンヨウスギ",
+"ko": "국회의사당의 공작 노퍽아라우카리아"
+},
+"wlg_005": {
+"en": "The Selwyn Oak",
+"nl": "De eik van Selwyn",
+"de": "Die Selwyn-Eiche",
+"fr": "Le chêne de Selwyn",
+"es": "El roble de Selwyn",
+"it": "La quercia di Selwyn",
+"pt": "O carvalho de Selwyn",
+"ja": "セルウィンのオーク",
+"ko": "셀윈의 참나무"
+},
+"wlg_006": {
+"en": "The Pōhutukawa by the Soundshell",
+"nl": "De pōhutukawa bij de Soundshell",
+"de": "Der Pōhutukawa an der Soundshell",
+"fr": "Le pōhutukawa du Soundshell",
+"es": "El pōhutukawa del Soundshell",
+"it": "Il pōhutukawa del Soundshell",
+"pt": "O pōhutukawa do Soundshell",
+"ja": "サウンドシェルのポフツカワ",
+"ko": "사운드셸 옆의 포후투카와"
+},
+"wlg_007": {
+"en": "Plimmer's Oak",
+"nl": "De eik van Plimmer",
+"de": "Plimmers Eiche",
+"fr": "Le chêne de Plimmer",
+"es": "El roble de Plimmer",
+"it": "La quercia di Plimmer",
+"pt": "O carvalho de Plimmer",
+"ja": "プリマーのオーク",
+"ko": "플리머의 참나무"
+},
+"wlg_008": {
+"en": "The Norfolk Pine of Inverlochy House",
+"nl": "De norfolkden van Inverlochy House",
+"de": "Die Norfolk-Tanne am Inverlochy House",
+"fr": "Le pin de Norfolk d'Inverlochy House",
+"es": "La araucaria de Norfolk de Inverlochy House",
+"it": "Il pino di Norfolk di Inverlochy House",
+"pt": "A araucária de Norfolk de Inverlochy House",
+"ja": "インバーロッキー・ハウスのシマナンヨウスギ",
+"ko": "인벌로키 하우스의 노퍽아라우카리아"
 },
 "wlo_001": {
 "en": "The Tall Araucaria of West Wollongong",
