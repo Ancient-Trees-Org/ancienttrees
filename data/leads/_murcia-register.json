@@ -1,0 +1,370 @@
+{
+ "country": "Spain",
+ "note": "Murcia's list of monumental trees (Ley 14/2016, annex I; data/registers/murcia-ley-14-2016.json), what the pick of 2026-12-29 left lying. About 105 of the 324 rows were looked at. The other rows were not judged.",
+ "leads": [
+  {
+   "name": "Casa Garrancho (Celtis Australis)",
+   "lat": 38.102218,
+   "lng": -1.489366,
+   "reason": "Ley 14/2016 row 14, 520 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a bare trunk without leaves at the point, so probably dead."
+  },
+  {
+   "name": "Almez de Blanca (Celtis Australis)",
+   "lat": 38.171426,
+   "lng": -1.373042,
+   "reason": "Ley 14/2016 row 15, 520 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a house and a pool stand on the point; the tree was cut and burnt in 2018 (ecoticias.com, 18 December 2018)."
+  },
+  {
+   "name": "Latonero del Niño (Celtis Australis)",
+   "lat": 38.046868,
+   "lng": -1.548112,
+   "reason": "Ley 14/2016 row 16, 385 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. bare ground at the point; it collapsed."
+  },
+  {
+   "name": "Cedro de Pozo Agüicas (Cupressus Macrocarpa)",
+   "lat": 37.608173,
+   "lng": -1.098182,
+   "reason": "Ley 14/2016 row 55, 600 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a grey, leafless crown at the point, probably dead."
+  },
+  {
+   "name": "Ciprés del Inglés (Cupressus Macrocarpa)",
+   "lat": 37.613305,
+   "lng": -1.087254,
+   "reason": "Ley 14/2016 row 56, 310 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. no crown at the point, only a slope beside a reservoir."
+  },
+  {
+   "name": "Eucalipto de la Fábrica de la Pólvora (Eucalyptus camaldulensis)",
+   "lat": 37.987376,
+   "lng": -1.206976,
+   "reason": "Ley 14/2016 row 77, 571 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. no crown at the point."
+  },
+  {
+   "name": "Eucalipto de Las Murtas (Eucalyptus camaldulensis)",
+   "lat": 38.274772,
+   "lng": -1.837718,
+   "reason": "Ley 14/2016 row 82, 520 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a leafless crown between houses, probably dead."
+  },
+  {
+   "name": "Eucalipto del Club de Piraguas II (Eucalyptus camaldulensis)",
+   "lat": 38.181043,
+   "lng": -1.379062,
+   "reason": "Ley 14/2016 row 83, 518 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. the point lies on the road and no crown stands on it."
+  },
+  {
+   "name": "Pino del Gigante de la Solana (Pinus Pinaster)",
+   "lat": 37.869554,
+   "lng": -1.543891,
+   "reason": "Ley 14/2016 row 170, 270 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a brown crown at the point, probably dead."
+  },
+  {
+   "name": "Pino de Peña Rubia (Pinus Pinea)",
+   "lat": 38.129211,
+   "lng": -1.893118,
+   "reason": "Ley 14/2016 row 179, 450 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a fallen, bare tree lies at the point."
+  },
+  {
+   "name": "Chopo de La Tercia (Populus Nigra)",
+   "lat": 38.291992,
+   "lng": -1.701804,
+   "reason": "Ley 14/2016 row 225, 640 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. the trunk lies broken in its ring of ground; it was the thickest poplar on the list, 6.4 metres."
+  },
+  {
+   "name": "Serbal de Javanas (Sorbus Domestica)",
+   "lat": 38.099604,
+   "lng": -2.227661,
+   "reason": "Ley 14/2016 row 280, 303 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. no crown at the point."
+  },
+  {
+   "name": "Taray de la Rambla del Ajauque I (Tamarix Canariensis)",
+   "lat": 38.141781,
+   "lng": -1.100817,
+   "reason": "Ley 14/2016 row 290, 411 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. only low scrub at the point."
+  },
+  {
+   "name": "Olmo del Lavador (Ulmus Minor)",
+   "lat": 37.888101,
+   "lng": -1.348629,
+   "reason": "Ley 14/2016 row 300, 468 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. no crown at the point, only street and houses, though OpenStreetMap still has it."
+  },
+  {
+   "name": "Olmo del Cojudo (Ulmus Minor)",
+   "lat": 38.167383,
+   "lng": -1.822336,
+   "reason": "Ley 14/2016 row 305, 428 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a brown crown at the point, probably dead."
+  },
+  {
+   "name": "Los Granadicos (Olea Europaea)",
+   "lat": 38.240711,
+   "lng": -1.851984,
+   "reason": "Ley 14/2016 row 132, 800 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. 8.0 metres round, the thickest olive on the list, but no clear crown on the point and it stands beside a house. Worth a look on the spot."
+  },
+  {
+   "name": "Moral de Los Frailes (Morus Nigra)",
+   "lat": 38.212666,
+   "lng": -1.703226,
+   "reason": "Ley 14/2016 row 129, 345 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. the point lies on a farm track and no crown stands on it."
+  },
+  {
+   "name": "Olivera de la Quinquilla (Olea Europaea)",
+   "lat": 37.682859,
+   "lng": -1.74621,
+   "reason": "Ley 14/2016 row 143, 560 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. only a small pale crown at the point."
+  },
+  {
+   "name": "Arce de Cantalar (Acer Granatense)",
+   "lat": 38.146165,
+   "lng": -2.167392,
+   "reason": "Ley 14/2016 row 1, 285 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a big crown in rocky wood, far from any path; no access worked out."
+  },
+  {
+   "name": "Arce de Cueva del Agua (Acer Granatense)",
+   "lat": 38.073605,
+   "lng": -2.251671,
+   "reason": "Ley 14/2016 row 2, 250 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a big crown on a scree slope, far from any path; no access worked out."
+  },
+  {
+   "name": "Madroño de Santa Ana (Arbutus Unedo)",
+   "lat": 38.42757,
+   "lng": -1.319357,
+   "reason": "Ley 14/2016 row 6, 380 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. the point lies on the garden wall of the monastery of Santa Ana, so inside or outside is not settled."
+  },
+  {
+   "name": "Latonero de los Frailes (Celtis Australis)",
+   "lat": 38.211038,
+   "lng": -1.706762,
+   "reason": "Ley 14/2016 row 21, 353 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a fine crown inside an orchard beside a house; access not settled."
+  },
+  {
+   "name": "Garrofero de Ermita Vieja de Feli I (Ceratonia Siliqua)",
+   "lat": 37.587377,
+   "lng": -1.624871,
+   "reason": "Ley 14/2016 row 31, 780 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive; left out because two thicker carobs of the same hills went in."
+  },
+  {
+   "name": "Garrofero de Arcas I (Ceratonia Siliqua)",
+   "lat": 37.550216,
+   "lng": -1.5083,
+   "reason": "Ley 14/2016 row 34, 760 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive, beside houses; access not settled."
+  },
+  {
+   "name": "Garrofero de La Miguelota I (Ceratonia Siliqua)",
+   "lat": 37.584903,
+   "lng": -0.917208,
+   "reason": "Ley 14/2016 row 39, 585 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in dense scrub; access not settled."
+  },
+  {
+   "name": "Garrofero de Satu (Ceratonia Siliqua)",
+   "lat": 37.63904,
+   "lng": -1.158978,
+   "reason": "Ley 14/2016 row 42, 570 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive beside a track; its height of 45.4 metres in the law is an error."
+  },
+  {
+   "name": "Ciprés de la Estacada I (Cupressus Sempervirens)",
+   "lat": 38.463475,
+   "lng": -1.335406,
+   "reason": "Ley 14/2016 row 58, 288 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in the grounds of La Estacada in Jumilla; whether people may walk in is not known."
+  },
+  {
+   "name": "Ciprés del Cementerio I (Cupressus Sempervirens)",
+   "lat": 38.240412,
+   "lng": -1.405315,
+   "reason": "Ley 14/2016 row 59, 285 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in the cemetery grounds of Cieza; the crown was not told apart from its neighbours."
+  },
+  {
+   "name": "Ciprés de las Carmelitas I (Cupressus Sempervirens)",
+   "lat": 38.10679,
+   "lng": -1.860311,
+   "reason": "Ley 14/2016 row 60, 282 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in the garden of the Carmelite convent in Caravaca; an enclosed convent, view from the street not checked."
+  },
+  {
+   "name": "Finca El Soto (Cupressus Sempervirens)",
+   "lat": 38.250408,
+   "lng": -1.67738,
+   "reason": "Ley 14/2016 row 71, 240 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive beside a farm track on the estate El Soto; a good candidate."
+  },
+  {
+   "name": "La Torre (Fraxinus Angustifolia)",
+   "lat": 38.229665,
+   "lng": -1.507766,
+   "reason": "Ley 14/2016 row 90, 485 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. by the river Segura; the crown was not told apart from the riverside wood."
+  },
+  {
+   "name": "Noguera de la Torre (Juglans Regia)",
+   "lat": 38.194045,
+   "lng": -2.139497,
+   "reason": "Ley 14/2016 row 93, 450 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive; access not settled."
+  },
+  {
+   "name": "Noguera de Casa de las Nogueras (Juglans Regia)",
+   "lat": 38.178624,
+   "lng": -1.984724,
+   "reason": "Ley 14/2016 row 94, 420 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive, in front of a house on the road; view from the road likely."
+  },
+  {
+   "name": "Enebro del Portichuelo (Juniperus Oxycedrus Oxycedrus)",
+   "lat": 38.517922,
+   "lng": -1.383657,
+   "reason": "Ley 14/2016 row 101, 230 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive beside a farm track; municipality not settled."
+  },
+  {
+   "name": "Sabina de Cucharro I (Juniperus Phoenicea)",
+   "lat": 38.07337,
+   "lng": -2.131051,
+   "reason": "Ley 14/2016 row 113, 200 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in wood; the crown was not told apart."
+  },
+  {
+   "name": "Sabina del Calar de la Santa I (Juniperus Thurifera Thurifera)",
+   "lat": 38.187009,
+   "lng": -2.167259,
+   "reason": "Ley 14/2016 row 122, 415 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive; a third juniper of the same fields."
+  },
+  {
+   "name": "Morera de los Churtales (Morus Alba)",
+   "lat": 37.684998,
+   "lng": -1.910731,
+   "reason": "Ley 14/2016 row 126, 461 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive but small at the point; beside a track in Lorca."
+  },
+  {
+   "name": "Morera de Canara (Morus Alba)",
+   "lat": 38.142143,
+   "lng": -1.758736,
+   "reason": "Ley 14/2016 row 127, 427 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive, in a private farmyard."
+  },
+  {
+   "name": "Moral de Los Morales (Morus Nigra)",
+   "lat": 37.941512,
+   "lng": -2.062616,
+   "reason": "Ley 14/2016 row 128, 368 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in dense streamside wood; the crown was not told apart."
+  },
+  {
+   "name": "Palmera de Ojós (Phoenix Dactylifera)",
+   "lat": 38.149184,
+   "lng": -1.342108,
+   "reason": "Ley 14/2016 row 150, 133 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a 26-metre date palm in an orchard behind houses in Ojós; access not settled."
+  },
+  {
+   "name": "Pino de los Calares de Cucharro (Pinus Nigra)",
+   "lat": 38.124356,
+   "lng": -2.11573,
+   "reason": "Ley 14/2016 row 159, 397 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive and alone on the slope, the thickest black pine on the list; no path worked out. A good candidate."
+  },
+  {
+   "name": "Pino de Parriel (Pinus Nigra)",
+   "lat": 38.132253,
+   "lng": -2.176747,
+   "reason": "Ley 14/2016 row 160, 362 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive between a track and a field. A good candidate."
+  },
+  {
+   "name": "Pinagral de la Muela (Pinus Pinaster)",
+   "lat": 38.250211,
+   "lng": -1.975774,
+   "reason": "Ley 14/2016 row 166, 330 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive in a clearing, the thickest maritime pine on the list. A good candidate."
+  },
+  {
+   "name": "Pino de Churra II (Pinus Pinea)",
+   "lat": 38.017087,
+   "lng": -1.141915,
+   "reason": "Ley 14/2016 row 184, 420 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. among dead crowns at Churra; not certain that it lives."
+  },
+  {
+   "name": "Pino de la Casa de Cava (Pinus Pinea)",
+   "lat": 38.188922,
+   "lng": -1.749984,
+   "reason": "Ley 14/2016 row 187, 410 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive, a very wide stone pine on a farm. A good candidate."
+  },
+  {
+   "name": "Lentisco de Reyllo (Pistacia Lentiscus)",
+   "lat": 37.819305,
+   "lng": -1.248427,
+   "reason": "Ley 14/2016 row 188, 305 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. the thickest mastic tree on the list, beside farm ruins near Cuevas de Reyllo. A good candidate."
+  },
+  {
+   "name": "Plátano de la Capellanía (Platanus Hispanica)",
+   "lat": 37.911255,
+   "lng": -2.128127,
+   "reason": "Ley 14/2016 row 202, 475 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive, a wide plane at a spring far south of Caravaca. A good candidate."
+  },
+  {
+   "name": "Plátano de la Sartén (Platanus Hispanica)",
+   "lat": 37.981623,
+   "lng": -1.138893,
+   "reason": "Ley 14/2016 row 207, 443 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive, between two motorway slip roads in Murcia: no place to walk to."
+  },
+  {
+   "name": "Álamo de Beteta (Populus Alba)",
+   "lat": 38.130691,
+   "lng": -2.240569,
+   "reason": "Ley 14/2016 row 208, 590 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. no single crown on the point."
+  },
+  {
+   "name": "Álamo de Fuente Mellinas I (Populus Alba)",
+   "lat": 38.164692,
+   "lng": -2.092767,
+   "reason": "Ley 14/2016 row 209, 495 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. beside a road, in a row; the crown was not told apart."
+  },
+  {
+   "name": "Álamo de los Morales I (Populus Alba)",
+   "lat": 37.941153,
+   "lng": -2.062758,
+   "reason": "Ley 14/2016 row 211, 456 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. beside a farm pond; the crown was not told apart."
+  },
+  {
+   "name": "Chopo de las Aguzaderas I (Populus Nigra)",
+   "lat": 37.969101,
+   "lng": -2.141811,
+   "reason": "Ley 14/2016 row 229, 450 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in a streamside wood; the crown was not told apart."
+  },
+  {
+   "name": "Los Prados (Populus Nigra)",
+   "lat": 38.031941,
+   "lng": -1.908587,
+   "reason": "Ley 14/2016 row 232, 380 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. no crown on the point."
+  },
+  {
+   "name": "Almendro del Puente de Abajo (Prunus Dulcis)",
+   "lat": 37.870058,
+   "lng": -1.705856,
+   "reason": "Ley 14/2016 row 239, 338 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive beside the road; the thicker almond of Cuesta de Gos went in."
+  },
+  {
+   "name": "Roble de Somogil (Quercus Faginea Faginea)",
+   "lat": 38.216452,
+   "lng": -1.968652,
+   "reason": "Ley 14/2016 row 245, 386 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in streamside wood; the crown was not told apart."
+  },
+  {
+   "name": "Cortijo de la Carrasca (Quercus Ilex Ilex)",
+   "lat": 38.208848,
+   "lng": -2.000203,
+   "reason": "Ley 14/2016 row 258, 310 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive in wood; a smaller holm oak than those that went in."
+  },
+  {
+   "name": "Carrasca de los Cantarrales (Quercus Rotundifolia)",
+   "lat": 38.087834,
+   "lng": -2.251481,
+   "reason": "Ley 14/2016 row 268, 475 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. in dense young wood, no path worked out."
+  },
+  {
+   "name": "Sarga de La Junquera (Salix Atrocinerea)",
+   "lat": 37.923698,
+   "lng": -2.167393,
+   "reason": "Ley 14/2016 row 276, 370 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive, a grey willow of 3.7 metres on a wet meadow; no access worked out."
+  },
+  {
+   "name": "Taray de Lo Santero (Tamarix Canariensis)",
+   "lat": 37.730674,
+   "lng": -0.943039,
+   "reason": "Ley 14/2016 row 287, 520 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. a small crown in the yard of a farm at Lo Santero."
+  },
+  {
+   "name": "Venta Osete I (Ulmus Minor)",
+   "lat": 37.864122,
+   "lng": -1.815845,
+   "reason": "Ley 14/2016 row 301, 460 cm round. Looked at 2026-12-29 on the PNOA aerial photograph of summer 2025. alive at the end of a row beside a vineyard; the point is on its edge."
+  },
+  {
+   "name": "Acebuche de Ríos, Abarán",
+   "reason": "A wild olive 6.07 metres round and 12 metres tall in the Cañada Real Cabañiles near the RM-402, said to be over a thousand years old and the region's candidate for Spain's Tree of the Year 2027 (https://itrem.carm.es/en/interesting_place/acebuche-de-rios-16251/). Not in the law's annex, and no exact pin found on 2026-12-29. The best tree left in Murcia."
+  }
+ ]
+}

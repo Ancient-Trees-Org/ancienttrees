@@ -1,0 +1,62 @@
+{
+  "city": "San Marcos",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "San Marcos lies in the wet lowlands of Sucre, in the north of Colombia. On the farm Alejandría, along the road from El Viajano, one banyan covers a piece of the pasture as large as a small wood. A man planted it for his wife some 62 years ago. The crown is 75 metres wide now, and the hanging roots have grown into new trunks. The farm lets visitors in for a small fee.",
+  "meta_description": "The Guacarí of San Marcos in Sucre, a banyan with a crown 75 metres wide that a man planted for his wife.",
+  "question_meta": "The Guacarí of San Marcos in Sucre, a banyan with a crown 75 metres wide that a man planted for his wife.",
+  "question_answer": "The tree to see in San Marcos is the Guacarí, a banyan on the farm Alejandría with a crown 75 metres wide.",
+  "question_context": "The banyan comes from India and Pakistan, and it is a fig. It drops roots from its branches, and where a root reaches the ground it thickens into a trunk that carries the branch. In this way a single tree can go on spreading sideways for as long as it has room. Here it has room, because it stands alone in open pasture.\n\nThe farm looks after it. Damaged branches are cut and laid in a place of their own. Entry costs about 7,000 pesos and the farm is open from 8:00 to 18:00. Prices change, so take a little more.\n\nThe tree is about 35 metres high. Reports give its age as 62 or 65 years, which is young for a tree this size. Radio and television have called it the largest tree in Colombia. They mean the ground it covers. The wax palms of the Andes grow taller.\n\nPeople in San Marcos say Guacarí or caucho. The farm is at kilometre 38 of the road from El Viajano to San Marcos.",
+  "faq": [
+    {
+      "q": "How old is the Guacarí of San Marcos?",
+      "a": "About 62 years. It was planted by a man for his wife."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "About 7,000 pesos, paid at the farm. It is open from 8:00 to 18:00."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "An Indian banyan, Ficus benghalensis, a fig whose hanging roots turn into trunks."
+    }
+  ],
+  "hero_tree_id": "smc_001",
+  "oldest_tree_id": "smc_001",
+  "trees": [
+    {
+      "id": "smc_001",
+      "name": "The Guacarí of San Marcos",
+      "species": "Indian Banyan (Ficus benghalensis)",
+      "age_estimate": "about 62 years",
+      "age_min": 60,
+      "age_max": 66,
+      "age_basis": "source",
+      "height_m": 35,
+      "location": {
+        "address": "Finca Alejandría, km 38 of the road El Viajano to San Marcos, Sucre, Colombia",
+        "latitude": 8.7028,
+        "longitude": -75.1803,
+        "neighbourhood": "Sucre"
+      },
+      "story": "A man planted this banyan for his wife some 62 years ago, and its crown now measures 75 metres across. Roots hang down from the branches, reach the ground and turn into trunks, so one tree looks like a wood. People here call it the Guacarí. Radio stations have called it the biggest tree in Colombia.",
+      "how_to_recognise": "You can recognise it by the dark dome of leaves standing alone in open grassland. It stands on the farm Alejandría, by the road from El Viajano to San Marcos.",
+      "verified_sources": [
+        "https://www.lafm.com.co/actualidad/donde-queda-el-arbol-mas-grande-de-colombia-354893",
+        "https://canaltrece.com.co/noticias/arbol-mas-grande-colombia-gigante-san-marcos-sucre/"
+      ],
+      "access": "Paid entry, about 7,000 pesos. The farm receives visitors daily from 8:00 to 18:00.",
+      "location_precision": "confirmed",
+      "pin_source": "The middle of the crown on the aerial photograph, with a visitor's GPS position beside it.",
+      "verify_notes": "Photographed in leaf in October 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated",
+      "paid_entry": true
+    }
+  ]
+}

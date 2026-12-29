@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "sml_001",
+  "oldest_tree_id": "sml_001",
+  "city": "Smolyan",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Smolyan is a town about 56 kilometres west of Kardzhali. It is a long town in the middle of the Rhodopes. The old tree here is the Old Plane of Smolyan, a plane 4.3 metres round and 22 metres tall. The register gives no age for it. Bulgaria protects it as an ancient tree, under number 282. Its crown shows clearly on an aerial photograph of November 2021.",
+  "meta_description": "The Old Plane of Smolyan: 4.3 metres round and 22 metres tall, old and worth the walk. In Smolyan, Bulgaria.",
+  "question_meta": "The old tree of Smolyan is the Old Plane of Smolyan, 4.3 metres round and 22 metres tall.",
+  "question_answer": "The old tree of Smolyan is the Old Plane of Smolyan, a plane 4.3 metres round and 22 metres tall. Free, on an open square beside the street.",
+  "question_context": "The Old Plane of Smolyan is number 282 on the state register of ancient trees. The register gives its size but no age. Its size on that register is 4.3 metres round and 22 metres tall. On the aerial photograph of November 2021 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order. Plane trees and oaks lead the list of the thickest.",
+  "faq": [
+    {
+      "q": "How old is the Old Plane of Smolyan?",
+      "a": "The state register gives no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.3 metres round and 22 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on an open square beside the street."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sml_001",
+      "name": "The Old Plane of Smolyan",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "not recorded",
+      "girth_cm": 430,
+      "height_m": 22,
+      "location": {
+        "address": "Smolyan, Bulgaria",
+        "latitude": 41.581667,
+        "longitude": 24.684167,
+        "neighbourhood": "Smolyan"
+      },
+      "story": "The restaurant next door is called Chinara, the plane tree. This plane stands beside it, 4.3 metres round and 22 metres tall, with a low wall around the roots that people use as a bench.",
+      "how_to_recognise": "You can recognise it by the leaning trunk and the low wall around it. It stands beside the restaurant that is named after it.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=282"
+      },
+      "access": "Free, on an open square beside the street.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 282, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of November 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 282: put at no age years when protected, no age now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Old_Platanus%2C_general_view.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Андрей Романенко",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Platanus%2C_general_view.jpg",
+        "status": "approved",
+        "width": 3072,
+        "height": 4080,
+        "taken_month": 8
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=282",
+        "https://www.wikidata.org/wiki/Q57694062",
+        "https://commons.wikimedia.org/wiki/File:Old_Platanus%2C_general_view.jpg"
+      ]
+    }
+  ]
+}

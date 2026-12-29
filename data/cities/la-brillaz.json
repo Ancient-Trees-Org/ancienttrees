@@ -1,0 +1,61 @@
+{
+  "city": "La Brillaz",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "La Brillaz is a municipality west of Fribourg, made up of the villages of Lentigny, Lovens and Onnens. In the fields called Le Rosy, by the small road at La Malaterra, stands a sessile oak about 4.5 metres round with a very wide crown. It is the last of two. Lightning killed the other, and the barbed wire hidden inside it wrecked a sawyer's blade.",
+  "meta_description": "Le Roi des Rosys, a wide old oak near Lentigny whose fallen neighbour broke a saw with barbed wire inside it.",
+  "question_meta": "Le Roi des Rosys, a wide old oak near Lentigny whose fallen neighbour broke a saw with barbed wire inside it.",
+  "question_answer": "The tree to see in La Brillaz is Le Roi des Rosys, a sessile oak about 4.5 metres round in the fields by La Malaterra near Lentigny.",
+  "question_context": "Trees grow around the wire that is nailed to them, and after some decades nothing shows on the outside. Old field trees along former fences are known for it, and sawmills do not like them.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "What happened to the second oak?",
+      "a": "Lightning struck it, and barbed wire inside the trunk damaged the saw."
+    },
+    {
+      "q": "Can you see it from the road?",
+      "a": "Yes, it stands in the fields just off the small road at La Malaterra."
+    }
+  ],
+  "hero_tree_id": "lbq_001",
+  "oldest_tree_id": "lbq_001",
+  "trees": [
+    {
+      "id": "lbq_001",
+      "name": "Le Roi des Rosys, the Oak that Eats Iron",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "not documented",
+      "girth_cm": 450,
+      "height_m": 22,
+      "location": {
+        "address": "La Malaterra, 1745 Lentigny, La Brillaz, Switzerland",
+        "latitude": 46.758212,
+        "longitude": 6.995492,
+        "neighbourhood": "Le Rosy"
+      },
+      "story": "A second oak used to stand next to this one, until lightning struck it. When the sawyer tried to use the heartwood, barbed wire buried inside ruined his blade. The canton of Fribourg is sure the survivor has swallowed iron too. It is about 4.5 metres round, and its crown was once so wide that the weight of snow pressed the branches to the ground.",
+      "how_to_recognise": "You can recognise it by the wide, round crown. It is the large oak standing in the fields just off the road, beside the start of a farm track.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_roi_des_rosys_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_roi_des_rosys_FICHE_FR.pdf"
+      },
+      "access": "Seen from the small road between La Malaterra and Le Sécheron. It stands in farmland, so stay off the crops.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 29. Diameter 143 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point lies in open field by the road; the only large crown is about 35 m to the northeast, there in 2017 and 2023, and matches the free-standing oak on the sheet. Pin on that crown, approximate.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

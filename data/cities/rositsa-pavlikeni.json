@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "rst_001",
+  "oldest_tree_id": "rst_001",
+  "city": "Rositsa",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Rositsa is a village about 32 kilometres north-west of Veliko Tarnovo. It shares its name with the river it stands on. Its old tree is the White Mulberry of Rositsa, a white mulberry 4.3 metres round and 11 metres tall. It is about 153 years old, by the state register. It is number 2276 on Bulgaria's state register of ancient trees. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The White Mulberry of Rositsa: 4.3 metres round and 11 metres tall, about 153 years old by the state register. In Rositsa, Bulgaria.",
+  "question_meta": "The old tree of Rositsa is the White Mulberry of Rositsa, 4.3 metres round and 11 metres tall.",
+  "question_answer": "The old tree of Rositsa is the White Mulberry of Rositsa, a white mulberry 4.3 metres round and 11 metres tall. Free, beside a track near the river.",
+  "question_context": "The White Mulberry of Rositsa is number 2276 on the state register of ancient trees. It was put at 150 years old when it was protected, and the register has added the years since, which makes about 153 now. Its size on that register is 4.3 metres round and 11 metres tall. We looked at an aerial photograph of July 2022, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the White Mulberry of Rositsa?",
+      "a": "About 153 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.3 metres round and 11 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside a track near the river."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rst_001",
+      "name": "The White Mulberry of Rositsa",
+      "species": "White Mulberry (Morus alba)",
+      "age_estimate": "about 153 years, by the state register",
+      "age_min": 153,
+      "age_max": 153,
+      "age_basis": "source",
+      "girth_cm": 430,
+      "height_m": 11,
+      "location": {
+        "address": "Rositsa, Bulgaria",
+        "latitude": 43.191,
+        "longitude": 25.2607,
+        "neighbourhood": "Rositsa"
+      },
+      "story": "White mulberries came to Europe for the silkworms, which eat nothing else. This one is 4.3 metres round and about 150 years old. It stands where the tracks meet by the river, and was protected in 2023.",
+      "how_to_recognise": "You can recognise it by the short, thick trunk, 4.3 metres round. It stands at the junction of the tracks near the river.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2276"
+      },
+      "access": "Free, beside a track near the river.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2276, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of July 2022. Not struck off the state register when read on 2026-12-29. Register no. 2276: put at 150 years when protected, 153 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2276",
+        "https://www.wikidata.org/wiki/Q139816649"
+      ]
+    }
+  ]
+}

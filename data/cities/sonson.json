@@ -1,0 +1,60 @@
+{
+  "city": "Sonsón",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Sonsón is a mountain town in the south-east of Antioquia, at about 2,500 metres. On its main square, beside a wax palm, stands a tree nobody expects in the Andes: a coast redwood from California. The plaque says that Joaquín Antonio Uribe planted it around 1930. He was a teacher and naturalist, born in this town, and the botanical garden of Medellín carries his name. The redwood is about 30 metres tall.",
+  "meta_description": "The coast redwood on the main square of Sonsón in Antioquia, about 30 metres tall, planted around 1930 by a local naturalist.",
+  "question_meta": "The coast redwood on the main square of Sonsón in Antioquia, about 30 metres tall, planted around 1930 by a local naturalist.",
+  "question_answer": "The tree to see in Sonsón is the coast redwood on the main square, about 30 metres tall and planted around 1930.",
+  "question_context": "Coast redwoods come from the foggy coast of California, where they grow taller than any other tree. The cool, damp mountains of Colombia suit them too. In Bogotá the first ones came as seed in the late 1930s or early 1940s, a few years after the date on the plaque in Sonsón.\n\nIn 2012 a visitor from Medellín measured the trunk, 92 centimetres thick at chest height, and had the species confirmed at the botanical garden and the national university. A newspaper then asked the town to take care of it.\n\nAccounts of the planting differ. The plaque says around 1930, the newspaper El Colombiano has put it at the end of the nineteenth century. Uribe was born in Sonsón in 1858 and died in Medellín in 1935, so both are possible. This page follows the plaque.\n\nA trunk of 92 centimetres is slender for a redwood, but this one stands in the middle of a town, on a square people cross every day. The square is the Parque Ruiz y Zapata.",
+  "faq": [
+    {
+      "q": "Who planted the redwood of Sonsón?",
+      "a": "The naturalist Joaquín Antonio Uribe, around 1930, by the plaque at the tree."
+    },
+    {
+      "q": "How tall is it?",
+      "a": "About 30 metres."
+    },
+    {
+      "q": "Where is it?",
+      "a": "On the main square of Sonsón, the Parque Ruiz y Zapata, beside a wax palm."
+    }
+  ],
+  "hero_tree_id": "ssn_001",
+  "oldest_tree_id": "ssn_001",
+  "trees": [
+    {
+      "id": "ssn_001",
+      "name": "The Redwood of Sonsón",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "age_estimate": "planted around 1930",
+      "age_min": 90,
+      "age_max": 100,
+      "age_basis": "source",
+      "height_m": 30,
+      "location": {
+        "address": "Parque Ruiz y Zapata, Sonsón, Antioquia, Colombia",
+        "latitude": 5.70921,
+        "longitude": -75.31103,
+        "neighbourhood": "Antioquia"
+      },
+      "story": "A Californian redwood grows on the main square of this town in the Colombian Andes. The plaque beside it says the naturalist Joaquín Antonio Uribe planted it around 1930. Uribe was born in Sonsón. The tree is about 30 metres tall, and in 2012 its trunk was 92 centimetres thick.",
+      "how_to_recognise": "You can recognise it by the tall, dark conifer crown and reddish bark, beside a wax palm. It stands on the main square of Sonsón, with a plaque.",
+      "verified_sources": [
+        "https://www.elcolombiano.com/historico/el_gigante_del_parque_de_sonson_es_una_secuoya-IVEC_185269"
+      ],
+      "access": "Free. On the main square.",
+      "location_precision": "confirmed",
+      "pin_source": "A visitor's GPS position of April 2024, accurate to four metres.",
+      "verify_notes": "The plaque is read from a photograph. Photographed in leaf in April 2024. El Colombiano puts the planting earlier.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

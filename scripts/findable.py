@@ -202,19 +202,9 @@ OWN_RESEARCH_PAUSED = True
 # Piedmont and Geneva from their registers, 2026-12-29 (Hidde, after seeing the
 # list: "Zet ze live"), done and closed the same day: 22 trees.
 # The registers the world search of 2026-12-29 found, one session each (Hidde the
-# same day: "ik denk dat we wel een hoop kunnen gaan toevoegen", up to about 100
-# good trees a country). Each closes when its session is done; France when its
-# three are.
-# New Zealand (Christchurch, Lyttelton, Akaroa) and Hong Kong: 27 trees picked from
-# their registers on 2026-12-29, on Hidde's yes to the list; not opened further.
-# South Korea done and closed the same day: 28 trees, 67 to 95.
-RESEARCH_OPEN_COUNTRIES = {
-    "Poland",
-    "Latvia", "Bulgaria", "Belgium", "France", "Colombia", "Argentina",
-    "Switzerland", "Australia", "New Caledonia", "United Kingdom",
-    # Free after a second look at their terms, the same day: Murcia, Istria, Recife.
-    "Spain", "Croatia", "Brazil",
-}
+# same day: "ik denk dat we wel een hoop kunnen gaan toevoegen"): sixteen runs in
+# thirteen countries, done and closed the same day. LOG.md has the count of each.
+RESEARCH_OPEN_COUNTRIES = {"Poland"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

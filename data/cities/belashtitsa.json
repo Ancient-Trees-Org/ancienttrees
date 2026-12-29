@@ -1,0 +1,62 @@
+{
+  "hero_tree_id": "bhs_001",
+  "oldest_tree_id": "bhs_001",
+  "city": "Belashtitsa",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Belashtitsa is a village about 10 kilometres south of Plovdiv. The old tree here is the Plane of Belashtitsa, a plane 5.9 metres round and 18 metres tall. The state register puts it at about 943 years. Bulgaria protects it as an ancient tree, under number 1531. Its crown shows clearly on an aerial photograph of July 2023. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Plane of Belashtitsa: 5.9 metres round and 18 metres tall, about 943 years old by the state register. In Belashtitsa, Bulgaria.",
+  "question_meta": "The old tree of Belashtitsa is the Plane of Belashtitsa, 5.9 metres round and 18 metres tall.",
+  "question_answer": "The old tree of Belashtitsa is the Plane of Belashtitsa, a plane 5.9 metres round and 18 metres tall. Free, in the protected grove called Chinarite.",
+  "question_context": "The Plane of Belashtitsa is number 1531 on the state register of ancient trees. It was put at 900 years old when it was protected, and the register has added the years since, which makes about 943 now. Its size on that register is 5.9 metres round and 18 metres tall. On the aerial photograph of July 2023 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Belashtitsa?",
+      "a": "About 943 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.9 metres round and 18 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the protected grove called Chinarite."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bhs_001",
+      "name": "The Plane of Belashtitsa",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 943 years, by the state register",
+      "age_min": 943,
+      "age_max": 943,
+      "age_basis": "source",
+      "girth_cm": 590,
+      "height_m": 18,
+      "location": {
+        "address": "Belashtitsa, Bulgaria",
+        "latitude": 42.063022,
+        "longitude": 24.746002,
+        "neighbourhood": "Belashtitsa"
+      },
+      "story": "Belashtitsa has a whole grove of old planes. People say soldiers of Tsar Samuil, blinded after the battle of 1014, brought them here as saplings from Belasitsa mountain. This one is 5.9 metres round and was put at 900 years old when it was protected. Its famous neighbour, 13.7 metres round, was taken off the state list in September 2026.",
+      "how_to_recognise": "You can recognise it by the round, full crown beside the path. The trunk is 5.9 metres round, less than half as thick as that of the famous plane next to it.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1531"
+      },
+      "access": "Free, in the protected grove called Chinarite.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1531, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2023 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2023. Not struck off the state register when read on 2026-12-29. Register no. 1531: put at 900 years when protected, 943 now. Neighbour no. 206, the famous plane, was struck off by order 727 of 30-09-2026, reason not found.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1531",
+        "https://www.wikidata.org/wiki/Q106633751",
+        "https://www.lostinplovdiv.com/en/articles/to-the-centuries-old-plane-trees-in-belashtitsa",
+        "https://podtepeto.com/aktualno/belashtitsa-car-samuil-legend/"
+      ]
+    }
+  ]
+}

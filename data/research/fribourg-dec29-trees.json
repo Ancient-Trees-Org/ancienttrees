@@ -1,0 +1,939 @@
+[
+ {
+  "id": "mub_001",
+  "slug": "murten",
+  "name": "The Trolls of Löwenberg",
+  "species": "London Plane (Platanus x acerifolia)",
+  "location": {
+   "address": "Schloss Löwenberg, 3280 Murten, Switzerland",
+   "latitude": 46.938244,
+   "longitude": 7.137637,
+   "neighbourhood": "Löwenberg"
+  },
+  "story": "Three enormous plane trees stand around a picnic place near Schloss Löwenberg, and together they roof it over. The canton of Fribourg calls them the Trolls. The one it measured is about 5.5 metres round and 30 metres high. A large lime stands with them. Planes are city trees here, so three of this size out in the country are a rare sight.",
+  "how_to_recognise": "You can recognise them by the flaking, patchy bark and by standing as three around the picnic place, their crowns grown into one roof. The big lime beside them has furrowed bark.",
+  "access": "Free. Beside a picnic place, a few steps from the lanes at Schloss Löwenberg and about 350 metres in a straight line from Muntelier-Löwenberg station.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_trolls_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_trolls_FICHE_FR.pdf"
+  },
+  "height_m": 30,
+  "girth_cm": 555,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 26. Diameter 177 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Three planes, one destination with one place to stand; girth is of the one the canton measured."
+ },
+ {
+  "id": "uef_001",
+  "slug": "ueberstorf",
+  "name": "Pummel, the Yew of Umbertsried",
+  "species": "European Yew (Taxus baccata)",
+  "location": {
+   "address": "Umbertsried, 3182 Ueberstorf, Switzerland",
+   "latitude": 46.863709,
+   "longitude": 7.324929,
+   "neighbourhood": "Umbertsried"
+  },
+  "story": "For centuries people cut yews down, for bows and because the needles poison livestock. This one was left alone. The canton of Fribourg puts it at more than 500 years. It stands alone where field tracks meet, on a rise above the hamlet of Umbertsried, with a bench under its crown and a view to the Jura. The director of Fribourg's botanical garden thinks people planted it and says villagers still tend it with care.",
+  "how_to_recognise": "You can recognise it by its place: a dark, round evergreen standing alone at a fork of field tracks, with a bench under it. It is a male tree, so it carries no red berries.",
+  "access": "Free. Beside a farm track, about 100 metres from the road through Umbertsried.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/pummel_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0",
+   "https://www.unifr.ch/jardin-botanique/de/assets/public/files/media/FN%20Kolumne%20Eibe.pdf"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/pummel_FICHE_FR.pdf"
+  },
+  "height_m": 14,
+  "girth_cm": 470,
+  "age_estimate": "more than 500 years, by the canton's estimate; a botanist says several hundred",
+  "age_min": 300,
+  "age_max": 550,
+  "age_basis": "source",
+  "verify_notes": "Canton register row 14. Diameter 150 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Second source: column by the director of the university botanical garden, Freiburger Nachrichten 2020-11-12: 'a few hundred years', male, probably planted. A second big yew stands at Geretsried in the same municipality (lead)."
+ },
+ {
+  "id": "cou_001",
+  "slug": "courtepin",
+  "name": "Obélix, the Oak of Wallenried",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Pré du Château, 1784 Wallenried, Switzerland",
+   "latitude": 46.874498,
+   "longitude": 7.118685,
+   "neighbourhood": "Wallenried"
+  },
+  "story": "Obélix is about 6.3 metres round and one of the thickest trees the canton of Fribourg has listed. The oak stands in the big meadow behind the château of Wallenried, leaning against the hill, with other oaks, maples, ashes and chestnuts around it. It is 30 metres high and its bark is deeply cracked.",
+  "how_to_recognise": "You can recognise it by the trunk, about two metres across, the thickest in the meadow. It stands on the upper side of the Pré du Château, near the edge of the ploughed field.",
+  "access": "Seen from the path through the Pré du Château, about 75 metres away. The meadow around the tree is farmland, so stay on the path when the grass is high.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/obelix_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/obelix_FICHE_FR.pdf"
+  },
+  "height_m": 30,
+  "girth_cm": 630,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 1. Diameter 200 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point lies in the open 26 m east of the nearest crown; the pin is moved to that crown, present on the aerials of 2017 and 2023, and stays approximate. An older sheet calls it a sessile oak, the 2020 one and the register say Quercus robur."
+ },
+ {
+  "id": "cou_002",
+  "slug": "courtepin",
+  "name": "The Horse Chestnut of Saint-Maurice",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "location": {
+   "address": "Church of Saint-Maurice, 1783 Barberêche, Courtepin, Switzerland",
+   "latitude": 46.856869,
+   "longitude": 7.161016,
+   "neighbourhood": "Barberêche"
+  },
+  "story": "One admirer of this horse chestnut told the canton of Fribourg it had to date from the sixteenth century. The foresters doubted it, so the admirer went and investigated, and came back with a smaller number. It is over 150 years old. It is 32 metres high, stands between the presbytery and the cemetery of the church of Barberêche, and is about 4.2 metres round.",
+  "how_to_recognise": "You can recognise it by its place between the old presbytery and the churchyard wall. It is the broad crown closest to the church, and in May it carries upright white flower candles.",
+  "access": "Free. Beside the church and its cemetery, reached by the village lane.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saint_maurice_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saint_maurice_FICHE_FR.pdf"
+  },
+  "height_m": 32,
+  "girth_cm": 425,
+  "age_estimate": "over 150 years",
+  "age_min": 150,
+  "age_max": null,
+  "age_basis": "source",
+  "verify_notes": "Canton register row 49. Diameter 135 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The proposer's name is on the sheet and is not copied. May flowering is the species' normal habit."
+ },
+ {
+  "id": "tvx_001",
+  "slug": "treyvaux",
+  "name": "Le Protecteur, the Elm of Mont d'Amont",
+  "species": "Wych Elm (Ulmus glabra)",
+  "location": {
+   "address": "Chemin du Mont, 1733 Treyvaux, Switzerland",
+   "latitude": 46.715425,
+   "longitude": 7.133453,
+   "neighbourhood": "Le Mont d'Amont"
+  },
+  "story": "Dutch elm disease took most of the big elms in the canton of Fribourg in the 1980s. This wych elm came through. It is about six metres round and 28 metres high, and it stands so close to the farmhouse of Mont d'Amont, above Treyvaux, that the canton named it Le Protecteur, the protector.",
+  "how_to_recognise": "You can recognise it from the road: the tallest crown beside the farmhouse of Mont d'Amont, on the side where the drive comes in, with a trunk that divides into several heavy, twisting limbs.",
+  "access": "Seen from the Chemin du Mont, the public lane about 90 metres below the farm. The tree stands in a private farmyard, so please do not walk up the drive.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_protecteur_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_protecteur_FICHE_FR.pdf"
+  },
+  "height_m": 28,
+  "girth_cm": 595,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 5. Diameter 190 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Pin on the viewing place on the Chemin du Mont, not on the trunk. The trunk stands at 46.716252, 7.132982 against the farmhouse; full crown on the 2023 aerial."
+ },
+ {
+  "id": "lvr_001",
+  "slug": "la-verrerie",
+  "name": "Le Vainqueur, the Oak on the Rock",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Au Biochu, 1624 Progens, La Verrerie, Switzerland",
+   "latitude": 46.587796,
+   "longitude": 6.908502,
+   "neighbourhood": "Valley of the Mionna"
+  },
+  "story": "There were once two oaks here, grown up side by side. One fell, and its stump still lies next to the one that is left, which the canton of Fribourg named Le Vainqueur, the winner. It holds on to a boulder that its twisting roots have almost swallowed. The oak is about 4.3 metres round and stands beside a barn in the little valley of the Mionna.",
+  "how_to_recognise": "You can recognise it by the rock under it, wrapped in roots, and by the old stump lying alongside. It stands about 20 metres from the barn at Au Biochu.",
+  "access": "Free. The marked footpath through the valley passes about 20 metres away, in pasture that may hold cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vainqueur_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vainqueur_FICHE_FR.pdf"
+  },
+  "height_m": 16,
+  "girth_cm": 425,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 3. Diameter 136 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Stump and rock: sheet of 2020."
+ },
+ {
+  "id": "lvr_002",
+  "slug": "la-verrerie",
+  "name": "Le Bigarré, the Leaning Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Above Au Biochu, 1624 Progens, La Verrerie, Switzerland",
+   "latitude": 46.586454,
+   "longitude": 6.90811,
+   "neighbourhood": "Valley of the Mionna"
+  },
+  "story": "This oak leans like the tower of Pisa, and a big wild cherry and a thick ivy have grown up with it. In autumn the leaves of all three mix, which gave it the name Le Bigarré, the many-coloured one. The canton of Fribourg describes it as a hundred-year-old tree and a whole ecosystem. It is about 4.1 metres round, and Le Vainqueur, the oak on the rock, stands 150 metres down the slope.",
+  "how_to_recognise": "You can recognise it by the lean and by the company it keeps: a wild cherry and a heavy ivy growing right against the trunk. It is the larger of the two crowns close together on the open slope.",
+  "access": "Free. In open pasture about 50 metres from the marked footpath through the valley of the Mionna.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_bigarre_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_bigarre_FICHE_FR.pdf"
+  },
+  "height_m": 28,
+  "girth_cm": 410,
+  "age_estimate": "a hundred years or more",
+  "age_min": 100,
+  "age_max": null,
+  "age_basis": "source",
+  "verify_notes": "Canton register row 56. Diameter 130 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. 'Chêne centenaire' on the sheet of 2020."
+ },
+ {
+  "id": "siv_001",
+  "slug": "siviriez",
+  "name": "Le Petit Hydre, the Many-Headed Beech",
+  "species": "European Beech (Fagus sylvatica)",
+  "location": {
+   "address": "Bois de Six Ecus, 1678 Siviriez, Switzerland",
+   "latitude": 46.627825,
+   "longitude": 6.894644,
+   "neighbourhood": "Edge of the Bois de Lieffrens"
+  },
+  "story": "Two beeches near each other show what light does to a tree. This one had room on one side and grew into a tangle of big mossy limbs reaching out of the wood, about 4.7 metres round. Deeper in the forest stands Le Régulier, hemmed in by conifers, which went straight up without a kink. The canton of Fribourg lists both and named this one the little hydra.",
+  "how_to_recognise": "You can recognise it by the many thick, mossy limbs that start low and reach out over the meadow. It stands at the edge of the forest, where the tracks meet at the boundary of two municipalities.",
+  "access": "Free. At the edge of the forest, a few steps from the marked footpath.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_petit_hydre_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_petit_hydre_FICHE_FR.pdf"
+  },
+  "height_m": 25,
+  "girth_cm": 470,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 55. Diameter 150 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Le Régulier: 120 cm in diameter, 25 m, 46.631624, 6.897232, some 450 m away."
+ },
+ {
+  "id": "ruz_001",
+  "slug": "rue",
+  "name": "L'Alchimiste, the Witch's Tree",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "location": {
+   "address": "Fin des Fourches, 1675 Rue, Switzerland",
+   "latitude": 46.625459,
+   "longitude": 6.829226,
+   "neighbourhood": "Above Rue"
+  },
+  "story": "People in Rue call this the witch's tree. The story goes that a woman was burned as a witch on this knoll, where the horse chestnut now stands on its own above the fields. The canton of Fribourg writes the tale down as a tale and named the tree L'Alchimiste, for the way it turns from one colour to the next through the year. It is 17 metres high.",
+  "how_to_recognise": "You can recognise it from far off, the only tree on the rounded knoll east of the village.",
+  "access": "Seen from the village side, some 100 metres off. The knoll lies between ploughed fields and no path is marked to the tree, so keep off the crops.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_alchimiste_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_alchimiste_FICHE_FR.pdf"
+  },
+  "height_m": 17,
+  "girth_cm": 285,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 54. Diameter 90 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. No source beyond the sheet for the burning; told as a story only."
+ },
+ {
+  "id": "csd_001",
+  "slug": "chatel-saint-denis",
+  "name": "Le Vacancier, the Spruce of the Lac des Joncs",
+  "species": "Norway Spruce (Picea abies)",
+  "location": {
+   "address": "Lac des Joncs, 1619 Les Paccots, Switzerland",
+   "latitude": 46.512876,
+   "longitude": 6.94774,
+   "neighbourhood": "Les Paccots"
+  },
+  "story": "Holidaymakers were coming to the Lac des Joncs before the Second World War, and this old spruce on the shore has seen them all come and go. The canton of Fribourg named it Le Vacancier, the holidaymaker who stayed on. It is about 4.1 metres round and 23 metres high, thick for its height, at 1,230 metres above sea level.",
+  "how_to_recognise": "You can recognise it by the thickness: about four metres round, with heavy limbs, among the conifers on the east shore of the lake.",
+  "access": "Free. On the path around the lake, near the inn and its car park.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vacancier_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vacancier_FICHE_FR.pdf"
+  },
+  "height_m": 23,
+  "girth_cm": 410,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 59. Diameter 130 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point falls on the waterline beside three conifer crowns, so which one it is cannot be told from the air."
+ },
+ {
+  "id": "csd_002",
+  "slug": "chatel-saint-denis",
+  "name": "Le Drôle d'Oiseau, Half Beech, Half Rowan",
+  "species": "European Beech (Fagus sylvatica)",
+  "location": {
+   "address": "Chemin de Teysachaux, La Pudze, 1619 Les Paccots, Switzerland",
+   "latitude": 46.533312,
+   "longitude": 6.979438,
+   "neighbourhood": "La Pudze"
+  },
+  "story": "Half of this tree is a beech and the other half is a rowan. The two have grown into each other so far that they make one crown, ten metres high and shaped like a bonsai. A beech alone in a pasture at 1,217 metres is odd enough by itself. The canton of Fribourg calls it Le Drôle d'Oiseau, the odd bird.",
+  "how_to_recognise": "You can recognise it by the two kinds of leaves in one crown, plain oval beech leaves and feathered rowan leaves. It stands alone in the bend of the road above the chalet of La Pudze.",
+  "access": "Free. In open pasture about 15 metres from the road, which is also a marked footpath.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_drole_d_oiseau_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_drole_d_oiseau_FICHE_FR.pdf"
+  },
+  "height_m": 10,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 60. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The sheet gives no diameter."
+ },
+ {
+  "id": "sem_001",
+  "slug": "semsales",
+  "name": "The Spruce of the Trême",
+  "species": "Norway Spruce (Picea abies)",
+  "location": {
+   "address": "Joux Noire, valley of the Trême, 1623 Semsales, Switzerland",
+   "latitude": 46.561342,
+   "longitude": 6.983816,
+   "neighbourhood": "Valley of the Trême"
+  },
+  "story": "At 48 metres this spruce may be the tallest tree in the canton of Fribourg. That is how the canton's foresters put it, and they hope it will one day beat the tallest spruce known in Switzerland, 53.6 metres, in the Emmental. It is about 200 years old and stands at the back of the valley of the Trême. Its crown is unusually narrow, a column rather than a cone.",
+  "how_to_recognise": "You can recognise it by the crown, a narrow column where the spruces around it are cones, and by the height. It stands on the uphill side of the forest road.",
+  "access": "Free. In the forest, about 25 metres from the forest road along the Trême. A long walk in from the villages.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_epicea_de_la_treme_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_epicea_de_la_treme_FICHE_FR.pdf"
+  },
+  "height_m": 48,
+  "girth_cm": 355,
+  "age_estimate": "about 200 years",
+  "age_min": 180,
+  "age_max": 220,
+  "age_basis": "source",
+  "verify_notes": "Canton register row 45. Diameter 113 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. 48 m and 'peut-être l'arbre le plus haut du canton' on the sheet, updated 2019. La Perche's sheet (47 m) claims the record among native trees in the inventory; the two disagree and only this tree gets the claim."
+ },
+ {
+  "id": "gye_001",
+  "slug": "gruyeres",
+  "name": "La Perche, the Fir of Chésalles",
+  "species": "Silver Fir (Abies alba)",
+  "location": {
+   "address": "Bois de Chésalles, 1663 Pringy, Gruyères, Switzerland",
+   "latitude": 46.575547,
+   "longitude": 7.067889,
+   "neighbourhood": "Pringy"
+  },
+  "story": "La Perche means the pole. This silver fir goes up 47 metres, straight as a mast, without a branch until the crown. It is only about 2.8 metres round. The canton of Fribourg puts it at about 150 years. It stands in the wood of Chésalles below Gruyères, just off an old track once used to drag out timber.",
+  "how_to_recognise": "You can recognise it by the bare, straight trunk with no branches until high up. It stands on the left of the old timber track, about 200 metres in.",
+  "access": "Free. In the forest. From the cross in the middle of the wood take the level path, go straight on where it climbs to the left, and follow the old timber track for about 200 metres. The track is not on the map.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_perche_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_perche_FICHE_FR.pdf"
+  },
+  "height_m": 47,
+  "girth_cm": 280,
+  "age_estimate": "about 150 years, by the canton's estimate",
+  "age_min": 150,
+  "age_max": 170,
+  "age_basis": "source",
+  "verify_notes": "Canton register row 12. Diameter 89 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Directions are the canton's own, from the sheet (updated 2019)."
+ },
+ {
+  "id": "mlo_001",
+  "slug": "morlon",
+  "name": "La Pépite, the White Elm of Les Laviaux",
+  "species": "European White Elm (Ulmus laevis)",
+  "location": {
+   "address": "Les Laviaux, 1638 Morlon, Switzerland",
+   "latitude": 46.625824,
+   "longitude": 7.093736,
+   "neighbourhood": "Les Laviaux, Lac de la Gruyère"
+  },
+  "story": "You could probably count the known white elms around the Lac de la Gruyère on one hand. This is one of them. The species is among the rarest trees in Switzerland and in danger of disappearing, which is why the canton of Fribourg calls this one La Pépite, the gold nugget. It is 22 metres high and stands by the lakeside path at Les Laviaux.",
+  "how_to_recognise": "You can recognise it by the leaves, clearly lopsided at the base and soft underneath. It stands in the row of trees right beside the path, next to the vegetable garden.",
+  "access": "Free. Right beside the marked footpath along the lake, near the Buvette Les Laviaux.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_pepite_des_laviaux_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_pepite_des_laviaux_FICHE_FR.pdf"
+  },
+  "height_m": 22,
+  "girth_cm": 250,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 58. Diameter 80 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Chosen for the rarity, not the size. The register point falls in a closed row of crowns."
+ },
+ {
+  "id": "bxc_001",
+  "slug": "broc",
+  "name": "Le Gardien, the Lime of Les Marches",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "location": {
+   "address": "Chapelle Notre-Dame des Marches, 1636 Broc, Switzerland",
+   "latitude": 46.592653,
+   "longitude": 7.101321,
+   "neighbourhood": "Les Marches"
+  },
+  "story": "Everyone who comes to the pilgrimage chapel of Les Marches passes this lime. The canton of Fribourg says it was almost certainly planted when the chapel was built, in 1705. It is about 5.7 metres round and 29 metres high, and spreads over the square between the chapel and the inn. On the wooded slope beyond Broc, larches planted among the spruces in the 1940s form a Swiss cross, which shows best when they turn yellow in autumn.",
+  "how_to_recognise": "You can recognise it by its place, a single huge crown over the square between the chapel, the inn and the car park.",
+  "access": "Free. On the open square in front of the chapel of Notre-Dame des Marches.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_gardien_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0",
+   "https://www.fr.ch/culture-et-tourisme/tradifri/pelerinage-a-notre-dame-des-marches"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_gardien_FICHE_FR.pdf"
+  },
+  "height_m": 29,
+  "girth_cm": 565,
+  "age_estimate": "about 320 years, if planted with the chapel in 1705",
+  "age_min": 310,
+  "age_max": 325,
+  "age_basis": "source",
+  "verify_notes": "Canton register row 22. Diameter 180 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The cross: this sheet says just after the Second World War, the sheet of Le Patriote says during it; the story says the 1940s."
+ },
+ {
+  "id": "cvm_001",
+  "slug": "chatel-sur-montsalvens",
+  "name": "Le Perché, the Pine on the Ridge",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "location": {
+   "address": "Sur les Sauts, 1653 Châtel-sur-Montsalvens, Switzerland",
+   "latitude": 46.623212,
+   "longitude": 7.123456,
+   "neighbourhood": "Sur les Sauts"
+  },
+  "story": "Lightning split this Scots pine down the trunk and it kept growing. It is only eight metres high and balances on the edge of the cliff at Sur les Sauts, 1,231 metres up, looking down on the Lac de la Gruyère. The canton of Fribourg calls it Le Perché, the one on its perch. An Italian maple, uncommon in this canton, has settled near it.",
+  "how_to_recognise": "You can recognise it by the long lightning scar down the trunk. It stands right on the crest beside the path, with the lake far below.",
+  "access": "Free. The marked footpath along the ridge passes a few metres away. The far side of the crest is a cliff, so mind children and wet ground.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_perche_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_perche_FICHE_FR.pdf"
+  },
+  "height_m": 8,
+  "girth_cm": 190,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 38. Diameter 60 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Érable à feuilles d'obier is Acer opalus, Italian maple. Aerial: dark ridge, crown not separable."
+ },
+ {
+  "id": "bif_001",
+  "slug": "bas-intyamon",
+  "name": "Le Jardinier, the Sycamore of La Chia",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "La Chia, Bas-Intyamon, Switzerland",
+   "latitude": 46.543117,
+   "longitude": 7.051736,
+   "neighbourhood": "La Chia"
+  },
+  "story": "On an aerial photograph from 1943 this sycamore already looks bigger than every tree around it. It is about 6.9 metres round now and 28 metres high, and stands alone in the pasture of La Chia. So many kinds of plants grow on its broad base that the canton of Fribourg named it Le Jardinier, the gardener.",
+  "how_to_recognise": "You can recognise it by the size, a trunk more than two metres across, and by the small plants growing all over its base. It stands alone between the road and the farm track.",
+  "access": "Free. In open mountain pasture close to the Bois des Combes road. There may be cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_jardinier_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_jardinier_FICHE_FR.pdf"
+  },
+  "height_m": 28,
+  "girth_cm": 690,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 53. Diameter 220 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point lies 16 m north of the only crown there; the pin is on that crown."
+ },
+ {
+  "id": "bif_002",
+  "slug": "bas-intyamon",
+  "name": "La Corne Blanche, the White Horn",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "La Moille, Bas-Intyamon, Switzerland",
+   "latitude": 46.540754,
+   "longitude": 7.049786,
+   "neighbourhood": "La Moille"
+  },
+  "story": "Two of its main limbs curve up like the horns of a rhinoceros, and when the sun is on the bark it looks almost white. That is how this sycamore came to be called La Corne Blanche. It is about 5.5 metres round and stands at 1,286 metres. In May small white spring flowers carpet the ground around its flared foot. Le Jardinier, the biggest sycamore on the canton's list, stands across the stream.",
+  "how_to_recognise": "You can recognise it by the two limbs that curve up like horns and by the pale bark between the moss. It stands alone in the pasture below the track.",
+  "access": "Free. In open mountain pasture about 30 metres from the farm track, some 100 metres from a marked footpath. There may be cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_corne_blanche_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_corne_blanche_FICHE_FR.pdf"
+  },
+  "height_m": 24,
+  "girth_cm": 550,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 46. Diameter 175 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Perce-neige on the sheet; at that height in May the species is not certain, so the story says small white spring flowers. 'Biggest on the list' = largest diameter among the list's sycamores, 220 cm."
+ },
+ {
+  "id": "bif_003",
+  "slug": "bas-intyamon",
+  "name": "L'Ange Gardien of Le Vaju",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "Le Vaju, valley of the Motélon, Bas-Intyamon, Switzerland",
+   "latitude": 46.568594,
+   "longitude": 7.148297,
+   "neighbourhood": "Valley of the Motélon"
+  },
+  "story": "This sycamore is about 4.9 metres round and only 12 metres high, a huge trunk under a small, wild crown. It stands on the pasture of Le Vaju at 1,358 metres and looks as if it is keeping watch, so the canton of Fribourg called it L'Ange Gardien, the guardian angel. From its foot you see the head of the Motélon valley and the ridge between the Dent de Brenleire and the Vanil de la Monse.",
+  "how_to_recognise": "You can recognise it by the proportions, a very thick trunk under a low, ragged crown. It stands alone just above the hairpin in the track.",
+  "access": "Free. In open mountain pasture about 15 metres from the marked footpath up the valley side. A mountain walk, and there may be cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ange_gardien_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ange_gardien_FICHE_FR.pdf"
+  },
+  "height_m": 12,
+  "girth_cm": 485,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 23. Diameter 155 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The crown is thinner on the 2023 aerial than in 2017, but in leaf."
+ },
+ {
+  "id": "haf_001",
+  "slug": "haut-intyamon",
+  "name": "Heimdall, the Sycamore of Plan Maro",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "Plan Maro, Haut-Intyamon, Switzerland",
+   "latitude": 46.532957,
+   "longitude": 7.02767,
+   "neighbourhood": "Plan Maro"
+  },
+  "story": "A spruce is growing in the middle of this sycamore's crown. The tree is about 6.1 metres round, covered in moss, and stands alone in the pasture of Plan Maro at 1,150 metres. The canton of Fribourg named it after Heimdall, the watchman of Norse myth who guards the way between the gods and people.",
+  "how_to_recognise": "You can recognise it by the small spruce growing out of the middle of the crown and by the moss on its very wide trunk.",
+  "access": "Free. In open mountain pasture, about 100 metres above the marked footpath, with no path to the tree itself. There may be cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/heimdall_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/heimdall_FICHE_FR.pdf"
+  },
+  "height_m": 25,
+  "girth_cm": 615,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 44. Diameter 195 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Spruce in the crown: sheet updated 2020."
+ },
+ {
+  "id": "haf_002",
+  "slug": "haut-intyamon",
+  "name": "Le Garde-Génisse, the Heifer Keeper",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "Route des Prés, Les Prés d'Albeuve, 1669 Haut-Intyamon, Switzerland",
+   "latitude": 46.498042,
+   "longitude": 7.024235,
+   "neighbourhood": "Les Prés d'Albeuve"
+  },
+  "story": "The fence wire runs straight through the trunk of this sycamore, which has swallowed it over the years. The tree stands beside a chalet at the corner of two cow pastures below the Dent de Lys, with one limb held out as if to push the cows back. The canton of Fribourg calls it the heifer keeper. It is about 5.3 metres round, and its roots have grown over the rock beside it.",
+  "how_to_recognise": "You can recognise it by the fence wire that goes into the trunk and comes out the other side. It stands right against the chalet, with its roots over a rock.",
+  "access": "Free to see from the Route des Prés, about 30 metres away. It stands beside a chalet in fenced pasture.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_garde_genisse_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_garde_genisse_FICHE_FR.pdf"
+  },
+  "height_m": 28,
+  "girth_cm": 535,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 39. Diameter 170 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Register point 11 m off the crown centre; pin on the crown."
+ },
+ {
+  "id": "haf_003",
+  "slug": "haut-intyamon",
+  "name": "The Kraken of Allières",
+  "species": "Norway Spruce (Picea abies)",
+  "location": {
+   "address": "Parc aux Boeufs, Allières, Haut-Intyamon, Switzerland",
+   "latitude": 46.474184,
+   "longitude": 7.009406,
+   "neighbourhood": "Allières"
+  },
+  "story": "The limbs of this spruce are so thick and so many that they wrap the trunk from all sides, like the arms of a sea monster. The canton of Fribourg calls it the Kraken. It is about 4.7 metres round and stands alone on a steep pasture above the railway halt of Allières. A small hawthorn grows at its foot.",
+  "how_to_recognise": "You can recognise it by the huge limbs that leave the trunk low down and curl upwards around it, and by the small hawthorn at its foot.",
+  "access": "Free. In open mountain pasture about 30 metres from the lane, which is also a marked footpath. Allières station is about 500 metres off in a straight line and lower down. There may be cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_kraken_d_allieres_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_kraken_d_allieres_FICHE_FR.pdf"
+  },
+  "height_m": 27,
+  "girth_cm": 470,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 40. Diameter 150 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. "
+ },
+ {
+  "id": "haf_004",
+  "slug": "haut-intyamon",
+  "name": "The Sycamore of the Parc aux Boeufs",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "Parc aux Boeufs, Allières, Haut-Intyamon, Switzerland",
+   "latitude": 46.475159,
+   "longitude": 7.008031,
+   "neighbourhood": "Allières"
+  },
+  "story": "This mossy sycamore and an ash higher up the same road are listed by the canton of Fribourg as a pair of watchmen. Their roots are so heavy that the canton says they look frozen on guard for ever. The sycamore is about 5.7 metres round. It stands behind an old barn at 1,180 metres, on the slope of the Vanil des Artses, and the Kraken spruce is 150 metres below it.",
+  "how_to_recognise": "You can recognise it by the thick, exposed roots and the moss. It stands against the upper side of the barn at the Parc aux Boeufs.",
+  "access": "Free. In open mountain pasture beside a barn, about 40 metres from the lane. There may be cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_1_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_1_FICHE_FR.pdf"
+  },
+  "height_m": 22,
+  "girth_cm": 565,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 41. Diameter 180 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The barn roof was partly open on the 2023 aerial. The sheet's name says Motélon, the place is Allières."
+ },
+ {
+  "id": "haf_005",
+  "slug": "haut-intyamon",
+  "name": "The Ash of Orgevau",
+  "species": "European Ash (Fraxinus excelsior)",
+  "location": {
+   "address": "Orgevau, Allières, Haut-Intyamon, Switzerland",
+   "latitude": 46.474939,
+   "longitude": 7.004764,
+   "neighbourhood": "Allières"
+  },
+  "story": "The mountain road to Orgevau makes its hairpin around this ash. It is about 5.3 metres round and 29 metres high, thick with moss, and looks out over the Villars mountains from 1,250 metres. Ash dieback has hit the species hard, but this one was in full leaf on the aerial photograph of 2023.",
+  "how_to_recognise": "You can recognise it by standing inside the hairpin bend itself, with the road on three sides. The leaves are feathered, with nine to fifteen leaflets.",
+  "access": "Free. At the hairpin on the road to Orgevau, which is also a marked footpath. Allières station is about 650 metres off in a straight line and some 250 metres lower.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_2_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_2_FICHE_FR.pdf"
+  },
+  "height_m": 29,
+  "girth_cm": 535,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 42. Diameter 170 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Massif des Villards on the sheet. Dieback: the sheet's species note."
+ },
+ {
+  "id": "vdc_001",
+  "slug": "val-de-charmey",
+  "name": "Grossvater, the Grandfather Fir",
+  "species": "Silver Fir (Abies alba)",
+  "location": {
+   "address": "Route de Plasselb, Plasselbschlund, Val-de-Charmey, Switzerland",
+   "latitude": 46.684613,
+   "longitude": 7.222308,
+   "neighbourhood": "Plasselbschlund"
+  },
+  "story": "This silver fir used to have seven tops. The storm Lothar broke most of them off in 1999 and two are left, both of them side limbs that grew out over the road and turned up towards the light. The trunk is about 7.5 metres round, the thickest on the canton of Fribourg's whole list. Foresters call it Grossvater, grandfather.",
+  "how_to_recognise": "You can recognise it by the trunk, about 2.4 metres across, with broken tops and two big limbs that reach out towards the road.",
+  "access": "Free. In the forest, about 15 metres from the mountain road through the Plasselbschlund.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/grossvater_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/grossvater_FICHE_FR.pdf"
+  },
+  "height_m": 34,
+  "girth_cm": 755,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 19. Diameter 240 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Thickest on the list = 240 cm, largest of all 60 sheets. Last seen: sheet updated 2017; the 2023 aerial shows closed living conifers at the point, so this tree alone cannot be told apart."
+ },
+ {
+  "id": "vdc_002",
+  "slug": "val-de-charmey",
+  "name": "Moosiger, the Mossy Sycamore",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "Unteri Rippa, above Schwarzsee, Val-de-Charmey, Switzerland",
+   "latitude": 46.652406,
+   "longitude": 7.27409,
+   "neighbourhood": "Above Schwarzsee"
+  },
+  "story": "Wood sorrel grows in the crook of one of this sycamore's limbs, in a bed of moss as thick as a cushion. Woodpeckers come for the trunk, which is full of holes. The hills behind Schwarzsee are full of old sycamores and this one, Moosiger or the mossy one, is the pick of them for the canton of Fribourg. It is about 4.6 metres round and stands among boulders at 1,312 metres.",
+  "how_to_recognise": "You can recognise it by the holes in the trunk and the thick moss in the forks. It stands alone among scattered boulders just above a chalet.",
+  "access": "Free. In open mountain pasture about 30 metres from the alp road, which you climb from Schwarzsee. There may be cattle.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/moosiger_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/moosiger_FICHE_FR.pdf"
+  },
+  "height_m": 21,
+  "girth_cm": 455,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 20. Diameter 145 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. "
+ },
+ {
+  "id": "vdc_003",
+  "slug": "val-de-charmey",
+  "name": "L'Ambassadeur, the Swiss Pine of Fréjima",
+  "species": "Swiss Pine (Pinus cembra)",
+  "location": {
+   "address": "Fréjima Derrey, Val-de-Charmey, Switzerland",
+   "latitude": 46.561303,
+   "longitude": 7.247921,
+   "neighbourhood": "Fréjima Derrey"
+  },
+  "story": "The Swiss pine is a relic of the ice ages and a common tree in the central Alps, but in the canton of Fribourg it hangs on only in rough places that are often out of reach. This one stands beside the path at 1,652 metres, split into two equal trunks and 19 metres high. The canton calls it L'Ambassadeur, because it speaks for all the ones you will never get to.",
+  "how_to_recognise": "You can recognise it by the two equal trunks and by the needles, which grow in bunches of five. It stands right beside the path.",
+  "access": "Free. Beside a marked mountain path at about 1,650 metres. A proper mountain hike, for the snow-free months.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ambassadeur_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ambassadeur_FICHE_FR.pdf"
+  },
+  "height_m": 19,
+  "girth_cm": 285,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 57. Diameter 90 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Closed forest on the aerial; the point is 5 m from the path."
+ },
+ {
+  "id": "jqu_001",
+  "slug": "jaun",
+  "name": "Säule, the Ash of the Stützli",
+  "species": "European Ash (Fraxinus excelsior)",
+  "location": {
+   "address": "Stutzli, Im Fang, 1656 Jaun, Switzerland",
+   "latitude": 46.601706,
+   "longitude": 7.239412,
+   "neighbourhood": "Im Fang"
+  },
+  "story": "Before there was a road, this ash held up the goods lift that hauled supplies from the valley to the alp of Stützli. The canton of Fribourg calls it Säule, the pillar. It is about five metres round, stands beside the alp building above Im Fang and can be seen from far down the valley. A little spruce grows between two of its mossy limbs.",
+  "how_to_recognise": "You can recognise it by the small spruce growing in a fork between two mossy limbs. It stands alone beside the alp building, high on the slope.",
+  "access": "Free. The marked footpath from Im Fang passes about 25 metres below it. The village bus stop is about 240 metres off in a straight line, with a steep climb between.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saule_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saule_FICHE_FR.pdf"
+  },
+  "height_m": 25,
+  "girth_cm": 505,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 11. Diameter 160 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Full crown on the 2023 aerial."
+ },
+ {
+  "id": "jqu_002",
+  "slug": "jaun",
+  "name": "Drehling, the Twisted Sycamore",
+  "species": "Sycamore (Acer pseudoplatanus)",
+  "location": {
+   "address": "Unter Münchenberg, 1656 Jaun, Switzerland",
+   "latitude": 46.622059,
+   "longitude": 7.303951,
+   "neighbourhood": "Unter Münchenberg"
+  },
+  "story": "The trunk of this sycamore is twisted like a wrung cloth. Moss, lichen and grass have filled its many hollows. It stands beside a chalet above Jaun at 1,361 metres, the only maple there, with small woods of spruce all around. It is about 4.4 metres round, and the canton of Fribourg calls it Drehling, the twisted one.",
+  "how_to_recognise": "You can recognise it by the spiral in the trunk. It stands right beside the chalet of Unter Münchenberg and is the only maple there.",
+  "access": "Free to see from the track to the chalet, about 30 metres away. It stands beside a private alp chalet at the end of that track.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/drehling_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/drehling_FICHE_FR.pdf"
+  },
+  "height_m": 21,
+  "girth_cm": 440,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 10. Diameter 140 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. "
+ },
+ {
+  "id": "lbq_001",
+  "slug": "la-brillaz",
+  "name": "Le Roi des Rosys, the Oak that Eats Iron",
+  "species": "Sessile Oak (Quercus petraea)",
+  "location": {
+   "address": "La Malaterra, 1745 Lentigny, La Brillaz, Switzerland",
+   "latitude": 46.758212,
+   "longitude": 6.995492,
+   "neighbourhood": "Le Rosy"
+  },
+  "story": "A second oak used to stand next to this one, until lightning struck it. When the sawyer tried to use the heartwood, barbed wire buried inside ruined his blade. The canton of Fribourg is sure the survivor has swallowed iron too. It is about 4.5 metres round, and its crown was once so wide that the weight of snow pressed the branches to the ground.",
+  "how_to_recognise": "You can recognise it by the wide, round crown. It is the large oak standing in the fields just off the road, beside the start of a farm track.",
+  "access": "Seen from the small road between La Malaterra and Le Sécheron. It stands in farmland, so stay off the crops.",
+  "verified_sources": [
+   "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_roi_des_rosys_FICHE_FR.pdf",
+   "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+  "official_register": {
+   "name": "Arbres spectaculaires du canton de Fribourg",
+   "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_roi_des_rosys_FICHE_FR.pdf"
+  },
+  "height_m": 22,
+  "girth_cm": 450,
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "verify_notes": "Canton register row 29. Diameter 143 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point lies in open field by the road; the only large crown is about 35 m to the northeast, there in 2017 and 2023, and matches the free-standing oak on the sheet. Pin on that crown, approximate."
+ }
+]

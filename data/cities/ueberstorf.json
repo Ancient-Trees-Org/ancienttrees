@@ -1,0 +1,63 @@
+{
+  "city": "Ueberstorf",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Ueberstorf is a farming village in the German-speaking Sense district of the canton of Fribourg. Its yews are known well beyond the village. The one at the hamlet of Umbertsried, called Pummel, stands alone at a fork of field tracks with a bench under its crown. The canton puts it at more than 500 years, a botanist says several hundred. From the bench you look over the hills to the Jura.",
+  "meta_description": "Pummel, the old yew of Umbertsried near Ueberstorf in Switzerland, with a bench under it and a view to the Jura.",
+  "question_meta": "Pummel, the old yew of Umbertsried near Ueberstorf in Switzerland, with a bench under it and a view to the Jura.",
+  "question_answer": "The tree to see in Ueberstorf is Pummel, a yew about 4.7 metres round that stands alone at Umbertsried. The canton puts it at more than 500 years.",
+  "question_context": "The director of the botanical garden in Fribourg wrote about these yews in the local paper in 2020 and thinks people planted them, as landmarks on a rise or at a crossing. Both of the big ones are male. The second stands at Geretsried.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How old is the yew of Umbertsried?",
+      "a": "More than 500 years by the canton's estimate. A botanist says several hundred."
+    },
+    {
+      "q": "Is there somewhere to sit?",
+      "a": "Yes, a bench under the crown."
+    }
+  ],
+  "hero_tree_id": "uef_001",
+  "oldest_tree_id": "uef_001",
+  "trees": [
+    {
+      "id": "uef_001",
+      "name": "Pummel, the Yew of Umbertsried",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "more than 500 years, by the canton's estimate; a botanist says several hundred",
+      "age_min": 300,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 470,
+      "height_m": 14,
+      "location": {
+        "address": "Umbertsried, 3182 Ueberstorf, Switzerland",
+        "latitude": 46.863709,
+        "longitude": 7.324929,
+        "neighbourhood": "Umbertsried"
+      },
+      "story": "For centuries people cut yews down, for bows and because the needles poison livestock. This one was left alone. The canton of Fribourg puts it at more than 500 years. It stands alone where field tracks meet, on a rise above the hamlet of Umbertsried, with a bench under its crown and a view to the Jura. The director of Fribourg's botanical garden thinks people planted it and says villagers still tend it with care.",
+      "how_to_recognise": "You can recognise it by its place: a dark, round evergreen standing alone at a fork of field tracks, with a bench under it. It is a male tree, so it carries no red berries.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/pummel_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0",
+        "https://www.unifr.ch/jardin-botanique/de/assets/public/files/media/FN%20Kolumne%20Eibe.pdf"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/pummel_FICHE_FR.pdf"
+      },
+      "access": "Free. Beside a farm track, about 100 metres from the road through Umbertsried.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 14. Diameter 150 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Second source: column by the director of the university botanical garden, Freiburger Nachrichten 2020-11-12: 'a few hundred years', male, probably planted. A second big yew stands at Geretsried in the same municipality (lead).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -9,12 +9,122 @@
 - **Found in the Android walks**: a newer version, or a language somebody chose for the app, left on the emulator stopped or failed them. They now install over the one and reset the other.
 - **What it cannot see**: a button that keeps its name and does something new. The night lists the app changes since the last good check, those without a test first, and judges them by reading.
 
+## 2026-12-29 session: Android build 21 takes the place of 20
+
+- **Build 20 was fully green and is not sent.** Hidde asked whether to wait; three things of today were not in it: a tree refused for a long age goes again cut to size, Activity shows each new tree of yours, and adding a tree says it is saved. Build 21 is build 20 plus main of this afternoon. He puts Android before the iPhone tonight if it needs the night.
+- **Two online checks were red on main since this morning's "Saved in your trees" line**, both about that one line. Android was held against an iPhone measurement of 24 December (15.7 high, now 38, Android 36.5): the own tree page is measured again. On the iPhone nothing was wrong either: the alignment check (appfit) read the place where the wrapped sentence ends as a margin missed by 8 points. It knew that for plain text and now for words beside an icon, with a test that a real near miss is still caught.
+- **French on Android said "tu" in 35 texts and "vous" in the rest**; the iPhone says "vous" everywhere. Android has the iPhone's words now, and qa refuses a "tu". Seen on the new screens' photographs in French, Japanese and Korean, which otherwise read right.
+- Still open: the iPhone's translations were read again and Android's wording lags in about 50 to 100 texts per language (Nadel for Markierung, épingle for repère). Style, not faults; not in 21.
+- Still open, Android: a tree page says "No photograph yet" while its photograph is still loading (TreeDetail.kt HeroFallback); the iPhone shows only the mark then (TreeDetail.swift, "the mark alone, never"). For the build after 21.
+
+## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
+
+- **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
+- **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
+- **The iPhone gets the names in 1.1.1 too** (Hidde: rather everything in, then one release). Branch place-names-apps is merged, so the check of last night no longer covers what goes out; a new one is needed.
+- **The feed printed trees' English titles on both phones** while Discover had them translated: the server sends a post's English title. Both feeds now take the reader's own title from the catalogue (`postTitle`), with a test on each phone, and qa refuses the old line.
+- **Every other spot was walked for English** (Hidde: "zijn er nog andere vertaal plekken die we over het hoofd hebben gezien"). App texts are complete in all languages on both phones, tree titles too. Fixed on Android: a recent search printed the tree and the species in English, and Japanese times read "2h". 182 everyday species names added in seven languages where phones showed the Latin (data/species-names-hand.json; no native speaker has read them); that is data, so installed apps get it as well.
+- Still English, on purpose or open: notifications (`push_langs` is English only, Hidde's choice of 2026-12-21), the story line under a post in the feed's list view, American states, and places we know no other name for.
+- **Also in 20 and 1.1.1**: the last app words (Opslaan) and the empty card that showed while the map was still on its way to a searched place (Hidde: "neem mee in nieuwe builds"). The local checks passed on 9f884a62d, the version before that last fix: walk, coming back after Android ended the app, 3,000 random touches.
+- **The empty card still flashed on a far search**: Santa Rosa from England read "No trees mapped in Santa Rosa yet" for two seconds and then landed on two trees, because the list counts inside the box asked for and the screen shows more. Until the map has landed nothing is called empty now, on both phones (`EmptyPlace.onTheWay`, tested on each). Found by watching three searches on the emulator. The "Nearest" row there printed an English tree name on Android; fixed.
+- **"Signed out after a restart" was our own test account**, not the app: every online check that starts gives it a new password, which ends its other sessions. A second session that only watched fell away at the same moment, and the app stayed in through nine restarts between checks.
+
+## 2026-12-29 session: sixteen registers done, 655 new trees, and the build that held them back
+
+- **On the product after the next deploy: 655 new trees from the sixteen registers we had overlooked**, app first. Latvia 80, Bulgaria 94, Wallonia 42, Provence 66, Hauts-de-Seine 37, Ille-et-Vilaine 28, Haut-Rhin 42, Fribourg 30, Murcia 51, Istria and Croatia 42, Plymouth 15, Ballarat 21, Buenos Aires and Argentina 40, Bogota and Colombia 28, Recife 14, Noumea 25. Each has its own entry below.
+- **The site did not build after Buenos Aires landed**, so no deploy could carry them: one pepper tree used Schinus areira where all others use Schinus molle. Put right, with the same slip in Ballarat's gum. Preflight had said 0 problems because it skipped app-only trees; it now counts them as the build does.
+- **All those countries are closed again** in findable.py; only Poland stays open.
+- **Weak in all sixteen**: nobody has been on the spot, life rests mostly on aerial photographs, and few have a photograph.
+
+## 2026-12-29 session: Istria, 36 old trees, and six more elsewhere in Croatia
+
+- **In the app after the next deploy, no web pages.** 42 new trees: 36 in Istria (34 in nine new places, two more in Pula) and one each in Slatina, Visoko, Nedelišće, Drežnica, Stubičke Toplice and Vrbovsko.
+- **The source**: the catalogue of great trees by the institute in Poreč, whose tables are CC BY. The trees are in Table S2, not S1. The names and ages come from its online catalogue, which states no licence, so only facts were taken.
+- **Ages**: not one is measured. Where a story gives an age it says it is local tradition. The 2,000 years told for the oak of Rogovići is only questioned in the story.
+- **Weak spots**: nobody has been on the spot, and none of the 42 has a photograph. The Istrian trees were measured in autumn 2022 and stood in the catalogue in May 2026. Three Istrian pins are approximate (Banki, Kosinožići pine, Rogovići) and both yews outside Istria. Access was read from maps and pictures; for the chestnut of Heki, Baredine and Stara Barbariga the owner is unknown and `access` says so. The plane of Nedelišće has its age from a search summary only.
+- **Also changed**: the hackberry of Medulin and the olive of Brijuni now carry their girths, and Pula's text no longer says there is no tree in Pula itself.
+- **Not looked at fully**: free photographs. Wikimedia refused most of the lookups, so that search still has to be done.
+- Left lying, with the reason: data/leads/_istria-register.json (35). Dedek, the oak of Maksimir in Zagreb, is on hold: it is reported fallen in May 2026.
+
+## 2026-12-29 session: New Caledonia, our first 25 trees there
+
+- **In the app after the next deploy, no web pages.** 22 trees in Nouméa, picked from the 144 in the city's town plan, and three outside it: the Grand Kaori of about 1,000 years in the Rivière Bleue park (Yaté), the banyan that holds a prison wall in Prony, and the cathedral banyan of Farino.
+- **How they were chosen**: the city's own atlas has photographs and a map for each tree; all 144 were looked at. Eight of the 22 are figs, because the great trees of Nouméa are banyans. Pairs count as one.
+- **Pins**: 16 confirmed and 9 approximate. The Farino pin was read off the park's map, good to about 100 metres.
+- **No photographs.** The city's are under copyright and no open one could be shown to be the right tree. An open picture of a hollow fig on the Farino trail is noted in data/leads/noumea.json.
+- **Held back**: the two flamboyants on the bend at Nouville, because no crown shows at their point from the air. 13 other leads with the reason in the same file.
+- **Weak spots**: the register gives no girths and hardly any ages. The harbour banyan's story comes from a city booklet that names the street, not the register number; its photograph matches.
+
+## 2026-12-29 session: Plymouth in England, 15 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Plymouth is new on the map with 15 trees: 14 from the city's survey of 153 ancient trees (Open Government Licence) and the cypress beside the Belvedere on the Hoe.
+- **The best**: the oak at Saltram that carried the treehouse in Sense and Sensibility, the twisted sweet chestnut in the same garden, and the Copleston Oak in Tamerton Foliot, tied to a murder.
+- **Two have a photograph**, both from iNaturalist (CC BY 4.0) and looked at.
+- **Sign of life**: the survey is from 2010 to 2013. Eight have a dated photograph, visit or article from 2023 to 2026. Of the Widey Oak there is a photograph of 2026 that is most likely the same trunk, not proven. For six there is only a crown standing on satellite pictures of 2024: the Turkey oak, the seven-metre oak, the Lucombe oak of Manadon, the Tamerton plane, Ham Green and Littlewood Close.
+- **The survey is wrong in places**: its points in Saltram's garden are about 250 metres off, so those pins come from photographs with GPS. It gives a Lucombe oak 390 years, older than the kind itself.
+- **Two pins are on the path**, because the oak stands in a grazed field: ply_006 and ply_007.
+- **Left out**, with the reason per tree in data/leads/plymouth.json. The best is a hollow Lucombe oak of 6.15 metres in Widey Woods without a recent sign of life. Two seem to be gone, a cedar and the Monterey pine at Saltram.
+
+## 2026-12-29 session: our first trees in Colombia, 28 of them
+
+- **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.
+- **The best three**: the ceiba of Palmar, which the town was built around and made natural heritage in November 2026; the Guacarí of San Marcos, a banyan 75 metres wide that a man planted for his wife; and El Nogal in Bogotá, a walnut of more than 200 years that gave a neighbourhood its name.
+- **Bogotá comes from the botanical garden's own register** (214 trees, CC BY 4.0, saved in data/registers/bogota-arbolado-patrimonial.json, no dots shown). It has heights and exact points, no girth and no age. More than half are palms, so we chose for height, story and place.
+- **One photograph**, the walking fig in Cali. Two more have an open licence and were too poor to use: the redwood of Sonsón (against the light) and the Guacarí (heavily filtered).
+- **Least certain**: the Tamarindo Histórico in Villa del Rosario (no recent sign of life beyond newspapers), the Caracolí (pin on the stream it stands by, not on the tree) and which cedar at the Quinta de Bolívar is the one Bolívar is said to have planted. All three are marked for checking.
+- **Left out, kept as leads**: the Palo del Ahorcado, the best story in Bogotá, burnt in February 2026 with no sign of life since April; trees inside ministries, clubs and housing blocks; the 420-year-old ceiba of San Fernando in Cali, whose exact place we could not find.
+
+## 2026-12-29 session: Recife and its baobabs, 14 new trees in the north-east of Brazil
+
+- **In the app after the next deploy, no web pages**: ten trees in Recife, two in Ipojuca (near Porto de Galinhas), one in Olinda and one in Cabo de Santo Agostinho. Ten are baobabs.
+- **The best**: the baobab for which Recife moved the channel of its river, the Barriguda of Fundão that gave its name to a pharmacy and a football team, and the baobab of Nossa Senhora do Ó, 17 metres round. That last one is the only one with a photograph (CC BY 4.0, looked at).
+- **The source**: the city's list of protected trees, free under the ODbL and credited. The portal times out, so this is the file archived in 2024: 49 trees, not 54. The city's list of 2026 has 71 and could not be reached. The points are not shown as dots on the map.
+- **Sign of life**: the list still names trees that are gone, among them the sacred gameleira of Pai Adão and the twin kapoks of Parnamirim. So each tree also needed a recent report, a dated photograph or a crown on aerial imagery.
+- **Weak spots**: six pins are approximate. The ages come from local accounts and a survey that estimates them. The mango of Rua Neil Armstrong is certain as a tree in that street, less certain as the exact trunk.
+- Left out, with the reason: data/leads/recife.json and _famous-brazil.json. The thickest of all, three baobabs grown together at 23 metres round, stands in the yard of a private college.
+
+## 2026-12-29 session: Bulgaria, 94 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Bulgaria goes from 11 to 105 trees, in 78 new places and Sofia. They come from the state register of ancient trees: 28 kinds, among them planes, oaks, ashes, elms, poplars, pines, two walnuts, a date-plum in a monastery and the three sequoias of Yuchbunar.
+- **The best three:** the plane on the square of Dzhigurovo (14.5 metres round on the register), the Tsar's Oak of Tulovo (8.6 metres), and the plane of Zlatolist, with a limb that rests on the ground.
+- **Sign of life:** read on the register (trees struck off are left out) and looked up on aerial photographs. The register alone is no proof: two oaks at Nasalevtsi burnt in July 2025 and Wikidata still has them as standing.
+- **Weak spots:** where trees stand close together the pin is approximate, and says so. Ages are the register's estimates. 78 of the 94 have no photograph. Nobody of ours has stood at any of them.
+- **The famous plane of Belashtitsa (13.7 metres) is not in.** The state struck it off on 30 September 2026 and we found no reason. Its neighbour is in.
+- Left lying, with the reason: data/leads/_bulgaria-register.json (124, of which about 80 are ready to look at for a second run).
+
+## 2026-12-29 reader judge: the Painswick yews have their first photograph
+
+- **Live**: a reader's photograph of the path between the clipped yews of St Mary's, Painswick (pns_001), now the page's lead; the page had none. The photo check called it blurred (13 against 14), but at full size the yews, roof tiles and window are sharp and only the near yew is soft, on purpose, so it passed with `--allow blurry`. The reader was mailed yesterday about another photo, so this one waits in their weekly bundle. No pin moved: the coordinate was our own pin.
+- **Held**: one more "Demo" upload from our own UI-test account for the Totteridge Yew (a Japanese camphor, sent from Amsterdam), `wrong_tree`, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, new notes, edits, feedback, tips or mailed photos. The 12 open leads in _sightings.json are all our own account's (`mine`) and stay leads. `reader_backlog.py --unjudged` empty at start and end.
+
+## 2026-12-29 session: the Haut-Rhin in Alsace, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in nine places, all new on the map: Colmar, Ribeauvillé, Kaysersberg, Munster, Guebwiller, Thann, Mulhouse, Altkirch and Ferrette. 40 come from the department's own survey of 137 remarkable trees, two (the tall sequoia of Ribeauvillé and the poplar of Thann) from other sources.
+- **The three best:** the lime of Bergheim, which the town says it planted in 1313; the sequoia in the forest of Ribeauvillé, planted for the birth of Napoleon III's son and 58.1 metres high in 2013; the Tafelbaum of Stetten, the oak the villagers came to fell and left standing.
+- **Sign of life**: about 100 register points were looked at on the French aerial photograph, which carries no date here. 21 pins say approximate, mostly in closed forest where one crown cannot be told from the next. For those the photograph shows forest, not the tree itself, and the survey is from 2006 to 2011.
+- **None has a photograph.** The two free ones we found carry an older licence we do not use.
+- **Weak spots**: nobody has been on the spot. The department's fact sheets are offline, so sizes are missing for a few trees. The age of 1313 at Bergheim is the town's word. The survey's 200 years for the sequoia of Orbey cannot be right and is left out.
+- Left lying, with the reason: data/leads/_haut-rhin-register.json.
+
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
 - **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
 - **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
 - **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
 - Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+
+## 2026-12-29 session: Rennes and around, 28 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 28 trees in 6 places in Ille-et-Vilaine, Brittany, all new on the map: Rennes and its ring (16), Liffré (4), Les Iffs (3), Paimpont (2), Pléchâtel (2) and Amanlis (1). Twenty species, from oaks and yews to a cork oak and a Turkish hazel.
+- **The three best:** the oak of Rocmignon at Amanlis, 7.4 metres round and saved from felling in 1970; the red cedar in Saint-Grégoire with the metal rungs of a lookout post of 1944; the hollow churchyard yew of Saint-Brieuc-des-Iffs, about 7 metres round.
+- **Sign of life:** each was looked at on the French aerial photograph, flown here in May 2026, after storm Ciarán. The survey itself is undated and runs from 1993 to about 2020.
+- **Not certain:** six pins say approximate. The ages are estimates by the surveyors, not counts. The holly of Milon, 7 metres round, may be several stems. The rungs at Saint-Grégoire and the rescue at Amanlis rest on the survey alone. The Japanese and Korean names were not read by native speakers.
+- **One photograph**, the Chêne des Hindrés (CC BY-SA 4.0, looked at). Free photographs of the others were only partly searched, because Wikimedia Commons refused further requests.
+- **Three are seen from the road or path only**, and their pins stand on the viewing place: the redwood of Saint-Aubin-d'Aubigné, the pear of La Tréhonais, the holm oak by the Parc des Tanneurs.
+- **Left out:** 16 with reasons in data/leads/_ille-et-vilaine-register.json. Among them the oak grown against the chapel of Tertre Alix (no known public path) and the yew with an oak and a holly in its trunk at La Chapelle-Bouëxic (not checked since 1993).
+- **The register:** 207 trees, 26 used. Most of the rest are in private gardens or of ordinary size. It is ODbL, so we take facts only, show no dots and credit it on the sources page.
+- No press work, no mails. About 400k tokens, an estimate.
 
 ## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
 
@@ -33,11 +143,27 @@
 - Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
 - The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
 
+## 2026-12-29 session: the region of Murcia in Spain, 51 old trees
+
+- **In the app after the next deploy, no web pages.** 51 trees: 49 in 13 new places (Moratalla, Caravaca de la Cruz, Murcia, the Ricote Valley, Lorca, Sierra Espuña, Cieza, Mula, Calasparra, Cartagena, Cehegín, Jumilla, Abanilla) and two more in Águilas. 50 come from the list of monumental trees in the region's own tree law (Ley 14/2016), one from other sources, the fig of Plaza Santo Domingo.
+- **The best**: the Olivera Gorda in Ricote, where the donkeys could not move Saint Sebastian; the Fat Plane of Avilés, 33 metres tall in a dry streambed; the Pine of the Eagles near Mula, the thickest Aleppo pine in the law, alone among the almonds.
+- **Sign of life**: about 105 trees were looked at on aerial photographs. For the 50 law trees that went in, those photographs are from June or July 2025. At least a dozen others turned out to be dead or gone and were left out.
+- **Weak spots**: the update of the list from June 2020 was not read, because the official site asks for a bot check and we do not pass those. A tree the region removed then can still be among ours. Nobody has been on the spot. The law has no access field, so access was read from maps and aerial photographs. The fig of Santo Domingo has no news after 2017. Ten pins are approximate. No tree has a photograph. The girths are the law's and at least ten years old.
+- Left out, with the reason: data/leads/_murcia-register.json. The best of them is the wild olive of Ríos in Abarán, which has no exact pin. About 220 rows of the law were never judged; all 324 are in data/registers/murcia-ley-14-2016.json.
+
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
 - Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
 - The reader of the Petaluma pepper tree wrote back to say thank you (feedback 3277). Filed `needs_hidde` for him to read; it asks nothing, so no reply was drafted.
 - The 12 leads in data/leads/_sightings.json still at `lead` are all our own account's photographs (`mine`), which are never auto-published, so no reader is waiting on them.
+
+## 2026-12-29 session: Buenos Aires from 5 to 41 trees, and four famous trees elsewhere in Argentina
+
+- **In the app after the next deploy, no web pages**: 36 new trees in Buenos Aires, plus the Algarrobo Abuelo in Merlo, the algarrobos of Ischilín and Purmamarca and the Alerce Abuelo in Los Alerces. Four have a photograph (the figs of San Martín de Tours and of the National Library, the ombú of Plaza Roma, the Algarrobo Abuelo).
+- The city's list names only the square. The exact place came from its count of park trees. Seven of the 40 are marked approximate, and each story says so.
+- **The Esterculia of Plaza Lavalle** had its pin 255 m off and an outdated species. Both are corrected.
+- Not published because they are gone: the Collectors' ombú (felled in 2018, still on the city's list), the second fig of Plaza Dante and the 400-year-old olive of Aimogasta.
+- Left out, with the reason per tree: data/leads/buenosaires.json and _famous-argentina.json. The large photograph copies still have to be made by photos.yml.
 
 ## 2026-12-29 session: Latvia, 80 new trees in the app
 
@@ -91,6 +217,15 @@
 - **First photographs**: the Roadside Banyan of Garden Road (hkg_016, taken through a vehicle window, sharp enough) and the Cork Oak of the Orangery (rom_004). Both trees had none.
 - No copyright notices, reports, note checks, readers' edits, new notes or feedback were waiting. reader_backlog --unjudged empty at start and end.
 
+## 2026-12-29 session: 30 trees from the canton of Fribourg are in the app
+
+- **In the app after the next deploy, no web pages.** 30 trees in 18 places, all new places, out of the canton's list of 60 spectacular trees. Among them a silver fir 7.5 metres round that lost its tops to the storm Lothar, a lone yew with a bench under it, a tree that is half beech and half rowan, and an ash that once carried a goods lift.
+- **The canton's fact sheets are good**: every tree has a name, a size and usually a story, and all 60 were read. The texts and photographs are the canton's own and are not used.
+- **Five were left out because they look dead or doubtful** on the 2023 aerial photograph, the 44 metre oak of the Galm forest first of all.
+- **Pins**: 19 stand on the tree's own crown, 11 say approximate, mostly in dense wood. The elm at Treyvaux stands in a private farmyard, so its pin is on the public lane.
+- **Weak spots**: the newest sign of life is the aerial of 2023, and for the trees in dense wood that shows living forest, not the one tree. None has a photograph.
+- Left over, with reasons: 32 leads in data/leads/_fribourg-register.json.
+
 ## 2026-12-29 session: 33 Swedish trees in the app, out of the county registers
 
 - **33 new trees in Sweden, 51 to 84**, app first (Hidde, on the list: "Zet ze live"). None has a photograph yet, so none has a web page. Built with scripts/build_sweden_register_2026_12_29.py.
@@ -99,6 +234,14 @@
 - **Nine more after Hidde's question**: big trees in dense wood, first dropped because no aerial shows the trunk. A good location is enough is now a rule with a check (DECISIONS.md), so 33 went in and 40 stay leads.
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
 - About 300k tokens, some 9k per tree.
+
+## 2026-12-29 session: Ballarat and Learmonth in Australia, 21 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Two new places: Ballarat with 17 trees (Buninyong and Mount Helen included) and Learmonth with 4. Out of the city's register of 150 rows. The best: the Corroboree Tree that a street in Buninyong goes around, the elm W. G. Grace is said to have planted in 1874, and the oak in Buninyong that was saved with bark grafts after somebody cut it all the way around.
+- **Sign of life**: an aerial photograph of December 2024 for nearly all. The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
+- **One has a photograph** (the blue gum of Scott Parade, public domain, looked at).
+- **Weak spots**: two pins are approximate (the royal firs, the split carob). Nine trees rest on the register alone. The firs have no sign of life after the 2021 storm except dark crowns from the air.
+- **Held back** with the reason: 16 leads in data/leads/ballarat.json, first the Exeter elm, which looks grey from the air.
 
 ## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
 
@@ -198,25 +341,6 @@
 - **The Oak Avenue of Via Lame (Volta Reno) follows its reader's edited text.** Their note on the page now shows the new words. The story now says the avenue is more than two kilometres long and that a provision of 27 January 1943 first described it as an avenue of centuries-old oaks. It also says today's oaks were planted more than fifty years ago. The heritage line they no longer give is gone, and the age reads "more than 50 years, by a reader's estimate". Their Pending clears after the deploy.
 - Nothing else was waiting: no photographs in the queue, no reports, no note checks, no new notes, no feedback, no copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
 - The 12 leads in data/leads/_sightings.json that still read `lead` are all from Hidde's own account (`mine`). Those are never published by a run, so they were left as they are.
-
-## 2026-12-29 session: Android build 21 takes the place of 20
-
-- **Build 20 was fully green and is not sent.** Hidde asked whether to wait; three things of today were not in it: a tree refused for a long age goes again cut to size, Activity shows each new tree of yours, and adding a tree says it is saved. Build 21 is build 20 plus main of this afternoon. He puts Android before the iPhone tonight if it needs the night.
-- **Two online checks were red on main since this morning's "Saved in your trees" line**, both about that one line. Android was held against an iPhone measurement of 24 December (15.7 high, now 38, Android 36.5): the own tree page is measured again. On the iPhone the sentence stopped 8 points short of the margin where it wraps; it runs to the margin now.
-- **French on Android said "tu" in 35 texts and "vous" in the rest**; the iPhone says "vous" everywhere. Android has the iPhone's words now, and qa refuses a "tu". Seen on the new screens' photographs in French, Japanese and Korean, which otherwise read right.
-- Still open: the iPhone's translations were read again and Android's wording lags in about 50 to 100 texts per language (Nadel for Markierung, épingle for repère). Style, not faults; not in 21.
-
-## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
-
-- **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
-- **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
-- **The iPhone gets the names in 1.1.1 too** (Hidde: rather everything in, then one release). Branch place-names-apps is merged, so the check of last night no longer covers what goes out; a new one is needed.
-- **The feed printed trees' English titles on both phones** while Discover had them translated: the server sends a post's English title. Both feeds now take the reader's own title from the catalogue (`postTitle`), with a test on each phone, and qa refuses the old line.
-- **Every other spot was walked for English** (Hidde: "zijn er nog andere vertaal plekken die we over het hoofd hebben gezien"). App texts are complete in all languages on both phones, tree titles too. Fixed on Android: a recent search printed the tree and the species in English, and Japanese times read "2h". 182 everyday species names added in seven languages where phones showed the Latin (data/species-names-hand.json; no native speaker has read them); that is data, so installed apps get it as well.
-- Still English, on purpose or open: notifications (`push_langs` is English only, Hidde's choice of 2026-12-21), the story line under a post in the feed's list view, American states, and places we know no other name for.
-- **Also in 20 and 1.1.1**: the last app words (Opslaan) and the empty card that showed while the map was still on its way to a searched place (Hidde: "neem mee in nieuwe builds"). The local checks passed on 9f884a62d, the version before that last fix: walk, coming back after Android ended the app, 3,000 random touches.
-- **The empty card still flashed on a far search**: Santa Rosa from England read "No trees mapped in Santa Rosa yet" for two seconds and then landed on two trees, because the list counts inside the box asked for and the screen shows more. Until the map has landed nothing is called empty now, on both phones (`EmptyPlace.onTheWay`, tested on each). Found by watching three searches on the emulator. The "Nearest" row there printed an English tree name on Android; fixed.
-- **"Signed out after a restart" was our own test account**, not the app: every online check that starts gives it a new password, which ends its other sessions. A second session that only watched fell away at the same moment, and the app stayed in through nine restarts between checks.
 
 ## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
 

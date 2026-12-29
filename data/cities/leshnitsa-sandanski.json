@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "lsz_001",
+  "oldest_tree_id": "lsz_001",
+  "city": "Leshnitsa",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Leshnitsa is a village about 4 kilometres south of Sandanski. Planes grow wild along the streams of these hills. Its old tree is the Plane of Leshnitsa, an oriental plane 10 metres round and 15 metres tall. It is about 322 years old, by the state register. Bulgaria protects it as an ancient tree, under number 2001. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Plane of Leshnitsa: 10 metres round and 15 metres tall, about 322 years old by the state register. In Leshnitsa, Bulgaria.",
+  "question_meta": "The old tree of Leshnitsa is the Plane of Leshnitsa, 10 metres round and 15 metres tall.",
+  "question_answer": "The old tree of Leshnitsa is the Plane of Leshnitsa, an oriental plane 10 metres round and 15 metres tall. Among village houses. Look at it from the lane and leave the yards alone.",
+  "question_context": "The Plane of Leshnitsa is number 2001 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 322 now. Its size on that register is 10 metres round and 15 metres tall. We looked at an aerial photograph of June 2022, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Leshnitsa?",
+      "a": "About 322 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 10 metres round and 15 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Among village houses. Look at it from the lane and leave the yards alone."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lsz_001",
+      "name": "The Plane of Leshnitsa",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 322 years, by the state register",
+      "age_min": 322,
+      "age_max": 322,
+      "age_basis": "source",
+      "girth_cm": 1000,
+      "height_m": 15,
+      "location": {
+        "address": "Leshnitsa, Bulgaria",
+        "latitude": 41.533813,
+        "longitude": 23.288285,
+        "neighbourhood": "Leshnitsa"
+      },
+      "story": "Ten metres of trunk, and only fifteen metres of height. This plane is one of the four thickest on Bulgaria's state list of old trees, where it was entered in 2004 at about 300 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, ten metres round and very thick for a tree of fifteen metres. It stands among the houses of the upper village.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2001"
+      },
+      "access": "Among village houses. Look at it from the lane and leave the yards alone.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2001, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2022. Not struck off the state register when read on 2026-12-29. Register no. 2001: put at 300 years when protected, 322 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2001",
+        "https://www.wikidata.org/wiki/Q106524745"
+      ]
+    }
+  ]
+}

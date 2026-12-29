@@ -1,0 +1,138 @@
+{
+  "city": "Munster",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The valley of Munster runs deep into the Vosges, and its old trees stand along the footpaths above the villages. At Griesbach-au-Val a sweet chestnut with four trunks measures 8.6 metres round. Further up, an oak of more than 250 years gave its name to a French war cemetery, the Chêne Millet. Near the end of the valley a mountain beech of about 300 years stands along the path that comes down from the Fischboedle lake to Mittlach.",
+  "meta_description": "Old trees in the Munster valley, Alsace: a four-trunked chestnut 8.6 metres round, the oak of the Chêne Millet war cemetery and a beech of 300 years.",
+  "question_meta": "The oldest is the mountain beech above Mittlach, about 300 years. The oak of the Chêne Millet is more than 250.",
+  "question_answer": "The oldest tree we know in the Munster valley is the beech on the path from the Fischboedle to Mittlach, about 300 years old by the county survey. The oak of the Chêne Millet follows with more than 250 years.",
+  "question_context": "These are estimates from the survey of remarkable trees of the Haut-Rhin, the southern half of Alsace, made between 2006 and 2011. The part of the survey that is still online gives no age for the four-trunked chestnut of Griesbach-au-Val, so we give none either. Its girth of 8.6 metres is that of all four trunks on one base. The oak is the easiest to reach, because it stands beside the road from Metzeral to Mittlach, next to the cemetery. The chestnut is a short walk above the village on a path named after the chestnuts. The beech asks for a real mountain walk, and in winter there may be snow and ice on the path. All three pins are approximate. Two of the trees stand in closed forest, where an aerial photograph cannot show which crown is which, and the oak stands in a row of others. We left out the oak named after Voltaire at Luttenbach, because we could not find it at the place where the survey puts it.",
+  "faq": [
+    {
+      "q": "What does Vierstammig mean?",
+      "a": "Four-trunked. It is the name of the big sweet chestnut above Griesbach-au-Val."
+    },
+    {
+      "q": "Where is the Chêne Millet?",
+      "a": "Along the D10 between Metzeral and Mittlach, beside the French war cemetery of the same name."
+    },
+    {
+      "q": "Which of these trees needs the longest walk?",
+      "a": "The beech above Mittlach, on the path from the Fischboedle lake."
+    }
+  ],
+  "hero_tree_id": "mst_001",
+  "trees": [
+    {
+      "id": "mst_001",
+      "name": "The Four-Trunked Chestnut of Griesbach",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "story": "Vierstammig means four-trunked. This sweet chestnut above Griesbach-au-Val measures 8.6 metres round and stands 35 metres high, on a footpath named after the chestnuts that grow along it.",
+      "how_to_recognise": "You can recognise it by its four trunks on one base. It stands just above the path, about 100 metres from the start of the Sentier des Châtaigniers.",
+      "access": "Free, beside a marked footpath south of the village.",
+      "location": {
+        "address": "Griesbach-au-Val, France",
+        "latitude": 48.027552,
+        "longitude": 7.16708,
+        "neighbourhood": "Griesbach-au-Val"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 35.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 33",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "mst_002",
+      "name": "The Chêne Millet",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "A French war cemetery carries the name of this oak. Le Chêne Millet, between Metzeral and Mittlach, holds 2,632 French soldiers of the First World War. The oak is 5.1 metres round, 28 metres high and more than 250 years old in the county survey, so it was already an old tree then.",
+      "how_to_recognise": "You can recognise it as the thickest oak beside the cemetery, 5.1 metres round. It stands along the D10, on the left as you drive up to Mittlach.",
+      "access": "Free, beside a national war cemetery on the D10.",
+      "location": {
+        "address": "Metzeral, France",
+        "latitude": 48.006119,
+        "longitude": 7.045376,
+        "neighbourhood": "Metzeral"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://pop.culture.gouv.fr/notice/merimee/IA68001067",
+        "https://wikipedia.com/wiki/List_of_World_War_I_memorials_and_cemeteries_in_Alsace"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 250,
+      "age_max": 350,
+      "age_estimate": "over 250 years",
+      "age_basis": "source",
+      "girth_cm": 510,
+      "height_m": 28.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 36",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "mst_003",
+      "name": "The Mountain Beech of Mittlach",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "The path down from the Fischboedle lake to Mittlach passes a mountain beech of about 300 years. It is 5.8 metres round and only 17 metres high.",
+      "how_to_recognise": "You can recognise it by the short, massive trunk, 5.8 metres round. It stands below the place called Koepfle on the path from the lake to the village.",
+      "access": "Free, on a mountain footpath. A walk is needed.",
+      "location": {
+        "address": "Mittlach, France",
+        "latitude": 48.012655,
+        "longitude": 7.023186,
+        "neighbourhood": "Mittlach"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": 320,
+      "age_estimate": "about 300 years",
+      "age_basis": "source",
+      "girth_cm": 580,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 37",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ],
+  "oldest_tree_id": "mst_003"
+}

@@ -22,7 +22,7 @@
     },
     {
       "q": "Are Sofia's remarkable trees free to visit?",
-      "a": "Yes, all four stand on a public street or in public parks and gardens, with no entry charge."
+      "a": "Yes, they all stand on a public street or in public parks and gardens, with no entry charge."
     }
   ],
   "trees": [
@@ -175,6 +175,49 @@
       "curation_status": "ai_generated",
       "location_precision": "approximate",
       "how_to_recognise": "You can recognise it as the oldest tree in the garden, a grey poplar planted in 1892, four years before the garden itself opened around it."
+    },
+    {
+      "id": "sof_005",
+      "name": "The Oak of Borisova Garden",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 202 years, by the state register",
+      "age_min": 202,
+      "age_max": 202,
+      "age_basis": "source",
+      "girth_cm": 260,
+      "height_m": 18,
+      "location": {
+        "address": "Sofia, Bulgaria",
+        "latitude": 42.685249,
+        "longitude": 23.343555,
+        "neighbourhood": "Sofia"
+      },
+      "story": "This oak is about 200 years old by the state register, so it was here before the park. Borisova Garden was laid out from 1884, after Sofia became the capital. The oak stands on the grass near the sculpture of the Black Kerchiefs, 2.6 metres round and 18 metres tall.",
+      "how_to_recognise": "You can recognise it by the wide, twisted branches over the lawn, beside the path near the sculpture of the Black Kerchiefs.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=640"
+      },
+      "access": "Free, in an open city park.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 640, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of September 2025. Not struck off the state register when read on 2026-12-29. Register no. 640: put at 150 years when protected, 202 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Oak_in_borisova_gradina.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nikola Tulechki",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Oak_in_borisova_gradina.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 5
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=640",
+        "https://www.wikidata.org/wiki/Q106633500",
+        "https://commons.wikimedia.org/wiki/File:Oak_in_borisova_gradina.jpg"
+      ]
     }
   ]
 }

@@ -1,0 +1,538 @@
+{
+  "city": "Bogotá",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Bogotá's botanical garden keeps a register of 214 heritage trees, each with its height and its exact place. The ones here can be seen on foot, in the parks, on the squares and along the pavements. El Nogal, a walnut put at more than 200 years old, gave a neighbourhood its name. A cypress of 37.6 metres stands around the corner from it. In the Parque de la Independencia the wax palms, Colombia's national tree, rise above everything else.",
+  "meta_description": "The heritage trees of Bogotá worth walking to, from El Nogal, a walnut more than 200 years old, to a wax palm of 34.5 metres.",
+  "question_meta": "The heritage trees of Bogotá worth walking to, from El Nogal, a walnut more than 200 years old, to a wax palm of 34.5 metres.",
+  "question_answer": "The oldest tree in Bogotá with a documented age is El Nogal, a walnut on Calle 77 put at more than 200 years.",
+  "question_context": "Bogotá's botanical garden, named after José Celestino Mutis, looks after the trees in the city's streets and parks and publishes the register of heritage trees. A tree of 60 years or older can be declared a heritage tree. Younger ones that matter for another reason are listed as trees of public interest. More than half of the trees on it are palms, most of them Canary Island date palms and wax palms. The register gives the species, the height and the point of every tree, but no girth and no age.\n\nThat makes age the hard question. The garden has started to answer it with carbon dating. For the first tests it chose a walnut in Usaquén, a cypress in the garden of the Quinta de Bolívar and a fig in front of the Museo Nacional that had been felled.\n\nNative walnut, cedar, oak and pino romerón grow beside cypress from Mexico, ash from Asia and redwood from California. Three clusters are easy to walk: Calle 77 in El Nogal, the Parque de la Independencia with the Museo Nacional close by, and the garden of the Quinta de Bolívar.",
+  "faq": [
+    {
+      "q": "What is the tallest tree on Bogotá's heritage list?",
+      "a": "A Mexican cypress of 37.6 metres in the garden of Carrera 7 No. 76-40. It can be seen from the pavement."
+    },
+    {
+      "q": "Where can I see wax palms in Bogotá?",
+      "a": "In the Parque de la Independencia, where 17 of the wax palms on the heritage list grow. The tallest is 34.5 metres."
+    },
+    {
+      "q": "How old is El Nogal?",
+      "a": "More than 200 years, by the city's own account and the newspapers."
+    },
+    {
+      "q": "Do I have to pay to see the trees?",
+      "a": "Most stand in parks, on squares and along pavements and are free. The garden of the Quinta de Bolívar and the courtyard of the Museo Nacional are inside museums."
+    }
+  ],
+  "hero_tree_id": "bog_001",
+  "oldest_tree_id": "bog_001",
+  "trees": [
+    {
+      "id": "bog_001",
+      "name": "El Nogal, the Walnut of Calle 77",
+      "species": "Andean Walnut (Juglans neotropica)",
+      "age_estimate": "more than 200 years",
+      "age_min": 200,
+      "age_max": 220,
+      "age_basis": "source",
+      "height_m": 22.5,
+      "location": {
+        "address": "Calle 77 No. 8-61, Bogotá, Colombia",
+        "latitude": 4.66041,
+        "longitude": -74.05377,
+        "neighbourhood": "El Nogal"
+      },
+      "story": "A whole neighbourhood of Bogotá is named after this walnut. El Nogal grew on the land of the old Hacienda El Chicó, and is put at more than 200 years old. To the Muisca the walnut was sacred, and they made dye from its fruit. In 2017 the city's tree surgeons operated on the rot at its base and expected to win it another 15 years. In April 2026 it was still dropping its walnuts on the pavement.",
+      "how_to_recognise": "You can recognise it by the old trunk with the marks of surgery at its base. It stands on the pavement of Calle 77, by Carrera 9.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1270",
+        "https://www.eltiempo.com/bogota/el-nogal-uno-de-los-arboles-con-mas-historia-e-importancia-727797",
+        "https://bogota.gov.co/mi-ciudad/ambiente/jradin-botanico-interviene-arbol-en-bogota",
+        "https://www.elespectador.com/la-huerta/que-arbol-llena-de-pepitas-cafes-las-calles-de-bogota-y-por-que-es-tan-importante/"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 02010404000202",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1270"
+      },
+      "access": "Free. On the pavement of Calle 77.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point, with a visitor's GPS position of October 2023 five metres away. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "El Espectador, 21 April 2026: still standing. City, 2017: about 200 years.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_002",
+      "name": "The Coast Redwood of Calle 77",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 19.9,
+      "location": {
+        "address": "Calle 77 No. 7-29, Bogotá, Colombia",
+        "latitude": 4.65966,
+        "longitude": -74.05282,
+        "neighbourhood": "El Nogal"
+      },
+      "story": "In 2025 the public tree count of Bogotá held only four coast redwoods. The species came to the city as seed, brought by the agronomist Santiago Samper in the late 1930s or early 1940s, and El Nogal was one of the first places it was planted. This one, 19.9 metres tall, stands in the front garden of a building.",
+      "how_to_recognise": "You can recognise it by the straight reddish trunk and flat, dark green needles. It stands in the front garden of Calle 77 No. 7-29.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1271",
+        "https://jbb.gov.co/documentos/tecnica/Coberturas_Vegetales/Universidad_Externado/2.1_FICHAS_INDIVIDUO_VEGETAL_SINGULAR_Sequoia_1.pdf"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 02010404000422",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1271"
+      },
+      "access": "View from the pavement. The front garden belongs to the building.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025. The botanical garden sheet gives the history of the species, not of this tree.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_003",
+      "name": "The Cypress of Carrera 7",
+      "species": "Mexican Cypress (Cupressus lusitanica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 37.6,
+      "location": {
+        "address": "Carrera 7 No. 76-40, Bogotá, Colombia",
+        "latitude": 4.65899,
+        "longitude": -74.05247,
+        "neighbourhood": "El Nogal"
+      },
+      "story": "Of the 214 trees in Bogotá's heritage-tree register, this cypress is the tallest, at 37.6 metres. It grows in the garden of a listed building on Carrera 7, a short walk from the walnut that gave the neighbourhood El Nogal its name.",
+      "how_to_recognise": "You can recognise it by its height, well above the building it belongs to. It stands in the garden of Carrera 7 No. 76-40.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1274"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 02020405000543",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1274"
+      },
+      "access": "View from the pavement of Carrera 7. The garden is private.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_004",
+      "name": "The Cypress of the Quinta de Bolívar",
+      "species": "Mexican Cypress (Cupressus lusitanica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 31.9,
+      "location": {
+        "address": "Calle 21 No. 4A-30 Este, Bogotá, Colombia",
+        "latitude": 4.60251,
+        "longitude": -74.06321,
+        "neighbourhood": "La Candelaria"
+      },
+      "story": "This cypress grows in the entrance garden of the house that was Simón Bolívar's in Bogotá, now a museum. It splits into many stems and reaches 31.9 metres. About one in six of the city's registered heritage trees grows in this one garden. A cypress here was sampled for carbon dating, to find out how old the city's oldest trees really are.",
+      "how_to_recognise": "You can recognise it by the many stems rising from one base, and the plaque beside it. It stands in the entrance garden of the museum.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1429",
+        "https://bogota.gov.co/mi-ciudad/ambiente/aplican-carbono-14-para-datar-los-arboles-mas-longevos-de-bogota"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 17010107001171",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1429"
+      },
+      "access": "In the garden of the Casa Museo Quinta de Bolívar. Paid entry, during museum hours.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point, with a visitor's GPS position 12 metres away. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025. The city does not say which cypress was sampled.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated",
+      "paid_entry": true
+    },
+    {
+      "id": "bog_005",
+      "name": "The Cedar of the Quinta de Bolívar",
+      "species": "Andean Cedar (Cedrela montana)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 18.1,
+      "location": {
+        "address": "Calle 21 No. 4A-30 Este, Bogotá, Colombia",
+        "latitude": 4.60264,
+        "longitude": -74.0631,
+        "neighbourhood": "La Candelaria"
+      },
+      "story": "Simón Bolívar himself is said to have planted one of the cedars in this garden, which would make it one of the few trees left from the first years of the republic. Several cedars grow around his old house. This one is 18.1 metres tall and on the city's list of heritage trees.",
+      "how_to_recognise": "You can recognise it by the long leaves, each made of many paired leaflets. It stands in the garden of the museum, near the big cypress by the entrance.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1432",
+        "https://radionacional.co/actualidad/personajes/naturaleza-en-bogota-ciudad-con-arboles-que-cuentan-historias"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 17010107001189",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1432"
+      },
+      "access": "In the garden of the Casa Museo Quinta de Bolívar. Paid entry, during museum hours.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025. Radio Nacional: one cedar here was planted by Bolívar, \"según datos históricos\"; it does not say which.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "paid_entry": true
+    },
+    {
+      "id": "bog_006",
+      "name": "The Caucho Sabanero of the Museo Nacional",
+      "species": "Caucho Sabanero (Ficus soatensis)",
+      "age_estimate": "planted in 1920",
+      "age_min": 106,
+      "age_max": 106,
+      "age_basis": "source",
+      "height_m": 20.1,
+      "location": {
+        "address": "Carrera 7 No. 28-66, Bogotá, Colombia",
+        "latitude": 4.61577,
+        "longitude": -74.06875,
+        "neighbourhood": "Santa Fe"
+      },
+      "story": "This fig was planted at the door of a prison. The Museo Nacional was Bogotá's penitentiary, the Panóptico, until 1946, and four figs were set in its front garden in 1920. A fifth followed in the 1940s. That one was felled at 83, once its trunk had cracked. The four from 1920 were left standing.",
+      "how_to_recognise": "You can recognise it by the broad, dark evergreen crown over the pavement. It is one of the row of old figs in front of the museum on Carrera 7.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1320",
+        "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/jardin-botanico-rinde-homenaje-un-octogenario-del-centro-de-bogota"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 03010601000183",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1320"
+      },
+      "access": "Free. In front of the museum, on Carrera 7.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025. The register gives no planting year per tree.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_007",
+      "name": "The Oak in the Museo Nacional Courtyard",
+      "species": "Andean Oak (Quercus humboldtii)",
+      "age_estimate": "planted in 1948",
+      "age_min": 78,
+      "age_max": 78,
+      "age_basis": "source",
+      "height_m": 23.2,
+      "location": {
+        "address": "Carrera 7 No. 28-66, Bogotá, Colombia",
+        "latitude": 4.61517,
+        "longitude": -74.0685,
+        "neighbourhood": "Santa Fe"
+      },
+      "story": "When Bogotá's old prison was turned into the Museo Nacional, its courtyards were planted with native trees. Cedar, oak and wax palm went in with the alterations of 1948. This oak is 23.2 metres tall. It is Colombia's own oak, and its Latin name honours the explorer Alexander von Humboldt.",
+      "how_to_recognise": "You can recognise it by the acorns and the long, smooth-edged leaves. It stands in the inner garden of the museum.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1423",
+        "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/jardin-botanico-rinde-homenaje-un-octogenario-del-centro-de-bogota"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 03010601000525",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1423"
+      },
+      "access": "Inside the Museo Nacional, in the inner garden. Open during museum hours.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025. On the list as a tree of public interest.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_008",
+      "name": "The Wax Palm of the Parque de la Independencia",
+      "species": "Quindío Wax Palm (Ceroxylon quindiuense)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 34.5,
+      "location": {
+        "address": "Carrera 7 No. 26-07, Bogotá, Colombia",
+        "latitude": 4.61158,
+        "longitude": -74.06896,
+        "neighbourhood": "Santa Fe"
+      },
+      "story": "Colombia's national tree is a palm, and no palm in the world grows taller: up to 60 metres. This one has reached 34.5 metres. It is the tallest of the 51 wax palms on Bogotá's list of heritage trees, and 17 of them grow in this park.",
+      "how_to_recognise": "You can recognise it by the pale, ringed trunk, very tall and thin, with a small crown at the top. It stands among other wax palms in the park.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1331",
+        "https://radionacional.co/actualidad/personajes/naturaleza-en-bogota-ciudad-con-arboles-que-cuentan-historias"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 03010603000446",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1331"
+      },
+      "access": "Free. In a public park.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_009",
+      "name": "The Caucho Sabanero of the Parque de la Independencia",
+      "species": "Caucho Sabanero (Ficus soatensis)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 26.9,
+      "location": {
+        "address": "Carrera 7 No. 26-07, Bogotá, Colombia",
+        "latitude": 4.61173,
+        "longitude": -74.06923,
+        "neighbourhood": "Santa Fe"
+      },
+      "story": "Caucho sabanero means the rubber tree of the savanna, the high plain Bogotá stands on. The tree is a fig. At 26.9 metres this is the tallest one on the city's list of heritage trees. Its small figs feed the birds.",
+      "how_to_recognise": "You can recognise it by the heavy grey trunk and the broad, dark evergreen crown. It stands on the grass of the park, uphill from Carrera 7.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1418"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 03010601000394",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1418"
+      },
+      "access": "Free. In a public park.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_010",
+      "name": "The Tequendama Fig of the Parque de la Independencia",
+      "species": "Tequendama Fig (Ficus tequendamae)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 24.6,
+      "location": {
+        "address": "Carrera 7 No. 26-07, Bogotá, Colombia",
+        "latitude": 4.6114,
+        "longitude": -74.069,
+        "neighbourhood": "Santa Fe"
+      },
+      "story": "Two figs of the same height grow three metres apart here. The species carries the name of Tequendama, the waterfall south-west of Bogotá. Both are on the city's list of heritage trees, at 24.6 metres.",
+      "how_to_recognise": "You can recognise it by the twin beside it: two figs of the same height, three metres apart. They stand on the grass of the park.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1414"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 03010603000006",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1414"
+      },
+      "access": "Free. In a public park.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024. Its twin, register number 1415, is three metres away.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_011",
+      "name": "The Urapán of the Parque Nacional",
+      "species": "Chinese Ash (Fraxinus chinensis)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 33.8,
+      "location": {
+        "address": "Carreras 5 and 7, Calles 36 to 39, Bogotá, Colombia",
+        "latitude": 4.62506,
+        "longitude": -74.06509,
+        "neighbourhood": "Santa Fe"
+      },
+      "story": "Bogotá calls this ash the urapán. At 33.8 metres it is the tallest broadleaved tree on the city's list of heritage trees, and it grows in the open grass of the Parque Nacional.",
+      "how_to_recognise": "You can recognise it by its height and the leaves, each made of several leaflets. It stands on the grass of the Parque Nacional.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1358"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 03010102000327",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1358"
+      },
+      "access": "Free. In a public park.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025. The register names the species Fraxinus chinensis.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_012",
+      "name": "The Pino Romerón of the Parque Nacional",
+      "species": "Pino Romerón (Retrophyllum rospigliosii)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 20.1,
+      "location": {
+        "address": "Carreras 5 and 7, Calles 36 to 39, Bogotá, Colombia",
+        "latitude": 4.62407,
+        "longitude": -74.06415,
+        "neighbourhood": "Santa Fe"
+      },
+      "story": "The pino romerón is a conifer of Colombia's own mountains, valued for its timber and now endangered. This one is 20.1 metres tall. Its seeds sit in a fruit shaped like a small plum.",
+      "how_to_recognise": "You can recognise it by the soft, flat leaves in two neat rows, like small feathers. It stands on the grass of the Parque Nacional.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1322",
+        "https://radionacional.co/actualidad/personajes/naturaleza-en-bogota-ciudad-con-arboles-que-cuentan-historias"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 03010102000117",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1322"
+      },
+      "access": "Free. In a public park.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_013",
+      "name": "The Cedar of Usaquén",
+      "species": "Andean Cedar (Cedrela montana)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 19.3,
+      "location": {
+        "address": "Carreras 6 and 6A, Calles 118 and 119, Bogotá, Colombia",
+        "latitude": 4.69516,
+        "longitude": -74.03065,
+        "neighbourhood": "Usaquén"
+      },
+      "story": "Usaquén was a village of its own before Bogotá grew around it. This cedar stands on its founding square, 19.3 metres tall. Cedar was one of the valuable timbers of the high Andean forest, and was gradually felled.",
+      "how_to_recognise": "You can recognise it by the long leaves, each made of many paired leaflets. It stands on the old square of Usaquén, between Calles 118 and 119.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1255",
+        "https://radionacional.co/actualidad/personajes/naturaleza-en-bogota-ciudad-con-arboles-que-cuentan-historias"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 01020504000221",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1255"
+      },
+      "access": "Free. On a public square.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "bog_014",
+      "name": "The Palms of the Plazuela Rufino José Cuervo",
+      "species": "Canary Island Date Palm (Phoenix canariensis)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 24.5,
+      "location": {
+        "address": "Calle 10, between Carreras 6 and 7, Bogotá, Colombia",
+        "latitude": 4.59713,
+        "longitude": -74.07533,
+        "neighbourhood": "La Candelaria"
+      },
+      "story": "Three Canary Island date palms rise from this small square in the old centre. The tallest is 24.5 metres, the other two 23.2. All three are on Bogotá's list of heritage trees.",
+      "how_to_recognise": "You can recognise them by the three thick trunks, patterned with old leaf scars. They stand together on the small square on Calle 10.",
+      "verified_sources": [
+        "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1340"
+      ],
+      "official_register": {
+        "name": "Arbolado patrimonial de Bogotá, tree 17010204000097",
+        "url": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1340"
+      },
+      "access": "Free. On a public square.",
+      "location_precision": "approximate",
+      "pin_source": "Point of Bogotá's own heritage-tree register. Crown seen on the aerial photograph of 29 January 2024. The other two palms are numbers 1341 and 1342.",
+      "verify_notes": "In Bogotá's heritage-tree register as standing, data of October 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

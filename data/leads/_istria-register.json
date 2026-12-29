@@ -1,0 +1,321 @@
+{
+  "country": "Croatia",
+  "note": "Istria's catalogue of great trees: what the pick of 2026-12-29 left lying. Facts and points in data/registers/croatia-istria-super-trees.json. The catalogue's photographs have no licence: never use them.",
+  "leads": [
+    {
+      "name": "Ladonja Mandriol",
+      "species": "Celtis australis",
+      "place": "Mandriol",
+      "lat": 44.999071,
+      "lng": 13.768195,
+      "status": "lead",
+      "reason": "Catalogue no. 4. Hackberry, 3 m, Mandriol. Named in the story of vdq_001. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast Rojnići",
+      "species": "Quercus pubescens",
+      "place": "Rojnići",
+      "lat": 45.089732,
+      "lng": 13.960006,
+      "status": "lead",
+      "reason": "Catalogue no. 6. Downy oak, 5 m round, over 300 years by tradition. The point falls in the garden of a new holiday villa and the aerial photograph shows no crown there. Which crown it is, and whether it still stands, must be settled first. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast cer Rudani",
+      "species": "Quercus cerris",
+      "place": "Stancija Brnelić, Rudani",
+      "lat": 45.119671,
+      "lng": 13.982171,
+      "status": "lead",
+      "reason": "Catalogue no. 10. Turkey oak, 3.6 m, on an estate. Beautiful, but smaller than the ones chosen. Looked at 2026-12-29."
+    },
+    {
+      "name": "Klen Marečići",
+      "species": "Acer campestre",
+      "place": "Marečići",
+      "lat": 45.251105,
+      "lng": 13.990873,
+      "status": "lead",
+      "reason": "Catalogue no. 13. Field maple, 3.4 m round, very big for its kind, crown clear on the aerial photograph. In farmland behind houses with no road or path to it on the map. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast Škavnice",
+      "species": "Quercus petraea",
+      "place": "Škavnice",
+      "lat": 45.38033,
+      "lng": 13.572769,
+      "status": "lead",
+      "reason": "Catalogue no. 14. Sessile oak, 3.1 m. Not looked at further. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast Mugeba",
+      "species": "Quercus pubescens",
+      "place": "Mugeba",
+      "lat": 45.193323,
+      "lng": 13.619063,
+      "status": "lead",
+      "reason": "Catalogue no. 17. Downy oak, 3.3 m, beside the road in Mugeba. Smaller than the ones chosen. Looked at 2026-12-29."
+    },
+    {
+      "name": "Badem Funtana",
+      "species": "Prunus dulcis",
+      "place": "Funtana",
+      "lat": 45.175202,
+      "lng": 13.599854,
+      "status": "lead",
+      "reason": "Catalogue no. 19. Almond, 2.62 m, Funtana. Stands beside houses; access not settled. In the 2026 study of old fruit trees. Looked at 2026-12-29."
+    },
+    {
+      "name": "Ladonja Stari Červar",
+      "species": "Celtis australis",
+      "place": "Stari Červar",
+      "lat": 45.264414,
+      "lng": 13.59291,
+      "status": "lead",
+      "reason": "Catalogue no. 21. Hackberry, 4.1 m, Stari Cervar. The survey calls its health bad. Looked at 2026-12-29."
+    },
+    {
+      "name": "Par cedrova Červar crkva sv. Ane",
+      "species": "Cedrus atlantica",
+      "place": "Crkva sv. Ane, Červar",
+      "lat": 45.269057,
+      "lng": 13.592536,
+      "status": "lead",
+      "reason": "Catalogue no. 23. Pair of cedars at St Ana, one in bad health. Named in the story of pqr_001. Looked at 2026-12-29."
+    },
+    {
+      "name": "Platana Kanedo",
+      "species": "Platanus orientalis",
+      "place": "Kanedo, rijeka Dragonja",
+      "lat": 45.4654,
+      "lng": 13.607036,
+      "status": "lead",
+      "reason": "Catalogue no. 24. Oriental plane, 5.8 m, Kanedo. On the bank of the Dragonja, on the disputed border between Croatia and Slovenia: which country to show it under is not ours to decide in passing. Looked at 2026-12-29."
+    },
+    {
+      "name": "Jablan Kanedo",
+      "species": "Populus nigra var. italica",
+      "place": "Kanedo, rijeka Dragonja",
+      "lat": 45.465318,
+      "lng": 13.607202,
+      "status": "lead",
+      "reason": "Catalogue no. 25. Black poplar, 4.4 m, beside number 24. Same reason. Looked at 2026-12-29."
+    },
+    {
+      "name": "Orah Kužinići",
+      "species": "Juglans regia",
+      "place": "Kužinići",
+      "lat": 44.992433,
+      "lng": 13.917807,
+      "status": "lead",
+      "reason": "Catalogue no. 27. Walnut, 3.1 m, Kuzinici. In somebody's yard. In the 2026 study of old fruit trees. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast Krvavići",
+      "species": "Quercus pubescens",
+      "place": "Krvavići",
+      "lat": 44.98078,
+      "lng": 13.933417,
+      "status": "lead",
+      "reason": "Catalogue no. 29. Downy oak, 3.3 m. Not looked at further. Looked at 2026-12-29."
+    },
+    {
+      "name": "Ladonja Ližnjan",
+      "species": "Celtis australis",
+      "place": "Ližnjan",
+      "lat": 44.82858,
+      "lng": 13.955214,
+      "status": "lead",
+      "reason": "Catalogue no. 31. Hackberry, 2.77 m, Liznjan. Smaller. Looked at 2026-12-29."
+    },
+    {
+      "name": "Badem Svetvinčenat",
+      "species": "Prunus dulcis",
+      "place": "Svetvinčenat",
+      "lat": 45.089326,
+      "lng": 13.881503,
+      "status": "lead",
+      "reason": "Catalogue no. 32. Almond, 3.5 m round, extraordinary for an almond, in Svetvincenat. Behind a building in what looks like a private yard: settle access first. Looked at 2026-12-29."
+    },
+    {
+      "name": "Javor maklen Jural",
+      "species": "Acer monspessulanum",
+      "place": "Jural",
+      "lat": 45.13348,
+      "lng": 13.755673,
+      "status": "lead",
+      "reason": "Catalogue no. 33. Montpellier maple, 2 m, growing lying down. Not looked at further. Looked at 2026-12-29."
+    },
+    {
+      "name": "Ladonja Gulići",
+      "species": "Celtis australis",
+      "place": "Gulići",
+      "lat": 45.245163,
+      "lng": 13.620157,
+      "status": "lead",
+      "reason": "Catalogue no. 41. Hackberry, 2.9 m. Smaller. Looked at 2026-12-29."
+    },
+    {
+      "name": "Ladonja Kosinožići",
+      "species": "Celtis australis",
+      "place": "Kosinožići",
+      "lat": 45.239884,
+      "lng": 13.651637,
+      "status": "lead",
+      "reason": "Catalogue no. 42. Hackberry, 2.9 m. Smaller. Looked at 2026-12-29."
+    },
+    {
+      "name": "Dvi murve Pigini",
+      "species": "Morus nigra",
+      "place": "Pigini",
+      "lat": 45.357748,
+      "lng": 13.833317,
+      "status": "lead",
+      "reason": "Catalogue no. 45. Two black mulberries, Pigini. In a private yard. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast Gedići",
+      "species": "Quercus sp.",
+      "place": "Gedići",
+      "lat": 45.271841,
+      "lng": 13.658261,
+      "status": "lead",
+      "reason": "Catalogue no. 48. Oak, 3.7 m, near the Baredine cave. Smaller. Looked at 2026-12-29."
+    },
+    {
+      "name": "Maslina Gornji Srbani",
+      "species": "Olea europaea",
+      "place": "Gornji Srbani",
+      "lat": 45.351069,
+      "lng": 13.648543,
+      "status": "lead",
+      "reason": "Catalogue no. 49. Olive, 2.1 m, Gornji Srbani. Access not settled. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast Purini",
+      "species": "Quercus pubescens",
+      "place": "Purini, Dolenja Vas",
+      "lat": 45.335305,
+      "lng": 14.134835,
+      "status": "lead",
+      "reason": "Catalogue no. 55. Downy oak, 4 m, Purini. A good candidate for a next run. Looked at 2026-12-29."
+    },
+    {
+      "name": "Maslina Rovinjsko Selo",
+      "species": "Olea europaea",
+      "place": "Rovinjsko Selo",
+      "lat": 45.097367,
+      "lng": 13.699865,
+      "status": "lead",
+      "reason": "Catalogue no. 58. Olive, 3.6 m, Rovinjsko Selo. The point falls in an olive grove, the trunk is not to be found from the air. Looked at 2026-12-29."
+    },
+    {
+      "name": "Smreka u Valerijinom parku, Pula",
+      "species": "",
+      "place": "Valerijin park",
+      "lat": 44.874441,
+      "lng": 13.849593,
+      "status": "lead",
+      "reason": "Catalogue no. 62. Spruce in Valerija's park, Pula, 100 years. Not remarkable enough. Looked at 2026-12-29."
+    },
+    {
+      "name": "Platana, Pula",
+      "species": "Platanus sp.",
+      "place": "u dvorištu Pomorskog povijesnog muzeja Istre",
+      "lat": 44.870217,
+      "lng": 13.845527,
+      "status": "lead",
+      "reason": "Catalogue no. 63. Plane, 3.7 m, in the yard of the historical museum, Pula. A good candidate; opening hours needed. Looked at 2026-12-29."
+    },
+    {
+      "name": "Kalifornijski čempres, Pula",
+      "species": "Kalifornijski čempres (Cupressus macrocarpa (Hartw.) Bartel)",
+      "place": "Mornarički park",
+      "lat": 44.861974,
+      "lng": 13.840225,
+      "status": "lead",
+      "reason": "Catalogue no. 65. Monterey cypress, 2.52 m, Mornaricki park, Pula. Smaller. Looked at 2026-12-29."
+    },
+    {
+      "name": "Smokva u Budicinovoj ulici, Pula",
+      "species": "Ficus sp.",
+      "place": "Ulica Pina Budicina",
+      "lat": 44.857613,
+      "lng": 13.841665,
+      "status": "lead",
+      "reason": "Catalogue no. 66. Fig, Pula. Not remarkable enough. Looked at 2026-12-29."
+    },
+    {
+      "name": "Arizonski čempres, Pula",
+      "species": "Arizonski čempres (Arizonica glauca (Greene) Bartel)",
+      "place": "Park Monte Zaro",
+      "lat": 44.865913,
+      "lng": 13.84535,
+      "status": "lead",
+      "reason": "Catalogue no. 67. 4.1 m round, in the Monte Zaro park, Pula. The catalogue calls it an Arizona cypress, its photographs show what looks like a blue Atlas cedar. Species must be settled first. Looked at 2026-12-29."
+    },
+    {
+      "name": "Maslina, Pula",
+      "species": "Maslina (Olea europaea L.)",
+      "place": "Istarska ulica",
+      "lat": 44.872503,
+      "lng": 13.849018,
+      "status": "lead",
+      "reason": "Catalogue no. 68. Olive planted by two presidents 15 years ago. Too young. Looked at 2026-12-29."
+    },
+    {
+      "name": "Sibirski limun, Pula",
+      "species": "Sibirski limun (Poncirus trifoliata (L.) Raf.)",
+      "place": "Park grada Graza",
+      "lat": 44.869144,
+      "lng": 13.84314,
+      "status": "lead",
+      "reason": "Catalogue no. 69. Trifoliate orange, 50 years. Too young. Looked at 2026-12-29."
+    },
+    {
+      "name": "Platana, Pula",
+      "species": "Platanus sp.",
+      "place": "Kandlerova ulica",
+      "lat": 44.871722,
+      "lng": 13.846981,
+      "status": "lead",
+      "reason": "Catalogue no. 70. The same plane as number 64, listed twice. Looked at 2026-12-29."
+    },
+    {
+      "name": "Oskoruša, Stancija Bružada",
+      "species": "Oskoruša (Sorbus domestica L.)",
+      "place": "Stancija Bružada",
+      "lat": 45.356052,
+      "lng": 13.564263,
+      "status": "lead",
+      "reason": "Catalogue no. 72. Service tree, 1.65 m, Stancija Bruzada. Access not settled. In the 2026 study of old fruit trees. Looked at 2026-12-29."
+    },
+    {
+      "name": "Murva, Lovrečica",
+      "species": "Murva, bijeli dud (Morus alba L.)",
+      "place": "Lovrečica",
+      "lat": 45.382678,
+      "lng": 13.538269,
+      "status": "lead",
+      "reason": "Catalogue no. 73. White mulberry, 3.05 m, Lovrecica. A good candidate for a next run. Looked at 2026-12-29."
+    },
+    {
+      "name": "Tamaris, Lovrečica",
+      "species": "Tamaris (Tamarix sp.)",
+      "place": "Lovrečica, uz more",
+      "lat": 45.381853,
+      "lng": 13.538213,
+      "status": "lead",
+      "reason": "Catalogue no. 74. Tamarisk, 2.4 m, by the sea at Lovrecica. A good candidate for a next run. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrast cer",
+      "species": "Hrast cer (Quercus cerris)",
+      "place": "Nova Vas, uz cestu",
+      "lat": 45.26294,
+      "lng": 13.652644,
+      "status": "lead",
+      "reason": "Catalogue no. 75. Turkey oak, 1.76 m, Nova Vas. Young, and threatened by road works. Looked at 2026-12-29."
+    }
+  ]
+}

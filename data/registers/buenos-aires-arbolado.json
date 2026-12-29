@@ -1,0 +1,3735 @@
+{
+ "source": "Gobierno de la Ciudad de Buenos Aires: Arbolado en Espacios Verdes, and the list Árboles Históricos y Notables",
+ "endpoint": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+ "metadata_url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+ "licence": "CC BY 2.5 AR",
+ "licence_proof": "The dataset page on data.buenosaires.gob.ar states CC-BY-2.5-AR; the site that carries the list says its contents are licensed under Creative Commons Reconocimiento 2.5 Argentina.",
+ "country": "Argentina",
+ "attribution": "Gobierno de la Ciudad de Buenos Aires",
+ "fetched": "2026-12-29",
+ "publish_dots": false,
+ "scope": "Every tree in the city's count of park trees with a trunk of 150 cm or more across, out of 51,502. The list of historic and notable trees (65 entries, 639 trees, no points) was matched to it by hand; what was not published is in data/leads/buenosaires.json.",
+ "caveat": "The count is some years old, so a tree can be gone: check the aerial image. In figs and ombúes the diameter is the whole mass at the foot, not a trunk. Many figs are noted as Ficus elastica that are F. macrophylla.",
+ "entries": [
+  {
+   "register_id": "25516",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "FRAY MOCHO",
+   "trunk_diameter_cm": 500,
+   "height_m": 16,
+   "latitude": -34.557481,
+   "longitude": -58.429852
+  },
+  {
+   "register_id": "19443",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "TEDIN, TORIBIO, Cnel.",
+   "trunk_diameter_cm": 490,
+   "height_m": 14,
+   "latitude": -34.590858,
+   "longitude": -58.381659
+  },
+  {
+   "register_id": "28835",
+   "name": "Abedul común (Abedul de Europa o Abedul verrugoso)",
+   "species": "Betula péndula",
+   "park": "ARENALES",
+   "trunk_diameter_cm": 487,
+   "height_m": 18,
+   "latitude": -34.59941,
+   "longitude": -58.511301
+  },
+  {
+   "register_id": "41086",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 487,
+   "height_m": 16,
+   "latitude": -34.568742,
+   "longitude": -58.411594
+  },
+  {
+   "register_id": "11917",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "RIVADAVIA",
+   "trunk_diameter_cm": 480,
+   "height_m": 13,
+   "latitude": -34.617595,
+   "longitude": -58.434096
+  },
+  {
+   "register_id": "51303",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "EVITA",
+   "trunk_diameter_cm": 480,
+   "height_m": 7,
+   "latitude": -34.58355,
+   "longitude": -58.397218
+  },
+  {
+   "register_id": "11526",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE PAKISTAN",
+   "trunk_diameter_cm": 450,
+   "height_m": 10,
+   "latitude": -34.564706,
+   "longitude": -58.422317
+  },
+  {
+   "register_id": "14716",
+   "name": "Palmera del senegal",
+   "species": "Phoenix reclinata",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 450,
+   "height_m": 6,
+   "latitude": -34.572659,
+   "longitude": -58.412173
+  },
+  {
+   "register_id": "37500",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "EVITA",
+   "trunk_diameter_cm": 450,
+   "height_m": 12,
+   "latitude": -34.583709,
+   "longitude": -58.397586
+  },
+  {
+   "register_id": "12287",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "EVITA",
+   "trunk_diameter_cm": 420,
+   "height_m": 22,
+   "latitude": -34.584256,
+   "longitude": -58.397225
+  },
+  {
+   "register_id": "20016",
+   "name": "Palo borracho blanco",
+   "species": "Ceiba chodatti",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 420,
+   "height_m": 20,
+   "latitude": -34.570759,
+   "longitude": -58.413685
+  },
+  {
+   "register_id": "34368",
+   "name": "Higuera de Bahía",
+   "species": "Ficus macrophylla",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 413,
+   "height_m": 25,
+   "latitude": -34.571469,
+   "longitude": -58.417042
+  },
+  {
+   "register_id": "41085",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 406,
+   "height_m": 12,
+   "latitude": -34.569168,
+   "longitude": -58.411523
+  },
+  {
+   "register_id": "5724",
+   "name": "Ficus herrumbroso (Ficus oxidado o Higuera herrumbrosa)",
+   "species": "Ficus rubiginosa",
+   "park": "LAVALLE",
+   "trunk_diameter_cm": 400,
+   "height_m": 15,
+   "latitude": -34.600899,
+   "longitude": -58.384158
+  },
+  {
+   "register_id": "25589",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 400,
+   "height_m": 21,
+   "latitude": -34.626657,
+   "longitude": -58.370229
+  },
+  {
+   "register_id": "32424",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LELOIR, LUIS FEDERICO",
+   "trunk_diameter_cm": 400,
+   "height_m": 12,
+   "latitude": -34.584729,
+   "longitude": -58.397421
+  },
+  {
+   "register_id": "40369",
+   "name": "Eleagnus",
+   "species": "Eleagnus sp.",
+   "park": "PAEZ, JOSE ANTONIO, Gral.",
+   "trunk_diameter_cm": 400,
+   "height_m": 15,
+   "latitude": -34.573088,
+   "longitude": -58.417202
+  },
+  {
+   "register_id": "44987",
+   "name": "Higueron",
+   "species": "Ficus luschnathiana",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 400,
+   "height_m": 15,
+   "latitude": -34.626281,
+   "longitude": -58.370911
+  },
+  {
+   "register_id": "46213",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE LOS MAESTROS",
+   "trunk_diameter_cm": 400,
+   "height_m": 8,
+   "latitude": -34.598479,
+   "longitude": -58.391381
+  },
+  {
+   "register_id": "51454",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 400,
+   "height_m": 11,
+   "latitude": -34.573692,
+   "longitude": -58.414714
+  },
+  {
+   "register_id": "38236",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 383,
+   "height_m": 6,
+   "latitude": -34.573651,
+   "longitude": -58.41515
+  },
+  {
+   "register_id": "2415",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 380,
+   "height_m": 7,
+   "latitude": -34.58467,
+   "longitude": -58.408208
+  },
+  {
+   "register_id": "32802",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE PAKISTAN",
+   "trunk_diameter_cm": 380,
+   "height_m": 13,
+   "latitude": -34.564935,
+   "longitude": -58.422373
+  },
+  {
+   "register_id": "33001",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "SEEBER, FRANCISCO, Intendente",
+   "trunk_diameter_cm": 380,
+   "height_m": 2,
+   "latitude": -34.576235,
+   "longitude": -58.416946
+  },
+  {
+   "register_id": "3765",
+   "name": "Abedul común (Abedul de Europa o Abedul verrugoso)",
+   "species": "Betula péndula",
+   "park": "SAENZ PEÑA, ROQUE, Dr.",
+   "trunk_diameter_cm": 360,
+   "height_m": 2,
+   "latitude": -34.610066,
+   "longitude": -58.467796
+  },
+  {
+   "register_id": "7994",
+   "name": "Olmo",
+   "species": "Ulmus sp.",
+   "park": "MITRE, BARTOLOMÉ",
+   "trunk_diameter_cm": 360,
+   "height_m": 4,
+   "latitude": -34.583999,
+   "longitude": -58.39476
+  },
+  {
+   "register_id": "8024",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "SAN MARTIN de TOURS, Patrono de Buenos Aires",
+   "trunk_diameter_cm": 360,
+   "height_m": 20,
+   "latitude": -34.586234,
+   "longitude": -58.3896
+  },
+  {
+   "register_id": "24163",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "RIVADAVIA",
+   "trunk_diameter_cm": 360,
+   "height_m": 18,
+   "latitude": -34.617777,
+   "longitude": -58.432086
+  },
+  {
+   "register_id": "5194",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "BARRANCAS de BELGRANO",
+   "trunk_diameter_cm": 350,
+   "height_m": 22,
+   "latitude": -34.559338,
+   "longitude": -58.45096
+  },
+  {
+   "register_id": "5920",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE CATALUÑA",
+   "trunk_diameter_cm": 350,
+   "height_m": 19,
+   "latitude": -34.590666,
+   "longitude": -58.382267
+  },
+  {
+   "register_id": "20324",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "SAN MARTIN de TOURS, Patrono de Buenos Aires",
+   "trunk_diameter_cm": 350,
+   "height_m": 34,
+   "latitude": -34.586868,
+   "longitude": -58.3899
+  },
+  {
+   "register_id": "22536",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DEMOCRACIA",
+   "trunk_diameter_cm": 350,
+   "height_m": 20,
+   "latitude": -34.69144,
+   "longitude": -58.463256
+  },
+  {
+   "register_id": "33509",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "MARTIN FIERRO",
+   "trunk_diameter_cm": 350,
+   "height_m": 12,
+   "latitude": -34.626251,
+   "longitude": -58.407406
+  },
+  {
+   "register_id": "2179",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 348,
+   "height_m": 11,
+   "latitude": -34.573716,
+   "longitude": -58.415152
+  },
+  {
+   "register_id": "13256",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "CAMPELO, LICENCIADO CARLOS",
+   "trunk_diameter_cm": 340,
+   "height_m": 23,
+   "latitude": -34.565214,
+   "longitude": -58.475914
+  },
+  {
+   "register_id": "32683",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "CARCANO, RAMON J.",
+   "trunk_diameter_cm": 340,
+   "height_m": 16,
+   "latitude": -34.587027,
+   "longitude": -58.390661
+  },
+  {
+   "register_id": "32704",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "SAN MARTIN de TOURS, Patrono de Buenos Aires",
+   "trunk_diameter_cm": 340,
+   "height_m": 31,
+   "latitude": -34.586862,
+   "longitude": -58.390048
+  },
+  {
+   "register_id": "33847",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "BARBIERI, GUILLERMO y ALFREDO",
+   "trunk_diameter_cm": 340,
+   "height_m": 15,
+   "latitude": -34.640714,
+   "longitude": -58.399736
+  },
+  {
+   "register_id": "50812",
+   "name": "Ficus",
+   "species": "Ficus sp.",
+   "park": "EVITA",
+   "trunk_diameter_cm": 340,
+   "height_m": 22,
+   "latitude": -34.584288,
+   "longitude": -58.397266
+  },
+  {
+   "register_id": "27681",
+   "name": "Higuera de Bahía",
+   "species": "Ficus macrophylla",
+   "park": "DANTE",
+   "trunk_diameter_cm": 330,
+   "height_m": 25,
+   "latitude": -34.584818,
+   "longitude": -58.39103
+  },
+  {
+   "register_id": "10805",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 320,
+   "height_m": 6,
+   "latitude": -34.570485,
+   "longitude": -58.416565
+  },
+  {
+   "register_id": "46687",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "THAYS, CARLOS",
+   "trunk_diameter_cm": 320,
+   "height_m": 10,
+   "latitude": -34.583986,
+   "longitude": -58.387927
+  },
+  {
+   "register_id": "30558",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PASEO DE LAS AMERICAS",
+   "trunk_diameter_cm": 312,
+   "height_m": 16,
+   "latitude": -34.550463,
+   "longitude": -58.438113
+  },
+  {
+   "register_id": "7572",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE PAKISTAN",
+   "trunk_diameter_cm": 310,
+   "height_m": 18,
+   "latitude": -34.565003,
+   "longitude": -58.422257
+  },
+  {
+   "register_id": "16169",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "DE LA ASUNCION",
+   "trunk_diameter_cm": 305,
+   "height_m": 34,
+   "latitude": -34.616194,
+   "longitude": -58.465908
+  },
+  {
+   "register_id": "51453",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 304,
+   "height_m": 10,
+   "latitude": -34.573699,
+   "longitude": -58.414658
+  },
+  {
+   "register_id": "12690",
+   "name": "Casuarina",
+   "species": "Casuarina cunninghamiana",
+   "park": "DE LOS NIÑOS (EX - TRIANGULO DEL ESTE) (Denominaci¢n Propuesta)",
+   "trunk_diameter_cm": 302,
+   "height_m": 12,
+   "latitude": -34.529898,
+   "longitude": -58.456157
+  },
+  {
+   "register_id": "13193",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "FRAY MOCHO",
+   "trunk_diameter_cm": 300,
+   "height_m": 14,
+   "latitude": -34.559344,
+   "longitude": -58.42855
+  },
+  {
+   "register_id": "14934",
+   "name": "Higuera de Bahía",
+   "species": "Ficus macrophylla",
+   "park": "DANTE",
+   "trunk_diameter_cm": 300,
+   "height_m": 25,
+   "latitude": -34.584727,
+   "longitude": -58.391277
+  },
+  {
+   "register_id": "19437",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "TEDIN, TORIBIO, Cnel.",
+   "trunk_diameter_cm": 300,
+   "height_m": 16,
+   "latitude": -34.590983,
+   "longitude": -58.382184
+  },
+  {
+   "register_id": "25514",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "FRAY MOCHO",
+   "trunk_diameter_cm": 300,
+   "height_m": 8,
+   "latitude": -34.559816,
+   "longitude": -58.428007
+  },
+  {
+   "register_id": "25606",
+   "name": "No Determinable",
+   "species": "No Determinable",
+   "park": "FRANCIA",
+   "trunk_diameter_cm": 300,
+   "height_m": 28,
+   "latitude": -34.584837,
+   "longitude": -58.392942
+  },
+  {
+   "register_id": "34204",
+   "name": "Abedul común (Abedul de Europa o Abedul verrugoso)",
+   "species": "Betula péndula",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 300,
+   "height_m": 8,
+   "latitude": -34.584953,
+   "longitude": -58.408458
+  },
+  {
+   "register_id": "37398",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "ARMENIA",
+   "trunk_diameter_cm": 300,
+   "height_m": 14,
+   "latitude": -34.557171,
+   "longitude": -58.431261
+  },
+  {
+   "register_id": "38455",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "FRAY MOCHO",
+   "trunk_diameter_cm": 300,
+   "height_m": 9,
+   "latitude": -34.559781,
+   "longitude": -58.427959
+  },
+  {
+   "register_id": "40852",
+   "name": "Bananero",
+   "species": "Mussa paradisiaca",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 300,
+   "height_m": 15,
+   "latitude": -34.642488,
+   "longitude": -58.479088
+  },
+  {
+   "register_id": "46244",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "ALVEAR, TORCUATO DE, Intendente",
+   "trunk_diameter_cm": 300,
+   "height_m": 11,
+   "latitude": -34.58621,
+   "longitude": -58.390791
+  },
+  {
+   "register_id": "51477",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 298,
+   "height_m": 9,
+   "latitude": -34.568892,
+   "longitude": -58.411934
+  },
+  {
+   "register_id": "5364",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PASEO DE LAS AMERICAS",
+   "trunk_diameter_cm": 292,
+   "height_m": 13,
+   "latitude": -34.5501,
+   "longitude": -58.438298
+  },
+  {
+   "register_id": "9191",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PLAZA REPÚBLICA DE ISRAEL",
+   "trunk_diameter_cm": 287,
+   "height_m": 18,
+   "latitude": -34.559709,
+   "longitude": -58.427557
+  },
+  {
+   "register_id": "24568",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "EVITA",
+   "trunk_diameter_cm": 280,
+   "height_m": 22,
+   "latitude": -34.584237,
+   "longitude": -58.3972
+  },
+  {
+   "register_id": "37503",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "EVITA",
+   "trunk_diameter_cm": 280,
+   "height_m": 22,
+   "latitude": -34.584273,
+   "longitude": -58.397243
+  },
+  {
+   "register_id": "51475",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 271,
+   "height_m": 11,
+   "latitude": -34.568882,
+   "longitude": -58.412358
+  },
+  {
+   "register_id": "42284",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "BOROWSKY, MICHEL (PASEO del BALLET ARGENTINO)",
+   "trunk_diameter_cm": 270,
+   "height_m": 8,
+   "latitude": -34.595252,
+   "longitude": -58.515977
+  },
+  {
+   "register_id": "48109",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LARRALDE, CRISOLOGO",
+   "trunk_diameter_cm": 270,
+   "height_m": 17,
+   "latitude": -34.619238,
+   "longitude": -58.441628
+  },
+  {
+   "register_id": "37090",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "RIVADAVIA",
+   "trunk_diameter_cm": 265,
+   "height_m": 15,
+   "latitude": -34.618433,
+   "longitude": -58.432289
+  },
+  {
+   "register_id": "3820",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAENZ PEÑA, ROQUE, Dr.",
+   "trunk_diameter_cm": 262,
+   "height_m": 35,
+   "latitude": -34.610644,
+   "longitude": -58.468152
+  },
+  {
+   "register_id": "49846",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 261,
+   "height_m": 14,
+   "latitude": -34.556102,
+   "longitude": -58.434977
+  },
+  {
+   "register_id": "1909",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "PEREYRA, LEONARDO",
+   "trunk_diameter_cm": 260,
+   "height_m": 28,
+   "latitude": -34.651536,
+   "longitude": -58.388008
+  },
+  {
+   "register_id": "19857",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "SAN MARTIN de TOURS, Patrono de Buenos Aires",
+   "trunk_diameter_cm": 260,
+   "height_m": 30,
+   "latitude": -34.586772,
+   "longitude": -58.390012
+  },
+  {
+   "register_id": "33396",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "HERRERA",
+   "trunk_diameter_cm": 260,
+   "height_m": 28,
+   "latitude": -34.643958,
+   "longitude": -58.376823
+  },
+  {
+   "register_id": "5365",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PASEO DE LAS AMERICAS",
+   "trunk_diameter_cm": 253,
+   "height_m": 15,
+   "latitude": -34.550385,
+   "longitude": -58.438097
+  },
+  {
+   "register_id": "50027",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE PAKISTAN",
+   "trunk_diameter_cm": 252,
+   "height_m": 11,
+   "latitude": -34.564618,
+   "longitude": -58.422863
+  },
+  {
+   "register_id": "7375",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 250,
+   "height_m": 14,
+   "latitude": -34.58305,
+   "longitude": -58.40825
+  },
+  {
+   "register_id": "9017",
+   "name": "Ficus",
+   "species": "Ficus benjamina",
+   "park": "REPUBLICA de CHILE",
+   "trunk_diameter_cm": 250,
+   "height_m": 22,
+   "latitude": -34.58138,
+   "longitude": -58.400263
+  },
+  {
+   "register_id": "16350",
+   "name": "Palma Bangalow  (Palma Rey)",
+   "species": "Archontophoenix cunninghamiana",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 250,
+   "height_m": 2,
+   "latitude": -34.568022,
+   "longitude": -58.507003
+  },
+  {
+   "register_id": "19003",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PEÑALOZA, ROSARIO VERA",
+   "trunk_diameter_cm": 250,
+   "height_m": 15,
+   "latitude": -34.622179,
+   "longitude": -58.376843
+  },
+  {
+   "register_id": "20450",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "SAN MARTIN de TOURS, Patrono de Buenos Aires",
+   "trunk_diameter_cm": 250,
+   "height_m": 31,
+   "latitude": -34.586108,
+   "longitude": -58.389702
+  },
+  {
+   "register_id": "25303",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 250,
+   "height_m": 8,
+   "latitude": -34.573692,
+   "longitude": -58.414749
+  },
+  {
+   "register_id": "43984",
+   "name": "Palmera del senegal",
+   "species": "Phoenix reclinata",
+   "park": "ALEMANIA",
+   "trunk_diameter_cm": 250,
+   "height_m": 13,
+   "latitude": -34.576898,
+   "longitude": -58.409189
+  },
+  {
+   "register_id": "46172",
+   "name": "Ficus",
+   "species": "Ficus benjamina",
+   "park": "FRANCIA",
+   "trunk_diameter_cm": 250,
+   "height_m": 20,
+   "latitude": -34.585128,
+   "longitude": -58.393736
+  },
+  {
+   "register_id": "25335",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 244,
+   "height_m": 14,
+   "latitude": -34.56852,
+   "longitude": -58.412238
+  },
+  {
+   "register_id": "6814",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 240,
+   "height_m": 9,
+   "latitude": -34.625564,
+   "longitude": -58.368615
+  },
+  {
+   "register_id": "19858",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "SAN MARTIN de TOURS, Patrono de Buenos Aires",
+   "trunk_diameter_cm": 240,
+   "height_m": 30,
+   "latitude": -34.586678,
+   "longitude": -58.389972
+  },
+  {
+   "register_id": "24181",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "RIVADAVIA",
+   "trunk_diameter_cm": 240,
+   "height_m": 18,
+   "latitude": -34.61815,
+   "longitude": -58.432258
+  },
+  {
+   "register_id": "31555",
+   "name": "Ficus",
+   "species": "Ficus benjamina",
+   "park": "DORREGO, Cnel.",
+   "trunk_diameter_cm": 240,
+   "height_m": 23,
+   "latitude": -34.620579,
+   "longitude": -58.371869
+  },
+  {
+   "register_id": "34202",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 240,
+   "height_m": 13,
+   "latitude": -34.585111,
+   "longitude": -58.408516
+  },
+  {
+   "register_id": "27660",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PROVINCIA de RIO NEGRO",
+   "trunk_diameter_cm": 238,
+   "height_m": 20,
+   "latitude": -34.606635,
+   "longitude": -58.38193
+  },
+  {
+   "register_id": "5641",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "S/D",
+   "trunk_diameter_cm": 230,
+   "height_m": 7,
+   "latitude": -34.606887,
+   "longitude": -58.369001
+  },
+  {
+   "register_id": "11817",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 230,
+   "height_m": 29,
+   "latitude": -34.565571,
+   "longitude": -58.506407
+  },
+  {
+   "register_id": "14870",
+   "name": "Falso alerce",
+   "species": "Tetraclinis articulata",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 230,
+   "height_m": 15,
+   "latitude": -34.572462,
+   "longitude": -58.418824
+  },
+  {
+   "register_id": "37469",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EX - OBRAS SANITARIAS (Denominación usual)",
+   "trunk_diameter_cm": 230,
+   "height_m": 30,
+   "latitude": -34.549107,
+   "longitude": -58.445084
+  },
+  {
+   "register_id": "46179",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "ALVEAR, TORCUATO DE, Intendente",
+   "trunk_diameter_cm": 230,
+   "height_m": 17,
+   "latitude": -34.585621,
+   "longitude": -58.392412
+  },
+  {
+   "register_id": "17719",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PASEO DE LAS AMERICAS",
+   "trunk_diameter_cm": 225,
+   "height_m": 15,
+   "latitude": -34.550297,
+   "longitude": -58.438227
+  },
+  {
+   "register_id": "22437",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 225,
+   "height_m": 25,
+   "latitude": -34.573402,
+   "longitude": -58.411226
+  },
+  {
+   "register_id": "32456",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 225,
+   "height_m": 39,
+   "latitude": -34.572114,
+   "longitude": -58.415711
+  },
+  {
+   "register_id": "23601",
+   "name": "Ahuehuete",
+   "species": "Taxodium mucronatum",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 223,
+   "height_m": 31,
+   "latitude": -34.557967,
+   "longitude": -58.433774
+  },
+  {
+   "register_id": "11257",
+   "name": "Ahuehuete",
+   "species": "Taxodium mucronatum",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 222,
+   "height_m": 20,
+   "latitude": -34.557514,
+   "longitude": -58.434161
+  },
+  {
+   "register_id": "6004",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 221,
+   "height_m": 10,
+   "latitude": -34.62653,
+   "longitude": -58.368266
+  },
+  {
+   "register_id": "19746",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 220,
+   "height_m": 14,
+   "latitude": -34.583015,
+   "longitude": -58.408396
+  },
+  {
+   "register_id": "38282",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 220,
+   "height_m": 9,
+   "latitude": -34.569325,
+   "longitude": -58.412158
+  },
+  {
+   "register_id": "19136",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 218,
+   "height_m": 28,
+   "latitude": -34.571031,
+   "longitude": -58.413261
+  },
+  {
+   "register_id": "36574",
+   "name": "Acacia de constantinopla",
+   "species": "Albizia julibrissin",
+   "park": "SANCHEZ, FLORENCIO",
+   "trunk_diameter_cm": 217,
+   "height_m": 29,
+   "latitude": -34.562452,
+   "longitude": -58.423955
+  },
+  {
+   "register_id": "10410",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 215,
+   "height_m": 34,
+   "latitude": -34.573736,
+   "longitude": -58.412468
+  },
+  {
+   "register_id": "9004",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "REPUBLICA de BOLIVIA",
+   "trunk_diameter_cm": 213,
+   "height_m": 28,
+   "latitude": -34.56323,
+   "longitude": -58.436667
+  },
+  {
+   "register_id": "28965",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE LA ASUNCION",
+   "trunk_diameter_cm": 212,
+   "height_m": 13,
+   "latitude": -34.615358,
+   "longitude": -58.466508
+  },
+  {
+   "register_id": "3661",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "BOROWSKY, MICHEL (PASEO del BALLET ARGENTINO)",
+   "trunk_diameter_cm": 210,
+   "height_m": 6,
+   "latitude": -34.595453,
+   "longitude": -58.515808
+  },
+  {
+   "register_id": "12284",
+   "name": "Magnolia",
+   "species": "Magnolia grandiflora",
+   "park": "EVITA",
+   "trunk_diameter_cm": 210,
+   "height_m": 12,
+   "latitude": -34.583791,
+   "longitude": -58.397547
+  },
+  {
+   "register_id": "19444",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "TEDIN, TORIBIO, Cnel.",
+   "trunk_diameter_cm": 210,
+   "height_m": 12,
+   "latitude": -34.59089,
+   "longitude": -58.381702
+  },
+  {
+   "register_id": "25421",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PUEYRREDON, CARLOS ALBERTO, Dr.",
+   "trunk_diameter_cm": 210,
+   "height_m": 8,
+   "latitude": -34.560986,
+   "longitude": -58.429061
+  },
+  {
+   "register_id": "25490",
+   "name": "Eucalipto tereticornis",
+   "species": "Eucalyptus tereticornis",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 210,
+   "height_m": 30,
+   "latitude": -34.569161,
+   "longitude": -58.417109
+  },
+  {
+   "register_id": "36820",
+   "name": "Palmera del senegal",
+   "species": "Phoenix reclinata",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 210,
+   "height_m": 7,
+   "latitude": -34.626087,
+   "longitude": -58.370572
+  },
+  {
+   "register_id": "37136",
+   "name": "Almez (Almecino o Almecina)",
+   "species": "Celtis australis",
+   "park": "RIVADAVIA",
+   "trunk_diameter_cm": 210,
+   "height_m": 15,
+   "latitude": -34.618056,
+   "longitude": -58.433473
+  },
+  {
+   "register_id": "44543",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "STORNI, ALFONSINA",
+   "trunk_diameter_cm": 210,
+   "height_m": 10,
+   "latitude": -34.622844,
+   "longitude": -58.389148
+  },
+  {
+   "register_id": "46175",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "ALVEAR, TORCUATO DE, Intendente",
+   "trunk_diameter_cm": 210,
+   "height_m": 16,
+   "latitude": -34.585688,
+   "longitude": -58.391802
+  },
+  {
+   "register_id": "49848",
+   "name": "Acacia blanca",
+   "species": "Robinia pseudoacacia",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 210,
+   "height_m": 9,
+   "latitude": -34.559775,
+   "longitude": -58.42876
+  },
+  {
+   "register_id": "40387",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "THAYS, CARLOS",
+   "trunk_diameter_cm": 206,
+   "height_m": 26,
+   "latitude": -34.584675,
+   "longitude": -58.386181
+  },
+  {
+   "register_id": "2481",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 205,
+   "height_m": 28,
+   "latitude": -34.573689,
+   "longitude": -58.411303
+  },
+  {
+   "register_id": "14866",
+   "name": "Ahuehuete",
+   "species": "Taxodium mucronatum",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 202,
+   "height_m": 22,
+   "latitude": -34.557304,
+   "longitude": -58.434223
+  },
+  {
+   "register_id": "16195",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "ROZENMACHER, GERMÁN (PASEO DE LAS ARTES LATINOAMERICANAS)",
+   "trunk_diameter_cm": 202,
+   "height_m": 12,
+   "latitude": -34.598646,
+   "longitude": -58.511066
+  },
+  {
+   "register_id": "18931",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GARAY",
+   "trunk_diameter_cm": 202,
+   "height_m": 26,
+   "latitude": -34.626318,
+   "longitude": -58.388132
+  },
+  {
+   "register_id": "18514",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 201,
+   "height_m": 16,
+   "latitude": -34.626411,
+   "longitude": -58.368586
+  },
+  {
+   "register_id": "2219",
+   "name": "No Determinable",
+   "species": "No Determinable",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 200,
+   "height_m": 8,
+   "latitude": -34.644747,
+   "longitude": -58.477957
+  },
+  {
+   "register_id": "2518",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 200,
+   "height_m": 2,
+   "latitude": -34.572338,
+   "longitude": -58.418558
+  },
+  {
+   "register_id": "4974",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PARQUES NACIONALES ARGENTINOS",
+   "trunk_diameter_cm": 200,
+   "height_m": 13,
+   "latitude": -34.55237,
+   "longitude": -58.437746
+  },
+  {
+   "register_id": "5638",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "S/D",
+   "trunk_diameter_cm": 200,
+   "height_m": 5,
+   "latitude": -34.607066,
+   "longitude": -58.368179
+  },
+  {
+   "register_id": "5922",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE CATALUÑA",
+   "trunk_diameter_cm": 200,
+   "height_m": 15,
+   "latitude": -34.591164,
+   "longitude": -58.382378
+  },
+  {
+   "register_id": "6698",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "CAMPAÑA DEL CHACO",
+   "trunk_diameter_cm": 200,
+   "height_m": 5,
+   "latitude": -34.617282,
+   "longitude": -58.356873
+  },
+  {
+   "register_id": "7122",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PROVINCIA de CORRIENTES",
+   "trunk_diameter_cm": 200,
+   "height_m": 17,
+   "latitude": -34.618696,
+   "longitude": -58.380904
+  },
+  {
+   "register_id": "7123",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PROVINCIA de CORRIENTES",
+   "trunk_diameter_cm": 200,
+   "height_m": 16,
+   "latitude": -34.618745,
+   "longitude": -58.380774
+  },
+  {
+   "register_id": "7457",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "REPUBLICA ISLAMICA de IRAN",
+   "trunk_diameter_cm": 200,
+   "height_m": 23,
+   "latitude": -34.57256,
+   "longitude": -58.41076
+  },
+  {
+   "register_id": "9832",
+   "name": "Higueron",
+   "species": "Ficus luschnathiana",
+   "park": "CHACABUCO",
+   "trunk_diameter_cm": 200,
+   "height_m": 6,
+   "latitude": -34.632878,
+   "longitude": -58.443993
+  },
+  {
+   "register_id": "11560",
+   "name": "Pata de vaca  (Pezuña de vaca)",
+   "species": "Bauhinia forticata",
+   "park": "REPUBLICA del ECUADOR",
+   "trunk_diameter_cm": 200,
+   "height_m": 8,
+   "latitude": -34.563818,
+   "longitude": -58.422142
+  },
+  {
+   "register_id": "13165",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "FRAY MOCHO",
+   "trunk_diameter_cm": 200,
+   "height_m": 9,
+   "latitude": -34.559322,
+   "longitude": -58.428483
+  },
+  {
+   "register_id": "13167",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "FRAY MOCHO",
+   "trunk_diameter_cm": 200,
+   "height_m": 17,
+   "latitude": -34.557896,
+   "longitude": -58.429953
+  },
+  {
+   "register_id": "14727",
+   "name": "Abedul común (Abedul de Europa o Abedul verrugoso)",
+   "species": "Betula péndula",
+   "park": "S/D",
+   "trunk_diameter_cm": 200,
+   "height_m": 16,
+   "latitude": -34.595081,
+   "longitude": -58.465255
+  },
+  {
+   "register_id": "14843",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 200,
+   "height_m": 31,
+   "latitude": -34.568763,
+   "longitude": -58.411184
+  },
+  {
+   "register_id": "16749",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "S/D",
+   "trunk_diameter_cm": 200,
+   "height_m": 2,
+   "latitude": -34.562937,
+   "longitude": -58.483025
+  },
+  {
+   "register_id": "17502",
+   "name": "Alcanforero",
+   "species": "Cinnamomum camphora",
+   "park": "DE SUCRE, ANTONIO JOSE, Gral.",
+   "trunk_diameter_cm": 200,
+   "height_m": 14,
+   "latitude": -34.560117,
+   "longitude": -58.449645
+  },
+  {
+   "register_id": "17963",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "S/D",
+   "trunk_diameter_cm": 200,
+   "height_m": 6,
+   "latitude": -34.606966,
+   "longitude": -58.368569
+  },
+  {
+   "register_id": "19018",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "CONTI, HAROLDO",
+   "trunk_diameter_cm": 200,
+   "height_m": 13,
+   "latitude": -34.612979,
+   "longitude": -58.358243
+  },
+  {
+   "register_id": "19171",
+   "name": "Palmera del senegal",
+   "species": "Phoenix reclinata",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 200,
+   "height_m": 8,
+   "latitude": -34.626004,
+   "longitude": -58.370624
+  },
+  {
+   "register_id": "19271",
+   "name": "Ficus",
+   "species": "Ficus benjamina",
+   "park": "CAMPAÑA DEL CHACO",
+   "trunk_diameter_cm": 200,
+   "height_m": 18,
+   "latitude": -34.618426,
+   "longitude": -58.357229
+  },
+  {
+   "register_id": "20693",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SOLIS",
+   "trunk_diameter_cm": 200,
+   "height_m": 25,
+   "latitude": -34.634816,
+   "longitude": -58.355637
+  },
+  {
+   "register_id": "21470",
+   "name": "Higueron",
+   "species": "Ficus luschnathiana",
+   "park": "CASARES, Intendente",
+   "trunk_diameter_cm": 200,
+   "height_m": 15,
+   "latitude": -34.583478,
+   "longitude": -58.416041
+  },
+  {
+   "register_id": "21913",
+   "name": "Higuera de Bahía",
+   "species": "Ficus macrophylla",
+   "park": "REPUBLICA de CHILE",
+   "trunk_diameter_cm": 200,
+   "height_m": 12,
+   "latitude": -34.581872,
+   "longitude": -58.400687
+  },
+  {
+   "register_id": "21962",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "S/D",
+   "trunk_diameter_cm": 200,
+   "height_m": 16,
+   "latitude": -34.634874,
+   "longitude": -58.448336
+  },
+  {
+   "register_id": "22053",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "CHACABUCO",
+   "trunk_diameter_cm": 200,
+   "height_m": 31,
+   "latitude": -34.635886,
+   "longitude": -58.443011
+  },
+  {
+   "register_id": "22294",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "CHACABUCO",
+   "trunk_diameter_cm": 200,
+   "height_m": 7,
+   "latitude": -34.635431,
+   "longitude": -58.440974
+  },
+  {
+   "register_id": "23995",
+   "name": "Paulonia (Árbol de la emperatriz)",
+   "species": "Paulownia tomentosa",
+   "park": "LOPEZ Y PLANES, VICENTE",
+   "trunk_diameter_cm": 200,
+   "height_m": 9,
+   "latitude": -34.594046,
+   "longitude": -58.389927
+  },
+  {
+   "register_id": "24565",
+   "name": "Alcanforero",
+   "species": "Cinnamomum camphora",
+   "park": "EVITA",
+   "trunk_diameter_cm": 200,
+   "height_m": 18,
+   "latitude": -34.58343,
+   "longitude": -58.397441
+  },
+  {
+   "register_id": "25620",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "CAMPELO, LICENCIADO CARLOS",
+   "trunk_diameter_cm": 200,
+   "height_m": 22,
+   "latitude": -34.565264,
+   "longitude": -58.475548
+  },
+  {
+   "register_id": "29344",
+   "name": "Aguaribay",
+   "species": "Schinus areira",
+   "park": "MUJICA, Padre",
+   "trunk_diameter_cm": 200,
+   "height_m": 13,
+   "latitude": -34.561608,
+   "longitude": -58.503101
+  },
+  {
+   "register_id": "31208",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "CIUDAD de SALAMANCA",
+   "trunk_diameter_cm": 200,
+   "height_m": 16,
+   "latitude": -34.622866,
+   "longitude": -58.353912
+  },
+  {
+   "register_id": "33846",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "BARBIERI, GUILLERMO y ALFREDO",
+   "trunk_diameter_cm": 200,
+   "height_m": 13,
+   "latitude": -34.640742,
+   "longitude": -58.399739
+  },
+  {
+   "register_id": "34164",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 200,
+   "height_m": 11,
+   "latitude": -34.571409,
+   "longitude": -58.416259
+  },
+  {
+   "register_id": "34165",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 200,
+   "height_m": 12,
+   "latitude": -34.571435,
+   "longitude": -58.41613
+  },
+  {
+   "register_id": "34490",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "DE ALZAGA, MARTIN",
+   "trunk_diameter_cm": 200,
+   "height_m": 7,
+   "latitude": -34.575654,
+   "longitude": -58.419198
+  },
+  {
+   "register_id": "35790",
+   "name": "Palmera del senegal",
+   "species": "Phoenix reclinata",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 200,
+   "height_m": 15,
+   "latitude": -34.571698,
+   "longitude": -58.416234
+  },
+  {
+   "register_id": "37031",
+   "name": "Ficus",
+   "species": "Ficus sp.",
+   "park": "PAEZ, JOSE ANTONIO, Gral.",
+   "trunk_diameter_cm": 200,
+   "height_m": 22,
+   "latitude": -34.573552,
+   "longitude": -58.416774
+  },
+  {
+   "register_id": "46047",
+   "name": "Laurel",
+   "species": "Laurus nobilis",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 200,
+   "height_m": 3,
+   "latitude": -34.574485,
+   "longitude": -58.410921
+  },
+  {
+   "register_id": "46592",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 200,
+   "height_m": 4,
+   "latitude": -34.572394,
+   "longitude": -58.418458
+  },
+  {
+   "register_id": "50224",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "DANTE",
+   "trunk_diameter_cm": 200,
+   "height_m": 40,
+   "latitude": -34.584783,
+   "longitude": -58.389982
+  },
+  {
+   "register_id": "51449",
+   "name": "Álamo carolina",
+   "species": "Populus deltoides",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 200,
+   "height_m": 30,
+   "latitude": -34.573206,
+   "longitude": -58.414226
+  },
+  {
+   "register_id": "29388",
+   "name": "Alcanforero",
+   "species": "Cinnamomum camphora",
+   "park": "ZAPIOLA, JOSE MARIA, Brig. Gral.",
+   "trunk_diameter_cm": 199,
+   "height_m": 20,
+   "latitude": -34.573347,
+   "longitude": -58.475143
+  },
+  {
+   "register_id": "8064",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "SEEBER, FRANCISCO, Intendente",
+   "trunk_diameter_cm": 198,
+   "height_m": 20,
+   "latitude": -34.576377,
+   "longitude": -58.417523
+  },
+  {
+   "register_id": "21553",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "PLAZA REPÚBLICA DE ISRAEL",
+   "trunk_diameter_cm": 198,
+   "height_m": 14,
+   "latitude": -34.559471,
+   "longitude": -58.427417
+  },
+  {
+   "register_id": "45310",
+   "name": "Roble sedoso (Grevillea)",
+   "species": "Grevillea robusta",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 198,
+   "height_m": 22,
+   "latitude": -34.572711,
+   "longitude": -58.411116
+  },
+  {
+   "register_id": "8359",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "URIBURU, JOSE EVARISTO",
+   "trunk_diameter_cm": 196,
+   "height_m": 25,
+   "latitude": -34.64239,
+   "longitude": -58.412201
+  },
+  {
+   "register_id": "45866",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 196,
+   "height_m": 34,
+   "latitude": -34.575198,
+   "longitude": -58.413592
+  },
+  {
+   "register_id": "17663",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "LIMA, FELIX",
+   "trunk_diameter_cm": 195,
+   "height_m": 37,
+   "latitude": -34.541347,
+   "longitude": -58.470245
+  },
+  {
+   "register_id": "40081",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAAVEDRA, CORNELIO de, Brig. Gral.",
+   "trunk_diameter_cm": 195,
+   "height_m": 32,
+   "latitude": -34.551454,
+   "longitude": -58.478788
+  },
+  {
+   "register_id": "43964",
+   "name": "Laurel de indias",
+   "species": "Ficus retusa",
+   "park": "ALEMANIA",
+   "trunk_diameter_cm": 195,
+   "height_m": 12,
+   "latitude": -34.576983,
+   "longitude": -58.407953
+  },
+  {
+   "register_id": "42328",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "VALLEJO, CÉSAR (PASEO DE LAS ARTES LATINOAMERICANAS)",
+   "trunk_diameter_cm": 192,
+   "height_m": 42,
+   "latitude": -34.602527,
+   "longitude": -58.51718
+  },
+  {
+   "register_id": "40816",
+   "name": "Peltophorum",
+   "species": "Peltophorum sp.",
+   "park": "DE LOS NIÑOS (EX - TRIANGULO DEL ESTE) (Denominaci¢n Propuesta)",
+   "trunk_diameter_cm": 191,
+   "height_m": 4,
+   "latitude": -34.527401,
+   "longitude": -58.456782
+  },
+  {
+   "register_id": "4486",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "BARRIO GENERAL SAN MARTIN",
+   "trunk_diameter_cm": 190,
+   "height_m": 22,
+   "latitude": -34.576381,
+   "longitude": -58.511598
+  },
+  {
+   "register_id": "16099",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "VALLEJO, CÉSAR (PASEO DE LAS ARTES LATINOAMERICANAS)",
+   "trunk_diameter_cm": 190,
+   "height_m": 36,
+   "latitude": -34.60238,
+   "longitude": -58.517022
+  },
+  {
+   "register_id": "19134",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 190,
+   "height_m": 29,
+   "latitude": -34.571343,
+   "longitude": -58.413299
+  },
+  {
+   "register_id": "30836",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "ROMA",
+   "trunk_diameter_cm": 190,
+   "height_m": 19,
+   "latitude": -34.600951,
+   "longitude": -58.369717
+  },
+  {
+   "register_id": "31193",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE LA CONSTITUCION",
+   "trunk_diameter_cm": 188,
+   "height_m": 8,
+   "latitude": -34.625843,
+   "longitude": -58.380598
+  },
+  {
+   "register_id": "32811",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE PAKISTAN",
+   "trunk_diameter_cm": 188,
+   "height_m": 15,
+   "latitude": -34.564753,
+   "longitude": -58.422117
+  },
+  {
+   "register_id": "18621",
+   "name": "Fénix paludosa",
+   "species": "Phoenix paludosa",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 187,
+   "height_m": 14,
+   "latitude": -34.62582,
+   "longitude": -58.368827
+  },
+  {
+   "register_id": "6156",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "MUJERES ARGENTINAS",
+   "trunk_diameter_cm": 186,
+   "height_m": 12,
+   "latitude": -34.609995,
+   "longitude": -58.360521
+  },
+  {
+   "register_id": "6066",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 185,
+   "height_m": 18,
+   "latitude": -34.626662,
+   "longitude": -58.369883
+  },
+  {
+   "register_id": "14161",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "ESPAÑA",
+   "trunk_diameter_cm": 185,
+   "height_m": 17,
+   "latitude": -34.633173,
+   "longitude": -58.385152
+  },
+  {
+   "register_id": "16127",
+   "name": "Cedro del Himalaya",
+   "species": "Cedrus deodara",
+   "park": "DEL VALLE, ARISTOBULO",
+   "trunk_diameter_cm": 185,
+   "height_m": 23,
+   "latitude": -34.605699,
+   "longitude": -58.492435
+  },
+  {
+   "register_id": "18502",
+   "name": "Fénix paludosa",
+   "species": "Phoenix paludosa",
+   "park": "SAN MARTIN, LIBERTADOR GENERAL (ANEXO)",
+   "trunk_diameter_cm": 185,
+   "height_m": 25,
+   "latitude": -34.59578,
+   "longitude": -58.376426
+  },
+  {
+   "register_id": "18939",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 185,
+   "height_m": 14,
+   "latitude": -34.570052,
+   "longitude": -58.419974
+  },
+  {
+   "register_id": "25515",
+   "name": "Eucalipto (Eucalipto común)",
+   "species": "Eucalyptus camaldulensis",
+   "park": "FRAY MOCHO",
+   "trunk_diameter_cm": 185,
+   "height_m": 30,
+   "latitude": -34.557885,
+   "longitude": -58.430593
+  },
+  {
+   "register_id": "36539",
+   "name": "Fénix paludosa",
+   "species": "Phoenix paludosa",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 183,
+   "height_m": 5,
+   "latitude": -34.571539,
+   "longitude": -58.415503
+  },
+  {
+   "register_id": "11823",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 182,
+   "height_m": 19,
+   "latitude": -34.572865,
+   "longitude": -58.41093
+  },
+  {
+   "register_id": "1695",
+   "name": "Álamo",
+   "species": "Populus sp.",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 180,
+   "height_m": 20,
+   "latitude": -34.570526,
+   "longitude": -58.413725
+  },
+  {
+   "register_id": "4366",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 180,
+   "height_m": 14,
+   "latitude": -34.566798,
+   "longitude": -58.50617
+  },
+  {
+   "register_id": "5213",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "DE SUCRE, ANTONIO JOSE, Gral.",
+   "trunk_diameter_cm": 180,
+   "height_m": 7,
+   "latitude": -34.560113,
+   "longitude": -58.44903
+  },
+  {
+   "register_id": "7429",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "THAYS, CARLOS",
+   "trunk_diameter_cm": 180,
+   "height_m": 17,
+   "latitude": -34.585649,
+   "longitude": -58.385823
+  },
+  {
+   "register_id": "7443",
+   "name": "Ficus",
+   "species": "Ficus benjamina",
+   "park": "FRANCIA",
+   "trunk_diameter_cm": 180,
+   "height_m": 30,
+   "latitude": -34.584723,
+   "longitude": -58.392516
+  },
+  {
+   "register_id": "7463",
+   "name": "Bunya-bunya (Araucaria de Bidwill)",
+   "species": "Araucaria bidwillii",
+   "park": "REPUBLICA ISLAMICA de IRAN",
+   "trunk_diameter_cm": 180,
+   "height_m": 27,
+   "latitude": -34.57333,
+   "longitude": -58.409873
+  },
+  {
+   "register_id": "16235",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAENZ PEÑA, ROQUE, Dr.",
+   "trunk_diameter_cm": 180,
+   "height_m": 35,
+   "latitude": -34.6107,
+   "longitude": -58.468109
+  },
+  {
+   "register_id": "19840",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "REPUBLICA ISLAMICA de IRAN",
+   "trunk_diameter_cm": 180,
+   "height_m": 22,
+   "latitude": -34.573671,
+   "longitude": -58.409505
+  },
+  {
+   "register_id": "23656",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 180,
+   "height_m": 11,
+   "latitude": -34.571507,
+   "longitude": -58.415125
+  },
+  {
+   "register_id": "34797",
+   "name": "Laurel",
+   "species": "Laurus nobilis",
+   "park": "REPUBLICA de CHILE",
+   "trunk_diameter_cm": 180,
+   "height_m": 4,
+   "latitude": -34.581693,
+   "longitude": -58.400325
+  },
+  {
+   "register_id": "38423",
+   "name": "Eucalipto (Eucalipto común)",
+   "species": "Eucalyptus camaldulensis",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 180,
+   "height_m": 40,
+   "latitude": -34.568735,
+   "longitude": -58.41619
+  },
+  {
+   "register_id": "41676",
+   "name": "Olmo europeo",
+   "species": "Ulmus procera",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 180,
+   "height_m": 35,
+   "latitude": -34.643387,
+   "longitude": -58.479459
+  },
+  {
+   "register_id": "43635",
+   "name": "Eucalipto saligna",
+   "species": "Eucalyptus saligna",
+   "park": "GUACURARI ARTIGAS, ANDRES, Cmte.",
+   "trunk_diameter_cm": 180,
+   "height_m": 30,
+   "latitude": -34.570071,
+   "longitude": -58.421022
+  },
+  {
+   "register_id": "44679",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "S/D",
+   "trunk_diameter_cm": 180,
+   "height_m": 26,
+   "latitude": -34.623641,
+   "longitude": -58.380427
+  },
+  {
+   "register_id": "46629",
+   "name": "Eucalipto (Eucalipto común)",
+   "species": "Eucalyptus camaldulensis",
+   "park": "MARTINEZ, ENRIQUE, Brig. Gral., Don",
+   "trunk_diameter_cm": 180,
+   "height_m": 26,
+   "latitude": -34.575466,
+   "longitude": -58.408066
+  },
+  {
+   "register_id": "48178",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 180,
+   "height_m": 14,
+   "latitude": -34.58512,
+   "longitude": -58.407947
+  },
+  {
+   "register_id": "1804",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 178,
+   "height_m": 27,
+   "latitude": -34.641844,
+   "longitude": -58.480244
+  },
+  {
+   "register_id": "10328",
+   "name": "Álamo carolina",
+   "species": "Populus deltoides",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 178,
+   "height_m": 15,
+   "latitude": -34.573451,
+   "longitude": -58.414055
+  },
+  {
+   "register_id": "40834",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 178,
+   "height_m": 16,
+   "latitude": -34.573699,
+   "longitude": -58.414553
+  },
+  {
+   "register_id": "41175",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "LOPEZ Y PLANES, VICENTE",
+   "trunk_diameter_cm": 176,
+   "height_m": 18,
+   "latitude": -34.5939,
+   "longitude": -58.389294
+  },
+  {
+   "register_id": "2489",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 175,
+   "height_m": 13,
+   "latitude": -34.568474,
+   "longitude": -58.412072
+  },
+  {
+   "register_id": "31192",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE LA CONSTITUCION",
+   "trunk_diameter_cm": 175,
+   "height_m": 6,
+   "latitude": -34.62585,
+   "longitude": -58.380645
+  },
+  {
+   "register_id": "32301",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 175,
+   "height_m": 27,
+   "latitude": -34.571145,
+   "longitude": -58.419274
+  },
+  {
+   "register_id": "32427",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "LELOIR, LUIS FEDERICO",
+   "trunk_diameter_cm": 175,
+   "height_m": 11,
+   "latitude": -34.584338,
+   "longitude": -58.396885
+  },
+  {
+   "register_id": "43058",
+   "name": "Bunya-bunya (Araucaria de Bidwill)",
+   "species": "Araucaria bidwillii",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 175,
+   "height_m": 42,
+   "latitude": -34.566787,
+   "longitude": -58.506208
+  },
+  {
+   "register_id": "1797",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 174,
+   "height_m": 30,
+   "latitude": -34.574725,
+   "longitude": -58.412353
+  },
+  {
+   "register_id": "12264",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE SAN BENITO",
+   "trunk_diameter_cm": 174,
+   "height_m": 13,
+   "latitude": -34.549608,
+   "longitude": -58.437748
+  },
+  {
+   "register_id": "29027",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAENZ PEÑA, ROQUE, Dr.",
+   "trunk_diameter_cm": 174,
+   "height_m": 35,
+   "latitude": -34.610733,
+   "longitude": -58.467977
+  },
+  {
+   "register_id": "40929",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 172,
+   "height_m": 37,
+   "latitude": -34.573734,
+   "longitude": -58.410873
+  },
+  {
+   "register_id": "46301",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "JUAN XXIII",
+   "trunk_diameter_cm": 172,
+   "height_m": 15,
+   "latitude": -34.588298,
+   "longitude": -58.391981
+  },
+  {
+   "register_id": "8912",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 171,
+   "height_m": 41,
+   "latitude": -34.572191,
+   "longitude": -58.415688
+  },
+  {
+   "register_id": "5173",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "ARMENIA",
+   "trunk_diameter_cm": 170,
+   "height_m": 10,
+   "latitude": -34.556502,
+   "longitude": -58.431062
+  },
+  {
+   "register_id": "6949",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 170,
+   "height_m": 21,
+   "latitude": -34.575094,
+   "longitude": -58.41388
+  },
+  {
+   "register_id": "8733",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "PEREYRA, LEONARDO",
+   "trunk_diameter_cm": 170,
+   "height_m": 26,
+   "latitude": -34.650058,
+   "longitude": -58.388644
+  },
+  {
+   "register_id": "9196",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "PLAZA REPÚBLICA DE ISRAEL",
+   "trunk_diameter_cm": 170,
+   "height_m": 30,
+   "latitude": -34.559965,
+   "longitude": -58.427372
+  },
+  {
+   "register_id": "10327",
+   "name": "Álamo carolina",
+   "species": "Populus deltoides",
+   "park": "GONZALEZ FERNANDEZ, RAMON, Almte.",
+   "trunk_diameter_cm": 170,
+   "height_m": 15,
+   "latitude": -34.573413,
+   "longitude": -58.414088
+  },
+  {
+   "register_id": "19958",
+   "name": "Cedro del Himalaya",
+   "species": "Cedrus deodara",
+   "park": "SEEBER, FRANCISCO, Intendente",
+   "trunk_diameter_cm": 170,
+   "height_m": 19,
+   "latitude": -34.575047,
+   "longitude": -58.416511
+  },
+  {
+   "register_id": "27442",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "MITRE, BARTOLOMÉ",
+   "trunk_diameter_cm": 170,
+   "height_m": 25,
+   "latitude": -34.584206,
+   "longitude": -58.395238
+  },
+  {
+   "register_id": "28469",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "VELEZ SARSFIELD",
+   "trunk_diameter_cm": 170,
+   "height_m": 13,
+   "latitude": -34.630144,
+   "longitude": -58.482163
+  },
+  {
+   "register_id": "31219",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 170,
+   "height_m": 18,
+   "latitude": -34.626454,
+   "longitude": -58.3683
+  },
+  {
+   "register_id": "31510",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "LAVALLE",
+   "trunk_diameter_cm": 170,
+   "height_m": 25,
+   "latitude": -34.60215,
+   "longitude": -58.384753
+  },
+  {
+   "register_id": "32419",
+   "name": "Eleagnus",
+   "species": "Eleagnus sp.",
+   "park": "PAEZ, JOSE ANTONIO, Gral.",
+   "trunk_diameter_cm": 170,
+   "height_m": 9,
+   "latitude": -34.57361,
+   "longitude": -58.417005
+  },
+  {
+   "register_id": "32716",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "REPUBLICA ISLAMICA de IRAN",
+   "trunk_diameter_cm": 170,
+   "height_m": 23,
+   "latitude": -34.573393,
+   "longitude": -58.409946
+  },
+  {
+   "register_id": "32858",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 170,
+   "height_m": 12,
+   "latitude": -34.582624,
+   "longitude": -58.40963
+  },
+  {
+   "register_id": "34984",
+   "name": "Aguaribay",
+   "species": "Schinus areira",
+   "park": "DE LA MISERICORDIA",
+   "trunk_diameter_cm": 170,
+   "height_m": 20,
+   "latitude": -34.632725,
+   "longitude": -58.456128
+  },
+  {
+   "register_id": "36451",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 170,
+   "height_m": 17,
+   "latitude": -34.558261,
+   "longitude": -58.431293
+  },
+  {
+   "register_id": "46596",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "REPUBLICA de BOLIVIA",
+   "trunk_diameter_cm": 170,
+   "height_m": 27,
+   "latitude": -34.56266,
+   "longitude": -58.437088
+  },
+  {
+   "register_id": "51478",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 170,
+   "height_m": 10,
+   "latitude": -34.5691,
+   "longitude": -58.412035
+  },
+  {
+   "register_id": "40441",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "ESPAÑA",
+   "trunk_diameter_cm": 169,
+   "height_m": 19,
+   "latitude": -34.633142,
+   "longitude": -58.385109
+  },
+  {
+   "register_id": "29248",
+   "name": "Cedro del Himalaya",
+   "species": "Cedrus deodara",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 168,
+   "height_m": 23,
+   "latitude": -34.56666,
+   "longitude": -58.506646
+  },
+  {
+   "register_id": "16542",
+   "name": "Fresno americano",
+   "species": "Fraxinus pennsylvanica",
+   "park": "BARRIO GENERAL SAN MARTIN",
+   "trunk_diameter_cm": 167,
+   "height_m": 15,
+   "latitude": -34.574025,
+   "longitude": -58.509789
+  },
+  {
+   "register_id": "41001",
+   "name": "Ceibo",
+   "species": "Erythrina crista-galli",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 167,
+   "height_m": 10,
+   "latitude": -34.569767,
+   "longitude": -58.410943
+  },
+  {
+   "register_id": "50398",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 166,
+   "height_m": 27,
+   "latitude": -34.642389,
+   "longitude": -58.480343
+  },
+  {
+   "register_id": "7531",
+   "name": "Ciprés calvo",
+   "species": "Taxodium distichum",
+   "park": "REPUBLICA FEDERATIVA de BRASIL",
+   "trunk_diameter_cm": 165,
+   "height_m": 16,
+   "latitude": -34.583638,
+   "longitude": -58.390588
+  },
+  {
+   "register_id": "8072",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 165,
+   "height_m": 22,
+   "latitude": -34.571196,
+   "longitude": -58.416339
+  },
+  {
+   "register_id": "17987",
+   "name": "Álamo carolina",
+   "species": "Populus deltoides",
+   "park": "CONTI, HAROLDO",
+   "trunk_diameter_cm": 165,
+   "height_m": 22,
+   "latitude": -34.614771,
+   "longitude": -58.357684
+  },
+  {
+   "register_id": "19976",
+   "name": "Arce negundo",
+   "species": "Acer negundo",
+   "park": "DE PAKISTAN",
+   "trunk_diameter_cm": 165,
+   "height_m": 13,
+   "latitude": -34.56491,
+   "longitude": -58.422275
+  },
+  {
+   "register_id": "25607",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "FRANCIA",
+   "trunk_diameter_cm": 165,
+   "height_m": 24,
+   "latitude": -34.584762,
+   "longitude": -58.393
+  },
+  {
+   "register_id": "33375",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 165,
+   "height_m": 14,
+   "latitude": -34.571121,
+   "longitude": -58.416305
+  },
+  {
+   "register_id": "36766",
+   "name": "Palo borracho blanco",
+   "species": "Ceiba chodatti",
+   "park": "REPUBLICA del ECUADOR",
+   "trunk_diameter_cm": 165,
+   "height_m": 13,
+   "latitude": -34.563669,
+   "longitude": -58.422132
+  },
+  {
+   "register_id": "40105",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "PASEO DE LAS AMERICAS",
+   "trunk_diameter_cm": 165,
+   "height_m": 28,
+   "latitude": -34.54847,
+   "longitude": -58.442888
+  },
+  {
+   "register_id": "40447",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "AMEGHINO, FLORENTINO",
+   "trunk_diameter_cm": 165,
+   "height_m": 26,
+   "latitude": -34.636476,
+   "longitude": -58.395236
+  },
+  {
+   "register_id": "46279",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 165,
+   "height_m": 14,
+   "latitude": -34.582621,
+   "longitude": -58.409771
+  },
+  {
+   "register_id": "49866",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 165,
+   "height_m": 42,
+   "latitude": -34.556415,
+   "longitude": -58.434749
+  },
+  {
+   "register_id": "18325",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LEZAMA",
+   "trunk_diameter_cm": 164,
+   "height_m": 14,
+   "latitude": -34.626345,
+   "longitude": -58.368245
+  },
+  {
+   "register_id": "26565",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAAVEDRA, CORNELIO de, Brig. Gral.",
+   "trunk_diameter_cm": 164,
+   "height_m": 12,
+   "latitude": -34.5511,
+   "longitude": -58.478838
+  },
+  {
+   "register_id": "47987",
+   "name": "Falso Alcanforero",
+   "species": "Cinnamomum glanduliferum",
+   "park": "IRLANDA",
+   "trunk_diameter_cm": 164,
+   "height_m": 12,
+   "latitude": -34.61567,
+   "longitude": -58.457218
+  },
+  {
+   "register_id": "6737",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 163,
+   "height_m": 33,
+   "latitude": -34.572657,
+   "longitude": -58.416823
+  },
+  {
+   "register_id": "7075",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 163,
+   "height_m": 29,
+   "latitude": -34.571079,
+   "longitude": -58.419433
+  },
+  {
+   "register_id": "13826",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "PASEO DE LAS AMERICAS",
+   "trunk_diameter_cm": 162,
+   "height_m": 36,
+   "latitude": -34.548158,
+   "longitude": -58.442426
+  },
+  {
+   "register_id": "14299",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 162,
+   "height_m": 52,
+   "latitude": -34.556727,
+   "longitude": -58.434678
+  },
+  {
+   "register_id": "14615",
+   "name": "Timbó (Oreja de negro)",
+   "species": "Enterolobium contortisiliquum",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 162,
+   "height_m": 19,
+   "latitude": -34.567436,
+   "longitude": -58.50733
+  },
+  {
+   "register_id": "23442",
+   "name": "Olmo europeo",
+   "species": "Ulmus procera",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 162,
+   "height_m": 18,
+   "latitude": -34.643457,
+   "longitude": -58.480224
+  },
+  {
+   "register_id": "33020",
+   "name": "Ibirá pitá",
+   "species": "Peltophorum dubium",
+   "park": "25 DE AGOSTO",
+   "trunk_diameter_cm": 162,
+   "height_m": 18,
+   "latitude": -34.580491,
+   "longitude": -58.462031
+  },
+  {
+   "register_id": "1815",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 160,
+   "height_m": 39,
+   "latitude": -34.576647,
+   "longitude": -58.410475
+  },
+  {
+   "register_id": "2172",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAAVEDRA, CORNELIO de, Brig. Gral.",
+   "trunk_diameter_cm": 160,
+   "height_m": 36,
+   "latitude": -34.55123,
+   "longitude": -58.478301
+  },
+  {
+   "register_id": "2450",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "UNIDAD NACIONAL",
+   "trunk_diameter_cm": 160,
+   "height_m": 35,
+   "latitude": -34.67698,
+   "longitude": -58.476416
+  },
+  {
+   "register_id": "8637",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "PEREYRA, LEONARDO",
+   "trunk_diameter_cm": 160,
+   "height_m": 23,
+   "latitude": -34.650864,
+   "longitude": -58.38855
+  },
+  {
+   "register_id": "17964",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "S/D",
+   "trunk_diameter_cm": 160,
+   "height_m": 6,
+   "latitude": -34.606946,
+   "longitude": -58.368652
+  },
+  {
+   "register_id": "19765",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 160,
+   "height_m": 2,
+   "latitude": -34.572229,
+   "longitude": -58.418571
+  },
+  {
+   "register_id": "23868",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "REPUBLICA del ECUADOR",
+   "trunk_diameter_cm": 160,
+   "height_m": 24,
+   "latitude": -34.564491,
+   "longitude": -58.4206
+  },
+  {
+   "register_id": "25480",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 160,
+   "height_m": 18,
+   "latitude": -34.569126,
+   "longitude": -58.415957
+  },
+  {
+   "register_id": "30826",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "S/D",
+   "trunk_diameter_cm": 160,
+   "height_m": 6,
+   "latitude": -34.606974,
+   "longitude": -58.368497
+  },
+  {
+   "register_id": "31967",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "ROMA",
+   "trunk_diameter_cm": 160,
+   "height_m": 34,
+   "latitude": -34.600813,
+   "longitude": -58.370057
+  },
+  {
+   "register_id": "36633",
+   "name": "Ligustrina de California",
+   "species": "Ligustrum ovalifolium",
+   "park": "SEEBER, FRANCISCO, Intendente",
+   "trunk_diameter_cm": 160,
+   "height_m": 20,
+   "latitude": -34.574907,
+   "longitude": -58.418223
+  },
+  {
+   "register_id": "41074",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 160,
+   "height_m": 29,
+   "latitude": -34.568852,
+   "longitude": -58.411365
+  },
+  {
+   "register_id": "41219",
+   "name": "Magnolia",
+   "species": "Magnolia grandiflora",
+   "park": "RIVADAVIA",
+   "trunk_diameter_cm": 160,
+   "height_m": 18,
+   "latitude": -34.617442,
+   "longitude": -58.433549
+  },
+  {
+   "register_id": "42751",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "BARRIO GENERAL SAN MARTIN",
+   "trunk_diameter_cm": 160,
+   "height_m": 21,
+   "latitude": -34.572987,
+   "longitude": -58.509097
+  },
+  {
+   "register_id": "43511",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "ALEMANIA",
+   "trunk_diameter_cm": 160,
+   "height_m": 31,
+   "latitude": -34.576722,
+   "longitude": -58.40961
+  },
+  {
+   "register_id": "44324",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "S/D",
+   "trunk_diameter_cm": 160,
+   "height_m": 5,
+   "latitude": -34.606866,
+   "longitude": -58.369088
+  },
+  {
+   "register_id": "44418",
+   "name": "Laurel de indias",
+   "species": "Ficus retusa",
+   "park": "SAN MARTIN, LIBERTADOR GENERAL (ANEXO)",
+   "trunk_diameter_cm": 160,
+   "height_m": 26,
+   "latitude": -34.595807,
+   "longitude": -58.375964
+  },
+  {
+   "register_id": "44528",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "JUSTO, AGUSTIN P., Gral.",
+   "trunk_diameter_cm": 160,
+   "height_m": 13,
+   "latitude": -34.611584,
+   "longitude": -58.368462
+  },
+  {
+   "register_id": "45509",
+   "name": "Higueron",
+   "species": "Ficus luschnathiana",
+   "park": "REPUBLICA de CHILE",
+   "trunk_diameter_cm": 160,
+   "height_m": 27,
+   "latitude": -34.581976,
+   "longitude": -58.399796
+  },
+  {
+   "register_id": "48019",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 160,
+   "height_m": 12,
+   "latitude": -34.573301,
+   "longitude": -58.411201
+  },
+  {
+   "register_id": "49568",
+   "name": "Olmo europeo",
+   "species": "Ulmus procera",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 160,
+   "height_m": 30,
+   "latitude": -34.64449,
+   "longitude": -58.479398
+  },
+  {
+   "register_id": "49794",
+   "name": "Ahuehuete",
+   "species": "Taxodium mucronatum",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 160,
+   "height_m": 18,
+   "latitude": -34.559993,
+   "longitude": -58.431657
+  },
+  {
+   "register_id": "51251",
+   "name": "Eucalipto sideroxylon",
+   "species": "Eucalyptus sideroxylon",
+   "park": "SAAVEDRA, CORNELIO de, Brig. Gral.",
+   "trunk_diameter_cm": 160,
+   "height_m": 26,
+   "latitude": -34.551103,
+   "longitude": -58.48094
+  },
+  {
+   "register_id": "34470",
+   "name": "Jacarandá",
+   "species": "Jacarandá mimosifolia",
+   "park": "PLAZA REPÚBLICA DE ISRAEL",
+   "trunk_diameter_cm": 159,
+   "height_m": 26,
+   "latitude": -34.559543,
+   "longitude": -58.427178
+  },
+  {
+   "register_id": "3462",
+   "name": "Arce negundo",
+   "species": "Acer negundo",
+   "park": "S/D",
+   "trunk_diameter_cm": 158,
+   "height_m": 10,
+   "latitude": -34.633619,
+   "longitude": -58.485243
+  },
+  {
+   "register_id": "37436",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EX - OBRAS SANITARIAS (Denominación usual)",
+   "trunk_diameter_cm": 158,
+   "height_m": 31,
+   "latitude": -34.548734,
+   "longitude": -58.446334
+  },
+  {
+   "register_id": "37437",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "EX - OBRAS SANITARIAS (Denominación usual)",
+   "trunk_diameter_cm": 157,
+   "height_m": 31,
+   "latitude": -34.54862,
+   "longitude": -58.446346
+  },
+  {
+   "register_id": "43011",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "BARRIO GENERAL SAN MARTIN",
+   "trunk_diameter_cm": 157,
+   "height_m": 7,
+   "latitude": -34.571196,
+   "longitude": -58.508058
+  },
+  {
+   "register_id": "28073",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "IRIGOYEN, MARTIN, Cnel.",
+   "trunk_diameter_cm": 156,
+   "height_m": 25,
+   "latitude": -34.643004,
+   "longitude": -58.512499
+  },
+  {
+   "register_id": "36608",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "SANCHEZ, FLORENCIO",
+   "trunk_diameter_cm": 156,
+   "height_m": 21,
+   "latitude": -34.561847,
+   "longitude": -58.427988
+  },
+  {
+   "register_id": "47438",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "PEREYRA, LEONARDO",
+   "trunk_diameter_cm": 156,
+   "height_m": 29,
+   "latitude": -34.649527,
+   "longitude": -58.388885
+  },
+  {
+   "register_id": "9529",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "CHACABUCO",
+   "trunk_diameter_cm": 155,
+   "height_m": 22,
+   "latitude": -34.634647,
+   "longitude": -58.440039
+  },
+  {
+   "register_id": "17983",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "LIBERTAD",
+   "trunk_diameter_cm": 155,
+   "height_m": 23,
+   "latitude": -34.597726,
+   "longitude": -58.383828
+  },
+  {
+   "register_id": "14285",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 154,
+   "height_m": 39,
+   "latitude": -34.557749,
+   "longitude": -58.4322
+  },
+  {
+   "register_id": "18456",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "MUJERES ARGENTINAS",
+   "trunk_diameter_cm": 154,
+   "height_m": 16,
+   "latitude": -34.609953,
+   "longitude": -58.36047
+  },
+  {
+   "register_id": "34345",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "HIDROAVION BUENOS AIRES",
+   "trunk_diameter_cm": 154,
+   "height_m": 25,
+   "latitude": -34.557313,
+   "longitude": -58.410629
+  },
+  {
+   "register_id": "42817",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "BARRIO GENERAL SAN MARTIN",
+   "trunk_diameter_cm": 154,
+   "height_m": 18,
+   "latitude": -34.575309,
+   "longitude": -58.510904
+  },
+  {
+   "register_id": "20943",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "ESPAÑA",
+   "trunk_diameter_cm": 153,
+   "height_m": 26,
+   "latitude": -34.633457,
+   "longitude": -58.384305
+  },
+  {
+   "register_id": "1834",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 152,
+   "height_m": 42,
+   "latitude": -34.560815,
+   "longitude": -58.431424
+  },
+  {
+   "register_id": "3645",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "ARENALES",
+   "trunk_diameter_cm": 152,
+   "height_m": 4,
+   "latitude": -34.598996,
+   "longitude": -58.513011
+  },
+  {
+   "register_id": "4926",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "ALEMANIA",
+   "trunk_diameter_cm": 152,
+   "height_m": 33,
+   "latitude": -34.576689,
+   "longitude": -58.407912
+  },
+  {
+   "register_id": "13783",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAAVEDRA, CORNELIO de, Brig. Gral.",
+   "trunk_diameter_cm": 152,
+   "height_m": 35,
+   "latitude": -34.551555,
+   "longitude": -58.48055
+  },
+  {
+   "register_id": "21749",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAS HERAS, JUAN GREGORIO de, Gral.",
+   "trunk_diameter_cm": 152,
+   "height_m": 17,
+   "latitude": -34.583526,
+   "longitude": -58.407173
+  },
+  {
+   "register_id": "23638",
+   "name": "Aguaribay",
+   "species": "Schinus areira",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 152,
+   "height_m": 14,
+   "latitude": -34.571505,
+   "longitude": -58.415165
+  },
+  {
+   "register_id": "46640",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 152,
+   "height_m": 27,
+   "latitude": -34.573623,
+   "longitude": -58.412319
+  },
+  {
+   "register_id": "25571",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "RIVADAVIA",
+   "trunk_diameter_cm": 151,
+   "height_m": 30,
+   "latitude": -34.617954,
+   "longitude": -58.433639
+  },
+  {
+   "register_id": "45479",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "PASEO DE LOS OMBUES",
+   "trunk_diameter_cm": 151,
+   "height_m": 18,
+   "latitude": -34.557301,
+   "longitude": -58.424797
+  },
+  {
+   "register_id": "1689",
+   "name": "Viburnum dulce",
+   "species": "Viburnum odoratissimum",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 150,
+   "height_m": 2,
+   "latitude": -34.573278,
+   "longitude": -58.410541
+  },
+  {
+   "register_id": "1696",
+   "name": "Álamo",
+   "species": "Populus sp.",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 150,
+   "height_m": 22,
+   "latitude": -34.570685,
+   "longitude": -58.413425
+  },
+  {
+   "register_id": "1940",
+   "name": "Fenix",
+   "species": "Phoenix sp.",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 150,
+   "height_m": 6,
+   "latitude": -34.563477,
+   "longitude": -58.505659
+  },
+  {
+   "register_id": "1997",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "ARMENIA",
+   "trunk_diameter_cm": 150,
+   "height_m": 30,
+   "latitude": -34.557486,
+   "longitude": -58.431496
+  },
+  {
+   "register_id": "2180",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 150,
+   "height_m": 27,
+   "latitude": -34.645875,
+   "longitude": -58.481126
+  },
+  {
+   "register_id": "2184",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 150,
+   "height_m": 28,
+   "latitude": -34.569132,
+   "longitude": -58.411883
+  },
+  {
+   "register_id": "2388",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 150,
+   "height_m": 2,
+   "latitude": -34.572639,
+   "longitude": -58.418858
+  },
+  {
+   "register_id": "2389",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 150,
+   "height_m": 2,
+   "latitude": -34.572704,
+   "longitude": -58.418909
+  },
+  {
+   "register_id": "2482",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 150,
+   "height_m": 35,
+   "latitude": -34.56879,
+   "longitude": -58.411129
+  },
+  {
+   "register_id": "2681",
+   "name": "Celtis tala",
+   "species": "Celtis ehrembergiana",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 150,
+   "height_m": 10,
+   "latitude": -34.569912,
+   "longitude": -58.415633
+  },
+  {
+   "register_id": "3857",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 150,
+   "height_m": 15,
+   "latitude": -34.566469,
+   "longitude": -58.50623
+  },
+  {
+   "register_id": "7288",
+   "name": "Paraíso",
+   "species": "Melia azeradach",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 150,
+   "height_m": 15,
+   "latitude": -34.568685,
+   "longitude": -58.41853
+  },
+  {
+   "register_id": "7527",
+   "name": "Roble sedoso (Grevillea)",
+   "species": "Grevillea robusta",
+   "park": "FRANCIA",
+   "trunk_diameter_cm": 150,
+   "height_m": 22,
+   "latitude": -34.585061,
+   "longitude": -58.393218
+  },
+  {
+   "register_id": "7809",
+   "name": "Abedul común (Abedul de Europa o Abedul verrugoso)",
+   "species": "Betula péndula",
+   "park": "DON FULGENCIO",
+   "trunk_diameter_cm": 150,
+   "height_m": 20,
+   "latitude": -34.584236,
+   "longitude": -58.469583
+  },
+  {
+   "register_id": "9156",
+   "name": "Fresno (Fresno común)",
+   "species": "Fraxinus excelsior",
+   "park": "PLAZA REPÚBLICA DE ISRAEL",
+   "trunk_diameter_cm": 150,
+   "height_m": 27,
+   "latitude": -34.559911,
+   "longitude": -58.427777
+  },
+  {
+   "register_id": "9236",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 150,
+   "height_m": 19,
+   "latitude": -34.558373,
+   "longitude": -58.42991
+  },
+  {
+   "register_id": "9912",
+   "name": "Encina",
+   "species": "Quercus ilex",
+   "park": "CHACABUCO",
+   "trunk_diameter_cm": 150,
+   "height_m": 24,
+   "latitude": -34.633649,
+   "longitude": -58.441873
+  },
+  {
+   "register_id": "10409",
+   "name": "Pata de vaca  (Pezuña de vaca)",
+   "species": "Bauhinia forticata",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 150,
+   "height_m": 9,
+   "latitude": -34.574285,
+   "longitude": -58.413772
+  },
+  {
+   "register_id": "10585",
+   "name": "Laurel",
+   "species": "Laurus nobilis",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 150,
+   "height_m": 6,
+   "latitude": -34.571806,
+   "longitude": -58.416208
+  },
+  {
+   "register_id": "11100",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "CARRICA, IRMA",
+   "trunk_diameter_cm": 150,
+   "height_m": 15,
+   "latitude": -34.654619,
+   "longitude": -58.475919
+  },
+  {
+   "register_id": "11239",
+   "name": "Eucalipto sideroxylon",
+   "species": "Eucalyptus sideroxylon",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 150,
+   "height_m": 32,
+   "latitude": -34.560916,
+   "longitude": -58.42998
+  },
+  {
+   "register_id": "14577",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 150,
+   "height_m": 24,
+   "latitude": -34.568916,
+   "longitude": -58.412302
+  },
+  {
+   "register_id": "14847",
+   "name": "Morera blanca",
+   "species": "Morus alba",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 150,
+   "height_m": 11,
+   "latitude": -34.569195,
+   "longitude": -58.411586
+  },
+  {
+   "register_id": "14871",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 150,
+   "height_m": 2,
+   "latitude": -34.572323,
+   "longitude": -58.418587
+  },
+  {
+   "register_id": "17830",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DEMARE, LUCIO",
+   "trunk_diameter_cm": 150,
+   "height_m": 7,
+   "latitude": -34.542697,
+   "longitude": -58.46395
+  },
+  {
+   "register_id": "18037",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "FUERZA AEREA ARGENTINA",
+   "trunk_diameter_cm": 150,
+   "height_m": 3,
+   "latitude": -34.592114,
+   "longitude": -58.373621
+  },
+  {
+   "register_id": "19137",
+   "name": "Palo borracho blanco",
+   "species": "Ceiba chodatti",
+   "park": "QUIROGA, JUAN FACUNDO, Brig. Gral.",
+   "trunk_diameter_cm": 150,
+   "height_m": 22,
+   "latitude": -34.571361,
+   "longitude": -58.412842
+  },
+  {
+   "register_id": "19499",
+   "name": "Ficus",
+   "species": "Ficus benjamina",
+   "park": "LAVALLE",
+   "trunk_diameter_cm": 150,
+   "height_m": 18,
+   "latitude": -34.600862,
+   "longitude": -58.384966
+  },
+  {
+   "register_id": "20336",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 150,
+   "height_m": 2,
+   "latitude": -34.572505,
+   "longitude": -58.418159
+  },
+  {
+   "register_id": "20377",
+   "name": "Ceibo",
+   "species": "Erythrina crista-galli",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 150,
+   "height_m": 1,
+   "latitude": -34.573209,
+   "longitude": -58.412086
+  },
+  {
+   "register_id": "20445",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "ANDREA, MIGUEL DE, Monseñor",
+   "trunk_diameter_cm": 150,
+   "height_m": 12,
+   "latitude": -34.597415,
+   "longitude": -58.407055
+  },
+  {
+   "register_id": "21728",
+   "name": "Álamo carolina",
+   "species": "Populus deltoides",
+   "park": "SICILIA",
+   "trunk_diameter_cm": 150,
+   "height_m": 29,
+   "latitude": -34.573307,
+   "longitude": -58.410932
+  },
+  {
+   "register_id": "25334",
+   "name": "Álamo carolina",
+   "species": "Populus deltoides",
+   "park": "GOULD, BENJAMIN A., Dr.",
+   "trunk_diameter_cm": 150,
+   "height_m": 17,
+   "latitude": -34.56883,
+   "longitude": -58.412427
+  },
+  {
+   "register_id": "26556",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAAVEDRA, CORNELIO de, Brig. Gral.",
+   "trunk_diameter_cm": 150,
+   "height_m": 20,
+   "latitude": -34.551009,
+   "longitude": -58.477769
+  },
+  {
+   "register_id": "26557",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "SAAVEDRA, CORNELIO de, Brig. Gral.",
+   "trunk_diameter_cm": 150,
+   "height_m": 12,
+   "latitude": -34.55099,
+   "longitude": -58.477734
+  },
+  {
+   "register_id": "26874",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "PEREYRA, LEONARDO",
+   "trunk_diameter_cm": 150,
+   "height_m": 33,
+   "latitude": -34.648776,
+   "longitude": -58.387665
+  },
+  {
+   "register_id": "28660",
+   "name": "Gomero",
+   "species": "Ficus elastica",
+   "park": "S/D",
+   "trunk_diameter_cm": 150,
+   "height_m": 22,
+   "latitude": -34.633161,
+   "longitude": -58.483971
+  },
+  {
+   "register_id": "29240",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "SOSA, JULIO",
+   "trunk_diameter_cm": 150,
+   "height_m": 15,
+   "latitude": -34.556823,
+   "longitude": -58.479723
+  },
+  {
+   "register_id": "30053",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "PASEO DE LAS AMERICAS",
+   "trunk_diameter_cm": 150,
+   "height_m": 25,
+   "latitude": -34.549196,
+   "longitude": -58.442258
+  },
+  {
+   "register_id": "32204",
+   "name": "Arrayán (Anacahuita)",
+   "species": "Blepharocalyx salicifolius",
+   "park": "BASTIDAS, MICAELA",
+   "trunk_diameter_cm": 150,
+   "height_m": 10,
+   "latitude": -34.615421,
+   "longitude": -58.358823
+  },
+  {
+   "register_id": "33097",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "ALVEAR, TORCUATO DE, Intendente",
+   "trunk_diameter_cm": 150,
+   "height_m": 12,
+   "latitude": -34.585247,
+   "longitude": -58.392075
+  },
+  {
+   "register_id": "33700",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "CATALINAS SUR",
+   "trunk_diameter_cm": 150,
+   "height_m": 7,
+   "latitude": -34.628287,
+   "longitude": -58.363786
+  },
+  {
+   "register_id": "34642",
+   "name": "Eucalipto tereticornis",
+   "species": "Eucalyptus tereticornis",
+   "park": "EL ROSEDAL (Sector dentro de Plaza HOLANDA)",
+   "trunk_diameter_cm": 150,
+   "height_m": 38,
+   "latitude": -34.572035,
+   "longitude": -58.41504
+  },
+  {
+   "register_id": "35040",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "PUEYRREDON",
+   "trunk_diameter_cm": 150,
+   "height_m": 30,
+   "latitude": -34.628395,
+   "longitude": -58.464106
+  },
+  {
+   "register_id": "36425",
+   "name": "Ligustro",
+   "species": "Ligustrum lucidum",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 150,
+   "height_m": 7,
+   "latitude": -34.571935,
+   "longitude": -58.41864
+  },
+  {
+   "register_id": "36453",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 150,
+   "height_m": 11,
+   "latitude": -34.558989,
+   "longitude": -58.430311
+  },
+  {
+   "register_id": "36471",
+   "name": "Ahuehuete",
+   "species": "Taxodium mucronatum",
+   "park": "LAGO REGATAS",
+   "trunk_diameter_cm": 150,
+   "height_m": 22,
+   "latitude": -34.557169,
+   "longitude": -58.434334
+  },
+  {
+   "register_id": "37749",
+   "name": "Fenix",
+   "species": "Phoenix canariensis",
+   "park": "DE LOS NIÑOS (EX - TRIANGULO DEL ESTE) (Denominaci¢n Propuesta)",
+   "trunk_diameter_cm": 150,
+   "height_m": 4,
+   "latitude": -34.527458,
+   "longitude": -58.456777
+  },
+  {
+   "register_id": "38046",
+   "name": "Palo borracho rosado",
+   "species": "Ceiba speciosa",
+   "park": "AMALFITANI, JOSE PASEO DE VERSALLES: SECTOR",
+   "trunk_diameter_cm": 150,
+   "height_m": 15,
+   "latitude": -34.632048,
+   "longitude": -58.522835
+  },
+  {
+   "register_id": "40120",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "AGUILAR, FELIX, Ing.",
+   "trunk_diameter_cm": 150,
+   "height_m": 24,
+   "latitude": -34.555718,
+   "longitude": -58.437762
+  },
+  {
+   "register_id": "40870",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "GENERAL PAZ",
+   "trunk_diameter_cm": 150,
+   "height_m": 38,
+   "latitude": -34.567835,
+   "longitude": -58.505614
+  },
+  {
+   "register_id": "40967",
+   "name": "Eucalipto",
+   "species": "Eucalyptus sp.",
+   "park": "PEREYRA, LEONARDO",
+   "trunk_diameter_cm": 150,
+   "height_m": 32,
+   "latitude": -34.651203,
+   "longitude": -58.387693
+  },
+  {
+   "register_id": "41002",
+   "name": "Palmito",
+   "species": "Chamaerops humilis",
+   "park": "HOLANDA",
+   "trunk_diameter_cm": 150,
+   "height_m": 2,
+   "latitude": -34.572554,
+   "longitude": -58.419073
+  },
+  {
+   "register_id": "41331",
+   "name": "Morera negra",
+   "species": "Morus nigra",
+   "park": "AVELLANEDA, NICOLÁS, Pres.",
+   "trunk_diameter_cm": 150,
+   "height_m": 10,
+   "latitude": -34.643729,
+   "longitude": -58.47723
+  },
+  {
+   "register_id": "44611",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "DE CATALUÑA",
+   "trunk_diameter_cm": 150,
+   "height_m": 6,
+   "latitude": -34.590901,
+   "longitude": -58.382326
+  },
+  {
+   "register_id": "45362",
+   "name": "Plátano",
+   "species": "Platanus x acerifolia",
+   "park": "MUJERES ARGENTINAS",
+   "trunk_diameter_cm": 150,
+   "height_m": 26,
+   "latitude": -34.608016,
+   "longitude": -58.360906
+  },
+  {
+   "register_id": "46432",
+   "name": "Ficus herrumbroso (Ficus oxidado o Higuera herrumbrosa)",
+   "species": "Ficus rubiginosa",
+   "park": "SEEBER, FRANCISCO, Intendente",
+   "trunk_diameter_cm": 150,
+   "height_m": 14,
+   "latitude": -34.576687,
+   "longitude": -58.417584
+  },
+  {
+   "register_id": "47285",
+   "name": "Tipa blanca",
+   "species": "Tipuana Tipu",
+   "park": "ESPAÑA",
+   "trunk_diameter_cm": 150,
+   "height_m": 25,
+   "latitude": -34.633813,
+   "longitude": -58.385076
+  },
+  {
+   "register_id": "47408",
+   "name": "Lapachillo",
+   "species": "Poecilanthe parviflora",
+   "park": "PEREYRA, LEONARDO",
+   "trunk_diameter_cm": 150,
+   "height_m": 14,
+   "latitude": -34.64995,
+   "longitude": -58.388664
+  },
+  {
+   "register_id": "47785",
+   "name": "Ombú",
+   "species": "Phytolacca dioica",
+   "park": "BRUNO GIORDANO",
+   "trunk_diameter_cm": 150,
+   "height_m": 16,
+   "latitude": -34.617385,
+   "longitude": -58.441293
+  }
+ ]
+}

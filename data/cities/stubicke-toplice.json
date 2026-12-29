@@ -1,0 +1,59 @@
+{
+  "city": "Stubičke Toplice",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Stubičke Toplice is a spa village on the north side of Medvednica, the mountain above Zagreb. High on the slope Vladimir Horvat built a stairway of 500 steps through the rocks, between 1946 and 1953. Near it stands an old yew that has lost its top. The tree has been protected since 1964 as a rare specimen, and the stairs that lead past the rocks and small caves are a well-known walk.",
+  "meta_description": "The old yew at Horvat's 500 steps on Medvednica, above Stubičke Toplice, Croatia: a natural monument since 1964.",
+  "question_meta": "The old yew at Horvat's 500 steps on Medvednica, above Stubičke Toplice, Croatia: a natural monument since 1964.",
+  "question_answer": "The old tree to look for above Stubičke Toplice is the yew at Horvat's Steps. The tourist board calls it notable for its great age, but gives no number of years.",
+  "question_context": "The yew stands in the forest on the north slope of Medvednica, near the top of the steps. A marked path from Hunjka leads there, and there is a small car park on the bend of the road with a sign for the 500 steps. The trunk is about 1.8 metres round. Croatia protects single trees as natural monuments, and the state's register holds only about fifty entries for trees in the whole country. The entries give a name, a place and a date of protection, but no size and no age. Numbers on this page therefore come from the sources named with the tree, and where those disagree we say so. Ages of old trees are rarely measured. Most are handed down, or estimated from the trunk. Many old trees rot from the inside, so even a drill cannot always tell their years. A tape round the trunk at chest height and a new photograph help more than a guess at the age.",
+  "faq": [
+    {
+      "q": "How do you get to Horvat's Steps?",
+      "a": "On the marked path from Hunjka, or from the small car park on the road over Medvednica towards Zagorje."
+    },
+    {
+      "q": "Why is the yew protected?",
+      "a": "For its age and its rarity. Old wild yews are scarce, because their wood was cut for centuries."
+    }
+  ],
+  "hero_tree_id": "mdq_001",
+  "trees": [
+    {
+      "id": "mdq_001",
+      "name": "The Yew of Horvat's Steps",
+      "species": "European Yew (Taxus baccata)",
+      "story": "You climb to this yew by 500 steps that one man built. Vladimir Horvat made the stairway on Medvednica between 1946 and 1953. The old yew near it has lost its top, and its trunk is about 1.8 metres round. It has been a natural monument since 1964.",
+      "how_to_recognise": "You can recognise it by the missing top and the dark needles among the beeches and rocks. It stands near the upper end of Horvat's Steps.",
+      "access": "Free, always open: beside the marked path at Horvat's Steps on the north side of Medvednica. The climb is steep.",
+      "location": {
+        "address": "Stubičke Toplice, Croatia",
+        "latitude": 45.923821,
+        "longitude": 15.965349,
+        "neighbourhood": "Stubičke Toplice"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The published point (state register or European Tree of the Year), compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://visitzagorje.hr/en/atrakcije/tisa-kod-horvatovih-stuba/",
+        "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Outside the Istrian catalogue; from its own sources. No visit report of 2026 found.",
+      "girth_cm": 180,
+      "official_register": {
+        "name": "Registar zaštićenih područja, Croatia: TISA NA HORVATOVIM STUBAMA",
+        "url": "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      }
+    }
+  ],
+  "oldest_tree_id": "mdq_001"
+}

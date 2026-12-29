@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "mnk_001",
+  "oldest_tree_id": "mnk_001",
+  "city": "Melnik",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Melnik is a town about 11 kilometres south-east of Sandanski. It is the smallest town in the country, under cliffs of sand. The plane on the main street is the tree to stop for. The sign on its trunk says about 800 years and the state register about 580, so nobody agrees on its age. A tavern keeps its tables beside it.",
+  "meta_description": "The Old Plane of Melnik: about 580 years old by the state register. In Melnik, Bulgaria.",
+  "question_meta": "The old tree of Melnik is the Old Plane of Melnik.",
+  "question_answer": "The old tree of Melnik is the Old Plane of Melnik, an oriental plane. Free, on the main street.",
+  "question_context": "The Old Plane of Melnik is number 891 on the state register of ancient trees. The register puts it at about 580 years. The spot on our map comes from the register and may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order. Plane trees and oaks lead the list of the thickest. Anybody can propose a tree, a town as well as a single person.",
+  "faq": [
+    {
+      "q": "How old is the Old Plane of Melnik?",
+      "a": "The state register puts it at about 580 years, the sign on the trunk at about 800."
+    },
+    {
+      "q": "How big is it?",
+      "a": "The sign on the trunk says 8.7 metres round."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the main street."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mnk_001",
+      "name": "The Old Plane of Melnik",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 580 years (state register), about 800 (sign)",
+      "location": {
+        "address": "Melnik, Bulgaria",
+        "latitude": 41.522958,
+        "longitude": 23.39351,
+        "neighbourhood": "Melnik"
+      },
+      "story": "The sign on the trunk says about 800 years and 8.7 metres round, the state register about 580 years. Either way this plane has seen Melnik grow rich on wine and tobacco and empty again, until it was the smallest town in Bulgaria. It stands on the main street with a tavern under its branches.",
+      "how_to_recognise": "You can recognise it by the green sign on the trunk. It stands beside the tavern on the main street.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=891"
+      },
+      "access": "Free, on the main street.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 891, point from the register page; which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "Not struck off the state register when read on 2026-12-29. Register no. 891: put at no age years when protected, 580 now. Register: 3.5 m round and 30 m tall. Sign on the trunk: 8.70 m and about 800 years.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Old_Plane_Tree_Melnik_2024-03.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Мико",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree_Melnik_2024-03.jpg",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 10
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=891",
+        "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree_Melnik_2024-03.jpg"
+      ]
+    }
+  ]
+}

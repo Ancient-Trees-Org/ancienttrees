@@ -2,11 +2,11 @@
   "city": "Pula",
   "country": "Croatia",
   "status": "needs_curation",
-  "intro": "Pula's two remarkable trees both stand outside the city. On Veli Brijun, in Brijuni National Park, an olive split by a 1970s storm still gives oil every October; the park puts it at about 1,600 years from a 1960s carbon test, while others say only more than a thousand. It is a day trip by road to Fažana and the park's boat. In Medulin, south of Pula, a hackberry of about 115 years shades the main square and was Croatia's Tree of the Year in 2020.",
+  "intro": "One big plane grows in the middle of Pula, on Kandler Street, 4.36 metres round. The older trees stand outside the city. On Veli Brijun, in Brijuni National Park, an olive split by a 1970s storm still gives oil every October; the park puts it at about 1,600 years. You reach it by the park's boat from Fažana. In Medulin, south of Pula, a hackberry of about 115 years shades the main square and was Croatia's Tree of the Year in 2020.",
   "meta_description": "Old trees near Pula: the Brijuni olive, about 1,600 years by the park's figure, and Medulin's hackberry, Croatia's Tree of the Year 2020.",
   "question_meta": "The oldest tree near Pula is the olive on Veli Brijun, about 1,600 years by Brijuni National Park's figure, a dating others question.",
   "question_answer": "The oldest tree near Pula is the old olive on Veli Brijun in Brijuni National Park, which the park puts at about 1,600 years from a carbon-14 test made in the 1960s. Other sources say only that Brijuni's oldest olives are more than a thousand years old, and a new dating was announced in 2017.",
-  "question_context": "Neither tree stands in Pula itself. The Brijuni olive is on Veli Brijun, the main island of Brijuni National Park, reached by road to Fažana, north-west of Pula, and then by the park's ticketed boat. The park says a trunk sample tested at the Ruđer Bošković Institute in Zagreb in the 1960s gave about 1,600 years. In 2017 the park, the Zagreb Faculty of Agriculture and the same institute announced a fresh dating of the islands' oldest olives, because the most anyone could say for certain was more than a thousand years; we have not found the results. The tree is about six metres tall, was split in two by a storm in the 1970s, and still yields about 30 kilograms of olives each October. The second tree is a Mediterranean hackberry on the main square of Medulin, at the southern tip of Istria, about 115 years old by local sources of 2020 and 2021. It won Croatia's Tree of the Year in 2020 and represented the country in the European contest in 2021. The two trees are a separate trip each.",
+  "question_context": "The Brijuni olive is on Veli Brijun, the main island of Brijuni National Park, reached by road to Fažana, north-west of Pula, and then by the park's ticketed boat. The park says a trunk sample tested at the Ruđer Bošković Institute in Zagreb in the 1960s gave about 1,600 years. In 2017 the park, the Zagreb Faculty of Agriculture and the same institute announced a fresh dating of the islands' oldest olives; we have not found the results. The tree is about six metres tall, was split in two by a storm in the 1970s, and still yields about 30 kilograms of olives each October. The second tree is a Mediterranean hackberry on the main square of Medulin, at the southern tip of Istria, about 115 years old by local sources of 2020 and 2021. It won Croatia's Tree of the Year in 2020 and represented the country in the European contest in 2021. In Pula itself, a plane on Kandler Street is 4.36 metres round.",
   "hero_tree_id": "pul_001",
   "oldest_tree_id": "pul_001",
   "faq": [
@@ -45,20 +45,23 @@
         "https://hrcak.srce.hr/en/65085",
         "https://total-croatia-news.com/?p=44915",
         "https://commons.wikimedia.org/wiki/File:Brijuni,_old_olive_tree.jpg",
-        "http://www.waymarking.com/waymarks/WMF6BN"
+        "http://www.waymarking.com/waymarks/WMF6BN",
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
       ],
       "access": "Paid. Brijuni National Park can only be reached by the park's ticketed boat. The olive is on the visitor route. Check prices and hours with the park.",
       "transport": "Day trip from Pula: by road to Fažana, north-west of Pula, then the park boat to Veli Brijun (times not confirmed).",
       "how_to_recognise": "You can recognise it by the trunk split in two, its old storm wounds filled with concrete, under a low crown about six metres high. It stands on Veli Brijun on the park's visitor route.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "verify_notes": "AGE IS DISPUTED/SOFT. Park page says carbon analysis (C14) on a trunk wood sample gave about 1600 years; Rudjer Boskovic Institute Zagreb researched samples in the 1960s. The hrcak paper (SSR marker study, ~2010) calls it a 1600-year-old olive and compares it with Istrian cultivar Buga. Total Croatia News (2017-11-02) says Brijuni's olives are 'more than a thousand years old', the origin never properly researched, and that NP Brijuni, Zagreb Faculty of Agriculture and Rudjer Boskovic Institute planned to date the oldest trees (results not found). So write 'about 1,600 years by the park's figure (1960s radiocarbon), questioned', never a flat 1,600. Facts from the park page: height 6 m, crown projection 22 x 8 m (Croatia Post stamp text gives 26 m canopy, differs). Still fruits; October harvest averages 30 kg of olives giving 4.1 kg of extra virgin oil (park page). A storm in the 1970s split the trunk in two; the wounds were preserved with concrete. Park describes it as a semi-wild sub-variety of buza (Istrian autochthonous). Girth not stated by any fetched source. Alive: park page presents it as bearing fruit; the Commons photo is 2015, and the 2025 'Medic Tree Mapping' Commons category suggests a recent mapping. No recent dated source fetched, so flagged. Exact trunk coordinate relies on photo geotags.",
+      "verify_notes": "AGE IS DISPUTED/SOFT. Park page says carbon analysis (C14) on a trunk wood sample gave about 1600 years; Rudjer Boskovic Institute Zagreb researched samples in the 1960s. The hrcak paper (SSR marker study, ~2010) calls it a 1600-year-old olive and compares it with Istrian cultivar Buga. Total Croatia News (2017-11-02) says Brijuni's olives are 'more than a thousand years old', the origin never properly researched, and that NP Brijuni, Zagreb Faculty of Agriculture and Rudjer Boskovic Institute planned to date the oldest trees (results not found). So write 'about 1,600 years by the park's figure (1960s radiocarbon), questioned', never a flat 1,600. Facts from the park page: height 6 m, crown projection 22 x 8 m (Croatia Post stamp text gives 26 m canopy, differs). Still fruits; October harvest averages 30 kg of olives giving 4.1 kg of extra virgin oil (park page). A storm in the 1970s split the trunk in two; the wounds were preserved with concrete. Park describes it as a semi-wild sub-variety of buza (Istrian autochthonous). Girth not stated by any fetched source. Alive: park page presents it as bearing fruit; the Commons photo is 2015, and the 2025 'Medic Tree Mapping' Commons category suggests a recent mapping. No recent dated source fetched, so flagged. Exact trunk coordinate relies on photo geotags. 2026-12-29: girth 3.90 m (at one metre) from the Istrian catalogue, number 59, health good.",
       "photo": {
         "url": null,
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "girth_cm": 390
     },
     {
       "id": "pul_002",
@@ -74,25 +77,94 @@
         "longitude": 13.936561,
         "neighbourhood": "Medulin centre"
       },
-      "story": "In 2020 more than 9,000 people voted for a village-square tree that is barely older than the First World War. The hackberry on Medulin's main square, known as Najstarija Medulinka, the eldest resident of Medulin, won Croatia's Tree of the Year with 9,373 of 23,238 votes. Second came a London plane in Mursko Središće, third an olive called Baka Maslina in Kaštel Štafilić.\n\nIn 2021 it represented Croatia in the European Tree of the Year under the title Chocolate Tree of our Memories, and finished tenth of fourteen. The prize for the national win was not a trophy but a check-up, an assessment of its health and structure by the Faculty of Forestry at the University of Zagreb.\n\nLocal sources put it at about 115 years in 2020 and 2021, which places its planting around 1905 or 1906. That is young for a species that, according to Total Croatia News, can live to around 400. What earns it a page is the life of the square around it. Medulin held its gatherings and celebrations in this shade, its young branches were once cut for walking sticks and tool handles, and its small fruits and leaves still turn up in folk medicine.\n\nNobody has published its height or girth, and the latest dated mention we found is from early 2021. If you sit under it, tell us how it is doing.",
+      "story": "In 2020 more than 9,000 people voted for a village-square tree that is barely older than the First World War. The hackberry on Medulin's main square, known as Najstarija Medulinka, the eldest resident of Medulin, won Croatia's Tree of the Year with 9,373 of 23,238 votes. Second came a London plane in Mursko Središće, third an olive called Baka Maslina in Kaštel Štafilić.\n\nIn 2021 it represented Croatia in the European Tree of the Year under the title Chocolate Tree of our Memories, and finished tenth of fourteen. The prize for the national win was not a trophy but a check-up, an assessment of its health and structure by the Faculty of Forestry at the University of Zagreb.\n\nLocal sources put it at about 115 years in 2020 and 2021, which places its planting around 1905 or 1906. That is young for a species that, according to Total Croatia News, can live to around 400. What earns it a page is the life of the square around it. Medulin held its gatherings and celebrations in this shade, its young branches were once cut for walking sticks and tool handles, and its small fruits and leaves still turn up in folk medicine.\n\nIt is 2.4 metres round and 13 metres tall, measured for a survey of Istria's great trees that found it in excellent health.",
       "verified_sources": [
         "https://total-croatia-news.com/news/made-in-croatia/the-oldest-lady-in-medulin/",
         "https://www.istra.hr/hr/top-news/medulinska-ladonja-u-finalu-za-eu-stablo",
         "https://istra.hr/en/top-news/medulin-tree-one-of-the-most-beautiful-in-europe",
-        "https://www.treeoftheyear.org/previous-years/2021/ (entry 'The Eldest Resident of Medulin - Chocolate Tree of our Memories', GPS 44 49'18.83 N, 13 56'11.62 E as published; also in data/leads/_tree-of-the-year.json)"
+        "https://www.treeoftheyear.org/previous-years/2021/ (entry 'The Eldest Resident of Medulin - Chocolate Tree of our Memories', GPS 44 49'18.83 N, 13 56'11.62 E as published; also in data/leads/_tree-of-the-year.json)",
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
       ],
       "access": "Free, always open: it shades the public main square of Medulin.",
       "transport": "Medulin is at the southern tip of Istria, south of Pula, by bus or car (times not confirmed); the tree is on the main square.",
       "how_to_recognise": "You can recognise it as the big hackberry shading Medulin's main square, the town's Tree of the Year in 2020.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "verify_notes": "Young as these go (about 115 years in 2020/21, so planted around 1905 to 1906), earns its place as a community tree: Croatian Tree of the Year 2020 (9,373 of 23,238 votes, run by the Dubrovnik-Neretva protected-areas institution; second the London plane of Mursko Sredisce, third Baka Maslina of Kastel Stafilic), then Croatia's entry in European Tree of the Year 2021 (14 trees, rank 10, 31,283 votes per the contest page as logged in data/leads/_tree-of-the-year.json). Prize was a health and structure assessment by the Zagreb Faculty of Forestry. Gatherings and celebrations took place under it; TCN says the species can reach about 400 years. Planter, girth and height are not stated by any source seen. Age is as of 2020/21; add the years since. ALIVE: last dated sources are 2020 and early 2021; no 2024 or 2025 mention found, so flagged. Two sources (tourist board istra.hr and Total Croatia News) agree on species, age and place. Note the TotY page URL is truncated in our lead file.",
+      "verify_notes": "Young as these go (about 115 years in 2020/21, so planted around 1905 to 1906), earns its place as a community tree: Croatian Tree of the Year 2020 (9,373 of 23,238 votes, run by the Dubrovnik-Neretva protected-areas institution; second the London plane of Mursko Sredisce, third Baka Maslina of Kastel Stafilic), then Croatia's entry in European Tree of the Year 2021 (14 trees, rank 10, 31,283 votes per the contest page as logged in data/leads/_tree-of-the-year.json). Prize was a health and structure assessment by the Zagreb Faculty of Forestry. Gatherings and celebrations took place under it; TCN says the species can reach about 400 years. Planter, girth and height are not stated by any source seen. Age is as of 2020/21; add the years since. ALIVE: last dated sources are 2020 and early 2021; no 2024 or 2025 mention found, so flagged. Two sources (tourist board istra.hr and Total Croatia News) agree on species, age and place. Note the TotY page URL is truncated in our lead file. 2026-12-29: girth 2.40 m (at one metre), height 13 m and excellent health from the Istrian catalogue, number 30, measured in autumn 2022, catalogue updated May 2026.",
       "photo": {
         "url": null,
         "license": null,
         "attribution": null,
         "status": "missing"
-      }
+      },
+      "girth_cm": 240,
+      "height_m": 13
+    },
+    {
+      "id": "pul_003",
+      "name": "The Plane of Kandler Street",
+      "species": "Plane (Platanus sp.)",
+      "story": "A plane tree 4.36 metres round grows between the old houses of Kandler Street, below the castle hill of Pula. It is 20 metres tall and by local tradition 120 years old.",
+      "how_to_recognise": "You can recognise it by the pale trunk rising from the pavement beside a low wall. It stands where Kandlerova meets the street up to the castle.",
+      "access": "Free, always open: in the street, in the old town of Pula.",
+      "location": {
+        "address": "Kandlerova ulica, Pula, Croatia",
+        "latitude": 44.871577,
+        "longitude": 13.846951,
+        "neighbourhood": "Kandlerova ulica, Pula"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 120,
+      "age_max": 120,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 64, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "about 120 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 436,
+      "height_m": 20.0
+    },
+    {
+      "id": "pul_004",
+      "name": "The Montpellier Maple of Prodol",
+      "species": "Montpellier Maple (Acer monspessulanum)",
+      "story": "Montpellier maples are usually small trees. This one stands alone in a meadow at Prodol with a crown 17 metres wide. It divides into several trunks at the ground, and all together they measure 4.4 metres round.",
+      "how_to_recognise": "You can recognise it by the perfect half-ball of its crown over a cluster of dark trunks. It stands by itself in the grass beside the road.",
+      "access": "In a meadow about 17 metres from the road at Prodol. Look at it from the road.",
+      "location": {
+        "address": "Prodol, Croatia",
+        "latitude": 44.991984,
+        "longitude": 13.990757,
+        "neighbourhood": "Prodol"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 3 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 34, health: excellent).",
+      "height_m": 10.0
     }
   ]
 }

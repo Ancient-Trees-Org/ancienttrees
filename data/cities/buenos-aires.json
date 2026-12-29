@@ -2,27 +2,27 @@
   "city": "Buenos Aires",
   "country": "Argentina",
   "status": "needs_curation",
-  "intro": "Buenos Aires's oldest trees do not share a park. A fig by the Recoleta Cemetery gate that the city calls its oldest, a pair of magnolias flanking a school built over the Viceroyalty's first medical tribunal, another magnolia planted by a president's own hand in 1875, and a tropical outsider with no age at all, one of only two of its kind in the city, and the great fig of Plaza San Martín. Five stops in five different neighbourhoods, each worth crossing town for on its own, none of them close enough to combine into a single walk.",
-  "meta_description": "Five trees scattered across Buenos Aires, from a fig the city calls its oldest by Recoleta Cemetery to a rare tropical outsider in Plaza Lavalle.",
-  "question_answer": "Buenos Aires's own Arbopedia register names the Gomero de la Recoleta as the city's oldest tree, a wide fig standing a few metres from the gate of the Recoleta Cemetery and estimated at roughly 250 to 300 years old. Nobody agrees on how it got there: one account has Recoleto friars planting it around 1718, another credits the agronomist Martin Jose de Altolaguirre's exotic orchard of around 1781, and either date puts it in the ground before Argentina existed as a country. Even its species is disputed. The city calls it a Moreton Bay fig, Wikidata files the same tree as a rubber tree, and this page has flagged the disagreement rather than settled it. What is not disputed is the branch: one limb reaches thirty metres from the trunk, propped since 2014 by a car-parts sculpture of Atlas that appears to take its weight. If you can date the tree more precisely, or settle which species it actually is, tell us.",
+  "intro": "The figs come first in Buenos Aires. The one by the gate of the Recoleta Cemetery is the oldest tree the city knows of, and a few minutes away six more stand so close together that they look like one. Then there are the ombúes with their swollen feet, the bottle trees that turn a whole square pink in March, and an olive in Plaza Vicente López that is hollow and still alive. In Parque Lezama a fig has swallowed a palm.",
+  "meta_description": "Old and remarkable trees in Buenos Aires: the great figs of Recoleta, the ombúes, pink bottle trees and a fig that swallowed a palm.",
+  "question_answer": "The Gomero de la Recoleta is the oldest tree the city of Buenos Aires knows of, a wide fig a few metres from the gate of the Recoleta Cemetery, put at roughly 250 to 300 years. One account has the Recoleto friars planting it around 1718. Another credits Martín José de Altolaguirre, who grew exotic plants here around 1781. One of its branches reaches thirty metres from the trunk, and since 2014 a statue of Atlas made from car parts has stood under it.",
   "question_meta": "The Gomero de la Recoleta, a fig by the cemetery gate, is Buenos Aires's oldest tree: roughly 250 to 300 years, though its origin and species are disputed.",
-  "question_context": "Every tree on this page comes from ordinary web research rather than a single register, because Buenos Aires publishes its notable trees one page at a time on the city government's own Arbopedia site instead of as a downloadable dataset. Four trees here were found and checked one by one, through the city's own pages, national government pages, and local press, rather than pulled from one authoritative list. Two disagreements run through the set. The Gomero's species and planting story both split across sources, and this page carries both readings rather than picking a winner. The Protomedicato magnolias carry a second kind of disagreement: the city's own register text says they were planted in the late nineteenth century, while the same page and every other source calls them more than two hundred years old, a gap that reads like a typo between two centuries rather than a real dispute. Only one tree here, the magnolia planted by President Avellaneda in 1875, carries a documented planting date rather than an estimate. Location pins are street-level or plaza-level throughout, and one entry, the Protomedicato pair, stands on working school grounds and is marked as visible from the street rather than approachable.",
+  "question_context": "Buenos Aires has kept a list of its historic and notable trees since 1965. The current one counts 639 trees in 65 entries, and the books of 1978, 1980 and 2001 give their measurements and their stories. Most of the trees on this page are on that list. The others come from the city's count of the trees in its parks, which also gives the places. For a few trees the city only names the square, and there the page says so. Plaza Lavalle is a good place to start, with six of these trees in three blocks in front of the Teatro Colón. From the Recoleta Cemetery you can walk past the great fig, the figs of San Martín de Tours, Plaza Dante and the National Library in well under an hour. The woods of Palermo hold another group, from the ginkgo and the bottle trees to the cypresses along the Lago de Regatas. Some trees are here for what they come from. There is a child of the pine of San Lorenzo, one of the oak of Guernica and one of a tree that Artigas planted in Paraguay.",
   "faq": [
     {
       "q": "What is the oldest tree in Buenos Aires?",
-      "a": "The Gomero de la Recoleta, a wide fig standing by the gate of the Recoleta Cemetery, estimated at roughly 250 to 300 years old by the city's own register. Its planting story and even its species are disputed, so this page carries the range rather than a single confident number."
+      "a": "The Gomero de la Recoleta, a wide fig by the gate of the Recoleta Cemetery, put at roughly 250 to 300 years by the city. There are two stories about who planted it."
     },
     {
-      "q": "Can I see all five trees in one walk?",
-      "a": "No. These five stand in five different Buenos Aires neighbourhoods, Recoleta, Retiro, San Telmo, Palermo and San Nicolas, several kilometres apart. Each is its own stop rather than part of one route."
+      "q": "Where can I see several old trees in one walk?",
+      "a": "In Plaza Lavalle, in front of the Teatro Colón, or from the Recoleta Cemetery to the National Library. The woods of Palermo and the Barrancas de Belgrano are good for a longer walk."
     },
     {
       "q": "Are they free to visit?",
-      "a": "Yes, all five cost nothing. Four stand in open public parks and plazas; the fifth, the Protomedicato magnolias, are viewed from the street or the church opposite rather than entered, because they grow inside a working school's garden."
+      "a": "Almost all of them are, in public squares and parks. The Protomedicato magnolias grow in a school garden and you see them from the street. The algarrobo of San Isidro stands in the garden of a museum."
     },
     {
-      "q": "Why don't these trees have measured ages?",
-      "a": "Buenos Aires has no downloadable tree register, so every entry here comes from the city's own Arbopedia pages, national government pages and local press, which describe rather than measure. Only the magnolia planted by President Avellaneda in 1875 carries a documented planting date; the rest carry ranges or, for the Esterculia, no age at all."
+      "q": "When do the bottle trees flower?",
+      "a": "From about February to April. The palos borrachos of Plaza San Martín turn pink together, and the yuchán flowers cream to yellow."
     }
   ],
   "hero_tree_id": "bai_001",
@@ -207,26 +207,29 @@
     {
       "id": "bai_004",
       "name": "The Esterculia of Plaza Lavalle",
-      "species": "Scarlet Sterculia (Sterculia coccinea)",
+      "species": "Sterculia (Sterculia monosperma)",
       "age_estimate": "not documented",
       "age_min": null,
       "age_max": null,
-      "girth_cm": null,
+      "girth_cm": 430,
       "location": {
         "address": "Plaza Lavalle, near Av. Cordoba and Talcahuano",
-        "latitude": -34.6021,
-        "longitude": -58.3846,
+        "latitude": -34.599793,
+        "longitude": -58.384723,
         "neighbourhood": "San Nicolas (Tribunales)"
       },
       "verified_sources": [
         "https://buenosaires.gob.ar/gcaba_historico/esterculia-de-plaza-lavalle",
-        "https://www.lanacion.com.ar/lifestyle/conoce-arboles-ciudad-fueron-testigos-historia-del-nid2250624/"
+        "https://www.lanacion.com.ar/lifestyle/conoce-arboles-ciudad-fueron-testigos-historia-del-nid2250624/",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
       ],
       "access": "Free, standing in the open public Plaza Lavalle, in front of the Teatro Colon and the Palacio de Justicia, open at all hours",
       "transport": "A few minutes' walk from Subte Line D, Tribunales station, or Subte Line B, Uruguay station",
-      "location_precision": "approximate",
+      "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "Only two trees of this species are known in Buenos Aires. It is a scarlet sterculia from the tropics of Southeast Asia, and the city lists it among its notable trees purely because it is so rare. The spring flowers are yellowish green with some red, and later the seed pods split open and show a bright red lining.\n\nIt is about eight metres tall, and the crown is wider than that. It stands between the Teatro Colón, the country's opera house, and the Palacio de Justicia, home of the supreme court. When it was planted is not recorded.",
+      "story": "Only two trees of this species are known in Buenos Aires. It is a sterculia from the warm south of Asia, and the city lists it among its notable trees purely because it is so rare. The spring flowers are yellowish green with some red, and later the seed pods split open and show a bright red lining.\n\nIt is about eight metres tall, and the crown is wider than that. It stands between the Teatro Colón, the country's opera house, and the Palacio de Justicia, home of the supreme court. When it was planted is not recorded.",
       "photo": {
         "url": null,
         "license": null,
@@ -238,7 +241,9 @@
         "name": "Arbopedia, Arboles y Plantaciones Notables de la Ciudad de Buenos Aires (Gobierno de la Ciudad)",
         "url": "https://buenosaires.gob.ar/gcaba_historico/esterculia-de-plaza-lavalle"
       },
-      "height_m": 8
+      "height_m": 8,
+      "pin_source": "City census of park trees; the tree was photographed 12 m from the pin in 2015 and on 23 November 2025 (iNaturalist)",
+      "verify_notes": "The old pin was 255 m off. The city's current list calls it S. monosperma, as do the iNaturalist sightings; the 2001 book wrote S. coccinea. Book 2001: 4.30 m round at 50 cm from the ground, 8 m high. Crown seen on aerial imagery of 20 January 2026."
     },
     {
       "id": "bai_005",
@@ -256,7 +261,7 @@
       "how_to_recognise": "In the middle of the plaza: a fig whose roots run out over bare earth like a frozen river delta, under a crown that covers the lawns around it, inside a low iron railing.",
       "access": "Free, in a public plaza, open at all hours.",
       "verified_sources": [
-        "https://buenosaires.gob.ar/sites/default/files/2024-04/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf (Buenos Aires city government, list of historic and notable trees: Gomero de Plaza San Martín, Ficus macrophylla, notable)"
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
       ],
       "story": "The city lists this Moreton Bay fig among its notable trees. Porteños call these Australian figs gomeros. Its roots run out over the bare earth, higher than a person's knee. A visitor puts it at about twelve metres round. It stands on Plaza San Martín in Retiro.",
       "age_basis": "source",
@@ -287,6 +292,1433 @@
         "sighting_id": "b451d1e8-4b8b-4bb0-9680-01874b41c26b",
         "note": "Photographed by a reader and sent to Ancient Trees (2026-11-17, through the app); viewed and approved on 2026-11-17: the whole tree at dusk from its sprawling buttress roots up into the crown, the plaza's railings and lamps behind, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
       }
+    },
+    {
+      "id": "bai_006",
+      "name": "The Gomero of Plaza Lavalle",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 1200,
+      "height_m": 20,
+      "location": {
+        "address": "Plaza Lavalle, near Viamonte and Talcahuano, Buenos Aires",
+        "latitude": -34.600899,
+        "longitude": -58.384158,
+        "neighbourhood": "San Nicolás"
+      },
+      "story": "In 1978 the city measured this fig at nine metres round. By the book of 2001 it was twelve metres round and twenty metres high. It grows across from the Teatro Colón, the opera house, and its branches cover a whole corner of the square.",
+      "how_to_recognise": "You can recognise it by its broad mass of roots and its big leathery leaves, rusty brown underneath. It stands in the middle part of Plaza Lavalle.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/1978-Arboles%20historicos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 5724",
+      "verify_notes": "Book 2001: 12 m round, 20 m high; book 1978: 9 m. Listed as F. macrophylla, the census says F. rubiginosa. Photographed as F. macrophylla 11 m from the pin on 26 October 2026 (iNaturalist). Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_007",
+      "name": "The Dámara of Plaza Lavalle",
+      "species": "Queensland Kauri (Agathis robusta)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 25,
+      "location": {
+        "address": "Plaza Lavalle, near Avenida Córdoba and Talcahuano, Buenos Aires",
+        "latitude": -34.599624,
+        "longitude": -58.384477,
+        "neighbourhood": "San Nicolás"
+      },
+      "story": "A kauri from Queensland, in Australia, grows in the middle of Buenos Aires. The species came here in the 19th century, when the city was planting foreign trees to make itself look modern. More than one stands in the square and the city does not say which one it means, so the pin is on the thickest. That one is about 25 metres high, on a trunk as straight as a column.",
+      "how_to_recognise": "You can recognise it by its straight round trunk and its thick oval leaves, which look nothing like the needles of a pine. It stands in the northern part of Plaza Lavalle.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://buenosaires.gob.ar/gobierno/gestion-comunal/arbopedia/damara-de-plaza-lavalle",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Northern part of Plaza Lavalle",
+        "radius_m": 50
+      },
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 18241, the thickest kauri in the square",
+      "verify_notes": "Book 2001: 3.50 m round, 27 m high. The city page gives the corner of Córdoba and Talcahuano. A kauri was photographed in the square in March 2026 (iNaturalist).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_008",
+      "name": "The Aguaribay of Plaza Lavalle",
+      "species": "Peruvian Pepper (Schinus molle)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 450,
+      "height_m": 12,
+      "location": {
+        "address": "Plaza Lavalle, corner of Talcahuano and Avenida Córdoba, Buenos Aires",
+        "latitude": -34.59945,
+        "longitude": -58.38515,
+        "neighbourhood": "San Nicolás"
+      },
+      "story": "The small red berries of this tree taste hot, and that is why people also call it the false pepper tree. Its leaves used to be picked as medicine. The city lists this one for its size and its age, with a trunk of four and a half metres round. The exact spot is not recorded, only that it is almost at the corner of Talcahuano and Avenida Córdoba, where its thin branches hang down like those of a willow.",
+      "how_to_recognise": "You can recognise it by its hanging branches, its narrow feathery leaves and its rough grey trunk. It stands almost at the corner of Talcahuano and Avenida Córdoba.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://buenosaires.gob.ar/gcaba_historico/gobierno/gestion-comunal/arbopedia/aguaribay-de-plaza-lavalle",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Corner of Talcahuano and Avenida Córdoba",
+        "radius_m": 50
+      },
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "The corner the city's page names; the tree itself is not in the census",
+      "verify_notes": "Book 2001: 4.50 m round, 15 m high; city page: 12 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_009",
+      "name": "The Jujuy Ceibo of Plaza Lavalle",
+      "species": "Jujuy Coral Tree (Erythrina falcata)",
+      "age_estimate": "planted in 1878",
+      "age_min": 148,
+      "age_max": 148,
+      "age_basis": "source",
+      "girth_cm": 400,
+      "height_m": 13,
+      "location": {
+        "address": "Plaza Lavalle, between Lavalle, Tucumán, Talcahuano and Libertad, Buenos Aires",
+        "latitude": -34.60215,
+        "longitude": -58.38475,
+        "neighbourhood": "San Nicolás"
+      },
+      "story": "Torcuato de Alvear planted this tree in 1878, a few years before he became the first mayor of the city. It has been leaning since the middle of the last century and nobody knows why. A prop holds it up. We do not have its exact spot, only the block of the square between Lavalle and Tucumán. It comes from the forests of the far north, and it can turn red with flowers before its new leaves are out.",
+      "how_to_recognise": "You can recognise it by its leaning trunk and the prop below it. It stands in the southern block of Plaza Lavalle, between Lavalle and Tucumán.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://www.infobae.com/sociedad/2022/02/01/como-se-preservan-los-arboles-historicos-y-notables-de-buenos-aires-que-dieron-sombra-a-nuestros-proceres/"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Southern block of Plaza Lavalle",
+        "radius_m": 50
+      },
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "Centre of the block of the square that the 2001 book names",
+      "verify_notes": "Book 2001: planted by Torcuato de Alvear in 1878, 4 m round, 13 m high. Infobae 2022: leaning, propped, still fruiting every summer. Not found in the census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_010",
+      "name": "The Higuerón of Parque Lezama",
+      "species": "Higueron (Ficus luschnathiana)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 700,
+      "height_m": 16,
+      "location": {
+        "address": "Parque Lezama, Defensa and Avenida Caseros, Buenos Aires",
+        "latitude": -34.626281,
+        "longitude": -58.370911,
+        "neighbourhood": "San Telmo"
+      },
+      "story": "This fig began as a seed that was dropped on a palm. Its roots grew down around the palm until they reached the ground, and slowly the fig closed over it. You can still see what is left of the palm in the hollows of the trunk. The fig is native to South America, and people here also call it agarrapalo, the tree grabber.",
+      "how_to_recognise": "You can recognise it by its many trunks grown together, with pieces of an old palm inside. It stands in Parque Lezama, on the side of Defensa.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://buenosaires.gob.ar/gobierno/gestion-comunal/arbopedia/higueron-de-parque-lezama",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 44987",
+      "verify_notes": "Book 2001: 7 m round, the palm's trunks included, 15 m high. The palm was a Phoenix reclinata. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_011",
+      "name": "The Ombú of Parque Lezama",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 21,
+      "location": {
+        "address": "Parque Lezama, Buenos Aires",
+        "latitude": -34.626657,
+        "longitude": -58.370229,
+        "neighbourhood": "San Telmo"
+      },
+      "story": "The foot of this ombú is about four metres across. An ombú swells at the base like that to store water, and its wood is so soft and wet that it is hardly wood at all. This one has grown to 21 metres, in the park where San Telmo drops down towards the old river bank.",
+      "how_to_recognise": "You can recognise it by its huge swollen foot, which spreads over the ground like melted wax. It stands a short way from the old fig with the palm inside.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Phytolacca_dioica"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 25589",
+      "verify_notes": "Census: 21 m high, 400 cm across at the base. Photographed 10 m from the pin in March 2025 (iNaturalist). Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_012",
+      "name": "The Gomero of Barrancas de Belgrano",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 700,
+      "height_m": 22,
+      "location": {
+        "address": "Barrancas de Belgrano, by Echeverría and Virrey Vértiz, Buenos Aires",
+        "latitude": -34.559338,
+        "longitude": -58.45096,
+        "neighbourhood": "Belgrano"
+      },
+      "story": "This fig had a trunk of 4.80 metres round in the city's book of 1978. In the book of 2001 it was seven metres, and it has kept growing. It stands on the slope of the Barrancas, the old high bank of the river, and it is now about 22 metres high.",
+      "how_to_recognise": "You can recognise it by its wide dark dome of leaves and the roots that stand up around the trunk. It stands in the part of the Barrancas between Echeverría and Juramento.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/1978-Arboles%20historicos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 5194",
+      "verify_notes": "Book 1978: 4.80 m; book 2001: 7 m round, 16 m high; census: 22 m. Photographed in August 2026 (iNaturalist). Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_013",
+      "name": "The Bunya Pine of Barrancas de Belgrano",
+      "species": "Bunya Pine (Araucaria bidwillii)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 40,
+      "girth_cm": 386,
+      "location": {
+        "address": "Barrancas de Belgrano, Buenos Aires",
+        "latitude": -34.560686,
+        "longitude": -58.447716,
+        "neighbourhood": "Belgrano"
+      },
+      "story": "A bunya pine drops cones as big as a football, and one can weigh several kilos. The seeds inside are good to eat, and in Queensland, where the tree comes from, Aboriginal peoples held great gatherings when the cones were ripe. This one is about 40 metres high. The city lists four araucarias in the Barrancas.",
+      "how_to_recognise": "You can recognise it by its dark dome on top of a long straight trunk, and by its stiff leaves with sharp points. It stands in the Barrancas, above the other trees.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Araucaria_bidwillii"
+      ],
+      "access": "Free, in a public park. Do not stand under it when it has cones.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 17300",
+      "verify_notes": "Census: 40 m high. Crown seen on aerial imagery of 20 January 2026. Girth worked out from the trunk diameter of 123 cm in the city census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_014",
+      "name": "The False Camphor of Barrancas de Belgrano",
+      "species": "Nepal Camphor Tree (Cinnamomum glanduliferum)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 650,
+      "height_m": 14,
+      "location": {
+        "address": "Barrancas de Belgrano, by Sucre and Echeverría, Buenos Aires",
+        "latitude": -34.560117,
+        "longitude": -58.449645,
+        "neighbourhood": "Belgrano"
+      },
+      "story": "This tree comes from the Himalayas and southern China. The city calls it the false camphor, because the true camphor tree is a close relative and the two are easy to mix up. Even the city's own census wrote it down as the wrong one. It is not very tall, but the trunk was six and a half metres round when it was measured near the ground.",
+      "how_to_recognise": "You can recognise it by its short, very broad trunk and its glossy evergreen leaves that smell of camphor when they are crushed. It stands between Sucre and Echeverría.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 17502",
+      "verify_notes": "Book 2001: 6.50 m round at 60 cm from the ground, 10 m high; census: 14 m, as C. camphora. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_015",
+      "name": "The Pine of San Lorenzo in Belgrano",
+      "species": "Stone Pine (Pinus pinea)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 210,
+      "height_m": 15,
+      "location": {
+        "address": "Barrancas de Belgrano, Buenos Aires",
+        "latitude": -34.560345,
+        "longitude": -58.448579,
+        "neighbourhood": "Belgrano"
+      },
+      "story": "General San Martín signed the news of his first victory in Argentina under the parent of this pine. That was in 1813, after the battle of San Lorenzo, in the garden of a convent near Rosario. The old pine has died since. This is one of its offspring, and the city lists it as a historic tree of its own.",
+      "how_to_recognise": "You can recognise it by its flat umbrella crown and its bark in large reddish plates. It stands on the slope of the Barrancas de Belgrano.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://diariodecuyo.com.ar/columnasdeopinion/Arboles-del-Libertador-20130827-0133.html",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 5271",
+      "verify_notes": "Book 2001: 2.10 m round, 15 m high; census: 10 m. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_016",
+      "name": "The Gomero of Plaza Dante",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 25,
+      "girth_cm": 1000,
+      "location": {
+        "address": "Plaza Dante, Avenida Pueyrredón and Avenida Figueroa Alcorta, Buenos Aires",
+        "latitude": -34.584727,
+        "longitude": -58.391277,
+        "neighbourhood": "Recoleta"
+      },
+      "story": "Two great figs stood in Plaza Dante when the city wrote its book in 2001, each ten to twelve metres round. From the air only one of the two crowns can be found now. The one that is left is about 25 metres high.",
+      "how_to_recognise": "You can recognise it by its ridges of roots and its huge round crown. It stands in the green of Plaza Dante, between the wide avenues.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 14934",
+      "verify_notes": "Book 2001: two trees, 10 to 12 m round, 25 to 30 m high. The second (census 27681) is not on the aerial imagery of 20 January 2026; the first is.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_017",
+      "name": "The Gomeros of Plaza San Martín de Tours",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 34,
+      "location": {
+        "address": "Plaza San Martín de Tours, Avenida Alvear and Posadas, Buenos Aires",
+        "latitude": -34.586868,
+        "longitude": -58.3899,
+        "neighbourhood": "Recoleta"
+      },
+      "story": "Children climb on the roots of these figs, and people sit down between them as if they were chairs. The city lists six in this small square, some more than 30 metres high. They stand so close that from above their crowns look like one tree.",
+      "how_to_recognise": "You can recognise them by the high folds of root around each trunk, taller than a child. They stand together in the square, a short walk from the great fig by the Recoleta Cemetery.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://commons.wikimedia.org/wiki/File:Bonaero_2014-07-27_29.jpg"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 20324; the photograph's own GPS falls 14 m away",
+      "verify_notes": "City list: six trees, F. macrophylla and F. microcarpa. Census: up to 34 m high. Photographed in March 2026 (iNaturalist). Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bonaero_2014-07-27_29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "RG72, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Bonaero_2014-07-27_29.jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 2448,
+        "taken_month": 7,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_018",
+      "name": "The Figs by the National Library",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 22,
+      "location": {
+        "address": "Plaza Evita, Avenida del Libertador and Agüero, Buenos Aires",
+        "latitude": -34.584256,
+        "longitude": -58.397225,
+        "neighbourhood": "Recoleta"
+      },
+      "story": "Four fig trunks grow only a few metres apart here and share one crown, 22 metres high. The National Library stands beside them, on the ground where the presidential residence was. Eva Perón died in that house in 1952, and the square is named after her.",
+      "how_to_recognise": "You can recognise them by the single wide dome of leaves on several thick trunks. They stand in Plaza Evita, right beside the concrete tower of the National Library.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/National_Library_of_the_Argentine_Republic",
+        "https://www.inaturalist.org/observations/333965130"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 12287, with 50812, 24568 and 37503 beside it",
+      "verify_notes": "Census: 22 m high, up to 420 cm across at the base, noted as F. elastica; the photograph of 6 January 2026 shows F. macrophylla. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606375920/original.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Cody Hinchliff, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/333965130",
+        "status": "approved",
+        "width": 2048,
+        "height": 1536,
+        "taken_month": 1,
+        "taken_month_basis": "date of the iNaturalist observation"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_019",
+      "name": "The Magnolia of Plaza Evita",
+      "species": "Southern Magnolia (Magnolia grandiflora)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 12,
+      "best_time": {
+        "months": [
+          11,
+          12,
+          1
+        ],
+        "kind": "flowers",
+        "label": "White flowers in early summer"
+      },
+      "location": {
+        "address": "Plaza Evita, Avenida del Libertador and Austria, Buenos Aires",
+        "latitude": -34.583791,
+        "longitude": -58.397547,
+        "neighbourhood": "Recoleta"
+      },
+      "story": "The foot of this magnolia is about two metres across, which is huge for a tree of its kind. It is twelve metres high and flowers in summer, with white flowers as big as a plate that smell of lemon.",
+      "how_to_recognise": "You can recognise it by its glossy dark leaves with a brown felt underneath and its very broad foot. It stands in Plaza Evita, below the National Library.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Magnolia_grandiflora"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 12284",
+      "verify_notes": "Census: 12 m high, 210 cm across. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_020",
+      "name": "The Ombú de la Salamanca",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 8,
+      "location": {
+        "address": "Jardín de los Maestros, Paraguay and Rodríguez Peña, Buenos Aires",
+        "latitude": -34.598479,
+        "longitude": -58.391381,
+        "neighbourhood": "Recoleta"
+      },
+      "story": "In the folk tales of Argentina a salamanca is a cave where the devil teaches magic. This low ombú carries that name on the city's list. It grows beside the Palacio Pizzurno, the ministry of education, in a square called the Teachers' Garden. In 1978 the city measured its foot at more than nine metres round.",
+      "how_to_recognise": "You can recognise it by its low crown on a foot far wider than you would expect. It stands in the small square in front of the Palacio Pizzurno.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/1978-Arboles%20historicos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 46213",
+      "verify_notes": "Book 1978: 9.25 m round; book 2001: 3 m round, 6 m high, probably another way of measuring; census: 400 cm across, 8 m high. No source found for how it got the name. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_021",
+      "name": "The Olive of Plaza Vicente López",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 400,
+      "height_m": 7,
+      "location": {
+        "address": "Plaza Vicente López, Arenales and Montevideo, Buenos Aires",
+        "latitude": -34.593991,
+        "longitude": -58.389668,
+        "neighbourhood": "Recoleta"
+      },
+      "story": "This olive is hollow, leans over and rests on props, and it is still alive. Nobody remembers when it was planted. The city has kept it on its list since 1978. The trunk is about four metres round, which is a lot for an olive.",
+      "how_to_recognise": "You can recognise it by its hollow leaning trunk, the props below it and its narrow grey-green leaves. It stands in Plaza Vicente López.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://buenosaires.gob.ar/gcaba_historico/gobierno/gestion-comunal/arbopedia/olivo-de-plaza-vicente-lopez",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 36920",
+      "verify_notes": "Book 2001: 4 m round. City page: about 7 m high, deep hollows, several supports. Photographed on 29 August 2026 (iNaturalist). Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_022",
+      "name": "The Ombú of Parque Rivadavia",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 13,
+      "location": {
+        "address": "Parque Rivadavia, Avenida Rivadavia, Buenos Aires",
+        "latitude": -34.617595,
+        "longitude": -58.434096,
+        "neighbourhood": "Caballito"
+      },
+      "story": "Stamp collectors have met in this park for generations, and for a long time they did it under an ombú. That tree was cut down in 2018. This is another one, and it is a giant too, with a foot almost five metres across.",
+      "how_to_recognise": "You can recognise it by its swollen foot, wide enough to sit on, and its low spreading branches. It stands in Parque Rivadavia, in Caballito.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://buenosaires.gob.ar/gobierno/gestion-comunal/arbopedia/ombu-de-los-coleccionistas",
+        "https://www.a24.com/actualidad/adios-al-historico-ombu-del-parque-rivadavia-04172018_r169fof3f"
+      ],
+      "access": "Free, in a public park with a fence around it. Come during the day.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 11917",
+      "verify_notes": "Census: 13 m high, 480 cm across at the base. The Collectors' ombú was felled in April 2018 (A24) and is not this tree. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_023",
+      "name": "The Tree of Artigas",
+      "species": "Yellow Poinciana (Peltophorum dubium)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 450,
+      "height_m": 18,
+      "best_time": {
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "kind": "flowers",
+        "label": "Yellow flowers in summer"
+      },
+      "location": {
+        "address": "Plaza 25 de Agosto, Heredia and Giribone, Buenos Aires",
+        "latitude": -34.580491,
+        "longitude": -58.462031,
+        "neighbourhood": "Villa Ortúzar"
+      },
+      "story": "José Artigas, the national hero of Uruguay, spent the last thirty years of his life in exile in Paraguay. He planted a tree there, and this is one of its offspring. The Uruguayans of Buenos Aires gave it to the city. The square is called after 25 August, the day of Uruguay's independence.",
+      "how_to_recognise": "You can recognise it by its fine feathery leaves and its tall trunk, and in summer by its upright yellow flowers. It stands in Plaza 25 de Agosto.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Jos%C3%A9_Gervasio_Artigas"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 33020",
+      "verify_notes": "Book 2001: 4.50 m round, 25 m high; census: 18 m. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_024",
+      "name": "The Algarrobo of Plaza Pueyrredón",
+      "species": "White Algarrobo (Neltuma alba)",
+      "age_estimate": "planted in 1966",
+      "age_min": 60,
+      "age_max": 60,
+      "age_basis": "source",
+      "height_m": 15,
+      "location": {
+        "address": "Plaza Pueyrredón, Avenida Rivadavia, Flores, Buenos Aires",
+        "latitude": -34.628593,
+        "longitude": -58.46339,
+        "neighbourhood": "Flores"
+      },
+      "story": "This tree was planted in 1966, when Argentina had been independent for 150 years. It is a child of the algarrobo in San Isidro where San Martín and Pueyrredón are said to have talked over the war for independence. Its parent is still alive, on the grounds of the Pueyrredón museum.",
+      "how_to_recognise": "You can recognise it by its trunk, which forks low, and its thin feathery leaves. It stands in Plaza Pueyrredón, which people here call Plaza Flores.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://www.infobae.com/sociedad/2022/02/01/como-se-preservan-los-arboles-historicos-y-notables-de-buenos-aires-que-dieron-sombra-a-nuestros-proceres/",
+        "https://diariodecuyo.com.ar/columnasdeopinion/Arboles-del-Libertador-20130827-0133.html",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 34784",
+      "verify_notes": "Infobae 2022: planted in 1966. Book 2001: forks at 0.60 m, 9 m high; census: 15 m. The city list writes Prosopis chilensis, the book and the census P. alba, now Neltuma alba. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_025",
+      "name": "The Dismemberer's Ombú",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 14,
+      "location": {
+        "address": "Plazoleta Coronel Toribio Tedín, Carlos Pellegrini and Posadas, Buenos Aires",
+        "latitude": -34.590858,
+        "longitude": -58.381659,
+        "neighbourhood": "Retiro"
+      },
+      "story": "On the city's official list this tree is called the Ombú del Descuartizador, the ombú of the man who cuts people into pieces. The list does not explain why. It is a huge old ombú on a small square beside the Avenida 9 de Julio, with a foot almost five metres across.",
+      "how_to_recognise": "You can recognise it by its enormous swollen foot in the middle of a small square. It stands between Carlos Pellegrini and the Avenida 9 de Julio, near Posadas.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 19443",
+      "verify_notes": "Census: 14 m high, 490 cm across at the base. No source found for the name. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_026",
+      "name": "The Ahuehuetes of Lago Regatas",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 31,
+      "girth_cm": 701,
+      "location": {
+        "address": "Lago de Regatas, Parque Tres de Febrero, Buenos Aires",
+        "latitude": -34.557967,
+        "longitude": -58.433774,
+        "neighbourhood": "Palermo"
+      },
+      "story": "Along the lake in Palermo grows the national tree of Mexico. It is the same species as the famous giant of Tule. The city lists 25 cypresses around the water, some from Mexico and some from the swamps of the United States. The thickest are more than two metres across and up to 31 metres high.",
+      "how_to_recognise": "You can recognise them by their soft feathery needles and their trunks that widen towards the ground. They stand along the edge of the Lago de Regatas.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 23601, with 11257 and 14866 close by",
+      "verify_notes": "City list: 25 trees, Taxodium distichum and T. mucronatum. Census: 223 cm across, 31 m high. Photographed in December 2024 (iNaturalist). Crown seen on aerial imagery of 20 January 2026. Girth worked out from the trunk diameter of 223 cm in the city census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_027",
+      "name": "The Ginkgo of Plaza Sicilia",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 450,
+      "height_m": 31,
+      "best_time": {
+        "months": [
+          5,
+          6
+        ],
+        "kind": "autumn colour",
+        "label": "Yellow leaves in late autumn"
+      },
+      "location": {
+        "address": "Plaza Sicilia, Parque Tres de Febrero, Buenos Aires",
+        "latitude": -34.573417,
+        "longitude": -58.412864,
+        "neighbourhood": "Palermo"
+      },
+      "story": "In Argentina a ginkgo is called the tree of the forty shields, after an old story that a French collector paid forty gold coins for his first ones. This one is about 30 metres high and four and a half metres round. Every May it turns yellow all at once.",
+      "how_to_recognise": "You can recognise it by its fan-shaped leaves and its tall straight trunk. It stands in Plaza Sicilia, among the trees of the Palermo woods.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Ginkgo_biloba"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 7082",
+      "verify_notes": "Book 2001: 4.50 m round, 29 m high; census: 31 m. Photographed on 11 December 2026 (iNaturalist). Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_028",
+      "name": "The Plane of Plaza Quiroga",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 28,
+      "girth_cm": 685,
+      "location": {
+        "address": "Plaza Brigadier General Juan Facundo Quiroga, near Avenida Sarmiento, Buenos Aires",
+        "latitude": -34.571031,
+        "longitude": -58.413261,
+        "neighbourhood": "Palermo"
+      },
+      "story": "Planes line street after street in Buenos Aires, but there they are cut back and squeezed in between the houses. This one had room. It is 28 metres high and nearly seven metres round, on open grass in the woods of Palermo.",
+      "how_to_recognise": "You can recognise it by its bark, which comes off in pale patches, and its very thick trunk. It stands on the grass of Plaza Quiroga.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 19136",
+      "verify_notes": "Census: 218 cm across, 28 m high. Crown seen on aerial imagery of 20 January 2026. Girth worked out from the trunk diameter of 218 cm in the city census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_029",
+      "name": "The Palo Borracho of Plaza Sicilia",
+      "species": "Silk Floss Tree (Ceiba speciosa)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 21,
+      "best_time": {
+        "months": [
+          2,
+          3,
+          4
+        ],
+        "kind": "flowers",
+        "label": "Pink flowers in late summer"
+      },
+      "girth_cm": 534,
+      "location": {
+        "address": "Plaza Sicilia, Parque Tres de Febrero, Buenos Aires",
+        "latitude": -34.575094,
+        "longitude": -58.41388,
+        "neighbourhood": "Palermo"
+      },
+      "story": "Palo borracho means drunken stick. The trunk swells in the middle like a bottle and is covered in fat thorns, and it holds water for the dry months. In late summer the crown fills with pink flowers. This one is about 21 metres high.",
+      "how_to_recognise": "You can recognise it by its bottle-shaped trunk with thick thorns and its large pink flowers. It stands in Plaza Sicilia, in the woods of Palermo.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Ceiba_speciosa"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 6949",
+      "verify_notes": "Census: 170 cm across, 21 m high. Crown seen on aerial imagery of 20 January 2026. Girth worked out from the trunk diameter of 170 cm in the city census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_030",
+      "name": "The Yuchán of Plaza Quiroga",
+      "species": "Floss Silk Tree (Ceiba chodatii)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 20,
+      "location": {
+        "address": "Plaza Brigadier General Juan Facundo Quiroga, Buenos Aires",
+        "latitude": -34.570759,
+        "longitude": -58.413685,
+        "neighbourhood": "Palermo"
+      },
+      "story": "This is the cream-flowered cousin of the pink palo borracho, and it comes from the dry Chaco in the north. There the Wichí tell that all the water and the fish in the world were once inside a yuchán. The belly of this one is more than four metres across in the city's census.",
+      "how_to_recognise": "You can recognise it by its round belly and its cream to yellow flowers. It stands in Plaza Quiroga, close to the big plane.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Ceiba_chodatii"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 20016",
+      "verify_notes": "Census: 420 cm across, 20 m high. The crown lies just west of the pin on the aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_031",
+      "name": "The Fig of El Rosedal",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 25,
+      "location": {
+        "address": "El Rosedal, Avenida Infanta Isabel and Avenida Iraola, Buenos Aires",
+        "latitude": -34.571469,
+        "longitude": -58.417042,
+        "neighbourhood": "Palermo"
+      },
+      "story": "People come to El Rosedal for its thousands of roses, and then there is this fig. It is 25 metres high and about four metres across at the foot.",
+      "how_to_recognise": "You can recognise it by its wide dark crown and the roots that stand up like walls around the trunk. It stands at the rose garden in Palermo.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free. The rose garden is closed at night, so come during the day.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 34368",
+      "verify_notes": "Census: 413 cm across, 25 m high. Photographed on 30 October 2026 (iNaturalist). Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_032",
+      "name": "The Ombú of the Planetarium",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 16,
+      "location": {
+        "address": "Plaza Benjamin Gould, Avenida Sarmiento, Buenos Aires",
+        "latitude": -34.568742,
+        "longitude": -58.411594,
+        "neighbourhood": "Palermo"
+      },
+      "story": "The planetarium of Buenos Aires looks like a spaceship that has just landed, and this ombú stands in its garden. Its foot is almost five metres across. A second one, nearly as big, grows about fifty metres to the south.",
+      "how_to_recognise": "You can recognise it by its broad lumpy foot and its round crown. It stands in the open grass around the planetarium.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 41086",
+      "verify_notes": "Census: 487 cm across at the base, 16 m high; the second is census 41085, 406 cm. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_033",
+      "name": "The Eucalyptus of Plaza de la Asunción",
+      "species": "Eucalyptus (Eucalyptus sp.)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 34,
+      "girth_cm": 958,
+      "location": {
+        "address": "Plaza de la Asunción, Avenida Gaona and Gavilán, Buenos Aires",
+        "latitude": -34.616194,
+        "longitude": -58.465908,
+        "neighbourhood": "Villa General Mitre"
+      },
+      "story": "This eucalyptus is about nine and a half metres round. It stands in a small neighbourhood square on Avenida Gaona and rises 34 metres above it, far over the houses around.",
+      "how_to_recognise": "You can recognise it by its giant smooth trunk and its narrow hanging leaves. It stands in Plaza de la Asunción and is the tallest thing in the square.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 16169",
+      "verify_notes": "Census: 305 cm across, 34 m high, no species given. Crown seen on aerial imagery of 20 January 2026. Girth worked out from the trunk diameter of 305 cm in the city census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_034",
+      "name": "The Eucalypts of Paseo de las Artes",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 42,
+      "location": {
+        "address": "Paseo de las Artes Latinoamericanas, Avenida Salvador María del Carril, Buenos Aires",
+        "latitude": -34.602527,
+        "longitude": -58.51718,
+        "neighbourhood": "Villa Devoto"
+      },
+      "story": "Eight old eucalypts line a strip of green along the avenue in Villa Devoto. When the city measured them for its book of 2001, the thickest was five and a half metres round. The tallest is now put at 42 metres.",
+      "how_to_recognise": "You can recognise them by their pale peeling bark and their height, well above the street trees. They stand in a row along Avenida Salvador María del Carril.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, along a public avenue.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 42328",
+      "verify_notes": "Book 2001: seven trees, 1.50 to 5.50 m round, 20 to 35 m high; current list: eight; census: 42 m, 192 cm across. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_035",
+      "name": "The Ombú of Plaza Roma",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 12,
+      "location": {
+        "address": "Plaza Roma, Avenida Leandro N. Alem, Buenos Aires",
+        "latitude": -34.601453,
+        "longitude": -58.369644,
+        "neighbourhood": "San Nicolás"
+      },
+      "story": "At lunchtime people from the offices sit down around this ombú. It grows on top of a small green mound, with glass towers behind it. The tree belongs to the open plains, where riders used to look for its shade.",
+      "how_to_recognise": "You can recognise it by the grassy mound it stands on and its round dark crown. It stands in Plaza Roma, among the office towers.",
+      "verified_sources": [
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://commons.wikimedia.org/wiki/File:Plaza_Roma,_Buenos_Aires,_omb%C3%BA.jpg"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Arbolado en Espacios Verdes, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      },
+      "pin_source": "City census of park trees, tree 31699",
+      "verify_notes": "Census: 12 m high. In full leaf on the photograph of 13 January 2026.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Plaza_Roma%2C_Buenos_Aires%2C_omb%C3%BA.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Roberto Fiadone, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Plaza_Roma,_Buenos_Aires,_omb%C3%BA.jpg",
+        "status": "approved",
+        "width": 2927,
+        "height": 1646,
+        "taken_month": 1,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_036",
+      "name": "The Palos Borrachos of Plaza San Martín",
+      "species": "Silk Floss Tree (Ceiba speciosa)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 14,
+      "best_time": {
+        "months": [
+          2,
+          3,
+          4
+        ],
+        "kind": "flowers",
+        "label": "Pink flowers in late summer"
+      },
+      "location": {
+        "address": "Plaza San Martín, Avenida Santa Fe, Buenos Aires",
+        "latitude": -34.594414,
+        "longitude": -58.374657,
+        "neighbourhood": "Retiro"
+      },
+      "story": "Forty-one bottle trees stand in Plaza San Martín, many of them in a double row. Carlos Thays, the French gardener who shaped the parks of Buenos Aires, planned it that way. Around March they all turn pink together.",
+      "how_to_recognise": "You can recognise them by their swollen thorny trunks and, in late summer, their pink flowers. They stand in Plaza San Martín, on the hill above Retiro station.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 6373, one of the group",
+      "verify_notes": "City list: 41 trees. Census: this one is 146 cm across, 14 m high. Crown seen on aerial imagery of 20 January 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_037",
+      "name": "The Palms of Plaza de Mayo",
+      "species": "Canary Island Date Palm (Phoenix canariensis)",
+      "age_estimate": "planted around 1900",
+      "age_min": 122,
+      "age_max": 132,
+      "age_basis": "source",
+      "height_m": 26,
+      "location": {
+        "address": "Plaza de Mayo, Buenos Aires",
+        "latitude": -34.60822,
+        "longitude": -58.37237,
+        "neighbourhood": "Monserrat"
+      },
+      "story": "Look for burn marks on the trunks. Two of these eight palms were set on fire during the protests of December 2001, when the country's economy collapsed, and the black has never quite gone. The gardener Carlos Thays planted them here around 1900, in front of the pink presidential palace. They are now up to 26 metres high.",
+      "how_to_recognise": "You can recognise them by their thick straight trunks and round heads of long leaves. They stand in Plaza de Mayo, in front of the Casa Rosada.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://buenosaires.gob.ar/gcaba_historico/gobierno/gestion-comunal/arbopedia/palmeras-de-plaza-de-mayo",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, one of the palms of the square",
+      "verify_notes": "City page: planted by Thays in the works of 1900 to 1904; the 2001 book says 1894.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_038",
+      "name": "The Oak of Guernica",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted in 1919",
+      "age_min": 107,
+      "age_max": 107,
+      "age_basis": "source",
+      "height_m": 12,
+      "location": {
+        "address": "Plazoleta 11 de Junio de 1580, Avenida Leandro N. Alem, Buenos Aires",
+        "latitude": -34.60696,
+        "longitude": -58.37014,
+        "neighbourhood": "San Nicolás"
+      },
+      "story": "The Basques of Buenos Aires planted this oak in 1919. It descends from the tree of Guernica, under which the lords of Biscay had to swear that they would respect the old freedoms of the Basques. It was moved when the new road along the harbour was built. We know the small square it stands on, beside the Casa Rosada, but not the exact spot in it, so the pin is an estimate. Go by its lobed leaves, which few other trees here have.",
+      "how_to_recognise": "You can recognise it by its lobed leaves and, in autumn, its acorns. It stands in the small square on the north side of the Casa Rosada.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://lanacion.com.ar/editoriales/arboles-historicos-y-notables-nid18112023"
+      ],
+      "access": "Free, in a public square.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Plazoleta 11 de Junio de 1580",
+        "radius_m": 40
+      },
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "The crown on aerial imagery of 20 January 2026, about 15 m from census tree 31610",
+      "verify_notes": "Book 2001: 1.50 m round, 9.50 m high; census: 12 m. La Nación 2023: planted in 1919, moved for the Paseo del Bajo.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_039",
+      "name": "The Elms of Parque Avellaneda",
+      "species": "English Elm (Ulmus procera)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 35,
+      "girth_cm": 565,
+      "location": {
+        "address": "Parque Avellaneda, Avenida Directorio and Avenida Lacarra, Buenos Aires",
+        "latitude": -34.643387,
+        "longitude": -58.479459,
+        "neighbourhood": "Parque Avellaneda"
+      },
+      "story": "Elm disease has killed most of the big elms of Europe. In this park there are still 89 on the city's list, planted together, and a small train runs past them. The pin is on the thickest, which is 35 metres high and more than five and a half metres round.",
+      "how_to_recognise": "You can recognise them by their deeply furrowed bark and their small rough leaves with an uneven base. They stand in long groups across Parque Avellaneda.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/2001%20-%20%C3%81rboles%20hist%C3%B3ricos%20y%20notables%20de%20la%20Ciudad%20de%20Buenos%20Aires%20%281%29.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 41676, the thickest of the group",
+      "verify_notes": "Book 2001: 120 trees, 3.80 m round on average, 25 m high; current list: 89. Census: 180 cm across, 35 m high. Crown seen on aerial imagery of 20 January 2026. Girth worked out from the trunk diameter of 180 cm in the city census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_040",
+      "name": "The Timbó of Parque General Paz",
+      "species": "Pacara Earpod Tree (Enterolobium contortisiliquum)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "height_m": 19,
+      "girth_cm": 509,
+      "location": {
+        "address": "Parque General Paz, Avenida General Paz, Buenos Aires",
+        "latitude": -34.567436,
+        "longitude": -58.50733,
+        "neighbourhood": "Saavedra"
+      },
+      "story": "The city lists this timbó as a tree of the park without giving the exact spot, so the pin comes from its count of the trees, which is some years old. It is 19 metres high and about five metres round. The pods of a timbó are black and curled, just like a human ear. People used to wash clothes with them, because they foam in water.",
+      "how_to_recognise": "You can recognise it by its fine feathery leaves and its black pods in the shape of an ear. It stands in Parque General Paz, by the edge of the city.",
+      "verified_sources": [
+        "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf",
+        "https://data.buenosaires.gob.ar/dataset/arbolado-espacios-verdes",
+        "https://en.wikipedia.org/wiki/Enterolobium_contortisiliquum"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Parque General Paz",
+        "radius_m": 50
+      },
+      "official_register": {
+        "name": "Árboles Históricos y Notables, Gobierno de la Ciudad de Buenos Aires",
+        "url": "https://static.buenosaires.gob.ar/sites/default/files/2025-09/Listado%20de%20%C3%81rboles%20Hist%C3%B3ricos%20y%20Notables%20-%20GCBA.pdf"
+      },
+      "pin_source": "City census of park trees, tree 14615",
+      "verify_notes": "Census: 162 cm across, 19 m high. The crown could not be told apart from its neighbours on aerial imagery. Girth worked out from the trunk diameter of 162 cm in the city census.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bai_041",
+      "name": "The Algarrobo of San Martín and Pueyrredón",
+      "species": "White Algarrobo (Neltuma alba)",
+      "age_estimate": "more than 200 years",
+      "age_min": 200,
+      "age_max": 350,
+      "age_basis": "source",
+      "location": {
+        "address": "Museo Pueyrredón, Rivera Indarte 48, Acassuso, San Isidro",
+        "latitude": -34.470234,
+        "longitude": -58.503302,
+        "neighbourhood": "San Isidro"
+      },
+      "story": "San Martín and Pueyrredón are said to have sat under this tree while they planned to take an army across the Andes. The house belonged to Pueyrredón, who led the country at the time, and it is a museum now. A plaque has told the story at the foot of the tree since 1915. We do not know its exact place in the garden, so the pin is on the house. Victoria Ocampo wrote a book in which the algarrobo itself does the talking.",
+      "how_to_recognise": "You can recognise it by the plaque at its foot, its rough old trunk and its thin feathery leaves. It stands in the garden of the museum, above the river.",
+      "verified_sources": [
+        "https://www.lanacion.com.ar/revista-lugares/museo-pueyrredon-la-quinta-con-vista-al-rio-que-fue-testigo-de-amores-prohibidos-y-de-hechos-nid28022023/",
+        "https://diariodecuyo.com.ar/columnasdeopinion/Arboles-del-Libertador-20130827-0133.html"
+      ],
+      "access": "In the garden of a public museum. Check the opening hours before you go.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Garden of the Museo Pueyrredón",
+        "radius_m": 50
+      },
+      "pin_source": "Wikidata, the museum itself; the tree stands in its garden",
+      "verify_notes": "Diario de Cuyo 2013: declared a historic tree in 1946, municipal natural monument by decree 2366 of 2011, in perfect health, put at more than 330 years. La Nación 2023: more than 200 years. The meeting is told as tradition.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

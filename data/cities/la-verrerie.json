@@ -1,0 +1,99 @@
+{
+  "city": "La Verrerie",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "La Verrerie is a rural municipality in the south of the canton of Fribourg, made up of the villages of Grattavache, Le Crêt and Progens. In the little valley of the Mionna below Progens two oaks stand 150 metres apart. One grips a boulder with its roots. The other leans hard over, tangled up with a wild cherry and ivy. A marked footpath runs past both, and more big oaks stand in the same valley.",
+  "meta_description": "Two oaks of the Mionna valley at La Verrerie, one gripping a boulder, one leaning like the tower of Pisa.",
+  "question_meta": "Two oaks of the Mionna valley at La Verrerie, one gripping a boulder, one leaning like the tower of Pisa.",
+  "question_answer": "The trees to see in La Verrerie are two oaks in the valley of the Mionna, Le Vainqueur on its boulder and the leaning Le Bigarré. A marked footpath passes both.",
+  "question_context": "The two oaks stand on the pasture around the barn of Au Biochu, on either side of the footpath. The canton's sheet points out three more large oaks in the same valley, so there is reason to keep walking.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How far apart are the two oaks?",
+      "a": "About 150 metres."
+    },
+    {
+      "q": "Is there a path?",
+      "a": "Yes, a marked footpath runs through the valley and past both trees."
+    }
+  ],
+  "hero_tree_id": "lvr_001",
+  "oldest_tree_id": "lvr_002",
+  "trees": [
+    {
+      "id": "lvr_001",
+      "name": "Le Vainqueur, the Oak on the Rock",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 425,
+      "height_m": 16,
+      "location": {
+        "address": "Au Biochu, 1624 Progens, La Verrerie, Switzerland",
+        "latitude": 46.587796,
+        "longitude": 6.908502,
+        "neighbourhood": "Valley of the Mionna"
+      },
+      "story": "There were once two oaks here, grown up side by side. One fell, and its stump still lies next to the one that is left, which the canton of Fribourg named Le Vainqueur, the winner. It holds on to a boulder that its twisting roots have almost swallowed. The oak is about 4.3 metres round and stands beside a barn in the little valley of the Mionna.",
+      "how_to_recognise": "You can recognise it by the rock under it, wrapped in roots, and by the old stump lying alongside. It stands about 20 metres from the barn at Au Biochu.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vainqueur_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vainqueur_FICHE_FR.pdf"
+      },
+      "access": "Free. The marked footpath through the valley passes about 20 metres away, in pasture that may hold cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 3. Diameter 136 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Stump and rock: sheet of 2020.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lvr_002",
+      "name": "Le Bigarré, the Leaning Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "a hundred years or more",
+      "age_min": 100,
+      "age_basis": "source",
+      "girth_cm": 410,
+      "height_m": 28,
+      "location": {
+        "address": "Above Au Biochu, 1624 Progens, La Verrerie, Switzerland",
+        "latitude": 46.586454,
+        "longitude": 6.90811,
+        "neighbourhood": "Valley of the Mionna"
+      },
+      "story": "This oak leans like the tower of Pisa, and a big wild cherry and a thick ivy have grown up with it. In autumn the leaves of all three mix, which gave it the name Le Bigarré, the many-coloured one. The canton of Fribourg describes it as a hundred-year-old tree and a whole ecosystem. It is about 4.1 metres round, and Le Vainqueur, the oak on the rock, stands 150 metres down the slope.",
+      "how_to_recognise": "You can recognise it by the lean and by the company it keeps: a wild cherry and a heavy ivy growing right against the trunk. It is the larger of the two crowns close together on the open slope.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_bigarre_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_bigarre_FICHE_FR.pdf"
+      },
+      "access": "Free. In open pasture about 50 metres from the marked footpath through the valley of the Mionna.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 56. Diameter 130 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. 'Chêne centenaire' on the sheet of 2020.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

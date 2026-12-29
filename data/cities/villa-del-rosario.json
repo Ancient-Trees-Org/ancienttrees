@@ -1,0 +1,61 @@
+{
+  "city": "Villa del Rosario",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Villa del Rosario lies on the border with Venezuela, near Cúcuta. In 1821 a congress sat in its church and wrote the constitution of Gran Colombia, the country that joined Colombia, Venezuela, Ecuador and Panama. The members are said to have rested in the shade of a tamarind beside it, the Tamarindo Histórico. An earthquake in 1875 left the church in ruins. The ruins and the tree stand together in a park.",
+  "meta_description": "The Tamarindo Histórico of Villa del Rosario, the tree under which the men who wrote the constitution of 1821 are said to have rested.",
+  "question_meta": "The Tamarindo Histórico of Villa del Rosario, the tree under which the men who wrote the constitution of 1821 are said to have rested.",
+  "question_answer": "The tree to see in Villa del Rosario is the Tamarindo Histórico, beside the church where the constitution of 1821 was written.",
+  "question_context": "The Parque Gran Colombiano brings together the places where the congress of 1821 met. It holds the ruins of the church, the house where Francisco de Paula Santander was born, the chapel of Santa Ana and the tamarind. A Colombian law of 2022 names the tamarind as part of this heritage.\n\nLocal historians say the tree was brought from India by a man called Pedro Sobo in 1721. That would make it a hundred years old when the congress met, and more than 300 now. No measurement or dating has been published, so the date rests on the story.\n\nThe tamarind has fine leaves in pairs, like feathers, and brown pods with a sour pulp that is used for drinks and sweets. It keeps its leaves for most of the year and gives a light, even shade. In the heat of the border region that was reason enough to go and sit under it.\n\nThe tree carries the name Testigo Mudo de la Libertad, the silent witness of freedom. It stands in the southern part of the park. The park is close to the Simón Bolívar bridge, the crossing to Venezuela.",
+  "faq": [
+    {
+      "q": "What happened under the Tamarindo Histórico?",
+      "a": "The members of the congress of 1821 are said to have rested in its shade between the meetings about the constitution."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It is said to have been brought from India in 1721. No dating has been published."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, entry to the grounds of the Templo Histórico is free."
+    }
+  ],
+  "hero_tree_id": "vdr_001",
+  "oldest_tree_id": "vdr_001",
+  "trees": [
+    {
+      "id": "vdr_001",
+      "name": "The Tamarindo Histórico",
+      "species": "Tamarind (Tamarindus indica)",
+      "age_estimate": "said to date from 1721",
+      "age_min": 205,
+      "age_max": 305,
+      "age_basis": "source",
+      "location": {
+        "address": "Parque Gran Colombiano, Villa del Rosario, Norte de Santander, Colombia",
+        "latitude": 7.8291,
+        "longitude": -72.4628,
+        "neighbourhood": "Norte de Santander"
+      },
+      "story": "The men who wrote the constitution of Gran Colombia rested in the shade of this tamarind. The congress sat next door, in the church, in 1821. The tree is called the silent witness of freedom, and it is said to have come from India in 1721.",
+      "how_to_recognise": "You can recognise it by the fine, feathery leaves and brown pods. It stands on the grounds of the Templo Histórico, in the southern part of the park.",
+      "verified_sources": [
+        "https://laopinion.co/region/los-bienes-de-interes-cultural-de-villa-del-rosario",
+        "https://laopinion.co/columnistas/la-sombra-del-tamarindo-historico",
+        "https://es.wikipedia.org/wiki/Tamarindo_Hist%C3%B3rico"
+      ],
+      "access": "Free. Through the gate of the Parque Gran Colombiano, during opening hours.",
+      "location_precision": "approximate",
+      "pin_source": "The southern part of the park. The crown was not picked out.",
+      "verify_notes": "Written about as standing by La Opinión. No recent photograph was found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

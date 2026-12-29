@@ -1,0 +1,55 @@
+{
+  "city": "Drežnica",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Drežnica is a scattered village in the mountains near Ogulin, beside a karst field at 440 metres above the sea. In spring or autumn water rises into that field and turns it into a lake. Old pedunculate oaks grow there, and when the water is high only the tops of the tallest can be seen. One of them, about 250 years old, stood for Croatia in the European Tree of the Year of 2023.",
+  "meta_description": "The oak of Drežnica field near Ogulin, Croatia: about 250 years old, in a field that turns into a lake in spring and autumn.",
+  "question_meta": "The oak of Drežnica field near Ogulin, Croatia: about 250 years old, in a field that turns into a lake in spring and autumn.",
+  "question_answer": "The best-known old tree of Drežnica is a pedunculate oak in the karst field, about 250 years old. It was Croatia's entry for the European Tree of the Year 2023.",
+  "question_context": "The tree has no name. It was put forward to speak for all the old oaks of the field, which is part of Natura 2000, the European network of protected nature. A plan to hold water in the field for longer would mean longer floods for the oaks. The oak came sixteenth in the European vote, with 4,814 votes. Croatia protects single trees as natural monuments, and the state's register holds only about fifty entries for trees in the whole country. The entries give a name, a place and a date of protection, but no size and no age. Numbers on this page therefore come from the sources named with the tree, and where those disagree we say so. Ages of old trees are rarely measured. Most are handed down, or estimated from the trunk. Many old trees rot from the inside, so even a drill cannot always tell their years. A tape round the trunk at chest height and a new photograph help more than a guess at the age.",
+  "faq": [
+    {
+      "q": "When does the field of Drežnica flood?",
+      "a": "In spring and autumn, when water rises from the karst. Visit in a dry season."
+    },
+    {
+      "q": "Is there a path to the oak?",
+      "a": "We found no marked path. The pin is the point given for the European Tree of the Year."
+    }
+  ],
+  "hero_tree_id": "ogq_001",
+  "trees": [
+    {
+      "id": "ogq_001",
+      "name": "The Flooded Oak of Drežnica",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "In spring or autumn the field of Drežnica turns into a lake, and only the tops of the tallest oaks stick out. This is one of them, about 250 years old. It has no name of its own. In 2023 it stood for Croatia in the European Tree of the Year.",
+      "how_to_recognise": "You can recognise it by its size among the other old oaks of the field. Nothing we found describes its trunk or bark.",
+      "access": "In the karst field of Drežnica, near Ogulin. It floods in spring and autumn, so go in a dry season. We found no marked path to it.",
+      "location": {
+        "address": "Drežnica, Ogulin, Croatia",
+        "latitude": 45.160058,
+        "longitude": 15.098928,
+        "neighbourhood": "Drežnica, Ogulin"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The GPS point the European Tree of the Year published for it in 2023.",
+      "verified_sources": [
+        "https://www.treeoftheyear.org/previous-years/2023/the-oak-from-dreznica-field"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 250,
+      "age_max": 250,
+      "verify_notes": "Outside the Istrian catalogue; from its own sources. No visit report of 2026 found.",
+      "age_estimate": "about 250 years",
+      "age_basis": "source"
+    }
+  ],
+  "oldest_tree_id": "ogq_001"
+}

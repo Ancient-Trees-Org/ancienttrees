@@ -1,0 +1,243 @@
+{
+  "city": "Murcia",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Murcia is a flat, warm city on the river Segura, in the middle of an old irrigated garden that is slowly being built over. Its great trees show both sides. In the centre are a fig from 1893, which lost a large part of its crown in 2017, and a plane in the oldest public garden. At the edges stand the last of the pines of Churra and a eucalyptus of 37 metres.",
+  "meta_description": "The Eucalyptus of Murcia Station in Murcia, Spain: 5.31 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Eucalyptus of Murcia Station in Murcia, Spain: 5.31 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Murcia is the Eucalyptus of Murcia Station, 5.31 metres round.",
+  "question_context": "Three trees make a walk through the centre. Start with the fig on Plaza Santo Domingo. Cross the river to the Carmen district for the plane in the Floridablanca garden, and end with the eucalyptus at the railway station, a few streets on. The other three are further out. The stone pine of Churra stands on the northern edge of the city, at the end of a street in El Puntal. Pines like it once marked the irrigation channel from far away, and local people are fighting for the last few. Sangonera la Verde, to the south-west, has the tallest river red gum on the region's list. The olive of La Murta is in the hills behind Carrascoy, about half an hour by car. Summers in the city are very hot, so go early in the day. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Eucalyptus of Murcia Station?",
+      "a": "Free. On the pavement by the station, off Avenida Juan Antonio Perea."
+    },
+    {
+      "q": "How big is the Eucalyptus of Murcia Station?",
+      "a": "The region's tree law of 2016 lists it at 5.31 metres round and 34.9 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "mrc_002",
+  "trees": [
+    {
+      "id": "mrc_001",
+      "name": "The Fig of Plaza Santo Domingo",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "story": "In June 2017 a large part of this fig came down on the square. The city called in Spain's specialists, cut the tree back hard and wrapped the trunk in jute cloth against the sun, so that it could sprout again. It had stood in the middle of Plaza Santo Domingo since 1893. In the Civil War an air raid shelter was built beside it.",
+      "how_to_recognise": "You can recognise it by the massive grey trunk, cut back hard after 2017. It stands in the planted middle of the square.",
+      "access": "Free. On Plaza Santo Domingo, a pedestrian square in the centre of Murcia.",
+      "location": {
+        "address": "Murcia, Spain",
+        "latitude": 37.98735,
+        "longitude": -1.12935,
+        "neighbourhood": "Murcia"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The middle of the square; which of its crowns is the fig cannot be told from the aerial photograph.",
+      "verified_sources": [
+        "https://spanishnewstoday.com/plaza-santo-domingo-murcia_17334-a.html",
+        "https://www.ecoticias.com/naturaleza/138820_murcia-un-textil-de-yute-protegera-al-ficus-de-santo-domingo-del-sol-de-las-altas-temperaturas",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 133,
+      "age_max": 133,
+      "age_estimate": "planted in 1893",
+      "age_basis": "source",
+      "verify_notes": "Not in the law's annex. Part of the crown fell in June 2017 and the city cut it back; tall crowns stand in the square on the PNOA photograph of summer 2025. No newer report on the tree itself was found."
+    },
+    {
+      "id": "mrc_002",
+      "name": "The Eucalyptus of Murcia Station",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "story": "Murcia's railway station has a giant of its own, a river red gum almost 35 metres tall and 5.31 metres round, in the Carmen district.",
+      "how_to_recognise": "You can recognise it by its height, almost 35 metres, and a pale, peeling trunk 5.31 metres round. It stands beside the police station.",
+      "access": "Free. On the pavement by the station, off Avenida Juan Antonio Perea.",
+      "location": {
+        "address": "Murcia, Spain",
+        "latitude": 37.975192,
+        "longitude": -1.131758,
+        "neighbourhood": "Murcia"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 531,
+      "height_m": 34.9,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 80, \"Eucalipto de la Estación\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mrc_003",
+      "name": "The Plane of the Floridablanca Garden",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "The Floridablanca garden was laid out in the middle of the nineteenth century and is the oldest public garden in the city. This plane is its tree in Murcia's tree law, 28.5 metres tall and 4.48 metres round.",
+      "how_to_recognise": "You can recognise it by the patchy, peeling bark and a trunk 4.48 metres round. It stands at the street side of the garden, near the Carmen church.",
+      "access": "Free. In the Jardín de Floridablanca, in the Carmen district across the river from the old centre.",
+      "location": {
+        "address": "Murcia, Spain",
+        "latitude": 37.979841,
+        "longitude": -1.129955,
+        "neighbourhood": "Murcia"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://spainfilmcommission.com/en/?p=11144",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 448,
+      "height_m": 28.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 206, \"Plátano de Floridablanca\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mrc_004",
+      "name": "The Stone Pine of Churra",
+      "species": "Stone Pine (Pinus pinea)",
+      "story": "There were 26 protected pines along the irrigation channel of Churra in 2001. Seven are left, says the local heritage group Huermur, which blames building and the piping of the channel that watered them. Hispania Nostra has put them on its red list of heritage in danger. This one is 4.4 metres round and 22 metres tall.",
+      "how_to_recognise": "You can recognise it by the wide green crown at the very end of the built street, on a trunk 4.4 metres round.",
+      "access": "Free to see from the end of the street in El Puntal, off Avenida Torre Alcayna. The ground under the pines is private.",
+      "location": {
+        "address": "Murcia, Spain",
+        "latitude": 38.017283,
+        "longitude": -1.141204,
+        "neighbourhood": "Murcia"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://en.jardineriaon.com/The-centuries-old-pine-trees-of-Churra-are-added-to-the-red-list-of-Hispania-Nostra.html",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 440,
+      "height_m": 22.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 181, \"Pino de Churra I\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mrc_005",
+      "name": "The Eucalyptus of Mayayo",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "story": "The tallest river red gum in Murcia's tree law, 37.2 metres, rises over the farm lanes of Sangonera la Verde. It is 6.95 metres round, and only one of its species on the list is thicker.",
+      "how_to_recognise": "You can recognise it from far off by its height, more than 37 metres. The trunk is 6.95 metres round and stands beside an old farm building.",
+      "access": "Free to see from the track that runs right past it, in Sangonera la Verde. The buildings beside it are private.",
+      "location": {
+        "address": "Murcia, Spain",
+        "latitude": 37.921407,
+        "longitude": -1.189194,
+        "neighbourhood": "Murcia"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 695,
+      "height_m": 37.2,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 74, \"Eucalipto del Mayayo\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mrc_006",
+      "name": "The Olive of La Murta",
+      "species": "Olive (Olea europaea)",
+      "story": "An olive 6.27 metres round beside the road to La Murta, a small village behind the Carrascoy mountains. The road bends right past the tree.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.27 metres round, on a tree less than six metres high. It is the olive closest to the road.",
+      "access": "Free. About ten metres from the RM-E8 near La Murta. Look at it from the roadside.",
+      "location": {
+        "address": "Murcia, Spain",
+        "latitude": 37.825547,
+        "longitude": -1.211082,
+        "neighbourhood": "Murcia"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 627,
+      "height_m": 5.75,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 136, \"Olivera de la Murta\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ],
+  "oldest_tree_id": "mrc_001"
+}

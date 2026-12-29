@@ -1,0 +1,795 @@
+{
+  "city": "Nouméa",
+  "country": "New Caledonia",
+  "status": "needs_curation",
+  "intro": "Nouméa protects its remarkable trees one by one in its town plan, and the best of them are banyans. One covers rows of a harbour car park, two have grown into one over a wall on the old convict island, and one is slowly strangling a palm by the beach. Between them stand a few baobabs, a yellow-flowering poinciana that the whole town knows, and a tree nobody has been able to name.",
+  "meta_description": "22 trees to visit in Nouméa, New Caledonia: banyans over old walls, baobabs, a yellow poinciana and a tree nobody can name.",
+  "question_meta": "The great trees of Nouméa: banyans in the harbour and on Nouville, baobabs in the Quartier Latin and a rare yellow poinciana.",
+  "question_answer": "The banyan in the car park on Rue Jules Ferry, by the harbour, is the one to start with. It came up in the 1970s between two American half-moon huts, and its crown now covers rows of parked cars.",
+  "question_context": "Every tree here comes from the atlas of remarkable trees in Nouméa's town plan, in the version in force since 1 October 2026. The city chose 144 trees for their size, their looks, their rarity or their place in local culture, and photographed each one. The list gives no girths and few ages, so we picked the ones that are worth the walk: the banyans of Nouville and Anse Vata, the baobabs, the poincianas of Vallée du Tir and a handful of trees from New Caledonia itself, such as the niaouli, the sandalwood and the Cook pine. Most stand along streets, on the seaside promenade or on city land and are free to see. A few are in private gardens and can only be seen from the pavement. On Nouville, the former convict island, three banyans stand within a hundred metres of each other, which makes it the best place for a short walk past several big trees.",
+  "faq": [
+    {
+      "q": "Which trees should I see first in Nouméa?",
+      "a": "The harbour banyan on Rue Jules Ferry, then the three banyans of Nouville, which stand within a hundred metres of each other on Avenue James Cook."
+    },
+    {
+      "q": "Are there baobabs in Nouméa?",
+      "a": "A few. The easiest to see are on the corner of Rue du Général Sarrail in the Quartier Latin and beside the road in Trianon."
+    },
+    {
+      "q": "When do the poincianas flower?",
+      "a": "From November to February. Most are red, and one in Vallée du Tir is yellow."
+    }
+  ],
+  "hero_tree_id": "nou_001",
+  "trees": [
+    {
+      "id": "nou_001",
+      "name": "The Harbour Banyan, Rue Jules Ferry",
+      "species": "Fig (Ficus sp.)",
+      "story": "This banyan squeezed up in the 1970s between two American half-moon huts, and the shape of its trunk comes from that gap. The huts are gone. The tree now covers several rows of a harbour car park, its roots have cracked the asphalt, and the city has lifted some of the tarmac to let water reach them.",
+      "how_to_recognise": "You can recognise it by its wide dome over the parked cars and the ropy trunk with roots running across the asphalt. It is the only big tree in the car park between Rue Jules Ferry and Rue du Général Gallieni.",
+      "access": "Free, in a public car park. Mind the cars.",
+      "location": {
+        "address": "Car park on Rue Jules Ferry, Centre-Ville, Nouméa, New Caledonia",
+        "latitude": -22.269559,
+        "longitude": 166.438327,
+        "neighbourhood": "Centre-Ville"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://www.noumea.nc/sites/default/files/lieux/musee-ville/noumea-jardin-tropical.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. The museum booklet tells the story of the banyan 'du quai Jules Ferry' with a photograph; this is the only listed banyan on that street and the photograph matches. The booklet calls it Ficus prolixa, an iNaturalist observer Ficus obliqua (2022), the register Ficus sp., so it stays at the genus.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A80",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_002",
+      "name": "The Baobab of the Quartier Latin",
+      "species": "Baobab (Adansonia digitata)",
+      "story": "Four metres across at the base, this baobab fills the corner of a garden in the Quartier Latin. The city museum counted only four places in Nouméa where baobabs grow, and this is one.",
+      "how_to_recognise": "You can recognise it by its smooth grey trunk, which widens like a bottle to four metres at the base. It stands behind the fence on the street corner.",
+      "access": "Free to see from the street at any time. It stands on private ground, so stay outside the fence.",
+      "location": {
+        "address": "Corner of Rue du Général Sarrail and Rue du Maréchal Leclerc, Quartier Latin, Nouméa, New Caledonia",
+        "latitude": -22.278596,
+        "longitude": 166.44476,
+        "neighbourhood": "Quartier Latin"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://www.noumea.nc/sites/default/files/lieux/musee-ville/noumea-jardin-tropical.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. Register: 4 m diameter at the base, so not a chest-height girth and left out of girth_cm. Photographed alive on iNaturalist 2023-02-26.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A42",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_003",
+      "name": "The Roadside Baobab of Trianon",
+      "species": "Baobab (Adansonia digitata)",
+      "story": "A baobab right on the edge of a busy road in Trianon, its swollen trunk right beside the traffic. The city museum counted only four places in Nouméa where baobabs grow, and this roadside is one of them.",
+      "how_to_recognise": "You can recognise it by the swollen grey trunk at the kerb, bare of leaves in the cool season. It stands on the bend of the road in Trianon.",
+      "access": "Free to see from the pavement at any time.",
+      "location": {
+        "address": "Route de l'Anse-Vata, Trianon, Nouméa, New Caledonia",
+        "latitude": -22.283341,
+        "longitude": 166.448625,
+        "neighbourhood": "Trianon"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://www.noumea.nc/sites/default/files/lieux/musee-ville/noumea-jardin-tropical.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. Photographed alive on iNaturalist 2021-10-03 and in the atlas.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A153",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_004",
+      "name": "The Strangled Palm of Nouville",
+      "species": "Oil Palm (Elaeis guineensis)",
+      "story": "A banyan is slowly strangling this oil palm. Its roots already wrap half of the trunk, and the palm still holds its crown of fronds above them. Both stand on open ground a few steps from the beach at the western end of Nouville.",
+      "how_to_recognise": "You can recognise it by the palm crown on top and the net of fig roots around the trunk below. It stands between the beach and the dirt parking area.",
+      "access": "Free, on open ground beside the beach.",
+      "location": {
+        "address": "Beside the beach, off Route du CHS, Nouville, Nouméa, New Caledonia",
+        "latitude": -22.260447,
+        "longitude": 166.390824,
+        "neighbourhood": "Nouville"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. Species as the register gives it.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A111",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_005",
+      "name": "The Joined Banyans of Nouville",
+      "species": "Fig (Ficus sp.)",
+      "story": "Two banyans have grown into one here, and you can tell by the leaves, which come in two kinds in the same crown. The roots climb over an old stone wall in the historic heart of Nouville, the former convict island. A third banyan sits astride a wall about seventy metres down the road.",
+      "how_to_recognise": "You can recognise it by the stone wall that runs into its roots and by the two kinds of leaves. It stands beside the turning off Avenue James Cook, east of the larger banyan on the corner.",
+      "access": "Free, on city ground beside the road.",
+      "location": {
+        "address": "Avenue James Cook, Nouville, Nouméa, New Caledonia",
+        "latitude": -22.261911,
+        "longitude": 166.404202,
+        "neighbourhood": "Nouville"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. The wall banyan down the road is register number A114, folded in here.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A115",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_006",
+      "name": "The Great Banyan of Nouville",
+      "species": "Fig (Ficus sp.)",
+      "story": "This banyan has had room to spread, and its crown is now about thirty metres wide. It stands at the heart of old Nouville, the island where France kept its convicts, and its roots run over the ground on every side.",
+      "how_to_recognise": "You can recognise it by its broad round crown on the corner of Rue Kataoui, with a skirt of hanging roots around the trunk. The banyan on the wall is a short walk east.",
+      "access": "Free, on city ground beside the road.",
+      "location": {
+        "address": "Avenue James Cook, corner of Rue Kataoui, Nouville, Nouméa, New Caledonia",
+        "latitude": -22.262052,
+        "longitude": 166.403791,
+        "neighbourhood": "Nouville"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. Crown about 30 m across, measured on the aerial image.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A112",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_007",
+      "name": "The Rubber Fig of the Pacific Community",
+      "species": "Rubber Fig (Ficus elastica)",
+      "story": "Another tree still lives in the middle of this giant rubber fig. The fig has grown its pillars around it, at the entrance of the Pacific Community across the road from the beach of Anse Vata.",
+      "how_to_recognise": "You can recognise it by the crowd of pillar roots behind the green fence, with a different trunk rising among them. It stands beside the entrance of the Pacific Community.",
+      "access": "Free to see from the street at any time. It stands on private ground, so stay outside the fence.",
+      "location": {
+        "address": "Promenade Roger Laroque, at the Pacific Community, Anse Vata, Nouméa, New Caledonia",
+        "latitude": -22.302446,
+        "longitude": 166.443229,
+        "neighbourhood": "Anse Vata"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A30",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_008",
+      "name": "The Biarritz Banyan, Anse Vata",
+      "species": "Fig (Ficus sp.)",
+      "story": "The Biarritz, a seaside building on this beach, burned down, and in the late 1980s the city planted banyans in its place. They grew with remarkable speed. At dusk flocks of birds come in to roost in them, all chattering at once.",
+      "how_to_recognise": "You can recognise it by the pale trunk with a beard of hanging roots, between the road and the sand. It stands in the row at the southern end of the beach.",
+      "access": "Free, on the seaside promenade.",
+      "location": {
+        "address": "Promenade Roger Laroque, Anse Vata, Nouméa, New Caledonia",
+        "latitude": -22.304648,
+        "longitude": 166.44737,
+        "neighbourhood": "Anse Vata"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://www.noumea.nc/sites/default/files/lieux/musee-ville/noumea-jardin-tropical.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 36,
+      "age_max": 42,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "age_estimate": "about 40 years",
+      "age_basis": "source",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A2",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_009",
+      "name": "The Banyan of Ouen Toro",
+      "species": "Fig (Ficus sp.)",
+      "story": "The roots of this banyan have come down from its branches and thickened into pillars, so that you can walk in among them. It grows on city land at the foot of Ouen Toro hill, a short way from the shore.",
+      "how_to_recognise": "You can recognise it by the many pillar roots standing apart from the main trunk. It grows in the wooded patch west of the car park by the shore.",
+      "access": "Free, on wooded city ground beside a car park.",
+      "location": {
+        "address": "Foot of Ouen Toro, off Promenade Pierre Vernier, Val Plaisance, Nouméa, New Caledonia",
+        "latitude": -22.310455,
+        "longitude": 166.452225,
+        "neighbourhood": "Val Plaisance"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The city's register point; the aerial image does not show which crown it is.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A154",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_010",
+      "name": "The Banyan of the Tjibaou Centre",
+      "species": "Fig (Ficus sp.)",
+      "story": "A banyan standing on its own beside the drive of the Tjibaou Cultural Centre, the centre for Kanak culture designed by Renzo Piano. Its hanging roots have become a ring of pale pillars around the trunk.",
+      "how_to_recognise": "You can recognise it by the ring of pale pillar roots. It stands by the drive between the entrance and the tall wooden houses of the centre.",
+      "access": "In the grounds of the Tjibaou Cultural Centre, open Tuesday to Sunday from 9:00 to 17:00, last entry 16:30.",
+      "location": {
+        "address": "Tjibaou Cultural Centre, Tina, Nouméa, New Caledonia",
+        "latitude": -22.255717,
+        "longitude": 166.482812,
+        "neighbourhood": "Tina"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://centretjibaou.nc/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A145",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_011",
+      "name": "The Moved Pines of the Tjibaou Centre",
+      "species": "Cook Pine (Araucaria columnaris)",
+      "story": "These two Cook pines were already grown trees when they were moved here. They stand at the entrance of the Tjibaou Cultural Centre, narrow as masts, and this kind of pine grows wild only in New Caledonia.",
+      "how_to_recognise": "You can recognise them as the two tall, narrow columns side by side at the entrance building.",
+      "access": "At the entrance of the Tjibaou Cultural Centre, open Tuesday to Sunday from 9:00 to 17:00, last entry 16:30.",
+      "location": {
+        "address": "Tjibaou Cultural Centre, Tina, Nouméa, New Caledonia",
+        "latitude": -22.254556,
+        "longitude": 166.483358,
+        "neighbourhood": "Tina"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The city's register point; the aerial image does not show which crown it is.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://centretjibaou.nc/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A89",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_012",
+      "name": "The Twisted Niaouli of the Conservatoire",
+      "species": "Niaouli (Melaleuca quinquenervia)",
+      "story": "The trunk of this niaouli is twisted like a wrung towel. The niaouli, with its papery bark, is the tree of New Caledonia's dry plains, and this one stands in front of the music conservatoire.",
+      "how_to_recognise": "You can recognise it by the twisted trunk with pale, peeling bark. It stands in the planting between the conservatoire and the street, near a tall royal palm.",
+      "access": "Free to see from the street in front of the conservatoire.",
+      "location": {
+        "address": "Avenue des Frères Carcopino, in front of the music conservatoire, Artillerie, Nouméa, New Caledonia",
+        "latitude": -22.280107,
+        "longitude": 166.442729,
+        "neighbourhood": "Artillerie"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The city's register point; the aerial image does not show which crown it is.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A54",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_013",
+      "name": "The Yellow Poinciana of Vallée du Tir",
+      "species": "Royal Poinciana (Delonix regia)",
+      "story": "This royal poinciana flowers yellow instead of red. That is rare, and people in Nouméa know the tree for it.",
+      "how_to_recognise": "You can recognise it in summer by its yellow flowers. The rest of the year look for the wide, flat crown behind the fence on the bend of Rue Jacques Barrau.",
+      "access": "Free to see from the street at any time. It stands on private ground, so stay outside the fence.",
+      "location": {
+        "address": "Rue Jacques Barrau, Vallée du Tir, Nouméa, New Caledonia",
+        "latitude": -22.263507,
+        "longitude": 166.447558,
+        "neighbourhood": "Vallée du Tir"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The city's register point; the aerial image does not show which crown it is.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://www.noumea.nc/sites/default/files/lieux/musee-ville/noumea-jardin-tropical.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "best_time": {
+        "months": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "kind": "flowers",
+        "label": "November to February, when it flowers yellow"
+      },
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A87",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_014",
+      "name": "The Two Poincianas of Rue Édouard Unger",
+      "species": "Royal Poinciana (Delonix regia)",
+      "story": "Two royal poincianas side by side on a bare bank above the road, their crowns grown into one roof. Their roots lie open down the slope.",
+      "how_to_recognise": "You can recognise them by the bare roots gripping the slope. They stand on the bank beside Rue Édouard Unger, above the crossing.",
+      "access": "Free, on a city verge beside a busy road.",
+      "location": {
+        "address": "Rue Édouard Unger, Vallée du Tir, Nouméa, New Caledonia",
+        "latitude": -22.257772,
+        "longitude": 166.448582,
+        "neighbourhood": "Vallée du Tir"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. Register numbers A99 and A100, one entry.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A99",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_015",
+      "name": "The Tree Without a Name, Vallée du Tir",
+      "species": "Terminalia (Terminalia sp.)",
+      "story": "The city could not say what this tree is. It is a Terminalia, but the survey could not name the species and thinks it may be one that grows only in New Caledonia. It stands alone in the middle of a lawn beside the expressway.",
+      "how_to_recognise": "You can recognise it as the only big tree on the lawn, with a straight trunk and branches in flat layers. The two poincianas on the bank are across the road.",
+      "access": "Free, on a city lawn between two busy roads.",
+      "location": {
+        "address": "Lawn between Rue Édouard Unger and the expressway, Vallée du Tir, Nouméa, New Caledonia",
+        "latitude": -22.257102,
+        "longitude": 166.44847,
+        "neighbourhood": "Vallée du Tir"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A102",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_016",
+      "name": "The Rubber Fig of Montagne Coupée",
+      "species": "Rubber Fig (Ficus elastica)",
+      "story": "A curtain of roots hangs from this rubber fig, so dense that the trunk inside is hard to find. The crown stands out from far along the road into Nouméa.",
+      "how_to_recognise": "You can recognise it by the curtain of straight, reddish hanging roots. It stands at the roadside on Rue Édouard Unger, close to the power lines.",
+      "access": "Free, at the roadside.",
+      "location": {
+        "address": "Rue Édouard Unger, Montagne Coupée, Nouméa, New Caledonia",
+        "latitude": -22.256309,
+        "longitude": 166.449922,
+        "neighbourhood": "Montagne Coupée"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A106",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_017",
+      "name": "The Poinciana in the Fence, Vallée des Colons",
+      "species": "Royal Poinciana (Delonix regia)",
+      "story": "When the fence was built here, it was stopped on one side of this royal poinciana and started again on the other, so that the tree did not have to be cut. Its thick, crooked trunk now fills the gap.",
+      "how_to_recognise": "You can recognise it by the green fence that ends on either side of the trunk.",
+      "access": "Free to see from the street at any time. It stands on private ground, so stay outside the fence.",
+      "location": {
+        "address": "Below Route Stratégique, Vallée des Colons, Nouméa, New Caledonia",
+        "latitude": -22.266641,
+        "longitude": 166.447887,
+        "neighbourhood": "Vallée des Colons"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The city's register point; the aerial image does not show which crown it is.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A138",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_018",
+      "name": "The Screwpine on the Point, Ouen Toro",
+      "species": "Screwpine (Pandanus tectorius)",
+      "story": "A screwpine on stilts at the edge of the lagoon. Its trunk stands on a cone of prop roots, and the crown opens above it like an umbrella. Several grow on this car park, and this one stands at the outer point.",
+      "how_to_recognise": "You can recognise it by the stilt roots and the long, sword-shaped leaves. It stands on the round island at the seaward end of the car park.",
+      "access": "Free, on a public car park by the sea.",
+      "location": {
+        "address": "Car park on the point, Promenade Pierre Vernier, Nouméa, New Caledonia",
+        "latitude": -22.310551,
+        "longitude": 166.458357,
+        "neighbourhood": "Promenade Pierre Vernier"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. A11; A12 stands on the same car park.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A11",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_019",
+      "name": "The Twin Royal Palms of Vallée des Colons",
+      "species": "Caribbean Royal Palm (Roystonea oleracea)",
+      "story": "Two royal palms shoot straight up from the pavement in Vallée des Colons and tower over every building around them. They stand side by side, so close to the road that their trunks have been tagged with graffiti.",
+      "how_to_recognise": "You can recognise them by the two smooth grey trunks, like concrete columns, at the kerb beside the shops.",
+      "access": "Free, on the pavement.",
+      "location": {
+        "address": "Near the corner of Rue Jean Ohlen, Vallée des Colons, Nouméa, New Caledonia",
+        "latitude": -22.268146,
+        "longitude": 166.4558,
+        "neighbourhood": "Vallée des Colons"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. Register numbers A142 and A143, one entry.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A142",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_020",
+      "name": "The Sandalwood of Rue Marc Bourgade",
+      "species": "New Caledonian Sandalwood (Santalum austrocaledonicum)",
+      "story": "Four sandalwood stems have grown together here into a single crown. Sandalwood is what brought traders to these islands in the nineteenth century, for incense and perfume sold on to China, and so much was cut that little is left.",
+      "how_to_recognise": "You can recognise it by the four slim stems standing close together against a white fence. It is at the edge of the street.",
+      "access": "Free to see from the street.",
+      "location": {
+        "address": "Rue Marc Bourgade, Val Plaisance, Nouméa, New Caledonia",
+        "latitude": -22.298121,
+        "longitude": 166.456986,
+        "neighbourhood": "Val Plaisance"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The city's register point; the aerial image does not show which crown it is.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf",
+        "https://www.noumea.nc/sites/default/files/lieux/musee-ville/noumea-jardin-tropical.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A16",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_021",
+      "name": "The Flame Tree of the Buddhist Temple",
+      "species": "Yellow Flame Tree (Peltophorum pterocarpum)",
+      "story": "This yellow flame tree marks the entrance of Nouméa's Buddhist temple. It has a lawn to itself beside the red and white gate, and a low, round crown.",
+      "how_to_recognise": "You can recognise it as the single round tree on the lawn beside the temple gate.",
+      "access": "Free to see from the road. It stands on the temple's ground beside the gate.",
+      "location": {
+        "address": "Rue Max Frouin, Sixième Kilomètre, Nouméa, New Caledonia",
+        "latitude": -22.248783,
+        "longitude": 166.472587,
+        "neighbourhood": "Sixième Kilomètre"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city's register point; the crown stands there on the aerial image.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29. The register writes Peltophorum ferrugineum, an old name of P. pterocarpum.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A88",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    },
+    {
+      "id": "nou_022",
+      "name": "The Frangipani of the High Commission",
+      "species": "Frangipani (Plumeria rubra)",
+      "story": "This frangipani divides near the ground into a whole bundle of trunks and spreads into a dome wider than it is high. It stands at the entrance of the High Commission, the seat of the French state in New Caledonia.",
+      "how_to_recognise": "You can recognise it by the low dome on many short trunks, just behind the barrier at the entrance.",
+      "access": "To see from the gate only. The grounds of the High Commission are not open to visitors.",
+      "location": {
+        "address": "Entrance of the High Commission, Avenue du Maréchal Foch, Centre-Ville, Nouméa, New Caledonia",
+        "latitude": -22.267941,
+        "longitude": 166.442605,
+        "neighbourhood": "Centre-Ville"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The city's register point; the aerial image does not show which crown it is.",
+      "verified_sources": [
+        "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+        "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: in the register in force since 2026-10-01, with photographs in the atlas, looked at 2026-12-29.",
+      "official_register": {
+        "name": "PUD, Ville de Nouméa, 01/10/2026, Arbres remarquables, no. A73",
+        "url": "https://www.noumea.nc/sites/default/files/noumea-pratique-urbanisme-pud-2026/annexes/annexe-tome-2-atlas-arbres-remarquables-pud-m4-0.pdf"
+      }
+    }
+  ]
+}

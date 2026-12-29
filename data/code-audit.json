@@ -2586,6 +2586,16 @@
    "found_by": "hidde",
    "test": "scripts/pagecheck.py walk_feed_photos()",
    "fixed_in": "abf876f1c"
+  },
+  {
+   "id": "ESC-2026-12-29-every-deploy-stopped-buenos-aires-pepper",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "scripts/preflight.py",
+   "summary": "Every deploy stopped: Buenos Aires' pepper tree carried a second Latin name, and preflight did not count app-only trees",
+   "first_seen": "2026-12-29",
+   "status": "open",
+   "found_by": "review"
   }
  ]
 }

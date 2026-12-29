@@ -1,0 +1,54 @@
+{
+  "city": "Prony",
+  "country": "New Caledonia",
+  "status": "needs_curation",
+  "intro": "Prony is a small village on a bay in the far south of New Caledonia, founded in 1867 to cut timber for Nouméa and later a prison camp. When it was abandoned, the banyans took the walls. One of them holds a wall of the old prison in its roots. People live in the village again, and an easy walk of 2.2 kilometres passes the ruins and the bay.",
+  "meta_description": "The banyan of Prony, New Caledonia: a Pacific banyan that swallowed a wall of the old prison, in a village founded in 1867.",
+  "question_meta": "The banyan of Prony, which holds a wall of the old prison in its roots: where it stands and when to visit.",
+  "question_answer": "In the village of Prony, in the south of New Caledonia, a Pacific banyan has wrapped its roots around a wall of the old prison.",
+  "question_context": "Prony lies in the commune of Mont-Dore, on the bay of the same name. Convicts worked the forest here for the wood that built Nouméa, and from 1907 they were moved back to the city. A mining company used the village in the 1950s, and an association has restored it since 1990. The bread oven, the powder store and the sledge for hauling timber are still there, among banyans that have grown over the ruins. A walk of 2.2 kilometres from the Baie de la Somme leads through the village and back along the coast. The banyan is a Pacific banyan, Ficus prolixa, and it stands among the prison ruins with its roots over the stone. The visit is free, but people live here, so keep to the paths and leave the gardens alone. The tourist board lists the village as open from Tuesday to Thursday, from eight in the morning until five.",
+  "faq": [
+    {
+      "q": "Can I visit Prony?",
+      "a": "Yes, it is free. The tourist board lists it as open Tuesday to Thursday from 8:00 to 17:00. People live in the village."
+    },
+    {
+      "q": "Is there a walk to the banyan?",
+      "a": "Yes. An easy loop of 2.2 kilometres starts at the Baie de la Somme and passes the ruins."
+    }
+  ],
+  "hero_tree_id": "pry_001",
+  "trees": [
+    {
+      "id": "pry_001",
+      "name": "The Prison Banyan of Prony",
+      "species": "Pacific Banyan (Ficus prolixa)",
+      "story": "A Pacific banyan has swallowed a prison wall in Prony. The village was founded in 1867 to supply Nouméa with timber, and convicts did the cutting. From 1907 they were taken back to Nouméa, the village fell into ruin, and the banyans moved in over the stone walls.",
+      "how_to_recognise": "You can recognise it by the stone wall held inside its roots. It stands among the ruins in the middle of the village, near the small bridge.",
+      "access": "Free. The tourist board lists it as open Tuesday to Thursday from 8:00 to 17:00. People live in the village.",
+      "location": {
+        "address": "Village de Prony, Mont-Dore, Mont-Dore, New Caledonia",
+        "latitude": -22.32007,
+        "longitude": 166.82422,
+        "neighbourhood": "Mont-Dore"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "A published GPS position of this tree (Waymarking WMZMPR), beside the bridge of the province's trail file.",
+      "verified_sources": [
+        "https://www.waymarking.com/waymarks/WMZMPR_Banian_du_Pacifique_Prony_New_Caledonia",
+        "https://www.newcaledonia.travel/offers/prony-village-mont-dore-en-3915393/",
+        "https://www.newcaledonia.travel/offers/penitentiary-trail-mont-dore-en-5899566/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "The waymark was visited again on 2024-12-14. Its height and girth carry no unit and are left out."
+    }
+  ]
+}

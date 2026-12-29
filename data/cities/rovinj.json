@@ -1,0 +1,90 @@
+{
+  "city": "Rovinj",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Rovinj is the old fishing town on its rock, and most visitors never leave the shore. Two great trees stand inland. In Rovinjsko Selo, the village on the road to the town, a downy oak 4.6 metres round grows behind the sports court. Further on, in the middle of Kanfanar, a hackberry with a crown of twenty metres stands beside the main street, close to the town hall.",
+  "meta_description": "Great trees near Rovinj, Istria: the downy oak of Rovinjsko Selo and the hackberry in the middle of Kanfanar, said to be over 200 years old.",
+  "question_meta": "Great trees near Rovinj, Istria: the downy oak of Rovinjsko Selo and the hackberry in the middle of Kanfanar, said to be over 200 years old.",
+  "question_answer": "The oldest tree near Rovinj with a known tradition is the hackberry of Kanfanar, which local people say is more than 200 years old. The oak of Rovinjsko Selo is thicker, but nobody gives it an age.",
+  "question_context": "Neither tree stands in Rovinj itself. Rovinjsko Selo is the first village inland, and Kanfanar lies further on, by the motorway. Both trees are in the middle of the village, so you can pass them on the way to the coast. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "Where is the hackberry of Kanfanar?",
+      "a": "Beside the main street in the centre of Kanfanar, near the town hall."
+    },
+    {
+      "q": "How big is the oak of Rovinjsko Selo?",
+      "a": "It is 4.6 metres round and about 25 metres tall."
+    }
+  ],
+  "hero_tree_id": "rvq_002",
+  "trees": [
+    {
+      "id": "rvq_001",
+      "name": "The Oak of Rovinjsko Selo",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "Behind the sports court of Rovinjsko Selo stands a downy oak 4.6 metres round and 25 metres tall. Its crown is about 30 metres wide.",
+      "how_to_recognise": "You can recognise it by the ivy on the trunk and the long, winding limbs. It stands on the grass below an old stone wall, near the sports court.",
+      "access": "In the small park beside the sports court of Rovinjsko Selo. Other large trees stand close by.",
+      "location": {
+        "address": "Rovinjsko Selo, Croatia",
+        "latitude": 45.106501,
+        "longitude": 13.716021,
+        "neighbourhood": "Rovinjsko Selo"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 57, health: excellent).",
+      "girth_cm": 460,
+      "height_m": 25.0
+    },
+    {
+      "id": "rvq_002",
+      "name": "The Hackberry of Kanfanar",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "Kanfanar keeps a hackberry in the middle of the village, a few steps from the town hall. It is four metres round, and its crown makes a circle of 20 metres. Local people say it is more than 200 years old.",
+      "how_to_recognise": "You can recognise it by the round crown, 20 metres wide, over a low curved wall. It stands beside the main street, near the town hall.",
+      "access": "Free, always open: beside the main street of Kanfanar.",
+      "location": {
+        "address": "Kanfanar, Croatia",
+        "latitude": 45.122741,
+        "longitude": 13.839154,
+        "neighbourhood": "Kanfanar"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 12 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 44, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "more than 200 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 400,
+      "height_m": 14.0
+    }
+  ],
+  "oldest_tree_id": "rvq_002"
+}

@@ -1,0 +1,61 @@
+{
+  "city": "Visoko",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Visoko is a village in the hills south of Varaždin, in the north of Croatia. On a small triangle of grass in the middle, where the roads meet, stands a large-leaved lime called Belina lipa, Béla's lime. Legend says that King Béla IV planted it in 1242, on his flight from the Tatars. The county counts it among the oldest trees in the country and has taken cuttings to keep its genes.",
+  "meta_description": "Belina lipa in Visoko, near Varaždin, Croatia: the lime that King Béla IV planted in 1242, according to legend.",
+  "question_meta": "Belina lipa in Visoko, near Varaždin, Croatia: the lime that King Béla IV planted in 1242, according to legend.",
+  "question_answer": "The oldest tree in Visoko is Belina lipa, a large-leaved lime. Legend dates it to 1242, which would make it more than 780 years old. No measurement of its age is known.",
+  "question_context": "In February 2022 the nature service of Varaždin County came to Visoko to take samples from the lime. They were to be grafted onto young rootstocks, together with those of a lime in the Opeka arboretum, so that the tree lives on if the old one falls. It has been a natural monument since 1966. Croatia protects single trees as natural monuments, and the state's register holds only about fifty entries for trees in the whole country. The entries give a name, a place and a date of protection, but no size and no age. Numbers on this page therefore come from the sources named with the tree, and where those disagree we say so. Ages of old trees are rarely measured. Most are handed down, or estimated from the trunk. Many old trees rot from the inside, so even a drill cannot always tell their years. A tape round the trunk at chest height and a new photograph help more than a guess at the age.",
+  "faq": [
+    {
+      "q": "Who was the Béla of Belina lipa?",
+      "a": "Béla IV, King of Hungary and Croatia from 1235 to 1270."
+    },
+    {
+      "q": "Where is Belina lipa?",
+      "a": "On the green at the road junction in the middle of Visoko, in front of the school."
+    }
+  ],
+  "hero_tree_id": "vvq_001",
+  "trees": [
+    {
+      "id": "vvq_001",
+      "name": "Bela's Lime, Visoko",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "King Béla IV planted this lime in 1242, says the legend, while he was fleeing from the Tatars to the coast. The tree still carries his name, Belina lipa. The county calls it one of the oldest trees in Croatia. In 2022 it took cuttings, so that young limes with the same genes can be grown.",
+      "how_to_recognise": "You can recognise it by its place: alone on a small triangle of grass where the roads meet, in front of the school in Visoko.",
+      "access": "Free, always open: on the green at the road junction in the middle of Visoko, near Varaždin.",
+      "location": {
+        "address": "Visoko, Croatia",
+        "latitude": 46.08867,
+        "longitude": 16.323389,
+        "neighbourhood": "Visoko"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The published point (state register or European Tree of the Year), compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.croatiaweek.com/?p=119134",
+        "https://www.themayor.eu/en/a/view/vara-din-county-to-carry-out-gene-conservation-of-780-year-old-linden-tree-9902",
+        "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Outside the Istrian catalogue; from its own sources. No visit report of 2026 found. No age_min or age_max on purpose: the figure is a tradition or legend without a basis.",
+      "age_estimate": "about 780 years by legend",
+      "age_basis": "source",
+      "official_register": {
+        "name": "Registar zaštićenih područja, Croatia: BELINA LIPA",
+        "url": "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      }
+    }
+  ],
+  "oldest_tree_id": "vvq_001"
+}

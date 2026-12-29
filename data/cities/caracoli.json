@@ -1,0 +1,59 @@
+{
+  "city": "Caracolí",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Caracolí is a small town in eastern Antioquia that grew up along the railway. It is named after a tree that still stands, a caracolí put at about 200 years old. Muleteers used to rest under it after the climb over the Alto de La Reina, beside the stream of the same name. The way to it follows the old railway line and then a short path. Pests are attacking the tree now, and the town wants to save it.",
+  "meta_description": "The caracolí tree that gave the town of Caracolí in Antioquia its name, about 200 years old and once a meeting point for muleteers.",
+  "question_meta": "The caracolí tree that gave the town of Caracolí in Antioquia its name, about 200 years old and once a meeting point for muleteers.",
+  "question_answer": "The tree to see in Caracolí is the caracolí the town is named after, put at about 200 years old.",
+  "question_context": "The caracolí is a wild relative of the cashew, and it likes to stand with its feet near water. It has a smooth, pale trunk, round dark seeds and leaves shaped like a pear. People here do not know whether this one grew by itself or was planted by the Tahamíes, the first inhabitants of the region.\n\nThe settlement of Sardinas de La Plata was founded here in 1872. In 1897 the Antioquia railway opened its station Caracolí, named after the meeting point of the muleteers and after the many trees of this kind. Building the line then cost most of them. They became sleepers, and part of the roof of the station in town is thought to be made of their wood too.\n\nVisitors travel along the old line on a motorodillo, a small platform driven by a motorcycle, and walk the last stretch. The mule road beside the tree is still in use. The town hall gives figures for height and trunk that cannot be right, so this page leaves them out. It takes more than a dozen children holding hands to go round the trunk.",
+  "faq": [
+    {
+      "q": "Why is the town called Caracolí?",
+      "a": "After the tree where muleteers met and rested. The railway gave the name to its station in 1897."
+    },
+    {
+      "q": "How old is the tree?",
+      "a": "About 200 years, by the records of the town hall."
+    },
+    {
+      "q": "How do I get there?",
+      "a": "Along the old railway line and then a short walk, to the stream La Reina. People in town know the way."
+    }
+  ],
+  "hero_tree_id": "cco_001",
+  "oldest_tree_id": "cco_001",
+  "trees": [
+    {
+      "id": "cco_001",
+      "name": "The Caracolí of Caracolí",
+      "species": "Wild Cashew (Anacardium excelsum)",
+      "age_estimate": "about 200 years",
+      "age_min": 180,
+      "age_max": 220,
+      "age_basis": "source",
+      "location": {
+        "address": "Quebrada La Reina, Caracolí, Antioquia, Colombia",
+        "latitude": 6.40526,
+        "longitude": -74.75784,
+        "neighbourhood": "Antioquia"
+      },
+      "story": "This town is named after its tree. Muleteers coming down from the Alto de La Reina rested in its shade by the stream, and told each other: we meet at the Caracolí. The railway came in 1897, and many of the other caracolíes were cut into sleepers. This one is put at about 200 years old. Pests are attacking it, and the people of the town are asking for help to save it.",
+      "how_to_recognise": "You can recognise it by the smooth, pale trunk, far thicker than any other here. It stands by the Quebrada La Reina, on the old mule road.",
+      "verified_sources": [
+        "https://www.elcolombiano.com/antioquia/historia-arbol-caracoli-200-anos-antioquia-HC36344113"
+      ],
+      "access": "Free. A short walk from the old railway line, by the old mule road.",
+      "location_precision": "approximate",
+      "pin_source": "The Quebrada La Reina at the edge of the town. The article says the tree stands by this stream; the tree itself was not picked out.",
+      "verify_notes": "El Colombiano, 16 May 2026. The height and trunk size the town hall gives are not believable and are left out.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

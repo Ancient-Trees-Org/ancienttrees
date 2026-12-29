@@ -1,0 +1,87 @@
+{
+  "city": "Umag",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Umag lies in the far northwest of Istria, on the sea. A pine on its promenade grew along the ground instead of up: it is six metres tall and up to fourteen wide, right in front of a hotel. North of the town, where the road turns off to Crveni Vrh, a sessile oak of 4.8 metres round stands free in a meadow. Both can be seen at any time.",
+  "meta_description": "Two trees near Umag, Istria: the crouching Aleppo pine on the seafront and the great oak at the turning to Crveni Vrh.",
+  "question_meta": "Two trees near Umag, Istria: the crouching Aleppo pine on the seafront and the great oak at the turning to Crveni Vrh.",
+  "question_answer": "Neither of the great trees near Umag has been dated. The thickest is the oak at the Crveni Vrh turning, 4.8 metres round, and its age is not known.",
+  "question_context": "The pine is a short walk along the seafront from the centre of Umag. The oak stands north of the town, beside the road to Savudrija, and needs a car or a bicycle. They have nothing in common except that you cannot miss them: one stands alone in a meadow, the other lies across a lawn. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things. In most of the peninsula that tree is a hackberry, in the northeast it is a lime.",
+  "faq": [
+    {
+      "q": "Where is the crouching pine of Umag?",
+      "a": "On the lawn beside the seafront promenade, Šetalište Miramare, in front of a hotel."
+    },
+    {
+      "q": "Where is the oak of Crveni Vrh?",
+      "a": "In a meadow where the road turns off to Crveni Vrh, north of Umag."
+    }
+  ],
+  "hero_tree_id": "umq_002",
+  "trees": [
+    {
+      "id": "umq_001",
+      "name": "The Oak at the Crveni Vrh Turning",
+      "species": "Sessile Oak (Quercus petraea)",
+      "story": "Where the road turns off to Crveni Vrh, a sessile oak stands alone in a meadow. It is 4.8 metres round, and its crown is wider than the tree is tall, 25 metres by 17.",
+      "how_to_recognise": "You can recognise it by the free-standing crown and the trunk that forks low into heavy limbs. It stands in the grass between the two roads.",
+      "access": "In an open meadow beside the road, seen from all sides. Free to see at any time.",
+      "location": {
+        "address": "Crveni Vrh, Croatia",
+        "latitude": 45.484447,
+        "longitude": 13.532003,
+        "neighbourhood": "Crveni Vrh"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 6 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 26, health: excellent).",
+      "girth_cm": 480,
+      "height_m": 18.0
+    },
+    {
+      "id": "umq_002",
+      "name": "The Crouching Pine of Umag",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "This Aleppo pine grew sideways. It is six metres tall and up to 14 metres wide, with limbs that run along the ground before they turn up. It lies in front of a hotel on the seafront promenade of Umag, a few steps from the water.",
+      "how_to_recognise": "You can recognise it by its shape: a low tangle of thick limbs, twice as wide as it is high. It stands on the lawn beside the promenade.",
+      "access": "Free, always open: beside the seafront promenade, Šetalište Miramare, in Umag.",
+      "location": {
+        "address": "Umag, Croatia",
+        "latitude": 45.440942,
+        "longitude": 13.511934,
+        "neighbourhood": "Umag"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 9 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 28, health: excellent).",
+      "girth_cm": 250,
+      "height_m": 6.0
+    }
+  ]
+}

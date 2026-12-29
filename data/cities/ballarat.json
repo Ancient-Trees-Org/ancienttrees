@@ -1,0 +1,737 @@
+{
+  "city": "Ballarat",
+  "country": "Australia",
+  "status": "needs_curation",
+  "intro": "In Buninyong, on the edge of Ballarat, a road splits in two to go around a gum tree where the Wathaurung people gathered. The rest of Ballarat's great trees came with the gold town. The botanical gardens beside Lake Wendouree have an oak planted by the Druids in 1870 and a pine that smells of vanilla. An elm at the Eastern Oval is said to have been planted by the cricketer W. G. Grace, and a blue gum fills the courtyard of the university.",
+  "meta_description": "Old trees of Ballarat: the Corroboree Tree of Buninyong, the elm of W. G. Grace, the Druids' Oak of 1870 and a blue gum 8.5 metres round.",
+  "question_meta": "The oldest tree on our map of Ballarat is the Corroboree Tree in Buninyong, a manna gum that is possibly several hundred years old.",
+  "question_answer": "The oldest tree on our map of Ballarat is the Corroboree Tree in Nolan Street, Buninyong. The city's tree register calls this manna gum possibly hundreds of years old. The oldest planted tree with a known date is the pine in front of the synagogue, from 1867.",
+  "question_context": "The City of Ballarat keeps a register of exceptional trees, nominated by residents and judged by arborists. Three of the trees here were never planted by anyone. The Corroboree Tree, the manna gum on the Wallaby Track in Brown Hill and the messmate behind the houses of Mount Helen are left over from the forest that stood here before. The others are the work of the people who came for the gold and of their children. Six stand close together in the Ballarat Botanical Gardens, on the west side of Lake Wendouree, and make an easy walk. In October 2021 the worst wind anybody could remember brought down about twenty trees in and around the gardens. The great cottonwood by the fernery was among them, so older lists still name a tree that has gone. In the town centre, the oak beside Robert Burns, the gum in the station car park, the elm of the Eastern Oval and the pine of the synagogue are all within walking distance of each other. Buninyong is a separate small town to the south, with its own old botanic gardens, and Mount Helen lies on the way there.",
+  "faq": [
+    {
+      "q": "What is the biggest tree in Ballarat?",
+      "a": "Of the trees on our map, the Big Tree of Mount Helen. This blue gum on the university campus is 8.5 metres round and about forty metres tall."
+    },
+    {
+      "q": "Did W. G. Grace really plant a tree in Ballarat?",
+      "a": "That is the tradition. The elm at the Eastern Oval dates from January 1874, when he toured Australia, and the National Trust says he is reputed to have planted it."
+    },
+    {
+      "q": "Can I see the trees for free?",
+      "a": "Yes. They stand in public gardens, in streets and on open ground, and the pine of the synagogue is easy to see from the pavement."
+    }
+  ],
+  "hero_tree_id": "blx_012",
+  "oldest_tree_id": "blx_001",
+  "trees": [
+    {
+      "id": "blx_001",
+      "name": "The Corroboree Tree of Buninyong",
+      "species": "Manna Gum (Eucalyptus viminalis)",
+      "age_estimate": "possibly several hundred years",
+      "height_m": 29,
+      "location": {
+        "address": "Nolan Street, on the island in the road at Bowen Hill, Buninyong VIC",
+        "latitude": -37.656463,
+        "longitude": 143.878004,
+        "neighbourhood": "Buninyong"
+      },
+      "story": "Nolan Street splits in two to go around this manna gum. It is known locally as the corroboree tree, a gathering place of the Wathaurung people. Buninyong's historical society says it also marks the spot where Governor Bowen met them, and that a drawing of the tree was made at the time. Nobody has found it. The city's register puts the trunk at around three metres through and the age at possibly hundreds of years.",
+      "how_to_recognise": "You can recognise it by its place in the middle of the road, on an island where Nolan Street splits. The trunk is about three metres through, with old hollows and wounds where branches came off.",
+      "access": "Free, beside a public road.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "http://web.archive.org/web/2012/http://home.vicnet.net.au/~buninhis/newsletters/aug_05.htm",
+        "https://www.inaturalist.org/observations/422384973"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00170176",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register: DBH around 3 m, hard to measure, so no girth is given; estimated 150+ in the report, 'possibly hundreds of years' in the dataset. Height 29 m. The society (2005) speaks of a treaty; that word is left out, one source only. A Wathaurung description of a red gum in the middle of a Buninyong street is probably this tree. Alive on iNaturalist 422384973, 2026-12-29: the tree on its island, the observer's fix is about 50 m south among the houses. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_002",
+      "name": "The Grace Elm",
+      "species": "Dutch Elm (Ulmus x hollandica)",
+      "age_estimate": "planted in January 1874, by tradition",
+      "age_min": 152,
+      "age_max": 153,
+      "age_basis": "source",
+      "girth_cm": 590,
+      "height_m": 31.5,
+      "location": {
+        "address": "Eastern Oval, north end of the grandstand, Peel Street North, Ballarat VIC",
+        "latitude": -37.557242,
+        "longitude": 143.862998,
+        "neighbourhood": "Ballarat East"
+      },
+      "story": "W. G. Grace, the great cricketer of his day, is said to have planted this elm in January 1874, when he toured Australia with an English team. The ground was once ringed with elms, and this is the only one left. It is almost six metres round and just over thirty metres tall, with a crown about as wide.",
+      "how_to_recognise": "You can recognise it as the one great elm at the ground, almost six metres round. It stands at the north end of the old grandstand.",
+      "access": "Free, at a public sports ground.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70819",
+        "https://www.ballarat.vic.gov.au/news/eastern-oval-grandstand-undergo-repair-works"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00224424",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Planting 'reputably' by Grace (National Trust, register); the city in December 2022 says planted in 1874 in his honour. Measured 15 April 2011: girth 5.9 m, height 31.5 m, spread 30 m. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_003",
+      "name": "The Druids' Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted on 27 December 1870",
+      "age_min": 156,
+      "age_max": 156,
+      "age_basis": "source",
+      "girth_cm": 370,
+      "height_m": 25,
+      "location": {
+        "address": "Ballarat Botanical Gardens, behind Adam Lindsay Gordon Cottage, Ballarat VIC",
+        "latitude": -37.545887,
+        "longitude": 143.821846,
+        "neighbourhood": "Lake Wendouree"
+      },
+      "story": "The Druids of Ballarat planted this oak on 27 December 1870. They were a benevolent society with lodges in the town, and they chose an oak because the ancient druids were said to meet in oak groves. The tree now has a crown almost thirty metres wide, and a plaque.",
+      "how_to_recognise": "You can recognise it by its very wide crown, almost thirty metres across. It stands behind Adam Lindsay Gordon Cottage, with an evergreen pūriri close beside it.",
+      "access": "Free. The Ballarat Botanical Gardens are open to walk in.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70802",
+        "https://fbbg.org.au/uploads/images/pdfs/trees.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00157181",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 18 February 2011: girth 3.7 m, height 25 m, spread 27 by 30 m. The 2003 girth of 5.4 m does not fit the series. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_004",
+      "name": "The Turkey Oak of Prime Ministers Avenue",
+      "species": "Turkey Oak (Quercus cerris)",
+      "age_estimate": "about 145 years, by the National Trust's estimate",
+      "age_min": 135,
+      "age_max": 155,
+      "age_basis": "source",
+      "girth_cm": 350,
+      "height_m": 24.5,
+      "location": {
+        "address": "Ballarat Botanical Gardens, at the start of Prime Ministers Avenue, Ballarat VIC",
+        "latitude": -37.547033,
+        "longitude": 143.821426,
+        "neighbourhood": "Lake Wendouree"
+      },
+      "story": "The city's register reports this as the largest Turkey oak known in Victoria. The crown is thirty metres across, wider than the tree is tall. It stands between the bronze heads of two prime ministers, Alfred Deakin and George Reid, where the avenue of all Australia's prime ministers begins.",
+      "how_to_recognise": "You can recognise it by the crown, thirty metres wide, over the busts of Alfred Deakin and George Reid. It stands just south of the glass conservatory.",
+      "access": "Free. The Ballarat Botanical Gardens are open to walk in.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70801"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00157149",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 25 March 2011: girth 3.5 m, height 24.5 m, spread 30 m. 'Largest known in Victoria' goes back to the National Trust in 1982. Age: the Trust's estimate of 100 years in 1982. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_005",
+      "name": "The Big Tree of Mount Helen",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "planted on 23 May 1896",
+      "age_min": 130,
+      "age_max": 130,
+      "age_basis": "source",
+      "girth_cm": 848,
+      "height_m": 39,
+      "location": {
+        "address": "Federation University, main quadrangle, Gear Avenue, Mount Helen VIC",
+        "latitude": -37.62628,
+        "longitude": 143.893422,
+        "neighbourhood": "Mount Helen"
+      },
+      "story": "A farmer's wife planted this blue gum as a seedling on Arbor Day, 23 May 1896. Elizabeth Downing raised her large family on the land around it. The farm later became a university campus, and the tree stands in the middle of its main courtyard. Two trunks have grown together into one, 8.5 metres round, under a crown forty metres wide.",
+      "how_to_recognise": "You can recognise it by its sheer size and the seam where two trunks have fused. It fills the main quadrangle of the campus.",
+      "access": "Free. The campus is open to walk through, and the National Trust lists the tree as unrestricted.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70930",
+        "https://trusttrees.org.au/tree/VIC/Mount_Helen/University_Of_Ballarat_Gear_Avenue"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00301496",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured May 2018: girth 8.48 m, height 39 m, spread 37 by 41 m, condition good; the Trust's public site says poor. Marked private in the city's dataset because the university owns it; unrestricted in the city's report and at the Trust. The university also calls it the Tree of Knowledge. The aerial image here has no date read. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_006",
+      "name": "The Synagogue Pine",
+      "species": "Canary Pine (Pinus canariensis)",
+      "age_estimate": "planted in 1867",
+      "age_min": 159,
+      "age_max": 159,
+      "age_basis": "source",
+      "girth_cm": 370,
+      "height_m": 26.5,
+      "location": {
+        "address": "In front of the synagogue, 2 Barkly Street, Ballarat East VIC",
+        "latitude": -37.562661,
+        "longitude": 143.87035,
+        "neighbourhood": "Ballarat East"
+      },
+      "story": "Jacob Bernstein, an active member of the congregation, planted this pine in front of Ballarat's synagogue in 1867, when the building was six years old. It is 26 metres tall and towers over the whole crossing. When the congregation began restoring the building, an arborist pruned the pine and gave it at least another fifty years.",
+      "how_to_recognise": "You can recognise it by the deep cracks in its reddish bark and its long needles. It stands right in front of the synagogue, on the corner of Barkly Street.",
+      "access": "Easy to see from the pavement. The ground around it belongs to the synagogue.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70817",
+        "https://en.wikipedia.org/wiki/Ballarat_Synagogue",
+        "https://ballaratsynagogue.org/news-2/",
+        "https://assets.heritagecouncil.vic.gov.au/assets/Ballarat-Synagogue-Complex_HC_Determination_AMEND_5February2026.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00301484",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 15 April 2011: girth 3.7 m, height 26.5 m. Named in the Heritage Council's determination of 5 February 2026. Arborist's fifty years: the congregation's news of 2020. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_007",
+      "name": "The Ponderosa Pine of Ballarat",
+      "species": "Ponderosa Pine (Pinus ponderosa)",
+      "age_estimate": "between 140 and 170 years",
+      "age_min": 140,
+      "age_max": 170,
+      "age_basis": "source",
+      "girth_cm": 430,
+      "height_m": 39.5,
+      "location": {
+        "address": "Ballarat Botanical Gardens, near the Statue of Summer, Ballarat VIC",
+        "latitude": -37.547949,
+        "longitude": 143.821456,
+        "neighbourhood": "Lake Wendouree"
+      },
+      "story": "On a warm day the bark of this pine smells of butterscotch or vanilla. The gardens planted it in the nineteenth century to see whether a tree from western North America would settle here. It is now almost forty metres tall, one of the tallest in the gardens, and in 2021 it was a finalist for Victoria's Tree of the Year.",
+      "how_to_recognise": "You can recognise it by its patterned bark and its height, almost forty metres. It stands near the Statue of Summer.",
+      "access": "Free. The Ballarat Botanical Gardens are open to walk in.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70798",
+        "https://www.ballarat.vic.gov.au/news/ballarat-tree-finalist-victorian-tree-year-award"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00157245",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 25 February 2011: girth 4.3 m, height 39.5 m. Planted 'in the middle of the 19th century' by the register, about 1882 by the Trust's estimate, so the age is broad. A storm of October 2021 felled about 20 trees here; a crown stands at the pin in December 2024. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_008",
+      "name": "The Blue Gum of the Sensory Garden",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "about 165 years, by the National Trust's estimate",
+      "age_min": 150,
+      "age_max": 170,
+      "age_basis": "source",
+      "height_m": 33,
+      "location": {
+        "address": "Ballarat Botanical Gardens, beside the Sensory Garden, Ballarat VIC",
+        "latitude": -37.548899,
+        "longitude": 143.820698,
+        "neighbourhood": "Lake Wendouree"
+      },
+      "story": "This gum stands almost alone among oaks, elms and conifers from the other side of the world. It is believed to have come as a seedling from Ferdinand von Mueller, the botanist who sent young trees to public gardens all over Victoria. It is 33 metres tall and thirty metres wide.",
+      "how_to_recognise": "You can recognise it as the great gum among the foreign trees, with bark hanging off in strips. It stands on the west side of the gardens, by the Sensory Garden.",
+      "access": "Free. The Ballarat Botanical Gardens are open to walk in.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70814",
+        "https://www.inaturalist.org/observations/293293215"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00156505",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Trust 1982: about 120 years. Girth is given as 7.3, 9.4 and 14.7 m in 1982, 2003 and 2011, clearly at different heights, so none is used. 'Baron von Mueller is believed to have planted the seedling' (Trust). Alive on iNaturalist 2025-06-28. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_009",
+      "name": "The Mended Oak of Buninyong",
+      "species": "Algerian Oak (Quercus canariensis)",
+      "age_estimate": "over a century",
+      "height_m": 18,
+      "location": {
+        "address": "Buninyong Botanic Gardens, Buninyong VIC",
+        "latitude": -37.653167,
+        "longitude": 143.887339,
+        "neighbourhood": "Buninyong"
+      },
+      "story": "Somebody once cut the bark away all the way around this oak, which normally kills a tree. A local arborist saved it by grafting strips of bark across the wound, like bridges, so the sap could pass again. The grafts took, and you can still see them on the trunk. The oak belongs to the first planting of Buninyong's botanic gardens.",
+      "how_to_recognise": "You can recognise it by the band of bark grafts on the trunk. The crown is about 24 metres wide.",
+      "access": "Free, in a public garden.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00166839",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only. The damage was 'nearly 20 years ago' in the register text, which has no date of its own. Height 18 m, health excellent. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_010",
+      "name": "The Manna Gum of the Wallaby Track",
+      "species": "Manna Gum (Eucalyptus viminalis)",
+      "age_estimate": "over a century",
+      "height_m": 35,
+      "location": {
+        "address": "Wallaby Track, along the Yarrowee River, Brown Hill VIC",
+        "latitude": -37.548921,
+        "longitude": 143.918876,
+        "neighbourhood": "Brown Hill"
+      },
+      "story": "This gum was never planted. It is left over from the forest along the Yarrowee River, 35 metres tall and nearly as wide. It has lost several big limbs over the years, and the trunk is full of hollows where animals can live.",
+      "how_to_recognise": "You can recognise it by its size and its many hollows, the biggest gum along this stretch. It stands right beside the walking track.",
+      "access": "Free, beside a public walking track along the river.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00239670",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only: remnant tree, 100+ years, height 35 m, spread 31 m, health excellent. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_011",
+      "name": "The Hidden Messmate of Mount Helen",
+      "species": "Messmate Stringybark (Eucalyptus obliqua)",
+      "age_estimate": "over a century",
+      "girth_cm": 587,
+      "height_m": 35,
+      "location": {
+        "address": "Eilish Court Reserve, behind Shakespeare Avenue, Mount Helen VIC",
+        "latitude": -37.625295,
+        "longitude": 143.876329,
+        "neighbourhood": "Mount Helen"
+      },
+      "story": "A whole suburb was built around this tree. The messmate is a leftover of the old forest and now stands in a pocket of public ground behind the houses. It is 35 metres tall and nearly six metres round, and it splits into two trunks at the height of a door.",
+      "how_to_recognise": "You can recognise it by its two trunks, which part about two metres up. It stands in the small reserve behind the houses, with a trunk nearly six metres round.",
+      "access": "Free, in a small public reserve.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00234665",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only: DBH 187 cm, so a girth of about 587 cm; height 35 m, spread 30 m, health excellent, 100+ years. The dataset's place name says Swamp Gum; the species field and the text say Eucalyptus obliqua. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_012",
+      "name": "The Blue Gum of Scott Parade",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "over a century",
+      "height_m": 26,
+      "location": {
+        "address": "Scott Parade Reserve, near Rice Street, Ballarat East VIC",
+        "latitude": -37.557766,
+        "longitude": 143.880644,
+        "neighbourhood": "Ballarat East"
+      },
+      "story": "A row of blue gums follows the railway into Ballarat along Scott Parade. The city's register calls this one the biggest of them. The limbs start low, each as thick as a tree, and the crown is 32 metres wide. The gums are all more than a hundred years old.",
+      "how_to_recognise": "You can recognise it by the many heavy limbs that leave the short trunk just above head height. It stands on the grass beside the footpath, near Rice Street.",
+      "access": "Free, on public grass beside the road.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://www.inaturalist.org/observations/206898055"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00239093",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "The register says 'biggest of the Scott Parade trees' in the text of two rows, this one and one 200 m west; the report gives the tree near Rice Street the widest crown but one. Height 26 m, spread 32 m. Photograph CC0, 2024-04-13, fix 16 m from the pin, looked at on 2026-12-29. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365911888/large.jpeg",
+        "license": "CC0",
+        "attribution": "via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/206898055",
+        "status": "approved",
+        "width": 769,
+        "height": 1024,
+        "taken_month": 4,
+        "taken_month_basis": "the observation's date, 2024-04-13",
+        "season_seen": "green"
+      }
+    },
+    {
+      "id": "blx_013",
+      "name": "The Lemon-scented Gum of the Station",
+      "species": "Lemon-scented Gum (Eucalyptus citriodora)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Ballarat railway station car park, Lydiard Street North, Ballarat VIC",
+        "latitude": -37.558053,
+        "longitude": 143.859229,
+        "neighbourhood": "Ballarat Central"
+      },
+      "story": "This tree should not be here. Lemon-scented gums come from the warm north-east of Australia, and Ballarat's heavy frosts usually stop them before they grow up. This one grew up anyway, in the packed ground of the station car park, and it was given protection when building work came close.",
+      "how_to_recognise": "You can recognise it as the one big gum in the middle of the station car park.",
+      "access": "Free, in the public car park of the railway station.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00305025",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only. The register speaks of protection measures during recent works. Origin in Queensland is general knowledge. Full crown on the aerial image. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_014",
+      "name": "The Oak by Robert Burns",
+      "species": "Algerian Oak (Quercus canariensis)",
+      "age_estimate": "over a century",
+      "height_m": 20,
+      "location": {
+        "address": "Sturt Street, centre strip near the statue of Robert Burns, corner of Lydiard Street, Ballarat VIC",
+        "latitude": -37.561981,
+        "longitude": 143.858207,
+        "neighbourhood": "Ballarat Central"
+      },
+      "story": "This oak fills the middle of Ballarat's main street. It stands on the strip of green between the lanes, next to the statue of the Scottish poet Robert Burns, and its crown is 32 metres wide. The species comes from Spain, Portugal and North Africa. A second one, even wider, stands about a hundred metres east.",
+      "how_to_recognise": "You can recognise it by the crown, 32 metres wide, beside the statue of Robert Burns. It stands in the middle of Sturt Street.",
+      "access": "Free, in the middle of a public street.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00192845",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only: height 20 m, spread 32 m, health and structure excellent, 100+ years. The second oak is row 94 of the dataset, 97 m away. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_015",
+      "name": "The Royal Firs of Ballarat East",
+      "species": "Spanish Fir (Abies pinsapo)",
+      "age_estimate": "planted in 1901",
+      "age_min": 125,
+      "age_max": 125,
+      "age_basis": "source",
+      "girth_cm": 260,
+      "height_m": 27.9,
+      "location": {
+        "address": "Former Ballarat East Town Hall Gardens, Barkly Street, Ballarat East VIC",
+        "latitude": -37.56453,
+        "longitude": 143.868413,
+        "neighbourhood": "Ballarat East"
+      },
+      "story": "The Duke and Duchess of Cornwall and York planted these two firs in 1901, one on each side of the stone steps to the town hall. Nine years later they were King George V and Queen Mary. The town hall has since been pulled down, and the steps and the firs are still there. One of them is about 28 metres tall.",
+      "how_to_recognise": "You can recognise them as a pair, one on each side of old stone steps on the slope. They are Spanish firs, with short stiff needles all around the twigs.",
+      "access": "Free. The city says the gardens are open to the public.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70829",
+        "https://www.ballarat.vic.gov.au/news/tree-thanks-ballarat-east-town-hall-gardens"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00301493",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 27 June 2011: girth 2.6 m, height 27.9 m, condition fair. The register point is at the edge of a dense group of dark crowns, so the pin is approximate. In the city's news of 19 October 2021; the storm came ten days later and no source names these trees among the losses. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_016",
+      "name": "The Pūriri behind Gordon's Cottage",
+      "species": "Pūriri (Vitex lucens)",
+      "age_estimate": "about 95 years, by the National Trust's estimate",
+      "age_min": 85,
+      "age_max": 105,
+      "age_basis": "source",
+      "girth_cm": 280,
+      "height_m": 17.5,
+      "location": {
+        "address": "Ballarat Botanical Gardens, behind Adam Lindsay Gordon Cottage, Ballarat VIC",
+        "latitude": -37.54577,
+        "longitude": 143.821899,
+        "neighbourhood": "Lake Wendouree"
+      },
+      "story": "This New Zealand tree puts out pinkish red flowers in the middle of Ballarat's winter. There are only a few pūriri in Victoria. Joseph Banks and Daniel Solander collected the first one for science at Tolaga Bay in 1769, on James Cook's first voyage. This one is 17 metres tall and stands right beside the Druids' Oak.",
+      "how_to_recognise": "You can recognise it by its glossy, dark evergreen leaves, green all winter. It stands behind the cottage, against the Druids' Oak.",
+      "access": "Free. The Ballarat Botanical Gardens are open to walk in.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf",
+        "https://vhd.heritagecouncil.vic.gov.au/places/70809",
+        "https://fbbg.org.au/uploads/images/pdfs/trees.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00157182",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 18 February 2011: girth 2.8 m, height 17.5 m. Trust 1982: about 50 years. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "blx_017",
+      "name": "The Split Carob of Buninyong",
+      "species": "Carob (Ceratonia siliqua)",
+      "age_estimate": "over a century",
+      "height_m": 7,
+      "location": {
+        "address": "Buninyong Botanic Gardens, Buninyong VIC",
+        "latitude": -37.652687,
+        "longitude": 143.887129,
+        "neighbourhood": "Buninyong"
+      },
+      "story": "This carob split apart at some point and simply went on growing, and it is full of new growth. It is only seven metres high and wider than it is tall. Carobs come from the Mediterranean, where the pods are ground into a powder that stands in for cocoa.",
+      "how_to_recognise": "You can recognise it by the old split in its short trunk. It is a low, wide evergreen, about seven metres high, under much taller trees.",
+      "access": "Free, in a public garden.",
+      "verified_sources": [
+        "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/",
+        "https://www.ballarat.vic.gov.au/sites/default/files/2020-10/Exceptional%20Tree%20Register%20Information.pdf"
+      ],
+      "official_register": {
+        "name": "Exceptional Tree Register, City of Ballarat",
+        "url": "https://data.ballarat.vic.gov.au/explore/dataset/exceptional-tree-register/"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "Exceptional Tree Register asset 00166827",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register only: height 7 m, spread 10 m, health excellent, structure poor, 100+ years. The crown cannot be told apart from its neighbours on the aerial image, so the pin is approximate. Aerial image of December 2024 looked at on 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

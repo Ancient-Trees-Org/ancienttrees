@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "brx_001",
+  "oldest_tree_id": "brx_001",
+  "city": "Burgas",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Burgas is a city about 79 kilometres east of Yambol. It lies between the Black Sea and three large lakes. The tree to walk to is the Ash of Burgas, an ash 5 metres round and 17 metres tall. The register gives no age for it. Bulgaria protects it as an ancient tree, under number 22. Its crown shows clearly on an aerial photograph of October 2024.",
+  "meta_description": "The Ash of Burgas: 5 metres round and 17 metres tall, old and worth the walk. In Burgas, Bulgaria.",
+  "question_meta": "The old tree of Burgas is the Ash of Burgas, 5 metres round and 17 metres tall.",
+  "question_answer": "The old tree of Burgas is the Ash of Burgas, an ash 5 metres round and 17 metres tall. Free, near the parking place and the picnic field.",
+  "question_context": "The Ash of Burgas is number 22 on the state register of ancient trees. The register gives its size but no age. Its size on that register is 5 metres round and 17 metres tall. On the aerial photograph of October 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order. Plane trees and oaks lead the list of the thickest.",
+  "faq": [
+    {
+      "q": "How old is the Ash of Burgas?",
+      "a": "The state register gives no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5 metres round and 17 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, near the parking place and the picnic field."
+    }
+  ],
+  "trees": [
+    {
+      "id": "brx_001",
+      "name": "The Ash of Burgas",
+      "species": "Ash (Fraxinus sp.)",
+      "age_estimate": "not recorded",
+      "girth_cm": 500,
+      "height_m": 17,
+      "location": {
+        "address": "Burgas, Bulgaria",
+        "latitude": 42.430163,
+        "longitude": 27.539083,
+        "neighbourhood": "Burgas"
+      },
+      "story": "South of Burgas a road runs through the woods to the sea, and beside a picnic place stands this ash, five metres round. The trunk divides low into a whole bundle of limbs, so it looks like several trees grown together.",
+      "how_to_recognise": "You can recognise it by the short trunk, five metres round, splitting low into many limbs. It stands beside the picnic place.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=22"
+      },
+      "access": "Free, near the parking place and the picnic field.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 22, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 22: put at no age years when protected, no age now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Fraxinus_in_Burgas_Q106523330_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nikola Tulechki",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fraxinus_in_Burgas_Q106523330_2.jpg",
+        "status": "approved",
+        "width": 3024,
+        "height": 4032,
+        "taken_month": 6
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=22",
+        "https://www.wikidata.org/wiki/Q106523330",
+        "https://commons.wikimedia.org/wiki/File:Fraxinus_in_Burgas_Q106523330_2.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "city": "Calasparra",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Calasparra lies on the river Segura in the north-west of Murcia, and is known for the rice it grows along the water. Its two great trees could hardly be more different. One is an enormous old olive that the town calls the olive of friendship, on open ground beside the sports fields. The other is a tall white poplar on the river, at the cave sanctuary of the Virgin of Hope.",
+  "meta_description": "The Olive of Friendship in Calasparra, Spain: 7.88 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Olive of Friendship in Calasparra, Spain: 7.88 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Calasparra is the Olive of Friendship, 7.88 metres round.",
+  "question_context": "Both trees are easy to reach, which is unusual for the great trees of this region. The olive of friendship stands in an open public space at the edge of the town, and footpaths run past it. The white poplar is a few kilometres away at the Santuario de la Esperanza. The church there is built into a cave above the river, and people come for the shade and the water as much as for the chapel. White poplars like wet feet and grow quickly, so a big one need not be very old. The olive is another matter. Olives grow slowly and often become hollow, which makes their age hard to read. We have not found a date for either tree. If you know the story behind the name of the olive, tell us. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Olive of Friendship?",
+      "a": "Free. In an open public space by the sports fields, off Avenida de Juan Carlos I. Footpaths pass a few metres away."
+    },
+    {
+      "q": "How big is the Olive of Friendship?",
+      "a": "The region's tree law of 2016 lists it at 7.88 metres round and 5 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "cjp_001",
+  "trees": [
+    {
+      "id": "cjp_001",
+      "name": "The Olive of Friendship",
+      "species": "Olive (Olea europaea)",
+      "story": "Calasparra calls it the Olivo de la Amistad, the olive of friendship. The trunk is 7.88 metres round, and the tree above it only five metres high. It stands on open ground beside the town's sports fields.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.88 metres round, on a tree only five metres high. It stands in the middle of the open space, with younger trees around the edge.",
+      "access": "Free. In an open public space by the sports fields, off Avenida de Juan Carlos I. Footpaths pass a few metres away.",
+      "location": {
+        "address": "Calasparra, Murcia, Spain",
+        "latitude": 38.232306,
+        "longitude": -1.70995,
+        "neighbourhood": "Calasparra"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 788,
+      "height_m": 5.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 133, \"Olivo de la Amistad\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cjp_002",
+      "name": "The White Poplar of the Santuario de la Esperanza",
+      "species": "White Poplar (Populus alba)",
+      "story": "Calasparra's sanctuary of the Virgin of Hope is built in a cave above the Segura. On the bank below it grows this white poplar, 25 metres tall and four metres round.",
+      "how_to_recognise": "You can recognise it by the pale bark and the leaves, white felt underneath. The trunk is about four metres round. It stands close to the buildings on the river side.",
+      "access": "Free. In the riverside grounds of the Santuario de la Esperanza, a few kilometres from Calasparra.",
+      "location": {
+        "address": "Calasparra, Murcia, Spain",
+        "latitude": 38.263434,
+        "longitude": -1.713343,
+        "neighbourhood": "Calasparra"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. The point lies in closed riverside wood, so the aerial photograph does not show which crown it is.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 402,
+      "height_m": 25.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 217, \"Santuario de la Esperanza\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}

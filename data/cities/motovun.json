@@ -1,0 +1,163 @@
+{
+  "city": "Motovun",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Motovun stands on a hill above the Mirna valley, in the truffle country of northern Istria. The old trees here are in the villages and woods below. Karojba has two protected stone pines on the main road, Livade a wide ash at the edge of the village. Near Vrnjak a forest track runs past a hollow oak that is said to be 500 years old, and at Tićan you can sit on stones under another.",
+  "meta_description": "Old trees around Motovun, Istria: the hollow oak of Vrnjak, the protected stone pines of Karojba, the ash of Livade and the oak of Tićan.",
+  "question_meta": "Old trees around Motovun, Istria: the hollow oak of Vrnjak, the protected stone pines of Karojba, the ash of Livade and the oak of Tićan.",
+  "question_answer": "The oldest tree near Motovun is by local tradition the hollow oak of Vrnjak, said to be about 500 years old. Its trunk is 5.1 metres round. Nobody has dated it.",
+  "question_context": "The four places lie apart from each other on both sides of the Mirna valley, so this is a drive or a long bicycle ride. The oak of Vrnjak is the one worth the walk: it stands in the wood, right on the track. The pines of Karojba and the ash of Livade are seen from the road. The sizes come from a survey by the Institute of Agriculture and Tourism in Poreč. In 2022 it asked people across Istria to report large and old trees, visited them, and measured each trunk one metre above the ground. The first list held 64 trees and was published in 2023; the online catalogue has since grown to 75. The ages in it are what local people told the biologists. No trunk was cored or dated, so read them as village tradition. Istrian villages often grew around one tree with a stone bench, where people met and settled things.",
+  "faq": [
+    {
+      "q": "Where are the protected pines of Karojba?",
+      "a": "On both sides of the main road through the village. They have been a natural monument since 1966."
+    },
+    {
+      "q": "Can you walk to the oak of Vrnjak?",
+      "a": "Yes. It stands beside a forest track near Vrnjak, between Grožnjan and Oprtalj."
+    }
+  ],
+  "hero_tree_id": "mvq_003",
+  "trees": [
+    {
+      "id": "mvq_001",
+      "name": "The Stone Pines of Karojba",
+      "species": "Stone Pine (Pinus pinea)",
+      "story": "Two stone pines, each four metres round, stand on either side of the main road through Karojba. Croatia protected the pines of the village as a natural monument in 1966. Local people give them 250 to 300 years.",
+      "how_to_recognise": "You can recognise them by the bare, plated trunks and the flat umbrella crowns 15 metres up. They stand about 30 metres apart, close to the main road.",
+      "access": "Beside the main road through Karojba, free to see at any time. One of the two stands against a garden.",
+      "location": {
+        "address": "Karojba, Croatia",
+        "latitude": 45.300564,
+        "longitude": 13.822448,
+        "neighbourhood": "Karojba"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef",
+        "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 250,
+      "age_max": 300,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 39, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "250 to 300 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 400,
+      "height_m": 15.0,
+      "official_register": {
+        "name": "Registar zaštićenih područja, Croatia: PINIJE U KAROJBI",
+        "url": "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      }
+    },
+    {
+      "id": "mvq_002",
+      "name": "The Ash of Livade",
+      "species": "European Ash (Fraxinus excelsior)",
+      "story": "Livade is known for its truffles. At the edge of the village stands an ash 4.1 metres round, with tractors parked in its shade. It is 15 metres tall, and its crown is 19 metres wide.",
+      "how_to_recognise": "You can recognise it by the wide crown, broader than it is high, over a dark trunk four metres round. It stands on the grass south of the road.",
+      "access": "On farm ground beside the road in Livade. Look at it from the road.",
+      "location": {
+        "address": "Livade, Croatia",
+        "latitude": 45.354806,
+        "longitude": 13.826401,
+        "neighbourhood": "Livade"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 13 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 40, health: excellent).",
+      "girth_cm": 410,
+      "height_m": 15.0
+    },
+    {
+      "id": "mvq_003",
+      "name": "The Hollow Oak of Vrnjak",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "A track through the wood near Vrnjak runs straight past an oak that the other trees seem to have made room for. It is 5.1 metres round, with a hollow at its foot and limbs that reach out over the path. Local people say it is about 500 years old.",
+      "how_to_recognise": "You can recognise it by the dark hollow at the foot of the trunk and the long, low limbs. It stands right beside the forest track, with thin young trees all round it.",
+      "access": "On a forest track near Vrnjak, between Grožnjan and Oprtalj. Free, always open.",
+      "location": {
+        "address": "Vrnjak, Grožnjan, Croatia",
+        "latitude": 45.434889,
+        "longitude": 13.761778,
+        "neighbourhood": "Vrnjak, Grožnjan"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 500,
+      "age_max": 500,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 15, health: good). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "about 500 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 510,
+      "height_m": 18.0
+    },
+    {
+      "id": "mvq_004",
+      "name": "The Oak of Tićan",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "Stones have been set out as seats under the oak of Tićan. The tree is 4.9 metres round and 20 metres tall, and its crown shades a circle of about 27 metres. Local people say it is more than 160 years old. No one has measured its age.",
+      "how_to_recognise": "You can recognise it by the mossy trunk, almost five metres round, in a grassy clearing with stones to sit on. It stands beside the track just south of the main road.",
+      "access": "In a clearing beside a track, about 30 metres from the main road at Tićan. Free, always open.",
+      "location": {
+        "address": "Tićan, Croatia",
+        "latitude": 45.284861,
+        "longitude": 13.747723,
+        "neighbourhood": "Tićan"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The catalogue's own GPS point, moved 6 m to the crown on the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full",
+        "https://storymaps.arcgis.com/stories/53dc271252ad47db88bbab4433f060ef"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 160,
+      "age_max": null,
+      "verify_notes": "Alive: measured in autumn 2022 by the Institute of Agriculture and Tourism, still in its catalogue in May 2026 (number 60, health: excellent). The age is oral tradition written down by the catalogue, not a measurement.",
+      "age_estimate": "more than 160 years by local tradition",
+      "age_basis": "source",
+      "girth_cm": 490,
+      "height_m": 20.0
+    }
+  ],
+  "oldest_tree_id": "mvq_003"
+}
