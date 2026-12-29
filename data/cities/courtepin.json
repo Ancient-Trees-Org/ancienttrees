@@ -1,0 +1,99 @@
+{
+  "city": "Courtepin",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Courtepin lies between Fribourg and Murten and takes in the villages of Wallenried and Barberêche. Each has a tree worth the detour. Behind the château of Wallenried stands Obélix, an oak about 6.3 metres round and one of the thickest trees on the canton's list. Beside the church of Barberêche, above the Schiffenen lake, grows a horse chestnut 32 metres high whose age set off a small investigation.",
+  "meta_description": "Obélix, an oak 6.3 metres round at Wallenried, and the great horse chestnut of Barberêche, both in Courtepin.",
+  "question_meta": "Obélix, an oak 6.3 metres round at Wallenried, and the great horse chestnut of Barberêche, both in Courtepin.",
+  "question_answer": "The tree to see in Courtepin is Obélix, an oak about 6.3 metres round in the meadow behind the château of Wallenried. The horse chestnut at Barberêche church is 32 metres high.",
+  "question_context": "Obélix shares its meadow with oaks, maples, ashes and chestnuts. The path through the Pré du Château gives the best view without walking on farmland. Barberêche is a few kilometres to the south-east, and the horse chestnut there stands between the presbytery and the cemetery.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How big is Obélix?",
+      "a": "About 6.3 metres round and 30 metres high."
+    },
+    {
+      "q": "Can you walk up to Obélix?",
+      "a": "It stands in farmland. The path through the meadow passes about 75 metres away."
+    }
+  ],
+  "hero_tree_id": "cou_001",
+  "oldest_tree_id": "cou_002",
+  "trees": [
+    {
+      "id": "cou_001",
+      "name": "Obélix, the Oak of Wallenried",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 630,
+      "height_m": 30,
+      "location": {
+        "address": "Pré du Château, 1784 Wallenried, Switzerland",
+        "latitude": 46.874498,
+        "longitude": 7.118685,
+        "neighbourhood": "Wallenried"
+      },
+      "story": "Obélix is about 6.3 metres round and one of the thickest trees the canton of Fribourg has listed. The oak stands in the big meadow behind the château of Wallenried, leaning against the hill, with other oaks, maples, ashes and chestnuts around it. It is 30 metres high and its bark is deeply cracked.",
+      "how_to_recognise": "You can recognise it by the trunk, about two metres across, the thickest in the meadow. It stands on the upper side of the Pré du Château, near the edge of the ploughed field.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/obelix_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/obelix_FICHE_FR.pdf"
+      },
+      "access": "Seen from the path through the Pré du Château, about 75 metres away. The meadow around the tree is farmland, so stay on the path when the grass is high.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 1. Diameter 200 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point lies in the open 26 m east of the nearest crown; the pin is moved to that crown, present on the aerials of 2017 and 2023, and stays approximate. An older sheet calls it a sessile oak, the 2020 one and the register say Quercus robur.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cou_002",
+      "name": "The Horse Chestnut of Saint-Maurice",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "over 150 years",
+      "age_min": 150,
+      "age_basis": "source",
+      "girth_cm": 425,
+      "height_m": 32,
+      "location": {
+        "address": "Church of Saint-Maurice, 1783 Barberêche, Courtepin, Switzerland",
+        "latitude": 46.856869,
+        "longitude": 7.161016,
+        "neighbourhood": "Barberêche"
+      },
+      "story": "One admirer of this horse chestnut told the canton of Fribourg it had to date from the sixteenth century. The foresters doubted it, so the admirer went and investigated, and came back with a smaller number. It is over 150 years old. It is 32 metres high, stands between the presbytery and the cemetery of the church of Barberêche, and is about 4.2 metres round.",
+      "how_to_recognise": "You can recognise it by its place between the old presbytery and the churchyard wall. It is the broad crown closest to the church, and in May it carries upright white flower candles.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saint_maurice_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saint_maurice_FICHE_FR.pdf"
+      },
+      "access": "Free. Beside the church and its cemetery, reached by the village lane.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 49. Diameter 135 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The proposer's name is on the sheet and is not copied. May flowering is the species' normal habit.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1325,7 +1325,7 @@
    "place": "Fribourg",
    "country": "Switzerland",
    "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 60 spectacular forest trees, open use, exact points, a fact sheet each (not opened)."
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 60 spectacular forest trees, open use, exact points, a fact sheet each. IMPORTED 2026-12-29 as fribourg-arbres-spectaculaires.json (no dots). 30 picked and published app first in 18 places. Five look dead or doubtful on the 2023 aerial. Left over with reasons: data/leads/_fribourg-register.json."
   },
   {
    "place": "Noumea",
