@@ -26590,9 +26590,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole tree from the sand of a building site: a thick, twisted, deeply furrowed trunk on flaring roots, a ribbon tied round it, a broad crown of fine leaves on long hanging branches, site hoardings and plastic barriers behind, low sun, daylight, colour. Live as dubai/dxb_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "dubai/dxb_001"
   }
  ]
 }

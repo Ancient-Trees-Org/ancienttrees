@@ -280,6 +280,31 @@
    "agreed": null
   },
   {
+   "id": "lead:0941ca76-14bb-43d8-ac20-889dccb1e087",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Dubai",
+   "city": null,
+   "species": null,
+   "photo": "p_84f03edc300cfd4dd24e38eb/0941CA76-14BB-43D8-AC20-889DCCB1E087.jpg",
+   "reader_note": "An old tree, left all alone surrounded by construction work around Souk Madinat",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as dubai/dxb_001: the whole old tree alone in a building site in Umm Suqeim 3, thick twisted trunk and long hanging branches, the photograph's own GPS fix; species left open (ghaf or pepper tree), the page asks. Same sighting as tip-2687, which waited for this photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
