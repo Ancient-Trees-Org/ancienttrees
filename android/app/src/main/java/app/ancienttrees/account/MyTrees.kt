@@ -258,13 +258,15 @@ class MyTrees(private val account: Account) {
         if (girthCm != null) body.put("girth_cm", if (girthCm > 0) girthCm else JSONObject.NULL)
         if (note != null) body.put("note", note)
         if (at != null) body.put("lat", at.first).put("lng", at.second)
-        val ok = Supa.send(
+        suspend fun patch() = Supa.send(
             "/rest/v1/sightings?user_id=eq.${s.userId}&id=eq.${enc(was.id)}",
             method = "PATCH",
             token = s.accessToken,
             body = body.toString(),
             prefer = "return=minimal",
         ).ok
+        // Words longer than the table takes: cut to size rather than refused (Collector.fit).
+        val ok = patch() || (Collector.fit(body) && patch())
         if (!ok) replace(was)
         return ok
     }
