@@ -12,6 +12,20 @@
 - My first push of the claim dropped Norway's claim from data/in-flight.json for a minute or so; put back in the next commit.
 - South Korea is closed again in findable.py. No press work, no mails. It cost about 350k tokens, over the 300k planned.
 
+## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
+
+- Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.
+- Checked with the sender's own gate: each list goes on its day, no address was mailed before, no dead link.
+- Taiwan was to have five to eight: the other English titles publish no editorial address, or refused our fetch.
+
+## 2026-12-29 session: which tree registers really need permission
+
+- **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
+- **Four are free after all**, so nobody is asked: Murcia (about 330 trees, printed in the law itself), Haut-Rhin (137, French law lets anyone use what a public body publishes; facts only, never its photographs), Recife (54) and Istria (64).
+- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **No mail has gone out.** One short mail each, signed Ancient Trees, is written and checked; the app's own safety check did not let the session mark them as approved by Hidde, so they wait for his yes.
+- Not read: Quito's own sites and Peru's open data portal, which refuse us.
+- Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
+
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
