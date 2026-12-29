@@ -35,6 +35,19 @@ final class FeedPostsTests: XCTestCase {
         XCTAssertEqual(try posts().count, 3)
     }
 
+    /// The grid takes the 400 pixel copy, one by one the full one; a picture
+    /// outside the feed bucket has no copy (2026-12-29).
+    func testAGridTileTakesTheSmallCopy() throws {
+        let host = "https://x/storage/v1/object/public/"
+        func tile(_ path: String) throws -> [URL?] {
+            let json = page.replacingOccurrences(of: "https://x/feed/a.jpg", with: host + path)
+            let p = try JSONDecoder().decode([FeedPosts.Post].self, from: Data(json.utf8))[0]
+            return [p.tilePhoto, p.photo]
+        }
+        XCTAssertEqual(try tile("feed/a-x1.jpg"), [URL(string: host + "feed/s/a-x1.jpg"), URL(string: host + "feed/a-x1.jpg")])
+        XCTAssertEqual(try tile("shared-sightings/u/b.jpg"), Array(repeating: URL(string: host + "shared-sightings/u/b.jpg"), count: 2))
+    }
+
     func testACheckedPhotoKeepsEverything() throws {
         let p = try posts()[0]
         XCTAssertTrue(p.isChecked)

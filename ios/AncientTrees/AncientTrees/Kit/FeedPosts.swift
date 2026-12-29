@@ -60,6 +60,16 @@ public enum FeedPosts {
         }
 
         var photo: URL? { photo_url.flatMap(URL.init(string:)) }
+
+        /// The 400 pixel copy for a tile of the grid, a quarter of the bytes
+        /// (Hidde, 2026-12-29: "Pas beide apps aan"; the website's nfvImg).
+        /// scripts/feed_publish.py writes it beside every picture in the feed
+        /// bucket. A post not checked yet has none and keeps its own file.
+        var tilePhoto: URL? {
+            guard let u = photo_url, let r = u.range(of: "/object/public/feed/"),
+                  !u[r.upperBound...].contains("/") else { return photo }
+            return URL(string: u.replacingCharacters(in: r, with: "/object/public/feed/s/"))
+        }
     }
 
     enum Filter: String, CaseIterable {
