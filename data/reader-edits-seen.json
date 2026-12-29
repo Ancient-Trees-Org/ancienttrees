@@ -3367,6 +3367,24 @@
     "species": "Moreton Bay Fig"
    }
   },
+  "60542ea3-c5d1-4da5-9f5b-e8ddc57533ee": {
+   "seen_at": "2026-12-29T08:19:05",
+   "tree": "bangkok/bkk_007",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 13.733833,
+    "lng": 100.511939,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Fig in Bangkok",
+    "note": "f3bcc301ce8bd534",
+    "species": "Fig"
+   }
+  },
   "60878254-21f7-4e0d-8d06-91700db3e06a": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "orroroo/orr_001",
@@ -4223,6 +4241,22 @@
     "name": "Scots Pine in Etoy",
     "note": null,
     "species": "Scots Pine"
+   }
+  },
+  "7a17a89b-e521-4330-bae3-e02112f6c2c2": {
+   "seen_at": "2026-12-29T08:19:05",
+   "tree": "castelo-branco/ccb_001",
+   "values": {
+    "age": null,
+    "girth_cm": 250,
+    "lat": 39.81659,
+    "lng": -7.465374,
+    "months": [
+     12
+    ],
+    "name": "Pedunculate Oak",
+    "note": null,
+    "species": "Pedunculate Oak"
    }
   },
   "7ad87823-c204-4e6c-884d-1d6aa1031888": {
