@@ -1,0 +1,68 @@
+{
+  "city": "Dýrafjörður",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Dýrafjörður is a fjord in the Westfjords of Iceland. On its north side, at Núpur, lies Skrúður, a walled garden a priest laid out to teach his pupils. It opened in 1909, and a larch from about that time still grows in it, with a twist in its trunk that it owes to goats. It was Iceland's Tree of the Year in 1996.",
+  "meta_description": "The larch of Skrúður, a walled garden in the Westfjords of Iceland, was planted about 1909. Goats ate its top and the trunk still shows it.",
+  "hero_tree_id": "dyr_001",
+  "oldest_tree_id": "dyr_001",
+  "question_meta": "The most remarkable tree in Dýrafjörður is the larch of Skrúður, planted about 1909 in a priest's teaching garden.",
+  "question_answer": "The most remarkable old tree in Dýrafjörður is the European larch in the garden of Skrúður at Núpur, planted between about 1908 and 1910.",
+  "question_context": "Sigtryggur Guðlaugsson, a priest, started work on the garden about 1905, and the first trees went in during 1908. It was opened on 7 August 1909 as a teaching garden for the school at Núpur, whose pupils planted trees in it.\n\nThe larch is dated from his diary and from later measurements. It most likely grew from seed sown in Akureyri between 1900 and 1905 and was planted out between 1908 and 1910. In 1916 the larch in the garden was 1.55 metres high. The tree was 8 metres in 1966, 9.55 in 1985 and 10.55 in 1995, when the trunk was two metres round.\n\nThe garden later ran down. In 1992 a group of people began to restore it on their own account, and in 1996 they handed it back. The town of Ísafjörður has cared for it since. In 2013 it won the International Carlo Scarpa Prize for Gardens, and in October 2023 the minister protected its layout and plants, with the walls, the gate and the fountain. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "How old is the larch at Skrúður?",
+      "a": "It was probably planted between 1908 and 1910."
+    },
+    {
+      "q": "Where is Skrúður?",
+      "a": "At Núpur, beside road 624 on the north side of Dýrafjörður in the Westfjords."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dyr_001",
+      "name": "The Larch of Skrúður",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "about 118 years",
+      "age_min": 116,
+      "age_max": 126,
+      "girth_cm": 200,
+      "height_m": 10.55,
+      "location": {
+        "address": "Skrúður garden, Núpur, Dýrafjörður",
+        "latitude": 65.92885,
+        "longitude": -23.5731,
+        "neighbourhood": "Núpur"
+      },
+      "story": "Goats got into the garden when this larch was young and ate the top out of it. A lower branch took over, and the trunk has had a twist in it ever since. The garden is Skrúður, laid out by the priest Sigtryggur Guðlaugsson to teach the pupils of his school at Núpur how to grow things, and opened in 1909. He sheltered his trees through the winter storms, and the larch was probably planted between 1908 and 1910. By 1995 it was 10.55 metres high and two metres round. It was Iceland's Tree of the Year in 1996.",
+      "how_to_recognise": "You can recognise it by the twist in the trunk, about two metres round, where a side branch took over from the lost top. It stands in the walled garden of Skrúður.",
+      "verified_sources": [
+        "https://www.skog.is/1996-european-larch/",
+        "https://www.skog.is/wp-content/uploads/2019/02/ta1996.pdf",
+        "https://www.westfjords.is/en/place/skrudur"
+      ],
+      "access": "In the walled garden of Skrúður, beside road 624 on the north side of Dýrafjörður. No opening hours are published.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "site",
+        "ref": "the walled garden of Skrúður, Esri World Imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "8 m in 1966, 9.55 m in 1985, 10.55 m and 2 m round at 1 m in 1995. Garden protected by the minister in October 2023. Alive in the photograph of 1 July 2020. Pin approximate, set inside the walled garden as seen on Esri World Imagery; the association's map view centres just outside the wall.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Evropulerki.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Berserkur, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Evropulerki.jpg",
+        "status": "approved",
+        "width": 3024,
+        "height": 4032,
+        "taken_month": 7,
+        "taken_month_basis": "the file page date, 2020-07-01",
+        "season_seen": "green"
+      }
+    }
+  ]
+}

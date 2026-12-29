@@ -17713,6 +17713,14 @@
       "tokens": 0,
       "trees": 9,
       "note": "no agent: city register with a point per tree joined to OSM paths by the session"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "Iceland",
+      "tokens": 230000,
+      "trees": 13,
+      "note": "one session did the finding, verifying and writing; no agents. Estimate, not metered."
     }
   ]
 }
