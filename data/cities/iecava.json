@@ -1,0 +1,60 @@
+{
+  "city": "Iecava",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Iecava is a small town on the road from Riga to Bauska. Beside one of its streets stands an oak with two names, the French General's Oak and the Centre Oak. It is more than six metres round. You can touch its bark from the pavement. The old manor park of the town, laid out in the English style, is a short walk away and has more large trees.",
+  "meta_description": "The French General's Oak, beside a street in Iecava.",
+  "question_meta": "The French General's Oak, beside a street in Iecava.",
+  "question_answer": "The French General's Oak stands beside Edvarta Virzas iela and is more than six metres round.",
+  "question_context": "The first name is the one in the national register. The second comes from a council decision of 2016. We found no source that says which general is meant. The old manor park of Iecava, with more large trees, is a short walk away. In figures, the French General's Oak measures 6.12 metres round and 24 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "Who was the French general?",
+      "a": "The register gives only the name of the tree. We found no source that says which general is meant."
+    }
+  ],
+  "hero_tree_id": "iec_001",
+  "trees": [
+    {
+      "id": "iec_001",
+      "name": "The French General's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 612,
+      "height_m": 24,
+      "location": {
+        "address": "Edvarta Virzas iela, Iecava, Latvia",
+        "latitude": 56.598592,
+        "longitude": 24.195117,
+        "neighbourhood": "Edvarta Virzas iela"
+      },
+      "story": "Latvia's register calls this the French General's Oak. In 2016 the town council of Iecava gave it a plainer name, the Centre Oak. It stands right by the street, 24 metres tall and more than six metres round.",
+      "how_to_recognise": "You can recognise it by its huge trunk beside the pavement. It stands along Edvarta Virzas iela.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 119326)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 119326",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside the pavement of Edvarta Virzas iela.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 119326, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-08-27. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "city": "Dundaga",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Dundaga is a village in the forests of northern Courland, with a castle in the middle. In the village stands the Money Oak. Out in the fields and woods grow an oak more than nine metres round and a lime of almost seven metres. Two of the three take a drive and a short walk, and the third stands beside a village footpath.",
+  "meta_description": "Three giants around Dundaga in Latvia, among them an oak 9.6 metres round.",
+  "question_meta": "Three giants around Dundaga in Latvia, among them an oak 9.6 metres round.",
+  "question_answer": "The Rīgzemji Oak, north of Dundaga, was the third thickest oak in Latvia in 2022.",
+  "question_context": "The Money Oak is a short walk through the village. The Rīgzemji Oak stands in the fields near the edge of the Slītere forest, and the lime grows in the woods to the south. In figures, the Rīgzemji Oak measures 9.64 metres round. The Grīvas Lime measures 6.90 metres round and 22 metres tall. The Money Oak of Dundaga measures 5.46 metres round and 21 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+    {
+      "q": "Can I walk to a great tree in Dundaga itself?",
+      "a": "Yes. The Money Oak stands beside a footpath in the village."
+    }
+  ],
+  "hero_tree_id": "dug_001",
+  "trees": [
+    {
+      "id": "dug_001",
+      "name": "The Rīgzemji Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 964,
+      "location": {
+        "address": "Rīgzemji, Dundaga parish, Latvia",
+        "latitude": 57.622735,
+        "longitude": 22.386772,
+        "neighbourhood": "Rīgzemji"
+      },
+      "story": "Lightning has scarred this oak and its top is gone, but it is still 9.6 metres round. In 2022 it was the third thickest oak in Latvia. A narrow slit in the trunk shows how hollow it is inside.",
+      "how_to_recognise": "You can recognise it by the huge trunk that widens at the foot and the narrow slit into the hollow. It stands in long grass near the Rīgzemji farm.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 105953)",
+        "https://www.wondermondo.com/10-largest-oaks-in-latvia/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 105953",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, about 15 metres from a farm track north of Dundaga.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 105953, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-18. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://www.wondermondo.com/wp-content/uploads/2022/12/Rigzemji-Oak2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gatis Pāvils, Wondermondo",
+        "attribution_url": "https://www.wondermondo.com/rigzemju-oak/",
+        "status": "approved",
+        "width": 1200,
+        "height": 800
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "dug_002",
+      "name": "The Grīvas Lime",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 690,
+      "height_m": 22,
+      "location": {
+        "address": "Forest south of Dundaga, Dundaga parish, Latvia",
+        "latitude": 57.492534,
+        "longitude": 22.404832,
+        "neighbourhood": "Forest south of Dundaga"
+      },
+      "story": "Deep in the woods south of Dundaga stands a lime almost seven metres round and 22 metres tall. It is one of the thickest limes on Latvia's register of protected trees.",
+      "how_to_recognise": "You can recognise it by its very broad trunk among much thinner forest trees. It stands about 20 metres from a forest track.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34996)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34996",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on foot along a forest track south of Dundaga.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 34996, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-18. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "dug_003",
+      "name": "The Money Oak of Dundaga",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 546,
+      "height_m": 21,
+      "location": {
+        "address": "Dundaga village, Latvia",
+        "latitude": 57.506382,
+        "longitude": 22.361583,
+        "neighbourhood": "Dundaga village"
+      },
+      "story": "People in Dundaga call this the Money Oak, Naudas ozols. It grows in the middle of the village, 21 metres tall and almost five and a half metres round.",
+      "how_to_recognise": "You can recognise it by its thick single trunk beside a village street. It stands a few steps from a footpath in Dundaga.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1364304)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1364304",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside a footpath in the village.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1364304, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-18. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

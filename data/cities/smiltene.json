@@ -1,0 +1,270 @@
+{
+  "city": "Smiltene",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Smiltene is a town of great pines. One divides into three trunks, and a white pine from North America grows by the old manor. In the villages around it stand the oak with the widest crown in the Baltic states, an old sacrifice oak, the Fairytale Oak of Blome and a goat willow of rare size. Six great trees lie within one day's drive.",
+  "meta_description": "The widest oak in the Baltic states and a three-pronged pine around Smiltene.",
+  "question_meta": "The widest oak in the Baltic states and a three-pronged pine around Smiltene.",
+  "question_answer": "The Mēri Oak, near Smiltene, has the widest crown of any tree in the Baltic states.",
+  "question_context": "The two pines are in the town. Blome lies to the west, Bilska and Mēri to the east and north-east, and Drusti to the south, so a day by car takes in all six. In figures, the Three-Pronged Pine of Smiltene measures 4.74 metres round. The White Pine of Kalnamuiža measures 3.45 metres round and 15 metres tall. The Mēri Oak measures 5.88 metres round and 28 metres tall. The Sacrifice Oak of Kalnaegļi measures 5.72 metres round and 17 metres tall. The Fairytale Oak of Blome measures 5.56 metres round and 12 metres tall. The Goat Willow of Žīdakalns measures 5.44 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "How wide is the crown of the Mēri Oak?",
+      "a": "It measured 39 by 33.6 metres in June 2024."
+    }
+  ],
+  "hero_tree_id": "smt_001",
+  "trees": [
+    {
+      "id": "smt_001",
+      "name": "The Three-Pronged Pine of Smiltene",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 474,
+      "location": {
+        "address": "Meža iela, Smiltene, Latvia",
+        "latitude": 57.424794,
+        "longitude": 25.925252,
+        "neighbourhood": "Meža iela"
+      },
+      "story": "A few metres above the ground this pine divides into three trunks of nearly the same size. Below the fork it is 4.7 metres round. More than twenty other protected pines grow in the park nearby.",
+      "how_to_recognise": "You can recognise it by the three equal stems that rise from one trunk. It stands near Meža iela in Smiltene.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32540)",
+        "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32540",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on paths about 20 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 32540, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "smt_002",
+      "name": "The White Pine of Kalnamuiža",
+      "species": "Eastern White Pine (Pinus strobus)",
+      "age_estimate": "not documented",
+      "girth_cm": 345,
+      "height_m": 15,
+      "location": {
+        "address": "Kalnamuiža, Smiltene, Latvia",
+        "latitude": 57.428353,
+        "longitude": 25.908991,
+        "neighbourhood": "Kalnamuiža"
+      },
+      "story": "The branches of this North American pine begin almost at the ground, and its needles are long and soft. It grows in the park of Smiltene manor, next to the old stables, which are now a restaurant.",
+      "how_to_recognise": "You can recognise it by its low branches and long thin needles in bunches of five. It stands beside the restaurant and hotel at Kalnamuiža.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32926)",
+        "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32926",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, between the footpaths of the manor park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 32926, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "smt_003",
+      "name": "The Mēri Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 588,
+      "height_m": 28,
+      "location": {
+        "address": "Mēri, Bilska parish, Smiltene, Latvia",
+        "latitude": 57.444861,
+        "longitude": 26.093773,
+        "neighbourhood": "Mēri"
+      },
+      "story": "No tree in the Baltic states has a wider crown, 39 by 33.6 metres when it was measured in June 2024. Legend says a couple survived the plague by climbing into an oak here. In 2025 it came eighth in the European Tree of the Year.",
+      "how_to_recognise": "You can recognise it by its enormous low crown, wider than the tree is tall. It stands by the old manor of Mēri.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32404)",
+        "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/25.06.2024-koku-specialisti-smiltenes-puse-parmera-baltija-kuplako-dizozolu.a558374/",
+        "https://jauns.lv/raksts/maja-un-darzs/734702-nobalso-par-savu-latvijas-koku-kurs-piedalisies-eirovizijas-finala-par-gada-dizaka-koka-statusu"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32404",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, in the open grounds by the manor.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 32404, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-09. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "smt_004",
+      "name": "The Sacrifice Oak of Kalnaegļi",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 300 years, by estimate",
+      "age_basis": "Sources: https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/",
+      "girth_cm": 572,
+      "height_m": 17,
+      "location": {
+        "address": "Kalnaegļi, Bilska parish, Smiltene, Latvia",
+        "latitude": 57.475902,
+        "longitude": 26.032933,
+        "neighbourhood": "Kalnaegļi"
+      },
+      "story": "Legend says people called this oak the Old Father, brought it flowers and read the coming weather from it. An offering stone lies beside the trunk. The tree is thought to be about 300 years old and is 5.7 metres round.",
+      "how_to_recognise": "You can recognise it by the stone beside its trunk. It stands about 40 metres from a country track near Bilska.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 388124)",
+        "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 388124",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the country track, about 40 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 388124, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2019-06-01. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "smt_005",
+      "name": "The Fairytale Oak of Blome",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 556,
+      "height_m": 12,
+      "location": {
+        "address": "Road V232, Blome parish, Smiltene, Latvia",
+        "latitude": 57.435951,
+        "longitude": 25.756489,
+        "neighbourhood": "Road V232"
+      },
+      "story": "When the road was built, the chairman of the collective farm forbade anyone to cut this oak down. People said its five branches stood for the five small farms that had joined into his. The story is local legend, but the oak is still there, right by the road.",
+      "how_to_recognise": "You can recognise it by its five great branches from one short trunk. It stands four metres from the road, about a kilometre from Blome.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 243087)",
+        "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 243087",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside the road V232.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 243087, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown seen on the current Esri aerial photograph, date not read. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "smt_006",
+      "name": "The Goat Willow of Žīdakalns",
+      "species": "Goat Willow (Salix caprea)",
+      "age_estimate": "not documented",
+      "girth_cm": 544,
+      "location": {
+        "address": "Mīlakšas, Drusti parish, Smiltene, Latvia",
+        "latitude": 57.25108,
+        "longitude": 25.943334,
+        "neighbourhood": "Mīlakšas"
+      },
+      "story": "Goat willows are mostly shrubs or slender trees. This one is almost five and a half metres round and stands three metres from the road, near the village of Drusti.",
+      "how_to_recognise": "You can recognise it by its thick, split trunk and oval leaves. In early spring it is full of soft catkins. It stands beside the road near Drusti.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 349382)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 349382",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside the road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 349382, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
