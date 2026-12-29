@@ -111,10 +111,15 @@
       "location_precision": "approximate",
       "verify_notes": "One trunk to 3 m then three limbs; many sprouts and hanging 'breasts' (chichi), common in Japan but rare in Korea. Legend: monk Bojo (Jinul) rebuilt the temple in 1175 and planted his ginkgo walking staff. A visitor at the end of October 2025 found the leaves still greenish. Pin: register and Korean Wikipedia about 68 m apart.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/chg_002-the-jeokcheonsa-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704020000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631797.jpg",
+        "status": "approved",
+        "width": 556,
+        "height": 800,
+        "season_seen": "green"
       },
       "curation_status": "flagged"
     }

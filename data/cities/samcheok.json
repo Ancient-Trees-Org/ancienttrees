@@ -56,12 +56,30 @@
       "location_precision": "approximate",
       "verify_notes": "Alive: Dogye Yeongdeung festival held in the plaza by the tree on 2 April 2026 (Newspim); Samcheok city blog 2026-11-03 visit, autumn colour, fence, park with a schoolbag-shaped shelter, schools opposite. Girth conflicts: register 10.7 m, city 9.3 m (height 24.5 m), encyclopedia about 7.5 m (height 20 m), ko.wikipedia 9.1 m. Damaged by fire 1986 and typhoon 1987 (lost a big limb). Village guardian (seonang) tree, rite on 15th day of 2nd lunar month; scholars are said to have taken refuge here; people still pray before school entrance exams. Legend: when people tried to replace it as guardian tree because it stood in a school yard, it answered with thunder and lightning. Pin: register only; ko.wikipedia point is about 380 m away and looks rounded/wrong.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/smk_001-the-dogye-ri-long-leaved-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021012609164802.JPG",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "turning"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/smk_001-the-dogye-ri-long-leaved-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021012609164901.JPG",
+          "status": "approved",
+          "width": 1600,
+          "height": 1068,
+          "season_seen": "turning"
+        }
+      ]
     }
   ]
 }

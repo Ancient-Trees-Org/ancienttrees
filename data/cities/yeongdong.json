@@ -68,10 +68,15 @@
       "location_precision": "approximate",
       "verify_notes": "Alive: Newsis 2026-11-11, turned yellow again, crowds on weekdays too. One westward branch touches the ground, has rooted and grows like a separate tree. Newsis: ages given as 900 to 1,000, said to have been planted when the temple was founded. Legend: it cries loudly when the country is in crisis. A writers' group hangs poems about it along the Cheontaesan trail each autumn. Pin: OSM tree node (named Yeongguksa ginkgo) used, Korean Wikipedia point about 35 m from it; the register coordinate (36.158659,127.611396) is about 96 m away, so approximate.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/ydn_001-the-yeongguksa-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363302230000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630339.jpg",
+        "status": "approved",
+        "width": 541,
+        "height": 800,
+        "season_seen": "bare"
       },
       "curation_status": "flagged"
     }

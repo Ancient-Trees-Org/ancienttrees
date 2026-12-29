@@ -56,12 +56,29 @@
       "location_precision": "confirmed",
       "verify_notes": "Alive: blog visit posted 2026-07-23 describes it standing and very large. Register: one of the largest zelkovas known (10.1 m girth, 22.8 m). Jangseong county figures (quoted by blog) 28 m and 10.5 m, spread 31 by 33 m. Known as the General Tree. Tradition: planted by Kim Chung-nam in memory of his elder brother Kim Chung-ro who died in the Imjin War. Village rite kept into the 1990s; an 84 year old villager told the local paper in 2021 they can no longer hold it, too few men. A 2016 Yonhap headline reported a claim it was dying (not fetched); the 2026 visit reports it alive. OSM tree node 26 m from register point. Age from local paper (400+).",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/jgs_001-the-danjeon-ri-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604780000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631301.jpg",
+        "status": "approved",
+        "width": 1280,
+        "height": 960,
+        "season_seen": "turning"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/jgs_001-the-danjeon-ri-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604780000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631300.jpg",
+          "status": "approved",
+          "width": 1280,
+          "height": 960
+        }
+      ]
     }
   ]
 }
