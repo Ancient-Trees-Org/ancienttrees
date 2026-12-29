@@ -1,0 +1,100 @@
+{
+  "city": "Jelgava",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Jelgava lies in the flat, fertile south of Latvia. A great ash stands at the memorial museum of the painter Ģederts Eliass in Platone, and a crack willow of more than six metres round grows near Līvbērze. The land here is open and flat, so large trees show from far away. One belongs to a museum, the other to a country road.",
+  "meta_description": "The painter's ash in Platone and a giant willow at Līvbērze, near Jelgava.",
+  "question_meta": "The painter's ash in Platone and a giant willow at Līvbērze, near Jelgava.",
+  "question_answer": "The ash of the painter Ģederts Eliass is five and a half metres round.",
+  "question_context": "Platone lies south of Jelgava and Līvbērze to the north-west. The ash is on the grounds of a museum, so look up its opening hours first. In figures, Ģederts Eliass's Ash measures 5.53 metres round. The Willow of Līvbērze measures 6.23 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Can I visit the ash of Ģederts Eliass?",
+      "a": "Yes, it stands beside a path on the grounds of his memorial museum in Platone."
+    }
+  ],
+  "hero_tree_id": "jlg_001",
+  "trees": [
+    {
+      "id": "jlg_001",
+      "name": "Ģederts Eliass's Ash",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 553,
+      "location": {
+        "address": "Platone parish, Jelgava, Latvia",
+        "latitude": 56.502978,
+        "longitude": 23.674138,
+        "neighbourhood": "Platone parish"
+      },
+      "story": "This great ash is named after the painter Ģederts Eliass. It stands at the farm south of Jelgava that is now his memorial museum. The trunk is five and a half metres round.",
+      "how_to_recognise": "You can recognise it by its thick, ridged trunk beside the path. It stands on the grounds of the painter's museum in Platone.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 300697)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 300697",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "On the museum grounds, beside a footpath. Go when the museum is open.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 300697, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-21. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "jlg_002",
+      "name": "The Willow of Līvbērze",
+      "species": "Crack Willow (Salix fragilis)",
+      "age_estimate": "not documented",
+      "girth_cm": 623,
+      "location": {
+        "address": "Līvbērze parish, Jelgava, Latvia",
+        "latitude": 56.695111,
+        "longitude": 23.482925,
+        "neighbourhood": "Līvbērze parish"
+      },
+      "story": "A crack willow more than six metres round, in the flat farmland north-west of Jelgava. Its name comes from the twigs, which snap off cleanly at the base.",
+      "how_to_recognise": "You can recognise it by its broad, deeply cracked trunk and long narrow leaves. It stands about 20 metres from the country road near Līvbērze.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 450174)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 450174",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the country road, about 20 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 450174, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
