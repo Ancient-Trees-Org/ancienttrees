@@ -7791,6 +7791,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288.jpg": {
+   "base": "hkg_023-the-banyan-of-pak-tai-temple-906aa288",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x1.jpg": {
+   "base": "hkg_023-the-banyan-of-pak-tai-temple-906aa288-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x2.jpg": {
+   "base": "hkg_023-the-banyan-of-pak-tai-temple-906aa288-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/hoo_014-twisted-tree-of-the-noorderplantsoen.jpg": {
    "base": "hoo_014-twisted-tree-of-the-noorderplantsoen",
    "widths": [
@@ -8571,6 +8589,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/96/Topola_bia%C5%82a_Maryna_w_Glinkach.jpg": {
    "base": "krz_001-the-maryna-poplar-topola-maryna",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/kys_001-the-dead-chestnut-of-mount-ochi-5126ec15.jpg": {
+   "base": "kys_001-the-dead-chestnut-of-mount-ochi-5126ec15",
    "widths": [
     500
    ]
@@ -18923,6 +18947,24 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2a/VU_uosis.JPG": {
    "base": "vln_004-the-ash-of-mickiewicz-s-courtyard",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55.jpg": {
+   "base": "vpz_001-the-cypresses-of-vipolze-51d34c55",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55-x1.jpg": {
+   "base": "vpz_001-the-cypresses-of-vipolze-51d34c55-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55-x2.jpg": {
+   "base": "vpz_001-the-cypresses-of-vipolze-51d34c55-x2",
    "widths": [
     500
    ]
