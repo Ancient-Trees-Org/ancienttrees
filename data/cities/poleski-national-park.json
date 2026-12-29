@@ -48,10 +48,17 @@
       "curation_status": "flagged",
       "story": "This oak is named after Dominik Fijałkowski, a botanist who spent much of his working life fighting the draining of the Polesie wetlands. The national park now protects that land, and its Dąb Dominik trail, Dominik's Oak, runs past the tree through wet forest and peat bog to Lake Moszne.\n\nIt is a pedunculate oak, about 3.8 metres round according to the park's 2007 guidebook. It is said to be one of the oldest trees in the region, but it has never been dated.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504480568/large.jpeg",
+        "license": "CC BY",
+        "attribution": "Bożydar Sekrecki, via iNaturalist",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 5,
+        "season_seen": "green",
+        "note": "The knotted trunk inside its wicker fence, the marked oak of the Dab Dominik trail, geotag on the pin."
       },
       "how_to_recognise": "You can recognise it as stop 3 on the Dab Dominik boardwalk trail, its trunk about 3.8 metres round. It stands in wet broadleaf forest near Kolonia Lomnica in Poleski National Park.",
       "best_time": {

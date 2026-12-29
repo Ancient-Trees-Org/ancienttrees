@@ -61,6 +61,20 @@
       "official_register": {
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP), pomnik przyrody, no. PL.ZIPOP.1393.PP.1012011.1590",
         "url": null
+      },
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/7d2f9-P1680992.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Roman Kowalski II, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 900,
+        "height": 1200,
+        "taken_month": 5,
+        "season_seen": "green",
+        "people_shown": true,
+        "note": "The whole two-stemmed lime over the old cemetery, May 2023, from the tree's own category."
       }
     }
   ]
