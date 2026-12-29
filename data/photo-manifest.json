@@ -2344,6 +2344,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bdv_001-lime-by-the-tea-pavilion.jpg": {
+   "base": "bdv_001-lime-by-the-tea-pavilion",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/77/Japanischer_Schnurbaum%2C_Bregenz.jpg": {
    "base": "bgz_001-japanischer-schnurbaum-bregenz",
    "widths": [
@@ -18035,6 +18041,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/34/Pino_di_Lambert_-_Vallombrosa_Reggello_1.jpg": {
    "base": "vlb_002-the-lambert-pine-of-the-vallombrosa-arboretum",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/202797332/large.jpeg": {
+   "base": "van_009-the-lees-trail-douglas-fir",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/285868299/large.jpg": {
+   "base": "van_010-the-lovers-walk-redcedar",
    "widths": [
     500
    ]
