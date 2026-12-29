@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-29 session: Taiwan's big cities, 25 more trees, app first
+
+- **What changed in the product:** 25 trees in both apps, titles in eight languages, no web pages. Taipei goes from 5 to 13, Taichung from 4 to 9, Tainan from 2 to 5. New Taipei (5) and Kaohsiung (4) are new places.
+- **The three best:** the banyans of the old Customs Wharf in Tamsui (15.4 metres round), the Bishop Wood King of Houlongzai in Taichung (14.71 metres, on its county sign), the banyans that grew through the Anping warehouse in Tainan (paid entry).
+- **Photographs:** 15 of 25, each looked at. Ten have none: tpe_008 to tpe_013, ntp_005, tnn_004, khh_003 and khh_004.
+- **Pins:** 21 confirmed, on the government's surveyed points, a photograph's own fix or the crown on the 2024 aerial photographs. Four are approximate: Fu Garden, Muzha Park, the Botanical Garden and Xizi Bay.
+- **Not certain:** the married banyans of Taichung Port, the green banyan of Zhenping, Xizi Bay and the kamani of Luodi Hill rest on one source each. Titles were written by AI and not read by native speakers.
+- **Fewer than asked in Taipei and Tainan** (13 of about 15, 5 of about 6), on purpose: what was left had no photograph, no sure trunk or no sure access. All of it waits with its reason in data/leads/_famous-taiwan.json.
+- **New source:** New Taipei's register of 1,275 protected trees with surveyed points, open licence, in OPEN_DATA_SURVEY.md. Taiwan is closed again in findable.py.
+
 ## 2026-12-29 reader judge: Oman's first tree, a giant baobab in the hills behind Mirbat
 
 - **What changed in the product:** Mirbat, in Dhofar, is a new place on the map, and its one tree is a reader's (mirbat/mrb_001, "The Great Baobab of Mirbat"). It is a vast grey baobab among limestone boulders about 9 km north-west of the town, off the road to Tawi Atayr. The pin is confirmed from the photograph's own GPS. The story gives only what sources say about Dhofar's baobabs: about 200 of them, protected, some put at over 300 years (Gulf News). The pin sits where guides place the Wadi Hinna grove, but no source puts this tree there, so the page does not say it. Titles are in eight languages, and Oman has its names in other languages for search. The sender is the one who sent the Dubai tree this morning.
