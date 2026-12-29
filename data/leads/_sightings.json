@@ -26492,6 +26492,72 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "stelle/sle_002"
+  },
+  {
+   "sighting_id": "0d935701-96b4-4abd-a4ae-62445dfb4ac2",
+   "user_id": "p_bf90bfc272642bdc75f51047",
+   "mine": false,
+   "name": "River Red Gum in Perth",
+   "unsure_among": null,
+   "species": "River Red Gum",
+   "age": "?",
+   "girth_cm": 600,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": -31.9066962,
+   "longitude": 115.8957399,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bf90bfc272642bdc75f51047/0D935701-96B4-4ABD-A4AE-62445DFB4AC2.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": 304,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
+  },
+  {
+   "sighting_id": "2c73c843-7505-4de3-8781-c5cb4f552216",
+   "user_id": "p_9f7b25dda38d08dabcad19bf",
+   "mine": false,
+   "name": "Douglas Fir near Kieselhöh",
+   "unsure_among": null,
+   "species": "Douglas Fir",
+   "age": "129",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 53.3558616666667,
+   "longitude": 10.0831833333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_9f7b25dda38d08dabcad19bf/2C73C843-7505-4DE3-8781-C5CB4F552216.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/2c73c843-7505-4de3-8781-c5cb4f552216-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 39,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
