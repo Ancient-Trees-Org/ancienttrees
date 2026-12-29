@@ -17967,17 +17967,18 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write+photo",
-<<<<<<< HEAD
-      "target": "bulgaria register",
-      "tokens": 450000,
-      "trees": 94,
-      "note": "An estimate by the session, no agents. About 4,800 a tree. The place texts and titles come from a script; the stories were written by hand. Over the 400k asked for."
-=======
       "target": "christchurch, lyttelton, akaroa, hong kong",
       "tokens": 230000,
       "trees": 27,
       "note": "An estimate by the session, no agents. The council's live tree layer and the national tree register, joined by coordinate, gave life, spot and story in a few calls; aerial contact sheets of 20 trees at a time did the pins."
->>>>>>> origin/main
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "bulgaria register",
+      "tokens": 450000,
+      "trees": 94,
+      "note": "An estimate by the session, no agents. About 4,800 a tree. The place texts and titles come from a script; the stories were written by hand. Over the 400k asked for."
     }
   ]
 }
