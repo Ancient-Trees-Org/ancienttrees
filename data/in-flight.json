@@ -41,6 +41,20 @@
       "by": "session-8e2b99ab",
       "claimed_at": "2026-12-29T09:06:09+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "_famous-poland",
+      "kind": "verify",
+      "by": "session-f79fbb8b",
+      "claimed_at": "2026-12-29T09:19:08+00:00",
+      "trees_at_claim": null
+    },
+    {
+      "target": "wroclaw",
+      "kind": "verify",
+      "by": "session-f79fbb8b",
+      "claimed_at": "2026-12-29T09:19:10+00:00",
+      "trees_at_claim": 5
     }
   ]
 }
