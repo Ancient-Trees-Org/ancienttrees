@@ -1,0 +1,65 @@
+{
+  "city": "Netanya",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Netanya is a young city on the coast north of Tel Aviv, and its best-known tree is centuries older. The Umm Khalid sycamore stands in a small garden between blocks of flats, where the village of Umm Khalid was until 1948. Its hollowed trunk is more than 12 metres round. Travellers between Jaffa and the north rested here when there was an inn beside it, British surveyors wrote it down in the 1870s, and an engraving of the tree was printed in 1881.",
+  "meta_description": "The Umm Khalid sycamore in Netanya, Israel, more than 12 metres round, drawn for Picturesque Palestine in the 19th century.",
+  "question_meta": "The Umm Khalid sycamore in Netanya, Israel, more than 12 metres round, drawn for Picturesque Palestine in the 19th century.",
+  "question_answer": "The remarkable tree of Netanya is the Umm Khalid sycamore, a sycamore fig more than 12 metres round. It stands in a public garden near Eli Cohen and Binyamin Mintz streets.",
+  "question_context": "The tree carries the name of the village that stood around it, and the people there said that a holy woman, Umm Khalid, was buried under it. A Crusader stronghold stood nearby, and ruins of it are left. Most old sycamores on this coast grow further south, which makes this one stand out all the more. It is an easy tree to visit, in the middle of the city, with paving and grass around it and room for children to play. The engraving of 1881 is worth looking up before you go. It appeared in Picturesque Palestine and it shows the same leaning crown, swept to one side by the wind from the sea. Judith Montefiore passed the village in 1839. An army of Napoleon had marched by forty years earlier, and local stories let the soldiers rest under the tree. Walk round the trunk when you visit. A journalist needed 25 paces to do so. The city looks after the garden and gave it a new layout in 2008.",
+  "faq": [
+    {
+      "q": "Where is the old sycamore of Netanya?",
+      "a": "In a public garden near Eli Cohen and Binyamin Mintz streets, in the middle of the city."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It is estimated at 600 to 1,200 years."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes, it stands in a public garden."
+    }
+  ],
+  "hero_tree_id": "nty_001",
+  "oldest_tree_id": "nty_001",
+  "trees": [
+    {
+      "id": "nty_001",
+      "name": "The Umm Khalid Sycamore",
+      "species": "Sycamore Fig (Ficus sycomorus)",
+      "age_estimate": "600 to 1,200 years, by estimate",
+      "age_min": 600,
+      "age_max": 1200,
+      "age_basis": "source",
+      "girth_cm": 1200,
+      "location": {
+        "address": "Garden near Eli Cohen and Binyamin Mintz streets, Netanya",
+        "latitude": 32.327654,
+        "longitude": 34.864007,
+        "neighbourhood": "Umm Khalid"
+      },
+      "story": "Travellers from Jaffa to the north rested under this sycamore when an inn still stood beside it. British surveyors recorded it in the 1870s, and an engraving of it was printed in Picturesque Palestine in 1881. The village around it was Umm Khalid, and its people said the tree marked the grave of the holy woman of that name. The village is gone and Netanya has grown round the tree. The hollowed trunk is more than 12 metres round.",
+      "how_to_recognise": "You can recognise it by the trunk, which is more than 12 metres round and full of hollows, with heavy limbs that lean out to all sides. It stands by itself on a paved round in a small garden between flats.",
+      "verified_sources": [
+        "https://www.ynet.co.il/articles/0,7340,L-2881876,00.html",
+        "https://archive.israel21c.org/?p=123914",
+        "https://he.wikipedia.org/wiki/אום_ח'אלד"
+      ],
+      "access": "Free, in a public garden in the middle of the city.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node, matching Hebrew Wikipedia's coordinate",
+      "verify_notes": "Girth from Yaacov Shkolnik in israel21c (more than 12 m); ynet counts 25 paces round it. Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF) has it as well. Age 600 to 1,200 as Hebrew Wikipedia gives it. Photographed 2018, listed in the 2020 survey. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/The_old_Sycamore_tree_in_Netanya.jpg",
+        "license": "Public domain",
+        "attribution": "Avishai Teicher, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:The_old_Sycamore_tree_in_Netanya.jpg",
+        "status": "approved",
+        "width": 2048,
+        "height": 1536
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

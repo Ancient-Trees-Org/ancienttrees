@@ -57,12 +57,29 @@
       "location_precision": "confirmed",
       "verify_notes": "Alive: visitor posts July, August and December 2026. Six stems; register girth 10.5 m, county figure quoted by a blog 9.7 m and height 19 m. Among the thickest muku trees in Korea (blog claim). Encyclopaedia: original trunk broke in a storm about 300 years ago and the six shoots grew from it. Stands near Goryeo celadon kilns. Legend: a woodcutter who cut a branch died suddenly. Rite held again (register text). OSM tree node 28 m, Wikipedia about 37 m from register point.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/gjn_001-the-sadang-ri-muku-tree.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600350000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630869.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 535,
+        "season_seen": "bare"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gjn_001-the-sadang-ri-muku-tree-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600350000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630868.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 533
+        }
+      ]
     }
   ]
 }

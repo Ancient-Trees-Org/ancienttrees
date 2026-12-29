@@ -53,12 +53,28 @@
       "location_precision": "approximate",
       "verify_notes": "Alive: column by a visitor, 2026-03-04, describes fresh needles and a viewing deck. Two weeping pines side by side that look like one tree from afar; one about 300 years, the other about 150 (column). Name chosen by public naming contest. Legend: Japanese occupiers cut off 10 branches to break the spirit of the land. Shamanic practitioners still pray here. No girth or height in register. Pin: register and ko.wikipedia differ by about 100 m.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/pcn_001-the-couple-pines-of-jikdu-ri.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363104600000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629854.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/pcn_001-the-couple-pines-of-jikdu-ri-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363104600000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629855.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 600
+        }
+      ]
     }
   ]
 }

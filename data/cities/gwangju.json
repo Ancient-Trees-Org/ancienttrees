@@ -56,10 +56,15 @@
       "location_precision": "confirmed",
       "verify_notes": "Ensemble of three willows, one stand. Height 10 to 17 m, girth 7.7 to 8.5 m; the inner tree (No. 3) is largest. Alive: ceremony under them 2026-11-16. Village history: planted in the late 1500s as one pine, one plum and five willows (\"one pine, one plum, five willows\"); only three willows remain. Legend: planted when General Kim Deok-ryeong was born, so called the Kim Deok-ryeong trees. Age 400 is from encyclopaedia/travel pages via search, the register gives none. Pin: register and Korean Wikipedia about 20 m apart.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/gwj_001-the-chunghyo-dong-willows.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362405390000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629720.jpg",
+        "status": "approved",
+        "width": 799,
+        "height": 606,
+        "season_seen": "green"
       },
       "curation_status": "flagged"
     }

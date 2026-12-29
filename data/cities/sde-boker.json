@@ -1,0 +1,62 @@
+{
+  "city": "Sde Boker",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Around Sde Boker in the Negev the hills are bare and stony, and a single tree is enough to give a valley its name. Nahal Noked is known to everybody as Nahal Etz, the Tree Valley, after one broad acacia. It stands about a kilometre from the main road, and people have long come here to eat in its shade. On the ridge around it are the remains of farms and houses of about 3,000 years old, which you can visit on the same walk.",
+  "meta_description": "The lone acacia of Nahal Etz near Sde Boker in the Negev, Israel, the tree that gave the valley its name.",
+  "question_meta": "The lone acacia of Nahal Etz near Sde Boker in the Negev, Israel, the tree that gave the valley its name.",
+  "question_answer": "The remarkable tree of Sde Boker is the acacia of Nahal Noked, which people call Nahal Etz, the Tree Valley. It stands about a kilometre from the junction of Routes 40 and 204.",
+  "question_context": "Acacias are the trees of the desert streams. Their roots follow the water that sinks into the gravel after a winter flood, and gazelles live on their leaves and pods. This one is a Negev acacia. It is about a kilometre on foot from the main road. There is no water on the way, so take enough to drink. The tree marks the start of several walks, and drivers stop here as well, so you may not be alone. The best view is from a little distance, with the flat crown dark against the pale slope. Come closer and you see that it divides into several stems low down. Leave the branches on the tree and make no fire near it, because a dry valley like this grows wood very slowly. The guide Yaacov Shkolnik, who wrote a book about 101 special trees in Israel, counts it among his ten favourites. The kibbutz of Sde Boker, where David Ben-Gurion lived and is buried close by, is a short drive away. The nights are cold in winter.",
+  "faq": [
+    {
+      "q": "Where is the acacia?",
+      "a": "In Nahal Noked, about a kilometre from the junction of Routes 40 and 204 near Sde Boker."
+    },
+    {
+      "q": "Why is the valley called Nahal Etz?",
+      "a": "It means Tree Valley, after this one acacia."
+    },
+    {
+      "q": "When is the best time to go?",
+      "a": "From autumn to spring, when it is cooler and no rain is forecast."
+    }
+  ],
+  "hero_tree_id": "sdb_001",
+  "oldest_tree_id": "sdb_001",
+  "trees": [
+    {
+      "id": "sdb_001",
+      "name": "The Acacia of Nahal Etz",
+      "species": "Negev Acacia (Vachellia pachyceras)",
+      "location": {
+        "address": "Nahal Noked, near Sde Boker, Negev",
+        "latitude": 30.89606,
+        "longitude": 34.80069,
+        "neighbourhood": "Halukim Ridge"
+      },
+      "story": "On the map this valley is Nahal Noked, but people call it Nahal Etz, the Tree Valley, after this one acacia. Travellers to Sde Boker plan their picnic in its shade. Yaacov Shkolnik, who has recorded some 200 of Israel's old trees, never saw it bear fruit and does not know why.",
+      "how_to_recognise": "You can recognise it by the broad flat crown, the only large tree in a bare stony valley. It stands about a kilometre from where Route 40 meets Route 204.",
+      "verified_sources": [
+        "https://archive.israel21c.org/?p=123914",
+        "https://he.wikipedia.org/wiki/נחל_נוקד",
+        "https://commons.wikimedia.org/wiki/File:IHM_שיטה_11.jpeg"
+      ],
+      "access": "Free, on foot or by high car, about a kilometre from the junction of Routes 40 and 204. There is no water. Do not go into the valley when rain is forecast, because it can flood.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree, with the GPS position of photographs of 2018 and 2023 at the same point",
+      "verify_notes": "Alive and in leaf on the photograph of 17 January 2023. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/IHM_%D7%A9%D7%99%D7%98%D7%94_11.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "חיליק אגמון, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%A9%D7%99%D7%98%D7%94_11.jpeg",
+        "status": "approved",
+        "width": 1280,
+        "height": 765,
+        "taken_month": 1,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

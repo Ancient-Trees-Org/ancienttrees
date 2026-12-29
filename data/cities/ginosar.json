@@ -1,0 +1,62 @@
+{
+  "city": "Ginosar",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Nahal Tzalmon comes down from the hills of Galilee and reaches the Sea of Galilee by Kibbutz Ginosar. About three kilometres up the stream, on a marked path, a giant sycamore fig leans over the water. The holy man Abu Shusha was said to dwell at the tree, and the village that stood here had his name. Its bare roots run down the bank, and when the stream runs there is a pool at its foot, where walkers cool off.",
+  "meta_description": "The Abu Shusha sycamore on Nahal Tzalmon near Ginosar, Israel, a giant fig tree over a stream by the Sea of Galilee.",
+  "question_meta": "The Abu Shusha sycamore on Nahal Tzalmon near Ginosar, Israel, a giant fig tree over a stream by the Sea of Galilee.",
+  "question_answer": "The remarkable tree of Ginosar is the Abu Shusha sycamore, a giant sycamore fig over the stream of Nahal Tzalmon. It stands about 3 kilometres west of Route 90.",
+  "question_context": "The path along the lower Tzalmon goes past old flour mills that the stream once turned, orchards and a grove of eucalyptus. The sycamore is upstream of the eucalyptus. In the 1870s a traveller wrote of a rest at the village here, with fresh goat's milk and fish jumping in the lake. Sycamore figs need warmth, and the deep basin of the Sea of Galilee gives them that. In summer the small sweet figs hang straight on the branches. Bring shoes that may get wet. Photographs of November show the stream full, with people wading right under the tree, while in dry months the bed can be empty, since most of the spring water upstream is piped away. The roots are the part to look at. The bank has washed out from under them, and they come down like a fan of thick ropes. You can walk back the same way, or go on to Ein Nun, a clear spring pool on the edge of the village of Migdal. The mills along the stream once ground wheat and barley for the villagers.",
+  "faq": [
+    {
+      "q": "Where is the Abu Shusha sycamore?",
+      "a": "On the blue-marked path along Nahal Tzalmon, about 3 kilometres west of Route 90, opposite Kibbutz Ginosar."
+    },
+    {
+      "q": "Is there water?",
+      "a": "When the stream runs, there is a pool at the foot of the tree."
+    },
+    {
+      "q": "Is it free?",
+      "a": "Yes, it stands along a public path."
+    }
+  ],
+  "hero_tree_id": "gnr_001",
+  "oldest_tree_id": "gnr_001",
+  "trees": [
+    {
+      "id": "gnr_001",
+      "name": "The Abu Shusha Sycamore",
+      "species": "Sycamore Fig (Ficus sycomorus)",
+      "location": {
+        "address": "Nahal Tzalmon, about 3 km west of Route 90, opposite Kibbutz Ginosar",
+        "latitude": 32.8555079,
+        "longitude": 35.4991806,
+        "neighbourhood": "Nahal Tzalmon"
+      },
+      "story": "Abu Shusha, the father of the tuft of hair, was a Muslim holy man who gave his name to the village by this stream. His spirit was said to rest at this sycamore, and with some goodwill its enormous crown does look like a shock of hair. The trunk is split and the great limbs bow down to the stream bed. When the stream runs, a pool forms right at the roots.",
+      "how_to_recognise": "You can recognise it by the long bare roots that run down into the stream bed, often with a pool below them. It stands on the blue-marked path along Nahal Tzalmon.",
+      "verified_sources": [
+        "https://www.ynet.co.il/articles/0,7340,L-2948921,00.html",
+        "https://www.ynet.co.il/articles/0,7340,L-3375979,00.html",
+        "https://commons.wikimedia.org/wiki/File:IHM_עץ_שקמה_גדול.jpeg"
+      ],
+      "access": "Free, on foot along the blue-marked path up Nahal Tzalmon from the Ginosar side, about 3 kilometres from Route 90. Stay out of the stream bed when rain is forecast.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS positions of two photographs of November 2025 on Wikimedia Commons, matching the way ynet describes",
+      "verify_notes": "Alive and in leaf on photographs of 8 and 30 November 2025. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/IHM_%D7%A2%D7%A5_%D7%A9%D7%A7%D7%9E%D7%94_%D7%92%D7%93%D7%95%D7%9C_1.jpeg",
+        "license": "Public domain",
+        "attribution": "מיכל שור דוד, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%A2%D7%A5_%D7%A9%D7%A7%D7%9E%D7%94_%D7%92%D7%93%D7%95%D7%9C_1.jpeg",
+        "status": "approved",
+        "width": 902,
+        "height": 1600,
+        "taken_month": 11,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

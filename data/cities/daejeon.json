@@ -56,10 +56,15 @@
       "location_precision": "approximate",
       "verify_notes": "Alive: Yonhap photo caption 2026-08-19, Chilseok tree rite with about 200 residents and the district head. Only Natural Monument tree in Daejeon. Girth conflicts: register 11.3 m, encyclopedia 9.2 m (height 16 m). Village guardian tree, rite every 7th day of 7th lunar month. Road works planned 4 August to 1 November 2026 (blog). Pin: register only; ko.wikipedia point is about 220 m away. Check which is right.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/dje_001-the-goegok-dong-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362505450000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711214700.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "green"
       },
       "curation_status": "flagged"
     }

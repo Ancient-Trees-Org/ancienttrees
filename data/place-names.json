@@ -113,6 +113,7 @@
 "ja": "エイムズ",
 "ko": "에임스"
 },
+"amiad": {},
 "amsterdam": {
 "es": "Ámsterdam",
 "pt": "Amesterdão",
@@ -201,6 +202,15 @@
 "asheville": {
 "ja": "アシュヴィル",
 "ko": "애슈빌"
+},
+"ashkelon": {
+"nl": "Asjkelon",
+"de": "Aschkelon",
+"es": "Ascalón",
+"it": "Ashqelon",
+"pt": "Ascalão",
+"ja": "アシュケロン",
+"ko": "아슈켈론"
 },
 "aspromonte": {
 "ja": "アスプロモンテ"
@@ -360,6 +370,15 @@
 "ja": "北京",
 "ko": "베이징"
 },
+"beit-shemesh": {
+"nl": "Bet Shemesh",
+"de": "Bet Schemesch",
+"it": "Bet Shemesh",
+"pt": "Bet Shemesh",
+"fr": "Bet Shemesh",
+"ja": "ベト・シェメシュ",
+"ko": "베이트셰메시"
+},
 "belfast": {
 "ja": "ベルファスト",
 "ko": "벨파스트"
@@ -374,6 +393,9 @@
 "ko": "베오그라드"
 },
 "beltingham": {},
+"ben-shemen": {
+"ja": "ベン・シェメン"
+},
 "benevento": {
 "de": "Benevent",
 "fr": "Bénévent",
@@ -804,7 +826,7 @@
 },
 "charlwood": {
 "ja": "チャールウッド",
-"ko": "샤를우드"
+"ko": "찰우드"
 },
 "chatenay-malabry": {
 "nl": "Châtenay-Malabry",
@@ -955,7 +977,7 @@
 "craigends": {},
 "cranleigh": {
 "ja": "クランリー",
-"ko": "크랜레"
+"ko": "크랜리"
 },
 "crecy-en-ponthieu": {
 "ja": "クレシー＝アン＝ポンティユー",
@@ -1034,6 +1056,7 @@
 "ja": "デンブリン"
 },
 "defynnog": {},
+"deir-hanna": {},
 "delft": {
 "ja": "デルフト",
 "ko": "델프트"
@@ -1156,6 +1179,10 @@
 "ja": "エッフェルトリヒ"
 },
 "eichigt": {},
+"eilat": {
+"ja": "エイラート",
+"ko": "에일라트"
+},
 "eindhoven": {
 "ja": "アイントホーフェン",
 "ko": "에인트호번"
@@ -1435,6 +1462,10 @@
 "gilgandra": {
 "ja": "ギルガンドラ"
 },
+"ginosar": {
+"de": "Ginnossar",
+"pt": "Genesaré"
+},
 "girona": {
 "it": "Gerona",
 "fr": "Gérone",
@@ -1634,6 +1665,9 @@
 "ko": "하셀트"
 },
 "hatley": {},
+"hatzeva": {
+"es": "Hatzevá"
+},
 "havelock-north": {},
 "hawling": {},
 "hazelwood-sligo": {
@@ -1928,6 +1962,15 @@
 "ko": "전주"
 },
 "jericoacoara": {},
+"jerusalem": {
+"nl": "Jeruzalem",
+"es": "Jerusalén",
+"it": "Gerusalemme",
+"pt": "Jerusalém",
+"fr": "Jérusalem",
+"ja": "エルサレム",
+"ko": "예루살렘"
+},
 "jihlava": {
 "ja": "イフラヴァ",
 "ko": "이흘라바"
@@ -2060,7 +2103,7 @@
 "ko-pha-ngan": {
 "de": "Ko Pha-ngan",
 "it": "Ko Phangan",
-"ja": "パナガン島",
+"ja": "パンガン島",
 "ko": "팡안섬"
 },
 "kochi": {
@@ -2073,7 +2116,7 @@
 "koenigslutter": {},
 "komjatice": {},
 "kopcany": {
-"ja": "コプツァニ"
+"ja": "コプチャニ"
 },
 "koriyama": {
 "ja": "郡山",
@@ -2579,7 +2622,7 @@
 },
 "meycauayan": {
 "ja": "メイカウアヤン",
-"ko": "메이카유안"
+"ko": "메이카우아얀"
 },
 "miami": {
 "ja": "マイアミ",
@@ -2815,6 +2858,13 @@
 "it": "Nedvědice",
 "pt": "Nedvědice",
 "fr": "Nedvědice"
+},
+"netanya": {
+"nl": "Netanja",
+"de": "Netanja",
+"it": "Natanya",
+"ja": "ネタニヤ",
+"ko": "네타냐"
 },
 "nether-alderley": {},
 "neudrossenfeld": {
@@ -3125,6 +3175,7 @@
 "ja": "パンプローナ",
 "ko": "팜플로나"
 },
+"pardes-hanna-karkur": {},
 "paris": {
 "nl": "Parijs",
 "es": "París",
@@ -3154,7 +3205,7 @@
 "ja": "ペンバートン"
 },
 "penacova": {
-"ja": "ピナコーヴァ"
+"ja": "ペナコーヴァ"
 },
 "pennant-melangell": {},
 "perouges": {
@@ -3218,14 +3269,7 @@
 "poggio-renatico": {
 "ja": "ポッジョ・レナーティコ"
 },
-"polchow": {
-"nl": "Pölchow",
-"de": "Pölchow",
-"es": "Pölchow",
-"it": "Pölchow",
-"pt": "Pölchow",
-"fr": "Pölchow"
-},
+"polchow": {},
 "poleski-national-park": {},
 "port-renfrew": {},
 "portalegre": {
@@ -3316,6 +3360,7 @@
 "ja": "ラーリンゲン"
 },
 "raesfeld": {},
+"ramot-menashe": {},
 "ramsau-am-dachstein": {
 "ja": "ラムサウ",
 "ko": "람자우암다흐슈타인"
@@ -3631,6 +3676,9 @@
 "ja": "スコッツデール",
 "ko": "스코츠데일"
 },
+"sde-boker": {
+"ja": "スデー・ボケル"
+},
 "seattle": {
 "ja": "シアトル",
 "ko": "시애틀"
@@ -3643,7 +3691,7 @@
 "ko": "세도나"
 },
 "seferihisar": {
-"ja": "セェフェリヒサール"
+"ja": "セフェリヒサール"
 },
 "segovia": {
 "pt": "Segóvia",
@@ -3861,7 +3909,7 @@
 "store-heddinge": {},
 "stoutenburg": {},
 "stow-on-the-wold": {
-"ja": "ストーン・オン・ザ・ウォルド",
+"ja": "ストウ・オン・ザ・ウォルド",
 "ko": "스토온더월드"
 },
 "strasbourg": {
@@ -4029,6 +4077,10 @@
 "te-araroa": {
 "ja": "テ・アラロア"
 },
+"tel-aviv": {
+"ja": "テルアビブ",
+"ko": "텔아비브"
+},
 "telavi": {
 "de": "Telawi",
 "ja": "テラヴィ",
@@ -4186,6 +4238,7 @@
 "ja": "トゥルク",
 "ko": "투르쿠"
 },
+"tzuba": {},
 "uda": {
 "ja": "宇陀",
 "ko": "우다"

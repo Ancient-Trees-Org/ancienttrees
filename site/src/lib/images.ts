@@ -425,7 +425,9 @@ export function creditRequired(licenseStr?: string | null): boolean {
   if (!lic) return false;
   if (lic.includes("cc0") || lic.includes("public domain") || lic.includes("publicdomain")) return false;
   if (isAGift(lic)) return true;
-  return /\bcc[ -]?by\b/.test(lic) || lic.includes("attribution")
+  // KOGL Type 1, Korea's own open licence, asks for the source like CC BY does;
+  // three Seoul-area photographs went without it until 2026-12-29.
+  return /\bcc[ -]?by\b/.test(lic) || lic.startsWith("kogl") || lic.includes("attribution")
       || lic.includes("share-alike") || lic.includes("sharealike");
 }
 
@@ -485,6 +487,7 @@ export function creditLinkParts(line: string, attribution?: string | null, licen
  *  invoice for. A web page can always link, so it does. Ported 2.x/3.0 labels
  *  ("CC BY-SA 3.0 AT") link their ported deed. */
 export function licenceUrl(licenseStr?: string | null): string | null {
+  if ((licenseStr ?? "").toLowerCase().startsWith("kogl")) return "https://www.kogl.or.kr/info/license.do";
   const m = (licenseStr ?? "").toLowerCase().match(/\bcc[ -]?(by(?:-(?:sa|nd|nc))*)\s+(\d\.\d)(?:\s+([a-z]{2})\b)?/);
   if (!m) return null;
   const [, kind, version, port] = m;

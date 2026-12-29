@@ -1,0 +1,62 @@
+{
+  "city": "Deir Hanna",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Deir Hanna is a town in the hills of Lower Galilee with an old fortified centre, and olive groves all around it. Some of the olives here are among the largest in Israel. A researcher measured one split tree at 10.5 metres round, more than any other he knew of in the country. The trunks look like folded cloth, and some have parted into two or three that lean away from each other. Tracks lead from the town into the groves.",
+  "meta_description": "The ancient olives of Deir Hanna in Galilee, Israel, among the largest in the country, one of them 10.5 metres round.",
+  "question_meta": "The ancient olives of Deir Hanna in Galilee, Israel, among the largest in the country, one of them 10.5 metres round.",
+  "question_answer": "The remarkable trees of Deir Hanna are the ancient olives in the groves outside the town. One split tree was measured at 10.5 metres round, another in one piece at 7.9 metres.",
+  "question_context": "People have pressed oil in Galilee for thousands of years, and the olive is still at the centre of village life. A yearly olive festival brings tens of thousands of people to see the old trees, and a man from Deir Hanna helped to start it. How old the largest are, nobody can say for certain. Their hearts have rotted away, so there are no rings to count from the start. Researchers of the University of Haifa are now working on a way to find out. They dig beside old olives, date the soil under the roots and take samples from the heart of the trunk. Until they are done, the honest answer for these trees is centuries, and perhaps many of them. In the meantime, look at how each one has grown. New shoots come up around the foot of an old olive and slowly join the trunk, while the middle wastes away. After a very long time the ring breaks open, and you can walk between parts of what was once a single stem. Take the time to compare a few of them. No two trunks here have the same shape.",
+  "faq": [
+    {
+      "q": "Where are the olives of Deir Hanna?",
+      "a": "In the groves outside the town, reached on foot along the farm tracks."
+    },
+    {
+      "q": "How big are they?",
+      "a": "A split tree was measured at 10.5 metres round, and one in a single piece at 7.9 metres."
+    },
+    {
+      "q": "Can you walk among them?",
+      "a": "Yes, along the tracks. The groves belong to families in the town."
+    }
+  ],
+  "hero_tree_id": "dhn_001",
+  "oldest_tree_id": "dhn_001",
+  "trees": [
+    {
+      "id": "dhn_001",
+      "name": "The Ancient Olives of Deir Hanna",
+      "species": "Olive (Olea europaea)",
+      "location": {
+        "address": "Olive groves outside Deir Hanna, Lower Galilee",
+        "latitude": 32.85748,
+        "longitude": 35.37598,
+        "neighbourhood": "Deir Hanna"
+      },
+      "story": "As an olive ages its trunk splits, until one tree stands as a ring of trees. In the groves of Deir Hanna the olive researcher Igal Sela measured one that had parted like that at 10.5 metres round, the most he knew of in Israel. Another, still in one piece, came to 7.9 metres. The centre of such a trunk is gone, and with it the wood that could tell its age.",
+      "how_to_recognise": "You can recognise them by their massive folded trunks, some split into two or more that lean away from each other. They stand among younger olives on reddish earth outside the town.",
+      "verified_sources": [
+        "https://www.tau.ac.il/~rakefet/igalsela/Ibrit/MSS/IgalSela-2010--AceZayit.pdf",
+        "https://ynet.co.il/articles/0,7340,L-5912596,00.html",
+        "https://commons.wikimedia.org/wiki/File:Israel_Hiking_Map_עצי_זית_מהגדולים_בארץ.jpeg"
+      ],
+      "access": "Free, on foot along the tracks through the groves. They belong to families in the town, so stay on the track and leave the olives alone.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS position of the photograph of 19 April 2019 on Wikimedia Commons, at the OpenStreetMap point",
+      "verify_notes": "Sela 2010 (Tel Aviv University site) for both girths; which of the trees at this point he measured is not known, so no girth is entered. KKL's Yaar 29 (December 2025) names Deir Hanna among the places with many ancient olives. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dhn_001-the-ancient-olives-of-deir-hanna.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "bentzy, via Wikimedia Commons, cropped",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Israel_Hiking_Map_עצי_זית_מהגדולים_בארץ.jpeg",
+        "status": "approved",
+        "width": 1600,
+        "height": 985,
+        "taken_month": 4,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

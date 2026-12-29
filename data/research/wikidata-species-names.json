@@ -20301,6 +20301,65 @@
    "Hymenaea courbaril"
   ]
  },
+ "Hyphaene thebaica": {
+  "en": [
+   "Dom palm",
+   "Doum Palm",
+   "Doum palm",
+   "Egyptian doum palm",
+   "Gingerbread palm",
+   "Hyphaene thebaica",
+   "doum palm"
+  ],
+  "fr": [
+   "Hyphaene thebaica",
+   "Palmier doum d'Egypte",
+   "Palmier doum d'Égypte",
+   "Vrai doum"
+  ],
+  "it": [
+   "Corypha thebaica",
+   "Hyphaene crinita",
+   "Hyphaene dankaliensis",
+   "Hyphaene nodularia",
+   "Hyphaene thebaica",
+   "Palma Dum"
+  ],
+  "es": [
+   "Chamaeriphes crinita",
+   "Chamaeriphes thebaica",
+   "Corypha thebaica",
+   "Cucifera thebaica",
+   "Douma thebaica",
+   "Hyphaene baikieana",
+   "Hyphaene crinita",
+   "Hyphaene dahomeensis",
+   "Hyphaene dankaliensis",
+   "Hyphaene nodularia",
+   "Hyphaene occidentalis",
+   "Hyphaene santoana",
+   "Hyphaene sinaitica",
+   "Hyphaene thebaica",
+   "Hyphaene togoensis",
+   "Hyphaene tuleyana",
+   "Palma thebaica"
+  ],
+  "de": [
+   "Hyphaene thebaica"
+  ],
+  "ja": [
+   "テベスドームヤシ"
+  ],
+  "ko": [
+   "둠야자"
+  ],
+  "nl": [
+   "Hyphaene thebaica"
+  ],
+  "pt": [
+   "Hyphaene thebaica"
+  ]
+ },
  "Ilex": {
   "nl": [
    "Hulst",
@@ -34378,6 +34437,33 @@
    "Texas red oak"
   ]
  },
+ "Quercus calliprinos": {
+  "en": [
+   "Palestine oak",
+   "Quercus calliprinos"
+  ],
+  "it": [
+   "Quercus calliprinos"
+  ],
+  "nl": [
+   "Quercus calliprinos"
+  ],
+  "pt": [
+   "Quercus calliprinos"
+  ],
+  "es": [
+   "Quercus calliprinos"
+  ],
+  "ja": [
+   "セイチガシ"
+  ],
+  "de": [
+   "Quercus calliprinos"
+  ],
+  "fr": [
+   "Quercus calliprinos"
+  ]
+ },
  "Quercus canariensis": {
   "de": [
    "Algerische Eiche",
@@ -42846,6 +42932,7 @@
    "Vachellia erioloba"
   ]
  },
+ "Vachellia pachyceras": {},
  "Veitchia": {
   "es": [
    "Kajewskia",
@@ -44096,6 +44183,37 @@
   ],
   "pt": [
    "Ziziphus mauritiana"
+  ]
+ },
+ "Ziziphus spina-christi": {
+  "en": [
+   "Christ's thorn",
+   "Ziziphus spina-christi"
+  ],
+  "fr": [
+   "Ziziphus spina-christi",
+   "jujubier de Palestine",
+   "épine du Christ"
+  ],
+  "es": [
+   "Azufaifo de la espina de Cristo",
+   "Espina santa",
+   "Ziziphus spina-christi"
+  ],
+  "de": [
+   "Ziziphus spina-christi"
+  ],
+  "it": [
+   "Ziziphus spina-christi"
+  ],
+  "ko": [
+   "가시갯대추나무"
+  ],
+  "nl": [
+   "Ziziphus spina-christi"
+  ],
+  "pt": [
+   "Ziziphus spina-christi"
   ]
  },
  "broadleaf,": {},

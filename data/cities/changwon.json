@@ -57,10 +57,15 @@
       "location_precision": "approximate",
       "verify_notes": "The 'Extraordinary Attorney Woo' tree: made famous by the 2022 drama, designated a Natural Monument 7 October 2022. Stands on a hill over the Nakdong river plain, crown about 27 m. A 1934 Dong-A Ilbo photo shows villagers with the tree during a flood. Village still holds a yearly rite in the tenth month. Alive: November 2025 visit column. Register coordinate is 0,0; pin is Korean Wikipedia's (35 21 53 N, 128 43 46 E), one source only, so approximate. It is a village: walk quietly.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/cgw_001-the-bukbu-ri-hackberry.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363805730000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023041413111400.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "season_seen": "green"
       },
       "curation_status": "flagged"
     }

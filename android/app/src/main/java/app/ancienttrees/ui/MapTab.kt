@@ -744,9 +744,13 @@ fun MapTab(
                         )
                     }
                     if (nothingInView) {
-                        EmptyPlaceCard(place = placeInView, onAdd = onAddTree)
                         catalogue?.let { c ->
-                            c.trees.minByOrNull { Geo.km(focus.lat, focus.lng, it.lat, it.lng) }?.let { n ->
+                            val nearest = c.trees.minByOrNull { Geo.km(focus.lat, focus.lng, it.lat, it.lng) }
+                            val km = nearest?.let { Geo.km(focus.lat, focus.lng, it.lat, it.lng) }
+                            if (EmptyPlace.asks(km, searching = focusPlace != null)) {
+                                EmptyPlaceCard(place = placeInView, onAdd = onAddTree)
+                            }
+                            nearest?.let { n ->
                                 Column {
                                     Eyebrow(stringResource(R.string.map_nearest), Modifier.padding(vertical = 6.dp))
                                     PlainResultRow(

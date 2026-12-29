@@ -1,0 +1,62 @@
+{
+  "city": "Tel Aviv",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "Tel Aviv was founded in the dunes in 1909, and some of the sycamore figs that were already growing there are still alive. Three old ones stand in Gan Yaakov, the garden between Habima Theatre and the concert hall. When the garden was drawn in 1963 the trees came first, and the paths, stairs and walls were fitted round them. They stand on what is left of the original hill, and one gate opens on Dizengoff Street.",
+  "meta_description": "The old sycamore figs of Gan Yaakov in Tel Aviv, Israel, three trees that a whole garden was designed around in 1963.",
+  "question_meta": "The old sycamore figs of Gan Yaakov in Tel Aviv, Israel, three trees that a whole garden was designed around in 1963.",
+  "question_answer": "The remarkable trees of Tel Aviv are the three old sycamore figs of Gan Yaakov, the garden beside Habima Theatre. The garden was designed around them in 1963.",
+  "question_context": "The garden was made by the architects Rechter, Zarhy and Peri with the city's landscape architect Avraham Karavan, and it won the city's Rokach prize in 1965. It joins the theatre, the concert hall and the art pavilion on two levels. In 2010 it was restored and linked to the new Habima Square. The sycamores were here before all of it. There are more old ones in the city, among them a row on King George Street, so keep an eye out as you walk. Give yourself time to walk round all three. The lower level opens on Habima Square, and stairs lead up from there to the slopes with the sycamores and on to Dizengoff Street. Its figs grow in clusters on the trunk and the thick branches, not on the twigs, and fruit bats come for them at night. The city's art pavilion next door dates from 1960 and its concert hall from 1957. There are benches in shady corners. The sign at the entrance tells the story of the garden in Hebrew, English and Arabic, with a drawing of one of the trees.",
+  "faq": [
+    {
+      "q": "Where are the old sycamores of Tel Aviv?",
+      "a": "Three of them stand in Gan Yaakov, between Habima Theatre and the Charles Bronfman Auditorium."
+    },
+    {
+      "q": "Is the garden free?",
+      "a": "Yes, it is a public garden."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "The sycamore fig, a fig tree with thick pale limbs that bears its fruit straight on the branches."
+    }
+  ],
+  "hero_tree_id": "tva_001",
+  "oldest_tree_id": "tva_001",
+  "trees": [
+    {
+      "id": "tva_001",
+      "name": "The Sycamores of Gan Yaakov",
+      "species": "Sycamore Fig (Ficus sycomorus)",
+      "location": {
+        "address": "Gan Yaakov, between Habima Theatre and the Charles Bronfman Auditorium, Tel Aviv",
+        "latitude": 32.0734349,
+        "longitude": 34.77939,
+        "neighbourhood": "Habima"
+      },
+      "story": "When Tel Aviv laid out a garden between its theatre and its concert hall in 1963, the architects drew it around three old sycamores that nobody was allowed to touch. The sign in the garden says so. Ramps, stairs and planted slopes climb round the trees, which still stand on what is left of the original hill. The thickest has a trunk that spreads over the ground like poured wax before it rises.",
+      "how_to_recognise": "You can recognise them by the thick pale trunks that spread wide at the foot, on raised slopes behind white railings. They stand in the garden beside Habima Theatre.",
+      "verified_sources": [
+        "https://he.wikipedia.org/wiki/גן_יעקב",
+        "https://commons.wikimedia.org/wiki/File:Gan_Yaakov.jpg",
+        "https://www.kkl.org.il/files/soil_development/shikma_matzeget2.pdf"
+      ],
+      "access": "Free, in a public garden. The entrances are on Habima Square and on Dizengoff Street, and the garden has two levels with stairs and ramps.",
+      "location_precision": "approximate",
+      "pin_source": "OpenStreetMap, the garden itself; the three trees stand within it",
+      "verify_notes": "The garden's own sign, photographed 2017, speaks of three ancient and untouchable sycamore trees. In leaf on the photograph of 17 June 2023. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ficus_sycomorus_in_Gan_Yaakov.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Yair Haklai, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Gan_Yaakov.jpg",
+        "status": "approved",
+        "width": 1653,
+        "height": 1467,
+        "taken_month": 6,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

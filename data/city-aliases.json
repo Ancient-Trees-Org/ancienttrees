@@ -426,6 +426,20 @@
       "アシュビル",
       "애슈빌"
     ],
+    "ashkelon": [
+      "Asjkelon",
+      "Aschkelon",
+      "Ascalón",
+      "Ashqelon",
+      "Ascalão",
+      "アシュケロン",
+      "아슈켈론",
+      "Ascaló",
+      "Askalon",
+      "Aszkelon",
+      "Aškelon",
+      "Aškelonas"
+    ],
     "aspromonte": [
       "アスプロモンテ",
       "Asprumunti"
@@ -724,6 +738,20 @@
       "Pekini",
       "Bắc Kinh"
     ],
+    "beit-shemesh": [
+      "Bet Shemesh",
+      "Bet Schemesch",
+      "Bete-Semes",
+      "ベト・シェメシュ",
+      "베이트셰메시",
+      "Betxèmeix",
+      "Bet Szemesz",
+      "Bejt Šemeš",
+      "Bét Semes",
+      "Beit Șemeș",
+      "Beyt Şemeş",
+      "Beitšemeša"
+    ],
     "belfast": [
       "ベルファスト",
       "벨파스트",
@@ -751,6 +779,11 @@
       "Beogradi",
       "Belogradum",
       "Belgaraad"
+    ],
+    "ben-shemen": [
+      "Ben-Shemen",
+      "Ben Szemen",
+      "Ben Šemen"
     ],
     "benevento": [
       "Bénévent",
@@ -1983,6 +2016,9 @@
     "deblin": [
       "Demblina"
     ],
+    "deir-hanna": [
+      "Dejr Channa"
+    ],
     "delft": [
       "デルフト",
       "델프트",
@@ -2211,6 +2247,16 @@
     ],
     "effeltrich": [
       "エッフェルトリヒ"
+    ],
+    "eilat": [
+      "エイラート",
+      "에일라트",
+      "Elat",
+      "Ejlat",
+      "Elatas",
+      "Elata",
+      "Ejlato",
+      "Eylat"
     ],
     "eindhoven": [
       "アイントホーフェン",
@@ -2754,6 +2800,11 @@
       "Gifu-shi",
       "Gihu-chhī"
     ],
+    "ginosar": [
+      "Ginnossar",
+      "Genesaré",
+      "Ginnosar"
+    ],
     "girona": [
       "Gérone",
       "Gerona",
@@ -3124,6 +3175,11 @@
       "Hasseletum",
       "Haselto",
       "Hasse"
+    ],
+    "hatzeva": [
+      "Chazewa",
+      "Chacewa",
+      "Chaceva"
     ],
     "havelock-north": [
       "Havelock Utara"
@@ -3630,6 +3686,20 @@
     ],
     "jericoacoara": [
       "Jijoca de Jericoacoara"
+    ],
+    "jerusalem": [
+      "Jeruzalem",
+      "Jerusalén",
+      "Gerusalemme",
+      "エルサレム",
+      "예루살렘",
+      "Jerozolima",
+      "Jeruzsálem",
+      "Ierusalim",
+      "Kudüs",
+      "Jeruzalė",
+      "Jeruzaleme",
+      "Jeruusalemm"
     ],
     "jihlava": [
       "イフラヴァ",
@@ -5253,6 +5323,14 @@
       "Laiva",
       "Nawa"
     ],
+    "netanya": [
+      "Netanja",
+      "Natanya",
+      "ネタニヤ",
+      "네타냐",
+      "Netania",
+      "Netanija"
+    ],
     "neudrossenfeld": [
       "ノイドロッセンフェルト"
     ],
@@ -5797,6 +5875,11 @@
       "Pampalona",
       "Pamplono"
     ],
+    "pardes-hanna-karkur": [
+      "Pardes Chana-Karkur",
+      "Pardes Channa-Karkur",
+      "Pardes Chana – Karkur"
+    ],
     "paris": [
       "Parijs",
       "Parigi",
@@ -6123,6 +6206,10 @@
       "Rambyno kalnas",
       "Rambinas",
       "Rombīns"
+    ],
+    "ramot-menashe": [
+      "Ramot Menasze",
+      "Ramot Menaše"
     ],
     "ramsau-am-dachstein": [
       "람자우암다흐슈타인",
@@ -6691,6 +6778,10 @@
       "Skotsdeilis",
       "Skotsdeila",
       "Forrotenhēg"
+    ],
+    "sde-boker": [
+      "Sedé Bóqer",
+      "Sede Boker"
     ],
     "seattle": [
       "シアトル",
@@ -7396,6 +7487,20 @@
       "Senda Te Araroa",
       "テ・アラロア"
     ],
+    "tel-aviv": [
+      "Tel Aviv-Jaffa",
+      "テルアビブ",
+      "텔아비브",
+      "Tel-Aviv",
+      "Tel Awiw-Jafa",
+      "Tel Aviv-Jafo",
+      "Tel Avivas",
+      "Telaviva",
+      "Tel Aviv-Jafa",
+      "Telavivum",
+      "Tel Abib",
+      "Tel Avėvs"
+    ],
     "telavi": [
       "Telawi",
       "テラヴィ",
@@ -7670,6 +7775,12 @@
       "Aboa",
       "ma tomo Tuku",
       "Ēabūan"
+    ],
+    "tzuba": [
+      "Palmach-Tzuva",
+      "Tzova",
+      "Cowa",
+      "Cova"
     ],
     "uda": [
       "宇陀市",
@@ -8436,6 +8547,7 @@
     "amerongen": "Amerongen",
     "amersfoort": "Amersfoort",
     "ames": "Ames, Iowa",
+    "amiad": "Ami'ad",
     "amsterdam": "Amsterdam",
     "amt-neuhaus": "Amt Neuhaus",
     "ancient-bristlecone-pine-forest": "Ancient Bristlecone Pine Forest",
@@ -8461,6 +8573,7 @@
     "asago": "Asago, Hyōgo",
     "ashbrittle": "Ashbrittle",
     "asheville": "Asheville, North Carolina",
+    "ashkelon": "Ashkelon",
     "aspromonte": "Aspromonte",
     "assen": "Assen",
     "assisi": "Assisi",
@@ -8504,9 +8617,11 @@
     "bedomin": "Będomin",
     "beechworth": "Beechworth",
     "beijing": "Beijing",
+    "beit-shemesh": "Beit Shemesh",
     "belfast": "Belfast",
     "belgrade": "Belgrade",
     "beltingham": "Beltingham",
+    "ben-shemen": "Ben Shemen",
     "benevento": "Benevento",
     "bengaluru": "Bengaluru",
     "benmore": "Benmore Botanic Garden",
@@ -8690,6 +8805,7 @@
     "daylesford": "Daylesford, Victoria",
     "deblin": "Dęblin",
     "defynnog": "Defynnog",
+    "deir-hanna": "Deir Hanna",
     "delft": "Delft",
     "delhi": "Delhi",
     "den-bosch": "'s-Hertogenbosch",
@@ -8725,6 +8841,7 @@
     "edwinstowe": "Edwinstowe",
     "effeltrich": "Effeltrich",
     "eichigt": "Eichigt",
+    "eilat": "Eilat",
     "eindhoven": "Eindhoven",
     "ekero": "Ekerö",
     "el-hierro": "El Hierro",
@@ -8801,6 +8918,7 @@
     "giethoorn": "Giethoorn",
     "gifu": "Gifu",
     "gilgandra": "Gilgandra, New South Wales",
+    "ginosar": "Ginosar",
     "girona": "Girona",
     "gjerdrum": "Gjerdrum",
     "glasgow": "Glasgow",
@@ -8853,6 +8971,7 @@
     "harderwijk": "Harderwijk",
     "hasselt": "Hasselt",
     "hatley": "Hatley, Cambridgeshire",
+    "hatzeva": "Hatzeva",
     "havelock-north": "Havelock North",
     "hawling": "Hawling",
     "hazelwood-sligo": "Hazelwood, County Sligo",
@@ -8939,6 +9058,7 @@
     "jauze": "Jauzé",
     "jeonju": "Jeonju",
     "jericoacoara": "Jijoca de Jericoacoara",
+    "jerusalem": "Jerusalem",
     "jihlava": "Jihlava",
     "jiji": "1999 Jiji earthquake",
     "johnstown-castle": "Johnstown Castle",
@@ -9195,6 +9315,7 @@
     "navajas": "Navajas",
     "nave": "Nave",
     "nedvedice": "Nedvědice",
+    "netanya": "Netanya",
     "nether-alderley": "Nether Alderley",
     "neudrossenfeld": "Neudrossenfeld",
     "neuenrade": "Neuenrade",
@@ -9280,6 +9401,7 @@
     "palma-de-mallorca": "Palma de Mallorca",
     "palo-alto": "Palo Alto, California",
     "pamplona": "Pamplona",
+    "pardes-hanna-karkur": "Pardes Hanna-Karkur",
     "paris": "Paris",
     "parma": "Parma",
     "paros": "Paros",
@@ -9336,6 +9458,7 @@
     "raelingen": "Rælingen",
     "raesfeld": "Raesfeld",
     "rambynas": "Rambynas",
+    "ramot-menashe": "Ramot Menashe",
     "ramsau-am-dachstein": "Ramsau am Dachstein",
     "ramsau-bei-berchtesgaden": "Ramsau bei Berchtesgaden",
     "rannee": "Rannée",
@@ -9420,6 +9543,7 @@
     "schlettau": "Schlettau",
     "scone": "Scone",
     "scottsdale": "Scottsdale, Arizona",
+    "sde-boker": "Sde Boker",
     "seattle": "Seattle",
     "sebastopol": "Sebastopol, California",
     "sedona": "Sedona, Arizona",
@@ -9524,6 +9648,7 @@
     "tauranga": "Tauranga",
     "tavira": "Tavira",
     "te-araroa": "Te Araroa",
+    "tel-aviv": "Tel Aviv",
     "telavi": "Telavi",
     "teleci": "Telecí",
     "telgte": "Telgte",
@@ -9567,6 +9692,7 @@
     "tulsa": "Tulsa, Oklahoma",
     "turin": "Turin",
     "turku": "Turku",
+    "tzuba": "Tzova",
     "uda": "Uda, Nara",
     "ueda": "Ueda, Nagano",
     "ueki": "Ueki, Kumamoto",
@@ -9694,6 +9820,7 @@
     "aguas-de-moura": "Águas de Moura",
     "alstonville": "Alstonville, New South Wales",
     "amerongen": "Amerongen",
+    "amiad": "Ami'ad",
     "ancient-bristlecone-pine-forest": "Ancient Bristlecone Pine Forest",
     "arambol": "Arambol",
     "ashbrittle": "Ashbrittle",

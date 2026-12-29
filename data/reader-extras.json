@@ -967,6 +967,23 @@
    },
    "tree": "brahetrolleborg/bht_001"
   },
+  "23df3bbb-6e28-49fe-8edd-220e983915dd": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "sle_002-the-western-red-cedar-of-1897-in-the-buchwedel-23df3bbb-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the single thick red-brown trunk with a thinner stem close beside it",
+     "in_new": "the red-brown trunk rising up the middle into the crown",
+     "in_old": "the thick red-brown trunk behind the sign, a thinner stem to its left"
+    }
+   },
+   "tree": "stelle/sle_002"
+  },
   "24fdccb3-a454-4556-8169-2bad2fb36abd": {
    "extras": {
     "1": {
@@ -4181,6 +4198,23 @@
     }
    },
    "tree": "london/lon_008"
+  },
+  "9ca76254-70bb-4092-9776-99b7b798c502": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "sle_001-the-beech-of-1860-in-the-buchwedel-9ca76254-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the big dark limb that leaves the trunk and curves up and to the right",
+     "in_new": "the curving dark limb right of the trunk, running from the middle to the top",
+     "in_old": "the dark limb curving up and right at the top of the frame"
+    }
+   },
+   "tree": "stelle/sle_001"
   },
   "9cf2daf3-8781-4169-882b-efd6b6352ede": {
    "extras": {

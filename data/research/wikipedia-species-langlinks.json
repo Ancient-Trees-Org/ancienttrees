@@ -3757,6 +3757,12 @@
   "fr": "Courbaril",
   "pt": "Jatobá"
  },
+ "Hyphaene thebaica": {
+  "es": "Hyphaene thebaica",
+  "it": "Hyphaene thebaica",
+  "fr": "Palmier doum d'Égypte",
+  "ko": "둠야자"
+ },
  "Ilex": {
   "nl": "Ilex",
   "de": "Stechpalmen",
@@ -6336,6 +6342,14 @@
   "it": "Quercus buckleyi",
   "fr": "Quercus buckleyi"
  },
+ "Quercus calliprinos": {
+  "nl": "Hulsteik",
+  "de": "Kermeseiche",
+  "es": "Quercus coccifera",
+  "it": "Quercus coccifera",
+  "fr": "Quercus coccifera",
+  "pt": "Quercus coccifera"
+ },
  "Quercus canariensis": {
   "es": "Quercus canariensis",
   "it": "Quercus canariensis",
@@ -7828,6 +7842,7 @@
   "fr": "Vachellia erioloba",
   "pt": "Vachellia erioloba"
  },
+ "Vachellia pachyceras": {},
  "Veitchia": {
   "nl": "Veitchia",
   "es": "Veitchia",
@@ -8089,6 +8104,12 @@
   "es": "Ziziphus mauritiana",
   "fr": "Ziziphus mauritiana",
   "pt": "Ziziphus mauritiana"
+ },
+ "Ziziphus spina-christi": {
+  "nl": "Ziziphus spina-christi",
+  "de": "Syrischer Christusdorn",
+  "es": "Ziziphus spina-christi",
+  "fr": "Ziziphus spina-christi"
  },
  "broadleaf,": {},
  "broadleaf, to": {},

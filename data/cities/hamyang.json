@@ -55,12 +55,28 @@
       "location_precision": "confirmed",
       "verify_notes": "Gusong = nine pines: it split into nine limbs low down, two have died, seven remain. Girth given is the largest of three stems at chest height (2.1, 1.7 and 3.4 m). Said to have been planted about 300 years ago by the Jinyang Jeong family who first settled the village. A multi-stemmed pine form (bansong). No dated 2025 or 2026 sign found; visitkorea (undated) calls it healthy; register record updated January 2026.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/hyn_001-the-mokhyeon-ri-nine-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803580000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632143.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hyn_001-the-mokhyeon-ri-nine-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803580000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632146.jpg",
+          "status": "approved",
+          "width": 1556,
+          "height": 1034
+        }
+      ]
     }
   ]
 }

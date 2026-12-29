@@ -60,17 +60,29 @@
       "location_precision": "approximate",
       "verify_notes": "Alive: Kyunghyang 2026-03-14 and Seoul Shinmun 2026-03-07 describe it; crowds after the 2026 film about King Danjong (The King's Warden). Register: 30 m, girth 5.5 m, splits in two at 1.6 m, one stem leaning west. Cheongnyeongpo is where the deposed boy king Danjong was exiled in 1456. Legend: Danjong sat in the fork of the two stems; name means it watched (gwan) his misery and heard (eum) his sad voice. Legend: bark turns black when the nation faces trouble. Pin: register only; ko.wikipedia (rounded to seconds) is about 75 m off; one large pine inside a walled-in-by-river historic site. Hours from a tourism aggregator, not the county page.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/260801_Yeongwol_Real_rism_09.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Real rism / Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:260801_Yeongwol_Real_rism_09.jpg",
+        "url": "https://ancienttrees.app/photos/ygw_001-the-gwaneum-pine-of-cheongnyeongpo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203490000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630160.jpg",
         "status": "approved",
-        "width": 4000,
-        "height": 6000,
-        "taken_month": 8,
-        "people_shown": false
+        "width": 531,
+        "height": 800
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/260801_Yeongwol_Real_rism_09.jpg",
+          "license": "CC BY-SA 4.0",
+          "attribution": "Real rism / Wikimedia Commons",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:260801_Yeongwol_Real_rism_09.jpg",
+          "status": "approved",
+          "width": 4000,
+          "height": 6000,
+          "taken_month": 8,
+          "people_shown": false
+        }
+      ]
     }
   ]
 }

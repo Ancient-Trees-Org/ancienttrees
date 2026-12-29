@@ -4213,6 +4213,32 @@
    }
   },
   {
+   "common": "Christ's Thorn Jujube",
+   "latin": "Ziziphus spina-christi",
+   "names": {
+    "en": [
+     "Christ's thorn"
+    ],
+    "de": [
+     "Syrischer Christusdorn"
+    ],
+    "es": [
+     "Azufaifo de la espina de Cristo",
+     "Espina santa"
+    ],
+    "fr": [
+     "jujubier de Palestine",
+     "épine du Christ"
+    ],
+    "ko": [
+     "가시갯대추나무"
+    ]
+   },
+   "shown": {
+    "de": "Syrischer Christusdorn"
+   }
+  },
+  {
    "common": "Cluster Fig",
    "latin": "Ficus racemosa",
    "names": {
@@ -6069,6 +6095,37 @@
    }
   },
   {
+   "common": "Doum Palm",
+   "latin": "Hyphaene thebaica",
+   "names": {
+    "en": [
+     "Dom palm",
+     "Egyptian doum palm",
+     "Gingerbread palm"
+    ],
+    "es": [
+     "Chamaeriphes crinita"
+    ],
+    "it": [
+     "Palma Dum"
+    ],
+    "fr": [
+     "Palmier doum d'Egypte",
+     "Vrai doum"
+    ],
+    "ja": [
+     "テベスドームヤシ"
+    ],
+    "ko": [
+     "둠야자"
+    ]
+   },
+   "shown": {
+    "fr": "Palmier doum d'Égypte",
+    "ko": "둠야자"
+   }
+  },
+  {
    "common": "Downy Birch",
    "latin": "Betula pubescens",
    "names": {
@@ -7655,6 +7712,24 @@
   {
    "common": "Giant Cola",
    "latin": "Cola gigantea"
+  },
+  {
+   "common": "Giant Pussy Willow",
+   "latin": "Salix chaenomeloides",
+   "names": {
+    "ja": [
+     "アカメヤナギ",
+     "ケアカメヤナギ",
+     "マルバヤナギ"
+    ],
+    "ko": [
+     "왕버들"
+    ]
+   },
+   "shown": {
+    "ja": "マルバヤナギ",
+    "ko": "왕버들"
+   }
   },
   {
    "common": "Giant Sequoia",
@@ -12876,6 +12951,22 @@
    }
   },
   {
+   "common": "Mount Tabor Oak",
+   "latin": "Quercus ithaburensis",
+   "names": {
+    "it": [
+     "Quercia vallonea"
+    ],
+    "fr": [
+     "chêne du mont Thabor",
+     "chêne velani"
+    ],
+    "ja": [
+     "タルボガシ"
+    ]
+   }
+  },
+  {
    "common": "Mountain Ash",
    "latin": "Eucalyptus regnans",
    "names": {
@@ -13101,6 +13192,10 @@
     "de": "Schmalblättrige Esche",
     "es": "Fresno de hoja estrecha"
    }
+  },
+  {
+   "common": "Negev Acacia",
+   "latin": "Vachellia pachyceras"
   },
   {
    "common": "Nemesu",
@@ -14264,6 +14359,25 @@
   {
    "common": "Paineira",
    "latin": "Ceiba crispiflora"
+  },
+  {
+   "common": "Palestine Oak",
+   "latin": "Quercus calliprinos",
+   "names": {
+    "nl": [
+     "Hulsteik"
+    ],
+    "de": [
+     "Kermeseiche"
+    ],
+    "ja": [
+     "セイチガシ"
+    ]
+   },
+   "shown": {
+    "nl": "Hulsteik",
+    "de": "Kermeseiche"
+   }
   },
   {
    "common": "Paper Birch",
@@ -17315,6 +17429,63 @@
     "es": "Olmo siberiano",
     "it": "Olmo siberiano",
     "ko": "비술나무"
+   }
+  },
+  {
+   "common": "Siberian Larch",
+   "latin": "Larix sibirica",
+   "names": {
+    "nl": [
+     "Siberische lariks"
+    ],
+    "de": [
+     "Abies ledebourii",
+     "Pinus intermedia",
+     "Pinus larix",
+     "Pinus larix var. russica"
+    ],
+    "es": [
+     "Alerce de Siberia",
+     "Alerce siberiano"
+    ],
+    "fr": [
+     "Mélèze de Sibérie"
+    ],
+    "ja": [
+     "シベリアカラマツ",
+     "西伯利亜落葉松"
+    ]
+   },
+   "shown": {
+    "nl": "Siberische lariks",
+    "de": "Sibirische Lärche",
+    "fr": "Mélèze de Sibérie",
+    "ja": "シベリアカラマツ"
+   }
+  },
+  {
+   "common": "Siberian Pine",
+   "latin": "Pinus sibirica",
+   "names": {
+    "nl": [
+     "Siberische den"
+    ],
+    "de": [
+     "Sibirische Zirbelkiefer"
+    ],
+    "fr": [
+     "Pin de Sibérie"
+    ],
+    "ja": [
+     "シベリアマツ",
+     "ベニマツ"
+    ]
+   },
+   "shown": {
+    "nl": "Siberische den",
+    "de": "Sibirische Zirbelkiefer",
+    "fr": "Pin de Sibérie",
+    "ja": "シベリアマツ"
    }
   },
   {

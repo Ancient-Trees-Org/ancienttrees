@@ -1,5 +1,35 @@
 # LOG
 
+## 2026-12-29 session with Hidde: a second full read of the tree titles
+
+- **What changed in the apps:** about 1,020 tree titles corrected across the eight languages, after a second reader went through all 5,886 trees, this time place by place. Titles still in Czech, Finnish, Dutch or French are translated, a fruit or nut is a tree again (vijg, Kirsche), accents are back on Polish, Catalan and Czech names, and a park has one name within its place. Dutch still had a "kankereik".
+- **Wrong names in English too:** the great zelkova in Tamba stands in Kaibara, not Kashiwara, and the kneeling maple of Krasnystaw is Klęczące Drzewo. Both were looked up. Neither tree has a web page, so no address changed.
+- **Nine place names** in the apps were misspelt in Japanese or Korean, or named another village (Polchow, not Pölchow).
+- **Left standing:** the camphor of Oimatsu Tenjin (fuk_016): the shrine is read Ikimatsu today, but its page address hangs on the name and addresses do not change before the end of March 2027.
+- **Not certain:** read by AI, not by native speakers. Japanese and Korean spellings of foreign names are the weakest part.
+
+## 2026-12-29 session with Hidde: "No trees mapped here yet" no longer comes up on the way to a searched place
+
+- **Both apps, in their next build**: the list under the map stays on the place you searched until the map is there. The rising sheet cut the move short, and where the map stood at that moment was taken for where it was. Reproduced on the iPhone simulator (a tree near London closed, then Oxford searched) and gone with the fix over eight searches; on Android built and unit-tested, the flight itself not watched on a phone. It goes into iPhone 1.1.1, which was checked before this change.
+- **Website and both apps**: the grey card with Add a tree stands only where there is plainly nothing, no tree of ours in view and none within 5 km. Closer by you see just the nearest tree.
+- Tests: MapOnTheWayTests (iPhone), PlaceAnswerTests on both phones, the empty card's walk in pagecheck.py.
+
+## 2026-12-29 reader judge: two signed trees on the forest trail at Stelle, south of Hamburg
+
+- **What changed in the product:** a new place, Stelle (Landkreis Harburg, Germany), with two trees one reader sent from the Waldlehrpfad Buchwedel. The trees are a mossy European beech (sle_001) and a western red cedar (sle_002). Each has a wooden trail sign at its foot, "Rotbuche 1860" and "Riesen-Lebensbaum 1897". The signs give the ages as plain fact, and the reader's own ages agree. Both further photographs went up as the same trunks, and titles are in eight languages.
+- **Pins:** the cedar has the photo's own fix, 5 m from the trail, so it is confirmed. The beech's pin was placed by hand about 780 m off the trail the reader named. It now stands on the trail, approximate, with the sign as its recognition line. If the reader's spot was right after all, a report moves it.
+- **Caught before the push:** the prefix `stl` belongs to St. Louis. Applying titles under it had overwritten St. Louis's stl_001 and stl_002 titles in data/tree-titles.json. Restored from git, and Stelle's trees are now `sle_`.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged is empty at start and end. The congratulation mail goes by itself after the deploy (tell-readers.yml).
+
+## 2026-12-29 session: the first 16 trees in Israel, app first
+
+- **What changed in the product:** Israel is on the map in both apps, with 16 trees in 15 places, titles in eight languages and no web pages. Ashkelon, Netanya, Tel Aviv, Jerusalem, Tzuba (2), Beit Shemesh, Ben Shemen, Hatzeva, Sde Boker, Eilat, Ginosar, Karkur, Ramot Menashe, Amiad and Deir Hanna. Eleven have a photograph.
+- **The three best:** the Lady of the Sycamore in Ashkelon (11 metres round, in no survey until December 2022), the Umm Khalid sycamore in Netanya (over 12 metres, drawn in 1881), the olives of Deir Hanna (one of them 10.5 metres round).
+- **Left out on purpose:** the West Bank, East Jerusalem (so also the olives of Gethsemane) and the Golan. That was the choice of the session that started this run, not Hidde's. Nothing north of Route 89, where the British government advises against travel.
+- **Caught by looking:** the giant oak of Kiryat Tiv'on is a bare trunk on photographs of November 2025. The oak at Rabbi Halafta's grave is held, because a photograph of July 2025 does not show it.
+- **Weakest of the 16:** the Big Cypress of Ramot Menashe has no written source, only three photographers and the map. The oak of Sheikh Abdallah rests on one source, the forestry journal.
+- 30 leads with reasons in data/leads/_famous-israel.json, sources in data/research/israel-dec29-notes.md. Israel still stands open in findable.py.
+
 ## 2026-12-29 session: 25 old trees in Poland are live in the app
 
 - **New in the app**: seven more in Wroclaw (it had five), a second one in Łódź, and 17 famous single trees in 17 new places. Among them Bartek near Zagnańsk, the Giant of Chojna (Poland's thickest plane), the Crooked Forest near Gryfino, the pine on Sokolica, the European Tree of the Year 2025 in Dalków and Poland's own winner of 2026 in Przeworsk. They are app first, so none has a web page.
@@ -34,7 +64,8 @@
 - **The ones to see:** the Wonju ginkgo (15.7 m round), the pine with a minister's rank and its wife, the Andong ginkgo raised 15 metres out of a reservoir, the hackberry from Extraordinary Attorney Woo, the eight pines of Sancheondan on Jeju.
 - **Two fell off:** the Ballyong pine in Icheon (pine wilt disease, city closed the access, retry when it reopens) and the Daechi-ri zelkova in Damyang (in a school yard, no word that anybody may enter). Both in data/leads.
 - **Source:** the Korea Heritage Service's search service is open without an account, so the old block is lifted in data/register-scouting.json, with the addresses. It holds more trees for a later run.
-- **Photographs:** 6 of the 31 have one. The heritage service has its own of nearly every tree under KOGL Type 1, a licence not on our list: Hidde's call.
+- **Photographs:** 30 of the 31 have one; only Seonamsa's plums do not. 42 come from the Korea Heritage Service itself, under KOGL Type 1 (free, also commercially, source named), the licence three Seoul-area photographs already had. I asked Hidde for it; he answered "waarom is dit een vraag?". Only photographs the service marks A are used, never D.
+- **Repaired with it:** the site and the apps showed no source under a KOGL photograph, though that licence asks for one. They do now, those three included.
 - **Not certain:** no dated 2025 or 2026 report on health for Andong's Sasin-ri zelkova, the Nine Pine and the three on Jeju; the register lists them as standing. The Daejeon zelkova's pin is approximate. Titles in eight languages were read by no native speaker.
 - Own research in South Korea is closed again in scripts/findable.py.
 
@@ -61,6 +92,7 @@
 - **What was wrong:** another tree than the Latin says (a sweet chestnut for a horse chestnut, a common fig for a Moreton Bay fig, cedar for Cryptomeria and Thuja), literal lines ("De kampioens-Mexicaanse plataan", "(nummer twee)"), English place names left in, lost accents (Güell, Náměstí), and Japanese and Korean titles with names in Latin letters. The same place is now spelled one way per language.
 - **Species names the apps print:** about 50 corrected through data/species-names-hand.json, which now wins over our pages and Wikipedia: Kokosnoot for a coconut palm, Appel for an apple tree, German plurals, "Olijfwilg, waarschijnlijk smalbladige olijfwilg".
 - **App strings, with the next build:** the last "Bewaar" is "Opslaan", Portuguese "você" is "tu", Spanish "viejo" is "antiguo".
+- **Measured afterwards:** a fresh sample of 520 live titles held about eight real mistakes (1.5 percent), none of them embarrassing, all mild; those are corrected too. A second full pass is not worth its tokens.
 - **Not certain:** proofread by AI, no native speaker has read them. Small Dutch, Polish, Baltic and Scandinavian names in Japanese and Korean are transliterated from knowledge, not looked up. Shrine characters that a search did not confirm (hir_022, hir_033) went back to katakana. War_001's notification line waits because its story changed; that was so before.
 
 ## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1
