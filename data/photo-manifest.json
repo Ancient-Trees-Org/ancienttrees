@@ -20884,6 +20884,30 @@
    "widths": [
     500
    ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bonaero_2014-07-27_29.jpg": {
+   "base": "bai_017-the-gomeros-of-plaza-san-mart-n-de-tours",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/606375920/original.jpg": {
+   "base": "bai_018-the-figs-by-the-national-library",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a0/Plaza_Roma%2C_Buenos_Aires%2C_omb%C3%BA.jpg": {
+   "base": "bai_035-the-omb-of-plaza-roma",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/76/Algarrobo_Abuelo_por_D2000.JPG": {
+   "base": "vmr_001-the-algarrobo-abuelo",
+   "widths": [
+    500
+   ]
   }
  }
 }

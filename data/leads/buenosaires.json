@@ -19,6 +19,142 @@
       "lng": -58.444306,
       "status": "lead",
       "why": "The ORIGINAL tree (at Puan and Baldomero Fernandez Moreno, Parque Chacabuco, under which Dean Saturnino Segurola gave Buenos Aires' first smallpox vaccinations circa 1805-1830, declared a national historic tree by Decreto 2.232 of 4 June 1946) is confirmed DEAD: removed in May 1990 by the city on grounds of disease, structural failure and falling branches. Never ships as the entry itself per the never-dead-trees rule. A replacement grown from the original's own seed at Parque Avellaneda's nurseries was planted at the nearby Plazoleta Jose Luis Romero (named 1997) as a living succession, in the spirit of the Elm of Saint-Gervais precedent. This pass did not verify the replacement's current health, exact coordinates or story independently; a future pass should do that verification (age would run from replanting, roughly high-1990s, so a young tree honestly described as a living successor to a historic one) before publishing, following the honest-succession pattern rather than presenting it as the original."
+    },
+    {
+      "name": "Aguaribay de Naón",
+      "species": "Peruvian Pepper (Schinus areira)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: on the city list, on the street at Naón 2193. No point found in the park census; the street census was not searched for it."
+    },
+    {
+      "name": "Ceibo de Barrio Parque",
+      "species": "Erythrina poeppigiana",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: on the city list, corner of Ombú and Miguel Cané. Street tree, no point found yet."
+    },
+    {
+      "name": "Gomero del Payador Gabino Ezeiza",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: on the city list, Parque Patricios. Not told apart in the park census."
+    },
+    {
+      "name": "Ombúes de Avenida Olleros",
+      "species": "Ombu (Phytolacca dioica)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: on the city list, six street trees between Libertador and República de Croacia, 2.30 to 3.20 m round in 2001. No points looked up."
+    },
+    {
+      "name": "Gomero del Paseo María Guerrero",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "lat": -34.60032,
+      "lng": -58.38418,
+      "status": "lead",
+      "why": "2026-12-29 register run: on the city list, 5 m round, 20 m high. In shadow on the aerial imagery, so the crown was not seen; four other trees of Plaza Lavalle went first."
+    },
+    {
+      "name": "Gleditsia de Parque Lezama",
+      "species": "Gleditsia amorphoides",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: on the city list, behind the Museo Histórico Nacional, thorns to 10 cm. Two trees of the park went first."
+    },
+    {
+      "name": "Quebracho colorado de Plaza Holanda",
+      "species": "Schinopsis balansae",
+      "lat": -34.571872,
+      "lng": -58.418845,
+      "status": "lead",
+      "why": "2026-12-29 register run: on the city list, a small tree; interesting for the species only."
+    },
+    {
+      "name": "Tipa de Plaza San Martín",
+      "species": "Tipu Tree (Tipuana tipu)",
+      "lat": -34.595558,
+      "lng": -58.376367,
+      "status": "lead",
+      "why": "2026-12-29 register run: 2001 book: 6 m round, 30 m high. The nearest census tree is 3.8 m round, so it is not certain which one is meant."
+    },
+    {
+      "name": "Ginkgo of the Museo Larreta",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: 2001 book: planted 1892 to 1900, 4.50 m round, 30 m high, in the museum garden. No sign of life looked up."
+    },
+    {
+      "name": "Casuarinas de Plaza Arenales",
+      "species": "Casuarina cunninghamiana",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: 107 trees in a double row around the square in Villa Devoto. Special as a group, not one by one."
+    },
+    {
+      "name": "Bunya pine of Parque General Paz",
+      "species": "Bunya Pine (Araucaria bidwillii)",
+      "lat": -34.566787,
+      "lng": -58.506208,
+      "status": "lead",
+      "why": "2026-12-29 register run: census 43058: 175 cm across, 42 m high, crown seen from the air. We list one bunya pine already."
+    },
+    {
+      "name": "Eucalyptus of Plaza Roque Sáenz Peña",
+      "species": "Eucalyptus (Eucalyptus sp.)",
+      "lat": -34.610644,
+      "lng": -58.468152,
+      "status": "lead",
+      "why": "2026-12-29 register run: census 3820: 262 cm across, 35 m high, crown seen from the air."
+    },
+    {
+      "name": "Palo borracho of Parque Chacabuco",
+      "species": "Silk Floss Tree (Ceiba speciosa)",
+      "lat": -34.635886,
+      "lng": -58.443011,
+      "status": "lead",
+      "why": "2026-12-29 register run: census 22053: 200 cm across, 31 m high, crown seen from the air."
+    },
+    {
+      "name": "Fig of Plaza Dorrego",
+      "species": "Weeping Fig (Ficus benjamina)",
+      "lat": -34.620579,
+      "lng": -58.371869,
+      "status": "lead",
+      "why": "2026-12-29 register run: census 31555: 240 cm across, 23 m high, crown seen from the air."
+    },
+    {
+      "name": "Ombú de los Coleccionistas",
+      "species": "Ombu (Phytolacca dioica)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: DEAD: still on the city list, but felled in April 2018 (a24.com). Never publish it; bai_022 is another ombú in the same park."
+    },
+    {
+      "name": "Second fig of Plaza Dante",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "lat": -34.584817,
+      "lng": -58.391029,
+      "status": "lead",
+      "why": "2026-12-29 register run: GONE: no crown on the aerial imagery of 20 January 2026. The first is bai_016."
+    },
+    {
+      "name": "Ombú of Barrancas de Belgrano",
+      "species": "Ombu (Phytolacca dioica)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "why": "2026-12-29 register run: 2001 book: 30 m round. No longer on the current list or in the census, so probably gone."
     }
   ],
   "blocked": [

@@ -1318,8 +1318,8 @@
   {
    "place": "Buenos Aires",
    "country": "Argentina",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". City PDF, site licence CC BY 2.5 AR, about 130 lines, no points."
+   "status": "imported",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". City PDF, CC BY 2.5 AR, 65 entries and 639 trees. DONE 2026-12-29: 36 trees published from the list, the books of 1978, 1980 and 2001 and the city park census (arbolado-espacios-verdes, CC BY 2.5 AR, 51,502 trees with points and trunk diameter). About 15 left with reasons in data/leads/buenosaires.json."
   },
   {
    "place": "Fribourg",
