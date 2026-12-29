@@ -5269,6 +5269,16 @@
         "The Blue Spruce on La Posta Road"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_4adad69f8c04d2fbf26b2208",
+      "place_slug": "north-walsham",
+      "place_name": "North Walsham",
+      "date": "2026-12-29",
+      "trees": [
+        "The Old Oak of Old Hall Street"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
