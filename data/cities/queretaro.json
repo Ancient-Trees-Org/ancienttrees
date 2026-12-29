@@ -1,0 +1,97 @@
+{
+  "city": "Querétaro",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Querétaro decorates a living tree every December. The Árbol de la Amistad is an araucaria about 30 metres tall on the Jardín de la Corregidora, and photographs show it there since about 1923. Less than a kilometre away, in the garden of the Convento de la Santa Cruz, grows a tree whose thorns have the shape of a cross. For the first you only need to walk across a square. For the second you join a guided visit.",
+  "meta_description": "In Querétaro, see the araucaria that is lit as a Christmas tree each December and the convent tree whose thorns grow as crosses.",
+  "question_meta": "No tree in Querétaro's centre has a proven age. The Árbol de la Amistad has been photographed there since about 1923.",
+  "question_answer": "Nobody can say for certain which of these trees is the oldest in Querétaro. The Árbol de la Amistad, the tall araucaria on the Jardín de la Corregidora, appears in photographs from about 1923, so it is about a century old. The Árbol de las Cruces in the convent garden has no recorded age at all.",
+  "question_context": "The Árbol de la Amistad stands in what was once the orchard of a convent, and one account says Franciscan friars planted it. In 1977 the people behind the city's fiestas rescued it from neglect and gave it its name, the tree of friendship. A plaque on the planter carries the date 2 December 1977. In 2024 it was treated for mistletoe. Which species of araucaria it is remains open, because different sources name different ones. The Árbol de las Cruces belongs to a legend. Fray Antonio Margil de Jesús is said to have planted his staff in the convent patio, and it took root. Studies by Mexico's national university place it among the mimosas. The two trees are about 900 metres apart in a straight line, so you can see both in one walk through the old centre. The square is open at all hours. The convent shows its garden on guided visits in Spanish, usually from Tuesday to Sunday, and the hours change with the religious calendar.",
+  "faq": [
+    {
+      "q": "Which tree does Querétaro light up at Christmas?",
+      "a": "The Árbol de la Amistad, an araucaria about 30 metres tall on the Jardín de la Corregidora. It is lit and decorated every December."
+    },
+    {
+      "q": "Are the cross-shaped thorns real?",
+      "a": "Yes. The thorns of the Árbol de las Cruces grow in the shape of a cross, up to about ten centimetres long. The story of the friar's staff is a legend."
+    },
+    {
+      "q": "Can I walk from one tree to the other?",
+      "a": "Yes, they are about 900 metres apart in a straight line, both in the old part of the city."
+    }
+  ],
+  "hero_tree_id": "qro_001",
+  "oldest_tree_id": null,
+  "trees": [
+    {
+      "id": "qro_001",
+      "name": "Árbol de la Amistad",
+      "species": "Araucaria (Araucaria sp.)",
+      "age_estimate": "about a century, photographed there since about 1923",
+      "height_m": 30,
+      "location": {
+        "address": "Jardín de la Corregidora, Centro Histórico, Santiago de Querétaro",
+        "latitude": 20.594026,
+        "longitude": -100.391918,
+        "neighbourhood": "Centro Histórico"
+      },
+      "story": "Every December this araucaria is lit and decorated as Querétaro's Christmas tree. It grows in what used to be the orchard of a convent, and photographs show it there since about 1923. By 1977 it was neglected. The people who organise the city's fiestas rescued it and named it the tree of friendship, and the plaque on its planter is dated 2 December 1977. In 2024 it was saved again, this time from mistletoe. It is about 30 metres tall, and sources disagree on which kind of araucaria it is.",
+      "how_to_recognise": "You can recognise it by its height, about 30 metres, and by the plaque on its planter, dated 2 December 1977. It stands in the Jardín de la Corregidora.",
+      "verified_sources": [
+        "https://rotativo.com.mx/metropoli/queretaro/celebra-queretaro-la-amistad-con-viejo-arbol_111455_102.html",
+        "https://www.eluniversalqueretaro.mx/metropoli/salvan-de-plaga-al-arbol-de-la-amistad/",
+        "https://es.wikipedia.org/wiki/%C3%81rbol_de_la_Amistad",
+        "https://www.openstreetmap.org/node/12552956996"
+      ],
+      "access": "Free. It stands on a public square that is open at all hours.",
+      "location_precision": "confirmed",
+      "verify_notes": "About 30 m. Stands in what was the orchard of the convent; earliest photographs about 1923 (Patronato de las Fiestas; es.wikipedia says planted by Franciscan friars). Rescued from neglect in 1977 and named the tree of friendship by the Patronato; plaque dated 2 December 1977 on its planter. Lit and decorated every December as the city's Christmas tree (lit in December 2025). Saved from mistletoe infestation, reported September 2024. Species conflict: OSM, Wikidata say heterophylla; iNaturalist 30943574 says columnaris; press says only araucaria. photo_lead file licence not re-checked (Commons rate limit).",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/%C3%81rbol_de_la_Amistad_en_Quer%C3%A9taro_4.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "RollitoDeGuayaba, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1600,
+        "height": 2112,
+        "taken_month": 2
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "qro_002",
+      "name": "Árbol de las Cruces",
+      "species": "Mimosa (Mimosa sp.)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Garden of the Templo y Convento de la Santa Cruz, Calle Independencia, Barrio de la Cruz, Querétaro",
+        "latitude": 20.592887,
+        "longitude": -100.38369,
+        "neighbourhood": "Barrio de la Cruz"
+      },
+      "location_site": {
+        "name": "Convento de la Santa Cruz garden",
+        "radius_m": 50
+      },
+      "story": "The thorns on this tree grow in the shape of a cross. They reach about ten centimetres, and each carries three smaller spines that people compare to the nails. The legend is that Fray Antonio Margil de Jesús planted his staff in the convent patio and that it took root. According to studies by Mexico's national university it belongs to the mimosas. It grows in the garden of the Convento de la Santa Cruz, where guides show it to visitors.",
+      "how_to_recognise": "You can recognise it by its thorns, which grow in the shape of crosses up to about ten centimetres long. It stands in the garden of the Convento de la Santa Cruz.",
+      "verified_sources": [
+        "https://escapadas.mexicodesconocido.com.mx/conoce-el-arbol-con-espinas-en-forma-de-cruz-en-queretaro/",
+        "https://www.mexicodesconocido.com.mx/el-arbol-que-da-espinas-con-la-forma-de-la-cruz-de-cristo-en-queretaro.html",
+        "https://www.civitatis.com/blog/?p=165020"
+      ],
+      "access": "You see it on a guided group visit of the convent, in Spanish, usually Tuesday to Sunday. Hours vary with the religious calendar, so check before you go.",
+      "location_precision": "approximate",
+      "verify_notes": "Thorns grow in the shape of crosses, up to about 10 cm, with three smaller spines likened to the nails. Legend: Fray Antonio Margil de Jesús planted his staff in the convent patio and it took root. Species: mimosa genus 'according to UNAM studies', no species named. No age for this tree (source only says such plants can live long). Alive: Civitatis blog dated 2026-08-30 mentions the tree in the garden. Pin is the OSM convent node. Recognition: the cross-shaped thorns.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

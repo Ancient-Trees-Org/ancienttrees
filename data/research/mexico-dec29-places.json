@@ -1,0 +1,408 @@
+{
+ "oaxaca": {
+  "city": "Oaxaca",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "An ahuehuete with a hollow trunk about 14.5 metres round stands at the old railway station of Oaxaca, and a register of the state repeats a claim of 1,564 years for it. Across the centre, by the park of El Llano, grows a fig that General Morelos is said to have planted. The coquitos in the churchyard of Jalatlaco flower pink on bare branches in the dry season. From the fig to the coquitos is only a few hundred metres.",
+  "meta_description": "Old trees in Oaxaca, among them a hollow ahuehuete at the former railway station, a fig linked to General Morelos and the coquitos of Jalatlaco.",
+  "question_meta": "Oaxaca's oldest recorded tree is the ahuehuete of the old railway station, claimed to be about 1,500 years old.",
+  "question_answer": "The oldest recorded tree in Oaxaca is the ahuehuete at the old railway station, now the children's museum. The state's register of notable trees repeats a claim of 1,564 years, and the figure is said to come from counting rings on a limb that lightning took off. Treat it as a claim, since we have not found the count itself.",
+  "question_context": "Oaxaca state published a catalogue of its notable trees in 2020, called Nuestras Raíces, and the ahuehuete, the fig and the coquitos are all in it. Its ages are often local tradition, so read them with some care. For the coquitos of Jalatlaco the catalogue says over 50 years, while the neighbourhood dates one of them to about 1660. For the fig by El Llano it says over 100 years, while the city chronicler has General Morelos planting it in 1813. The railway station ahuehuete went through a bad spell from lack of water and recovered with care. It stands inside the grounds of the children's museum, so you need the museum to be open. The fig is always reachable, in a raised planter on a street corner beside the Capilla de Belén. For the coquitos you need the church of San Matías Jalatlaco to be open, because they grow in its atrium. The fig and the coquitos are about 400 metres apart in a straight line, and the ahuehuete is about two kilometres west of them.",
+  "faq": [
+   {
+    "q": "Did General Morelos really plant the fig by El Llano?",
+    "a": "The city chronicler says he did, during his stay in Oaxaca in 1813. The state register gives the tree over 100 years and leaves it there."
+   },
+   {
+    "q": "When do the coquitos of Jalatlaco flower?",
+    "a": "In the dry season, when the branches are bare. The flowers are pink and look like shaving brushes."
+   },
+   {
+    "q": "Which of these trees can I walk between?",
+    "a": "The fig by El Llano and the coquitos of Jalatlaco are about 400 metres apart in a straight line. The ahuehuete at the old station is about two kilometres further west."
+   }
+  ],
+  "hero_tree_id": "oax_001",
+  "oldest_tree_id": "oax_001"
+ },
+ "cuilapam-de-guerrero": {
+  "city": "Cuilápam de Guerrero",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Vicente Guerrero was executed at the convent of Cuilápam in 1831, and a fig in the convent yard is presumed to have been there on the day. It is a broad tree, with a crown of 29 metres on a height of 16, and it stands on the east side of the yard by the road. Cuilápam lies about 11 kilometres from the centre of Oaxaca in a straight line.",
+  "meta_description": "The fig in the yard of the ex-convent of Cuilápam, near Oaxaca, presumed witness of the execution of Vicente Guerrero in 1831.",
+  "question_meta": "The notable tree of Cuilápam de Guerrero is the fig in the yard of the ex-convent, over 100 years old by the state register.",
+  "question_answer": "The notable old tree of Cuilápam de Guerrero is the fig of the ex-convent of Santiago Apóstol. The state register gives it over 100 years and calls it the presumed witness of the execution of Vicente Guerrero in 1831. For that it would have to be about two centuries old, and we have found no dating of it.",
+  "question_context": "The former convent of Santiago Apóstol is a national heritage site under the INAH. That means there are opening hours and an entry fee, and it is worth checking both before you leave Oaxaca. Once inside, look for the fig on the east side of the yard, close to the road. It is easy to pick out by its shape, because the crown is 29 metres across and the tree is only 16 metres tall. The trunk is about 5.7 metres round. The species is Ficus crocata, which Oaxaca's register of notable trees calls the fig of the valley. That register was published in 2020 and is also the source for the tree's link with Vicente Guerrero. His execution is commemorated in Cuilápam every year on 14 February. The same register lists another big fig of this species in Oaxaca itself, beside the park of El Llano, with a much thicker trunk of about 9.6 metres round.",
+  "faq": [
+   {
+    "q": "Did this fig see the execution of Vicente Guerrero?",
+    "a": "The state register calls it the presumed witness. He was executed here in 1831, and the register's own age for the tree is over 100 years, so it is possible and not proven."
+   },
+   {
+    "q": "Can I visit the tree freely?",
+    "a": "It stands in the grounds of the ex-convent, which has opening hours and an entry fee. Check both before you go."
+   }
+  ],
+  "hero_tree_id": "cui_001",
+  "oldest_tree_id": "cui_001"
+ },
+ "san-sebastian-tutla": {
+  "city": "San Sebastián Tutla",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "The ahuehuete of San Sebastián Tutla stands on the esplanade in front of the town hall, and village life happens underneath it. People hold their assemblies there, processions and dances come past, and at Christmas the nativity scene goes up in its shade. Oaxaca's register of notable trees gives it over 400 years. The village is about five kilometres east of the centre of Oaxaca in a straight line, and four from the Árbol del Tule.",
+  "meta_description": "The ahuehuete of San Sebastián Tutla, near Oaxaca, over 400 years old by the state register, shades the square in front of the town hall.",
+  "question_meta": "The oldest known tree in San Sebastián Tutla is the ahuehuete by the town hall, over 400 years old by the state register.",
+  "question_answer": "The oldest known tree in San Sebastián Tutla is the ahuehuete on the esplanade of the town hall. Oaxaca's register of notable trees gives it over 400 years and calls it the longest-lived living witness of the community. The trunk is about 11 metres round.",
+  "question_context": "The tree is on open ground in the middle of the village, and it is free to visit. You will find it on the esplanade of the Palacio Municipal, the town hall. It is about 18 metres tall, and the trunk works out at about 11 metres round from the 3.5 metres that the state register measured through it. If you come during a fiesta you will see it in use, because the community holds its assemblies there and the calendas, the festive processions, pass through its shade with dancing. In the weeks around Christmas the nativity scene is set up here too. San Sebastián Tutla makes sense as a stop on the way to Santa María del Tule, which is about four kilometres further east in a straight line and has the famous Árbol del Tule. Both are ahuehuetes, or Montezuma cypresses. The age of over 400 years comes from the register, which was published in 2020. If you visit, add your photograph of the tree in the app.",
+  "faq": [
+   {
+    "q": "Where does the ahuehuete of San Sebastián Tutla stand?",
+    "a": "On the esplanade of the Palacio Municipal, the town hall, in the centre. It is free to visit."
+   },
+   {
+    "q": "Is it close to the Árbol del Tule?",
+    "a": "Yes, about four kilometres in a straight line, so you can see both on one trip from Oaxaca."
+   }
+  ],
+  "hero_tree_id": "sst_001",
+  "oldest_tree_id": "sst_001"
+ },
+ "tlacolula-de-matamoros": {
+  "city": "Tlacolula de Matamoros",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Among the graves of Tlacolula grow ahuehuetes of up to 35 metres tall, and one of them has a legend. A young bread seller called Inés was buried at its foot, her body was later found intact, and people came to venerate her. The state register of notable trees gives these trees over 500 years. The cemetery is free to enter during the day. Tlacolula lies about 20 kilometres beyond Santa María del Tule in a straight line.",
+  "meta_description": "The cemetery ahuehuetes of Tlacolula, Oaxaca: over 500 years old by the state register, up to 35 metres tall, with the legend of Inés.",
+  "question_meta": "The oldest known trees in Tlacolula are the ahuehuetes of the cemetery, over 500 years old by the state register.",
+  "question_answer": "The oldest known trees in Tlacolula de Matamoros are the ahuehuetes in the municipal cemetery. Oaxaca's register of notable trees gives them over 500 years. The thickest is 6.6 metres through, which works out at more than 20 metres round.",
+  "question_context": "The state register of notable trees, published in 2020, lists three ahuehuetes in this cemetery. They are 30, 33 and 35 metres tall, and their trunks are 5.3, 5.7 and 6.6 metres through. The register ranks one of the trunks third among all the notable trees of the state. The legend belongs to one of the trees. Inés was a young woman who sold bread, and she was buried at its foot. When her body was found intact, people began to venerate her, and it was said that a honeycomb in the tree had fed her. The age of over 500 years is the register's own figure. This is a working cemetery, so be considerate if there is a funeral. It is open during the day and there is no entry fee. Tlacolula combines well with Santa María del Tule, which lies on the Oaxaca side, about 20 kilometres away in a straight line. If you go, please add your photographs in the app.",
+  "faq": [
+   {
+    "q": "Who was Inés of Tlacolula?",
+    "a": "A young bread seller who, by the legend, was buried at the foot of one of the ahuehuetes. Her body was found intact and she came to be venerated."
+   },
+   {
+    "q": "Can I walk into the cemetery?",
+    "a": "Yes. It is the municipal cemetery, free to enter during the day."
+   }
+  ],
+  "hero_tree_id": "tla_001",
+  "oldest_tree_id": "tla_001"
+ },
+ "santa-ana-del-rio": {
+  "city": "Santa Ana del Río",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "The ceiba of Santa Ana del Río spreads its branches about 50 metres wide, which is the widest crown in Oaxaca's register of notable trees. It stands beside the village church and the cemetery, and weddings, funerals and the October fiestas all use its shade. The register gives it over 100 years. The village is in the municipality of San Lorenzo Albarradas, about 35 kilometres beyond Tlacolula in a straight line, so plan a day for it.",
+  "meta_description": "The ceiba of Santa Ana del Río, Oaxaca, has a crown about 50 metres wide and shades the village's weddings, funerals and fiestas.",
+  "question_meta": "The notable old tree of Santa Ana del Río is the ceiba beside the church, over 100 years old by the state register.",
+  "question_answer": "The notable old tree of Santa Ana del Río is the ceiba that stands beside both the church and the cemetery. Oaxaca's register of notable trees gives it over 100 years. Its crown is about 50 metres wide.",
+  "question_context": "The ceiba is 29 metres tall and its crown is about 50 metres across. The trunk is 3.3 metres through, which works out at more than ten metres round, and where it meets the roots the base is taller than a person. All of this comes from the register of notable trees that the state of Oaxaca published in 2020. The register also notes that no other tree in it stands beside both a church and a cemetery. Weddings, funerals and the fiestas in October are all held in its shade. If you want to see the tree with people around it, October is the month. The rest of the year you will find it on open village ground, free to visit. Santa Ana del Río belongs to San Lorenzo Albarradas and lies more than 60 kilometres from Oaxaca in a straight line, so the road is longer than that. If you make the trip, add your photograph, so that the next visitor knows how the ceiba is doing.",
+  "faq": [
+   {
+    "q": "How wide is the ceiba of Santa Ana del Río?",
+    "a": "The crown is about 50 metres across, the widest in Oaxaca's register of notable trees. The tree is 29 metres tall."
+   },
+   {
+    "q": "What is a ceiba?",
+    "a": "A kapok tree, Ceiba pentandra. In Mexico people call it ceiba."
+   }
+  ],
+  "hero_tree_id": "sdr_001",
+  "oldest_tree_id": "sdr_001"
+ },
+ "cuernavaca": {
+  "city": "Cuernavaca",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "An ahuehuete called El Gigante grows in Santa María Ahuacatitlán, a neighbourhood of Cuernavaca. The trunk is 14.6 metres round, and the city gives it an age of 500 years. It stands in a neighbourhood park beside a spring that has supplied the village for centuries. The park is named after its ahuehuetes and is free to visit. Cuernavaca put the tree on its list of notable trees in 2023.",
+  "meta_description": "El Gigante in Cuernavaca is an ahuehuete 14.6 metres round, beside the spring of Santa María Ahuacatitlán. The city gives it 500 years.",
+  "question_meta": "Cuernavaca's oldest known tree is El Gigante, an ahuehuete that the city gives an age of 500 years, with a trunk 14.6 metres round.",
+  "question_answer": "The oldest known tree in Cuernavaca is El Gigante, an ahuehuete in the Parque Los Ahuehuetes in Santa María Ahuacatitlán. The city attributes 500 years to it in its list of notable trees. The trunk is 14.6 metres round.",
+  "question_context": "The city council of Cuernavaca adopted its list of notable and heritage trees in May 2023. It gives El Gigante a trunk of 4.56 metres through and 14.6 metres round, a height of 20 metres and an attributed age of 500 years. The name is recent, because people have called the tree El Gigante since 2010. A spring rises at the entrance of the park and has supplied the village of Santa María Ahuacatitlán for centuries. Ahuehuete is the Mexican name for the Montezuma cypress, Taxodium mucronatum. In July 2026 the website Tamoanchan México wrote that works there, with concrete kerbs, levelling and sports courts, had not respected the roots. It is a public neighbourhood park on Calle Francisco Villa and there is no entry fee. The opening hours are not published, so go in the daytime. If you stand in front of it, add your photograph, and the next visitor can see how it is doing after the works.",
+  "faq": [
+   {
+    "q": "Where is El Gigante?",
+    "a": "In the Parque Los Ahuehuetes on Calle Francisco Villa, in Santa María Ahuacatitlán, a part of Cuernavaca."
+   },
+   {
+    "q": "How old is El Gigante?",
+    "a": "The city attributes 500 years to it. That is an attributed age and not a measured one."
+   }
+  ],
+  "hero_tree_id": "cva_001",
+  "oldest_tree_id": "cva_001"
+ },
+ "general-teran": {
+  "city": "General Terán",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "General Terán has an ahuehuete so stout that it is called Sabino Gordo, the fat one. The trunk is usually given as 5.3 metres through, and the tree is about 18 metres tall. It stands beside a spring in a municipal recreation park with pools, about five kilometres from the town centre. Its age is disputed. One account gives it 500 years and another a thousand. The road to the park was repaired in 2024.",
+  "meta_description": "Sabino Gordo in General Terán, Nuevo León, is an ahuehuete 5.3 metres through, between 500 and 1,000 years old depending on who you ask.",
+  "question_meta": "The oldest known tree in General Terán is Sabino Gordo, an ahuehuete given between 500 and 1,000 years by different sources.",
+  "question_answer": "The oldest known tree in General Terán is Sabino Gordo, an ahuehuete of several centuries. A national compendium of historic trees is cited for 500 years, and local press says it sprouted around the year 900 or 1000. We have found nothing that settles it, so we give both.",
+  "question_context": "Sabino is another Mexican name for the ahuehuete, the Montezuma cypress, and gordo means fat. The tree gave its name to the park around it, the Parque Recreativo Sabino Gordo, on the land of the hacienda Espíritu Santo. You reach it by an access road of 3.8 kilometres that was repaired in 2024, the year the governor of Nuevo León came to see the tree. The park is run by the municipality and has pools. Check the opening hours and the entry terms before you go. The measurements deserve the same care as the age. A trunk of 5.3 metres through would be nearly 17 metres round, and that is the figure most often repeated, but it does not come from an official survey we know of. The height is given as about 18 metres. The tree stands beside a spring. If you put a tape around the trunk, add your figure in the app, because a fresh measurement would help here.",
+  "faq": [
+   {
+    "q": "How old is Sabino Gordo?",
+    "a": "Sources disagree. One gives 500 years, and the local press says about a thousand."
+   },
+   {
+    "q": "Where is the tree?",
+    "a": "In the Parque Recreativo Sabino Gordo, about five kilometres from the centre of General Terán in Nuevo León."
+   },
+   {
+    "q": "What is a sabino?",
+    "a": "A name used in Mexico for the Montezuma cypress, which is also called ahuehuete."
+   }
+  ],
+  "hero_tree_id": "gte_001",
+  "oldest_tree_id": "gte_001"
+ },
+ "queretaro": {
+  "city": "Querétaro",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Querétaro decorates a living tree every December. The Árbol de la Amistad is an araucaria about 30 metres tall on the Jardín de la Corregidora, and photographs show it there since about 1923. Less than a kilometre away, in the garden of the Convento de la Santa Cruz, grows a tree whose thorns have the shape of a cross. For the first you only need to walk across a square. For the second you join a guided visit.",
+  "meta_description": "In Querétaro, see the araucaria that is lit as a Christmas tree each December and the convent tree whose thorns grow as crosses.",
+  "question_meta": "No tree in Querétaro's centre has a proven age. The Árbol de la Amistad has been photographed there since about 1923.",
+  "question_answer": "Nobody can say for certain which of these trees is the oldest in Querétaro. The Árbol de la Amistad, the tall araucaria on the Jardín de la Corregidora, appears in photographs from about 1923, so it is about a century old. The Árbol de las Cruces in the convent garden has no recorded age at all.",
+  "question_context": "The Árbol de la Amistad stands in what was once the orchard of a convent, and one account says Franciscan friars planted it. In 1977 the people behind the city's fiestas rescued it from neglect and gave it its name, the tree of friendship. A plaque on the planter carries the date 2 December 1977. In 2024 it was treated for mistletoe. Which species of araucaria it is remains open, because different sources name different ones. The Árbol de las Cruces belongs to a legend. Fray Antonio Margil de Jesús is said to have planted his staff in the convent patio, and it took root. Studies by Mexico's national university place it among the mimosas. The two trees are about 900 metres apart in a straight line, so you can see both in one walk through the old centre. The square is open at all hours. The convent shows its garden on guided visits in Spanish, usually from Tuesday to Sunday, and the hours change with the religious calendar.",
+  "faq": [
+   {
+    "q": "Which tree does Querétaro light up at Christmas?",
+    "a": "The Árbol de la Amistad, an araucaria about 30 metres tall on the Jardín de la Corregidora. It is lit and decorated every December."
+   },
+   {
+    "q": "Are the cross-shaped thorns real?",
+    "a": "Yes. The thorns of the Árbol de las Cruces grow in the shape of a cross, up to about ten centimetres long. The story of the friar's staff is a legend."
+   },
+   {
+    "q": "Can I walk from one tree to the other?",
+    "a": "Yes, they are about 900 metres apart in a straight line, both in the old part of the city."
+   }
+  ],
+  "hero_tree_id": "qro_001",
+  "oldest_tree_id": null
+ },
+ "conca": {
+  "city": "Concá",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Twenty-five children holding hands make the circle around the Árbol Milenario of Concá. It is an ahuehuete with a trunk reported at 22 metres round, and the local press gives it 1,000 to 1,200 years. Springs rise beside it and there are natural pools a few metres away. It stands at a public sports ground in the Sierra Gorda, in the municipality of Arroyo Seco, and there is no entry fee.",
+  "meta_description": "The Árbol Milenario of Concá, an ahuehuete in the Sierra Gorda reported at 22 metres round, stands beside springs and is free to visit.",
+  "question_meta": "The oldest known tree in Concá is the Árbol Milenario, an ahuehuete said to be 1,000 to 1,200 years old.",
+  "question_answer": "The oldest known tree in Concá is the Árbol Milenario, an ahuehuete that the regional press gives 1,000 to 1,200 years. No source we know explains how that was worked out. The trunk is reported at 22 metres round, and it takes 25 children holding hands to circle it.",
+  "question_context": "The figures for this tree have become tangled. Some articles give the 22 metres as the diameter of the trunk. That cannot be right, so we read it as the distance around. That fits better with the 25 children who circled it hand in hand. The place is called Árbol Milenario y Nacimientos, after the thousand-year tree and the springs. The springs rise beside the tree and supply the communities around it. A few metres further on there are natural pools. Swimming is not allowed right at the tree. You enter through a public sports ground and it costs nothing. Concá is in the municipality of Arroyo Seco, in the state of Querétaro, about 120 kilometres from Querétaro city in a straight line and further by road. The area belongs to the Sierra Gorda biosphere reserve. Ahuehuete is the Mexican name for the Montezuma cypress, and the press also calls the tree the sabino of Concá.",
+  "faq": [
+   {
+    "q": "How big is the Árbol Milenario?",
+    "a": "The trunk is reported at 22 metres round, and 25 children holding hands can circle it."
+   },
+   {
+    "q": "Can I swim at the tree?",
+    "a": "Not right at the tree. There are natural pools a few metres further on."
+   },
+   {
+    "q": "Does it cost anything?",
+    "a": "No. The tree stands in a public sports ground and is free to visit."
+   }
+  ],
+  "hero_tree_id": "con_001",
+  "oldest_tree_id": "con_001"
+ },
+ "la-antigua": {
+  "city": "La Antigua",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "In La Antigua they say that Hernán Cortés tied his ships to a ceiba when the town was founded in 1519, and the tree they point to still stands on Calle 3 Carabelas. It is a tradition without much evidence behind it. The river is now more than 30 metres from the trunk, and locals say hurricanes shifted its course. The tree is on a village street in the state of Veracruz and free to visit.",
+  "meta_description": "The Ceiba de Hernán Cortés in La Antigua, Veracruz, where tradition says Cortés moored his ships in 1519. Limbs over 20 metres long.",
+  "question_meta": "The best-known old tree in La Antigua is the Ceiba de Hernán Cortés, said to be over 500 years old.",
+  "question_answer": "The best-known old tree in La Antigua is the Ceiba de Hernán Cortés. The national tourism board says it is well over 500 years old. That age goes with the tradition that Cortés moored his ships to it in 1519, and neither has been documented.",
+  "question_context": "Come for the tree first and the story second. The limbs of the ceiba are more than 20 metres long, and you can stand in the street and see how far they reach. The story says that Hernán Cortés moored his ships here when the town was founded in 1519. The newspaper El Universal writes that the historical evidence for this is limited. One objection is easy to see on the spot, because the river Huitzilapan runs more than 30 metres from the trunk. The answer that locals give is that hurricanes moved the river since then. If the tradition is true, the ceiba was already big enough to hold a ship in 1519. We have found no published measurement of the trunk or the height. The ceiba stands on Calle 3 Carabelas, with no ticket and no published opening hours, and you can combine it with a walk to the river. Ceiba is the Mexican name for the kapok tree.",
+  "faq": [
+   {
+    "q": "Did Cortés really moor his ships to this tree?",
+    "a": "It is a tradition. The town was founded in 1519, and the historical evidence for the mooring is limited."
+   },
+   {
+    "q": "Why is the river so far from the tree?",
+    "a": "It runs more than 30 metres away today. Locals say hurricanes moved its course."
+   },
+   {
+    "q": "Does it cost anything to see the ceiba?",
+    "a": "No. It stands on a village street."
+   }
+  ],
+  "hero_tree_id": "lat_001",
+  "oldest_tree_id": "lat_001"
+ },
+ "aguascalientes": {
+  "city": "Aguascalientes",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Aguascalientes has a mesquite wood inside the city. It is called La Pona, it covers about 30 hectares, and the municipality bought it in June 2026. One mesquite has a pepper tree growing out of its trunk. Another caught fire in October 2026 and was saved by a park ranger. A third stands right in the car park. La Pona lies beside Avenida Aguascalientes, and its entrances are open while the city renews the fence.",
+  "meta_description": "La Pona is a mesquite wood of about 30 hectares inside Aguascalientes. One tree has a pepper tree in its trunk, another survived a fire.",
+  "question_meta": "No age is recorded for the mesquites of La Pona, the wood of about 30 hectares inside the city of Aguascalientes.",
+  "question_answer": "We have found no published age for the mesquites of La Pona, so we cannot name the oldest tree in Aguascalientes. The ones on this page were photographed for a project on the city's heritage trees, and none of them has a published age or girth.",
+  "question_context": "La Pona is a mesquite wood of about 30 hectares inside the city. The municipality bought it in June 2026, and in December it began renewing the barbed-wire fence along the boundary. The city said then that the existing entrances stay open during the work. The mesquites here are Prosopis laevigata, the smooth mesquite. Start at the car park, where one of them stands. The mesquite with the pepper tree and the one that survived the fire are both on the east side, near Avenida Aguascalientes, about 120 metres from each other and some 700 metres from the car park in a straight line. The pepper tree is a pirul, Schinus molle, and it sprouted inside the trunk of the mesquite. The fire was on 29 October 2026, and the ranger who put it out told a photographer about it. You can recognise that tree by the burn marks at the base and by the old mesquite beside it, with its trunk almost on the ground. Entry is free. The opening hours are not published, so go during the day.",
+  "faq": [
+   {
+    "q": "What is La Pona?",
+    "a": "A mesquite wood of about 30 hectares inside the city of Aguascalientes. The municipality bought it in June 2026."
+   },
+   {
+    "q": "Is La Pona open while the fence is being renewed?",
+    "a": "Yes. The city said in December 2026 that the existing entrances stay open during the work."
+   },
+   {
+    "q": "How old are the mesquites?",
+    "a": "No age has been published for the mesquites on this page."
+   }
+  ],
+  "hero_tree_id": "ags_002",
+  "oldest_tree_id": null
+ },
+ "guadalajara": {
+  "city": "Guadalajara",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "A tree in Guadalajara grows on the tomb of a vampire, if you believe the legend. It is a big fig in the Panteón de Belén, a cemetery that is now a museum, and people call it El Árbol del Vampiro. The city made it part of its tree heritage in 2021, when it was said to be more than 110 years old. You can see it on a guided visit, by day or by night.",
+  "meta_description": "El Árbol del Vampiro in Guadalajara is a fig over 110 years old in the Panteón de Belén, said to grow from the stake of a vampire.",
+  "question_meta": "El Árbol del Vampiro, a fig in Guadalajara's Panteón de Belén, is given more than 110 years by the city.",
+  "question_answer": "The oldest tree on this page is El Árbol del Vampiro, a fig in the Panteón de Belén that was given more than 110 years when the city recognised it as heritage in 2021. We have found no date of planting for it.",
+  "question_context": "The legend is about the Conde de Baldor, a vampire, and the stake of green wood that was driven into him. It took root on his tomb and became this tree. The tree has cracked the slab, and if the stone breaks completely or the tree dies, he returns for his revenge. The true part is that visitors hacked at the trunk to see it bleed, and that is why there is a fence around it now. In 2023 a guide told the newspaper Milenio that it is the thickest and tallest tree in the cemetery. It is a fig of the kind that people here call camichín. The Panteón de Belén is at Calle Belén 684. It is a museum cemetery, so you pay to enter and you join a guided visit. There are visits during the day and at night. Check the hours with the museum before you go. When the city put the tree on its heritage list in June 2021, it was described as more than 110 years old, and no exact year of planting is given.",
+  "faq": [
+   {
+    "q": "What is the legend of the Árbol del Vampiro?",
+    "a": "That it grew from the stake of green wood driven into a vampire, the Conde de Baldor. If the slab breaks fully or the tree dies, he takes his revenge."
+   },
+   {
+    "q": "Can I visit the Panteón de Belén at night?",
+    "a": "Yes, there are guided visits by day and by night. Entry is paid, so check the hours with the museum."
+   },
+   {
+    "q": "Why is there a fence around the tree?",
+    "a": "Visitors hacked at the trunk to see it bleed."
+   }
+  ],
+  "hero_tree_id": "gdl_001",
+  "oldest_tree_id": "gdl_001"
+ },
+ "tzintzuntzan": {
+  "city": "Tzintzuntzan",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "The yard of the old Franciscan convent in Tzintzuntzan is known as the atrium of the olive trees. Several very old olives stand there in the grass, with thick trunks that have split and gone hollow. Tradition says Vasco de Quiroga planted them, which would make them nearly 500 years old. A more careful account gives them over 300. The convent of Santa Ana is in the centre of the town, in the state of Michoacán.",
+  "meta_description": "The old olives of Tzintzuntzan, Michoacán, stand split and hollow in the convent yard of Santa Ana. They are over 300 years old.",
+  "question_meta": "The oldest known trees in Tzintzuntzan are the olives in the atrium of the Santa Ana convent, over 300 years old.",
+  "question_answer": "The oldest known trees in Tzintzuntzan are the olives in the atrium of the former convent of Santa Ana. The magazine Mexico Desconocido says they have lasted more than 300 years. Tradition goes further and says Vasco de Quiroga planted them, which would mean around 1540.",
+  "question_context": "You can walk among the olives, because the atrium is a large grassy yard and the trees stand in it. Look at the trunks. They are thick, split and hollow. This is a group of old trees, so go round more than one. How old they are depends on the story you follow. The magazine Mexico Desconocido speaks of historic olives of more than 300 years. The tradition that Vasco de Quiroga planted them would take them back to about 1540. That claim has been repeated by a tourism source from Pátzcuaro, and we have found no dating of the trees. It is also said that they never bore fruit, which we cannot confirm. If you see an olive on one of them, take a photograph and add it in the app. The former convent of Santa Ana was Franciscan and stands on Calle Progreso in the centre of Tzintzuntzan. Check the opening hours before you go. The trees were photographed standing there in 2025 and seen again in 2026.",
+  "faq": [
+   {
+    "q": "Who planted the olives of Tzintzuntzan?",
+    "a": "Tradition says Vasco de Quiroga did, around 1540. It has not been proven."
+   },
+   {
+    "q": "How old are they?",
+    "a": "More than 300 years by the magazine Mexico Desconocido. The tradition would make them nearly 500."
+   },
+   {
+    "q": "Where are they?",
+    "a": "In the atrium of the former convent of Santa Ana on Calle Progreso, in the centre of town."
+   }
+  ],
+  "hero_tree_id": "tzi_001",
+  "oldest_tree_id": "tzi_001"
+ },
+ "san-javier": {
+  "city": "San Javier",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Behind the mission church of San Javier, in Baja California Sur, grows an olive of about 300 years that still bears fruit. It was part of the first mission orchard, and it has a huge twisted trunk and low, spreading limbs. Accounts differ on which Jesuit planted it, in 1699 or in 1700. The village is about 35 kilometres by road from Loreto, and the church and its museum are open during the day.",
+  "meta_description": "The old olive behind Mission San Javier in Baja California Sur was planted around 1700 and still bears fruit. It is 35 km from Loreto.",
+  "question_meta": "The oldest known tree in San Javier is the olive behind the mission church, planted around 1700 and still bearing fruit.",
+  "question_answer": "The oldest known tree in San Javier is the old olive behind the mission church, about 300 years old. One account says the Jesuit Juan María de Salvatierra planted it in 1700, another that Francisco María Piccolo did so in 1699.",
+  "question_context": "The full name of the church is Misión de San Francisco Javier de Viggé-Biaundó. Walk around to the back and you come to the old orchard, which was part of the first orchard of the mission. The olive is there. You will know it by the trunk, which is huge, gnarled and twisted, and by the limbs that spread low over the ground. The local press reports that it still carries olives. The two planting stories are only a year apart. A news report from 2025, which refers to historical records, gives 1700 and Juan María de Salvatierra. The other account gives 1699 and Francisco María Piccolo. The church and the museum are open from roughly nine in the morning until five in the afternoon. One source mentions a fee of about 20 pesos for the church, the museum and the olive area, and another says it is free, so bring some cash. San Javier belongs to the municipality of Loreto, and the road from Loreto is about 35 kilometres.",
+  "faq": [
+   {
+    "q": "How old is the olive of San Javier?",
+    "a": "About 300 years. The two accounts of its planting give 1699 and 1700."
+   },
+   {
+    "q": "How do I get there?",
+    "a": "By road from Loreto, about 35 kilometres. The olive stands in the old orchard behind the mission church."
+   },
+   {
+    "q": "Is there an entry fee?",
+    "a": "Sources differ. One says about 20 pesos for the church, the museum and the olive area, another says it is free."
+   }
+  ],
+  "hero_tree_id": "sjv_001",
+  "oldest_tree_id": "sjv_001"
+ },
+ "chalma": {
+  "city": "Chalma",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Pilgrims on their way to the sanctuary of Chalma stop first at an ahuehuete beside a spring. They bathe in the water, which is believed to heal, and tie ribbons, photographs and crosses to the railing around the tree. The custom of dancing at Chalma is said to start at the chapel beside it. The tree stands by the road in Ocuilan, about six kilometres before the sanctuary, and it is free to visit.",
+  "meta_description": "El Ahuehuete de Chalma is the tree where pilgrims stop, bathe in the spring and tie their petitions before they reach the sanctuary.",
+  "question_meta": "The old tree of Chalma is the ahuehuete where pilgrims stop about six kilometres before the sanctuary. It is over a century old.",
+  "question_answer": "The best-known old tree near Chalma is El Ahuehuete, where pilgrims stop before the sanctuary. All that can be said with a source behind it is that it is over a century old. You will find much higher figures online, but we have not found where they come from.",
+  "question_context": "The place around the tree is called El Ahuehuete too. It lies in the municipality of Ocuilan in the Estado de México, on the road from Santiago Tianguistenco, about six kilometres before the sanctuary of Chalma. A spring rises at the tree. Pilgrims bathe in the water because they believe it cures, and they leave their petitions on the railing in the form of ribbons, photographs and crosses. Beside the tree is a chapel, and there, it is said, begins the custom of dancing on the way to Chalma. The main pilgrim days are 6 January, 2 February, 2 May, Holy Week, and 12 and 24 December. If you come for the ceremony, choose one of those days, and if you come for the tree, choose any other. The stop is on the roadside and there is no entry fee. This is a sacred place to the people who come here, so give them room. Ahuehuete is the Mexican name for the Montezuma cypress.",
+  "faq": [
+   {
+    "q": "Why do pilgrims stop at the ahuehuete of Chalma?",
+    "a": "To bathe in the spring at the tree, which is believed to heal, and to leave their petitions on the railing around it before going on to the sanctuary."
+   },
+   {
+    "q": "When do most pilgrims come?",
+    "a": "The main dates of the pilgrimage are 6 January, 2 February, 2 May, Holy Week, and 12 and 24 December."
+   },
+   {
+    "q": "How far is it from the sanctuary?",
+    "a": "About six kilometres. The tree comes first, on the road from Santiago Tianguistenco."
+   }
+  ],
+  "hero_tree_id": "cha_001",
+  "oldest_tree_id": "cha_001"
+ },
+ "pachuca": {
+  "city": "Pachuca",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Pachuca has one ombu, and it stands on a neighbourhood green in the Colonia ISSSTE. The species usually grows in South America. People here call it Pata de Elefante, elephant's foot, because several trunks rise from one broad swollen base. In August 2021 the city council approved declaring it a monumental tree. You will find it behind the Parroquia de la Resurrección, on open ground with benches, and you can visit it for free.",
+  "meta_description": "Pata de Elefante is the only ombu in Pachuca, a tree with a swollen base like an elephant's foot, on a green in the Colonia ISSSTE.",
+  "question_meta": "Pata de Elefante is the only ombu in Pachuca. No age is recorded for it, so nobody can call it the city's oldest tree.",
+  "question_answer": "We cannot name the oldest tree in Pachuca. The remarkable one on this page is Pata de Elefante, the only ombu in the city, and no age is recorded for it. The city council approved declaring it a monumental tree in August 2021.",
+  "question_context": "The ombu, Phytolacca dioica, usually grows in Brazil, Uruguay, Peru and parts of Argentina. We have not found how this one came to Pachuca, when it was planted or by whom. If you know, tell us, because somebody in the neighbourhood may remember. The tree has two nicknames. One is árbol de bella sombra, the tree of beautiful shade, and the other is pata de elefante, elephant's foot. You understand the second when you see the base, which is broad and swollen, with several trunks rising from it. The newspaper Milenio reported in August 2021 that the city council had approved declaring it a monumental tree, and that the formal declaration was still to follow. The green lies between Calle Río Bravo and Calle Río Usumacinta, behind the Parroquia de la Resurrección. Our pin marks the middle of those two streets, so if you do not see the tree at once, walk along them. There are benches, and there is nothing to pay.",
+  "faq": [
+   {
+    "q": "Where is the ombu of Pachuca?",
+    "a": "On the green between Calle Río Bravo and Calle Río Usumacinta in the Colonia ISSSTE, behind the Parroquia de la Resurrección."
+   },
+   {
+    "q": "Why is it called Pata de Elefante?",
+    "a": "The name means elephant's foot. Several trunks rise from one broad, swollen base."
+   },
+   {
+    "q": "How old is it?",
+    "a": "We have found no age for it."
+   }
+  ],
+  "hero_tree_id": "pch_001",
+  "oldest_tree_id": null
+ },
+ "_patches": {
+  "mexico-city": {
+   "intro": "The giant ahuehuete of Chapultepec dried up in 1969, and the tree Cortes is said to have wept under in 1520 is a ruin the city's own website calls one. The Chapultepec trunk still stands, and it is on this page, but the rest is about the survivors, and in 2025 the city finally named them: twelve Arboles Patrimoniales, declared in the official gazette with their trunks measured. Nine of them are here, joined by two ahuehuetes the gazette added in May 2026, and the trunks are the point. The one in Xochimilco measures more than eighteen metres around.",
+   "meta_description": "Mexico City's patrimonial trees, declared since 2025: ahuehuetes with trunks of ten and eighteen metres round, in Xochimilco, Tacuba and Coyoacan.",
+   "question_context": "Ahuehuete means old man of the water, and the Montezuma cypress is the tree the Aztecs planted beside springs and canals, which is why the survivors sit where water once ran rather than where the city grew. Almost none of them carries a documented age. The register that finally named them, SEDEMA's Arboles Patrimoniales, declared since 2025, measures trunks rather than years, so most of the register trees on this page have no recorded age at all and we say so rather than filling the gap. The exceptions are the ahuehuete on Plaza Luis Pasteur, planted on 30 September 1910, and the one in Parque Espana, planted on 21 September 1921. Both dates are precise to the day, which makes them the fixed reference points on the page for how fast these trees actually thicken. Two famous ages circulate here and neither survives checking: the Xochimilco sabino is said locally to have been planted by Cuauhtemoc in 1521, and El Viejo del Agua is repeatedly called 700 years old. Both are traditions rather than measurements. The trunks, on the other hand, were measured this decade, and they are extraordinary."
+  },
+  "santa-maria-del-tule": {
+   "question_context": "The tree stands in the courtyard of the parish church in the middle of town. There is a small charge to enter the courtyard itself, and it is open daily like any other town-centre attraction. In the same courtyard, a few metres from the famous tree, grows another big ahuehuete that people call El Hijo del Tule, the son of the Tule. From Oaxaca city, second-class buses leave for Tule every ten minutes from the second-class terminal; a taxi or colectivo takes about twenty minutes, and it is a comfortable half-hour bike ride if you would rather.\n\nWalk around it rather than standing in front of it. The trunk changes completely as you move, and local children make a business of pointing out the animals people read in the buttresses. The town holds its festival for the tree on the second Monday of October. One thing worth knowing before you go: the aquifer under it can drop more than six metres in the dry season, and keeping this tree alive is active, funded and sometimes contested local work rather than a settled matter."
+  }
+ }
+}

@@ -6,7 +6,7 @@
   "meta_description": "Santa María del Tule, nine km from Oaxaca city, holds the stoutest tree trunk ever measured: a Montezuma cypress of 42 to 54 metres around.",
   "question_meta": "El Árbol del Tule is the oldest tree in Santa María del Tule, estimated at 1,400 to 1,600 years, with published claims running from 1,200 to 3,000.",
   "question_answer": "The oldest tree in Santa María del Tule is El Árbol del Tule, the Montezuma cypress in the church courtyard, and the most defensible estimate puts it at roughly 1,400 to 1,600 years. That figure comes from growth-rate work going back to Conzatti in 1921 and agrees with Zapotec oral history; published estimates elsewhere run from 1,200 to 3,000 years, and popular accounts round it up to over two thousand without saying how they arrived there.\n\nIts fame is really about width rather than age. A laser-assisted survey in 2005 measured the circumference at 42 metres. Planeta's visitor guide gives 54. Neither is wrong: the trunk is a mass of buttresses and lobes, and a tape that follows every fold reads much longer than one stretched across them, which is why the Gymnosperm Database smooths it to a 9.38 metre diameter when setting it against the giant sequoias that contest the title.\n\nFor a long time botanists assumed a trunk like that had to be several trees fused together. DNA testing in the 1990s showed one individual. The same 2005 survey put the height at 35.4 metres, lower than the 41 to 43 metres quoted before it, which says something about how much of the older reporting was estimate rather than measurement.",
-  "question_context": "The tree stands in the courtyard of the parish church in the middle of town. There is a small charge to enter the courtyard itself, and it is open daily like any other town-centre attraction. From Oaxaca city, second-class buses leave for Tule every ten minutes from the second-class terminal; a taxi or colectivo takes about twenty minutes, and it is a comfortable half-hour bike ride if you would rather.\n\nWalk around it rather than standing in front of it. The trunk changes completely as you move, and local children make a business of pointing out the animals people read in the buttresses. The town holds its festival for the tree on the second Monday of October. One thing worth knowing before you go: the aquifer under it can drop more than six metres in the dry season, and keeping this tree alive is active, funded and sometimes contested local work rather than a settled matter.",
+  "question_context": "The tree stands in the courtyard of the parish church in the middle of town. There is a small charge to enter the courtyard itself, and it is open daily like any other town-centre attraction. In the same courtyard, a few metres from the famous tree, grows another big ahuehuete that people call El Hijo del Tule, the son of the Tule. From Oaxaca city, second-class buses leave for Tule every ten minutes from the second-class terminal; a taxi or colectivo takes about twenty minutes, and it is a comfortable half-hour bike ride if you would rather.\n\nWalk around it rather than standing in front of it. The trunk changes completely as you move, and local children make a business of pointing out the animals people read in the buttresses. The town holds its festival for the tree on the second Monday of October. One thing worth knowing before you go: the aquifer under it can drop more than six metres in the dry season, and keeping this tree alive is active, funded and sometimes contested local work rather than a settled matter.",
   "faq": [
     {
       "q": "How old is El Árbol del Tule?",
@@ -164,6 +164,51 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-11-26 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "tul_002",
+      "name": "El Hijo del Tule",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "over 1,000 years",
+      "age_min": 1000,
+      "girth_cm": 1759,
+      "height_m": 29,
+      "location": {
+        "address": "Atrium of the church of Santa María de la Asunción",
+        "latitude": 17.04622,
+        "longitude": -96.63596,
+        "neighbourhood": "Town centre"
+      },
+      "location_site": {
+        "name": "Church atrium, Santa María del Tule",
+        "radius_m": 45
+      },
+      "story": "The Árbol del Tule has a son, or so people here call this ahuehuete, because it grows in the same church atrium a few metres from the famous tree. It is a very big tree itself, 29 metres tall with a trunk about 17.6 metres round, and Oaxaca's register of notable trees gives it over 1,000 years.",
+      "how_to_recognise": "You can recognise it as a big ahuehuete that is not the Tule, with a trunk about 17.6 metres round. It stands in the same church atrium, a few metres from the famous tree.",
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "https://www.eluniversal.com.mx/destinos/atractivos-cerca-de-la-ciudad-de-oaxaca-ademas-de-hierve-el-agua/"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "In the church atrium beside the Árbol del Tule, open in the daytime. There is a small entry fee, which was 10 pesos in 2021.",
+      "location_precision": "approximate",
+      "verify_notes": "Register p.41; girth computed from the register's diameter of 5.6 m. Register: popularly called 'the son of the Árbol del Tule' because it stands a few metres from it, inside the church atrium; crown 16 m. Which atrium ahuehuete it is could not be settled: OSM maps two besides the Tule (north-east of the church, 17.046417,-96.635911; south of the church, 17.046016,-96.635959); both crowns are present in Esri imagery of 2025-02-28. Tell-apart: a large ahuehuete that is not the Tule. Fee from a 2021 El Universal article (10 pesos, for the Tule).",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/El_Tule_19.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "LBM1948, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 4288,
+        "height": 2804,
+        "taken_month": 11
+      },
+      "curation_status": "ai_generated"
     }
   ]
 }

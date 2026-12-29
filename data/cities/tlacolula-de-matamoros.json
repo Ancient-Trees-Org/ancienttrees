@@ -1,0 +1,64 @@
+{
+  "city": "Tlacolula de Matamoros",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Among the graves of Tlacolula grow ahuehuetes of up to 35 metres tall, and one of them has a legend. A young bread seller called Inés was buried at its foot, her body was later found intact, and people came to venerate her. The state register of notable trees gives these trees over 500 years. The cemetery is free to enter during the day. Tlacolula lies about 20 kilometres beyond Santa María del Tule in a straight line.",
+  "meta_description": "The cemetery ahuehuetes of Tlacolula, Oaxaca: over 500 years old by the state register, up to 35 metres tall, with the legend of Inés.",
+  "question_meta": "The oldest known trees in Tlacolula are the ahuehuetes of the cemetery, over 500 years old by the state register.",
+  "question_answer": "The oldest known trees in Tlacolula de Matamoros are the ahuehuetes in the municipal cemetery. Oaxaca's register of notable trees gives them over 500 years. The thickest is 6.6 metres through, which works out at more than 20 metres round.",
+  "question_context": "The state register of notable trees, published in 2020, lists three ahuehuetes in this cemetery. They are 30, 33 and 35 metres tall, and their trunks are 5.3, 5.7 and 6.6 metres through. The register ranks one of the trunks third among all the notable trees of the state. The legend belongs to one of the trees. Inés was a young woman who sold bread, and she was buried at its foot. When her body was found intact, people began to venerate her, and it was said that a honeycomb in the tree had fed her. The age of over 500 years is the register's own figure. This is a working cemetery, so be considerate if there is a funeral. It is open during the day and there is no entry fee. Tlacolula combines well with Santa María del Tule, which lies on the Oaxaca side, about 20 kilometres away in a straight line. If you go, please add your photographs in the app.",
+  "faq": [
+    {
+      "q": "Who was Inés of Tlacolula?",
+      "a": "A young bread seller who, by the legend, was buried at the foot of one of the ahuehuetes. Her body was found intact and she came to be venerated."
+    },
+    {
+      "q": "Can I walk into the cemetery?",
+      "a": "Yes. It is the municipal cemetery, free to enter during the day."
+    }
+  ],
+  "hero_tree_id": "tla_001",
+  "oldest_tree_id": "tla_001",
+  "trees": [
+    {
+      "id": "tla_001",
+      "name": "The Cemetery Ahuehuetes of Tlacolula",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "over 500 years",
+      "age_min": 500,
+      "girth_cm": 2073,
+      "height_m": 35,
+      "location": {
+        "address": "Municipal cemetery, Tlacolula de Matamoros",
+        "latitude": 16.9464,
+        "longitude": -96.4782,
+        "neighbourhood": "Panteón"
+      },
+      "location_site": {
+        "name": "Tlacolula cemetery",
+        "radius_m": 50
+      },
+      "story": "A young bread seller called Inés was buried at the foot of one of these ahuehuetes, the legend says. When her body was found intact, people began to venerate her, and a honeycomb in the tree was said to have fed her. Three giants stand among the graves of Tlacolula. Oaxaca's register of notable trees, published in 2020, gives them over 500 years. It measured them at 30 to 35 metres tall, with trunks between 5.3 and 6.6 metres through. The thickest works out at more than 20 metres round.",
+      "how_to_recognise": "You can recognise them by their size, 30 to 35 metres tall with trunks more than five metres through. They stand among the graves in the municipal cemetery of Tlacolula.",
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "https://www.openstreetmap.org/way/629315136"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "Free. This is the municipal cemetery, open in the daytime.",
+      "location_precision": "approximate",
+      "verify_notes": "Register p.65; girth computed from the register's diameter of 6.6 m. Three registered trees folded (p.65, p.69, p.71): 5.3, 5.7 and 6.6 m diameter; 35, 33, 30 m tall; the third has the third thickest trunk among the state's notable trees (girth and height here are maxima of the group). Legend (p.65): a young bread seller, Inés, was buried at the foot of one ahuehuete; her body was later found intact and she came to be venerated; a honeycomb in the tree was said to feed her. Alive: register only, plus Esri imagery 2026-01-16 showing dense large crowns across the cemetery at the point. No ground photo.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

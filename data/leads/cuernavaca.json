@@ -1,0 +1,56 @@
+{
+ "leads": [
+  {
+   "city": "Cuernavaca",
+   "name": "Five ahuehuetes of Chalchihuapan barranca",
+   "reason": "declared heritage Feb 2026 (cuernavaca.gob.mx/?p=56350); over a century (La Jornada Morelos); no free photo or pin in reach"
+  },
+  {
+   "city": "Cuernavaca",
+   "name": "Clavellino (Pseudobombax) in the atrium of San Lorenzo Mártir, Chamilpa",
+   "reason": "only the 2023 acuerdo, which orders its condition re-checked; no proof alive, no pin"
+  },
+  {
+   "city": "Cuernavaca",
+   "name": "Amate amarillo, Parque Revolución",
+   "reason": "only the 2023 acuerdo (condition to be re-checked); no pin, no photo, no measurements"
+  },
+  {
+   "city": "Cuernavaca",
+   "name": "Parota at the old train station, Patios de la Estación",
+   "reason": "only the 2023 acuerdo (condition to be re-checked); no pin, no photo"
+  },
+  {
+   "city": "Cuernavaca",
+   "name": "Other trees of the 2023 acuerdo (amates, cazahuate, flor de mayo, palo lechón, fresno)",
+   "reason": "ordinary specimens, condition unverified"
+  },
+  {
+   "city": "Pachuca",
+   "name": "Ombú 'Pata de Elefante', Colonia ISSSTE behind Parroquia de la Resurrección",
+   "reason": "declared Árbol Monumental 2021 (Milenio); CC BY-SA 4.0 photos on Commons (May 2022, no geotag); no pin, access among private-tagged streets unclear"
+  },
+  {
+   "city": "Pachuca",
+   "name": "Árbol del Niño, Parque Hidalgo",
+   "reason": "legend of Francisquito (pirul, Milenio); CC BY-SA photos 2021; not established which living tree it is, no pin"
+  },
+  {
+   "city": "San Luis Potosí",
+   "name": "100 patrimonial trees (Gaceta 145, 10 July 2025)",
+   "reason": "sitio.sanluis.gob.mx times out, no web.archive copy; list not read, worth a retry from another network"
+  },
+  {
+   "city": "Rioverde",
+   "name": "Maximina, sabino at Los Peroles",
+   "reason": "age only from one travel claim; iNat photos at Los Peroles are cc-by-nc; no pin for the individual"
+  }
+ ],
+ "blocked": [
+  {
+   "city": "Zimapán",
+   "name": "El Sabino de Zimapán",
+   "reason": "reported dried out/dead (La Jornada 2024-03-17 headline, El Sol de Hidalgo; pages refuse fetch, seen in search results)"
+  }
+ ]
+}

@@ -527,6 +527,39 @@
 "ja": "インマコラータ聖堂のモートンベイイチジク",
 "ko": "임마콜라타 대성전 모턴베이무화과나무"
 },
+"ags_001": {
+"en": "The Mesquite at the La Pona Car Park",
+"nl": "De mesquite op de parkeerplaats van La Pona",
+"de": "Der Mesquitebaum am Parkplatz von La Pona",
+"fr": "Le mesquite du parking de La Pona",
+"es": "El mezquite del estacionamiento de La Pona",
+"it": "Il mesquite del parcheggio di La Pona",
+"pt": "A algarobeira do estacionamento de La Pona",
+"ja": "ラ・ポナ駐車場のメスキート",
+"ko": "라 포나 주차장 메스키트"
+},
+"ags_002": {
+"en": "The Mesquite with a Pepper Tree in Its Trunk",
+"nl": "De mesquite met een peperboom in zijn stam",
+"de": "Der Mesquitebaum mit dem Pfefferbaum im Stamm",
+"fr": "Le mesquite au faux-poivrier dans le tronc",
+"es": "El mezquite con un pirul en el tronco",
+"it": "Il mesquite con un falso pepe nel tronco",
+"pt": "A algarobeira com uma aroeira no tronco",
+"ja": "幹にコショウボクが生えたメスキート",
+"ko": "줄기에 페루후추나무가 자란 메스키트"
+},
+"ags_003": {
+"en": "The Mesquite a Ranger Saved from Fire",
+"nl": "De mesquite die een parkwachter van het vuur redde",
+"de": "Der Mesquitebaum, den ein Parkwächter vor dem Feuer rettete",
+"fr": "Le mesquite qu'un garde a sauvé du feu",
+"es": "El mezquite que un guardaparque salvó del fuego",
+"it": "Il mesquite che un guardaparco salvò dal fuoco",
+"pt": "A algarobeira que um guarda salvou do fogo",
+"ja": "レンジャーが火から救ったメスキート",
+"ko": "관리인이 불에서 구한 메스키트"
+},
 "agu_001": {
 "en": "The Centenary Fig of Plaza de España",
 "nl": "De honderdjarige vijgenboom van de Plaza de España",
@@ -11195,6 +11228,17 @@
 "ja": "リーダー・ロック・ガーデンのコロラドトウヒ",
 "ko": "리더 록 가든의 콜로라도가문비나무"
 },
+"cha_001": {
+"en": "El Ahuehuete de Chalma",
+"nl": "De ahuehuete van Chalma",
+"de": "Der Ahuehuete von Chalma",
+"fr": "L'ahuehuete de Chalma",
+"es": "El ahuehuete de Chalma",
+"it": "L'ahuehuete di Chalma",
+"pt": "O ahuehuete de Chalma",
+"ja": "チャルマのアウェウェテ",
+"ko": "찰마 아우에우에테"
+},
 "chc_001": {
 "en": "The Alpine Ash of the Botanic Gardens",
 "nl": "De alpeneucalyptus van de Botanische Tuin",
@@ -12823,6 +12867,17 @@
 "ja": "クアルチーノのセイヨウトチノキ",
 "ko": "콰르치노 가시칠엽수"
 },
+"con_001": {
+"en": "Árbol Milenario de Concá",
+"nl": "Árbol Milenario de Concá",
+"de": "Árbol Milenario de Concá",
+"fr": "Árbol Milenario de Concá",
+"es": "Árbol Milenario de Concá",
+"it": "Árbol Milenario de Concá",
+"pt": "Árbol Milenario de Concá",
+"ja": "コンカの千年樹",
+"ko": "콩카의 천년 나무"
+},
 "coo_001": {
 "en": "Doerner Fir",
 "nl": "De Doerner-douglasspar",
@@ -14154,6 +14209,17 @@
 "ja": "カッティエンの巨大なテトラメレス",
 "ko": "깟띠엔의 거대한 테트라멜레스"
 },
+"cui_001": {
+"en": "The Fig of the Cuilápam Ex-Convent",
+"nl": "De vijg van het oude klooster van Cuilápam",
+"de": "Der Feigenbaum am ehemaligen Kloster von Cuilápam",
+"fr": "Le figuier de l'ancien couvent de Cuilápam",
+"es": "El higo del exconvento de Cuilápam",
+"it": "Il fico dell'ex convento di Cuilápam",
+"pt": "A figueira do antigo convento de Cuilápam",
+"ja": "クイラパム旧修道院のイチジク",
+"ko": "쿠일라팜 옛 수도원 무화과나무"
+},
 "cun_001": {
 "en": "The Hanging-Root Fig of Supermanzana 32",
 "nl": "De vijgenboom met hangende wortels van Supermanzana 32",
@@ -14208,6 +14274,17 @@
 "pt": "A figueira de Kandela",
 "ja": "カンデラのフィカス",
 "ko": "칸델라 고무나무"
+},
+"cva_001": {
+"en": "El Gigante",
+"nl": "El Gigante",
+"de": "El Gigante",
+"fr": "El Gigante",
+"es": "El Gigante",
+"it": "El Gigante",
+"pt": "El Gigante",
+"ja": "エル・ヒガンテ",
+"ko": "엘 히간테"
 },
 "cvi_001": {
 "en": "The Great Trunk of Paseo Méndez",
@@ -20028,6 +20105,17 @@
 "ja": "オリヴァ公園の巨大なベイスギ",
 "ko": "올리바 공원의 거대한 서양붉은삼나무"
 },
+"gdl_001": {
+"en": "El Árbol del Vampiro",
+"nl": "El Árbol del Vampiro",
+"de": "El Árbol del Vampiro",
+"fr": "El Árbol del Vampiro",
+"es": "El árbol del vampiro",
+"it": "El Árbol del Vampiro",
+"pt": "El Árbol del Vampiro",
+"ja": "吸血鬼の木",
+"ko": "뱀파이어 나무"
+},
 "gdm_001": {
 "en": "The Holm Oak of La Pietrara",
 "nl": "De steeneik van La Pietrara",
@@ -21809,6 +21897,17 @@
 "pt": "O castanheiro de Hulsbeek",
 "ja": "ヒュルスベークのヨーロッパグリ",
 "ko": "휠스베이크 유럽밤나무"
+},
+"gte_001": {
+"en": "Sabino Gordo",
+"nl": "Sabino Gordo",
+"de": "Sabino Gordo",
+"fr": "Sabino Gordo",
+"es": "Sabino Gordo",
+"it": "Sabino Gordo",
+"pt": "Sabino Gordo",
+"ja": "サビーノ・ゴルド",
+"ko": "사비노 고르도"
 },
 "gth_001": {
 "en": "The Guillotin Oak (Chêne à Guillotin)",
@@ -29169,6 +29268,17 @@
 "ja": "ルーン川のそばの空洞のあるクロポプラ",
 "ko": "룬 강 옆의 속이 빈 유럽흑포플러"
 },
+"lat_001": {
+"en": "Ceiba de Hernán Cortés",
+"nl": "De kapokboom van Hernán Cortés",
+"de": "Der Kapokbaum des Hernán Cortés",
+"fr": "Le fromager d'Hernán Cortés",
+"es": "Ceiba de Hernán Cortés",
+"it": "Il kapok di Hernán Cortés",
+"pt": "A sumaúma de Hernán Cortés",
+"ja": "エルナン・コルテスのセイバ",
+"ko": "에르난 코르테스의 케이폭나무"
+},
 "lax_002": {
 "en": "The Miramar Moreton Bay Fig",
 "nl": "De Moreton Bay-vijg van Miramar",
@@ -35107,6 +35217,28 @@
 "pt": "El Sargento",
 "ja": "エル・サルヘント",
 "ko": "엘 사르헨토"
+},
+"mex_012": {
+"en": "Ahuehuete del Jardín Ramón López Velarde",
+"nl": "De ahuehuete van de Jardín Ramón López Velarde",
+"de": "Der Ahuehuete im Jardín Ramón López Velarde",
+"fr": "L'ahuehuete du Jardín Ramón López Velarde",
+"es": "Ahuehuete del Jardín Ramón López Velarde",
+"it": "L'ahuehuete del Jardín Ramón López Velarde",
+"pt": "O ahuehuete do Jardín Ramón López Velarde",
+"ja": "ラモン・ロペス・ベラルデ庭園のアウェウェテ",
+"ko": "라몬 로페스 벨라르데 정원 아우에우에테"
+},
+"mex_013": {
+"en": "Juarista",
+"nl": "Juarista",
+"de": "Juarista",
+"fr": "Juarista",
+"es": "Juarista",
+"it": "Juarista",
+"pt": "Juarista",
+"ja": "フアリスタ",
+"ko": "후아리스타"
 },
 "mfr_001": {
 "en": "Albero del Capitano",
@@ -41223,6 +41355,39 @@
 "ja": "ファカルティ・グレードのカリフォルニアバックアイ",
 "ko": "패컬티 글레이드 캘리포니아칠엽수"
 },
+"oax_001": {
+"en": "The Ahuehuete of the Old Railway Station",
+"nl": "De ahuehuete van het oude station",
+"de": "Der Ahuehuete am alten Bahnhof",
+"fr": "L'ahuehuete de l'ancienne gare",
+"es": "El ahuehuete de la antigua estación de ferrocarril",
+"it": "L'ahuehuete della vecchia stazione",
+"pt": "O ahuehuete da antiga estação ferroviária",
+"ja": "旧鉄道駅のアウェウェテ",
+"ko": "옛 기차역 아우에우에테"
+},
+"oax_002": {
+"en": "The Fig of General Morelos",
+"nl": "De vijg van generaal Morelos",
+"de": "Der Feigenbaum des Generals Morelos",
+"fr": "Le figuier du général Morelos",
+"es": "El higo del general Morelos",
+"it": "Il fico del generale Morelos",
+"pt": "A figueira do general Morelos",
+"ja": "モレロス将軍のイチジク",
+"ko": "모렐로스 장군의 무화과나무"
+},
+"oax_003": {
+"en": "The Coquitos of Jalatlaco",
+"nl": "De coquitos van Jalatlaco",
+"de": "Die Coquitos von Jalatlaco",
+"fr": "Les coquitos de Jalatlaco",
+"es": "Los coquitos de Jalatlaco",
+"it": "I coquitos di Jalatlaco",
+"pt": "Os coquitos de Jalatlaco",
+"ja": "ハラトラコのコキート",
+"ko": "할라틀라코의 코키토"
+},
 "obc_001": {
 "en": "The Fairchild Oak",
 "nl": "De Fairchild Oak",
@@ -43840,6 +44005,17 @@
 "pt": "A figueira estranguladora da ilha de Peucang",
 "ja": "ペウチャン島の絞め殺しイチジク",
 "ko": "페우창섬 교살무화과나무"
+},
+"pch_001": {
+"en": "Pata de Elefante",
+"nl": "Pata de Elefante",
+"de": "Pata de Elefante",
+"fr": "Pata de Elefante",
+"es": "Pata de Elefante",
+"it": "Pata de Elefante",
+"pt": "Pata de Elefante",
+"ja": "象の足",
+"ko": "코끼리 발"
 },
 "pcs_001": {
 "en": "Pino-Roble de Canicosa de la Sierra",
@@ -47020,6 +47196,28 @@
 "ja": "グランド・アレ西通りのセイヨウハルニレ",
 "ko": "그랑달레 서쪽 거리 유럽산느릅나무"
 },
+"qro_001": {
+"en": "Árbol de la Amistad",
+"nl": "Árbol de la Amistad",
+"de": "Árbol de la Amistad",
+"fr": "Árbol de la Amistad",
+"es": "Árbol de la Amistad",
+"it": "Árbol de la Amistad",
+"pt": "Árbol de la Amistad",
+"ja": "友情の木",
+"ko": "우정의 나무"
+},
+"qro_002": {
+"en": "Árbol de las Cruces",
+"nl": "Árbol de las Cruces",
+"de": "Árbol de las Cruces",
+"fr": "Árbol de las Cruces",
+"es": "Árbol de las Cruces",
+"it": "Árbol de las Cruces",
+"pt": "Árbol de las Cruces",
+"ja": "十字架の木",
+"ko": "십자가 나무"
+},
 "qtn_001": {
 "en": "The Giant Sequoia by Queenstown Gardens",
 "nl": "De mammoetboom bij de Queenstown Gardens",
@@ -49583,6 +49781,17 @@
 "ja": "スライド・ロックのペンドリーりんご園",
 "ko": "슬라이드 록의 펜들리 사과 과수원"
 },
+"sdr_001": {
+"en": "The Ceiba of Santa Ana del Río",
+"nl": "De kapokboom van Santa Ana del Río",
+"de": "Der Kapokbaum von Santa Ana del Río",
+"fr": "Le fromager de Santa Ana del Río",
+"es": "La ceiba de Santa Ana del Río",
+"it": "Il kapok di Santa Ana del Río",
+"pt": "A sumaúma de Santa Ana del Río",
+"ja": "サンタ・アナ・デル・リオのセイバ",
+"ko": "산타아나 델 리오 케이폭나무"
+},
 "sea_001": {
 "en": "Seward Park's Big Tree",
 "nl": "De grote boom van Seward Park",
@@ -51606,6 +51815,17 @@
 "ja": "サンタクララ伝道所のオリーブ",
 "ko": "산타클라라 선교원 올리브나무"
 },
+"sjv_001": {
+"en": "The Old Olive of Mission San Javier",
+"nl": "De oude olijfboom van de missie San Javier",
+"de": "Der alte Olivenbaum der Mission San Javier",
+"fr": "Le vieil olivier de la mission San Javier",
+"es": "El viejo olivo de la misión de San Javier",
+"it": "Il vecchio olivo della missione di San Javier",
+"pt": "A velha oliveira da missão de San Javier",
+"ja": "サン・ハビエル伝道所のオリーブの古木",
+"ko": "산하비에르 선교원 올리브 고목"
+},
 "skb_001": {
 "en": "The Skibbereen Old Post Office Cypress",
 "nl": "De Montereycipres bij het oude postkantoor van Skibbereen",
@@ -53024,6 +53244,17 @@
 "pt": "Abeto-branco de Rosarella",
 "ja": "ロザレッラのヨーロッパモミ",
 "ko": "로사렐라 유럽전나무"
+},
+"sst_001": {
+"en": "The Ahuehuete of San Sebastián Tutla",
+"nl": "De ahuehuete van San Sebastián Tutla",
+"de": "Der Ahuehuete von San Sebastián Tutla",
+"fr": "L'ahuehuete de San Sebastián Tutla",
+"es": "El ahuehuete de San Sebastián Tutla",
+"it": "L'ahuehuete di San Sebastián Tutla",
+"pt": "O ahuehuete de San Sebastián Tutla",
+"ja": "サン・セバスティアン・トゥトラのアウェウェテ",
+"ko": "산세바스티안 투틀라 아우에우에테"
 },
 "ssw_001": {
 "en": "The Lucius Woods Red Pine",
@@ -55456,6 +55687,17 @@
 "ja": "飛騨国分寺の大イチョウ",
 "ko": "히다 고쿠분지의 큰 은행나무"
 },
+"tla_001": {
+"en": "The Cemetery Ahuehuetes of Tlacolula",
+"nl": "De ahuehuetes van de begraafplaats van Tlacolula",
+"de": "Die Ahuehuetes auf dem Friedhof von Tlacolula",
+"fr": "Les ahuehuetes du cimetière de Tlacolula",
+"es": "Los ahuehuetes del panteón de Tlacolula",
+"it": "Gli ahuehuetes del cimitero di Tlacolula",
+"pt": "Os ahuehuetes do cemitério de Tlacolula",
+"ja": "トラコルラ墓地のアウェウェテ",
+"ko": "틀라콜룰라 묘지 아우에우에테"
+},
 "tlc_001": {
 "en": "The Singing Linden of Teleci",
 "nl": "De zingende linde van Teleci",
@@ -57303,6 +57545,17 @@
 "ja": "トゥーレの木",
 "ko": "툴레 나무"
 },
+"tul_002": {
+"en": "El Hijo del Tule",
+"nl": "El Hijo del Tule",
+"de": "El Hijo del Tule",
+"fr": "El Hijo del Tule",
+"es": "El Hijo del Tule",
+"it": "El Hijo del Tule",
+"pt": "El Hijo del Tule",
+"ja": "トゥーレの息子",
+"ko": "툴레의 아들"
+},
 "tus_001": {
 "en": "Largest Southern Live Oak in Tucson",
 "nl": "De grootste Virginische eik van Tucson",
@@ -57478,6 +57731,17 @@
 "pt": "O carvalho emblemático de Rio Frio",
 "ja": "リオ・フリオの目印のオーク",
 "ko": "리오 프리오 이정표 참나무"
+},
+"tzi_001": {
+"en": "The Olive Trees of the Santa Ana Atrium",
+"nl": "De olijfbomen van het atrium van Santa Ana",
+"de": "Die Olivenbäume im Atrium von Santa Ana",
+"fr": "Les oliviers de l'atrium de Santa Ana",
+"es": "Los olivos del atrio de Santa Ana",
+"it": "Gli olivi dell'atrio di Santa Ana",
+"pt": "As oliveiras do átrio de Santa Ana",
+"ja": "サンタ・アナ修道院前庭のオリーブ",
+"ko": "산타아나 수도원 앞뜰 올리브나무"
 },
 "uda_001": {
 "en": "Matabei-zakura",

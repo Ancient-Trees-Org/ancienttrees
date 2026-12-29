@@ -1,0 +1,62 @@
+{
+  "city": "General Terán",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "General Terán has an ahuehuete so stout that it is called Sabino Gordo, the fat one. The trunk is usually given as 5.3 metres through, and the tree is about 18 metres tall. It stands beside a spring in a municipal recreation park with pools, about five kilometres from the town centre. Its age is disputed. One account gives it 500 years and another a thousand. The road to the park was repaired in 2024.",
+  "meta_description": "Sabino Gordo in General Terán, Nuevo León, is an ahuehuete 5.3 metres through, between 500 and 1,000 years old depending on who you ask.",
+  "question_meta": "The oldest known tree in General Terán is Sabino Gordo, an ahuehuete given between 500 and 1,000 years by different sources.",
+  "question_answer": "The oldest known tree in General Terán is Sabino Gordo, an ahuehuete of several centuries. A national compendium of historic trees is cited for 500 years, and local press says it sprouted around the year 900 or 1000. We have found nothing that settles it, so we give both.",
+  "question_context": "Sabino is another Mexican name for the ahuehuete, the Montezuma cypress, and gordo means fat. The tree gave its name to the park around it, the Parque Recreativo Sabino Gordo, on the land of the hacienda Espíritu Santo. You reach it by an access road of 3.8 kilometres that was repaired in 2024, the year the governor of Nuevo León came to see the tree. The park is run by the municipality and has pools. Check the opening hours and the entry terms before you go. The measurements deserve the same care as the age. A trunk of 5.3 metres through would be nearly 17 metres round, and that is the figure most often repeated, but it does not come from an official survey we know of. The height is given as about 18 metres. The tree stands beside a spring. If you put a tape around the trunk, add your figure in the app, because a fresh measurement would help here.",
+  "faq": [
+    {
+      "q": "How old is Sabino Gordo?",
+      "a": "Sources disagree. One gives 500 years, and the local press says about a thousand."
+    },
+    {
+      "q": "Where is the tree?",
+      "a": "In the Parque Recreativo Sabino Gordo, about five kilometres from the centre of General Terán in Nuevo León."
+    },
+    {
+      "q": "What is a sabino?",
+      "a": "A name used in Mexico for the Montezuma cypress, which is also called ahuehuete."
+    }
+  ],
+  "hero_tree_id": "gte_001",
+  "oldest_tree_id": "gte_001",
+  "trees": [
+    {
+      "id": "gte_001",
+      "name": "Sabino Gordo",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "several centuries, by local account a thousand years",
+      "age_min": 500,
+      "age_max": 1000,
+      "girth_cm": 1665,
+      "height_m": 18,
+      "location": {
+        "address": "Parque Recreativo Sabino Gordo, hacienda Espíritu Santo, General Terán, Nuevo León",
+        "latitude": 25.280115,
+        "longitude": -99.639829,
+        "neighbourhood": "El Carmen"
+      },
+      "story": "Sabino Gordo means the fat ahuehuete, and the trunk is usually given as 5.3 metres through, which makes it nearly 17 metres round. How old it is depends on who you ask. A national compendium of historic trees is cited for 500 years, while local press says it sprouted around the year 900 or 1000. It is about 18 metres tall and stands beside a spring, in a park that carries its name. The road to the park was repaired in 2024.",
+      "how_to_recognise": "You can recognise it by the trunk, about 5.3 metres through. It stands beside a spring in the recreation park that is named after it.",
+      "verified_sources": [
+        "https://es.wikipedia.org/wiki/Taxodium_mucronatum",
+        "https://www.infobae.com/america/mexico/2022/06/07/donde-se-encuentran-los-arboles-mas-antiguos-de-mexico/",
+        "https://abcnoticias.mx/local/2024/4/27/rehabilitan-camino-al-parque-el-sabino-gordo-en-teran-212211.html",
+        "https://www.openstreetmap.org/node/7392961252"
+      ],
+      "access": "In a municipal recreation park with pools, about 5 km from the centre of General Terán. Check the opening hours and entry terms before you go.",
+      "location_precision": "confirmed",
+      "verify_notes": "Girth derived from diameter 5.3 m (es.wikipedia, unreferenced line). Height 18 m (es.wikipedia, Infobae). Age conflict: 500 years (Infobae, citing the Compendio de Árboles Históricos y Notables de México) vs born about AD 900-1000 (ABC Noticias 2024) vs 1000 years. A 2019 Nuevo León congress release (search summary only, page did not load) gives 35 m perimeter and possibly three fused trunks; Posta (summary only, 403) 10 m round, free, Tue-Sun 11-20. Governor visited April 2024; 3.8 km access road rehabilitated. Stands by a spring. Pin is the OSM tree node; iNaturalist has a 2022 observation at the same spot. No free photo found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

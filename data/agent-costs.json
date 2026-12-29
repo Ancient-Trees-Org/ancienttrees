@@ -17673,6 +17673,46 @@
       "tokens": 81000,
       "trees": 1,
       "note": "One verify pass on 14 gaps. phl_007 got the cemetery's own Notable Trees page as register record; a list page for phl_020 was refused. 26 gaps recorded as dead ends, about half never researched."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-oaxaca",
+      "tokens": 187766,
+      "trees": 11,
+      "note": "Oaxaca state register, 11 verified, 8 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-coasts",
+      "tokens": 186811,
+      "trees": 9,
+      "note": "Veracruz, Jalisco, Aguascalientes, Mexico City: 9 verified, 7 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-centre",
+      "tokens": 166804,
+      "trees": 4,
+      "note": "Cuernavaca, Nuevo Leon, Queretaro: 4 verified, 4 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-spread",
+      "tokens": 125611,
+      "trees": 5,
+      "note": "Michoacan, Baja California Sur, Chalma, Queretaro, Pachuca (last one by the session itself)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "write",
+      "target": "mexico",
+      "tokens": 174118,
+      "trees": 24,
+      "note": "24 stories, 16 new places, 2 patches, titles in eight languages."
     }
   ]
 }

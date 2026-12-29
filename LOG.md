@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: Mexico run, 24 new trees (Hidde: "do a mexico run")
+
+- **What changed in the product:** Mexico went from 18 to 42 trees on the map and in the apps, in 23 places instead of 7. 21 have a photograph (11 of the 24 new ones, all openly licensed and looked at). No web pages: app first. All 24 have their title in eight languages.
+- **Where:** Oaxaca state 8 (three in the city, Cuilápam, San Sebastián Tutla, the Son of the Tule, Tlacolula, Santa Ana del Río), Aguascalientes 3, Mexico City 2, Querétaro 2 and Concá, and one each in Cuernavaca, General Terán, La Antigua, Guadalajara, Tzintzuntzan, San Javier (Baja California Sur), Chalma and Pachuca.
+- **Best source:** the state of Oaxaca's own register of notable trees (Nuestras Raíces, 2020). Its printed coordinates for Güilá, Lachigoló and Libres are wrong, so those trees were left out.
+- **Left out, kept as leads:** Teitipac and San Miguel del Río (two giants, access not confirmed), El Guapo and the Huentitán fig (no recent proof they stand), the second fig at Oaxaca's old station, the Kikil ceiba (drying out in 2024). Yucatán, Campeche and Quintana Roo gave nothing new.
+- **Weak spots:** 13 new trees have no photograph, and Tlacolula and Santa Ana del Río rest on the 2020 register plus satellite pictures from 2025 and 2026. Which of two ahuehuetes in the Tule churchyard is "the son" is not settled; the text names no side.
+- Mexico is out of the open set again (scripts/findable.py). Mexico City's thickest tree no longer says "twelve declared so far": the city added trees in May 2026.
+
 ## 2026-12-29 session: every tree title proofread in eight languages (Hidde: "Ja, doe maar")
 
 - **What changed in the product:** about 13,000 of the 45,900 translated tree titles are corrected: Dutch 803, German 444, French 432, Spanish 425, Italian 645, Portuguese 775, Japanese 4,728, Korean 4,737. Both apps read them from the feed, so no new build is needed.
