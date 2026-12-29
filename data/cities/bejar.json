@@ -1,0 +1,63 @@
+{
+  "city": "Béjar",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "On the edge of Béjar lies El Bosque, a country villa laid out for the Duke of Béjar in the sixteenth century, with a pond, terraces and a wood. In its formal garden stands a giant sequoia ten metres round. The Sequoia of El Bosque is 10 metres round and about 35 metres tall. You can recognise it by the trunk, about ten metres round, with red, soft bark. It stands in the formal garden beside the palace and pond, among incense cedars, thujas, palms and magnolias.",
+  "meta_description": "The tree to see in Béjar is the Sequoia of El Bosque, a giant sequoia 10 metres round.",
+  "question_meta": "The tree to see in Béjar is the Sequoia of El Bosque, a giant sequoia 10 metres round.",
+  "question_answer": "The tree to see in Béjar is the Sequoia of El Bosque, a giant sequoia 10 metres round.",
+  "question_context": "The garden is closed on Mondays and Tuesdays. On Wednesdays entry is free. The Sequoia of El Bosque is 10 metres round and about 35 metres tall. We found no reliable age for it, only its size.\n\nYou can recognise it by the trunk, about ten metres round, with red, soft bark. It stands in the formal garden beside the palace and pond, among incense cedars, thujas, palms and magnolias. The pin is close to the tree but not exactly on it, so use the description to find the right one.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nPaid entry, €1.50, free on Wednesdays. Closed Mondays and Tuesdays, and the hours change with the season. The gate is shut while a guided tour is on.",
+  "faq": [
+    {
+      "q": "How big is the Sequoia of El Bosque?",
+      "a": "The trunk is 10 metres round and the tree is about 35 metres tall."
+    },
+    {
+      "q": "Can you visit the Sequoia of El Bosque?",
+      "a": "Paid entry, €1.50, free on Wednesdays. Closed Mondays and Tuesdays, and the hours change with the season. The gate is shut while a guided tour is on."
+    }
+  ],
+  "hero_tree_id": "bjr_001",
+  "oldest_tree_id": "bjr_001",
+  "trees": [
+    {
+      "id": "bjr_001",
+      "name": "The Sequoia of El Bosque",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "not documented",
+      "girth_cm": 1000,
+      "height_m": 35.0,
+      "location": {
+        "address": "El Bosque, Camino El Bosque 16, Béjar, Salamanca",
+        "latitude": 40.38755,
+        "longitude": -5.74554,
+        "neighbourhood": "El Bosque"
+      },
+      "story": "The Dukes of Béjar made this garden in the sixteenth century, and the sequoia arrived three hundred years later. It was planted at the end of the nineteenth century, together with other conifers, and is now about ten metres round. It is the only tree in the garden in the region's catalogue of notable trees.",
+      "how_to_recognise": "You can recognise it by the trunk, about ten metres round, with red, soft bark. It stands in the formal garden beside the palace and pond, among incense cedars, thujas, palms and magnolias.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.turismocastillayleon.com/es/patrimonio-cultura/jardin-historico/bosque-bejar",
+        "https://www.jcyl.es/jcyl/patrimoniocultural/jarcultur/wp-content/uploads/2023/conociendo-los-arboles-de-el-bosque-de-bejar.pdf"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Paid entry, €1.50, free on Wednesdays. Closed Mondays and Tuesdays, and the hours change with the season. The gate is shut while a guided tour is on.",
+      "paid_entry": true,
+      "location_precision": "approximate",
+      "pin_source": "The formal garden beside the pond, read from aerial imagery; the leaflet places the sequoia there. Not the single trunk.",
+      "verify_notes": "2026-12-29 register run, AS-SA-17. Alive: on the garden's own tree leaflet of 2023. The register coordinate falls in the wood about 200 m from the garden, so the pin is on the formal garden the leaflet names.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

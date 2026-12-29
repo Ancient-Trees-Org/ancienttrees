@@ -1,0 +1,61 @@
+{
+  "city": "São Geraldo",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "São Geraldo is a village near Estarreja, between Aveiro and Porto. Its square is filled by one cork oak, almost six metres round. The Cork Oak of São Geraldo is 6 metres round and about 14.5 metres tall. You can recognise it by the thick, corky bark and the wide crown over the houses. It stands on the Largo de São Geraldo.",
+  "meta_description": "The tree to see in São Geraldo is the Cork Oak of São Geraldo, a cork oak 6 metres round.",
+  "question_meta": "The tree to see in São Geraldo is the Cork Oak of São Geraldo, a cork oak 6 metres round.",
+  "question_answer": "The tree to see in São Geraldo is the Cork Oak of São Geraldo, a cork oak 6 metres round.",
+  "question_context": "The village belongs to the parish of Beduído e Veiros. The Cork Oak of São Geraldo is 6 metres round and about 14.5 metres tall. The register last measured the Cork Oak of São Geraldo in 2015, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the thick, corky bark and the wide crown over the houses. It stands on the Largo de São Geraldo. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, on the village square. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Cork Oak of São Geraldo?",
+      "a": "The trunk is 6 metres round and the tree is about 14.5 metres tall."
+    },
+    {
+      "q": "Can you visit the Cork Oak of São Geraldo?",
+      "a": "Free, on the village square."
+    }
+  ],
+  "hero_tree_id": "sgo_001",
+  "oldest_tree_id": "sgo_001",
+  "trees": [
+    {
+      "id": "sgo_001",
+      "name": "The Cork Oak of São Geraldo",
+      "species": "Cork Oak (Quercus suber)",
+      "age_estimate": "not documented",
+      "girth_cm": 596,
+      "height_m": 14.5,
+      "location": {
+        "address": "Largo de São Geraldo, Veiros, Estarreja, Aveiro",
+        "latitude": 40.7462,
+        "longitude": -8.6065,
+        "neighbourhood": "São Geraldo"
+      },
+      "story": "Most of Portugal's great cork oaks stand in the dry south. This one is up north near the Aveiro lagoon, in the middle of a village square that its crown almost fills. It is close to six metres round.",
+      "how_to_recognise": "You can recognise it by the thick, corky bark and the wide crown over the houses. It stands on the Largo de São Geraldo.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.allaboutportugal.pt/fr/estarreja/ressources-naturelles/sobreiro-centenario"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, on the village square.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, KNJ1/273. Last measured 2015, 5.96 m; the register's 513 years is not repeated. Alive: broad green crown filling the square in current imagery; no recent dated photograph found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
