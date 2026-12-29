@@ -50,7 +50,7 @@
 
 ## 2026-12-29 session: Iceland from 4 to 17 trees, app first
 
-- **13 new trees**, on the maps and in the app, no web pages. Three in Akureyri, two in Seyðisfjörður, two more in Reykjavik, and one each in Selfoss, Kirkjubæjarklaustur, Öræfi, Hafnarfjörður, Dýrafjörður and Hallormsstaður. Seven have a photograph.
+- **13 new trees**, on the maps and in the app, no web pages. Three in Akureyri, two in Seyðisfjörður, two more in Reykjavik, and one each in Selfoss, Kirkjubæjarklaustur, Öræfi, Hafnarfjörður, Dýrafjörður and Hallormsstaður. Six have a photograph. A seventh, of the poplar of Brekkugata in Akureyri, came off the same day: it scored POOR on colour, which rules out a stock photograph.
 - **The best three:** the spruce on a rock in the river at Selfoss, which nobody knows who planted; the lone rowan of the abandoned farm Sandfell, with a photograph; and the spruce in Seyðisfjörður that was left standing when a landslide destroyed the houses around it in 2020.
 - **Source:** the Icelandic Forestry Association's Tree of the Year, read article by article, with Akureyri's own forestry society for later measurements. Text and photographs there are theirs; the photographs we use are from Wikimedia Commons under CC BY-SA 4.0.
 - **One published position was wrong.** The association's map link for the Selfoss spruce lies on another islet, about 350 metres off. The aerial photograph shows the tree; our pin is on the bank where you look at it.
