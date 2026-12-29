@@ -1,0 +1,66 @@
+{
+  "city": "Dokkum",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This black mulberry against the south wall of Dokkum's great church was planted between 1700 and 1750 and still carries plenty of fruit. In the 1970s it threatened to tear itself apart, so in 1981 it was given props and steel ties, which have held ever since. The church behind it dates from around 1590 and stands on foundations that go back to the tenth century.",
+  "meta_description": "The Mulberry of the Grote Kerk in Dokkum: a black mulberry, roughly 275 to 325 years old.",
+  "question_meta": "The Mulberry of the Grote Kerk in Dokkum: a black mulberry, roughly 275 to 325 years old.",
+  "question_answer": "The oldest tree on our map in Dokkum is the Mulberry of the Grote Kerk. It is a black mulberry, roughly 275 to 325 years old.",
+  "question_context": "The Mulberry of the Grote Kerk stands at this address: Kerkstraat, south wall of the Grote or Sint-Martinuskerk, Dokkum. Free, beside the street along the church. The black mulberry comes from western Asia and has been grown in Europe for its fruit since Roman times. The berries ripen in late summer and stain everything they touch. Old mulberries tend to lean, split and sprawl, and many are held up by props. An inspector last visited the Mulberry of the Grote Kerk in June 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "dok_001",
+  "faq": [
+    {
+      "q": "Can you visit the Mulberry of the Grote Kerk?",
+      "a": "Free, beside the street along the church."
+    },
+    {
+      "q": "How do you recognise the Mulberry of the Grote Kerk?",
+      "a": "You can recognise it by the props and steel ties that hold up its old limbs. It stands close against the south wall of the Sint-Martinuskerk, on the Kerkstraat side."
+    }
+  ],
+  "hero_tree_id": "dok_001",
+  "trees": [
+    {
+      "id": "dok_001",
+      "name": "The Mulberry of the Grote Kerk",
+      "species": "Black Mulberry (Morus nigra)",
+      "age_estimate": "roughly 275 to 325 years",
+      "age_min": 276,
+      "age_max": 326,
+      "age_basis": "source",
+      "location": {
+        "address": "Kerkstraat, south wall of the Grote or Sint-Martinuskerk, Dokkum",
+        "latitude": 53.326596,
+        "longitude": 5.998156,
+        "neighbourhood": "Noardeast-Fryslân, Friesland"
+      },
+      "story": "This black mulberry against the south wall of Dokkum's great church was planted between 1700 and 1750 and still carries plenty of fruit. In the 1970s it threatened to tear itself apart, so in 1981 it was given props and steel ties, which have held ever since.\n\nThe church behind it dates from around 1590 and stands on foundations that go back to the tenth century.",
+      "how_to_recognise": "You can recognise it by the props and steel ties that hold up its old limbs. It stands close against the south wall of the Sint-Martinuskerk, on the Kerkstraat side.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678502&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678502&outFields=*&f=json"
+      },
+      "access": "Free, beside the street along the church.",
+      "best_time": {
+        "months": [
+          8
+        ],
+        "kind": "fruit",
+        "label": "August, when the mulberries ripen"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1678502, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1678502, status 3 (monumental, not dead). Last inspected 2024-06-22, condition: Redelijk. Planted band 1700-1750. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

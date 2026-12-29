@@ -298,6 +298,168 @@
       "place": "Stavanger municipality, Fogn",
       "status": "lead",
       "reason": "Dozens of hollow oaks with an A value in Naturbase, on an island reached by ferry. A run of its own. (Found 2026-12-29.)"
+    },
+    {
+      "name": "Nes oak, Jeløy",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.477816,
+      "lng": 10.631686,
+      "place": "Moss",
+      "status": "lead",
+      "reason": "7.14 m, the thickest on Jeløy, crown green in July 2025 (BN00104400). On a farm; not shown that a visitor may stand near it. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Rød oak, Uskedal",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.944135,
+      "lng": 5.89454,
+      "place": "Kvinnherad",
+      "status": "lead",
+      "reason": "7.2 m in 2012, protected 1933 (VV00002132). On a farmyard; view from the road not shown. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Storeiki of Vikøy",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 60.346395,
+      "lng": 6.178074,
+      "place": "Kvam",
+      "status": "lead",
+      "reason": "7.6 m, open at the top (BN00083313, 2012). Imagery of June 2023 shows young wood and no clear crown; needs a sign of life. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Ådland oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 60.403799,
+      "lng": 5.717086,
+      "place": "Samnanger",
+      "status": "lead",
+      "reason": "6.15 m in 1989, open on one side, by a housing estate (VV00002147). Good candidate, no newer description. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Sandven elm",
+      "species": "Wych Elm (Ulmus glabra)",
+      "lat": 60.368363,
+      "lng": 6.145882,
+      "place": "Kvam, Norheimsund",
+      "status": "lead",
+      "reason": "Very old hollow elm; Germans kept a machine-gun post in it in the war (VV00002065). In a farmyard, partly reduced in 2010, no newer sign of life. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Slagen church oaks",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.302789,
+      "lng": 10.442065,
+      "place": "Tønsberg",
+      "status": "lead",
+      "reason": "Two hollow oaks grown together, about 6 m (BN00087057, 2011). Imagery of August 2023 shows no crown at the point; may be gone. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Sem prestegård oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.303333,
+      "lng": 10.428109,
+      "place": "Tønsberg",
+      "status": "lead",
+      "reason": "5.3 m, by a path, burned inside and clearly weakened in 2011 (BN00087197). (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Tomb church oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.322212,
+      "lng": 10.809415,
+      "place": "Råde",
+      "status": "lead",
+      "reason": "5.79 m by the church of the farming school (BN00071422). Good candidate. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Botneeika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.480493,
+      "lng": 10.277585,
+      "place": "Holmestrand",
+      "status": "lead",
+      "reason": "6 m on what is left of the trunk, in Botne churchyard (BN00007928, 2012). Imagery of May 2025 is unclear. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Bamble prestegård oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.009302,
+      "lng": 9.667533,
+      "place": "Bamble",
+      "status": "lead",
+      "reason": "5.3 m; a neighbour had just fallen in 2016 (BN00110216). In grazing land. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Omnes camping oaks",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.309492,
+      "lng": 8.910052,
+      "place": "Nome",
+      "status": "lead",
+      "reason": "Eight oaks above the cabins, one 5.7 m (BN00092896). On a campsite. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Gommerud ash",
+      "species": "European Ash (Fraxinus excelsior)",
+      "lat": 59.932963,
+      "lng": 10.490724,
+      "place": "Bærum",
+      "status": "lead",
+      "reason": "5.9 m giant ash on a farm (BN00124581). Farm ground. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Kaupanger stave church oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 61.184158,
+      "lng": 7.234094,
+      "place": "Sogndal",
+      "status": "lead",
+      "reason": "3.15 m at the edge of the churchyard (BN00070473). Pleasant but ordinary; the church is the reason to go. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Eventyrveien 16 oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.943546,
+      "lng": 10.729206,
+      "place": "Oslo",
+      "status": "lead",
+      "reason": "On a playground, about 145 years old and just over 2 m (VV00002166). Good photographs on Commons, too ordinary a tree. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Arenfeldts vei elm",
+      "species": "Wych Elm (Ulmus glabra)",
+      "lat": 58.158368,
+      "lng": 8.000524,
+      "place": "Kristiansand",
+      "status": "lead",
+      "reason": "4.9 m in 2013 (BN00110121). Imagery of August 2023 shows no crown at the point; probably gone. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Hilleråsheia lime",
+      "species": "Lime (Tilia sp.)",
+      "lat": 58.261894,
+      "lng": 7.426372,
+      "place": "Lyngdal",
+      "status": "lead",
+      "reason": "7.5 m around, alone in a plantation in the hills (BN00019583). No path known and an old record. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Iglavasseika",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": null,
+      "lng": null,
+      "place": "Bjørnafjorden, Innerøya",
+      "status": "lead",
+      "reason": "5.9 m, hollow (VV00002148). On an island. (Found 2026-12-29, register run.)"
+    },
+    {
+      "name": "Veholt oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 59.139973,
+      "lng": 9.548764,
+      "place": "Skien",
+      "status": "blocked",
+      "reason": "Dead in 2022, held together by wire (VV00002053). (Found 2026-12-29, register run.)"
     }
   ]
 }

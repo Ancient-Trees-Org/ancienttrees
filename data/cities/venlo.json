@@ -308,6 +308,43 @@
       },
       "girth_cm": 427,
       "height_m": 25
+    },
+    {
+      "id": "vnl_008",
+      "name": "The Lime That Moved",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "roughly 150 years",
+      "age_min": 146,
+      "age_max": 156,
+      "age_basis": "source",
+      "girth_cm": 421,
+      "height_m": 21,
+      "location": {
+        "address": "Beside the Greenport Bikeway, near the Mary Kingsleystraat, Venlo",
+        "latitude": 51.408615,
+        "longitude": 6.080289,
+        "neighbourhood": "Venlo, Limburg"
+      },
+      "story": "On 9 March 2018 a crane lifted this lime, almost a hundred tonnes with its roots, and put it down about sixty metres further on. It was in the way of a new railway yard, and the preparations had started in the autumn of 2016.\n\nIt had been a boundary tree beside a farm, and was about 150 years old when it moved. The farm is gone.",
+      "how_to_recognise": "You can recognise it by its partly hollow trunk, just over four metres round. It is the big old lime in the grass between the Greenport Bikeway and the railway.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685470&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685470&outFields=*&f=json"
+      },
+      "access": "Free, a few steps from the cycle path.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1685470, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1685470, status 3 (monumental, not dead). Last inspected 2026-08-29, condition: Matig. Planted band 1870-1880. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
     }
   ]
 }
