@@ -1,0 +1,115 @@
+{
+  "city": "Santo Domingo de Silos",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Santo Domingo de Silos is a village in Burgos built around a Benedictine abbey. Two trees belong to it: the cypress in the cloister, which has a famous sonnet to its name, and the giant sequoia at the main door. The Sequoia of Silos is 7 metres round and about 32 metres tall. The Cypress of Silos is 2.6 metres round and about 28 metres tall.",
+  "meta_description": "The trees to see in Santo Domingo de Silos are the Sequoia of Silos and the Cypress of Silos, 7 and 2.6 metres round.",
+  "question_meta": "The trees to see in Santo Domingo de Silos are the Sequoia of Silos and the Cypress of Silos, 7 and 2.6 metres round.",
+  "question_answer": "The trees to see in Santo Domingo de Silos are the Sequoia of Silos and the Cypress of Silos, 7 and 2.6 metres round.",
+  "question_context": "The sequoia can be seen at any hour. The cypress is inside the cloister and comes with the abbey visit. The two stand less than fifty metres apart. The Sequoia of Silos is 7 metres round and about 32 metres tall. The Cypress of Silos is 2.6 metres round and about 28 metres tall.\n\nYou can recognise it by its size: a huge broad conifer with red, spongy bark inside a railing. It stands in the forecourt, straight in front of the abbey's main door. You can recognise it as the single tall cypress in the cloister. It stands in the south-west corner of the garden. The pin is on the tree itself.\n\nBoth trees are on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree, in the abbey forecourt. Paid entry, with the visit to the abbey cloister. Check the abbey's opening hours.",
+  "faq": [
+    {
+      "q": "How big is the Sequoia of Silos?",
+      "a": "The trunk is 7 metres round and the tree is about 32 metres tall."
+    },
+    {
+      "q": "Can you visit the Sequoia of Silos?",
+      "a": "Free, in the abbey forecourt."
+    },
+    {
+      "q": "How big is the Cypress of Silos?",
+      "a": "The trunk is 2.6 metres round and the tree is about 28 metres tall."
+    },
+    {
+      "q": "Can you visit the Cypress of Silos?",
+      "a": "Paid entry, with the visit to the abbey cloister. Check the abbey's opening hours."
+    }
+  ],
+  "hero_tree_id": "sds_001",
+  "oldest_tree_id": "sds_001",
+  "trees": [
+    {
+      "id": "sds_001",
+      "name": "The Sequoia of Silos",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 130 years",
+      "age_min": 115,
+      "age_max": 145,
+      "age_basis": "source",
+      "girth_cm": 698,
+      "height_m": 32,
+      "location": {
+        "address": "Monastery forecourt, Santo Domingo de Silos, Burgos",
+        "latitude": 41.962028,
+        "longitude": -3.420078,
+        "neighbourhood": "Santo Domingo de Silos"
+      },
+      "story": "Everybody comes for the cypress in the cloister, and walks past this one to get there. The giant sequoia stands before the abbey's main door and is about seven metres round, nearly three times the girth of the cypress. The village's own tree catalogue gives it about 115 years, and that list is over ten years old.",
+      "how_to_recognise": "You can recognise it by its size: a huge broad conifer with red, spongy bark inside a railing. It stands in the forecourt, straight in front of the abbey's main door.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://santodomingodesilos.es/sites/santodomingodesilos/files/documentos/normas20110826/6_CATALOGO_ARBOLES_SINGULARES/6_CATALOGO_ARBOLES_SINGULARES.pdf",
+        "https://www.inaturalist.org/observations/295467150"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free, in the abbey forecourt.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2025-06-28 (iNaturalist 295467150, 4 m accuracy).",
+      "verify_notes": "2026-12-29 register run, AS-BU-10. Alive: photographed 2025-06-28 (iNaturalist 295467150). Municipal catalogue: 6.98 m, 32 m, about 115 years; the catalogue's file is dated 2011.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sds_002",
+      "name": "The Cypress of Silos",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "age_estimate": "over 130 years",
+      "age_min": 130,
+      "age_basis": "source",
+      "girth_cm": 259,
+      "height_m": 28,
+      "location": {
+        "address": "Cloister of the Abbey of Santo Domingo de Silos, Burgos",
+        "latitude": 41.962288,
+        "longitude": -3.419865,
+        "neighbourhood": "Santo Domingo de Silos"
+      },
+      "story": "In July 1924 the poet Gerardo Diego stayed the night at the abbey and wrote a sonnet in its guest book, \"El ciprés de Silos\". It was about this tree. The cypress stands in the south-west corner of the Romanesque cloister and rises to roughly thirty metres, far above the roofs.",
+      "how_to_recognise": "You can recognise it as the single tall cypress in the cloister. It stands in the south-west corner of the garden.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://santodomingodesilos.es/sites/santodomingodesilos/files/documentos/normas20110826/6_CATALOGO_ARBOLES_SINGULARES/6_CATALOGO_ARBOLES_SINGULARES.pdf",
+        "https://es.wikipedia.org/wiki/Monasterio_de_Santo_Domingo_de_Silos"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Paid entry, with the visit to the abbey cloister. Check the abbey's opening hours.",
+      "paid_entry": true,
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+      "verify_notes": "2026-12-29 register run, AS-BU-11. Municipal catalogue 28 m; Wikipedia over 30 m and over 130 years. Alive: no dated photograph found, only the living mention on current pages.",
+      "location_site": {
+        "name": "the cloister of the abbey",
+        "radius_m": 30
+      },
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

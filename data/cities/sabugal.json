@@ -1,0 +1,63 @@
+{
+  "city": "Sabugal",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Sabugal is a castle town above the river Côa, close to the Spanish border. In the garden of its museum stands a giant sequoia more than seven metres round. The Sequoia of Sabugal is 7.2 metres round and about 34 metres tall. You can recognise it by the soft, red, deeply ridged bark and the trunk that flares at the foot, over seven metres round. It stands in the garden of the town museum.",
+  "meta_description": "The tree to see in Sabugal is the Sequoia of Sabugal, a giant sequoia 7.2 metres round.",
+  "question_meta": "The tree to see in Sabugal is the Sequoia of Sabugal, a giant sequoia 7.2 metres round.",
+  "question_answer": "The tree to see in Sabugal is the Sequoia of Sabugal, a giant sequoia 7.2 metres round.",
+  "question_context": "The five-sided castle keep is about a hundred metres from the garden. The Sequoia of Sabugal is 7.2 metres round and about 34 metres tall. The register last measured the Sequoia of Sabugal in 2015, so it may have grown since. Its age is given as about 120 years.\n\nYou can recognise it by the soft, red, deeply ridged bark and the trunk that flares at the foot, over seven metres round. It stands in the garden of the town museum. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, in the garden of the museum and auditorium. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Sequoia of Sabugal?",
+      "a": "The trunk is 7.2 metres round and the tree is about 34 metres tall."
+    },
+    {
+      "q": "Can you visit the Sequoia of Sabugal?",
+      "a": "Free, in the garden of the museum and auditorium."
+    }
+  ],
+  "hero_tree_id": "sbg_001",
+  "oldest_tree_id": "sbg_001",
+  "trees": [
+    {
+      "id": "sbg_001",
+      "name": "The Sequoia of Sabugal",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 120 years",
+      "age_min": 107,
+      "age_max": 130,
+      "age_basis": "source",
+      "girth_cm": 725,
+      "height_m": 34,
+      "location": {
+        "address": "Museum and auditorium garden, Sabugal, Guarda",
+        "latitude": 40.352362,
+        "longitude": -7.093751,
+        "neighbourhood": "Sabugal"
+      },
+      "story": "Sabugal's castle has a rare five-sided keep, and since the last century a rival for height. The giant sequoia in the museum garden below is 34 metres tall and more than seven round.",
+      "how_to_recognise": "You can recognise it by the soft, red, deeply ridged bark and the trunk that flares at the foot, over seven metres round. It stands in the garden of the town museum.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.inaturalist.org/observations/419288070",
+        "https://snit-mais.dgterritorio.gov.pt/SRUP/AVISO%2010_2008.pdf"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, in the garden of the museum and auditorium.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2026-12-08 (iNaturalist 419288070, 6 m accuracy).",
+      "verify_notes": "2026-12-29 register run, KNJ1/512. Alive: photographed 2026-12-08 and 2026-08-02 (iNaturalist). Last measured 2015, 7.25 m, 34 m, 107 years.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

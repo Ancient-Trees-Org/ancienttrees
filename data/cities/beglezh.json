@@ -1,6 +1,6 @@
 {
-  "hero_tree_id": "bgh_001",
-  "oldest_tree_id": "bgh_001",
+  "hero_tree_id": "bgx_001",
+  "oldest_tree_id": "bgx_001",
   "city": "Beglezh",
   "country": "Bulgaria",
   "status": "needs_curation",
@@ -25,7 +25,7 @@
   ],
   "trees": [
     {
-      "id": "bgh_001",
+      "id": "bgx_001",
       "name": "The Tsar's Tree of Beglezh",
       "species": "Pedunculate Oak (Quercus robur)",
       "age_estimate": "about 254 years, by the state register",
