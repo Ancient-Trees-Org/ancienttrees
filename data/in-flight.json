@@ -13,6 +13,13 @@
       "by": "session-83677408",
       "claimed_at": "2026-12-29T14:57:06+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "Istria",
+      "kind": "verify",
+      "by": "session-e262b2dc",
+      "claimed_at": "2026-12-29T15:07:37+00:00",
+      "trees_at_claim": null
     }
   ]
 }
