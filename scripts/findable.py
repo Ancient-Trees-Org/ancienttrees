@@ -197,6 +197,7 @@ OWN_RESEARCH_PAUSED = True
 # Sweden once more the same day, from the county registers (Hidde: "Zet ze live"): 33 trees.
 # Norway and South Korea open once more on 2026-12-29, to pick the best trees out
 # of their national registers (Hidde: "ja start noorwegen en zuid-korea").
+# Japan from its giant-tree survey, done and closed the same day: 37 trees.
 # Norway done and closed the same day: 25 trees from the national register.
 # Piedmont and Geneva from their registers, 2026-12-29 (Hidde, after seeing the
 # list: "Zet ze live"), done and closed the same day: 22 trees.

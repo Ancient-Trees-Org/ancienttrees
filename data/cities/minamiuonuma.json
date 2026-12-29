@@ -1,0 +1,55 @@
+{
+  "city": "Minamiuonuma",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Minamiuonuma is rice country in the mountains of Niigata. On a hill above the fields stands the temple of Yakusho-ji, with a katsura 13.5 metres round that grew back after a fire. It is a ring of stems from one base. The story of the fire is a strange one: a bird is said to have picked up a pilgrim's burning candle and dropped it on the thatched roof.",
+  "meta_description": "Minamiuonuma is rice country in the mountains of Niigata. The Great Katsura of Yakusho-ji, 13.5 metres round.",
+  "question_meta": "In Minamiuonuma it is the Great Katsura of Yakusho-ji, 13.5 metres round. The age given for it is roughly 250 years by one account, 2000 by another.",
+  "question_answer": "In Minamiuonuma it is the Great Katsura of Yakusho-ji, 13.5 metres round. The age given for it is roughly 250 years by one account, 2000 by another.",
+  "question_context": "That was in 1780. The temple was lost and the katsura burned with it. The people cut what was left of the trunk and used the wood under the floor of the new hall. The tree of today is said to have come up from the old root. This is why one account gives it 250 years and another 2000. It stands just before the top of the stone steps. The katsura is a tree of mountain streams. It loves to send up new stems from its base, so an old one is often a ring of trunks. In autumn the fallen leaves smell of caramel. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2022 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+    {
+      "q": "How do I find the Great Katsura of Yakusho-ji?",
+      "a": "You can recognise it by the crowd of stems from one base, 13.5 metres round together. It stands on the slope to the right, just before the top of the stone steps to the temple. Free, open temple grounds with a car park."
+    }
+  ],
+  "oldest_tree_id": "muo_001",
+  "hero_tree_id": "muo_001",
+  "trees": [
+    {
+      "id": "muo_001",
+      "name": "The Great Katsura of Yakusho-ji",
+      "species": "Katsura (Cercidiphyllum japonicum)",
+      "age_estimate": "Roughly 250 years by one account, 2000 by another",
+      "age_basis": "source",
+      "girth_cm": 1350,
+      "height_m": 30.0,
+      "location": {
+        "address": "Yakusho-ji, Kimisawa, Minamiuonuma, Niigata, Japan",
+        "latitude": 37.00947,
+        "longitude": 138.81231,
+        "neighbourhood": "Kimisawa"
+      },
+      "story": "In 1780 a bird is said to have picked up a pilgrim's burning candle and dropped it on the thatched roof. The temple burned down and so did this katsura. What was left of the trunk was cut and used under the floor of the new hall. The tree of today is said to have grown from the old root. It is 13.5 metres round.",
+      "how_to_recognise": "You can recognise it by the crowd of stems from one base, 13.5 metres round together. It stands on the slope to the right, just before the top of the stone steps to the temple.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/yakushouji.html",
+        "https://www.excite.co.jp/news/article/Tabizine_415903/",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open temple grounds with a car park.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2022-06-02.",
+      "verify_notes": "Alive: magazine report of August 2021 with the crown in full leaf. Pin stays approximate: other crowns close by on the image of 2022-06-02. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
