@@ -1,6 +1,5 @@
 # LOG
 
-<<<<<<< HEAD
 ## 2026-12-29 session: Latvia, 80 new trees in the app
 
 - **In the app after the next deploy, no web pages.** Latvia goes from 9 trees to 89: 77 in 31 new places and 3 more in Riga. From the national register of protected trees (CC0). The best: the Senči Oak of Kaive (10.5 metres round, the thickest tree in the Baltic states), Rieteklis's Juniper near Valmiera and Glück's Oaks in Alūksne (1685 and 1689).
@@ -9,13 +8,12 @@
 - **Weak spots**: nobody has been on the spot. The register has no owner field, so access was read from roads, paths and tourist sites. 23 say in `access` that you see them from the road. Many have little story beyond their size.
 - **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
 - Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
-=======
+
 ## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
 
 - **In the app after the next deploy, no web pages**: Christchurch 12 to 22 trees, Lyttelton new with 6, Akaroa 2 to 7, Hong Kong 23 to 29. Hidde saw the list first and said all 27. Among them the oak from Gallipoli, the 52 metre mountain ash of Orton Bradley Park, the rātā that came in a matchbox and the hollow tree of Lai Chi Wo.
 - Four have a photograph. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
 - Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
->>>>>>> origin/main
 
 ## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
 
