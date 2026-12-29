@@ -20866,6 +20866,12 @@
    "widths": [
     500
    ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/365911888/large.jpeg": {
+   "base": "blx_012-the-blue-gum-of-scott-parade",
+   "widths": [
+    500
+   ]
   }
  }
 }
