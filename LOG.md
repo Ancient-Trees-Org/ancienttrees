@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-29 session with Hidde: a second full read of the tree titles
+
+- **What changed in the apps:** about 1,020 tree titles corrected across the eight languages, after a second reader went through all 5,886 trees, this time place by place. Titles still in Czech, Finnish, Dutch or French are translated, a fruit or nut is a tree again (vijg, Kirsche), accents are back on Polish, Catalan and Czech names, and a park has one name within its place. Dutch still had a "kankereik".
+- **Wrong names in English too:** the great zelkova in Tamba stands in Kaibara, not Kashiwara, and the kneeling maple of Krasnystaw is Klęczące Drzewo. Both were looked up. Neither tree has a web page, so no address changed.
+- **Nine place names** in the apps were misspelt in Japanese or Korean, or named another village (Polchow, not Pölchow).
+- **Left standing:** the camphor of Oimatsu Tenjin (fuk_016): the shrine is read Ikimatsu today, but its page address hangs on the name and addresses do not change before the end of March 2027.
+- **Not certain:** read by AI, not by native speakers. Japanese and Korean spellings of foreign names are the weakest part.
+
 ## 2026-12-29 session with Hidde: "No trees mapped here yet" no longer comes up on the way to a searched place
 
 - **Both apps, in their next build**: the list under the map stays on the place you searched until the map is there. The rising sheet cut the move short, and where the map stood at that moment was taken for where it was. Reproduced on the iPhone simulator (a tree near London closed, then Oxford searched) and gone with the fix over eight searches; on Android built and unit-tested, the flight itself not watched on a phone. It goes into iPhone 1.1.1, which was checked before this change.

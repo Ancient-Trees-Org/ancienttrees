@@ -2,17 +2,17 @@
   "city": "Tamba",
   "country": "Japan",
   "status": "needs_curation",
-  "intro": "Tamba maps two trees on opposite sides of a large merged municipality. Kinone-bashi, a zelkova whose root arches underground across the Okumura River, stands by an 11th-century shrine in Kashiwara, under treatment for root rot since 2002. The Kyushaku-fuji of Byakugo-ji, one wisteria plant trained along 120 metres of trellis, flowers a taxi ride away in Ichijima each May, both reached from stations on the same rail line.",
+  "intro": "Tamba maps two trees on opposite sides of a large merged municipality. Kinone-bashi, a zelkova whose root arches underground across the Okumura River, stands by an 11th-century shrine in Kaibara, under treatment for root rot since 2002. The Kyushaku-fuji of Byakugo-ji, one wisteria plant trained along 120 metres of trellis, flowers a taxi ride away in Ichijima each May, both reached from stations on the same rail line.",
   "meta_description": "Tamba, Japan: a zelkova whose root bridges a river by an 11th-century shrine, and a wisteria trained 120 metres, both free or near-free to visit.",
   "question_meta": "Tamba's oldest mapped tree is Kinone-bashi, a zelkova roughly 1,000 years old; the Kyushaku-fuji wisteria flowers each May a taxi ride away.",
-  "question_answer": "Tamba's oldest mapped tree is Kinone-bashi, a Saw-leaf Zelkova estimated at roughly 1,000 years old, beside Kashiwara Hachiman Shrine. The Kyushaku-fuji of Byakugo-ji, a single wisteria vine trained along a 120-metre trellis, stands in Ichijima, on the other side of Tamba City; nobody has recorded when it was planted.",
-  "question_context": "A root did what no engineer asked it to do: one of Kinone-bashi's roots grew thick enough to span the Okumura River underground, arching about ten metres beneath a riverbed roughly six metres wide. It stands beside the approach to Kashiwara Hachiman Shrine, founded in 1024, at 6.4 metres round, the largest zelkova in Tamba City. Hyogo Prefecture designated it a Natural Monument in 1970, and the city has treated a root-rot fungus there since 2002. It is a short walk from JR Kashiwara Station.\n\nThe Kyushaku-fuji is a different kind of tree: one wisteria root trained along 120 metres of trellis at Byakugo-ji temple in the Ichijima hills. Kyushaku-fuji, nine-shaku wisteria, is a cultivar name rather than a measurement; the longest recorded flower chain is 180cm. Early May brings a festival with the trellis lit after dark. The last five kilometres from Ichijima Station are an eight-minute taxi ride; entry is 300 yen. The two trees sit 7.5km apart, both on the JR Fukuchiyama Line but different stops.",
+  "question_answer": "Tamba's oldest mapped tree is Kinone-bashi, a Saw-leaf Zelkova estimated at roughly 1,000 years old, beside Kaibara Hachiman Shrine. The Kyushaku-fuji of Byakugo-ji, a single wisteria vine trained along a 120-metre trellis, stands in Ichijima, on the other side of Tamba City; nobody has recorded when it was planted.",
+  "question_context": "A root did what no engineer asked it to do: one of Kinone-bashi's roots grew thick enough to span the Okumura River underground, arching about ten metres beneath a riverbed roughly six metres wide. It stands beside the approach to Kaibara Hachiman Shrine, founded in 1024, at 6.4 metres round, the largest zelkova in Tamba City. Hyogo Prefecture designated it a Natural Monument in 1970, and the city has treated a root-rot fungus there since 2002. It is a short walk from JR Kaibara Station.\n\nThe Kyushaku-fuji is a different kind of tree: one wisteria root trained along 120 metres of trellis at Byakugo-ji temple in the Ichijima hills. Kyushaku-fuji, nine-shaku wisteria, is a cultivar name rather than a measurement; the longest recorded flower chain is 180cm. Early May brings a festival with the trellis lit after dark. The last five kilometres from Ichijima Station are an eight-minute taxi ride; entry is 300 yen. The two trees sit 7.5km apart, both on the JR Fukuchiyama Line but different stops.",
   "hero_tree_id": "tmb_001",
   "oldest_tree_id": "tmb_001",
   "faq": [
     {
       "q": "What is the oldest tree in Tamba?",
-      "a": "Kinone-bashi, a Saw-leaf Zelkova estimated at roughly 1,000 years old, standing beside the approach to Kashiwara Hachiman Shrine."
+      "a": "Kinone-bashi, a Saw-leaf Zelkova estimated at roughly 1,000 years old, standing beside the approach to Kaibara Hachiman Shrine."
     },
     {
       "q": "What does the name Kinone-bashi mean?",
@@ -34,7 +34,7 @@
   "trees": [
     {
       "id": "tmb_001",
-      "name": "Kinone-bashi (the Kashiwara Great Zelkova)",
+      "name": "Kinone-bashi (the Kaibara Great Zelkova)",
       "species": "Saw-leaf Zelkova (Zelkova serrata)",
       "age_estimate": "roughly 1,000 years",
       "age_min": 800,
@@ -42,21 +42,21 @@
       "girth_cm": 640,
       "height_m": 21,
       "location": {
-        "address": "Kashiwara-cho, Kashiwara 1, Tamba City, Hyogo Prefecture",
+        "address": "Kaibara-cho, Kaibara 1, Tamba City, Hyogo Prefecture",
         "latitude": 35.1297831,
         "longitude": 135.0766079,
-        "neighbourhood": "Kashiwara"
+        "neighbourhood": "Kaibara"
       },
       "verified_sources": [
         "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2560.html",
         "https://tambacity-kankou.jp/spot/hanameguri_kinone-bashi",
         "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2560.html (tree height 21 m; designated 30 March 1970)"
       ],
-      "access": "Free. Stands beside the approach to Kashiwara Hachiman Shrine near the Tamba City Kashiwara branch office, open to the public.",
-      "transport": "Short walk from JR Kashiwara Station on the JR Fukuchiyama Line.",
+      "access": "Free. Stands beside the approach to Kaibara Hachiman Shrine near the Tamba City Kaibara branch office, open to the public.",
+      "transport": "Short walk from JR Kaibara Station on the JR Fukuchiyama Line.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "One root of this zelkova reaches across the Okumura River, about six metres wide, and joins the two banks. People call the tree Kinone-bashi, the tree-root bridge.\n\nBy local estimate it is roughly 1,000 years old. It is 6.4 metres round and about 21 metres tall, the largest zelkova in Tamba, and has been a natural monument of Hyogo Prefecture since 1970. It grows on the way to Kashiwara Hachiman Shrine, founded in 1024.\n\nThe tree is not well. A root-rot fungus got in where road and bridge works had damaged it. Since 2002 the city has been cutting out the rotten wood and using other fungi to slow the disease.",
+      "story": "One root of this zelkova reaches across the Okumura River, about six metres wide, and joins the two banks. People call the tree Kinone-bashi, the tree-root bridge.\n\nBy local estimate it is roughly 1,000 years old. It is 6.4 metres round and about 21 metres tall, the largest zelkova in Tamba, and has been a natural monument of Hyogo Prefecture since 1970. It grows on the way to Kaibara Hachiman Shrine, founded in 1024.\n\nThe tree is not well. A root-rot fungus got in where road and bridge works had damaged it. Since 2002 the city has been cutting out the rotten wood and using other fungi to slow the disease.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kinone-bashi_2020.jpg",
         "license": "CC BY-SA 4.0",
@@ -66,7 +66,7 @@
         "height": 6411,
         "taken_month": 6
       },
-      "how_to_recognise": "You can recognise it by the single root arching underground across the Okumura River like a bridge. It stands beside the approach to Kashiwara Hachiman Shrine.",
+      "how_to_recognise": "You can recognise it by the single root arching underground across the Okumura River like a bridge. It stands beside the approach to Kaibara Hachiman Shrine.",
       "official_register": {
         "name": "Hyogo Prefecture designated natural monument (Tamba City cultural property page)",
         "url": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/7/1/2560.html"
