@@ -102,6 +102,20 @@ export function statedAge(tree: any): { lo: number; hi: number } | null {
   return null;
 }
 
+/** TWO SOURCES, TWO AGES: "over 1,500 years by the sign at the tree; 400 to 800
+ * years by the heritage register". A later clause (after the ";") states an age
+ * the first one does not overlap (brackets aside), so neither may stand alone as the tree's age
+ * (REVIEW.md 2026-12-28, the Old Jarrah Tree in Perth). The page prints both. */
+export function agesDisagree(tree: any): boolean {
+  const n = (s: string) => Number(s.replace(/,/g, ""));
+  const said = String(tree?.age_estimate ?? "").replace(/\([^)]*\)/g, "").split(";").map((clause) => {
+    const m = [...clause.matchAll(STATED)].find((x) => n(x[1]) >= 10);
+    return m ? { lo: n(m[1]), hi: m[2] ? n(m[2]) : n(m[1]) } : null;
+  });
+  const first = said[0];
+  return !!first && said.slice(1).some((a) => !!a && (a.lo > first.hi || a.hi < first.lo));
+}
+
 const CLAIMED = /visitor|reader|tradition|legend|claim|said|common account|may be|possibly|perhaps|up to|local|not (?:scientifically )?dated|not verified/i;
 /** The bounds a ranking may use: the tree's own, else what its sentence
  * states. A tree with only a sentence ("about 2,600 years, on the sign") was

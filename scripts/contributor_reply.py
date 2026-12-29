@@ -602,6 +602,12 @@ def main():
             # An answer to what this person just sent us, so not held by the
             # week's rest in mailer.py: that rest is against us writing first.
             server.send_message(msg, recent_ok="answer to their own submission")
+        except mailer.RecentlyMailed as e:
+            # ONE PERSON WAITS, NOT EVERYBODY (2026-12-29): a second question
+            # under the same subject is refused for 36 hours, and that refusal
+            # ended the run, so two other readers waited behind it all evening.
+            print("WAITS row %s: %s" % (r["id"], str(e)[:160]))
+            continue
         except Exception as e:
             print("MAIL FAILED for %s: %s" % (low, str(e)[:160]))
             _note_transport(str(e)[:200])

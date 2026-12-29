@@ -14,6 +14,13 @@
    "trees": 58
   },
   {
+   "city": "Lisbon",
+   "country": "Portugal",
+   "slug": "lisbon",
+   "status": "published",
+   "trees": 38
+  },
+  {
    "city": "Seville",
    "country": "Spain",
    "slug": "seville",
@@ -21,11 +28,11 @@
    "trees": 45
   },
   {
-   "city": "Lisbon",
-   "country": "Portugal",
-   "slug": "lisbon",
+   "city": "Paris",
+   "country": "France",
+   "slug": "paris",
    "status": "published",
-   "trees": 38
+   "trees": 64
   },
   {
    "city": "Malaga",
@@ -36,11 +43,18 @@
    "trees": 10
   },
   {
-   "city": "Paris",
-   "country": "France",
-   "slug": "paris",
+   "city": "London",
+   "country": "United Kingdom",
+   "slug": "london",
    "status": "published",
-   "trees": 64
+   "trees": 62
+  },
+  {
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "slug": "copenhagen",
+   "status": "published",
+   "trees": 65
   },
   {
    "city": "Kyoto",
@@ -53,26 +67,12 @@
    "caveat": "What improving Kyoto can and cannot be. Its 10 trees span 35.5 km and NOT ONE has another within 2 km, the worst spread of any city on the site (CLAUDE.md's cluster doctrine names it as the counter-example to Cadiz). So Kyoto will never be an afternoon's walk, and adding trees to the existing ten would not change that. The work that pays is a genuine walkable cluster inside one district, Higashiyama or Arashiyama, which means researching a district rather than a city and accepting that the current ten stay a scattered list beside it. Photos are nearly done already: 8 of 10, missing only the Heian Cedar of Katanami and the Emperor's Gift Cherry of Kamigamo."
   },
   {
-   "city": "Copenhagen",
-   "country": "Denmark",
-   "slug": "copenhagen",
-   "status": "published",
-   "trees": 65
-  },
-  {
    "city": "Palermo",
    "country": "Italy",
    "slug": "palermo",
    "status": "published",
    "demand_views_90d": 124310,
    "trees": 27
-  },
-  {
-   "city": "London",
-   "country": "United Kingdom",
-   "slug": "london",
-   "status": "published",
-   "trees": 62
   },
   {
    "city": "Berlin",
@@ -103,6 +103,13 @@
    "trees": 13
   },
   {
+   "city": "Florence",
+   "country": "Italy",
+   "slug": "florence",
+   "status": "published",
+   "trees": 29
+  },
+  {
    "city": "Porto",
    "country": "Portugal",
    "slug": "porto",
@@ -115,6 +122,21 @@
    "country": "Spain",
    "slug": "madrid",
    "status": "published",
+   "trees": 23
+  },
+  {
+   "city": "Melbourne",
+   "country": "Australia",
+   "slug": "melbourne",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 29
+  },
+  {
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "slug": "edinburgh",
+   "status": "published",
    "trees": 22
   },
   {
@@ -126,11 +148,19 @@
    "trees": 30
   },
   {
-   "city": "Florence",
+   "city": "Bologna",
    "country": "Italy",
-   "slug": "florence",
+   "slug": "bologna",
    "status": "published",
-   "trees": 29
+   "demand_views_90d": 146161,
+   "trees": 16
+  },
+  {
+   "city": "Milan",
+   "country": "Italy",
+   "slug": "milan",
+   "status": "published",
+   "trees": 30
   },
   {
    "city": "Nice",
@@ -141,36 +171,6 @@
    "trees": 11
   },
   {
-   "city": "Melbourne",
-   "country": "Australia",
-   "slug": "melbourne",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 29
-  },
-  {
-   "city": "Bologna",
-   "country": "Italy",
-   "slug": "bologna",
-   "status": "published",
-   "demand_views_90d": 146161,
-   "trees": 16
-  },
-  {
-   "city": "Edinburgh",
-   "country": "United Kingdom",
-   "slug": "edinburgh",
-   "status": "published",
-   "trees": 22
-  },
-  {
-   "city": "Milan",
-   "country": "Italy",
-   "slug": "milan",
-   "status": "published",
-   "trees": 30
-  },
-  {
    "city": "New York",
    "country": "United States",
    "slug": "new-york",
@@ -178,12 +178,13 @@
    "trees": 103
   },
   {
-   "city": "Glasgow",
-   "country": "United Kingdom",
-   "slug": "glasgow",
+   "city": "Fukuoka",
+   "country": "Japan",
+   "slug": "fukuoka",
    "status": "published",
-   "demand_views_90d": 253705,
-   "trees": 11
+   "note": "Hidde, 2026-08-02: he is travelling there, so this one is worth doing properly and soon. Search order per Step 1: name the shrine and temple precincts first (Kushida-jinja and its ginkgo, Sumiyoshi-jinja, Shofuku-ji, Tochoji, Ohori Park, Maizuru Park and the castle ruins, Rakusuien, Atago-jinja), then the national Natural Monument register, then the generic sweep. Note the CURATION.md entry closing Fukuoka is about the REGISTER LAYER only (no openly licensed prefectural dataset), which says nothing about whether the city has remarkable trees to curate.",
+   "demand_views_90d": 77485,
+   "trees": 20
   },
   {
    "city": "Oslo",
@@ -194,12 +195,12 @@
    "trees": 10
   },
   {
-   "city": "Palma de Mallorca",
-   "country": "Spain",
-   "slug": "palma-de-mallorca",
+   "city": "Glasgow",
+   "country": "United Kingdom",
+   "slug": "glasgow",
    "status": "published",
-   "demand_views_90d": 84075,
-   "trees": 6
+   "demand_views_90d": 253705,
+   "trees": 11
   },
   {
    "city": "Reykjavik",
@@ -208,6 +209,14 @@
    "status": "published",
    "demand_views_90d": 166789,
    "trees": 4
+  },
+  {
+   "city": "Tokyo",
+   "country": "Japan",
+   "slug": "tokyo",
+   "status": "published",
+   "demand_views_90d": 394702,
+   "trees": 29
   },
   {
    "city": "Dublin",
@@ -225,19 +234,34 @@
    "trees": 0
   },
   {
+   "city": "Palma de Mallorca",
+   "country": "Spain",
+   "slug": "palma-de-mallorca",
+   "status": "published",
+   "demand_views_90d": 84075,
+   "trees": 6
+  },
+  {
+   "city": "Montreal",
+   "country": "Canada",
+   "slug": "montreal",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 14
+  },
+  {
+   "city": "Rome",
+   "country": "Italy",
+   "slug": "rome",
+   "status": "published",
+   "trees": 35
+  },
+  {
    "city": "Dresden",
    "country": "Germany",
    "slug": "dresden",
    "status": "published",
    "trees": 32
-  },
-  {
-   "city": "Tokyo",
-   "country": "Japan",
-   "slug": "tokyo",
-   "status": "published",
-   "demand_views_90d": 394702,
-   "trees": 29
   },
   {
    "city": "Singapore",
@@ -248,15 +272,6 @@
    "trees": 34
   },
   {
-   "city": "Fukuoka",
-   "country": "Japan",
-   "slug": "fukuoka",
-   "status": "published",
-   "note": "Hidde, 2026-08-02: he is travelling there, so this one is worth doing properly and soon. Search order per Step 1: name the shrine and temple precincts first (Kushida-jinja and its ginkgo, Sumiyoshi-jinja, Shofuku-ji, Tochoji, Ohori Park, Maizuru Park and the castle ruins, Rakusuien, Atago-jinja), then the national Natural Monument register, then the generic sweep. Note the CURATION.md entry closing Fukuoka is about the REGISTER LAYER only (no openly licensed prefectural dataset), which says nothing about whether the city has remarkable trees to curate.",
-   "demand_views_90d": 77485,
-   "trees": 20
-  },
-  {
    "city": "Nijmegen",
    "country": "Netherlands",
    "slug": "nijmegen",
@@ -265,11 +280,13 @@
    "trees": 20
   },
   {
-   "city": "Rome",
+   "city": "Trieste",
    "country": "Italy",
-   "slug": "rome",
+   "slug": "trieste",
    "status": "published",
-   "trees": 35
+   "note": "Densest cluster in the Italian register: 34 designated trees in two groups, one of them 12 within 300 m. Published as two walks 8 km apart (Miramare park and the city centre), which the FAQ says plainly. Rest in data/leads/trieste.json.",
+   "demand_views_90d": 117233,
+   "trees": 36
   },
   {
    "city": "Los Angeles",
@@ -280,12 +297,20 @@
    "trees": 21
   },
   {
-   "city": "Montreal",
-   "country": "Canada",
-   "slug": "montreal",
+   "city": "Split",
+   "country": "Croatia",
+   "slug": "split",
+   "status": "published",
+   "demand_views_90d": 132399,
+   "trees": 6
+  },
+  {
+   "city": "Sydney",
+   "country": "Australia",
+   "slug": "sydney",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 14
+   "trees": 23
   },
   {
    "city": "Prague",
@@ -340,7 +365,7 @@
    "slug": "toronto",
    "status": "published",
    "demand_views_90d": null,
-   "trees": 13
+   "trees": 14
   },
   {
    "city": "San Francisco",
@@ -351,29 +376,12 @@
    "trees": 11
   },
   {
-   "city": "Bristol",
-   "country": "United Kingdom",
-   "slug": "bristol",
+   "city": "Geneva",
+   "country": "Switzerland",
+   "slug": "geneva",
    "status": "published",
-   "demand_views_90d": 163983,
-   "trees": 27
-  },
-  {
-   "city": "Leiden",
-   "country": "Netherlands",
-   "slug": "leiden",
-   "status": "published",
-   "demand_views_90d": 33227,
-   "trees": 19
-  },
-  {
-   "city": "Trieste",
-   "country": "Italy",
-   "slug": "trieste",
-   "status": "published",
-   "note": "Densest cluster in the Italian register: 34 designated trees in two groups, one of them 12 within 300 m. Published as two walks 8 km apart (Miramare park and the city centre), which the FAQ says plainly. Rest in data/leads/trieste.json.",
-   "demand_views_90d": 117233,
-   "trees": 36
+   "demand_views_90d": 162269,
+   "trees": 21
   },
   {
    "city": "Vilnius",
@@ -400,20 +408,28 @@
    "trees": 5
   },
   {
+   "city": "Leiden",
+   "country": "Netherlands",
+   "slug": "leiden",
+   "status": "published",
+   "demand_views_90d": 33227,
+   "trees": 19
+  },
+  {
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "slug": "bristol",
+   "status": "published",
+   "demand_views_90d": 163983,
+   "trees": 27
+  },
+  {
    "city": "Kobe",
    "country": "Japan",
    "slug": "kobe",
    "status": "pending",
    "demand_views_90d": null,
    "trees": 0
-  },
-  {
-   "city": "Verona",
-   "country": "Italy",
-   "slug": "verona",
-   "status": "published",
-   "demand_views_90d": 77646,
-   "trees": 11
   },
   {
    "city": "Brisbane",
@@ -432,21 +448,6 @@
    "trees": 1
   },
   {
-   "city": "Athens",
-   "country": "Greece",
-   "slug": "athens",
-   "status": "published",
-   "trees": 13
-  },
-  {
-   "city": "Sydney",
-   "country": "Australia",
-   "slug": "sydney",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 23
-  },
-  {
    "city": "Boston",
    "country": "United States",
    "slug": "boston",
@@ -462,27 +463,12 @@
    "trees": 31
   },
   {
-   "city": "Gdansk",
-   "country": "Poland",
-   "slug": "gdansk",
+   "city": "Verona",
+   "country": "Italy",
+   "slug": "verona",
    "status": "published",
-   "demand_views_90d": 4908,
+   "demand_views_90d": 77646,
    "trees": 11
-  },
-  {
-   "city": "Geneva",
-   "country": "Switzerland",
-   "slug": "geneva",
-   "status": "published",
-   "demand_views_90d": 162269,
-   "trees": 21
-  },
-  {
-   "city": "Vienna",
-   "country": "Austria",
-   "slug": "vienna",
-   "status": "published",
-   "trees": 62
   },
   {
    "city": "Sofia",
@@ -531,12 +517,34 @@
    "trees": 17
   },
   {
+   "city": "Athens",
+   "country": "Greece",
+   "slug": "athens",
+   "status": "published",
+   "trees": 13
+  },
+  {
    "city": "Osaka",
    "country": "Japan",
    "slug": "osaka",
    "status": "published",
    "demand_views_90d": 163112,
    "trees": 6
+  },
+  {
+   "city": "Gdansk",
+   "country": "Poland",
+   "slug": "gdansk",
+   "status": "published",
+   "demand_views_90d": 4908,
+   "trees": 11
+  },
+  {
+   "city": "Vienna",
+   "country": "Austria",
+   "slug": "vienna",
+   "status": "published",
+   "trees": 62
   },
   {
    "city": "Kuala Lumpur",
@@ -601,13 +609,6 @@
    "trees": 31
   },
   {
-   "city": "Chicago",
-   "country": "United States",
-   "slug": "chicago",
-   "status": "published",
-   "trees": 56
-  },
-  {
    "city": "Krakow",
    "country": "Poland",
    "slug": "krakow",
@@ -657,14 +658,6 @@
    "trees": 4
   },
   {
-   "city": "Naples",
-   "country": "Italy",
-   "slug": "naples",
-   "status": "published",
-   "demand_views_90d": 198913,
-   "trees": 35
-  },
-  {
    "city": "Bilbao",
    "country": "Spain",
    "slug": "bilbao",
@@ -679,6 +672,13 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 15
+  },
+  {
+   "city": "Chicago",
+   "country": "United States",
+   "slug": "chicago",
+   "status": "published",
+   "trees": 57
   },
   {
    "city": "Groningen",
@@ -734,6 +734,14 @@
    "status": "published",
    "demand_views_90d": null,
    "trees": 10
+  },
+  {
+   "city": "Naples",
+   "country": "Italy",
+   "slug": "naples",
+   "status": "published",
+   "demand_views_90d": 198913,
+   "trees": 35
   },
   {
    "city": "Padua",
@@ -792,30 +800,6 @@
    "trees": 8
   },
   {
-   "city": "Mumbai",
-   "country": "India",
-   "slug": "mumbai",
-   "status": "published",
-   "demand_views_90d": null,
-   "trees": 3
-  },
-  {
-   "city": "Granada",
-   "country": "Spain",
-   "slug": "granada",
-   "status": "published",
-   "demand_views_90d": 86361,
-   "trees": 13
-  },
-  {
-   "city": "Cadiz",
-   "country": "Spain",
-   "slug": "cadiz",
-   "status": "published",
-   "demand_views_90d": 79226,
-   "trees": 5
-  },
-  {
    "city": "New Orleans",
    "country": "United States",
    "slug": "new-orleans",
@@ -829,30 +813,6 @@
    "slug": "istanbul",
    "status": "published",
    "trees": 26
-  },
-  {
-   "city": "Potsdam",
-   "country": "Germany",
-   "slug": "potsdam",
-   "status": "published",
-   "demand_views_90d": 51727,
-   "trees": 18
-  },
-  {
-   "city": "Stockholm",
-   "country": "Sweden",
-   "slug": "stockholm",
-   "status": "published",
-   "demand_views_90d": 188184,
-   "trees": 18
-  },
-  {
-   "city": "Warsaw",
-   "country": "Poland",
-   "slug": "warsaw",
-   "status": "published",
-   "demand_views_90d": 197929,
-   "trees": 38
   },
   {
    "city": "Hanoi",
@@ -902,11 +862,51 @@
    "trees": 17
   },
   {
+   "city": "Granada",
+   "country": "Spain",
+   "slug": "granada",
+   "status": "published",
+   "demand_views_90d": 86361,
+   "trees": 13
+  },
+  {
    "city": "Alkmaar",
    "country": "Netherlands",
    "slug": "alkmaar",
    "status": "published",
    "trees": 11
+  },
+  {
+   "city": "Cadiz",
+   "country": "Spain",
+   "slug": "cadiz",
+   "status": "published",
+   "demand_views_90d": 79226,
+   "trees": 5
+  },
+  {
+   "city": "Potsdam",
+   "country": "Germany",
+   "slug": "potsdam",
+   "status": "published",
+   "demand_views_90d": 51727,
+   "trees": 18
+  },
+  {
+   "city": "Stockholm",
+   "country": "Sweden",
+   "slug": "stockholm",
+   "status": "published",
+   "demand_views_90d": 188184,
+   "trees": 18
+  },
+  {
+   "city": "Warsaw",
+   "country": "Poland",
+   "slug": "warsaw",
+   "status": "published",
+   "demand_views_90d": 197929,
+   "trees": 38
   },
   {
    "city": "Wroclaw",
@@ -1005,14 +1005,6 @@
    "trees": 6
   },
   {
-   "city": "Split",
-   "country": "Croatia",
-   "slug": "split",
-   "status": "published",
-   "demand_views_90d": 132399,
-   "trees": 6
-  },
-  {
    "city": "Delft",
    "country": "Netherlands",
    "slug": "delft",
@@ -1092,6 +1084,14 @@
    "note": "Opened 2026-08-31 from the Hitozato Kyoboku giant-tree database (Environment Ministry 2007 survey, per-tree coordinates) and Imada Hideki's 150 Giant and Notable Trees of Hokkaido (2018). A young city: no shrine here predates 1869, so the old trees are either Maruyama primeval forest remnants or settler imports."
   },
   {
+   "city": "Mumbai",
+   "country": "India",
+   "slug": "mumbai",
+   "status": "published",
+   "demand_views_90d": null,
+   "trees": 3
+  },
+  {
    "city": "Breda",
    "country": "Netherlands",
    "slug": "breda",
@@ -1141,14 +1141,6 @@
    "trees": 7
   },
   {
-   "city": "Hong Kong",
-   "country": "China",
-   "slug": "hong-kong",
-   "status": "published",
-   "demand_views_90d": 689212,
-   "trees": 22
-  },
-  {
    "city": "Okinawa",
    "country": "Japan",
    "slug": "okinawa",
@@ -1194,6 +1186,14 @@
    "status": "published",
    "demand_views_90d": 33960,
    "trees": 21
+  },
+  {
+   "city": "Hong Kong",
+   "country": "China",
+   "slug": "hong-kong",
+   "status": "published",
+   "demand_views_90d": 689212,
+   "trees": 22
   },
   {
    "city": "Sorrento",

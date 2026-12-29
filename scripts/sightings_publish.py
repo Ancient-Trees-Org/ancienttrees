@@ -612,6 +612,13 @@ def move_pin(tree, lat, lon, sighting_id, taken_at, today):
         return None
     if tree.get("location_precision") != "approximate":
         return None
+    # THEIR OWN TREE, THEIR MOVE (2026-12-28, the Pitau Road pohutukawa): the
+    # reader who added the tree dragged the pin from where they stood across
+    # the road onto the trunk; this put it back on the camera's spot, in the
+    # property next door, and they reported the pin wrong again. A tree the
+    # same account added itself takes their move (BRIEF_READER_JUDGE.md).
+    if (tree.get("pin_source") or {}).get("moved_by_adder"):
+        return f"NOT MOVED {tree.get('id')}: the reader who added it moved the pin themselves"
     loc = tree.setdefault("location", {})
     if loc.get("latitude") is None or loc.get("longitude") is None:
         return None

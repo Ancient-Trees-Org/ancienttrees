@@ -7747,6 +7747,22 @@
     "species": null
    }
   },
+  "d6b4bd27-55e7-490d-b510-39b208fca0b2": {
+   "seen_at": "2026-12-28T23:04:16",
+   "tree": "praesto/pst_001",
+   "values": {
+    "age": "up to 400 years old",
+    "girth_cm": null,
+    "lat": 55.17813,
+    "lng": 12.046964,
+    "months": [
+     9
+    ],
+    "name": "Kludeegen - the Rag Oak",
+    "note": "fbd020af17536869",
+    "species": "Oak"
+   }
+  },
   "d6c0370d-68e9-4664-aaf3-620e49faba0e": {
    "seen_at": "2026-12-26T11:18:47",
    "tree": "simmerbolle/sbl_001",
@@ -8209,6 +8225,22 @@
     "name": "Ponytail Palm / Elephant's Foot",
     "note": null,
     "species": "Ponytail Palm / Elephant's Foot"
+   }
+  },
+  "e2728e98-d6bb-40cf-b7d4-316a03a6a619": {
+   "seen_at": "2026-12-29T03:36:38",
+   "tree": "taos/tos_001",
+   "values": {
+    "age": "No idea",
+    "girth_cm": 100,
+    "lat": 36.393762,
+    "lng": -105.581305,
+    "months": [
+     12
+    ],
+    "name": "A Blue Spruce in Taos New Mexico",
+    "note": "dddc5f8ed32a9c74",
+    "species": "Colorado Blue Spruce"
    }
   },
   "e2a41777-04a8-4864-aad1-99a9a84bb622": {

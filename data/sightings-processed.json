@@ -15040,6 +15040,32 @@
    "date": "2026-12-28",
    "tree_id": "lon_001",
    "reason": "wrong_subject: another Demo upload from our own UI-test account, the same Japanese shrine camphor picture sent for the Totteridge Yew from the test phone's Amsterdam point. Not the yew; test data, no lead."
+  },
+  "1384358e-66ed-4d89-a5e9-7ad66088331e": {
+   "outcome": "rejected",
+   "date": "2026-12-28",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: a third Demo upload from our own UI-test account, the same Japanese shrine camphor picture (huge broadleaf on a grassy mound behind a wooden fence, small shrine and stone lantern) sent for the Totteridge Yew from the test phone's Amsterdam point. Not the hollow propped yew; test data,"
+  },
+  "d6b4bd27-55e7-490d-b510-39b208fca0b2": {
+   "outcome": "published",
+   "date": "2026-12-28"
+  },
+  "1fb5b40e-1424-4c1a-a451-08e09107699f": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "pla_001",
+   "reason": "wrong_subject: no tree in frame. The picture is the Android emulator's built-in fake camera scene (a flat pixel-art green house with a purple door), and the device fix is the emulator's default spot in Mountain View, 8 km from El Palo Alto. A test send, not a photograph of the tree."
+  },
+  "e2728e98-d6bb-40cf-b7d4-316a03a6a619": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "3a45f131-b5ec-4d79-888b-57b5ac269362": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: our own UI-test account's 'Demo' upload again, sent from the test phone's Amsterdam point 358 km from the Totteridge Yew; the photograph is the same Japanese shrine camphor picture, not the yew."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

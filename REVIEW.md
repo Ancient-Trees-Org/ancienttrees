@@ -23,7 +23,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 
 Last 24 hours: reader-judge and data commits (Perth per_005 Old Jarrah Tree gets a reader's photographs, a sign read into the fields and story, a confirmed pin), Android check scripts, logs. No site code changed. Built page checked: perth/old-jarrah-tree.html. Monday duties: a spot check only (see the end).
 
-- WARN, perth/old-jarrah-tree.html meta description opens "A 1500-year-old Jarrah in Armadale, Perth." while the page's own `age_estimate` says "over 1,500 years by the sign at the tree; 400 to 800 years by the heritage register" and the story gives both. The snippet takes the first number in `age_estimate` (site/src/lib/tree-copy.ts, the same parser as the 12-26 findings), drops "over", and states as plain fact the one figure the register's 400 to 800 contradicts (Verify: "never sharpen a vague source"; hard rule 2). Suggested: when `age_estimate` carries two sources or a range, leave the age out of the description or say "A heritage-listed Jarrah".
+- WARN, perth/old-jarrah-tree.html meta description opens "A 1500-year-old Jarrah in Armadale, Perth." while the page's own `age_estimate` says "over 1,500 years by the sign at the tree; 400 to 800 years by the heritage register" and the story gives both. The snippet takes the first number in `age_estimate` (site/src/lib/tree-copy.ts, the same parser as the 12-26 findings), drops "over", and states as plain fact the one figure the register's 400 to 800 contradicts (Verify: "never sharpen a vague source"; hard rule 2). Suggested: when `age_estimate` carries two sources or a range, leave the age out of the description or say "A heritage-listed Jarrah". DONE f92029032
 - NOTE, same page: no em dashes in the built HTML, reader photographs carry no name, sign text is stated as plain fact per the 2026-12-23 sign ruling. `age_max` 1500 with `age_min` 400 is consistent with the text. Nothing else wrong.
 
 App half (six iPhone SE screenshots: collect-voted, collection-tab, collection, contribute, directions): nothing a person would trip on. "You found the Wilhelminalinde / Lime, 128 years old" agrees with its thumbs and note field; the Profile sheet empty state ("You can add any tree you photograph") matches its Camera and Your photos buttons; the sign-in sheet under "Tell us" has its Apple, Google and email buttons and an unticked mail opt-in; "Open directions in" says where to change it. 
@@ -177,15 +177,4 @@ Monday, but the corpus audit (6) and the copy reading (6b) were again not run (b
 - NOTE APP search.png (SE): with the keyboard open the floating tab bar and camera button sit over the third result and the keyboard's top edge, so a result row is half hidden behind it; a person would notice. Look only.
 - NOTE APP review-ask.png (SE): "Are you enjoying Ancient Trees?" fires on a bare map with no trees visited; fine as a convention, look only.
 - profile-signed-in, refused: no contradiction found.
-
-## 2026-12-14
-
-Monday, but the corpus audit (6) and the copy reading (6b) were not run: this review ran out of budget for them, so they are owed, not clean. Last 24 hours: reader trees (Toodyay tdy_001, Meadville Bentley Sycamore), then judge, ambassador, log and run-health data commits; no site or app source changed. Read toodyay/grand-old-gum-of-toodyay.html and meadville/bentley-sycamore.html built: no em dashes, no banned words, the Toodyay page reads the plaque. Standing from earlier entries, grepped today, still present (replacements as in the 2026-11-21 entry):
-- WARN miami/baobabs-of-collins-park.html "writer must not invent any": public copy narrates process.
-- WARN "every coordinate verified" still in collections/ancient-oaks-of-europe.html, collections/europes-most-remarkable-yews.html, api/trees.json (hard rule 2, pins are approximate); also in the app's collection intro, so the fix belongs in the collection data.
-- WARN bryn-coed/white-oak-of-bryn-coed.html "so it grew out instead of up": causal claim without a source.
-- NOTE key-west/strangler-figs-of-the-key-west-cemetery.html and miami.gpx, key-west.gpx matched the same grep; check whether they carry one of the three lines above.
-- NOTE APP profile-edit.png (SE): Country is pre-set to United States while Name is empty; a visitor from elsewhere may save a country they never chose. Look only.
-- NOTE APP own-tree.png (SE): the lead is a flat drawn oak, not a photograph; reads as a placeholder on a tree detail page. Look only.
-- map, people, photo-viewer, place-pin: no contradiction found.
 

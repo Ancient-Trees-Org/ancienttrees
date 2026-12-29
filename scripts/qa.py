@@ -469,7 +469,7 @@ def check_reader_mail_asks_the_send_log_first():
         "sightings_publish.py": ["sent_once.check(", "sent_once.record(", "new_tree_sightings()"],
         "ambassador.py": ["sent_once.check(addr, subject)", "sent_once.record("],
         "ambassador_quiet.py": ["sent_once.check(addr, subject, ref)", "sent_once.record("],
-        "contributor_reply.py": ["congratulated_elsewhere(r)"],
+        "contributor_reply.py": ["congratulated_elsewhere(r)", "except mailer.RecentlyMailed"],
     }
     for name, parts in need.items():
         text = (s / name).read_text(encoding="utf-8") if (s / name).exists() else ""
@@ -4047,6 +4047,18 @@ def check_no_name_promise(pages):
     return out
 
 
+def _ages_disagree(said):
+    """agesDisagree() of site/src/lib/age-short.ts: a later clause states an age
+    that the first clause's age does not overlap."""
+    found = []
+    for clause in re.sub(r"\([^)]*\)", "", said).split(";"):
+        ages = [(int(m[1].replace(",", "")), int((m[2] or m[1]).replace(",", ""))) for m in re.finditer(
+            r"(\d[\d,]*)(?:\s*(?:-|\u2013|to|and)\s*(?:over |nearly |about )?(\d[\d,]*))?\+?[\s-]years?\b"
+            r"(?!\s+(?:when|since|later|after|before|ago)\b)", clause, re.I)]
+        found.append(next((a for a in ages if a[0] >= 10), None))
+    return bool(found[0]) and any(a and (a[0] > found[0][1] or a[1] < found[0][0]) for a in found[1:])
+
+
 def check_pages_say_what_is_true(pages):
     """The built pages, held against the data, for the sentences that were false
     in the audit of 2026-12-25: a planting year as an age in the text Google
@@ -4105,6 +4117,12 @@ def check_pages_say_what_is_true(pages):
             if not a or (where == "description" and a.start() > 3):
                 continue
             n = num(a[1])
+            # Two sources, two ages ("over 1,500 by the sign; 400 to 800 by the
+            # register"): the description states neither (Perth, 2026-12-28).
+            if where == "description" and _ages_disagree(said):
+                out.append(f"/{rel}: the description says {a[0]!r}, and the data gives two ages that "
+                           f"disagree: {said!r} (lib/age-short.ts agesDisagree)")
+                continue
             stated = re.search(r"(?<![\d,])0*%s(?![\d,]*\d)[^.;]{0,30}?years?\b" % re.escape(f"{n:,}"), said) \
                 or re.search(r"(?<!\d)%d(?!\d)[^.;]{0,30}?years?\b" % n, said)
             # "often cited as roughly 800" inside bounds of 300-800 is an age too.

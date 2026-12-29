@@ -1,0 +1,77 @@
+{
+  "city": "Taos",
+  "country": "United States",
+  "status": "needs_curation",
+  "intro": "Taos is a small town in northern New Mexico, at the foot of the Sangre de Cristo Mountains and close to the Rio Grande gorge. Its old adobe centre gathers round Taos Plaza, and Taos Pueblo, lived in for about a thousand years, lies a few kilometres to the north. South of the plaza, beside a car park on La Posta Road, stands a tall Colorado blue spruce, a tree native to the mountains of New Mexico, grown into a near-perfect cone.",
+  "meta_description": "The blue spruce on La Posta Road in Taos, New Mexico: a near-perfect cone of a tree native to New Mexico's mountains, and where to find it.",
+  "hero_tree_id": "tos_001",
+  "oldest_tree_id": "tos_001",
+  "trees": [
+    {
+      "id": "tos_001",
+      "name": "The Blue Spruce on La Posta Road",
+      "species": "Colorado Blue Spruce (Picea pungens)",
+      "location": {
+        "address": "La Posta Road, Taos, New Mexico",
+        "latitude": 36.3937616666667,
+        "longitude": -105.581305,
+        "neighbourhood": "La Posta Road"
+      },
+      "how_to_recognise": "A tall, dense blue-grey spruce shaped like a cone, standing alone on a strip of ground between an adobe-style building and the car park on La Posta Road.",
+      "access": "Free. Beside a car park on La Posta Road, in full view of the street.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Blue_spruce (Blue spruce: native to Arizona, Colorado, Idaho, New Mexico, Utah and Wyoming, on slopes and along streams; conical crown when young; planted as an ornamental far beyond its range; state tree of Colorado since 1939)",
+        "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-29"
+      ],
+      "story": "Its crown is a near-perfect cone, and by a visitor's account it is the largest blue spruce in Taos. Colorado blue spruce grows wild in the mountains of New Mexico and five neighbouring states, and it is the state tree of Colorado. This one stands beside a car park on La Posta Road, south of Taos Plaza.",
+      "found_by_reader": {
+        "sighting_id": "e2728e98-d6bb-40cf-b7d4-316a03a6a619",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "e2728e98-d6bb-40cf-b7d4-316a03a6a619",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (e2728e98-d6bb-40cf-b7d4-316a03a6a619), location_kind photo. Photograph viewed: a whole, dense blue-grey spruce shaped like a cone, alone on a strip of ground between an adobe-style building and a car park, snow on the ground, deep blue sky, mountains at the right, daylight, colour. Live under the closed list for a reader's tree: a big lone spruce that stands out in its setting, seen from public ground. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. OpenStreetMap places the fix on La Posta Road, Taos. The reader's own figures: name 'A Blue Spruce in Taos New Mexico', species 'Colorado Blue Spruce', age 'No idea', girth 100 cm. The girth is left off the page: the trunk in the photograph looks wider than a metre round, so the figure may be a diameter; the reader is asked on the page.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tos_001-blue-spruce-on-la-posta-road.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1184,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_da7486d66a737c7abfb73ca4",
+        "sighting_id": "e2728e98-d6bb-40cf-b7d4-316a03a6a619",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-29); viewed and approved on 2026-12-29: a whole, dense blue-grey spruce shaped like a cone, alone on a strip of ground between an adobe-style building and a car park, snow on the ground, deep blue sky, mountains at the right, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A remarkable tree in Taos, New Mexico: the blue spruce on La Posta Road, what kind of tree it is and where it stands.",
+  "question_answer": "The tree we map in Taos is a tall Colorado blue spruce beside a car park on La Posta Road, south of Taos Plaza. Its crown is a near-perfect cone, and by a visitor's account it is the largest blue spruce in town.",
+  "question_context": "Colorado blue spruce, Picea pungens, grows wild in six states of the American West: Arizona, Colorado, Idaho, New Mexico, Utah and Wyoming. In the mountains it keeps to gentle uplands, well-watered side valleys, the banks of streams and lower slopes facing north. Its needles are often a strong blue-green, and for that colour it has been planted as an ornamental in many places far beyond its native range. Young trees grow a conical crown with branches in neat whorls; with age the shape usually becomes more open and irregular. The species has been the state tree of Colorado since 1939, after the state's schoolchildren voted for it on Arbor Day in 1892, and it was Utah's state tree from 1933 to 2014. In Taos, south of the plaza, one blue spruce stands on its own beside a car park on La Posta Road, between an adobe-style building and the street. Its crown is still a near-perfect cone, and a visitor who sent it to us calls it the largest blue spruce in town. It can be seen from the street and the car park at any time.",
+  "faq": [
+    {
+      "q": "Where is the blue spruce in Taos?",
+      "a": "Beside a car park on La Posta Road, south of Taos Plaza."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "A Colorado blue spruce, Picea pungens, a conifer that grows wild in the mountains of New Mexico and five neighbouring states, and the state tree of Colorado."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes. It stands in full view of the street and the car park, free and at any time."
+    }
+  ]
+}

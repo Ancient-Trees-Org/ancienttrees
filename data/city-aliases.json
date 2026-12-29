@@ -7227,6 +7227,10 @@
       "Taormino",
       "Taurmina"
     ],
+    "taos": [
+      "タオス",
+      "타오스"
+    ],
     "tarragona": [
       "Tarragone",
       "タラゴナ",
@@ -9173,6 +9177,7 @@
     "powelltown": "Powelltown",
     "poynette": "Poynette, Wisconsin",
     "poznan": "Poznań",
+    "praesto": "Præstø",
     "prague": "Prague",
     "prescott": "Prescott, Arizona",
     "prety": "Préty",
@@ -9365,6 +9370,7 @@
     "tangmere": "Tangmere",
     "tannay": "Tannay, Switzerland",
     "taormina": "Taormina",
+    "taos": "Taos, New Mexico",
     "tarragona": "Tarragona",
     "tasinge": "Tåsinge",
     "tata": "Tata, Hungary",
@@ -9702,6 +9708,7 @@
     "port-renfrew": "Port Renfrew",
     "powelltown": "Powelltown",
     "poynette": "Poynette, Wisconsin",
+    "praesto": "Præstø",
     "prety": "Préty",
     "pureora-forest-park": "Pureora Forest Park",
     "raelingen": "Rælingen",
