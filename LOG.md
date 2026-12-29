@@ -21,6 +21,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - "Open for you" still showed the Union Ridge trustee's mail (3212), answered on 28 December with The Queen's page live. The check that closes answered rows looked only at an address on the row, and this row names an account. It reads the account's address now, and it runs before every build, not only at night (test_feedback_replied.py).
 - A "could not tell which tree" that turned out to be a new tree counts under New trees added, and a settled one leaves its own row (`settle_unsure()`). This week's three were one cherry in Paris, par_082.
 - A reminder to upload an app version leaves "Waiting for you" by itself once phones with a store build run that version (`already_released()`).
+- "Mails ready for you" also shows the replies a session drafts during the day, not only the morning's.
 - Tests in test_digest_state.py and test_digest_seen.py. Feedback 3249 (the pin in a reader's own collection, aerial photographs) has a session of its own.
 
 ## 2026-12-29 session: the pin that did not move (feedback 3249), and what aerial photos would take
