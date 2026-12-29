@@ -1,0 +1,62 @@
+{
+  "city": "La Antigua",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "In La Antigua they say that Hernán Cortés tied his ships to a ceiba when the town was founded in 1519, and the tree they point to still stands on Calle 3 Carabelas. It is a tradition without much evidence behind it. The river is now more than 30 metres from the trunk, and locals say hurricanes shifted its course. The tree is on a village street in the state of Veracruz and free to visit.",
+  "meta_description": "The Ceiba de Hernán Cortés in La Antigua, Veracruz, where tradition says Cortés moored his ships in 1519. Limbs over 20 metres long.",
+  "question_meta": "The best-known old tree in La Antigua is the Ceiba de Hernán Cortés, said to be over 500 years old.",
+  "question_answer": "The best-known old tree in La Antigua is the Ceiba de Hernán Cortés. The national tourism board says it is well over 500 years old. That age goes with the tradition that Cortés moored his ships to it in 1519, and neither has been documented.",
+  "question_context": "Come for the tree first and the story second. The limbs of the ceiba are more than 20 metres long, and you can stand in the street and see how far they reach. The story says that Hernán Cortés moored his ships here when the town was founded in 1519. The newspaper El Universal writes that the historical evidence for this is limited. One objection is easy to see on the spot, because the river Huitzilapan runs more than 30 metres from the trunk. The answer that locals give is that hurricanes moved the river since then. If the tradition is true, the ceiba was already big enough to hold a ship in 1519. We have found no published measurement of the trunk or the height. The ceiba stands on Calle 3 Carabelas, with no ticket and no published opening hours, and you can combine it with a walk to the river. Ceiba is the Mexican name for the kapok tree.",
+  "faq": [
+    {
+      "q": "Did Cortés really moor his ships to this tree?",
+      "a": "It is a tradition. The town was founded in 1519, and the historical evidence for the mooring is limited."
+    },
+    {
+      "q": "Why is the river so far from the tree?",
+      "a": "It runs more than 30 metres away today. Locals say hurricanes moved its course."
+    },
+    {
+      "q": "Does it cost anything to see the ceiba?",
+      "a": "No. It stands on a village street."
+    }
+  ],
+  "hero_tree_id": "lat_001",
+  "oldest_tree_id": "lat_001",
+  "trees": [
+    {
+      "id": "lat_001",
+      "name": "Ceiba de Hernán Cortés",
+      "species": "Kapok (Ceiba pentandra)",
+      "age_estimate": "said to be over 500 years",
+      "location": {
+        "address": "Calle 3 Carabelas, La Antigua, Veracruz",
+        "latitude": 19.32051,
+        "longitude": -96.32201,
+        "neighbourhood": "La Antigua"
+      },
+      "story": "Hernán Cortés moored his ships to this ceiba in 1519, the people of La Antigua say. It is a tradition, and historians have little evidence for it. The river is now more than 30 metres away, and locals say hurricanes moved its course. The national tourism board gives the tree well over 500 years. Its limbs are more than 20 metres long.",
+      "how_to_recognise": "You can recognise it by its limbs, more than 20 metres long. It stands on Calle 3 Carabelas in La Antigua, a little over 30 metres from the river.",
+      "verified_sources": [
+        "https://visitmexico.com/en/destino/17989/la-antigua",
+        "https://www.eluniversal.com.mx/cultura/patrimonio/la-antigua-se-mantiene-de-pie-gracias-raices-de-arboles-milenarios",
+        "https://www.inaturalist.org/observations/422161520"
+      ],
+      "access": "Free. It stands on a village street.",
+      "location_precision": "confirmed",
+      "verify_notes": "Tradition (not documented history) says Cortés moored his ships to it when the town was founded in 1519; El Universal says the historical evidence is limited. Limbs over 20 m long (El Universal). River Huitzilapan now over 30 m away; locals say hurricanes moved its course. Visit Mexico (tourism board) says well over 500 years: the only age figure, weak. No girth or height found. Alive: iNaturalist observation 27 Dec 2026, GPS accuracy 24 m, 4 CC0 photos (pixels not viewed by this pass). INAH's own listing did not load.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778548215/medium.jpg",
+        "license": "CC0",
+        "attribution": "rociherrera, via iNaturalist",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 375,
+        "height": 500,
+        "taken_month": 12
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

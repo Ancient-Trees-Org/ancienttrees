@@ -1,0 +1,63 @@
+{
+  "city": "Santa Ana del Río",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "The ceiba of Santa Ana del Río spreads its branches about 50 metres wide, which is the widest crown in Oaxaca's register of notable trees. It stands beside the village church and the cemetery, and weddings, funerals and the October fiestas all use its shade. The register gives it over 100 years. The village is in the municipality of San Lorenzo Albarradas, about 35 kilometres beyond Tlacolula in a straight line, so plan a day for it.",
+  "meta_description": "The ceiba of Santa Ana del Río, Oaxaca, has a crown about 50 metres wide and shades the village's weddings, funerals and fiestas.",
+  "question_meta": "The notable old tree of Santa Ana del Río is the ceiba beside the church, over 100 years old by the state register.",
+  "question_answer": "The notable old tree of Santa Ana del Río is the ceiba that stands beside both the church and the cemetery. Oaxaca's register of notable trees gives it over 100 years. Its crown is about 50 metres wide.",
+  "question_context": "The ceiba is 29 metres tall and its crown is about 50 metres across. The trunk is 3.3 metres through, which works out at more than ten metres round, and where it meets the roots the base is taller than a person. All of this comes from the register of notable trees that the state of Oaxaca published in 2020. The register also notes that no other tree in it stands beside both a church and a cemetery. Weddings, funerals and the fiestas in October are all held in its shade. If you want to see the tree with people around it, October is the month. The rest of the year you will find it on open village ground, free to visit. Santa Ana del Río belongs to San Lorenzo Albarradas and lies more than 60 kilometres from Oaxaca in a straight line, so the road is longer than that. If you make the trip, add your photograph, so that the next visitor knows how the ceiba is doing.",
+  "faq": [
+    {
+      "q": "How wide is the ceiba of Santa Ana del Río?",
+      "a": "The crown is about 50 metres across, the widest in Oaxaca's register of notable trees. The tree is 29 metres tall."
+    },
+    {
+      "q": "What is a ceiba?",
+      "a": "A kapok tree, Ceiba pentandra. In Mexico people call it ceiba."
+    }
+  ],
+  "hero_tree_id": "sdr_001",
+  "oldest_tree_id": "sdr_001",
+  "trees": [
+    {
+      "id": "sdr_001",
+      "name": "The Ceiba of Santa Ana del Río",
+      "species": "Kapok (Ceiba pentandra)",
+      "age_estimate": "over 100 years",
+      "age_min": 100,
+      "girth_cm": 1037,
+      "height_m": 29,
+      "location": {
+        "address": "By the church and cemetery, Santa Ana del Río, San Lorenzo Albarradas",
+        "latitude": 16.83156,
+        "longitude": -96.17611,
+        "neighbourhood": "Village"
+      },
+      "location_site": {
+        "name": "Santa Ana del Río church and cemetery",
+        "radius_m": 50
+      },
+      "story": "Weddings, funerals and the October fiestas of Santa Ana del Río take place in the shade of this ceiba. Oaxaca's register of notable trees gave its crown a width of 50 metres in 2020, the widest of any tree it lists. The tree is 29 metres tall, so it is far wider than it is high. Where the trunk meets the roots, the base is taller than a person. The register gives it over 100 years, and notes that no other tree in it stands beside both a church and a cemetery.",
+      "how_to_recognise": "You can recognise it by the crown, about 50 metres wide, and by the root base, taller than a person. It stands beside the church and the cemetery of Santa Ana del Río.",
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "Free. It stands on village ground beside the church and the cemetery.",
+      "location_precision": "approximate",
+      "verify_notes": "Register p.77; girth computed from the register's diameter of 3.3 m. Register: 50 m crown, the widest of all the state's declared notable trees; only one standing by both a church and a cemetery; root collar taller than a person; shade used for weddings, funerals and the October fiestas. Alive: register plus Esri imagery 2025-03-30, where a wide thin crown is at the point (dry season); not certain it is in leaf. No ground photo or news.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

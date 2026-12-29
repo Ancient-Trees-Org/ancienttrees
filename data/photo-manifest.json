@@ -1906,6 +1906,18 @@
     1280
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b8/Songni_Jeongipumsong_Pine_Tree_%282%29.jpg": {
+   "base": "bun_001-the-jeongipum-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mistress_Pine_tree_in_Korea.jpg": {
+   "base": "bun_002-the-seowon-ri-pine-lady-pine",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/boi_002-the-moved-giant-sequoia-of-fort-boise-park.jpg": {
    "base": "boi_002-the-moved-giant-sequoia-of-fort-boise-park",
    "widths": [
@@ -3445,6 +3457,12 @@
   },
   "https://ancienttrees.app/photos/gnp_001-the-gennett-poplar-ae132f45-x1.jpg": {
    "base": "gnp_001-the-gennett-poplar-ae132f45-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6a/%EC%B2%98%EC%A7%84%EC%86%8C%EB%82%98%EB%AC%B4.jpg": {
+   "base": "chg_001-the-unmunsa-weeping-pine",
    "widths": [
     500
    ]
@@ -7557,6 +7575,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Imperia_-_pino_del_Qeensland_-_202109241618.jpg": {
    "base": "imp_001-the-bunya-pine-of-the-palazzo-della-provincia",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/25/Ginkgo_biloba_in_Incheon%2C_Korea.jpg": {
+   "base": "inc_001-the-jangsu-dong-ginkgo",
    "widths": [
     500
    ]
@@ -18349,6 +18373,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ginkgo_Tree_of_Bangye-ri%2C_Summer.jpg": {
+   "base": "wnj_001-the-bangye-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/wdd_001-the-methuselah-tree-74724432.jpg": {
    "base": "wdd_001-the-methuselah-tree-74724432",
    "widths": [
@@ -18507,6 +18537,12 @@
   },
   "https://ancienttrees.app/photos/yel_001-petrified-tree.jpg": {
    "base": "yel_001-petrified-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/74/260801_Yeongwol_Real_rism_09.jpg": {
+   "base": "ygw_001-the-gwaneum-pine-of-cheongnyeongpo",
    "widths": [
     500
    ]

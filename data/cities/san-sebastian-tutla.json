@@ -1,0 +1,60 @@
+{
+  "city": "San Sebastián Tutla",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "The ahuehuete of San Sebastián Tutla stands on the esplanade in front of the town hall, and village life happens underneath it. People hold their assemblies there, processions and dances come past, and at Christmas the nativity scene goes up in its shade. Oaxaca's register of notable trees gives it over 400 years. The village is about five kilometres east of the centre of Oaxaca in a straight line, and four from the Árbol del Tule.",
+  "meta_description": "The ahuehuete of San Sebastián Tutla, near Oaxaca, over 400 years old by the state register, shades the square in front of the town hall.",
+  "question_meta": "The oldest known tree in San Sebastián Tutla is the ahuehuete by the town hall, over 400 years old by the state register.",
+  "question_answer": "The oldest known tree in San Sebastián Tutla is the ahuehuete on the esplanade of the town hall. Oaxaca's register of notable trees gives it over 400 years and calls it the longest-lived living witness of the community. The trunk is about 11 metres round.",
+  "question_context": "The tree is on open ground in the middle of the village, and it is free to visit. You will find it on the esplanade of the Palacio Municipal, the town hall. It is about 18 metres tall, and the trunk works out at about 11 metres round from the 3.5 metres that the state register measured through it. If you come during a fiesta you will see it in use, because the community holds its assemblies there and the calendas, the festive processions, pass through its shade with dancing. In the weeks around Christmas the nativity scene is set up here too. San Sebastián Tutla makes sense as a stop on the way to Santa María del Tule, which is about four kilometres further east in a straight line and has the famous Árbol del Tule. Both are ahuehuetes, or Montezuma cypresses. The age of over 400 years comes from the register, which was published in 2020. If you visit, add your photograph of the tree in the app.",
+  "faq": [
+    {
+      "q": "Where does the ahuehuete of San Sebastián Tutla stand?",
+      "a": "On the esplanade of the Palacio Municipal, the town hall, in the centre. It is free to visit."
+    },
+    {
+      "q": "Is it close to the Árbol del Tule?",
+      "a": "Yes, about four kilometres in a straight line, so you can see both on one trip from Oaxaca."
+    }
+  ],
+  "hero_tree_id": "sst_001",
+  "oldest_tree_id": "sst_001",
+  "trees": [
+    {
+      "id": "sst_001",
+      "name": "The Ahuehuete of San Sebastián Tutla",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "over 400 years",
+      "age_min": 400,
+      "girth_cm": 1100,
+      "height_m": 18,
+      "location": {
+        "address": "Explanada of the Palacio Municipal, San Sebastián Tutla",
+        "latitude": 17.058765,
+        "longitude": -96.672022,
+        "neighbourhood": "Town centre"
+      },
+      "story": "The village holds its assemblies under this ahuehuete. Processions and dances pass through its shade too, and at Christmas the nativity scene is set up here. Oaxaca's register of notable trees gives it over 400 years and calls it the longest-lived witness of the community. It is 18 metres tall, with a trunk about 11 metres round, on the esplanade in front of the town hall.",
+      "how_to_recognise": "You can recognise it by the trunk, about 11 metres round, and the dense crown over the square. It stands on the esplanade in front of the town hall.",
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "https://www.openstreetmap.org/node/13836290950"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "Free. It stands on the town hall esplanade, which is also used for assemblies and fiestas.",
+      "location_precision": "confirmed",
+      "verify_notes": "Register p.45; girth computed from the register's diameter of 3.5 m. Register: shades the municipal esplanade where community assemblies, processions, calendas and dances take place and the Christmas nativity is set; called the longest-lived living witness of the community. Esri imagery dated 2025-02-28 shows a large dense crown on the esplanade at OSM tree node 13836290950. No ground photo found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

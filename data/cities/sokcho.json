@@ -1,0 +1,67 @@
+{
+  "city": "Sokcho",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Sokcho is a city on the north-east coast of South Korea, at the foot of the Seorak mountains. On the way from the city into Seorak-dong a pine stands at the road junction with stones heaped around its foot. A legend promises a long life to whoever piles them. It was estimated at about 500 years when it was protected in 1988, and it is free to see from the pavement.",
+  "meta_description": "The Seorak-dong pine in Sokcho, South Korea, about 500 years old, with stones piled at its foot for a long life.",
+  "hero_tree_id": "skh_001",
+  "oldest_tree_id": "skh_001",
+  "question_meta": "The oldest known tree in Sokcho is the Seorak-dong pine, estimated at about 500 years in 1988. It stands at the junction on the way to Seorak-dong.",
+  "question_answer": "The great old tree of Sokcho is the Seorak-dong pine, a red pine estimated at about 500 years when it became a Natural Monument in 1988. It stands at the road junction on the way into Seorak-dong and is free to see.",
+  "question_context": "The pine is Natural Monument No. 351. For the village it was a guardian, the tree that kept people safe, and the stones around its foot belong to an old belief that they bring a long life. It is still 16.8 metres tall and 4.24 metres round, but it is a survivor. According to the heritage register two large limbs that forked off at two metres have died, and the living part divides into two at eight metres. The Encyclopedia of Korean Culture describes it a little differently, with three stems of which only the middle one lives. Both describe a tree that is much smaller than it was. Roads now run around it. That makes it easy to find, because everybody who drives from Sokcho into Seorak-dong passes it, but there is traffic on all sides and it is better to look from the pavement. You can also see it from the new skywalk trail nearby. People were photographing it in November 2026. There is no ticket and no gate.",
+  "faq": [
+    {
+      "q": "How old is the Seorak-dong pine?",
+      "a": "It was estimated at about 500 years when it became a Natural Monument in 1988."
+    },
+    {
+      "q": "Why are there stones around it?",
+      "a": "A legend says that piling stones at its foot brings a long life."
+    },
+    {
+      "q": "Where can I see it?",
+      "a": "At the road junction on the way from Sokcho into Seorak-dong. Look from the pavement or from the skywalk trail nearby."
+    }
+  ],
+  "trees": [
+    {
+      "id": "skh_001",
+      "name": "The Seorak-dong Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 500 years",
+      "age_min": 450,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 424,
+      "height_m": 16.8,
+      "location": {
+        "address": "20-5 Seorak-dong, Sokcho, Gangwon",
+        "latitude": 38.16778,
+        "longitude": 128.517601,
+        "neighbourhood": "At the road junction on the way into Seorak-dong"
+      },
+      "story": "A legend in Seorak-dong says that whoever piles stones at the foot of this pine will live long, and stones lie heaped around the trunk. It was also the guardian tree of the village.\n\nIt stands at the junction on the way from Sokcho into Seorak-dong. When it was protected in 1988 its age was estimated at about 500 years. It is 16.8 metres tall and 4.24 metres round. The tree is much smaller than it was. The register says that the two big limbs forking at two metres are dead, and other sources say that only the middle one of three stems is alive.",
+      "how_to_recognise": "You can recognise it by the stones piled around its foot and the dead limbs low on the trunk. It stands at the road junction on the way from Sokcho into Seorak-dong.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203510000",
+        "https://blog.naver.com/kingkong0904/224496704494",
+        "https://blog.naver.com/skyung0512/224462628049",
+        "https://encykorea.aks.ac.kr/Article/E0029051"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 351 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203510000"
+      },
+      "access": "Free, outdoors by the road into Seorak-dong; it stands at a junction/roundabout, so view from the pavement or the nearby skywalk trail.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: visitor blog with photos dated 21 November 2026; another of 3 November 2026 sees it from the new Seorak skywalk. Much reduced: register says the two big limbs that fork at 2 m are dead; encyclopedia and ko.wikipedia say of three stems at 2.5 m only the middle one lives. Encyclopedia: 16 m, girth 4 m. Village guardian tree; legend: piling a stone at its foot brings long life, so cairns ring the base. Pin: register only, no second point; ko.wikipedia places it in the middle of the rotary.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

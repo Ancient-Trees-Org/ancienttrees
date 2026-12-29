@@ -1,0 +1,110 @@
+{
+  "city": "Namwon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Namwon lies in the south-west of South Korea, on the edge of the Jirisan mountains, and two of its villages still hold a yearly rite for their tree. In Sinigi it is a zelkova of about 600 years, which a strongman is said to have pulled out of the hill and planted by the village. In Waun, up in Jirisan National Park, it is the Thousand-Year Pine, called Grandmother, with Grandfather twenty metres away. Both are free to visit all year.",
+  "meta_description": "A zelkova said to have been planted by a strongman and the Thousand-Year Pine of Jirisan, two old village trees in Namwon, South Korea.",
+  "hero_tree_id": "nmw_001",
+  "oldest_tree_id": "nmw_001",
+  "question_meta": "The oldest mapped tree in Namwon, South Korea, is the Jingi-ri zelkova, estimated at about 600 years. The Thousand-Year Pine is about 500.",
+  "question_answer": "The oldest tree we have mapped in Namwon is the Jingi-ri zelkova, estimated at about 600 years when it was listed in 1982. The Thousand-Year Pine in Jirisan is younger than its name, at about 500 years.",
+  "question_context": "Both trees are Natural Monuments, and both belong to a village that still looks after them. The zelkova stands in Sinigi, in Bojeol-myeon, about 21 metres high and 8.7 metres round in the national register. A newspaper gave it 9.3 metres in 2025, when about fifty residents held the rite of the first full moon in front of it. It is tied to the Danyang U clan, who are said to have planted it when they settled here. The legend of the strongman U Gong belongs to the same family. The Thousand-Year Pine is harder to reach. It stands on the hill above Waun, a village inside Jirisan National Park, and you walk there from the Baemsagol side. The pine is 20.4 metres high, with a crown 18 metres across that opens like an umbrella. The villagers hold their rite on the tenth day of the first lunar month. The zelkova is the easy one to visit, a shade tree in the village with a toilet at the village hall. For the pine you should keep to the village route.",
+  "faq": [
+    {
+      "q": "Is the Thousand-Year Pine really a thousand years old?",
+      "a": "No. The national register estimates it at about 500 years. The villagers have long called it the Thousand-Year Pine."
+    },
+    {
+      "q": "How do I get to the Thousand-Year Pine?",
+      "a": "On foot from the Baemsagol side of Jirisan National Park to Waun village. The pine stands on the hill above the village."
+    },
+    {
+      "q": "Which of the two pines at Waun is the Thousand-Year Pine?",
+      "a": "The larger one, also called Grandmother. The other, Grandfather, stands 20 metres away."
+    },
+    {
+      "q": "Does it cost anything to see the trees?",
+      "a": "No. Both the zelkova and the pine are free to visit all year."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nmw_001",
+      "name": "The Jingi-ri Zelkova",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 870,
+      "height_m": 21.3,
+      "location": {
+        "address": "495 Jingi-ri, Bojeol-myeon, Namwon",
+        "latitude": 35.495895,
+        "longitude": 127.422175,
+        "neighbourhood": "Sinigi village, Bojeol-myeon"
+      },
+      "story": "Legend has it that a strongman pulled this zelkova out of the hill behind the village and planted it here. He was U Gong, a military officer under King Sejo in the fifteenth century, and when he left he is said to have asked the villagers to look after it. Another tradition says the tree was planted when his clan, the Danyang U, first settled here. The register estimated its age at about 600 years when it was listed in 1982. In February 2025 about fifty residents gathered in front of it for the rite of the first full moon.",
+      "how_to_recognise": "You can recognise it by its trunk, 8.7 metres round in the national register, and a height of about 21 metres. It stands in Sinigi village in Bojeol-myeon, as the village's shade tree.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502810000",
+        "https://www.jjan.kr/article/20250212580127",
+        "https://www.ktriptips.com/kor/tourspot/1607729",
+        "https://ko.wikipedia.org/wiki/남원_진기리_느티나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 281 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502810000"
+      },
+      "access": "Free, village shade tree, open all year; toilet at the village hall.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: 2025-02 Jeonbuk Ilbo, about 50 residents held the full-moon village rite in front of it. Paper gives about 20 m and 9.3 m girth. Traditionally planted when the Danyang U clan first settled. Legend: the strongman officer U Gong pulled the tree from the hill behind and planted it before leaving the village (reign of King Sejo). Owner listed as a private person (clan); stands as village tree, no restriction found. Pin: register and Korean Wikipedia about 20 m apart.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "nmw_002",
+      "name": "The Jirisan Thousand-Year Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 500 years",
+      "age_min": 450,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 460,
+      "height_m": 20.4,
+      "location": {
+        "address": "San 111, Buun-ri, Sannae-myeon, Namwon",
+        "latitude": 35.363487,
+        "longitude": 127.593548,
+        "neighbourhood": "Waun village, Baemsagol valley"
+      },
+      "story": "The Thousand-Year Pine is thought to be about 500 years old, and the people of Waun also call it Grandmother. Grandfather, a smaller and younger pine, stands twenty metres away. Waun is a village high in Jirisan whose name says that even the clouds lie down here to rest, and the pines are said to have grown on the hill behind it since before the Japanese invasion of 1592. Each year, on the tenth day of the first lunar month, the villagers hold a rite at Grandmother for peace and a good harvest. By custom the person chosen to lead it stays indoors from the last day of the old year and bathes in the mountain stream.",
+      "how_to_recognise": "You can recognise it by its umbrella-shaped crown, 18 metres across, and a trunk 4.6 metres round. It stands on the hill above Waun village; of the two pines there, 20 metres apart, it is the larger.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504240000",
+        "https://news.nate.com/view/20260226n25032",
+        "https://www.ktriptips.com/kor/tourspot/1607706",
+        "https://info.koreacharts.com/tour/1607706/contents.html"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 424 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504240000"
+      },
+      "access": "Free, always open. Above Waun village in Jirisan National Park, reached on foot from the Baemsagol valley.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: 2026-02-26 Newsis, village rite held at the pine (first lunar month, day 10). Two pines 20 m apart: the larger, older Grandmother pine is the designated Thousand-Year Pine; the Grandfather pine stands beside it. Crown spreads 18 m, umbrella shape. Name of the village: clouds lie down to rest. Said to have grown there since before the Imjin War. The rite officiant stays indoors from New Year's Eve and bathes in the valley. Pin: register coordinate only, address is a mountain lot; OSM shows an unofficial (access=no) path about 85 m away, visitors should use the village route. Walking distance figure from a search result, not fetched.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

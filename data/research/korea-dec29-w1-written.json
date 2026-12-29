@@ -1,0 +1,617 @@
+[
+ {
+  "id": "wnj_001",
+  "name": "The Bangye-ri Ginkgo",
+  "korean_name": "원주 반계리 은행나무",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "place": "Wonju",
+  "age_estimate": "800 to 1,000 years",
+  "age_min": 800,
+  "age_max": 1000,
+  "girth_cm": 1570,
+  "height_m": 24.6,
+  "location": {
+   "address": "1495-1 Bangye-ri, Munmak-eup, Wonju, Gangwon",
+   "latitude": 37.294207,
+   "longitude": 127.788424,
+   "neighbourhood": "Bangye-ri"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201670000",
+   "https://news.mtn.co.kr/news-detail/2025092916221312255",
+   "https://ko.wikipedia.org/wiki/원주_반계리_은행나무",
+   "https://www.openstreetmap.org/node/5265741598"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 167 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201670000"
+  },
+  "access": "Free. Open public plaza around the tree (completed and opened 29 September 2025) with access road and parking; very busy in autumn.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: MTN news 2025-09-29, opening of the ginkgo plaza (about 4,900 pyeong, KRW 8.5 billion, access road and parking), stage moved away from the tree. The same report says a National Institute of Forest Science survey found it the oldest ginkgo in Korea, estimated at 1,318 years (conflicts with the register's 800 to 1,000 at designation). Register: 24.6 m, chest-height girth 15.7 m, stands among fields, some limbs propped. Legend: planted by a member of the Seongju Yi family before he left the village; or a great monk stuck his staff in the ground after drinking water here and it grew; legend: a white snake lives inside so nobody touches it; belief: if all leaves turn yellow at once the harvest will be good. Pin: OSM tree node 1 m from register coordinate, ko.wikipedia 4 m.",
+  "source_id": "kra_02",
+  "age_basis": "source",
+  "story": "The village believed that if this ginkgo turned yellow all at once, the harvest would be good. It stands among the fields of Bangye-ri, 24.6 metres tall and 15.7 metres round, with props under some of its limbs.\n\nIts age is open. The heritage register estimated 800 to 1,000 years when the tree was protected in 1964. A later survey by the National Institute of Forest Science, reported in 2025, put it at 1,318 years and called it the oldest ginkgo in Korea.\n\nThere are two legends about how it got here. In one, a member of the Seongju Yi family planted it and looked after it until he left the village. In the other, a great monk stopped for a drink of water, left his staff in the ground, and the staff grew. A white snake was said to live inside the tree, so nobody dared touch it. In 2025 a public plaza opened around it.",
+  "how_to_recognise": "You can recognise it by the trunk, 15.7 metres round at chest height, and by the props under some of its limbs. It stands on the open plaza among the fields of Bangye-ri.",
+  "best_time": {
+   "months": [
+    10,
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "autumn, when the whole crown turns gold"
+  }
+ },
+ {
+  "id": "inc_001",
+  "name": "The Jangsu-dong Ginkgo",
+  "korean_name": "인천 장수동 은행나무",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "place": "Incheon",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "63-6 Jangsu-dong, Namdong-gu, Incheon",
+   "latitude": 37.460283,
+   "longitude": 126.769671,
+   "neighbourhood": "Manuigol, by the east gate of Incheon Grand Park"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305620000",
+   "https://mom-mom.net/travel/places/6a90e249e6073a31375a2eae",
+   "https://ko.wikipedia.org/wiki/인천_장수동_은행나무"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 562 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305620000"
+  },
+  "access": "Free, outdoors at Manuigol next to Incheon Grand Park; paid public car parks nearby. Busy late October to early November.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: place page quotes a visitor blog of 5 November 2026 (leaves about 98% yellow). Register (designated 2021): trunk splits evenly into five from the root collar, branches hang like a weeping willow, very healthy; village guardian tree, offerings at times of illness; for about 200 years a rite on the first day of the 7th lunar month with shared food. Legend/taboo: no leaf or branch may be taken into a house; the tree takes the energy that would produce great men, so villagers live long but rarely produce talents. No girth or height in register. 800 years appears in popular pages only (not verified, not used). Pin: ko.wikipedia 15 m from register.",
+  "source_id": "kra_01",
+  "story": "No leaf or branch of this ginkgo may be carried into a house. That is the old rule in Manuigol, the village beside what is now Incheon Grand Park. People here also said that the spirit of the tree takes the energy that great men are made of, so the villagers live long but rarely produce a famous son.\n\nWhen a family had bad luck or sickness went round, they laid out offerings under it. For about 200 years the village has held a rite here on the first day of the seventh lunar month, and shared the food afterwards.\n\nThe trunk splits into five at the ground, and the branches hang down like those of a weeping willow, which is unusual for a ginkgo. It became a Natural Monument in 2021.",
+  "how_to_recognise": "You can recognise it by the trunk, which splits evenly into five from the ground, and by branches that hang like a weeping willow's. It stands at Manuigol, by the east gate of Incheon Grand Park.",
+  "best_time": {
+   "months": [
+    10,
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "late October to early November, when the hanging branches turn yellow"
+  }
+ },
+ {
+  "id": "ygw_001",
+  "name": "The Gwaneum Pine of Cheongnyeongpo",
+  "korean_name": "영월 청령포 관음송",
+  "species": "Japanese Red Pine (Pinus densiflora)",
+  "place": "Yeongwol",
+  "age_estimate": "about 600 years",
+  "age_min": 500,
+  "age_max": 700,
+  "girth_cm": 550,
+  "height_m": 30,
+  "location": {
+   "address": "San 67-1 Gwangcheon-ri, Nam-myeon, Yeongwol, Gangwon",
+   "latitude": 37.175162,
+   "longitude": 128.443734,
+   "neighbourhood": "Cheongnyeongpo"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203490000",
+   "https://www.khan.co.kr/article/202603141200005",
+   "https://m.seoul.co.kr/news/2026/03/07/20260307801003",
+   "https://info.koreacharts.com/tour/250293/contents.html"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 349 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203490000"
+  },
+  "access": "Ticketed, reached only by a short ferry across the river. 09:00 to 18:00, last entry 17:00, closed Mondays (the next weekday if Monday is a holiday). Adults 3,000 won.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: Kyunghyang 2026-03-14 and Seoul Shinmun 2026-03-07 describe it; crowds after the 2026 film about King Danjong (The King's Warden). Register: 30 m, girth 5.5 m, splits in two at 1.6 m, one stem leaning west. Cheongnyeongpo is where the deposed boy king Danjong was exiled in 1456. Legend: Danjong sat in the fork of the two stems; name means it watched (gwan) his misery and heard (eum) his sad voice. Legend: bark turns black when the nation faces trouble. Pin: register only; ko.wikipedia (rounded to seconds) is about 75 m off; one large pine inside a walled-in-by-river historic site. Hours from a tourism aggregator, not the county page.",
+  "source_id": "kra_03",
+  "age_basis": "source",
+  "story": "A deposed boy king is said to have spent his exile sitting in the fork of this pine. Danjong lost his throne in the 1450s and was sent to Cheongnyeongpo, a place you still reach by ferry.\n\nThe name Gwaneum comes from that story. The tree saw his misery, gwan, and heard his sad voice, eum. Villagers also say that the bark turns black when the country is in trouble.\n\nIt is a red pine, 30 metres tall and 5.5 metres round, and is thought to be about 600 years old. At 1.6 metres the trunk divides in two. One stem goes straight up and the other leans a little to the west.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.5 metres round, which divides in two at 1.6 metres, one stem upright and the other leaning slightly west. It stands inside the Cheongnyeongpo site, across the river by ferry."
+ },
+ {
+  "id": "smk_001",
+  "name": "The Dogye-ri Long-leaved Zelkova",
+  "korean_name": "삼척 도계리 긴잎느티나무",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "place": "Samcheok",
+  "age_estimate": "about 1,000 years",
+  "age_min": 800,
+  "age_max": 1000,
+  "girth_cm": 1070,
+  "height_m": 22.7,
+  "location": {
+   "address": "287-2 Dogye-ri, Dogye-eup, Samcheok, Gangwon",
+   "latitude": 37.231665,
+   "longitude": 129.049603,
+   "neighbourhood": "Dogye, small park in front of the middle school"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000",
+   "https://news.nate.com/view/20260402n29481",
+   "https://blog.naver.com/samcheokcityhall/224463617312",
+   "https://encykorea.aks.ac.kr/Article/E0026851"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 95 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000"
+  },
+  "access": "Free, in a small public park (zelkova plaza) across from schools; the tree itself is fenced.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: Dogye Yeongdeung festival held in the plaza by the tree on 2 April 2026 (Newspim); Samcheok city blog 2026-11-03 visit, autumn colour, fence, park with a schoolbag-shaped shelter, schools opposite. Girth conflicts: register 10.7 m, city 9.3 m (height 24.5 m), encyclopedia about 7.5 m (height 20 m), ko.wikipedia 9.1 m. Damaged by fire 1986 and typhoon 1987 (lost a big limb). Village guardian (seonang) tree, rite on 15th day of 2nd lunar month; scholars are said to have taken refuge here; people still pray before school entrance exams. Legend: when people tried to replace it as guardian tree because it stood in a school yard, it answered with thunder and lightning. Pin: register only; ko.wikipedia point is about 380 m away and looks rounded/wrong.",
+  "source_id": "kra_04",
+  "age_basis": "source",
+  "story": "People in Dogye still come to this zelkova to pray before school entrance exams. Many scholars are said to have taken refuge here long ago, and the tree has been asked for good results ever since.\n\nIt is also the guardian tree of the village, with a rite on the fifteenth day of the second lunar month. It once stood in a school yard, and by tradition people tried to choose another guardian for that reason. The tree answered with thunder and lightning.\n\nThe heritage register estimates its age at about 1,000 years and gives the trunk as 10.7 metres round. Other sources measure it at between 7.5 and 9.3 metres. A fire damaged it in 1986, and a typhoon took a large limb the year after.",
+  "how_to_recognise": "You can recognise it by its very thick trunk, 10.7 metres round in the heritage register, and the fence around it. It stands in a small public park in Dogye, across from the schools."
+ },
+ {
+  "id": "pcn_001",
+  "name": "The Couple Pines of Jikdu-ri",
+  "korean_name": "포천 직두리 부부송",
+  "species": "Japanese Red Pine (Pinus densiflora)",
+  "place": "Pocheon",
+  "age_estimate": "about 300 years",
+  "age_min": 250,
+  "age_max": 350,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "180 Cheonggun-ro 2985beon-gil, Gunnae-myeon, Pocheon, Gyeonggi",
+   "latitude": 37.85567,
+   "longitude": 127.245202,
+   "neighbourhood": "Jikdu-ri, foot of Suwonsan"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363104600000",
+   "https://m.g-enews.com/article/Opinion/2026/03/202603041013316186e250e8e188_1",
+   "https://ko.wikipedia.org/wiki/포천_직두리_부부송"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 460 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363104600000"
+  },
+  "access": "Free, on a low rise beside a small village, viewing deck for visitors; about 10 minutes by car off Cheonggun-ro.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: column by a visitor, 2026-03-04, describes fresh needles and a viewing deck. Two weeping pines side by side that look like one tree from afar; one about 300 years, the other about 150 (column). Name chosen by public naming contest. Legend: Japanese occupiers cut off 10 branches to break the spirit of the land. Shamanic practitioners still pray here. No girth or height in register. Pin: register and ko.wikipedia differ by about 100 m.",
+  "source_id": "kra_06",
+  "age_basis": "source",
+  "story": "From a distance these look like one tree. They are two weeping pines, side by side at the foot of Suwonsan, and they seem to hold each other. When they became a Natural Monument the city of Pocheon asked the public for a name, and the answer was the Couple Pines.\n\nThe heritage register puts them at about 300 years. A newspaper column from 2026 gives that age to one of them and about 150 years to the other. According to legend, the Japanese occupiers cut off ten branches to break the spirit of the land. Shamans still come here to pray.",
+  "how_to_recognise": "You can recognise them by the shape, two weeping pines so close together that they look like one tree from afar. They stand on a low rise beside the village of Jikdu-ri, with a viewing deck."
+ },
+ {
+  "id": "skh_001",
+  "name": "The Seorak-dong Pine",
+  "korean_name": "속초 설악동 소나무",
+  "species": "Japanese Red Pine (Pinus densiflora)",
+  "place": "Sokcho",
+  "age_estimate": "about 500 years",
+  "age_min": 450,
+  "age_max": 550,
+  "girth_cm": 424,
+  "height_m": 16.8,
+  "location": {
+   "address": "20-5 Seorak-dong, Sokcho, Gangwon",
+   "latitude": 38.16778,
+   "longitude": 128.517601,
+   "neighbourhood": "At the road junction on the way into Seorak-dong"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203510000",
+   "https://blog.naver.com/kingkong0904/224496704494",
+   "https://blog.naver.com/skyung0512/224462628049",
+   "https://encykorea.aks.ac.kr/Article/E0029051"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 351 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363203510000"
+  },
+  "access": "Free, outdoors by the road into Seorak-dong; it stands at a junction/roundabout, so view from the pavement or the nearby skywalk trail.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: visitor blog with photos dated 21 November 2026; another of 3 November 2026 sees it from the new Seorak skywalk. Much reduced: register says the two big limbs that fork at 2 m are dead; encyclopedia and ko.wikipedia say of three stems at 2.5 m only the middle one lives. Encyclopedia: 16 m, girth 4 m. Village guardian tree; legend: piling a stone at its foot brings long life, so cairns ring the base. Pin: register only, no second point; ko.wikipedia places it in the middle of the rotary.",
+  "source_id": "kra_07",
+  "age_basis": "source",
+  "story": "A legend in Seorak-dong says that whoever piles stones at the foot of this pine will live long, and stones lie heaped around the trunk. It was also the guardian tree of the village.\n\nIt stands at the junction on the way from Sokcho into Seorak-dong. When it was protected in 1988 its age was estimated at about 500 years. It is 16.8 metres tall and 4.24 metres round. The tree is much smaller than it was. The register says that the two big limbs forking at two metres are dead, and other sources say that only the middle one of three stems is alive.",
+  "how_to_recognise": "You can recognise it by the stones piled around its foot and the dead limbs low on the trunk. It stands at the road junction on the way from Sokcho into Seorak-dong."
+ },
+ {
+  "id": "bun_001",
+  "name": "The Jeongipum Pine",
+  "korean_name": "보은 속리 정이품송",
+  "species": "Japanese Red Pine (Pinus densiflora)",
+  "place": "Boeun",
+  "age_estimate": "about 600 years",
+  "age_min": 500,
+  "age_max": 650,
+  "girth_cm": 490,
+  "height_m": 17,
+  "location": {
+   "address": "17-3 Sangpan-ri, Songnisan-myeon, Boeun, North Chungcheong",
+   "latitude": 36.517431,
+   "longitude": 127.815593,
+   "neighbourhood": "On the road to Beopjusa temple, Songnisan"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363301030000",
+   "https://kbmaeil.com/article/20251106500049",
+   "https://www.openstreetmap.org/node/1445375342"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 103 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363301030000"
+  },
+  "access": "Free, outdoors beside the road to Beopjusa; view from around the protective enclosure.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: Gyeongbuk Maeil column, November 2025 visit (gives 16.5 m, girth 5.3 m). Legend: in 1464 King Sejo's palanquin was about to catch on a low branch; the tree lifted it, and he gave it the rank of Jeong-i-pum (senior second rank, minister level); also sheltered him from rain. Gall midge in early 1980s, giant insect net put over it; 1993 storm broke a large western limb. Once a neat umbrella shape, now lopsided. Paired with the Seowon-ri pine (its 'wife'). Pin: OSM node about 10 m from register.",
+  "source_id": "kra_08",
+  "age_basis": "source",
+  "story": "This pine holds the rank of a government minister. As the legend has it, King Sejo was on his way to Beopjusa temple in 1464 when his palanquin was about to catch on a low branch. The tree lifted the branch and let him through. Another version says it kept him dry in the rain. The king thanked it with the senior second rank, jeongipum, and that is still its name.\n\nIt is about 600 years old by estimate, 17 metres tall and 4.9 metres round. It used to have the neat shape of an open umbrella. In the early 1980s gall midges attacked it and a giant insect net was put up over the whole tree. A storm in 1993 broke off a large limb on the west side, and the crown has been lopsided since.\n\nPeople say it has a wife, the Seowon-ri pine, about seven kilometres away.",
+  "how_to_recognise": "You can recognise it by its single straight trunk and lopsided crown, with the large western limb missing since 1993. It stands inside a protective enclosure beside the road to Beopjusa temple."
+ },
+ {
+  "id": "bun_002",
+  "name": "The Seowon-ri Pine (Lady Pine)",
+  "korean_name": "보은 서원리 소나무",
+  "species": "Japanese Red Pine (Pinus densiflora)",
+  "place": "Boeun",
+  "age_estimate": "about 600 years",
+  "age_min": 500,
+  "age_max": 650,
+  "girth_cm": 470,
+  "height_m": 17,
+  "location": {
+   "address": "49-4 Seowon-ri, Jangan-myeon, Boeun, North Chungcheong",
+   "latitude": 36.480011,
+   "longitude": 127.816588,
+   "neighbourhood": "Roadside by the Samgacheon stream"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303520000",
+   "https://kbmaeil.com/article/20251106500049",
+   "https://www.openstreetmap.org/node/9137940797"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 352 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303520000"
+  },
+  "access": "Free, outdoors beside the road.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: Gyeongbuk Maeil column, November 2025 visit: 15.2 m, girth 4.7 m, forks at 70 cm into stems of 3.3 and 2.9 m, crown 23.8 by 23.1 m; damaged by an earlier heavy snow and recovered. Register: forks at 84 cm, stems 2.8 m and 3.8 m, 17 m (girth_cm here is the column's whole-trunk 4.7 m). Called Jeongbuin-song (the wife of the Jeongipum Pine, about 7 km away): umbrella shape read as feminine against its straight single-trunk 'husband'. Village rite every year. In 2002 and 2003 pollinated with Jeongipum pollen to raise successor trees. Pin: OSM node about 3 m from register.",
+  "source_id": "kra_09",
+  "age_basis": "source",
+  "story": "This is the wife of the Jeongipum Pine, or so people in Boeun say. The minister stands about seven kilometres away on the road to Beopjusa, with one straight trunk. She forks close to the ground and spreads like an umbrella, and that was enough to make them a couple.\n\nIn 2002 and 2003 the marriage was taken literally. This pine was pollinated with pollen from the other one, to raise young trees that could succeed them.\n\nIt is about 600 years old by estimate. The register gives a height of 17 metres, and a visit in 2025 found 15.2 metres and a crown more than 23 metres across. Heavy snow once damaged it, and it recovered. The village holds a rite for it every year.",
+  "how_to_recognise": "You can recognise it by the trunk, which forks in two less than a metre above the ground, and the wide umbrella of the crown. It stands beside the road along the Samgacheon stream in Seowon-ri."
+ },
+ {
+  "id": "dje_001",
+  "name": "The Goegok-dong Zelkova",
+  "korean_name": "대전 괴곡동 느티나무",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "place": "Daejeon",
+  "age_estimate": "about 700 years",
+  "age_min": 600,
+  "age_max": 800,
+  "girth_cm": 1130,
+  "height_m": 17.8,
+  "location": {
+   "address": "985 Goegok-dong, Seo-gu, Daejeon",
+   "latitude": 36.286097,
+   "longitude": 127.354429,
+   "neighbourhood": "Goegok-dong village"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362505450000",
+   "https://news.nate.com/view/20260819n22850",
+   "https://blog.naver.com/gjdudwo06721/224526298050",
+   "https://encykorea.aks.ac.kr/Article/E0075197"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 545 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362505450000"
+  },
+  "access": "Free, outdoors in the village. Works on the road and around the tree were under way in 2026, so expect fencing or a detour.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: Yonhap photo caption 2026-08-19, Chilseok tree rite with about 200 residents and the district head. Only Natural Monument tree in Daejeon. Girth conflicts: register 11.3 m, encyclopedia 9.2 m (height 16 m). Village guardian tree, rite every 7th day of 7th lunar month. Road works planned 4 August to 1 November 2026 (blog). Pin: register only; ko.wikipedia point is about 220 m away. Check which is right.",
+  "source_id": "kra_10",
+  "age_basis": "source",
+  "story": "On the seventh day of the seventh lunar month the people of Goegok-dong gather in front of this zelkova for a rite, as the village has long done. In August 2026 about 200 residents came.\n\nIt has been the guardian of the village for generations, and it is the only tree in Daejeon that is a Natural Monument. It is thought to be about 700 years old. The heritage register gives a height of 17.8 metres and a trunk 11.3 metres round. The Encyclopedia of Korean Culture measures the trunk at 9.2 metres.",
+  "how_to_recognise": "You can recognise it by the trunk, 11.3 metres round in the heritage register, on a tree less than 18 metres tall. It stands in the open in the village of Goegok-dong."
+ },
+ {
+  "id": "gms_001",
+  "name": "The Boseoksa Ginkgo",
+  "place": "Geumsan",
+  "korean_name": "금산 보석사 은행나무",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "over 1,000 years",
+  "age_min": 1000,
+  "age_max": 1100,
+  "girth_cm": 1050,
+  "height_m": 25.9,
+  "location": {
+   "address": "709 Seokdong-ri, Nami-myeon, Geumsan, South Chungcheong",
+   "latitude": 36.054251,
+   "longitude": 127.474882,
+   "neighbourhood": "Boseoksa temple, Jinaksan"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000",
+   "https://blog.naver.com/ssardine1117/224511456586",
+   "https://www.ktriptips.com/kor/tourspot/125888",
+   "https://ko.wikipedia.org/wiki/금산_보석사_은행나무"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 365 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000"
+  },
+  "access": "Temple grounds, free, open at all times, with parking.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: blog visit dated 2026-11-15 (posted 2026-12-10), leaves already fallen. Designated 1990. Age about 1,000+ at designation. Numerous 2 to 3 m suckers at the base. Legend: planted by the monk Jogu and disciples around the founding of Boseoksa (885). Legend: it cried aloud at liberation in 1945, in the 1950 war and in the 1992 drought, and warns the village of big events. No storm or fire damage found. Pin: register and Korean Wikipedia coordinate about 25 m apart (independence of the Wikipedia point not certain).",
+  "source_id": "krb_01",
+  "age_basis": "source",
+  "story": "This ginkgo is said to have cried out loud three times in the last century, at the liberation in 1945, at the war in 1950 and in the great drought of 1992. The village believes that it gives a warning when something big is about to happen.\n\nBy tradition the monk Jogu planted it with his disciples around 885, when Boseoksa temple was founded. The heritage register estimated it at more than 1,000 years when it was protected in 1990.\n\nIt is 25.9 metres tall and 10.5 metres round. Around the base grow countless young shoots, two to three metres high.",
+  "how_to_recognise": "You can recognise it by the trunk, 10.5 metres round, with a thicket of young shoots two to three metres high at its base. It stands in the grounds of Boseoksa temple.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "early November, when it turns gold; by mid-November the leaves can be down"
+  }
+ },
+ {
+  "id": "ydn_001",
+  "name": "The Yeongguksa Ginkgo",
+  "place": "Yeongdong",
+  "korean_name": "영동 영국사 은행나무",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "about 1,000 years",
+  "age_min": 900,
+  "age_max": 1000,
+  "girth_cm": 1140,
+  "height_m": 30.0,
+  "location": {
+   "address": "1395-14 Nugyo-ri, Yangsan-myeon, Yeongdong, North Chungcheong",
+   "latitude": 36.158041,
+   "longitude": 127.610652,
+   "neighbourhood": "Yeongguksa temple, Cheontaesan"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363302230000",
+   "https://www.newsis.com/view/NISX20261111_0003863375",
+   "https://blog.naver.com/baram_rany/224455595214",
+   "https://blog.naver.com/b1106b/224474199255",
+   "https://www.openstreetmap.org/node/14454495724"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 223 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363302230000"
+  },
+  "access": "Free entry and free parking, open at all times. The temple is on the slope of Cheontaesan.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: Newsis 2026-11-11, turned yellow again, crowds on weekdays too. One westward branch touches the ground, has rooted and grows like a separate tree. Newsis: ages given as 900 to 1,000, said to have been planted when the temple was founded. Legend: it cries loudly when the country is in crisis. A writers' group hangs poems about it along the Cheontaesan trail each autumn. Pin: OSM tree node (named Yeongguksa ginkgo) used, Korean Wikipedia point about 35 m from it; the register coordinate (36.158659,127.611396) is about 96 m away, so approximate.",
+  "source_id": "krb_02",
+  "age_basis": "source",
+  "story": "One branch of this ginkgo reached the ground on the west side, took root, and now grows like a tree of its own.\n\nThe ginkgo stands at Yeongguksa temple on the slope of Cheontaesan. It is 30 metres tall and 11.4 metres round. The heritage register puts it at about 1,000 years, and others say 900 to 1,000. It is said to have been planted when the temple was founded, and to cry loudly when the country is in crisis.\n\nEvery autumn a group of writers hangs poems about it along the trail up the mountain.",
+  "how_to_recognise": "You can recognise it by the branch on its west side, which touches the ground, has rooted there and grows like a separate tree. It stands by Yeongguksa temple, on the slope of Cheontaesan.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "around the second week of November, when the crown is yellow and poems hang along the trail"
+  }
+ },
+ {
+  "id": "snc_001",
+  "name": "The Cheonjaam Twin Junipers",
+  "place": "Suncheon",
+  "korean_name": "순천 송광사 천자암 쌍향수(곱향나무)",
+  "species": "Chinese Juniper (Juniperus chinensis)",
+  "age_estimate": "about 800 years",
+  "age_min": 700,
+  "age_max": 900,
+  "girth_cm": 410,
+  "height_m": 12.0,
+  "location": {
+   "address": "105 Cheonjaam-gil (Ieup-ri), Songgwang-myeon, Suncheon",
+   "latitude": 34.981317,
+   "longitude": 127.289981,
+   "neighbourhood": "Cheonjaam hermitage, Songgwangsa, Jogyesan"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600880000",
+   "https://www.pressian.com/pages/articles/2025032517352261515",
+   "https://www.famtimes.co.kr/news/articleView.html?idxno=703461",
+   "https://blog.naver.com/sk453955/224482918877",
+   "https://www.ktriptips.com/kor/tourspot/228885"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 88 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600880000"
+  },
+  "access": "Free. Mountain hermitage: walk up (about 30 minutes from the Ieup-ri side) or a steep 1.5 km forest road to the hermitage car park. Songgwangsa hours listed as 08:00-18:00 April to October, 09:00-17:00 November to March.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Two trunks standing side by side, one collectible point; girths 410 and 330 cm (girth_cm is the larger). Korean name calls it gophyangnamu (a juniper variety); species label is the general juniper, check before publishing. Legend: two Goryeo monks, Bojo and Damdang, stuck their walking staffs here on return from China and they took root; the shape looks like a disciple bowing to his teacher. Legend: it moves the same whether one person or many push it, and touching it leads to paradise. Alive: 2026 reports; 2025-03-16 fire destroyed a monks' dwelling at the hermitage, the tree next to Nahanjeon hall escaped (Pressian). Pin: register and Korean Wikipedia about 10 m apart. Walking time and road figures come from blog/news, not the temple.",
+  "source_id": "krb_03",
+  "age_basis": "source",
+  "story": "Two monks came back from China and put their walking staffs in the ground here, side by side, and the staffs grew into these two junipers. That is the legend. The monks were Bojo and his pupil Damdang, a prince, and people say that one tree looks as if it is bowing to the other, as a pupil does to his teacher.\n\nBoth trunks are heavily twisted. They are 4.1 and 3.3 metres round, 12 metres tall and thought to be about 800 years old.\n\nThey stand at Cheonjaam, a hermitage of Songgwangsa temple on the mountain of Jogyesan. In March 2025 a fire destroyed the house of the monks here. The junipers escaped.",
+  "how_to_recognise": "You can recognise them by the two heavily twisted trunks standing side by side, one of them as if bowing to the other. They stand next to the Nahanjeon hall of Cheonjaam hermitage."
+ },
+ {
+  "id": "snc_002",
+  "name": "The Seonamsa Plum Trees",
+  "place": "Suncheon",
+  "korean_name": "순천 선암사 선암매",
+  "species": "Japanese Apricot (Prunus mume)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 113,
+  "height_m": 7.0,
+  "location": {
+   "address": "450 Seonamsa-gil (Jukhak-ri), Seungju-eup, Suncheon",
+   "latitude": 34.997179,
+   "longitude": 127.330912,
+   "neighbourhood": "Seonamsa temple, beside Muujeon and Palsangjeon halls"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604880000",
+   "https://www.dhtoday.com/news/articleView.html?idxno=226204",
+   "https://blog.naver.com/dlqudrhs9/224528919539",
+   "https://blog.naver.com/babyferen/224465147916",
+   "https://ko.wikipedia.org/wiki/순천_선암사_선암매"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 488 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604880000"
+  },
+  "access": "Temple open daily, free admission and free parking.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Two designated old plums, one white (7 m, three stems 88, 111, 113 cm girth) and one red (5 m, stems 86 and 56 cm), among about 20 plum trees around Muujeon and Palsangjeon; girth_cm is the largest single stem. Alive: June 2026 the temple held a plum syrup event with fruit of the Seonammae. Korean Wikipedia: 350 to 650 years for the old plums in the grounds, blossom peaks late March; not specific to these two, so no age set. A Goryeo ridge-beam record at the temple mentions the plum. Pin: register coordinate lies among the halls; which two trees are designated cannot be told from the sources fetched.",
+  "location_site": {
+   "name": "Seonamsa temple plum wall by Muujeon hall",
+   "radius_m": 50
+  },
+  "source_id": "krb_04",
+  "story": "Two old plum trees at Seonamsa, one white and one red, are protected as a Natural Monument. They are the veterans among about twenty plums around the Muujeon and Palsangjeon halls. The white one is seven metres tall and has three stems. The red one is five metres tall and has two.\n\nPlum blossom has a long history at this temple. A record written on a roof beam, from a rebuilding in the Goryeo period, already mentions it. The age of these two is not recorded. In June 2026 the temple made syrup from their fruit.",
+  "how_to_recognise": "You can recognise them by their stems, three on the white plum, 7 metres tall, and two on the red, 5 metres tall. They stand among about 20 plums around the Muujeon and Palsangjeon halls of Seonamsa temple.",
+  "best_time": {
+   "months": [
+    3
+   ],
+   "kind": "flowers",
+   "label": "late March, when the old white and red plums are in blossom"
+  }
+ },
+ {
+  "id": "gwj_001",
+  "name": "The Chunghyo-dong Willows",
+  "place": "Gwangju",
+  "korean_name": "광주 충효동 왕버들 군",
+  "species": "Giant Pussy Willow (Salix chaenomeloides)",
+  "age_estimate": "about 400 years",
+  "age_min": 350,
+  "age_max": 450,
+  "girth_cm": 850,
+  "height_m": 17,
+  "location": {
+   "address": "911 Chunghyo-dong, Buk-gu, Gwangju",
+   "latitude": 35.184749,
+   "longitude": 127.001045,
+   "neighbourhood": "Chunghyo village, opposite the Gwangju Lake eco park"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362405390000",
+   "https://www.kairnews.com/news/558111",
+   "https://www.ktriptips.com/kor/tourspot/127325",
+   "https://ko.wikipedia.org/wiki/광주_충효동_왕버들_군"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 539 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362405390000"
+  },
+  "access": "Free, always open, roadside village green; parking.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Ensemble of three willows, one stand. Height 10 to 17 m, girth 7.7 to 8.5 m; the inner tree (No. 3) is largest. Alive: ceremony under them 2026-11-16. Village history: planted in the late 1500s as one pine, one plum and five willows (\"one pine, one plum, five willows\"); only three willows remain. Legend: planted when General Kim Deok-ryeong was born, so called the Kim Deok-ryeong trees. Age 400 is from encyclopaedia/travel pages via search, the register gives none. Pin: register and Korean Wikipedia about 20 m apart.",
+  "source_id": "krb_06",
+  "age_basis": "source",
+  "story": "There used to be seven trees here, and the village of Chunghyo knew them as one pine, one plum and five willows. Three willows are left. By the village's own history they were planted in the late 1500s, and they are usually said to be about 400 years old.\n\nLegend links them to General Kim Deok-ryeong. They are said to have been planted when he was born, and they are still called the Kim Deok-ryeong trees.\n\nThe willows are between 10 and 17 metres tall and 7.7 to 8.5 metres round. The innermost one is the largest. The new leaves of this species come out red.",
+  "how_to_recognise": "You can recognise them by their number and size, three willows together, each more than 7.5 metres round. They stand on the green by the road in Chunghyo village, opposite the Gwangju Lake eco park."
+ },
+ {
+  "id": "jgs_001",
+  "name": "The Danjeon-ri Zelkova",
+  "place": "Jangseong",
+  "korean_name": "장성 단전리 느티나무",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "age_estimate": "over 400 years",
+  "age_min": 400,
+  "age_max": 500,
+  "girth_cm": 1010,
+  "height_m": 22.8,
+  "location": {
+   "address": "291 Danjeon-ri, Bukha-myeon, Jangseong",
+   "latitude": 35.382843,
+   "longitude": 126.872742,
+   "neighbourhood": "Danjeon village, Bukha-myeon"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604780000",
+   "https://blog.naver.com/sinopark/224355145970",
+   "https://www.jsnews.co.kr/news/articleView.html?idxno=203745",
+   "https://www.openstreetmap.org/node/6657652216"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 478 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604780000"
+  },
+  "access": "Free; stands alone in open ground at the village entrance beside the road.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: blog visit posted 2026-07-23 describes it standing and very large. Register: one of the largest zelkovas known (10.1 m girth, 22.8 m). Jangseong county figures (quoted by blog) 28 m and 10.5 m, spread 31 by 33 m. Known as the General Tree. Tradition: planted by Kim Chung-nam in memory of his elder brother Kim Chung-ro who died in the Imjin War. Village rite kept into the 1990s; an 84 year old villager told the local paper in 2021 they can no longer hold it, too few men. A 2016 Yonhap headline reported a claim it was dying (not fetched); the 2026 visit reports it alive. OSM tree node 26 m from register point. Age from local paper (400+).",
+  "source_id": "krb_07",
+  "age_basis": "source",
+  "story": "The people of Danjeon call this zelkova the General Tree. By tradition Kim Chung-nam, the first of his family to settle in the village, planted it in memory of his elder brother Kim Chung-ro, who had died in the Imjin War, the Japanese invasions of the 1590s.\n\nThe local paper puts it at more than 400 years. The heritage register gives a height of 22.8 metres and a trunk 10.1 metres round, and calls it one of the largest zelkovas known.\n\nThe village held a rite for it at the start of every year until the 1990s. In 2021 a villager of 84 told the paper that they can no longer do it, because there are too few men left.",
+  "how_to_recognise": "You can recognise it by its rounded, half-dome crown and a trunk 10.1 metres round. It stands alone in open ground beside the road, at the entrance to Danjeon village."
+ },
+ {
+  "id": "gcg_001",
+  "name": "The Jangsa Pine",
+  "place": "Gochang",
+  "korean_name": "고창 선운사 도솔암 장사송",
+  "species": "Japanese Red Pine (Pinus densiflora)",
+  "age_estimate": "about 600 years",
+  "age_min": 600,
+  "age_max": 700,
+  "girth_cm": 340,
+  "height_m": 23.6,
+  "location": {
+   "address": "294 Dosol-gil (Samin-ri), Asan-myeon, Gochang, North Jeolla",
+   "latitude": 35.481158,
+   "longitude": 126.565099,
+   "neighbourhood": "Trail from Seonunsa to Dosoram, at Jinheung cave"
+  },
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363503540000",
+   "https://thetravelnews.co.kr/2026/08/gochang-seonunsan-jinheunggul-jangsasong/",
+   "https://blog.naver.com/owkkra/224401961363",
+   "https://blog.naver.com/endorphi_nn/224485397411",
+   "https://www.openstreetmap.org/node/3790469765"
+  ],
+  "official_register": {
+   "name": "Natural Monument No. 354 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363503540000"
+  },
+  "access": "Free; beside the walking trail about 2 km from Seonunsa temple, inside Seonunsan Provincial Park; free admission and parking.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Alive: visitor blogs September and November 2026. Splits at about 3 m into three, then fans out. Name from Jangsa, the old name of the area; also called Jinheung pine after the cave in front of it, where Silla King Jinheung is said (legend) to have lived in retreat. Multi-stemmed form, encyclopaedia calls it a bansong. OSM tree node 7 m from register point.",
+  "source_id": "krb_08",
+  "age_basis": "source",
+  "story": "This pine has two names, and both come from the place. Jangsa is what this area used to be called. Its other name, the Jinheung pine, comes from the cave right in front of it, where King Jinheung of Silla is said to have lived in retreat.\n\nIt grows beside the path from Seonunsa temple up to the hermitage of Dosoram. At about three metres the trunk splits into three, and above that it divides again and again and opens like a fan. It is 23.6 metres tall and 3.4 metres round. When it was protected in 1988, its age was estimated at about 600 years.",
+  "how_to_recognise": "You can recognise it by the trunk, which splits into three at about three metres and then opens like a fan. It stands beside the path from Seonunsa to Dosoram, right in front of Jinheung cave."
+ }
+]

@@ -1,0 +1,67 @@
+{
+  "city": "Jangseong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Jangseong is a county in the south-west of South Korea, north of Gwangju. At the entrance to the village of Danjeon a zelkova stands alone in open ground, 22.8 metres tall and 10.1 metres round. The village calls it the General Tree. By tradition it was planted for a brother who died in the Imjin War, and it is said to be more than 400 years old. You can visit it for free.",
+  "meta_description": "The General Tree of Danjeon-ri in Jangseong, South Korea, a zelkova over 400 years old, planted by tradition for a brother lost in war.",
+  "hero_tree_id": "jgs_001",
+  "oldest_tree_id": "jgs_001",
+  "question_meta": "The oldest known tree in Jangseong is the Danjeon-ri zelkova, called the General Tree. It is over 400 years old and 10.1 metres round.",
+  "question_answer": "The great old tree of Jangseong is the Danjeon-ri zelkova in Bukha-myeon, known as the General Tree and said to be more than 400 years old. It stands at the entrance to the village and is free to visit.",
+  "question_context": "It is a memorial. The Imjin War was the Japanese invasion of Korea in the 1590s, and Kim Chung-ro was killed in it. His younger brother Kim Chung-nam was the first of the family to live in Danjeon, and he is said to have planted the zelkova for him. The villagers gave it the name General Tree, saw it as a sacred tree and held a rite in the first days of the lunar year. It lasted into the 1990s. The local paper spoke in 2021 with a villager of 84, who said that the village no longer had enough men to do it. The tree is Natural Monument No. 478. The register praises its half-round crown and calls it one of the largest zelkovas known, with a height of 22.8 metres. The county gives 28 metres and a crown that is 31 by 33 metres wide. It is easy to find, alone in open ground right beside the road. A visitor who came in the summer of 2026 found it standing and very large. There is no ticket.",
+  "faq": [
+    {
+      "q": "How old is the Danjeon-ri zelkova?",
+      "a": "The local paper puts it at more than 400 years."
+    },
+    {
+      "q": "Why is it called the General Tree?",
+      "a": "That is the name the villagers gave it. By tradition it was planted in memory of Kim Chung-ro, who died in the Imjin War."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In open ground beside the road at the entrance to Danjeon village, Bukha-myeon. It is free to visit."
+    }
+  ],
+  "trees": [
+    {
+      "id": "jgs_001",
+      "name": "The Danjeon-ri Zelkova",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "over 400 years",
+      "age_min": 400,
+      "age_max": 500,
+      "age_basis": "source",
+      "girth_cm": 1010,
+      "height_m": 22.8,
+      "location": {
+        "address": "291 Danjeon-ri, Bukha-myeon, Jangseong",
+        "latitude": 35.382843,
+        "longitude": 126.872742,
+        "neighbourhood": "Danjeon village, Bukha-myeon"
+      },
+      "story": "The people of Danjeon call this zelkova the General Tree. By tradition Kim Chung-nam, the first of his family to settle in the village, planted it in memory of his elder brother Kim Chung-ro, who had died in the Imjin War, the Japanese invasions of the 1590s.\n\nThe local paper puts it at more than 400 years. The heritage register gives a height of 22.8 metres and a trunk 10.1 metres round, and calls it one of the largest zelkovas known.\n\nThe village held a rite for it at the start of every year until the 1990s. In 2021 a villager of 84 told the paper that they can no longer do it, because there are too few men left.",
+      "how_to_recognise": "You can recognise it by its rounded, half-dome crown and a trunk 10.1 metres round. It stands alone in open ground beside the road, at the entrance to Danjeon village.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604780000",
+        "https://blog.naver.com/sinopark/224355145970",
+        "https://www.jsnews.co.kr/news/articleView.html?idxno=203745",
+        "https://www.openstreetmap.org/node/6657652216"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 478 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604780000"
+      },
+      "access": "Free; stands alone in open ground at the village entrance beside the road.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: blog visit posted 2026-07-23 describes it standing and very large. Register: one of the largest zelkovas known (10.1 m girth, 22.8 m). Jangseong county figures (quoted by blog) 28 m and 10.5 m, spread 31 by 33 m. Known as the General Tree. Tradition: planted by Kim Chung-nam in memory of his elder brother Kim Chung-ro who died in the Imjin War. Village rite kept into the 1990s; an 84 year old villager told the local paper in 2021 they can no longer hold it, too few men. A 2016 Yonhap headline reported a claim it was dying (not fetched); the 2026 visit reports it alive. OSM tree node 26 m from register point. Age from local paper (400+).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

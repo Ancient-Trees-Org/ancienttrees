@@ -17717,6 +17717,62 @@
     {
       "date": "2026-12-29",
       "kind": "verify",
+      "target": "mexico-oaxaca",
+      "tokens": 187766,
+      "trees": 11,
+      "note": "Oaxaca state register, 11 verified, 8 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-coasts",
+      "tokens": 186811,
+      "trees": 9,
+      "note": "Veracruz, Jalisco, Aguascalientes, Mexico City: 9 verified, 7 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-centre",
+      "tokens": 166804,
+      "trees": 4,
+      "note": "Cuernavaca, Nuevo Leon, Queretaro: 4 verified, 4 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-spread",
+      "tokens": 125611,
+      "trees": 5,
+      "note": "Michoacan, Baja California Sur, Chalma, Queretaro, Pachuca (last one by the session itself)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "write",
+      "target": "mexico",
+      "tokens": 174118,
+      "trees": 24,
+      "note": "24 stories, 16 new places, 2 patches, titles in eight languages."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "south-korea",
+      "tokens": 567194,
+      "trees": 31,
+      "note": "Three passes on 33 Natural Monuments; coordinates, age and girth came free from the Korea Heritage Service's open search service (www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaKdcd=16, no account), so only alive, access and pin were left. Two rejected."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "write",
+      "target": "south-korea",
+      "tokens": 278574,
+      "trees": 31,
+      "note": "Two passes: 31 stories, 23 place texts, titles in eight languages."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
       "target": "Iceland",
       "tokens": 230000,
       "trees": 13,

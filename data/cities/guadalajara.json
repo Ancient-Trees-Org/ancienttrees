@@ -1,0 +1,63 @@
+{
+  "city": "Guadalajara",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "A tree in Guadalajara grows on the tomb of a vampire, if you believe the legend. It is a big fig in the Panteón de Belén, a cemetery that is now a museum, and people call it El Árbol del Vampiro. The city made it part of its tree heritage in 2021, when it was said to be more than 110 years old. You can see it on a guided visit, by day or by night.",
+  "meta_description": "El Árbol del Vampiro in Guadalajara is a fig over 110 years old in the Panteón de Belén, said to grow from the stake of a vampire.",
+  "question_meta": "El Árbol del Vampiro, a fig in Guadalajara's Panteón de Belén, is given more than 110 years by the city.",
+  "question_answer": "The oldest tree on this page is El Árbol del Vampiro, a fig in the Panteón de Belén that was given more than 110 years when the city recognised it as heritage in 2021. We have found no date of planting for it.",
+  "question_context": "The legend is about the Conde de Baldor, a vampire, and the stake of green wood that was driven into him. It took root on his tomb and became this tree. The tree has cracked the slab, and if the stone breaks completely or the tree dies, he returns for his revenge. The true part is that visitors hacked at the trunk to see it bleed, and that is why there is a fence around it now. In 2023 a guide told the newspaper Milenio that it is the thickest and tallest tree in the cemetery. It is a fig of the kind that people here call camichín. The Panteón de Belén is at Calle Belén 684. It is a museum cemetery, so you pay to enter and you join a guided visit. There are visits during the day and at night. Check the hours with the museum before you go. When the city put the tree on its heritage list in June 2021, it was described as more than 110 years old, and no exact year of planting is given.",
+  "faq": [
+    {
+      "q": "What is the legend of the Árbol del Vampiro?",
+      "a": "That it grew from the stake of green wood driven into a vampire, the Conde de Baldor. If the slab breaks fully or the tree dies, he takes his revenge."
+    },
+    {
+      "q": "Can I visit the Panteón de Belén at night?",
+      "a": "Yes, there are guided visits by day and by night. Entry is paid, so check the hours with the museum."
+    },
+    {
+      "q": "Why is there a fence around the tree?",
+      "a": "Visitors hacked at the trunk to see it bleed."
+    }
+  ],
+  "hero_tree_id": "gdl_001",
+  "oldest_tree_id": "gdl_001",
+  "trees": [
+    {
+      "id": "gdl_001",
+      "name": "El Árbol del Vampiro",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "more than 110 years",
+      "age_min": 110,
+      "age_max": 160,
+      "location": {
+        "address": "Panteón de Belén, Calle Belén 684",
+        "latitude": 20.68761,
+        "longitude": -103.3449,
+        "neighbourhood": "El Retiro"
+      },
+      "location_site": {
+        "name": "Panteón de Belén",
+        "radius_m": 50
+      },
+      "story": "The legend says a vampire lies under this tree. A stake of green wood was driven into the Conde de Baldor, and it took root on his tomb. The tree has cracked the slab, and if the stone breaks fully or the tree dies, he comes back for his revenge. Visitors used to hack at the trunk to see it bleed, so now it has a fence. It is a fig, known here as a camichín. In 2021 the city made it part of its tree heritage, at more than 110 years old.",
+      "how_to_recognise": "You can recognise it by the fence around it. A guide calls it the tallest and thickest tree in the cemetery. It stands in the Panteón de Belén.",
+      "verified_sources": [
+        "https://traficozmg.com/2021/06/el-arbol-del-vampiro-se-une-al-patrimonio-forestal-de-guadalajara/",
+        "https://www.milenio.com/cultura/panteon-belen-arbol-viejo-detiene-vampiro",
+        "https://es.wikipedia.org/wiki/Pante%C3%B3n_de_Bel%C3%A9n"
+      ],
+      "access": "The Panteón de Belén is a museum cemetery with paid entry and guided visits by day and by night. Check the opening hours before you go.",
+      "location_precision": "approximate",
+      "verify_notes": "City recognised the camichín of the Panteón de Belén as patrimonial heritage in June 2021, more than 110 years old. Legend: a stake of green wood driven into the vampire Conde de Baldor took root on his tomb; the tree has cracked the slab, and his revenge comes if it breaks fully or the tree dies. Guide (Milenio, 2023): thickest and tallest tree in the cemetery, fenced after visitors hacked at it to see it bleed. No recent dated photo of the tree checked. Note: a 2021 list also names a zalate 'accompanying' it (17 m, 110 years), a different tree. Latin name is the usual one for camichín, not stated by these sources.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

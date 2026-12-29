@@ -1,0 +1,122 @@
+{
+  "city": "Cheongdo",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Cheongdo is a county in the south-east of South Korea with two old temple trees, and each is said to have grown from a piece of wood that a monk put in the ground. The ginkgo at Jeokcheonsa was a walking staff in the legend, and is thought to be about 800 years old. The weeping pine at Unmunsa was a withering branch. It stands in the front courtyard, 9.4 metres high, and the monastics give it diluted rice wine every spring and autumn.",
+  "meta_description": "Two temple trees in Cheongdo, South Korea: the ginkgo of Jeokcheonsa, about 800 years old, and the weeping pine of Unmunsa.",
+  "hero_tree_id": "chg_001",
+  "oldest_tree_id": "chg_002",
+  "question_meta": "The oldest mapped tree in Cheongdo, South Korea, is the ginkgo of Jeokcheonsa temple, estimated at about 800 years.",
+  "question_answer": "The oldest tree we have mapped in Cheongdo is the ginkgo of Jeokcheonsa temple, estimated at about 800 years. The weeping pine in the courtyard of Unmunsa is put at about 400 to 500 years.",
+  "question_context": "By tradition the monk Bojo, also known as Jinul, planted the Jeokcheonsa ginkgo when he rebuilt the temple in 1175. The tree is 25.5 metres high and 8.7 metres round, with one trunk that divides into three about three metres up. It is known for the blunt growths that hang between its branches, which are common on ginkgos in Japan and rare in Korea. In autumn it turns gold, though a visitor at the end of October 2025 found the leaves still greenish. You can drive up to the temple or walk up from the village. The pine at Unmunsa is a different kind of tree, wide and low, with branches that spread at about three metres and then hang down. It is said to have been large already when Japan invaded in 1592, and its age is estimated from that. Unmunsa also has a well-known ginkgo, but it stands in the monastics' practice area, which opens only a few days a year. The pine you can see whenever the temple is open. Both the Jeokcheonsa ginkgo and the pine are Natural Monuments.",
+  "faq": [
+    {
+      "q": "How old is the Jeokcheonsa ginkgo?",
+      "a": "About 800 years, according to the estimate in the national heritage register. By tradition it was planted in 1175."
+    },
+    {
+      "q": "Why do the monastics pour rice wine on the Unmunsa pine?",
+      "a": "It is how they care for the tree. Every spring and autumn they mix makgeolli with water and pour it around the roots."
+    },
+    {
+      "q": "Can I see the ginkgo at Unmunsa too?",
+      "a": "Only on a few days a year. It stands in the practice area of the temple. The weeping pine is in the front courtyard and open to visitors."
+    },
+    {
+      "q": "Do the temples charge admission?",
+      "a": "No. Jeokcheonsa is free, and Unmunsa has had no admission fee since 2023. Parking at Unmunsa costs about 2,000 won."
+    }
+  ],
+  "trees": [
+    {
+      "id": "chg_001",
+      "name": "The Unmunsa Weeping Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 400 to 500 years",
+      "age_min": 400,
+      "age_max": 500,
+      "age_basis": "source",
+      "girth_cm": 380,
+      "height_m": 9.4,
+      "location": {
+        "address": "1768-7 Sinwon-ri, Unmun-myeon, Cheongdo (front courtyard of Unmunsa)",
+        "latitude": 35.661379,
+        "longitude": 128.960676,
+        "neighbourhood": "Unmunsa temple"
+      },
+      "story": "Twice a year, in spring and autumn, the monastics of Unmunsa give this pine a drink. They mix makgeolli, a cloudy rice wine, with water and pour it around the roots. The tree is only 9.4 metres high. Its branches spread at about three metres and then hang down, a rare habit for a red pine. By tradition an old monk broke off a withering branch and planted it here. It is said to have been large already when Japan invaded in 1592, and from that its age is put at about 400 to 500 years.",
+      "how_to_recognise": "You can recognise it by its low, wide shape: the branches part about three metres up and hang towards the ground. It stands in the front courtyard of Unmunsa temple.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363701800000",
+        "https://ko.wikipedia.org/wiki/%EC%B2%AD%EB%8F%84_%EC%9A%B4%EB%AC%B8%EC%82%AC_%EC%B2%98%EC%A7%84%EC%86%8C%EB%82%98%EB%AC%B4",
+        "https://brunch.co.kr/@qrssa/5163"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 180 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363701800000"
+      },
+      "access": "Temple courtyard of Unmunsa, open to visitors; no admission fee since 2023, car parking about 2,000 won.",
+      "location_precision": "confirmed",
+      "verify_notes": "Low spreading pine whose branches part at about 3 m and hang down. Stands in the temple's front courtyard. Every spring and autumn the monastics pour makgeolli mixed with water around the roots (register). Legend: an old monk broke off a withering branch and planted it. It was already large during the 1592 war. Alive: a May 2026 travel post names it. The temple's well-known ginkgo, unlike the pine, stands in the practice area and opens only a few days a year.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%EC%B2%98%EC%A7%84%EC%86%8C%EB%82%98%EB%AC%B4.jpg",
+        "license": "CC0",
+        "attribution": "Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%EC%B2%98%EC%A7%84%EC%86%8C%EB%82%98%EB%AC%B4.jpg",
+        "status": "approved",
+        "width": 1905,
+        "height": 1429,
+        "taken_month": 7,
+        "people_shown": false
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "chg_002",
+      "name": "The Jeokcheonsa Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 800 years",
+      "age_min": 700,
+      "age_max": 900,
+      "age_basis": "source",
+      "girth_cm": 870,
+      "height_m": 25.5,
+      "location": {
+        "address": "28-293 Wolgok-angil, Cheongdo-eup, Cheongdo",
+        "latitude": 35.61255,
+        "longitude": 128.738212,
+        "neighbourhood": "Jeokcheonsa temple"
+      },
+      "story": "This ginkgo is said to have been a walking staff. By tradition the monk Bojo, also known as Jinul, rebuilt Jeokcheonsa in 1175 and planted the ginkgo stick he had been leaning on. The heritage service estimates the tree at about 800 years, which is not far from the legend. Look for the blunt lumps hanging between its branches. Old ginkgos in Japan often grow them, but in Korea they are rare.",
+      "how_to_recognise": "You can recognise it by its single trunk, 8.7 metres round, that divides into three great limbs about three metres up, with blunt growths hanging from the branches. It stands at Jeokcheonsa temple.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704020000",
+        "https://ko.wikipedia.org/wiki/%EC%B2%AD%EB%8F%84_%EC%A0%81%EC%B2%9C%EC%82%AC_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4",
+        "https://padyatri.blogspot.com/2025/10/20-years-later.html",
+        "https://kbmaeil.com/article/20261018500092",
+        "https://www.ktriptips.com/kor/tourspot/479693"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 402 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704020000"
+      },
+      "access": "Free, open at all times; drive up to the temple or walk up from the village.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "November, when the ginkgo turns gold"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "One trunk to 3 m then three limbs; many sprouts and hanging 'breasts' (chichi), common in Japan but rare in Korea. Legend: monk Bojo (Jinul) rebuilt the temple in 1175 and planted his ginkgo walking staff. A visitor at the end of October 2025 found the leaves still greenish. Pin: register and Korean Wikipedia about 68 m apart.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

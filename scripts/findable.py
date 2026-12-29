@@ -176,10 +176,8 @@ OWN_RESEARCH_PAUSED = True
 # Iceland: open and closed again on 2026-12-29, 13 trees.
 # 2026-12-29, Hidde: Taiwan, Israel and Iceland, and Poland (its press mails go
 # 1 to 5 February): "look for trees in these countries".
-# Mexico: opened 2026-12-29 ("do a mexico run"), before six press mails to
-# Mexican outlets on 1 and 3 February 2027. Out again when the run is finished.
-# 2026-12-29, Hidde: "Ja, doe de run" (Korea), 33 press mails go there from 1 February.
-RESEARCH_OPEN_COUNTRIES = {"Mexico", "Taiwan", "Israel", "Poland", "South Korea"}
+# Mexico was open on 2026-12-29 for one run ("do a mexico run"): 18 to 42 trees.
+RESEARCH_OPEN_COUNTRIES = {"Taiwan", "Israel", "Poland"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

@@ -1,0 +1,78 @@
+{
+  "city": "Ulsan",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Ulsan is a city on the south-east coast of South Korea, and its old ginkgo stands well inland, alone among the rice fields of Guryang-ri. It is thought to be about 550 years old. An official named Yi is said to have brought it from Seoul and planted it by his pond when he gave up his post. Typhoon Maemi took about a third of the crown in 2003, but every November the rest still turns gold. The tree is free to visit.",
+  "meta_description": "A ginkgo of about 550 years stands alone among the rice fields of Guryang-ri in Ulsan, South Korea. Gold in mid November, free to visit.",
+  "hero_tree_id": "uls_001",
+  "oldest_tree_id": "uls_001",
+  "question_meta": "The oldest mapped tree in Ulsan, South Korea, is the Guryang-ri ginkgo, estimated at about 550 years, alone among the rice fields.",
+  "question_answer": "The oldest tree we have mapped in Ulsan is the Guryang-ri ginkgo, estimated at about 550 years. It stands among the rice fields of Jungni village in Duseo-myeon, Ulju county, and is free to visit at any time.",
+  "question_context": "The story of this ginkgo begins with a man leaving office. About 500 years ago an official named Yi, called Yi Ji-dae in some accounts, is said to have retired from Seoul to this village. He brought the tree with him and planted it beside the pond at his house. Today it stands by itself in the fields. The national register gives it 22.5 metres high and 8.37 metres round, and it has been a Natural Monument since 1962. There is a second story about the rotten hollow at its foot, where women who had no son are said to have prayed for one. In September 2003 Typhoon Maemi damaged about a third of the crown. The ginkgo survived, and it still stands on its own in the open fields. The best time to come is the middle of November, when the leaves are yellow. A travel article found it in full colour on 15 November. Guryang-ri lies in Ulju, the county that forms the rural part of Ulsan. Parking is free, and there is no ticket.",
+  "faq": [
+    {
+      "q": "How old is the Guryang-ri ginkgo?",
+      "a": "About 550 years, according to the estimate in the national heritage register."
+    },
+    {
+      "q": "When does the ginkgo turn yellow?",
+      "a": "Around the middle of November. A travel article reported it yellow on 15 November."
+    },
+    {
+      "q": "What happened to its crown?",
+      "a": "Typhoon Maemi damaged about a third of it in 2003."
+    },
+    {
+      "q": "Does it cost anything to visit?",
+      "a": "No. The tree is free to see at all times, and so is the parking."
+    }
+  ],
+  "trees": [
+    {
+      "id": "uls_001",
+      "name": "The Guryang-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 550 years",
+      "age_min": 500,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 837,
+      "height_m": 22.5,
+      "location": {
+        "address": "860 Guryang-ri, Duseo-myeon, Ulju, Ulsan",
+        "latitude": 35.621721,
+        "longitude": 129.134914,
+        "neighbourhood": "Jungni village, Guryang-ri, Duseo-myeon"
+      },
+      "story": "Typhoon Maemi tore away about a third of this ginkgo's crown in 2003, and it still stands alone in the middle of the rice fields. The story goes that an official named Yi brought it from Seoul about 500 years ago, when he gave up his post, and planted it beside the pond at his house. Women who hoped for a son are said to have prayed at the rotten hollow at its foot. The register estimates its age at about 550 years.",
+      "how_to_recognise": "You can recognise it by its setting, a single ginkgo with a trunk 8.4 metres round and no other big tree beside it. It stands among the rice fields of Jungni village in Guryang-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362600640000",
+        "https://ko.wikipedia.org/wiki/%EC%9A%B8%EC%A3%BC_%EA%B5%AC%EB%9F%89%EB%A6%AC_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4",
+        "https://www.ardentnews.co.kr/news/articleView.html?idxno=21733",
+        "https://www.ktriptips.com/kor/tourspot/128193"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 64 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362600640000"
+      },
+      "access": "Free, open at all times, free parking.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "mid November, when the ginkgo turns gold above the fields"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Stands alone among paddy fields. Lost about a third of its crown to Typhoon Maemi in 2003. Legend: an official named Yi (Yi Ji-dae in some accounts), leaving office about 500 years ago, brought it from Seoul and planted it by his pond; women wanting a son prayed at the rotten hollow at its base. Alive: November 2026 travel article. Place: Ulju county in Ulsan city.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
