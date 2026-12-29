@@ -1,0 +1,61 @@
+{
+  "city": "Covaleda",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Covaleda lies in the pine country of northern Soria, below the Urbión peaks. In the forest above it a short path, the Sendero de los Abuelos del Bosque, goes from one great Scots pine to the next and ends at the Pino Rey. El Pino Rey is 5.5 metres round and about 17.5 metres tall. You can recognise it by the trunk, 5.5 metres round, the thickest on the path. It stands at the low point of the Sendero de los Abuelos del Bosque and signposts lead to it.",
+  "meta_description": "The tree to see in Covaleda is El Pino Rey, a Scots pine 5.5 metres round.",
+  "question_meta": "The tree to see in Covaleda is El Pino Rey, a Scots pine 5.5 metres round.",
+  "question_answer": "The tree to see in Covaleda is El Pino Rey, a Scots pine 5.5 metres round.",
+  "question_context": "The path is about two kilometres long and starts from a forest car park at 1,790 metres. El Pino Rey is 5.5 metres round and about 17.5 metres tall. We found no reliable age for it, only its size.\n\nYou can recognise it by the trunk, 5.5 metres round, the thickest on the path. It stands at the low point of the Sendero de los Abuelos del Bosque and signposts lead to it. The pin is on the tree itself.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree. A walk of about 2 km there and back from a forest car park at 1,790 m, marked with posts. Snow is possible in winter. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is El Pino Rey?",
+      "a": "The trunk is 5.5 metres round and the tree is about 17.5 metres tall."
+    },
+    {
+      "q": "Can you visit El Pino Rey?",
+      "a": "Free. A walk of about 2 km there and back from a forest car park at 1,790 m, marked with posts. Snow is possible in winter."
+    }
+  ],
+  "hero_tree_id": "cov_001",
+  "oldest_tree_id": "cov_001",
+  "trees": [
+    {
+      "id": "cov_001",
+      "name": "El Pino Rey",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 550,
+      "height_m": 17.5,
+      "location": {
+        "address": "Sendero de los Abuelos del Bosque, Covaleda, Soria",
+        "latitude": 41.970697,
+        "longitude": -2.827571,
+        "neighbourhood": "Pinares de Urbión"
+      },
+      "story": "The Pino Rey, the King Pine, is the last and largest on a path that goes from one old Scots pine to the next. It is five and a half metres round. Local legend has a gang of bandits stealing a statue of the Virgin, which was then found unharmed at the foot of the biggest pine.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.5 metres round, the thickest on the path. It stands at the low point of the Sendero de los Abuelos del Bosque and signposts lead to it.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.senditur.com/es/ruta/sendero-de-los-abuelos-del-bosque"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free. A walk of about 2 km there and back from a forest car park at 1,790 m, marked with posts. Snow is possible in winter.",
+      "location_precision": "confirmed",
+      "pin_source": "Published GPS of the walking guide (senditur, UTM 30T 514282 4646527), 8 m from the register coordinate.",
+      "verify_notes": "2026-12-29 register run, AS-SO-06. Alive: living crown in the current national orthophoto; no dated photograph found. The register calls it Pino del Rey.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

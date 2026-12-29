@@ -1,0 +1,62 @@
+{
+  "city": "Freixo de Espada à Cinta",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Freixo de Espada à Cinta means Ash with a Sword at its Belt. The town lies near the Douro on the Spanish border, and an old ash still stands between its church and its castle tower. The Ash of Duarte d'Armas is 3.9 metres round and about 12 metres tall. You can recognise it as the only big tree on the square between the church and the castle tower. The trunk is 3.9 metres round.",
+  "meta_description": "The tree to see in Freixo de Espada à Cinta is the Ash of Duarte d'Armas, a narrow-leaved ash 3.9 metres round.",
+  "question_meta": "The tree to see in Freixo de Espada à Cinta is the Ash of Duarte d'Armas, a narrow-leaved ash 3.9 metres round.",
+  "question_answer": "The tree to see in Freixo de Espada à Cinta is the Ash of Duarte d'Armas, a narrow-leaved ash 3.9 metres round.",
+  "question_context": "The seven-sided castle tower and the parish church are both within a minute's walk of the tree. The Ash of Duarte d'Armas is 3.9 metres round and about 12 metres tall. The register last measured the Ash of Duarte d'Armas in 2014, so it may have grown since. Its age is given as about 500 years.\n\nYou can recognise it as the only big tree on the square between the church and the castle tower. The trunk is 3.9 metres round. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, on the square beside the parish church. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Ash of Duarte d'Armas?",
+      "a": "The trunk is 3.9 metres round and the tree is about 12 metres tall."
+    },
+    {
+      "q": "Can you visit the Ash of Duarte d'Armas?",
+      "a": "Free, on the square beside the parish church."
+    }
+  ],
+  "hero_tree_id": "fec_001",
+  "oldest_tree_id": "fec_001",
+  "trees": [
+    {
+      "id": "fec_001",
+      "name": "The Ash of Duarte d'Armas",
+      "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+      "age_estimate": "about 500 years",
+      "age_min": 400,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 390,
+      "height_m": 12,
+      "location": {
+        "address": "Beside the Igreja Matriz, Freixo de Espada à Cinta, Bragança",
+        "latitude": 41.092418,
+        "longitude": -6.805048,
+        "neighbourhood": "Historic centre"
+      },
+      "story": "The town's name means Ash with a Sword at its Belt, and an old ash still stands beside the parish church. People call it the ash of Duarte d'Armas. The town hall asked for it to be protected, and in 2019 the forest institute agreed and gave it about 500 years.",
+      "how_to_recognise": "You can recognise it as the only big tree on the square between the church and the castle tower. The trunk is 3.9 metres round.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.dn.pt/lusa/interior/freixo-com-cerca-de-500-anos-classificado-como-arvore-de-interesse-publico-10451594.html"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, on the square beside the parish church.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, AIP04040752I. Alive: classified January 2019 as sound and healthy; full crown in the current orthophoto. Last measured 2014, 3.9 m, 12 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

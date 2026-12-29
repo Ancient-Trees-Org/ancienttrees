@@ -1,0 +1,70 @@
+{
+  "city": "Guilhafonso",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Guilhafonso is a hamlet north of Guarda, on the road to Pinhel. Its chestnut is one of the best known in Portugal, nearly nine metres round. The Chestnut of Guilhafonso is 8.7 metres round and about 19 metres tall. You can recognise it by the huge, mossy trunk, over 8.5 metres round, alone in a grass field. It stands close to the road from Guarda to Pinhel, inside a fence.",
+  "meta_description": "The tree to see in Guilhafonso is the Chestnut of Guilhafonso, a sweet chestnut 8.7 metres round.",
+  "question_meta": "The tree to see in Guilhafonso is the Chestnut of Guilhafonso, a sweet chestnut 8.7 metres round.",
+  "question_answer": "The tree to see in Guilhafonso is the Chestnut of Guilhafonso, a sweet chestnut 8.7 metres round.",
+  "question_context": "The city of Guarda fenced the tree to keep cars off its roots and has it checked regularly. The Chestnut of Guilhafonso is 8.7 metres round and about 19 metres tall. The register last measured the Chestnut of Guilhafonso in 2015, so it may have grown since. Its age is given as about 500 years.\n\nYou can recognise it by the huge, mossy trunk, over 8.5 metres round, alone in a grass field. It stands close to the road from Guarda to Pinhel, inside a fence. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, in a field close to the Guarda to Pinhel road. A fence keeps cars out.",
+  "faq": [
+    {
+      "q": "How big is the Chestnut of Guilhafonso?",
+      "a": "The trunk is 8.7 metres round and the tree is about 19 metres tall."
+    },
+    {
+      "q": "Can you visit the Chestnut of Guilhafonso?",
+      "a": "Free, in a field close to the Guarda to Pinhel road. A fence keeps cars out."
+    }
+  ],
+  "hero_tree_id": "guf_001",
+  "oldest_tree_id": "guf_001",
+  "trees": [
+    {
+      "id": "guf_001",
+      "name": "The Chestnut of Guilhafonso",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 500 years",
+      "age_min": 400,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 870,
+      "height_m": 19,
+      "location": {
+        "address": "Guilhafonso, Pêra do Moço, Guarda",
+        "latitude": 40.6284,
+        "longitude": -7.2003,
+        "neighbourhood": "Guilhafonso"
+      },
+      "story": "Cars were killing it. People drove up to this chestnut and parked on its roots, until the city of Guarda put a fence around it and cut out the dead wood. By 2020 it was recovering. It is over eight and a half metres round, and the city estimates 500 years.",
+      "how_to_recognise": "You can recognise it by the huge, mossy trunk, over 8.5 metres round, alone in a grass field. It stands close to the road from Guarda to Pinhel, inside a fence.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.plataformamedia.com/2020/11/08/castanheiro-gigante-em-portugal-e-candidato-a-arvore-do-ano-2021/",
+        "https://www.inaturalist.org/observations/207405261"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, in a field close to the Guarda to Pinhel road. A fence keeps cars out.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when the chestnut turns yellow"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate on the single large crown in aerial imagery, between two GPS fixes of 2024.",
+      "verify_notes": "2026-12-29 register run, KNJ1/187. Alive: photographed in spring 2024-04-15 and again 2024-09-28 (iNaturalist). City 2020: 8.5 m, 18.5 m, 500 years; register 8.7 m, 19 m, 528 years in 2015.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

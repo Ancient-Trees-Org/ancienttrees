@@ -203,6 +203,8 @@ OWN_RESEARCH_PAUSED = True
 # same day: "ik denk dat we wel een hoop kunnen gaan toevoegen", up to about 100
 # good trees a country). Each closes when its session is done; France when its
 # three are.
+# New Zealand (Christchurch, Lyttelton, Akaroa) and Hong Kong: 27 trees picked from
+# their registers on 2026-12-29, on Hidde's yes to the list; not opened further.
 # South Korea done and closed the same day: 28 trees, 67 to 95.
 RESEARCH_OPEN_COUNTRIES = {
     "Poland", 

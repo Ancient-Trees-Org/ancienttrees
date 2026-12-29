@@ -1,0 +1,176 @@
+{
+  "country": "Spain",
+  "note": "Castile and León register (138 trees), read whole on 2026-12-29. 16 published (data/research/iberia-registers-dec29-trees.json). Below: what was looked at and left.",
+  "leads": [
+    {
+      "name": "Castaño gordo de Cervantes",
+      "species": "Castanea sativa",
+      "place": "Robleda-Cervantes",
+      "register_id": "AS-ZA-09",
+      "lat": 42.093498,
+      "lng": -6.586736,
+      "status": "lead",
+      "why": "9.15 m in 1998, owned in common, on the path to Paramio. Only the 1998 visit and an undated walking page as life signs; crown not told apart from the air."
+    },
+    {
+      "name": "The Sequoia of Las Eras, Valladolid",
+      "species": "Sequoiadendron giganteum",
+      "place": "Valladolid",
+      "register_id": "AS-VA-19",
+      "lat": 41.660844,
+      "lng": -4.739778,
+      "status": "lead",
+      "why": "7.1 m, 36 m. Alive: photographed 2023-11-25 at 41.66101,-4.74007 (iNaturalist 192747981). Held on access: beside the spillway of the canal basin, no source says people can walk up."
+    },
+    {
+      "name": "Tejo de Fresneda",
+      "species": "Taxus baccata",
+      "place": "Fresneda de la Sierra Tirón",
+      "register_id": "AS-BU-25",
+      "lat": 42.253094,
+      "lng": -3.140752,
+      "status": "lead",
+      "why": "7.1 m, photographed 2024-09-28 (iNaturalist 250814890). No marked path found."
+    },
+    {
+      "name": "Holm oak at Otero cemetery",
+      "species": "Quercus ilex",
+      "place": "Toral de los Vados",
+      "register_id": "AS-LE-18",
+      "lat": 42.56241,
+      "lng": -6.783852,
+      "status": "lead",
+      "why": "5.8 m, beside a cemetery road. No life sign beyond the aerial photograph."
+    },
+    {
+      "name": "Castaño del Pico",
+      "species": "Castanea sativa",
+      "place": "Palacios de Sil",
+      "register_id": "AS-LE-09",
+      "lat": 42.842013,
+      "lng": -6.50151,
+      "status": "lead",
+      "why": "9.4 m, no source found on life or access."
+    },
+    {
+      "name": "Castaño de la Toribia",
+      "species": "Castanea sativa",
+      "place": "Escurial de la Sierra",
+      "register_id": "AS-SA-22",
+      "lat": 40.591069,
+      "lng": -5.978423,
+      "status": "lead",
+      "why": "6.6 m, searched, nothing found."
+    },
+    {
+      "name": "Roble de La Pradera",
+      "species": "Quercus robur",
+      "place": "Monforte",
+      "register_id": "AS-SA-11",
+      "lat": 40.475993,
+      "lng": -6.055077,
+      "status": "lead",
+      "why": "4.7 m in a recreation area, searched, nothing found."
+    },
+    {
+      "name": "Cedro de La Florida",
+      "species": "Cedrus libani",
+      "place": "Ciudad Rodrigo",
+      "register_id": "AS-SA-12",
+      "lat": 40.601008,
+      "lng": -6.531103,
+      "status": "lead",
+      "why": "Alive in a town park, but 3.5 m is ordinary for a cedar."
+    },
+    {
+      "name": "Yews of Tosande",
+      "species": "Taxus baccata",
+      "place": "Dehesa de Montejo",
+      "register_id": "AS-PA-07",
+      "lat": 42.838046,
+      "lng": -4.551632,
+      "status": "lead",
+      "why": "A yew wood, no single tree told apart."
+    },
+    {
+      "name": "Chopo de Pedrajas",
+      "species": "Populus nigra",
+      "place": "Soria",
+      "register_id": "AS-SO-19",
+      "lat": 41.759573,
+      "lng": -2.499239,
+      "status": "lead",
+      "why": "8.8 m on a private finca, searched, nothing found."
+    },
+    {
+      "name": "The Ash of Velilla de San Esteban",
+      "species": "Fraxinus angustifolia",
+      "place": "Velilla de San Esteban, Soria",
+      "lat": 41.585417,
+      "lng": -3.310611,
+      "status": "lead",
+      "why": "Not in the regional register. 7.75 m round, 8.5 m tall, beside a farm track, in the Ribera del Duero catalogue of March 2025 with GPS: a good next one."
+    },
+    {
+      "name": "The Black Poplar of Alcozar",
+      "species": "Populus nigra",
+      "place": "Alcozar, Soria",
+      "lat": 41.583167,
+      "lng": -3.329667,
+      "status": "lead",
+      "why": "Not in the regional register. 6.9 m round, same catalogue, with GPS."
+    }
+  ],
+  "blocked": [
+    {
+      "name": "Pino Macareno",
+      "species": "Pinus pinea",
+      "place": "Peñafiel",
+      "register_id": "AS-VA-06",
+      "lat": 41.601263,
+      "lng": -4.122092,
+      "status": "blocked",
+      "reason": "Dead: fell in a storm in December 2019 (Ribera del Duero tree catalogue, March 2025)."
+    },
+    {
+      "name": "Tejo Gordo del Barraco",
+      "species": "Taxus baccata",
+      "place": "El Barraco",
+      "register_id": "AS-AV-12",
+      "lat": 40.357256,
+      "lng": -4.555802,
+      "status": "blocked",
+      "reason": "The provincial tree book marks it as not open to visitors."
+    },
+    {
+      "name": "Sabina de Calatañazor",
+      "species": "Juniperus thurifera",
+      "place": "Calatañazor",
+      "register_id": "AS-SO-22",
+      "lat": 41.71351,
+      "lng": -2.845814,
+      "status": "blocked",
+      "reason": "The register point is in an open field, no tree there in aerial imagery."
+    },
+    {
+      "name": "Abeto de Boñar",
+      "species": "Abies nordmanniana",
+      "place": "Boñar",
+      "register_id": "AS-LE-12",
+      "lat": 42.8648,
+      "lng": -5.32369,
+      "status": "blocked",
+      "reason": "Private house."
+    },
+    {
+      "name": "Cedar at Béjar",
+      "species": "Cedrus atlantica",
+      "place": "Béjar",
+      "register_id": "AS-SA-18",
+      "lat": 40.379557,
+      "lng": -5.793751,
+      "status": "blocked",
+      "reason": "Private estate."
+    }
+  ]
+}
