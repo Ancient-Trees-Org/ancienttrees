@@ -26679,6 +26679,55 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "bredevoort/bdv_001"
+  },
+  {
+   "sighting_id": "b6abde74-c2b1-43a5-be88-04235ca3ba3a",
+   "user_id": "p_cad28a9a8b45022635f49d3c",
+   "mine": false,
+   "name": "Oak in Hässelby",
+   "unsure_among": null,
+   "species": "Oak",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 59.3637218718229,
+   "longitude": 17.8502683431184,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_cad28a9a8b45022635f49d3c/B6ABDE74-C2B1-43A5-BE88-04235CA3BA3A.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b6abde74-c2b1-43a5-be88-04235ca3ba3a-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (sweden-stockholm-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 59.363663,
+      "lng": 17.850259,
+      "source": "sweden-stockholm-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, Lansstyrelsen Stockholm inventory",
+      "name": "",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 546,
+      "height_m": null,
+      "distance_m": 6.6
+     }
+    ]
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the lower trunk of a big bare oak beside a gravel path, deeply furrowed and mossy, splitting about two metres up into three great stems, a bin at the left, open park lawn, pitches and a tower block behind, blue sky, daylight, colour. No people at card size. Register oak LstAB.60009412 (546 cm) 7 m off. Live as stockholm/sto_020 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "stockholm/sto_020"
   }
  ]
 }

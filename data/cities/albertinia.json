@@ -1,0 +1,73 @@
+{
+  "city": "Albertinia",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "In a garden in Albertinia stands the Whispering Tree, a wild fig 14.6 metres round and only 17 metres tall. The town calls it the Fluisterboom. Its crown is 36.4 metres across, and its age is put at about 200 years. It has been a national champion tree since 2017. The guest house it belongs to lets anyone come and see it, free, and lights it after dark.",
+  "meta_description": "The Whispering Tree of Albertinia, a wild fig 14.6 metres round that anyone may visit.",
+  "question_meta": "Albertinia's tree to see is the Whispering Tree, a wild fig 14.6 metres round and about 200 years old.",
+  "question_answer": "The tree to see in Albertinia is the Whispering Tree, a wild fig 14.6 metres round in the garden of the Voëlroepersfontein guest house.",
+  "question_context": "The tree is a common wild fig, a species that sends roots down from its branches. On this one they have grown together into a mass that a tape measures at 14.6 metres. The main trunk alone is 4.67 metres through. The local paper, the Suid-Kaap Forum, counted it among the ten thickest trunks in the country in 2018 and reported more than a hundred visitors over one summer holiday.\n\nIt stands in the garden of the Voëlroepersfontein guest house, a property of 1.6 hectares at 4 George Street that is also a writers' retreat. The owners encourage people to watch birds around the tree. They ask visitors to keep quiet, because guests are staying in the house.\n\nSouth Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. The fig joined the list in August 2017. In 2024 the region named it one of Hessequa's seven natural marvels. No planting date is known, and the figure of 200 years is an estimate.",
+  "faq": [
+    {
+      "q": "Can I visit the Whispering Tree?",
+      "a": "Yes. It is free to see at any time, in the garden of the Voëlroepersfontein guest house. Keep quiet for the guests."
+    },
+    {
+      "q": "How big is it?",
+      "a": "14.6 metres round and 17 metres tall, with a crown 36.4 metres across."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 200 years, by estimate. No planting date is known."
+    }
+  ],
+  "hero_tree_id": "abz_001",
+  "oldest_tree_id": "abz_001",
+  "trees": [
+    {
+      "id": "abz_001",
+      "name": "The Whispering Tree",
+      "species": "Common Wild Fig (Ficus burkei)",
+      "age_estimate": "about 200 years",
+      "age_min": 150,
+      "age_max": 250,
+      "age_basis": "source",
+      "girth_cm": 1460,
+      "height_m": 17,
+      "location": {
+        "address": "Voëlroepersfontein Guest House, 4 George Street, Albertinia",
+        "latitude": -34.206014,
+        "longitude": 21.58241,
+        "neighbourhood": "Albertinia"
+      },
+      "story": "This wild fig is 14.6 metres round and only 17 metres tall, with a crown more than twice as wide as it is high. The town of Albertinia knows it as the Fluisterboom, the Whispering Tree. It was declared a national champion tree in 2017 and its age is put at about 200 years. It grows in the garden of a guest house that lets anyone in to see it.",
+      "how_to_recognise": "You can recognise it by the mass of roots grown together into one trunk, 14.6 metres round. It stands in the garden of the Voëlroepersfontein guest house.",
+      "verified_sources": [
+        "https://gobirding.birdlife.org.za/albertinia-and-surrounding-area/",
+        "https://www.suidkaapforum.com/News/Article/General/fluisterboom-lok-baie-besoekers-20180131",
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/50172634"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 86, The Whisper Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free. The tree is in the garden of a guest house that welcomes visitors to the tree at any time; keep quiet for the guests.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79667601/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Shaun Swanepoel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/50172634",
+        "status": "approved",
+        "width": 2048,
+        "height": 1536,
+        "taken_month": 6,
+        "taken_month_basis": "the observation's date, 2020-06-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2020-06-19 (iNaturalist 50172634, 5 m accuracy); OpenStreetMap's node is 3 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 86 lists it as Ficus thonningii, an older name for the wild fig here. Crown 36.4 m. Alive in Getaway's 2024 article.",
+      "curation_status": "flagged"
+    }
+  ]
+}

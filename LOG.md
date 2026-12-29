@@ -10,6 +10,63 @@
 - **Left out**: the thickest tree in Switzerland (14.48 metres, in Lucerne), because nobody says where it stands; a poplar of 8.25 metres and four sequoias in Lucerne, between private gardens; several oaks in Bern whose exact trunk we cannot point out; the big sequoia on Lugano's lakefront, no exact spot. All are in data/leads. Bern stopped at 5, not 8, and Winterthur was not started.
 - Switzerland is closed again for own research. About 560k tokens, over the 300k asked for.
 
+## 2026-12-29 session: South Africa, 24 new trees in the app
+
+- **New in the app**: 3 to 27 trees. Cape Town from 1 to 8, Stellenbosch, Somerset West, Pretoria and Knysna 2 each, and one each in Durban, Johannesburg, Houwhoek, Albertinia, Mossel Bay, Hoekwil, Hogsback, Kruger and Leydsdorp. Titles in eight languages. App first, no web page.
+- **The three best**: the Wonderboom in Pretoria (one fig with 13 trunks, about 1,000 years), the Treaty Tree in Cape Town (the milkwood where the Dutch gave up the Cape in 1806), the blue gum of the Houw Hoek Hotel (planted on 28 August 1850 for a birth).
+- **Walk**: four trees in Arderne Gardens, two in the Company's Garden.
+- **Two wrong pins put right**: the Sagole Baobab moved 1.3 km and the Big Tree of Tsitsikamma about 400 metres, both onto several GPS fixes that agree.
+- **The reader's tip** (Wedding Tree, tip 937) was already live since 20 November as cpt_001; its stale lead is gone.
+- **Photographs**: 19 of 24, from iNaturalist and one from Wikimedia, all looked at. None for the pear, the Treaty Tree, the Kweekskoolboom, Van der Stel's Oak and the Johannesburg poplar.
+- **Not certain**: the pin of the rubber fig is approximate, and which of Durban's two banyans is the listed one rests on two of three observers. Van der Stel's Oak was last seen in 2021. The Leydsdorp fee and caretaker come from older visitor reports. The Japanese and Korean titles were not read by native speakers.
+- **Johannesburg and Pretoria stayed under four each**: the other listed trees stand in a residential complex, a school or behind the university's gates, or have no recent sign of life. The great Buffelsdrift baobab has photographs and an exact pin but stands on a farm that nobody says receives visitors. Seventeen leads and five blocked in data/leads/_famous-south-africa.json.
+- South Africa is closed again in findable.py. No press work, no mails. About 340k tokens, an estimate.
+
+## 2026-12-29 session: four Swedish cities, 14 new trees in the app
+
+- **New in the app**: Malmö from 1 to 7, Uppsala is new with 4, Gothenburg from 5 to 7, Lund is new with 2. Titles are in eight languages. App first, so no web page.
+- **The three best**: the plane in Raoul Wallenbergs park in Malmö (about 6.25 m round, called Sweden's largest in a 2003 book), the laurels of Linnaeus in Uppsala (about 250 years in tubs, their leaves still go to the honorary doctors), Vretatallen near Uppsala (a pine people hammered nails into against toothache).
+- **Photographs**: 1 of 14, the great spruce of Uppsala (CC0, looked at). The other current pictures we found do not allow commercial use, and Wikimedia refused many of our searches today, so a photo pass can still find more.
+- **Short of the aim**: Gothenburg 7 and not 10, Lund 2 and not 4. Gothenburg's county list dates from 2011 and gives no sign that a tree still stands; around Lund the protected trees have no size or recent sighting.
+- **Repaired**: Gothenburg's page said the Torslanda lime was for eighty years the city's only protected tree. The national register has another one at Kviberg since 1991, so that is gone.
+- **Not certain**: the savings bank oak rests on Wikipedia ("is said to") and the map, with no recent sighting. Size of the Uppsala spruce comes from walkers. Pins in Lund's garden, of the laurels and of the savings bank oak are approximate. Malmö's girths are worked out from the city's trunk diameters.
+- **Left out on purpose**: the hollow oak of Nåntuna lund, over 7 m round, because the county says visitors' feet can harm it. Twelve leads with their reason in data/leads/_famous-sweden.json.
+- **Two sources for later** (OPEN_DATA_SURVEY.md): the national list of protected trees can be downloaded after all, and Malmö publishes every tree it manages, both free to use.
+- Sweden is closed again in findable.py. No press work, no mails. About 270k tokens by estimate, under the 300k.
+
+## 2026-12-29 session: Auckland and Wellington, 14 new trees in the app
+
+- **New in the app**: Auckland from 7 to 14 trees, Wellington from 1 to 8. All seven new Auckland trees stand in the centre, from Myers Park through Albert Park and the university to the Domain, so they make one walk. Six of the seven in Wellington stand between Parliament, the Botanic Garden and Plimmer Steps. App first, so no web page.
+- **The three best**: the ombu of Albert Park (cut down in the early 1970s, it grew back with ten trunks from a hollow base), the pōhutukawa of The Terrace (an office building was given a curved front to spare its branches), the Royal Pōhutukawa of Parliament (planted by the Prince of Wales in 1920, burned on one side in the occupation of 2022, recovered).
+- **Photographs**: 4 of the 14 have one (cork oak, bald cypress, Domain fig, Soundshell pōhutukawa). For the ombu and the Parliament pōhutukawa there were open pictures, but not certainly of this trunk.
+- **Not certain**: Plimmer's Oak is in poor health and its newest news is from 2023. The Selwyn Oak has no dated sign of life after 2010 beyond the cemetery's trail leaflet. The Waterloo Quadrant oak's age is the register's guess.
+- **Left out, in data/leads/_famous-new-zealand.json**: a 57 metre mountain ash in Central Park, Wellington (one source, from 2016), a sparse Sitka spruce, the Windsor and Boscobel oaks (no exact spot), the Glendowie fig and a small kauri of 1901. Dunedin and Hamilton were not reached.
+- New Zealand is closed again in findable.py. No press work, no mails. About 230k tokens by estimate.
+
+## 2026-12-29 session: Bergen, Trondheim and Stavanger, 17 new trees in the app
+
+- **New in the app**: Bergen from 1 to 8 trees, Trondheim (6) and Stavanger (4) are new places. Titles in eight languages. App first, so no web page. Bergen's own text is rewritten round the new trees.
+- **The three best**: Fosswinckel's limes in Bergen (from 1753, older than the institute built at their end), the cedar of Laksevåg in Bergen (said to be a present from English sailors), the Grilstad oak in Trondheim (4.40 metres round).
+- **No photographs at all.** No open one was found at any of the seventeen pins; the only two of Muséhagen's trees that turned up have an old licence we do not use. Wikimedia refused most of our searches that day, so a later hunt may still find some.
+- **Pins**: 13 confirmed on the environment agency's surveyed points. Approximate: the limes, the cedar in Nygårdsparken, the ginkgo of Muséhagen and the Jutul pine.
+- **Not certain**: most trees were last seen by a surveyor between 2010 and 2016. The Jutul pine rests on one source from 2009 and stands far from a road. Whether you may walk up to the Grilstad oak is not written anywhere. The Våland school oak is seen from the street. The Japanese and Korean titles were not read by native speakers.
+- **Left out**, with reasons in data/leads/_famous-norway.json: Bergen's thickest oak (5.25 metres, private garden), the protected limes of Rieber-Mohns vei (private), a big ash, the elms of Møllevegen and the hollow oaks on the island Fogn, which deserve a run of their own.
+- **New source for all of Norway**: the agency's descriptions of large old trees can be read per tree, open licence (OPEN_DATA_SURVEY.md). Norway is closed again in findable.py. No press work, no mails. About 210k tokens by estimate.
+
+## 2026-12-29 session: four thin Canadian cities, 18 new trees in the app
+
+- **New in the app**: Calgary from 1 to 6 trees, Edmonton from 1 to 5, Halifax from 1 to 5, and Winnipeg is new with 5. App first, no web page. Titles in eight languages.
+- **The three best**: Bessie Goodman's Cottonwood in Winnipeg (dug up on the riverbank by a nine-year-old in 1891), the weeping ash in the Halifax Public Gardens that the arborist refused to cut, and the Fish Creek Giant in Calgary (5.28 m round, the largest balsam poplar recorded in Alberta by the tree register).
+- **Walks**: three of the Winnipeg trees stand in Point Douglas, three of the Halifax trees stand near the beech in the Public Gardens.
+- **Photographs**: none of the 18 has one we may use. Vancouver got its first two, the Lees Trail Douglas-fir and the Lovers Walk redcedar. Quebec City got none.
+- **Not certain**: six trees rest on the city's own tree inventory alone (cgy_006, edt_004, edt_005, wnp_003, wnp_004, and wnp_005 for its size). The school cottonwood was last photographed in 2018, a crown stands there from the air. The Horsefield Oak has no settled species or age. The Horticultural Hall elms have an approximate pin.
+- Six leads and five dead or unusable trees in data/leads/_famous-canada.json. Canada is closed again in findable.py. No press work, no mails. About 330k tokens, an estimate.
+- Found on the way: the open tree inventories of Calgary (with a heritage flag), Edmonton, Winnipeg and Halifax give position and trunk size per tree. `vendor_photos.py` stops at the first photograph that is not live yet (a 404 on our own domain); it was run around that.
+## 2026-12-29 reader judge: a three-stemmed oak in Stockholm
+
+- **What changed in the product:** a reader's oak in Vinsta, Hässelby, is live as stockholm/sto_020, "The Three-Stemmed Oak of Vinsta", pin from the phone's own fix. The county's inventory of valuable trees has an oak of 546 cm 7 m from that spot (LstAB.60009412, healthy, 2010), so the girth is on the page. Both photographs are up; the reader's whole-tree view leads, their trunk view is in the gallery. Titles in eight languages. The congratulation mail goes by itself after the deploy.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no new notes, and `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-29 session: photographs for the Polish trees, 36 new ones
 
 - **What changed in the product:** 35 Polish trees got their first photograph, and the held one of the oak of Palac Szustra was settled and is up. Warsaw 13 to 21 of 38, Krakow 12 to 20 of 41, Poznan 0 to 3 of 10, Wroclaw 2 to 5 of 12, Gdansk still 6 of 11. Outside the cities 14, among them Lech and Rus at Rogalin, the Bolko oak at Hniszow, the lime of Czarny Potok, the Maryna poplar, the Stubborn Mazur and the Zarzecze plane.
@@ -20,6 +77,7 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
+
 
 ## 2026-12-29 session: no address in what the workflows print
 

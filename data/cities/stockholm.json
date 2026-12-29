@@ -742,6 +742,81 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "sto_020",
+      "name": "The Three-Stemmed Oak of Vinsta",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 546,
+      "location": {
+        "address": "Open parkland beside the footpath between Hässelängens bollplan and Grimsta BP, Vinsta, Hässelby-Vällingby, Stockholm",
+        "latitude": 59.3637218718229,
+        "longitude": 17.8502683431184,
+        "neighbourhood": "Vinsta, Hässelby-Vällingby"
+      },
+      "story": "This pedunculate oak is five and a half metres round, and it stands alone on the open grass beside the sports grounds of Grimsta, in Vinsta on Stockholm's western edge.\n\nThe county's inventory of valuable trees measured its trunk at 546 centimetres in November 2010 and recorded it as healthy, free-standing and without a hollow. A couple of metres up, the trunk splits into three great stems that carry the whole crown.",
+      "how_to_recognise": "A lone oak on the edge of the gravel footpath across the park, its thick mossy trunk splitting a couple of metres up into three great stems, a litter bin beside it and football pitches behind.",
+      "access": "Free. On open public parkland beside a footpath, at all hours.",
+      "verified_sources": [
+        "Länsstyrelsen Stockholm, skyddsvärda träd (LstAB), data/registers/sweden-stockholm-skyddsvarda-trad.json (LstAB.60009412, Ek, 546 cm, healthy, free-standing, no hollow, inventoried 2010-11-29; 7 m from the reader's fix)"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Stockholm, skyddsvärda träd",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3"
+      },
+      "found_by_reader": {
+        "sighting_id": "b6abde74-c2b1-43a5-be88-04235ca3ba3a",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "b6abde74-c2b1-43a5-be88-04235ca3ba3a",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (b6abde74-c2b1-43a5-be88-04235ca3ba3a, 2026-12-29), the phone's own fix. Photograph viewed: the lower trunk of a big bare oak beside a gravel path, deeply furrowed and mossy, splitting about two metres up into three great stems, a bin at the left, open park lawn, pitches and a tower block behind, blue sky, daylight, colour. No people at card size. A second photograph of the same send shows the whole tree from the path. The county register row LstAB.60009412 (Ek, 546 cm, inventoried 2010-11-29) stands 7 m from the fix; the next register oak (408 cm) is 99 m off, so this is that row. Published under the closed list for a reader's tree. The reader's own figures: name 'Oak in Hässelby' (app default), species 'Oak', no age, no girth, no note.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sto_020-the-three-stemmed-oak-of-vinsta-b6abde74-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_cad28a9a8b45022635f49d3c",
+        "sighting_id": "b6abde74-c2b1-43a5-be88-04235ca3ba3a-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-29",
+          "why": "the reader's whole view of the oak, trunk and crown, leads over their own lower-trunk view; same send"
+        },
+        "season_seen": "bare"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sto_020-three-stemmed-oak-of-vinsta.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_cad28a9a8b45022635f49d3c",
+          "sighting_id": "b6abde74-c2b1-43a5-be88-04235ca3ba3a",
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "season_seen": "bare",
+          "people_shown": false,
+          "sign_subject": false,
+          "tree_small": false,
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-29, through the app); viewed and approved on 2026-12-29: the lower trunk of a big bare oak beside a gravel path, deeply furrowed and mossy, splitting about two metres up into three great stems, a bin at the left, open park lawn, pitches and a tower block behind, blue sky, daylight, colour. No people at card size. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+        }
+      ]
     }
   ]
 }

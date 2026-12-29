@@ -303,6 +303,114 @@
         "https://commons.wikimedia.org/wiki/File:R%C3%A4dda_eken_2011-11-26a.jpg"
       ],
       "status": "lead"
+    },
+    {
+      "name": "Nåntuna lund's hollow oak, Uppsala",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "held",
+      "found": "2026-12-29",
+      "hold_reason": "Over 7 m round, in a public reserve. The county's page asks visitors to spare it: so many people come that feet on the roots can harm it. Left out under the rule on trees visitors harm."
+    },
+    {
+      "name": "Oak in Bälinge, Uppsala (naturminne 2011088)",
+      "lat": 59.951865,
+      "lng": 17.547295,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "About 6.5 m round, monument since 2002. Stands on a private residential plot; nobody has shown it can be seen from the street."
+    },
+    {
+      "name": "Gränseken in Vårdsätra, Uppsala (naturminne 2011064)",
+      "lat": 59.787263,
+      "lng": 17.628962,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "Protected 1936, low vitality in the 2013 county survey, beside a house. Needs a sign of life and a public view."
+    },
+    {
+      "name": "Oak in Vårdsätra 17:5, Uppsala (naturminne 2011084)",
+      "lat": 59.793686,
+      "lng": 17.622426,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "Protected 1990, healthy in 2013, but in a private garden whose owner asked to have the protection lifted."
+    },
+    {
+      "name": "Kviberg naturminne, Gothenburg (2040209)",
+      "lat": 57.73121,
+      "lng": 12.025168,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "National register, monument since 1991. The register gives no species; the decision was not found."
+    },
+    {
+      "name": "Beech at Gryteskog, Lund (naturminne 2012408)",
+      "lat": 55.687649,
+      "lng": 13.394416,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "Monument since 1946, about 200 m from thl_001. May be the same beech; no sign of life or photograph."
+    },
+    {
+      "name": "Mårydsboken, Lund",
+      "lat": 55.693702,
+      "lng": 13.399158,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "Named on OpenStreetMap in Måryd reserve. No second source, size or photograph found."
+    },
+    {
+      "name": "Oak at Vallby, Lund (naturminne 2012420)",
+      "lat": 55.651626,
+      "lng": 13.284142,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "Monument since 1968. No size, sign of life or access found."
+    },
+    {
+      "name": "Slottsskogen oak LstO.2255, Gothenburg",
+      "lat": 57.687954,
+      "lng": 11.947769,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "4.51 m round in 2011 (county, CC0). No photograph and nothing to tell it from the other oaks. The city's own page speaks of one of 568 cm, still without a position."
+    },
+    {
+      "name": "Renströmsparken poplar LstO.199, Gothenburg",
+      "lat": 57.694768,
+      "lng": 11.983298,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "6.73 m round in 2011 with a hollow base. Poplars like this rarely last; needs a sign of life."
+    },
+    {
+      "name": "Beech at Gibraltargatan LstO.1209, Gothenburg",
+      "lat": 57.693947,
+      "lng": 11.975795,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "4.90 m round in 2011. Needs a sign of life and a check that the ground is open."
+    },
+    {
+      "name": "Pagoda tree 174091, Malmö",
+      "lat": 55.592169,
+      "lng": 12.997487,
+      "photos": [],
+      "status": "lead",
+      "found": "2026-12-29",
+      "note": "4.9 m round by the city's diameter, planted about 1880, specially protected, but in poor health (vitality 3) in 2023."
     }
   ],
   "blocked": [

@@ -1,0 +1,70 @@
+{
+  "city": "Durban",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "Durban's great tree is a banyan in the Botanic Gardens that has grown into a thicket of its own. Roots came down from its branches, reached the ground and turned into trunks, and the crown now rests on all of them. It is a national champion tree, 31 metres tall. The garden was opened in 1851 and is the oldest surviving botanic garden in Africa.",
+  "meta_description": "The champion banyan of Durban Botanic Gardens, a thicket of trunks under one crown in Africa's oldest botanic garden.",
+  "question_meta": "Durban's tree to see is the banyan of the Botanic Gardens, a national champion tree 31 metres tall.",
+  "question_answer": "The tree to see in Durban is the banyan of the Botanic Gardens, a national champion tree 31 metres tall.",
+  "question_context": "The Indian banyan starts small and spreads by dropping roots from its branches. Where a root reaches the soil it thickens into a new trunk, and the branch above it can grow further out. That is why this tree looks like a small wood with one roof. A name label hangs on it.\n\nThe champion tree register lists it as the Durban Banyan Tree and gives a height of 31 metres. It lists a second fig in the same garden, a rare Ficus annulata of 33 metres known as the Durban Big Tree.\n\nThe garden covers 15 hectares on the Berea and is the oldest public institution in the city. It is also the home of Wood's cycad, a plant found only once in the wild. The stems brought here in the early 1900s are still growing, and every one known in the world descends from that single male plant. A second banyan stands about 150 metres east of the first.",
+  "faq": [
+    {
+      "q": "Where is the banyan?",
+      "a": "In the Durban Botanic Gardens on the Berea, on the western side of the garden."
+    },
+    {
+      "q": "How tall is it?",
+      "a": "31 metres, by the national champion tree register."
+    },
+    {
+      "q": "Is it one tree?",
+      "a": "Yes. Its branches dropped roots that grew into trunks, so one tree looks like many."
+    }
+  ],
+  "hero_tree_id": "drb_001",
+  "oldest_tree_id": "drb_001",
+  "trees": [
+    {
+      "id": "drb_001",
+      "name": "The Banyan of Durban Botanic Gardens",
+      "species": "Indian Banyan (Ficus benghalensis)",
+      "age_estimate": "not documented",
+      "height_m": 31,
+      "location": {
+        "address": "Durban Botanic Gardens, Berea, Durban",
+        "latitude": -29.84538,
+        "longitude": 31.00606,
+        "neighbourhood": "Berea"
+      },
+      "story": "One banyan here has grown into a thicket of its own, on roots that came down from the branches and turned into trunks. It is a national champion tree, 31 metres tall. The garden around it was opened in 1851 and is the oldest surviving botanic garden in Africa.",
+      "how_to_recognise": "You can recognise it by the curtain of grey trunks under one crown. It stands on the western side of the garden; a second, similar banyan grows about 150 metres to the east.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://en.wikipedia.org/wiki/Durban_Botanic_Gardens",
+        "https://www.inaturalist.org/observations/191337838"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 92, The Durban Banyan Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "A public botanic garden. Check the opening hours before going.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335630939/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Shaun Swanepoel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/191337838",
+        "status": "approved",
+        "width": 2048,
+        "height": 1536,
+        "taken_month": 11,
+        "taken_month_basis": "the observation's date, 2023-11-11"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2023-11-11 (iNaturalist 191337838, 5 m accuracy); two other observers of the champion banyan stand within 30 m.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 92, 31 m. Two banyans stand in the garden and the photographer was not sure which is the listed one; two other observers point to this one.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}

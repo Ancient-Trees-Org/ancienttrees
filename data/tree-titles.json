@@ -164,6 +164,17 @@
 "ja": "イーグル・ビーチのフォフォティ",
 "ko": "이글 비치 포포티"
 },
+"abz_001": {
+"en": "The Whispering Tree",
+"nl": "De Fluisterboom",
+"de": "Der Flüsterbaum",
+"fr": "L'arbre qui murmure",
+"es": "El árbol que susurra",
+"it": "L'albero che sussurra",
+"pt": "A Árvore que Sussurra",
+"ja": "ささやきの木",
+"ko": "속삭이는 나무"
+},
 "ach_001": {
 "en": "The Skipinnish Oak",
 "nl": "De Skipinnish-eik",
@@ -691,6 +702,83 @@
 "pt": "O pōhutukawa de Parnell",
 "ja": "パーネルのポフツカワ",
 "ko": "파넬 포후투카와"
+},
+"akl_008": {
+"en": "The Ombu of Albert Park",
+"nl": "De ombu van Albert Park",
+"de": "Der Ombu im Albert Park",
+"fr": "L'ombu d'Albert Park",
+"es": "El ombú de Albert Park",
+"it": "L'ombù di Albert Park",
+"pt": "O umbu de Albert Park",
+"ja": "アルバート・パークのオンブー",
+"ko": "앨버트 파크의 옴부나무"
+},
+"akl_009": {
+"en": "The Cork Oak of Albert Park",
+"nl": "De kurkeik van Albert Park",
+"de": "Die Korkeiche im Albert Park",
+"fr": "Le chêne-liège d'Albert Park",
+"es": "El alcornoque de Albert Park",
+"it": "La quercia da sughero di Albert Park",
+"pt": "O sobreiro de Albert Park",
+"ja": "アルバート・パークのコルクガシ",
+"ko": "앨버트 파크의 코르크참나무"
+},
+"akl_010": {
+"en": "The Coral Tree of Old Government House",
+"nl": "De koraalboom van Old Government House",
+"de": "Der Korallenbaum am Old Government House",
+"fr": "L'érythrine d'Old Government House",
+"es": "El árbol del coral de Old Government House",
+"it": "L'albero del corallo di Old Government House",
+"pt": "A eritrina de Old Government House",
+"ja": "旧総督公邸のデイゴ",
+"ko": "옛 총독 관저의 에리트리나"
+},
+"akl_011": {
+"en": "The Duke's Norfolk Pine",
+"nl": "De norfolkden van de hertog",
+"de": "Die Norfolk-Tanne des Herzogs",
+"fr": "Le pin de Norfolk du duc",
+"es": "La araucaria de Norfolk del duque",
+"it": "Il pino di Norfolk del duca",
+"pt": "A araucária de Norfolk do duque",
+"ja": "公爵のシマナンヨウスギ",
+"ko": "공작의 노퍽아라우카리아"
+},
+"akl_012": {
+"en": "The Waterloo Quadrant Oak",
+"nl": "De eik van Waterloo Quadrant",
+"de": "Die Eiche am Waterloo Quadrant",
+"fr": "Le chêne de Waterloo Quadrant",
+"es": "El roble de Waterloo Quadrant",
+"it": "La quercia di Waterloo Quadrant",
+"pt": "O carvalho de Waterloo Quadrant",
+"ja": "ウォータールー・クアドラントのオーク",
+"ko": "워털루 쿼드런트의 참나무"
+},
+"akl_013": {
+"en": "The Bald Cypress of Myers Park",
+"nl": "De moerascipres van Myers Park",
+"de": "Die Sumpfzypresse im Myers Park",
+"fr": "Le cyprès chauve de Myers Park",
+"es": "El ciprés de los pantanos de Myers Park",
+"it": "Il cipresso calvo di Myers Park",
+"pt": "O cipreste-calvo de Myers Park",
+"ja": "マイヤーズ・パークのラクウショウ",
+"ko": "마이어스 파크의 낙우송"
+},
+"akl_014": {
+"en": "The Moreton Bay Fig of Auckland Domain",
+"nl": "De Moreton Bay-vijg van Auckland Domain",
+"de": "Die Großblättrige Feige in der Auckland Domain",
+"fr": "Le figuier de Moreton Bay d'Auckland Domain",
+"es": "El ficus de Auckland Domain",
+"it": "Il ficus di Auckland Domain",
+"pt": "A figueira de Auckland Domain",
+"ja": "オークランド・ドメインのモートンベイイチジク",
+"ko": "오클랜드 도메인의 모턴베이무화과나무"
 },
 "akq_001": {
 "en": "The Lady of the Sycamore",
@@ -5837,6 +5925,83 @@
 "pt": "O carvalho de Tveiterås",
 "ja": "トヴェイテロースのオーク",
 "ko": "트베이테로스 참나무"
+},
+"bgo_002": {
+"en": "Fosswinckel's Limes",
+"nl": "De linden van Fosswinckel",
+"de": "Die Linden von Fosswinckel",
+"fr": "Les tilleuls de Fosswinckel",
+"es": "Los tilos de Fosswinckel",
+"it": "I tigli di Fosswinckel",
+"pt": "As tílias de Fosswinckel",
+"ja": "フォスヴィンケルのシナノキ",
+"ko": "포스빙켈의 피나무"
+},
+"bgo_003": {
+"en": "The Sailors' Cedar of Laksevåg",
+"nl": "De zeemansceder van Laksevåg",
+"de": "Die Seemannszeder von Laksevåg",
+"fr": "Le cèdre des marins de Laksevåg",
+"es": "El cedro de los marineros de Laksevåg",
+"it": "Il cedro dei marinai di Laksevåg",
+"pt": "O cedro dos marinheiros de Laksevåg",
+"ja": "ラクセヴォーグの船乗りのスギ",
+"ko": "락세보그의 선원 삼나무"
+},
+"bgo_004": {
+"en": "The Japanese Cedar of Nygårdsparken",
+"nl": "De Japanse ceder van Nygårdsparken",
+"de": "Die Sicheltanne im Nygårdsparken",
+"fr": "Le cèdre du Japon de Nygårdsparken",
+"es": "El cedro japonés de Nygårdsparken",
+"it": "Il cedro giapponese di Nygårdsparken",
+"pt": "O cedro-japonês de Nygårdsparken",
+"ja": "ニゴール公園のスギ",
+"ko": "뉘고르 공원의 삼나무"
+},
+"bgo_005": {
+"en": "The Oak of Gamle Bergen",
+"nl": "De eik van Gamle Bergen",
+"de": "Die Eiche von Gamle Bergen",
+"fr": "Le chêne de Gamle Bergen",
+"es": "El roble de Gamle Bergen",
+"it": "La quercia di Gamle Bergen",
+"pt": "O carvalho de Gamle Bergen",
+"ja": "ガムレ・ベルゲンのオーク",
+"ko": "감레 베르겐의 참나무"
+},
+"bgo_006": {
+"en": "The Alrekstad Oak",
+"nl": "De eik van Alrekstad",
+"de": "Die Eiche von Alrekstad",
+"fr": "Le chêne d'Alrekstad",
+"es": "El roble de Alrekstad",
+"it": "La quercia di Alrekstad",
+"pt": "O carvalho de Alrekstad",
+"ja": "アルレクスタのオーク",
+"ko": "알렉스타의 참나무"
+},
+"bgo_007": {
+"en": "The Ginkgo of Muséhagen",
+"nl": "De ginkgo van Muséhagen",
+"de": "Der Ginkgo von Muséhagen",
+"fr": "Le ginkgo de Muséhagen",
+"es": "El ginkgo de Muséhagen",
+"it": "Il ginkgo di Muséhagen",
+"pt": "O ginkgo de Muséhagen",
+"ja": "ミュゼハーゲンのイチョウ",
+"ko": "뮈세하겐의 은행나무"
+},
+"bgo_008": {
+"en": "The Stend Oak",
+"nl": "De eik van Stend",
+"de": "Die Eiche von Stend",
+"fr": "Le chêne de Stend",
+"es": "El roble de Stend",
+"it": "La quercia di Stend",
+"pt": "O carvalho de Stend",
+"ja": "ステンのオーク",
+"ko": "스텐의 참나무"
 },
 "bgy_001": {
 "en": "The Old Beech of St Ives Estate",
@@ -11492,6 +11657,61 @@
 "ja": "リーダー・ロック・ガーデンのコロラドトウヒ",
 "ko": "리더 록 가든의 콜로라도가문비나무"
 },
+"cgy_002": {
+"en": "The Fish Creek Giant",
+"nl": "De reus van Fish Creek",
+"de": "Der Riese von Fish Creek",
+"fr": "Le géant de Fish Creek",
+"es": "El gigante de Fish Creek",
+"it": "Il gigante di Fish Creek",
+"pt": "O gigante de Fish Creek",
+"ja": "フィッシュ・クリークの巨木",
+"ko": "피시 크리크의 거목"
+},
+"cgy_003": {
+"en": "The Carburn Park Giant",
+"nl": "De reus van Carburn Park",
+"de": "Der Riese im Carburn Park",
+"fr": "Le géant de Carburn Park",
+"es": "El gigante de Carburn Park",
+"it": "Il gigante di Carburn Park",
+"pt": "O gigante de Carburn Park",
+"ja": "カーバーン・パークの巨木",
+"ko": "카번 파크의 거목"
+},
+"cgy_004": {
+"en": "The Crescent Heights Cottonwood",
+"nl": "De Amerikaanse populier van Crescent Heights",
+"de": "Die Kanadische Schwarzpappel von Crescent Heights",
+"fr": "Le peuplier deltoïde de Crescent Heights",
+"es": "El álamo de Virginia de Crescent Heights",
+"it": "Il pioppo americano di Crescent Heights",
+"pt": "O choupo-americano de Crescent Heights",
+"ja": "クレセント・ハイツのヒロハハコヤナギ",
+"ko": "크레센트 하이츠의 미루나무"
+},
+"cgy_005": {
+"en": "The Cliff Bungalow Cottonwood",
+"nl": "De Amerikaanse populier van Cliff Bungalow",
+"de": "Die Kanadische Schwarzpappel von Cliff Bungalow",
+"fr": "Le peuplier deltoïde de Cliff Bungalow",
+"es": "El álamo de Virginia de Cliff Bungalow",
+"it": "Il pioppo americano di Cliff Bungalow",
+"pt": "O choupo-americano de Cliff Bungalow",
+"ja": "クリフ・バンガローのヒロハハコヤナギ",
+"ko": "클리프 방갈로의 미루나무"
+},
+"cgy_006": {
+"en": "The 15 Avenue Poplar",
+"nl": "De populier van 15 Avenue",
+"de": "Die Pappel an der 15 Avenue",
+"fr": "Le peuplier de la 15 Avenue",
+"es": "El álamo de 15 Avenue",
+"it": "Il pioppo di 15 Avenue",
+"pt": "O choupo da 15 Avenue",
+"ja": "15番アベニューのポプラ",
+"ko": "15번 애비뉴의 포플러"
+},
 "cha_001": {
 "en": "El Ahuehuete de Chalma",
 "nl": "De ahuehuete van Chalma",
@@ -14132,6 +14352,83 @@
 "ja": "結婚の木",
 "ko": "결혼의 나무"
 },
+"cpt_002": {
+"en": "The Norfolk Island Pine of Arderne Gardens",
+"nl": "De Norfolkden van Arderne Gardens",
+"de": "Die Norfolktanne der Arderne Gardens",
+"fr": "Le pin de Norfolk d'Arderne Gardens",
+"es": "La araucaria de Norfolk de Arderne Gardens",
+"it": "L'araucaria di Norfolk di Arderne Gardens",
+"pt": "A araucária-de-norfolk de Arderne Gardens",
+"ja": "アーダーン庭園のシマナンヨウスギ",
+"ko": "아던 가든의 노퍽소나무"
+},
+"cpt_003": {
+"en": "The Aleppo Pine of Arderne Gardens",
+"nl": "De aleppoden van Arderne Gardens",
+"de": "Die Aleppo-Kiefer der Arderne Gardens",
+"fr": "Le pin d'Alep d'Arderne Gardens",
+"es": "El pino carrasco de Arderne Gardens",
+"it": "Il pino d'Aleppo di Arderne Gardens",
+"pt": "O pinheiro-de-alepo de Arderne Gardens",
+"ja": "アーダーン庭園のアレッポマツ",
+"ko": "아던 가든의 알레포소나무"
+},
+"cpt_004": {
+"en": "The Queensland Kauri of Arderne Gardens",
+"nl": "De Queensland-kauri van Arderne Gardens",
+"de": "Der Queensland-Kauri der Arderne Gardens",
+"fr": "Le kauri du Queensland d'Arderne Gardens",
+"es": "El kauri de Queensland de Arderne Gardens",
+"it": "Il kauri del Queensland di Arderne Gardens",
+"pt": "O kauri-de-queensland de Arderne Gardens",
+"ja": "アーダーン庭園のクイーンズランドカウリ",
+"ko": "아던 가든의 퀸즐랜드카우리"
+},
+"cpt_005": {
+"en": "The Saffron Pear of the Company's Garden",
+"nl": "De saffraanpeer van de Company's Garden",
+"de": "Der Safranbirnbaum im Company's Garden",
+"fr": "Le poirier safran du Company's Garden",
+"es": "El peral azafrán del Company's Garden",
+"it": "Il pero zafferano del Company's Garden",
+"pt": "A pereira-açafrão do Company's Garden",
+"ja": "カンパニーズ・ガーデンのサフランナシ",
+"ko": "컴퍼니스 가든의 사프란배나무"
+},
+"cpt_006": {
+"en": "The Rubber Fig of the Company's Garden",
+"nl": "De rubberboom van de Company's Garden",
+"de": "Der Gummibaum im Company's Garden",
+"fr": "Le caoutchouc du Company's Garden",
+"es": "El árbol del caucho del Company's Garden",
+"it": "Il ficus elastica del Company's Garden",
+"pt": "A falsa-seringueira do Company's Garden",
+"ja": "カンパニーズ・ガーデンのインドゴムノキ",
+"ko": "컴퍼니스 가든의 인도고무나무"
+},
+"cpt_007": {
+"en": "The Treaty Tree",
+"nl": "De Verdragsboom",
+"de": "Der Vertragsbaum",
+"fr": "L'arbre du Traité",
+"es": "El árbol del Tratado",
+"it": "L'albero del Trattato",
+"pt": "A Árvore do Tratado",
+"ja": "条約の木",
+"ko": "조약의 나무"
+},
+"cpt_008": {
+"en": "The Fernwood Figs",
+"nl": "De vijgenbomen van Fernwood",
+"de": "Die Feigenbäume von Fernwood",
+"fr": "Les figuiers de Fernwood",
+"es": "Las higueras de Fernwood",
+"it": "I fichi di Fernwood",
+"pt": "As figueiras de Fernwood",
+"ja": "ファーンウッドのイチジクの木",
+"ko": "펀우드의 무화과나무"
+},
 "cra_001": {
 "en": "The Craigends Yew",
 "nl": "De taxus van Craigends",
@@ -16211,6 +16508,17 @@
 "ja": "ハイス・ファン・ヘイン庭園の斑入りのカエデ",
 "ko": "하위스 판 헤인 정원 얼룩무늬 단풍나무"
 },
+"drb_001": {
+"en": "The Banyan of Durban Botanic Gardens",
+"nl": "De banyan van de botanische tuin van Durban",
+"de": "Der Banyanbaum im Botanischen Garten von Durban",
+"fr": "Le banian du jardin botanique de Durban",
+"es": "El baniano del Jardín Botánico de Durban",
+"it": "Il baniano dell'orto botanico di Durban",
+"pt": "A figueira-de-bengala do Jardim Botânico de Durban",
+"ja": "ダーバン植物園のベンガルボダイジュ",
+"ko": "더반 식물원의 벵골보리수"
+},
 "dre_001": {
 "en": "The Zerr-Eiche of Trinitatisplatz",
 "de": "Die Zerreiche am Trinitatisplatz",
@@ -17332,6 +17640,50 @@
 "pt": "A árvore Holowach",
 "ja": "ホロワッチの木",
 "ko": "홀로와치 나무"
+},
+"edt_002": {
+"en": "The Tuck Shop Tree",
+"nl": "De boom van de Tuck Shop",
+"de": "Der Baum des Tuck Shop",
+"fr": "L'arbre du Tuck Shop",
+"es": "El árbol del Tuck Shop",
+"it": "L'albero del Tuck Shop",
+"pt": "A árvore da Tuck Shop",
+"ja": "タック・ショップの木",
+"ko": "턱 숍의 나무"
+},
+"edt_003": {
+"en": "The Westmount Silver Maple",
+"nl": "De zilveresdoorn van Westmount",
+"de": "Der Silberahorn von Westmount",
+"fr": "L'érable argenté de Westmount",
+"es": "El arce plateado de Westmount",
+"it": "L'acero argentato di Westmount",
+"pt": "O bordo-prateado de Westmount",
+"ja": "ウェストマウントのギンカエデ",
+"ko": "웨스트마운트의 은단풍"
+},
+"edt_004": {
+"en": "The Downtown Cottonwood",
+"nl": "De Amerikaanse populier in het centrum",
+"de": "Die Kanadische Schwarzpappel in der Innenstadt",
+"fr": "Le peuplier deltoïde du centre-ville",
+"es": "El álamo de Virginia del centro",
+"it": "Il pioppo americano del centro",
+"pt": "O choupo-americano do centro",
+"ja": "ダウンタウンのヒロハハコヤナギ",
+"ko": "다운타운의 미루나무"
+},
+"edt_005": {
+"en": "The Victoria Park Poplar",
+"nl": "De populier van Victoria Park",
+"de": "Die Pappel im Victoria Park",
+"fr": "Le peuplier de Victoria Park",
+"es": "El álamo de Victoria Park",
+"it": "Il pioppo di Victoria Park",
+"pt": "O choupo de Victoria Park",
+"ja": "ビクトリア・パークのポプラ",
+"ko": "빅토리아 파크의 포플러"
 },
 "edw_001": {
 "en": "The Major Oak",
@@ -21920,6 +22272,28 @@
 "ja": "ラボラトリエ通りの境界のオーク",
 "ko": "라보라토리에 거리 경계의 참나무"
 },
+"got_006": {
+"en": "The Great Beech of Kungsparken",
+"nl": "De grote beuk van Kungsparken",
+"de": "Die große Buche im Kungsparken",
+"fr": "Le grand hêtre de Kungsparken",
+"es": "La gran haya de Kungsparken",
+"it": "Il grande faggio di Kungsparken",
+"pt": "A grande faia de Kungsparken",
+"ja": "クングス公園の大ブナ",
+"ko": "쿵스 공원의 큰 너도밤나무"
+},
+"got_007": {
+"en": "The Handkerchief Tree of Botaniska",
+"nl": "De zakdoekjesboom van Botaniska",
+"de": "Der Taschentuchbaum im Botaniska",
+"fr": "L'arbre aux mouchoirs de Botaniska",
+"es": "El árbol de los pañuelos de Botaniska",
+"it": "L'albero dei fazzoletti di Botaniska",
+"pt": "A árvore-dos-lenços de Botaniska",
+"ja": "ボターニスカのハンカチノキ",
+"ko": "보타니스카의 손수건나무"
+},
 "gpr_001": {
 "en": "The Old French Willows of Grand-Pré",
 "nl": "De oude Franse wilgen van Grand-Pré",
@@ -24208,6 +24582,50 @@
 "ja": "パブリック・ガーデンズのシダレブナ",
 "ko": "퍼블릭 가든스 처진너도밤나무"
 },
+"hfx_002": {
+"en": "The Weeping Ash the Arborist Spared",
+"nl": "De treures die de boomverzorger spaarde",
+"de": "Die Trauer-Esche, die der Baumpfleger verschonte",
+"fr": "Le frêne pleureur épargné par l'arboriste",
+"es": "El fresno llorón que el arborista salvó",
+"it": "Il frassino piangente risparmiato dall'arboricoltore",
+"pt": "O freixo-chorão que o arborista poupou",
+"ja": "樹木医が切らなかったシダレトネリコ",
+"ko": "수목 관리사가 살려 둔 처진물푸레나무"
+},
+"hfx_003": {
+"en": "The Horticultural Hall Elms",
+"nl": "De iepen van de Horticultural Hall",
+"de": "Die Ulmen an der Horticultural Hall",
+"fr": "Les ormes du Horticultural Hall",
+"es": "Los olmos del Horticultural Hall",
+"it": "Gli olmi della Horticultural Hall",
+"pt": "Os ulmeiros do Horticultural Hall",
+"ja": "ホーティカルチュラル・ホールのニレ",
+"ko": "호티컬처럴 홀의 느릅나무"
+},
+"hfx_004": {
+"en": "The Sackville Gate Tulip Tree",
+"nl": "De tulpenboom bij de poort aan Sackville Street",
+"de": "Der Tulpenbaum am Tor zur Sackville Street",
+"fr": "Le tulipier de la porte de Sackville Street",
+"es": "El tulipero de la puerta de Sackville Street",
+"it": "Il tulipifero del cancello di Sackville Street",
+"pt": "O tulipeiro do portão da Sackville Street",
+"ja": "サックビル・ストリート門のユリノキ",
+"ko": "색빌 스트리트 문의 튤립나무"
+},
+"hfx_005": {
+"en": "The Horsefield Oak",
+"nl": "De eik van de Horsefields",
+"de": "Die Eiche der Horsefields",
+"fr": "Le chêne des Horsefields",
+"es": "El roble de los Horsefields",
+"it": "La quercia degli Horsefields",
+"pt": "O carvalho dos Horsefields",
+"ja": "ホースフィールズのオーク",
+"ko": "호스필즈의 참나무"
+},
 "hga_001": {
 "en": "Minamihanazawa no Hananoki",
 "nl": "Minamihanazawa no Hananoki",
@@ -24240,6 +24658,17 @@
 "pt": "O Sennen Bodaiju de Hyakusai-ji",
 "ja": "百済寺の千年菩提樹",
 "ko": "햐쿠사이지 천년 보리수"
+},
+"hgb_001": {
+"en": "The Eastern Monarch",
+"nl": "De Eastern Monarch",
+"de": "Der Eastern Monarch",
+"fr": "L'Eastern Monarch",
+"es": "El Eastern Monarch",
+"it": "L'Eastern Monarch",
+"pt": "O Eastern Monarch",
+"ja": "イースタン・モナーク",
+"ko": "이스턴 모나크"
 },
 "hgh_001": {
 "en": "The Meoto-sugi of Fukujo-ji",
@@ -25175,6 +25604,17 @@
 "pt": "A figueira-da-montanha do Victoria Park",
 "ja": "ヴィクトリア公園のフィカス・アルティシマ",
 "ko": "빅토리아 공원 알티시마고무나무"
+},
+"hkw_001": {
+"en": "The Woodville Big Tree",
+"nl": "De Grote Boom van Woodville",
+"de": "Der Große Baum von Woodville",
+"fr": "Le grand arbre de Woodville",
+"es": "El gran árbol de Woodville",
+"it": "Il grande albero di Woodville",
+"pt": "A Grande Árvore de Woodville",
+"ja": "ウッドヴィルの大木",
+"ko": "우드빌의 거목"
 },
 "hkz_001": {
 "en": "The Weeping Beech of Heinkenszand",
@@ -26848,6 +27288,17 @@
 "ja": "ホーリング教会墓地のイチイ",
 "ko": "홀링 교회 묘지 주목"
 },
+"hwk_001": {
+"en": "The Blue Gum of the Houw Hoek Hotel",
+"nl": "De blauwe eucalyptus van het Houw Hoek Hotel",
+"de": "Der Blaue Eukalyptus am Houw Hoek Hotel",
+"fr": "Le gommier bleu du Houw Hoek Hotel",
+"es": "El eucalipto azul del Houw Hoek Hotel",
+"it": "L'eucalipto blu del Houw Hoek Hotel",
+"pt": "O eucalipto-azul do Houw Hoek Hotel",
+"ja": "ハウフック・ホテルのユーカリ",
+"ko": "하우훅 호텔의 유칼립투스"
+},
 "hwp_001": {
 "en": "Handsworth Park black poplar",
 "nl": "De zwarte populier van Handsworth Park",
@@ -27925,6 +28376,17 @@
 "pt": "O carvalho isolado de Jelašnica",
 "ja": "イェラシュニツァの一本立ちのオーク",
 "ko": "옐라슈니차의 홀로 선 참나무"
+},
+"jnb_001": {
+"en": "The Ruth Fischer Tree",
+"nl": "De Ruth Fischer-boom",
+"de": "Der Ruth-Fischer-Baum",
+"fr": "L'arbre de Ruth Fischer",
+"es": "El árbol de Ruth Fischer",
+"it": "L'albero di Ruth Fischer",
+"pt": "A Árvore de Ruth Fischer",
+"ja": "ルース・フィッシャーの木",
+"ko": "루스 피셔의 나무"
 },
 "jnc_001": {
 "en": "The Linden of Joncquoy",
@@ -29048,6 +29510,28 @@
 "ja": "ローイング・クラブ・ロードの空洞のボアブ",
 "ko": "로잉 클럽 로드의 속이 빈 보압나무"
 },
+"kny_001": {
+"en": "The King Edward VII Tree",
+"nl": "De King Edward VII-boom",
+"de": "Der König-Eduard-VII.-Baum",
+"fr": "L'arbre du roi Édouard VII",
+"es": "El árbol del rey Eduardo VII",
+"it": "L'albero di re Edoardo VII",
+"pt": "A Árvore do Rei Eduardo VII",
+"ja": "エドワード7世の木",
+"ko": "에드워드 7세의 나무"
+},
+"kny_002": {
+"en": "The Dalene Matthee Big Tree",
+"nl": "De Grote Boom van Dalene Matthee",
+"de": "Der Große Baum von Dalene Matthee",
+"fr": "Le grand arbre de Dalene Matthee",
+"es": "El gran árbol de Dalene Matthee",
+"it": "Il grande albero di Dalene Matthee",
+"pt": "A Grande Árvore de Dalene Matthee",
+"ja": "ダレーン・マティーの大木",
+"ko": "달레네 마티의 거목"
+},
 "koc_001": {
 "en": "The Rain Tree of Ponnurunni",
 "nl": "De regenboom van Ponnurunni",
@@ -29696,6 +30180,17 @@
 "pt": "Mariam Dearit",
 "ja": "マリアム・デアリト",
 "ko": "마리암 데아리트"
+},
+"krp_001": {
+"en": "The Southernmost Baobab",
+"nl": "De zuidelijkste baobab",
+"de": "Der südlichste Baobab",
+"fr": "Le baobab le plus au sud",
+"es": "El baobab más al sur",
+"it": "Il baobab più a sud",
+"pt": "O baobá mais a sul",
+"ja": "最南端のバオバブ",
+"ko": "최남단의 바오바브나무"
 },
 "krs_001": {
 "en": "The Kneeling Tree (Klęczące Drzewo)",
@@ -34009,6 +34504,28 @@
 "ja": "ヴィンキアーナのヒマラヤスギ",
 "ko": "빈키아나 개잎갈나무"
 },
+"lud_001": {
+"en": "The Great Ginkgo of Lund",
+"nl": "De grote ginkgo van Lund",
+"de": "Der große Ginkgo von Lund",
+"fr": "Le grand ginkgo de Lund",
+"es": "El gran ginkgo de Lund",
+"it": "Il grande ginkgo di Lund",
+"pt": "O grande ginkgo de Lund",
+"ja": "ルンドの大イチョウ",
+"ko": "룬드의 큰 은행나무"
+},
+"lud_002": {
+"en": "The Tulip Trees of Lund Botanical Garden",
+"nl": "De tulpenbomen van de botanische tuin van Lund",
+"de": "Die Tulpenbäume im Botanischen Garten Lund",
+"fr": "Les tulipiers du jardin botanique de Lund",
+"es": "Los tulíperos del jardín botánico de Lund",
+"it": "I tulipiferi dell'orto botanico di Lund",
+"pt": "Os tulipeiros do jardim botânico de Lund",
+"ja": "ルンド植物園のユリノキ",
+"ko": "룬드 식물원의 튤립나무"
+},
 "luk_001": {
 "en": "Lukavický dub (Dub na Hrádku / Dub u Lukavické tvrze)",
 "nl": "De eik van Lukavice (Dub na Hrádku / Dub u Lukavické tvrze)",
@@ -34558,6 +35075,17 @@
 "pt": "O carvalho-de-frutos-grandes de McConnell Springs",
 "ja": "マコーネル・スプリングスのバーオーク",
 "ko": "매코널 스프링스 버오크"
+},
+"lyd_001": {
+"en": "The Leydsdorp Baobab",
+"nl": "De baobab van Leydsdorp",
+"de": "Der Baobab von Leydsdorp",
+"fr": "Le baobab de Leydsdorp",
+"es": "El baobab de Leydsdorp",
+"it": "Il baobab di Leydsdorp",
+"pt": "O baobá de Leydsdorp",
+"ja": "レイズドープのバオバブ",
+"ko": "레이즈도르프의 바오바브나무"
 },
 "lym_001": {
 "en": "Lytchett Matravers Yew",
@@ -35657,6 +36185,17 @@
 "pt": "O teixo de Market Bosworth",
 "ja": "マーケット・ボズワースのイチイ",
 "ko": "마켓 보즈워스 주목"
+},
+"mby_001": {
+"en": "The Post Office Tree",
+"nl": "De Postkantoorboom",
+"de": "Der Postamtbaum",
+"fr": "L'arbre bureau de poste",
+"es": "El árbol de Correos",
+"it": "L'albero dell'ufficio postale",
+"pt": "A Árvore do Correio",
+"ja": "郵便局の木",
+"ko": "우체국 나무"
 },
 "mce_001": {
 "en": "Buk v Podlesí",
@@ -37505,6 +38044,72 @@
 "pt": "A faia-chorona do Magistratsparken",
 "ja": "マギストラト公園のシダレブナ",
 "ko": "마기스트라트 공원 처진너도밤나무"
+},
+"mlm_002": {
+"en": "The Great Plane of Raoul Wallenbergs Park",
+"nl": "De grote plataan van Raoul Wallenbergs park",
+"de": "Die große Platane im Raoul Wallenbergs park",
+"fr": "Le grand platane du Raoul Wallenbergs park",
+"es": "El gran plátano del Raoul Wallenbergs park",
+"it": "Il grande platano del Raoul Wallenbergs park",
+"pt": "O grande plátano do Raoul Wallenbergs park",
+"ja": "ラウル・ワレンバーリ公園の大プラタナス",
+"ko": "라울 발렌베리 공원의 큰 플라타너스"
+},
+"mlm_003": {
+"en": "The Bald Cypresses of Kungsparken",
+"nl": "De moerascipressen van Kungsparken",
+"de": "Die Sumpfzypressen im Kungsparken",
+"fr": "Les cyprès chauves de Kungsparken",
+"es": "Los cipreses calvos de Kungsparken",
+"it": "I cipressi calvi di Kungsparken",
+"pt": "Os ciprestes-calvos de Kungsparken",
+"ja": "クングス公園のラクウショウ",
+"ko": "쿵스 공원의 낙우송"
+},
+"mlm_004": {
+"en": "The Old Yew of Kungsparken",
+"nl": "De oude taxus van Kungsparken",
+"de": "Die alte Eibe im Kungsparken",
+"fr": "Le vieil if de Kungsparken",
+"es": "El viejo tejo de Kungsparken",
+"it": "Il vecchio tasso di Kungsparken",
+"pt": "O velho teixo de Kungsparken",
+"ja": "クングス公園の古いイチイ",
+"ko": "쿵스 공원의 오래된 주목"
+},
+"mlm_005": {
+"en": "The Great Wingnut of Kronborg",
+"nl": "De grote vleugelnoot van Kronborg",
+"de": "Die große Flügelnuss von Kronborg",
+"fr": "Le grand ptérocaryer de Kronborg",
+"es": "El gran nogal alado de Kronborg",
+"it": "Il grande noce alato di Kronborg",
+"pt": "A grande nogueira-do-cáucaso de Kronborg",
+"ja": "クロンボリの大コーカサスサワグルミ",
+"ko": "크론보리의 큰 코카서스날개호두나무"
+},
+"mlm_006": {
+"en": "The Many-Stemmed Plane of Limhamn",
+"nl": "De veelstammige plataan van Limhamn",
+"de": "Die vielstämmige Platane von Limhamn",
+"fr": "Le platane aux nombreux troncs de Limhamn",
+"es": "El plátano de muchos troncos de Limhamn",
+"it": "Il platano dai molti tronchi di Limhamn",
+"pt": "O plátano de muitos troncos de Limhamn",
+"ja": "リムハムンの多幹のプラタナス",
+"ko": "림함의 여러 줄기 플라타너스"
+},
+"mlm_007": {
+"en": "The Great Oak of Torup",
+"nl": "De grote eik van Torup",
+"de": "Die große Eiche von Torup",
+"fr": "Le grand chêne de Torup",
+"es": "El gran roble de Torup",
+"it": "La grande quercia di Torup",
+"pt": "O grande carvalho de Torup",
+"ja": "トルプの大オーク",
+"ko": "토루프의 큰 참나무"
 },
 "mlr_001": {
 "en": "The Rain Tree of Bolar",
@@ -48560,6 +49165,28 @@
 "ja": "ポータムナ城のイチイ",
 "ko": "포텀나 성 주목"
 },
+"ptr_001": {
+"en": "The Wonderboom",
+"nl": "De Wonderboom",
+"de": "Der Wonderboom",
+"fr": "Le Wonderboom",
+"es": "El Wonderboom",
+"it": "Il Wonderboom",
+"pt": "O Wonderboom",
+"ja": "ワンダーブーム",
+"ko": "원더붐"
+},
+"ptr_002": {
+"en": "The Moreton Bay Fig of Pretoria Zoo",
+"nl": "De Moreton Bay-vijg van de dierentuin van Pretoria",
+"de": "Die Großblättrige Feige im Zoo von Pretoria",
+"fr": "Le figuier de Moreton Bay du zoo de Pretoria",
+"es": "La higuera de Bahía Moreton del zoo de Pretoria",
+"it": "Il fico di Moreton Bay dello zoo di Pretoria",
+"pt": "A figueira-de-moreton-bay do zoo de Pretória",
+"ja": "プレトリア動物園のモートンベイイチジク",
+"ko": "프리토리아 동물원의 모턴베이무화과"
+},
 "pty_001": {
 "en": "The Platane de Préty",
 "nl": "De plataan van Préty",
@@ -51122,6 +51749,28 @@
 "pt": "O dragoeiro de Lotusland",
 "ja": "ロータスランドのリュウケツジュ",
 "ko": "로터스랜드 용혈수"
+},
+"sbs_001": {
+"en": "The Kweekskoolboom",
+"nl": "De Kweekskoolboom",
+"de": "Der Kweekskoolboom",
+"fr": "Le Kweekskoolboom",
+"es": "El Kweekskoolboom",
+"it": "Il Kweekskoolboom",
+"pt": "O Kweekskoolboom",
+"ja": "クウィークスクールボーム",
+"ko": "크빅스쿨붐"
+},
+"sbs_002": {
+"en": "The Bergzicht Market Gum",
+"nl": "De eucalyptus van de Bergzicht-markt",
+"de": "Der Eukalyptus am Bergzicht-Markt",
+"fr": "L'eucalyptus du marché de Bergzicht",
+"es": "El eucalipto del mercado de Bergzicht",
+"it": "L'eucalipto del mercato di Bergzicht",
+"pt": "O eucalipto do mercado de Bergzicht",
+"ja": "ベルグジヒト市場のユーカリ",
+"ko": "베르흐지흐트 시장의 유칼립투스"
 },
 "sca_001": {
 "en": "The Raincliffe Woods Beech",
@@ -55698,6 +56347,17 @@
 "ja": "ニュッケルヴィーケンの天然記念物のオーク",
 "ko": "뉘켈비켄 천연기념물 참나무"
 },
+"sto_020": {
+"en": "The Three-Stemmed Oak of Vinsta",
+"nl": "De driestammige eik van Vinsta",
+"de": "Die dreistämmige Eiche von Vinsta",
+"fr": "Le chêne à trois troncs de Vinsta",
+"es": "El roble de tres troncos de Vinsta",
+"it": "La farnia a tre fusti di Vinsta",
+"pt": "O carvalho de três troncos de Vinsta",
+"ja": "ヴィンスタの三本幹のヨーロッパナラ",
+"ko": "빈스타의 세 줄기 참나무"
+},
 "stp_001": {
 "en": "The Hollow Chestnut of Cambridge Park",
 "nl": "De holle kastanje van Cambridge Park",
@@ -56072,6 +56732,50 @@
 "ja": "ツバメのブナ",
 "ko": "제비 너도밤나무"
 },
+"svg_001": {
+"en": "The Protected Cedar of Olavskleivå",
+"nl": "De beschermde ceder van Olavskleivå",
+"de": "Die geschützte Zeder von Olavskleivå",
+"fr": "Le cèdre protégé d'Olavskleivå",
+"es": "El cedro protegido de Olavskleivå",
+"it": "Il cedro protetto di Olavskleivå",
+"pt": "O cedro protegido de Olavskleivå",
+"ja": "オラヴスクレイヴォの保護されたシダー",
+"ko": "올라브스클레이보의 보호받는 시더"
+},
+"svg_002": {
+"en": "The Two Pines of Holbergs gate",
+"nl": "De twee dennen van Holbergs gate",
+"de": "Die zwei Kiefern der Holbergs gate",
+"fr": "Les deux pins de Holbergs gate",
+"es": "Los dos pinos de Holbergs gate",
+"it": "I due pini di Holbergs gate",
+"pt": "Os dois pinheiros de Holbergs gate",
+"ja": "ホルベルグス通りの二本のマツ",
+"ko": "홀베르그스 거리의 두 소나무"
+},
+"svg_003": {
+"en": "The Våland School Oak",
+"nl": "De eik van de Våland-school",
+"de": "Die Eiche der Våland-Schule",
+"fr": "Le chêne de l'école de Våland",
+"es": "El roble de la escuela de Våland",
+"it": "La quercia della scuola di Våland",
+"pt": "O carvalho da escola de Våland",
+"ja": "ヴォーラン小学校のオーク",
+"ko": "볼란 학교의 참나무"
+},
+"svg_004": {
+"en": "The Mostun Oak",
+"nl": "De eik van Mostun",
+"de": "Die Eiche von Mostun",
+"fr": "Le chêne de Mostun",
+"es": "El roble de Mostun",
+"it": "La quercia di Mostun",
+"pt": "O carvalho de Mostun",
+"ja": "モストゥンのオーク",
+"ko": "모스툰의 참나무"
+},
 "svk_001": {
 "en": "The Big Belly Oak",
 "nl": "De eik met de dikke buik",
@@ -56115,6 +56819,28 @@
 "pt": "Kungseken, Knappfors",
 "ja": "クナップフォシュの王のオーク",
 "ko": "크납포르스 왕의 참나무"
+},
+"swz_001": {
+"en": "The Camphor Trees of Vergelegen",
+"nl": "De kamferbomen van Vergelegen",
+"de": "Die Kampferbäume von Vergelegen",
+"fr": "Les camphriers de Vergelegen",
+"es": "Los alcanforeros de Vergelegen",
+"it": "I canfori di Vergelegen",
+"pt": "As canforeiras de Vergelegen",
+"ja": "フェルヘレーヘンのクスノキ",
+"ko": "페르헬레헨의 녹나무"
+},
+"swz_002": {
+"en": "Van der Stel's Oak",
+"nl": "De eik van Van der Stel",
+"de": "Die Eiche von Van der Stel",
+"fr": "Le chêne de Van der Stel",
+"es": "El roble de Van der Stel",
+"it": "La quercia di Van der Stel",
+"pt": "O carvalho de Van der Stel",
+"ja": "ファン・デル・ステルのオーク",
+"ko": "판 데르 스텔의 참나무"
 },
 "syd_001": {
 "en": "The Bidwill Kauri Pine",
@@ -58865,6 +59591,72 @@
 "ja": "トリカーゼのバロニアガシ",
 "ko": "트리카세 발로니아참나무"
 },
+"trd_001": {
+"en": "The Grilstad Oak",
+"nl": "De eik van Grilstad",
+"de": "Die Eiche von Grilstad",
+"fr": "Le chêne de Grilstad",
+"es": "El roble de Grilstad",
+"it": "La quercia di Grilstad",
+"pt": "O carvalho de Grilstad",
+"ja": "グリルスタのオーク",
+"ko": "그릴스타의 참나무"
+},
+"trd_002": {
+"en": "The Oak at Bishop Gunnerus's Grave",
+"nl": "De eik bij het graf van bisschop Gunnerus",
+"de": "Die Eiche am Grab von Bischof Gunnerus",
+"fr": "Le chêne de la tombe de l'évêque Gunnerus",
+"es": "El roble de la tumba del obispo Gunnerus",
+"it": "La quercia della tomba del vescovo Gunnerus",
+"pt": "O carvalho do túmulo do bispo Gunnerus",
+"ja": "グンネルス司教の墓のオーク",
+"ko": "군네루스 주교 무덤의 참나무"
+},
+"trd_003": {
+"en": "The Cathedral Oak of Trondheim",
+"nl": "De kathedraaleik van Trondheim",
+"de": "Die Domeiche von Trondheim",
+"fr": "Le chêne de la cathédrale de Trondheim",
+"es": "El roble de la catedral de Trondheim",
+"it": "La quercia della cattedrale di Trondheim",
+"pt": "O carvalho da catedral de Trondheim",
+"ja": "トロンハイム大聖堂のオーク",
+"ko": "트론헤임 대성당의 참나무"
+},
+"trd_004": {
+"en": "The Oak of Elvegata",
+"nl": "De eik van Elvegata",
+"de": "Die Eiche der Elvegata",
+"fr": "Le chêne d'Elvegata",
+"es": "El roble de Elvegata",
+"it": "La quercia di Elvegata",
+"pt": "O carvalho de Elvegata",
+"ja": "エルヴェガータのオーク",
+"ko": "엘베가타의 참나무"
+},
+"trd_005": {
+"en": "The Falkenborg Avenue",
+"nl": "De laan van Falkenborg",
+"de": "Die Allee von Falkenborg",
+"fr": "L'allée de Falkenborg",
+"es": "La avenida de Falkenborg",
+"it": "Il viale di Falkenborg",
+"pt": "A alameda de Falkenborg",
+"ja": "ファルケンボルグの並木道",
+"ko": "팔켄보르그의 가로수길"
+},
+"trd_006": {
+"en": "The Jutul Pine",
+"nl": "De Jutul-den",
+"de": "Die Jutul-Kiefer",
+"fr": "Le pin Jutul",
+"es": "El pino Jutul",
+"it": "Il pino Jutul",
+"pt": "O pinheiro Jutul",
+"ja": "ユートゥルのマツ",
+"ko": "유툴 소나무"
+},
 "tre_001": {
 "en": "The Plane Tree of Via Santa Croce",
 "nl": "De plataan van de Via Santa Croce",
@@ -60151,6 +60943,50 @@
 "pt": "Ushio no Katsura",
 "ja": "海潮のカツラ",
 "ko": "우시오 계수나무"
+},
+"upp_001": {
+"en": "Vretatallen, the Toothache Pine",
+"nl": "Vretatallen, de kiespijnden",
+"de": "Vretatallen, die Zahnwehkiefer",
+"fr": "Vretatallen, le pin du mal de dents",
+"es": "Vretatallen, el pino del dolor de muelas",
+"it": "Vretatallen, il pino del mal di denti",
+"pt": "Vretatallen, o pinheiro da dor de dentes",
+"ja": "歯痛の松 ヴレータタレン",
+"ko": "치통 소나무 브레타탈렌"
+},
+"upp_002": {
+"en": "The Great Spruce of Stadsskogen",
+"nl": "De grote spar van Stadsskogen",
+"de": "Die große Fichte im Stadsskogen",
+"fr": "Le grand épicéa de Stadsskogen",
+"es": "La gran pícea de Stadsskogen",
+"it": "Il grande abete rosso di Stadsskogen",
+"pt": "O grande abeto de Stadsskogen",
+"ja": "スタッズスコーゲンの大トウヒ",
+"ko": "스타스스코겐의 큰 가문비나무"
+},
+"upp_003": {
+"en": "Sparbankseken, the Savings Bank Oak",
+"nl": "Sparbankseken, de spaarbankeik",
+"de": "Sparbankseken, die Sparkasseneiche",
+"fr": "Sparbankseken, le chêne de la caisse d'épargne",
+"es": "Sparbankseken, el roble de la caja de ahorros",
+"it": "Sparbankseken, la quercia della cassa di risparmio",
+"pt": "Sparbankseken, o carvalho da caixa económica",
+"ja": "貯蓄銀行のオーク スパルバンクセーケン",
+"ko": "저축은행 참나무 스파르방크세켄"
+},
+"upp_004": {
+"en": "The Laurels of Linnaeus",
+"nl": "De laurieren van Linnaeus",
+"de": "Die Lorbeerbäume von Linné",
+"fr": "Les lauriers de Linné",
+"es": "Los laureles de Linneo",
+"it": "Gli allori di Linneo",
+"pt": "Os loureiros de Lineu",
+"ja": "リンネの月桂樹",
+"ko": "린네의 월계수"
 },
 "urk_001": {
 "en": "Urkietako Artea (Encina de Urkieta)",
@@ -64178,6 +65014,83 @@
 "ja": "バケットツリー",
 "ko": "버킷 트리"
 },
+"wlg_002": {
+"en": "The Pōhutukawa of The Terrace",
+"nl": "De pōhutukawa van The Terrace",
+"de": "Der Pōhutukawa an The Terrace",
+"fr": "Le pōhutukawa de The Terrace",
+"es": "El pōhutukawa de The Terrace",
+"it": "Il pōhutukawa di The Terrace",
+"pt": "O pōhutukawa de The Terrace",
+"ja": "ザ・テラスのポフツカワ",
+"ko": "더 테라스의 포후투카와"
+},
+"wlg_003": {
+"en": "The Royal Pōhutukawa of Parliament",
+"nl": "De koninklijke pōhutukawa van het parlement",
+"de": "Der königliche Pōhutukawa am Parlament",
+"fr": "Le pōhutukawa royal du Parlement",
+"es": "El pōhutukawa real del Parlamento",
+"it": "Il pōhutukawa reale del Parlamento",
+"pt": "O pōhutukawa real do Parlamento",
+"ja": "国会議事堂のロイヤル・ポフツカワ",
+"ko": "국회의사당의 왕실 포후투카와"
+},
+"wlg_004": {
+"en": "The Duke's Pine at Parliament",
+"nl": "De norfolkden van de hertog bij het parlement",
+"de": "Die Norfolk-Tanne des Herzogs am Parlament",
+"fr": "Le pin du duc au Parlement",
+"es": "La araucaria del duque en el Parlamento",
+"it": "Il pino del duca al Parlamento",
+"pt": "A araucária do duque no Parlamento",
+"ja": "国会議事堂にある公爵のシマナンヨウスギ",
+"ko": "국회의사당의 공작 노퍽아라우카리아"
+},
+"wlg_005": {
+"en": "The Selwyn Oak",
+"nl": "De eik van Selwyn",
+"de": "Die Selwyn-Eiche",
+"fr": "Le chêne de Selwyn",
+"es": "El roble de Selwyn",
+"it": "La quercia di Selwyn",
+"pt": "O carvalho de Selwyn",
+"ja": "セルウィンのオーク",
+"ko": "셀윈의 참나무"
+},
+"wlg_006": {
+"en": "The Pōhutukawa by the Soundshell",
+"nl": "De pōhutukawa bij de Soundshell",
+"de": "Der Pōhutukawa an der Soundshell",
+"fr": "Le pōhutukawa du Soundshell",
+"es": "El pōhutukawa del Soundshell",
+"it": "Il pōhutukawa del Soundshell",
+"pt": "O pōhutukawa do Soundshell",
+"ja": "サウンドシェルのポフツカワ",
+"ko": "사운드셸 옆의 포후투카와"
+},
+"wlg_007": {
+"en": "Plimmer's Oak",
+"nl": "De eik van Plimmer",
+"de": "Plimmers Eiche",
+"fr": "Le chêne de Plimmer",
+"es": "El roble de Plimmer",
+"it": "La quercia di Plimmer",
+"pt": "O carvalho de Plimmer",
+"ja": "プリマーのオーク",
+"ko": "플리머의 참나무"
+},
+"wlg_008": {
+"en": "The Norfolk Pine of Inverlochy House",
+"nl": "De norfolkden van Inverlochy House",
+"de": "Die Norfolk-Tanne am Inverlochy House",
+"fr": "Le pin de Norfolk d'Inverlochy House",
+"es": "La araucaria de Norfolk de Inverlochy House",
+"it": "Il pino di Norfolk di Inverlochy House",
+"pt": "A araucária de Norfolk de Inverlochy House",
+"ja": "インバーロッキー・ハウスのシマナンヨウスギ",
+"ko": "인벌로키 하우스의 노퍽아라우카리아"
+},
 "wlo_001": {
 "en": "The Tall Araucaria of West Wollongong",
 "nl": "De hoge araucaria van West Wollongong",
@@ -64232,6 +65145,61 @@
 "pt": "That Wānaka Tree",
 "ja": "あのワナカの木",
 "ko": "그 와나카 나무"
+},
+"wnp_001": {
+"en": "Bessie Goodman's Cottonwood",
+"nl": "De populier van Bessie Goodman",
+"de": "Bessie Goodmans Pappel",
+"fr": "Le peuplier de Bessie Goodman",
+"es": "El álamo de Bessie Goodman",
+"it": "Il pioppo di Bessie Goodman",
+"pt": "O choupo de Bessie Goodman",
+"ja": "ベッシー・グッドマンのポプラ",
+"ko": "베시 굿맨의 미루나무"
+},
+"wnp_002": {
+"en": "The Stephen Street Cottonwood",
+"nl": "De Amerikaanse populier van Stephen Street",
+"de": "Die Kanadische Schwarzpappel an der Stephen Street",
+"fr": "Le peuplier deltoïde de Stephen Street",
+"es": "El álamo de Virginia de Stephen Street",
+"it": "Il pioppo americano di Stephen Street",
+"pt": "O choupo-americano da Stephen Street",
+"ja": "スティーブン・ストリートのヒロハハコヤナギ",
+"ko": "스티븐 스트리트의 미루나무"
+},
+"wnp_003": {
+"en": "The Point Douglas Park Cottonwood",
+"nl": "De Amerikaanse populier van Point Douglas Park",
+"de": "Die Kanadische Schwarzpappel im Point Douglas Park",
+"fr": "Le peuplier deltoïde de Point Douglas Park",
+"es": "El álamo de Virginia de Point Douglas Park",
+"it": "Il pioppo americano di Point Douglas Park",
+"pt": "O choupo-americano de Point Douglas Park",
+"ja": "ポイント・ダグラス・パークのヒロハハコヤナギ",
+"ko": "포인트 더글러스 파크의 미루나무"
+},
+"wnp_004": {
+"en": "The West Gate Cottonwood",
+"nl": "De Amerikaanse populier van West Gate",
+"de": "Die Kanadische Schwarzpappel am West Gate",
+"fr": "Le peuplier deltoïde de West Gate",
+"es": "El álamo de Virginia de West Gate",
+"it": "Il pioppo americano di West Gate",
+"pt": "O choupo-americano de West Gate",
+"ja": "ウェスト・ゲートのヒロハハコヤナギ",
+"ko": "웨스트 게이트의 미루나무"
+},
+"wnp_005": {
+"en": "The Kildonan Park Cottonwood",
+"nl": "De Amerikaanse populier van Kildonan Park",
+"de": "Die Kanadische Schwarzpappel im Kildonan Park",
+"fr": "Le peuplier deltoïde de Kildonan Park",
+"es": "El álamo de Virginia de Kildonan Park",
+"it": "Il pioppo americano di Kildonan Park",
+"pt": "O choupo-americano de Kildonan Park",
+"ja": "キルドナン・パークのヒロハハコヤナギ",
+"ko": "킬도넌 파크의 미루나무"
 },
 "wns_001": {
 "en": "The Willow Oak of Magnolia Street",

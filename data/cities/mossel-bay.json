@@ -1,0 +1,72 @@
+{
+  "city": "Mossel Bay",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "Mossel Bay has the Post Office Tree, the milkwood where a Portuguese sailor is said to have left a letter in an old shoe in 1501. It told of a fleet lost in a storm, and another navigator found it. The tree stands in the grounds of the Bartolomeu Dias Museum. The museum's sign puts it at over 500 years, and its low crown is 33 metres across.",
+  "meta_description": "The Post Office Tree of Mossel Bay, a milkwood where Portuguese sailors left letters from 1501.",
+  "question_meta": "Mossel Bay's tree to see is the Post Office Tree, a milkwood linked to a letter left in a shoe in 1501.",
+  "question_answer": "The tree to see in Mossel Bay is the Post Office Tree, a white milkwood in the grounds of the Bartolomeu Dias Museum. The museum puts it at over 500 years.",
+  "question_context": "The sailor was Pêro de Ataíde. In 1501 he sheltered in the bay after losing much of his fleet, wrote down what had happened and hung the letter in a shoe from a milkwood near the spring. João da Nova found it later the same year, on his way to India. The bay had fresh water, and Bartolomeu Dias had already landed there.\n\nThe museum is careful about the tree. Its sign says the message was found in or under a tree near the watering place, and that this may well be the same one. The champion tree register calls it the tree that is believed to have been used.\n\nThe white milkwood is a slow evergreen of the coast that grows wider than it grows tall. This one is 8.5 metres high, with a crown of 32 by 33.7 metres, and it has more than one trunk. South Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. The museum complex is at 1 Market Street, close to Santos Beach.",
+  "faq": [
+    {
+      "q": "Is it really the tree of 1501?",
+      "a": "Nobody can prove it. The museum's sign says it may well be the same tree."
+    },
+    {
+      "q": "How old is the Post Office Tree?",
+      "a": "Over 500 years, by the museum's sign."
+    },
+    {
+      "q": "Where is it?",
+      "a": "In the grounds of the Bartolomeu Dias Museum, 1 Market Street, Mossel Bay."
+    }
+  ],
+  "hero_tree_id": "mby_001",
+  "oldest_tree_id": "mby_001",
+  "trees": [
+    {
+      "id": "mby_001",
+      "name": "The Post Office Tree",
+      "species": "White Milkwood (Sideroxylon inerme)",
+      "age_estimate": "over 500 years, by the museum's sign",
+      "age_min": 500,
+      "age_basis": "source",
+      "height_m": 8.5,
+      "location": {
+        "address": "Bartolomeu Dias Museum Complex, 1 Market Street, Mossel Bay",
+        "latitude": -34.180497,
+        "longitude": 22.141433,
+        "neighbourhood": "Santos Bay"
+      },
+      "story": "In 1501 a Portuguese sailor left a letter about a fleet lost in a storm in an old shoe, hung from a milkwood by the spring at Mossel Bay. Another Portuguese navigator found it, and sailors are said to have used the tree as a post office from then on. The museum's sign says this may well be the same tree and puts it at over 500 years. It is 8.5 metres tall, with a crown 33 metres across.",
+      "how_to_recognise": "You can recognise it by its low, wide crown over a paved spot with a stone monument and a bench. It stands in the grounds of the Dias Museum, near the spring.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Post_Office_Tree",
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/70998205",
+        "https://www.inaturalist.org/observations/314048776"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 13, Post Office Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "In the grounds of the Bartolomeu Dias Museum Complex on Market Street. Check the museum's hours before going.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115520074/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Shaun Swanepoel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/70998205",
+        "status": "approved",
+        "width": 2048,
+        "height": 1536,
+        "taken_month": 3,
+        "taken_month_basis": "the observation's date, 2021-03-09"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2021-03-09 (iNaturalist 70998205, 5 m accuracy); OpenStreetMap and two more points lie within 5 m.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 13: multi-stemmed, 2.3 and 2.66 m. The letter was Pero de Ataide's, found by Joao da Nova. Alive September 2025.",
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}

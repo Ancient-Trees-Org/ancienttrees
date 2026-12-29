@@ -205,6 +205,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/79667601/original.jpeg": {
+   "base": "abz_001-the-whispering-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/abh_001-the-bildeiche-of-albertshausen.jpg": {
    "base": "abh_001-the-bildeiche-of-albertshausen",
    "widths": [
@@ -739,6 +745,24 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/180242984/large.jpg": {
    "base": "akl_007-the-parnell-p-hutukawa",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/241881514/large.jpeg": {
+   "base": "akl_009-the-cork-oak-of-albert-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/61861779/large.jpeg": {
+   "base": "akl_013-the-bald-cypress-of-myers-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/418741527/large.jpeg": {
+   "base": "akl_014-the-moreton-bay-fig-of-auckland-domain",
    "widths": [
     500
    ]
@@ -3058,6 +3082,36 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/29257913/original.jpeg": {
+   "base": "cpt_002-the-norfolk-island-pine-of-arderne-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/29257828/original.jpeg": {
+   "base": "cpt_003-the-aleppo-pine-of-arderne-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/29257796/original.jpeg": {
+   "base": "cpt_004-the-queensland-kauri-of-arderne-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/718228199/original.jpg": {
+   "base": "cpt_006-the-rubber-fig-of-the-company-s-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/255612973/original.jpeg": {
+   "base": "cpt_008-the-fernwood-figs",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/crd_004-the-blackfriars-champion-plane.jpg": {
    "base": "crd_004-the-blackfriars-champion-plane",
    "widths": [
@@ -5167,6 +5221,12 @@
   },
   "https://ancienttrees.app/photos/dnf_002-giant-sequoias-by-the-dunsfold-stones.jpg": {
    "base": "dnf_002-giant-sequoias-by-the-dunsfold-stones",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/335630939/original.jpeg": {
+   "base": "drb_001-the-banyan-of-durban-botanic-gardens",
    "widths": [
     500
    ]
@@ -7533,6 +7593,18 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/651198660/original.jpg": {
+   "base": "hkw_001-the-woodville-big-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15399321/original.jpg": {
+   "base": "hgb_001-the-eastern-monarch",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/hok_001-jindai-zakura-yamataka-jindai-zakura.jpg": {
    "base": "hok_001-jindai-zakura-yamataka-jindai-zakura",
    "widths": [
@@ -7763,6 +7835,12 @@
   },
   "https://ancienttrees.app/photos/hou_009-the-becks-prime-augusta-live-oaks.jpg": {
    "base": "hou_009-the-becks-prime-augusta-live-oaks",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/459920943/original.jpeg": {
+   "base": "hwk_001-the-blue-gum-of-the-houw-hoek-hotel",
    "widths": [
     500
    ]
@@ -8653,6 +8731,18 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15449304/original.jpg": {
+   "base": "kny_001-the-king-edward-vii-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15442113/original.jpg": {
+   "base": "kny_002-the-dalene-matthee-big-tree",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4e/Yang_Na_Yai_Tree.jpg": {
    "base": "kpn_001-giant-yang-na-of-ban-nok-ko-pha-ngan",
    "widths": [
@@ -8855,6 +8945,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0f/2019_Kneeling_tree_PL.jpg": {
    "base": "krs_001-the-kneeling-tree-kl-cz-ce-drzewo",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/172686665/original.jpeg": {
+   "base": "krp_001-the-southernmost-baobab",
    "widths": [
     500
    ]
@@ -9481,6 +9577,12 @@
   },
   "https://ancienttrees.app/photos/lew_001-the-southover-grange-mulberry.jpg": {
    "base": "lew_001-the-southover-grange-mulberry",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/172740385/original.jpeg": {
+   "base": "lyd_001-the-leydsdorp-baobab",
    "widths": [
     500
    ]
@@ -11908,6 +12010,12 @@
   },
   "https://ancienttrees.app/photos/mvv_001-the-canary-island-pine-of-leighton-gardens.jpg": {
    "base": "mvv_001-the-canary-island-pine-of-leighton-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/115520074/original.jpeg": {
+   "base": "mby_001-the-post-office-tree",
    "widths": [
     500
    ]
@@ -14605,6 +14713,18 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/12868498/original.jpeg": {
+   "base": "ptr_001-the-wonderboom",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/16035746/original.jpg": {
+   "base": "ptr_002-the-moreton-bay-fig-of-pretoria-zoo",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/ce/Platane_de_Pr%C3%A9ty.jpg": {
    "base": "pty_001-the-platane-de-pr-ty",
    "widths": [
@@ -16144,6 +16264,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cinnamomum_camphora_Vergelegen.jpg": {
+   "base": "swz_001-the-camphor-trees-of-vergelegen",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/sor_001-the-multisecular-beech-of-saint-jammes.jpg": {
    "base": "sor_001-the-multisecular-beech-of-saint-jammes",
    "widths": [
@@ -16318,6 +16444,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/15506205/original.jpg": {
+   "base": "sbs_002-the-bergzicht-market-gum",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/cf/2017_Stelmu%C5%BEe_oak_LT.jpg": {
    "base": "ste_001-the-stelmu-oak",
    "widths": [
@@ -16356,6 +16488,18 @@
   },
   "https://ancienttrees.app/photos/sto_009-autumn-giant-of-djurg-rden.jpg": {
    "base": "sto_009-autumn-giant-of-djurg-rden",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sto_020-the-three-stemmed-oak-of-vinsta-b6abde74-x1.jpg": {
+   "base": "sto_020-the-three-stemmed-oak-of-vinsta-b6abde74-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sto_020-three-stemmed-oak-of-vinsta.jpg": {
+   "base": "sto_020-three-stemmed-oak-of-vinsta",
    "widths": [
     500
    ]
@@ -18063,6 +18207,12 @@
     1280
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/378892825/large.jpeg": {
+   "base": "upp_002-the-great-spruce-of-stadsskogen",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/06/Oude_Uithoflindeboom%2C_Toulouselaan_43%2C_Utrecht%2C_27_januari_2025_06.jpg": {
    "base": "utr_001-the-uithof-linden",
    "widths": [
@@ -18185,6 +18335,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/34/Pino_di_Lambert_-_Vallombrosa_Reggello_1.jpg": {
    "base": "vlb_002-the-lambert-pine-of-the-vallombrosa-arboretum",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/202797332/large.jpeg": {
+   "base": "van_009-the-lees-trail-douglas-fir",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/285868299/large.jpg": {
+   "base": "van_010-the-lovers-walk-redcedar",
    "widths": [
     500
    ]
@@ -19177,6 +19339,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/73708283/large.jpeg": {
    "base": "wlg_001-the-bucket-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wellington_Botanic_Garden_P%C5%8Dhutukawa.jpg": {
+   "base": "wlg_006-the-p-hutukawa-by-the-soundshell",
    "widths": [
     500
    ]

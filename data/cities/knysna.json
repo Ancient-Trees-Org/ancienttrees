@@ -1,0 +1,118 @@
+{
+  "city": "Knysna",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "Two of the great yellowwoods of the Garden Route stand in the forests around Knysna. The King Edward VII Tree at Diepwalle is seven metres round, and its trunk rises 22 metres before the crown begins. The Dalene Matthee Big Tree at Goudveld is put at about 880 years and stands 40 metres tall. Both are national champion trees in the Garden Route National Park.",
+  "meta_description": "The big yellowwoods of Knysna: the King Edward VII Tree at Diepwalle and the Dalene Matthee Big Tree at Goudveld.",
+  "question_meta": "Knysna's trees to see are the King Edward VII Tree at Diepwalle and the Dalene Matthee Big Tree at Goudveld.",
+  "question_answer": "The trees to see around Knysna are two Outeniqua yellowwoods, the King Edward VII Tree at Diepwalle and the Dalene Matthee Big Tree at Goudveld.",
+  "question_context": "The two trees stand in different parts of the forest, about twenty kilometres apart. The King Edward VII Tree is at Diepwalle, north of the town, at the end of a short boardwalk. The park's sign says it is more than 600 years old and almost 37 metres tall.\n\nThe Dalene Matthee Big Tree is at Krisjan-se-Nek, in the Goudveld forest near Rheenendal. It is the memorial to the writer whose novel Circles in a Forest is set among the woodcutters and elephants of Knysna. A trail named after the book starts at the tree. The sign gives it 1.72 metres through, 40 metres of height and about 880 years.\n\nBoth ages are the national park's estimates. South Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. Two more of these Outeniqua yellowwoods can be reached in a day from here, the Woodville Big Tree to the west and the Big Tree of Tsitsikamma to the east. The roads to Diepwalle and Goudveld are partly gravel.",
+  "faq": [
+    {
+      "q": "Which big tree is the oldest?",
+      "a": "The Dalene Matthee Big Tree is put at about 880 years, the King Edward VII Tree at more than 600. Both figures come from the park's signs."
+    },
+    {
+      "q": "Do I have to pay?",
+      "a": "Yes. Both trees are in the Garden Route National Park, where SANParks charges a conservation fee."
+    },
+    {
+      "q": "Is it a long walk?",
+      "a": "No. Each tree stands close to a picnic site. Longer trails start from both."
+    }
+  ],
+  "hero_tree_id": "kny_001",
+  "oldest_tree_id": "kny_001",
+  "trees": [
+    {
+      "id": "kny_001",
+      "name": "The King Edward VII Tree",
+      "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+      "age_estimate": "over 600 years, by the park's sign",
+      "age_min": 600,
+      "age_basis": "source",
+      "girth_cm": 700,
+      "height_m": 36.9,
+      "location": {
+        "address": "Diepwalle Forest, north of Knysna, Garden Route National Park",
+        "latitude": -33.956611,
+        "longitude": 23.15245,
+        "neighbourhood": "Diepwalle"
+      },
+      "story": "The trunk of this yellowwood in the Knysna forest rises 22 metres before the crown begins. The national park's sign says the tree is more than 600 years old. It is almost 37 metres tall and seven metres round, and it is named after the British king Edward VII.",
+      "how_to_recognise": "You can recognise it by the boardwalk that leads to the foot of the trunk, seven metres round, and by the park's sign beside it. It stands near the Diepwalle forest station.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/107620708",
+        "https://www.inaturalist.org/observations/340478248"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 9, King Edward VII Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Paid: SANParks charges a conservation fee in the Garden Route National Park. Check the current fee and hours before going.",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15449304/original.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nicola van Berkel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/10973597",
+        "status": "approved",
+        "width": 1286,
+        "height": 1715,
+        "taken_month": 2,
+        "taken_month_basis": "the observation's date, 2014-02-01"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS photographs taken at the tree on 2026-02-27 (iNaturalist 340478248, 4 m accuracy) and 2022; OpenStreetMap's node is 6 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 9: 39 m, 6.92 m round. The sign: 600+ years, 36.9 m, 7 m, bole 22 m. Alive February 2026.",
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "kny_002",
+      "name": "The Dalene Matthee Big Tree",
+      "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+      "age_estimate": "about 880 years, by the park's sign",
+      "age_min": 800,
+      "age_max": 900,
+      "age_basis": "source",
+      "girth_cm": 540,
+      "height_m": 40,
+      "location": {
+        "address": "Krisjan-se-Nek, Goudveld, Garden Route National Park, near Rheenendal",
+        "latitude": -33.91668,
+        "longitude": 22.95787,
+        "neighbourhood": "Goudveld"
+      },
+      "story": "This yellowwood is a memorial to Dalene Matthee, the writer of Circles in a Forest, a novel about the Knysna woodcutters and the elephants. The sign at the tree puts it at about 880 years old and 40 metres tall. The trunk is 1.72 metres through, and the Circles in a Forest trail starts here.",
+      "how_to_recognise": "You can recognise it by the green sign with Dalene Matthee's name and the wooden railing round the trunk. It stands at the Krisjan-se-Nek picnic site in the Goudveld forest.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/10969577",
+        "https://www.inaturalist.org/observations/417701017"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 28, The Dalene Matthee Big Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Paid: SANParks charges a conservation fee in the Garden Route National Park. Check the current fee and hours before going.",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15442113/original.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nicola van Berkel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/10969577",
+        "status": "approved",
+        "width": 1286,
+        "height": 1715,
+        "taken_month": 3,
+        "taken_month_basis": "the observation's date, 2014-03-19"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Five GPS photographs taken at the tree between 2021 and 2026 lie within 5 m of this point (latest iNaturalist 417701017); OpenStreetMap's node is 10 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 28: 35.4 m, 5.4 m round. Alive November 2026.",
+      "curation_status": "flagged"
+    }
+  ]
+}

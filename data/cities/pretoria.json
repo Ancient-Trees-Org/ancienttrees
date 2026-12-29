@@ -1,0 +1,116 @@
+{
+  "city": "Pretoria",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "Pretoria has a fig that became a wood. The Wonderboom is put at about 1,000 years old, and it has grown 13 trunks from its own bent branches. It stands in a nature reserve named after it, in the north of the city. In the zoo, in the centre, stands a Moreton Bay fig almost twelve metres round. Both are on South Africa's national list of champion trees.",
+  "meta_description": "Pretoria's great figs: the thousand-year-old Wonderboom with its 13 trunks and the giant Moreton Bay fig of the zoo.",
+  "question_meta": "Pretoria's tree to see is the Wonderboom, a fig of about 1,000 years with 13 trunks.",
+  "question_answer": "The tree to see in Pretoria is the Wonderboom, a wild fig of about 1,000 years whose branches took root and grew into 13 trunks. It stands in its own nature reserve in the north of the city.",
+  "question_context": "The Wonderboom is a wild fig of a species that rarely grows this high. Its lower branches sank to the ground, rooted and grew new trunks around the first, and those trunks did the same. The register measured thirteen of them, between two and seven metres round. Together they carry a crown 61 metres across. A wooden walkway keeps visitors off the roots. Ox wagons rested in its shade in the nineteenth century, and the city made the land around it a reserve in 1949.\n\nThe zoo's fig is an Australian. It is 27 metres tall and 11.94 metres round. The zoo's sign calls it the second largest of its kind in South Africa. The wasp that pollinates it does not live here, so its figs fall unripe.\n\nPretoria is best known for its jacarandas. The first two were planted in Sunnyside in 1888, and a plaque was put beside them in 1939. They stand on what is now school ground, and we have not placed them on the map.",
+  "faq": [
+    {
+      "q": "Is the Wonderboom one tree?",
+      "a": "Yes. Its branches bent to the ground, took root and grew new trunks around the first one."
+    },
+    {
+      "q": "How old is the Wonderboom?",
+      "a": "About 1,000 years, by the national champion tree register."
+    },
+    {
+      "q": "Can I see the zoo's fig without a ticket?",
+      "a": "No. It stands inside the zoo, near the entrance."
+    }
+  ],
+  "hero_tree_id": "ptr_001",
+  "oldest_tree_id": "ptr_001",
+  "trees": [
+    {
+      "id": "ptr_001",
+      "name": "The Wonderboom",
+      "species": "Wonderboom Fig (Ficus salicifolia)",
+      "age_estimate": "about 1,000 years",
+      "age_min": 900,
+      "age_max": 1100,
+      "age_basis": "source",
+      "height_m": 22,
+      "location": {
+        "address": "Wonderboom Nature Reserve, Lavender Road, Pretoria",
+        "latitude": -25.687292,
+        "longitude": 28.191775,
+        "neighbourhood": "Annlin West"
+      },
+      "story": "What looks like a small wood is one fig tree. Its branches bent down to the ground, took root and grew new trunks, and those did the same again, until 13 trunks stood in rings around the first. The register puts it at about 1,000 years old and 22 metres tall, with a crown 61 metres across. Ox wagons used to rest here, and legend has a chief buried under the tree.",
+      "how_to_recognise": "You can recognise it by the ring of trunks around one centre, with a wooden walkway around them. It stands at the foot of the hill, near the entrance of the reserve.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Wonderboom_Nature_Reserve",
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/9155467",
+        "https://www.inaturalist.org/observations/375535824"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 3, Wonderboom fig of Pretoria",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "In a municipal nature reserve with its entrance on Lavender Road. Check the hours and the fee before going.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12868498/original.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tony Rebelo, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/9460142",
+        "status": "approved",
+        "width": 2048,
+        "height": 1365,
+        "taken_month": 1,
+        "taken_month_basis": "the observation's date, 2018-01-08"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node; six GPS photographs taken at the tree lie within 10 m (among them iNaturalist 9155467, 5 m accuracy).",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 3; the trunks measure 2 to 7.14 m round. Alive June 2026.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ptr_002",
+      "name": "The Moreton Bay Fig of Pretoria Zoo",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "girth_cm": 1194,
+      "height_m": 27,
+      "location": {
+        "address": "National Zoological Garden, Boom Street, Pretoria",
+        "latitude": -25.737804,
+        "longitude": 28.189061,
+        "neighbourhood": "Pretoria Central"
+      },
+      "story": "The figs on this tree do not ripen, because the tiny Australian wasp that pollinates it does not live in South Africa. In summer the unripe ones cover the ground. The trunk is 11.94 metres round and the crown more than 40 metres wide. The zoo's sign calls it the second largest of its kind in the country.",
+      "how_to_recognise": "You can recognise it by the trunk, 11.94 metres round, and the wooden Moreton Bay Fig sign. It stands near the entrance of the zoo.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/11278570",
+        "https://www.inaturalist.org/observations/277937033"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 64, The Zoo Giant",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Paid entry: the tree stands inside Pretoria Zoo, near the entrance.",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16035746/original.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Shaun Swanepoel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/11278570",
+        "status": "approved",
+        "width": 577,
+        "height": 1024,
+        "taken_month": 3,
+        "taken_month_basis": "the observation's date, 2017-03-11"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2017-03-11 (iNaturalist 11278570, 1 m accuracy); seen again on 2025-05-02, 26 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 64, The Zoo Giant, 27 m. Facts on the wasp from the zoo's sign in the photographs.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}
