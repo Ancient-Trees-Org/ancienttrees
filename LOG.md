@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-29 reader judge: a third test photograph refused, nothing from readers waiting
+
+- **Nothing changed in the product.** One photograph waited, sent for the Totteridge Yew (lon_001) from our own account, named "Demo" and filed from Amsterdam. It shows a huge camphor at a Japanese shrine, not the yew. Rejected, no lead made (the Amsterdam spot would be a false pin for it), and no mail.
+- No reports, note checks, readers' edits, new notes, feedback, tips or copyright notices were open. The twelve `lead` rows in _sightings.json without a `hold` are still our own account's photographs. `reader_backlog.py --unjudged` was empty at the start and the end.
+
 ## 2026-12-29 reader judge: Tauranga's hoop pine, a second test photograph refused
 
 - **What changed in the product:** Tauranga has a fifth tree, tauranga/tgr_005 "The Tauranga Boys' College Hoop Pine", sent by the ambassador of Tauranga. It stands on the corner of Cameron Road and 13th Avenue and is seen from the street. It is in the New Zealand Tree Register (BPR/1368, 6 m from the reader's pin): 34.1 m high and 4.1 m round in 2016, planted around 1890. Great Trees of New Zealand called it the best hoop pine in the country. The pin is on the register's coordinate. It is marked confirmed because the reader's own pin and the register's agree. Both photographs are on the page: the whole tree leads, and the view across the crossing is in the gallery, marked `tree_small`. Titles are in eight languages. The intro, meta and question text now say five trees.

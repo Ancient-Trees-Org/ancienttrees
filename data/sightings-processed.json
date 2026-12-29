@@ -15307,6 +15307,12 @@
    "date": "2026-12-29",
    "tree_id": "bmh_001",
    "reason": "wrong_subject: a drawn pixel-art placeholder of a green house with a brown roof, not a photograph and no tree; filed about 8,600 km from the yew, like the simulator test sent for the O'Hair Park oak earlier today. An app test. No mail."
+  },
+  "0a5ee5d4-6ff5-4e88-b7fe-7c87d70df15e": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "Our own account's test send named 'Demo': a huge broadleaf camphor on a mound at a Japanese shrine (shrine hut, stone lantern), not the hollow propped yew of Totteridge churchyard. Filed from Amsterdam with no location kind, so it places no tree; no lead made, no mail."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {
