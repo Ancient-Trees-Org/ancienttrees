@@ -64,7 +64,15 @@ struct DraftFields: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            if !unsure { title }
+            if !unsure {
+                title
+                // The fields are not homework (Hidde, 2026-12-29, after a reader asked why
+                // they fill in what we look up anyway).
+                Text("Fill in what you know. We'll look into the rest after you save.")
+                    .font(.subheadline).foregroundStyle(Brand.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("draft-we-look")
+            }
             choice
             HStack(alignment: .top, spacing: 12) {
                 box(String(localized: "Age", comment: "facts column heading: the tree's age"), .age) {

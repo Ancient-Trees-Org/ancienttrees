@@ -317,9 +317,12 @@ private fun OwnTreeInner(
         Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().background(brand.ground)) {
             Box(Modifier.fillMaxWidth().height(0.5.dp).background(brand.hairline))
             Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(top = 10.dp, bottom = 8.dp).navigationBarsPadding()) {
-                BigButton(stringResource(R.string.share_tree), Sym.ShareSemibold, Modifier.weight(1f)) {
-                    share()
-                }
+                // Grey: green stood where Save tree had just been and read as a save
+                // still to do (TreeDetail.swift mine-share; Hidde, 2026-12-29).
+                SheetButtonView(
+                    SheetButton(stringResource(R.string.share_tree), SheetKind.SECONDARY, Sym.ShareSemibold, tag = "mine-share") { share() },
+                    Modifier.weight(1f),
+                )
             }
         }
     }
@@ -474,7 +477,7 @@ private fun MineStatus() {
     }
 }
 
-/** mine-awaits: one grey line on a tree we have not looked at yet (Hidde, 2026-12-23). */
+/** mine-awaits: saved, and that we are on it, on a tree we have not looked at yet (Hidde, 2026-12-23). */
 @Composable
 private fun MineAwaits() {
     val brand = Brand.colors
@@ -483,8 +486,8 @@ private fun MineAwaits() {
         horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Icon(Sym.History, null, tint = brand.inkSoft, modifier = Modifier.size(17.dp))
-        Text(stringResource(R.string.ot_looking), fontSize = 13.sp, color = brand.inkSoft)
+        Icon(Sym.CheckCircleFill, null, tint = brand.moss, modifier = Modifier.size(19.dp))
+        Text(stringResource(R.string.ot_looking), fontSize = 15.sp, color = brand.ink)
     }
 }
 

@@ -198,12 +198,14 @@ fun DraftTree(
                 title = stringResource(R.string.cf_added_title),
                 onDismiss = { putAway() },
                 buttons = listOf(
-                    SheetButton(stringResource(R.string.cf_share_yours), SheetKind.PRIMARY, Sym.ShareSemibold, tag = "saved-share") { justSaved = false; shareTick++ },
-                    SheetButton(stringResource(R.string.cf_done), SheetKind.QUIET, tag = "saved-done") { putAway() },
+                    // Done in green, Share grey: a reader took Share for the save (TreeDetail.swift; Hidde, 2026-12-29).
+                    SheetButton(stringResource(R.string.cf_done), SheetKind.PRIMARY, tag = "saved-done") { putAway() },
+                    SheetButton(stringResource(R.string.cf_share_yours), SheetKind.SECONDARY, Sym.ShareSemibold, tag = "saved-share") { justSaved = false; shareTick++ },
                 ),
                 extra = {
-                    // Smaller under large text, so Share stays in sight on a short screen.
-                    val tall = if (androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) 220.dp else 330.dp
+                    // Smaller under large text or on a short screen, so Done and Share stay in sight.
+                    val short = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < 700
+                    val tall = if (short || androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.15f) 220.dp else 330.dp
                     Box(Modifier.padding(top = 18.dp).height(tall), contentAlignment = Alignment.Center) {
                         card?.let {
                             Image(it.asImageBitmap(), null, contentScale = ContentScale.Fit,

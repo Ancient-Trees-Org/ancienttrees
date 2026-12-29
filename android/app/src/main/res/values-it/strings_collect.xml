@@ -86,7 +86,7 @@
         <item>nord-ovest</item>
     </string-array>
     <string name="cf_your_tree_at">Il tuo albero · %1$s</string>
-    <string name="cf_added_title">Aggiunto ai tuoi alberi</string>
+    <string name="cf_added_title">Il tuo albero è salvato</string>
     <string name="pin_address_search">Cerca un luogo o un indirizzo</string>
     <string name="pin_address_none">Nessun indirizzo trovato. Sposta la mappa sul punto.</string>
     <string name="pin_address_coords">Coordinate</string>
