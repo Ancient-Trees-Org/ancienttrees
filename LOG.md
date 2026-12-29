@@ -20,6 +20,8 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
 - **The iPhone gets the names in 1.1.1 too** (Hidde: rather everything in, then one release). Branch place-names-apps is merged, so the check of last night no longer covers what goes out; a new one is needed.
 - **The feed printed trees' English titles on both phones** while Discover had them translated: the server sends a post's English title. Both feeds now take the reader's own title from the catalogue (`postTitle`), with a test on each phone, and qa refuses the old line.
+- **Every other spot was walked for English** (Hidde: "zijn er nog andere vertaal plekken die we over het hoofd hebben gezien"). App texts are complete in all languages on both phones, tree titles too. Fixed on Android: a recent search printed the tree and the species in English, and Japanese times read "2h". 182 everyday species names added in seven languages where phones showed the Latin (data/species-names-hand.json; no native speaker has read them); that is data, so installed apps get it as well.
+- Still English, on purpose or open: notifications (`push_langs` is English only, Hidde's choice of 2026-12-21), the story line under a post in the feed's list view, American states, and places we know no other name for.
 
 ## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
 
