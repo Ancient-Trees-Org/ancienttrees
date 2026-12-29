@@ -1,0 +1,61 @@
+{
+  "city": "Noceda de Cabrera",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Noceda de Cabrera is a small village in La Cabrera, in the mountains of León. Beside its church stands a yew more than five metres round. The Yew of Noceda is 5.3 metres round and about 18 metres tall. You can recognise it as the one great yew, a dark green cone to the ground. It stands against the east end of the church.",
+  "meta_description": "The tree to see in Noceda de Cabrera is the Yew of Noceda, an European yew 5.3 metres round.",
+  "question_meta": "The tree to see in Noceda de Cabrera is the Yew of Noceda, an European yew 5.3 metres round.",
+  "question_answer": "The tree to see in Noceda de Cabrera is the Yew of Noceda, an European yew 5.3 metres round.",
+  "question_context": "The fires of 2025 burned large parts of La Cabrera. The satellite map of burnt ground stops short of the village. The Yew of Noceda is 5.3 metres round and about 18 metres tall. We found no reliable age for it, only its size.\n\nYou can recognise it as the one great yew, a dark green cone to the ground. It stands against the east end of the church. The pin is on the tree itself.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree, beside the village church. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees. Stay off the roots where you can, because trampled soil is what old trees suffer from most.",
+  "faq": [
+    {
+      "q": "How big is the Yew of Noceda?",
+      "a": "The trunk is 5.3 metres round and the tree is about 18 metres tall."
+    },
+    {
+      "q": "Can you visit the Yew of Noceda?",
+      "a": "Free, beside the village church."
+    }
+  ],
+  "hero_tree_id": "nbr_001",
+  "oldest_tree_id": "nbr_001",
+  "trees": [
+    {
+      "id": "nbr_001",
+      "name": "The Yew of Noceda",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "not documented",
+      "girth_cm": 530,
+      "height_m": 18.0,
+      "location": {
+        "address": "Church of Noceda de Cabrera, Castrillo de Cabrera, León",
+        "latitude": 42.346213,
+        "longitude": -6.516716,
+        "neighbourhood": "Noceda de Cabrera"
+      },
+      "story": "From above, this yew covers as much ground as the church beside it. It is more than five metres round and eighteen metres tall, in a village of slate roofs in the mountains of La Cabrera.",
+      "how_to_recognise": "You can recognise it as the one great yew, a dark green cone to the ground. It stands against the east end of the church.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.inaturalist.org/observations/283376839"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free, beside the village church.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2025-05-21 (iNaturalist 283376839), on the large crown beside the church in aerial imagery.",
+      "verify_notes": "2026-12-29 register run, AS-LE-03. Alive: photographed 2025-05-21 (iNaturalist 283376839). Outside the mapped 2025 burnt area (EFFIS), which was checked against a place known to have burned.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

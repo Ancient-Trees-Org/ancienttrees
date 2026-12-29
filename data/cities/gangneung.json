@@ -1,0 +1,90 @@
+{
+  "city": "Gangneung",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gangneung is a city on the east coast of South Korea, two hours by train from Seoul. North of it, in the hills behind the harbour of Jumunjin, stands a ginkgo of about 800 years. It bears no fruit, and the village blames a monk who could not stand the smell. The trunk is 9.3 metres round and parts into eight big limbs. At the end of October there is a festival around it, when the leaves turn. The tree is free to visit.",
+  "meta_description": "The ginkgo of Jangdeok-ri in Gangneung, South Korea, about 800 years old, whose fruit a monk is said to have charmed away.",
+  "hero_tree_id": "gnn_001",
+  "oldest_tree_id": "gnn_001",
+  "question_meta": "The oldest mapped tree in Gangneung, South Korea, is the ginkgo of Jangdeok-ri near Jumunjin, about 800 years old.",
+  "question_answer": "The oldest tree we have mapped in Gangneung is the ginkgo of Jangdeok-ri, estimated at about 800 years when it was protected in 1964. It stands near Jumunjin and is free to visit.",
+  "question_context": "Ginkgos are male or female, and only the females bear fruit. The flesh around the seed smells of rancid butter when it falls. This one is a male. The village has a better explanation. It says that the tree used to be loaded with fruit and that the smell hung over the road. An old monk who came by hated it, wrote a charm on a piece of paper and stuck it on the trunk. From that year on there was no fruit. The tree is 22 metres tall and 9.3 metres round. Between 1.8 and 2.5 metres above the ground it parts into eight big limbs. It stands on a round lawn of its own, with fields around it. The festival is small and local. In 2026 it was held at the turn of October and November, and students from the nearby college handed out coffee and bread. From the beach of Jumunjin it is a short drive inland.",
+  "faq": [
+    {
+      "q": "Why does this ginkgo have no fruit?",
+      "a": "It is a male tree. The village tells that a monk put a charm on it because he could not stand the smell."
+    },
+    {
+      "q": "When is the best time to go?",
+      "a": "Late October to early November, when the leaves turn and the village holds its ginkgo festival."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 800 years, an estimate from when it was protected in 1964."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gnn_001",
+      "name": "The Jangdeok-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 800 years",
+      "age_min": 800,
+      "age_max": 860,
+      "age_basis": "source",
+      "girth_cm": 930,
+      "height_m": 22,
+      "location": {
+        "address": "643 Jangdeok-ri, Jumunjin-eup, Gangneung, Gangwon",
+        "latitude": 37.87769,
+        "longitude": 128.78308,
+        "neighbourhood": "Jangdeok-ri, Jumunjin"
+      },
+      "story": "An old monk is blamed for the fact that this ginkgo bears no fruit. It used to be full of them, the story goes, and they stank. A monk who came past could not stand it, wrote a charm and stuck it on the tree, and that was the end of the fruit. It is in fact a male.\n\nThe tree is 22 metres tall and 9.3 metres round, and was estimated at about 800 years. Around two metres up it divides into eight big limbs. At the end of October the village has a ginkgo festival.",
+      "how_to_recognise": "You can recognise it by the eight big limbs that part about two metres above the ground. It stands on its own round lawn beside the fields of Jangdeok-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201660000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 166 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201660000"
+      },
+      "access": "Free, always open. At the edge of the village, near Jumunjin.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October to early November, during the ginkgo festival"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: ginkgo festival, Kangwon Ilbo 2026-11-01. The age was estimated at designation in 1964. Pin moved about 18 m from the register point to the crown on aerial imagery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gnn_001-the-jangdeok-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201660000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629910.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gnn_001-the-jangdeok-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201660000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629912.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 600,
+          "season_seen": "bare"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

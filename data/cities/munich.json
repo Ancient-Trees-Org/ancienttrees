@@ -253,13 +253,10 @@
       "access": "Free, public park",
       "transport": "10 min walk from Chinesischer Turm bus stop or Universität U-Bahn station",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Zwei_Flatterulmen_Ulmus_laevis_Englischer_Garten_Muenchen-1.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Peterf, via Wikimedia Commons",
-        "status": "approved",
-        "width": 3521,
-        "height": 5292,
-        "taken_month": 11
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "flagged",
       "notes": "'No older elms known in the city area' is the register's own wording, a comparative claim rather than an absolute age; no individual figure exists for either tree. Photo viewed directly: shows a tall, mature tree with a complex, high-branching crown rising above the surrounding autumn canopy in a park setting, consistent with the paired elms. Approved. Pin corrected 2026-07-27, about 1.5km: German Wikipedia's Naturdenkmäler list gives this exact coordinate, and independently, the approved photo's own file description places the trees 'in der Weggabelung etwa 200m nordwestlich des Monopteros' (at the path fork about 200m northwest of the Monopteros); geocoding the Monopteros directly and projecting 200m northwest lands within about 70m of the Wikipedia table's point, a genuine independent cross-check rather than trusting one source alone.",
@@ -321,18 +318,7 @@
         "name": "Naturdenkmal (Landeshauptstadt München, LfU Bayern), no. ND-01950",
         "url": null
       },
-      "girth_cm": 367,
-      "photos": [
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Farnblaettrige_Buche_Englischer_Garten_Muenchen-1.jpg",
-          "license": "CC BY-SA 4.0",
-          "attribution": "Peterf, via Wikimedia Commons",
-          "status": "approved",
-          "width": 4050,
-          "height": 3615,
-          "taken_month": 10
-        }
-      ]
+      "girth_cm": 367
     },
     {
       "id": "muc_007",

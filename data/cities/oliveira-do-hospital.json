@@ -1,0 +1,68 @@
+{
+  "city": "Oliveira do Hospital",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Oliveira do Hospital lies at the foot of the Serra da Estrela. A silver lime almost five metres round shades the terrace of its parish church. The Silver Lime of Oliveira do Hospital is 4.7 metres round and about 26 metres tall. You can recognise it by the broad crown, 26 metres tall, and leaves that are silvery white underneath. It stands on the terrace beside the parish church.",
+  "meta_description": "The tree to see in Oliveira do Hospital is the Silver Lime of Oliveira do Hospital, a silver lime 4.7 metres round.",
+  "question_meta": "The tree to see in Oliveira do Hospital is the Silver Lime of Oliveira do Hospital, a silver lime 4.7 metres round.",
+  "question_answer": "The tree to see in Oliveira do Hospital is the Silver Lime of Oliveira do Hospital, a silver lime 4.7 metres round.",
+  "question_context": "The church keeps a medieval family chapel with a carved stone knight on horseback. The Silver Lime of Oliveira do Hospital is 4.7 metres round and about 26 metres tall. The register last measured the Silver Lime of Oliveira do Hospital in 2007, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the broad crown, 26 metres tall, and leaves that are silvery white underneath. It stands on the terrace beside the parish church. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, on the church terrace. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Silver Lime of Oliveira do Hospital?",
+      "a": "The trunk is 4.7 metres round and the tree is about 26 metres tall."
+    },
+    {
+      "q": "Can you visit the Silver Lime of Oliveira do Hospital?",
+      "a": "Free, on the church terrace."
+    }
+  ],
+  "hero_tree_id": "olh_001",
+  "oldest_tree_id": "olh_001",
+  "trees": [
+    {
+      "id": "olh_001",
+      "name": "The Silver Lime of Oliveira do Hospital",
+      "species": "Silver Lime (Tilia tomentosa)",
+      "age_estimate": "not documented",
+      "girth_cm": 470,
+      "height_m": 26,
+      "location": {
+        "address": "Adro da Igreja Matriz, Oliveira do Hospital, Coimbra",
+        "latitude": 40.359802,
+        "longitude": -7.861758,
+        "neighbourhood": "Town centre"
+      },
+      "story": "In the middle of November the whole crown turns yellow at once above the church terrace. This silver lime is almost five metres round and 26 tall, a great size for a tree that comes from the Balkans.",
+      "how_to_recognise": "You can recognise it by the broad crown, 26 metres tall, and leaves that are silvery white underneath. It stands on the terrace beside the parish church.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.inaturalist.org/observations/101268496"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, on the church terrace.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "mid-November, when the whole crown turns yellow"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2021-11-16 (iNaturalist 101268496, 8 m accuracy), beside the crown in aerial imagery.",
+      "verify_notes": "2026-12-29 register run, KNJ1/196. Alive: photographed whole in autumn colour 2021-11-16 with the register number (iNaturalist 101268496); crown in current imagery. Last measured 2007, 4.7 m, 26 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

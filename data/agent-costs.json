@@ -17910,6 +17910,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "iberia-registers",
+      "tokens": 390000,
+      "trees": 31,
+      "note": "An estimate by the session, no agents, about 12,600 per tree. Search answers about nothing (small village trees) and retries of the Portuguese aerial server cost most."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "photo",
       "target": "singapore",
       "tokens": 250000,
@@ -17955,6 +17963,14 @@
       "tokens": 230000,
       "trees": 0,
       "note": "An estimate by the session, no agents. Four free, five need permission, mails drafted and not sent. Long page dumps cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "christchurch, lyttelton, akaroa, hong kong",
+      "tokens": 230000,
+      "trees": 27,
+      "note": "An estimate by the session, no agents. The council's live tree layer and the national tree register, joined by coordinate, gave life, spot and story in a few calls; aerial contact sheets of 20 trees at a time did the pins."
     }
   ]
 }

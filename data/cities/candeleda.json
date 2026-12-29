@@ -1,0 +1,107 @@
+{
+  "city": "Candeleda",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Candeleda lies at the warm southern foot of the Gredos mountains. The sanctuary of the Virgin of Chilla stands in the woods above the town, and beside it grow an ash and an oak that are both more than five metres round. The Ash of Chilla is 5.8 metres round and about 18.5 metres tall. The Oak of Chilla is 5.1 metres round and about 22 metres tall.",
+  "meta_description": "The trees to see in Candeleda are the Ash of Chilla and the Oak of Chilla, 5.8 and 5.1 metres round.",
+  "question_meta": "The trees to see in Candeleda are the Ash of Chilla and the Oak of Chilla, 5.8 and 5.1 metres round.",
+  "question_answer": "The trees to see in Candeleda are the Ash of Chilla and the Oak of Chilla, 5.8 and 5.1 metres round.",
+  "question_context": "The two trees stand about twenty metres apart, so one stop covers both. The Ash of Chilla is 5.8 metres round and about 18.5 metres tall. The Oak of Chilla is 5.1 metres round and about 22 metres tall.\n\nYou can recognise it by the deeply cracked trunk, almost six metres round, dividing into two main limbs. It stands beside the sanctuary, about twenty metres from the big oak. You can recognise it by the twisted, mossy trunk, more than five metres round. It stands in the sanctuary garden, about twenty metres from the big ash. The pin is close to the tree but not exactly on it, so use the description to find the right one.\n\nBoth trees are on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree, in the grounds of the sanctuary in the woods above Candeleda. Free, in the grounds of the sanctuary in the woods above Candeleda.",
+  "faq": [
+    {
+      "q": "How big is the Ash of Chilla?",
+      "a": "The trunk is 5.8 metres round and the tree is about 18.5 metres tall."
+    },
+    {
+      "q": "Can you visit the Ash of Chilla?",
+      "a": "Free, in the grounds of the sanctuary in the woods above Candeleda."
+    },
+    {
+      "q": "How big is the Oak of Chilla?",
+      "a": "The trunk is 5.1 metres round and the tree is about 22 metres tall."
+    },
+    {
+      "q": "Can you visit the Oak of Chilla?",
+      "a": "Free, in the grounds of the sanctuary in the woods above Candeleda."
+    }
+  ],
+  "hero_tree_id": "cnd_001",
+  "oldest_tree_id": "cnd_001",
+  "trees": [
+    {
+      "id": "cnd_001",
+      "name": "The Ash of Chilla",
+      "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+      "age_estimate": "about 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "age_basis": "source",
+      "girth_cm": 575,
+      "height_m": 18.5,
+      "location": {
+        "address": "Santuario de Nuestra Señora de Chilla, Candeleda, Ávila",
+        "latitude": 40.183744,
+        "longitude": -5.295226,
+        "neighbourhood": "Chilla"
+      },
+      "story": "The ash at the sanctuary of the Virgin of Chilla is almost six metres round and splits into two great limbs. The province of Ávila's tree book gives it about 300 years. The big oak of the sanctuary stands close by.",
+      "how_to_recognise": "You can recognise it by the deeply cracked trunk, almost six metres round, dividing into two main limbs. It stands beside the sanctuary, about twenty metres from the big oak.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free, in the grounds of the sanctuary in the woods above Candeleda.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+      "verify_notes": "2026-12-29 register run, AS-AV-01. Provincial book: 5.75 m, 22.5 m, about 300 years, open to visitors, condition perfect. Alive: closed green canopy in the current orthophoto; no dated photograph found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cnd_002",
+      "name": "The Oak of Chilla",
+      "species": "Pyrenean Oak (Quercus pyrenaica)",
+      "age_estimate": "not documented",
+      "girth_cm": 510,
+      "height_m": 22.0,
+      "location": {
+        "address": "Santuario de Nuestra Señora de Chilla, Candeleda, Ávila",
+        "latitude": 40.183666,
+        "longitude": -5.29507,
+        "neighbourhood": "Chilla"
+      },
+      "story": "This oak belongs to a brotherhood, the Knights of Chilla, and stands in the garden of their sanctuary. It is a Pyrenean oak with a twisted trunk more than five metres round, and moss grows thick up its damp side.",
+      "how_to_recognise": "You can recognise it by the twisted, mossy trunk, more than five metres round. It stands in the sanctuary garden, about twenty metres from the big ash.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free, in the grounds of the sanctuary in the woods above Candeleda.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+      "verify_notes": "2026-12-29 register run, AS-AV-14. Provincial book: 5.10 m, 30.2 m; register 5.6 m, 22 m. Heights disagree, the register's is kept. Alive: closed green canopy in the current orthophoto; no dated photograph found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
