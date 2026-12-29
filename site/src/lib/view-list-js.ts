@@ -92,23 +92,12 @@ function _cardModel(f, variant) {
 function _cardWords() { return { save: WORDS.save, saved: WORDS.saved, noPhoto: WORDS.noPhoto, seen: WORDS.seen }; }
 function _hlHtml(f) { return atTreeCard(_cardModel(f, 'highlight'), _cardWords()); }
 function _rowHtml(f) { return atTreeCard(_cardModel(f, 'row'), _cardWords()); }
-// The map is on its way: a searched country is about to be framed (_searchFit,
-// world-js.ts) or a flight is under way.
-function _travelling(moved) {
-  if (typeof _searchFit !== 'undefined' && _searchFit) { return true; }
-  return !moved && map.isMoving();
-}
-// moved: the map's own moveend, which is when it has come to rest.
-function renderPanel(moved) {
+function renderPanel() {
   // A hidden panel draws nothing: on a city page the list waits until you
   // leave the city (window.atViewListShow, below).
   if (_listHidden() || typeof map === 'undefined' || !map) return;
   var b = map.getBounds();
   var trees = SHOWN.filter(function(f) { var g = f.geometry.coordinates; return g[0] !== null && g[1] !== null && b.contains(g); });
-  // Nothing in view means nothing until the map has landed: a searched country
-  // filtered the list while the map still stood elsewhere, so the empty card
-  // came up on the way there (Hidde, 2026-12-29). The old list stays meanwhile.
-  if (!trees.length && _travelling(moved)) { return; }
   if (!trees.length) { panel.classList.remove('ex-trees'); panel.innerHTML = emptyHere(); return; }
   // Rows: the searched place first, then photograph first and readers' saves
   // (pinPriority, the pins' own order); sort is stable, so ties keep the
@@ -205,7 +194,7 @@ if (panel) panel.addEventListener('click', function(e) {
   var a = e.target.closest ? e.target.closest('[data-ev]') : null;
   if (a) at.track(a.getAttribute('data-ev'), 'map');
 });
-map.on('moveend', function() { renderPanel(true); });
+map.on('moveend', renderPanel);
 // The photographs, from the catalogue the pins' cards share. Not behind the
 // map's load, which waits for every street tile: on a slow phone, or with the
 // tile host busy, the list stood as grey tiles until the streets had come in.

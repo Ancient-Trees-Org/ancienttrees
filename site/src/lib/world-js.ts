@@ -164,9 +164,6 @@ window.atMapPlace = function(kind, key) {
   // The searched place leads the list under the map until the search ends
   // (Hidde, 2026-11-06; the Airbnb rule, the search holds while you drag).
   FOCUS = {kind: 'country', key: key};
-  // Set before the list is filtered: the map still stands where it was, and the
-  // list waits for it (view-list-js.ts _travelling).
-  _searchFit = true;
   applyCityFilters();
   // The middle 96 percent of its trees, as the app frames a place, so one
   // tree overseas does not pull the view across an ocean (France's in the
@@ -186,6 +183,7 @@ window.atMapPlace = function(kind, key) {
   // (Guadeloupe, 2026-12-21).
   atPlaceLabel(COUNTRY_NAMES[key] || key, b.getCenter(), true, n === 1 ? 32 : 0);
   var fit = { padding: {top: 100, left: 40, right: 40, bottom: 40 + lift}, maxZoom: 9 };
+  _searchFit = true;
   // Before the map has loaded an animation waits for it (seconds on a
   // phone), so the camera is put on the country at once instead.
   if (!map.loaded()) {
@@ -193,7 +191,6 @@ window.atMapPlace = function(kind, key) {
     try { cam = map.cameraForBounds(b, fit); } catch (e) {}
     if (cam) { map.jumpTo(cam); } else { map.jumpTo({center: b.getCenter(), zoom: 3}); }
     _searchFit = false;
-    renderPanel(true);
     return true;
   }
   fit.duration = 900;
