@@ -6,7 +6,7 @@
 // gegeven?"; the bell "voor nu is het ok"; he expects a real activity feed
 // with the people you follow later, in the menu). Convention: Instagram's
 // Activity and Strava's notifications, bundled per photograph ("Miguel P. and
-// 2 others gave your photograph of ... a heart"), New above Earlier, the
+// 2 others liked your photo of ..."), New above Earlier, the
 // photograph's thumbnail at the row's end; a tap opens the tree. Design:
 // drafts/design-2026-11-22-heart-who/product.html.
 //
@@ -42,8 +42,7 @@ const js = `<script>
   atActFollowBind(list, SB, KEY);
   function go(s) {
     var h = { 'apikey': KEY, 'Authorization': 'Bearer ' + s.access_token, 'Content-Type': 'application/json' };
-    fetch(SB + '/rest/v1/rpc/my_activity', { method: 'POST', headers: h, body: '{"n":60}' })
-      .then(function (r) { return r.ok ? r.json() : []; })
+    atActGet(SB, h, 60)
       .then(function (rows) {
         paint(rows || []);
         // Seen once it is on screen: the dot goes on every device.

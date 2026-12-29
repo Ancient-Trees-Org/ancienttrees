@@ -58,6 +58,29 @@ struct WithTheNetworkTakenAway {
                     "no signal signed the person out and took the Keychain with it")
         }
 
+        /// 2026-12-29: an age longer than the table takes made the database refuse the
+        /// whole tree on every retry, and two readers' photographs never got a page.
+        @Test func aTreeWithALongAgeStillReachesTheAccount() async {
+            Faults.reset(); defer { Faults.reset() }
+            Faults.stub("/rest/v1/sightings", status: 400, json: ["message": "sightings_age_check"])
+            let dir = FileManager.default.temporaryDirectory
+                .appendingPathComponent("long-age-" + UUID().uuidString)
+            defer { try? FileManager.default.removeItem(at: dir) }
+            let mine = Sightings(folder: dir)
+            var tree = Sightings.Sighting(name: "The cypresses", note: "Two of them.", lat: 45.97, lng: 13.54)
+            tree.age = String(repeating: "é", count: 61)
+
+            await SightingSync.push(session: session(freshness: 3600), sightings: mine, sighting: tree)
+
+            let ages = Faults.sent(to: "/rest/v1/sightings").compactMap { sent in
+                sent.body.flatMap { try? JSONSerialization.jsonObject(with: $0) as? [[String: Any]] }?
+                    .first?["age"] as? String
+            }
+            #expect(ages.first?.count == 61, "the words are tried whole first")
+            #expect(ages.dropFirst().first?.count == 60, "a refused tree was not sent again with the age cut to size")
+            #expect(SightingSync.fitted(["age": "about 300 years", "name": "Oak"]) == nil)
+        }
+
         /// A stall is not a refusal, and it used to be treated as one too. Eight
         /// seconds of nothing has to end the same way: still signed in.
         @Test func aStalledConnectionDoesNotSignYouOutEither() async {

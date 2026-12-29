@@ -1,10 +1,60 @@
 # LOG
 
-## 2026-12-29 session: 31 trees from the Spanish and Portuguese registers are ready, none is live
+## 2026-12-29 session: 31 trees from the Spanish and Portuguese registers are in the app
 
-- **Nothing changed on the product.** 16 trees in Castile and León and 15 in Portugal are staged on a branch and wait for Hidde to see the list.
+- **New in the app: 16 trees in Castile and León and 15 in Portugal**, on Hidde's "Publish all 31". App first: no web page until a reader adds something. None has a photograph.
 - Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
 - Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
+- Spain and Portugal were opened for this run only and are closed again.
+
+## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
+
+- **The Oak Avenue of Via Lame (Volta Reno) follows its reader's edited text.** Their note on the page now shows the new words. The story now says the avenue is more than two kilometres long and that a provision of 27 January 1943 first described it as an avenue of centuries-old oaks. It also says today's oaks were planted more than fifty years ago. The heritage line they no longer give is gone, and the age reads "more than 50 years, by a reader's estimate". Their Pending clears after the deploy.
+- Nothing else was waiting: no photographs in the queue, no reports, no note checks, no new notes, no feedback, no copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
+- The 12 leads in data/leads/_sightings.json that still read `lead` are all from Hidde's own account (`mine`). Those are never published by a run, so they were left as they are.
+
+## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
+
+- **Nothing changed on the product.** Search only; no tree chosen, imported or published.
+- **Twelve usable lists we did not have.** The best: Latvia (26,323 trees, free of any condition, 684 of six metres round or more), Bulgaria (2,143 ancient trees, 131 of five metres or more alive with a point), Wallonia (blocked in July, now open: 182 public trees of five metres or more), Provence (2,058, with stories and who owns the ground) and Hauts-de-Seine beside Paris (1,127).
+- **One permission away**: Turkey (about 900 trees with age and girth), Peru (228), Murcia (162), Haut-Rhin (137) and others, each with whom to ask. Nobody was written to.
+- **Not complete**: 29 countries shared a search with their neighbours, and for about a hundred only the world catalogues were searched. They are named in data/register-scouting.json, row "World search 2026-12-29".
+- Detail: OPEN_DATA_SURVEY.md, "The overlooked registers".
+
+## 2026-12-29 session: why some trees from the app never reached us
+
+- **What went wrong, twice, both on the iPhone.** (1) Somebody who writes more than 60 characters at "How old is it?" had the whole tree refused by our database, photographs and all, on every try, and the app said nothing. Reproduced on our test account. (2) The app stopped sending when it was put away right after Save, and went on only when it was next opened.
+- **How often:** of 672 trees sent from the app, 41 have no row with us; most of those were deleted by their sender or sent again. Two (submissions 2200 and 2946) are almost certainly refused ones: the phone sent the photographs again this week and the tree still did not land. For the ones whose photograph never came either, the data does not say whether it was the second fault or a deletion.
+- **Repaired:** a refused tree goes again with the words cut to size, on iPhone and Android, and the iPhone asks for time to finish sending. Reaches people with the next app release.
+- **Pasted by Hidde the same day:** supabase/sighting-longer-words.sql (checked on the test account). It raises the limits, so the phones already out there deliver what they still hold when the app is opened, without an update and with every word kept.
+- For the judge: "no sighting for this submission" does not mean the sender deleted it.
+
+## 2026-12-29 session: three trees that had been stuck are live
+
+- **New on the map:** the Banyan of Pak Tai Temple in Hong Kong (hkg_023), the Cypresses of Vipolže in Slovenia (vpz_001, the two thickest of the country by the national register) and the Dead Chestnut of Mount Ochi in Greece (kys_001, a standing dead tree). Their photographs lay in our storage while the tree itself was refused.
+- **How it was searched:** every sighting (1,767), every submission (1,364) and every file (3,015) laid beside the verdicts. 101 sets of photographs had no tree; 27 had been judged and later deleted by their sender, and most of the others that came with a place are live from a second send.
+- **Not published, because their sender may have deleted them:** a giant gum in Tasmania (submission 885) and an old yew in Nichinan, Japan (1364). For Hidde to say.
+- The Makata cedar's photographs (1140, 1183) are the same picture from Google Maps, with another person's name on one, so that page stays without.
+- The pin of the Greek tree is the reader's own and lies 2 km from the chestnut forest they write about; the page says approximate.
+
+## 2026-12-29 session: Activity shows your new trees, and "like" instead of "give a heart"
+
+- **Found by a reader**: "2 trees you added are on the map" opened Activity, and Activity had no trees in it. With Activity already open the tap looked like it did nothing.
+- **In the next app builds and on the website**: Activity has a row per tree, "Your tree X is on the map", with its photograph; a tap opens the tree. Activity refreshes when the app comes back with it open, and a tap no longer puts a second Activity over the first.
+- **For apps already installed**: a notification about several trees now opens the first of them instead of a list without trees.
+- **"Like" everywhere** (Hidde): "Sanne liked your photo of X", "2 likes", "See who liked it", in every language, on web, iPhone, Android and in the weekly mail. The heart stays as the icon.
+- One face in Activity now stands at the same left edge in every row.
+- supabase/activity-trees.sql is pasted (Hidde, 2026-12-29: "Success"). Not yet seen with a real account: the tree rows on the website after the deploy.
+
+## 2026-12-29 reader judge: first photographs for the Canterbury baobab plane and the Rome magnolia
+
+- **Two trees that had no photograph now have one, from readers in the app.** The Cathedral Precincts Baobab Plane in Canterbury (cbt_003): the swollen trunk in winter, with the Cathedral's "The Plane Tree" board at its foot. Its approximate pin moved 70 m to the photograph's GPS and is now confirmed. The Magnolia of Via Corsini in Rome (rom_017): the whole evergreen crown over the street. Its confirmed pin stays.
+- The Cathedral's board is copied into cbt_003's `verify_notes` and named as a source. It says at least three of the city's seven baobab planes were planted in the early 1800s by William Masters, but not which three, so the story is unchanged.
+- **Mails not sent yet**: this session had no mail credentials. The photo-live mail for both readers waits in data/photo-live-mailed.json (the Canterbury reader is also inside the 7-day gap). The next run with credentials sends them. The apps' status was written back to Supabase.
+- One new note, on the Petaluma pepper tree ("Heritage Tree"), was read and marked seen. It is the claim the session above already checked against the city's register, so nothing changed.
+- The 12 leads in data/leads/_sightings.json marked `lead` with no hold are all `mine` (our own account's photographs), which a run never publishes. They were left as they are.
+- The Petaluma tree's titles are now in the app's eight languages.
+- Empty: copyright notices, reports, note checks, readers' edits, feedback. reader_backlog `--unjudged` showed 0 at the start and the end.
 
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 

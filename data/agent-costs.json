@@ -17930,7 +17930,15 @@
       "target": "iberia-registers",
       "tokens": 390000,
       "trees": 31,
-      "note": "An estimate by the session, no agents, about 12,600 per tree. Staged, not published. Search answers about nothing (small village trees) and retries of the Portuguese aerial server cost most."
+      "note": "An estimate by the session, no agents, about 12,600 per tree. Search answers about nothing (small village trees) and retries of the Portuguese aerial server cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "scout",
+      "target": "overlooked registers, whole world",
+      "tokens": 390000,
+      "trees": 0,
+      "note": "An estimate by the session, no agents. Search only. Twelve usable registers found. Broad catalogue queries gave nearly every hit; combined web searches for several countries at once cost most and gave little."
     }
   ]
 }
