@@ -74,10 +74,17 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   }
 
   // ---- the two looks --------------------------------------------------------
-  function img(c, big) {
+  // In the grid a phone takes the 400 px copy: twice the ~185 px tile, a
+  // quarter of the bytes (5.3 MB became 1.3 MB for the first page,
+  // 2026-12-29), so \`sizes\` says 130 px there and a 3x screen does not reach
+  // for the 800. Wider screens get the tile's own width. One by one the
+  // photograph fills the screen and stays 800; only the first two do not wait
+  // for the scroll.
+  var GRID = '(max-width: 460px) 130px, (max-width: 600px) 50vw, (max-width: 1040px) 34vw, 400px';
+  function img(c, big, first) {
     return c.w && c.h
-      ? '<img src="' + esc(c.p) + '" width="' + c.w + '" height="' + c.h + '" alt=""' + (big ? '' : ' loading="lazy"') + '>'
-      : '<img class="vp-noratio" src="' + esc(c.p) + '" alt="" loading="lazy">';
+      ? nfvImg(c.p, big ? '' : GRID, 'width="' + c.w + '" height="' + c.h + '"' + (first ? '' : ' loading="lazy"'))
+      : nfvImg(c.p, big ? '' : GRID, 'class="vp-noratio" loading="lazy"');
   }
   function badge(x) {
     return x.tree ? '<span class="fd-new"><span class="ff-seal">' + I.seal + '</span>' + esc(S.firstFind) + '</span>' : '';
@@ -96,7 +103,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
       ? '<span class="' + cls + '"><img src="' + esc(r.author_avatar) + '" alt="" loading="lazy"></span>'
       : '<span class="' + cls + ' is-initial">' + esc(name.charAt(0).toUpperCase()) + '</span>';
   }
-  function post(x) {
+  function post(x, i) {
     var r = x.r, c = x.c, name = r.author_name || A_VISITOR;
     var when = atAgo(r.published_at, false);
     var who = face(r, 'fd-face') + '<span class="fd-who"><b>' + esc(name) + '</b><span>' +
@@ -111,7 +118,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
     el.className = 'fd-post';
     el.innerHTML = '<div class="fd-post-top">' + by + like + '</div>' +
       '<div class="fd-ph-wrap"><a class="shelf-ph fd-ph" href="' + esc(c.u) + '" data-ev="feed-one"' + (r.like ? ' data-dbl-heart="' + pid + '"' : '') + '>' +
-        img(c, true) + badge(x) + (c.c ? '<span class="nfv-tag">' + esc(c.c) + '</span>' : '') + '</a>' +
+        img(c, true, i < 2) + badge(x) + (c.c ? '<span class="nfv-tag">' + esc(c.c) + '</span>' : '') + '</a>' +
         nfvSave(r.tree_id, c, esc) + '</div>' +
       '<a class="fd-title" href="' + esc(c.u) + '"><b>' + esc(c.n) + '</b>' +
         '<span class="fd-line" data-line="' + esc(r.tree_id) + '">' + esc(lineFor(r.tree_id)) + '</span></a>';
@@ -255,7 +262,7 @@ export function feedPageJs(S: FeedStrings, I: FeedIcons): string {
   function place(x, i) {
     if (view === 'one') {
       if (i === 8 && wantStrip()) { var s1 = strip(); if (s1) list.appendChild(s1); }
-      list.appendChild(post(x));
+      list.appendChild(post(x, i));
       return;
     }
     var el = tile(x);

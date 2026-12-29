@@ -2574,6 +2574,17 @@
    "found_by": "hidde",
    "test": "ActivityWalk.testANewTreeHasItsRowAndOpens (iOS), PushWalk.several_new_trees_open_the_list_of_them (Android), test_push_send test_two_trees_open_the_list_of_them",
    "fixed_in": "59f2fd7a1"
+  },
+  {
+   "id": "ESC-2026-12-29-feed-photographs-that-failed-to-load-onc",
+   "surface": "WEB",
+   "kind": "BUG",
+   "file": "site/src/lib/visitors-page-js.ts",
+   "summary": "Feed photographs that failed to load once stayed a question mark",
+   "first_seen": "2026-12-29",
+   "status": "open",
+   "found_by": "hidde",
+   "test": "scripts/pagecheck.py walk_feed_photos()"
   }
  ]
 }
