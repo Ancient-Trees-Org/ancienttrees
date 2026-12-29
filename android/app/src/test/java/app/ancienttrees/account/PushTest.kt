@@ -23,6 +23,13 @@ class PushTest {
         assertEquals(Push.To.TreeAt("lis_044"), Push.route("/lisbon#tree=lis_044", lookup))
     }
 
+    /** Two trees in one notification: Activity lists both. An older sender sends no list. */
+    @Test fun severalNewTreesOpenTheListOfThem() {
+        assertEquals("/activity", Push.link(mapOf("link" to "/lisbon#tree=lis_044", "list" to "/activity")))
+        assertEquals("/lisbon#tree=lis_044", Push.link(mapOf("link" to "/lisbon#tree=lis_044")))
+        assertEquals("/activity", Push.link(emptyMap()))
+    }
+
     /** Nil, never its city: the app then asks for the new list first. */
     @Test fun anUnknownTreeIsNotItsCity() {
         assertNull(Push.route("/lisbon/brand-new-oak", lookup))

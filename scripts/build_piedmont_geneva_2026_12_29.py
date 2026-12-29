@@ -2,11 +2,8 @@
 
     python3 scripts/build_piedmont_geneva_2026_12_29.py [--check]
 
-STAGED, NOT PUBLISHED: Hidde sees the list first (2026-12-29). Nothing is in
-data/cities/ until this runs without --check. After it: tree_titles.py --apply
-data/research/piedmont-geneva-dec29-titles.json, vendor_photos.py for the five
-photographs, preflight.py. APP FIRST, and only when Italy and Switzerland are
-open in findable.RESEARCH_OPEN_COUNTRIES. Re-runnable.
+Hidde saw the list first and said "Zet ze live" (2026-12-29). Titles from
+piedmont-geneva-dec29-titles.json through tree_titles.py. Re-runnable. APP FIRST.
 """
 import json
 import os

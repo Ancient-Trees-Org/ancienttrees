@@ -196,6 +196,8 @@ OWN_RESEARCH_PAUSED = True
 # Slovenia done and closed the same day: 23 trees, 5 to 28.
 # Norway and South Korea open once more on 2026-12-29, to pick the best trees out
 # of their national registers (Hidde: "ja start noorwegen en zuid-korea").
+# Piedmont and Geneva from their registers, 2026-12-29 (Hidde, after seeing the
+# list: "Zet ze live"), done and closed the same day: 22 trees.
 RESEARCH_OPEN_COUNTRIES = {"Norway", "Poland", "South Korea"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
