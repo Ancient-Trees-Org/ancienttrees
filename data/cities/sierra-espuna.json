@@ -1,0 +1,175 @@
+{
+  "city": "Sierra Espuña",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Sierra Espuña is a forest made by people. By the end of the nineteenth century these mountains were bare, and the forest engineer Ricardo Codorníu began to replant them in 1889. The tree nursery was at Huerta Espuña, where a Cartagena cypress now stands 20 metres tall. The great oak and pines on the wild west side are of another kind. They stand on farmland and in quiet valleys, far from the visitor centre.",
+  "meta_description": "The Cartagena Cypress of Huerta Espuña in Sierra Espuña, Spain: 2.2 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Cartagena Cypress of Huerta Espuña in Sierra Espuña, Spain: 2.2 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Sierra Espuña is the Cartagena Cypress of Huerta Espuña, 2.2 metres round.",
+  "question_context": "Begin at the visitor centre, which is named after Codorníu. Huerta Espuña is next to it, and the Cartagena cypress stands just off the forest road called the Camino Forestal Arboretum. The other three trees are on the far side of the mountains, around Casas Nuevas and Pliego. The oak of Malvariche is the one worth a day. It stands below a group of ruined houses that people left long ago, and you walk in on the Camino de Malvariche. Portuguese oaks need more water than holm oaks, so in this region they keep to cool valleys like this one. The stone pine of Las Lentejas and the pine of the pass stand between grain fields, near farm tracks. Summers are hot, and the park can close roads when the danger of fire is high. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Cartagena Cypress of Huerta Espuña?",
+      "a": "Free. In Huerta Espuña, near the visitor centre, just off the Camino Forestal Arboretum."
+    },
+    {
+      "q": "How big is the Cartagena Cypress of Huerta Espuña?",
+      "a": "The region's tree law of 2016 lists it at 2.2 metres round and 20 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "spn_001",
+  "trees": [
+    {
+      "id": "spn_001",
+      "name": "The Cartagena Cypress of Huerta Espuña",
+      "species": "Barbary Thuja (Tetraclinis articulata)",
+      "story": "The Cartagena cypress grows wild in Europe only in Malta and around Cartagena. Murcia's tourist office calls this planted one the largest there is. It went into the ground almost 150 years ago and is 20 metres tall, in the valley where the nursery stood that replanted these mountains.",
+      "how_to_recognise": "You can recognise it by its height, 20 metres on a slim trunk 2.2 metres round, and flat, scaly twigs like a cypress. It stands below the forest road, among other tall trees.",
+      "access": "Free. In Huerta Espuña, near the visitor centre, just off the Camino Forestal Arboretum.",
+      "location": {
+        "address": "Sierra Espuña, Murcia, Spain",
+        "latitude": 37.859671,
+        "longitude": -1.51461,
+        "neighbourhood": "Sierra Espuña"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. The point lies in closed planted wood, so the aerial photograph does not show which crown it is.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://itrem.carm.es/en/top_ten/especies-flora-ecoturismo-74/",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 130,
+      "age_max": 150,
+      "age_estimate": "planted almost 150 years ago",
+      "age_basis": "source",
+      "girth_cm": 220,
+      "height_m": 20.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 297, \"Sabina de Huerta Espuña\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "spn_002",
+      "name": "The Portuguese Oak of Malvariche",
+      "species": "Portuguese Oak (Quercus faginea)",
+      "story": "Below the ruined houses of Malvariche, on the wild west side of Sierra Espuña, stands a Portuguese oak almost 20 metres tall. It is the tallest of its kind in Murcia's tree law. The trunk is 4.3 metres round.",
+      "how_to_recognise": "You can recognise it by the broad crown beside the pines, on a trunk 4.3 metres round. The leaves are toothed and hang on brown for much of the winter.",
+      "access": "Free. Close to the Camino de Malvariche, just below the ruins of Casas de Malvariche. It is a real walk into the hills.",
+      "location": {
+        "address": "Sierra Espuña, Murcia, Spain",
+        "latitude": 37.886432,
+        "longitude": -1.598677,
+        "neighbourhood": "Sierra Espuña"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 430,
+      "height_m": 19.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 244, \"Roble de Malvariche\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "spn_003",
+      "name": "The Stone Pine of Las Lentejas",
+      "species": "Stone Pine (Pinus pinea)",
+      "story": "A stone pine 4.5 metres round, on a dry streambed between grain fields at the foot of Sierra Espuña. It is 17 metres tall, and only one stone pine in Murcia's tree law is thicker.",
+      "how_to_recognise": "You can recognise it by the wide, umbrella-shaped crown and a trunk 4.5 metres round. It stands on the green strip between two fields.",
+      "access": "Free to see. Near the Camino del Calderero, south of Casas Nuevas. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Sierra Espuña, Murcia, Spain",
+        "latitude": 37.909045,
+        "longitude": -1.603298,
+        "neighbourhood": "Sierra Espuña"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 450,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 180, \"Pino de las Lentejas\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "spn_004",
+      "name": "The Pine of the Pass",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "The Pino del Puerto stands where the farm tracks meet at Casas del Puerto, west of Sierra Espuña. It is an Aleppo pine 5.75 metres round and 19 metres tall, the third thickest in Murcia's tree law.",
+      "how_to_recognise": "You can recognise it by the broad crown at the fork of the tracks and a trunk 5.75 metres round.",
+      "access": "Free. Beside the dirt track at Casas del Puerto, near the RM-C5 between Pliego and Zarzadilla de Totana.",
+      "location": {
+        "address": "Sierra Espuña, Murcia, Spain",
+        "latitude": 37.893086,
+        "longitude": -1.652195,
+        "neighbourhood": "Sierra Espuña"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 575,
+      "height_m": 19.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 153, \"Pino del Puerto\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ],
+  "oldest_tree_id": "spn_001"
+}

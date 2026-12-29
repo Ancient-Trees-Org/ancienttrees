@@ -1,0 +1,211 @@
+{
+  "city": "Ricote Valley",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Below Cieza the Segura runs through a narrow valley of terraces, palms and small white towns. This was the last place in Spain where the Moriscos, Muslims who had been made Christians, were still living when they were driven out in 1613. The Olivera Gorda, the fat olive of Ricote, is said to be far older than that. Ojós, Blanca and Archena have great trees of their own, all close to the river.",
+  "meta_description": "The Olivera Gorda in Ricote Valley, Spain: 6.07 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Olivera Gorda in Ricote Valley, Spain: 6.07 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Ricote Valley is the Olivera Gorda, 6.07 metres round.",
+  "question_context": "The five trees are strung along about fifteen kilometres of river, so you can see them in one day by car or by bicycle. Archena, at the lower end, is a spa town, and its plane stands across the bridge from the centre. Further up is Ojós, with a pine above the terraces. From there the road climbs to Ricote, and the Olivera Gorda is on a bend about a kilometre before the village. Its story about Saint Sebastian belongs to the old rivalry between Ricote and Ojós. Blanca is the last stop. The eucalyptus stands on the river path by the bridge, and the elm among the orchards at the edge of town. The irrigation channels on the slopes go back to Muslim times. The terraces beside them are private, so stay on the lanes. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Olivera Gorda?",
+      "a": "Free. Beside the RM-521 between Ojós and Ricote, behind a low wooden fence."
+    },
+    {
+      "q": "How big is the Olivera Gorda?",
+      "a": "The region's tree law of 2016 lists it at 6.07 metres round and 10.2 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "rvy_001",
+  "trees": [
+    {
+      "id": "rvy_001",
+      "name": "The Olivera Gorda",
+      "species": "Olive (Olea europaea)",
+      "story": "The people of Ojós once tried to carry off Saint Sebastian from Ricote's church. At this olive, the legend goes, the statue became so heavy that not even donkeys could move it, and it had to go back. The owners still give the tree's oil for the lamp in Ricote's church. It is said to be 1,400 years old and to have seen the crowning of the Muslim king Ibn Hud in 1228. The trunk is 6.07 metres round.",
+      "how_to_recognise": "You can recognise it by the wooden fence around it and a trunk 6.07 metres round. It stands on a bend of the road from Ojós, about a kilometre before Ricote.",
+      "access": "Free. Beside the RM-521 between Ojós and Ricote, behind a low wooden fence.",
+      "location": {
+        "address": "Ricote Valley, Murcia, Spain",
+        "latitude": 38.147343,
+        "longitude": -1.356676,
+        "neighbourhood": "Ricote Valley"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://murciatoday.com/the-oldest-tree-in-the-region-of-murcia-the-olivera-gorda-in-ricote_1571819-a.html",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 1000,
+      "age_max": 1400,
+      "age_estimate": "said to be 1,400 years",
+      "age_basis": "source",
+      "girth_cm": 607,
+      "height_m": 10.2,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 139, \"Olivera Gorda\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "rvy_002",
+      "name": "The Pine of Las Coberteras",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "An Aleppo pine 25 metres tall, on the steep edge between the terraced groves of Ojós and the bare rock above. The trunk is 5.25 metres round.",
+      "how_to_recognise": "You can recognise it as the tallest tree at the foot of the rocks, on a trunk 5.25 metres round.",
+      "access": "Free to see from the lane along the terraces, on the east side of the Segura near Ojós. The groves are private.",
+      "location": {
+        "address": "Ricote Valley, Murcia, Spain",
+        "latitude": 38.141055,
+        "longitude": -1.338869,
+        "neighbourhood": "Ricote Valley"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 525,
+      "height_m": 25.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 156, \"Las Coberteras\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "rvy_003",
+      "name": "The Eucalyptus of Blanca",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "story": "Murcia's tree law calls it the Eucalipto del Club de Piraguas, after the canoe club of Blanca. It stands on the bank of the Segura, 31 metres tall and 5.13 metres round.",
+      "how_to_recognise": "You can recognise it by its height, 31 metres, and a trunk 5.13 metres round. It stands between the river path and Avenida del Puente.",
+      "access": "Free. On the riverside path at the bridge in Blanca.",
+      "location": {
+        "address": "Ricote Valley, Murcia, Spain",
+        "latitude": 38.180942,
+        "longitude": -1.378276,
+        "neighbourhood": "Ricote Valley"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 513,
+      "height_m": 31.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 85, \"Eucalipto del Club de Piraguas I\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "rvy_004",
+      "name": "The Elm of La Molineta",
+      "species": "Field Elm (Ulmus minor)",
+      "story": "Big elms became rare in Spain after Dutch elm disease. This one near Blanca is 25 metres tall and 4.5 metres round, among orchards at the edge of the town.",
+      "how_to_recognise": "You can recognise it as the tallest crown among the orchards, on a trunk 4.5 metres round. It stands behind an old farmhouse.",
+      "access": "Free to see from the lane on the edge of Blanca, about 75 metres away. The orchards and the house are private.",
+      "location": {
+        "address": "Ricote Valley, Murcia, Spain",
+        "latitude": 38.171335,
+        "longitude": -1.354939,
+        "neighbourhood": "Ricote Valley"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 450,
+      "height_m": 25.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 302, \"Olmo de La Molineta\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "rvy_005",
+      "name": "The Plane of the Bridge in Archena",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "At the bridge in Archena a plane tree reaches 27 metres over the road. The trunk is 4.63 metres round. It stands with its back to the orchards, on the side of the river away from the town.",
+      "how_to_recognise": "You can recognise it by the patchy, peeling bark and a trunk 4.63 metres round. It stands on the orchard side of the avenue.",
+      "access": "Free. On the roadside of Avenida Mario Spreáfico, across the bridge from the centre of Archena.",
+      "location": {
+        "address": "Ricote Valley, Murcia, Spain",
+        "latitude": 38.115139,
+        "longitude": -1.292518,
+        "neighbourhood": "Ricote Valley"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 463,
+      "height_m": 27.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 204, \"Plátano del Puente\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ],
+  "oldest_tree_id": "rvy_001"
+}

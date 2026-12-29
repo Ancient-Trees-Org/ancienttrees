@@ -208,6 +208,96 @@
       "species": "Cajarana (Spondias sp. or Cedrelinga sp., genus unconfirmed)",
       "species_basis": "'cajarana' is a common Brazilian name applied to more than one genus; not resolved to a specific species this pass",
       "note": "Split out 2026-09-28 from the retired 'Old trees in Brazil' entry. Filename calls it an 'Árvore Centenária' (centenary tree) in Mata Pedra Branca. No second source found in a quick search this pass."
+    },
+    {
+      "name": "Baobabs of Engenho Poço Comprido, Vicência",
+      "lat": -7.681789,
+      "lng": -35.404645,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 15 m high, 8.5 m round, over 120 years, and 11.5 m, 8.6 m, 70 years. An old sugar estate that is a museum. The national museum register calls it closed at the moment. Publish when it opens."
+    },
+    {
+      "name": "Baobab of a beach hotel, Porto de Galinhas",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 12.5 m high, 9.5 m round, about 150 years. Which hotel, and whether a visitor may go in, is not settled."
+    },
+    {
+      "name": "Baobab of Sítio Mercês, Suape",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 15 m high, 11.5 m round, about 100 years, along the port road. No point found."
+    },
+    {
+      "name": "Baobab of Sítio Gameleira, Ipojuca",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 9.5 m round, about 200 years. No point, access not known."
+    },
+    {
+      "name": "Baobab of Sítio Capivara, Sanharó",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 11 m round, about 200 years, with a stone oratory. No point, on a farm."
+    },
+    {
+      "name": "Baobab of Engenho Criméa, Buenos Aires (Pernambuco)",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 10.9 m round, about 160 years. No point, private estate."
+    },
+    {
+      "name": "Baobab of Engenho Aripibu, Ribeirão",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 13.5 m round, about 50 years. No point, private estate."
+    },
+    {
+      "name": "Baobab of Sítio Espinho Preto, Limoeiro",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 9.2 m round. No point, on a farm."
+    },
+    {
+      "name": "Baobab of Sítio Santa Cruz, São José do Belmonte",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "Survey of baobabs in Pernambuco 2019 to 2025 (osbaobas.com.br/raízes): 9 m round, about 200 years. No point, on a farm."
+    },
+    {
+      "name": "Baobab of Camaragibe",
+      "lat": -8.016732,
+      "lng": -34.983196,
+      "photos": [],
+      "status": "lead",
+      "species": "Baobab (Adansonia digitata)",
+      "note": "On OpenStreetMap only. No source for its age, size or access."
     }
   ]
 }

@@ -1,0 +1,243 @@
+{
+  "city": "Caravaca de la Cruz",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Caravaca de la Cruz is a pilgrim town in the north-west of Murcia, known for its castle sanctuary and the double-armed cross kept there. Trees come with the water. Just outside the town the springs of Las Fuentes del Marqués feed a green valley with old holm oaks and ashes. Further out, a hackberry stands alone in the fields of La Encarnación, and a poplar rises over the village of Archivel.",
+  "meta_description": "The Holm Oak of Cueva de los Negros in Caravaca de la Cruz, Spain: 4.85 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Holm Oak of Cueva de los Negros in Caravaca de la Cruz, Spain: 4.85 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Caravaca de la Cruz is the Holm Oak of Cueva de los Negros, 4.85 metres round.",
+  "question_context": "Las Fuentes del Marqués is the place to begin. It lies on the western edge of the town, close enough to walk to, and its holm oak and its ash are both on the region's list of monumental trees. A third tree, the holm oak of Cueva de los Negros, stands a short way to the south of the springs, beside a dirt track. Together they make an easy morning on foot. The others need a car. La Encarnación is a hamlet south of the town, and its hackberry can be seen across the fields. Archivel lies to the west, on the road to the hills. The pine of Hoya Quemada is hardest to find, because it stands inside a wood with many younger-looking pines around it. Look for the thick trunk and not for the height. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Holm Oak of Cueva de los Negros?",
+      "a": "Free. Beside a dirt track off the Camino Viejo de Archivel, on the western edge of Caravaca."
+    },
+    {
+      "q": "How big is the Holm Oak of Cueva de los Negros?",
+      "a": "The region's tree law of 2016 lists it at 4.85 metres round and 19.5 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "cvz_003",
+  "trees": [
+    {
+      "id": "cvz_001",
+      "name": "The Holm Oak of Las Fuentes del Marqués",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "Just outside Caravaca, springs come up among trees at Las Fuentes del Marqués, and this holm oak grows beside them. It is 4.49 metres round and 16.5 metres tall, one of two trees here that are named in Murcia's tree law.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.49 metres round, and small, dark, leathery leaves that stay on all winter. It stands at the edge of the wood, where it opens onto dry grass.",
+      "access": "Free. In the park of Las Fuentes del Marqués, on the western edge of Caravaca. Paths run through the wood.",
+      "location": {
+        "address": "Caravaca de la Cruz, Murcia, Spain",
+        "latitude": 38.103871,
+        "longitude": -1.877316,
+        "neighbourhood": "Caravaca de la Cruz"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 449,
+      "height_m": 16.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 272, \"Carrasca de las Fuentes del Marqués\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cvz_002",
+      "name": "The Ash of Las Fuentes del Marqués",
+      "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+      "story": "Ashes need water, and in this dry region few grow large. This one has the springs of Las Fuentes del Marqués at its feet. It reached 19 metres, on a trunk 3.1 metres round.",
+      "how_to_recognise": "You can recognise it by the narrow, feathered leaves, and in winter by its bare crown among evergreens. The trunk is 3.1 metres round.",
+      "access": "Free. In the park of Las Fuentes del Marqués, near the hostel, on the western edge of Caravaca.",
+      "location": {
+        "address": "Caravaca de la Cruz, Murcia, Spain",
+        "latitude": 38.102203,
+        "longitude": -1.878105,
+        "neighbourhood": "Caravaca de la Cruz"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. The register's point lies in closed wood, so the aerial photograph does not show which crown it is.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 310,
+      "height_m": 19.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 91, \"Fresno de las Fuentes del Marqués\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cvz_003",
+      "name": "The Holm Oak of Cueva de los Negros",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "At 19.5 metres this is the tallest of the evergreen oaks named in Murcia's tree law, and with 4.85 metres round one of the thickest. It stands within reach of town, a short way from Las Fuentes del Marqués.",
+      "how_to_recognise": "You can recognise it as the great dark crown beside a dirt track, on a trunk 4.85 metres round.",
+      "access": "Free. Beside a dirt track off the Camino Viejo de Archivel, on the western edge of Caravaca.",
+      "location": {
+        "address": "Caravaca de la Cruz, Murcia, Spain",
+        "latitude": 38.094045,
+        "longitude": -1.88172,
+        "neighbourhood": "Caravaca de la Cruz"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 485,
+      "height_m": 19.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 264, \"Cueva de los Negros\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cvz_004",
+      "name": "The Hackberry of La Encarnación",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "A Mediterranean hackberry almost 20 metres tall, alone between the fields of La Encarnación, south of Caravaca. Its trunk is 3.7 metres round. The people of Murcia call this tree latonero.",
+      "how_to_recognise": "You can recognise it by the smooth grey trunk, 3.7 metres round, and a crown that has the field to itself.",
+      "access": "Free to see. About 20 metres from a farm track at La Encarnación. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Caravaca de la Cruz, Murcia, Spain",
+        "latitude": 38.030156,
+        "longitude": -1.893129,
+        "neighbourhood": "Caravaca de la Cruz"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 370,
+      "height_m": 19.6,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 19, \"Latonero de la Encarnación\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cvz_005",
+      "name": "The Pine of Hoya Quemada",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "Only one Aleppo pine in Murcia's tree law is thicker than this one. It is six metres round and 17 metres tall, and it stands inside a pine wood.",
+      "how_to_recognise": "You can recognise it by the trunk, six metres round, far thicker than the pines around it.",
+      "access": "Free. In a pine wood off the RM-504 south of Caravaca, about 20 metres from a dirt track.",
+      "location": {
+        "address": "Caravaca de la Cruz, Murcia, Spain",
+        "latitude": 38.001691,
+        "longitude": -1.856039,
+        "neighbourhood": "Caravaca de la Cruz"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. The point lies in closed pine wood, so the aerial photograph does not show which crown it is.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 600,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 152, \"Pino de Hoya Quemada\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cvz_006",
+      "name": "The Poplar of Archivel",
+      "species": "Black Poplar (Populus nigra)",
+      "story": "The tallest black poplar in Murcia's tree law, 31.5 metres, stands at the edge of the village of Archivel. The trunk is 3.8 metres round.",
+      "how_to_recognise": "You can recognise it by its height, over thirty metres, and a trunk 3.8 metres round. It stands beside a walled yard at the edge of the village.",
+      "access": "Free to see from the village streets, about 60 metres from the RM-702.",
+      "location": {
+        "address": "Caravaca de la Cruz, Murcia, Spain",
+        "latitude": 38.076713,
+        "longitude": -2.004821,
+        "neighbourhood": "Caravaca de la Cruz"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. The point lies in a group of tall crowns; the aerial photograph does not show which one it is.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 380,
+      "height_m": 31.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 230, \"Chopo de Archivel\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}

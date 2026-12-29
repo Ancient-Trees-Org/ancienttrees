@@ -1,0 +1,353 @@
+{
+  "city": "Moratalla",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Moratalla is the mountain corner of Murcia, where the region runs up against Albacete and Granada. The town climbs a hill below its castle, but most of its great trees stand far out, on high plains with cold winters. The Spanish junipers around Calar de la Santa and El Sabinar are among the southernmost in Europe. Near them grow the thickest holm oak and the thickest Portuguese oak on the region's list of monumental trees.",
+  "meta_description": "The Juniper of Bancales Llanos in Moratalla, Spain: 5.75 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Juniper of Bancales Llanos in Moratalla, Spain: 5.75 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Moratalla is the Juniper of Bancales Llanos, 5.75 metres round.",
+  "question_context": "Moratalla has more trees on the region's list than almost any other municipality, and they are spread over a very large area. Plan by car. Calar de la Santa is the best base for the junipers. The holm oak of La Molata and the Portuguese oak of El Servalejo stand less than a kilometre apart, so one walk covers both. Many of these trees grow on farmland. Farmers here plough around single junipers and walnuts, which is why they stand so free. Keep to the tracks when there is a crop. The high plains are above a thousand metres, with snow in some winters and strong sun in summer. Take water, because there are few villages. The olive of the Instituto is the exception. It stands on the edge of the town itself. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Juniper of Bancales Llanos?",
+      "a": "Free. In the fields south-east of Calar de la Santa. A small road passes about 75 metres away. It stands on farmland. Look at it from the track and keep off the crops."
+    },
+    {
+      "q": "How big is the Juniper of Bancales Llanos?",
+      "a": "The region's tree law of 2016 lists it at 5.75 metres round and 14 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "mzt_001",
+  "trees": [
+    {
+      "id": "mzt_001",
+      "name": "The Juniper of Bancales Llanos",
+      "species": "Spanish Juniper (Juniperus thurifera)",
+      "story": "The thickest Spanish juniper in Murcia's tree law, 5.75 metres round and 14 metres tall. It grows between small terraced fields near Calar de la Santa, where some of the southernmost woods of this juniper in Europe survive.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.75 metres round. It stands on the green strip between two terraced fields, not in the open crop.",
+      "access": "Free. In the fields south-east of Calar de la Santa. A small road passes about 75 metres away. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.162755,
+        "longitude": -2.190216,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://itrem.carm.es/en/top_ten/especies-flora-ecoturismo-74/",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 575,
+      "height_m": 14.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 120, \"Sabina de los Bancales Llanos\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_002",
+      "name": "The Martín Herrero Juniper",
+      "species": "Spanish Juniper (Juniperus thurifera)",
+      "story": "The best known of Moratalla's great junipers, named by the region's tourist office as a monumental tree in its own right. The trunk is 5.15 metres round in the law's list and 5.5 metres according to the tourist office. Both make it 13.5 metres tall.",
+      "how_to_recognise": "You can recognise it as the juniper that stands alone where two ploughed fields meet, with a trunk more than five metres round.",
+      "access": "Free. In the fields beside Calar de la Santa, less than 200 metres from the hamlet. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.187347,
+        "longitude": -2.171788,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://itrem.carm.es/en/top_ten/especies-flora-ecoturismo-74/",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 515,
+      "height_m": 13.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 121, \"Sabina de Martín Herrero\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_003",
+      "name": "The Holm Oak of La Molata",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "No holm oak in Murcia's tree law is thicker. The trunk is 5.2 metres round under a crown only 13 metres high, on dry open ground among low scrub on the Cerro del Salvalejo.",
+      "how_to_recognise": "You can recognise it by the round, dense crown, much wider than anything near it, on a trunk 5.2 metres round. It stands in the scrub just west of the terraced fields.",
+      "access": "Free. On open hillside below the Cerro del Salvalejo, far from any village. There is no path to the trunk, so go with a map.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.127944,
+        "longitude": -2.198759,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 520,
+      "height_m": 13.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 262, \"Carrasca de la Molata I\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_004",
+      "name": "The Portuguese Oak of El Servalejo",
+      "species": "Portuguese Oak (Quercus faginea)",
+      "story": "This is the thickest Portuguese oak in Murcia's tree law, by a wide margin. It measures 5.82 metres round, and the next on the list 4.3. It stands beside the ruins of a farm, under a kilometre from the thickest holm oak on the same list.",
+      "how_to_recognise": "You can recognise it as the largest crown on an open slope, on a trunk 5.82 metres round. It stands a little below the ruined farm buildings.",
+      "access": "Free. On open hillside below the Cerro del Salvalejo, between farm ruins and the pine wood. Farm tracks come close.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.121728,
+        "longitude": -2.197788,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 582,
+      "height_m": 14.75,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 243, \"Roble del Servalejo\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_005",
+      "name": "The Olive of the Instituto",
+      "species": "Olive (Olea europaea)",
+      "story": "An olive 6.2 metres round and only five metres high, left standing in a rough field at the edge of the town of Moratalla. Most of the municipality's great trees are far out in the hills. This one is a short walk from the streets.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.2 metres round on a tree only five metres high. It stands in the middle of the field, a little apart from a second, rounder tree.",
+      "access": "Free to see. In an unbuilt field about 50 metres from the Carretera Campo de San Juan, on the edge of town.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.183032,
+        "longitude": -1.894039,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 620,
+      "height_m": 5.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 138, \"Olivera del Instituto\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_006",
+      "name": "The Walnut of Casa Zoya",
+      "species": "Common Walnut (Juglans regia)",
+      "story": "A walnut 3.45 metres round and 13.5 metres tall, beside an old water tank in the fields. A small road runs right past it.",
+      "how_to_recognise": "You can recognise it as the only big tree at the water tank, with a trunk 3.45 metres round. In winter it is bare while the pines around the valley stay green.",
+      "access": "Free. A few metres from a small road near El Villar, in the hills west of Moratalla.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.20152,
+        "longitude": -2.110903,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 345,
+      "height_m": 13.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 97, \"Noguera de Casa Zoya\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_007",
+      "name": "The Mastic Tree of Cañada del Gallego",
+      "species": "Mastic Tree (Pistacia lentiscus)",
+      "story": "Mastic is usually a shrub you walk past at knee height. This one is a tree, 5.2 metres tall on a trunk 2.75 metres round, the second thickest of its kind in Murcia's tree law.",
+      "how_to_recognise": "You can recognise it as the dark evergreen crown closest to the pond, with a trunk 2.75 metres round. It stands on the south side of the water.",
+      "access": "Free. By a small pond in open scrub near El Chopillo, a short walk from a dirt track.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.337113,
+        "longitude": -1.756583,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 275,
+      "height_m": 5.2,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 189, \"Lentisco de Cañada del Gallego\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_008",
+      "name": "The Phoenician Juniper of Priego",
+      "species": "Phoenician Juniper (Juniperus phoenicea)",
+      "story": "The thickest Phoenician juniper in Murcia's tree law stands in the middle of a grain field. The farmer ploughs around it. It is 2.75 metres round and barely five metres tall, a size this slow shrub seldom reaches.",
+      "how_to_recognise": "You can recognise it as the single round, dark juniper out in the open field, with a trunk 2.75 metres round.",
+      "access": "Free to see. In a field near the Mazuza road, in the north of Moratalla. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.287001,
+        "longitude": -2.043314,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 275,
+      "height_m": 5.2,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 112, \"Sabina de Priego I\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "mzt_009",
+      "name": "The Prickly Juniper of Cañada de la Cruz",
+      "species": "Prickly Juniper (Juniperus oxycedrus)",
+      "story": "One round crown in an empty field, high in the hills near Cañada de la Cruz. It is the thickest prickly juniper in Murcia's tree law, 2.58 metres round and 7.7 metres tall.",
+      "how_to_recognise": "You can recognise it as the only tree in the field, a dense round crown on a trunk 2.58 metres round.",
+      "access": "Free to see. In a grain field about 70 metres from a farm track. It stands on farmland. Look at it from the track and keep off the crops.",
+      "location": {
+        "address": "Moratalla, Murcia, Spain",
+        "latitude": 38.012788,
+        "longitude": -2.288025,
+        "neighbourhood": "Moratalla"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 258,
+      "height_m": 7.7,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 100, \"Enebro de la Cañada de la Cruz\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}
