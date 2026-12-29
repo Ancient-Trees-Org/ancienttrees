@@ -172,8 +172,9 @@ OWN_RESEARCH_PAUSED = True
 # held Switzerland, Norway, Sweden, Luxembourg, Australia, Canada and New
 # Zealand from 2026-12-10 to 2026-12-28. Add the country, e.g. {"Canada"}, and a
 # session runs the pass; take it out after the piece. App first as usual.
-# 2026-12-29, Hidde: "doe finland", nine press mails go there from 25 January.
-RESEARCH_OPEN_COUNTRIES = {"Finland"}
+# Finland was open on 2026-12-29 (Hidde: "doe finland", before its press mails
+# of 25 January) and closed again the same day, 20 trees later.
+RESEARCH_OPEN_COUNTRIES = set()
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

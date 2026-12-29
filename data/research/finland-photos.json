@@ -1,0 +1,35 @@
+{
+ "hmk_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Timin_manty.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Torspo, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Timin_manty.jpg",
+  "status": "approved",
+  "width": 2340,
+  "height": 3417,
+  "taken_month": 8,
+  "taken_month_basis": "file date 2016-08-06"
+ },
+ "hnm_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Heinolan_tsaarinpoppeli.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Petrias, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Heinolan_tsaarinpoppeli.jpg",
+  "status": "approved",
+  "width": 3024,
+  "height": 4032,
+  "taken_month": 8,
+  "taken_month_basis": "file date 2020-08-30"
+ },
+ "jyv_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cygnaeuksen_tammi_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hmarkkanen, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Cygnaeuksen_tammi_2.jpg",
+  "status": "approved",
+  "width": 4000,
+  "height": 6000,
+  "taken_month": 9,
+  "taken_month_basis": "file date 2017-09-29"
+ }
+}

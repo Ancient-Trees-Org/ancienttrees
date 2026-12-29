@@ -1,0 +1,375 @@
+{
+  "city": "Espoo",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Espoo lies right beside Helsinki and has a lot of old oaks. The city keeps a list of dozens of protected trees, most of them oaks. Around lake Bodom two oaks of 400 years stand within 200 metres of each other. The thickest single trunk in Espoo is in the park of Träskända manor. All of them can be seen for free.",
+  "meta_description": "Old oaks, limes and a four-stemmed birch in Espoo, next to Helsinki, from Träskända manor park to lake Bodom.",
+  "hero_tree_id": "esp_001",
+  "oldest_tree_id": "esp_002",
+  "question_meta": "The thickest oak in Espoo is the Träskända Oak, 5.5 metres round. The oldest, at 400 to 450 years, is the Koivuranta Oak near lake Bodom.",
+  "question_answer": "The oldest tree we map in Espoo is the Koivuranta Oak on Laulutie, near lake Bodom, which the city puts at 400 to 450 years. You can see it from the street.",
+  "question_context": "The city of Espoo keeps a list of protected trees with a note on the size and health of each. Some of those trees grow in people's gardens, so we only show the ones you can see well from a street, a path or a park.\n\nA metre and a half above the ground this oak divides into three trunks, all equally thick. The city of Espoo puts its age at 400 to 450 years and its girth at 4.9 metres.\n\nIt grows beside Laulutie, close to lake Bodom. Another oak of about 400 years, the Leino Oak, stands less than 200 metres away.\n\nYou can recognise it by the way it splits into three equal trunks at about chest height. It stands on Laulutie; look at it from the street.\n\nFree. It stands on private ground beside the street; see it from the street and do not go into the yard.",
+  "faq": [
+    {
+      "q": "Can you get close to these trees?",
+      "a": "The Träskända Oak stands in a public park. Several others are on private ground, and you look at them from the street."
+    },
+    {
+      "q": "Where is the best walk?",
+      "a": "Start with the Träskända Oak: a nature trail runs through the manor park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "esp_001",
+      "name": "The Träskända Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 300 years",
+      "age_min": 300,
+      "girth_cm": 550,
+      "height_m": 22,
+      "location": {
+        "address": "Träskändan manor park, near the river, Järvenperä / Lippajärvi, Espoo",
+        "latitude": 60.2355492,
+        "longitude": 24.7095908,
+        "neighbourhood": "Järvenperä"
+      },
+      "story": "No single trunk in Espoo is thicker than this one, about five and a half metres round. The oak is thought to be more than 300 years old, and its crown is wider than the tree is high, 28 metres against 22.\n\nThe hard winters of the late 1980s killed some of its largest limbs, and you can still see where they were sawn off. It stands in the park of Träskända manor, once the home of Aurora Karamzin, one of the best-known women of nineteenth-century Finland.",
+      "how_to_recognise": "You can recognise it by the trunk, about 5.5 metres round, with old saw marks where large limbs were removed. It stands near the river, where the paths through the manor park meet.",
+      "verified_sources": [
+        "https://www.espoo.fi/fi/liikunta-ja-luonto/retkelle-luontoon/luontokohteet/laaksolahden-luontokohteet",
+        "https://www.openstreetmap.org/node/384210523"
+      ],
+      "access": "Free. Public manor park and nature reserve with a signed nature trail (about 2.3 km per luontoon.fi); the manor park section is described by the city as easy, suitable for prams and wheelchairs.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "City of Espoo (nature sites page, from the 2021 book Kotinurkilta kallioille): Träskändan tammi stands centrally near the river by a junction of recreation paths; girth about 5.5 m, the thickest single-trunk tree in Espoo; height a good 22 m, crown diameter about 28 m; thought to be over 300 years old. Large limbs dried in the hard winters of the late 1980s and were removed, saw marks visible. Park holds all native noble broadleaves; Aurora Karamzin was the estate's best-known owner (19th century). OSM tree node 384210523 named 'Träskändan tammi' (circumference 5.5, crown 28 m); a second OSM node 'Vanha tammi' is about 57 m away (60.2359658, 24.7089654), do not confuse. lifecheck: RECENT iNaturalist observation 2026-06-06 nearby (area, not this tree).",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_002",
+      "name": "The Koivuranta Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 400 to 450 years",
+      "age_min": 400,
+      "age_max": 450,
+      "girth_cm": 490,
+      "location": {
+        "address": "Laulutie, Espoo",
+        "latitude": 60.2461537,
+        "longitude": 24.6832882,
+        "neighbourhood": "Bodominjärvi"
+      },
+      "story": "A metre and a half above the ground this oak divides into three trunks, all equally thick. The city of Espoo puts its age at 400 to 450 years and its girth at 4.9 metres.\n\nIt grows beside Laulutie, close to lake Bodom. Another oak of about 400 years, the Leino Oak, stands less than 200 metres away.",
+      "how_to_recognise": "You can recognise it by the way it splits into three equal trunks at about chest height. It stands on Laulutie; look at it from the street.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Koivurannan tammi",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free. It stands on private ground beside the street; see it from the street and do not go into the yard.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 20.04.1988 / 553/88): Tammen ikä on 400 - 450 vuotta ja ympärysmitta noin 490 cm. 1,5 metrin korkeudessa puu jakautuu kolmeen tasapaksuun haaraan. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. OSM: Laulutie runs 7 m from the point. Near Lake Bodom. The Leino Oak is about 170 m away.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_003",
+      "name": "The Leino Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 400 years",
+      "age_min": 350,
+      "age_max": 475,
+      "girth_cm": 430,
+      "height_m": 20,
+      "location": {
+        "address": "Paciuksentie, Espoo",
+        "latitude": 60.2455571,
+        "longitude": 24.6860946,
+        "neighbourhood": "Bodominjärvi"
+      },
+      "story": "Espoo already protected this oak in 1952. It is about 400 years old, 4.3 metres round and 20 metres high.\n\nIt stands beside Paciuksentie. The three-trunked Koivuranta Oak, which is at least as old, is less than 200 metres away.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.3 metres round. It stands right beside Paciuksentie, near the corner with Soittotie; look at it from the street.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Leinon tammi",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free. It stands on private ground beside the street; see it from the street and do not go into the yard.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 12.11.1952 / 6781/52): Tammi on 20 m korkea, ympärysmitta on 430 cm. Puu on noin 400 vuotias. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. OSM: a tree node 4 m from the point, Paciuksentie at 7 m. Protected 1952. The Koivuranta Oak is about 170 m away.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_004",
+      "name": "The Niipperi Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 400 years",
+      "age_min": 350,
+      "age_max": 475,
+      "girth_cm": 480,
+      "height_m": 25,
+      "location": {
+        "address": "Viktorinkuja, Niipperi, Espoo",
+        "latitude": 60.2702836,
+        "longitude": 24.7480316,
+        "neighbourhood": "Niipperi"
+      },
+      "story": "A street of houses has grown up around this 400-year-old oak. In 2026 some of its great limbs had torn and become dangerous, and the city allowed only those to be shortened. The trunk and all its other limbs stay protected, as they have been since 1949.\n\nIt is 4.8 metres round and 25 metres high.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.8 metres round, among much younger houses. It stands on Viktorinkuja in Niipperi; look at it from the street.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Niipperin tammi",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free. It stands on private ground beside the street; see it from the street and do not go into the yard.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 18.03.1949 / 1194/49): Tammi on noin 400 vuotias, ympärysmitta on 480 cm ja korkeus 25 m. Luonnonmuistomerkille myönnetty osittainen lakkautus (Asianumero 943/11.01.02/2026). Rauhoitus puretaan osittain siten, että vaaralliseksi muuttuneita revenneitä oksahaaroja saa typistää niin, että jäljelle jäävä osa oksasta ei ole vaarassa revetä lisää. Muutoin tammen rauhoitus jää edelleen voimaan, eikä tammen runkoa ja muita oksia saa vahingoittaa. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. OSM: Viktorinkuja 10 m from the point. In 2026 the city allowed torn, dangerous limbs to be shortened; the protection of trunk and other limbs stays.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_005",
+      "name": "The Vanhakartano Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 400,
+      "location": {
+        "address": "Vanhankartanontie, Espoo",
+        "latitude": 60.2534689,
+        "longitude": 24.7291873,
+        "neighbourhood": "Vanhakartano"
+      },
+      "story": "This oak is more than four metres round and stands almost on the edge of the road it shares its name with. Vanhakartano means old manor. The city of Espoo has protected the tree since 1983.",
+      "how_to_recognise": "You can recognise it by the trunk, more than four metres round. It stands a few metres from Vanhankartanontie, on the roadside.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Vanhankartanontien tammi",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free. Beside Vanhankartanontie, seen from the road.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 01.06.1983 / 2366/83): Tammen ympärysmitta on yli 400 cm. Myös nimi Vanhankartanontien tammi. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. Register: over 400 cm. OSM tree node \"Vanhankartanon tammi\" 3 m away gives 4.5 m circumference; road at 7 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_006",
+      "name": "The Vallikallio Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 350 years",
+      "age_min": 300,
+      "age_max": 400,
+      "girth_cm": 300,
+      "location": {
+        "address": "Vallikatu, Vallikallio, Espoo",
+        "latitude": 60.2276701,
+        "longitude": 24.8224859,
+        "neighbourhood": "Vallikallio"
+      },
+      "story": "About 350 years old, this oak now stands between terraced houses and a cycle path. The city of Espoo counts it among the finest oaks it has. It is over three metres round and has been protected since 1978.",
+      "how_to_recognise": "You can recognise it by the trunk, over three metres round. It stands right beside the cycle path along Vallikatu.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Vallikadun tammi",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free, day and night, beside a public walking and cycling path.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 07.12.1978 / 5615/78): Jykevä, ympärysmitaltaan yli 300 cm ja iältään n. 350 vuotias tammi on yksi Espoon komeimmista tammista. Myös nimi Mäkkylän tammi. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. Register: over 300 cm, one of the finest oaks of Espoo, also called Mäkkylä oak. OSM node \"Vallikallion tammi\" 2 m away, cycleway 6 m, terraced houses 16 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_007",
+      "name": "The Ekbacka Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "girth_cm": 700,
+      "height_m": 25,
+      "location": {
+        "address": "Vanha-Karabacka, by Turuntie, Kilo, Espoo",
+        "latitude": 60.225043,
+        "longitude": 24.7632582,
+        "neighbourhood": "Kilo"
+      },
+      "story": "Three oaks have grown together here into one. At the bottom they share a single trunk seven metres round, and higher up each goes its own way, about three metres round. They are roughly 300 years old and 25 metres high.\n\nThe tree has survived a fire as well. It has been protected since 1956 and stands in Kilo, by Turuntie.",
+      "how_to_recognise": "You can recognise it by the base, seven metres round, where three trunks have grown into one. It stands on private ground beside Vanha-Karabacka; look at it from the path.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Ekbackan tammi",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free. It stands on private ground; see it from the public path of Vanha-Karabacka, about 15 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 16.11.1956 / 11403/56): Kolmen tammen ryhmä, jotka kasvaneet yhteen tyvestä. Tyven ymp.mitta on 700 cm ja ylempänä runkojen ymp.mitta on n. 300 cm. Korkeus 25 m ja ikä n. 300 v. Tämä on Espoon paksuin ja Suomen toiseksi paksuin tammi.Turuntie 96 (Kilon) tammi The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. 700 cm is round the FUSED BASE of three oaks grown together; higher up each trunk is about 300 cm. The city also reports fire damage in the past (nature sites text). Do not repeat the superlative \"second thickest in Finland\".",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_008",
+      "name": "The Punatorppa Lime",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 330,
+      "location": {
+        "address": "Storgårdintie, Espoo",
+        "latitude": 60.3218897,
+        "longitude": 24.7155371,
+        "neighbourhood": "Punatorppa"
+      },
+      "story": "The foot of this lime is twisted, as if somebody had given the trunk a turn. It is about 3.3 metres round, and the crown spreads 18 metres at its widest.\n\nIt stands by Storgårdintie in the north of Espoo and has been protected since 1989.",
+      "how_to_recognise": "You can recognise it by the twisted base of its trunk, about 3.3 metres round. It stands beside Storgårdintie; look at it from the street.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Punatorpan metsälehmus",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free. It stands on private ground beside the street; see it from the street and do not go into the yard.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 01.12.1989 / YMT 51/1989): Rungon ympärysmitta on noin 330 cm ja oksiston suurin halkaisija noin 18 m. Rungon tyvi on kierteinen. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. Base of the trunk is twisted; crown about 18 m across at its widest. OSM node 2 m away gives 3.5 m; Storgårdintie at 11 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_009",
+      "name": "The Four-Stemmed Birch",
+      "species": "Silver Birch (Betula pendula)",
+      "age_estimate": "not documented",
+      "girth_cm": 260,
+      "height_m": 25,
+      "location": {
+        "address": "Matinlahdenranta, Matinkylä, Espoo",
+        "latitude": 60.1517693,
+        "longitude": 24.758278,
+        "neighbourhood": "Matinkylä"
+      },
+      "story": "Four seedlings came up so close together here that they grew into one tree. The birch is 25 metres high, with a shared foot 2.6 metres round, and it has been protected since 1976.\n\nIt stands in Matinkylä, near the shore, a few steps from the street called Matinlahdenranta.",
+      "how_to_recognise": "You can recognise it by its four stems, which rise from one shared foot. It stands beside Matinlahdenranta, near the footpath.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Nelihaarainen koivu",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free, near the public path along Matinlahdenranta.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 29.07.1976 / 6751/76): Puu on rauduskoivu, ja se on syntynyt siten, että neljä tainta on lähtenyt kasvamaan yhtä aikaa kiinni toisissaan. Puun korkeus on 25 m ja ympärysmitta tyvessä 260 cm. Myös nimi Koukkuniemen nelihaarainen koivu. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. Four seedlings grew up pressed together into one tree (register). 260 cm is round the base. OSM: street 9 m, cycleway 17 m. By the seafront district of Matinkylä.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "esp_010",
+      "name": "The Luukki Limes",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "over 200 years",
+      "age_min": 200,
+      "age_max": 300,
+      "girth_cm": 300,
+      "location": {
+        "address": "By Vihdintie, Luukki, Espoo",
+        "latitude": 60.317569,
+        "longitude": 24.710362,
+        "neighbourhood": "Luukki"
+      },
+      "story": "Five old limes stand together here, more than 200 years old and up to 30 metres high. In 1949 they were already thought special enough to protect. The Finnish list calls them niinipuut, bast trees, after the tough inner bark that people once made into rope.\n\nThe thickest is about three metres round. They grow beside Vihdintie at Luukki, in the north of Espoo.",
+      "how_to_recognise": "You can recognise them as a group of five tall limes, the thickest about three metres round. They stand beside Vihdintie at Luukki, close to the footpath.",
+      "verified_sources": [
+        "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Espoo natural monuments, Luukin niinipuut",
+        "url": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx?service=WFS&version=1.1.0&request=GetFeature&typeName=GIS:Luonnonmuistomerkit"
+      },
+      "access": "Free, beside public paths near Vihdintie.",
+      "location_precision": "confirmed",
+      "pin_source": "City of Espoo natural monuments register, point per tree (CC BY 4.0), fetched 2026-12-29",
+      "curation_status": "flagged",
+      "verify_notes": "Register text (Finnish, protected 23.04.1949 / 1586/49): 5 lehmusta. Myös Lahnuksen viisi metsälehmusta. Lehmukset ovat 20-30 m korkeita, ympärysmitta 250-300 cm välillä. Puut yli 200 vuotta vanhoja. The register is maintained: it records in 2026 decisions which trees have died or fallen, and this one is not among them. No dated visit found. Five limes at one spot (ensemble), 20 to 30 m tall, girths 250 to 300 cm; girth_cm is the thickest. Over 200 years (register). Protected 1949, among the earliest on the city list. \"niinipuu\" is an old Finnish word for lime, niini is the bast. Path 13 m from the point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

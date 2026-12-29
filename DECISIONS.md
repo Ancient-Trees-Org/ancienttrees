@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: three countries filled before their press mails, as an exception
+
+The rule of the day before was no new trees of our own without a press appointment. Asked which countries on the January press list were too thin, Hidde chose to fill South Korea (13 trees, 33 mails), Finland (14, 9 mails) and Mexico (18, 6 mails) before the mails go: "korea is al bezig dus doe finland", "do a mexico run in a separate chat". The rule itself stands; each country closes again after its run.
+
 ## 2026-12-28: the apps print a place under the name its reader uses
 
 Hidde walked through the Dutch Android app, saw every city label in English while the map under it said the Dutch name, and asked whether the others translate them. Airbnb and AllTrails do. "Ja, bouwen", for the two apps. This lifts the rule of 2026-12-14 that city and place names are never translated. Only what is printed changes: the English name stays the key that is stored, sent and grouped by, and the website stays as it is. The country beside a city went along, or a Dutch phone would read "Kopenhagen, Denmark". What a phone already stored for a tree of your own ("A tree in Copenhagen") keeps its words.
