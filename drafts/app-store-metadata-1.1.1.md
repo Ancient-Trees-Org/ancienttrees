@@ -8,8 +8,8 @@ Everything else stays as 1.0.9 has it. No native speaker has read the Korean.
 What's new
 
 ```
-Ancient Trees is now in Korean too.
 There are two new trees on the opening screen: an old yew in England and a great plane tree in Berlin.
+Ancient Trees is now in Korean too.
 We also fixed lots of small things.
 ```
 
@@ -22,8 +22,8 @@ same as U.K.
 What's new
 
 ```
-Ancient Trees is er nu ook in het Koreaans.
 Op het openingsscherm staan twee nieuwe bomen: een oude taxus uit Engeland en een grote plataan uit Berlijn.
+Ancient Trees is er nu ook in het Koreaans.
 Verder hebben we allerlei kleine dingen verbeterd.
 ```
 
@@ -32,8 +32,8 @@ Verder hebben we allerlei kleine dingen verbeterd.
 What's new
 
 ```
-Ancient Trees gibt es jetzt auch auf Koreanisch.
 Auf dem Startbildschirm sind zwei neue Bäume zu sehen: eine alte Eibe aus England und eine große Platane aus Berlin.
+Ancient Trees gibt es jetzt auch auf Koreanisch.
 Außerdem haben wir viele Kleinigkeiten verbessert.
 ```
 
@@ -42,8 +42,8 @@ Außerdem haben wir viele Kleinigkeiten verbessert.
 What's new
 
 ```
-Ancient Trees est maintenant disponible en coréen.
 Deux nouveaux arbres apparaissent sur l'écran d'ouverture : un vieil if d'Angleterre et un grand platane de Berlin.
+Ancient Trees est maintenant disponible en coréen.
 Nous avons aussi corrigé beaucoup de petites choses.
 ```
 
@@ -52,8 +52,8 @@ Nous avons aussi corrigé beaucoup de petites choses.
 What's new
 
 ```
-Ancient Trees ya está también en coreano.
 Hay dos árboles nuevos en la pantalla de inicio: un viejo tejo de Inglaterra y un gran plátano de sombra de Berlín.
+Ancient Trees ya está también en coreano.
 También hemos mejorado muchos pequeños detalles.
 ```
 
@@ -62,8 +62,8 @@ También hemos mejorado muchos pequeños detalles.
 What's new
 
 ```
-Ancient Trees ora è anche in coreano.
 Nella schermata di apertura ci sono due nuovi alberi: un vecchio tasso in Inghilterra e un grande platano a Berlino.
+Ancient Trees ora è anche in coreano.
 Abbiamo anche sistemato tante piccole cose.
 ```
 
@@ -72,8 +72,8 @@ Abbiamo anche sistemato tante piccole cose.
 What's new
 
 ```
-O Ancient Trees já está também em coreano.
 Há duas árvores novas no ecrã de abertura: um velho teixo de Inglaterra e um grande plátano de Berlim.
+O Ancient Trees já está também em coreano.
 Também melhorámos muitos pequenos pormenores.
 ```
 
@@ -82,8 +82,8 @@ Também melhorámos muitos pequenos pormenores.
 What's new
 
 ```
-Ancient Treesが韓国語でも使えるようになりました。
 起動画面に新しい木が2本加わりました。イギリスの古いイチイと、ベルリンの大きなプラタナスです。
+Ancient Treesが韓国語でも使えるようになりました。
 そのほか、細かな点を多数改善しました。
 ```
 
