@@ -27021,9 +27021,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole Irish yew from across Grosvenor Road, a broad mass of dozens of upright dark spires covered in red arils, the red-brick church behind, a low stone wall with a bench and the Grosvenor Rd street sign in front, a monkey puzzle at the left edge, overcast daylight, colour. Two further photographs of the same send: the same view a little closer, and the crown close up with the arils. Live as bournemouth/bmh_001 under the closed list; pin approximate (placed by hand).",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "bournemouth/bmh_001"
   },
   {
    "sighting_id": "d99942ee-2eb6-472d-9daa-634d3ccea1a9",
@@ -27052,9 +27054,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole monkey puzzle from below a hedge, a straight dark trunk under tiers of upcurved spiny branches with cones at the top, a brick house behind at the right, yellow autumn leaves of another tree at the left, overcast daylight, colour. The same reader's yew photograph shows it standing beside the yew at the church. Live as bournemouth/bmh_002 under the closed list; pin approximate (placed by hand).",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "bournemouth/bmh_002"
   }
  ]
 }

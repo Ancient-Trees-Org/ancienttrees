@@ -2799,6 +2799,33 @@
    },
    "tree": "middle-brother-national-park/mbr_001"
   },
+  "659ba007-67e2-4eb5-bb92-b432ea73b1f9": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x1.jpg",
+     "verdict": "published"
+    },
+    "2": {
+     "date": "2026-12-29",
+     "file": "bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x2.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the crown of dozens of upright spires, broadest on the right, rising over the stone pier of the wall",
+     "in_new": "the whole crown behind the pier beside the Grosvenor Rd sign",
+     "in_old": "the whole crown behind the same pier beside the Grosvenor Rd sign"
+    },
+    "2": {
+     "feature": "the spired crown with its dark lower stems spreading to the right",
+     "in_new": "the crown and stems filling the frame above the stone pier",
+     "in_old": "the crown behind the pier at the corner"
+    }
+   },
+   "tree": "bournemouth/bmh_001"
+  },
   "663684fd-15d3-48a8-9189-62d5743d0806": {
    "extras": {
     "1": {

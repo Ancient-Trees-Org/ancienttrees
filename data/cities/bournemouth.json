@@ -1,0 +1,156 @@
+{
+  "city": "Bournemouth",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "Bournemouth is a seaside town on the Dorset coast, and Westbourne is its western quarter of Victorian shopping streets. At West Cliff Baptist Church, a Grade II listed red-brick church of 1891 on Poole Road, two evergreens stand together on the Grosvenor Road corner: an Irish yew grown into a broad mass of dark spires, and a tall monkey puzzle beside it. A visitor sent us both. We do not yet know their age or girth.",
+  "meta_description": "An unusually broad Irish yew and a tall monkey puzzle at West Cliff Baptist Church in Westbourne, Bournemouth, sent by a visitor.",
+  "question_meta": "The remarkable trees of Bournemouth that visitors have sent us: a broad Irish yew and a monkey puzzle at West Cliff Baptist Church in Westbourne.",
+  "question_answer": "The two trees we map in Bournemouth stand together at West Cliff Baptist Church in Westbourne, on the corner of Poole Road and Grosvenor Road: a broad Irish yew and a tall monkey puzzle, both seen from the pavement.",
+  "question_context": "Bournemouth is a seaside town on the Dorset coast, part of one council with Christchurch and Poole. So far we map two of its trees, both sent by a visitor in December, and both at the same spot: West Cliff Baptist Church in Westbourne, a red-brick church built in 1891 and listed Grade II, on the corner of Poole Road and Grosvenor Road. The first is an Irish yew. Irish yews are the upright form of the common yew and usually grow as a slim dark column, but this one has become a broad mass of dozens of spires that fills the corner behind the low stone wall. The second, right beside it, is a tall monkey puzzle, the Chilean conifer with spiny scale leaves, its branches in upcurved tiers. Both are seen from the pavement of Grosvenor Road; the grounds belong to the church. We do not yet know when either was planted or how big round they are. If you know, or know other old trees in Bournemouth, tell us and we will add them.",
+  "faq": [
+    {
+      "q": "Where are the big trees in Bournemouth?",
+      "a": "The two we map stand together at West Cliff Baptist Church in Westbourne, on the corner of Poole Road and Grosvenor Road: an Irish yew and a monkey puzzle."
+    },
+    {
+      "q": "Can I visit them?",
+      "a": "Yes, from the street. Both are seen from the pavement of Grosvenor Road over the church's low wall; the grounds belong to the church."
+    },
+    {
+      "q": "How old is the Irish yew at West Cliff Baptist Church?",
+      "a": "We do not know yet. The church was built in 1891, but we have no source for when the yew was planted. If you know, tell us on the tree's page."
+    }
+  ],
+  "hero_tree_id": "bmh_001",
+  "oldest_tree_id": "bmh_001",
+  "trees": [
+    {
+      "id": "bmh_001",
+      "name": "The Irish Yew of West Cliff Baptist Church",
+      "species": "Irish Yew (Taxus baccata 'Fastigiata')",
+      "location": {
+        "address": "West Cliff Baptist Church, corner of Poole Road and Grosvenor Road, Westbourne, Bournemouth",
+        "latitude": 50.722159885103,
+        "longitude": -1.89992220946955,
+        "neighbourhood": "Westbourne"
+      },
+      "how_to_recognise": "On the Grosvenor Road corner of the red-brick church: a yew wider than it is tall, made of dozens of upright dark spires, behind a low stone wall with a bench and the Grosvenor Rd sign on it.",
+      "access": "Free to see from the pavement of Grosvenor Road, over the church's low wall; the grounds belong to the church.",
+      "verified_sources": [
+        "https://heritage.dorsetcouncil.gov.uk/Monument/MDO37194 (Dorset Historic Environment Record: West Cliff Baptist Church, Poole Road, Westbourne, Bournemouth, a Baptist church, school and hall built in 1891, listed Grade II (list entry 1329394); names where the tree stands, not the tree)"
+      ],
+      "story": "An Irish yew, the narrow upright form of the common yew, that has grown here into a broad mass of dozens of spires, far wider than the slim column the form usually makes. It stands on the Grosvenor Road corner of West Cliff Baptist Church in Westbourne, a Grade II listed red-brick church built in 1891, with a monkey puzzle beside it.",
+      "found_by_reader": {
+        "sighting_id": "659ba007-67e2-4eb5-bb92-b432ea73b1f9",
+        "date": "2026-12-29"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "659ba007-67e2-4eb5-bb92-b432ea73b1f9",
+        "date": "2026-12-29",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader (659ba007-67e2-4eb5-bb92-b432ea73b1f9, 2026-12-29, through the app). Photograph viewed: the whole Irish yew from across Grosvenor Road, a broad mass of dozens of upright dark spires covered in red arils, the red-brick church behind, a low stone wall with a bench and the Grosvenor Rd street sign in front, a monkey puzzle at the left edge, overcast daylight, colour. Two further photographs of the same send: the same view a little closer, and the crown close up with the arils. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). The church named from the reader's note and confirmed by the Dorset HER (Grade II, 1891); the HER does not mention the trees. Pin placed by hand, so approximate; it sits at the church corner the photograph shows. The reader's own figures: name 'Irish Yew', species 'Irish Yew', age 'Unknown', girth None.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x1.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 739,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date, kept by the app",
+        "source": "contributor",
+        "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+        "sighting_id": "659ba007-67e2-4eb5-bb92-b432ea73b1f9-extra-1",
+        "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+        "lead_since": {
+          "date": "2026-12-29",
+          "why": "the same view closer, the yew fills the frame and the monkey puzzle barely intrudes"
+        }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bmh_001-irish-yew-of-west-cliff-baptist-church.jpg",
+          "license": "Provided by a reader through Ancient Trees, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 696,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date",
+          "people_shown": false,
+          "sign_subject": false,
+          "tree_small": false,
+          "source": "contributor",
+          "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+          "sighting_id": "659ba007-67e2-4eb5-bb92-b432ea73b1f9",
+          "note": "Photographed by a reader and sent to Ancient Trees (2026-12-29, through the app); viewed and approved on 2026-12-29: the whole Irish yew from across Grosvenor Road, a broad mass of dozens of upright dark spires covered in red arils, the red-brick church behind, a low stone wall with a bench and the Grosvenor Rd street sign in front, a monkey puzzle at the left edge, overcast daylight, colour. Two further photographs of the same send: the same view a little closer, and the crown close up with the arils. Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/bmh_001-the-irish-yew-of-west-cliff-baptist-church-659ba007-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 739,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+          "sighting_id": "659ba007-67e2-4eb5-bb92-b432ea73b1f9-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "bmh_002",
+      "name": "The Monkey Puzzle of West Cliff Baptist Church",
+      "species": "Monkey Puzzle (Araucaria araucana)",
+      "location": {
+        "address": "West Cliff Baptist Church, corner of Poole Road and Grosvenor Road, Westbourne, Bournemouth",
+        "latitude": 50.7221601081736,
+        "longitude": -1.89997505894793,
+        "neighbourhood": "Westbourne"
+      },
+      "how_to_recognise": "Right beside the big Irish yew at the church: a tall straight trunk under tiers of spiny, upcurved branches, the only monkey puzzle on the corner.",
+      "access": "Free to see from the pavement of Grosvenor Road, over the church's low wall; the grounds belong to the church.",
+      "verified_sources": [
+        "https://heritage.dorsetcouncil.gov.uk/Monument/MDO37194 (Dorset Historic Environment Record: West Cliff Baptist Church, Poole Road, Westbourne, Bournemouth, a Baptist church, school and hall built in 1891, listed Grade II (list entry 1329394); names where the tree stands, not the tree)"
+      ],
+      "story": "A tall monkey puzzle, the Chilean conifer with spiny scale leaves, growing beside a broad Irish yew at West Cliff Baptist Church in Westbourne, a Grade II listed red-brick church built in 1891. The two stand together on the Grosvenor Road corner.",
+      "found_by_reader": {
+        "sighting_id": "d99942ee-2eb6-472d-9daa-634d3ccea1a9",
+        "date": "2026-12-29"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "d99942ee-2eb6-472d-9daa-634d3ccea1a9",
+        "date": "2026-12-29",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader (d99942ee-2eb6-472d-9daa-634d3ccea1a9, 2026-12-29, through the app). Photograph viewed: the whole monkey puzzle from below a hedge, a straight dark trunk under tiers of upcurved spiny branches with cones at the top, a brick house behind at the right, yellow autumn leaves of another tree at the left, overcast daylight, colour. The same reader's yew photograph shows it standing beside the yew at the church. Published under the closed list for a reader's tree (Hidde, 2026-11-17). No register entry within 100 m and no encyclopaedia article about a tree within 300 m (corroborate.py). The church named from the reader's note and confirmed by the Dorset HER (Grade II, 1891); the HER does not mention the trees. Pin placed by hand, so approximate; it sits at the church corner the photograph shows. The reader's own figures: name 'Monkey Puzzle tree', species 'Monkey Puzzle', age 'Unknown', girth None.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bmh_002-monkey-puzzle-of-west-cliff-baptist-church.jpg",
+        "license": "Provided by a reader through Ancient Trees, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 739,
+        "height": 1600,
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "source": "contributor",
+        "contributor_user_id": "p_bd4b33911efb53e848c36cea",
+        "sighting_id": "d99942ee-2eb6-472d-9daa-634d3ccea1a9",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-29, through the app); viewed and approved on 2026-12-29: the whole monkey puzzle from below a hedge, a straight dark trunk under tiers of upcurved spiny branches with cones at the top, a brick house behind at the right, yellow autumn leaves of another tree at the left, overcast daylight, colour. The same reader's yew photograph shows it standing beside the yew at the church. Not an open licence: ask before reuse elsewhere."
+      }
+    }
+  ]
+}

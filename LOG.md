@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 reader judge: Bournemouth is a new place, with a reader's Irish yew and monkey puzzle at West Cliff Baptist Church
+
+- **What changed in the product:** Bournemouth is a new place, with two trees one reader sent from the same corner in Westbourne. Both stand at West Cliff Baptist Church on Poole Road and Grosvenor Road; the Dorset Historic Environment Record has the church as Grade II, built 1891.
+  - bournemouth/bmh_001, "The Irish Yew of West Cliff Baptist Church": an Irish yew grown into an unusually broad mass of dozens of spires, covered in red arils in December. All three of the reader's photographs are on the page. Their closer whole view leads (the blind look agreed), and the first view and a crown close-up are in the gallery.
+  - bournemouth/bmh_002, "The Monkey Puzzle of West Cliff Baptist Church": a mature monkey puzzle beside the yew. It was the closer call on `not_special`, but it went live as the brief says, since the two make one stop.
+  - Both are seen from the pavement over the church's low wall. The pins were placed by hand, so they are approximate. The stories hold only what is known; no age or girth. The place has an intro, question texts and three FAQ. Titles are in eight languages.
+- The blind agent first said it had written its answer without making the Write call. It wrote the file when asked again, and the swap ran only after that.
+- Nothing else waited: no copyright notices, queue photographs, reports, note checks, readers' edits, new notes or feedback. `reader_backlog.py --unjudged` was empty at the start and at the end. qa source checks, preflight (0 problems), i18ncheck and season_seen --check are clean. The congratulation mail goes by itself after the deploy.
+
 ## 2026-12-29 reader judge: a Party Tree photograph asked in the digest, two notes read
 
 - **What changed in the product:** nothing visible. A reader sent a photograph of the Party Tree (matamata/mmt_001): the classic view from the hill above Hobbiton, with the pine beside the lake, the Party Field and the inn across the water. By every sign it is our pine. But the blind look could not match a trunk from that far off, and the photo's coordinate is 135 m from our confirmed pin. `against()` reads that as contradicting, so the script refused it. It is held (`doubt_photo`) and **for Hidde: matamata/mmt_001 is in the digest's photo questions; a yes puts it on the page** (`ask_hidde.py --answer ... --yes`). No question went to the reader, since it would be an obvious yes.
