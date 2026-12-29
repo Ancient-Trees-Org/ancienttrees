@@ -1,0 +1,63 @@
+{
+  "hero_tree_id": "pdb_001",
+  "oldest_tree_id": "pdb_001",
+  "city": "Poděbrady",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Poděbrady is a spa town on the Elbe, east of Prague, with a castle on the river. Walk along the other bank and you come to two black poplars, sixty metres apart. The one at the edge of the meadow is the one to see. It is 33 metres tall and more than six metres round, and nothing stands in front of it.",
+  "meta_description": "The Meadow Poplar of Poděbrady: a black poplar more than six metres round, across the Elbe from the castle.",
+  "question_meta": "The remarkable tree of Poděbrady is the Meadow Poplar of Poděbrady, 6.22 metres round and 33 metres tall.",
+  "question_answer": "The remarkable tree of Poděbrady is the Meadow Poplar of Poděbrady, a black poplar, 6.22 metres round and 33 metres tall. Free, at the edge of a meadow a little way from the riverside cycle path.",
+  "question_context": "True black poplars have become rare along the rivers of Europe, because the floodplains they need were drained and because they cross with planted hybrids. Two together this big are special. We found no age for them. Photographs of 2017 show both trees. The river path goes on to Nymburk, where an even thicker black poplar stands beside it. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Meadow Poplar of Poděbrady?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.22 metres round and 33 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the edge of a meadow a little way from the riverside cycle path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pdb_001",
+      "name": "The Meadow Poplar of Poděbrady",
+      "species": "Black Poplar (Populus nigra)",
+      "age_estimate": "not documented",
+      "girth_cm": 622,
+      "height_m": 33,
+      "location": {
+        "address": "Left bank of the Elbe, Poděbrady",
+        "latitude": 50.140155,
+        "longitude": 15.117145,
+        "neighbourhood": "Riverside"
+      },
+      "story": "Two black poplars stand sixty metres apart on the Elbe opposite the castle of Poděbrady. This is the one in the open, 33 metres tall and 6.22 metres round, at the edge of a wide meadow. The other is hidden among trees nearer the bridge.",
+      "how_to_recognise": "You can recognise it by its open side towards the meadow. It stands about 200 metres south-west of the castle, across the river, a little further from the cycle path than its neighbour.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103693&outFields=*&f=html"
+      },
+      "access": "Free, at the edge of a meadow a little way from the riverside cycle path.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 103693), checked on the state aerial photograph of 2025-06-21 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-21. Photographs of 2017.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Topol_%C4%8Dern%C3%BD_v_Pod%C4%9Bbradech_2",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103693&outFields=*&f=html"
+      ]
+    }
+  ]
+}

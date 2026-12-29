@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "ttv_001",
+  "oldest_tree_id": "ttv_001",
+  "city": "Tatrovice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Tatrovice is a village in the hills north-west of Karlovy Vary. Just below the road at its edge stands a lime that once was the thickest tree in the country, 16.5 metres round. It was a whole crowd of trunks, all grown from the stump of one older tree. Then came the storm of 1997. What is left is still more than eleven metres round, and still green.",
+  "meta_description": "The Lime of Tatrovice: once 16.5 metres round, broken by a storm in 1997 and still growing.",
+  "question_meta": "The remarkable tree of Tatrovice is the Lime of Tatrovice, 11.22 metres round and 23 metres tall.",
+  "question_answer": "The remarkable tree of Tatrovice is the Lime of Tatrovice, a small-leaved lime, 11.22 metres round and 23 metres tall. Free, just below the road at the edge of the village.",
+  "question_context": "The national list still gives the lime 16.5 metres, the figure of 1983. After the storm it was measured again, in 1998, and came to 11.22 metres. Limes can do this. When the old trunk dies, new stems come up from the base and grow together. Photographs of May 2022 and November 2023 show the rest of the tree standing. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Lime of Tatrovice?",
+      "a": "About 300 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 11.22 metres round and 23 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, just below the road at the edge of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ttv_001",
+      "name": "The Lime of Tatrovice",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "about 300 years",
+      "age_min": 300,
+      "age_max": 350,
+      "girth_cm": 1122,
+      "height_m": 23,
+      "location": {
+        "address": "Below the road north of the village, Tatrovice",
+        "latitude": 50.278472,
+        "longitude": 12.700794,
+        "neighbourhood": "Tatrovice"
+      },
+      "story": "This was once the thickest tree in the country, 16.5 metres round in 1983. It was really ten stems, all sprouted from the stump of one older lime and grown together. A storm in 1997 tore out the main stem and damaged three more, and the measurement fell to 11.22 metres. The rest of it is still in leaf.",
+      "how_to_recognise": "You can recognise it by the cluster of stems rising from one base, together more than eleven metres round. It stands just below the road, past the bend north of the village.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102296&outFields=*&f=html"
+      },
+      "access": "Free, just below the road at the edge of the village.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102296), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. The register still says 1650 cm, the 1983 figure. 1122 cm in 1998. Photographs of May 2022 and November 2023.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Tatrovick%C3%A1_l%C3%ADpa_kv%C4%9Bten_2022_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lubor Ferenc",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatrovick%C3%A1_l%C3%ADpa_kv%C4%9Bten_2022_(1).jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 6000,
+        "taken_month": 5
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Tatrovick%C3%A1_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Tatrovick%C3%A1_l%C3%ADpa_kv%C4%9Bten_2022_(1).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102296&outFields=*&f=html"
+      ]
+    }
+  ]
+}

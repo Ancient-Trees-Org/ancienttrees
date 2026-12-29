@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "kze_001",
+  "oldest_tree_id": "kze_001",
+  "city": "Kroměříž",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Kroměříž was the summer home of the bishops of Olomouc, and their castle and gardens are a World Heritage site. The Podzámecká Garden, below the castle, is the one with the big trees and the ponds. One of them is a tulip tree 5.1 metres round. It comes from North America and flowers in early summer, with yellow-green flowers that look like tulips.",
+  "meta_description": "The Tulip Tree of Podzámecká Garden in Kroměříž: 5.1 metres round, in the World Heritage gardens of the bishops.",
+  "question_meta": "The remarkable tree of Kroměříž is the Tulip Tree of Podzámecká Garden, 5.1 metres round.",
+  "question_answer": "The remarkable tree of Kroměříž is the Tulip Tree of Podzámecká Garden, a tulip tree, 5.1 metres round. In the castle garden of Kroměříž. We have not checked the opening hours or whether there is a ticket.",
+  "question_context": "The Podzámecká Garden was turned into a landscape park in the nineteenth century, with trees brought from other continents. The flowers of a tulip tree sit high in the crown, so look up in June. In autumn the leaves turn a clear yellow. We found no age for this one. The garden is large, and the spot can be some metres off. The crown shows on the state's aerial photograph of May 2024. The spot on our map comes from the national list and can be a few metres off. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Tulip Tree of Podzámecká Garden?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.1 metres round. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the castle garden of Kroměříž. We have not checked the opening hours or whether there is a ticket."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kze_001",
+      "name": "The Tulip Tree of Podzámecká Garden",
+      "species": "Tulip Tree (Liriodendron tulipifera)",
+      "age_estimate": "not documented",
+      "girth_cm": 510,
+      "location": {
+        "address": "Podzámecká Garden, Kroměříž",
+        "latitude": 49.302029,
+        "longitude": 17.395421,
+        "neighbourhood": "Castle garden"
+      },
+      "story": "The castle and gardens of Kroměříž are a World Heritage site, and this tulip tree is one of the giants of the garden below the castle. It is 5.1 metres round. None of the other seventeen single tulip trees measured for the Czech list is as thick. The latest photograph we found is from 2012. From the air there was a crown at this spot in May 2024.",
+      "how_to_recognise": "You can recognise it by the leaves, which look as if the tip has been cut off, and the yellow-green flowers in early summer. The trunk is 5.1 metres round.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100864&outFields=*&f=html"
+      },
+      "access": "In the castle garden of Kroměříž. We have not checked the opening hours or whether there is a ticket.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 100864), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Counted in our copy of the register, fetched August 2026. Photographs of 2012.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100864&outFields=*&f=html"
+      ]
+    }
+  ]
+}

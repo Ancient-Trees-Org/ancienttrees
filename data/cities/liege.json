@@ -1,0 +1,58 @@
+{
+  "city": "Liège",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "The botanical garden of Liège is a quiet park behind the Rue Louvrex, a short walk from the centre. The plane in its corner was planted when the garden was laid out. It has grown to 38 metres, higher than most houses around it, and the paths run right under the branches. The trunk was almost five metres round in 1993.",
+  "meta_description": "The Plane of the Botanical Garden, near Liège in Wallonia, Belgium: 4.92 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Plane of the Botanical Garden, near Liège in Wallonia, Belgium: 4.92 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Liège is the Plane of the Botanical Garden, a trunk 4.92 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The garden is a public park today, with old greenhouses in it. A second plane stands close to this one, so look at both trunks. The register also lists a black walnut and a ginkgo in the garden. The London plane is a cross between the oriental plane and the American one. It was planted in towns all over Europe because it puts up with smoke, pruning and hard ground. The bark falls off in plates and leaves pale patches, which makes the tree easy to know in winter as well. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Plane of the Botanical Garden?",
+      "a": "Free. In the Jardin botanique, a public park in Liège, near Rue Louvrex."
+    },
+    {
+      "q": "How thick is the Plane of the Botanical Garden?",
+      "a": "It was 4.92 metres round when Wallonia's register last measured it, in 1993."
+    }
+  ],
+  "hero_tree_id": "lgb_001",
+  "oldest_tree_id": "lgb_001",
+  "trees": [
+    {
+      "id": "lgb_001",
+      "name": "The Plane of the Botanical Garden",
+      "species": "London Plane (Platanus x acerifolia)",
+      "girth_cm": 492,
+      "height_m": 38,
+      "location": {
+        "address": "Jardin botanique, Rue Louvrex, Liège",
+        "latitude": 50.634307,
+        "longitude": 5.563709,
+        "neighbourhood": "Liège"
+      },
+      "story": "This plane has been here as long as Liège's botanical garden: it was planted when the garden was laid out. By 1993 it was 38 metres tall and 4.92 metres round.",
+      "how_to_recognise": "You can recognise it by the pale, flaking bark on a trunk about five metres round. It stands beside the path on the Rue Louvrex side of the garden, with another plane next to it.",
+      "access": "Free. In the Jardin botanique, a public park in Liège, near Rue Louvrex.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1735&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1735&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap node 11445937091, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+      "verify_notes": "AHREM site 65, tree 15, last measured 1993. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

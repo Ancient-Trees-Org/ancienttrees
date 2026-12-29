@@ -1,0 +1,58 @@
+{
+  "city": "Furnaux",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Furnaux is a village in the commune of Mettet, in the province of Namur. On a path at the edge of the wood stands a lime with a name in Walloon, the Tchabotte de Saint-Nicolas. In French it is called the clog of Saint Nicholas. The trunk is more than seven metres round. It has been a protected monument since 2011.",
+  "meta_description": "The Tchabotte de Saint-Nicolas, near Furnaux in Wallonia, Belgium: 7.16 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Tchabotte de Saint-Nicolas, near Furnaux in Wallonia, Belgium: 7.16 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Furnaux is the Tchabotte de Saint-Nicolas, a trunk 7.16 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The path begins at the end of a street that is named after the tree as well, Rue du Gros Tilleul. The lime grew only sixteen centimetres between 1988 and 2009. The village church has a twelfth-century font that people come to see. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Tchabotte de Saint-Nicolas?",
+      "a": "Free, on foot, along the public path at the end of Rue du Gros Tilleul in Furnaux."
+    },
+    {
+      "q": "How thick is the Tchabotte de Saint-Nicolas?",
+      "a": "It was 7.16 metres round when Wallonia's register last measured it, in 2009."
+    }
+  ],
+  "hero_tree_id": "fnx_001",
+  "oldest_tree_id": "fnx_001",
+  "trees": [
+    {
+      "id": "fnx_001",
+      "name": "The Tchabotte de Saint-Nicolas",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "girth_cm": 716,
+      "height_m": 20,
+      "location": {
+        "address": "Rue du Gros Tilleul, Furnaux",
+        "latitude": 50.307803,
+        "longitude": 4.725441,
+        "neighbourhood": "Furnaux"
+      },
+      "story": "This lime is called the clog of Saint Nicholas. It is one of the thickest in Belgium, 7.16 metres round in 2009, and has been a protected monument since 2011. Around 1900, when somebody photographed it, it was still 6.10.",
+      "how_to_recognise": "You can recognise it by the trunk, more than seven metres round. It stands beside a path at the edge of the wood, Sentier no. 36.",
+      "access": "Free, on foot, along the public path at the end of Rue du Gros Tilleul in Furnaux.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3127&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3127&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap node 6720970411, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+      "verify_notes": "AHREM site 6, tree 1, last measured 2009. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

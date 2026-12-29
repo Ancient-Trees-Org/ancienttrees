@@ -2,11 +2,11 @@
   "city": "Jachymov",
   "country": "Czech Republic",
   "status": "needs_curation",
-  "intro": "Jachymov is a spa town in the Krusne Mountains, and a walk uphill from it leads to Popov, a German-speaking village whose people were expelled after the Second World War and whose houses were pulled down. One tree is still standing where the village was: an ash with its roots spread over the stone foundations of a vanished house, one of the largest ash trees in the country.",
+  "intro": "Jachymov is a spa town in the Krusne Mountains, and a walk uphill from it leads to Popov, a German-speaking village whose people were expelled after the Second World War and whose houses were pulled down. The village is gone but some of its trees are still there: an ash with its roots spread over the foundations of a vanished house, two hollow limes about nine metres round, and a birch that is probably the oldest in the country.",
   "meta_description": "The Popov Ash stands where a vanished German-speaking village once stood near Jachymov, roots spread over a house's foundations. A 3-4km uphill walk.",
-  "question_meta": "Jachymov's oldest tree is the Popov Ash, standing in the ruins of the vanished village of Popov, about 200 years old.",
-  "question_answer": "The oldest tree near Jachymov is the Popov Ash, standing at the site of Popov, a village whose German-speaking residents were expelled after the Second World War and whose buildings came down soon after. Its roots run over the stone foundations of one of the houses, the closest thing left to a street plan. Sources give its age as approximately 200 years without showing the working, so treat it as a received figure. It measured 682 centimetres round in 2004 and 737 more recently, with a 24 metre crown spread, still putting on wood at over thirty metres tall.",
-  "question_context": "The tree spent decades unvisited after the village emptied and was rediscovered in the early 1990s by a dentist from Karlovy Vary. It was protected in 2003, and in 2002 more than 1,300 voters made it Czech Tree of the Year. Nobody has published a health assessment of it since 2004, a gap the town's own walking guide states plainly.\n\nGetting there is the point of the visit as much as the tree itself. A green-marked trail leaves Jachymov by the St Anne chapel and climbs three to four kilometres through forest toward Marianska, roughly forty-five minutes to an hour uphill, arriving at open ground where the village used to stand. There is no gate or ticket. Jachymov itself has rail and bus links; the town is the trailhead rather than the destination. Jachymov itself is better known for its radium spa baths and its Cold War-era uranium mining history, so a walk up to Popov also passes through a landscape shaped by two very different industries, spa tourism and extraction, on either side of the same forested hills.",
+  "question_meta": "The oldest trees near Jáchymov are the two limes of Popov, a vanished village, each about 400 years old.",
+  "question_answer": "The oldest trees near Jáchymov are the two limes of Popov, a village whose German-speaking residents were expelled after the Second World War and whose buildings came down soon after. Both are put at about 400 years. The better known tree is the Popov Ash, about 200 years old by sources that do not show their working. Its roots run over the stone foundations of one of the houses. It measured 682 centimetres round in 2004 and 737 more recently.",
+  "question_context": "The ash spent decades unvisited after the village emptied and was rediscovered in the early 1990s by a dentist from Karlovy Vary. It was protected in 2003, and in 2002 more than 1,300 voters made it Czech Tree of the Year. Nobody has published a health assessment of it since 2004, a gap the town's own walking guide states plainly.\n\nGetting there is the point of the visit as much as the trees. A green-marked trail leaves Jachymov by the St Anne chapel and climbs three to four kilometres through forest toward Marianska, roughly forty-five minutes to an hour uphill, arriving at open ground where the village used to stand. There is no gate or ticket. Jachymov itself has rail and bus links; the town is the trailhead rather than the destination. Jachymov itself is better known for its radium spa baths and its Cold War-era uranium mining history, so a walk up to Popov also passes through a landscape shaped by two very different industries, spa tourism and extraction, on either side of the same forested hills.",
   "faq": [
     {
       "q": "What is the Popov Ash?",
@@ -18,10 +18,10 @@
     },
     {
       "q": "Is Popov village still there?",
-      "a": "No. Popov was a German-speaking settlement whose residents were expelled after the Second World War, and its houses were demolished. Only open ground and this ash tree remain, its roots spread over one house's foundations."
+      "a": "No. Popov was a German-speaking settlement whose residents were expelled after the Second World War, and its houses were demolished. Open ground remains, with this ash, its roots spread over one house's foundations, two old limes and a birch."
     }
   ],
-  "oldest_tree_id": "jac_001",
+  "oldest_tree_id": "jac_002",
   "trees": [
     {
       "id": "jac_001",
@@ -63,6 +63,132 @@
         "url": "https://drusop.nature.cz/ost/chrobjekty/pstromy/index.php?frame&SHOW_ONE=1&ID=9307"
       },
       "height_m": 35
+    },
+    {
+      "id": "jac_002",
+      "name": "The Upper Lime of Popov",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "over 400 years",
+      "age_min": 400,
+      "age_max": 450,
+      "girth_cm": 907,
+      "height_m": 22,
+      "location": {
+        "address": "Former village of Popov, Jáchymov",
+        "latitude": 50.340443,
+        "longitude": 12.91937,
+        "neighbourhood": "Popov"
+      },
+      "story": "This lime grew between the cottages of Popov, a village emptied after the Second World War. With nobody left to prune it, it put out branches so heavy that the hollow trunk could not carry them, and the biggest one broke away. In 1998 cuttings were taken to grow young trees from it. The trunk is about nine metres round.",
+      "how_to_recognise": "You can recognise it by the spreading roots and the side where a huge branch has broken out. It stands by the path, uphill of the Lower Lime.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102542&outFields=*&f=html"
+      },
+      "access": "Free, beside a path among the trees of the former village.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102542), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 881 cm (1980) to 907 (2004). Photograph of 30 October 2023.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hubert Kororo",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+        "status": "approved",
+        "width": 3023,
+        "height": 3000,
+        "taken_month": 10
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Horn%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102542&outFields=*&f=html"
+      ]
+    },
+    {
+      "id": "jac_003",
+      "name": "The Lower Lime of Popov",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "about 400 years",
+      "age_min": 400,
+      "age_max": 450,
+      "girth_cm": 943,
+      "height_m": 20,
+      "location": {
+        "address": "Former village of Popov, Jáchymov",
+        "latitude": 50.339499,
+        "longitude": 12.920661,
+        "neighbourhood": "Popov"
+      },
+      "story": "You can walk straight through this lime. The trunk has split into two halves under the weight of its branches, and a small boardwalk used to lead between them to protect the soil. It stood outside the inn of Popov, with a bench around it and holy pictures on the bark. The village was emptied after the Second World War, and the lime is one of the things still there.",
+      "how_to_recognise": "You can recognise it by the trunk, split into two leaning halves with room to pass between them. It stands beside the track, with benches around it.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102541&outFields=*&f=html"
+      },
+      "access": "Free, beside the track, with benches and an information board.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102541), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 952 cm (1980), 995 (1994), 807 (1998), 943 (2004). Photographs of 30 October 2023.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hubert Kororo",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 10
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Doln%C3%AD_Popovsk%C3%A1_l%C3%ADpa_2023-10-30_01.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102541&outFields=*&f=html"
+      ]
+    },
+    {
+      "id": "jac_004",
+      "name": "The Birch of Popov",
+      "species": "Silver Birch (Betula pendula)",
+      "age_estimate": "100 to 130 years",
+      "age_min": 100,
+      "age_max": 130,
+      "girth_cm": 292,
+      "height_m": 22,
+      "location": {
+        "address": "Former village of Popov, Jáchymov",
+        "latitude": 50.340757,
+        "longitude": 12.919023,
+        "neighbourhood": "Popov"
+      },
+      "story": "Birches rarely grow old, and this one is probably the oldest and biggest in the Czech Republic. It is 2.92 metres round and between 100 and 130 years old. It was a finalist for Czech Tree of the Year in 2022. It stands in what used to be the village of Popov, near two huge limes and an old ash.",
+      "how_to_recognise": "You can recognise it by the white and black birch bark on a trunk almost three metres round. It stands alone, with a sign on a post beside it.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102508&outFields=*&f=html"
+      },
+      "access": "Free, in the open ground of the former village.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 102508), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Measured 2022. Photographs of 30 October 2023.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ps_Popovsk%C3%A1_b%C5%99%C3%ADza_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lubor Ferenc",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ps_Popovsk%C3%A1_b%C5%99%C3%ADza_(1).jpg",
+        "status": "approved",
+        "width": 1341,
+        "height": 2000,
+        "taken_month": 3
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Popovsk%C3%A1_b%C5%99%C3%ADza",
+        "https://commons.wikimedia.org/wiki/File:Ps_Popovsk%C3%A1_b%C5%99%C3%ADza_(1).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102508&outFields=*&f=html"
+      ]
     }
   ]
 }
