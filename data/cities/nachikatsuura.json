@@ -1,0 +1,55 @@
+{
+  "city": "Nachikatsuura",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Nachikatsuura has the great waterfall of Nachi, and next to it the shrine of Kumano Nachi Taisha. In the shrine's courtyard stands a camphor you can walk through. People go in at the foot of the trunk and climb out higher up. It stands at the edge of the courtyard, in front of the prayer hall, and is said to have been planted by Taira no Shigemori in the twelfth century.",
+  "meta_description": "Nachikatsuura has the great waterfall of Nachi, and next to it the shrine of Kumano Nachi Taisha. The Camphor of Nachi, 8.3 metres round.",
+  "question_meta": "In Nachikatsuura it is the Camphor of Nachi, 8.3 metres round. The age given for it is roughly 850 years, by tradition.",
+  "question_answer": "In Nachikatsuura it is the Camphor of Nachi, 8.3 metres round. The age given for it is roughly 850 years, by tradition.",
+  "question_context": "To go through the tree you buy a prayer stick, write your wish on it and carry it with you. The way in is under a small shrine gate at the foot of the trunk. Coming out at the top stands for being born again. The shrine is one of the three great shrines of Kumano, and pilgrims have been walking to it for centuries. The courtyard itself is free to enter. Camphor trees like the warm south and west of Japan and keep their leaves in winter. The old leaves fall in spring, when the new ones come out. The leaves smell of camphor when you crush one that has fallen. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2024 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+    {
+      "q": "How do I find the Camphor of Nachi?",
+      "a": "You can recognise it by the little shrine gate at the foot of the trunk, where people go inside. It stands at the edge of the courtyard in front of the prayer hall. The shrine grounds are free to enter. Going through the trunk takes a small offering for a prayer stick."
+    }
+  ],
+  "oldest_tree_id": "nck_001",
+  "hero_tree_id": "nck_001",
+  "trees": [
+    {
+      "id": "nck_001",
+      "name": "The Camphor of Nachi",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "Roughly 850 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 830,
+      "height_m": 25.0,
+      "location": {
+        "address": "Kumano Nachi Taisha, Nachisan, Nachikatsuura, Wakayama, Japan",
+        "latitude": 33.66889,
+        "longitude": 135.89028,
+        "neighbourhood": "Nachisan"
+      },
+      "story": "You can walk through this camphor. The trunk is hollow, and people go in at the foot with a prayer stick and come out again as if reborn. It stands in front of the prayer hall of Kumano Nachi Taisha, one of the three great Kumano shrines, and is said to have been planted by Taira no Shigemori in the twelfth century.",
+      "how_to_recognise": "You can recognise it by the little shrine gate at the foot of the trunk, where people go inside. It stands at the edge of the courtyard in front of the prayer hall.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/nachitaisha-kusu.htm",
+        "https://www.mlit.go.jp/tagengo-db/R2-00212.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "The shrine grounds are free to enter. Going through the trunk takes a small offering for a prayer stick.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2024-01-08.",
+      "verify_notes": "Alive: Commons photographs up to March 2024. Pin stays approximate: other crowns close by on the image of 2024-01-08. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

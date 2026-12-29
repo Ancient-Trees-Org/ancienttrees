@@ -1,0 +1,54 @@
+{
+  "city": "Noshiro",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In Futatsui, a village in the east of Noshiro, three protected ginkgos stand around one small shrine. The biggest was visited for generations by mothers who had too little milk. A post beside the path tells you which one is the milk ginkgo. The other two stand a few steps further on and are joined by a single branch near the ground, so take the time to see all three.",
+  "meta_description": "In Futatsui, a village in the east of Noshiro, three protected ginkgos stand around one small shrine. The Milk Ginkgo of Ichosan Shrine, 8.4 metres round.",
+  "question_meta": "In Noshiro it is the Milk Ginkgo of Ichosan Shrine, 8.4 metres round. The age given for it is over 300 years.",
+  "question_answer": "In Noshiro it is the Milk Ginkgo of Ichosan Shrine, 8.4 metres round. The age given for it is over 300 years.",
+  "question_context": "A mother would write her wish on paper, tie it to the tree and hang up a small white cloth bag. The wife of the lord of Akita is said to have asked for milk here too. When it worked, the shrine was allowed to use the crest of the family. The survey author who measured these trees came back in May 2024 and saw the ginkgo standing. Old ginkgos send up new stems from the base, which is why a very old one often looks like several trees standing close together. The leaves turn clear yellow in autumn and then fall almost all at once. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2022 it falls on the crown.",
+  "faq": [
+    {
+      "q": "How do I find the Milk Ginkgo of Ichosan Shrine?",
+      "a": "You can recognise it by the post that names it the milk ginkgo. It is the largest ginkgo of the shrine, on the small path that goes down to the left just before the worship hall. Free, open shrine grounds."
+    }
+  ],
+  "oldest_tree_id": "nsr_001",
+  "hero_tree_id": "nsr_001",
+  "trees": [
+    {
+      "id": "nsr_001",
+      "name": "The Milk Ginkgo of Ichosan Shrine",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Over 300 years",
+      "age_basis": "source",
+      "girth_cm": 840,
+      "height_m": 28.0,
+      "location": {
+        "address": "Ichosan Shrine, Nibuna, Futatsui, Noshiro, Akita, Japan",
+        "latitude": 40.2004,
+        "longitude": 140.24151,
+        "neighbourhood": "Futatsui"
+      },
+      "story": "Mothers who had too little milk tied a written wish to this ginkgo and hung a small white cloth bag on it. The wife of the lord of Akita is said to have done the same, and when it worked the shrine was allowed to use the family crest. Two more protected ginkgos stand a few steps on, joined to each other by a single branch near the ground.",
+      "how_to_recognise": "You can recognise it by the post that names it the milk ginkgo. It is the largest ginkgo of the shrine, on the small path that goes down to the left just before the worship hall.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/ichousanjinja-ichou.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open shrine grounds.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 8 m onto the crown seen on Esri World Imagery, image of 2022-04-11.",
+      "verify_notes": "Alive: the survey author saw it again on 16 May 2024. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

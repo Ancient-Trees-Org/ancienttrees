@@ -637,6 +637,17 @@
 "ja": "ガラガナータ寺院のフィカス",
 "ko": "갈라가나타 사원 고무나무"
 },
+"akg_001": {
+"en": "The Great Ginkgo of Banna-ji",
+"nl": "De grote ginkgo van Banna-ji",
+"de": "Der große Ginkgo von Banna-ji",
+"fr": "Le grand ginkgo du Banna-ji",
+"es": "El gran ginkgo de Banna-ji",
+"it": "Il grande ginkgo di Banna-ji",
+"pt": "O grande ginkgo de Banna-ji",
+"ko": "반나지의 큰 은행나무",
+"ja": "鑁阿寺の大銀杏"
+},
 "akl_001": {
 "en": "Old Albert",
 "nl": "Old Albert",
@@ -10458,6 +10469,28 @@
 "ja": "書院里のマツ（正夫人松）",
 "ko": "서원리 소나무(정부인송)"
 },
+"buy_001": {
+"en": "The Garimseong Zelkova",
+"nl": "De zelkova van Garimseong",
+"de": "Die Zelkove von Garimseong",
+"fr": "Le zelkova de Garimseong",
+"es": "La zelkova de Garimseong",
+"it": "La zelkova di Garimseong",
+"pt": "A zelkova de Garimseong",
+"ja": "加林城のケヤキ",
+"ko": "가림성 느티나무"
+},
+"buy_002": {
+"en": "The Juam-ri Ginkgo",
+"nl": "De ginkgo van Juam-ri",
+"de": "Der Ginkgo von Juam-ri",
+"fr": "Le ginkgo de Juam-ri",
+"es": "El ginkgo de Juam-ri",
+"it": "Il ginkgo di Juam-ri",
+"pt": "O ginkgo de Juam-ri",
+"ja": "珠岩里のイチョウ",
+"ko": "주암리 은행나무"
+},
 "bvd_001": {
 "en": "The Minister's Cypress",
 "nl": "De moerascipres van de dominee",
@@ -12207,6 +12240,17 @@
 "ja": "チャルマのアウェウェテ",
 "ko": "찰마 아우에우에테"
 },
+"chb_001": {
+"en": "The Ginkgo of Chiba-dera",
+"nl": "De ginkgo van Chiba-dera",
+"de": "Der Ginkgo von Chiba-dera",
+"fr": "Le ginkgo du Chiba-dera",
+"es": "El ginkgo de Chiba-dera",
+"it": "Il ginkgo di Chiba-dera",
+"pt": "O ginkgo de Chiba-dera",
+"ko": "지바데라의 은행나무",
+"ja": "千葉寺の大イチョウ"
+},
 "chc_001": {
 "en": "The Alpine Ash of the Botanic Gardens",
 "nl": "De alpeneucalyptus van de Botanische Tuin",
@@ -12481,6 +12525,17 @@
 "pt": "O ginkgo de Jeokcheonsa",
 "ja": "磧川寺のイチョウ",
 "ko": "청도 적천사 은행나무"
+},
+"chg_003": {
+"en": "The Daejeon-ri Ginkgo",
+"nl": "De ginkgo van Daejeon-ri",
+"de": "Der Ginkgo von Daejeon-ri",
+"fr": "Le ginkgo de Daejeon-ri",
+"es": "El ginkgo de Daejeon-ri",
+"it": "Il ginkgo di Daejeon-ri",
+"pt": "O ginkgo de Daejeon-ri",
+"ja": "大田里のイチョウ",
+"ko": "대전리 은행나무"
 },
 "chi_001": {
 "en": "The Bur Oak on the Midway",
@@ -13274,6 +13329,28 @@
 "ja": "ツィーノヴェツの国境のブナ",
 "ko": "치노베츠 국경의 너도밤나무"
 },
+"cju_001": {
+"en": "The Apgaksu Ginkgo",
+"nl": "De Apgaksu-ginkgo",
+"de": "Der Apgaksu-Ginkgo",
+"fr": "Le ginkgo Apgaksu",
+"es": "El ginkgo Apgaksu",
+"it": "Il ginkgo Apgaksu",
+"pt": "O ginkgo Apgaksu",
+"ja": "鴨脚樹（清州のイチョウ）",
+"ko": "청주 압각수"
+},
+"cju_002": {
+"en": "The Yeonje-ri Quince",
+"nl": "De Chinese kweepeer van Yeonje-ri",
+"de": "Die Chinesische Quitte von Yeonje-ri",
+"fr": "Le cognassier de Chine de Yeonje-ri",
+"es": "El membrillero chino de Yeonje-ri",
+"it": "Il cotogno cinese di Yeonje-ri",
+"pt": "O marmeleiro-da-china de Yeonje-ri",
+"ja": "蓮堤里のカリン",
+"ko": "연제리 모과나무"
+},
 "cjv_001": {
 "en": "The Oak from Cajvana",
 "nl": "De eik van Cajvana",
@@ -13636,6 +13713,17 @@
 "pt": "O ginkgo da biblioteca de Carmarthen",
 "ja": "カーマーゼン図書館のイチョウ",
 "ko": "카마던 도서관 은행나무"
+},
+"cna_001": {
+"en": "The Gwangdeoksa Walnut",
+"nl": "De walnoot van Gwangdeoksa",
+"de": "Der Walnussbaum von Gwangdeoksa",
+"fr": "Le noyer de Gwangdeoksa",
+"es": "El nogal de Gwangdeoksa",
+"it": "Il noce di Gwangdeoksa",
+"pt": "A nogueira de Gwangdeoksa",
+"ja": "広徳寺のクルミ",
+"ko": "광덕사 호두나무"
 },
 "cnc_001": {
 "en": "September Elm (national champion)",
@@ -16739,6 +16827,17 @@
 "ja": "槐谷洞のケヤキ",
 "ko": "괴곡동 느티나무"
 },
+"djg_001": {
+"en": "The Myeoncheon Ginkgos",
+"nl": "De ginkgo's van Myeoncheon",
+"de": "Die Ginkgos von Myeoncheon",
+"fr": "Les ginkgos de Myeoncheon",
+"es": "Los ginkgos de Myeoncheon",
+"it": "I ginkgo di Myeoncheon",
+"pt": "Os ginkgos de Myeoncheon",
+"ja": "沔川のイチョウ",
+"ko": "면천 은행나무"
+},
 "djn_001": {
 "en": "The Tassili Cypress",
 "nl": "De Tassili-cipres",
@@ -19731,6 +19830,17 @@
 "ja": "宮地嶽神社の夫婦桜",
 "ko": "미야지다케 신사 부부 벚나무"
 },
+"fky_001": {
+"en": "The Great Ginkgo of Kitakanegasawa",
+"nl": "De grote ginkgo van Kitakanegasawa",
+"de": "Der große Ginkgo von Kitakanegasawa",
+"fr": "Le grand ginkgo de Kitakanegasawa",
+"es": "El gran ginkgo de Kitakanegasawa",
+"it": "Il grande ginkgo di Kitakanegasawa",
+"pt": "O grande ginkgo de Kitakanegasawa",
+"ko": "기타카네가사와의 큰 은행나무",
+"ja": "北金ヶ沢のイチョウ"
+},
 "flc_001": {
 "en": "The Florence Court Irish Yew",
 "nl": "De Ierse taxus van Florence Court",
@@ -21766,6 +21876,28 @@
 "ja": "長沙松",
 "ko": "선운사 도솔암 장사송"
 },
+"gcg_002": {
+"en": "The Sudong-ri Hackberry",
+"nl": "De netelboom van Sudong-ri",
+"de": "Der Zürgelbaum von Sudong-ri",
+"fr": "Le micocoulier de Sudong-ri",
+"es": "El almez de Sudong-ri",
+"it": "Il bagolaro di Sudong-ri",
+"pt": "O lódão de Sudong-ri",
+"ja": "水東里のエノキ",
+"ko": "수동리 팽나무"
+},
+"gcg_003": {
+"en": "The Gochang County Hall Chinaberry",
+"nl": "De kralenboom van het districtshuis van Gochang",
+"de": "Der Zedrachbaum am Kreisamt von Gochang",
+"fr": "Le mélia du siège du comté de Gochang",
+"es": "El cinamomo de la sede del condado de Gochang",
+"it": "L'albero dei rosari della sede della contea di Gochang",
+"pt": "O cinamomo da sede do condado de Gochang",
+"ja": "高敞郡庁のセンダン",
+"ko": "고창군청 멀구슬나무"
+},
 "gcn_001": {
 "en": "Pino de Casandra",
 "nl": "Pino de Casandra",
@@ -22360,6 +22492,17 @@
 "ja": "ジャントの大シーダー",
 "ko": "장토의 큰 시다"
 },
+"geo_001": {
+"en": "The Dangsong Pine",
+"nl": "De den Dangsong",
+"de": "Die Kiefer Dangsong",
+"fr": "Le pin Dangsong",
+"es": "El pino Dangsong",
+"it": "Il pino Dangsong",
+"pt": "O pinheiro Dangsong",
+"ja": "堂松",
+"ko": "당송"
+},
 "gfd_001": {
 "en": "Gresford Yew",
 "nl": "De taxus van Gresford",
@@ -22580,6 +22723,17 @@
 "ja": "アスビョルンセンのオーク",
 "ko": "아스비에른센 참나무"
 },
+"gje_001": {
+"en": "The Haengchon-ri Zelkova",
+"nl": "De zelkova van Haengchon-ri",
+"de": "Die Zelkove von Haengchon-ri",
+"fr": "Le zelkova de Haengchon-ri",
+"es": "La zelkova de Haengchon-ri",
+"it": "La zelkova di Haengchon-ri",
+"pt": "A zelkova de Haengchon-ri",
+"ja": "杏村里のケヤキ",
+"ko": "행촌리 느티나무"
+},
 "gjn_001": {
 "en": "The Sadang-ri Muku Tree",
 "nl": "De mukuboom van Sadang-ri",
@@ -22590,6 +22744,17 @@
 "pt": "O muku de Sadang-ri",
 "ja": "沙堂里のムクノキ",
 "ko": "강진 사당리 푸조나무"
+},
+"gjn_002": {
+"en": "The Hamel Ginkgo of Byeongyeong",
+"nl": "De Hamel-ginkgo van Byeongyeong",
+"de": "Der Hamel-Ginkgo von Byeongyeong",
+"fr": "Le ginkgo de Hamel à Byeongyeong",
+"es": "El ginkgo de Hamel en Byeongyeong",
+"it": "Il ginkgo di Hamel a Byeongyeong",
+"pt": "O ginkgo de Hamel em Byeongyeong",
+"ja": "兵営のハメルのイチョウ",
+"ko": "병영 하멜 은행나무"
 },
 "gkg_001": {
 "en": "The Bishop Wood of Xinzhuang",
@@ -22987,6 +23152,17 @@
 "ja": "宝石寺のイチョウ",
 "ko": "보석사 은행나무"
 },
+"gms_002": {
+"en": "The Yogwang-ri Ginkgo",
+"nl": "De ginkgo van Yogwang-ri",
+"de": "Der Ginkgo von Yogwang-ri",
+"fr": "Le ginkgo de Yogwang-ri",
+"es": "El ginkgo de Yogwang-ri",
+"it": "Il ginkgo di Yogwang-ri",
+"pt": "O ginkgo de Yogwang-ri",
+"ja": "要光里のイチョウ",
+"ko": "요광리 은행나무"
+},
 "gnb_001": {
 "en": "The Galenbeck Dance Linden (Luisenlinde)",
 "nl": "De danslinde van Galenbeck (Luisenlinde)",
@@ -23008,6 +23184,17 @@
 "pt": "O carvalho de Granit (Granitski dab)",
 "ja": "グラニトのオーク",
 "ko": "그라니트 참나무"
+},
+"gnn_001": {
+"en": "The Jangdeok-ri Ginkgo",
+"nl": "De ginkgo van Jangdeok-ri",
+"de": "Der Ginkgo von Jangdeok-ri",
+"fr": "Le ginkgo de Jangdeok-ri",
+"es": "El ginkgo de Jangdeok-ri",
+"it": "Il ginkgo di Jangdeok-ri",
+"pt": "O ginkgo de Jangdeok-ri",
+"ja": "長徳里のイチョウ",
+"ko": "장덕리 은행나무"
 },
 "gnp_001": {
 "en": "The Gennett Poplar",
@@ -24120,6 +24307,17 @@
 "ja": "真珠湾の木",
 "ko": "진주만 나무"
 },
+"gsn_001": {
+"en": "The Ogari Zelkovas",
+"nl": "De zelkova's van Oga-ri",
+"de": "Die Zelkoven von Oga-ri",
+"fr": "Les zelkovas d'Oga-ri",
+"es": "Las zelkovas de Oga-ri",
+"it": "Le zelkove di Oga-ri",
+"pt": "As zelkovas de Oga-ri",
+"ja": "五佳里のケヤキ",
+"ko": "오가리 느티나무"
+},
 "gst_001": {
 "en": "Gupčeva lipa",
 "nl": "Gupčeva lipa",
@@ -24394,6 +24592,17 @@
 "pt": "O teixo milenar de Gutau",
 "ja": "グータウの千年イチイ",
 "ko": "구타우 천년 주목"
+},
+"guy_001": {
+"en": "The Hwaeomsa Red Plum",
+"nl": "De rode pruimenbloesem van Hwaeomsa",
+"de": "Die Rote Pflaume von Hwaeomsa",
+"fr": "Le prunier rouge de Hwaeomsa",
+"es": "El ciruelo rojo de Hwaeomsa",
+"it": "Il prugno rosso di Hwaeomsa",
+"pt": "A ameixeira vermelha de Hwaeomsa",
+"ja": "華厳寺の紅梅",
+"ko": "화엄사 화엄매"
 },
 "gvh_001": {
 "en": "The Glenveagh Castle Oak",
@@ -26639,6 +26848,17 @@
 "ja": "ノカンムリ神社のタブノキ",
 "ko": "노칸무리 신사 후박나무"
 },
+"hji_001": {
+"en": "The Cycad of Shooku-ji",
+"nl": "De cycaspalm van Shooku-ji",
+"de": "Der Palmfarn von Shooku-ji",
+"fr": "Le cycas du Shooku-ji",
+"es": "La cica de Shooku-ji",
+"it": "La cycas di Shooku-ji",
+"pt": "A cica de Shooku-ji",
+"ko": "쇼오쿠지의 소철",
+"ja": "松屋寺のソテツ"
+},
 "hjo_001": {
 "en": "The Great Alder of Hjo",
 "nl": "De grote els van Hjo",
@@ -26968,6 +27188,17 @@
 "pt": "A árvore-da-chuva de Wong Chuk Hang",
 "ja": "黄竹坑のアメリカネムノキ",
 "ko": "웡척항의 레인트리"
+},
+"hks_001": {
+"en": "The Rice Offering Cedar of Yoshino",
+"nl": "De rijstoffer-ceder van Yoshino",
+"de": "Die Reisopfer-Sicheltanne von Yoshino",
+"fr": "Le cèdre de l'offrande de riz de Yoshino",
+"es": "El cedro de la ofrenda de arroz de Yoshino",
+"it": "Il cedro dell'offerta di riso di Yoshino",
+"pt": "O cedro da oferenda de arroz de Yoshino",
+"ko": "요시노의 공양밥 삼나무",
+"ja": "御仏供スギ"
 },
 "hkv_001": {
 "en": "The Churchyard Oak of Huskvarna (Kyrkogårdseken)",
@@ -27772,6 +28003,17 @@
 "ja": "皇帝のポプラ",
 "ko": "차르의 포플러"
 },
+"hnn_001": {
+"en": "The Great Ginkgo of Takayama Fudo",
+"nl": "De grote ginkgo van Takayama Fudo",
+"de": "Der große Ginkgo von Takayama Fudo",
+"fr": "Le grand ginkgo de Takayama Fudo",
+"es": "El gran ginkgo de Takayama Fudo",
+"it": "Il grande ginkgo di Takayama Fudo",
+"pt": "O grande ginkgo de Takayama Fudo",
+"ko": "다카야마 후도의 큰 은행나무",
+"ja": "高山不動の大イチョウ"
+},
 "hno_001": {
 "en": "Kumano no Hidarimakigaya",
 "nl": "Kumano no Hidarimakigaya",
@@ -28311,6 +28553,17 @@
 "ja": "グレート・バニヤン",
 "ko": "그레이트 반얀"
 },
+"hpc_001": {
+"en": "The Hwayang-ri Pine",
+"nl": "De den van Hwayang-ri",
+"de": "Die Kiefer von Hwayang-ri",
+"fr": "Le pin de Hwayang-ri",
+"es": "El pino de Hwayang-ri",
+"it": "Il pino di Hwayang-ri",
+"pt": "O pinheiro de Hwayang-ri",
+"ja": "華陽里の松",
+"ko": "화양리 소나무"
+},
 "hrc_001": {
 "en": "The Chene a Clous of Herchies",
 "nl": "De Chêne à Clous van Herchies",
@@ -28806,6 +29059,17 @@
 "ja": "ハンズワース公園のクロポプラ",
 "ko": "핸즈워스 공원 유럽흑포플러"
 },
+"hws_001": {
+"en": "The Yasa-ri Ginkgo",
+"nl": "De ginkgo van Yasa-ri",
+"de": "Der Ginkgo von Yasa-ri",
+"fr": "Le ginkgo de Yasa-ri",
+"es": "El ginkgo de Yasa-ri",
+"it": "Il ginkgo di Yasa-ri",
+"pt": "O ginkgo de Yasa-ri",
+"ja": "野沙里のイチョウ",
+"ko": "야사리 은행나무"
+},
 "hwt_001": {
 "en": "The Valley Oak of Highworth",
 "nl": "De daleik van Highworth",
@@ -28827,6 +29091,17 @@
 "pt": "O pinheiro dos nove troncos de Mokhyeon-ri",
 "ja": "木峴里の九松",
 "ko": "함양 목현리 구송"
+},
+"hyn_002": {
+"en": "The Ungok-ri Ginkgo",
+"nl": "De ginkgo van Ungok-ri",
+"de": "Der Ginkgo von Ungok-ri",
+"fr": "Le ginkgo d'Ungok-ri",
+"es": "El ginkgo de Ungok-ri",
+"it": "Il ginkgo di Ungok-ri",
+"pt": "O ginkgo de Ungok-ri",
+"ja": "雲谷里のイチョウ",
+"ko": "운곡리 은행나무"
 },
 "hzv_001": {
 "en": "The Ein Hatzeva Jujube",
@@ -28970,6 +29245,17 @@
 "pt": "A cerejeira-chorona de Kega-kuyoto",
 "ja": "毛賀くよとのシダレザクラ",
 "ko": "게가쿠요토 수양벚나무"
+},
+"ikt_001": {
+"en": "The Akou Trees of Misaki",
+"nl": "De akou-vijgen van Misaki",
+"de": "Die Akou-Feigen von Misaki",
+"fr": "Les figuiers akou de Misaki",
+"es": "Los ficus akou de Misaki",
+"it": "I fichi akou di Misaki",
+"pt": "As figueiras akou de Misaki",
+"ko": "미사키의 아코우나무",
+"ja": "三崎のアコウ"
 },
 "ilg_001": {
 "en": "The Fig on the Abraãozinho Trail",
@@ -29334,6 +29620,28 @@
 "ja": "チナル通りのスズカケノキ",
 "ko": "츠나르 거리 버즘나무"
 },
+"iss_001": {
+"en": "The Great Cedar of Meotogi",
+"nl": "De grote Japanse ceder van Meotogi",
+"de": "Die große Sicheltanne von Meotogi",
+"fr": "Le grand cèdre du Japon de Meotogi",
+"es": "El gran cedro japonés de Meotogi",
+"it": "Il grande cedro giapponese di Meotogi",
+"pt": "O grande cedro-japonês de Meotogi",
+"ko": "메오토기의 큰 삼나무",
+"ja": "女夫木の大スギ"
+},
+"iss_002": {
+"en": "The Ogatama of Konagai",
+"nl": "De ogatama-magnolia van Konagai",
+"de": "Die Ogatama-Magnolie von Konagai",
+"fr": "Le magnolia ogatama de Konagai",
+"es": "La magnolia ogatama de Konagai",
+"it": "La magnolia ogatama di Konagai",
+"pt": "A magnólia ogatama de Konagai",
+"ko": "고나가이의 초령목",
+"ja": "小長井のオガタマノキ"
+},
 "ist_001": {
 "en": "The Oldest Plane of Bahçeköy",
 "nl": "De oudste plataan van Bahçeköy",
@@ -29686,6 +29994,17 @@
 "ja": "北浜の大カヤノキ",
 "ko": "기타하마의 큰 비자나무"
 },
+"izm_001": {
+"en": "The Muku Tree of Inochinushi Shrine",
+"nl": "De mukuboom van het Inochinushi-heiligdom",
+"de": "Der Mukubaum von dem Inochinushi-Schrein",
+"fr": "Le muku du sanctuaire Inochinushi",
+"es": "El muku del santuario Inochinushi",
+"it": "Il muku del santuario Inochinushi",
+"pt": "O muku do santuário Inochinushi",
+"ko": "이노치누시 신사의 푸조나무",
+"ja": "命主社のムクノキ"
+},
 "jac_001": {
 "en": "The Popov Ash",
 "nl": "De Popov-es",
@@ -29872,6 +30191,17 @@
 "pt": "O carvalho isolado de Jelašnica",
 "ja": "イェラシュニツァの一本立ちのオーク",
 "ko": "옐라슈니차의 홀로 선 참나무"
+},
+"jna_001": {
+"en": "The Eunsusa Pear",
+"nl": "De perenboom van Eunsusa",
+"de": "Der Birnbaum von Eunsusa",
+"fr": "Le poirier d'Eunsusa",
+"es": "El peral de Eunsusa",
+"it": "Il pero di Eunsusa",
+"pt": "A pereira de Eunsusa",
+"ja": "銀水寺のヤマナシ",
+"ko": "은수사 청실배나무"
 },
 "jnb_001": {
 "en": "The Ruth Fischer Tree",
@@ -30599,6 +30929,17 @@
 "ja": "キングリー・ヴェールのイチイの古木",
 "ko": "킹리 베일 주목 고목"
 },
+"kgw_001": {
+"en": "The Thousand Year Cedar of Seicho-ji",
+"nl": "De duizendjarige ceder van Seicho-ji",
+"de": "Die tausendjährige Sicheltanne von Seicho-ji",
+"fr": "Le cèdre de mille ans du Seicho-ji",
+"es": "El cedro milenario de Seicho-ji",
+"it": "Il cedro millenario di Seicho-ji",
+"pt": "O cedro milenar de Seicho-ji",
+"ko": "세이초지의 천년 삼나무",
+"ja": "清澄寺の千年杉"
+},
 "khh_001": {
 "en": "The Bo Gum Tree of Central Park",
 "nl": "De Bo-gum-boom van Central Park",
@@ -30829,6 +31170,17 @@
 "pt": "Kuningamänd (o pinheiro do Rei)",
 "ja": "王の松",
 "ko": "왕의 소나무"
+},
+"kmi_001": {
+"en": "The Ginkgo of Nyuho Shrine",
+"nl": "De ginkgo van het Nyuho-heiligdom",
+"de": "Der Ginkgo von dem Nyuho-Schrein",
+"fr": "Le ginkgo du sanctuaire Nyuho",
+"es": "El ginkgo del santuario Nyuho",
+"it": "Il ginkgo del santuario Nyuho",
+"pt": "O ginkgo do santuário Nyuho",
+"ko": "뉴호 신사의 은행나무",
+"ja": "乳保神社のイチョウ"
 },
 "kmk_001": {
 "en": "The Junipers of Kenchoji",
@@ -31885,6 +32237,28 @@
 "pt": "O grande ginkgo do santuário de Shingu Kumano",
 "ja": "新宮熊野神社の大イチョウ",
 "ko": "신구쿠마노 신사의 큰 은행나무"
+},
+"kto_001": {
+"en": "The Great Chinquapin of Hoki",
+"nl": "De grote schijnkastanje van Hoki",
+"de": "Die große Scheinkastanie von Hoki",
+"fr": "Le grand castanopsis de Hoki",
+"es": "El gran castanopsis de Hoki",
+"it": "Il grande castanopsis di Hoki",
+"pt": "O grande castanopsis de Hoki",
+"ko": "호키의 큰 구실잣밤나무",
+"ja": "伯耆の大シイ"
+},
+"ktr_001": {
+"en": "The Great Bay Tree of Fuma",
+"nl": "De grote Japanse laurierboom van Fuma",
+"de": "Der große Tabunoki von Fuma",
+"fr": "Le grand laurier japonais de Fuma",
+"es": "El gran laurel japonés de Fuma",
+"it": "Il grande alloro giapponese di Fuma",
+"pt": "O grande loureiro japonês de Fuma",
+"ko": "후마의 큰 후박나무",
+"ja": "府馬の大クス"
 },
 "ktw_001": {
 "en": "The Bartek Oak of Kotwasice",
@@ -40234,6 +40608,17 @@
 "ja": "トルグ・オド・キナのクロポプラ",
 "ko": "트르그 오드 키나 유럽흑포플러"
 },
+"mnj_001": {
+"en": "The Daigo Cherry",
+"nl": "De Daigo-kers",
+"de": "Die Daigo-Kirsche",
+"fr": "Le cerisier Daigo",
+"es": "El cerezo Daigo",
+"it": "Il ciliegio Daigo",
+"pt": "A cerejeira Daigo",
+"ko": "다이고 벚나무",
+"ja": "醍醐桜"
+},
 "mnp_001": {
 "en": "The Rockwood Oak",
 "nl": "De Rockwood-eik",
@@ -41125,6 +41510,17 @@
 "ja": "聖フィンタンの願いの木",
 "ko": "성 핀탄의 소원 나무"
 },
+"mts_001": {
+"en": "The Chinquapin of Shitabi Shrine",
+"nl": "De schijnkastanje van het Shitabi-heiligdom",
+"de": "Die Scheinkastanie von dem Shitabi-Schrein",
+"fr": "Le castanopsis du sanctuaire Shitabi",
+"es": "El castanopsis del santuario Shitabi",
+"it": "Il castanopsis del santuario Shitabi",
+"pt": "O castanopsis do santuário Shitabi",
+"ko": "시타비 신사의 구실잣밤나무",
+"ja": "志多備神社のスダジイ"
+},
 "mtv_001": {
 "en": "The Devil's Tree",
 "nl": "De Duivelsboom",
@@ -41926,6 +42322,17 @@
 "pt": "A figueira das raízes pintadas",
 "ja": "根が彩られたフィカス",
 "ko": "뿌리에 색을 칠한 고무나무"
+},
+"muo_001": {
+"en": "The Great Katsura of Yakusho-ji",
+"nl": "De grote katsura van Yakusho-ji",
+"de": "Der große Kuchenbaum von Yakusho-ji",
+"fr": "Le grand katsura du Yakusho-ji",
+"es": "El gran katsura de Yakusho-ji",
+"it": "La grande katsura di Yakusho-ji",
+"pt": "O grande katsura de Yakusho-ji",
+"ko": "야쿠쇼지의 큰 계수나무",
+"ja": "薬照寺の大カツラ"
 },
 "mur_001": {
 "en": "The Great Downy Oak of Murs",
@@ -43005,6 +43412,17 @@
 "ja": "シャンブラン公園の大レバノンスギ",
 "ko": "샹브룅 공원의 큰 레바논시다"
 },
+"nck_001": {
+"en": "The Camphor of Nachi",
+"nl": "De kamferboom van Nachi",
+"de": "Der Kampferbaum von Nachi",
+"fr": "Le camphrier de Nachi",
+"es": "El alcanforero de Nachi",
+"it": "La canfora di Nachi",
+"pt": "A canforeira de Nachi",
+"ko": "나치의 녹나무",
+"ja": "那智の樟"
+},
 "ncl_001": {
 "en": "Quercia Castagnara",
 "nl": "Quercia Castagnara",
@@ -43169,6 +43587,17 @@
 "pt": "As canforeiras do santuário de Sannō atingidas pela bomba atómica",
 "ja": "山王神社の被爆クスノキ",
 "ko": "산노 신사 피폭 녹나무"
+},
+"ngs_002": {
+"en": "The Great Camphor of Daitoku-ji",
+"nl": "De grote kamferboom van Daitoku-ji",
+"de": "Der große Kampferbaum von Daitoku-ji",
+"fr": "Le grand camphrier du Daitoku-ji",
+"es": "El gran alcanforero de Daitoku-ji",
+"it": "La grande canfora di Daitoku-ji",
+"pt": "A grande canforeira de Daitoku-ji",
+"ko": "다이토쿠지의 큰 녹나무",
+"ja": "大徳寺の大クス"
 },
 "ngt_001": {
 "en": "The Many-Stemmed Tree of Eastwoodhill",
@@ -43532,6 +43961,17 @@
 "pt": "A grande faia de Nørre Lyndelse",
 "ja": "ノーレ・リュネルセの大ブナ",
 "ko": "뇌레 륀델세의 큰 너도밤나무"
+},
+"nmh_001": {
+"en": "The Changseondo Bay Tree",
+"nl": "De tabu-boom van Changseondo",
+"de": "Der Tabubaum von Changseondo",
+"fr": "Le tabu de Changseondo",
+"es": "El tabu de Changseondo",
+"it": "Il tabu di Changseondo",
+"pt": "O tabu de Changseondo",
+"ja": "昌善島のタブノキ",
+"ko": "창선도 왕후박나무"
 },
 "nmw_001": {
 "en": "The Jingi-ri Zelkova",
@@ -44027,6 +44467,28 @@
 "pt": "Hjälmseryds lind",
 "ja": "イェルムセリュードのボダイジュ",
 "ko": "옐름세뤼드 피나무"
+},
+"nso_001": {
+"en": "The Upside-down Cedars of Shiobara",
+"nl": "De omgekeerde Japanse ceders van Shiobara",
+"de": "Die umgekehrten Sicheltannen von Shiobara",
+"fr": "Les cèdres renversés de Shiobara",
+"es": "Los cedros invertidos de Shiobara",
+"it": "I cedri capovolti di Shiobara",
+"pt": "Os cedros invertidos de Shiobara",
+"ko": "시오바라의 거꾸로 삼나무",
+"ja": "塩原八幡宮の逆杉"
+},
+"nsr_001": {
+"en": "The Milk Ginkgo of Ichosan Shrine",
+"nl": "De melkginkgo van het Ichosan-heiligdom",
+"de": "Der Milch-Ginkgo von dem Ichosan-Schrein",
+"fr": "Le ginkgo à lait du sanctuaire Ichosan",
+"es": "El ginkgo de la leche del santuario Ichosan",
+"it": "Il ginkgo del latte del santuario Ichosan",
+"pt": "O ginkgo do leite do santuário Ichosan",
+"ko": "이초산 신사의 젖은행나무",
+"ja": "銀杏山神社の乳イチョウ"
 },
 "ntm_001": {
 "en": "The Arbour Oak of Wollaton Park",
@@ -45403,6 +45865,17 @@
 "ja": "ザ・プールの池の折れたシダレヤナギ",
 "ko": "더 풀 연못의 부러진 수양버들"
 },
+"nyd_001": {
+"en": "The Great Ginkgo of Choja",
+"nl": "De grote ginkgo van Choja",
+"de": "Der große Ginkgo von Choja",
+"fr": "Le grand ginkgo de Choja",
+"es": "El gran ginkgo de Choja",
+"it": "Il grande ginkgo di Choja",
+"pt": "O grande ginkgo de Choja",
+"ko": "조자의 큰 은행나무",
+"ja": "長者の大銀杏"
+},
 "nyi_001": {
 "en": "King Cypress",
 "nl": "De Koningscipres",
@@ -45623,6 +46096,17 @@
 "ja": "下城の大イチョウ",
 "ko": "시모조의 큰 은행나무"
 },
+"oit_001": {
+"en": "The Camphor of Yusuhara Hachimangu",
+"nl": "De kamferboom van Yusuhara",
+"de": "Der Kampferbaum von Yusuhara",
+"fr": "Le camphrier de Yusuhara",
+"es": "El alcanforero de Yusuhara",
+"it": "La canfora di Yusuhara",
+"pt": "A canforeira de Yusuhara",
+"ko": "유스하라 하치만구의 녹나무",
+"ja": "柞原八幡宮のクス"
+},
 "ojk_001": {
 "en": "The Oak at the Horse Grave",
 "nl": "De eik bij het paardengraf",
@@ -45831,6 +46315,17 @@
 "pt": "Ondategiko Haritza (Roble de Ondategi)",
 "ja": "オンダテギのオーク",
 "ko": "온다테기 참나무"
+},
+"onf_001": {
+"en": "The Great Zelkova of Senpuku-ji",
+"nl": "De grote zelkova van Senpuku-ji",
+"de": "Die große Zelkove von Senpuku-ji",
+"fr": "Le grand zelkova du Senpuku-ji",
+"es": "La gran zelkova de Senpuku-ji",
+"it": "La grande zelkova di Senpuku-ji",
+"pt": "A grande zelkova de Senpuku-ji",
+"ko": "센푸쿠지의 큰 느티나무",
+"ja": "専福寺の大ケヤキ"
 },
 "ong_001": {
 "en": "The Great Tōtara of A'Deane's Bush",
@@ -54489,6 +54984,17 @@
 "ja": "6番街の腕の長いフィカス",
 "ko": "6번가의 팔이 긴 고무나무"
 },
+"sdi_001": {
+"en": "The Milk Ginkgo of Nigatake",
+"nl": "De melkginkgo van Nigatake",
+"de": "Der Milch-Ginkgo von Nigatake",
+"fr": "Le ginkgo à lait de Nigatake",
+"es": "El ginkgo de la leche de Nigatake",
+"it": "Il ginkgo del latte di Nigatake",
+"pt": "O ginkgo do leite de Nigatake",
+"ko": "니가타케의 젖은행나무",
+"ja": "苦竹のイチョウ"
+},
 "sdl_001": {
 "en": "The Pollarded Ashes of Sandholt",
 "nl": "De knotessen van Sandholt",
@@ -56589,6 +57095,28 @@
 "ja": "勝源院の逆さガシワ",
 "ko": "쇼겐인 거꾸로 선 떡갈나무"
 },
+"shz_001": {
+"en": "The Juniper of Hosho-in",
+"nl": "De jeneverbes van Hosho-in",
+"de": "Der Wacholder von Hosho-in",
+"fr": "Le genévrier du Hosho-in",
+"es": "El enebro de Hosho-in",
+"it": "Il ginepro di Hosho-in",
+"pt": "O zimbro de Hosho-in",
+"ko": "호쇼인의 향나무",
+"ja": "宝生院のシンパク"
+},
+"shz_002": {
+"en": "The Cycad of Seigan-ji",
+"nl": "De cycaspalm van Seigan-ji",
+"de": "Der Palmfarn von Seigan-ji",
+"fr": "Le cycas du Seigan-ji",
+"es": "La cica de Seigan-ji",
+"it": "La cycas di Seigan-ji",
+"pt": "A cica de Seigan-ji",
+"ko": "세이간지의 소철",
+"ja": "誓願寺のソテツ"
+},
 "sig_001": {
 "en": "La Enebra de Sigueruelo",
 "nl": "La Enebra de Sigueruelo",
@@ -56787,6 +57315,17 @@
 "ja": "サンタクララ伝道所のオリーブ",
 "ko": "산타클라라 선교원 올리브나무"
 },
+"sjg_001": {
+"en": "The Im Nan-su Ginkgos",
+"nl": "De ginkgo's van Im Nan-su",
+"de": "Die Ginkgos von Im Nan-su",
+"fr": "Les ginkgos de Im Nan-su",
+"es": "Los ginkgos de Im Nan-su",
+"it": "I ginkgo di Im Nan-su",
+"pt": "Os ginkgos de Im Nan-su",
+"ja": "林蘭秀のイチョウ",
+"ko": "세종 임난수 은행나무"
+},
 "sjq_001": {
 "en": "The Chestnut of San Juan de la Cuesta",
 "nl": "De kastanje van San Juan de la Cuesta",
@@ -56808,6 +57347,17 @@
 "pt": "A faia com rua própria",
 "ja": "自分の通りを持つブナ",
 "ko": "자기 길이 있는 너도밤나무"
+},
+"sju_001": {
+"en": "The Willows of Seongbaksup",
+"nl": "De wilgen van Seongbaksup",
+"de": "Die Weiden von Seongbaksup",
+"fr": "Les saules de Seongbaksup",
+"es": "Los sauces de Seongbaksup",
+"it": "I salici di Seongbaksup",
+"pt": "Os salgueiros de Seongbaksup",
+"ja": "城外林（ソンバクスプ）の柳",
+"ko": "성밖숲 왕버들"
 },
 "sjv_001": {
 "en": "The Old Olive of Mission San Javier",
@@ -58503,6 +59053,17 @@
 "ja": "ロザレッラのヨーロッパモミ",
 "ko": "로사렐라 유럽전나무"
 },
+"ssk_001": {
+"en": "The Great Camphor of Shishijima",
+"nl": "De grote kamferboom van Shishijima",
+"de": "Der große Kampferbaum von Shishijima",
+"fr": "Le grand camphrier de Shishijima",
+"es": "El gran alcanforero de Shishijima",
+"it": "La grande canfora di Shishijima",
+"pt": "A grande canforeira de Shishijima",
+"ko": "시시지마의 큰 녹나무",
+"ja": "志々島の大楠"
+},
 "sst_001": {
 "en": "The Ahuehuete of San Sebastián Tutla",
 "nl": "De ahuehuete van San Sebastián Tutla",
@@ -59470,6 +60031,17 @@
 "pt": "Dąb 500-lecia",
 "ja": "五百周年のオーク",
 "ko": "500주년 참나무"
+},
+"sus_001": {
+"en": "The Camphor of Otani",
+"nl": "De kamferboom van Otani",
+"de": "Der Kampferbaum von Otani",
+"fr": "Le camphrier d'Otani",
+"es": "El alcanforero de Otani",
+"it": "La canfora di Otani",
+"pt": "A canforeira de Otani",
+"ko": "오타니의 녹나무",
+"ja": "大谷のクス"
 },
 "suz_001": {
 "en": "Shiroko Fudan Zakura",
@@ -61594,6 +62166,17 @@
 "ja": "トレーミティ諸島サン・ニコラ島のオンブー",
 "ko": "트레미티 제도 산니콜라섬 옴부나무"
 },
+"tnb_001": {
+"en": "The One-sided Cedars of Nonaka",
+"nl": "De eenzijdige ceders van Nonaka",
+"de": "Die einseitigen Sicheltannen von Nonaka",
+"fr": "Les cèdres à branches d'un seul côté de Nonaka",
+"es": "Los cedros de un solo lado de Nonaka",
+"it": "I cedri da un solo lato di Nonaka",
+"pt": "Os cedros de um só lado de Nonaka",
+"ko": "노나카의 한쪽 삼나무",
+"ja": "野中の一方杉"
+},
 "tng_001": {
 "en": "The Moreton Bay Fig of the Mendoubia",
 "nl": "De Moreton Bay-vijg van de Mendoubia",
@@ -63265,6 +63848,17 @@
 "ja": "リプスキーのボダイジュ",
 "ko": "립스키 피나무"
 },
+"tsy_001": {
+"en": "The Muku Tree of Unade Wood",
+"nl": "De mukuboom van het Unade-bos",
+"de": "Der Mukubaum vom Unade-Wald",
+"fr": "Le muku du bois d'Unade",
+"es": "El muku del bosque de Unade",
+"it": "Il muku del bosco di Unade",
+"pt": "O muku do bosque de Unade",
+"ko": "우나데 숲의 푸조나무",
+"ja": "宇那提森のムクノキ"
+},
 "tta_001": {
 "en": "The Great Plane of Tata (Tatai nagy platán)",
 "nl": "De grote plataan van Tata (Tatai nagy platán)",
@@ -63551,6 +64145,17 @@
 "ja": "ミクヴェ・イスラエルのバンヤンツリー",
 "ko": "미크베 이스라엘의 반얀트리"
 },
+"twa_001": {
+"en": "The Ginkgo of Horyo",
+"nl": "De ginkgo van Horyo",
+"de": "Der Ginkgo von Horyo",
+"fr": "Le ginkgo de Horyo",
+"es": "El ginkgo de Horyo",
+"it": "Il ginkgo di Horyo",
+"pt": "O ginkgo de Horyo",
+"ko": "호료의 은행나무",
+"ja": "法量のイチョウ"
+},
 "txf_004": {
 "en": "Rio Frio Landmark Oak",
 "nl": "De markante eik van Rio Frio",
@@ -63693,6 +64298,28 @@
 "pt": "O pinheiro de muitos troncos de La Pradera",
 "ja": "ラ・プラデラの幹の多い松",
 "ko": "라 프라데라의 줄기 많은 소나무"
+},
+"uir_001": {
+"en": "The Segan-ri Ginkgo",
+"nl": "De ginkgo van Segan-ri",
+"de": "Der Ginkgo von Segan-ri",
+"fr": "Le ginkgo de Segan-ri",
+"es": "El ginkgo de Segan-ri",
+"it": "Il ginkgo di Segan-ri",
+"pt": "O ginkgo de Segan-ri",
+"ja": "世干里のイチョウ",
+"ko": "세간리 은행나무"
+},
+"uir_002": {
+"en": "The Drum Tree of Segan-ri",
+"nl": "De trommelboom van Segan-ri",
+"de": "Der Trommelbaum von Segan-ri",
+"fr": "L'arbre au tambour de Segan-ri",
+"es": "El árbol del tambor de Segan-ri",
+"it": "L'albero del tamburo di Segan-ri",
+"pt": "A árvore do tambor de Segan-ri",
+"ja": "世干里の懸鼓樹",
+"ko": "세간리 현고수"
 },
 "ulh_001": {
 "en": "Trogareds ek",
@@ -64177,6 +64804,17 @@
 "pt": "Os plátanos do tribunal da Hamburgerstraat",
 "ja": "ハンブルガー通りの裁判所のプラタナス",
 "ko": "함뷔르허르 거리 법원 플라타너스"
+},
+"uts_001": {
+"en": "The Great Ginkgo of Asahimachi",
+"nl": "De grote ginkgo van Asahimachi",
+"de": "Der große Ginkgo von Asahimachi",
+"fr": "Le grand ginkgo d'Asahimachi",
+"es": "El gran ginkgo de Asahimachi",
+"it": "Il grande ginkgo di Asahimachi",
+"pt": "O grande ginkgo de Asahimachi",
+"ko": "아사히마치의 큰 은행나무",
+"ja": "旭町の大いちょう"
 },
 "uur_001": {
 "en": "Esa's Pine",
@@ -69029,6 +69667,28 @@
 "ja": "カーテンフィグツリー",
 "ko": "커튼 피그 트리"
 },
+"ycn_001": {
+"en": "The Seoksongnyeong Pine",
+"nl": "De den Seoksongnyeong",
+"de": "Die Kiefer Seoksongnyeong",
+"fr": "Le pin Seoksongnyeong",
+"es": "El pino Seoksongnyeong",
+"it": "Il pino Seoksongnyeong",
+"pt": "O pinheiro Seoksongnyeong",
+"ja": "石松霊（ソクソンニョン）の松",
+"ko": "석송령"
+},
+"ycn_002": {
+"en": "The Hwangmokgeun Hackberry",
+"nl": "De netelboom Hwangmokgeun",
+"de": "Der Zürgelbaum Hwangmokgeun",
+"fr": "Le micocoulier Hwangmokgeun",
+"es": "El almez Hwangmokgeun",
+"it": "Il bagolaro Hwangmokgeun",
+"pt": "O lódão Hwangmokgeun",
+"ja": "黄木根のエノキ",
+"ko": "황목근 팽나무"
+},
 "ydn_001": {
 "en": "The Yeongguksa Ginkgo",
 "nl": "De ginkgo van de Yeongguksa-tempel",
@@ -69051,6 +69711,28 @@
 "ja": "石化した木",
 "ko": "화석이 된 나무"
 },
+"yfu_001": {
+"en": "The Great Cedar of Ogosha",
+"nl": "De grote Japanse ceder van Ogosha",
+"de": "Die große Sicheltanne von Ogosha",
+"fr": "Le grand cèdre du Japon d'Ogosha",
+"es": "El gran cedro japonés de Ogosha",
+"it": "Il grande cedro giapponese di Ogosha",
+"pt": "O grande cedro-japonês de Ogosha",
+"ko": "오고샤의 큰 삼나무",
+"ja": "大杵社の大杉"
+},
+"ygc_001": {
+"en": "The Great Ginkgo of Ryuzo-ji",
+"nl": "De grote ginkgo van Ryuzo-ji",
+"de": "Der große Ginkgo von Ryuzo-ji",
+"fr": "Le grand ginkgo du Ryuzo-ji",
+"es": "El gran ginkgo de Ryuzo-ji",
+"it": "Il grande ginkgo di Ryuzo-ji",
+"pt": "O grande ginkgo de Ryuzo-ji",
+"ko": "류조지의 큰 은행나무",
+"ja": "龍蔵寺の大イチョウ"
+},
 "ygw_001": {
 "en": "The Gwaneum Pine of Cheongnyeongpo",
 "nl": "De Gwaneum-den van Cheongnyeongpo",
@@ -69061,6 +69743,17 @@
 "pt": "O pinheiro Gwaneum de Cheongnyeongpo",
 "ja": "清泠浦の観音松",
 "ko": "청령포 관음송"
+},
+"ygw_002": {
+"en": "The Hasong-ri Ginkgo",
+"nl": "De ginkgo van Hasong-ri",
+"de": "Der Ginkgo von Hasong-ri",
+"fr": "Le ginkgo de Hasong-ri",
+"es": "El ginkgo de Hasong-ri",
+"it": "Il ginkgo di Hasong-ri",
+"pt": "O ginkgo de Hasong-ri",
+"ja": "下松里のイチョウ",
+"ko": "하송리 은행나무"
 },
 "ymp_001": {
 "en": "The Ginkgo Tree of Yongmunsa Temple",
@@ -69590,6 +70283,17 @@
 "ja": "ソコロフスカー通りのカエデ",
 "ko": "소콜로브스카 거리 단풍나무"
 },
+"znt_001": {
+"en": "The Great Camphor at the South Gate of Zentsu-ji",
+"nl": "De grote kamferboom bij de zuidpoort van Zentsu-ji",
+"de": "Der große Kampferbaum am Südtor von Zentsu-ji",
+"fr": "Le grand camphrier de la porte sud du Zentsu-ji",
+"es": "El gran alcanforero de la puerta sur de Zentsu-ji",
+"it": "La grande canfora della porta sud di Zentsu-ji",
+"pt": "A grande canforeira do portão sul de Zentsu-ji",
+"ko": "젠쓰지 남대문의 큰 녹나무",
+"ja": "善通寺南大門の大クス"
+},
 "zps_001": {
 "en": "The Elephant's Foot of Zapotitlán",
 "nl": "De olifantspoot van Zapotitlán",
@@ -69920,6 +70624,17 @@
 "ja": "ボスウェイク公園のシダレブナ",
 "ko": "보스베이크 공원 처진너도밤나무"
 },
+"zyg_001": {
+"en": "The Camphor of Jugosha",
+"nl": "De kamferboom van Jugosha",
+"de": "Der Kampferbaum von Jugosha",
+"fr": "Le camphrier de Jugosha",
+"es": "El alcanforero de Jugosha",
+"it": "La canfora di Jugosha",
+"pt": "A canforeira de Jugosha",
+"ko": "주고샤의 녹나무",
+"ja": "十五社の楠"
+},
 "zyw_001": {
 "en": "Dąb Franciszek (the Franciszek Oak)",
 "nl": "Dąb Franciszek (de Franciszek-eik)",
@@ -69930,314 +70645,6 @@
 "pt": "Dąb Franciszek (o carvalho Franciszek)",
 "ja": "フランチシェクのオーク",
 "ko": "프란치셰크 참나무"
-},
-"buy_001": {
-"en": "The Garimseong Zelkova",
-"nl": "De zelkova van Garimseong",
-"de": "Die Zelkove von Garimseong",
-"fr": "Le zelkova de Garimseong",
-"es": "La zelkova de Garimseong",
-"it": "La zelkova di Garimseong",
-"pt": "A zelkova de Garimseong",
-"ja": "加林城のケヤキ",
-"ko": "가림성 느티나무"
-},
-"buy_002": {
-"en": "The Juam-ri Ginkgo",
-"nl": "De ginkgo van Juam-ri",
-"de": "Der Ginkgo von Juam-ri",
-"fr": "Le ginkgo de Juam-ri",
-"es": "El ginkgo de Juam-ri",
-"it": "Il ginkgo di Juam-ri",
-"pt": "O ginkgo de Juam-ri",
-"ja": "珠岩里のイチョウ",
-"ko": "주암리 은행나무"
-},
-"chg_003": {
-"en": "The Daejeon-ri Ginkgo",
-"nl": "De ginkgo van Daejeon-ri",
-"de": "Der Ginkgo von Daejeon-ri",
-"fr": "Le ginkgo de Daejeon-ri",
-"es": "El ginkgo de Daejeon-ri",
-"it": "Il ginkgo di Daejeon-ri",
-"pt": "O ginkgo de Daejeon-ri",
-"ja": "大田里のイチョウ",
-"ko": "대전리 은행나무"
-},
-"cju_001": {
-"en": "The Apgaksu Ginkgo",
-"nl": "De Apgaksu-ginkgo",
-"de": "Der Apgaksu-Ginkgo",
-"fr": "Le ginkgo Apgaksu",
-"es": "El ginkgo Apgaksu",
-"it": "Il ginkgo Apgaksu",
-"pt": "O ginkgo Apgaksu",
-"ja": "鴨脚樹（清州のイチョウ）",
-"ko": "청주 압각수"
-},
-"cju_002": {
-"en": "The Yeonje-ri Quince",
-"nl": "De Chinese kweepeer van Yeonje-ri",
-"de": "Die Chinesische Quitte von Yeonje-ri",
-"fr": "Le cognassier de Chine de Yeonje-ri",
-"es": "El membrillero chino de Yeonje-ri",
-"it": "Il cotogno cinese di Yeonje-ri",
-"pt": "O marmeleiro-da-china de Yeonje-ri",
-"ja": "蓮堤里のカリン",
-"ko": "연제리 모과나무"
-},
-"cna_001": {
-"en": "The Gwangdeoksa Walnut",
-"nl": "De walnoot van Gwangdeoksa",
-"de": "Der Walnussbaum von Gwangdeoksa",
-"fr": "Le noyer de Gwangdeoksa",
-"es": "El nogal de Gwangdeoksa",
-"it": "Il noce di Gwangdeoksa",
-"pt": "A nogueira de Gwangdeoksa",
-"ja": "広徳寺のクルミ",
-"ko": "광덕사 호두나무"
-},
-"djg_001": {
-"en": "The Myeoncheon Ginkgos",
-"nl": "De ginkgo's van Myeoncheon",
-"de": "Die Ginkgos von Myeoncheon",
-"fr": "Les ginkgos de Myeoncheon",
-"es": "Los ginkgos de Myeoncheon",
-"it": "I ginkgo di Myeoncheon",
-"pt": "Os ginkgos de Myeoncheon",
-"ja": "沔川のイチョウ",
-"ko": "면천 은행나무"
-},
-"gcg_002": {
-"en": "The Sudong-ri Hackberry",
-"nl": "De netelboom van Sudong-ri",
-"de": "Der Zürgelbaum von Sudong-ri",
-"fr": "Le micocoulier de Sudong-ri",
-"es": "El almez de Sudong-ri",
-"it": "Il bagolaro di Sudong-ri",
-"pt": "O lódão de Sudong-ri",
-"ja": "水東里のエノキ",
-"ko": "수동리 팽나무"
-},
-"gcg_003": {
-"en": "The Gochang County Hall Chinaberry",
-"nl": "De kralenboom van het districtshuis van Gochang",
-"de": "Der Zedrachbaum am Kreisamt von Gochang",
-"fr": "Le mélia du siège du comté de Gochang",
-"es": "El cinamomo de la sede del condado de Gochang",
-"it": "L'albero dei rosari della sede della contea di Gochang",
-"pt": "O cinamomo da sede do condado de Gochang",
-"ja": "高敞郡庁のセンダン",
-"ko": "고창군청 멀구슬나무"
-},
-"geo_001": {
-"en": "The Dangsong Pine",
-"nl": "De den Dangsong",
-"de": "Die Kiefer Dangsong",
-"fr": "Le pin Dangsong",
-"es": "El pino Dangsong",
-"it": "Il pino Dangsong",
-"pt": "O pinheiro Dangsong",
-"ja": "堂松",
-"ko": "당송"
-},
-"gje_001": {
-"en": "The Haengchon-ri Zelkova",
-"nl": "De zelkova van Haengchon-ri",
-"de": "Die Zelkove von Haengchon-ri",
-"fr": "Le zelkova de Haengchon-ri",
-"es": "La zelkova de Haengchon-ri",
-"it": "La zelkova di Haengchon-ri",
-"pt": "A zelkova de Haengchon-ri",
-"ja": "杏村里のケヤキ",
-"ko": "행촌리 느티나무"
-},
-"gjn_002": {
-"en": "The Hamel Ginkgo of Byeongyeong",
-"nl": "De Hamel-ginkgo van Byeongyeong",
-"de": "Der Hamel-Ginkgo von Byeongyeong",
-"fr": "Le ginkgo de Hamel à Byeongyeong",
-"es": "El ginkgo de Hamel en Byeongyeong",
-"it": "Il ginkgo di Hamel a Byeongyeong",
-"pt": "O ginkgo de Hamel em Byeongyeong",
-"ja": "兵営のハメルのイチョウ",
-"ko": "병영 하멜 은행나무"
-},
-"gms_002": {
-"en": "The Yogwang-ri Ginkgo",
-"nl": "De ginkgo van Yogwang-ri",
-"de": "Der Ginkgo von Yogwang-ri",
-"fr": "Le ginkgo de Yogwang-ri",
-"es": "El ginkgo de Yogwang-ri",
-"it": "Il ginkgo di Yogwang-ri",
-"pt": "O ginkgo de Yogwang-ri",
-"ja": "要光里のイチョウ",
-"ko": "요광리 은행나무"
-},
-"gnn_001": {
-"en": "The Jangdeok-ri Ginkgo",
-"nl": "De ginkgo van Jangdeok-ri",
-"de": "Der Ginkgo von Jangdeok-ri",
-"fr": "Le ginkgo de Jangdeok-ri",
-"es": "El ginkgo de Jangdeok-ri",
-"it": "Il ginkgo di Jangdeok-ri",
-"pt": "O ginkgo de Jangdeok-ri",
-"ja": "長徳里のイチョウ",
-"ko": "장덕리 은행나무"
-},
-"gsn_001": {
-"en": "The Ogari Zelkovas",
-"nl": "De zelkova's van Oga-ri",
-"de": "Die Zelkoven von Oga-ri",
-"fr": "Les zelkovas d'Oga-ri",
-"es": "Las zelkovas de Oga-ri",
-"it": "Le zelkove di Oga-ri",
-"pt": "As zelkovas de Oga-ri",
-"ja": "五佳里のケヤキ",
-"ko": "오가리 느티나무"
-},
-"guy_001": {
-"en": "The Hwaeomsa Red Plum",
-"nl": "De rode pruimenbloesem van Hwaeomsa",
-"de": "Die Rote Pflaume von Hwaeomsa",
-"fr": "Le prunier rouge de Hwaeomsa",
-"es": "El ciruelo rojo de Hwaeomsa",
-"it": "Il prugno rosso di Hwaeomsa",
-"pt": "A ameixeira vermelha de Hwaeomsa",
-"ja": "華厳寺の紅梅",
-"ko": "화엄사 화엄매"
-},
-"hpc_001": {
-"en": "The Hwayang-ri Pine",
-"nl": "De den van Hwayang-ri",
-"de": "Die Kiefer von Hwayang-ri",
-"fr": "Le pin de Hwayang-ri",
-"es": "El pino de Hwayang-ri",
-"it": "Il pino di Hwayang-ri",
-"pt": "O pinheiro de Hwayang-ri",
-"ja": "華陽里の松",
-"ko": "화양리 소나무"
-},
-"hws_001": {
-"en": "The Yasa-ri Ginkgo",
-"nl": "De ginkgo van Yasa-ri",
-"de": "Der Ginkgo von Yasa-ri",
-"fr": "Le ginkgo de Yasa-ri",
-"es": "El ginkgo de Yasa-ri",
-"it": "Il ginkgo di Yasa-ri",
-"pt": "O ginkgo de Yasa-ri",
-"ja": "野沙里のイチョウ",
-"ko": "야사리 은행나무"
-},
-"hyn_002": {
-"en": "The Ungok-ri Ginkgo",
-"nl": "De ginkgo van Ungok-ri",
-"de": "Der Ginkgo von Ungok-ri",
-"fr": "Le ginkgo d'Ungok-ri",
-"es": "El ginkgo de Ungok-ri",
-"it": "Il ginkgo di Ungok-ri",
-"pt": "O ginkgo de Ungok-ri",
-"ja": "雲谷里のイチョウ",
-"ko": "운곡리 은행나무"
-},
-"jna_001": {
-"en": "The Eunsusa Pear",
-"nl": "De perenboom van Eunsusa",
-"de": "Der Birnbaum von Eunsusa",
-"fr": "Le poirier d'Eunsusa",
-"es": "El peral de Eunsusa",
-"it": "Il pero di Eunsusa",
-"pt": "A pereira de Eunsusa",
-"ja": "銀水寺のヤマナシ",
-"ko": "은수사 청실배나무"
-},
-"nmh_001": {
-"en": "The Changseondo Bay Tree",
-"nl": "De tabu-boom van Changseondo",
-"de": "Der Tabubaum von Changseondo",
-"fr": "Le tabu de Changseondo",
-"es": "El tabu de Changseondo",
-"it": "Il tabu di Changseondo",
-"pt": "O tabu de Changseondo",
-"ja": "昌善島のタブノキ",
-"ko": "창선도 왕후박나무"
-},
-"sjg_001": {
-"en": "The Im Nan-su Ginkgos",
-"nl": "De ginkgo's van Im Nan-su",
-"de": "Die Ginkgos von Im Nan-su",
-"fr": "Les ginkgos de Im Nan-su",
-"es": "Los ginkgos de Im Nan-su",
-"it": "I ginkgo di Im Nan-su",
-"pt": "Os ginkgos de Im Nan-su",
-"ja": "林蘭秀のイチョウ",
-"ko": "세종 임난수 은행나무"
-},
-"sju_001": {
-"en": "The Willows of Seongbaksup",
-"nl": "De wilgen van Seongbaksup",
-"de": "Die Weiden von Seongbaksup",
-"fr": "Les saules de Seongbaksup",
-"es": "Los sauces de Seongbaksup",
-"it": "I salici di Seongbaksup",
-"pt": "Os salgueiros de Seongbaksup",
-"ja": "城外林（ソンバクスプ）の柳",
-"ko": "성밖숲 왕버들"
-},
-"uir_001": {
-"en": "The Segan-ri Ginkgo",
-"nl": "De ginkgo van Segan-ri",
-"de": "Der Ginkgo von Segan-ri",
-"fr": "Le ginkgo de Segan-ri",
-"es": "El ginkgo de Segan-ri",
-"it": "Il ginkgo di Segan-ri",
-"pt": "O ginkgo de Segan-ri",
-"ja": "世干里のイチョウ",
-"ko": "세간리 은행나무"
-},
-"uir_002": {
-"en": "The Drum Tree of Segan-ri",
-"nl": "De trommelboom van Segan-ri",
-"de": "Der Trommelbaum von Segan-ri",
-"fr": "L'arbre au tambour de Segan-ri",
-"es": "El árbol del tambor de Segan-ri",
-"it": "L'albero del tamburo di Segan-ri",
-"pt": "A árvore do tambor de Segan-ri",
-"ja": "世干里の懸鼓樹",
-"ko": "세간리 현고수"
-},
-"ycn_001": {
-"en": "The Seoksongnyeong Pine",
-"nl": "De den Seoksongnyeong",
-"de": "Die Kiefer Seoksongnyeong",
-"fr": "Le pin Seoksongnyeong",
-"es": "El pino Seoksongnyeong",
-"it": "Il pino Seoksongnyeong",
-"pt": "O pinheiro Seoksongnyeong",
-"ja": "石松霊（ソクソンニョン）の松",
-"ko": "석송령"
-},
-"ycn_002": {
-"en": "The Hwangmokgeun Hackberry",
-"nl": "De netelboom Hwangmokgeun",
-"de": "Der Zürgelbaum Hwangmokgeun",
-"fr": "Le micocoulier Hwangmokgeun",
-"es": "El almez Hwangmokgeun",
-"it": "Il bagolaro Hwangmokgeun",
-"pt": "O lódão Hwangmokgeun",
-"ja": "黄木根のエノキ",
-"ko": "황목근 팽나무"
-},
-"ygw_002": {
-"en": "The Hasong-ri Ginkgo",
-"nl": "De ginkgo van Hasong-ri",
-"de": "Der Ginkgo von Hasong-ri",
-"fr": "Le ginkgo de Hasong-ri",
-"es": "El ginkgo de Hasong-ri",
-"it": "Il ginkgo di Hasong-ri",
-"pt": "O ginkgo de Hasong-ri",
-"ja": "下松里のイチョウ",
-"ko": "하송리 은행나무"
 },
 "alx_001": {
 "en": "Glück's Oaks",

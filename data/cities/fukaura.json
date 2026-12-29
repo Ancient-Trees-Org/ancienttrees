@@ -1,0 +1,63 @@
+{
+  "city": "Fukaura",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Fukaura lies along the Sea of Japan in Aomori, on the JR Gono Line. Its ginkgo at Kitakanegasawa was ranked the thickest in Japan in a national survey, and the town lights it up every November. The tree is about ten minutes on foot from Kitakanegasawa Station, so you can come for it by train. It is one tree with many trunks, and it is so wide that you may take it for a small wood.",
+  "meta_description": "Fukaura lies along the Sea of Japan in Aomori, on the JR Gono Line. The Great Ginkgo of Kitakanegasawa, 22 metres round.",
+  "question_meta": "In Fukaura it is the Great Ginkgo of Kitakanegasawa, 22 metres round. The age given for it is over 1000 years, by the usual account.",
+  "question_answer": "In Fukaura it is the Great Ginkgo of Kitakanegasawa, 22 metres round. The age given for it is over 1000 years, by the usual account.",
+  "question_context": "Mothers who had no milk used to come here to touch the hanging growths. Come in the middle or at the end of November, when the leaves are gold and the town lights them up in the evening. The line along the coast has few trains, so look up the one back before you walk up. The growths that hang from old ginkgos are called chichi in Japanese, which means breasts. They grow down from the branches, and in many places mothers prayed to such a tree for milk. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Great Ginkgo of Kitakanegasawa?",
+      "a": "You can recognise it by its many trunks rising from one base, with thick growths hanging down between them. It stands alone on the slope between the railway and the national road. Free, always open. About 10 minutes on foot from Kitakanegasawa Station on the JR Gono Line."
+    }
+  ],
+  "oldest_tree_id": "fky_001",
+  "hero_tree_id": "fky_001",
+  "trees": [
+    {
+      "id": "fky_001",
+      "name": "The Great Ginkgo of Kitakanegasawa",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Over 1000 years, by the usual account",
+      "age_basis": "source",
+      "girth_cm": 2200,
+      "height_m": 31.0,
+      "location": {
+        "address": "Kitakanegasawa, Fukaura, Aomori, Japan",
+        "latitude": 40.74897,
+        "longitude": 140.0895,
+        "neighbourhood": "Kitakanegasawa"
+      },
+      "story": "A national survey in 2001 ranked this as the thickest ginkgo in Japan, 22 metres round. Hanging growths the shape of breasts or stalactites cover it, and mothers short of milk used to come and touch them. It stands about 200 metres in from the Sea of Japan. In November the town lights it up in the evening.",
+      "how_to_recognise": "You can recognise it by its many trunks rising from one base, with thick growths hanging down between them. It stands alone on the slope between the railway and the national road.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/kitakanegasawa-ichou.htm",
+        "https://ja.wikipedia.org/wiki/北金ヶ沢のイチョウ",
+        "https://koyo.walkerplus.com/detail/ar0202e570136/",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open. About 10 minutes on foot from Kitakanegasawa Station on the JR Gono Line.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "mid to late November, when it turns gold and is lit in the evening"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-04-09.",
+      "verify_notes": "Alive: evening lighting announced for 12 to 30 November 2025. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
