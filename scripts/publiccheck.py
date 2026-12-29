@@ -11,6 +11,8 @@ name like user_id (write people.ref(uid)). Under data/ a source's own contact
 (a town hall in a register) and in a test a made-up newspaper may stand, unless it is somebody we mailed or a
 personal mailbox.
 
+Every push runs it, through qa.py --source-only in the push hook.
+
     python3 scripts/publiccheck.py [<base>] [<head>]   default origin/main HEAD
 
 Tests: scripts/test_publiccheck.py. The weekly look from outside: outsider.py.
