@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "rzm_001",
+  "oldest_tree_id": "rzm_001",
+  "city": "Rožmitál pod Třemšínem",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Rožmitál pod Třemšínem lies at the edge of the Brdy hills, south-west of Prague. Behind the castle a path sets off along the pond, towards the old church outside the town. The first tree of the avenue is a lime about eight metres round. The avenue is named after Johanka of Rožmitál, who was born to the family of the castle and became Queen of Bohemia.",
+  "meta_description": "Queen Johanka's Lime in Rožmitál: about eight metres round, the first tree of an avenue named after a Bohemian queen.",
+  "question_meta": "The remarkable tree of Rožmitál pod Třemšínem is Queen Johanka's Lime, 8.14 metres round.",
+  "question_answer": "The remarkable tree of Rožmitál pod Třemšínem is Queen Johanka's Lime, a small-leaved lime, 8.14 metres round. Free, beside the lane at the start of the avenue.",
+  "question_context": "Johanka married George of Poděbrady in 1450, and he became king in 1458. How old the lime is, nobody has written down, and it may well be much younger than she is. The national list gives it 8.14 metres, the tourist board 6.75. The walk along the avenue ends at the church of Starý Rožmitál, where Jakub Jan Ryba is remembered. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Queen Johanka's Lime?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.14 metres round. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the lane at the start of the avenue."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rzm_001",
+      "name": "Queen Johanka's Lime",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 814,
+      "location": {
+        "address": "Start of the Johanka avenue, Rožmitál pod Třemšínem",
+        "latitude": 49.601696,
+        "longitude": 13.857252,
+        "neighbourhood": "Podzámecký pond"
+      },
+      "story": "This lime marks the start of an avenue named after a queen. Johanka of Rožmitál was born to the family that owned the castle here, and married King George of Poděbrady. The avenue runs from the castle pond towards the church of Starý Rožmitál. Jakub Jan Ryba, who wrote the best-known Czech Christmas mass, was cantor in this town.",
+      "how_to_recognise": "You can recognise it as the first and by far the thickest tree of the avenue. It stands behind the castle farm, beside the open field.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105780&outFields=*&f=html"
+      },
+      "access": "Free, beside the lane at the start of the avenue.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 105780), checked on the state aerial photograph of 2025-06-14 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-14. Register 814 cm; the tourist board says 6.75 m.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/L%C3%ADpa_Johany_z_Ro%C5%BEmit%C3%A1lu_II.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tr.ma",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_Johany_z_Ro%C5%BEmit%C3%A1lu_II.jpg",
+        "status": "approved",
+        "width": 3456,
+        "height": 4608,
+        "taken_month": 5
+      },
+      "verified_sources": [
+        "https://www.kudyznudy.cz/aktivity/alej-johanky-v-rozmitale-pod-tremsinem",
+        "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_Johany_z_Ro%C5%BEmit%C3%A1lu_II.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105780&outFields=*&f=html"
+      ]
+    }
+  ]
+}

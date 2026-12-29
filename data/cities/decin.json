@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "dcn_001",
+  "oldest_tree_id": "dcn_001",
+  "city": "Děčín",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Děčín lies where the Elbe leaves for Germany through a gorge of sandstone. The castle stands on a rock above the river, and you walk up to it along a road between high walls. In a courtyard grows a beech with leaves like nobody expects from a beech, narrow and deeply cut, as if a child had been at them with scissors. It is a rare garden form.",
+  "meta_description": "The Cut-leaved Beech of Děčín Castle: a rare beech with narrow, deeply cut leaves, in a courtyard above the Elbe.",
+  "question_meta": "The remarkable tree of Děčín is the Cut-leaved Beech of Děčín Castle, 3.78 metres round.",
+  "question_answer": "The remarkable tree of Děčín is the Cut-leaved Beech of Děčín Castle, a fern-leaved beech, 3.78 metres round. In a courtyard of Děčín Castle. We have not checked when the courtyard is open.",
+  "question_context": "The national list has four of these fern-leaved beeches, and this one is the thickest. Every such tree is a graft or a cutting from another, because the seeds mostly grow into ordinary beeches. We found no age for it. The aerial photograph shows a round crown that fills the middle of the courtyard. The castle was a barracks for decades and has been open again since the 1990s. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate.",
+  "faq": [
+    {
+      "q": "How old is the Cut-leaved Beech of Děčín Castle?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3.78 metres round. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In a courtyard of Děčín Castle. We have not checked when the courtyard is open."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dcn_001",
+      "name": "The Cut-leaved Beech of Děčín Castle",
+      "species": "Fern-leaved Beech (Fagus sylvatica 'Laciniata')",
+      "age_estimate": "not documented",
+      "girth_cm": 378,
+      "location": {
+        "address": "Courtyard, Děčín Castle, Děčín",
+        "latitude": 50.779042,
+        "longitude": 14.209514,
+        "neighbourhood": "Děčín Castle"
+      },
+      "story": "The leaves of this beech look as if somebody had gone at them with scissors. It is a rare garden form, narrow-leaved and deeply cut. The tree fills the middle of a courtyard of Děčín Castle, high above the Elbe. It is 3.78 metres round. We found no recent photograph from the ground. From the air there was a crown at this spot in June 2025.",
+      "how_to_recognise": "You can recognise it by the narrow, deeply cut leaves. It is the big round tree in the middle of the castle courtyard.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102152&outFields=*&f=html"
+      },
+      "access": "In a courtyard of Děčín Castle. We have not checked when the courtyard is open.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102152), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Register: buk lesní jemně stříhanolistý, thickest of the four listed.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102152&outFields=*&f=html"
+      ]
+    }
+  ]
+}

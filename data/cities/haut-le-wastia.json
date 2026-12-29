@@ -1,0 +1,62 @@
+{
+  "city": "Haut-le-Wastia",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Haut-le-Wastia lies on a hill above the Molignée and the Meuse, near Dinant. Its square is called Place des Français. On the green in the middle stands a lime that was held together with iron collars. It is 26 metres tall, and somebody took a photograph of it as early as 1900. It was 5.47 metres round in 2007, the last time it was measured.",
+  "meta_description": "The Lime of Place des Français, near Haut-le-Wastia in Wallonia, Belgium: 5.47 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Lime of Place des Français, near Haut-le-Wastia in Wallonia, Belgium: 5.47 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Haut-le-Wastia is the Lime of Place des Français, a trunk 5.47 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "Other trees stand on the same green, so look for the iron. In 1996 this one measured 5.55 metres round and in 2007 it was 5.47, so it has hardly grown lately. The valley of the Molignée, with its ruined castle and its abbeys, is close by. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Lime of Place des Français?",
+      "a": "Free. On the village square of Haut-le-Wastia."
+    },
+    {
+      "q": "How thick is the Lime of Place des Français?",
+      "a": "It was 5.47 metres round when Wallonia's register last measured it, in 2007."
+    }
+  ],
+  "hero_tree_id": "hlx_001",
+  "oldest_tree_id": "hlx_001",
+  "trees": [
+    {
+      "id": "hlx_001",
+      "name": "The Lime of Place des Français",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 547,
+      "height_m": 26,
+      "location": {
+        "address": "Place des Français, Haut-le-Wastia",
+        "latitude": 50.305229,
+        "longitude": 4.843511,
+        "neighbourhood": "Haut-le-Wastia"
+      },
+      "story": "Iron collars once held this lime together, and newer straps have taken over the work. In 1900, when it was photographed, it was 3.85 metres round. By 2007 it had reached 5.47 metres.",
+      "how_to_recognise": "You can recognise it by the old iron collars on a trunk almost five and a half metres round. It stands on the green of Place des Français, where there is another tree close by.",
+      "access": "Free. On the village square of Haut-le-Wastia.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1149&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1149&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 3, tree 2, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "The green of Place des Français",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

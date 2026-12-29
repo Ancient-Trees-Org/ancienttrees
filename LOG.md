@@ -23,6 +23,9 @@
 - **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
 - **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
 - Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+## 2026-12-29 session: the Reykjavik whitebeam is the city's oldest tree, not the country's
+
+- **Corrected on the page and in the app:** we called the whitebeam of 1884 (rey_001) the oldest planted tree in Iceland, in nine places. The rowans in the farm garden of Skriða in Hörgárdalur were planted around 1825 and still stand (Bændablaðið, on Iceland's old gardens). The whitebeam keeps "the oldest tree in Reykjavik". Found by the Iceland run this morning.
 
 ## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
 
@@ -43,6 +46,17 @@
 - **Weak spots**: nobody has been on the spot. The register has no owner field, so access was read from roads, paths and tourist sites. 23 say in `access` that you see them from the road. Many have little story beyond their size.
 - **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
 - Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
+
+## 2026-12-29 session: 53 trees from the Czech national register go to the app
+
+- **New in the app: 53 trees in 47 Czech places**, 45 of the places new, Czechia from 71 to 124 trees. Hidde was told of the list and said "en publiceer ze". Names in eight languages. App first: no web page until a reader adds something.
+- **Chosen from** the 4,279 usable rows of the register: the thickest of each species, 130 looked at. 10 oaks, 18 limes and 25 others, among them the thickest oak, maple, plane, spruce, alder and giant sequoia of the country.
+- **The three best:** Žižka's Oak in Náměšť, 10.3 metres round under a shingled roof; the lime of Praskolesy with a bell inside; the Snake Queen of Dolní Moravice.
+- **Alive:** every one shows a crown at its point on the state aerial photographs of 2024 or 2025. Weakest: the Třebovice ash, the Pacov hornbeam, the second oak of Nové Hrady, the sycamore of Babí, the beech of Děčín and the Kroměříž tulip tree. Their pages say so.
+- **Not checked:** opening hours at Děčín Castle, Kroměříž, Teplá abbey and Mendel's abbey; each says so under access. 16 pins are approximate. The titles were not read by native speakers.
+- **Photographs:** 34 of the 53, from Wikimedia, all looked at.
+- **Fell off:** 77 of the 130, of which 28 have their reason in data/leads/_famous-czech-republic.json. The famous yew of Vilémovice is one: private land.
+- The Jáchymov and Brno texts changed, because trees joined there. About 520k tokens by estimate, inside the 600k.
 
 ## 2026-12-29 reader judge: one more Demo test upload turned away, nothing from readers
 
@@ -161,6 +175,15 @@
 - **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
 - **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
 - **The register marks its dead trees** in a status number our file never explained. It does now.
+## 2026-12-29 session: Wallonia, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in 39 places in the Walloon part of Belgium, new on the map, from the region's own register of remarkable trees (CC BY 4.0). Among them the oak of almost eight metres round in the park of Enghien, the Arbre des Quatre Frères in Sivry-Rance, the Tchabotte de Saint-Nicolas in Furnaux and the oak that took over as nail tree in Stambruges.
+- **Sign of life:** each site was looked at on the region's aerial photographs of summer 2023 and spring 2026. Nobody has been there for us, and no tree has a photograph yet.
+- **Weak spots:** nine pins are approximate (Le Mesnil, Tournai, Warsage, Walk, Oizy, Haut-le-Wastia, Fenffe, Hastière, Stambruges). Many girths are from the 1990s; the text gives the year.
+- **Held back at the last look:** the lime of Durbuy, because the only crown at its point is purple. The Oak of the Youth in Sautin has the best story of all but no pin.
+- The register's letter P means public ownership, not open to the public: schools and prisons are among them. Its field dictionary could not be fetched.
+- Left lying, with the reason: data/leads/_wallonia-register.json (42). Register: data/registers/wallonia-ahrem.json.
+
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.

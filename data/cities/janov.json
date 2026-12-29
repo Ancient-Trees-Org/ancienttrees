@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "jnv_001",
+  "oldest_tree_id": "jnv_001",
+  "city": "Janov",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Janov is a village in the hills near Krnov, in Czech Silesia, close to the Polish border. Beside one of the houses stands a hollow lime about nine and a half metres round. In the summer of 1866, when the Prussian army came through, a mother hid in it with her little girl. The girl grew up to tell the story, and the hollow she hid in is still open.",
+  "meta_description": "The Lime of Janov: a hollow lime where a mother hid with her daughter from the Prussian army in 1866.",
+  "question_meta": "The remarkable tree of Janov is the Lime of Janov, 9.55 metres round and 25 metres tall.",
+  "question_answer": "The remarkable tree of Janov is the Lime of Janov, a large-leaved lime, 9.55 metres round and 25 metres tall. On the grass beside house 120. See it from the lane.",
+  "question_context": "In 1928 somebody put the lime at a thousand years. An estimate of 2006 says about 500, which is more likely. The national list gives it 8.8 metres round, and in 2006 it measured 9.55. It grows on the grass beside a house, so stay on the lane to look at it. The crown shows on the state's aerial photograph of April 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Lime of Janov?",
+      "a": "About 500 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 9.55 metres round and 25 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On the grass beside house 120. See it from the lane."
+    }
+  ],
+  "trees": [
+    {
+      "id": "jnv_001",
+      "name": "The Lime of Janov",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 550,
+      "girth_cm": 955,
+      "height_m": 25,
+      "location": {
+        "address": "By house 120, Janov, near Krnov",
+        "latitude": 50.242524,
+        "longitude": 17.471453,
+        "neighbourhood": "Janov"
+      },
+      "story": "When the Prussian army marched into Janov in the summer of 1866, a young mother hid inside this lime with her one-year-old daughter. The soldiers turned out to be kind and helped the village bring in the harvest. The daughter passed the story on. The hollow is still open, in a trunk about nine and a half metres round.",
+      "how_to_recognise": "You can recognise it by the open hollow in a trunk about nine and a half metres round. It stands on the grass near house 120.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100544&outFields=*&f=html"
+      },
+      "access": "On the grass beside house 120. See it from the lane.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100544), checked on the state aerial photograph of 2024-04-29 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-29. Girth 880 cm in the register, 955 in 2006. An estimate of 1928 said 1,000 years, one of 2006 about 500.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Janovsk%C3%A1_l%C3%ADpa",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100544&outFields=*&f=html"
+      ]
+    }
+  ]
+}
