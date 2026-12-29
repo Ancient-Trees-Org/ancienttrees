@@ -13,9 +13,15 @@ import publiccheck as p  # noqa: E402
 UID = "3f1c2b4a-9d8e-4c7b-a6f5-0e1d2c3b4a59"
 
 
+# In a push hook git points every command at our own repository. The throwaway
+# one must not inherit that (2026-12-29).
+for k in [k for k in os.environ if k.startswith("GIT_")]:
+    del os.environ[k]
+
+
 def main():
-    bad = [("LOG.md", "answered jan@boomclub.nl today"), ("scripts/x.py", "TO = 'jan@gmail.com'"),
-           ("data/leads/a.json", '"from": "jan@gmail.com"'), ("data/leads/a.json", '"from": "info@known.org"'),
+    bad = [("LOG.md", "answered jan@boomclub.nl today"), ("scripts/x.py", "TO = 'jan@" + "gmail.com'"),
+           ("data/leads/a.json", '"from": "jan@' + 'gmail.com"'), ("data/leads/a.json", '"from": "info@known.org"'),
            ("data/x.json", '"user_id": "%s"' % UID), ("scripts/x.py", "uid = '%s'" % UID),
            ("the message of commit abc", "reply to jan@boomclub.nl")]
     for path, line in bad:
