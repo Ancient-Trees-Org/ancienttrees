@@ -205,6 +205,12 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/120744501/large.jpeg": {
+   "base": "akr_007-the-red-beech-of-tutakakahikura",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/79667601/original.jpeg": {
    "base": "abz_001-the-whispering-tree",
    "widths": [
@@ -3847,6 +3853,24 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/499816994/large.jpg": {
    "base": "chc_009-the-blue-gum-of-cashmere-road",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/52629371/large.jpg": {
+   "base": "chc_014-the-cathedral-plane",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/377080350/large.jpg": {
+   "base": "chc_018-the-macrocarpa-of-the-botanic-gardens",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/240145245/large.jpg": {
+   "base": "chc_021-the-macrocarpa-at-new-brighton-pier",
    "widths": [
     500
    ]
