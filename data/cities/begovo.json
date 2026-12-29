@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "bgv_001",
+  "oldest_tree_id": "bgv_001",
+  "city": "Begovo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Begovo is a village about 30 kilometres north of Plovdiv. The old tree here is the Oak of Begovo, a pedunculate oak 5.68 metres round and 19.5 metres tall. The state register puts it at about 542 years. It is number 1642 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of June 2025. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Oak of Begovo: 5.68 metres round and 19.5 metres tall, about 542 years old by the state register. In Begovo, Bulgaria.",
+  "question_meta": "The old tree of Begovo is the Oak of Begovo, 5.68 metres round and 19.5 metres tall.",
+  "question_answer": "The old tree of Begovo is the Oak of Begovo, a pedunculate oak 5.68 metres round and 19.5 metres tall. In a working field outside the village. See it from the track and leave the crop alone.",
+  "question_context": "The Oak of Begovo is number 1642 on the state register of ancient trees. It was put at 500 years old when it was protected, and the register has added the years since, which makes about 542 now. Its size on that register is 5.68 metres round and 19.5 metres tall. On the aerial photograph of June 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Begovo?",
+      "a": "About 542 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.68 metres round and 19.5 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In a working field outside the village. See it from the track and leave the crop alone."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bgv_001",
+      "name": "The Oak of Begovo",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 542 years, by the state register",
+      "age_min": 542,
+      "age_max": 542,
+      "age_basis": "source",
+      "girth_cm": 568,
+      "height_m": 19.5,
+      "location": {
+        "address": "Begovo, Bulgaria",
+        "latitude": 42.409783,
+        "longitude": 24.833767,
+        "neighbourhood": "Begovo"
+      },
+      "story": "There is nothing round this oak but ploughed land. It is 5.7 metres round, and it was put at 500 years old when it was protected. The plain north of Plovdiv has been farmed since prehistory, so an oak of that age in the open is rare here.",
+      "how_to_recognise": "You can recognise it as the only tree in a wide field, with a round, even crown.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1642"
+      },
+      "access": "In a working field outside the village. See it from the track and leave the crop alone.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1642, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 1642: put at 500 years when protected, 542 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1642",
+        "https://www.wikidata.org/wiki/Q106523728"
+      ]
+    }
+  ]
+}

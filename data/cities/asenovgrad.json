@@ -1,0 +1,93 @@
+{
+  "hero_tree_id": "ase_001",
+  "oldest_tree_id": "ase_001",
+  "city": "Asenovgrad",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Asenovgrad is a town about 19 kilometres south-east of Plovdiv. It guards the mouth of the gorge that leads into the Rhodopes. The tree to walk to is the Fountain Plane of Asenovgrad, an oriental plane 5.15 metres round and 19 metres tall. On the state register it is about 204 years old. There is a second one to see as well, the Museum Plane of Asenovgrad.",
+  "meta_description": "The Fountain Plane of Asenovgrad: 5.15 metres round and 19 metres tall, about 204 years old by the state register. In Asenovgrad, Bulgaria.",
+  "question_meta": "The old tree of Asenovgrad is the Fountain Plane of Asenovgrad, 5.15 metres round and 19 metres tall.",
+  "question_answer": "The old tree of Asenovgrad is the Fountain Plane of Asenovgrad, an oriental plane 5.15 metres round and 19 metres tall. Free, on a small street square.",
+  "question_context": "The Fountain Plane of Asenovgrad is number 2267 on the state register of ancient trees. It was put at 200 years old when it was protected, and the register has added the years since, which makes about 204 now. Its size on that register is 5.15 metres round and 19 metres tall. On the aerial photograph of October 2024 a crown stands on the spot. The Museum Plane of Asenovgrad is 5 metres round and 25 metres tall and about 177 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Fountain Plane of Asenovgrad?",
+      "a": "About 204 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.15 metres round and 19 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on a small street square."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ase_001",
+      "name": "The Fountain Plane of Asenovgrad",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 204 years, by the state register",
+      "age_min": 204,
+      "age_max": 204,
+      "age_basis": "source",
+      "girth_cm": 515,
+      "height_m": 19,
+      "location": {
+        "address": "Asenovgrad, Bulgaria",
+        "latitude": 42.003013,
+        "longitude": 24.876098,
+        "neighbourhood": "Asenovgrad"
+      },
+      "story": "A drinking fountain, a bench and a plane 5.15 metres round fill this small square between the houses. The town asked for the tree to be protected, and it was put at about 200 years old in 2022.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.15 metres round. It stands beside the bench and the drinking fountain where Bogomilska street meets Tsar Ivan Shishman.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2267"
+      },
+      "access": "Free, on a small street square.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2267, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 2267: put at 200 years when protected, 204 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2267",
+        "https://www.wikidata.org/wiki/Q139816640",
+        "https://www.moew.government.bg/en/six-centuries-old-trees-were-declared-protected/"
+      ]
+    },
+    {
+      "id": "ase_002",
+      "name": "The Museum Plane of Asenovgrad",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 177 years, by the state register",
+      "age_min": 177,
+      "age_max": 177,
+      "age_basis": "source",
+      "girth_cm": 500,
+      "height_m": 25,
+      "location": {
+        "address": "Asenovgrad, Bulgaria",
+        "latitude": 42.006444,
+        "longitude": 24.874305,
+        "neighbourhood": "Asenovgrad"
+      },
+      "story": "The plane beside the history museum of Asenovgrad is five metres round and 25 metres tall. The state register puts it at about 177 years, so it was already standing when Bulgaria became a country again in 1878.",
+      "how_to_recognise": "You can recognise it by the trunk, five metres round, right in front of the history museum.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=195"
+      },
+      "access": "Free, on the pavement by the museum.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 195, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 195: put at 100 years when protected, 177 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=195",
+        "https://www.wikidata.org/wiki/Q106523399"
+      ]
+    }
+  ]
+}

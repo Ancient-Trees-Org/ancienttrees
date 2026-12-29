@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "bnc_001",
+  "oldest_tree_id": "bnc_001",
+  "city": "Banichan",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Banichan is a village about 8 kilometres north of Gotse Delchev. It lies in the valley of the Mesta, below the Pirin. The old tree here is the Oak of Banichan, a pedunculate oak 8 metres round and 21 metres tall. The state register puts it at about 311 years. Bulgaria protects it as an ancient tree, under number 2148. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Oak of Banichan: 8 metres round and 21 metres tall, about 311 years old by the state register. In Banichan, Bulgaria.",
+  "question_meta": "The old tree of Banichan is the Oak of Banichan, 8 metres round and 21 metres tall.",
+  "question_answer": "The old tree of Banichan is the Oak of Banichan, a pedunculate oak 8 metres round and 21 metres tall. In open pasture outside the village, with no marked path.",
+  "question_context": "The Oak of Banichan is number 2148 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 311 now. Its size on that register is 8 metres round and 21 metres tall. We looked at an aerial photograph of April 2022, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Banichan?",
+      "a": "About 311 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8 metres round and 21 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In open pasture outside the village, with no marked path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bnc_001",
+      "name": "The Oak of Banichan",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 311 years, by the state register",
+      "age_min": 311,
+      "age_max": 311,
+      "age_basis": "source",
+      "girth_cm": 800,
+      "height_m": 21,
+      "location": {
+        "address": "Banichan, Bulgaria",
+        "latitude": 41.641998,
+        "longitude": 23.721462,
+        "neighbourhood": "Banichan"
+      },
+      "story": "Eight metres round makes this one of the thickest oaks on Bulgaria's state list. It grows in open grassland below the Pirin mountains, 21 metres tall when it was protected in 2015, and was put at about 300 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, eight metres round. It stands apart in open grassland outside the village, near the edge of a wood.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2148"
+      },
+      "access": "In open pasture outside the village, with no marked path.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2148, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of April 2022. Not struck off the state register when read on 2026-12-29. Register no. 2148: put at 300 years when protected, 311 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2148",
+        "https://www.wikidata.org/wiki/Q106523888"
+      ]
+    }
+  ]
+}

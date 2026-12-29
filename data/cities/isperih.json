@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "irh_001",
+  "oldest_tree_id": "irh_001",
+  "city": "Isperih",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Isperih is a town about 35 kilometres north-east of Razgrad. The Thracian tomb of Sveshtari, with its carved women, is a few kilometres away. The tree to walk to is the Old Oak of Isperih, a sessile oak 3.62 metres round and 17 metres tall. On the state register it is about 848 years old. It is number 1063 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Old Oak of Isperih: 3.62 metres round and 17 metres tall, about 848 years old by the state register. In Isperih, Bulgaria.",
+  "question_meta": "The old tree of Isperih is the Old Oak of Isperih, 3.62 metres round and 17 metres tall.",
+  "question_answer": "The old tree of Isperih is the Old Oak of Isperih, a sessile oak 3.62 metres round and 17 metres tall. At the edge of a wood, about thirty metres from a track.",
+  "question_context": "The Old Oak of Isperih is number 1063 on the state register of ancient trees. It was put at 800 years old when it was protected, and the register has added the years since, which makes about 848 now. Its size on that register is 3.62 metres round and 17 metres tall. We looked at an aerial photograph of May 2021, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Old Oak of Isperih?",
+      "a": "About 848 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3.62 metres round and 17 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "At the edge of a wood, about thirty metres from a track."
+    }
+  ],
+  "trees": [
+    {
+      "id": "irh_001",
+      "name": "The Old Oak of Isperih",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 848 years, by the state register",
+      "age_min": 848,
+      "age_max": 848,
+      "age_basis": "source",
+      "girth_cm": 362,
+      "height_m": 17,
+      "location": {
+        "address": "Isperih, Bulgaria",
+        "latitude": 43.739206,
+        "longitude": 26.846808,
+        "neighbourhood": "Isperih"
+      },
+      "story": "Five sessile oaks near Isperih are put at more than 800 years, and this is one of them. It is 17 metres tall and only 3.6 metres round, so it either grew very slowly or is younger than the list says.",
+      "how_to_recognise": "You can recognise it by the trunk, 3.62 metres round, at the edge of the wood beside the field.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1063"
+      },
+      "access": "At the edge of a wood, about thirty metres from a track.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1063, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of May 2021. Not struck off the state register when read on 2026-12-29. Register no. 1063: put at 800 years when protected, 848 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1063",
+        "https://www.wikidata.org/wiki/Q106632146"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "dbz_001",
+  "oldest_tree_id": "dbz_001",
+  "city": "Dalbok Izvor",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Dalbok Izvor is a village about 32 kilometres south-east of Plovdiv. The name of the village means deep spring. The tree to walk to is the Black Poplar of Dalbok Izvor, a black poplar 5.7 metres round and 35 metres tall. On the state register it is about 107 years old. Bulgaria protects it as an ancient tree, under number 239. Its crown shows clearly on an aerial photograph of September 2024.",
+  "meta_description": "The Black Poplar of Dalbok Izvor: 5.7 metres round and 35 metres tall, about 107 years old by the state register. In Dalbok Izvor, Bulgaria.",
+  "question_meta": "The old tree of Dalbok Izvor is the Black Poplar of Dalbok Izvor, 5.7 metres round and 35 metres tall.",
+  "question_answer": "The old tree of Dalbok Izvor is the Black Poplar of Dalbok Izvor, a black poplar 5.7 metres round and 35 metres tall. Free, on open grass in the village.",
+  "question_context": "The Black Poplar of Dalbok Izvor is number 239 on the state register of ancient trees. It was put at 50 years old when it was protected, and the register has added the years since, which makes about 107 now. Its size on that register is 5.7 metres round and 35 metres tall. On the aerial photograph of September 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Black Poplar of Dalbok Izvor?",
+      "a": "About 107 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.7 metres round and 35 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on open grass in the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dbz_001",
+      "name": "The Black Poplar of Dalbok Izvor",
+      "species": "Black Poplar (Populus nigra)",
+      "age_estimate": "about 107 years, by the state register",
+      "age_min": 107,
+      "age_max": 107,
+      "age_basis": "source",
+      "girth_cm": 570,
+      "height_m": 35,
+      "location": {
+        "address": "Dalbok Izvor, Bulgaria",
+        "latitude": 42.0233,
+        "longitude": 25.103723,
+        "neighbourhood": "Dalbok Izvor"
+      },
+      "story": "Thirty-five metres tall and 5.7 metres round, in little more than a century. A second black poplar of almost the same size stands in the same village, which takes its name, deep spring, from the water they grow on.",
+      "how_to_recognise": "You can recognise it by its height, 35 metres, on the green beside the farm building. The trunk is 5.7 metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=239"
+      },
+      "access": "Free, on open grass in the village.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 239, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of September 2024. Not struck off the state register when read on 2026-12-29. Register no. 239: put at 50 years when protected, 107 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=239",
+        "https://www.wikidata.org/wiki/Q106523409"
+      ]
+    }
+  ]
+}

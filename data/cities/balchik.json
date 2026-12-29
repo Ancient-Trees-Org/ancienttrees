@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "bac_001",
+  "oldest_tree_id": "bac_001",
+  "city": "Balchik",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Balchik is a town about 29 kilometres north-east of Varna. It is a white town of chalk cliffs on the Black Sea. Its old tree is the White Poplar of Balchik, a white poplar 5.8 metres round and 15 metres tall. It is about 309 years old, by the state register. It is number 399 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The White Poplar of Balchik: 5.8 metres round and 15 metres tall, about 309 years old by the state register. In Balchik, Bulgaria.",
+  "question_meta": "The old tree of Balchik is the White Poplar of Balchik, 5.8 metres round and 15 metres tall.",
+  "question_answer": "The old tree of Balchik is the White Poplar of Balchik, a white poplar 5.8 metres round and 15 metres tall. Paid entry, in the Balchik botanical garden.",
+  "question_context": "The White Poplar of Balchik is number 399 on the state register of ancient trees. It was put at 250 years old when it was protected, and the register has added the years since, which makes about 309 now. Its size on that register is 5.8 metres round and 15 metres tall. We looked at an aerial photograph of May 2019, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the White Poplar of Balchik?",
+      "a": "About 309 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.8 metres round and 15 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Paid entry, in the Balchik botanical garden."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bac_001",
+      "name": "The White Poplar of Balchik",
+      "species": "White Poplar (Populus alba)",
+      "age_estimate": "about 309 years, by the state register",
+      "age_min": 309,
+      "age_max": 309,
+      "age_basis": "source",
+      "girth_cm": 580,
+      "height_m": 15,
+      "location": {
+        "address": "Balchik, Bulgaria",
+        "latitude": 43.404501,
+        "longitude": 28.147095,
+        "neighbourhood": "Balchik"
+      },
+      "story": "Queen Marie of Romania built her summer palace at Balchik in the 1920s, with gardens in terraces above the Black Sea. This white poplar was there before her. It is 5.8 metres round, and the state register puts it at about 309 years.",
+      "how_to_recognise": "You can recognise it by the pale trunk, 5.8 metres round. It stands beside the path between the rock garden and the terraces of the Garden of Allah.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=399"
+      },
+      "access": "Paid entry, in the Balchik botanical garden.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 399, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of May 2019. Not struck off the state register when read on 2026-12-29. Register no. 399: put at 250 years when protected, 309 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=399",
+        "https://www.wikidata.org/wiki/Q106524103"
+      ],
+      "paid_entry": true
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "tgq_001",
+  "oldest_tree_id": "tgq_001",
+  "city": "Trilistnik",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Trilistnik is a village about 12 kilometres north-east of Plovdiv. The old tree here is the Oak of Trilistnik, a pedunculate oak 5.4 metres round and 16 metres tall. The state register puts it at about 318 years. It is number 2059 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of October 2024. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Oak of Trilistnik: 5.4 metres round and 16 metres tall, about 318 years old by the state register. In Trilistnik, Bulgaria.",
+  "question_meta": "The old tree of Trilistnik is the Oak of Trilistnik, 5.4 metres round and 16 metres tall.",
+  "question_answer": "The old tree of Trilistnik is the Oak of Trilistnik, a pedunculate oak 5.4 metres round and 16 metres tall. In a working field, with no path to it. See it from the field edge.",
+  "question_context": "The Oak of Trilistnik is number 2059 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 318 now. Its size on that register is 5.4 metres round and 16 metres tall. On the aerial photograph of October 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Trilistnik?",
+      "a": "About 318 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.4 metres round and 16 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In a working field, with no path to it. See it from the field edge."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tgq_001",
+      "name": "The Oak of Trilistnik",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 318 years, by the state register",
+      "age_min": 318,
+      "age_max": 318,
+      "age_basis": "source",
+      "girth_cm": 540,
+      "height_m": 16,
+      "location": {
+        "address": "Trilistnik, Bulgaria",
+        "latitude": 42.21254,
+        "longitude": 24.873852,
+        "neighbourhood": "Trilistnik"
+      },
+      "story": "Seen from above, the crown is more than thirty metres wide, over a trunk of 5.4 metres round. The oak stands free in the fields north of Plovdiv and is put at about 318 years.",
+      "how_to_recognise": "You can recognise it by its spread, far wider than it is tall, in the middle of an open field.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2059"
+      },
+      "access": "In a working field, with no path to it. See it from the field edge.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2059, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 2059: put at 300 years when protected, 318 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2059",
+        "https://www.wikidata.org/wiki/Q106523806"
+      ]
+    }
+  ]
+}

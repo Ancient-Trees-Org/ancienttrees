@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "tvl_001",
+  "oldest_tree_id": "tvl_001",
+  "city": "Tavalichevo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Tavalichevo is a village about 14 kilometres east of Kyustendil. Orchards surround the village, as they do in most of the Kyustendil valley. Its old tree is the Oak of Tavalichevo, a pedunculate oak 7.3 metres round and 20.6 metres tall. It is about 350 years old, by the state register. Bulgaria protects it as an ancient tree, under number 834. Its crown shows clearly on an aerial photograph of July 2022.",
+  "meta_description": "The Oak of Tavalichevo: 7.3 metres round and 20.6 metres tall, about 350 years old by the state register. In Tavalichevo, Bulgaria.",
+  "question_meta": "The old tree of Tavalichevo is the Oak of Tavalichevo, 7.3 metres round and 20.6 metres tall.",
+  "question_answer": "The old tree of Tavalichevo is the Oak of Tavalichevo, a pedunculate oak 7.3 metres round and 20.6 metres tall. On farmland beside a dirt track. See it from the track.",
+  "question_context": "The Oak of Tavalichevo is number 834 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 350 now. Its size on that register is 7.3 metres round and 20.6 metres tall. On the aerial photograph of July 2022 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Tavalichevo?",
+      "a": "About 350 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.3 metres round and 20.6 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On farmland beside a dirt track. See it from the track."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tvl_001",
+      "name": "The Oak of Tavalichevo",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 350 years, by the state register",
+      "age_min": 350,
+      "age_max": 350,
+      "age_basis": "source",
+      "girth_cm": 730,
+      "height_m": 20.6,
+      "location": {
+        "address": "Tavalichevo, Bulgaria",
+        "latitude": 42.311199,
+        "longitude": 22.862211,
+        "neighbourhood": "Tavalichevo"
+      },
+      "story": "An oak 7.3 metres round, left standing where a field meets an orchard. It was protected in 1976 at about 300 years old, and few oaks in the country are thicker.",
+      "how_to_recognise": "You can recognise it by the wide, dark crown at the corner of the orchard, beside the farm track. The trunk is 7.3 metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=834"
+      },
+      "access": "On farmland beside a dirt track. See it from the track.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 834, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2022 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2022. Not struck off the state register when read on 2026-12-29. Register no. 834: put at 300 years when protected, 350 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=834",
+        "https://www.wikidata.org/wiki/Q106525032"
+      ]
+    }
+  ]
+}
