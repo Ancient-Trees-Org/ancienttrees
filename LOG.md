@@ -9,6 +9,12 @@
 - **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
 - Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
 
+## 2026-12-29 reader judge: one more Demo test upload turned away, nothing from readers
+
+- **No product change.** The only queued photograph (22467d6a, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It came from the test phone's Amsterdam point, 358 km from the tree, and showed the same Japanese shrine camphor picture as before. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
+- **For Hidde:** our app tests still send uploads to the live database, also after the iPhone fix. data/code-audit.json still has no BUG row for it.
+- No copyright notices, reports, note checks, readers' edits, new notes, feedback, tips or readers' words were waiting. The 12 leads in _sightings.json with no hold are all our own (`mine`), so this run did not judge them. reader_backlog --unjudged was empty at the start and at the end.
+
 ## 2026-12-29 session: 28 more old trees in South Korea, picked from the national register
 
 - **What changed in the product:** South Korea goes from 67 to 95 mapped trees, and from 28 to 45 places. New on the map: Sejong, Cheongju, Cheonan, Goesan, Buyeo, Dangjin, Gimje, Jinan, Gurye, Hwasun, Yecheon, Uiryeong, Namhae, Hapcheon, Geochang, Gangneung, Seongju. A second or third tree in Geumsan, Gangjin, Gochang, Hamyang, Yeongwol and Cheongdo. App and map first, no web pages.
