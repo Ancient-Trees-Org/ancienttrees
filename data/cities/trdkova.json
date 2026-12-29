@@ -13,10 +13,10 @@
       "a": "It is said to be over 400 years old."
     }
   ],
-  "hero_tree_id": "trd_001",
+  "hero_tree_id": "tdk_001",
   "trees": [
     {
-      "id": "trd_001",
+      "id": "tdk_001",
       "name": "The Sessile Oak of Trdkova",
       "species": "Sessile Oak (Quercus petraea)",
       "age_estimate": "said to be over 400 years",

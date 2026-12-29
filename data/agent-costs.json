@@ -17883,6 +17883,14 @@
       "tokens": 270000,
       "trees": 14,
       "note": "An estimate by the session, no agents. 1 of 14 with a photograph. Malmo's own tree inventory (CC0) gave six trees in one download."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "slovenia",
+      "tokens": 330000,
+      "trees": 23,
+      "note": "An estimate by the session, no agents, a little over the 300k asked for. Eight of 23 with a photograph. Long search answers and the 15 place texts cost most."
     }
   ]
 }

@@ -57513,6 +57513,17 @@
 "ja": "サンタ・マリア教会のギンヨウボダイジュ",
 "ko": "산타 마리아 성당의 은피나무"
 },
+"tdk_001": {
+"en": "The Sessile Oak of Trdkova",
+"nl": "De wintereik van Trdkova",
+"de": "Die Traubeneiche von Trdkova",
+"fr": "Le chêne sessile de Trdkova",
+"es": "El roble albar de Trdkova",
+"it": "Il rovere di Trdkova",
+"pt": "O carvalho-séssil de Trdkova",
+"ja": "トルドコヴァのフユナラ",
+"ko": "트르드코바의 페트라참나무"
+},
 "tdr_001": {
 "en": "Tandridge Yew",
 "nl": "De taxus van Tandridge",
@@ -59395,14 +59406,14 @@
 },
 "trd_001": {
 "en": "The Grilstad Oak",
-"nl": "De wintereik van Trdkova",
-"de": "Die Traubeneiche von Trdkova",
-"fr": "Le chêne sessile de Trdkova",
-"es": "El roble albar de Trdkova",
-"it": "Il rovere di Trdkova",
-"pt": "O carvalho-séssil de Trdkova",
-"ja": "トルドコヴァのフユナラ",
-"ko": "트르드코바의 페트라참나무"
+"nl": "De eik van Grilstad",
+"de": "Die Eiche von Grilstad",
+"fr": "Le chêne de Grilstad",
+"es": "El roble de Grilstad",
+"it": "La quercia di Grilstad",
+"pt": "O carvalho de Grilstad",
+"ja": "グリルスタのオーク",
+"ko": "그릴스타의 참나무"
 },
 "trd_002": {
 "en": "The Oak at Bishop Gunnerus's Grave",
