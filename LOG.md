@@ -13,6 +13,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 night shift: one reader's refused mail held up two others, and the digest's push
+
+- **Readers' answers go out again.** The sender stopped at the first person the "not sent twice" guard refused, here a second question under the same subject. Two other readers' answers waited behind it since the evening of 28 December. Now that person waits and the rest go (contributor_reply.py). Test in test_sent_once.py, seen failing without the fix, and a line in qa. The guard itself is unchanged, so the Petaluma question goes once its 36 hours are over, on the morning of 30 December.
+- **The daily digest could not be pushed at 02:12**: test_feed_publish.py needed a key that job does not have. The test brings its own stand-in now, and the second run landed.
+- Seven candidates for Portuguese Tree of the Year 2027 are kept as leads in data/leads/_famous-portugal.json; three of the ten were on the map already. The Batalha oak's register girth does not match the contest's, so its register coordinate is not used.
+
 ## 2026-12-29 reader judge: Android emulator test data turned away, and its note on El Palo Alto hidden
 
 - Nothing changed in the product. Everything waiting was test data from the Android emulator.

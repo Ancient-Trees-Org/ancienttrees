@@ -469,7 +469,7 @@ def check_reader_mail_asks_the_send_log_first():
         "sightings_publish.py": ["sent_once.check(", "sent_once.record(", "new_tree_sightings()"],
         "ambassador.py": ["sent_once.check(addr, subject)", "sent_once.record("],
         "ambassador_quiet.py": ["sent_once.check(addr, subject, ref)", "sent_once.record("],
-        "contributor_reply.py": ["congratulated_elsewhere(r)"],
+        "contributor_reply.py": ["congratulated_elsewhere(r)", "except mailer.RecentlyMailed"],
     }
     for name, parts in need.items():
         text = (s / name).read_text(encoding="utf-8") if (s / name).exists() else ""
