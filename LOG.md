@@ -1,5 +1,16 @@
 # LOG
 
+## 2026-12-29 session: photographs for the Polish trees, 36 new ones
+
+- **What changed in the product:** 35 Polish trees got their first photograph, and the held one of the oak of Palac Szustra was settled and is up. Warsaw 13 to 21 of 38, Krakow 12 to 20 of 41, Poznan 0 to 3 of 10, Wroclaw 2 to 5 of 12, Gdansk still 6 of 11. Outside the cities 14, among them Lech and Rus at Rogalin, the Bolko oak at Hniszow, the lime of Czarny Potok, the Maryna poplar, the Stubborn Mazur and the Zarzecze plane.
+- **The three best:** the Bolko oak at Hniszow in low sun, the lime of Czarny Potok, Krzysztof the oak in Poznan.
+- **What worked:** Polish Wikipedia's lists of natural monuments, which tie one photograph to one register number, and one Commons search per city that returns only allowed licences.
+- **Wrong on the map, fixed:** Ciechomski's pear in Warsaw stood 286 m from the register's point. The photograph's own geotag is 5 m from the register, so the pin is there now and confirmed.
+- **The Perkun oak is most likely dead.** In June 2016 it stood bare in a green forest. It stays as a standing dead tree and its story says so. Its state today is not confirmed.
+- **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
+- **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
+- **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
+
 ## 2026-12-29 session with Hidde: a notification about several photos says whose they are
 
 - **Live with this commit, iPhone and Android, no new build needed**: when one person you follow shares more than one photo, the notification reads "Shady Sequoia 7424 shared 2 new photos" with the place under it. It said "2 new photos from people you follow" with two long tree names, while it was one person (Hidde: "waarom niet username shared 2 new photos"). Photos by several people keep the old sentence.
