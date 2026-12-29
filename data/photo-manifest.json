@@ -5045,6 +5045,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dxb_001-weeping-tree-of-umm-suqeim.jpg": {
+   "base": "dxb_001-weeping-tree-of-umm-suqeim",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/dub_001-the-hungry-tree.jpg": {
    "base": "dub_001-the-hungry-tree",
    "widths": [
@@ -13931,6 +13937,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/per_015-twin-trunked-red-gum-of-brown-s-lake.jpg": {
+   "base": "per_015-twin-trunked-red-gum-of-brown-s-lake",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pgi_006-the-holm-oaks-of-giardini-del-frontone.jpg": {
    "base": "pgi_006-the-holm-oaks-of-giardini-del-frontone",
    "widths": [
@@ -16044,6 +16056,18 @@
   },
   "https://ancienttrees.app/photos/sle_002-the-western-red-cedar-of-1897-in-the-buchwedel-23df3bbb-x1.jpg": {
    "base": "sle_002-the-western-red-cedar-of-1897-in-the-buchwedel-23df3bbb-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sle_003-douglas-fir-of-1897-in-the-buchwedel.jpg": {
+   "base": "sle_003-douglas-fir-of-1897-in-the-buchwedel",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sle_003-the-douglas-fir-of-1897-in-the-buchwedel-2c73c843-x1.jpg": {
+   "base": "sle_003-the-douglas-fir-of-1897-in-the-buchwedel-2c73c843-x1",
    "widths": [
     500
    ]

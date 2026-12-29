@@ -57,14 +57,15 @@
    },
    "verified_sources": [],
    "access": "Unknown: the reader describes building works all around it",
-   "status": "lead",
+   "status": "published",
    "found_by_reader": {
     "tip": "submission 2687 (app, 2026-12-17)"
    },
    "pin_source": "the reader's photograph's own location (photo since deleted by the sender)",
    "location_kind": "photo",
-   "reason": "A reader sent it from the app as an old tree standing alone among construction near Souk Madinat. The sender deleted the sighting and its photograph before it was judged, so nothing shows the tree, its species or whether it can be reached from public ground. Needs a photograph (a new sighting from them or anyone at this spot) to be judged under the closed list.",
-   "judged": "2026-12-17"
+   "reason": "A reader sent it from the app as an old tree standing alone among construction near Souk Madinat. The sender deleted the sighting and its photograph before it was judged, so nothing shows the tree, its species or whether it can be reached from public ground. Needs a photograph (a new sighting from them or anyone at this spot) to be judged under the closed list. 2026-12-29: the photograph arrived with the same sighting; live as dubai/dxb_001.",
+   "judged": "2026-12-29",
+   "published_as": "dubai/dxb_001"
   }
  ],
  "blocked": [
