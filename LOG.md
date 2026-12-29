@@ -1,5 +1,17 @@
 # LOG
 
+## 2026-12-29 session: four Swedish cities, 14 new trees in the app
+
+- **New in the app**: Malmö from 1 to 7, Uppsala is new with 4, Gothenburg from 5 to 7, Lund is new with 2. Titles are in eight languages. App first, so no web page.
+- **The three best**: the plane in Raoul Wallenbergs park in Malmö (about 6.25 m round, called Sweden's largest in a 2003 book), the laurels of Linnaeus in Uppsala (about 250 years in tubs, their leaves still go to the honorary doctors), Vretatallen near Uppsala (a pine people hammered nails into against toothache).
+- **Photographs**: 1 of 14, the great spruce of Uppsala (CC0, looked at). The other current pictures we found do not allow commercial use, and Wikimedia refused many of our searches today, so a photo pass can still find more.
+- **Short of the aim**: Gothenburg 7 and not 10, Lund 2 and not 4. Gothenburg's county list dates from 2011 and gives no sign that a tree still stands; around Lund the protected trees have no size or recent sighting.
+- **Repaired**: Gothenburg's page said the Torslanda lime was for eighty years the city's only protected tree. The national register has another one at Kviberg since 1991, so that is gone.
+- **Not certain**: the savings bank oak rests on Wikipedia ("is said to") and the map, with no recent sighting. Size of the Uppsala spruce comes from walkers. Pins in Lund's garden, of the laurels and of the savings bank oak are approximate. Malmö's girths are worked out from the city's trunk diameters.
+- **Left out on purpose**: the hollow oak of Nåntuna lund, over 7 m round, because the county says visitors' feet can harm it. Twelve leads with their reason in data/leads/_famous-sweden.json.
+- **Two sources for later** (OPEN_DATA_SURVEY.md): the national list of protected trees can be downloaded after all, and Malmö publishes every tree it manages, both free to use.
+- Sweden is closed again in findable.py. No press work, no mails. About 270k tokens by estimate, under the 300k.
+
 ## 2026-12-29 session: no address in what the workflows print
 
 - **Nothing changed in the product.** On GitHub every address a script prints now becomes a code (`scripts/log_safe.py`), error texts included; on the Mac you still read the address. `python3 scripts/log_safe.py --code <address>` says which code is whose.

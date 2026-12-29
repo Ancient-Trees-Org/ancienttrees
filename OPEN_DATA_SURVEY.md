@@ -58,6 +58,12 @@ It does not, because a *naturminne* is designated by a decision, and decisions a
 
 **The rule: the tier that actually protects a tree is the tier that names it, and it usually publishes a DOCUMENT rather than a dataset.** An open-data portal search finds the wrong tier and the wrong format, and answers "no register" when the register is a PDF, an ordinance annexe or a decision. So ask who signs the protection order, then go and read what they signed.
 
+### Sweden, third route: the national natural monuments DO download (2026-12-29)
+
+The endpoints above are shut, the file is not: https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip, 1.2 MB, 1,351 naturminnen with name, number, status, date and position (shapefile, EPSG:3006). Licence read the same day in Naturvardsverket's catalogue, record c6b02e88-8084-4b3f-8a7d-33e5d45349c4 "Skyddade omraden: naturminnen": *"Creative commons CC0 1.0 Universiell"*. It gives no species and no size, and says nothing about whether a tree still stands. Not imported as dots yet.
+
+**Malmo publishes every tree it manages**, CC0 and refreshed daily: https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3 (94,366 rows with species, planting year, trunk diameter in cm, health and position; the kind "Trad sarskilt skyddsvarda" is the city's own list of 32). Multi-stemmed trees carry one diameter for all stems, so never turn that into a girth unseen. Lund and Uppsala publish nothing of the kind on dataportal.se.
+
 ### Sweden, second route: the county inventories of skyddsvärda träd are open data (2026-12-10)
 
 **The national endpoint was the wrong door; the counties publish their tree inventories as downloads.** Länsstyrelsernas geodatakatalog (GeoNetwork, `ext-geodatakatalog.lansstyrelsen.se`, searchable through `srv/api/search/records/_search`) lists a "Skyddsvärda träd" layer per county, each with an ATOM feed and a zip (shapefile plus GeoPackage, SWEREF 99 TM, EPSG:3006). These are the inventories of trees meeting Naturvårdsverket's criteria for särskilt skyddsvärda träd (jätteträd over 1 m diameter, old trees, hollow trees, pollards), made under the åtgärdsprogram. They are authority inventories, not tree-by-tree legal designations, so they are imported with `publish_dots: false`: a finding aid for verify passes, never dots on the map.

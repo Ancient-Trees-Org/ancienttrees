@@ -1,0 +1,112 @@
+{
+  "city": "Lund",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Lund's botanical garden moved to its present place in the 1860s, and some of the trees planted then are still standing. The tulip trees in its central circle gave the garden its logo. In the same garden grows the ginkgo that the garden calls the largest and oldest in Sweden, with a number of its own on the map.",
+  "meta_description": "Old trees in Lund: the ginkgo its botanical garden calls the largest and oldest in Sweden, and the tulip trees planted there in the 1860s.",
+  "question_meta": "The tulip trees in the botanical garden, more than 150 years old, are the oldest dated trees we know in Lund.",
+  "question_answer": "The oldest dated trees we know in Lund are the tulip trees in the central circle of the botanical garden. The garden says they were planted when it was established here, more than 150 years ago.",
+  "question_context": "Lund's university moved its botanical garden to the present site in the 1860s, under the botanist Jacob Georg Agardh, and his layout is still there. The garden says that some of its trees date from that time and names the tulip trees as an example. Many other old trees in the garden have died in recent years and more are expected to follow, so it has started planting new ones. The ginkgo has its own number on the garden map, where it is called the largest and oldest in Sweden. A worksheet for school classes gives it a hundred years, which would make it younger than the tulip trees. The leaves tell them apart at a glance, fans on the ginkgo and blunt, cut-off tips on the tulip trees. Both are in the same garden, so one short walk takes in the two of them. East of the city, at Torna Hällestad, the twisted beeches of Trollskogen are a separate trip.",
+  "faq": [
+    {
+      "q": "Where is Sweden's largest ginkgo?",
+      "a": "In the botanical garden in Lund, according to the garden itself. It is number 13 on the garden's map."
+    },
+    {
+      "q": "When do the tulip trees flower?",
+      "a": "In June and early July. The flowers are greenish yellow and shaped like a tulip."
+    },
+    {
+      "q": "Are there other old trees near Lund?",
+      "a": "Yes, the twisted beeches of Trollskogen at Torna Hällestad, east of the city."
+    }
+  ],
+  "hero_tree_id": "lud_001",
+  "oldest_tree_id": "lud_002",
+  "trees": [
+    {
+      "id": "lud_001",
+      "name": "The Great Ginkgo of Lund",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "at least 100 years, by the garden's own worksheet",
+      "age_min": 100,
+      "age_max": 130,
+      "age_basis": "source",
+      "location": {
+        "address": "Botaniska trädgården, Lund",
+        "latitude": 55.703785,
+        "longitude": 13.204867,
+        "neighbourhood": "Botanical Garden"
+      },
+      "location_site": "Botaniska trädgården, Lund",
+      "story": "Lund's botanical garden calls this the largest and oldest ginkgo in Sweden and gives it a number of its own on the garden map. A worksheet the garden made for school classes puts it at a hundred years old, which is young for a species whose relatives lived more than 100 million years ago.",
+      "how_to_recognise": "You can recognise it by the leaves, shaped like small fans. It is number 13 on the garden's own map and carries a name sign.",
+      "verified_sources": [
+        "https://www.botan.lu.se/sites/botan.lu.se/files/bara_kartan_v1.pdf",
+        "https://www.botan.lu.se/sites/botan.lu.se/files/botan_program_2018_klar.pdf",
+        "https://www.botan.lu.se/sites/botan.lu.se/files/hitta_ratt_trad.v2.pdf",
+        "https://www.inaturalist.org/observations/297235699"
+      ],
+      "access": "In the university's botanical garden, near the centre of Lund.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October and early November, when the leaves turn yellow"
+      },
+      "location_precision": "approximate",
+      "pin_source": "iNaturalist sighting 297235699 (12 July 2025), a position rough to 58 m, inside the garden",
+      "verify_notes": "The claim is the garden's own (map and 2018 programme). Age from an undated worksheet ('100 år gammalt'), so kept broad. Seen in leaf in July 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "lud_002",
+      "name": "The Tulip Trees of Lund Botanical Garden",
+      "species": "Tulip Tree (Liriodendron tulipifera)",
+      "age_estimate": "more than 150 years",
+      "age_min": 150,
+      "age_max": 165,
+      "age_basis": "source",
+      "location": {
+        "address": "The central circle, Botaniska trädgården, Lund",
+        "latitude": 55.704258,
+        "longitude": 13.203192,
+        "neighbourhood": "Botanical Garden"
+      },
+      "location_site": "Botaniska trädgården, Lund",
+      "story": "The flower of these trees is the logo of Lund's botanical garden. The garden says they went in when it was established here in the 1860s, which makes them more than 150 years old. They stand in its central circle.\n\nMany of the garden's old trees have died in recent years and it expects to lose more. It props and braces the ones it can keep.",
+      "how_to_recognise": "You can recognise them by the leaves, which look as if the tip has been cut off straight, and by the greenish-yellow tulip-shaped flowers in early summer. They stand in the central circle of the garden.",
+      "verified_sources": [
+        "https://botan.lu.se/en/garden-and-plants/plants-outdoors/trees-and-shrubs",
+        "https://www.botan.lu.se/sites/botan.lu.se/files/botan_program_2018_klar.pdf"
+      ],
+      "access": "In the university's botanical garden, near the centre of Lund.",
+      "best_time": {
+        "months": [
+          6,
+          7
+        ],
+        "kind": "flowers",
+        "label": "June and early July, when the tulip-shaped flowers open"
+      },
+      "location_precision": "approximate",
+      "pin_source": "OpenStreetMap, the middle of the garden; the garden says the trees stand in its central circle",
+      "verify_notes": "The garden's own page (last updated January 2023): 'more than 150 years old and were planted at the time when the garden was established. Examples are the tulip trees in the central circle'. One ensemble with one place to stand.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+ "uppsala": {
+  "city": "Uppsala",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The three laurels of Linnaeus have lived in tubs for about 250 years, and Uppsala still picks their leaves for its honorary doctors. In the town forest stands a spruce 36 metres high. South of the city, near Lake Ekoln, a pine with five stems was once used to cure toothache with a nail, and an oak beside road 255 is said to have been the model for the sign of Sweden's savings banks.",
+  "meta_description": "Old trees in Uppsala: the laurels of Linnaeus, a 36 metre spruce in the town forest, a pine that took away toothache and the savings bank oak.",
+  "question_meta": "The laurels of Linnaeus, in the Botanical Garden, are the oldest dated trees we know in Uppsala, probably about 250 years old.",
+  "question_answer": "The oldest dated trees we know in Uppsala are the three laurels of Linnaeus in the Botanical Garden. The garden thinks they are about 250 years old. They grow in tubs, inside the orangery in winter and outside from May to October.",
+  "question_context": "Most of the protected trees around Uppsala are old oaks, and many of those stand in private gardens or on farms, so we have left them out. The four on this page can all be seen by anyone. Nobody has published an age for Vretatallen, the toothache pine, though it was already 3.7 metres round when the county protected it in 1992. For the great spruce in Stadsskogen a walker gives more than 400 years, and we have not found where that figure comes from. The laurels are the only ones with an age from their owner. The Botanical Garden and Stadsskogen are both close to the centre and about a kilometre apart. Vretatallen and the savings bank oak are south of the city, and each is a trip of its own. Nåntuna lund, a small reserve with giant oaks, is not on this page because its county page says that feet on the roots can harm the largest one.",
+  "faq": [
+   {
+    "q": "What is a toothache pine?",
+    "a": "A pine that was believed to take over your toothache. You poked the tooth with a nail and hammered the nail into the trunk. Vretatallen, south of Uppsala, is one."
+   },
+   {
+    "q": "Can I see the laurels of Linnaeus?",
+    "a": "Yes. They stand in the orangery of the Botanical Garden in winter, and the orangery's plants are outside from May to October. Check the opening hours before you go."
+   },
+   {
+    "q": "Which old trees can I reach on foot from the centre?",
+    "a": "The laurels in the Botanical Garden and the great spruce in Stadsskogen. They are about a kilometre apart."
+   }
+  ],
+  "hero_tree_id": "upp_002",
+  "oldest_tree_id": "upp_004"
+ },
+ "lund": {
+  "city": "Lund",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Lund's botanical garden moved to its present place in the 1860s, and some of the trees planted then are still standing. The tulip trees in its central circle gave the garden its logo. In the same garden grows the ginkgo that the garden calls the largest and oldest in Sweden, with a number of its own on the map.",
+  "meta_description": "Old trees in Lund: the ginkgo its botanical garden calls the largest and oldest in Sweden, and the tulip trees planted there in the 1860s.",
+  "question_meta": "The tulip trees in the botanical garden, more than 150 years old, are the oldest dated trees we know in Lund.",
+  "question_answer": "The oldest dated trees we know in Lund are the tulip trees in the central circle of the botanical garden. The garden says they were planted when it was established here, more than 150 years ago.",
+  "question_context": "Lund's university moved its botanical garden to the present site in the 1860s, under the botanist Jacob Georg Agardh, and his layout is still there. The garden says that some of its trees date from that time and names the tulip trees as an example. Many other old trees in the garden have died in recent years and more are expected to follow, so it has started planting new ones. The ginkgo has its own number on the garden map, where it is called the largest and oldest in Sweden. A worksheet for school classes gives it a hundred years, which would make it younger than the tulip trees. The leaves tell them apart at a glance, fans on the ginkgo and blunt, cut-off tips on the tulip trees. Both are in the same garden, so one short walk takes in the two of them. East of the city, at Torna Hällestad, the twisted beeches of Trollskogen are a separate trip.",
+  "faq": [
+   {
+    "q": "Where is Sweden's largest ginkgo?",
+    "a": "In the botanical garden in Lund, according to the garden itself. It is number 13 on the garden's map."
+   },
+   {
+    "q": "When do the tulip trees flower?",
+    "a": "In June and early July. The flowers are greenish yellow and shaped like a tulip."
+   },
+   {
+    "q": "Are there other old trees near Lund?",
+    "a": "Yes, the twisted beeches of Trollskogen at Torna Hällestad, east of the city."
+   }
+  ],
+  "hero_tree_id": "lud_001",
+  "oldest_tree_id": "lud_002"
+ },
+ "_patches": {
+  "malmo": {
+   "intro": "Malmö measures its trees, tens of thousands of them, and publishes the list. The great plane in Raoul Wallenbergs park, once called the largest in Sweden, now has a trunk about 6.25 metres round. Kungsparken, the oldest park, still has the bald cypresses and yews of its first planting around 1870. In Magistratsparken a weeping beech has built a green dome on the lawn, and at Torup, east of the city, stands an oak dated to about 1750.",
+   "meta_description": "Old trees in Malmö: a plane once called the largest in Sweden, the bald cypresses of Kungsparken, a domed weeping beech and the oak of Torup.",
+   "hero_tree_id": "mlm_001",
+   "oldest_tree_id": "mlm_007",
+   "question_meta": "The great oak at Torup, dated by the city to about 1750, is the oldest tree in Malmö's own inventory.",
+   "question_answer": "The oldest tree in Malmö's own inventory is an oak at Torup, about 15 kilometres east of the centre, which the city dates to about 1750. In the city itself the great plane of Raoul Wallenbergs park, from about 1860, is the oldest on this page.",
+   "question_context": "The dates and sizes on this page come mostly from the inventory the city of Malmö keeps of the trees it looks after. A planting year in it can be an estimate, certainly for a tree as old as the Torup oak. In the city the oldest plantings are in Kungsparken, laid out in 1869, where three bald cypresses and two big yews remain from about 1870. The plane in Raoul Wallenbergs park is a few years older and less than a kilometre away, so the plane, the cypresses and the yews make one short walk. The weeping beech in Magistratsparken and the wide wingnut by Roskildevägen are about a kilometre further south, and near each other. The many-stemmed plane in Limhamn is on the west side of the city. Nobody has recorded an age for the weeping beech, which a visitor sent us. For the oak, count on a trip out of the city.",
+   "faq": [
+    {
+     "q": "Is the plane in Raoul Wallenbergs park the largest in Sweden?",
+     "a": "A 2003 book on the giant trees of Skåne said so. A plane in Limhamn has a wider base, but it splits into several stems near the ground."
+    },
+    {
+     "q": "Which old trees in Malmö can I see in one walk?",
+     "a": "The plane in Raoul Wallenbergs park and the bald cypresses and yew of Kungsparken, all close to the old town."
+    },
+    {
+     "q": "Do these trees cost anything to visit?",
+     "a": "No. They all stand in open parks or on open ground."
+    }
+   ]
+  },
+  "gothenburg": {
+   "intro": "The lime in the churchyard of Torslanda, on Hisingen, has been a nature monument since 1945. In 2025 four oaks in Orgryte became one too, boundary trees that once marked the divisions between farms and now stand between houses, on a footpath and beside a main road. In the centre, Kungsparken has a beech more than four and a half metres round, and in late May the handkerchief tree of the botanical garden hangs full of white.",
+   "question_answer": "The oldest tree in Gothenburg is the Thousand-Year Linden in the churchyard at Torslanda on Hisingen, a multi-stemmed lime that the sources put at roughly 800 to 900 years old despite the name. It stands beside Torslanda church, about 25 to 35 minutes from the centre by bus, and it has been protected as a nature monument since 1945.",
+   "faq": [
+    {
+     "q": "What is the oldest tree in Gothenburg?",
+     "a": "The Thousand-Year Linden in Torslanda churchyard on Hisingen, which sources put at roughly 800 to 900 years rather than the thousand of its name. It has been a protected nature monument since 1945."
+    },
+    {
+     "q": "Are Gothenburg's ancient trees free to visit?",
+     "a": "The linden, the four Orgryte oaks and the beech of Kungsparken are free, with no gate to pass outside the churchyard's opening hours. The handkerchief tree stands in the botanical garden, so check its opening hours first."
+    },
+    {
+     "q": "Can I see them all in one walk?",
+     "a": "The four Orgryte oaks sit within about a kilometre of each other and make a short walk between the streets and the edge of the Delsjon woods. The linden is on Hisingen and is a separate trip, 25 to 35 minutes from the centre by bus."
+    },
+    {
+     "q": "What is a boundary oak?",
+     "a": "A gransek: a tree left standing on the line between two farms to mark it, in the centuries before wire and fences. The farms out at Orgryte were broken up in the 1800s and the city grew over their fields, but the oaks that held the corners are still there."
+    }
+   ]
+  }
+ }
+}
