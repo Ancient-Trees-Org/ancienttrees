@@ -204,6 +204,7 @@ class ButtonWalk {
             "map-bar|map-recentre" to "the camera already stands on the test's location",
             "my-trees|map-recentre" to "the camera already stands on the test's location",
             "my-trees|Collected" to "already on Collected, the lane My trees opens on",
+            "person|person-lane-collected" to "already on Collected, the lane a profile opens on",
         )
     }
 
