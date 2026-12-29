@@ -3991,19 +3991,36 @@ Smaller, same tests passed: Riga's own list (CC BY 4.0, inside our Riga place), 
 
 **France, La Rioja and Jura, seen but not read**: La Rioja (Spain, CC BY 4.0) stands behind a bot check and Jura (Switzerland, attribution) returned a web page instead of the file. **Ukraine**: GBIF holds two small CC BY 4.0 surveys (417419c2: 240 old trees with girth in Svydivok forest; b52cf73d: Chornobyl cemeteries, not visitable).
 
+### Checked twice on 2026-12-29: four free after all, five need a yes
+
+Free, so nobody is asked:
+
+- **Murcia (Spain): free, through the law itself.** Annex I of Ley 14/2016 prints the catalogue with species, name, UTM point (ETRS89 zone 30 assumed, check on a known tree), girth and height: https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095. About 330 rows. The resolution of 9 June 2020 adds and removes trees, with municipality and condition: https://borm.es/services/anuncio/ano/2020/numero/3023/pdf?id=785515. Proof, Ley de Propiedad Intelectual art. 13 (BOE-A-1996-8930): "No son objeto de propiedad intelectual las disposiciones legales o reglamentarias [...] y los actos, acuerdos, deliberaciones y dictamenes de los organismos publicos". Use these two texts, not the ArcGIS layer (789c63e78f4d41ac85508a8a3fc21469, 162 trees, no licence) and not murcianatural.carm.es, whose notice says "Solo esta autorizado el uso personal no-comercial". Apply the removals of 2020 and check life: the law is ten years old.
+- **Haut-Rhin (Alsace): the facts are free by French law.** Published by the department (now the Collectivite europeenne d'Alsace) on ArcGIS, layer ARBRES_REMARQUABLES_MAP_TOUR_HEBERGE_LYR, app 914d66c8da30406990ab1497559f2c1f. No licence stated, and none is needed: Code des relations entre le public et l'administration L. 321-1, "Les informations publiques figurant dans des documents communiques ou publies par les administrations [...] peuvent etre utilisees par toute personne qui le souhaite a d'autres fins"; L. 322-1 asks only that they are not altered and that source and date are named (text read in codes.droit.org's copy of the code; Legifrance is behind a bot check). Facts only: L. 321-2 leaves out what third parties hold rights in, and alsace.eu's notice claims its photographs and texts, so never copy the photographs or the sheets' sentences.
+- **Recife (Brazil): free, ODbL** (share-alike on the database, as with Paris). The portal timed out again; its own page as archived on 2026-02-10 says "Licenca Aberta para Bases de Dados (ODbL) do Open Data Commons": https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas. 54 trees, CSV and GeoJSON with points. The files themselves were not opened.
+- **Istria (Croatia): free, CC BY.** The article states it is "an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY)" and that the data are "included in the article/Supplementary Material": https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full. 64 trees; Table S1 holds the points, girth, height, age and health. The table itself was not opened.
+
+Permission needed. **One mail each is written and none has gone out**: they wait for Hidde's own yes (batch register-permission-2026-12-29, private). To each body's public address.
+
+- **Turkey**: the site's footer says "Copyright (c) 2019 Her hakki saklidir" (all rights reserved), https://anitagaclar.gov.tr. No open copy found.
+- **Peru**: SERFOR's geoportal says "TODOS LOS DERECHOS RESERVADOS", https://geo.serfor.gob.pe/geoserfor/; the register's own page and its map layer (253 rows today) state no terms. The national open data portal refused us, so it is not checked for a copy.
+- **Quito**: the city's own sites refuse us (403), so its terms are unread. The only copy found, the 2013 catalogue in the Universidad Andina's repository (hdl.handle.net/10644/4443), is CC BY-NC-SA 3.0 Ecuador: non-commercial.
+- **Exmoor**: the veteran tree layer (ArcGIS 077401a9ad1f4f66b692e9e4cf660394) has no terms. The authority's terms on its other layers name the Open Government Licence and then say "any commercial use is strictly prohibited"; data.gov.uk gives an Ordnance Survey end user licence.
+- **Dartmoor**: probably free, not proven. data.gov.uk files the set under Creative Commons Attribution, and the authority's own data agreement lets anyone "exploit the Data commercially" (dartmoor.gov.uk, Data-Sharing-Agreement.pdf, archived copy read); but the set's own metadata names the "Public Sector INSPIRE WMS End User Licence". The mail asks which one holds.
+
 ### One permission away
 
-- **Turkey**, anitagaclar.gov.tr, Ministry of Environment, Urbanisation and Climate Change: the ministry protects over 10,000 trees and shows about 900 with age, height, girth, a point and a photograph. A copy on ArcGIS holds 904: 167 said to be 500 years or older, 561 in Istanbul. No reuse terms found. Ask the ministry's nature department (Tabiat Varliklarini Koruma).
-- **Peru**, serfor.gob.pe/arbolespatrimoniales, SERFOR: 228 trees on an official map. No terms found, fields not read. Ask SERFOR. Wikidata has 110 (104 with a point, almost no sizes).
+- **Turkey**, anitagaclar.gov.tr, Ministry of Environment, Urbanisation and Climate Change: the ministry protects over 10,000 trees and shows about 900 with age, height, girth, a point and a photograph. A copy on ArcGIS holds 904: 167 said to be 500 years or older, 561 in Istanbul. No reuse terms found. Ask the ministry's nature department (Tabiat Varliklarini Koruma). **Checked 2026-12-29, see above.**
+- **Peru**, serfor.gob.pe/arbolespatrimoniales, SERFOR: 228 trees on an official map. No terms found, fields not read. Ask SERFOR. Wikidata has 110 (104 with a point, almost no sizes). **Checked 2026-12-29, see above.**
 - **Israel**, Ministry of Agriculture heritage trees: 2,534 with girth and age class. "All rights reserved to the State of Israel". Out of focus since 2026-08-16.
-- **Murcia (Spain)**, ArcGIS 789c63e78f4d41ac85508a8a3fc21469: 162 trees with girth, height and condition, no licence. Ask the region (Medio Natural).
-- **Haut-Rhin (Alsace)**, 137 trees with a fact sheet and photograph each, no licence. Ask the Collectivite europeenne d'Alsace.
+- **Murcia (Spain)**, ArcGIS 789c63e78f4d41ac85508a8a3fc21469: 162 trees with girth, height and condition, no licence. Ask the region (Medio Natural). **Checked 2026-12-29, see above.**
+- **Haut-Rhin (Alsace)**, 137 trees with a fact sheet and photograph each, no licence. Ask the Collectivite europeenne d'Alsace. **Checked 2026-12-29, see above.**
 - **Regional parks of Provence** (Luberon and others): licence "notspecified", download refused. Ask the parks; the DREAL list above may already hold these trees.
-- **Istria (Croatia)**: a survey with girth, age and points in Frontiers in Environmental Science 2023 (10.3389/fenvs.2023.1154101). The article is CC BY; the table with the trees (Supplementary Table S1) was not opened. May need no permission at all.
-- **Exmoor** (1,657 trees with girth and owner) and **Dartmoor** national parks: catalogue licences point at a view-only Ordnance Survey licence, and Dartmoor's record contradicts itself with CC BY. Ask the two park authorities.
-- **Recife (Brazil)**: a list of protected trees with places, ODbL according to a search summary. The portal timed out three times, so the licence is not read.
+- **Istria (Croatia)**: a survey with girth, age and points in Frontiers in Environmental Science 2023 (10.3389/fenvs.2023.1154101). The article is CC BY; the table with the trees (Supplementary Table S1) was not opened. May need no permission at all. **Checked 2026-12-29, see above.**
+- **Exmoor** (1,657 trees with girth and owner) and **Dartmoor** national parks: catalogue licences point at a view-only Ordnance Survey licence, and Dartmoor's record contradicts itself with CC BY. Ask the two park authorities. **Checked 2026-12-29, see above.**
+- **Recife (Brazil)**: a list of protected trees with places, ODbL according to a search summary. The portal timed out three times, so the licence is not read. **Checked 2026-12-29, see above.**
 - **Medellin and Cali (Colombia)**: heritage tree lists exist, Medellin's service is gone and Cali's states no licence. Ask the cities.
-- **Quito (Ecuador)**: a 2013 catalogue of 304 with girth and coordinates, 464 trees today, no open file. Ask the Secretaria de Ambiente.
+- **Quito (Ecuador)**: a 2013 catalogue of 304 with girth and coordinates, 464 trees today, no open file. Ask the Secretaria de Ambiente. **Checked 2026-12-29, see above.**
 - **South Africa and Botswana**, Dendrological Society: over 220 big trees; use needs its written permission, says a search summary of dendro.co.za.
 - **Reunion**: 1,600 trees counted by the CAUE around 2019, no open file.
 
