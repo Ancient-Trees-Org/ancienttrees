@@ -8,6 +8,11 @@
 - Not published because they are gone: the Collectors' ombú (felled in 2018, still on the city's list), the second fig of Plaza Dante and the 400-year-old olive of Aimogasta.
 - Left out, with the reason per tree: data/leads/buenosaires.json and _famous-argentina.json. The large photograph copies still have to be made by photos.yml.
 
+## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
+
+- Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
+- The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
+
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
 - Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
