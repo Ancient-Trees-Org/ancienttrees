@@ -4469,6 +4469,22 @@
     "species": "European Yew"
    }
   },
+  "7ecc7b6e-3561-409e-b5d8-d7de4ace712b": {
+   "seen_at": "2026-12-29T11:30:55",
+   "tree": "bredevoort/bdv_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 51.944308,
+    "lng": 6.615256,
+    "months": [
+     12
+    ],
+    "name": "A tree in Bredevoort",
+    "note": null,
+    "species": null
+   }
+  },
   "7f0038ba-2d3c-4bf4-a206-135905bff0f3": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "chiang-mai/cnx_003",
