@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-29 session: 22 trees from Piedmont and Geneva ready, not published
+
+- **Nothing changed on the product.** Hidde sees the list first. 15 trees in Piedmont and 7 in and around Geneva wait in data/research/piedmont-geneva-dec29-*.json; scripts/build_piedmont_geneva_2026_12_29.py puts them in, and a trial run passed preflight with 0 problems and was taken back.
+- **Sign of life**: Piedmont approved its list again on 23 July 2026 and marks dying trees on it. All 15 are on it. In Geneva each crown stands on the swisstopo aerial photograph.
+- **Five have a photograph** (Santena, Isola Madre, Carcoforo, Cimamulera, Meinier), all CC BY-SA 4.0 and looked at. Our own copies are not made yet.
+- **To publish**: Italy and Switzerland are not in findable.RESEARCH_OPEN_COUNTRIES; run the build, the titles, vendor_photos.py, preflight.
+- **Weak spots**: six pins in Piedmont are approximate (Monteu Roero, Mergozzo, Bergemolo, Rio Freddo, Crodo, Rima). At Bergemolo two crowns stand 25 m apart and which is the elm is not settled.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.
