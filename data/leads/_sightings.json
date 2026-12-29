@@ -27100,6 +27100,41 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "le-haut-breda/lhb_001"
+  },
+  {
+   "sighting_id": "4e05c8c7-b835-45a2-9eae-052f88d89028",
+   "user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+   "mine": false,
+   "name": "The Tauranga Boys College Hoop Pine",
+   "unsure_among": null,
+   "species": "Hoop Pine",
+   "age": "136",
+   "girth_cm": 435,
+   "girth_hugs": null,
+   "note": "One of several large trees planted at the school in approximately 1890. Listed in Burstall and Sale's Great Trees of New Zealand book, as the tallest of three hoop pines located on the northern boundary of Tauranga Boys College and the tree that was considered to be 'the best in New Zealand' in that 1984 publication. At approximately 34 metres tall it stands out on the corner of Cameron Road and Thirteenth Avenue",
+   "latitude": -37.7015416487652,
+   "longitude": 176.156654653964,
+   "location_kind": null,
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/4E05C8C7-B835-45A2-9EAE-052F88D89028.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/4e05c8c7-b835-45a2-9eae-052f88d89028-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": 988,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
