@@ -9,6 +9,7 @@
 - **Still without a photograph, a reader's job:** King Banyan of Kowloon Park, the camphors of She Shan, Sha Lo Wan, Lai Chi Wo and the Botanical Gardens, King George V Park, the two figs and the kapok of Hong Kong Park, Garden Road, Kwai Chung.
 - **Possible requests, nobody written to:** iNaturalist 108084736 (She Shan) and 254799485 (Lai Chi Wo) are the two that would lead a page. Their licence forbids commercial use.
 - **Worth knowing:** opening whole Commons categories found what the search and the map sweep had missed since October. Note in data/photo-queue.json.
+
 ## 2026-12-29 reader judge: Dubai's first tree, an old weeping tree left standing in an Umm Suqeim building site
 
 - **What changed in the product:** Dubai is a place on the map with one tree, a reader's (dubai/dxb_001, "The Weeping Tree of Umm Suqeim"). It is a big old tree with a short, twisted, deeply furrowed trunk and long hanging branches, standing alone in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah. The photograph's own GPS gives a confirmed pin, and theirs is the lead photograph. Titles are in eight languages, and the United Arab Emirates now has its names in other languages for search.
