@@ -724,6 +724,20 @@
     "beechworth": [
       "Bichvort"
     ],
+    "beersheba": [
+      "Beër Sjeva",
+      "Beʾer Scheva",
+      "Beer-Sheva",
+      "Beerseba",
+      "Be'er Sheva",
+      "Bersebá",
+      "ベエルシェバ",
+      "베르셰바",
+      "Beerxeba",
+      "Beer Szewa",
+      "Beer Ševa",
+      "Beér-Seva"
+    ],
     "beijing": [
       "Peking",
       "Pékin",
@@ -3089,6 +3103,15 @@
       "Haarlimmermar",
       "Haerlemmermeer",
       "Haorlemmermeer"
+    ],
+    "haifa": [
+      "ハイファ",
+      "하이파",
+      "Hajfa",
+      "Hayfa",
+      "Hepha",
+      "Hefa",
+      "Ĥajfo"
     ],
     "hainich-national-park": [
       "Nationaal Park Hainich",
@@ -8616,6 +8639,7 @@
     "baton-rouge": "Baton Rouge, Louisiana",
     "bedomin": "Będomin",
     "beechworth": "Beechworth",
+    "beersheba": "Beersheba",
     "beijing": "Beijing",
     "beit-shemesh": "Beit Shemesh",
     "belfast": "Belfast",
@@ -8962,6 +8986,7 @@
     "gwytherin": "Gwytherin",
     "haarlem": "Haarlem",
     "haarlemmermeer": "Haarlemmermeer",
+    "haifa": "Haifa",
     "hainich-national-park": "Hainich National Park",
     "halifax": "Halifax, Nova Scotia",
     "hallstatt": "Hallstatt",

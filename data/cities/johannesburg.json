@@ -1,0 +1,67 @@
+{
+  "city": "Johannesburg",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "In Auckland Park, Johannesburg, a poplar on a street corner once showed people on the run from the apartheid police the way to a safe house. The house belonged to the family of Bram Fischer, the lawyer who was jailed for life, and his daughter Ruth took them in. The tree is a national champion for that history. It is 22 metres tall and stands on the street.",
+  "meta_description": "The Ruth Fischer Tree in Johannesburg, the poplar that marked a safe house in the apartheid years.",
+  "question_meta": "Johannesburg's tree to see is the Ruth Fischer Tree, a poplar that marked a safe house.",
+  "question_answer": "The tree to see in Johannesburg is the Ruth Fischer Tree in Auckland Park, a Lombardy poplar that marked the way to a safe house in the apartheid years.",
+  "question_context": "Champion trees in South Africa are usually chosen for size or age. This Lombardy poplar was chosen for what it was used for. It is tall and narrow, 22 metres high and less than six metres across the crown. People who were looking for the safe house used it as their landmark.\n\nBram Fischer was an advocate and a member of the South African Communist Party. He was convicted under the Suppression of Communism Act and of conspiring to commit sabotage, and given a life sentence. His daughter Ruth offered refuge in the house in Auckland Park to activists who were being looked for in the 1970s and 1980s. The house later became a bookshop.\n\nSouth Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. The city counts five champion trees within its borders. The first tree ever declared was also here, an oak in Sophiatown that is now dead. The poplar still stood in October 2024, at the corner of Fawley and Lothbury Avenue.",
+  "faq": [
+    {
+      "q": "Why is this poplar protected?",
+      "a": "For its history. It marked the way to a safe house for people hiding from the apartheid police."
+    },
+    {
+      "q": "Where is the Ruth Fischer Tree?",
+      "a": "At the corner of Fawley and Lothbury Avenue in Auckland Park, on the street."
+    },
+    {
+      "q": "Who was Ruth Fischer?",
+      "a": "The daughter of Bram Fischer, the lawyer jailed for life in the struggle against apartheid."
+    }
+  ],
+  "hero_tree_id": "jnb_001",
+  "oldest_tree_id": "jnb_001",
+  "trees": [
+    {
+      "id": "jnb_001",
+      "name": "The Ruth Fischer Tree",
+      "species": "Lombardy Poplar (Populus nigra 'Italica')",
+      "age_estimate": "not documented",
+      "girth_cm": 352,
+      "height_m": 22,
+      "location": {
+        "address": "Corner of Fawley and Lothbury Avenue, Auckland Park, Johannesburg",
+        "latitude": -26.18264,
+        "longitude": 28.006523,
+        "neighbourhood": "Auckland Park"
+      },
+      "story": "People on the run from the apartheid police looked for this poplar. It marked the way to the safe house of Ruth Fischer, daughter of Bram Fischer, the lawyer who was sentenced to life for his part in the struggle. It is 22 metres tall, 3.52 metres round, and a national champion tree for its history rather than its size.",
+      "how_to_recognise": "You can recognise it by its tall, narrow shape and a trunk 3.52 metres round, grown over with climbers. It stands at the corner of Fawley and Lothbury, in Auckland Park.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.lucilledavie.co.za/post/jozi-s-champion-tree-dies-but-acorns-exist",
+        "https://www.jhbcityparksandzoo.com/services-facilities/urban-forestry/champion-trees",
+        "https://www.inaturalist.org/observations/247076011"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 24, Ruth Fischer Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free, on the street.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the poplar on 2024-10-13 (iNaturalist 247076011, 14 m accuracy). The register's coordinate is 35 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 24. Alive October 2024.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

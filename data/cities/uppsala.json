@@ -1,0 +1,162 @@
+{
+  "city": "Uppsala",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The three laurels of Linnaeus have lived in tubs for about 250 years, and Uppsala still picks their leaves for its honorary doctors. In the town forest stands a spruce 36 metres high. South of the city, near Lake Ekoln, a pine with five stems was once used to cure toothache with a nail, and an oak beside road 255 is said to have been the model for the sign of Sweden's savings banks.",
+  "meta_description": "Old trees in Uppsala: the laurels of Linnaeus, a 36 metre spruce in the town forest, a pine that took away toothache and the savings bank oak.",
+  "question_meta": "The laurels of Linnaeus, in the Botanical Garden, are the oldest dated trees we know in Uppsala, probably about 250 years old.",
+  "question_answer": "The oldest dated trees we know in Uppsala are the three laurels of Linnaeus in the Botanical Garden. The garden thinks they are about 250 years old. They grow in tubs, inside the orangery in winter and outside from May to October.",
+  "question_context": "Most of the protected trees around Uppsala are old oaks, and many of those stand in private gardens or on farms, so we have left them out. The four on this page can all be seen by anyone. Nobody has published an age for Vretatallen, the toothache pine, though it was already 3.7 metres round when the county protected it in 1992. For the great spruce in Stadsskogen a walker gives more than 400 years, and we have not found where that figure comes from. The laurels are the only ones with an age from their owner. The Botanical Garden and Stadsskogen are both close to the centre and about a kilometre apart. Vretatallen and the savings bank oak are south of the city, and each is a trip of its own. Nåntuna lund, a small reserve with giant oaks, is not on this page because its county page says that feet on the roots can harm the largest one.",
+  "faq": [
+    {
+      "q": "What is a toothache pine?",
+      "a": "A pine that was believed to take over your toothache. You poked the tooth with a nail and hammered the nail into the trunk. Vretatallen, south of Uppsala, is one."
+    },
+    {
+      "q": "Can I see the laurels of Linnaeus?",
+      "a": "Yes. They stand in the orangery of the Botanical Garden in winter, and the orangery's plants are outside from May to October. Check the opening hours before you go."
+    },
+    {
+      "q": "Which old trees can I reach on foot from the centre?",
+      "a": "The laurels in the Botanical Garden and the great spruce in Stadsskogen. They are about a kilometre apart."
+    }
+  ],
+  "hero_tree_id": "upp_002",
+  "oldest_tree_id": "upp_004",
+  "trees": [
+    {
+      "id": "upp_001",
+      "name": "Vretatallen, the Toothache Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "girth_cm": 370,
+      "height_m": 25,
+      "location": {
+        "address": "Vreta sjöväg, Vreta, Uppsala",
+        "latitude": 59.769149,
+        "longitude": 17.603405,
+        "neighbourhood": "Ytternäs and Vreta"
+      },
+      "story": "People once brought their toothache to this pine. You poked the sore tooth with a nail and hammered the nail into the trunk, and the pain was supposed to stay in the tree. Whoever cut a toothache pine down would suffer all the toothache it carried.\n\nThe county made it a nature monument in 1992, when it was about 25 metres high and 3.7 metres round. Five metres above the ground it divides into five stems. In 2013 the county still found it healthy.",
+      "how_to_recognise": "You can recognise it by the five stems it splits into, about five metres up, on a trunk 3.7 metres round. It stands beside a path in Vreta, south of Uppsala near Lake Ekoln.",
+      "verified_sources": [
+        "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1045629",
+        "https://catalog.lansstyrelsen.se/store/33/resource/2013_11",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Naturminne 2011085, Vretatallen (Länsstyrelsen Uppsala, 1992)",
+        "url": "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1045629"
+      },
+      "access": "Free. It stands on common land among the houses of Vreta, with a path beside it.",
+      "location_precision": "confirmed",
+      "pin_source": "Naturvårdsverket's register of natural monuments (CC0), object 2011085 Vretatallen, point position, read 2026-12-29",
+      "verify_notes": "Decision 231-2117-92 of 1992-12-23: about 25 m high, girth about 3.7 m, five stems at about 5 m. County survey 2013: vital, owner a samfällighet, dead branch over a path. Register status 'Gällande' in December 2026. No age in any source.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "upp_002",
+      "name": "The Great Spruce of Stadsskogen",
+      "species": "Norway Spruce (Picea abies)",
+      "girth_cm": 410,
+      "height_m": 36,
+      "location": {
+        "address": "Stadsskogen nature reserve, Uppsala",
+        "latitude": 59.842385,
+        "longitude": 17.625349,
+        "neighbourhood": "Stadsskogen"
+      },
+      "story": "The tallest spruce in Uppsala's town forest is 36 metres high and 4.1 metres round, by the figures walkers and mappers pass on. One of them puts it at over 400 years old. We have not found where that age comes from.\n\nLinnaeus often came through Stadsskogen with his students, and one of the city's Linnaeus trails starts there. Most of the forest is pine, 150 to 200 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.1 metres round and flaring at the roots, far thicker than the trees around it, with branches almost down to the ground. It stands beside a small path in Stadsskogen.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/node/12208817988",
+        "https://www.komoot.com/highlight/5605400",
+        "https://www.inaturalist.org/observations/214361809",
+        "https://www.uppsala.se/globalassets/dokument/friluftsomraden/stadsskogen_folder_12s_dec2017.pdf"
+      ],
+      "access": "Free and always open, on foot in the city's forest reserve.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap node 12208817988 (Stadsskogens högsta gran); two iNaturalist sightings with 2 m and 8 m GPS accuracy (2020, 2024) fall within 20 m",
+      "verify_notes": "Height and girth from OSM and a komoot tip, which may share one origin. The age is a komoot tip only, so it stays out of the age fields. Photograph viewed: living tree, May 2024. The forest's pine age is from the reserve's management plan.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378892825/large.jpeg",
+        "license": "CC0",
+        "attribution": "OlleHanna, iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/214361809",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 841,
+        "height": 1024,
+        "taken_month": 5
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "upp_003",
+      "name": "Sparbankseken, the Savings Bank Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "By road 255, south of Uppsala",
+        "latitude": 59.784524,
+        "longitude": 17.664615,
+        "neighbourhood": "South of Uppsala"
+      },
+      "story": "Swedes know the outline of an oak from the savings banks, which have used one as their sign since 1928. When Lars Hall redrew it in 1997, he is said to have taken a lone tree in a field just south of Uppsala as his model. This is the tree that carries the name on the map, Sparbankseken.",
+      "how_to_recognise": "You can recognise it by its position, a single oak in the open field beside road 255, south of Uppsala.",
+      "verified_sources": [
+        "https://sv.wikipedia.org/wiki/Sparbankseken",
+        "https://www.openstreetmap.org/node/7453389734"
+      ],
+      "access": "Seen from the road. It stands in farmland, so stay off the field when there is a crop on it.",
+      "location_precision": "approximate",
+      "pin_source": "OpenStreetMap node 7453389734, named Sparbankseken",
+      "verify_notes": "Swedish Wikipedia: Lars Hall's 1997 version 'lär' (is said to) have had a lone tree in a field just south of Uppsala as its model. OSM maps the tree by name. No girth, age or recent photograph found, and it is not among the county's natural monuments. Species: the name says oak; the only common oak in open fields here is Quercus robur.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "upp_004",
+      "name": "The Laurels of Linnaeus",
+      "species": "Bay Laurel (Laurus nobilis)",
+      "age_estimate": "about 250 years, by the garden's estimate",
+      "age_min": 240,
+      "age_max": 280,
+      "age_basis": "source",
+      "location": {
+        "address": "Orangery in Linneanum, Botanical Garden, Villavägen 6, Uppsala",
+        "latitude": 59.852259,
+        "longitude": 17.627571,
+        "neighbourhood": "Botanical Garden"
+      },
+      "location_site": "Orangery in Linneanum, Uppsala Botanical Garden",
+      "story": "Leaves from these three laurels are still woven into the wreaths of Uppsala's honorary doctors. They survive from the time of Linnaeus, are probably about 250 years old and have spent all of it in tubs, which the university counts among the oldest pot-grown plants in the world.\n\nUntil 1983 every new doctor in Uppsala wore their leaves. Then there were too many doctors for three trees, and the other wreaths now come from Italy. The laurels spend the winter in the orangery, and the orangery's plants stand outside from May to October.",
+      "how_to_recognise": "You can recognise them by the large tubs they grow in and their dark, leathery evergreen leaves. Look in the orangery of the Linneanum building in winter, and in the garden outside it from May to October.",
+      "verified_sources": [
+        "https://www.uu.se/en/botanical-garden/our-plants-and-attractions/our-plants/the-linnaeus-bay-trees",
+        "https://www.uu.se/botaniska-tradgarden/vara-vaxter-och-sevardheter/sevardheter/orangeriet-i-linneanum"
+      ],
+      "access": "In the university's Botanical Garden. The orangery closes on some days, so check its opening hours before you go.",
+      "location_precision": "approximate",
+      "pin_source": "OpenStreetMap, the Linneanum building; the tubs move outside from May to October",
+      "verify_notes": "The owner's own pages, present tense, read 2026-12-29: three trees, 'probably about 250 years old'. One ensemble with one place to stand. iNaturalist 179311254 (August 2023) is a laurel at the same building.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

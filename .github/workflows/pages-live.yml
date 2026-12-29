@@ -22,6 +22,10 @@ concurrency:
   group: pages-live
   cancel-in-progress: true
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   check:
     runs-on: ubuntu-latest

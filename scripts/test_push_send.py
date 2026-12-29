@@ -180,6 +180,22 @@ class Push(unittest.TestCase):
         self.assertEqual([g[0] for g in plan(settings(), posts=[ev()], saved=[pal])], ["following"])
         self.assertEqual([g[0] for g in plan(settings(following=False), posts=[ev()], saved=[pal])], ["saved"])
 
+    def test_several_photos_by_one_person_carry_the_name(self):
+        """Hidde, 2026-12-29: "2 new photos from people you follow" was one person with two trees in
+        one wood. "waarom niet username shared 2 new photos"."""
+        a = ev("Shady Sequoia 7424") | {"tree_id": "sle_001", "tree_name": "The Beech of 1860", "url": "/stelle/a"}
+        b = a | {"tree_id": "sle_002", "tree_name": "The Western Red Cedar", "url": "/stelle/b"}
+        m = P.message(plan(settings(), posts=[a, b])[0], "en", {})
+        self.assertEqual((m["title"], m["body"], m["link"]),
+                         ("Shady Sequoia 7424 shared 2 new photos", "Stelle", "/visitors"))
+        m = P.message(plan(settings(), posts=[a, a])[0], "en", {})  # one tree twice opens that tree
+        self.assertEqual((m["body"], m["link"]), ("The Beech of 1860, Stelle", "/stelle/a"))
+        far = b | {"tree_id": "dub_005", "tree_name": "The Provost's Plane"}
+        self.assertEqual(P.message(plan(settings(), posts=[a, far])[0], "en", {})["body"],
+                         "The Beech of 1860, The Provost's Plane")
+        two = plan(settings(), posts=[a, b | {"who": "Ann B.", "who_id": "u2"}])[0]
+        self.assertEqual(P.message(two, "en", {})["title"], "2 new photos from people you follow")
+
     def test_a_saved_tree_far_away_never_reads_as_near_by(self):
         """Hidde, 2026-12-27, in Baarn: "Tall Fig 9178 photographed a tree you saved" was cut before
         "saved" on his iPhone, and nothing said Dublin."""

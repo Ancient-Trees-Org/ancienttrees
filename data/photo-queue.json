@@ -15944,6 +15944,18 @@
      "author": "Lukasz2",
      "judged": "reject",
      "verdict": "the Ciechomski family grave at Powazki, matched on the surname"
+    },
+    {
+     "title": "File:Grusza Walentego Ciechomskiego.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Grusza_Walentego_Ciechomskiego.jpg/500px-Grusza_Walentego_Ciechomskiego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Grusza_Walentego_Ciechomskiego.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Lukasz Szymankiewicz",
+     "source": "commons",
+     "lat": 52.199339,
+     "lng": 21.020823,
+     "judged": "approve",
+     "verdict": "The pear alone on its street corner, named in the caption, geotag 5 m from the register's own point"
     }
    ]
   },
@@ -30485,7 +30497,7 @@
   "hkg_009": {
    "city": "Hong Kong",
    "name": "The Camphor of Kowloon Park Drive",
-   "checked": "2026-09-01",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -30557,8 +30569,8 @@
      "lat": 22.298012,
      "lng": 114.169502,
      "cats": "Category:2021 in Haiphong Road Category:CC-BY-SA-4.0 Category:Camphor trees in Haiphong Road, Hong Kong Category:Files with coordinates missing SDC location of creation Category:Hong Kong photographs taken on 2021-03-23 Category:March 2021 in Tsim Sha Tsui Category:Self-published work Category:Trees in Haiphong Road",
-     "judged": "hold",
-     "verdict": "Big camphor well framed on a bank above the road, but the file names Haiphong Road rather than the playground and our own entry records a second camphor standing with ours"
+     "judged": "approve",
+     "verdict": "2026-12-29: held until now for a possible mix-up, settled on the register's order along Haiphong Road: YTM/11 (camphor), YTM/10 (banyan) and YTM/9 (camphor) sta"
     },
     {
      "title": "File:HK TST 尖沙咀 Tsim Sha Tsui 海防道 Haiphong Road 樟樹 Camphora trees March 2021 SS2 14.jpg",
@@ -37258,6 +37270,16 @@
      "source": "wikidata/Q110633606",
      "judged": "reject",
      "verdict": "wrong place, buildings fill the centre band and the tree is small and distant under a blown sky"
+    },
+    {
+     "title": "File:Dąb Cytadelski w Poznaniu (quercus, cytadela, oak) 02.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/D%C4%85b_Cytadelski_w_Poznaniu_%28quercus%2C_cytadela%2C_oak%29_02.jpg/500px-D%C4%85b_Cytadelski_w_Poznaniu_%28quercus%2C_cytadela%2C_oak%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Dąb_Cytadelski_w_Poznaniu_(quercus,_cytadela,_oak)_02.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "MOs810",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole oak at the corner of the citadel, its name in the caption"
     }
    ]
   },
@@ -37266,7 +37288,18 @@
    "name": "The Chuikov Oak",
    "checked": "2026-08-17",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Oak Cytadela Posnan.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Oak_Cytadela_Posnan.jpg/500px-Oak_Cytadela_Posnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Oak_Cytadela_Posnan.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Drumeros",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole oak above its low wall; the Polish list of Poznan monuments shows this photograph for the Chuikov oak"
+    }
+   ]
   },
   "poz_009": {
    "city": "Poznan",
@@ -37316,6 +37349,26 @@
      "cats": "Category:CC-BY-SA-3.0-PL Category:Corrected by Jacek Halicki Category:Krzysztof Śmiszek Category:Self-published work Category:Valued images of people of Poland Category:Valued images of politicians Category:Valued images promoted 2020-05 Category:Valued images sorted by promotion date",
      "judged": "reject",
      "verdict": "a portrait of the politician Krzysztof Smiszek; the oak is named Krzysztof"
+    },
+    {
+     "title": "File:Oak Posnan Pradzynskiego.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Oak_Posnan_Pradzynskiego.jpg/500px-Oak_Posnan_Pradzynskiego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Oak_Posnan_Pradzynskiego.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Drumeros",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The oak in its fenced playground, street in the caption"
+    },
+    {
+     "title": "File:Poznań 504-32.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Pozna%C5%84_504-32.jpg/500px-Pozna%C5%84_504-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Poznań_504-32.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Roweromaniak",
+     "source": "commons",
+     "judged": "reject",
+     "verdict": "Right oak, bare; the leafy one leads"
     }
    ]
   },
@@ -38058,6 +38111,16 @@
      "source": "wikidata/Q11695788",
      "judged": "approve",
      "verdict": "the oak is the whole frame, massive trunk and spreading crown both readable, in leaf, colour daylight; the Wikidata image for the named tree"
+    },
+    {
+     "title": "File:Wrocław, Dąb Piotra Włosta - fotopolska.eu (89125).jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wroc%C5%82aw%2C_D%C4%85b_Piotra_W%C5%82osta_-_fotopolska.eu_%2889125%29.jpg/500px-Wroc%C5%82aw%2C_D%C4%85b_Piotra_W%C5%82osta_-_fotopolska.eu_%2889125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Wrocław,_Dąb_Piotra_Włosta_-_fotopolska.eu_(89125).jpg",
+     "licence": "Public domain",
+     "author": "Julo",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole oak in leaf, name and street corner in the caption"
     }
    ]
   },
@@ -69289,7 +69352,18 @@
    "name": "The Studencka Plane",
    "checked": "2026-09-04",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kraków Studencka 25. Pomnik przyrody Platan klonolistny Platanus xacerifolia.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Krak%C3%B3w_Studencka_25._Pomnik_przyrody_Platan_klonolistny_Platanus_xacerifolia.jpg/500px-Krak%C3%B3w_Studencka_25._Pomnik_przyrody_Platan_klonolistny_Platanus_xacerifolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_Studencka_25._Pomnik_przyrody_Platan_klonolistny_Platanus_xacerifolia.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Janusz Krzyżek",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole plane in its courtyard, address and species in the caption"
+    }
+   ]
   },
   "kra_012": {
    "city": "Krakow",
@@ -69751,6 +69825,16 @@
      "cats": "Category:CC-BY-SA-3.0 Category:Files with coordinates missing SDC location of creation Category:Marii Konopnickiej Street in Kraków Category:Self-published work",
      "judged": "reject",
      "verdict": "Same street series as part I, no oak visible as the subject."
+    },
+    {
+     "title": "File:Kraków ul. Powroźnicza 2 Pomnik przyrody Dąb czerwony Quercus rubra.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Krak%C3%B3w_ul._Powro%C5%BAnicza_2_Pomnik_przyrody_D%C4%85b_czerwony_Quercus_rubra.jpg/500px-Krak%C3%B3w_ul._Powro%C5%BAnicza_2_Pomnik_przyrody_D%C4%85b_czerwony_Quercus_rubra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_ul._Powroźnicza_2_Pomnik_przyrody_Dąb_czerwony_Quercus_rubra.jpg",
+     "licence": "CC0",
+     "author": "Januszk57",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole red oak in the library garden, address and species in the caption"
     }
    ]
   },
@@ -69759,21 +69843,54 @@
    "name": "The Powroznicza Honey Locust",
    "checked": "2026-09-04",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kraków ul. Powroźnicza 2 Pomnik przyrody Iglicznia trójcierniowa Gleditsia triacanthos.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Krak%C3%B3w_ul._Powro%C5%BAnicza_2_Pomnik_przyrody_Iglicznia_tr%C3%B3jcierniowa_Gleditsia_triacanthos.jpg/500px-Krak%C3%B3w_ul._Powro%C5%BAnicza_2_Pomnik_przyrody_Iglicznia_tr%C3%B3jcierniowa_Gleditsia_triacanthos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_ul._Powroźnicza_2_Pomnik_przyrody_Iglicznia_trójcierniowa_Gleditsia_triacanthos.jpg",
+     "licence": "CC0",
+     "author": "Januszk57",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The honey locust against a blue sky, address and species in the caption"
+    }
+   ]
   },
   "kra_020": {
    "city": "Krakow",
    "name": "The Kosciuszki Silver Lime",
    "checked": "2026-09-04",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kraków ul. Kościuszki 32 pomnik przyrody Lipa srebrzysta Tilia tomentosa.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Krak%C3%B3w_ul._Ko%C5%9Bciuszki_32_pomnik_przyrody_Lipa_srebrzysta_Tilia_tomentosa.jpg/500px-Krak%C3%B3w_ul._Ko%C5%9Bciuszki_32_pomnik_przyrody_Lipa_srebrzysta_Tilia_tomentosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_ul._Kościuszki_32_pomnik_przyrody_Lipa_srebrzysta_Tilia_tomentosa.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Januszk57",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole silver lime, address and species in the caption"
+    }
+   ]
   },
   "kra_021": {
    "city": "Krakow",
    "name": "The Daszynskiego Lime",
    "checked": "2026-09-04",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kraków aleja. Daszyńskiego 13 pomnik przyrody Lipa szerokolistna Tilia platyphyllos.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Krak%C3%B3w_aleja._Daszy%C5%84skiego_13_pomnik_przyrody_Lipa_szerokolistna_Tilia_platyphyllos.jpg/500px-Krak%C3%B3w_aleja._Daszy%C5%84skiego_13_pomnik_przyrody_Lipa_szerokolistna_Tilia_platyphyllos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_aleja._Daszyńskiego_13_pomnik_przyrody_Lipa_szerokolistna_Tilia_platyphyllos.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Janusz Krzyżek",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole lime in low sun, address and species in the caption"
+    }
+   ]
   },
   "kra_022": {
    "city": "Krakow",
@@ -70029,7 +70146,18 @@
    "name": "The Wola Justowska Oak",
    "checked": "2026-09-04",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kraków ul. Łowiecka pomnik przyrody Dąb szypułkowy Quercus robur.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Krak%C3%B3w_ul._%C5%81owiecka_pomnik_przyrody_D%C4%85b_szypu%C5%82kowy_Quercus_robur.jpg/500px-Krak%C3%B3w_ul._%C5%81owiecka_pomnik_przyrody_D%C4%85b_szypu%C5%82kowy_Quercus_robur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_ul._Łowiecka_pomnik_przyrody_Dąb_szypułkowy_Quercus_robur.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Janusz Krzyżek",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "Trunk and spreading limbs fill the frame, street and species in the caption"
+    }
+   ]
   },
   "kra_032": {
    "city": "Krakow",
@@ -70058,6 +70186,16 @@
      "obs_location": "50.0619430542,19.9572219849",
      "judged": "reject",
      "verdict": "Slender young tree into the sun (iNat Q. petraea); not the Hungarian oak"
+    },
+    {
+     "title": "File:Kraków ul. Kopernika 27 Pomnik przyrody Dąb węgierski Quercus frainetto.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Krak%C3%B3w_ul._Kopernika_27_Pomnik_przyrody_D%C4%85b_w%C4%99gierski_Quercus_frainetto.jpg/500px-Krak%C3%B3w_ul._Kopernika_27_Pomnik_przyrody_D%C4%85b_w%C4%99gierski_Quercus_frainetto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_ul._Kopernika_27_Pomnik_przyrody_Dąb_węgierski_Quercus_frainetto.jpg",
+     "licence": "CC0",
+     "author": "Januszk57",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole round crown on the garden's slope, the only Hungarian oak in the register here"
     }
    ]
   },
@@ -70121,7 +70259,18 @@
    "name": "The Botanical Garden Cycad",
    "checked": "2026-09-04",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kraków ul. Kopernika 27 Pomnik przyrody Sagowiec podwinięty Cycas circinalis.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Krak%C3%B3w_ul._Kopernika_27_Pomnik_przyrody_Sagowiec_podwini%C4%99ty_Cycas_circinalis.jpg/500px-Krak%C3%B3w_ul._Kopernika_27_Pomnik_przyrody_Sagowiec_podwini%C4%99ty_Cycas_circinalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Kraków_ul._Kopernika_27_Pomnik_przyrody_Sagowiec_podwinięty_Cycas_circinalis.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Janusz Krzyżek",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The cycad in the palm house, species and address in the caption"
+    }
+   ]
   },
   "lee_001": {
    "city": "Leeuwarden",
@@ -70478,6 +70627,18 @@
      "cats": "Category:CC-BY-SA-4.0 Category:Dąb Słowianin Category:Files with coordinates missing SDC location of creation Category:Poland photographs taken on 2014-09-08 Category:Quercus robur in Poland Category:Self-published work",
      "judged": "reject",
      "verdict": "Wide landscape panorama, oak small in frame and trunk hidden by scrub."
+    },
+    {
+     "title": "File:2015 Oak Slav PL.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2015_Oak_Slav_PL.jpg/500px-2015_Oak_Slav_PL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:2015_Oak_Slav_PL.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Tomek Pikuła",
+     "source": "commons",
+     "lat": 51.05669,
+     "lng": 17.3819,
+     "judged": "approve",
+     "verdict": "The whole oak in evening light, name in the title, geotag on the pin"
     }
    ]
   },
@@ -71255,7 +71416,20 @@
    "name": "Dąb Bolko (the Bolko Oak)",
    "checked": "2026-09-05",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:2016 The Oak of Bolko PL.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2016_The_Oak_of_Bolko_PL.jpg/500px-2016_The_Oak_of_Bolko_PL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:2016_The_Oak_of_Bolko_PL.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Grzegorz Chwesiuk",
+     "source": "commons",
+     "lat": 51.25786,
+     "lng": 23.69856,
+     "judged": "approve",
+     "verdict": "The whole oak in low sun, name in the title, geotag on the pin"
+    }
+   ]
   },
   "hok_002": {
    "city": "Hokuto",
@@ -71904,6 +72078,30 @@
      "lat": 50.8471008,
      "lng": 16.2910058,
      "cats": "Category:CC-BY-SA-3.0 Category:Cis Bolko Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Taken with Canon EOS 600D"
+    },
+    {
+     "title": "File:Cis Bolko (tis Bolko), Książ, Walbrzych, okres Walbrzych, Dolnoslezské vojvodství, Polsko 02.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Cis_Bolko_%28tis_Bolko%29%2C_Ksi%C4%85%C5%BC%2C_Walbrzych%2C_okres_Walbrzych%2C_Dolnoslezsk%C3%A9_vojvodstv%C3%AD%2C_Polsko_02.jpg/500px-Cis_Bolko_%28tis_Bolko%29%2C_Ksi%C4%85%C5%BC%2C_Walbrzych%2C_okres_Walbrzych%2C_Dolnoslezsk%C3%A9_vojvodstv%C3%AD%2C_Polsko_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Cis_Bolko_(tis_Bolko),_Książ,_Walbrzych,_okres_Walbrzych,_Dolnoslezské_vojvodství,_Polsko_02.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Fry72 (Karel Frydrýšek)",
+     "source": "commons",
+     "lat": 50.847066,
+     "lng": 16.29136,
+     "judged": "approve",
+     "verdict": "The whole yew with its name sign, June 2026, geotag 21 m; walkers stand at the edge"
+    },
+    {
+     "title": "File:Cis Bolko (tis Bolko), Książ, Walbrzych, okres Walbrzych, Dolnoslezské vojvodství, Polsko 01.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cis_Bolko_%28tis_Bolko%29%2C_Ksi%C4%85%C5%BC%2C_Walbrzych%2C_okres_Walbrzych%2C_Dolnoslezsk%C3%A9_vojvodstv%C3%AD%2C_Polsko_01.jpg/500px-Cis_Bolko_%28tis_Bolko%29%2C_Ksi%C4%85%C5%BC%2C_Walbrzych%2C_okres_Walbrzych%2C_Dolnoslezsk%C3%A9_vojvodstv%C3%AD%2C_Polsko_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Cis_Bolko_(tis_Bolko),_Książ,_Walbrzych,_okres_Walbrzych,_Dolnoslezské_vojvodství,_Polsko_01.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Fry72 (Karel Frydrýšek)",
+     "source": "commons",
+     "lat": 50.847047,
+     "lng": 16.291061,
+     "judged": "reject",
+     "verdict": "Only the information board"
     }
    ]
   },
@@ -94602,6 +94800,16 @@
      "cats": "Category:CC-BY-SA-3.0 Category:Files with coordinates missing SDC location of creation Category:Images from Wikiwakacje 2016 Category:Images from Wikiwakacje 2016 (nature) Category:Leśniczówka Pranie Category:Natural monuments in Warmian-Masurian Voivodeship Category:Puszcza Piska Category:Self-published work Category:Uploaded via Campaign:wikiwakacje-n",
      "judged": "approve",
      "verdict": "Level daylight portrait of the Perkun Oak filling the frame, trunk and limb structure readable, titled and 77 m from pin; closed forest canopy allows no crown shot"
+    },
+    {
+     "title": "File:Dąb perkun 3.JPG",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/D%C4%85b_perkun_3.JPG/500px-D%C4%85b_perkun_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Dąb_perkun_3.JPG",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The oak from foot to top in June, bare among trees in leaf, named in the caption, same photographer and day as the geotagged frame our pin comes from"
     }
    ]
   },
@@ -94827,6 +95035,18 @@
      "author": "(c) Bobo-X, some rights reserved (CC BY)",
      "source": "inaturalist",
      "obs_location": "51.4483219,23.1242072997"
+    },
+    {
+     "title": "Quercus robur",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/504480568/large.jpeg",
+     "url": "https://www.inaturalist.org/observations/280863231",
+     "licence": "CC BY",
+     "author": "Bożydar Sekrecki",
+     "source": "inaturalist",
+     "lat": 51.4483219,
+     "lng": 23.1242073,
+     "judged": "approve",
+     "verdict": "The knotted trunk inside its wicker fence, the marked oak of the Dab Dominik trail, geotag on the pin"
     }
    ]
   },
@@ -96623,6 +96843,16 @@
      "lat": null,
      "lng": null,
      "cats": "Category:August 2024 in Katowice Category:CC-BY-4.0 Category:FoP-Poland Category:Self-published work Category:Silesian Insurgents Monument"
+    },
+    {
+     "title": "File:7d2f9-P1680992.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/7d2f9-P1680992.jpg/500px-7d2f9-P1680992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:7d2f9-P1680992.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Roman Kowalski II",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole two-stemmed lime over the old cemetery, May 2023, from the tree's own category"
     }
    ]
   },
@@ -97574,14 +97804,36 @@
    "name": "Lech's Oak",
    "checked": "2026-09-10",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Dąbrowa rogalińska - \"Lech\".jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/D%C4%85browa_rogali%C5%84ska_-_%22Lech%22.jpg/500px-D%C4%85browa_rogali%C5%84ska_-_%22Lech%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Dąbrowa_rogalińska_-_\"Lech\".jpg",
+     "licence": "CC0",
+     "author": "Julo",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole oak on its props, named in the caption"
+    }
+   ]
   },
   "rog_002": {
    "city": "Rogalin",
    "name": "Rus's Oak",
    "checked": "2026-09-10",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Rogalin, Dąb Rus - fotopolska.eu (244115).jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rogalin%2C_D%C4%85b_Rus_-_fotopolska.eu_%28244115%29.jpg/500px-Rogalin%2C_D%C4%85b_Rus_-_fotopolska.eu_%28244115%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Rogalin,_Dąb_Rus_-_fotopolska.eu_(244115).jpg",
+     "licence": "Public domain",
+     "author": "Julo",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole oak behind its rail, named in the caption"
+    }
+   ]
   },
   "rom_026": {
    "city": "Rome",
@@ -103360,6 +103612,16 @@
      "source": "wikidata/Q9339708",
      "judged": "reject",
      "verdict": "photo_light says POOR, rejected without viewing"
+    },
+    {
+     "title": "File:Rzepicha.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rzepicha.jpg/500px-Rzepicha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Rzepicha.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "99kerob (Paweł Borkowski)",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole many-stemmed pine with its sign at the foot, named in the caption"
     }
    ]
   },
@@ -114387,7 +114649,18 @@
    "name": "The Royal Oaks of Lazienki",
    "checked": "2026-09-13",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Royal oaks in Warsaw.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Royal_oaks_in_Warsaw.jpg/500px-Royal_oaks_in_Warsaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Royal_oaks_in_Warsaw.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Drumeros",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "Both oaks side by side on their lawn in Lazienki, named in the caption"
+    }
+   ]
   },
   "war_007": {
    "city": "Warsaw",
@@ -114435,6 +114708,18 @@
    "sweep": 5,
    "candidates": [
     {
+     "title": "iNat obs 93248829 (Quercus robur)",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/154524242/large.jpeg",
+     "url": "https://www.inaturalist.org/observations/93248829",
+     "licence": "CC BY",
+     "author": "Marcin Jasiński",
+     "source": "inaturalist",
+     "lat": 52.2045231524,
+     "lng": 21.0258319078,
+     "judged": "approve",
+     "verdict": "An old forked oak with others of the group behind it; the second frame of the same observation shows the POMNIK PRZYRODY plate, and it was taken 10 m from one of the five register points"
+    },
+    {
      "title": "File:Dab szypulkowy pomnik przyrody Morskie Oko Warszawa palac Szustra.jpg",
      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Dab_szypulkowy_pomnik_przyrody_Morskie_Oko_Warszawa_palac_Szustra.jpg/960px-Dab_szypulkowy_pomnik_przyrody_Morskie_Oko_Warszawa_palac_Szustra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "url": "https://commons.wikimedia.org/wiki/File:Dab_szypulkowy_pomnik_przyrody_Morskie_Oko_Warszawa_palac_Szustra.jpg",
@@ -114443,8 +114728,8 @@
      "lat": 52.204036,
      "lng": 21.026564,
      "cats": "Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:May 2022 in Warsaw Category:Natural monuments in Warsaw (trees) Category:Park Morskie Oko Category:Photographs by Emptywords Category:Photographs by Emptywords (Warsaw) Category:Poland photographs taken on 2022-05-15 Category:Quercus robur in Poland Category:Self-published work Category:Taken with iPhone X",
-     "judged": "approve",
-     "verdict": "Title names the pedunculate oak monument by Palac Szustra in Morskie Oko, oak crown, geotag 98 m."
+     "judged": "reject",
+     "verdict": "Shows the single oak east of the palace (war_020, register no. 3046), by the camera position and the Polish monument list"
     },
     {
      "title": "File:Insurrectionists of Warsaw Uprising mamorial (Pomnik Żołnierzy Armii Krajowej Pułku \"Baszta\" zamordowanych na Dworkowej), Morskie Oko Park, Mokotów, Warsaw, Poland, August 2018.jpg",
@@ -114675,6 +114960,18 @@
      "source": "wikidata/Q111737145",
      "judged": "reject",
      "verdict": "Overcast street scene of a bare mixed tree line; the sophora has to be searched for among neighbours, lamp post and advert column dominate."
+    },
+    {
+     "title": "File:Perełkowiec japoński przed parkiem sggw.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Pere%C5%82kowiec_japo%C5%84ski_przed_parkiem_sggw.jpg/500px-Pere%C5%82kowiec_japo%C5%84ski_przed_parkiem_sggw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Perełkowiec_japoński_przed_parkiem_sggw.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "lat": 52.209221,
+     "lng": 21.007436,
+     "judged": "reject",
+     "verdict": "Right tree, but bare behind a lamp post and an advertising column"
     }
    ]
   },
@@ -114847,8 +115144,8 @@
      "lat": 52.204036,
      "lng": 21.026564,
      "cats": "Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:May 2022 in Warsaw Category:Natural monuments in Warsaw (trees) Category:Park Morskie Oko Category:Photographs by Emptywords Category:Photographs by Emptywords (Warsaw) Category:Poland photographs taken on 2022-05-15 Category:Quercus robur in Poland Category:Self-published work Category:Taken with iPhone X",
-     "judged": "hold",
-     "verdict": "Good in-leaf oak by the Szustra palace wall, but register number blank and five Szustra Oaks stand within metres; cannot tell which trunk."
+     "judged": "approve",
+     "verdict": "Whole oak in leaf with the palace wall beside it. The Polish list of Warsaw monuments shows this photograph for register no. 3046, our oak, and another one for the five Szustra oaks; that settles the earlier hold"
     },
     {
      "title": "File:Insurrectionists of Warsaw Uprising mamorial (Pomnik Żołnierzy Armii Krajowej Pułku \"Baszta\" zamordowanych na Dworkowej), Morskie Oko Park, Mokotów, Warsaw, Poland, August 2018.jpg",
@@ -115024,6 +115321,18 @@
      "lat": 52.21053056,
      "lng": 20.97191111,
      "cats": "Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Files with coordinates missing SDC location of creation Category:GFDL Category:Images by User:Panek/Ochota Category:Images from Wiki Loves Earth 2015 Category:Images from Wiki Loves Earth 2015 in Poland Category:Images from Wiki Loves Earth missing SDC location of creation Category:License migration redundant Category:Monumental oak at 14 Białobrzeska Street in Warsaw Category:Poland photographs taken on 2015-04-25 Category:Quercus robur in the Northern Hemisphere in April Category:Self-published work Category:Spring in Warsaw Category:Taken with Fujifilm FinePix HS50EXR"
+    },
+    {
+     "title": "File:Skwer ziemi aniołów.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Skwer_ziemi_anio%C5%82%C3%B3w.jpg/500px-Skwer_ziemi_anio%C5%82%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Skwer_ziemi_aniołów.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "lat": 52.21062,
+     "lng": 20.97112,
+     "judged": "approve",
+     "verdict": "The whole bare oak with the street sign Ziemi Aniolow in the frame"
     }
    ]
   },
@@ -115066,6 +115375,16 @@
      "source": "wikidata/Q84852870",
      "judged": "approve",
      "verdict": "Single huge broad poplar filling the frame, grey-green felted crown, massive trunk, beside a football goal matching the sports field; geotag 6 m; white poplar fits."
+    },
+    {
+     "title": "File:Pomnikowa topola w parku malickiego.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pomnikowa_topola_w_parku_malickiego.jpg/500px-Pomnikowa_topola_w_parku_malickiego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Pomnikowa_topola_w_parku_malickiego.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The great forked trunk and low crown, named in the caption, from the tree's own category"
     }
    ]
   },
@@ -115107,7 +115426,20 @@
    "name": "The Silver Maple of Park Zaslawa Malickiego",
    "checked": "2026-09-13",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Klon park malickiego 1.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Klon_park_malickiego_1.jpg/500px-Klon_park_malickiego_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Klon_park_malickiego_1.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "lat": 52.203075,
+     "lng": 20.97998333,
+     "judged": "approve",
+     "verdict": "The whole maple over the pond; caption gives our girth of 502 cm"
+    }
+   ]
   },
   "war_026": {
    "city": "Warsaw",
@@ -118503,7 +118835,18 @@
    "name": "The Columnar Oaks of Łowicka",
    "checked": "2026-09-17",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Pomnikowe dęby przy ul. Łowickiej 52 w Warszawie widok z ulicy Narbutta 2025.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pomnikowe_d%C4%99by_przy_ul._%C5%81owickiej_52_w_Warszawie_widok_z_ulicy_Narbutta_2025.jpg/500px-Pomnikowe_d%C4%99by_przy_ul._%C5%81owickiej_52_w_Warszawie_widok_z_ulicy_Narbutta_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Pomnikowe_dęby_przy_ul._Łowickiej_52_w_Warszawie_widok_z_ulicy_Narbutta_2025.jpg",
+     "licence": "CC BY 4.0",
+     "author": "Adrian Grycuk",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "Both columnar oaks from ul. Narbutta, address in the caption"
+    }
+   ]
   },
   "wes_001": {
    "city": "Wessobrunn",
@@ -122706,6 +123049,18 @@
      "lat": 51.552467,
      "lng": 21.839136,
      "cats": "Category:CC-Zero Category:Dęblin Category:Files with coordinates missing SDC location of creation Category:Self-published work"
+    },
+    {
+     "title": "File:2012 The Oak Grot in Dęblin PL.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2012_The_Oak_Grot_in_D%C4%99blin_PL.jpg/500px-2012_The_Oak_Grot_in_D%C4%99blin_PL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:2012_The_Oak_Grot_in_Dęblin_PL.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Klub Gaja & Tomek Pikuła",
+     "source": "commons",
+     "lat": 51.5528,
+     "lng": 21.84171,
+     "judged": "approve",
+     "verdict": "The trunk and forks from below, name in the title, Polish Tree of the Year entry"
     }
    ]
   },
@@ -140489,7 +140844,9 @@
      "author": "Ivan Ruggiero\nI'd appreciate if you could mail me ([address removed]) if you want to use this picture out of the",
      "lat": 49.98502778,
      "lng": 22.540925,
-     "cats": "Category:CC-BY-SA-4.0 Category:Files by User Ivanbranco/Poland Category:Files with coordinates missing SDC location of creation Category:June 2024 in Subcarpathian Voivodeship Category:Monumental Platanus × hispanica (Zarzecze) Category:Photographs taken on 2024-06-20 Category:Self-published work Category:Taken with Google Pixel 6 Category:Uploaded with Mobile/Android"
+     "cats": "Category:CC-BY-SA-4.0 Category:Files by User Ivanbranco/Poland Category:Files with coordinates missing SDC location of creation Category:June 2024 in Subcarpathian Voivodeship Category:Monumental Platanus × hispanica (Zarzecze) Category:Photographs taken on 2024-06-20 Category:Self-published work Category:Taken with Google Pixel 6 Category:Uploaded with Mobile/Android",
+     "judged": "approve",
+     "verdict": "Trunk and crown in evening sun on the round bed before the palace, geotag 38 m"
     },
     {
      "title": "File:Monumental Platan 5.jpg",
@@ -142692,9 +143049,17 @@
   "hkg_011": {
    "city": "Hong Kong",
    "name": "The Rubber Fig of Lugard Road",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:HK_Tai_Ping_Shan_太平山_山頂_Peak_Victoria_盧吉道_Lugard_Road_trees_n_visitors_Sunday_morning_October_2026_N13P_19.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:HK_Tai_Ping_Shan_%E5%A4%AA%E5%B9%B3%E5%B1%B1_%E5%B1%B1%E9%A0%82_Peak_Victoria_%E7%9B%A7%E5%90%89%E9%81%93_Lugard_Road_trees_n_visitors_Sunday_morning_October_2026_N13P_19.jpg",
+     "licence": "CC0",
+     "judged": "approve",
+     "verdict": "2026-12-29: viewed. Same tree: the lamp post 16716, the yellow police sign and the information board in the full frame stand in geotagged iNaturalist photograph"
+    }
+   ]
   },
   "hkg_012": {
    "city": "Hong Kong",
@@ -142725,7 +143090,7 @@
   "hkg_014": {
    "city": "Hong Kong",
    "name": "The Kapok Tree of Hong Kong Park",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -142775,13 +143140,20 @@
      "cats": "Category:2020 in Chater Garden Category:CC-BY-SA-4.0 Category:Flora of Chater Garden Category:Hong Kong photographs taken on 2020-03-07 Category:March 2020 in Central, Hong Kong Category:Purple leaves in Hong Kong Category:Self-published work",
      "judged": "reject",
      "verdict": "wrong subject: Dracaena shrubs in Chater Garden, no kapok"
+    },
+    {
+     "title": "File:Hong_Kong_Park_10-05-2026(35).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Park_10-05-2026(35).jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "reject",
+     "verdict": "The right kapok (brace cable, concrete building), but flat grey light: photo_light POOR; a second kapok is in (41)"
     }
    ]
   },
   "hkg_015": {
    "city": "Hong Kong",
    "name": "The Pink Shower Tree of The Murray",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -142831,6 +143203,13 @@
      "cats": "Category:CC-BY-SA-2.0 Category:Cassia javanica Category:Files with coordinates missing SDC location of creation Category:Flickr images missing SDC published in Category:Flickr images reviewed by FlickreviewR 2 Category:Hong Kong photographs taken on 2008-05-17 Category:Photographs by 阿橋 HQ",
      "judged": "reject",
      "verdict": "flower close-up of the right species; no trunk or crown"
+    },
+    {
+     "title": "File:香港美利酒店_The_Murray_節果決明_Cassia_Javanica,_2021.04.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E6%B8%AF%E7%BE%8E%E5%88%A9%E9%85%92%E5%BA%97_The_Murray_%E7%AF%80%E6%9E%9C%E6%B1%BA%E6%98%8E_Cassia_Javanica%2C_2021.04.jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "approve",
+     "verdict": "2026-12-29: viewed. In flower on 25 April 2021 before the hotel's white arches, named in the file; the only registered pink shower tree there."
     }
    ]
   },
@@ -142936,16 +143315,32 @@
   "hkg_019": {
    "city": "Hong Kong",
    "name": "The Rubber Fig of Castle Peak Road, Kwai Chung",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kwai_Chung_Castle_Peak_Road_Sitting-out_Area.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Kwai_Chung_Castle_Peak_Road_Sitting-out_Area.jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "reject",
+     "verdict": "The sitting-out area with other trees, the rubber fig is not the subject"
+    }
+   ]
   },
   "hkg_021": {
    "city": "Hong Kong",
    "name": "The Banyan of Signal Hill Garden",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:HK_TST_尖沙咀_Tsim_Sha_Tsui_緬甸臺_Minden_Row_December_2022_Px3_09.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E7%B7%AC%E7%94%B8%E8%87%BA_Minden_Row_December_2022_Px3_09.jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "approve",
+     "verdict": "2026-12-29: viewed. The banyan on the slope at the Minden Row entrance of Signal Hill Garden, whose sign is in the full frame, as the register describes it; the"
+    }
+   ]
   },
   "roo_022": {
    "city": "Roosendaal",
@@ -147405,6 +147800,192 @@
      "verdict": "the sacred trunk behind its golden fence, daylight, in leaf, fills the frame"
     }
    ]
+  },
+  "war_002": {
+   "city": "Warsaw",
+   "name": "The Poplar of the Defenders",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Pomnik barykada września bez tablic 27ix topola obrońców.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pomnik_barykada_wrze%C5%9Bnia_bez_tablic_27ix_topola_obro%C5%84c%C3%B3w.jpg/500px-Pomnik_barykada_wrze%C5%9Bnia_bez_tablic_27ix_topola_obro%C5%84c%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Pomnik_barykada_września_bez_tablic_27ix_topola_obrońców.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "lat": 52.21002,
+     "lng": 20.97537,
+     "judged": "approve",
+     "verdict": "The poplar in full leaf behind the Barykada Wrzesnia monument, named in the caption, geotag 53 m from the pin"
+    }
+   ]
+  },
+  "wro_007": {
+   "city": "Wroclaw",
+   "name": "The Sołtys Oak",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Quercus robur Dąb szypułkowy Sołtys 2018-07-15 Wrocław 03.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Quercus_robur_D%C4%85b_szypu%C5%82kowy_So%C5%82tys_2018-07-15_Wroc%C5%82aw_03.jpg/500px-Quercus_robur_D%C4%85b_szypu%C5%82kowy_So%C5%82tys_2018-07-15_Wroc%C5%82aw_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Quercus_robur_Dąb_szypułkowy_Sołtys_2018-07-15_Wrocław_03.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Agnieszka Kwiecień, Nova",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole oak in its meadow, name in the title"
+    }
+   ]
+  },
+  "wro_011": {
+   "city": "Wroclaw",
+   "name": "The Cathedral Plane",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Platan pl katedralny wrocław.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Platan_pl_katedralny_wroc%C5%82aw.jpg/500px-Platan_pl_katedralny_wroc%C5%82aw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Platan_pl_katedralny_wrocław.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole plane in autumn leaf; the same photographer took its monument plaque the same day"
+    }
+   ]
+  },
+  "czp_001": {
+   "city": "Czarny Potok",
+   "name": "The Lime of Czarny Potok",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Czarny Potok. 600-letnia lipa (5).jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Czarny_Potok._600-letnia_lipa_%285%29.jpg/500px-Czarny_Potok._600-letnia_lipa_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Czarny_Potok._600-letnia_lipa_(5).jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Gorofil",
+     "source": "commons",
+     "lat": 49.57981,
+     "lng": 20.481876,
+     "judged": "approve",
+     "verdict": "The great split trunk under the crown, beside the church, geotag 12 m"
+    }
+   ]
+  },
+  "krz_001": {
+   "city": "Karczew",
+   "name": "The Maryna Poplar (Topola Maryna)",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Topola biała Maryna w Glinkach.jpg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Topola_bia%C5%82a_Maryna_w_Glinkach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "url": "https://commons.wikimedia.org/wiki/File:Topola_biała_Maryna_w_Glinkach.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Roman Kowalski II",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole poplar against a blue sky, name in the title"
+    }
+   ]
+  },
+  "mlk_001": {
+   "city": "Młock",
+   "name": "The Stubborn Mazur (Dąb Uparty Mazur)",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Dab uparty mazur.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dab_uparty_mazur.jpg/500px-Dab_uparty_mazur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Dab_uparty_mazur.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Dwarfy",
+     "source": "commons",
+     "judged": "approve",
+     "verdict": "The whole spreading oak inside its little fence, name in the title"
+    }
+   ]
+  },
+  "gda_003": {
+   "city": "Gdansk",
+   "name": "The Oak of Wzgorze Luizy",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Luiza Hills oak Gdańsk.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Luiza_Hills_oak_Gda%C5%84sk.jpg/500px-Luiza_Hills_oak_Gda%C5%84sk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Luiza_Hills_oak_Gdańsk.jpg",
+     "licence": "CC BY 4.0",
+     "author": "Zbigniew Zieliński",
+     "source": "commons",
+     "judged": "reject",
+     "verdict": "Another oak: the 342 cm one on top of the hill, ours is the 630 cm one at its foot"
+    }
+   ]
+  },
+  "wro_009": {
+   "city": "Wroclaw",
+   "name": "The Garden Wall Plane",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Platanus × hispanica Platan klonolistny 2020-08-05 03.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Platanus_%C3%97_hispanica_Platan_klonolistny_2020-08-05_03.jpg/500px-Platanus_%C3%97_hispanica_Platan_klonolistny_2020-08-05_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Platanus_×_hispanica_Platan_klonolistny_2020-08-05_03.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Agnieszka Kwiecień, Nova",
+     "source": "commons",
+     "judged": "reject",
+     "verdict": "The garden has two protected planes and the caption does not say which"
+    }
+   ]
+  },
+  "mzd_001": {
+   "city": "Miedzyzdroje",
+   "name": "The Regalinda Oak",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Zakręt kolejowej z regalindą.jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Zakr%C4%99t_kolejowej_z_regalind%C4%85.jpg/500px-Zakr%C4%99t_kolejowej_z_regalind%C4%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Zakręt_kolejowej_z_regalindą.jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Panek",
+     "source": "commons",
+     "judged": "reject",
+     "verdict": "Right oak, but a street view with houses and cars in the middle"
+    }
+   ]
+  },
+  "wgl_001": {
+   "city": "Węglówka",
+   "name": "The Pagan Oak (Dąb Poganin)",
+   "checked": "2026-12-29",
+   "sweep": 5,
+   "candidates": [
+    {
+     "title": "File:Węglówka, cerkiew Narodzenia Najświętszej Maryi Panny (HB6).jpg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/W%C4%99gl%C3%B3wka%2C_cerkiew_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_%28HB6%29.jpg/500px-W%C4%99gl%C3%B3wka%2C_cerkiew_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_%28HB6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Węglówka,_cerkiew_Narodzenia_Najświętszej_Maryi_Panny_(HB6).jpg",
+     "licence": "CC BY-SA 4.0",
+     "author": "Henryk Bielamowicz",
+     "source": "commons",
+     "lat": 49.775,
+     "lng": 21.778056,
+     "judged": "reject",
+     "verdict": "The church fills the frame; the bare oak at the edge is not named"
+    }
+   ]
   }
  },
  "notes": [
@@ -147480,6 +148061,10 @@
   {
    "date": "2026-10-23",
    "note": "Kept-set viewing pass found NO fetchable candidate: every unjudged candidate on a photo-less kept-set tree is last-resort, 505 with no geotag and 215 at 30 to 100 m (photo_fetch's 30 m gate). Seven of the most tree-like titles in the 30 to 48 m band were viewed anyway (Wertheimpark, Lucasbolwerk, Janskerkhof, Erzsebet ter x2, Hortus canal, Museumkwartier): all buildings, a statue, a gate or a distant fountain, 0 approvals, which adds 8 rejects to the 30 m measurement. The kept set needs a fresh name-led sweep, not another viewing pass on this queue."
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Hong Kong: whole Commons categories were opened instead of a search (Lugard Road, The Murray, Hong Kong Park, Botanical Gardens, Haiphong Road, Minden Row, Kowloon Park, King George V Park, Lai Chi Wo, Old and Valuable Trees), plus Openverse. Four trees got a photograph (hkg_009, 011, 015, 021). No open photograph exists of hkg_001, 004, 005, 006, 008, 012, 013, 016, 018, 019; iNaturalist has good ones of 004, 006, 011, 016, 018 but only non-commercial. The Kowloon Park banyans on Commons are all CC BY-SA 3.0. Next source is a reader."
   }
  ]
 }

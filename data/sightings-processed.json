@@ -15086,6 +15086,36 @@
   "23df3bbb-6e28-49fe-8edd-220e983915dd": {
    "outcome": "published",
    "date": "2026-12-29"
+  },
+  "0d935701-96b4-4abd-a4ae-62445dfb4ac2": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "2c73c843-7505-4de3-8781-c5cb4f552216": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "0941ca76-14bb-43d8-ac20-889dccb1e087": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "c0379208-7e47-4f36-b7f5-3ce24bb368fa": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "7ecc7b6e-3561-409e-b5d8-d7de4ace712b": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "f3c6f5f6-1b44-40ec-a729-d69165a56655": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: another 'Demo' upload from our own UI-test account, sent from the test phone's Amsterdam point 358 km from the tree. It shows the same Japanese shrine camphor picture as the earlier Demo sends, not the Totteridge Yew. Not a reader's photograph; no mail."
+  },
+  "b6abde74-c2b1-43a5-be88-04235ca3ba3a": {
+   "outcome": "published",
+   "date": "2026-12-29"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

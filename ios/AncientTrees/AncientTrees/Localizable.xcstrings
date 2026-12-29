@@ -5211,6 +5211,58 @@
         }
       }
     },
+    "Your tree is saved": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Baum ist gespeichert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu árbol está guardado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre arbre est enregistré"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo albero è salvato"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "木を保存しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "나무를 저장했어요"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je boom is opgeslagen"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tua árvore está guardada"
+          }
+        }
+      }
+    },
     "Adding…": {
       "localizations": {
         "de": {
@@ -7449,54 +7501,54 @@
         }
       }
     },
-    "In your trees. We're taking a look for the map.": {
+    "Saved in your trees. We're looking into it for the map.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "In deinen Bäumen. Wir schauen, ob er auf die Karte kommt."
+            "value": "In deinen Bäumen gespeichert. Wir prüfen ihn für die Karte."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "En tus árboles. Estamos viendo si va al mapa."
+            "value": "Guardado en tus árboles. Lo estamos investigando para el mapa."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dans vos arbres. Nous regardons s'il ira sur la carte."
+            "value": "Enregistré dans vos arbres. Nous nous renseignons sur lui pour la carte."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nei tuoi alberi. Stiamo valutando se metterlo sulla mappa."
+            "value": "Salvato nei tuoi alberi. Stiamo facendo ricerche per la mappa."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "あなたの木に追加済み。地図に載せるか確認しています。"
+            "value": "あなたの木に保存しました。地図に載せるために調べています。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "내 나무에 추가했어요. 지도에 올릴지 살펴보고 있어요."
+            "value": "내 나무에 저장했어요. 지도에 올리려고 알아보고 있어요."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "In je bomen. We kijken of hij op de kaart komt."
+            "value": "Opgeslagen in je bomen. We zoeken uit of hij op de kaart kan."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nas tuas árvores. Estamos a ver se vai para o mapa."
+            "value": "Guardada nas tuas árvores. Estamos a investigá-la para o mapa."
           }
         }
       }
@@ -22973,6 +23025,58 @@
         }
       }
     },
+    "Fill in what you know. We'll look into the rest after you save.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trag ein, was du weißt. Dem Rest gehen wir nach, sobald du gespeichert hast."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rellena lo que sepas. Nosotros investigamos el resto cuando lo guardes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indiquez ce que vous savez. Nous chercherons le reste une fois l'arbre enregistré."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci quello che sai. Al resto pensiamo noi, dopo il salvataggio."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "わかることだけ入力してください。残りは保存後に私たちが調べます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아는 것만 적어 주세요. 나머지는 저장한 뒤에 저희가 알아볼게요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul in wat je weet. De rest zoeken wij uit nadat je hebt opgeslagen."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preenche o que sabes. Nós investigamos o resto depois de guardares."
+          }
+        }
+      }
+    },
     "Shows the rest": {
       "localizations": {
         "de": {
@@ -37430,54 +37534,54 @@
         }
       }
     },
-    "If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way.": {
+    "We'll look into its species, age and story. If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so."
+            "value": "Wir gehen seiner Art, seinem Alter und seiner Geschichte nach. Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso."
+            "value": "Investigaremos su especie, su edad y su historia. Si merece un desvío, lo pondremos en el mapa para todos. Se queda en tus árboles en cualquier caso."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "S'il vaut le détour, nous le mettrons sur la carte pour tout le monde. Il reste dans vos arbres dans tous les cas."
+            "value": "Nous allons nous renseigner sur son espèce, son âge et son histoire. S'il vaut le détour, nous le mettrons sur la carte pour tout le monde. Il reste dans vos arbres dans tous les cas."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se vale una deviazione, lo mettiamo sulla mappa per tutti. Resta comunque tra i tuoi alberi."
+            "value": "Faremo ricerche su specie, età e storia. Se vale una deviazione, lo mettiamo sulla mappa per tutti. Resta comunque tra i tuoi alberi."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "寄り道する価値があれば、みんなの地図に載せます。どちらでも、あなたの木に残ります。"
+            "value": "樹種、樹齢、物語は私たちが調べます。寄り道する価値があれば、みんなの地図に載せます。どちらでも、あなたの木に残ります。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "일부러 찾아갈 만한 나무라면 모두가 볼 수 있게 지도에 올릴게요. 어느 쪽이든 내 나무에는 남아요."
+            "value": "수종과 나이, 이야기는 저희가 알아볼게요. 일부러 찾아갈 만한 나무라면 모두가 볼 수 있게 지도에 올릴게요. 어느 쪽이든 내 나무에는 남아요."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen."
+            "value": "We zoeken uit welke soort het is, hoe oud hij is en wat zijn verhaal is. Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se valer um desvio, colocamo-la no mapa para todos. Fica nas tuas árvores de qualquer forma."
+            "value": "Vamos investigar a espécie, a idade e a história. Se valer um desvio, colocamo-la no mapa para todos. Fica nas tuas árvores de qualquer forma."
           }
         }
       }

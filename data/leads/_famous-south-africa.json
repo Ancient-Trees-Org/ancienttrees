@@ -1,0 +1,198 @@
+{
+  "leads": [
+    {
+      "name": "The Ryneveld Oak, Stellenbosch",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "coordinates": [
+        -33.93841,
+        18.86317
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 22, planted 1812. Oaks around it were damaged by the storm of 6 and 7 April 2024 (iNaturalist 206074046); needs a look that it still stands."
+    },
+    {
+      "name": "Wilgenhof Grandfather, Stellenbosch",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "coordinates": [
+        -33.934234,
+        18.863247
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 56, 8.5 m round, in the grounds of a student residence; access not settled."
+    },
+    {
+      "name": "Wits Campus Tree, Johannesburg",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "coordinates": [
+        -26.18765,
+        28.025144
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 48, 7.45 m round. Behind the gates of the university's West Campus; needs evidence a visitor can walk in or see it from the road."
+    },
+    {
+      "name": "The Parktown Tree, Johannesburg",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "coordinates": [
+        -26.139649,
+        28.024626
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 62, 35 m, private address at 5a 10th Avenue. Ships if seen from the street and alive; no recent sighting found."
+    },
+    {
+      "name": "Northcliff Oak, Johannesburg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "coordinates": [
+        -26.166062,
+        27.959164
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 33, 5.96 m round, inside a residential complex; the register says prior arrangement is necessary."
+    },
+    {
+      "name": "First jacarandas of Pretoria, Sunnyside",
+      "species": "Jacaranda (Jacaranda mimosifolia)",
+      "coordinates": null,
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Two trees of 1888 with a plaque of 1939 at 146 Celliers Street, now a primary school. Visible from the street? No GPS and no recent sighting."
+    },
+    {
+      "name": "Waterkloof Giant, Pretoria",
+      "species": "River Red Gum (Eucalyptus camaldulensis)",
+      "coordinates": [
+        -25.777909,
+        28.241432
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 68, 6.78 m round, on a primary school's ground; view from the street not settled."
+    },
+    {
+      "name": "Wood's Cycad, Durban Botanic Gardens",
+      "species": "Wood's Cycad (Encephalartos woodii)",
+      "coordinates": null,
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "The original stems of the only wild plant ever found, all male (SANBI). Splendid story; needs a pin in the garden. Commons photographs are CC BY-SA 3.0, not usable."
+    },
+    {
+      "name": "Durban Big Tree, Botanic Gardens",
+      "species": "Fig (Ficus annulata)",
+      "coordinates": null,
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 91, 33 m. No pin and no photograph found."
+    },
+    {
+      "name": "Buffelsdrift Baobab, Swartwater",
+      "species": "Baobab (Adansonia digitata)",
+      "coordinates": [
+        -22.861421,
+        28.225058
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 69, 24.55 m round, alive February 2025, five CC BY photographs (iNaturalist 262371988). On a farm; ships the day a source says visitors are received."
+    },
+    {
+      "name": "Fourth Kin and the Magoebaskloof Triplets",
+      "species": "Sydney Blue Gum (Eucalyptus saligna)",
+      "coordinates": [
+        -23.81,
+        29.9837
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Tallest planted tree in the world, 83.7 m (AfriForum Wereldwyd). In Woodbush commercial forest; access and permit not settled, register coordinate rough."
+    },
+    {
+      "name": "Von Wielligh Baobab, Kruger National Park",
+      "species": "Baobab (Adansonia digitata)",
+      "coordinates": null,
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "A surveyor carved his name in it in 1891. About 8 km north of Olifants camp on the S93; no GPS found."
+    },
+    {
+      "name": "Kurisa Forest Giant",
+      "species": "Cabbage Tree (Cussonia spicata)",
+      "coordinates": [
+        -23.80139,
+        29.94389
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 67, 11.65 m round. At a nature lodge; open to people who do not stay there?"
+    },
+    {
+      "name": "iLembe Tree",
+      "species": "Sycamore Fig (Ficus sycomorus)",
+      "coordinates": [
+        -28.880723,
+        30.981092
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 66, 18 CC BY photographs of October 2024 (iNaturalist 246830284). Rural land, access not settled."
+    },
+    {
+      "name": "George Slave Tree",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "coordinates": [
+        -33.956517,
+        22.459027
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Planted 1811, taken off the register after damage; last seen May 2020."
+    },
+    {
+      "name": "The Harkerville Redwoods, Knysna",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "coordinates": [
+        -34.067638,
+        23.185318
+      ],
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 83, planted 1925, a grove in the national park, CC BY photographs 2022 (iNaturalist 132434097)."
+    },
+    {
+      "name": "Grandfather of Still Bay",
+      "species": "White Milkwood (Sideroxylon inerme)",
+      "coordinates": null,
+      "status": "lead",
+      "seen": "2026-12-29",
+      "reason": "Register no. 12, 10 m round, about 1,000 years. On Langebosch farm; access not settled."
+    }
+  ],
+  "blocked": [
+    {
+      "name": "Sunland Baobab, Modjadjiskloof",
+      "reason": "Collapsed in 2016 and 2017; OpenStreetMap notes much of it gone in 2025."
+    },
+    {
+      "name": "Glencoe Baobab, Hoedspruit",
+      "reason": "Broken in 2009, taken off the national register."
+    },
+    {
+      "name": "Sophiatown Oak, Johannesburg",
+      "reason": "Dead."
+    },
+    {
+      "name": "Arderne Turkey Oak and Cork Oak, Cape Town",
+      "reason": "The Turkey oak collapsed in October 2023, the cork oak fell."
+    },
+    {
+      "name": "The Three Queens, Mooketsi",
+      "reason": "Matumi trees on the private Amorentia estate; no sign it receives visitors."
+    }
+  ]
+}

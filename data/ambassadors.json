@@ -5299,6 +5299,26 @@
         "The Field Oak of Castelo Branco"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_c838434a1234a476b3f63e04",
+      "place_slug": "bredevoort",
+      "place_name": "Bredevoort",
+      "date": "2026-12-29",
+      "trees": [
+        "The Lime by the Tea Pavilion"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_84f03edc300cfd4dd24e38eb",
+      "place_slug": "dubai",
+      "place_name": "Dubai",
+      "date": "2026-12-29",
+      "trees": [
+        "The Weeping Tree of Umm Suqeim"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
@@ -7404,10 +7424,18 @@
         "mex_008",
         "mex_009",
         "mex_010",
-        "mex_011"
+        "mex_011",
+        "mex_012",
+        "mex_013"
       ],
       "since": "2026-11-24",
-      "mailed": []
+      "mailed": [],
+      "owed": {
+        "p_b21b1a471219a6cf05cfddd3": [
+          "mex_012",
+          "mex_013"
+        ]
+      }
     },
     "olympic-national-park": {
       "trees": [

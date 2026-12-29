@@ -31,6 +31,7 @@
     <string name="ot_prompt_girth">Hoe dik is de stam rondom?</string>
     <string name="ot_prompt_story">Wat maakt deze boom bijzonder?</string>
     <string name="ot_girth_hint">In meters, op borsthoogte. Eén knuffel is ongeveer 1,5 m.</string>
+    <string name="ot_we_look">Vul in wat je weet. De rest zoeken wij uit nadat je hebt opgeslagen.</string>
     <string name="ot_story_hint">Komt op de pagina van de boom, met je profielnaam.</string>
     <string name="ot_save">Opslaan</string>
     <string name="ot_more">Meer</string>
@@ -47,7 +48,7 @@
     <string name="ot_approved_body">Je hebt deze boom op de kaart gezet, zodat iedereen hem kan vinden.</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">In behandeling</string>
-    <string name="ot_added_next">Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen.</string>
+    <string name="ot_added_next">We zoeken uit welke soort het is, hoe oud hij is en wat zijn verhaal is. Is hij een omweg waard, dan zetten we hem voor iedereen op de kaart. Hij blijft hoe dan ook bij jouw bomen.</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">Alleen in jouw bomen</string>
     <string name="ot_only_body">Hij blijft hier voor jou. Voegen anderen hem ook toe, dan kan hij alsnog op de kaart.</string>
@@ -69,5 +70,5 @@
     <string name="mt_your_photos">Je foto\'s</string>
     <string name="mt_want_title">Sla de bomen op die je wilt bezoeken</string>
     <string name="mt_want_body">Tik op de bladwijzer bij een boom en je vindt hem hier terug.</string>
-    <string name="ot_looking">In je bomen. We kijken of hij op de kaart komt.</string>
+    <string name="ot_looking">Opgeslagen in je bomen. We zoeken uit of hij op de kaart kan.</string>
 </resources>

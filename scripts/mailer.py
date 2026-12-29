@@ -41,6 +41,10 @@ import smtplib
 import time
 from email.utils import formatdate, make_msgid, parseaddr
 
+import log_safe
+
+log_safe.install()  # on GitHub no script that mails prints an address
+
 SENT_LOG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "outreach-sent.json")
 RECENT_DAYS = 7
 

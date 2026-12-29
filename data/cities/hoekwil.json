@@ -1,0 +1,72 @@
+{
+  "city": "Hoekwil",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "Near Hoekwil, in the forest between George and Knysna, stands the Woodville Big Tree. It is an Outeniqua yellowwood 33.5 metres tall and 8.9 metres round, one of the largest in these forests. A short walk leads to it from the parking place, and a wooden railing keeps feet off its roots. The forest is part of the Garden Route National Park, which charges a conservation fee.",
+  "meta_description": "The Woodville Big Tree near Hoekwil: an Outeniqua yellowwood 8.9 metres round in the Garden Route National Park.",
+  "question_meta": "Hoekwil's tree to see is the Woodville Big Tree, a yellowwood 8.9 metres round.",
+  "question_answer": "The tree to see near Hoekwil is the Woodville Big Tree, an Outeniqua yellowwood 33.5 metres tall and 8.9 metres round.",
+  "question_context": "South Africa's champion tree register gives the Woodville Big Tree a trunk of 8.9 metres round and a crown almost 30 metres across. It calls the tree one of the largest yellowwoods in the Knysna forests and says it receives a good number of visitors.\n\nThe Outeniqua yellowwood is a conifer, although its short flat leaves do not look like needles. The name comes from the Outeniqua mountains just north of here. It is the giant of the southern forests, and four of them along the Garden Route are on the champion list. The others are the Big Tree of Tsitsikamma, the King Edward VII Tree at Diepwalle and the Dalene Matthee Big Tree at Goudveld.\n\nSouth Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. No age has been published for the Woodville tree that we can trace to a measurement, so this page gives none. The tree stands beside a longer forest trail, and the walk to the trunk itself is short.",
+  "faq": [
+    {
+      "q": "How big is the Woodville Big Tree?",
+      "a": "33.5 metres tall and 8.9 metres round, by the national champion tree register."
+    },
+    {
+      "q": "Do I have to pay?",
+      "a": "Yes. The tree is in the Garden Route National Park, where SANParks charges a conservation fee."
+    },
+    {
+      "q": "How old is it?",
+      "a": "That is not documented. Many ages are told, and none rests on a measurement we could find."
+    }
+  ],
+  "hero_tree_id": "hkw_001",
+  "oldest_tree_id": "hkw_001",
+  "trees": [
+    {
+      "id": "hkw_001",
+      "name": "The Woodville Big Tree",
+      "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+      "age_estimate": "not documented",
+      "girth_cm": 890,
+      "height_m": 33.5,
+      "location": {
+        "address": "Woodville Big Tree, near Hoekwil, Garden Route National Park",
+        "latitude": -33.93428,
+        "longitude": 22.64494,
+        "neighbourhood": "Woodville"
+      },
+      "story": "This is one of the largest yellowwoods in the forests between George and Knysna. South Africa's champion tree register measured it at 33.5 metres tall and 8.9 metres round, with a crown almost 30 metres across. It draws a steady stream of visitors.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.9 metres round, behind a wooden railing. It stands beside the short forest walk that starts at the Woodville parking place.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/357060203",
+        "https://www.inaturalist.org/observations/165896020"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 26, Woodville Big Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Paid: SANParks charges a conservation fee in the Garden Route National Park. Check the current fee and hours before going.",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651198660/original.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Christiaan Viljoen, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/357060203",
+        "status": "approved",
+        "width": 858,
+        "height": 2048,
+        "taken_month": 4,
+        "taken_month_basis": "the observation's date, 2026-04-25"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "More than ten GPS photographs taken at the tree lie within 10 m of this point (among them iNaturalist 165896020, 2 m accuracy).",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 26. Its rounded coordinate is 700 m off and not used. Alive April 2026. An observer notes a SANParks permit is required.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}

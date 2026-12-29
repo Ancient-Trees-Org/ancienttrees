@@ -14,6 +14,10 @@ concurrency:
   group: buttonwalk-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   walk:
     # TWO HALVES SIDE BY SIDE (2026-12-15): both in one job ran into the time

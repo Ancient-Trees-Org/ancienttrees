@@ -58,6 +58,12 @@ It does not, because a *naturminne* is designated by a decision, and decisions a
 
 **The rule: the tier that actually protects a tree is the tier that names it, and it usually publishes a DOCUMENT rather than a dataset.** An open-data portal search finds the wrong tier and the wrong format, and answers "no register" when the register is a PDF, an ordinance annexe or a decision. So ask who signs the protection order, then go and read what they signed.
 
+### Sweden, third route: the national natural monuments DO download (2026-12-29)
+
+The endpoints above are shut, the file is not: https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip, 1.2 MB, 1,351 naturminnen with name, number, status, date and position (shapefile, EPSG:3006). Licence read the same day in Naturvardsverket's catalogue, record c6b02e88-8084-4b3f-8a7d-33e5d45349c4 "Skyddade omraden: naturminnen": *"Creative commons CC0 1.0 Universiell"*. It gives no species and no size, and says nothing about whether a tree still stands. Not imported as dots yet.
+
+**Malmo publishes every tree it manages**, CC0 and refreshed daily: https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3 (94,366 rows with species, planting year, trunk diameter in cm, health and position; the kind "Trad sarskilt skyddsvarda" is the city's own list of 32). Multi-stemmed trees carry one diameter for all stems, so never turn that into a girth unseen. Lund and Uppsala publish nothing of the kind on dataportal.se.
+
 ### Sweden, second route: the county inventories of skyddsvärda träd are open data (2026-12-10)
 
 **The national endpoint was the wrong door; the counties publish their tree inventories as downloads.** Länsstyrelsernas geodatakatalog (GeoNetwork, `ext-geodatakatalog.lansstyrelsen.se`, searchable through `srv/api/search/records/_search`) lists a "Skyddsvärda träd" layer per county, each with an ATOM feed and a zip (shapefile plus GeoPackage, SWEREF 99 TM, EPSG:3006). These are the inventories of trees meeting Naturvårdsverket's criteria for särskilt skyddsvärda träd (jätteträd over 1 m diameter, old trees, hollow trees, pollards), made under the åtgärdsprogram. They are authority inventories, not tree-by-tree legal designations, so they are imported with `publish_dots: false`: a finding aid for verify passes, never dots on the map.
@@ -2171,6 +2177,12 @@ gate, is a fast block rather than a hang, so not added to
 approximately 30k (licence resolution fetches, WFS schema discovery, five
 bbox pulls, sanity checks).
 
+## Bern and Lucerne tree registers, open (2026-12-29)
+
+- **Bern**: opendata.swiss/dataset/baumkataster1, 24,135 city trees with point, species and planting year (no girth; 1890 is a catch-all). ArcGIS at map.bern.ch/arcgis/rest/services/Geoportal/Baumkataster/MapServer/0.
+- **Lucerne**: opendata.swiss/dataset/baume-standort-und-informationen, 14,959 trees with point, species, girth, height and crown. The download host map.stadtluzern.ch times out from here; web.archive.org holds the June 2021 file.
+- Licence of both: `https://opendata.swiss/terms-of-use#terms_open`, open use, commercial use allowed, source recommended. Full inventories, so used to verify single trees, never imported as dots.
+
 ## Switzerland, scouted and Geneva imported 2026-08-15
 
 Seven sprint cities had no register (Basel, Bern, Lausanne, Lucerne, Zurich,
@@ -3006,6 +3018,14 @@ to), or treat each Oslo `naturminne` address as a lead and verify species and
 condition the normal from-zero way, the dokument API's photos as a
 first check on whether the tree is even still alive before spending time on
 it.
+
+**Solved on 2026-12-29: the descriptions are reachable.** The fact sheets read
+`kart2.miljodirektoratet.no/arcgis/rest/services/faktaark/vern/MapServer/0/query`
+(`naturvern_id`) and `.../faktaark/naturtyper/MapServer/0/query` (`naturtype_id`),
+plain JSON with species, girth, health and setting. The list comes from
+`kart.miljodirektoratet.no/arcgis/rest/services/naturtyper_hb13/MapServer/0`
+with `naturtype='D12'` (large old trees): 309 in Bergen, 33 in Trondheim, 264 in
+Stavanger municipality. Same licence, NLOD. Works for all of Norway.
 
 ## Edmonton, Alberta: found, stalled on licence and reliability (2026-08-23)
 
@@ -3930,6 +3950,7 @@ Own research opened in Canada on 2026-12-11 (Hidde: "ja open canada"). One verdi
 data.gov.tw/license, translated: agencies "license users to use the data without limit of purpose, time or territory", derivative products and services included, and the terms are "compatible with Creative Commons Attribution 4.0 International". Name the source.
 
 - **Taipei**, data.gov.tw/dataset/121274: 3,874 trees with species, girth, address and a point of four decimals (about 10 metres). Two girths are plainly broken (227 and 173 metres). Refreshed October 2026.
+- **New Taipei**, data.gov.tw/dataset/125615: 1,275 trees with species, girth, address and a surveyed point in TWD97 metres (convert it). Same licence. Some points match a single crown on the 2024 aerial photographs; in dense planting the trunk cannot be told apart, so check each one.
 - **Taoyuan**, data.gov.tw/dataset/26129: 595 trees with species, height, girth and a point. Refreshed December 2026.
 - Same licence, download did not answer on 2026-12-29: Hsinchu City (67542), Penghu (113048), Chiayi County (133889). Taichung and Kaohsiung have lists without points or taken offline.
 - Used for single trees on 2026-12-29 (tpe_005, tyn_001). Not imported: both are lists of protected trees, most of them ordinary street and park trees, so a girth cut comes first.

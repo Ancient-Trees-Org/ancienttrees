@@ -224,6 +224,189 @@
    "agreed": null
   },
   {
+   "id": "lead:0d935701-96b4-4abd-a4ae-62445dfb4ac2",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "River Red Gum in Perth",
+   "city": null,
+   "species": "River Red Gum",
+   "photo": "p_bf90bfc272642bdc75f51047/0D935701-96B4-4ABD-A4AE-62445DFB4AC2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 600,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about River Red Gum"
+   },
+   "verdict": "publish",
+   "reason": "Live as perth/per_015: a river red gum splitting just above the ground into two great trunks on open lawn in Brown's Lake Reserve, Bedford, about six metres round by the reader's measure. Device GPS fix, confirmed pin.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:2c73c843-7505-4de3-8781-c5cb4f552216",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Douglas Fir near Kieselhöh",
+   "city": null,
+   "species": "Douglas Fir",
+   "photo": "p_9f7b25dda38d08dabcad19bf/2C73C843-7505-4DE3-8781-C5CB4F552216.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Douglas Fir"
+   },
+   "verdict": "publish",
+   "reason": "Live as stelle/sle_003: a tall straight Douglas fir on the Waldlehrpfad Buchwedel at Stelle, its trail sign reads 'Douglasie 1897' (about 129 years). Photo GPS fix, confirmed pin.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:0941ca76-14bb-43d8-ac20-889dccb1e087",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Dubai",
+   "city": null,
+   "species": null,
+   "photo": "p_84f03edc300cfd4dd24e38eb/0941CA76-14BB-43D8-AC20-889DCCB1E087.jpg",
+   "reader_note": "An old tree, left all alone surrounded by construction work around Souk Madinat",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Live as dubai/dxb_001: the whole old tree alone in a building site in Umm Suqeim 3, thick twisted trunk and long hanging branches, the photograph's own GPS fix; species left open (ghaf or pepper tree), the page asks. Same sighting as tip-2687, which waited for this photograph.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:c0379208-7e47-4f36-b7f5-3ce24bb368fa",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "A tree I found",
+   "city": null,
+   "species": null,
+   "photo": "p_84f03edc300cfd4dd24e38eb/C0379208-7E47-4F36-B7F5-3CE24BB368FA.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A giant baobab among limestone boulders north-west of Mirbat, Dhofar, Oman, photographed at the tree with the photo's own GPS: plainly special. Live as mirbat/mrb_001, the reader's whole view leading; further photo 2 (back to camera, hugging the trunk) in the gallery, photo 1 left out for a person posing face-on.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:7ecc7b6e-3561-409e-b5d8-d7de4ace712b",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Bredevoort",
+   "city": null,
+   "species": null,
+   "photo": "p_c838434a1234a476b3f63e04/7ECC7B6E-3561-409E-B5D8-D7DE4ACE712B.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (netherlands-lrmb, Noorse esdoorn): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 51.944305,
+      "lng": 6.615361,
+      "source": "netherlands-lrmb",
+      "designation": "",
+      "name": "Noorse esdoorn",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 7.2
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A big burred lime on the water's edge beside the tea pavilion in the Tuinen van St. Bernardus, Bredevoort, photographed at the tree with the phone's own fix. The register maple 7 m off is felled (LRMB status 5 since March 2025), so this living tree is not it and carries none of its facts. Live as bredevoort/bdv_001, the reader's photograph leading.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:b6abde74-c2b1-43a5-be88-04235ca3ba3a",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Oak in Hässelby",
+   "city": null,
+   "species": "Oak",
+   "photo": "p_cad28a9a8b45022635f49d3c/B6ABDE74-C2B1-43A5-BE88-04235CA3BA3A.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (sweden-stockholm-skyddsvarda-trad): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 59.363663,
+      "lng": 17.850259,
+      "source": "sweden-stockholm-skyddsvarda-trad",
+      "designation": "Skyddsvart trad, Lansstyrelsen Stockholm inventory",
+      "name": "",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 546,
+      "height_m": null,
+      "distance_m": 6.6
+     }
+    ]
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oak"
+   },
+   "verdict": "publish",
+   "reason": "A big three-stemmed pedunculate oak on open parkland at Vinsta, Hasselby, photographed at the tree with the phone's own fix. The county's register oak LstAB.60009412 (546 cm, healthy, 2010) stands 7 m off and is this tree. Live as stockholm/sto_020, the reader's whole view leading and their trunk view in the gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

@@ -2,23 +2,23 @@
   "city": "Edmonton",
   "country": "Canada",
   "status": "needs_curation",
-  "intro": "In downtown Edmonton a horse chestnut stands in the middle of a back alley, with a wrought iron fence around it and a bench beside it. Walter Holowach brought the seed home from Vienna, where he had studied the violin, and the family planted it around 1920 behind their shop off Jasper Avenue. It was due to be cut down in 1998, until residents and local businesses stood up for it. In late spring it is full of flowers.",
-  "meta_description": "The Holowach Tree, a horse chestnut in a downtown Edmonton alley, grown from a seed from Vienna.",
+  "intro": "In downtown Edmonton a horse chestnut stands in the middle of a back alley, grown from a seed that came from Vienna. It was saved from felling in 1998. A short walk south stands the thickest cottonwood in the city's records. Across the river, the university moved a tree from the yard of its old coffee shop to the Faculty Club. A poplar more than five metres round grows down in Victoria Park.",
+  "meta_description": "Old trees in Edmonton: the Holowach Tree in its downtown alley, the Tuck Shop Tree on campus and a giant poplar in Victoria Park.",
   "question_meta": "Edmonton's Holowach Tree is a horse chestnut about 100 years old, grown from a Viennese seed and saved from felling in 1998.",
-  "question_answer": "Edmonton's remarkable tree is the Holowach Tree, a horse chestnut about 100 years old in the alley south of Jasper Avenue, between 105 and 106 Street. It grew from a seed that Walter Holowach brought home from Vienna.",
-  "question_context": "Walter's father Sam was a Ukrainian immigrant who had given up homesteading for a business in the city. Walter went on to play in the Edmonton Symphony Orchestra, and his brother Ambrose became Alberta's first cabinet minister of Ukrainian origin in 1962. When the tree was due to be cut down in 1998, the city stepped in after residents rallied to save it. The family had their shop and their home here, just off Jasper Avenue, and they planted the tree behind it. Today it stands in the middle of a downtown alley, about a hundred years after it went into the ground as a seed from another continent. There is a wrought iron fence around the trunk and a bench to sit on. Horse chestnuts are not native to Alberta. The best time to come is late spring, when it is in flower. It stands in a public alley, so you can visit it at any time for free.",
+  "question_answer": "Edmonton's best known old tree is the Holowach Tree, a horse chestnut about 100 years old in the alley south of Jasper Avenue, between 105 and 106 Street. It grew from a seed that Walter Holowach brought home from Vienna.",
+  "question_context": "The horse chestnut in the alley off Jasper Avenue is the city's best known tree, and it is a family story. Walter's father Sam was a Ukrainian immigrant who had given up homesteading for a business in the city. Walter went on to play in the Edmonton Symphony Orchestra, and his brother Ambrose became Alberta's first cabinet minister of Ukrainian origin in 1962. When the tree was due to be cut down in 1998, the city stepped in after residents rallied to save it. The family had their shop and their home here, just off Jasper Avenue, and they planted the tree behind it. Today it stands in the middle of a downtown alley, about a hundred years after it went into the ground as a seed from another continent. There is a wrought iron fence around the trunk and a bench to sit on. Horse chestnuts are not native to Alberta. The best time to come is late spring, when it is in flower. It stands in a public alley, so you can visit it at any time for free.",
   "faq": [
     {
       "q": "Where is the Holowach Tree?",
       "a": "In the alley south of Jasper Avenue, between 105 and 106 Street, in downtown Edmonton."
     },
     {
-      "q": "Can I visit it?",
-      "a": "Yes, at any time. It stands in a public alley, inside a wrought iron fence, with a bench beside it."
+      "q": "What is the Tuck Shop Tree?",
+      "a": "A butternut on the University of Alberta campus. It stood in the back yard of the students' coffee shop and was moved to the Faculty Club."
     },
     {
-      "q": "When does it flower?",
-      "a": "In late spring."
+      "q": "Where is the biggest poplar?",
+      "a": "In Victoria Park, in the river valley. It is about 5.2 metres round."
     }
   ],
   "hero_tree_id": "edt_001",
@@ -55,6 +55,124 @@
       },
       "location_precision": "confirmed",
       "verify_notes": "Horse chestnut, not native to Edmonton, planted around 1920 behind the laundry/shop and home of Sam Holowach, a Ukrainian immigrant, from seed brought from Vienna by his son Walter, who studied violin there and played in the Edmonton Symphony Orchestra (Daily Hive 2026-05-04, UCCAB, English Wikipedia Ambrose Holowach). Another son, Ambrose Holowach, became an MP and Alberta cabinet minister. Slated to be cut in 1998; citizens and businesses rallied and the City of Edmonton stepped in (Daily Hive). Daily Hive 2026-05-04 describes it as still standing, fenced, with a bench. Pin is OSM natural=tree node 5057350292 named Holowach Tree. OSM height tag 23.2 not used (unsourced). No open photo found (Commons geosearch 80 m: none of the tree).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "edt_002",
+      "name": "The Tuck Shop Tree",
+      "species": "Butternut (Juglans cinerea)",
+      "age_estimate": "about 86 years",
+      "age_min": 75,
+      "age_max": 95,
+      "age_basis": "source",
+      "girth_cm": 168,
+      "height_m": 13,
+      "location": {
+        "address": "Faculty Club, 11435 Saskatchewan Drive NW, Edmonton, Alberta",
+        "latitude": 53.52998,
+        "longitude": -113.52877,
+        "neighbourhood": "University of Alberta"
+      },
+      "story": "Generations of students drank their coffee at the Tuck Shop on the University of Alberta campus. The shop is gone, and the tree from its back yard is still here. Hugh Knowles, who looked after the campus grounds, had it moved to the Faculty Club. For years people took it for a black walnut, the only one on campus. The Alberta Tree Register lists it as a butternut, about 86 years old and 13 metres tall.",
+      "how_to_recognise": "You can recognise it by the trunk, about 1.7 metres round. It stands beside the Faculty Club on Saskatchewan Drive.",
+      "verified_sources": [
+        "https://albertatreeregister.github.io/Map/",
+        "https://www.csla-aapc.ca/awards/college-fellows/hugh-knowles"
+      ],
+      "access": "Free; open university campus",
+      "location_precision": "confirmed",
+      "verify_notes": "Two sources: Alberta Tree Register (butternut, girth 1.68 m, 13 m, age 86, excellent; transplanted from the Tuck Shop's back yard, misidentified as black walnut, plaque made) and the Canadian Society of Landscape Architects on Hugh Knowles ('the only black walnut on campus, transplanted from the backyard of a former tuck shop to the Faculty Club'). Species follows the register. Pin: register coordinate, on a crown beside the club in aerial imagery (Esri).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "edt_003",
+      "name": "The Westmount Silver Maple",
+      "species": "Silver Maple (Acer saccharinum)",
+      "age_estimate": "not documented",
+      "girth_cm": 390,
+      "location": {
+        "address": "Villa Avenue NW, Edmonton, Alberta",
+        "latitude": 53.545527,
+        "longitude": -113.540719,
+        "neighbourhood": "Westmount"
+      },
+      "story": "Silver maples belong a long way east of Edmonton. This one on Villa Avenue has reached 1.24 metres through the trunk all the same, about 3.9 metres round. It stands on the verge in Westmount, and the city's tree records list only one other silver maple on its streets that is thicker, a few streets away and in poor condition.",
+      "how_to_recognise": "You can recognise it by the trunk, about 3.9 metres round. It stands on the verge at 10312 Villa Avenue NW.",
+      "verified_sources": [
+        "https://data.edmonton.ca/Environmental-Services/Trees/eecg-fc54",
+        "https://albertatreeregister.github.io/Map/"
+      ],
+      "access": "Free; on the public street",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Edmonton trees (ground's owner) id 443048: silver maple, dbh 124 cm, condition 65, boulevard. Id 443613, 141 cm, condition 30, 125 Street, is the thicker one. Alberta Tree Register lists the same tree at 10312 Villa Ave; its 13 m girth is an error. Girth = dbh x pi.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "edt_004",
+      "name": "The Downtown Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 399,
+      "location": {
+        "address": "Downtown Edmonton, Alberta, about 300 metres south of the Holowach Tree",
+        "latitude": 53.537776,
+        "longitude": -113.502827,
+        "neighbourhood": "Downtown"
+      },
+      "story": "No other cottonwood in the city's tree records is as thick as this one, and it stands on a downtown street. The trunk is 1.27 metres through, about four metres round. The Holowach Tree, the horse chestnut that Edmonton saved from felling, is a walk of about 300 metres to the north.",
+      "how_to_recognise": "You can recognise it by the trunk, about four metres round. It stands on the verge of a downtown street, about 300 metres south of the Holowach Tree.",
+      "verified_sources": [
+        "https://data.edmonton.ca/Environmental-Services/Trees/eecg-fc54"
+      ],
+      "access": "Free; on the public street",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Edmonton trees (ground's owner) id 154290: 'Poplar, Cottonwood', dbh 127 cm, condition 65, boulevard. One source, the owner's own inventory. Girth = dbh x pi.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "edt_005",
+      "name": "The Victoria Park Poplar",
+      "species": "Poplar (Populus sp.)",
+      "age_estimate": "not documented",
+      "girth_cm": 521,
+      "location": {
+        "address": "Victoria Park, River Valley Road, Edmonton, Alberta",
+        "latitude": 53.53782,
+        "longitude": -113.535605,
+        "neighbourhood": "River Valley Victoria"
+      },
+      "story": "This is the thickest poplar in Edmonton's tree records, 1.66 metres through and about 5.2 metres round. It stands in Victoria Park, down in the river valley below downtown. It is a hybrid poplar.",
+      "how_to_recognise": "You can recognise it by the trunk, about 5.2 metres round. It stands in Victoria Park, in the river valley.",
+      "verified_sources": [
+        "https://data.edmonton.ca/Environmental-Services/Trees/eecg-fc54"
+      ],
+      "access": "Free; public city park",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Edmonton trees (ground's owner) id 416237: 'Poplar, Hybrid', dbh 166 cm, condition 65, park, River Valley Victoria. Thickest poplar in the dataset on 2026-12-29. One source, the owner's own inventory. Girth = dbh x pi.",
       "photo": {
         "url": null,
         "license": null,
