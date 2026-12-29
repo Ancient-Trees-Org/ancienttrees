@@ -5259,6 +5259,16 @@
         "Ambrosius-egen"
       ],
       "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
+    },
+    {
+      "user_id": "p_da7486d66a737c7abfb73ca4",
+      "place_slug": "taos",
+      "place_name": "Taos",
+      "date": "2026-12-29",
+      "trees": [
+        "The Blue Spruce on La Posta Road"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
