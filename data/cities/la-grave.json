@@ -1,0 +1,65 @@
+{
+  "city": "La Grave",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Les Hières is a hamlet on the sunny side of La Grave, high above the Romanche and opposite the glaciers of the Meije. At the corner of its cemetery grows a poplar that the villagers planted as a tree of liberty during the French Revolution. Thousands of such trees were planted in France in those years, and few are left. The iron fence around this one marked a burial ground as well.",
+  "meta_description": "The liberty poplar of Les Hières above La Grave, planted in the French Revolution at the corner of the cemetery, facing the glaciers of the Meije.",
+  "question_meta": "The oldest tree we know at La Grave is the liberty poplar of Les Hières, planted in the French Revolution, about 230 years ago.",
+  "question_answer": "The oldest tree we know at La Grave is the poplar at the corner of the cemetery in Les Hières. The villagers planted it as a tree of liberty during the French Revolution, so it is about 230 years old.",
+  "question_context": "Trees of liberty were planted all over France from 1790 on, usually on the main square and often with a ceremony. Poplars were a favourite, partly because their Latin name, populus, is also the word for the people. They are not long-lived trees, and many liberty trees were cut down again when the politics changed, which is why one that still stands is worth a detour. We have the story of this one from the regional survey of remarkable trees, which wrote down what the village told. It does not give the exact year of planting. It also tells that the square of iron fence at the foot of the tree marked where people who had taken their own lives were buried. The poplar was about four metres round and had some dead branches when it was visited. On the aerial photograph a small crown is still visible at the corner of the cemetery. Les Hières lies above La Grave, and the lane up to it is narrow.",
+  "faq": [
+    {
+      "q": "What is a tree of liberty?",
+      "a": "A tree that a town or village planted to celebrate the French Revolution, mostly from 1790 on. Poplars, oaks and limes were common choices."
+    },
+    {
+      "q": "Where is the poplar of Les Hières?",
+      "a": "At the corner of the hamlet's cemetery, beside the lane, above La Grave."
+    },
+    {
+      "q": "Is there a view from the tree?",
+      "a": "Yes. The hamlet looks across the valley to the Meije and its glaciers."
+    }
+  ],
+  "hero_tree_id": "lgv_001",
+  "trees": [
+    {
+      "id": "lgv_001",
+      "name": "The Liberty Poplar of Les Hières",
+      "species": "Black Poplar (Populus nigra)",
+      "story": "People in Les Hières planted this poplar as a tree of liberty in the French Revolution. The square of iron fence around it marked the ground where the village buried those who had taken their own lives. It was 18 metres high and about four metres round when it was surveyed, with some dead branches.",
+      "how_to_recognise": "You can recognise it by its narrow, upright shape and the fence around it. It stands at the corner of the cemetery of Les Hières.",
+      "access": "Free, beside the lane at the corner of the cemetery.",
+      "location": {
+        "address": "La Grave, France",
+        "latitude": 45.057236,
+        "longitude": 6.315421,
+        "neighbourhood": "La Grave"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 225,
+      "age_max": 237,
+      "age_estimate": "about 230 years",
+      "age_basis": "source",
+      "girth_cm": 400,
+      "height_m": 18.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-063-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ],
+  "oldest_tree_id": "lgv_001"
+}

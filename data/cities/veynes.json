@@ -1,0 +1,166 @@
+{
+  "city": "Veynes",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "West of Gap the mountains of the Buëch are dry, empty and full of old farm walls. The remarkable trees around Veynes tell of the people who left. A ring of maple stems grows on stones that somebody once cleared from a field, a beech above the hamlet of Vaunières has lost the sign with its story, and two giant sequoias, a fashion of the nineteenth century, fill the park of Aspres-sur-Buëch.",
+  "meta_description": "Old trees around Veynes in the Buëch: an Italian maple with 22 stems on a mound of stones, two giant sequoias and beeches beside the long paths.",
+  "question_meta": "No tree around Veynes has a certain age. The beech of Vaunières may date from the French Revolution, by the guess of its mayor.",
+  "question_answer": "No tree around Veynes has a certain age. For the beech of Vaunières the mayor's guess was that it dates from the time of the French Revolution, which would make it about 230 years old.",
+  "question_context": "Old maples of the kind that grows at Clausonne are seldom measured, because they usually stay small. The clump on the plateau of La Péguière has 22 stems from one base, and its size says something about how often it was cut and grew again. We cannot say how old the root is. The beech near the Col de la Souchière carries a plate that says about 150 years, and the surveyors doubted it. For the two sequoias we have no planting date either, though the species reached Europe only in 1853, so they cannot be older than that. They are the easiest to visit, in the park of Aspres-sur-Buëch and close to its railway station. The beeches stand on the long-distance paths GR 95 and GR 94D. To reach the maple you walk up from the ruined abbey of Clausonne and look for the meadow on the west side of the plateau. It is the only clump of its kind there, and it shows clearly on the aerial photograph.",
+  "faq": [
+    {
+      "q": "Where can I see giant sequoias near Veynes?",
+      "a": "In the village park of Aspres-sur-Buëch, between the school and the station. The larger one measured 7.35 metres round."
+    },
+    {
+      "q": "What is special about the maple of Clausonne?",
+      "a": "It is an Italian maple with 22 stems on one old base, 16.9 metres round together. It grows on a heap of stones that farmers cleared from the field."
+    },
+    {
+      "q": "Can I see these trees on a hike?",
+      "a": "Yes. One beech stands on the GR 94D near the Col de la Souchière and another on the GR 95 just above Vaunières."
+    }
+  ],
+  "hero_tree_id": "vey_001",
+  "trees": [
+    {
+      "id": "vey_001",
+      "name": "The Sequoias of Aspres-sur-Buëch",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "Two giant sequoias stand in the small park of Aspres-sur-Buëch, between the school and the station. They measured 7.35 and 6.21 metres round and 32 metres high, unusually broad for their height.",
+      "how_to_recognise": "You can recognise them as the two broad, dark conifers with reddish bark in the middle of the park.",
+      "access": "Free, in the village park.",
+      "location": {
+        "address": "Aspres-sur-Buëch, France",
+        "latitude": 44.521063,
+        "longitude": 5.7529,
+        "neighbourhood": "Aspres-sur-Buëch"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 735,
+      "height_m": 32.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-010-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "vey_002",
+      "name": "The Maple of Clausonne",
+      "species": "Italian Maple (Acer opalus)",
+      "story": "Twenty-two stems of Italian maple grow here from one old base, on a heap of stones that farmers cleared from the field. Together they measure 16.9 metres round. Straight hedges and ruins on the same plateau show where people once lived and farmed.",
+      "how_to_recognise": "You can recognise it as the one round clump alone in the meadow, with 22 stems on a mound of stones. It is on the west side of the plateau, about 100 metres from the 'boucle de Clausonne' sign.",
+      "access": "Free, on foot, on the plateau of La Péguière by the path from the abbey of Clausonne, Le Saix.",
+      "location": {
+        "address": "Le Saix, France",
+        "latitude": 44.450622,
+        "longitude": 5.830642,
+        "neighbourhood": "Le Saix"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 12.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-158-06",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "vey_003",
+      "name": "The Beech of the Col de la Souchière",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "A small plate nailed to this beech gives it about 150 years, and the people who surveyed it thought it was older. It has three stems, the thickest 3.68 metres round, and the main one is partly hollow.",
+      "how_to_recognise": "You can recognise it by the plate on the trunk and its three stems. It stands right beside the GR 94D, on the right shortly before the Col de la Souchière coming from Glaise.",
+      "access": "Free, beside the GR 94D footpath above Veynes.",
+      "location": {
+        "address": "Veynes, France",
+        "latitude": 44.606001,
+        "longitude": 5.809212,
+        "neighbourhood": "Veynes"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 368,
+      "height_m": 13.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-179-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "vey_004",
+      "name": "The Beech of Vaunières",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "The beech above Vaunières once had a sign that told its story. The sign is gone and nobody in the hamlet remembers what it said. The mayor's guess was that the tree was planted at the time of the Revolution. It is 4.15 metres round and strangely twisted.",
+      "how_to_recognise": "You can recognise it by its twisted shape. It stands on the right beside the GR 95, just above the hamlet of Vaunières.",
+      "access": "Free, beside the GR 95 footpath, Saint-Julien-en-Beauchêne.",
+      "location": {
+        "address": "Saint-Julien-en-Beauchêne, France",
+        "latitude": 44.638227,
+        "longitude": 5.652438,
+        "neighbourhood": "Saint-Julien-en-Beauchêne"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 415,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-146-05",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

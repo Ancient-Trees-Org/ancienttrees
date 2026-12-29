@@ -1,0 +1,283 @@
+{
+  "city": "Saint-Étienne-les-Orgues",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "A road climbs from Saint-Étienne-les-Orgues into the forest of the Montagne de Lure and ends at a small chapel at 1,200 metres. Three great limes and a walnut with a crown 35 metres wide stand around it. The rest of the mountain has more: a beech clump alone on the bare crest above Cruis, a giant maple beside a plague chapel, and in the lavender fields to the west a service tree that was too crooked to cut.",
+  "meta_description": "Great trees of the Montagne de Lure: the limes and huge walnut of Notre-Dame de Lure, a lone beech on the crest and a maple by a plague chapel.",
+  "question_meta": "The oldest with a date are the limes of Notre-Dame de Lure, from about 1825. Some of the beeches and the maple may well be older.",
+  "question_answer": "The oldest trees here with a date are the three limes in front of the chapel of Notre-Dame de Lure, which are said to go back to 1825. The maple of Saint-Michel de Bétranet stands by a chapel of 1721 and may be older, but nobody knows.",
+  "question_context": "Notre-Dame de Lure is the place to begin, because you can drive there and see four of the great trees within a few steps. An old photograph from about 1910 helps to date them. The limes in it are already large, while the walnut is a young tree, so all of its size was put on in little more than a century. For the beech on the crest of Lure you walk over open grass, and you can see it from far away. The beech of Lardiers and the maple of Saumane are in the woods, and their pins are approximate. The service tree and the wild pear stand beside roads, on the edge of farmland, so look at them from the verge. Service trees were once valued for hard wood that did not wear out, which is why so few thick ones are left. The girths were taken in the regional survey of remarkable trees, mostly between 2003 and 2012. In winter the D113 can be closed by snow above the village.",
+  "faq": [
+    {
+      "q": "Can I drive to the trees of Notre-Dame de Lure?",
+      "a": "Yes. The D113 from Saint-Étienne-les-Orgues leads to the chapel, where the limes and the walnut stand. Snow can close the road in winter."
+    },
+    {
+      "q": "What is a service tree?",
+      "a": "A relative of the rowan with small fruit shaped like pears or apples. The wood is very hard and was used for the screws of presses."
+    },
+    {
+      "q": "Which tree on Lure is the hardest to miss?",
+      "a": "The beech on the crest above Cruis. It is the only dark clump on the open grass."
+    }
+  ],
+  "hero_tree_id": "slu_001",
+  "trees": [
+    {
+      "id": "slu_001",
+      "name": "The Walnut of Notre-Dame de Lure",
+      "species": "Common Walnut (Juglans regia)",
+      "story": "In a photograph of about 1910 this walnut is still a young tree beside limes that were already large. It is now 4.35 metres round and 23 metres high, with a crown 35 metres wide. The regional survey knew no thicker walnut in Provence. It grows at a hermitage 1,200 metres up on the Montagne de Lure.",
+      "how_to_recognise": "You can recognise it as the great walnut a few steps west of the limes in front of the chapel.",
+      "access": "Free, beside the hermitage chapel. The D113 leads there from Saint-Étienne-les-Orgues.",
+      "location": {
+        "address": "Saint-Étienne-les-Orgues, France",
+        "latitude": 44.0967,
+        "longitude": 5.792549,
+        "neighbourhood": "Saint-Étienne-les-Orgues"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a",
+        "https://www.provence7.com/portails/nature-en-provence/forets-de-provence/arbres-remarquables-en-provence/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 435,
+      "height_m": 23.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-178-03",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "slu_002",
+      "name": "The Limes of Notre-Dame de Lure",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "Three limes stand in front of the lonely chapel of Notre-Dame de Lure, and the survey dates them to 1825. The most eastern is the largest, 5.87 metres round. The spring of Morteiron overflows beside them.",
+      "how_to_recognise": "You can recognise them as the three large limes in front of the chapel, near the spring. The thickest is the most eastern one.",
+      "access": "Free, beside the hermitage chapel. The D113 leads there from Saint-Étienne-les-Orgues.",
+      "location": {
+        "address": "Saint-Étienne-les-Orgues, France",
+        "latitude": 44.09685,
+        "longitude": 5.792833,
+        "neighbourhood": "Saint-Étienne-les-Orgues"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a",
+        "https://www.provence7.com/portails/nature-en-provence/forets-de-provence/arbres-remarquables-en-provence/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 195,
+      "age_max": 205,
+      "age_estimate": "planted around 1825",
+      "age_basis": "source",
+      "girth_cm": 587,
+      "height_m": 22.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-178-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "slu_003",
+      "name": "The Beech on the Crest of Lure",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "On the bare crest of Lure, one dark dome is a single beech of about 25 stems, 10.7 metres round and only ten metres high. Flocks used to rest under it, and the survey thinks their dung explains the unusually dark leaves.",
+      "how_to_recognise": "You can recognise it as the one dark, rounded clump alone on the open grass of the crest, west of the Combe de la Sapée.",
+      "access": "Free, on foot, on the open crest of the Montagne de Lure above Cruis.",
+      "location": {
+        "address": "Cruis, France",
+        "latitude": 44.116941,
+        "longitude": 5.812724,
+        "neighbourhood": "Cruis"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 10.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-065-05",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "slu_004",
+      "name": "The Beech of the Bergerie du Gros Chêne",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "One of the big limbs of this beech is gone, and the botanist Pierre Lieutaghi explained it as a hunter's revenge. The tree itself is 5.9 metres round, with three upright branches 17 metres high.",
+      "how_to_recognise": "You can recognise it by the scar of the lost limb on its right side and the three upright branches above. It stands by the path to the sheepfold called the Bergerie du Gros Chêne.",
+      "access": "Free, on foot, in the woods of the Montagne de Lure above Lardiers.",
+      "location": {
+        "address": "Lardiers, France",
+        "latitude": 44.0822,
+        "longitude": 5.733382,
+        "neighbourhood": "Lardiers"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 590,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-101-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "slu_005",
+      "name": "The Maple of Saint-Michel de Bétranet",
+      "species": "Italian Maple (Acer opalus)",
+      "story": "The small chapel beside this maple was built in 1721, when the plague was in Provence. Whether the maple was planted then or was already standing, nobody knows. At 3.86 metres round it is a giant among Italian maples.",
+      "how_to_recognise": "You can recognise it by its hollowed trunk, partly covered with wire mesh. It stands beside the chapel of Saint-Michel de Bétranet.",
+      "access": "Free, on foot, beside the chapel above Saumane.",
+      "location": {
+        "address": "Saumane, France",
+        "latitude": 44.0683,
+        "longitude": 5.673766,
+        "neighbourhood": "Saumane"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 386,
+      "height_m": 18.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-201-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "slu_006",
+      "name": "The Service Tree of Revest-du-Bion",
+      "species": "Service Tree (Sorbus domestica)",
+      "story": "A crooked trunk saved this service tree. Straight ones were cut to make the screws of wine and oil presses. It is 3.1 metres round and 17 metres high, and small pear-shaped fruit covers it in autumn.",
+      "how_to_recognise": "You can recognise it as the broad tree between the road and the lavender field, with a trunk that bends. It is on the D950 as you arrive from Sault.",
+      "access": "On the edge of a private field, seen from the D950.",
+      "location": {
+        "address": "Revest-du-Bion, France",
+        "latitude": 44.085983,
+        "longitude": 5.536718,
+        "neighbourhood": "Revest-du-Bion"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 310,
+      "height_m": 17.0,
+      "best_time": {
+        "months": [
+          10
+        ],
+        "kind": "fruit",
+        "label": "October, when the small fruit falls"
+      },
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-163-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "slu_007",
+      "name": "The Wild Pear of Reillanne",
+      "species": "Wild Pear (Pyrus pyraster)",
+      "story": "Wild pears are usually small, and this one is 5.2 metres round. When one of its big limbs fell on the road the village cut the tree back hard, afraid it would weaken. It answered with a mass of thorny new shoots.",
+      "how_to_recognise": "You can recognise it as the dense, dark, round tree on the edge of the lane, between the vineyard and the fields by the old station.",
+      "access": "Free to see from the lane at Saint-Suffren, by the old station of Reillanne.",
+      "location": {
+        "address": "Reillanne, France",
+        "latitude": 43.869569,
+        "longitude": 5.666152,
+        "neighbourhood": "Reillanne"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 520,
+      "height_m": 9.5,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-160-06",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ],
+  "oldest_tree_id": "slu_002"
+}
