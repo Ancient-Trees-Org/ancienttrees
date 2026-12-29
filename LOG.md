@@ -63,6 +63,7 @@
 - **13 left out, kept in data/leads/_famous-iceland.json with the reason:** mostly no exact spot (the great willow of Skógar), a private garden nobody can see into, or a modest tree.
 - **Found wrong, not changed:** the Reykjavik whitebeam is called the oldest planted tree in Iceland. The rowans of Skriða were planted about 1825. It is probably the oldest imported tree.
 - Iceland was opened for this in findable.py and is closed again.
+- **Fixed on the way:** three deploys in a row stopped on two photographs, of the kneeling tree in Krasnystaw and Kinone-bashi in Tamba. Their names were corrected this morning and the picture files still carried the old ones. They are renamed.
 
 ## 2026-12-29 session: 31 old trees in South Korea, before its press mails (Hidde: "Ja, doe de run")
 
