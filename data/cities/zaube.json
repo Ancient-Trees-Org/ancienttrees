@@ -1,0 +1,112 @@
+{
+  "city": "Zaube",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "The village of Zaube has an oak that an artist drew in 1796. It stands on the lawn by the millpond, close to the castle ruins. A few kilometres away, in the woods by the river, grows the Griķi Oak, 8.4 metres round. Both are among the thickest oaks in Latvia. One is easy to visit, the other asks for a short walk.",
+  "meta_description": "Two oaks of more than eight metres round in and near Zaube.",
+  "question_meta": "Two oaks of more than eight metres round in and near Zaube.",
+  "question_answer": "The Jaunpils Oak stands on the lawn by the millpond and was drawn in 1796.",
+  "question_context": "The village was once called Jaunpils, and the oak kept that name. The lawn has benches, and a second old oak stands close by. The Griķi Oak is reached on foot from a country road. In figures, the Jaunpils Oak of Zaube measures 8.12 metres round. The Griķi Oak measures 8.40 metres round and 16 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "How do we know the oak of Zaube is old?",
+      "a": "A drawing from 1796 already shows it as a landmark."
+    }
+  ],
+  "hero_tree_id": "zbe_001",
+  "trees": [
+    {
+      "id": "zbe_001",
+      "name": "The Jaunpils Oak of Zaube",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 812,
+      "location": {
+        "address": "Village park, Zaube, Latvia",
+        "latitude": 56.994328,
+        "longitude": 25.256913,
+        "neighbourhood": "Village park"
+      },
+      "story": "An artist drew this oak in 1796, and it still stands on the lawn by the millpond. The trunk is more than eight metres round, with half of it bare wood. A second old oak, the Little Noble Oak, stands close by.",
+      "how_to_recognise": "You can recognise it by its trunk, half bark and half bare wood, beside the pond. It stands near the castle ruins in Zaube.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 534923)",
+        "https://www.wondermondo.com/jaunpils-oak-zaube-oak/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 534923",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on the lawn of the village park, with benches.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 534923, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-10; photographed in leaf in May 2023. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/JaunpilsOak2-27mai2023.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gatis Pāvils, Wondermondo",
+        "attribution_url": "https://www.wondermondo.com/jaunpils-oak-zaube-oak/",
+        "status": "approved",
+        "width": 1200,
+        "height": 900,
+        "taken_month": 5,
+        "taken_month_basis": "caption on the source page: May 2023"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "zbe_002",
+      "name": "The Griķi Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 840,
+      "height_m": 16,
+      "location": {
+        "address": "Griķi, Zaube parish, Latvia",
+        "latitude": 56.980631,
+        "longitude": 25.172337,
+        "neighbourhood": "Griķi"
+      },
+      "story": "Many of its branches are bare, but this giant by the river Zaube still turns green in spring. The trunk is 8.4 metres round. The forest has closed in around it.",
+      "how_to_recognise": "You can recognise it by its pale dead top and the lumpy, mossy trunk. It stands near the river Zaube, by the Griķi farm.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 783911)",
+        "https://www.wondermondo.com/griku-oak/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 783911",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on foot from the country road, about 25 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 783911, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-24; photographed in leaf in May 2023. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/GrikuOak-27mai2023.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gatis Pāvils, Wondermondo",
+        "attribution_url": "https://www.wondermondo.com/griku-oak/",
+        "status": "approved",
+        "width": 900,
+        "height": 1200,
+        "taken_month": 5,
+        "taken_month_basis": "caption on the source page: May 2023"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
