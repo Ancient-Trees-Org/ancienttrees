@@ -5854,7 +5854,26 @@
   },
   "p_118bbdcc945959a2a7172801": {
    "last": "2026-12-28",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "ec41caf3-b2bb-4163-8412-9fbdadb960c7",
+     "tree_id": "lew_001",
+     "tree_name": "The Southover Grange Mulberry",
+     "city": "Lewes",
+     "city_slug": "lewes",
+     "display_name": null,
+     "live": "2026-12-29"
+    },
+    {
+     "sighting_id": "30ce5c18-ae40-49ed-bc8b-d537d297ecae",
+     "tree_id": "lew_001",
+     "tree_name": "The Southover Grange Mulberry",
+     "city": "Lewes",
+     "city_slug": "lewes",
+     "display_name": null,
+     "live": "2026-12-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "82056610-9587-435f-a266-946cb5396908",
@@ -5931,7 +5950,17 @@
   },
   "p_fd723f9a40ded6eebff4ee0b": {
    "last": "2026-12-29",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "9afe30a5-f521-4d85-8842-61c2aad8f8fe",
+     "tree_id": "rom_003",
+     "tree_name": "The Twin Planes of the Eleven Fountains",
+     "city": "Rome",
+     "city_slug": "rome",
+     "display_name": null,
+     "live": "2026-12-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "9486abfb-922d-4a4f-a7d4-a6aa03cf06a3",

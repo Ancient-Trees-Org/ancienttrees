@@ -9,6 +9,13 @@
 - **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
 - Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
 
+## 2026-12-29 reader judge: three photographs up, the Rome planes' pin was 270 m off
+
+- **The Twin Planes of the Eleven Fountains (Rome)**: a reader's winter photograph of both planes on the staircase now leads; the Commons view of the steps moved to the gallery. Its position put it 238 m from our "confirmed" pin. OpenStreetMap's node for the Fontana degli Undici Zampilli showed our pin was the wrong one: it stood near the garden entrance. The pin is now on the staircase between the two trees.
+- **The Southover Grange Mulberry (Lewes)**: two photographs from one reader (the whole tree, turned upright first, and its trunk close up) are in the gallery. The reader's rainbow photograph stays the lead. The pin moved 34 m to the photographs' position and stays approximate, because the sighting does not say what kind of fix it is. Pin report 1000253, a hand move of 15 m, got the standard thank-you.
+- The blind look could not match the trunks in any of the three, and nothing about their place speaks against them, so they went up. Both readers' photo mails wait in the weekly bundle: each got one yesterday or today.
+- Nothing else waited: no copyright notices, note checks, reader edits, new notes or feedback. The twelve waiting leads in _sightings.json are our own account's (`mine`) and are left alone. The unjudged list was empty at the start and at the end.
+
 ## 2026-12-29 session with Hidde: two more nets so nobody's details become public
 
 - **Nothing changed for a visitor.** Before every push `scripts/publiccheck.py` refuses a person's address or raw account id in any added line or commit message. Every Monday `scripts/outsider.py` (outsider.yml) asks what a stranger can read in the database, the storage, the photographs, the logs and the workflow files; health.py goes red when something is open.
