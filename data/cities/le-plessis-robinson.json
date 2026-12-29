@@ -1,0 +1,105 @@
+{
+  "city": "Le Plessis-Robinson",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "In Le Plessis-Robinson a road runs under the branches of a cedar that was planted around 1800. It stands on the Place Henri Barbusse, 26 metres tall and 4.38 metres round. A walk away, in the Parc Henri Sellier, grows a giant sequoia from around 1860, one of the first years that the species could be planted in Europe at all. It is almost 5 metres round. Both are free to visit, the cedar at any hour.",
+  "meta_description": "A cedar of Lebanon from around 1800 on the Place Henri Barbusse and a giant sequoia from around 1860 in Le Plessis-Robinson.",
+  "question_meta": "A cedar of Lebanon from around 1800 on the Place Henri Barbusse and a giant sequoia from around 1860 in Le Plessis-Robinson.",
+  "question_answer": "The oldest tree we map in Le Plessis-Robinson is the cedar of Lebanon on the Place Henri Barbusse, planted around 1800. It is 4.38 metres round.",
+  "question_context": "The register lists 43 entries in Le Plessis-Robinson, with ten sessile oaks and four giant sequoias among them. The cedar has the earliest planting year of all. The Parc Henri Sellier covers 27 hectares and has a terrace with a view over the valley.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How old is the cedar?",
+      "a": "It was planted around 1800, so it is about 226 years old."
+    },
+    {
+      "q": "Where is the giant sequoia?",
+      "a": "On the grass in the Parc Henri Sellier."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, it is a public departmental park."
+    }
+  ],
+  "hero_tree_id": "plr_001",
+  "oldest_tree_id": "plr_001",
+  "trees": [
+    {
+      "id": "plr_001",
+      "name": "The Cedar of Place Henri Barbusse",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "planted around 1800, about 226 years old",
+      "age_min": 221,
+      "age_max": 231,
+      "age_basis": "source",
+      "girth_cm": 438,
+      "height_m": 26,
+      "location": {
+        "address": "Place Henri Barbusse, 92350 Le Plessis-Robinson, France",
+        "latitude": 48.78247,
+        "longitude": 2.26016,
+        "neighbourhood": "Place Henri Barbusse"
+      },
+      "story": "The road runs under this cedar. It was planted around 1800, long before the traffic, and has kept its place on the square: 26 metres tall and 4.38 metres round.",
+      "how_to_recognise": "You can recognise it by the flat blue-green layers that reach out over the road. It stands on the Place Henri Barbusse.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.openstreetmap.org/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 120",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, on a public square, at all hours.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point and an OpenStreetMap tree node stand 5 metres apart on one clear crown on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "plr_002",
+      "name": "The Giant Sequoia of the Parc Henri Sellier",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "planted around 1860, about 166 years old",
+      "age_min": 161,
+      "age_max": 171,
+      "age_basis": "source",
+      "girth_cm": 498,
+      "height_m": 28,
+      "location": {
+        "address": "Parc départemental Henri Sellier, 92350 Le Plessis-Robinson, France",
+        "latitude": 48.77876,
+        "longitude": 2.26997,
+        "neighbourhood": "Parc Henri Sellier"
+      },
+      "story": "Europe only got to know the giant sequoia in 1853, and this one was planted around 1860, from the first wave. It is 28 metres tall and almost 5 metres round. In California that would still be a young tree.",
+      "how_to_recognise": "You can recognise it by the pointed crown and the soft red-brown bark. It stands on the grass between two paths in the Parc Henri Sellier.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://fr.wikipedia.org/wiki/Parc_Henri-Sellier",
+        "https://www.openstreetmap.org/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 34",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public departmental park, open in daytime.",
+      "location_precision": "approximate",
+      "pin_source": "The register point and an OpenStreetMap tree node stand 5 metres apart; the crown lies about 10 metres north-west on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
