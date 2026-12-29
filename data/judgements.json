@@ -168,6 +168,62 @@
    "agreed": null
   },
   {
+   "id": "lead:9ca76254-70bb-4092-9776-99b7b798c502",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "European beech at “Waldlehrpfad” near Kieselhöh",
+   "city": null,
+   "species": "European Beech",
+   "photo": "p_9f7b25dda38d08dabcad19bf/9CA76254-70BB-4092-9776-99B7B798C502.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Beech"
+   },
+   "verdict": "publish",
+   "reason": "Live as stelle/sle_001: a big mossy European beech on the Waldlehrpfad Buchwedel at Stelle, its trail sign at its foot reads 'Rotbuche 1860' (about 166 years, matching the reader's age). Hand-placed pin lay 780 m off the trail the reader named; put on the trail, approximate, the sign as recognition line.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:23df3bbb-6e28-49fe-8edd-220e983915dd",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Western red cedar near Kieselhöh",
+   "city": null,
+   "species": "Western Red Cedar",
+   "photo": "p_9f7b25dda38d08dabcad19bf/23DF3BBB-6E28-49FE-8EDD-220E983915DD.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Western Red Cedar"
+   },
+   "verdict": "publish",
+   "reason": "Live as stelle/sle_002: a western red cedar with a thick flaring trunk on the Waldlehrpfad Buchwedel at Stelle, its trail sign reads 'Riesen-Lebensbaum 1897' (about 129 years). Photo GPS fix 5 m from the trail, confirmed pin.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
