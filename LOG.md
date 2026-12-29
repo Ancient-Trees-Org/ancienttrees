@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session: Android build 21 submitted to Google Play
+
+- **Build 21 (0.1.1) was submitted for Google's review at about 22:10, on Hidde's yes, with a rollout to 20% once it is approved.** That is about 235 of 1,177 installs; build 16 stays for the rest. Release notes in ten language versions, Korean new.
+- Google found no errors and no phone loses support. One warning, no debug symbols for native code: it blocks nothing.
+- Build 21 itself was not run on a real phone, only on the emulator and in CI; the Samsung had an earlier build.
+- **To do once it is live:** add 21 to `released` in data/android-releases.json, record its requirements (`scripts/android_requirements.py --apk out/play/ancient-trees-0.1.1-21.apk --record 21`), watch crashes a day or two, then 100%.
+
 ## 2026-12-29 reader judge: Bournemouth is a new place, with a reader's Irish yew and monkey puzzle at West Cliff Baptist Church
 
 - **What changed in the product:** Bournemouth is a new place, with two trees one reader sent from the same corner in Westbourne. Both stand at West Cliff Baptist Church on Poole Road and Grosvenor Road; the Dorset Historic Environment Record has the church as Grade II, built 1891.
