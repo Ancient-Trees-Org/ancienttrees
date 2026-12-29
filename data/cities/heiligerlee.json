@@ -1,0 +1,61 @@
+{
+  "city": "Heiligerlee",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This poplar stands where the Dutch war of independence began. The Battle of Heiligerlee was fought in 1568, and Count Adolf of Nassau died in it. The monument to him went up in 1873, and local people say the poplar was planted at the same time. That makes it very old for a poplar. It is 33 metres high and at its last measurement was 6.51 metres round.",
+  "meta_description": "The Poplar of the Battlefield in Heiligerlee: a canadian poplar, about 153 years, by local account old.",
+  "question_meta": "The Poplar of the Battlefield in Heiligerlee: a canadian poplar, about 153 years, by local account old.",
+  "question_answer": "The oldest tree on our map in Heiligerlee is the Poplar of the Battlefield. It is a canadian poplar, about 153 years, by local account old.",
+  "question_context": "The Poplar of the Battlefield stands at this address: Graaf Adolf van Nassaupark, Provincialeweg, Heiligerlee. Free, beside a path in the park. The Canadian poplar is a cross between the European black poplar and an American one. It was planted all over the Netherlands for its wood, mostly to be cut after a few decades. Poplars grow fast and do not usually get old, so one from the nineteenth century is rare. An inspector last visited the Poplar of the Battlefield in September 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "hgl_001",
+  "faq": [
+    {
+      "q": "Can you visit the Poplar of the Battlefield?",
+      "a": "Free, beside a path in the park."
+    },
+    {
+      "q": "How do you recognise the Poplar of the Battlefield?",
+      "a": "You can recognise it by its height, 33 metres, and a trunk about 6.5 metres round. It stands beside the path in the park of the Graaf Adolf monument."
+    }
+  ],
+  "hero_tree_id": "hgl_001",
+  "trees": [
+    {
+      "id": "hgl_001",
+      "name": "The Poplar of the Battlefield",
+      "species": "Canadian Poplar (Populus x canadensis)",
+      "age_estimate": "about 153 years, by local account",
+      "age_min": 150,
+      "age_max": 156,
+      "age_basis": "source",
+      "girth_cm": 651,
+      "height_m": 33,
+      "location": {
+        "address": "Graaf Adolf van Nassaupark, Provincialeweg, Heiligerlee",
+        "latitude": 53.1567,
+        "longitude": 7.002537,
+        "neighbourhood": "Oldambt, Groningen"
+      },
+      "story": "This poplar stands where the Dutch war of independence began. The Battle of Heiligerlee was fought in 1568, and Count Adolf of Nassau died in it. The monument to him went up in 1873, and local people say the poplar was planted at the same time.\n\nThat makes it very old for a poplar. It is 33 metres high and at its last measurement was 6.51 metres round. The register has never been sure whether it is a Canadian or a true black poplar.",
+      "how_to_recognise": "You can recognise it by its height, 33 metres, and a trunk about 6.5 metres round. It stands beside the path in the park of the Graaf Adolf monument.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686433&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686433&outFields=*&f=json"
+      },
+      "access": "Free, beside a path in the park.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1686433, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1686433, status 3 (monumental, not dead). Last inspected 2026-09-22, condition: Matig. Planted band 1870-1880. Visitable: ja, owner category overige staat.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

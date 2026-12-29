@@ -8,6 +8,11 @@
 - **Two have a photograph** (Roquebrune, Lamanon), both public domain and looked at.
 - **Held back**: the magnolia of 1780 at Brantes (visits by appointment only) and the cedar in the courtyard at Buoux (one has to ask), with 31 others and their reasons in data/leads/_provence-register.json.
 - **Weak spots**: the juniper of Saint-Crépin broke in 2017 and what stands is a hiker's report; whether the black locust still lives in the plane of Cadenet is not checked.
+## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
+
+- Hidde: "de reprompted hook aan het einde is volgens mij een dikke error". It was, twice over. The check (scripts/hooks/verdict_stop.py) took a search through a script for having shown him the trees, and took the summary of a long conversation for a message of his, so it asked about three trees again.
+- Now only a script that really ran counts, and only what he typed himself. Tests in scripts/hooks/test_verdict_stop.py; 2 of the last 25 sessions would have been held for nothing.
+
 ## 2026-12-29 reader judge: three photographs up, the Rome planes' pin was 270 m off
 
 - **The Twin Planes of the Eleven Fountains (Rome)**: a reader's winter photograph of both planes on the staircase now leads; the Commons view of the steps moved to the gallery. Its position put it 238 m from our "confirmed" pin. OpenStreetMap's node for the Fontana degli Undici Zampilli showed our pin was the wrong one: it stood near the garden entrance. The pin is now on the staircase between the two trees.
@@ -27,6 +32,17 @@
 - Checked with the sender's own gate: each list goes on its day, no address was mailed before, no dead link.
 - Taiwan was to have five to eight: the other English titles publish no editorial address, or refused our fetch.
 
+## 2026-12-29 session: 25 trees picked from Norway's national register
+
+- **New in the app: 25 trees in 16 places**, Norway from 47 to 72. Oslo 3 (now 13), Horten 3, Moss 3, Drammen 3, Skien 2, and one each in Kvam, Leikanger, Stavern, Kristiansand, Risør, Sandefjord, Bjørnafjorden, Gran, Vardø, Ringerike and Holmsbu.
+- **The best three**: the Berge Oak in Hardanger, 10.6 metres round with a rowan growing in it; the gallows pine near Hønefoss, which lost its iron collar in the winter of 2026; and the oak of Holmsbu that a colony of painters put on canvas and the village saved.
+- **Seven have a photograph** (Oslo 3, Drammen, Stavern, Vardø, Hønefoss). The register's own photographs state no licence. Nothing usable was found for this morning's 17; the search failed for four of them (the Jutul Pine and three in Stavanger).
+- **Life checks**: nearly all rest on aerial photographs of 2023 to 2025. Weakest: the Holdhus Alder (last seen 2015, closed wood from above) and the Huvik Oak (bare crown in April 2025). Nobody checked whether the Gannestad park is always open.
+- **Left out, 18 kept as leads**: on farms without a view shown (Nes on Jeløy 7.14 m, Rød 7.2 m), probably gone (Slagen church, Arenfeldts vei), or too ordinary. The Veholt oak is dead.
+- The register holds 20,571 old trees; about 190 more or less fit what we look for (four metres round, top grade, near a church, park, school or path). Kept in data/research/norway-register-shortlist.json.
+- **Live on Hidde's yes** ("Zet ze live"), after he saw the list. The national list (20,808 records, no dots shown) is saved in data/registers/norway-naturbase-large-trees.json.
+- App first, no web page. Norway is closed again for our own research.
+
 ## 2026-12-29 session: which tree registers really need permission
 
 - **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
@@ -35,6 +51,12 @@
 - Not read: Quito's own sites and Peru's open data portal, which refuse us.
 - Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
 
+## 2026-12-29 session: 33 trees from the Dutch national register are live, app first
+
+- **New: 33 Dutch trees**, 28 of the places new, chosen for a story to tell: the oak through the roof in Breklenkamp, the beech that swallowed a grave in Oude Pekela, the buried oak of Appelscha. No photographs yet. Hidde saw the list first: "ja zet de 33 bomen live".
+- **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
+- **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
+- **The register marks its dead trees** in a status number our file never explained. It does now.
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.

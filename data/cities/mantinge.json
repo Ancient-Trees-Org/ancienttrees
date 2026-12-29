@@ -1,0 +1,61 @@
+{
+  "city": "Mantinge",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A magazine already called this pine De Oude Den, the old pine, a hundred years ago. It seeded itself in drifting sand that was never farmed, and Natuurmonumenten bought the ground in 1920. Wind has broken its branches again and again, and each time a side branch took over and grew towards the light. That is where the crooked shape comes from.",
+  "meta_description": "The Old Pine of Mantingerzand in Mantinge: a scots pine, roughly 180 years old.",
+  "question_meta": "The Old Pine of Mantingerzand in Mantinge: a scots pine, roughly 180 years old.",
+  "question_answer": "The oldest tree on our map in Mantinge is the Old Pine of Mantingerzand. It is a scots pine, roughly 180 years old.",
+  "question_context": "The Old Pine of Mantingerzand stands at this address: Mantingerzand nature reserve, Mantinge. Free. A path in the nature reserve passes close to the tree. The Scots pine is the only pine native to the Netherlands. The upper part of its trunk is orange. In a dense wood it grows tall and straight, but a pine that seeds itself on open sand stays low and wide, and the Dutch call such a tree a vliegden. An inspector last visited the Old Pine of Mantingerzand in October 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "mtg_001",
+  "faq": [
+    {
+      "q": "Can you visit the Old Pine of Mantingerzand?",
+      "a": "Free. A path in the nature reserve passes close to the tree."
+    },
+    {
+      "q": "How do you recognise the Old Pine of Mantingerzand?",
+      "a": "You can recognise it by its crooked branches and low crown, about seven metres high on a trunk 2.54 metres round. It stands beside a path among the dips and ridges of the Mantingerzand."
+    }
+  ],
+  "hero_tree_id": "mtg_001",
+  "trees": [
+    {
+      "id": "mtg_001",
+      "name": "The Old Pine of Mantingerzand",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "roughly 180 years",
+      "age_min": 176,
+      "age_max": 186,
+      "age_basis": "source",
+      "girth_cm": 254,
+      "height_m": 7,
+      "location": {
+        "address": "Mantingerzand nature reserve, Mantinge",
+        "latitude": 52.789255,
+        "longitude": 6.614864,
+        "neighbourhood": "Midden-Drenthe, Drenthe"
+      },
+      "story": "A magazine already called this pine De Oude Den, the old pine, a hundred years ago. It seeded itself in drifting sand that was never farmed, and Natuurmonumenten bought the ground in 1920.\n\nWind has broken its branches again and again, and each time a side branch took over and grew towards the light. That is where the crooked shape comes from. It is only about seven metres high, and was probably growing here by the 1840s.",
+      "how_to_recognise": "You can recognise it by its crooked branches and low crown, about seven metres high on a trunk 2.54 metres round. It stands beside a path among the dips and ridges of the Mantingerzand.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694841&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694841&outFields=*&f=json"
+      },
+      "access": "Free. A path in the nature reserve passes close to the tree.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1694841, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1694841, status 3 (monumental, not dead). Last inspected 2026-10-06, condition: Redelijk. Planted band 1840-1850. Visitable: ja, owner category overig.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

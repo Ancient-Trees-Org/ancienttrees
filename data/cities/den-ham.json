@@ -1,0 +1,60 @@
+{
+  "city": "Den Ham",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This oak fell over long ago and carried on. Part of its crown was pressed into the ground and died, and the rest now leans on it, kept alive by the roots that held. Some of it hangs out over the moat of the Piloersemaborg. In 2021 it was Groningen's candidate for Tree of the Year and came eighth in the country.",
+  "meta_description": "The Lying Oak of the Piloersemaborg in Den Ham: a pedunculate oak, roughly 150 years old.",
+  "question_meta": "The Lying Oak of the Piloersemaborg in Den Ham: a pedunculate oak, roughly 150 years old.",
+  "question_answer": "The oldest tree on our map in Den Ham is the Lying Oak of the Piloersemaborg. It is a pedunculate oak, roughly 150 years old.",
+  "question_context": "The Lying Oak of the Piloersemaborg stands at this address: South-west side of the Piloersemaborg moat, Sietse Veldstraweg 25, Den Ham. Free to see from the public path around the moat. The inner grounds are for guests only. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Lying Oak of the Piloersemaborg in July 2021. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "dhg_001",
+  "faq": [
+    {
+      "q": "Can you visit the Lying Oak of the Piloersemaborg?",
+      "a": "Free to see from the public path around the moat. The inner grounds are for guests only."
+    },
+    {
+      "q": "How do you recognise the Lying Oak of the Piloersemaborg?",
+      "a": "You can recognise it by its trunk lying on its side with branches growing up from it, partly over the water. It is on the south-west side of the moat, seen from the public path."
+    }
+  ],
+  "hero_tree_id": "dhg_001",
+  "trees": [
+    {
+      "id": "dhg_001",
+      "name": "The Lying Oak of the Piloersemaborg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 150 years",
+      "age_min": 146,
+      "age_max": 156,
+      "age_basis": "source",
+      "height_m": 12,
+      "location": {
+        "address": "South-west side of the Piloersemaborg moat, Sietse Veldstraweg 25, Den Ham",
+        "latitude": 53.275803,
+        "longitude": 6.416258,
+        "neighbourhood": "Westerkwartier, Groningen"
+      },
+      "story": "This oak fell over long ago and carried on. Part of its crown was pressed into the ground and died, and the rest now leans on it, kept alive by the roots that held. Some of it hangs out over the moat of the Piloersemaborg.\n\nIn 2021 it was Groningen's candidate for Tree of the Year and came eighth in the country.",
+      "how_to_recognise": "You can recognise it by its trunk lying on its side with branches growing up from it, partly over the water. It is on the south-west side of the moat, seen from the public path.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694805&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694805&outFields=*&f=json"
+      },
+      "access": "Free to see from the public path around the moat. The inner grounds are for guests only.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1694805, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1694805, status 3 (monumental, not dead). Last inspected 2021-07-22, condition: Goed. Planted band 1870-1880. Visitable: ja, owner category stichting.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
