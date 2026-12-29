@@ -1,5 +1,17 @@
 # LOG
 
+## 2026-12-29 session: South Africa, 24 new trees in the app
+
+- **New in the app**: 3 to 27 trees. Cape Town from 1 to 8, Stellenbosch, Somerset West, Pretoria and Knysna 2 each, and one each in Durban, Johannesburg, Houwhoek, Albertinia, Mossel Bay, Hoekwil, Hogsback, Kruger and Leydsdorp. Titles in eight languages. App first, no web page.
+- **The three best**: the Wonderboom in Pretoria (one fig with 13 trunks, about 1,000 years), the Treaty Tree in Cape Town (the milkwood where the Dutch gave up the Cape in 1806), the blue gum of the Houw Hoek Hotel (planted on 28 August 1850 for a birth).
+- **Walk**: four trees in Arderne Gardens, two in the Company's Garden.
+- **Two wrong pins put right**: the Sagole Baobab moved 1.3 km and the Big Tree of Tsitsikamma about 400 metres, both onto several GPS fixes that agree.
+- **The reader's tip** (Wedding Tree, tip 937) was already live since 20 November as cpt_001; its stale lead is gone.
+- **Photographs**: 19 of 24, from iNaturalist and one from Wikimedia, all looked at. None for the pear, the Treaty Tree, the Kweekskoolboom, Van der Stel's Oak and the Johannesburg poplar.
+- **Not certain**: the pin of the rubber fig is approximate, and which of Durban's two banyans is the listed one rests on two of three observers. Van der Stel's Oak was last seen in 2021. The Leydsdorp fee and caretaker come from older visitor reports. The Japanese and Korean titles were not read by native speakers.
+- **Johannesburg and Pretoria stayed under four each**: the other listed trees stand in a residential complex, a school or behind the university's gates, or have no recent sign of life. The great Buffelsdrift baobab has photographs and an exact pin but stands on a farm that nobody says receives visitors. Seventeen leads and five blocked in data/leads/_famous-south-africa.json.
+- South Africa is closed again in findable.py. No press work, no mails. About 340k tokens, an estimate.
+
 ## 2026-12-29 session: four thin Canadian cities, 18 new trees in the app
 
 - **New in the app**: Calgary from 1 to 6 trees, Edmonton from 1 to 5, Halifax from 1 to 5, and Winnipeg is new with 5. App first, no web page. Titles in eight languages.

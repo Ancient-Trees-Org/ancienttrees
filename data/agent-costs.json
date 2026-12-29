@@ -17859,6 +17859,14 @@
       "tokens": 330000,
       "trees": 18,
       "note": "One session, no agents, an estimate. The four cities own tree inventories (exact position and trunk size) did most of the finding; long page dumps cost the most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "south-africa",
+      "tokens": 330000,
+      "trees": 24,
+      "note": "One session, no agents, an estimate. The national champion tree list plus the iNaturalist project of the same name gave pins, dates and licences in one call."
     }
   ]
 }
