@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session: the Petaluma pepper tree is live, and the second question to its reader is gone
+
+- **New: The Pepper Tree of Eighth Street, Petaluma** (pmc_001), a reader's tree with a huge burled trunk. It was held as private ground.
+- **The pin is an estimate**: the middle of Eighth Street, up to about 400 metres off. The page says so. The street was looked at on Street View and from the air, and the tree was not found. That it shows from the sidewalk is assumed.
+- **The mail planned for 30 December is withdrawn** (submission 3238). Hidde: "i just dont want you to repeat questions", and about whether it can be seen from the sidewalk: "obviously a yes than dont ask". Both are in BRIEF_READER_JUDGE.md now.
+- The reader calls it a Heritage Tree of the town. The city's register, last updated in 2006, does not list it, so the page does not say it.
+
 ## 2026-12-29 session: South Africa, 24 new trees in the app
 
 - **New in the app**: 3 to 27 trees. Cape Town from 1 to 8, Stellenbosch, Somerset West, Pretoria and Knysna 2 each, and one each in Durban, Johannesburg, Houwhoek, Albertinia, Mossel Bay, Hoekwil, Hogsback, Kruger and Leydsdorp. Titles in eight languages. App first, no web page.

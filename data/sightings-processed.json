@@ -14882,8 +14882,12 @@
    "reason": "wrong_subject: our own UI-test account's demo send again (named Demo, GPS in Amsterdam, 358 km off): a huge camphor on a grassy mound at a Japanese shrine with a wooden fence and stone lantern, not the hollow propped yew in Totteridge churchyard. Test data, no lead, no mail."
   },
   "tip-3238": {
-   "outcome": "held",
-   "date": "2026-12-28"
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "pmc_001",
+   "city_slug": "petaluma",
+   "file": "pmc_001-pepper-tree-of-eighth-street.jpg",
+   "reason": "new reader tree, live as petaluma/pmc_001"
   },
   "c4e0577f-4b80-4153-acdf-25c0732307c1": {
    "outcome": "published",

@@ -26046,7 +26046,7 @@
    "mine": false,
    "name": "California Pepper Tree",
    "unsure_among": null,
-   "species": null,
+   "species": "Peruvian Pepper (Schinus molle)",
    "age": null,
    "girth_cm": null,
    "girth_hugs": null,
@@ -26063,12 +26063,11 @@
    "extra_months": null,
    "nearest_published_m": null,
    "register": null,
-   "status": "held",
-   "why": "Photograph shows a California pepper tree (Schinus molle) with a huge burled, gnarled trunk, a striking tree worth the walk. No GPS fix and no coordinate; the only place given is Petaluma's West Side. Petaluma's heritage tree register is not readable online (city site 403) and no web source names this tree, so it cannot be placed. 2026-12-28 mail reply (feedback 3243): the reader gave only the street, Eighth Street, no number, and wrote that it stands on private property; the photograph shows it on a lawn inside a wooden fence with a house behind, taken from inside the garden. Eighth Street runs well over a kilometre, so no spot can be pinned honestly, and nothing shows it can be seen from the street. Held not_public; the standard mail asks whether it can be seen from a street or path, which would also give the viewing spot for the pin.",
-   "not_public_evidence": "The reader's own reply says it stands on private property; the photograph shows a fenced private garden (lawn, garden bench, wooden fence, house behind).",
+   "status": "published",
+   "why": "A California pepper tree with a huge burled trunk, photograph viewed. The reader gave the street, Eighth Street, and private property. Hidde, 2026-12-29: no further question, estimate the place. Live with an approximate pin at the middle of the street.",
    "seen": "2026-12-28",
-   "hold": "not_public",
-   "judged": "2026-12-28"
+   "judged": "2026-12-29",
+   "published_as": "petaluma/pmc_001"
   },
   {
    "sighting_id": "c4e0577f-4b80-4153-acdf-25c0732307c1",
