@@ -20,6 +20,13 @@
       "by": "session-7d5ae7ca",
       "claimed_at": "2026-12-29T13:44:54+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "Rennes",
+      "kind": "verify",
+      "by": "session-f6071fed",
+      "claimed_at": "2026-12-29T14:47:35+00:00",
+      "trees_at_claim": null
     }
   ]
 }
