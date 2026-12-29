@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 session with Hidde: a notification about several photos says whose they are
+
+- **Live with this commit, iPhone and Android, no new build needed**: when one person you follow shares more than one photo, the notification reads "Shady Sequoia 7424 shared 2 new photos" with the place under it. It said "2 new photos from people you follow" with two long tree names, while it was one person (Hidde: "waarom niet username shared 2 new photos"). Photos by several people keep the old sentence.
+- Two photos of one tree now open that tree. Two different trees still open the photo page.
+- In all nine languages; French and Spanish leave out "new" to fit one line on Android.
+
 ## 2026-12-29 session: the big cities of South Korea, 23 new trees in the app
 
 - **New in the app**: Seoul from 9 to 18 trees, Busan from 3 to 6, Incheon from 1 to 6, Gwangju from 1 to 4, and Daegu is new with 3. Titles are in eight languages. They are app first, so no web page.

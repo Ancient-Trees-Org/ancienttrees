@@ -92,6 +92,7 @@ TEXT = {
            "mixed": "New likes and notes for you.",
            "follower": "{who} started following you.", "followers": "{n} people started following you.",
            "post": "{who} shared a tree.", "posts": "{n} new photos from people you follow.",
+           "posts_one": "{who} shared {n} new photos.",
            "like_more": "{who} and {n} others liked your photos.",
            "follower_more": "{who} and {n} others started following you.",
            "saw": "New photo of a tree you saved.", "saws": "{n} new photos of trees you saved."},
@@ -102,6 +103,7 @@ TEXT = {
            "mixed": "Nieuwe likes en notities.",
            "follower": "{who} volgt je nu.", "followers": "{n} mensen volgen je nu.",
            "post": "{who} deelde een boom.", "posts": "{n} nieuwe foto's van wie je volgt.",
+           "posts_one": "{who} deelde {n} nieuwe foto's.",
            "like_more": "Likes van {who} en {n} anderen.",
            "follower_more": "{who} en {n} anderen volgen je nu.",
            "saw": "Nieuwe foto van je bewaarde boom.", "saws": "{n} nieuwe foto's van bewaarde bomen."},
@@ -112,6 +114,7 @@ TEXT = {
            "mixed": "Neue Likes und Notizen.",
            "follower": "{who} folgt dir jetzt.", "followers": "{n} Personen folgen dir jetzt.",
            "post": "{who} teilt einen Baum.", "posts": "{n} Fotos von Leuten, denen du folgst.",
+           "posts_one": "{who} teilt {n} neue Fotos.",
            "like_more": "Likes von {who} und {n} anderen.",
            "follower_more": "{who} und {n} andere folgen dir.",
            "saw": "Neues Foto eines gespeicherten Baums.", "saws": "{n} neue Fotos von gespeicherten Bäumen."},
@@ -122,6 +125,7 @@ TEXT = {
            "mixed": "Nouveaux j'aime et nouvelles notes.",
            "follower": "{who} vous suit désormais.", "followers": "{n} personnes vous suivent désormais.",
            "post": "{who} a partagé un arbre.", "posts": "{n} photos de vos abonnements.",
+           "posts_one": "{who} a partagé {n} photos.",
            "like_more": "{who} et {n} autres aiment vos photos.",
            "follower_more": "{who} et {n} autres vous suivent.",
            "saw": "Nouvelle photo d'un arbre enregistré.", "saws": "{n} photos de vos arbres enregistrés."},
@@ -132,6 +136,7 @@ TEXT = {
            "mixed": "Nuevos me gusta y notas.",
            "follower": "{who} ahora te sigue.", "followers": "{n} personas ahora te siguen.",
            "post": "{who} compartió un árbol.", "posts": "{n} fotos nuevas de quienes sigues.",
+           "posts_one": "{who} compartió {n} fotos.",
            "like_more": "Me gusta de {who} y {n} más.",
            "follower_more": "{who} y {n} más ahora te siguen.",
            "saw": "Nueva foto de un árbol que guardaste.", "saws": "{n} fotos nuevas de árboles guardados."},
@@ -142,6 +147,7 @@ TEXT = {
            "mixed": "Nuovi mi piace e nuove note.",
            "follower": "{who} ora ti segue.", "followers": "{n} persone ora ti seguono.",
            "post": "Albero condiviso da {who}.", "posts": "{n} nuove foto dalle persone che segui.",
+           "posts_one": "{n} nuove foto di {who}.",
            "like_more": "Mi piace di {who} e altri {n}.",
            "follower_more": "{who} e altri {n} ora ti seguono.",
            "saw": "Nuova foto di un tuo albero salvato.", "saws": "{n} nuove foto di alberi salvati."},
@@ -152,6 +158,7 @@ TEXT = {
            "mixed": "Novos gostos e notas.",
            "follower": "{who} começou a seguir-te.", "followers": "{n} pessoas começaram a seguir-te.",
            "post": "{who} partilhou uma árvore.", "posts": "{n} fotos novas de pessoas que segues.",
+           "posts_one": "{who} partilhou {n} fotos novas.",
            "like_more": "Gostos de {who} e mais {n}.",
            "follower_more": "{who} e mais {n} começaram a seguir-te.",
            "saw": "Nova foto de uma árvore que guardaste.", "saws": "{n} fotos novas de árvores guardadas."},
@@ -162,6 +169,7 @@ TEXT = {
            "mixed": "新しいいいねとメモがあります。",
            "follower": "{who}さんがフォローしました。", "followers": "{n}人があなたをフォローしました。",
            "post": "{who}さんが木をシェアしました。", "posts": "フォロー中の人の新しい写真{n}枚。",
+           "posts_one": "{who}さんの新しい写真{n}枚。",
            "like_more": "{who}さんと他{n}人がいいねしました。",
            "follower_more": "{who}さんと他{n}人がフォローしました。",
            "saw": "保存した木の新しい写真があります。", "saws": "保存した木の新しい写真が{n}枚あります。"},
@@ -172,6 +180,7 @@ TEXT = {
            "mixed": "사진과 나무에 새 하트와 메모가 있어요.",
            "follower": "{who}님이 팔로우하기 시작했어요.", "followers": "{n}명이 회원님을 팔로우하기 시작했어요.",
            "post": "{who}님이 나무를 공유했어요.", "posts": "팔로우하는 사람들의 새 사진 {n}장.",
+           "posts_one": "{who}님이 새 사진 {n}장을 공유했어요.",
            "like_more": "{who}님 외 {n}명이 하트를 눌렀어요.",
            "follower_more": "{who}님 외 {n}명이 팔로우해요.",
            "saw": "저장한 나무의 새 사진이 있어요.", "saws": "저장한 나무의 새 사진이 {n}장 있어요."},
@@ -323,7 +332,11 @@ def plan(s, tz, now, trees, likes, notes, followers, posts, told_today=(), saved
         if len(p) == 1:
             out.append(("following", "post", {"who": p[0]["who"]}, p[0], p[0]["url"], claim))
         elif p:
-            out.append(("following", "posts", {"n": len(p)}, p[-3:], "/visitors", claim))
+            # All by one person: say who (Hidde, 2026-12-29, on "2 new photos from people you follow" for one).
+            one, trees_ = len({r.get("who_id") for r in p}) == 1, {r["tree_id"] for r in p}
+            link = p[-1]["url"] if len(trees_) == 1 else "/visitors"
+            out.append(("following", "posts_one", {"who": p[-1]["who"], "n": len(p)}, p[-3:], link, claim) if one else
+                       ("following", "posts", {"n": len(p)}, p[-3:], link, claim))
 
     if s.get("saved_photo", True) and "saved" not in told_today:
         p = [r for r in since(saved, s["saved_at"], now, tz)
@@ -394,6 +407,13 @@ def message(item, lang, names, miles=False, form=""):
     if key in ("saw", "post") and body:  # it may stand anywhere in the world: say where
         place = (push_trees.trees().get(trees[0].get("tree_id")) or {}).get("place", "").split(",")[0]
         if place and not push_trees.says(body, place):
+            body += ", " + place
+    if key == "posts_one":  # one tree: its name and place; several in one place: the place, not two long names
+        at = {(push_trees.trees().get(t.get("tree_id")) or {}).get("place", "").split(",")[0] for t in trees}
+        place = at.pop() if len(at) == 1 else ""
+        if place and len({t.get("tree_id") for t in trees}) > 1:
+            body = place
+        elif place and not push_trees.says(body, place):
             body += ", " + place
     title = words(lang, key, **args).rstrip(".。")
     # A long name pushes "liked" off the line: then the count alone. Only "your photos" may fall off.
@@ -498,7 +518,7 @@ def gather(users, oldest):
             # Shared before they followed: no news to them, as with a saved tree.
             if heard(u, r["user_id"]) and when(r["added_at"]) > when(from_):
                 got[u]["posts"].append({"tree_id": r["tree_id"], "tree_name": r["tree_name"], "url": r["url"],
-                                        "who": people[r["user_id"]], "created_at": r["added_at"]})
+                                        "who": people[r["user_id"]], "who_id": r["user_id"], "created_at": r["added_at"]})
     mine_to_follow = {(r["follower"], r["followee"]) for r in i_follow}
     keepers = {}
     for r in saves:
