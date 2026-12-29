@@ -1,0 +1,135 @@
+{
+  "city": "Val-de-Charmey",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Val-de-Charmey is a large mountain municipality in the Fribourg Pre-Alps, reaching from Charmey to the hills behind Schwarzsee. Its trees are a long way apart. Grossvater, a silver fir about 7.5 metres round, stands by the road in the Plasselbschlund and lost most of its seven tops to the storm Lothar. Above Schwarzsee stands Moosiger, a sycamore thick with moss, and at Fréjima a Swiss pine beside a mountain path.",
+  "meta_description": "Grossvater, a silver fir 7.5 metres round, a mossy sycamore above Schwarzsee and a rare Swiss pine in Val-de-Charmey.",
+  "question_meta": "Grossvater, a silver fir 7.5 metres round, a mossy sycamore above Schwarzsee and a rare Swiss pine in Val-de-Charmey.",
+  "question_answer": "The tree to see in Val-de-Charmey is Grossvater, a silver fir about 7.5 metres round in the Plasselbschlund and the thickest tree on the canton's list.",
+  "question_context": "Each tree is an outing of its own. Grossvater stands by a mountain road. Moosiger is a climb from Schwarzsee on the alp road. L'Ambassadeur, the Swiss pine, stands at 1,652 metres on a mountain path.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How big is Grossvater?",
+      "a": "About 7.5 metres round and 34 metres high."
+    },
+    {
+      "q": "What happened to its tops?",
+      "a": "It had seven. The storm Lothar broke most of them in 1999 and two are left."
+    }
+  ],
+  "hero_tree_id": "vdc_001",
+  "oldest_tree_id": "vdc_001",
+  "trees": [
+    {
+      "id": "vdc_001",
+      "name": "Grossvater, the Grandfather Fir",
+      "species": "Silver Fir (Abies alba)",
+      "age_estimate": "not documented",
+      "girth_cm": 755,
+      "height_m": 34,
+      "location": {
+        "address": "Route de Plasselb, Plasselbschlund, Val-de-Charmey, Switzerland",
+        "latitude": 46.684613,
+        "longitude": 7.222308,
+        "neighbourhood": "Plasselbschlund"
+      },
+      "story": "This silver fir used to have seven tops. The storm Lothar broke most of them off in 1999 and two are left, both of them side limbs that grew out over the road and turned up towards the light. The trunk is about 7.5 metres round, the thickest on the canton of Fribourg's whole list. Foresters call it Grossvater, grandfather.",
+      "how_to_recognise": "You can recognise it by the trunk, about 2.4 metres across, with broken tops and two big limbs that reach out towards the road.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/grossvater_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/grossvater_FICHE_FR.pdf"
+      },
+      "access": "Free. In the forest, about 15 metres from the mountain road through the Plasselbschlund.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 19. Diameter 240 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Thickest on the list = 240 cm, largest of all 60 sheets. Last seen: sheet updated 2017; the 2023 aerial shows closed living conifers at the point, so this tree alone cannot be told apart.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vdc_002",
+      "name": "Moosiger, the Mossy Sycamore",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 455,
+      "height_m": 21,
+      "location": {
+        "address": "Unteri Rippa, above Schwarzsee, Val-de-Charmey, Switzerland",
+        "latitude": 46.652406,
+        "longitude": 7.27409,
+        "neighbourhood": "Above Schwarzsee"
+      },
+      "story": "Wood sorrel grows in the crook of one of this sycamore's limbs, in a bed of moss as thick as a cushion. Woodpeckers come for the trunk, which is full of holes. The hills behind Schwarzsee are full of old sycamores and this one, Moosiger or the mossy one, is the pick of them for the canton of Fribourg. It is about 4.6 metres round and stands among boulders at 1,312 metres.",
+      "how_to_recognise": "You can recognise it by the holes in the trunk and the thick moss in the forks. It stands alone among scattered boulders just above a chalet.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/moosiger_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/moosiger_FICHE_FR.pdf"
+      },
+      "access": "Free. In open mountain pasture about 30 metres from the alp road, which you climb from Schwarzsee. There may be cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 20. Diameter 145 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. ",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "vdc_003",
+      "name": "L'Ambassadeur, the Swiss Pine of Fréjima",
+      "species": "Swiss Pine (Pinus cembra)",
+      "age_estimate": "not documented",
+      "girth_cm": 285,
+      "height_m": 19,
+      "location": {
+        "address": "Fréjima Derrey, Val-de-Charmey, Switzerland",
+        "latitude": 46.561303,
+        "longitude": 7.247921,
+        "neighbourhood": "Fréjima Derrey"
+      },
+      "story": "The Swiss pine is a relic of the ice ages and a common tree in the central Alps, but in the canton of Fribourg it hangs on only in rough places that are often out of reach. This one stands beside the path at 1,652 metres, split into two equal trunks and 19 metres high. The canton calls it L'Ambassadeur, because it speaks for all the ones you will never get to.",
+      "how_to_recognise": "You can recognise it by the two equal trunks and by the needles, which grow in bunches of five. It stands right beside the path.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ambassadeur_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ambassadeur_FICHE_FR.pdf"
+      },
+      "access": "Free. Beside a marked mountain path at about 1,650 metres. A proper mountain hike, for the snow-free months.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 57. Diameter 90 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Closed forest on the aerial; the point is 5 m from the path.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

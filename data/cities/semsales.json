@@ -1,0 +1,62 @@
+{
+  "city": "Semsales",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Semsales lies at the foot of the Niremont in the south of the canton of Fribourg. Behind the first ridge, at the back of the valley of the Trême, stands a spruce 48 metres high. The canton's foresters think it may be the tallest tree in Fribourg. It is about 200 years old and has a crown as narrow as a column. Getting there is a long walk on forest roads.",
+  "meta_description": "The Spruce of the Trême near Semsales is 48 metres high, perhaps the tallest tree in the canton of Fribourg.",
+  "question_meta": "The Spruce of the Trême near Semsales is 48 metres high, perhaps the tallest tree in the canton of Fribourg.",
+  "question_answer": "The tree to see near Semsales is the Spruce of the Trême, 48 metres high and perhaps the tallest tree in the canton of Fribourg.",
+  "question_context": "Spruces usually stop at about 40 metres. The tallest one known in Switzerland stands in the Emmental and measures 53.6 metres. Spruces with a narrow, column-like crown stand out among their neighbours, and that is how you find this one.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How tall is it?",
+      "a": "48 metres, by the canton's measurement."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 200 years."
+    }
+  ],
+  "hero_tree_id": "sem_001",
+  "oldest_tree_id": "sem_001",
+  "trees": [
+    {
+      "id": "sem_001",
+      "name": "The Spruce of the Trême",
+      "species": "Norway Spruce (Picea abies)",
+      "age_estimate": "about 200 years",
+      "age_min": 180,
+      "age_max": 220,
+      "age_basis": "source",
+      "girth_cm": 355,
+      "height_m": 48,
+      "location": {
+        "address": "Joux Noire, valley of the Trême, 1623 Semsales, Switzerland",
+        "latitude": 46.561342,
+        "longitude": 6.983816,
+        "neighbourhood": "Valley of the Trême"
+      },
+      "story": "At 48 metres this spruce may be the tallest tree in the canton of Fribourg. That is how the canton's foresters put it, and they hope it will one day beat the tallest spruce known in Switzerland, 53.6 metres, in the Emmental. It is about 200 years old and stands at the back of the valley of the Trême. Its crown is unusually narrow, a column rather than a cone.",
+      "how_to_recognise": "You can recognise it by the crown, a narrow column where the spruces around it are cones, and by the height. It stands on the uphill side of the forest road.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_epicea_de_la_treme_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_epicea_de_la_treme_FICHE_FR.pdf"
+      },
+      "access": "Free. In the forest, about 25 metres from the forest road along the Trême. A long walk in from the villages.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 45. Diameter 113 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. 48 m and 'peut-être l'arbre le plus haut du canton' on the sheet, updated 2019. La Perche's sheet (47 m) claims the record among native trees in the inventory; the two disagree and only this tree gets the claim.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

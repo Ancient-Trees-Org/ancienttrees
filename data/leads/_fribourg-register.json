@@ -1,0 +1,194 @@
+{
+ "country": "Switzerland",
+ "note": "The canton of Fribourg's list (data/registers/fribourg-arbres-spectaculaires.json), what the pick of 2026-12-29 left lying and why.",
+ "leads": [
+  {
+   "name": "Le Siamois, Gruyères",
+   "lat": 46.597313,
+   "lng": 7.015617,
+   "reason": "Row 2, Quercus robur, 130 cm in diameter, 32 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Boiteux, Haut-Intyamon",
+   "lat": 46.510556,
+   "lng": 7.042094,
+   "reason": "Row 4, Quercus petraea, 140 cm in diameter, 28 m. Dying or dead: full crown in 2017, mostly bare on the 2023 aerial. Goes live if somebody shows it in leaf. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Douglas du bois Cornard, Hauterive (FR)",
+   "lat": 46.746923,
+   "lng": 7.070777,
+   "reason": "Row 6, Pseudotsuga menziesii, 138 cm in diameter, 47 m. A bare dead crown stands 8 m from the point on the aerials of 2017 and 2023; cannot tell whether that is this tree. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Danseur, Prez",
+   "lat": 46.79999,
+   "lng": 7.055284,
+   "reason": "Row 7, Castanea sativa, 160 cm in diameter, 18 m. No crown at the point and the nearest one, 15 m north, is bare on the summer aerial of 2023. Goes live with a photograph in leaf. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Gringalet, Echarlens",
+   "lat": 46.658181,
+   "lng": 7.084971,
+   "reason": "Row 8, Quercus robur, 80 cm in diameter, 20 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Eichenätti, Staatswald Galm",
+   "lat": 46.913411,
+   "lng": 7.171356,
+   "reason": "Row 9, Quercus petraea, 160 cm in diameter, 44 m. Dead. The 2023 swisstopo aerial shows a bare grey crown exactly at the point, in full summer. 44 m, 160 cm, nearly 300 years. Could only come back as a striking standing dead tree with a photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Pionierin, Plaffeien",
+   "lat": 46.694347,
+   "lng": 7.289532,
+   "reason": "Row 13, Fagus sylvatica, 140 cm in diameter, 20 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Survivant, Belfaux",
+   "lat": 46.831108,
+   "lng": 7.095693,
+   "reason": "Row 15, Fagus sylvatica, 103 cm in diameter, 41 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Triplé, Saint-Martin (FR)",
+   "lat": 46.565583,
+   "lng": 6.876178,
+   "reason": "Row 16, Fagus sylvatica, 61 cm in diameter, 30 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Régulier, Vuisternens-devant-Romont",
+   "lat": 46.631624,
+   "lng": 6.897232,
+   "reason": "Row 17, Fagus sylvatica, 120 cm in diameter, 25 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Protégé, Pont-en-Ogoz",
+   "lat": 46.696735,
+   "lng": 7.073147,
+   "reason": "Row 18, Ilex aquifolium, 70 cm in diameter, 8 m. A holly 70 cm thick, which is huge, but it stands in the garden of a house. Goes live if it proves clearly visible from the road. The sheet gives it over 1,000 years, which is not believable for a holly. Looked at 2026-12-29."
+  },
+  {
+   "name": "Präsident, Val-de-Charmey",
+   "lat": 46.686929,
+   "lng": 7.219593,
+   "reason": "Row 21, Abies alba, 118 cm in diameter, 30 m. A slip and a clearing at the point on the 2023 aerial, life not certain. Stands 330 m from Grossvater. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Colon, Val-de-Charmey",
+   "lat": 46.597798,
+   "lng": 7.18361,
+   "reason": "Row 24, Acer pseudoplatanus, 91 cm in diameter, 21 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Coronado, Les Montets",
+   "lat": 46.796414,
+   "lng": 6.862052,
+   "reason": "Row 25, Pseudotsuga menziesii, 102 cm in diameter, 44 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Patriote, Broc",
+   "lat": 46.597888,
+   "lng": 7.110215,
+   "reason": "Row 27, Quercus petraea, 104 cm in diameter, 28 m. An ordinary oak; the story is the cross of larches around it, told with Le Gardien in Broc. Looked at 2026-12-29."
+  },
+  {
+   "name": "Elephant, Jaun",
+   "lat": 46.620624,
+   "lng": 7.308081,
+   "reason": "Row 28, Picea abies, 120 cm in diameter, 26 m. Spruce with trunk-like limbs at 1,499 m, no path within 130 m and no single crown at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Amédée, Autigny",
+   "lat": 46.745105,
+   "lng": 7.048988,
+   "reason": "Row 30, Quercus robur, 150 cm in diameter, 31 m. Oak 4.7 m round beside a farm track, second choice. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Tréant des Pâquiers, Châtel-Saint-Denis",
+   "lat": 46.512823,
+   "lng": 6.919713,
+   "reason": "Row 31, Picea abies, 125 cm in diameter, 37 m. Dead or dying: a brown crown at the point on the 2023 aerial. Looked at 2026-12-29."
+  },
+  {
+   "name": "L'Embusqué, Sâles",
+   "lat": 46.65357,
+   "lng": 6.958386,
+   "reason": "Row 32, Quercus robur, 100 cm in diameter, 28 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "L'Ombrelle, Vaulruz",
+   "lat": 46.622609,
+   "lng": 7.003628,
+   "reason": "Row 33, Quercus robur, 114 cm in diameter, 22 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Les Sentinelles, Vuadens",
+   "lat": 46.59364,
+   "lng": 6.993553,
+   "reason": "Row 34, Abies alba, 147 cm in diameter, 45 m. Firs of 45 m, spread along a slope; one of the four fell in 2019. No single crown at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "La Pieuvre, Vuadens",
+   "lat": 46.605855,
+   "lng": 6.99571,
+   "reason": "Row 35, Quercus robur, 110 cm in diameter, 25 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Les Irréductibles, Neyruz (FR)",
+   "lat": 46.774251,
+   "lng": 7.079349,
+   "reason": "Row 36, Ulmus glabra, 75 cm in diameter, 29 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Les Irréductibles (# 2), Neyruz (FR)",
+   "lat": 46.777388,
+   "lng": 7.061769,
+   "reason": "Row 37, Ulmus glabra, 75 cm in diameter, 29 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Rescapé, Haut-Intyamon",
+   "lat": 46.53192,
+   "lng": 7.007474,
+   "reason": "Row 43, Acer pseudoplatanus, 60 cm in diameter, 10 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Séquoia de Bouleyres, Bulle",
+   "lat": 46.620567,
+   "lng": 7.07241,
+   "reason": "Row 47, Sequoiadendron giganteum, 154 cm in diameter, 43 m. 4.8 m round, 43 m, at the edge of Bulle. Good second choice, a young tree without a story of its own. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Séquoia de Nierlet, Grolley-Ponthaux",
+   "lat": 46.817988,
+   "lng": 7.060004,
+   "reason": "Row 48, Sequoiadendron giganteum, 162 cm in diameter, 40 m. 5.1 m round, 40 m, 22 m from a forest track. Good second choice, a young tree without a story of its own. Looked at 2026-12-29."
+  },
+  {
+   "name": "Thomas, Jaun",
+   "lat": 46.583172,
+   "lng": 7.227869,
+   "reason": "Row 50, Acer pseudoplatanus, 165 cm in diameter, 19 m. 5.2 m round, twin trunk, at Knüsse above Jaun, 1,435 m. Good, left out because three better sycamores of the same kind went in. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Retraité, Vuisternens-devant-Romont",
+   "lat": 46.62052,
+   "lng": 6.929526,
+   "reason": "Row 51, Fagus sylvatica, 90 cm in diameter, 38 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Le Plaisant, Bas-Intyamon",
+   "lat": 46.562599,
+   "lng": 7.08968,
+   "reason": "Row 52, Populus nigra, 87 cm in diameter, 27 m. Second choice: smaller or without a story to retell, nothing wrong with it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Second yew of Ueberstorf, Geretsried",
+   "reason": "Named beside Pummel by the director of the botanical garden (Freiburger Nachrichten, 2020-11-12) as equally impressive. No point yet. Looked at 2026-12-29."
+  },
+  {
+   "name": "L'Hydre, beech near Fiaugères",
+   "reason": "Called 'the famous beech' on the sheet of Le Petit hydre, not on the list itself. No point yet. Looked at 2026-12-29."
+  }
+ ]
+}
