@@ -194,6 +194,7 @@ OWN_RESEARCH_PAUSED = True
 # The four British cities done and closed the same day: 13 trees.
 # Switzerland (Bern, Lucerne, Lugano) closed again the same day: 15 trees.
 # Slovenia done and closed the same day: 23 trees, 5 to 28.
+# Sweden once more the same day, from the county registers (Hidde: "Zet ze live"): 33 trees.
 # Norway and South Korea open once more on 2026-12-29, to pick the best trees out
 # of their national registers (Hidde: "ja start noorwegen en zuid-korea").
 # Norway done and closed the same day: 25 trees from the national register.
@@ -203,6 +204,8 @@ OWN_RESEARCH_PAUSED = True
 # same day: "ik denk dat we wel een hoop kunnen gaan toevoegen", up to about 100
 # good trees a country). Each closes when its session is done; France when its
 # three are.
+# New Zealand (Christchurch, Lyttelton, Akaroa) and Hong Kong: 27 trees picked from
+# their registers on 2026-12-29, on Hidde's yes to the list; not opened further.
 RESEARCH_OPEN_COUNTRIES = {
     "Poland", "South Korea",
     "Latvia", "Bulgaria", "Belgium", "France", "Colombia", "Argentina",

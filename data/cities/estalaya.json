@@ -1,0 +1,64 @@
+{
+  "city": "Estalaya",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Estalaya is a small village in the mountains of northern Palencia. A signed loop of 4.6 kilometres climbs through the oak wood to the Roblón, a sessile oak nearly ten metres round. El Roblón de Estalaya is 9.8 metres round and about 17 metres tall. You can recognise it by the swollen trunk, nearly ten metres round, inside a wooden fence. It stands in the oak wood on the signed Senda del Roblón.",
+  "meta_description": "The tree to see in Estalaya is El Roblón de Estalaya, a sessile oak 9.8 metres round.",
+  "question_meta": "The tree to see in Estalaya is El Roblón de Estalaya, a sessile oak 9.8 metres round.",
+  "question_answer": "The tree to see in Estalaya is El Roblón de Estalaya, a sessile oak 9.8 metres round.",
+  "question_context": "The path is marked P8 in the Montaña Palentina nature park. It climbs 125 metres and is graded easy. El Roblón de Estalaya is 9.8 metres round and about 17 metres tall. Its age is given as 500 to 800 years.\n\nYou can recognise it by the swollen trunk, nearly ten metres round, inside a wooden fence. It stands in the oak wood on the signed Senda del Roblón. The pin is on the tree itself.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree. A signed loop of 4.6 km with 125 m of climbing, graded easy. The tree is behind a low fence. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is El Roblón de Estalaya?",
+      "a": "The trunk is 9.8 metres round and the tree is about 17 metres tall."
+    },
+    {
+      "q": "Can you visit El Roblón de Estalaya?",
+      "a": "Free. A signed loop of 4.6 km with 125 m of climbing, graded easy. The tree is behind a low fence."
+    }
+  ],
+  "hero_tree_id": "eya_001",
+  "oldest_tree_id": "eya_001",
+  "trees": [
+    {
+      "id": "eya_001",
+      "name": "El Roblón de Estalaya",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "500 to 800 years",
+      "age_min": 500,
+      "age_max": 800,
+      "age_basis": "source",
+      "girth_cm": 985,
+      "height_m": 17.0,
+      "location": {
+        "address": "Senda del Roblón (P8), Estalaya, Cervera de Pisuerga, Palencia",
+        "latitude": 42.915708,
+        "longitude": -4.476932,
+        "neighbourhood": "Alto de San Cristóbal"
+      },
+      "story": "Everybody here calls it the Roblón, the big oak, or el Abuelo, the grandfather. The trunk is nearly ten metres round and spreads into roots like a skirt. The regional tourist board gives it more than 800 years. The province's own guide is more careful and says at least 500.",
+      "how_to_recognise": "You can recognise it by the swollen trunk, nearly ten metres round, inside a wooden fence. It stands in the oak wood on the signed Senda del Roblón.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.turismocastillayleon.com/es/naturaleza/p8-senda-roblon-estalaya",
+        "https://palenciaturismo.es/system/files/2019-08/5-Senda-Robl%C3%B3n_0.pdf",
+        "https://www.inaturalist.org/observations/359539995"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free. A signed loop of 4.6 km with 125 m of climbing, graded easy. The tree is behind a low fence.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2026-07-19 (iNaturalist 382897213, 3 m accuracy).",
+      "verify_notes": "2026-12-29 register run, AS-PA-10. Alive: photographed in leaf 2026-05-01 and 2026-07-19 (iNaturalist 359539995, 382897213). Province guide seen only as a search extract: 10.6 m at the base, over 500 years.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

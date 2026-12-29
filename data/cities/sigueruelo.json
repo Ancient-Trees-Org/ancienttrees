@@ -1,0 +1,64 @@
+{
+  "city": "Sigueruelo",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Sigueruelo is a hamlet of Santo Tomé del Puerto, on the Segovia side of the Somosierra pass. The path from here to Casla crosses old juniper pasture, past one juniper seven metres round. La Enebra de Sigueruelo is 7.6 metres round and about 19 metres tall. You can recognise it by the grey fluted trunk, over seven metres round, inside a low wooden fence. It stands beside the track on the path from Sigueruelo to Casla.",
+  "meta_description": "The tree to see in Sigueruelo is La Enebra de Sigueruelo, a Spanish juniper 7.6 metres round.",
+  "question_meta": "The tree to see in Sigueruelo is La Enebra de Sigueruelo, a Spanish juniper 7.6 metres round.",
+  "question_answer": "The tree to see in Sigueruelo is La Enebra de Sigueruelo, a Spanish juniper 7.6 metres round.",
+  "question_context": "The juniper stands on the Sendero del Sabinar del Caslilla, a walk between Sigueruelo and Casla. La Enebra de Sigueruelo is 7.6 metres round and about 19 metres tall. Its age is given as 400 to 500 years.\n\nYou can recognise it by the grey fluted trunk, over seven metres round, inside a low wooden fence. It stands beside the track on the path from Sigueruelo to Casla. The pin is on the tree itself.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree. On the walking path between Sigueruelo and Casla. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees. Stay off the roots where you can, because trampled soil is what old trees suffer from most.",
+  "faq": [
+    {
+      "q": "How big is La Enebra de Sigueruelo?",
+      "a": "The trunk is 7.6 metres round and the tree is about 19 metres tall."
+    },
+    {
+      "q": "Can you visit La Enebra de Sigueruelo?",
+      "a": "Free. On the walking path between Sigueruelo and Casla."
+    }
+  ],
+  "hero_tree_id": "sig_001",
+  "oldest_tree_id": "sig_001",
+  "trees": [
+    {
+      "id": "sig_001",
+      "name": "La Enebra de Sigueruelo",
+      "species": "Spanish Juniper (Juniperus thurifera)",
+      "age_estimate": "400 to 500 years",
+      "age_min": 400,
+      "age_max": 500,
+      "age_basis": "source",
+      "girth_cm": 760,
+      "height_m": 19.0,
+      "location": {
+        "address": "Sendero del Sabinar del Caslilla, Sigueruelo, Santo Tomé del Puerto, Segovia",
+        "latitude": 41.178802,
+        "longitude": -3.640752,
+        "neighbourhood": "Sigueruelo"
+      },
+      "story": "Spanish juniper grows very slowly, and La Enebra is over seven metres round and nineteen tall. It stands on open ground beside a track, with younger junipers around it. Travel guides say 400 to 500 years.",
+      "how_to_recognise": "You can recognise it by the grey fluted trunk, over seven metres round, inside a low wooden fence. It stands beside the track on the path from Sigueruelo to Casla.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.terranostrum.es/senderismo/sendero-el-sabinar-del-caslilla",
+        "https://www.hoteles.net/segovia/santo-tome-del-puerto/santo-tome-del-puerto-segovia.html",
+        "https://www.inaturalist.org/observations/267856538"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free. On the walking path between Sigueruelo and Casla.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2025-03-29 (iNaturalist 267856538, 2 m accuracy).",
+      "verify_notes": "2026-12-29 register run, AS-SG-12. Alive: photographed 2025-03-29, 2024-07-28 and 2023-10-15 at the same spot (iNaturalist). Walking guide 7 m, register 7.6 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "city": "Serpa",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Serpa is a walled white town in the Alentejo, in the middle of olive country. Two of its olives stand on town squares, each about eight metres round and only a few minutes apart. The Olive by the Abade Correia da Serra Statue is 8.2 metres round and about 6.5 metres tall. The Olive of Largo 25 de Abril is 8 metres round and about 4.5 metres tall.",
+  "meta_description": "The trees to see in Serpa are the Olive by the Abade Correia da Serra Statue and the Olive of Largo 25 de Abril, 8.2 and 8 metres round.",
+  "question_meta": "The trees to see in Serpa are the Olive by the Abade Correia da Serra Statue and the Olive of Largo 25 de Abril, 8.2 and 8 metres round.",
+  "question_answer": "The trees to see in Serpa are the Olive by the Abade Correia da Serra Statue and the Olive of Largo 25 de Abril, 8.2 and 8 metres round.",
+  "question_context": "The register's ages for them, 2,000 and 1,000 years, have no measurement behind them. The Olive by the Abade Correia da Serra Statue is 8.2 metres round and about 6.5 metres tall. The Olive of Largo 25 de Abril is 8 metres round and about 4.5 metres tall. The register last measured the Olive by the Abade Correia da Serra Statue in 2006, so it may have grown since. The register last measured the Olive of Largo 25 de Abril in 2009, so it may have grown since.\n\nYou can recognise it by the low, massive trunk, over eight metres round. It stands to the left of the statue of Abade Correia da Serra. You can recognise it by the squat trunk, eight metres round, on a round bed among the parked cars. It stands in the middle of the Largo 25 de Abril. The pin is close to the tree but not exactly on it, so use the description to find the right one.\n\nBoth trees are on Portugal's national register of trees of public interest, kept by the forest institute ICNF.\n\nFree, in a public garden in the town centre. Free, on a town square.",
+  "faq": [
+    {
+      "q": "How big is the Olive by the Abade Correia da Serra Statue?",
+      "a": "The trunk is 8.2 metres round and the tree is about 6.5 metres tall."
+    },
+    {
+      "q": "Can you visit the Olive by the Abade Correia da Serra Statue?",
+      "a": "Free, in a public garden in the town centre."
+    },
+    {
+      "q": "How big is the Olive of Largo 25 de Abril?",
+      "a": "The trunk is 8 metres round and the tree is about 4.5 metres tall."
+    },
+    {
+      "q": "Can you visit the Olive of Largo 25 de Abril?",
+      "a": "Free, on a town square."
+    }
+  ],
+  "hero_tree_id": "sra_001",
+  "oldest_tree_id": "sra_001",
+  "trees": [
+    {
+      "id": "sra_001",
+      "name": "The Olive by the Abade Correia da Serra Statue",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "not documented",
+      "girth_cm": 825,
+      "height_m": 6.5,
+      "location": {
+        "address": "Beside the statue of Abade Correia da Serra, Serpa, Beja",
+        "latitude": 37.941433,
+        "longitude": -7.597688,
+        "neighbourhood": "Historic centre"
+      },
+      "story": "The statue next to it is of José Correia da Serra, a botanist born in this town. The olive at his side is more than eight metres round and only six and a half tall, wider in the trunk than it is high.",
+      "how_to_recognise": "You can recognise it by the low, massive trunk, over eight metres round. It stands to the left of the statue of Abade Correia da Serra.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.inaturalist.org/observations/19171643"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, in a public garden in the town centre.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+      "verify_notes": "2026-12-29 register run, KNJ1/407. Last measured 2006, 8.25 m, 6.5 m. Alive: olive recorded here 2018-12-23 (iNaturalist 19171643, 6 m); several crowns side by side in current imagery, so the pin is approximate.",
+      "location_site": {
+        "name": "the garden by the Abade Correia da Serra statue",
+        "radius_m": 30
+      },
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sra_002",
+      "name": "The Olive of Largo 25 de Abril",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "not documented",
+      "girth_cm": 800,
+      "height_m": 4.5,
+      "location": {
+        "address": "Largo 25 de Abril, Serpa, Beja",
+        "latitude": 37.940736,
+        "longitude": -7.595321,
+        "neighbourhood": "Historic centre"
+      },
+      "story": "This olive has parked cars all around it. It is eight metres round and four and a half tall, on its own round bed in the middle of a town square.",
+      "how_to_recognise": "You can recognise it by the squat trunk, eight metres round, on a round bed among the parked cars. It stands in the middle of the Largo 25 de Abril.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, on a town square.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, KNJ1/540. Last measured 2009, 8 m, 4.5 m. Alive: single crown on its bed in current imagery; no recent dated photograph found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "city": "Cheongju",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Cheongju is a city in the middle of South Korea, and two of its trees come with a story about the king's court. In Jungang Park stands Apgaksu, a ginkgo of about 900 years that saved a group of falsely accused scholars in the flood of 1390. In Osong, on the edge of the city, grows a quince that a man once used to turn down a king. It is 3 metres round, very thick for a quince. Both trees are free to see at any time.",
+  "meta_description": "Old trees in Cheongju, South Korea: the Apgaksu ginkgo that saved prisoners in the flood of 1390, and the great quince of Osong.",
+  "hero_tree_id": "cju_002",
+  "oldest_tree_id": "cju_001",
+  "question_meta": "The oldest mapped tree in Cheongju, South Korea, is the Apgaksu ginkgo in Jungang Park, about 900 years old.",
+  "question_answer": "The oldest tree we have mapped in Cheongju is the Apgaksu ginkgo in Jungang Park, thought to be about 900 years old. It became a natural monument in February 2026.",
+  "question_context": "The ginkgo stood by the government office inside the old town wall. In 1390 the scholar Yi Saek and others were in the jail of Cheongju, accused of something they had not done. The river flooded the town and they climbed into the tree. The story was written down in the great geography of the kingdom. Newspapers give it 23.5 metres in height and 8.5 metres round. The name Apgaksu means duck-foot tree, because of the shape of the leaves. In 2026 it turned gold in the middle of November. The quince in Osong is younger, about 500 years. Quinces are small trees as a rule, and a trunk of 3 metres round is rare. It is full of ridges and hollows, with bark that comes off in patches. The land around it became a science park, but the tree was kept, and it now stands on a lawn in a small park that carries its name. The two are about 15 kilometres apart.",
+  "faq": [
+    {
+      "q": "How old is the Apgaksu ginkgo?",
+      "a": "About 900 years. That is an estimate, but the tree is already mentioned in the story of a flood in 1390."
+    },
+    {
+      "q": "Where is the quince?",
+      "a": "In Mogwa Park in Osong, on the west side of Cheongju. Mogwa is Korean for quince."
+    },
+    {
+      "q": "Are the trees free to visit?",
+      "a": "Yes, both stand in public parks."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cju_001",
+      "name": "The Apgaksu Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 900 years",
+      "age_min": 900,
+      "age_max": 950,
+      "age_basis": "source",
+      "girth_cm": 850,
+      "height_m": 23.5,
+      "location": {
+        "address": "Jungang Park, 117 Namsa-ro, Sangdang-gu, Cheongju",
+        "latitude": 36.63246,
+        "longitude": 127.48829,
+        "neighbourhood": "Jungang Park"
+      },
+      "story": "In the flood of 1390 this ginkgo saved a group of prisoners. The scholar Yi Saek and others had been locked up in Cheongju on false charges. When the water came they climbed into the tree and lived, and the story is in the old geography books of the kingdom.\n\nApgaksu means duck-foot tree, after the shape of the leaves. It is thought to be about 900 years old, 23.5 metres tall and 8.5 metres round. It stood by the government office inside the town wall, and that ground is now Jungang Park. In February 2026 it became a natural monument.",
+      "how_to_recognise": "You can recognise it by the size of the trunk, 8.5 metres round, standing alone on a round lawn beside a pavilion. It is in Jungang Park in the old centre of Cheongju.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305880000",
+        "https://www.khan.co.kr/article/202511262120005",
+        "https://www.twig24.com/news/local_cc/chungbook_cc/2025/11/27/20251127020006"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 588 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305880000"
+      },
+      "access": "Free, always open. In Jungang Park, in the middle of the city.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "mid-November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Yonhap 2026-11-16 (gold in its first autumn as a natural monument). Girth and height from Kyunghyang 2025-11-26, measured at 1.2 m. AKS heritage wiki gives 20 m and 8.6 m. The register has no coordinate. Pin set on aerial imagery (Esri, seen 2026-12-29): the one large crown on a round lawn with a pavilion beside it, the setting shown in Commons file Apgaksu, Cheongju.jpg (2024, taken at night, so not used as a photograph). Korean Wikipedia's point is 53 m away on a roof.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cju_002",
+      "name": "The Yeonje-ri Quince",
+      "species": "Chinese Quince (Pseudocydonia sinensis)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 560,
+      "age_basis": "source",
+      "girth_cm": 300,
+      "height_m": 9.6,
+      "location": {
+        "address": "647 Yeonje-ri, Osong-eup, Heungdeok-gu, Cheongju",
+        "latitude": 36.637977,
+        "longitude": 127.319646,
+        "neighbourhood": "Mogwa Park, Osong"
+      },
+      "story": "A man once used this quince to turn down a king. Yu Yun was living here in retreat when King Sejo called him to court in the 15th century. He pointed at the tree and said he was as useless as that. The king is said to have sent him a handwritten name in return, the hermit of Mudong.\n\nQuinces seldom get this big. It is 9.6 metres tall and 3 metres round, with a trunk full of deep folds and patches. The science park of Osong grew up around it, and the little park where it stands is named after it.",
+      "how_to_recognise": "You can recognise it by the trunk, folded into deep ridges and hollows and 3 metres round. It stands alone inside a low fence on the lawn of Mogwa Park.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305220000",
+        "https://ko.wikipedia.org/wiki/청주_연제리_모과나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 522 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305220000"
+      },
+      "access": "Free, always open. In a small park in the Osong science park.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Monthly San 2026-10-30. The register's age is about 500 years; the tradition puts the tree in King Sejo's reign (1455 to 1468). Register, Korean Wikipedia (11 m) and aerial imagery agree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cju_002-the-yeonje-ri-quince.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305220000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711245901.jpg",
+        "status": "approved",
+        "width": 1068,
+        "height": 1600,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/cju_002-the-yeonje-ri-quince-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305220000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711251500.jpg",
+          "status": "approved",
+          "width": 1600,
+          "height": 1068,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

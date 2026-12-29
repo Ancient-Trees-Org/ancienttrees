@@ -1,0 +1,88 @@
+{
+  "city": "Gurye",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gurye lies at the foot of Jirisan, in the south of South Korea. In March people come from all over the country for one plum tree at Hwaeomsa temple. It stands beside Gakhwangjeon, the big wooden hall, and its flowers are a very dark red. In 2026 the first bud opened on 6 March, and by 21 March the tree was at 90 percent. The temple shows it on its website in real time. It is 8.2 metres tall, large for a plum.",
+  "meta_description": "The red plum of Hwaeomsa temple in Gurye, South Korea, beside the hall of Gakhwangjeon, in flower in March.",
+  "hero_tree_id": "guy_001",
+  "oldest_tree_id": "guy_001",
+  "question_meta": "The tree to see in Gurye, South Korea, is the red plum of Hwaeomsa temple, a natural monument since 2024.",
+  "question_answer": "The great old tree we have mapped in Gurye is the red plum of Hwaeomsa temple. The heritage register does not give its age.",
+  "question_context": "Hwaeomsa has two plum trees with the same number on the list of natural monuments. The first to be protected was a wild plum on a steep slope below the hermitage of Gilsangam. It grew from a seed that a person or an animal threw away, and it is the last of four. That tree has become weak. In February 2024 the heritage service added the red plum beside Gakhwangjeon, and changed the name of the monument to Hwaeommae, the plum of Hwaeom. The red one is 8.2 metres tall and 1.6 metres round, and its trunk and branches bend up and down in front of the dark wood of the hall. The flowering is news in Korea every year. The temple reports the first bud, streams the tree and holds a photo contest, which in 2026 ran until 29 March. Cherries follow a week or two later along the river below. The two temple trees stand well apart, so ask for Gakhwangjeon if you have come for the red one.",
+  "faq": [
+    {
+      "q": "When does the Hwaeomsa plum flower?",
+      "a": "In March. In 2026 the first bud opened on 6 March and the tree was at 90 percent on 21 March."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The heritage register gives no age for the red plum."
+    },
+    {
+      "q": "Can I see it online?",
+      "a": "Yes. During the flowering the temple shows the tree on its website in real time."
+    }
+  ],
+  "trees": [
+    {
+      "id": "guy_001",
+      "name": "The Hwaeomsa Red Plum",
+      "species": "Japanese Apricot (Prunus mume)",
+      "age_estimate": "not documented",
+      "girth_cm": 160,
+      "height_m": 8.2,
+      "location": {
+        "address": "539 Hwaeomsa-ro, Masan-myeon, Gurye, South Jeolla",
+        "latitude": 35.259919,
+        "longitude": 127.499545,
+        "neighbourhood": "Hwaeomsa temple"
+      },
+      "story": "For a few weeks in March this plum tree has its own live camera. Hwaeomsa temple shows it on its website in real time, and runs a photo contest for the people who come to see it.\n\nThe flowers are a very dark red. The trunk and branches bend up and down beside the great wooden hall of Gakhwangjeon. The tree is 8.2 metres tall and 1.6 metres round, which is large for a plum. In 2026 it opened its first bud on 6 March, and by 21 March it was at 90 percent.\n\nIt became part of a natural monument in 2024.",
+      "how_to_recognise": "You can recognise it in March by its dark red flowers. It stands beside Gakhwangjeon, the big wooden hall of Hwaeomsa temple, and is 8.2 metres tall with bending branches.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604850000",
+        "https://www.heraldk.com/article/2026030522032429191",
+        "https://www.heraldk.com/article/2026032100275836623"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 485 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604850000"
+      },
+      "access": "In the grounds of Hwaeomsa temple, open to visitors.",
+      "best_time": {
+        "months": [
+          3
+        ],
+        "kind": "flowers",
+        "label": "mid to late March, when the dark red flowers are out"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "Alive: Herald 2026-03-05, 2026-03-21 and 2026-03-27. Natural Monument 485 covers a wild plum below Gilsangam hermitage as well; the red plum by Gakhwangjeon was added in February 2024. Measurements are the red plum's. Pin is the register's, not checked on the crown.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/guy_001-the-hwaeomsa-red-plum.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604850000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2024050918020900.jpg",
+        "status": "approved",
+        "width": 625,
+        "height": 942,
+        "season_seen": "blossom"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/guy_001-the-hwaeomsa-red-plum-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604850000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2024050918022700.jpg",
+          "status": "approved",
+          "width": 1404,
+          "height": 929,
+          "season_seen": "blossom"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

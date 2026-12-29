@@ -1,5 +1,6 @@
 # LOG
 
+<<<<<<< HEAD
 ## 2026-12-29 session: our first trees in Colombia, 28 of them
 
 - **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.
@@ -8,6 +9,28 @@
 - **One photograph**, the walking fig in Cali. Two more have an open licence and were too poor to use: the redwood of Sonsón (against the light) and the Guacarí (heavily filtered).
 - **Least certain**: the Tamarindo Histórico in Villa del Rosario (no recent sign of life beyond newspapers), the Caracolí (pin on the stream it stands by, not on the tree) and which cedar at the Quinta de Bolívar is the one Bolívar is said to have planted. All three are marked for checking.
 - **Left out, kept as leads**: the Palo del Ahorcado, the best story in Bogotá, burnt in February 2026 with no sign of life since April; trees inside ministries, clubs and housing blocks; the 420-year-old ceiba of San Fernando in Cali, whose exact place we could not find.
+=======
+## 2026-12-29 reader judge: a carob above Lobres, and first photographs for a Hong Kong banyan and a Rome cork oak
+
+- **New tree and place**: the Carob of Camino del Arco (molvizar/mol_001), a big old carob whose twisted trunk grows against a small whitewashed building above Lobres, Molvízar, on Granada's Costa Tropical. Pinned on the photograph's GPS fix, all three of the reader's photographs on the page, access "seen from the track". No register or article found for it.
+- **First photographs**: the Roadside Banyan of Garden Road (hkg_016, taken through a vehicle window, sharp enough) and the Cork Oak of the Orangery (rom_004). Both trees had none.
+- No copyright notices, reports, note checks, readers' edits, new notes or feedback were waiting. reader_backlog --unjudged empty at start and end.
+
+## 2026-12-29 session: 33 Swedish trees in the app, out of the county registers
+
+- **33 new trees in Sweden, 51 to 84**, app first (Hidde, on the list: "Zet ze live"). None has a photograph yet, so none has a web page. Built with scripts/build_sweden_register_2026_12_29.py.
+- **Funnel**: 207,130 measured trees over two metres round in seven counties, 1,889 healthy and in the thickest 1% of their species, 73 looked at from the air and on the map, 24 kept at first, the rest to data/leads/sweden-register-dec29.json with the reason.
+- **What made it cheap**: Sweden's list of natural monuments joined to the county measurements. 18 of the 24 come from it. OPEN_DATA_SURVEY.md, "Sweden, second route".
+- **Nine more after Hidde's question**: big trees in dense wood, first dropped because no aerial shows the trunk. A good location is enough is now a rule with a check (DECISIONS.md), so 33 went in and 40 stay leads.
+- **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
+- About 300k tokens, some 9k per tree.
+
+## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
+
+- **In the app after the next deploy, no web pages**: Christchurch 12 to 22 trees, Lyttelton new with 6, Akaroa 2 to 7, Hong Kong 23 to 29. Hidde saw the list first and said all 27. Among them the oak from Gallipoli, the 52 metre mountain ash of Orton Bradley Park, the rātā that came in a matchbox and the hollow tree of Lai Chi Wo.
+- Four have a photograph. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
+- Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
+>>>>>>> origin/main
 
 ## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
 
@@ -27,6 +50,13 @@
 - **First look from outside: clean.** 38 tables, 7 buckets, 148 photographs, 62 logs, 12 workflow files.
 - An ambassador without a public profile now stands in data/ambassadors.json as a code. Three old mail scripts with addresses in them are gone; their batches are in the private store.
 - **Not certain**: `git pull` in the reader judge's step "Readers' words become their note" sometimes fails on a missing password. It did so before this work and was not looked into.
+## 2026-12-29 session: 31 trees from the Spanish and Portuguese registers are in the app
+
+- **New in the app: 16 trees in Castile and León and 15 in Portugal**, on Hidde's "Publish all 31". App first: no web page until a reader adds something. None has a photograph.
+- Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
+- Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
+- Spain and Portugal stay closed for new searching; placing these did not need them open.
+
 ## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
 
 - Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.
@@ -51,6 +81,12 @@
 - **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **No mail has gone out.** One short mail each, signed Ancient Trees, is written and checked; the app's own safety check did not let the session mark them as approved by Hidde, so they wait for his yes.
 - Not read: Quito's own sites and Peru's open data portal, which refuse us.
 - Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
+
+## 2026-12-29 session with Hidde: the rights of every photograph checked at its source
+
+- **Two photographs came off, both in Munich** (the Twin Elms, the Fern-leaved Beech's second one). We had written CC BY-SA 4.0 and "Peterf"; Wikimedia says CC BY-SA 3.0, which we do not use, by Rufus46. They had stood there since the first Munich batch in July. The elms have no photograph now, the beech keeps its reader's.
+- **What was compared:** every photograph on a tree from Wikimedia, iNaturalist and the Korea Heritage Service, not only the new ones, against the licence its source gives today. Everything added since 15 December agrees. One held photograph that is not shown (nol_001) could not be found again.
+- **How it slipped through:** qa reads the licence we wrote down, never the source's own.
 
 ## 2026-12-29 session: 33 trees from the Dutch national register are live, app first
 

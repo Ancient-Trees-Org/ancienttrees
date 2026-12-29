@@ -2,8 +2,8 @@
   "city": "Cheongdo",
   "country": "South Korea",
   "status": "needs_curation",
-  "intro": "Cheongdo is a county in the south-east of South Korea with two old temple trees, and each is said to have grown from a piece of wood that a monk put in the ground. The ginkgo at Jeokcheonsa was a walking staff in the legend, and is thought to be about 800 years old. The weeping pine at Unmunsa was a withering branch. It stands in the front courtyard, 9.4 metres high, and the monastics give it diluted rice wine every spring and autumn.",
-  "meta_description": "Two temple trees in Cheongdo, South Korea: the ginkgo of Jeokcheonsa, about 800 years old, and the weeping pine of Unmunsa.",
+  "intro": "Cheongdo is a county in the south-east of South Korea. It has two old temple trees, and each is said to have grown from a piece of wood that a monk put in the ground. The ginkgo at Jeokcheonsa was a walking staff in the legend, and is thought to be about 800 years old. The weeping pine at Unmunsa was a withering branch. It stands in the front courtyard, 9.4 metres high, and the monastics give it diluted rice wine every spring and autumn.",
+  "meta_description": "Old trees in Cheongdo, South Korea: the ginkgos of Jeokcheonsa and Daejeon-ri, and the weeping pine of Unmunsa temple.",
   "hero_tree_id": "chg_001",
   "oldest_tree_id": "chg_002",
   "question_meta": "The oldest mapped tree in Cheongdo, South Korea, is the ginkgo of Jeokcheonsa temple, estimated at about 800 years.",
@@ -121,6 +121,68 @@
         "height": 800,
         "season_seen": "green"
       },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "chg_003",
+      "name": "The Daejeon-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 400 years",
+      "age_min": 400,
+      "age_max": 440,
+      "age_basis": "source",
+      "girth_cm": 920,
+      "height_m": 20.2,
+      "location": {
+        "address": "638 Daejeon-ri, Iseo-myeon, Cheongdo, North Gyeongsang",
+        "latitude": 35.659037,
+        "longitude": 128.633773,
+        "neighbourhood": "Daejeon-ri"
+      },
+      "story": "There was a well here once, and a wandering holy man fell in when he bent down to drink. The ginkgo grew where he drowned. In another version it was a woman, with a ginkgo nut in her pocket.\n\nThe farmers of Daejeon-ri read the next harvest from it. If all the leaves came down at once, it would be a good year. They still hold a rite for the harvest under the tree in November.\n\nIt is a male, 20.2 metres tall and 9.2 metres round. Legend makes it 1,300 years old, the heritage register about 400.",
+      "how_to_recognise": "You can recognise it by the trunk, 9.2 metres round, among low houses. It stands in the middle of the village of Daejeon-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363703010000",
+        "https://ko.wikipedia.org/wiki/청도_대전리_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 301 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363703010000"
+      },
+      "access": "Free, always open. In the middle of the village.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: fourth harvest rite, Sancheong news 2026-11-05. Register and Korean Wikipedia are 6 m apart.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/chg_003-the-daejeon-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363703010000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631682.jpg",
+        "status": "approved",
+        "width": 571,
+        "height": 800,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/chg_003-the-daejeon-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363703010000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631678.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 535,
+          "season_seen": "bare"
+        }
+      ],
       "curation_status": "flagged"
     }
   ]

@@ -1,0 +1,61 @@
+{
+  "city": "Vista Alegre",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Vista Alegre is the workers' village of the famous porcelain factory at Ílhavo, near Aveiro. Between its low houses grows an ombu more than eleven metres round at the foot. The Ombu of Vista Alegre is 11.4 metres round and about 17 metres tall. You can recognise it by the mound of roots it stands on, more than eleven metres round. It grows where the lanes meet between the old workers' houses.",
+  "meta_description": "The tree to see in Vista Alegre is the Ombu of Vista Alegre, an ombu 11.4 metres round.",
+  "question_meta": "The tree to see in Vista Alegre is the Ombu of Vista Alegre, an ombu 11.4 metres round.",
+  "question_answer": "The tree to see in Vista Alegre is the Ombu of Vista Alegre, an ombu 11.4 metres round.",
+  "question_context": "The porcelain museum and the factory shop are a few minutes away on foot. The Ombu of Vista Alegre is 11.4 metres round and about 17 metres tall. The register last measured the Ombu of Vista Alegre in 2015, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the mound of roots it stands on, more than eleven metres round. It grows where the lanes meet between the old workers' houses. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, on the lanes of the factory village. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Ombu of Vista Alegre?",
+      "a": "The trunk is 11.4 metres round and the tree is about 17 metres tall."
+    },
+    {
+      "q": "Can you visit the Ombu of Vista Alegre?",
+      "a": "Free, on the lanes of the factory village."
+    }
+  ],
+  "hero_tree_id": "vsa_001",
+  "oldest_tree_id": "vsa_001",
+  "trees": [
+    {
+      "id": "vsa_001",
+      "name": "The Ombu of Vista Alegre",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "girth_cm": 1145,
+      "height_m": 17,
+      "location": {
+        "address": "Vista Alegre, Ílhavo, Aveiro",
+        "latitude": 40.589352,
+        "longitude": -8.680814,
+        "neighbourhood": "Vista Alegre"
+      },
+      "story": "The village was built for the people who made Vista Alegre porcelain, and this ombu grew up between their houses. It comes from the plains of South America. The foot has swollen into a mound of roots more than eleven metres round.",
+      "how_to_recognise": "You can recognise it by the mound of roots it stands on, more than eleven metres round. It grows where the lanes meet between the old workers' houses.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.inaturalist.org/observations/167909905"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, on the lanes of the factory village.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate on the crown in the 2021 orthophoto; GPS of a 2023 photograph is about 20 m away.",
+      "verify_notes": "2026-12-29 register run, AIP01100856I. Alive: photographed whole and in leaf 2023-06-17 (iNaturalist 167909905). Last measured 2015, 11.45 m, 17 m. The register's 191 years is not repeated.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

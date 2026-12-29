@@ -1,0 +1,100 @@
+{
+  "hero_tree_id": "hsl_001",
+  "oldest_tree_id": "hsl_001",
+  "city": "Hässleholm",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak has its own name, Sparreken, and the road beside it is called Sparrsjövägen. It was protected in 1955 and was 7.24 metres round in 2003. Some of the oaks in this pasture are more than 500 years old, the county says. This one, by the road opposite the manor of Maglö, is 7.3 metres round. Look at it from the road. The house beside it is private.",
+  "meta_description": "Sparreken, Jeppatorp and The Great Oak of Maglö: This oak has its own name, Sparreken, and the road beside it is called.",
+  "question_meta": "The remarkable trees we map in Hässleholm: Sparreken, Jeppatorp and The Great Oak of Maglö.",
+  "question_answer": "In Hässleholm we map Sparreken, Jeppatorp and The Great Oak of Maglö. Sparrsjövägen, Jeppatorp, Hässleholm, 7.24 metres round. Maglö ekar nature reserve, Sösdala, Hässleholm, 7.30 metres round.",
+  "question_context": "Sparreken was 7.24 metres round when it was measured in 2003. It has been a protected natural monument since 1955, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. Look at it from the road. The house beside it is private. The Great Oak of Maglö is 7.30 metres round. Free, in the Maglö ekar nature reserve, with a small car park opposite the manor. Leave the dog at home when cattle graze. The nearest other trees on our map are Snapphaneeken, Wanås in Knislinge, about 21 km away in a straight line, and Vesslarpsboken in Vesslarp, about 35 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked.",
+  "faq": [
+    {
+      "q": "Can you visit Sparreken?",
+      "a": "Look at it from the road. The house beside it is private."
+    },
+    {
+      "q": "How do you recognise Sparreken?",
+      "a": "You can recognise it by the trunk, 7.24 metres round. It stands in the bend of Sparrsjövägen."
+    },
+    {
+      "q": "Can you visit The Great Oak of Maglö?",
+      "a": "Free, in the Maglö ekar nature reserve, with a small car park opposite the manor. Leave the dog at home when cattle graze."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Maglö?",
+      "a": "You can recognise it by the trunk, 7.3 metres round. It stands beside the road, near the small car park opposite the manor."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hsl_001",
+      "name": "Sparreken, Jeppatorp",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 724,
+      "location": {
+        "address": "Sparrsjövägen, Jeppatorp, Hässleholm",
+        "latitude": 56.247562,
+        "longitude": 13.732767,
+        "neighbourhood": "Jeppatorp"
+      },
+      "story": "This oak has its own name, Sparreken, and the road beside it is called Sparrsjövägen. It was protected in 1955 and was 7.24 metres round in 2003.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.24 metres round. It stands in the bend of Sparrsjövägen.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2012401",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Look at it from the road. The house beside it is private.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstM.52668, Länsstyrelsen Skåne tree inventory",
+      "verify_notes": "Register LstM.52668, 724 cm, last visit 2004. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Crowns meet over the bend, so the trunk cannot be singled out from the air. No dated sign of life after 2004 found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "hsl_002",
+      "name": "The Great Oak of Maglö",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 730,
+      "location": {
+        "address": "Maglö ekar nature reserve, Sösdala, Hässleholm",
+        "latitude": 56.053156,
+        "longitude": 13.628558,
+        "neighbourhood": "Sösdala"
+      },
+      "story": "Some of the oaks in this pasture are more than 500 years old, the county says. This one, by the road opposite the manor of Maglö, is 7.3 metres round.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.3 metres round. It stands beside the road, near the small car park opposite the manor.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+        "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hassleholm/maglo-ekar.html"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Skåne tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+      },
+      "access": "Free, in the Maglö ekar nature reserve, with a small car park opposite the manor. Leave the dog at home when cattle graze.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstM.18749, Länsstyrelsen Skåne tree inventory",
+      "verify_notes": "Register LstM.18749, 730 cm, last visit undated. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Several large crowns stand around the point. The county gives no date for the measurement. The age is for some oaks of the reserve, not this one.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

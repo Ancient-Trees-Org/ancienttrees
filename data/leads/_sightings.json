@@ -26800,6 +26800,45 @@
    "judged": "2026-12-29",
    "published_as": "vipolze/vpz_001",
    "why": "Photographs found in storage and viewed 2026-12-29: a cypress with a huge fluted base dividing into many upright stems, green crowns, between slimmer cypresses on the grass before a railing, vineyards behind, daylight, colour. Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there."
+  },
+  {
+   "sighting_id": "8908e08e-e5a9-4b95-a087-8b08dc9c207c",
+   "user_id": "p_df00ba826f2865861ce97d61",
+   "mine": false,
+   "name": "Ceratonia siliqua",
+   "unsure_among": null,
+   "species": "Ceratonia siliqua",
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Carob tree, but known locally as algorobo in Andalucia when it is occasionally used in village names.\nUsed as food stuff and alternative to chocolate",
+   "latitude": 36.775856,
+   "longitude": -3.592185,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_df00ba826f2865861ce97d61/8908E08E-E5A9-4B95-A087-8B08DC9C207C.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/8908e08e-e5a9-4b95-a087-8b08dc9c207c-extra-1.jpg",
+    "out/sightings/8908e08e-e5a9-4b95-a087-8b08dc9c207c-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole carob from the dirt bank, a broad dark-green evergreen crown over a short, twisted, deeply fluted trunk that grows against a small whitewashed building, roots over the bare ground, hills and greenhouses behind, clear daylight, colour. Two further photographs: the twisted trunk and the oval leaflets close up, and the trunk against the building. Live as molvizar/mol_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "molvizar/mol_001"
   }
  ]
 }

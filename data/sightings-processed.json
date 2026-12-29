@@ -15201,6 +15201,36 @@
    "lon": 0.0074858,
    "extras": 0,
    "pin_checked": "2026-12-29"
+  },
+  "8908e08e-e5a9-4b95-a087-8b08dc9c207c": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "published_as": "molvizar/mol_001",
+   "judged": "2026-12-29"
+  },
+  "580f9c29-b43a-4003-b07d-455ed3165ef5": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "hkg_016",
+   "city_slug": "hong-kong",
+   "file": "hkg_016-the-roadside-banyan-of-garden-road.jpg",
+   "reason": "The whole banyan on the pavement of Garden Road, taken through a vehicle window (a small orange reflection in the upper middle): a thick trunk wrapped in aerial roots behind the roadside railing, traffic cones at its foot, a big spreading crown over the road, a tall office block behind, daylight, co",
+   "lat": 22.27757,
+   "lon": 114.158822166667,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
+  },
+  "3bd8ca1b-a104-4c74-89c8-42ad73ff13eb": {
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "rom_004",
+   "city_slug": "rome",
+   "file": "rom_004-the-cork-oak-of-the-orangery.jpg",
+   "reason": "Looking up at a tall cork oak in the botanical garden: a thick dark trunk with deeply fissured corky bark rising from a leaf-strewn path, splitting into a tall open crown of small grey-green leaves against a blue sky, a magnolia on the right and a redbud in autumn colour on the left, daylight, colou",
+   "lat": 41.8923406912289,
+   "lon": 12.4641084196866,
+   "extras": 0,
+   "pin_checked": "2026-12-29"
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

@@ -1,0 +1,71 @@
+{
+  "city": "El Tiemblo",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "El Tiemblo is a town in the south of Ávila province, at the edge of the Valle de Iruelas nature reserve. Its chestnut wood holds El Abuelo, the Grandfather, more than fifteen metres round. In the summer of 2026 a wildfire came up to the wood, and the town turned out to keep it from the tree. El Abuelo is 15.4 metres round and about 19 metres tall.",
+  "meta_description": "The tree to see in El Tiemblo is El Abuelo, a sweet chestnut 15.4 metres round.",
+  "question_meta": "The tree to see in El Tiemblo is El Abuelo, a sweet chestnut 15.4 metres round.",
+  "question_answer": "The tree to see in El Tiemblo is El Abuelo, a sweet chestnut 15.4 metres round.",
+  "question_context": "The wood is reached by about eight kilometres of forest road from the town. The walk through it is a loop of 4.4 kilometres that starts at the El Regajo picnic area. El Abuelo is 15.4 metres round and about 19 metres tall. Its age is given as over 500 years.\n\nYou can recognise it by its hollow, ringed by several trunks and more than fifteen metres round in all. It stands in the chestnut wood, on the loop walk from the El Regajo picnic area. The pin is close to the tree but not exactly on it, so use the description to find the right one.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nA loop walk of 4.4 km from the El Regajo picnic area, about 8 km from the town. In autumn, tickets are bought ahead for Fridays, weekends and holidays. Check with the town whether the wood is open since the 2026 fire.",
+  "faq": [
+    {
+      "q": "How big is El Abuelo?",
+      "a": "The trunk is 15.4 metres round and the tree is about 19 metres tall."
+    },
+    {
+      "q": "Can you visit El Abuelo?",
+      "a": "A loop walk of 4.4 km from the El Regajo picnic area, about 8 km from the town. In autumn, tickets are bought ahead for Fridays, weekends and holidays. Check with the town whether the wood is open since the 2026 fire."
+    }
+  ],
+  "hero_tree_id": "etm_001",
+  "oldest_tree_id": "etm_001",
+  "trees": [
+    {
+      "id": "etm_001",
+      "name": "El Abuelo",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "over 500 years",
+      "age_min": 500,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 1536,
+      "height_m": 19.0,
+      "location": {
+        "address": "El Castañar, El Tiemblo, Ávila",
+        "latitude": 40.353465,
+        "longitude": -4.516973,
+        "neighbourhood": "El Castañar"
+      },
+      "story": "When wildfire reached the hills around El Tiemblo in the summer of 2026, about 120 residents came with hoes, rakes and their own machines to keep it from this chestnut. It came through unharmed. El Abuelo, the Grandfather, is a ring of trunks around a hollow the size of a small cave, more than fifteen metres round. The usual estimate is over 500 years.",
+      "how_to_recognise": "You can recognise it by its hollow, ringed by several trunks and more than fifteen metres round in all. It stands in the chestnut wood, on the loop walk from the El Regajo picnic area.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.thelocal.es/20260803/residents-defend-spains-ancient-el-abuelo-tree-from-flames",
+        "https://www.diputacionavila.es/docus/desarrollo-rural/libros/arboles-singulares-de-la-provincia-de-avila.pdf",
+        "https://www.libertaddigital.com/chic/viajar-comer/2025-01-06/escapada-al-castanar-de-el-tiemblo-el-tesoro-natural-de-avila-0e-7202181/"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "A loop walk of 4.4 km from the El Regajo picnic area, about 8 km from the town. In autumn, tickets are bought ahead for Fridays, weekends and holidays. Check with the town whether the wood is open since the 2026 fire.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when the chestnut wood turns yellow"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+      "verify_notes": "2026-12-29 register run, AS-AV-26. Alive: AFP/The Local 2026-08-03, 'unscathed'. Provincial book: 15.67 m round, 25.25 m, 'around a thousand years' possibly; press says over 500. Its GPS is about 250 m from the register's, so the pin is approximate.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

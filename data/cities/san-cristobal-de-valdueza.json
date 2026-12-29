@@ -1,0 +1,63 @@
+{
+  "city": "San Cristóbal de Valdueza",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "San Cristóbal de Valdueza is a mountain village above Ponferrada, in the hills of El Bierzo. An old yew stands beside its chapel. The Yew of San Cristóbal is 4.8 metres round and about 14.8 metres tall. You can recognise it as the one great dark crown beside the chapel. The trunk is 4.8 metres round. The pin is on the tree itself.",
+  "meta_description": "The tree to see in San Cristóbal de Valdueza is the Yew of San Cristóbal, an European yew 4.8 metres round.",
+  "question_meta": "The tree to see in San Cristóbal de Valdueza is the Yew of San Cristóbal, an European yew 4.8 metres round.",
+  "question_answer": "The tree to see in San Cristóbal de Valdueza is the Yew of San Cristóbal, an European yew 4.8 metres round.",
+  "question_context": "The village belongs to Ponferrada, which publishes the tree's measurements. The Yew of San Cristóbal is 4.8 metres round and about 14.8 metres tall. We found no reliable age for it, only its size.\n\nYou can recognise it as the one great dark crown beside the chapel. The trunk is 4.8 metres round. The pin is on the tree itself.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree, next to the chapel, beside a track. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees. Stay off the roots where you can, because trampled soil is what old trees suffer from most. If you find it changed, tell us, and a photograph helps the next visitor to recognise it.",
+  "faq": [
+    {
+      "q": "How big is the Yew of San Cristóbal?",
+      "a": "The trunk is 4.8 metres round and the tree is about 14.8 metres tall."
+    },
+    {
+      "q": "Can you visit the Yew of San Cristóbal?",
+      "a": "Free, next to the chapel, beside a track."
+    }
+  ],
+  "hero_tree_id": "scv_001",
+  "oldest_tree_id": "scv_001",
+  "trees": [
+    {
+      "id": "scv_001",
+      "name": "The Yew of San Cristóbal",
+      "species": "European Yew (Taxus baccata)",
+      "age_estimate": "not documented",
+      "girth_cm": 480,
+      "height_m": 14.8,
+      "location": {
+        "address": "Chapel of San Cristóbal de Valdueza, Ponferrada, León",
+        "latitude": 42.46709,
+        "longitude": -6.522392,
+        "neighbourhood": "San Cristóbal de Valdueza"
+      },
+      "story": "Somebody has taken a chainsaw to this yew. The village's old tree has survived three attempts to cut it down, the newspaper Diario de León wrote in 2024. It stands beside the village chapel, close to five metres round. The paper gives it 1,600 years, but nobody has dated it.",
+      "how_to_recognise": "You can recognise it as the one great dark crown beside the chapel. The trunk is 4.8 metres round.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://ponferrada.org/en/temas/servicios/parques-jardines/fauna-flora/yew-tree-san-cristobal-de-valdueza",
+        "https://www.diariodeleon.es/sociedad/240324/1516888/talen.html",
+        "https://www.inaturalist.org/observations/396403281"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free, next to the chapel, beside a track.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate on the one large crown beside the chapel in aerial imagery; a 2026 GPS fix is 7 m away.",
+      "verify_notes": "2026-12-29 register run, AS-LE-04. Alive: photographed with fruit 2026-08-28 (iNaturalist 396403281). City measures 4.80 m and 13.75 m; register 4.9 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
