@@ -182,8 +182,9 @@ OWN_RESEARCH_PAUSED = True
 # only (Hidde: "je wil mss een boom per grote stad", "start ze allemaal apart").
 # Taiwan closed again the same day: 28 to 53 trees, five cities.
 # Mexico's big cities done and closed the same day: 42 to 57 trees.
+# Israel's big cities done and closed the same day: 16 to 29 trees.
 # South Korea closed again the same day: 23 trees in five cities.
-RESEARCH_OPEN_COUNTRIES = {"Israel", "Poland"}
+RESEARCH_OPEN_COUNTRIES = {"Poland"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

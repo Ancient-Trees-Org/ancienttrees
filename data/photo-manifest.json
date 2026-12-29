@@ -8259,6 +8259,18 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3e/TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg": {
+   "base": "jrs_002-the-cedars-of-the-national-institutions",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/fb/IHM_%D7%97%D7%A8%D7%95%D7%91_%D7%A2%D7%A0%D7%A7.jpeg": {
+   "base": "jrs_004-the-giant-carob-of-the-jerusalem-forest",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/10/%E9%9B%86%E9%9B%86%E5%A4%A7%E6%A8%9F%E6%A8%B9.jpg": {
    "base": "jij_001-the-camphor-of-jiji",
    "widths": [
@@ -16969,6 +16981,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ficus_sycomorus_in_Gan_Yaakov.jpg": {
    "base": "tva_001-the-sycamores-of-gan-yaakov",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3f/AmericanGermanTree1.jpg": {
+   "base": "tva_004-the-banyan-of-beit-immanuel",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D7%99%D7%A2%D7%A8_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%A1.jpg": {
+   "base": "tva_006-the-banyan-of-mikveh-israel",
    "widths": [
     500
    ]

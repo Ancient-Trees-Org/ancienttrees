@@ -8533,6 +8533,17 @@
 "ja": "ビストルツのボダイジュ",
 "ko": "비스트르츠 피나무"
 },
+"brs_001": {
+"en": "Abraham's Tamarisk",
+"nl": "De tamarisk van Abraham",
+"de": "Abrahams Tamariske",
+"fr": "Le tamaris d'Abraham",
+"es": "El tamarisco de Abraham",
+"it": "La tamerice di Abramo",
+"pt": "A tamargueira de Abraão",
+"ja": "アブラハムのギョリュウ",
+"ko": "아브라함의 타마리스크"
+},
 "brt_001": {
 "en": "The Sophora of Vajanského Embankment",
 "nl": "De honingboom van de Vajanského-kade",
@@ -24087,6 +24098,39 @@
 "ja": "トゥッリサーリのこぶの松",
 "ko": "툴리사리의 혹이 난 소나무"
 },
+"hfa_001": {
+"en": "The Cypresses of the Shrine of the Báb",
+"nl": "De cipressen van de Schrijn van de Báb",
+"de": "Die Zypressen am Schrein des Báb",
+"fr": "Les cyprès du mausolée du Báb",
+"es": "Los cipreses del Santuario del Báb",
+"it": "I cipressi del Santuario del Báb",
+"pt": "Os ciprestes do Santuário do Báb",
+"ja": "バーブ廟のイトスギ",
+"ko": "바브 영묘의 사이프러스"
+},
+"hfa_002": {
+"en": "Einstein's Palm",
+"nl": "De palm van Einstein",
+"de": "Einsteins Palme",
+"fr": "Le palmier d'Einstein",
+"es": "La palmera de Einstein",
+"it": "La palma di Einstein",
+"pt": "A palmeira de Einstein",
+"ja": "アインシュタインのヤシ",
+"ko": "아인슈타인의 야자나무"
+},
+"hfa_003": {
+"en": "The Forty Oaks of Carmel",
+"nl": "De Veertig Eiken van de Karmel",
+"de": "Die Vierzig Eichen des Karmel",
+"fr": "Les Quarante Chênes du Carmel",
+"es": "Las Cuarenta Encinas del Carmelo",
+"it": "Le Quaranta Querce del Carmelo",
+"pt": "Os Quarenta Carvalhos do Carmelo",
+"ja": "カルメル山の四十本のオーク",
+"ko": "카르멜산의 마흔 그루 참나무"
+},
 "hfj_001": {
 "en": "The Beech of Hellisgerði",
 "nl": "De beuk van Hellisgerði",
@@ -27870,6 +27914,50 @@
 "pt": "Os ciprestes do Mosteiro da Cruz",
 "ja": "十字架修道院のイトスギ",
 "ko": "십자가 수도원의 사이프러스"
+},
+"jrs_002": {
+"en": "The Cedars of the National Institutions",
+"nl": "De ceders van de Nationale Instellingen",
+"de": "Die Zedern der Nationalen Institutionen",
+"fr": "Les cèdres des Institutions nationales",
+"es": "Los cedros de las Instituciones Nacionales",
+"it": "I cedri delle Istituzioni Nazionali",
+"pt": "Os cedros das Instituições Nacionais",
+"ja": "民族機関本部のヒマラヤスギ",
+"ko": "민족기관 건물의 히말라야시다"
+},
+"jrs_003": {
+"en": "The Carob of Notre Dame de Sion",
+"nl": "De johannesbroodboom van Notre Dame de Sion",
+"de": "Der Johannisbrotbaum von Notre Dame de Sion",
+"fr": "Le caroubier de Notre-Dame de Sion",
+"es": "El algarrobo de Notre Dame de Sion",
+"it": "Il carrubo di Notre Dame de Sion",
+"pt": "A alfarrobeira de Notre Dame de Sion",
+"ja": "ノートルダム・ド・シオンのイナゴマメ",
+"ko": "노트르담 드 시온의 캐럽나무"
+},
+"jrs_004": {
+"en": "The Giant Carob of the Jerusalem Forest",
+"nl": "De reusachtige johannesbroodboom van het Jeruzalembos",
+"de": "Der riesige Johannisbrotbaum im Jerusalemer Wald",
+"fr": "Le caroubier géant de la forêt de Jérusalem",
+"es": "El algarrobo gigante del Bosque de Jerusalén",
+"it": "Il carrubo gigante della Foresta di Gerusalemme",
+"pt": "A alfarrobeira gigante da Floresta de Jerusalém",
+"ja": "エルサレムの森の巨大なイナゴマメ",
+"ko": "예루살렘 숲의 거대한 캐럽나무"
+},
+"jrs_005": {
+"en": "The Oaks of Khirbet Sa'adim",
+"nl": "De eiken van Khirbet Sa'adim",
+"de": "Die Eichen von Khirbet Sa'adim",
+"fr": "Les chênes de Khirbet Sa'adim",
+"es": "Las encinas de Khirbet Sa'adim",
+"it": "Le querce di Khirbet Sa'adim",
+"pt": "Os carvalhos de Khirbet Sa'adim",
+"ja": "ヒルベト・サアディムのオーク",
+"ko": "키르베트 사아딤의 참나무"
 },
 "jyv_001": {
 "en": "The Cygnaeus Oak",
@@ -59656,6 +59744,61 @@
 "pt": "Os sicómoros do Gan Yaakov",
 "ja": "ガン・ヤアコブのエジプトイチジク",
 "ko": "간 야아코브의 돌무화과나무들"
+},
+"tva_002": {
+"en": "The Sycamores of King George Street",
+"nl": "De sycomoren van King George Street",
+"de": "Die Maulbeerfeigen der King George Street",
+"fr": "Les sycomores de King George Street",
+"es": "Los sicomoros de King George Street",
+"it": "I sicomori di King George Street",
+"pt": "Os sicómoros da King George Street",
+"ja": "キング・ジョージ通りのエジプトイチジク",
+"ko": "킹 조지 거리의 돌무화과나무"
+},
+"tva_003": {
+"en": "The White Acacia of Neve Tzedek",
+"nl": "De witte acacia van Neve Tzedek",
+"de": "Die Weiße Akazie von Neve Tzedek",
+"fr": "L'acacia blanc de Neve Tzedek",
+"es": "La acacia blanca de Neve Tzedek",
+"it": "L'acacia bianca di Neve Tzedek",
+"pt": "A acácia-branca de Neve Tzedek",
+"ja": "ネベ・ツェデクのホワイトアカシア",
+"ko": "네베 체덱의 흰아카시아"
+},
+"tva_004": {
+"en": "The Banyan of Beit Immanuel",
+"nl": "De banyan van Beit Immanuel",
+"de": "Der Banyanbaum von Beit Immanuel",
+"fr": "Le banian de Beit Immanuel",
+"es": "El baniano de Beit Immanuel",
+"it": "Il baniano di Beit Immanuel",
+"pt": "A figueira-de-bengala de Beit Immanuel",
+"ja": "ベイト・イマヌエルのバンヤンツリー",
+"ko": "베이트 이마누엘의 반얀트리"
+},
+"tva_005": {
+"en": "The Fig of Weiner Garden",
+"nl": "De vijg van Weiner Garden",
+"de": "Der Feigenbaum im Weiner Garden",
+"fr": "Le figuier du Weiner Garden",
+"es": "El ficus de Weiner Garden",
+"it": "Il ficus di Weiner Garden",
+"pt": "A figueira do Weiner Garden",
+"ja": "ワイナー・ガーデンのガジュマル",
+"ko": "와이너 가든의 무화과속 고목"
+},
+"tva_006": {
+"en": "The Banyan of Mikveh Israel",
+"nl": "De banyan van Mikveh Israel",
+"de": "Der Banyanbaum von Mikveh Israel",
+"fr": "Le banian de Mikveh Israel",
+"es": "El baniano de Mikveh Israel",
+"it": "Il baniano di Mikveh Israel",
+"pt": "A figueira-de-bengala de Mikveh Israel",
+"ja": "ミクヴェ・イスラエルのバンヤンツリー",
+"ko": "미크베 이스라엘의 반얀트리"
 },
 "txf_004": {
 "en": "Rio Frio Landmark Oak",

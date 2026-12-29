@@ -9,6 +9,15 @@
 - **Short of the aim**: Daejeon got nothing new and Daegu has 3, not 4, because the other good trees there have no sure spot. Seven of the nine new Seoul trees have no photograph we may use.
 - **Not certain**: the Beomeosa ginkgo rests on one visitor's page and the map. The pins of the Beomeo ginkgo (up to 80 m), the Dodong Seowon ginkgo and the Simwonjeong zelkova are approximate. The drum willow in Gwangju looks hard pruned from the air. For about ten trees the register is the newest sign of life.
 - 17 leads with their reason in data/leads/_famous-south-korea.json. South Korea is closed again in findable.py. No press work, no mails. It cost about 340k tokens, over the 250k planned.
+## 2026-12-29 Israel, the big cities: thirteen new trees in the app (a session Hidde had started)
+
+- **New in the app:** Tel Aviv from 1 to 6, Jerusalem from 1 to 5, Haifa from 0 to 3, Beersheba from 0 to 1. No web pages, as with every new tree of our own. Four have a photograph.
+- **The best three:** the banyan of Mikveh Israel, planted in 1888 and now a wood of its own; the cypresses beside which the Shrine of the Báb in Haifa was built; the palm Einstein planted at the old Technion in 1923.
+- **Under the aim** of about ten, eight and four: eleven good candidates were held because nobody has shown them alive in recent years, the exact spot is not settled, or their age has no source. The sycamore of Gan HaShikma in Jaffa is the first one to come back for. All in data/leads/_famous-israel.json.
+- **Border and safety:** nothing from East Jerusalem, the West Bank or the Golan Heights, the choice made earlier today, which Hidde has not commented on. None of the four cities is in an area the British travel advice warns against.
+- **Not read:** Tel Aviv city's own tree files refuse our requests.
+- Israel is closed again for research of our own (scripts/findable.py). About 450,000 tokens by estimate, over the 300,000 asked for.
+
 ## 2026-12-29 session: Taiwan's big cities, 25 more trees, app first
 
 - **What changed in the product:** 25 trees in both apps, titles in eight languages, no web pages. Taipei goes from 5 to 13, Taichung from 4 to 9, Tainan from 2 to 5. New Taipei (5) and Kaohsiung (4) are new places.
