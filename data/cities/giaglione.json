@@ -1,0 +1,62 @@
+{
+  "city": "Giaglione",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Giaglione lies above Susa, on the way to France. In the meadow behind its church stands a chestnut 8.10 metres round, under which the village staged its passion play until 1814. The play lasted three days, and in 1649 it is said to have drawn 15,000 people. The tree stands alone in the grass, in plain view from the road.",
+  "meta_description": "The chestnut of Giaglione near Susa, 8.10 metres round, where the passion play was staged until 1814.",
+  "question_meta": "The chestnut of Giaglione near Susa, 8.10 metres round, where the passion play was staged until 1814.",
+  "question_answer": "The tree to see in Giaglione is the great chestnut in the meadow north of the church of San Vincenzo, 8.10 metres round.",
+  "question_context": "The stage was built under the tree and divided into cities, buildings and temples. The play ran for three days around Pentecost, and 148 actors are named in 1738. Some plays were a vow against the plague, others against a disease of the vines. The church dates from the 15th century.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "Can you visit the chestnut?",
+      "a": "Yes. It stands in a private meadow, in plain view beside the church."
+    },
+    {
+      "q": "How big is it?",
+      "a": "8.10 metres round and 11 metres tall."
+    }
+  ],
+  "hero_tree_id": "ggl_001",
+  "oldest_tree_id": "ggl_001",
+  "trees": [
+    {
+      "id": "ggl_001",
+      "name": "The Chestnut of the Giaglione Passion Play",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "over 200 years",
+      "age_min": 210,
+      "age_basis": "source",
+      "girth_cm": 810,
+      "height_m": 11,
+      "location": {
+        "address": "Meadow north of the church of San Vincenzo, 10050 Giaglione (TO), Italy",
+        "latitude": 45.14246,
+        "longitude": 7.01476,
+        "neighbourhood": "Val di Susa"
+      },
+      "story": "Giaglione staged its passion play under this chestnut. The play lasted three days, the last one was in 1814, and in 1649 it is said to have drawn 15,000 people. The actors stayed on stage the whole time, sitting down when they were not in the scene. The tree stands in the meadow north of the church, 8.10 metres round.",
+      "how_to_recognise": "You can recognise it by its place, alone in the middle of the meadow north of the church, and by a trunk 8.10 metres round under a crown only 11 metres high.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://piemonteitalia.eu/it/natura/alberi-monumentali/castagno-di-giaglione"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/E009/TO/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free to visit, by the regional tourist site. It stands in a privately owned meadow, in plain view from the road.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Plays and figures from Piemonte Italia, which gives access as Libero and the owner as private. No source dates the tree itself.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

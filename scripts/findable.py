@@ -196,13 +196,15 @@ OWN_RESEARCH_PAUSED = True
 # Slovenia done and closed the same day: 23 trees, 5 to 28.
 # Norway and South Korea open once more on 2026-12-29, to pick the best trees out
 # of their national registers (Hidde: "ja start noorwegen en zuid-korea").
-# South Korea done and closed the same day: 28 trees, 67 to 95.
+# Piedmont and Geneva from their registers, 2026-12-29 (Hidde, after seeing the
+# list: "Zet ze live"), done and closed the same day: 22 trees.
 # The registers the world search of 2026-12-29 found, one session each (Hidde the
 # same day: "ik denk dat we wel een hoop kunnen gaan toevoegen", up to about 100
 # good trees a country). Each closes when its session is done; France when its
 # three are.
+# South Korea done and closed the same day: 28 trees, 67 to 95.
 RESEARCH_OPEN_COUNTRIES = {
-    "Norway", "Poland",
+    "Norway", "Poland", 
     "Latvia", "Bulgaria", "Belgium", "France", "Colombia", "Argentina",
     "Switzerland", "Australia", "New Caledonia", "United Kingdom",
 }
