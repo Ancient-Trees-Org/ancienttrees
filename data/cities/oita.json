@@ -1,0 +1,56 @@
+{
+  "city": "Oita",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "On a wooded hill west of the centre of Oita stands Yusuhara Hachimangu, a shrine that began, by its own legend, with a camphor. The camphor is 18.5 metres round by the prefecture's figure. You climb a flight of stone steps, and the tree stands on the left, just before the carved south gate. The grounds are open and free.",
+  "meta_description": "On a wooded hill west of the centre of Oita stands Yusuhara Hachimangu, a shrine that began, by its own legend, with a camphor.",
+  "question_meta": "In Oita it is the Camphor of Yusuhara Hachimangu, 18.5 metres round. The age given for it is 3000 years, by legend.",
+  "question_answer": "In Oita it is the Camphor of Yusuhara Hachimangu, 18.5 metres round. The age given for it is 3000 years, by legend.",
+  "question_context": "In 830, the legend says, a white banner flew here from the great shrine at Usa and came down in this tree, and so the shrine was built beside it. In January 1811 the map maker Ino Tadataka passed by on his long walk around Japan and wrote the size of the camphor in his diary. The age of 3000 years is a legend too. The trunk is hollow and much wider at the foot. The camphor is an evergreen of the warm coast. In spring the fresh leaves are light green, sometimes reddish, while the old ones drop. The wood was once used to make camphor. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+    {
+      "q": "How do I find the Camphor of Yusuhara Hachimangu?",
+      "a": "You can recognise it by its trunk, about 18.5 metres round. Climbing the stone steps, it stands on the left just before the carved south gate. Free, open shrine grounds, up a flight of stone steps."
+    }
+  ],
+  "oldest_tree_id": "oit_001",
+  "hero_tree_id": "oit_001",
+  "trees": [
+    {
+      "id": "oit_001",
+      "name": "The Camphor of Yusuhara Hachimangu",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "3000 years, by legend",
+      "age_basis": "source",
+      "girth_cm": 1850,
+      "height_m": 30.0,
+      "location": {
+        "address": "Yusuhara Hachimangu, Yahata, Oita, Japan",
+        "latitude": 33.23711,
+        "longitude": 131.551,
+        "neighbourhood": "Yahata"
+      },
+      "story": "The shrine was built beside this tree, not the other way round. The legend is that in 830 a white banner flew here from the great shrine at Usa and came down in the camphor. In January 1811 the map maker Ino Tadataka passed by and wrote its size in his diary. The prefecture gives 18.5 metres round.",
+      "how_to_recognise": "You can recognise it by its trunk, about 18.5 metres round. Climbing the stone steps, it stands on the left just before the carved south gate.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/yusuhara-kusu.htm",
+        "https://www.walkerplus.com/spot/ar1044s30715/",
+        "https://ja.wikipedia.org/wiki/柞原八幡宮",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open shrine grounds, up a flight of stone steps.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-02-27.",
+      "verify_notes": "Alive: described as standing by a current visitor guide; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2025-02-27. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

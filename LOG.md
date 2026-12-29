@@ -54,6 +54,14 @@
 - Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
 - Spain and Portugal stay closed for new searching; placing these did not need them open.
 
+## 2026-12-29 session: 37 Japanese trees go to the app
+
+- **New in the app: 37 trees in 35 Japanese places**, 34 of the places new, with names in eight languages. Miyagi and Tochigi had no tree at all. Hidde saw the list: "Alle 37 erin". No web pages, app first.
+- 23 pins fall on the crown in an aerial photograph, 14 are approximate. None has a photograph of ours yet.
+- For 7 the proof that the tree still stands is thin, and their pages say so: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji.
+- 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
+- The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
+
 ## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
 
 - Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.

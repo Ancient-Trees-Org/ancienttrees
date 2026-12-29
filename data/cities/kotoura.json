@@ -1,0 +1,54 @@
+{
+  "city": "Kotoura",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Kotoura is on the coast of Tottori, below Mount Daisen. Inland, at Miyaba, a chinquapin 11 metres round leans out over a flight of stone steps. It is much wider than it is high, with heavy limbs that reach far out over the slope. A car park with a sign lies below the steps, on prefectural road 238, and the tree is free to visit at any time.",
+  "meta_description": "Kotoura is on the coast of Tottori, below Mount Daisen. The Great Chinquapin of Hoki, 11.4 metres round.",
+  "question_meta": "In Kotoura it is the Great Chinquapin of Hoki, 11.4 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_answer": "In Kotoura it is the Great Chinquapin of Hoki, 11.4 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_context": "For a long time this one and another near Matsue were counted as the largest chinquapins in Japan. Then people found bigger wild ones on the islands south of Tokyo. Its age, about a thousand years, is a tradition. A second flight of steps runs right beside the trunk, so you can look at it from below and from close by. Please stay off the roots. The Japanese chinquapin is an evergreen relative of the oaks and the chestnuts. It has small nuts that people can eat, and it flowers in early summer with a strong smell. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2024 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+    {
+      "q": "How do I find the Great Chinquapin of Hoki?",
+      "a": "You can recognise it by the way it leans downhill with long level limbs. It stands at the top of the stone steps, and a second flight of steps runs right beside it. Free, always open. A signposted car park lies below the steps, on prefectural road 238."
+    }
+  ],
+  "oldest_tree_id": "kto_001",
+  "hero_tree_id": "kto_001",
+  "trees": [
+    {
+      "id": "kto_001",
+      "name": "The Great Chinquapin of Hoki",
+      "species": "Japanese Chinquapin (Castanopsis sieboldii)",
+      "age_estimate": "Roughly 1000 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 1140,
+      "height_m": 15.0,
+      "location": {
+        "address": "Miyaba, Kotoura, Tohaku, Tottori, Japan",
+        "latitude": 35.43372,
+        "longitude": 133.68386,
+        "neighbourhood": "Miyaba"
+      },
+      "story": "It leans out over the slope with heavy limbs reaching far to the side, much wider than it is high. The trunk is 11.4 metres round. For a long time this chinquapin and one near Matsue were counted as the biggest in Japan, until wild ones turned up on the islands south of Tokyo.",
+      "how_to_recognise": "You can recognise it by the way it leans downhill with long level limbs. It stands at the top of the stone steps, and a second flight of steps runs right beside it.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/houki-shii.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open. A signposted car park lies below the steps, on prefectural road 238.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2024-04-13.",
+      "verify_notes": "Alive: the survey author saw it again in 2020. Pin stays approximate: other crowns close by on the image of 2024-04-13. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "city": "Nasushiobara",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "The hot spring village of Shiobara lies in the hills of Nasushiobara, in Tochigi. At its shrine two huge cedars grow from one root, with branches that point down. The larger one is 10.7 metres round and the other 7.5. They stand near a clear pond with a red bridge, in front of the shrine, and you can walk up to them for free.",
+  "meta_description": "The hot spring village of Shiobara lies in the hills of Nasushiobara, in Tochigi. The Upside-down Cedars of Shiobara, 10.7 metres round.",
+  "question_meta": "In Nasushiobara it is the Upside-down Cedars of Shiobara, 10.7 metres round. The age given for it is over 900 years, by legend.",
+  "question_answer": "In Nasushiobara it is the Upside-down Cedars of Shiobara, 10.7 metres round. The age given for it is over 900 years, by legend.",
+  "question_context": "The legend says that the warrior Minamoto no Yoshiie stopped here in 1062 on his way to a war in the north, prayed for victory and planted the trees. That would make them more than 900 years old. Nobody has counted their rings, so take it as a story. The village around the shrine is known for its hot springs, and the two are easy to combine. The Japanese cedar, sugi, grows only in Japan by nature and is the tree that people planted at shrines and temples. It keeps its needles all year, so you can visit in any season. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+    {
+      "q": "How do I find the Upside-down Cedars of Shiobara?",
+      "a": "You can recognise them by the lower branches, which slope down towards the ground, and by the two trunks that touch at the root. They stand near the clear pond with the red bridge in front of the shrine. Free, open shrine grounds in the hot spring village of Shiobara."
+    }
+  ],
+  "oldest_tree_id": "nso_001",
+  "hero_tree_id": "nso_001",
+  "trees": [
+    {
+      "id": "nso_001",
+      "name": "The Upside-down Cedars of Shiobara",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "Over 900 years, by legend",
+      "age_basis": "source",
+      "girth_cm": 1070,
+      "height_m": 40.0,
+      "location": {
+        "address": "Shiobara Hachimangu, Nakashiobara, Nasushiobara, Tochigi, Japan",
+        "latitude": 36.97694,
+        "longitude": 139.8075,
+        "neighbourhood": "Shiobara Onsen"
+      },
+      "story": "Their lower branches point down, and so they are called the upside-down cedars. They are two trees joined at the root, the larger 10.7 metres round and the other 7.5. Legend says the warrior Minamoto no Yoshiie planted them here in 1062 when he stopped to pray for victory on his way north.",
+      "how_to_recognise": "You can recognise them by the lower branches, which slope down towards the ground, and by the two trunks that touch at the root. They stand near the clear pond with the red bridge in front of the shrine.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/shiobara-sakasasugi.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open shrine grounds in the hot spring village of Shiobara.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-03-26.",
+      "verify_notes": "Alive: the survey author saw it again in 2023; Commons photographs of September 2022. Pin stays approximate: other crowns close by on the image of 2025-03-26. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
