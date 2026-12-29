@@ -205,9 +205,8 @@ OWN_RESEARCH_PAUSED = True
 # three are.
 # New Zealand (Christchurch, Lyttelton, Akaroa) and Hong Kong: 27 trees picked from
 # their registers on 2026-12-29, on Hidde's yes to the list; not opened further.
-# South Korea done and closed the same day: 28 trees, 67 to 95.
 RESEARCH_OPEN_COUNTRIES = {
-    "Poland", 
+    "Poland", "South Korea",
     "Latvia", "Bulgaria", "Belgium", "France", "Colombia", "Argentina",
     "Switzerland", "Australia", "New Caledonia", "United Kingdom",
 }
