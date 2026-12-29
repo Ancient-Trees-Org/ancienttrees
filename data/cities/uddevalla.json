@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "udv_001",
+  "oldest_tree_id": "udv_001",
+  "city": "Uddevalla",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The town of Uddevalla thinks this oak is between 600 and 700 years old, which makes it one of the oldest in the municipality. It is 5.75 metres round. The town protected it in 2020, and the seaside walk from the centre to Gustafsberg goes right past it. Free, beside the Strandpromenaden, the walk along the water from the centre of Uddevalla.",
+  "meta_description": "The Oak of Gustafsberg: The town of Uddevalla thinks this oak is between 600 and 700 years old, which makes it one of the oldest in the.",
+  "question_meta": "The remarkable tree we map in Uddevalla: The Oak of Gustafsberg.",
+  "question_answer": "In Uddevalla we map The Oak of Gustafsberg. Strandpromenaden, Gustafsberg, Uddevalla, 5.75 metres round.",
+  "question_context": "The Oak of Gustafsberg was 5.75 metres round when it was measured in 2020. It has been a protected natural monument since 2020, which in Sweden is a decision about this one tree and not about the ground around it. Free, beside the Strandpromenaden, the walk along the water from the centre of Uddevalla. The nearest other trees on our map are The Great Oak of Tunhem in Västra Tunhem, about 29 km away in a straight line, and The Thousand-Year Linden of Torslanda in Gothenburg, about 68 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
+  "faq": [
+    {
+      "q": "Can you visit The Oak of Gustafsberg?",
+      "a": "Free, beside the Strandpromenaden, the walk along the water from the centre of Uddevalla."
+    },
+    {
+      "q": "How do you recognise The Oak of Gustafsberg?",
+      "a": "You can recognise it by the trunk, 5.75 metres round. It stands beside the Strandpromenaden, close to Villa Ekudden."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Oak of Gustafsberg was 5.75 metres round when it was measured in 2020."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The sources say 600 to 700 years, the town's estimate."
+    }
+  ],
+  "trees": [
+    {
+      "id": "udv_001",
+      "name": "The Oak of Gustafsberg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "600 to 700 years, the town's estimate",
+      "age_min": 600,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 575,
+      "location": {
+        "address": "Strandpromenaden, Gustafsberg, Uddevalla",
+        "latitude": 58.330696,
+        "longitude": 11.905242,
+        "neighbourhood": "Gustafsberg"
+      },
+      "story": "The town of Uddevalla thinks this oak is between 600 and 700 years old, which makes it one of the oldest in the municipality. It is 5.75 metres round. The town protected it in 2020, and the seaside walk from the centre to Gustafsberg goes right past it.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.75 metres round. It stands beside the Strandpromenaden, close to Villa Ekudden.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+        "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1046499"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2063205",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Free, beside the Strandpromenaden, the walk along the water from the centre of Uddevalla.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstO.426, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstO.426, 574 cm, last visit 2005-10-13. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Council decision of 8 April 2020 read: about 575 cm, estimated at 600 to 700 years. A crown lies on the point, between the walk and the villa.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
