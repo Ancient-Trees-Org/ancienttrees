@@ -1,0 +1,63 @@
+{
+  "city": "Moncenisio",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Moncenisio, once called Ferrera Cenisio, is one of the smallest municipalities in Italy. In front of its church stands an ash 5.70 metres round, from which newly baptised babies were hung over the stream, by the local tradition. The ash stands between the church and the stream, and is said to be about 400 years old. The village lies at about 1,450 metres.",
+  "meta_description": "The ash of Moncenisio in Piedmont, where babies were hung over the stream after their baptism, by tradition.",
+  "question_meta": "The ash of Moncenisio in Piedmont, where babies were hung over the stream after their baptism, by tradition.",
+  "question_answer": "The tree to see in Moncenisio is the ash in front of the parish church, 5.70 metres round and said to be about 400 years old.",
+  "question_context": "The village lies at about 1,450 metres on the old road over the Mont Cenis pass, which pilgrims walked on the Via Francigena. The stream beside the ash is the Cenischia, which runs down to Novalesa. Ashes seldom reach this age.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "How old is the ash?",
+      "a": "It is said to date from the building of the rectory, about 400 years ago."
+    },
+    {
+      "q": "Where is it?",
+      "a": "On the square in front of the parish church, beside the stream."
+    }
+  ],
+  "hero_tree_id": "mcs_001",
+  "oldest_tree_id": "mcs_001",
+  "trees": [
+    {
+      "id": "mcs_001",
+      "name": "The Ash of Moncenisio",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "said to be about 400 years",
+      "age_min": 350,
+      "age_max": 425,
+      "age_basis": "source",
+      "girth_cm": 570,
+      "height_m": 11,
+      "location": {
+        "address": "Church square, 10050 Moncenisio (TO), Italy",
+        "latitude": 45.20528,
+        "longitude": 6.98231,
+        "neighbourhood": "Ferrera Cenisio"
+      },
+      "story": "Newly baptised babies were hung from a branch of this ash, out over the stream. A child who stayed up was worthy of Ferrera, as the village was called. One who fell would be carried down to Novalesa by the water. So the local tradition tells it. The ash stands between the church and the stream, 5.70 metres round, and is said to date from the building of the rectory about 400 years ago.",
+      "how_to_recognise": "You can recognise it by its place, in front of the parish church and beside the stream, and by a trunk 5.70 metres round under a crown only 11 metres high.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://www.valsusainfo.it/valcenischia/files/basic-html/page14.html",
+        "https://luoghi.italianbotanicalheritage.com/en/?p=34581"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/D553/TO/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free. On the square in front of the parish church.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Tradition from the Valcenischia guide; age from Italian Botanical Heritage (\"allegedly\").",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

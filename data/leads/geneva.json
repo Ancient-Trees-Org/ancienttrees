@@ -73,6 +73,18 @@
    "found": "2026-11-18",
    "status": "published",
    "published_as": "divonne-les-bains/dvn_001"
+  },
+  {
+   "name": "Lawson cypress of the Saint-Georges cemetery",
+   "lat": 46.19781,
+   "lng": 6.1176,
+   "reason": "Canton tree 286290, 628 cm round, 17 m, good. Public cemetery, but probably several stems and nothing known about it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Blue Atlas cedar on Chemin du Pre-Monnard, Petit-Lancy",
+   "lat": 46.18532,
+   "lng": 6.11571,
+   "reason": "Canton tree 201604, 506 cm, good in 2024, visible from the road. Smaller than the cedars picked. Looked at 2026-12-29."
   }
  ],
  "blocked": [
@@ -99,6 +111,18 @@
     46.20597,
     6.16552
    ]
+  },
+  {
+   "name": "Oak and cedars of the Golf Club de Geneve, Cologny",
+   "lat": 46.22335,
+   "lng": 6.19478,
+   "reason": "Canton trees 172100 (oak, 750 cm), 1362, 19500, 32311: on the golf club, no public access found. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cedars of the Chemin de la Greve, Versoix",
+   "lat": 46.29042,
+   "lng": 6.16795,
+   "reason": "Canton trees 158303 (650 cm), 115142, 290726, 177685: the aerial photograph shows the lawn of a housing estate, no public access found. Looked at 2026-12-29."
   }
  ]
 }

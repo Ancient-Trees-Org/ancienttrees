@@ -1,0 +1,84 @@
+{
+ "country": "Italy",
+ "note": "Piedmont's register of monumental trees (data/registers/piemonte-alberi-monumentali.json), what the pick of 2026-12-29 left lying. The region's list of 23 July 2026 is the freshest sign of life.",
+ "leads": [
+  {
+   "name": "Plane of Carignano",
+   "lat": 44.90414,
+   "lng": 7.67717,
+   "reason": "001/B777/TO/01, 564 cm, clear crown beside Viale del Platano. Register only, no story found. Looked at 2026-12-29."
+  },
+  {
+   "name": "Caucasian elm of Bra",
+   "lat": 44.71258,
+   "lng": 7.84038,
+   "reason": "001/B111/CN/01, 715 cm, private ground on Strada Bria; public view not established. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cedar of Montalenghe",
+   "lat": 45.33861,
+   "lng": 7.8375,
+   "reason": "001/F411/TO/01, 1300 cm, private garden; public view not established. The thickest in the register, worth a look on Street View. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chestnut of Melle, Tabudiera d'Titta",
+   "lat": 44.5625,
+   "lng": 7.29722,
+   "reason": "001/F114/CN/01, 960 cm, private ground in Borgata Prato; access not established. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chestnut of Villette",
+   "lat": 46.13205,
+   "lng": 8.53182,
+   "reason": "001/M042/VB/01, 820 cm, part public. No story looked up. Looked at 2026-12-29."
+  },
+  {
+   "name": "Plane of Savigliano",
+   "lat": 44.64429,
+   "lng": 7.65954,
+   "reason": "001/I470/CN/01, 720 cm, public, marked for its history; the history not found. Looked at 2026-12-29."
+  },
+  {
+   "name": "Black poplar of Tronzano Vercellese",
+   "lat": 45.35076,
+   "lng": 8.16866,
+   "reason": "001/L451/VC/01, 690 cm, public, beside the SP3, own Commons category. Good next pick. Looked at 2026-12-29."
+  },
+  {
+   "name": "Second plane of Santena",
+   "lat": 44.94931,
+   "lng": 7.78061,
+   "reason": "004/I327/TO/01, 781 cm, same park as snr_001, no story. Looked at 2026-12-29."
+  },
+  {
+   "name": "Oaks and planes of Racconigi castle",
+   "lat": 44.77205,
+   "lng": 7.67756,
+   "reason": "006/H150/CN/01 (plane, 636 cm, 47 m) and 005 (oak, 588 cm). Castle park with a ticket; not looked up. Looked at 2026-12-29."
+  },
+  {
+   "name": "Trees of Aglie castle",
+   "lat": 45.36067,
+   "lng": 7.7689,
+   "reason": "001 to 003/A074/TO/01: plane 610 cm, sequoia 580, tulip tree 490. Castle park with a ticket; not looked up. Looked at 2026-12-29."
+  },
+  {
+   "name": "Larch of the Valasco, Valdieri",
+   "lat": 44.1891,
+   "lng": 7.22129,
+   "reason": "001/L558/CN/01, 570 cm, 1950 m up; no history known by the region itself. Looked at 2026-12-29."
+  },
+  {
+   "name": "Ginkgo of Casalbeltrame",
+   "lat": 45.43741,
+   "lng": 8.46687,
+   "reason": "001/B864/NO/01, 590 cm. The register says public, OpenStreetMap says private access. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sequoia and cedar of Pettinengo",
+   "lat": 45.60944,
+   "lng": 8.10145,
+   "reason": "003/G521/BI/01 (894 cm) and 002 (798 cm), public; not looked up. Good next pick. Looked at 2026-12-29."
+  }
+ ]
+}

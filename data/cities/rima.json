@@ -1,0 +1,62 @@
+{
+  "city": "Rima",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Rima is a Walser village at the end of the Val Sermenza. At its entrance stands a larch about 45 metres tall that a print from the late 1700s already shows as a big tree. By legend the larch marks one corner of the square on which the settlers laid out the village. It stands on private ground and is easy to see from the road.",
+  "meta_description": "The larch of Rima in the Val Sermenza, about 45 metres tall and by legend a corner tree of the Walser village.",
+  "question_meta": "The larch of Rima in the Val Sermenza, about 45 metres tall and by legend a corner tree of the Walser village.",
+  "question_answer": "The tree to see in Rima is the larch at the entrance of the village, about 45 metres tall and estimated at 500 years.",
+  "question_context": "The Walser were German-speaking settlers who came over the mountains in the Middle Ages. By legend they marked the corners of a new village with trees. A great spruce near the church, said to be another of those corners, was blown down in the 1980s, so the larch is what is left of the story.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "Can you walk up to it?",
+      "a": "No, it stands on private ground, but you see it well from the road."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 500 years, by estimate."
+    }
+  ],
+  "hero_tree_id": "rsg_001",
+  "oldest_tree_id": "rsg_001",
+  "trees": [
+    {
+      "id": "rsg_001",
+      "name": "The Larch of Rima",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "estimated at about 500 years",
+      "age_min": 450,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 550,
+      "height_m": 45,
+      "location": {
+        "address": "Village entrance, Rima, 13029 Alto Sermenza (VC), Italy",
+        "latitude": 45.8844,
+        "longitude": 8.00035,
+        "neighbourhood": "Val Sermenza"
+      },
+      "story": "The Walser, settlers who crossed these mountains from the 14th century, are said to have laid out their villages in a square with a tree at each corner. By legend this larch is one of those corners. It is about 45 metres tall, and a print from the late 1700s already shows it as a big tree.",
+      "how_to_recognise": "You can recognise it by its height, about 45 metres, and its straight trunk. It stands on the left as you enter the village.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://piemonteitalia.eu/it/natura/alberi-monumentali/larice-di-rima-san-giuseppe"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/M389/VC/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "View it from the road at the entrance of the village. It stands on private ground, so do not go in.",
+      "location_precision": "approximate",
+      "pin_source": "Register point at the entrance of Rima. The aerial photograph is too dark there to pick out the crown.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. View-only: Piemonte Italia says it is visible from outside the property. The text there says 40 m, its data sheet and the register 45 m. Age estimated at 500 years.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
