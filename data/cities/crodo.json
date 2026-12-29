@@ -1,0 +1,63 @@
+{
+  "city": "Crodo",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Crodo lies in the Valle Antigorio, north of Domodossola. Outside the hamlet of Maglioggio stands a chestnut 8.70 metres round that people call Maria Bona. It is estimated at 350 to 400 years old. The old tree stands where the last gardens of the hamlet give way to the wood, close to a small chapel and an old mule track.",
+  "meta_description": "The Maria Bona chestnut at Maglioggio near Crodo, 8.70 metres round and about 400 years old.",
+  "question_meta": "The Maria Bona chestnut at Maglioggio near Crodo, 8.70 metres round and about 400 years old.",
+  "question_answer": "The tree to see in Crodo is the Maria Bona, a chestnut 8.70 metres round just outside Maglioggio.",
+  "question_context": "The chestnut stands where the last gardens of the hamlet give way to the wood. A small chapel of Sant'Antonio Abate and an old mule track are close by. It has been on the region's list of monumental trees since 2004.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "How old is the Maria Bona chestnut?",
+      "a": "It is estimated at 350 to 400 years."
+    },
+    {
+      "q": "Where does the name come from?",
+      "a": "We have not found out. If you know, tell us."
+    }
+  ],
+  "hero_tree_id": "cro_001",
+  "oldest_tree_id": "cro_001",
+  "trees": [
+    {
+      "id": "cro_001",
+      "name": "The Maria Bona Chestnut",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 400 years",
+      "age_min": 350,
+      "age_max": 411,
+      "age_basis": "source",
+      "girth_cm": 870,
+      "height_m": 18,
+      "location": {
+        "address": "Maglioggio, 28862 Crodo (VB), Italy",
+        "latitude": 46.23057,
+        "longitude": 8.3383,
+        "neighbourhood": "Valle Antigorio"
+      },
+      "story": "This chestnut has a name, Maria Bona, and nobody we have read explains who she was. The tree stands just outside the hamlet of Maglioggio, 8.70 metres round. It is estimated at 350 to 400 years.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.70 metres round. It stands just above the last houses of Maglioggio, at the edge of the wood.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://postcardfromossola.blogspot.com/2015/07",
+        "https://www.openstreetmap.org/#map=19/46.23073/8.33833"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/D177/VB/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free to see from the edge of the hamlet. The ground is privately owned.",
+      "location_precision": "approximate",
+      "pin_source": "Register point; the OpenStreetMap node Castagno Maria Bona, marked as an attraction, is 18 metres away. The crown runs into the wood on the aerial photograph.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Age from a local blog of 2015 (350 to 400) and OpenStreetMap (400). An old mule track passes close by on OpenStreetMap.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
