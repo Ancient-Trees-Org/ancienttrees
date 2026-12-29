@@ -1,0 +1,61 @@
+{
+  "city": "Sardoal",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Sardoal is a small town in the Médio Tejo, north of Abrantes. At the roadside on its edge stands a blue gum more than ten metres round and over fifty metres tall. The Eucalyptus of Sardoal is 10.6 metres round and about 55 metres tall. You can recognise it by its two tall, separate tops, far above everything around. It stands beside municipal road 532.",
+  "meta_description": "The tree to see in Sardoal is the Eucalyptus of Sardoal, a Tasmanian blue gum 10.6 metres round.",
+  "question_meta": "The tree to see in Sardoal is the Eucalyptus of Sardoal, a Tasmanian blue gum 10.6 metres round.",
+  "question_answer": "The tree to see in Sardoal is the Eucalyptus of Sardoal, a Tasmanian blue gum 10.6 metres round.",
+  "question_context": "It is a classified tree of public interest. The Eucalyptus of Sardoal is 10.6 metres round and about 55 metres tall. The register last measured the Eucalyptus of Sardoal in 2015, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by its two tall, separate tops, far above everything around. It stands beside municipal road 532. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, at the roadside. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees. Stay off the roots where you can, because trampled soil is what old trees suffer from most.",
+  "faq": [
+    {
+      "q": "How big is the Eucalyptus of Sardoal?",
+      "a": "The trunk is 10.6 metres round and the tree is about 55 metres tall."
+    },
+    {
+      "q": "Can you visit the Eucalyptus of Sardoal?",
+      "a": "Free, at the roadside."
+    }
+  ],
+  "hero_tree_id": "sdo_001",
+  "oldest_tree_id": "sdo_001",
+  "trees": [
+    {
+      "id": "sdo_001",
+      "name": "The Eucalyptus of Sardoal",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "not documented",
+      "girth_cm": 1060,
+      "height_m": 55,
+      "location": {
+        "address": "Estrada Municipal 532, Sardoal, Santarém",
+        "latitude": 39.540602,
+        "longitude": -8.158449,
+        "neighbourhood": "Sardoal"
+      },
+      "story": "When the national register last measured it in 2015, this blue gum stood 55 metres tall, about as high as an eighteen-storey building. It is more than ten metres round and divides into two ragged tops above the road into Sardoal.",
+      "how_to_recognise": "You can recognise it by its two tall, separate tops, far above everything around. It stands beside municipal road 532.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://www.inaturalist.org/observations/106546778"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, at the roadside.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2022-02-11 (iNaturalist 106546778, 8 m accuracy), on the crown in aerial imagery.",
+      "verify_notes": "2026-12-29 register run, KNJ1/188. Alive: photographed 2022-02-11 with the register number in the caption (iNaturalist 106546778); crown in current imagery. No photograph after the January 2026 storms was found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
