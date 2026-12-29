@@ -9,6 +9,11 @@
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
 - About 300k tokens, some 9k per tree.
 
+## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
+
+- Hidde: "de reprompted hook aan het einde is volgens mij een dikke error". It was, twice over. The check (scripts/hooks/verdict_stop.py) took a search through a script for having shown him the trees, and took the summary of a long conversation for a message of his, so it asked about three trees again.
+- Now only a script that really ran counts, and only what he typed himself. Tests in scripts/hooks/test_verdict_stop.py; 2 of the last 25 sessions would have been held for nothing.
+
 ## 2026-12-29 reader judge: three photographs up, the Rome planes' pin was 270 m off
 
 - **The Twin Planes of the Eleven Fountains (Rome)**: a reader's winter photograph of both planes on the staircase now leads; the Commons view of the steps moved to the gallery. Its position put it 238 m from our "confirmed" pin. OpenStreetMap's node for the Fontana degli Undici Zampilli showed our pin was the wrong one: it stood near the garden entrance. The pin is now on the staircase between the two trees.
