@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 reader judge: one mail reply filed for Hidde, nothing else waited
+
+- **What changed in the product:** nothing. No reader's tree, photograph, report, note check, reader edit, new note, tip or copyright notice was waiting. reader_backlog.py --unjudged was empty at the start and the end.
+- For Hidde: the reader behind the Molvízar carob (mol_001) answered the "your tree is live" mail. They ask whether there is a formula for girth or age, and they are weighing the ambassador role but think it should go to somebody Spanish. That is not a yes, so no badge was given and no no was recorded. Feedback 3283 is closed `needs_hidde`, and a suggested reply is in drafts/reply-reader-3283-2026-12-29.md. They have no measurement yet, so the page does not change.
+- The 12 leads in data/leads/_sightings.json that show `lead` with no hold are all `mine` (our own account's photographs from Japan and Amersfoort, never auto-published), so none of them is a reader's tree waiting for a verdict.
+
 ## 2026-12-29 reader judge: Campo nell'Elba's first tree, a cypress grown into a stone wall
 
 - **What changed in the product:** Campo nell'Elba, on the island of Elba, is a new place on the map. Its one tree is a reader's: campo-nell-elba/cne_001, "The Cypress in the Wall at Sant'Ilario". It is a Mediterranean cypress in a row behind a dry-stone wall on the hillside above Sant'Ilario in Campo, and its fluted grey trunk has grown out over the wall and pushed through it. The reader's photograph leads; it is seen from the lane. The story says only that and where it stands. No girth, height or age is known. Titles are in eight languages.
