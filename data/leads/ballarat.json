@@ -1,166 +1,5 @@
 {
- "leads": [
-  {
-   "id": "ballarat_etr_142",
-   "name": "Exeter Elm Ballarat Botanical Gardens",
-   "species": "Ulmus glabra 'Exoniensis'",
-   "latitude": -37.545927,
-   "longitude": 143.822271,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Exeter elm, arguably the best in Australia. The aerial of December 2024 shows a grey crown among green ones at its pin. Needs a recent photograph to know it lives.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_140",
-   "name": "Camperdown Elm Ballarat Botanical Gardens",
-   "species": "Ulmus glabra 'Camperdownii'",
-   "latitude": -37.547686,
-   "longitude": 143.821864,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "The Wedding Elm, a Camperdown elm grafted on two trunks. No sign of life found since the storm of October 2021.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_123",
-   "name": "Weeping Scotch Elm Ballarat Botanical Gardens",
-   "species": "Ulmus glabra 'Pendula'",
-   "latitude": -37.547461,
-   "longitude": 143.821592,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Last of three weeping elms, propped up. No sign of life found since the storm of October 2021.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_029",
-   "name": "Red Cedar Lake Wendouree Foreshore",
-   "species": "Juniperus virginiana",
-   "latitude": -37.54800207,
-   "longitude": 143.82256194,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Eastern red cedar, leaning and propped, called the best in Victoria. It stands on the lake shore where the 2021 storm took trees; needs a sign of life.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_024",
-   "name": "Bunya Bunya Pine Ballarat Botanical Gardens",
-   "species": "Araucaria bidwillii",
-   "latitude": -37.547313,
-   "longitude": 143.821273,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "One of the four bunya pines leans on a brace. The register does not say which, and one bunya was lost in 2021.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_114",
-   "name": "Sierra Redwood Ballarat Botanical Gardens",
-   "species": "Sequoiadendron giganteum",
-   "latitude": -37.550787,
-   "longitude": 143.821295,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Avenue of giant sequoias of about 1872. An avenue, in poor health, 19 of the old trees replaced.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_141",
-   "name": "Californian Redwood Ballarat Botanical Gardens",
-   "species": "Sequoia sempervirens",
-   "latitude": -37.54620801,
-   "longitude": 143.82270792,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Coast redwood by the fernery, about 6 m round. Good, held back only to keep the gardens from filling the list.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_111",
-   "name": "Sitka Spruce Ballarat Botanical Gardens",
-   "species": "Picea sitchensis",
-   "latitude": -37.548473,
-   "longitude": 143.821807,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Sitka spruce, 35 m, girth 4.5 m. Its register point falls on a path; the crown was not found.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_093",
-   "name": "River Red Gum Lake Burrumbeet Reserve",
-   "species": "Eucalyptus camaldulensis",
-   "latitude": -37.532687,
-   "longitude": 143.639814,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "About 200 river red gums around Lake Burrumbeet, some 200 to 300 years. No single tree is singled out.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_082",
-   "name": "Blue Atlas Cedar Eureka Stockade",
-   "species": "Cedrus atlantica glauca",
-   "latitude": -37.565207,
-   "longitude": 143.884968,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Blue Atlas cedar at the Eureka Stockade, girth 4.5 m. Good tree, no story of its own; next in line.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_107",
-   "name": "Mediterranean Cypress 112 Lexton Street",
-   "species": "Cupressus sempervirens",
-   "latitude": -37.545476,
-   "longitude": 143.84831,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Cypress of 26 m, left over from an avenue to the cemetery. Next in line.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_106",
-   "name": "Tasmanian Blue Gum Lakeland Square",
-   "species": "Eucalyptus globulus",
-   "latitude": -37.561527,
-   "longitude": 143.867177,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Blue gum at Lakeland Square, girth 7.2 m, 38 m tall. Good, but a fourth blue gum in one town.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_068",
-   "name": "Cork Oak Ligar Street Service Road",
-   "species": "Quercus suber",
-   "latitude": -37.557243,
-   "longitude": 143.861224,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Cork oak on a roadside, from which people have cut cork. Fair condition; not found on the aerial.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_070",
-   "name": "Coastal Redwood Turner Court",
-   "species": "Sequoia sempervirens",
-   "latitude": -37.55003094,
-   "longitude": 143.90344998,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Coast redwood on public ground at Turner Court, history unknown.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_016",
-   "name": "Angophora 12 Dover Street",
-   "species": "Angophora costata",
-   "latitude": -37.529397,
-   "longitude": 143.825373,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Smooth-barked apple that fills Dover Street. No measurement or age.",
-   "found": "2026-12-29"
-  },
-  {
-   "id": "ballarat_etr_145",
-   "name": "Southern Mahogany St Johns Wood Reserve",
-   "species": "Eucalyptus botryoides",
-   "latitude": -37.546695,
-   "longitude": 143.813428,
-   "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "Southern mahogany of the former Lakeside Hospital, perhaps the largest in Ballarat. No measurement.",
-   "found": "2026-12-29"
-  }
- ],
+ "leads": [],
  "blocked": [
   {
    "id": "ballarat_etr_112",
@@ -169,7 +8,7 @@
    "latitude": -37.546109,
    "longitude": 143.82247,
    "source": "Exceptional Tree Register, City of Ballarat",
-   "reason": "DEAD. The great cottonwood by the fernery fell in the storm of 29 October 2021 (The Courier); the aerial of 2024 shows no crown. The register still lists it.",
+   "reason": "DEAD. The great cottonwood by the fernery fell in the storm of 29 October 2021 (The Courier); the aerial of October 2022 shows no crown. The register still lists it.",
    "found": "2026-12-29",
    "hold": "dead"
   },
@@ -192,6 +31,28 @@
    "longitude": 143.78257872,
    "source": "Exceptional Tree Register, City of Ballarat",
    "reason": "The walnut avenue of Tourello, an avenue.",
+   "found": "2026-12-29",
+   "hold": "not_special"
+  },
+  {
+   "id": "ballarat_etr_111",
+   "name": "Sitka Spruce Ballarat Botanical Gardens",
+   "species": "Picea sitchensis",
+   "latitude": -37.548473,
+   "longitude": 143.821807,
+   "source": "Exceptional Tree Register, City of Ballarat",
+   "reason": "GONE. A crown stood at its point on the aerial image of March 2020; on that of October 2022, after the storm of 29 October 2021, there is bare gravel. The gardens' plant list of July 2026 no longer has a Sitka spruce. The register still lists it.",
+   "found": "2026-12-29",
+   "hold": "dead"
+  },
+  {
+   "id": "ballarat_etr_114",
+   "name": "Sierra Redwood Ballarat Botanical Gardens",
+   "species": "Sequoiadendron giganteum",
+   "latitude": -37.550787,
+   "longitude": 143.821295,
+   "source": "Exceptional Tree Register, City of Ballarat",
+   "reason": "The avenue of giant sequoias of about 1872: an avenue, not one tree, and 19 of the old ones were replaced.",
    "found": "2026-12-29",
    "hold": "not_special"
   }

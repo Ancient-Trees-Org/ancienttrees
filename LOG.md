@@ -311,10 +311,18 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
 - About 300k tokens, some 9k per tree.
 
+## 2026-12-29 session: 14 more trees in Ballarat, the leads finished
+
+- **In the app after the next deploy, no web pages.** Hidde asked for the 16 trees left over this afternoon. Ballarat goes from 17 to 31. The best: two elms grafted into one where couples marry (the Wedding Elm), the Exeter elm the city calls arguably the best in Australia, and the old red gums around Lake Burrumbeet.
+- **Two are not in.** The Sitka spruce is gone: a crown in 2020, bare gravel in 2022, and off the gardens' own list. The sequoia avenue is an avenue, not a tree.
+- **What settled it**: the gardens keep a public plant list with a date (ballarat.gardenexplorer.org, updated July 2026). The Exeter elm was grey from the air only because it leafs out late.
+- **Put right**: the notes of eleven trees from this afternoon called their aerial photograph December 2024; it is October 2022, and March 2025 for three more. All of them are from after the storm of October 2021, so no verdict changes.
+- **Weak spots**: the Wedding Elm and the red gums have an approximate pin. Five rest on the city's register alone (Turner Court, Dover Street, Lexton Street, Lakeside, Lake Burrumbeet). No photographs.
+
 ## 2026-12-29 session: Ballarat and Learmonth in Australia, 21 new trees in the app
 
 - **In the app after the next deploy, no web pages.** Two new places: Ballarat with 17 trees (Buninyong and Mount Helen included) and Learmonth with 4. Out of the city's register of 150 rows. The best: the Corroboree Tree that a street in Buninyong goes around, the elm W. G. Grace is said to have planted in 1874, and the oak in Buninyong that was saved with bark grafts after somebody cut it all the way around.
-- **Sign of life**: an aerial photograph of December 2024 for nearly all. The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
+- **Sign of life**: an aerial photograph from after the storm for nearly all (October 2022 to March 2025). The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
 - **One has a photograph** (the blue gum of Scott Parade, public domain, looked at).
 - **Weak spots**: two pins are approximate (the royal firs, the split carob). Nine trees rest on the register alone. The firs have no sign of life after the 2021 storm except dark crowns from the air.
 - **Held back** with the reason: 16 leads in data/leads/ballarat.json, first the Exeter elm, which looks grey from the air.
