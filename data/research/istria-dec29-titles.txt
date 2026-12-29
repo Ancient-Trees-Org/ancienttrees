@@ -27,8 +27,8 @@ umq_002|De kruipende den van Umag|Die kauernde Kiefer von Umag|Le pin couché d'
 nvq_001|De netelboom van Novigrad|Der Zürgelbaum von Novigrad|Le micocoulier de Novigrad|El almez de Novigrad|Il bagolaro di Cittanova|O lódão de Novigrad|ノヴィグラードのエノキ|노비그라드의 팽나무
 rvq_001|De eik van Rovinjsko Selo|Die Eiche von Rovinjsko Selo|Le chêne de Rovinjsko Selo|El roble de Rovinjsko Selo|La roverella di Rovinjsko Selo|O carvalho de Rovinjsko Selo|ロヴィンスコ・セロのオーク|로빈스코셀로의 참나무
 rvq_002|De netelboom van Kanfanar|Der Zürgelbaum von Kanfanar|Le micocoulier de Kanfanar|El almez de Kanfanar|Il bagolaro di Kanfanar|O lódão de Kanfanar|カンファナルのエノキ|칸파나르의 팽나무
-lbq_001|De eik van Katuri, Labin|Die Eiche von Katuri, Labin|Le chêne de Katuri, Labin|El roble de Katuri, Labin|La roverella di Katuri, Albona|O carvalho de Katuri, Labin|ラビン、カトゥリのオーク|라빈 카투리의 참나무
-lbq_002|De netelboom van Skitača|Der Zürgelbaum von Skitača|Le micocoulier de Skitača|El almez de Skitača|Il bagolaro di Skitača|O lódão de Skitača|スキタチャのエノキ|스키타차의 팽나무
+lbi_001|De eik van Katuri, Labin|Die Eiche von Katuri, Labin|Le chêne de Katuri, Labin|El roble de Katuri, Labin|La roverella di Katuri, Albona|O carvalho de Katuri, Labin|ラビン、カトゥリのオーク|라빈 카투리의 참나무
+lbi_002|De netelboom van Skitača|Der Zürgelbaum von Skitača|Le micocoulier de Skitača|El almez de Skitača|Il bagolaro di Skitača|O lódão de Skitača|スキタチャのエノキ|스키타차의 팽나무
 vdq_001|De steeneik van Mandriol|Die Steineiche von Mandriol|Le chêne vert de Mandriol|La encina de Mandriol|Il leccio di Mandriol|A azinheira de Mandriol|マンドリオルのセイヨウヒイラギガシ|만드리올의 털가시나무
 vdq_002|De kolonistennetelboom van Peroj|Der Siedler-Zürgelbaum von Peroj|Le micocoulier des colons de Peroj|El almez de los colonos de Peroj|Il bagolaro dei coloni di Peroi|O lódão dos colonos de Peroj|ペロイの入植者のエノキ|페로이 정착민의 팽나무
 vdq_003|De steeneik van Stara Barbariga|Die Steineiche von Stara Barbariga|Le chêne vert de Stara Barbariga|La encina de Stara Barbariga|Il leccio di Stara Barbariga|A azinheira de Stara Barbariga|スタラ・バルバリガのセイヨウヒイラギガシ|스타라바르바리가의 털가시나무

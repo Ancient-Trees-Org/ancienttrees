@@ -147,11 +147,11 @@ T = [
  "Free, always open: beside the main street of Kanfanar.",
  {"a": ("more than 200 years by local tradition", 200, None)}),
 # Labin
-("lbq_001", "labin", 37, "downy", (4, -3, "c"), "The Oak of Katuri, Labin",
+("lbi_001", "labin", 37, "downy", (4, -3, "c"), "The Oak of Katuri, Labin",
  "Six metres round, and still in excellent health when it was measured in 2022: this downy oak shares the title of thickest oak in Istria's catalogue with one in Gologorički Dol. It is about 25 metres tall. A country lane at Katuri, just outside Labin, runs right under its branches.",
  "You can recognise it by the short, massive trunk and the round crown, 25 metres wide. It stands on the grass where the lane forks.",
  "Free to see at any time: beside a lane at Katuri, on the edge of Labin.", {}),
-("lbq_002", "labin", 35, "hackberry", (-6, 0, "c"), "The Hackberry of Skitača",
+("lbi_002", "labin", 35, "hackberry", (-6, 0, "c"), "The Hackberry of Skitača",
  "Eight people lived in Skitača at the census of 2021, and they share a hackberry 3.8 metres round. It stands in a ring of stones by the church of St Lucy, with an iron band round its trunk.",
  "You can recognise it by the iron band round the trunk and the ring of stones at its foot. It stands beside an information board near St Lucy's church.",
  "Free, always open: by the church and the car park of Skitača.",

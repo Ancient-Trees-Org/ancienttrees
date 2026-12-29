@@ -17,10 +17,10 @@
       "a": "We do not know. The band runs round the trunk below the first limbs, and we have found no text that explains it."
     }
   ],
-  "hero_tree_id": "lbq_001",
+  "hero_tree_id": "lbi_001",
   "trees": [
     {
-      "id": "lbq_001",
+      "id": "lbi_001",
       "name": "The Oak of Katuri, Labin",
       "species": "Downy Oak (Quercus pubescens)",
       "story": "Six metres round, and still in excellent health when it was measured in 2022: this downy oak shares the title of thickest oak in Istria's catalogue with one in Gologorički Dol. It is about 25 metres tall. A country lane at Katuri, just outside Labin, runs right under its branches.",
@@ -52,7 +52,7 @@
       "height_m": 25.0
     },
     {
-      "id": "lbq_002",
+      "id": "lbi_002",
       "name": "The Hackberry of Skitača",
       "species": "Mediterranean Hackberry (Celtis australis)",
       "story": "Eight people lived in Skitača at the census of 2021, and they share a hackberry 3.8 metres round. It stands in a ring of stones by the church of St Lucy, with an iron band round its trunk.",
