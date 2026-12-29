@@ -119,14 +119,10 @@
       "curation_status": "ai_generated",
       "verify_notes": "13.55 m, 2.3 m round, 2012. The forestry society's page was updated March 2026. Pin approximate, at the address (OpenStreetMap node 13411491663).",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/GR%C3%81OSP.jpg",
-        "license": "CC BY-SA 4.0",
-        "attribution": "Berserkur, via Wikimedia Commons",
-        "attribution_url": "https://commons.wikimedia.org/wiki/File:GR%C3%81OSP.jpg",
-        "status": "approved",
-        "width": 576,
-        "height": 960,
-        "season_seen": "green"
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       }
     }
   ]
