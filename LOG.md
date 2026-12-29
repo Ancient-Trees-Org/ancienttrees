@@ -1,14 +1,5 @@
 # LOG
 
-## 2026-12-29 session: 30 trees from the canton of Fribourg are in the app
-
-- **In the app after the next deploy, no web pages.** 30 trees in 18 places, all new places, out of the canton's list of 60 spectacular trees. Among them a silver fir 7.5 metres round that lost its tops to the storm Lothar, a lone yew with a bench under it, a tree that is half beech and half rowan, and an ash that once carried a goods lift.
-- **The canton's fact sheets are good**: every tree has a name, a size and usually a story, and all 60 were read. The texts and photographs are the canton's own and are not used.
-- **Five were left out because they look dead or doubtful** on the 2023 aerial photograph, the 44 metre oak of the Galm forest first of all.
-- **Pins**: 19 stand on the tree's own crown, 11 say approximate, mostly in dense wood. The elm at Treyvaux stands in a private farmyard, so its pin is on the public lane.
-- **Weak spots**: the newest sign of life is the aerial of 2023, and for the trees in dense wood that shows living forest, not the one tree. None has a photograph.
-- Left over, with reasons: 32 leads in data/leads/_fribourg-register.json.
-
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
 - **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
@@ -71,6 +62,16 @@
 - **Two have a photograph** (Roquebrune, Lamanon), both public domain and looked at.
 - **Held back**: the magnolia of 1780 at Brantes (visits by appointment only) and the cedar in the courtyard at Buoux (one has to ask), with 31 others and their reasons in data/leads/_provence-register.json.
 - **Weak spots**: the juniper of Saint-Crépin broke in 2017 and what stands is a hiker's report; whether the black locust still lives in the plane of Cadenet is not checked.
+
+## 2026-12-29 session: 30 trees from the canton of Fribourg are in the app
+
+- **In the app after the next deploy, no web pages.** 30 trees in 18 places, all new places, out of the canton's list of 60 spectacular trees. Among them a silver fir 7.5 metres round that lost its tops to the storm Lothar, a lone yew with a bench under it, a tree that is half beech and half rowan, and an ash that once carried a goods lift.
+- **The canton's fact sheets are good**: every tree has a name, a size and usually a story, and all 60 were read. The texts and photographs are the canton's own and are not used.
+- **Five were left out because they look dead or doubtful** on the 2023 aerial photograph, the 44 metre oak of the Galm forest first of all.
+- **Pins**: 19 stand on the tree's own crown, 11 say approximate, mostly in dense wood. The elm at Treyvaux stands in a private farmyard, so its pin is on the public lane.
+- **Weak spots**: the newest sign of life is the aerial of 2023, and for the trees in dense wood that shows living forest, not the one tree. None has a photograph.
+- Left over, with reasons: 32 leads in data/leads/_fribourg-register.json.
+
 ## 2026-12-29 reader judge: a carob above Lobres, and first photographs for a Hong Kong banyan and a Rome cork oak
 
 - **New tree and place**: the Carob of Camino del Arco (molvizar/mol_001), a big old carob whose twisted trunk grows against a small whitewashed building above Lobres, Molvízar, on Granada's Costa Tropical. Pinned on the photograph's GPS fix, all three of the reader's photographs on the page, access "seen from the track". No register or article found for it.
