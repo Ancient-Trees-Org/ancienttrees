@@ -1,5 +1,19 @@
 # LOG
 
+## 2026-12-29 reader judge: Oman's first tree, a giant baobab in the hills behind Mirbat
+
+- **What changed in the product:** Mirbat, in Dhofar, is a new place on the map, and its one tree is a reader's (mirbat/mrb_001, "The Great Baobab of Mirbat"). It is a vast grey baobab among limestone boulders about 9 km north-west of the town, off the road to Tawi Atayr. The pin is confirmed from the photograph's own GPS. The story gives only what sources say about Dhofar's baobabs: about 200 of them, protected, some put at over 300 years (Gulf News). The pin sits where guides place the Wadi Hinna grove, but no source puts this tree there, so the page does not say it. Titles are in eight languages, and Oman has its names in other languages for search. The sender is the one who sent the Dubai tree this morning.
+- **Photographs:** their whole view of the tree, with nobody in it, leads. A second shot, from behind somebody with their arms round the trunk, is in the gallery: it matches the lead on the rotted hollow at the foot of the trunk and is marked as posed, so it stays out of the Feed. A third shot, somebody posing face-on, is left out (`person`).
+- **A near miss, caught:** the first id I gave the tree, mir_001, is Mirano's. Preflight refused it, and the title step had already overwritten the Mirano magnolia's titles in tree-titles.json. I restored that file and renamed the baobab to mrb_001 before anything was committed.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, feedback or copyright notices. One new note (on the Dubai tree, by its sender) was read, needed nothing and is marked seen. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
+## 2026-12-29 reader judge: Dubai's first tree, an old weeping tree left standing in an Umm Suqeim building site
+
+- **What changed in the product:** Dubai is a place on the map with one tree, a reader's (dubai/dxb_001, "The Weeping Tree of Umm Suqeim"). It is a big old tree with a short, twisted, deeply furrowed trunk and long hanging branches, standing alone in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah. The photograph's own GPS gives a confirmed pin, and theirs is the lead photograph. Titles are in eight languages, and the United Arab Emirates now has its names in other languages for search.
+- **Where it got lost:** the same sighting first came in on 2026-12-17 as tip-2687 without its photograph. It was filed as a lead in data/leads/dubai.json because the photograph seemed deleted. Today the photograph is here, so that lead is closed as published too.
+- **Species left open:** the weeping crown and the trunk fit a ghaf, but they fit a pepper tree just as well. It is marked "to be confirmed" and the page asks readers. Access says honestly that we do not know how close you can get while the work goes on.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
 ## 2026-12-29 reader judge: a third signed tree at Stelle, and a twin-trunked red gum in Perth
 
 - **What changed in the product:** two readers' trees are live. Stelle now has three trees: a Douglas fir (sle_003) on the Waldlehrpfad Buchwedel, from the same reader as the beech and the cedar. Its trail sign reads "Douglasie 1897", the same year as the cedar's, and that sign gives its age (about 129 years). Perth has a river red gum in Brown's Lake Reserve, Bedford (per_015), which splits just above the ground into two great trunks. The reader measured it at about six metres round, and the page gives that figure as theirs. The park's name comes from OpenStreetMap.

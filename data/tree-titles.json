@@ -16794,6 +16794,17 @@
 "ja": "フェントン通りのジャイアントセコイア",
 "ko": "펜턴 거리 거삼나무"
 },
+"dxb_001": {
+"en": "The Weeping Tree of Umm Suqeim",
+"nl": "De treurboom van Umm Suqeim",
+"de": "Der hängende Baum von Umm Suqeim",
+"fr": "L'arbre pleureur d'Umm Suqeim",
+"es": "El árbol llorón de Umm Suqeim",
+"it": "L'albero piangente di Umm Suqeim",
+"pt": "A árvore chorona de Umm Suqeim",
+"ja": "ウンム・スケイムのしだれの木",
+"ko": "움 수케임의 늘어진 나무"
+},
 "dyl_001": {
 "en": "The Blue Atlas Cedar of Wombat Hill",
 "nl": "De blauwe atlasceder van Wombat Hill",
@@ -37527,6 +37538,17 @@
 "pt": "A árvore do milénio do Balete Park",
 "ja": "バレテ公園のミレニアムツリー",
 "ko": "발레테 공원 밀레니엄 트리"
+},
+"mrb_001": {
+"en": "The Great Baobab of Mirbat",
+"nl": "De grote baobab van Mirbat",
+"de": "Der große Baobab von Mirbat",
+"fr": "Le grand baobab de Mirbat",
+"es": "El gran baobab de Mirbat",
+"it": "Il grande baobab di Mirbat",
+"pt": "O grande embondeiro de Mirbat",
+"ja": "ミルバートの巨大バオバブ",
+"ko": "미르바트의 거대한 바오바브나무"
 },
 "mrg_001": {
 "en": "Árvore do Amor",
