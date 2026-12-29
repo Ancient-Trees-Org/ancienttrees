@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: the register is looked up before a country opens
+
+Hidde, after eight runs had started and he asked whether registers existed ("kijk je ook of er neit gewoon registers zijn?"): "lijkt me een goede check voor je aan een land begint". Each run had looked for itself, and Norway's turned out readable per tree only while its run was going, after the cities had been chosen. So the lookup now comes before the opening and decides how the run is set up.
+
 ## 2026-12-29: Slovenia, and the empty big cities of six countries
 
 Hidde, on a table of thin cities and one of new countries: "ik zou slovenie doen en dan de lege steden die je net noemt". Slovenia had 5 trees. The cities: Birmingham, Leeds, Liverpool, Manchester; Calgary, Edmonton, Halifax, Winnipeg; Bern, Lugano, Lucerne; Malmo, Uppsala, Lund, Gothenburg; Bergen, Trondheim, Stavanger; Wellington, Auckland. The countries open for those cities only and close when their run is done. App first. South Africa followed a few minutes later ("en doe ook maar zuid afrika joh"): 3 trees and 9 app users without any press, for reach more than for Plus.

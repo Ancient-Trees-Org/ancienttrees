@@ -2181,6 +2181,12 @@ gate, is a fast block rather than a hang, so not added to
 approximately 30k (licence resolution fetches, WFS schema discovery, five
 bbox pulls, sanity checks).
 
+## Bern and Lucerne tree registers, open (2026-12-29)
+
+- **Bern**: opendata.swiss/dataset/baumkataster1, 24,135 city trees with point, species and planting year (no girth; 1890 is a catch-all). ArcGIS at map.bern.ch/arcgis/rest/services/Geoportal/Baumkataster/MapServer/0.
+- **Lucerne**: opendata.swiss/dataset/baume-standort-und-informationen, 14,959 trees with point, species, girth, height and crown. The download host map.stadtluzern.ch times out from here; web.archive.org holds the June 2021 file.
+- Licence of both: `https://opendata.swiss/terms-of-use#terms_open`, open use, commercial use allowed, source recommended. Full inventories, so used to verify single trees, never imported as dots.
+
 ## Switzerland, scouted and Geneva imported 2026-08-15
 
 Seven sprint cities had no register (Basel, Bern, Lausanne, Lucerne, Zurich,

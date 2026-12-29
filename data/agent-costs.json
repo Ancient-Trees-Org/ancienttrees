@@ -17894,6 +17894,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "switzerland-cities",
+      "tokens": 560000,
+      "trees": 15,
+      "note": "An estimate, over the 300k asked for: Bern 5, Lucerne 6, Lugano 4 in one session. 323k of it went to two page-reading agents that could not read the PDFs; the city registers and local text extraction did the work."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "slovenia",
       "tokens": 330000,

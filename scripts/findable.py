@@ -191,8 +191,9 @@ OWN_RESEARCH_PAUSED = True
 # done and closed the same day: 3 to 27 trees.
 # Norway's big cities done and closed the same day: 17 trees in three cities.
 # Sweden's four cities done and closed the same day: 14 trees.
+# Switzerland (Bern, Lucerne, Lugano) closed again the same day: 15 trees.
 # Slovenia done and closed the same day: 23 trees, 5 to 28.
-RESEARCH_OPEN_COUNTRIES = {"Poland", "Switzerland", "United Kingdom"}
+RESEARCH_OPEN_COUNTRIES = {"Poland", "United Kingdom"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

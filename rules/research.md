@@ -55,7 +55,7 @@ No girth, age, source, site name or "a later pass" is ever a reason.
 - **Keep everything**: every tree met goes to data/leads/ (leads, or blocked with a one-line reason), registers to data/registers/, notes to data/research/.
 - Every fetch has a hard timeout (`curl -m 20`); a host that hangs goes in data/fetch-blocklist.json.
 - No dispatch without a new angle for: photo hunts on `exhausted` sources, from-zero city research nobody asked for, pin passes without register coordinates, aerial imagery or equivalent evidence to go on.
-- **Search order**: (1) the historic parks, gardens, churchyards, temple precincts and cemeteries by name, in the local language; (2) the city's own tree route; (3) the local newspaper's tree survey; (4) the official register, regional before national; (5) a general sweep in English and the local language; (6) cross-check (monumentaltrees.com for facts only, Atlas Obscura, park authorities).
+- **Search order**: (1) the official register, regional before national, looked up before a country opens: usable, fresh, what per tree? Pick from it first; (2) the historic parks, gardens, churchyards, temple precincts and cemeteries by name, in the local language; (3) the city's own tree route; (4) the local newspaper's survey; (5) a sweep in both languages; (6) cross-check (monumentaltrees.com for facts only, Atlas Obscura, park sites).
 
 ## Stories
 

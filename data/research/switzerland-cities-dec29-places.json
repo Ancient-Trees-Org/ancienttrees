@@ -1,0 +1,69 @@
+{
+ "bern": {
+  "city": "Bern",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Bern keeps a register of more than 24,000 city trees, and the earliest planting year in it, 1820, belongs to an oak on a lane between the fields of Murifeld. In the Monbijou quarter a plane tree spreads about 25 metres over a playground, a short walk from seven oaks in Florapark. A giant sequoia stands in the cemetery where Paul Klee is buried, and a lime from about 1850 grows at the corner of Bümpliz Castle.",
+  "meta_description": "Bern's remarkable trees: the oldest oak in the city register, the great plane of Monbijoupark and a sequoia near Paul Klee's grave.",
+  "question_meta": "The oldest tree in Bern's own register is an oak on the Melchenbühlweg, planted around 1820.",
+  "question_answer": "The earliest planting year in Bern's tree register is 1820, for an oak on the Melchenbühlweg in Murifeld. The most impressive crown is that of the plane tree in Monbijoupark, about 25 metres wide. Both are free to visit.",
+  "question_context": "The register covers the trees the city itself looks after. Nearly 600 of them carry the planting year 1890, which looks like the city's way of saying old, so the plane of Monbijoupark may be older than its entry says. The oak of 1820, the lime of 1850 at Bümpliz and the oaks of 1880 in Florapark have a year of their own.\n\nMonbijoupark and Florapark are about 200 metres apart and make one short walk south of the railway station. The seven oaks of Florapark stand close enough together for their crowns to meet over the path.\n\nThe other three are further out. The oak of 1820 is on the east side of the city, on a lane between fields. The giant sequoia is about a kilometre north of it, in the Schosshaldenfriedhof, a cemetery that opened in 1877 and where Paul Klee is buried. Bümpliz is on the west side. It was a municipality of its own until 1919, and its lime grows beside the New Castle, next to the old kitchen garden that is now a rose garden.",
+  "faq": [
+   {
+    "q": "What is the oldest tree in Bern?",
+    "a": "In the city's own register it is the oak on the Melchenbühlweg, with 1820 as its planting year. Trees in private gardens and in the forest are not in that register."
+   },
+   {
+    "q": "Where are the big trees close to the centre?",
+    "a": "In Monbijoupark and Florapark, about 200 metres apart, just south of the railway station."
+   }
+  ],
+  "oldest_tree_id": "bnn_001",
+  "hero_tree_id": "bnn_002"
+ },
+ "lugano": {
+  "city": "Lugano",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "In Lugano the old trees stand by the lake. Parco Ciani, at the end of the lakefront, has a plane tree 6.10 metres round, four more planes that hang out over the water, and a black pine almost five metres round. A few minutes inland, the small park of Villa Saroli has a California bay, a tree from the west coast of the United States.",
+  "meta_description": "Lugano's remarkable trees: the great plane and the lakeside planes of Parco Ciani, a huge black pine, and a California bay at Villa Saroli.",
+  "question_meta": "The thickest tree we map in Lugano is a plane in Parco Ciani, 6.10 metres round when it was measured in 2012.",
+  "question_answer": "The trees to see in Lugano are in Parco Ciani, on the lake: a plane 6.10 metres round and 32 metres tall, and four planes whose branches hang over the water. The park is free.",
+  "question_context": "The measurements come from Pro Arbora, tree surveyors who recorded the big trees of Parco Ciani and Villa Saroli on one day in July 2012. They dated all four to the nineteenth century, as an estimate and not from a planting record. The trees will have grown since.\n\nParco Ciani covers 63,000 square metres. The half by Villa Ciani has lawns and flower beds, and the great plane stands there. The half towards the river Cassarate is wilder, and that is where the four planes lean out over the lake. The black pine stands between the two, beside the main path.\n\nVilla Saroli is a small park with benches and a playground, two minutes on foot from the bus terminal. Its California bay was last recorded in 2012. The park also has an evergreen magnolia, a blue Atlas cedar, a ginkgo and a sweetgum, so look for the narrow, glossy leaves.",
+  "faq": [
+   {
+    "q": "Can I see these trees in one walk?",
+    "a": "Yes. The planes and the pine are all in Parco Ciani, and Villa Saroli is less than a kilometre away, near the bus terminal."
+   },
+   {
+    "q": "How old are the trees of Parco Ciani?",
+    "a": "Tree surveyors put the biggest ones in the nineteenth century. We know of no exact planting dates."
+   }
+  ],
+  "oldest_tree_id": "lgn_001",
+  "hero_tree_id": "lgn_001"
+ },
+ "lucerne": {
+  "intro": "Lucerne's big trees make a good walk up the hill. In Dreilindenpark a weeping beech 25 metres wide stands on the lawn, near a giant sequoia of 39 metres and a lime more than five metres round, and a very wide magnolia grows ten minutes further on at Utenberg. Down in the city an elm of 33 metres fills a corner of the park by the station. On the Schweizerhofquai stands a lime the city set out to save in 2021, and on the shore at Tribschen an oak near Wagner's house.",
+  "meta_description": "Lucerne's remarkable trees: the weeping beech and giant sequoia of Dreilindenpark, a 33 metre elm by the station and an oak on the lake at Tribschen.",
+  "question_meta": "The trees to see in Lucerne are in Dreilindenpark: a weeping beech 25 metres wide and a giant sequoia 39 metres tall.",
+  "question_answer": "The trees to see in Lucerne are the weeping beech and the giant sequoia of Dreilindenpark, and the great elm of the Vögeligärtli near the station. All of them are free to visit.",
+  "question_context": "The city's tree register gives a girth and a height for most of its trees, and that is where our measurements come from, as they stood in June 2021. It gives no planting years for these six, so we do not give an age.\n\nElms have had a hard time in Lucerne. Eight large ones died in the summer of 2022, which makes the one in the Vögeligärtli worth a visit.\n\nThe lime on the Schweizerhofquai is more than 100 years old by the city's count. In 2021 the gardeners said its end was foreseeable and began a trial to save it. We have not found a later record of it.\n\nDreilindenpark is the largest public park in the city, and buses 7 and 14 stop nearby. Its giant sequoia stands by the gatehouse, the weeping beech on the lawn and the lime at the edge of the terrace below the villa.",
+  "faq": [
+   {
+    "q": "Where can I see several big trees at once?",
+    "a": "In Dreilindenpark, where the weeping beech, the giant sequoia and the lime stand within about 150 metres of each other."
+   },
+   {
+    "q": "Is there an old tree near Lucerne station?",
+    "a": "Yes, the elm of the Vögeligärtli, a few minutes on foot. It is 33 metres tall and five metres round."
+   },
+   {
+    "q": "Is the Schweizerhofquai linden still alive?",
+    "a": "The last record we found is from 2021, when the city said its end was foreseeable and began a rescue. If you have seen it since, tell us."
+   }
+  ],
+  "oldest_tree_id": "lzn_001",
+  "hero_tree_id": "lzn_003"
+ }
+}

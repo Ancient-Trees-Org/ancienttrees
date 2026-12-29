@@ -1,0 +1,444 @@
+[
+ {
+  "id": "bnn_001",
+  "slug": "bern",
+  "name": "The Oak on the Melchenbühlweg",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Melchenbühlweg, 3006 Bern, Switzerland",
+   "latitude": 46.943562,
+   "longitude": 7.481291,
+   "neighbourhood": "Murifeld"
+  },
+  "story": "Of the more than 24,000 trees in the city of Bern's own register, none has an earlier planting year than this oak. It says 1820. It stands on the verge of the Melchenbühlweg, a lane between open fields on the east side of the city, and its crown reaches out over the road.",
+  "how_to_recognise": "You can recognise it by its place: it stands on the verge of the lane between open fields, with its crown reaching over the road. Another large tree stands about 25 metres further along to the southeast.",
+  "access": "Free. On the verge of a public lane with a footpath beside it.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baumkataster1",
+   "https://map.bern.ch/arcgis/rest/services/Geoportal/Baumkataster/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point for tree 27854 falls on one wide, free-standing crown on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Bern register nr 27854, Stieleiche, Pflanzjahr 1820, the earliest year in the whole register (24,135 trees, queried 2026-12-29). Early years are the city's estimate. No girth.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Bern",
+   "url": "https://opendata.swiss/en/dataset/baumkataster1"
+  },
+  "age_estimate": "planted around 1820",
+  "age_min": 200,
+  "age_max": 215,
+  "age_basis": "source"
+ },
+ {
+  "id": "bnn_002",
+  "slug": "bern",
+  "name": "The Plane Tree of Monbijoupark",
+  "species": "London Plane (Platanus x acerifolia)",
+  "location": {
+   "address": "Monbijoupark, Mühlemattstrasse, 3007 Bern, Switzerland",
+   "latitude": 46.94233,
+   "longitude": 7.434308,
+   "neighbourhood": "Monbijou"
+  },
+  "story": "Children in Monbijoupark play under a plane tree whose crown is about 25 metres wide. A volunteer mapper put the trunk at about six metres round. The city's tree register gives its planting year as 1890, the year it uses for hundreds of its oldest trees, so the plane may well be older than that.",
+  "how_to_recognise": "You can recognise it by its size: it is the widest crown in the park and stands right beside the playground, with flaking pale bark.",
+  "access": "Free. Public city park, open at all hours.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baumkataster1",
+   "https://www.openstreetmap.org/#map=19/46.94236/7.43429"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point for tree 10903 falls on the middle of one very wide crown beside the playground on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Bern register nr 10903, Platane, 1890; 591 trees carry 1890, so it reads as a catch-all. OpenStreetMap tree node at the same spot: circumference 6 m, height 18 m, crown 25 m; the girth is a mapper's figure, not kept as girth_cm.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Bern",
+   "url": "https://opendata.swiss/en/dataset/baumkataster1"
+  },
+  "age_estimate": "over 130 years",
+  "age_min": 130,
+  "age_max": null,
+  "age_basis": "source",
+  "height_m": 18
+ },
+ {
+  "id": "bnn_003",
+  "slug": "bern",
+  "name": "The Oaks of Florapark",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Florapark, 3007 Bern, Switzerland",
+   "latitude": 46.943252,
+   "longitude": 7.436908,
+   "neighbourhood": "Monbijou"
+  },
+  "story": "Seven oaks planted around 1880 still stand together in Florapark, close enough for their crowns to meet over the path. The park is a small one, about 200 metres from the great plane of Monbijoupark, so the two make one short walk.",
+  "how_to_recognise": "You can recognise them by the path: the seven oaks stand on both sides of it within about fifty metres, and there are benches beneath them.",
+  "access": "Free. Small public city park, open at all hours.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baumkataster1",
+   "https://map.bern.ch/arcgis/rest/services/Geoportal/Baumkataster/MapServer/0"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register gives a point for each of the seven oaks; the pin is the one in the middle, under a closed group of crowns on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Bern register nrs 10189, 10190, 10193, 10196, 10221, 10223, 10224, all Stieleiche, 1880. One entry: one place to stand.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Bern",
+   "url": "https://opendata.swiss/en/dataset/baumkataster1"
+  },
+  "age_estimate": "planted around 1880",
+  "age_min": 140,
+  "age_max": 155,
+  "age_basis": "source"
+ },
+ {
+  "id": "bnn_004",
+  "slug": "bern",
+  "name": "The Giant Sequoia of the Schosshalde Cemetery",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "location": {
+   "address": "Schosshaldenfriedhof, 3006 Bern, Switzerland",
+   "latitude": 46.952894,
+   "longitude": 7.471293,
+   "neighbourhood": "Schosshalde"
+  },
+  "story": "Paul Klee is buried in the same cemetery as this giant sequoia. The Schosshaldenfriedhof opened in 1877, and the city's tree register dates the sequoia to 1905, the earliest year it gives for any giant sequoia in Bern. It is evergreen, so it stands out most in winter, when the trees around it are bare.",
+  "how_to_recognise": "You can recognise it by its dark, dense evergreen crown and soft red-brown bark. It stands in the northwestern corner of the cemetery, close to the road.",
+  "access": "Free. The cemetery is open to visitors by day; it is a working cemetery, so keep to the paths during a funeral.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baumkataster1",
+   "https://en.wikipedia.org/wiki/Schosshaldenfriedhof",
+   "https://de.wikipedia.org/wiki/Schosshaldenfriedhof"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point for tree 9371 falls on one large dark conifer on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Bern register nr 9371, Mammutbaum, 1905. Cemetery: 1877 and Klee's grave from Wikipedia. No girth or height.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Bern",
+   "url": "https://opendata.swiss/en/dataset/baumkataster1"
+  },
+  "age_estimate": "planted around 1905",
+  "age_min": 115,
+  "age_max": 130,
+  "age_basis": "source"
+ },
+ {
+  "id": "bnn_005",
+  "slug": "bern",
+  "name": "The Lime of Bümpliz Castle",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "location": {
+   "address": "Neues Schloss Bümpliz, Peterweg, 3018 Bern, Switzerland",
+   "latitude": 46.943033,
+   "longitude": 7.392051,
+   "neighbourhood": "Bümpliz"
+  },
+  "story": "Bümpliz has two castles, an old one and a new one, and this lime grows at the corner of the new one. The city puts its planting at about 1850. Bümpliz was a village of its own then, outside Bern. The park around the castle is public, and the old kitchen garden beside the tree is now a rose garden.",
+  "how_to_recognise": "You can recognise it by where it stands, close to the southeast corner of the New Castle, between the building and the rose garden.",
+  "access": "Free. Public park around the castle, open at all hours.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baumkataster1",
+   "https://bauinventar.bern.ch/gruppen/schloss-buempliz.pdf",
+   "https://www.bern.ch/politik-und-verwaltung/stadtverwaltung/tvs/stadtgrun-bern/projektierung-und-realisierung/realisierte-projekte-1/downloads/stadtgruen-baudoku-potager-kv-20200114.pdf",
+   "https://en.wikipedia.org/wiki/B%C3%BCmpliz-Oberbottigen"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point for tree 18621 falls on one round crown at the corner of the castle on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Bern register nr 18621, Sommerlinde, 1850. Also in the park: oak 18657 and small-leaved lime 18631, both 1850 (leads).",
+  "official_register": {
+   "name": "Baumkataster der Stadt Bern",
+   "url": "https://opendata.swiss/en/dataset/baumkataster1"
+  },
+  "age_estimate": "planted around 1850",
+  "age_min": 170,
+  "age_max": 185,
+  "age_basis": "source"
+ },
+ {
+  "id": "lzn_002",
+  "slug": "lucerne",
+  "name": "The Elm of the Vögeligärtli",
+  "species": "Wych Elm (Ulmus glabra)",
+  "location": {
+   "address": "Vögeligärtli, Sempacherstrasse, 6003 Lucerne, Switzerland",
+   "latitude": 47.048438,
+   "longitude": 8.308359,
+   "neighbourhood": "Neustadt"
+  },
+  "story": "Eight large elms in Lucerne did not survive the summer of 2022, and the city suspected a wilt fungus. This one was still in full leaf on the aerial photograph of 2024. Its trunk is five metres round and it is 33 metres tall, with a crown that covers a whole corner of the Vögeligärtli, the park near the station. The name means little bird garden, after the aviary that used to stand here.",
+  "how_to_recognise": "You can recognise it by its crown, the widest in the park at about 26 metres. It stands on the street side, near the library and the playground.",
+  "access": "Free. Public city park a few minutes on foot from the railway station.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+   "https://www.stadtluzern.ch/_doc/4086409",
+   "https://www.luzern.com/en/poi/voegeligaertli",
+   "https://www.lucernefestival.ch/en/venue/235"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point falls on the middle of one very wide crown on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Register snapshot June 2021 (web.archive.org, the live file did not answer): Ulmus glabra, girth 500 cm, 33 m, crown 26 m. Eight big elms lost in 2022: city release 10 Nov 2022.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Luzern",
+   "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+  },
+  "girth_cm": 500,
+  "height_m": 33
+ },
+ {
+  "id": "lzn_003",
+  "slug": "lucerne",
+  "name": "The Weeping Beech of Dreilindenpark",
+  "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+  "location": {
+   "address": "Dreilindenpark, Dreilindenstrasse, 6006 Lucerne, Switzerland",
+   "latitude": 47.061569,
+   "longitude": 8.321674,
+   "neighbourhood": "Dreilinden"
+  },
+  "story": "This beech is wider than it is tall. The city measured a crown 25 metres across on a tree of 21, with a trunk 5.80 metres round. It stands alone on the lawn of Dreilindenpark, the largest public park in Lucerne, better known to people here as the Konsipark, after the conservatoire.",
+  "how_to_recognise": "You can recognise it by the branches hanging down on all sides, on a tree that stands by itself in the middle of the lawn.",
+  "access": "Free. Public city park; buses 7 and 14 stop nearby.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+   "https://www.luzern.com/de/poi/dreilindenpark"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point falls on one free-standing crown in the lawn on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Register snapshot June 2021: Fagus sylvatica 'Pendula', girth 580 cm, 21 m, crown 25 m.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Luzern",
+   "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+  },
+  "girth_cm": 580,
+  "height_m": 21
+ },
+ {
+  "id": "lzn_004",
+  "slug": "lucerne",
+  "name": "The Giant Sequoia of Dreilindenpark",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "location": {
+   "address": "Dreilindenpark, Dreilindenstrasse 89, 6006 Lucerne, Switzerland",
+   "latitude": 47.061372,
+   "longitude": 8.321149,
+   "neighbourhood": "Dreilinden"
+  },
+  "story": "Just inside the gate of Dreilindenpark a giant sequoia rises 39 metres above the gatehouse. The city's register gives it a trunk 7.15 metres round. The park has a castle-like villa, a make-believe ruined gate and a grotto, and the city has owned it since 1929. Walk on past the sequoia and the weeping beech is about forty metres away.",
+  "how_to_recognise": "You can recognise it by its height, 39 metres, and its soft red-brown bark. It stands beside the drive, close to the gatehouse.",
+  "access": "Free. Public city park; buses 7 and 14 stop nearby.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+   "https://www.luzern.com/de/poi/dreilindenpark"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point falls on one tall conifer crown beside the drive on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Register snapshot June 2021: Sequoiadendron giganteum, girth 715 cm, 39 m, crown 16 m. A second one, 770 cm and 19 m, 30 m southwest.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Luzern",
+   "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+  },
+  "girth_cm": 715,
+  "height_m": 39
+ },
+ {
+  "id": "lzn_005",
+  "slug": "lucerne",
+  "name": "The Lime of Dreilindenpark",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "location": {
+   "address": "Dreilindenpark, Dreilindensteig, 6006 Lucerne, Switzerland",
+   "latitude": 47.060397,
+   "longitude": 8.321896,
+   "neighbourhood": "Dreilinden"
+  },
+  "story": "Dreilinden means three limes, and the thickest lime in the park today is this small-leaved one, 5.25 metres round and 26 metres tall. It stands at the edge of the terrace below the villa, on the open side of the park.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.25 metres round. It stands at the open southern edge of the park, beside the round flower bed below the villa.",
+  "access": "Free. Public city park; buses 7 and 14 stop nearby.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+   "https://www.luzern.com/de/poi/dreilindenpark"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point falls on one free-standing crown at the edge of the terrace on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Register snapshot June 2021: Tilia cordata, girth 525 cm, 26 m, crown 17 m. Thickest lime at Dreilinden in that file.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Luzern",
+   "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+  },
+  "girth_cm": 525,
+  "height_m": 26
+ },
+ {
+  "id": "lzn_006",
+  "slug": "lucerne",
+  "name": "The Lakeside Oak of Tribschen",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "location": {
+   "address": "Tribschenhorn, Richard-Wagner-Weg, 6005 Lucerne, Switzerland",
+   "latitude": 47.041669,
+   "longitude": 8.330591,
+   "neighbourhood": "Tribschen"
+  },
+  "story": "Richard Wagner lived on this headland from 1866 to 1872, in the house that is now his museum. Down on the shore, a few minutes' walk from the door, stands an oak five metres round and 25 metres tall. It grows in the row of trees right at the water's edge, looking out over Lake Lucerne.",
+  "how_to_recognise": "You can recognise it by the trunk, five metres round. It stands in the row of trees on the shore, south of the landing stage, with a bench nearby.",
+  "access": "Free. Public lakeside park around the Richard Wagner Museum; only the museum charges.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+   "https://en.wikipedia.org/wiki/Tribschen"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The city register's point, in a closed row of lakeside crowns on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Register snapshot June 2021: Quercus robur, girth 500 cm, 25 m, crown 22 m. Not separable from its neighbours on the aerial photograph.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Luzern",
+   "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+  },
+  "girth_cm": 500,
+  "height_m": 25
+ },
+ {
+  "id": "lzn_007",
+  "slug": "lucerne",
+  "name": "The Magnolia of Utenberg",
+  "species": "Saucer Magnolia (Magnolia x soulangeana)",
+  "location": {
+   "address": "Schlössli Utenberg, Utenbergstrasse, 6006 Lucerne, Switzerland",
+   "latitude": 47.061254,
+   "longitude": 8.329473,
+   "neighbourhood": "Utenberg"
+  },
+  "story": "This magnolia is twice as wide as it is tall. The city measured a crown 20 metres across on a tree of 10. It stands beside the Schlössli Utenberg, a small country house on the hill above Lucerne, about ten minutes on foot from Dreilindenpark.",
+  "how_to_recognise": "You can recognise it by the low, very wide crown, about 20 metres across and only 10 high. It stands on the lawn below the terrace of the Schlössli.",
+  "access": "Free to see from the public path that passes the garden of the Schlössli.",
+  "verified_sources": [
+   "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+   "https://map.geo.admin.ch/?layers=ch.swisstopo.swissimage"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The city register's point falls on one wide, pale green crown beside the house on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Register snapshot June 2021: Magnolia x soulangeana, 10 m, crown 20 m, girth 534 cm. The girth is surely several stems together, so it is not used.",
+  "official_register": {
+   "name": "Baumkataster der Stadt Luzern",
+   "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+  },
+  "height_m": 10,
+  "best_time": {
+   "months": [
+    4
+   ],
+   "kind": "flowers",
+   "label": "early April, when the magnolia flowers"
+  }
+ },
+ {
+  "id": "lgn_001",
+  "slug": "lugano",
+  "name": "The Great Plane of Parco Ciani",
+  "species": "London Plane (Platanus x acerifolia)",
+  "location": {
+   "address": "Parco Civico Ciani, 6900 Lugano, Switzerland",
+   "latitude": 46.004299,
+   "longitude": 8.955958,
+   "neighbourhood": "Centro"
+  },
+  "story": "When the tree surveyors of Pro Arbora measured Parco Ciani in 2012, this was the thickest plane they found, 6.10 metres round and 32 metres tall. They put it in the nineteenth century. It stands in the older, more formal part of the park by Villa Ciani, a few steps from the entrance at the end of the lakefront.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.10 metres round. It stands on the lawn west of Villa Ciani, close to the entrance from the lakefront.",
+  "access": "Free. Public city park in the centre of Lugano.",
+  "verified_sources": [
+   "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=228&catid=11&Itemid=24&lang=it",
+   "https://www.ticino.ch/en/commons/details/Parco-Ciani/85874.html"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Pro Arbora's published GPS point falls on the middle of one wide crown on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Pro Arbora sheet 8S, 24-07-2012: 610 cm, 32 m, crown 14 m, XIX century presumed, public property.",
+  "girth_cm": 610,
+  "height_m": 32,
+  "age_estimate": "19th century, by estimate",
+  "age_min": 125,
+  "age_max": 225,
+  "age_basis": "source"
+ },
+ {
+  "id": "lgn_002",
+  "slug": "lugano",
+  "name": "The Lakeside Planes of Parco Ciani",
+  "species": "London Plane (Platanus x acerifolia)",
+  "location": {
+   "address": "Parco Civico Ciani, 6900 Lugano, Switzerland",
+   "latitude": 46.003755,
+   "longitude": 8.959036,
+   "neighbourhood": "Centro"
+  },
+  "story": "Four plane trees on the shore of Parco Ciani lean out so far that half of their crown hangs over Lake Lugano. The thickest is five metres round, the others between 4.00 and 4.75, and they are about 28 metres tall. Tree surveyors measured them in 2012 and dated them to the nineteenth century.",
+  "how_to_recognise": "You can recognise them by the branches reaching out over the lake. They stand together on the shore in the eastern, wilder half of the park.",
+  "access": "Free. Public city park in the centre of Lugano.",
+  "verified_sources": [
+   "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=233&catid=11&Itemid=24&lang=it",
+   "https://www.ticino.ch/en/commons/details/Parco-Ciani/85874.html"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Pro Arbora's published GPS point falls on the group of crowns hanging over the water on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Pro Arbora sheet 2S, 24-07-2012: four planes, 475, 500, 400 and 410 cm, 28 m, XIX century presumed. girth_cm is the thickest.",
+  "girth_cm": 500,
+  "height_m": 28,
+  "age_estimate": "19th century, by estimate",
+  "age_min": 125,
+  "age_max": 225,
+  "age_basis": "source"
+ },
+ {
+  "id": "lgn_003",
+  "slug": "lugano",
+  "name": "The Black Pine of Parco Ciani",
+  "species": "Austrian Pine (Pinus nigra)",
+  "location": {
+   "address": "Parco Civico Ciani, 6900 Lugano, Switzerland",
+   "latitude": 46.004389,
+   "longitude": 8.957892000000001,
+   "neighbourhood": "Centro"
+  },
+  "story": "This black pine is almost five metres round. Tree surveyors measured it in 2012 at 4.85 metres, and at least 30 metres tall, and dated it to the nineteenth century. It stands by the main path of Parco Ciani, close to the lake.",
+  "how_to_recognise": "You can recognise it by its needles, held in pairs, and its dark, deeply furrowed trunk, 4.85 metres round. It stands in the middle of the park, beside the main path near the lake.",
+  "access": "Free. Public city park in the centre of Lugano.",
+  "verified_sources": [
+   "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=232&catid=11&Itemid=24&lang=it",
+   "https://www.ticino.ch/en/commons/details/Parco-Ciani/85874.html"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Pro Arbora's published GPS point falls at the edge of one dark conifer crown on the swisstopo aerial photograph of 2024.",
+  "verify_notes": "Pro Arbora sheet 3S, 24-07-2012: Pinus nigra, 485 cm, 'dai 30' m, crown 14 m, XIX century presumed.",
+  "girth_cm": 485,
+  "height_m": 30,
+  "age_estimate": "19th century, by estimate",
+  "age_min": 125,
+  "age_max": 225,
+  "age_basis": "source"
+ },
+ {
+  "id": "lgn_004",
+  "slug": "lugano",
+  "name": "The California Bay of Villa Saroli",
+  "species": "Oregon Myrtle, California Bay (Umbellularia californica)",
+  "location": {
+   "address": "Parco di Villa Saroli, Viale Stefano Franscini 9, 6900 Lugano, Switzerland",
+   "latitude": 46.009324,
+   "longitude": 8.952554,
+   "neighbourhood": "Centro"
+  },
+  "story": "This evergreen comes from the west coast of the United States, and someone brought it to Lugano in the nineteenth century, by the estimate of the tree surveyors who measured it in 2012. That is the last record we have of it, 3.57 metres round and 16 metres tall. It grows in the small park of Villa Saroli, two minutes on foot from the bus terminal, near a magnolia, a ginkgo and a blue cedar.",
+  "how_to_recognise": "You can recognise it by its narrow, glossy evergreen leaves, like those of a kitchen bay, on a trunk 3.57 metres round. It stands close to the villa.",
+  "access": "Free. Small public park with benches and a playground.",
+  "verified_sources": [
+   "https://www.proarbora.it/main/index.php?option=com_content&view=article&id=226&catid=11&Itemid=24&lang=it",
+   "https://www.ticino.ch/en/commons/details/Park-of-Villa-Saroli-/3063.html"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The position on Pro Arbora's survey sheet. On the 2024 aerial photograph it falls on a blue cedar, so the bay stands near it and not exactly there.",
+  "verify_notes": "Pro Arbora sheet 9S, 24-07-2012: 357 cm, 16 m, crown 12 m, XIX century presumed. No later sign of life found.",
+  "girth_cm": 357,
+  "height_m": 16,
+  "age_estimate": "19th century, by estimate",
+  "age_min": 125,
+  "age_max": 225,
+  "age_basis": "source"
+ }
+]
