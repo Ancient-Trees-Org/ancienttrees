@@ -1,0 +1,71 @@
+{
+  "hero_tree_id": "svc_001",
+  "oldest_tree_id": "svc_001",
+  "city": "Stochov",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Stochov is a small town between Prague and Karlovy Vary, and people here will tell you that St Wenceslas was born in it. On the square of the old village, in front of the church, stands an oak that is said to have been planted for his birth. It is a ruin of a tree, bleached and hollow and held together with hoops. One living branch still puts out leaves each year.",
+  "meta_description": "St Wenceslas's Oak in Stochov: by legend planted in 903, when the patron saint of the Czechs was born.",
+  "question_meta": "The remarkable tree of Stochov is St Wenceslas's Oak, 7.82 metres round and 15 metres tall.",
+  "question_answer": "The remarkable tree of Stochov is St Wenceslas's Oak, a pedunculate oak, 7.82 metres round and 15 metres tall. Free, on the square in front of the church, behind a low fence.",
+  "question_context": "Older measurements give the oak 8.8 metres, one of 2003 gives 7.82, because parts of the trunk have broken away. A photograph taken on 28 September 2023, the feast day of St Wenceslas, shows it in leaf. A statue of the saint stands in front. If you want to see this oak, go soon, because very little of it is still alive. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is St Wenceslas's Oak?",
+      "a": "700 to 900 years by estimate. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.82 metres round and 15 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the square in front of the church, behind a low fence."
+    }
+  ],
+  "trees": [
+    {
+      "id": "svc_001",
+      "name": "St Wenceslas's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "700 to 900 years by estimate",
+      "age_min": 700,
+      "age_max": 900,
+      "girth_cm": 782,
+      "height_m": 15,
+      "location": {
+        "address": "The old village square, Stochov",
+        "latitude": 50.149231,
+        "longitude": 13.962933,
+        "neighbourhood": "Old Stochov"
+      },
+      "story": "Legend says Princess Ludmila planted this oak in 903, when her grandson Wenceslas was born, and that his nurses watered it with the water from his bath. He became the patron saint of the country. The oak is probably younger, between 700 and 900 years. The hollow trunk is held together with hoops and carries its last living branch.",
+      "how_to_recognise": "You can recognise it by the bleached, broken trunk with green on one side only and the statue of St Wenceslas in front. It stands on the square by the church.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D104144&outFields=*&f=html"
+      },
+      "access": "Free, on the square in front of the church, behind a low fence.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 104144), checked on the state aerial photograph of 2025-06-15 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-15. Girth 782 cm (2003), 880 earlier; register 850. Photograph of 28 September 2023 shows it in leaf.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Stochov_2023-09-28_Svatov%C3%A1clavsk%C3%BD_dub.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Petr Kinšt",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Stochov_2023-09-28_Svatov%C3%A1clavsk%C3%BD_dub.jpg",
+        "status": "approved",
+        "width": 3072,
+        "height": 4608,
+        "taken_month": 9
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Svatov%C3%A1clavsk%C3%BD_dub",
+        "https://en.wikipedia.org/wiki/Stochov",
+        "https://commons.wikimedia.org/wiki/File:Stochov_2023-09-28_Svatov%C3%A1clavsk%C3%BD_dub.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D104144&outFields=*&f=html"
+      ]
+    }
+  ]
+}

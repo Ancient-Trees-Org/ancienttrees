@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "jnn_001",
+  "oldest_tree_id": "jnn_001",
+  "city": "Babí",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Babí is gone. It was a hamlet of a few farms near the Austrian border in South Bohemia, where 91 people lived in 1930. They had to leave in 1946, and in the years after 1952 the houses were pulled down. In the meadows where they stood grows a sycamore about 300 years old, with a crown 28 metres wide. A track leads past it.",
+  "meta_description": "The Sycamore of Babí: about 300 years old, alone in the meadows where a border village used to be.",
+  "question_meta": "The remarkable tree of Babí is the Sycamore of Babí, 6 metres round and 30 metres tall.",
+  "question_answer": "The remarkable tree of Babí is the Sycamore of Babí, a sycamore, 6 metres round and 30 metres tall. Free, beside a track through the meadows.",
+  "question_context": "The village lay in the border zone, where nobody was allowed to live during the Cold War. That is why there is so little left of it and why the tree had so much room. The trunk was 5.8 metres round in 1995 and 6 metres later. A lime from the old village stands nearby. The nearest villages are Jenín and Dolní Dvořiště. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and can be a few metres off. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Sycamore of Babí?",
+      "a": "About 300 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6 metres round and 30 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside a track through the meadows."
+    }
+  ],
+  "trees": [
+    {
+      "id": "jnn_001",
+      "name": "The Sycamore of Babí",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "about 300 years",
+      "age_min": 300,
+      "age_max": 350,
+      "girth_cm": 600,
+      "height_m": 30,
+      "location": {
+        "address": "Former hamlet of Babí, near Jenín, Dolní Dvořiště",
+        "latitude": 48.644863,
+        "longitude": 14.39332,
+        "neighbourhood": "Babí"
+      },
+      "story": "Babí had six farms when this sycamore was young, and in 1930 ninety-one people lived there. The village was emptied in 1946 and the farms were pulled down from 1952. The sycamore and a lime nearby are what is left. It stands alone in the meadows, with a crown 28 metres wide. We found no recent photograph from the ground. From the air there was a crown at this spot in June 2025.",
+      "how_to_recognise": "You can recognise it by the crown, 28 metres wide, and the trunk that splits into five limbs at two metres. It stands alone beside a farm track.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103101&outFields=*&f=html"
+      },
+      "access": "Free, beside a track through the meadows.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 103101), checked on the state aerial photograph of 2025-06-11 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-11. Girth 580 cm (1995), 600; register 660.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Jen%C3%ADnsk%C3%BD_klen",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D103101&outFields=*&f=html"
+      ]
+    }
+  ]
+}

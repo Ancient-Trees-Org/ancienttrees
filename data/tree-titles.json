@@ -7015,6 +7015,17 @@
 "ja": "バイクシェフの松",
 "ko": "바이쿠셰프 소나무"
 },
+"bkv_001": {
+"en": "The Border Guard of Bukovec",
+"nl": "De grenswachter van Bukovec",
+"de": "Der Grenzwächter von Bukovec",
+"fr": "Le garde-frontière de Bukovec",
+"es": "El guardafronteras de Bukovec",
+"it": "La guardia di confine di Bukovec",
+"pt": "O guarda de fronteira de Bukovec",
+"ja": "ブコヴェツの国境の番人",
+"ko": "부코베츠의 국경지기"
+},
 "bkw_001": {
 "en": "The Jan Kazimierz Oak",
 "nl": "De Jan Kazimierz-eik",
@@ -9325,6 +9336,28 @@
 "ja": "ビストルツのボダイジュ",
 "ko": "비스트르츠 피나무"
 },
+"brq_009": {
+"en": "Mendel's Ginkgo",
+"nl": "De ginkgo van Mendel",
+"de": "Mendels Ginkgo",
+"fr": "Le ginkgo de Mendel",
+"es": "El ginkgo de Mendel",
+"it": "Il ginkgo di Mendel",
+"pt": "O ginkgo de Mendel",
+"ja": "メンデルのイチョウ",
+"ko": "멘델의 은행나무"
+},
+"brq_010": {
+"en": "The Empress Tree of Štýřice",
+"nl": "De paulownia van Štýřice",
+"de": "Die Paulownie von Štýřice",
+"fr": "Le paulownia de Štýřice",
+"es": "La paulonia de Štýřice",
+"it": "La paulownia di Štýřice",
+"pt": "A paulównia de Štýřice",
+"ja": "シュティージツェのキリ",
+"ko": "슈티르지체의 오동나무"
+},
 "brs_001": {
 "en": "Abraham's Tamarisk",
 "nl": "De tamarisk van Abraham",
@@ -10084,6 +10117,17 @@
 "ja": "愛染カツラ",
 "ko": "아이젠 계수나무"
 },
+"bsk_001": {
+"en": "The Giant Sequoia of Chabaně",
+"nl": "De mammoetboom van Chabaně",
+"de": "Der Mammutbaum von Chabaně",
+"fr": "Le séquoia géant de Chabaně",
+"es": "La secuoya gigante de Chabaně",
+"it": "La sequoia gigante di Chabaně",
+"pt": "A sequoia-gigante de Chabaně",
+"ja": "ハバニェのジャイアントセコイア",
+"ko": "하바녜의 자이언트세쿼이아"
+},
 "bsl_001": {
 "en": "Pfalz horse chestnuts",
 "nl": "De paardenkastanjes van de Pfalz",
@@ -10369,6 +10413,17 @@
 "pt": "A árvore dos casamentos de Mr. Emory",
 "ja": "エモリーさんの結婚の木",
 "ko": "에머리 씨의 결혼 나무"
+},
+"bts_001": {
+"en": "Josefina's Plane",
+"nl": "De plataan van Josefina",
+"de": "Josefinas Platane",
+"fr": "Le platane de Josefina",
+"es": "El plátano de Josefina",
+"it": "Il platano di Josefina",
+"pt": "O plátano de Josefina",
+"ja": "ヨゼフィーナのプラタナス",
+"ko": "요세피나의 플라타너스"
 },
 "btv_001": {
 "en": "The OMG Tree of Bartonville",
@@ -13383,6 +13438,17 @@
 "pt": "Os três cedros de Châtillon",
 "ja": "シャティヨンの三本のレバノンスギ",
 "ko": "샤티용의 세 레바논시다"
+},
+"cho_001": {
+"en": "Hus's Lime in Chlístov",
+"nl": "De linde van Hus in Chlístov",
+"de": "Die Hus-Linde in Chlístov",
+"fr": "Le tilleul de Hus à Chlístov",
+"es": "El tilo de Hus en Chlístov",
+"it": "Il tiglio di Hus a Chlístov",
+"pt": "A tília de Hus em Chlístov",
+"ja": "フリーストフのフスのシナノキ",
+"ko": "흘리스토프의 후스 피나무"
 },
 "chp_001": {
 "en": "Chilcompton Yew",
@@ -16728,6 +16794,17 @@
 "ja": "密猟者のオーク",
 "ko": "밀렵꾼의 참나무"
 },
+"dcn_001": {
+"en": "The Cut-leaved Beech of Děčín Castle",
+"nl": "De varenbeuk van kasteel Děčín",
+"de": "Die Farnbuche von Schloss Děčín",
+"fr": "Le hêtre à feuilles de fougère du château de Děčín",
+"es": "El haya de hojas de helecho del castillo de Děčín",
+"it": "Il faggio a foglie di felce del castello di Děčín",
+"pt": "A faia-de-folha-de-feto do castelo de Děčín",
+"ja": "ジェチーン城のシダバブナ",
+"ko": "데친성의 고사리잎너도밤나무"
+},
 "ddg_001": {
 "en": "No. 1 Chestnut Avenue",
 "nl": "Kastanje nr. 1 van de Chestnut Avenue",
@@ -16749,6 +16826,17 @@
 "pt": "Dąb Grot (o carvalho Grot)",
 "ja": "グロトのオーク",
 "ko": "그로트 참나무"
+},
+"dec_001": {
+"en": "The Snake Queen",
+"nl": "De slangenkoningin",
+"de": "Die Schlangenkönigin",
+"fr": "La reine des serpents",
+"es": "La reina de las serpientes",
+"it": "La regina dei serpenti",
+"pt": "A rainha das serpentes",
+"ja": "ヘビの女王",
+"ko": "뱀의 여왕"
 },
 "deg_001": {
 "en": "The Degsnė Forest Larch",
@@ -17321,6 +17409,28 @@
 "pt": "O coração das colinas de Dalków",
 "ja": "ダルクフ丘陵の心臓",
 "ko": "달쿠프 언덕의 심장"
+},
+"dmc_001": {
+"en": "The Chestnut of Damice",
+"nl": "De tamme kastanje van Damice",
+"de": "Die Esskastanie von Damice",
+"fr": "Le châtaignier de Damice",
+"es": "El castaño de Damice",
+"it": "Il castagno di Damice",
+"pt": "O castanheiro de Damice",
+"ja": "ダミツェのヨーロッパグリ",
+"ko": "다미체의 유럽밤나무"
+},
+"dmi_001": {
+"en": "The Lime of Jiřice",
+"nl": "De linde van Jiřice",
+"de": "Die Linde von Jiřice",
+"fr": "Le tilleul de Jiřice",
+"es": "El tilo de Jiřice",
+"it": "Il tiglio di Jiřice",
+"pt": "A tília de Jiřice",
+"ja": "イジツェのシナノキ",
+"ko": "이르지체의 피나무"
 },
 "dmn_001": {
 "en": "The Elm of Bergemolo",
@@ -20324,6 +20434,17 @@
 "pt": "O ulmeiro Washington da NAU",
 "ja": "NAUのワシントンのニレ",
 "ko": "NAU 워싱턴 느릅나무"
+},
+"flh_001": {
+"en": "Kobza's Lime",
+"nl": "De linde van Kobza",
+"de": "Die Kobza-Linde",
+"fr": "Le tilleul de Kobza",
+"es": "El tilo de Kobza",
+"it": "Il tiglio di Kobza",
+"pt": "A tília de Kobza",
+"ja": "コブザのシナノキ",
+"ko": "코브자의 피나무"
 },
 "fln_001": {
 "en": "The Plaque Tree on the Shore of Ribeirão da Ilha",
@@ -30643,6 +30764,39 @@
 "ja": "ポポフのトネリコ",
 "ko": "포포프 물푸레나무"
 },
+"jac_002": {
+"en": "The Upper Lime of Popov",
+"nl": "De bovenste linde van Popov",
+"de": "Die obere Linde von Popov",
+"fr": "Le tilleul du haut de Popov",
+"es": "El tilo de arriba de Popov",
+"it": "Il tiglio superiore di Popov",
+"pt": "A tília de cima de Popov",
+"ja": "ポポフの上のシナノキ",
+"ko": "포포프의 위쪽 피나무"
+},
+"jac_003": {
+"en": "The Lower Lime of Popov",
+"nl": "De onderste linde van Popov",
+"de": "Die untere Linde von Popov",
+"fr": "Le tilleul du bas de Popov",
+"es": "El tilo de abajo de Popov",
+"it": "Il tiglio inferiore di Popov",
+"pt": "A tília de baixo de Popov",
+"ja": "ポポフの下のシナノキ",
+"ko": "포포프의 아래쪽 피나무"
+},
+"jac_004": {
+"en": "The Birch of Popov",
+"nl": "De berk van Popov",
+"de": "Die Birke von Popov",
+"fr": "Le bouleau de Popov",
+"es": "El abedul de Popov",
+"it": "La betulla di Popov",
+"pt": "A bétula de Popov",
+"ja": "ポポフのシラカバ",
+"ko": "포포프의 자작나무"
+},
 "jae_001": {
 "en": "Kongeegen (the King Oak)",
 "nl": "Kongeegen (de Koningseik)",
@@ -30863,6 +31017,17 @@
 "ja": "イェラシュニツァの一本立ちのオーク",
 "ko": "옐라슈니차의 홀로 선 참나무"
 },
+"jmc_001": {
+"en": "The Great Oak of Jemčina",
+"nl": "De grote eik van Jemčina",
+"de": "Die große Eiche von Jemčina",
+"fr": "Le grand chêne de Jemčina",
+"es": "El gran roble de Jemčina",
+"it": "La grande quercia di Jemčina",
+"pt": "O grande carvalho de Jemčina",
+"ja": "イェムチナの大オーク",
+"ko": "옘치나의 큰 참나무"
+},
 "jna_001": {
 "en": "The Eunsusa Pear",
 "nl": "De perenboom van Eunsusa",
@@ -30895,6 +31060,28 @@
 "pt": "A tília de Joncquoy",
 "ja": "ジョンコワのボダイジュ",
 "ko": "종쿠아 피나무"
+},
+"jnn_001": {
+"en": "The Sycamore of Babí",
+"nl": "De esdoorn van Babí",
+"de": "Der Ahorn von Babí",
+"fr": "L'érable de Babí",
+"es": "El arce de Babí",
+"it": "L'acero di Babí",
+"pt": "O bordo de Babí",
+"ja": "バビーのカエデ",
+"ko": "바비의 단풍나무"
+},
+"jnv_001": {
+"en": "The Lime of Janov",
+"nl": "De linde van Janov",
+"de": "Die Linde von Janov",
+"fr": "Le tilleul de Janov",
+"es": "El tilo de Janov",
+"it": "Il tiglio di Janov",
+"pt": "A tília de Janov",
+"ja": "ヤノフのシナノキ",
+"ko": "야노프의 피나무"
 },
 "jnz_001": {
 "en": "The Christian Oak (Dąb Chrześcijanin)",
@@ -31787,6 +31974,17 @@
 "ja": "クリッピンゲの浜辺のオーク",
 "ko": "클리핑에 바닷가 참나무"
 },
+"klk_001": {
+"en": "The Royal Lime of Klokočov",
+"nl": "De koninklijke linde van Klokočov",
+"de": "Die Königslinde von Klokočov",
+"fr": "Le tilleul royal de Klokočov",
+"es": "El tilo real de Klokočov",
+"it": "Il tiglio reale di Klokočov",
+"pt": "A tília real de Klokočov",
+"ja": "クロコチョフの王のシナノキ",
+"ko": "클로코초프의 왕의 피나무"
+},
 "klu_001": {
 "en": "The Kaiser-Lothar-Linde",
 "nl": "De Kaiser-Lothar-Linde",
@@ -32138,6 +32336,17 @@
 "pt": "A Grande Árvore de Dalene Matthee",
 "ja": "ダレーン・マティーの大木",
 "ko": "달레네 마티의 거목"
+},
+"knz_001": {
+"en": "The Sycamore of Kněžice",
+"nl": "De esdoorn van Kněžice",
+"de": "Der Ahorn von Kněžice",
+"fr": "L'érable de Kněžice",
+"es": "El arce de Kněžice",
+"it": "L'acero di Kněžice",
+"pt": "O bordo de Kněžice",
+"ja": "クニェジツェのカエデ",
+"ko": "크녜지체의 단풍나무"
 },
 "koc_001": {
 "en": "The Rain Tree of Ponnurunni",
@@ -32876,6 +33085,28 @@
 "ja": "キングストン・セント・メアリーのイチイ",
 "ko": "킹스턴 세인트 메리 주목"
 },
+"kst_001": {
+"en": "The Duchess",
+"nl": "De hertogin",
+"de": "Die Herzogin",
+"fr": "La duchesse",
+"es": "La duquesa",
+"it": "La duchessa",
+"pt": "A duquesa",
+"ja": "公爵夫人",
+"ko": "공작부인"
+},
+"kst_002": {
+"en": "The Spa Fir of Karlova Studánka",
+"nl": "De zilverspar van Karlova Studánka",
+"de": "Die Tanne im Kurpark von Karlova Studánka",
+"fr": "Le sapin des thermes de Karlova Studánka",
+"es": "El abeto del balneario de Karlova Studánka",
+"it": "L'abete delle terme di Karlova Studánka",
+"pt": "O abeto das termas de Karlova Studánka",
+"ja": "カルロヴァ・ストゥダーンカの温泉のモミ",
+"ko": "카를로바 스투단카 온천의 전나무"
+},
 "ksz_001": {
 "en": "Cis Bolko (the Bolko Yew)",
 "nl": "Cis Bolko (de Bolko-taxus)",
@@ -33139,6 +33370,17 @@
 "pt": "O carvalho de Berge",
 "ja": "ベルゲのオーク",
 "ko": "베르게의 참나무"
+},
+"kvy_001": {
+"en": "Körner's Oak",
+"nl": "De eik van Körner",
+"de": "Die Körnereiche",
+"fr": "Le chêne de Körner",
+"es": "El roble de Körner",
+"it": "La quercia di Körner",
+"pt": "O carvalho de Körner",
+"ja": "ケルナーのオーク",
+"ko": "쾨르너의 참나무"
 },
 "kwg_001": {
 "en": "Kawago no Okusu (The Great Camphor of Kawago)",
@@ -33569,6 +33811,17 @@
 "ja": "クルカの緑の貴婦人（スクラディンスキ・ブクのクワ）",
 "ko": "크르카의 초록빛 귀부인 (스크라딘스키 부크 뽕나무)"
 },
+"kze_001": {
+"en": "The Tulip Tree of Podzámecká Garden",
+"nl": "De tulpenboom van de Podzámecká-tuin",
+"de": "Der Tulpenbaum im Garten Podzámecká",
+"fr": "Le tulipier du jardin Podzámecká",
+"es": "El tulípero del jardín Podzámecká",
+"it": "Il tulipifero del giardino Podzámecká",
+"pt": "O tulipeiro do jardim Podzámecká",
+"ja": "ポドザーメツカー庭園のユリノキ",
+"ko": "포드자메츠카 정원의 튤립나무"
+},
 "kzk_001": {
 "en": "Kozaki no Okusu",
 "nl": "Kozaki no Okusu",
@@ -33843,6 +34096,17 @@
 "pt": "Pastýřský buk (a faia do pastor)",
 "ja": "羊飼いのブナ",
 "ko": "양치기 너도밤나무"
+},
+"lbc_001": {
+"en": "The Jewish Lime of Liberec",
+"nl": "De Joodse linde van Liberec",
+"de": "Die jüdische Linde von Liberec",
+"fr": "Le tilleul juif de Liberec",
+"es": "El tilo judío de Liberec",
+"it": "Il tiglio ebraico di Liberec",
+"pt": "A tília judaica de Liberec",
+"ja": "リベレツのユダヤのシナノキ",
+"ko": "리베레츠의 유대인 피나무"
 },
 "lbk_001": {
 "en": "The Fritz Reuter Oak",
@@ -35548,6 +35812,17 @@
 "pt": "O grande freixo de Västerlösa",
 "ja": "Västerlösaの大トネリコ",
 "ko": "Västerlösa의 큰 물푸레나무"
+},
+"lkv_001": {
+"en": "The Spruce of Kynžvart",
+"nl": "De spar van Kynžvart",
+"de": "Die Fichte von Kynžvart",
+"fr": "L'épicéa de Kynžvart",
+"es": "La pícea de Kynžvart",
+"it": "L'abete rosso di Kynžvart",
+"pt": "A pícea de Kynžvart",
+"ja": "キンジュヴァルトのトウヒ",
+"ko": "킨주바르트의 가문비나무"
 },
 "llf_001": {
 "en": "Llanfaredd Yew",
@@ -40993,6 +41268,17 @@
 "ja": "モコ",
 "ko": "모코"
 },
+"mks_001": {
+"en": "The Lime at Zelených",
+"nl": "De linde bij Zelených",
+"de": "Die Linde bei Zelených",
+"fr": "Le tilleul de chez Zelených",
+"es": "El tilo de los Zelených",
+"it": "Il tiglio degli Zelených",
+"pt": "A tília dos Zelených",
+"ja": "ゼレニーフ家のシナノキ",
+"ko": "젤레니흐 집안의 피나무"
+},
 "mky_001": {
 "en": "The Pálffy Oak of Memories",
 "nl": "De Pálffy-eik der herinneringen",
@@ -41179,6 +41465,17 @@
 "pt": "O ombu de Jotrón",
 "ja": "ホトロンのオンブー",
 "ko": "호트론 옴부나무"
+},
+"mlj_001": {
+"en": "The Lime of Mladějovice",
+"nl": "De linde van Mladějovice",
+"de": "Die Linde von Mladějovice",
+"fr": "Le tilleul de Mladějovice",
+"es": "El tilo de Mladějovice",
+"it": "Il tiglio di Mladějovice",
+"pt": "A tília de Mladějovice",
+"ja": "ムラジェヨヴィツェのシナノキ",
+"ko": "믈라데요비체의 피나무"
 },
 "mlk_001": {
 "en": "The Stubborn Mazur (Dąb Uparty Mazur)",
@@ -41642,6 +41939,17 @@
 "ja": "城の教会のそばのイチョウ",
 "ko": "성 교회 옆의 은행나무"
 },
+"mnv_001": {
+"en": "Žižka's Oak in Myšlín",
+"nl": "De eik van Žižka in Myšlín",
+"de": "Žižkas Eiche in Myšlín",
+"fr": "Le chêne de Žižka à Myšlín",
+"es": "El roble de Žižka en Myšlín",
+"it": "La quercia di Žižka a Myšlín",
+"pt": "O carvalho de Žižka em Myšlín",
+"ja": "ミシュリーンのジシュカのオーク",
+"ko": "미슐린의 지슈카 참나무"
+},
 "mnw_001": {
 "en": "The White Fir at Greenwood Cemetery",
 "nl": "De coloradozilverspar van Greenwood Cemetery",
@@ -42015,6 +42323,17 @@
 "pt": "Isshingyo-no-Ozakura",
 "ja": "一心行の大桜",
 "ko": "잇신교의 큰 벚나무"
+},
+"msk_001": {
+"en": "The Last Lime of Maškovice",
+"nl": "De laatste linde van Maškovice",
+"de": "Die letzte Linde von Maškovice",
+"fr": "Le dernier tilleul de Maškovice",
+"es": "El último tilo de Maškovice",
+"it": "L'ultimo tiglio di Maškovice",
+"pt": "A última tília de Maškovice",
+"ja": "マシュコヴィツェの最後のシナノキ",
+"ko": "마슈코비체의 마지막 피나무"
 },
 "msl_001": {
 "en": "The Kopfulme in der Beerlage",
@@ -44633,6 +44952,17 @@
 "ja": "杉沢の大スギ",
 "ko": "스기사와 큰 삼나무"
 },
+"nhy_001": {
+"en": "The Second Oak of Nové Hrady",
+"nl": "De tweede eik van Nové Hrady",
+"de": "Die zweite Eiche von Nové Hrady",
+"fr": "Le deuxième chêne de Nové Hrady",
+"es": "El segundo roble de Nové Hrady",
+"it": "La seconda quercia di Nové Hrady",
+"pt": "O segundo carvalho de Nové Hrady",
+"ja": "ノヴェー・フラディの第二のオーク",
+"ko": "노베흐라디의 두 번째 참나무"
+},
 "nic_001": {
 "en": "The Yew of Nicorps (If commun de Nicorps)",
 "nl": "De taxus van Nicorps (If commun de Nicorps)",
@@ -44951,6 +45281,17 @@
 "pt": "O zimbro das Seis Dinastias",
 "ja": "六朝のビャクシン",
 "ko": "육조 향나무"
+},
+"nno_001": {
+"en": "Žižka's Oak of Náměšť",
+"nl": "De eik van Žižka in Náměšť",
+"de": "Žižkas Eiche in Náměšť",
+"fr": "Le chêne de Žižka à Náměšť",
+"es": "El roble de Žižka en Náměšť",
+"it": "La quercia di Žižka a Náměšť",
+"pt": "O carvalho de Žižka em Náměšť",
+"ja": "ナームニェシュチのジシュカのオーク",
+"ko": "나메슈티의 지슈카 참나무"
 },
 "nnt_001": {
 "en": "The California Nutmeg of Nanterre",
@@ -46866,6 +47207,17 @@
 "ja": "イトスギの王",
 "ko": "사이프러스의 왕"
 },
+"nyk_001": {
+"en": "The Cycle Path Poplar of Nymburk",
+"nl": "De populier aan het fietspad van Nymburk",
+"de": "Die Pappel am Radweg von Nymburk",
+"fr": "Le peuplier de la piste cyclable de Nymburk",
+"es": "El álamo del carril bici de Nymburk",
+"it": "Il pioppo della pista ciclabile di Nymburk",
+"pt": "O choupo da ciclovia de Nymburk",
+"ja": "ニンブルクの自転車道のポプラ",
+"ko": "님부르크 자전거길의 포플러"
+},
 "nyw_001": {
 "en": "A Yew of Newlands Corner",
 "nl": "Een taxus van Newlands Corner",
@@ -48174,6 +48526,28 @@
 "it": "Sugi no Osugi",
 "pt": "Sugi no Osugi",
 "ko": "스기의 큰 삼나무"
+},
+"ova_001": {
+"en": "The Ash of Třebovice Park",
+"nl": "De es in het park van Třebovice",
+"de": "Die Esche im Park von Třebovice",
+"fr": "Le frêne du parc de Třebovice",
+"es": "El fresno del parque de Třebovice",
+"it": "Il frassino del parco di Třebovice",
+"pt": "O freixo do parque de Třebovice",
+"ja": "トジェボヴィツェ公園のトネリコ",
+"ko": "트르제보비체 공원의 물푸레나무"
+},
+"ova_002": {
+"en": "The Dawn Redwood of Poruba",
+"nl": "De watercipres van Poruba",
+"de": "Der Urweltmammutbaum von Poruba",
+"fr": "Le métaséquoia de Poruba",
+"es": "La metasecuoya de Poruba",
+"it": "La metasequoia di Poruba",
+"pt": "A metassequoia de Poruba",
+"ja": "ポルバのメタセコイア",
+"ko": "포루바의 메타세쿼이아"
 },
 "ovr_001": {
 "en": "Overton Yews",
@@ -49913,6 +50287,17 @@
 "ja": "ペナコーヴァの藤棚",
 "ko": "페나코바 등나무 시렁"
 },
+"pdb_001": {
+"en": "The Meadow Poplar of Poděbrady",
+"nl": "De weidepopulier van Poděbrady",
+"de": "Die Wiesenpappel von Poděbrady",
+"fr": "Le peuplier de la prairie de Poděbrady",
+"es": "El álamo del prado de Poděbrady",
+"it": "Il pioppo del prato di Poděbrady",
+"pt": "O choupo do prado de Poděbrady",
+"ja": "ポジェブラディの草地のポプラ",
+"ko": "포데브라디의 초원 포플러"
+},
 "pdj_001": {
 "en": "The Lime of Erasmus",
 "nl": "De linde van Erasmus",
@@ -51079,6 +51464,17 @@
 "ja": "プラットヴィル校のハナキササゲ",
 "ko": "플랫빌 캠퍼스 개오동"
 },
+"plz_001": {
+"en": "Körner's Oak in Plzeň Zoo",
+"nl": "De eik van Körner in de dierentuin van Plzeň",
+"de": "Die Körnereiche im Zoo Pilsen",
+"fr": "Le chêne de Körner au zoo de Plzeň",
+"es": "El roble de Körner en el zoo de Pilsen",
+"it": "La quercia di Körner allo zoo di Plzeň",
+"pt": "O carvalho de Körner no zoo de Plzeň",
+"ja": "プルゼニ動物園のケルナーのオーク",
+"ko": "플젠 동물원의 쾨르너 참나무"
+},
 "pmc_001": {
 "en": "The Pepper Tree of Eighth Street",
 "nl": "De peperboom van Eighth Street",
@@ -51849,6 +52245,17 @@
 "ja": "プロセチ・ポト・イェシュチェデムのブナ",
 "ko": "프로세치포트예슈테뎀 너도밤나무"
 },
+"ppv_001": {
+"en": "The Mill Oak of Popovice",
+"nl": "De moleneik van Popovice",
+"de": "Die Mühleneiche von Popovice",
+"fr": "Le chêne du moulin de Popovice",
+"es": "El roble del molino de Popovice",
+"it": "La quercia del mulino di Popovice",
+"pt": "O carvalho do moinho de Popovice",
+"ja": "ポポヴィツェの水車小屋のオーク",
+"ko": "포포비체의 방앗간 참나무"
+},
 "prc_001": {
 "en": "The Oak of Prince Ulrich (Oldřichův dub)",
 "nl": "De eik van prins Ulrich (Oldřichův dub)",
@@ -52311,6 +52718,17 @@
 "ja": "クリョーシャイ公園のモミ",
 "ko": "클리오샤이 공원 전나무"
 },
+"prk_001": {
+"en": "The Lime of Praskolesy",
+"nl": "De linde van Praskolesy",
+"de": "Die Linde von Praskolesy",
+"fr": "Le tilleul de Praskolesy",
+"es": "El tilo de Praskolesy",
+"it": "Il tiglio di Praskolesy",
+"pt": "A tília de Praskolesy",
+"ja": "プラスコレシのシナノキ",
+"ko": "프라스콜레시의 피나무"
+},
 "prm_001": {
 "en": "The Great Plane of Palazzo Ducale",
 "nl": "De grote plataan van het Palazzo Ducale",
@@ -52585,6 +53003,17 @@
 "pt": "O carvalho-pubescente do parque inferior de Portici",
 "ja": "ポルティチ下部公園のダウニーオーク",
 "ko": "포르티치 아래쪽 공원 솜털참나무"
+},
+"ptd_001": {
+"en": "The Peasants' Oak of Petrohrad",
+"nl": "De boereneik van Petrohrad",
+"de": "Die Bauerneiche von Petrohrad",
+"fr": "Le chêne des paysans de Petrohrad",
+"es": "El roble de los campesinos de Petrohrad",
+"it": "La quercia dei contadini di Petrohrad",
+"pt": "O carvalho dos camponeses de Petrohrad",
+"ja": "ペトロフラトの農民のオーク",
+"ko": "페트로흐라트의 농민 참나무"
 },
 "ptl_001": {
 "en": "The Watson Beech",
@@ -53015,6 +53444,17 @@
 "ja": "プトゥイの大プラタナス",
 "ko": "프투이의 큰 플라타너스"
 },
+"ptv_001": {
+"en": "The Larch of Petrovice",
+"nl": "De lariks van Petrovice",
+"de": "Die Lärche von Petrovice",
+"fr": "Le mélèze de Petrovice",
+"es": "El alerce de Petrovice",
+"it": "Il larice di Petrovice",
+"pt": "O lariço de Petrovice",
+"ja": "ペトロヴィツェのカラマツ",
+"ko": "페트로비체의 낙엽송"
+},
 "ptx_001": {
 "en": "The Oak of Grambois",
 "nl": "De eik van Grambois",
@@ -53168,6 +53608,17 @@
 "pt": "O choupo-negro da Île de Puteaux",
 "ja": "ピュトー島のヨーロッパクロヤマナラシ",
 "ko": "퓌토섬의 검은포플러"
+},
+"pvc_001": {
+"en": "The Hornbeam of Pacov",
+"nl": "De haagbeuk van Pacov",
+"de": "Die Hainbuche von Pacov",
+"fr": "Le charme de Pacov",
+"es": "El carpe de Pacov",
+"it": "Il carpino di Pacov",
+"pt": "O carpino de Pacov",
+"ja": "パツォフのシデ",
+"ko": "파초프의 서어나무"
 },
 "pvd_001": {
 "en": "The Betsey Williams Sycamore",
@@ -55489,6 +55940,17 @@
 "pt": "O carvalho dos suecos",
 "ja": "スウェーデン人のオーク",
 "ko": "스웨덴인 참나무"
+},
+"rzm_001": {
+"en": "Queen Johanka's Lime",
+"nl": "De linde van koningin Johanka",
+"de": "Die Linde der Königin Johanka",
+"fr": "Le tilleul de la reine Johanka",
+"es": "El tilo de la reina Johanka",
+"it": "Il tiglio della regina Johanka",
+"pt": "A tília da rainha Johanka",
+"ja": "ヨハンカ王妃のシナノキ",
+"ko": "요한카 왕비의 피나무"
 },
 "sac_001": {
 "en": "Tanzlinde Sachsenbrunn",
@@ -58789,6 +59251,17 @@
 "ja": "スクリーヴェリのオーク「大アンドレイス」",
 "ko": "스크리베리의 참나무 ‘큰 안드레이스’"
 },
+"skz_001": {
+"en": "The Lime of Sedloňov",
+"nl": "De linde van Sedloňov",
+"de": "Die Linde von Sedloňov",
+"fr": "Le tilleul de Sedloňov",
+"es": "El tilo de Sedloňov",
+"it": "Il tiglio di Sedloňov",
+"pt": "A tília de Sedloňov",
+"ja": "セドロニョフのシナノキ",
+"ko": "세들로뇨프의 피나무"
+},
 "slc_001": {
 "en": "The Liberty Park London Planetree",
 "nl": "De plataan van Liberty Park",
@@ -60670,6 +61143,17 @@
 "ja": "パリャイス庭園のコショウボク",
 "ko": "팔랴이스 정원 페루후추나무"
 },
+"stc_001": {
+"en": "Adam's Service Tree",
+"nl": "De peerlijsterbes van Adam",
+"de": "Adams Speierling",
+"fr": "Le cormier d'Adam",
+"es": "El serbal de Adam",
+"it": "Il sorbo di Adam",
+"pt": "A sorveira de Adam",
+"ja": "アダムのナナカマド",
+"ko": "아담의 마가목"
+},
 "std_001": {
 "en": "Grandpa Kolyo's Oak (Studena)",
 "nl": "De eik van opa Kolyo (Studena)",
@@ -61462,6 +61946,17 @@
 "ja": "ホールズ・クロフトのクワ",
 "ko": "홀스 크로프트 뽕나무"
 },
+"sud_001": {
+"en": "The Lime of Sudslavice",
+"nl": "De linde van Sudslavice",
+"de": "Die Linde von Sudslavice",
+"fr": "Le tilleul de Sudslavice",
+"es": "El tilo de Sudslavice",
+"it": "Il tiglio di Sudslavice",
+"pt": "A tília de Sudslavice",
+"ja": "スツラヴィツェのシナノキ",
+"ko": "수드슬라비체의 피나무"
+},
 "sul_001": {
 "en": "Sosna Waligóra",
 "nl": "Sosna Waligóra",
@@ -61527,6 +62022,17 @@
 "pt": "Svalebøgen",
 "ja": "ツバメのブナ",
 "ko": "제비 너도밤나무"
+},
+"svc_001": {
+"en": "St Wenceslas's Oak",
+"nl": "De eik van Sint-Wenceslaus",
+"de": "Die Wenzelseiche",
+"fr": "Le chêne de saint Venceslas",
+"es": "El roble de San Wenceslao",
+"it": "La quercia di San Venceslao",
+"pt": "O carvalho de São Venceslau",
+"ja": "聖ヴァーツラフのオーク",
+"ko": "성 바츨라프의 참나무"
 },
 "svg_001": {
 "en": "The Protected Cedar of Olavskleivå",
@@ -63706,6 +64212,17 @@
 "ja": "諏訪神社のじじ杉とばば杉",
 "ko": "스와 신사 할아버지 삼나무와 할머니 삼나무"
 },
+"tms_001": {
+"en": "Žižka's Oak at Lichnice Castle",
+"nl": "De eik van Žižka bij kasteel Lichnice",
+"de": "Žižkas Eiche bei Burg Lichnice",
+"fr": "Le chêne de Žižka au château de Lichnice",
+"es": "El roble de Žižka junto al castillo de Lichnice",
+"it": "La quercia di Žižka al castello di Lichnice",
+"pt": "O carvalho de Žižka junto ao castelo de Lichnice",
+"ja": "リフニツェ城のジシュカのオーク",
+"ko": "리흐니체성의 지슈카 참나무"
+},
 "tmt_001": {
 "en": "Ombu of San Nicola, Isole Tremiti",
 "nl": "De ombú van San Nicola, Tremiti-eilanden",
@@ -64507,6 +65024,39 @@
 "pt": "O baobá de Guandu",
 "ja": "関渡のバオバブ",
 "ko": "관두의 바오바브나무"
+},
+"tpk_001": {
+"en": "The Douglas Fir of Tři Trubky",
+"nl": "De douglasspar van Tři Trubky",
+"de": "Die Douglasie von Tři Trubky",
+"fr": "Le douglas de Tři Trubky",
+"es": "El abeto de Douglas de Tři Trubky",
+"it": "La douglasia di Tři Trubky",
+"pt": "O abeto-de-douglas de Tři Trubky",
+"ja": "トゥシ・トルプキのダグラスファー",
+"ko": "트르지 트룹키의 더글러스전나무"
+},
+"tpl_001": {
+"en": "Hroznata's Lime",
+"nl": "De linde van Hroznata",
+"de": "Die Hroznata-Linde",
+"fr": "Le tilleul de Hroznata",
+"es": "El tilo de Hroznata",
+"it": "Il tiglio di Hroznata",
+"pt": "A tília de Hroznata",
+"ja": "フロズナタのシナノキ",
+"ko": "흐로즈나타의 피나무"
+},
+"tpl_002": {
+"en": "The Alder of Beranovka",
+"nl": "De els van Beranovka",
+"de": "Die Erle von Beranovka",
+"fr": "L'aulne de Beranovka",
+"es": "El aliso de Beranovka",
+"it": "L'ontano di Beranovka",
+"pt": "O amieiro de Beranovka",
+"ja": "ベラノフカのハンノキ",
+"ko": "베라노브카의 오리나무"
 },
 "trc_001": {
 "en": "Quercia Vallonea di Tricase",
@@ -65432,6 +65982,17 @@
 "ja": "タタの大スズカケノキ",
 "ko": "터터의 큰 버즘나무"
 },
+"ttv_001": {
+"en": "The Lime of Tatrovice",
+"nl": "De linde van Tatrovice",
+"de": "Die Linde von Tatrovice",
+"fr": "Le tilleul de Tatrovice",
+"es": "El tilo de Tatrovice",
+"it": "Il tiglio di Tatrovice",
+"pt": "A tília de Tatrovice",
+"ja": "タトロヴィツェのシナノキ",
+"ko": "타트로비체의 피나무"
+},
 "ttw_001": {
 "en": "The Tortworth Chestnut",
 "nl": "De kastanje van Tortworth",
@@ -65948,6 +66509,17 @@
 "pt": "Ushio no Katsura",
 "ja": "海潮のカツラ",
 "ko": "우시오 계수나무"
+},
+"unv_001": {
+"en": "The Plane on Bezručovo náměstí",
+"nl": "De plataan van Bezručovo náměstí",
+"de": "Die Platane am Bezručovo náměstí",
+"fr": "Le platane de Bezručovo náměstí",
+"es": "El plátano de Bezručovo náměstí",
+"it": "Il platano di Bezručovo náměstí",
+"pt": "O plátano de Bezručovo náměstí",
+"ja": "ベズルチ広場のプラタナス",
+"ko": "베즈루치 광장의 플라타너스"
 },
 "upp_001": {
 "en": "Vretatallen, the Toothache Pine",
@@ -69127,6 +69699,17 @@
 "pt": "O carvalho de Kumlaby",
 "ja": "Kumlabyのオーク",
 "ko": "Kumlaby의 참나무"
+},
+"vso_001": {
+"en": "The Great Maple of Věstoňovice",
+"nl": "De grote esdoorn van Věstoňovice",
+"de": "Der große Ahorn von Věstoňovice",
+"fr": "Le grand érable de Věstoňovice",
+"es": "El gran arce de Věstoňovice",
+"it": "Il grande acero di Věstoňovice",
+"pt": "O grande bordo de Věstoňovice",
+"ja": "ヴィェストニョヴィツェの大カエデ",
+"ko": "베스토뇨비체의 큰 단풍나무"
 },
 "vsv_001": {
 "en": "The Great Larch of Bien",
