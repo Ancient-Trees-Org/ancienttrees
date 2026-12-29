@@ -1061,6 +1061,252 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "hkg_023",
+      "name": "The Hollow Tree of Lai Chi Wo",
+      "species": "Bishop Wood (Bischofia javanica)",
+      "age_estimate": "disputed, 100 to 250 years or more",
+      "girth_cm": 974,
+      "height_m": 18,
+      "location": {
+        "address": "Fung shui wood behind Lai Chi Wo village, Sha Tau Kok",
+        "latitude": 22.52714,
+        "longitude": 114.25876,
+        "neighbourhood": "Lai Chi Wo"
+      },
+      "story": "This tree is hollow enough for a person to fit inside, and it is still growing. An infection probably began the hole, and it has grown along with the tree. The trunk is 3.1 metres across, the widest of its kind on Hong Kong's register of old trees. Its age is disputed. The government is said to give it about 100 years, while tree lovers argue for at least 250. It stands behind Lai Chi Wo, a walled Hakka village that was almost empty for decades.",
+      "how_to_recognise": "You can recognise it by the opening in its trunk, wide enough for a person. It stands in the wood behind the village; the Five-Finger Camphor is about 100 metres away.",
+      "verified_sources": [
+        "https://ovt.greening.gov.hk/detail.aspx?id=3&m=12",
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://www.discoverhongkong.com/us/explore/great-outdoor/wellness/lai-chi-wo.html",
+        "https://www.scmp.com/magazines/hk-magazine/article/2031744/tree-hugging",
+        "https://greenearth.org.hk/naturetrails/?p=542",
+        "https://www.inaturalist.org/observations/397409868",
+        "https://www.inaturalist.org/observations/263479170"
+      ],
+      "official_register": {
+        "name": "Register of Old and Valuable Trees (Hong Kong Government), no. AFCD/LK/004",
+        "url": "https://ovt.greening.gov.hk/detail.aspx?id=3&m=12"
+      },
+      "access": "Free, on the Lai Chi Wo Nature Trail. The village is reached by ferry on some days or on foot, so check the ferry first.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "OVT AFCD/LK/004",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register status Alive, last inspection 22 April 2026. Girth derived from the register's trunk width. Alive on iNaturalist 5 September 2026. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29.",
+      "age_min": 100,
+      "age_max": 250,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "hkg_024",
+      "name": "The Rubber Fig of Law Uk",
+      "species": "Rubber Fig (Ficus elastica)",
+      "age_estimate": "not documented",
+      "girth_cm": 1257,
+      "height_m": 20,
+      "location": {
+        "address": "Beside Law Uk Folk Museum, 14 Kut Shing Street, Chai Wan",
+        "latitude": 22.26423,
+        "longitude": 114.23513,
+        "neighbourhood": "Chai Wan"
+      },
+      "story": "The last old Hakka house of Chai Wan stands beside this rubber fig. The Law family built it in the eighteenth century, and it is now a small museum among the tower blocks. The fig's trunk is four metres across and its crown is 39 metres wide.",
+      "how_to_recognise": "You can recognise it by its crown, 39 metres wide, and a trunk four metres across. It stands beside the low white Law Uk house on Kut Shing Street.",
+      "verified_sources": [
+        "https://ovt.greening.gov.hk/detail.aspx?id=788&m=12",
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://learning.hku.hk/ccch9051/group-41/items/show/50"
+      ],
+      "official_register": {
+        "name": "Register of Old and Valuable Trees (Hong Kong Government), no. ARCHSD E/2",
+        "url": "https://ovt.greening.gov.hk/detail.aspx?id=788&m=12"
+      },
+      "access": "Free to see from the street and the garden beside the museum.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "OVT ARCHSD E/2",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register status Alive, last inspection 11 August 2026. Girth derived from the register's trunk width. Which side of the museum the trunk stands on was not seen; the aerial image is hazy. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "hkg_025",
+      "name": "The Twin Rubber Figs of Kwan Mun Hau",
+      "species": "Rubber Fig (Ficus elastica)",
+      "age_estimate": "not documented",
+      "girth_cm": 1319,
+      "height_m": 26,
+      "location": {
+        "address": "Kwan Mun Hau village, Tsuen Wan",
+        "latitude": 22.37237,
+        "longitude": 114.12365,
+        "neighbourhood": "Tsuen Wan"
+      },
+      "story": "From above this looks like one enormous tree. There are two, seven metres apart, and their crowns have grown together into one. The trunks are 4.2 and 3.4 metres across. They grow in Kwan Mun Hau, a village that was moved to this spot from elsewhere in Tsuen Wan.",
+      "how_to_recognise": "You can recognise them by the shared crown, up to 40 metres wide, over two trunks seven metres apart. They stand on a slope between the houses and the road of Kwan Mun Hau village.",
+      "verified_sources": [
+        "https://ovt.greening.gov.hk/detail.aspx?id=679&m=12",
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://ovt.greening.gov.hk/detail.aspx?id=680&m=12",
+        "https://www.inaturalist.org/observations/35370076"
+      ],
+      "official_register": {
+        "name": "Register of Old and Valuable Trees (Hong Kong Government), no. ARCHSD TW/2",
+        "url": "https://ovt.greening.gov.hk/detail.aspx?id=679&m=12"
+      },
+      "access": "Free to see from the village road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "OVT ARCHSD TW/2",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register status Alive, last inspection 10 April 2026. Girth derived from the register's trunk width. The second trunk is ARCHSD TW/1. Whether you can walk right up to the trunks was not confirmed. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "hkg_026",
+      "name": "The Wall Banyan of Stanley Market Road",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "not documented",
+      "girth_cm": 942,
+      "height_m": 16,
+      "location": {
+        "address": "Stanley Market Road, Stanley",
+        "latitude": 22.21889,
+        "longitude": 114.21182,
+        "neighbourhood": "Stanley"
+      },
+      "story": "Hong Kong keeps a separate list of banyans that grow out of old masonry walls, and no tree on it has a wider trunk than this one. It measures three metres across. The tree is held up with cables or braces and stands close to Stanley's market.",
+      "how_to_recognise": "You can recognise it by the masonry wall it grows on and a trunk three metres across. It stands beside Stanley Market Road, between low buildings.",
+      "verified_sources": [
+        "https://ovt.greening.gov.hk/detail.aspx?id=721&m=12",
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+        "https://www.inaturalist.org/observations/9027561"
+      ],
+      "official_register": {
+        "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD S/31",
+        "url": "https://ovt.greening.gov.hk/detail.aspx?id=721&m=12"
+      },
+      "access": "Free, beside a public street.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "OVT LCSD S/31",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register status Alive, last inspection 19 May 2026. Girth derived from the register's trunk width. Type OVT and SWT; the next stonewall tree is 2.9 m across. Condition notes: cable or brace. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "hkg_027",
+      "name": "The Camphor of Fan Leng Lau",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "not documented",
+      "girth_cm": 873,
+      "height_m": 10,
+      "location": {
+        "address": "Fan Leng Lau Pleasure Ground, Fanling",
+        "latitude": 22.49683,
+        "longitude": 114.1402,
+        "neighbourhood": "Fanling"
+      },
+      "story": "This camphor has a trunk 2.8 metres across and is only ten metres tall. Two camphors on Hong Kong's register have a wider trunk, and both are far out in the countryside. This one grows in a small neighbourhood park, held up with cables or braces.",
+      "how_to_recognise": "You can recognise it by its build, a trunk 2.8 metres across under a crown only ten metres high. It stands in the Fan Leng Lau Pleasure Ground.",
+      "verified_sources": [
+        "https://ovt.greening.gov.hk/detail.aspx?id=607&m=12",
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+      ],
+      "official_register": {
+        "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD N/11",
+        "url": "https://ovt.greening.gov.hk/detail.aspx?id=607&m=12"
+      },
+      "access": "Free, in a public park.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "OVT LCSD N/11",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register status Alive, last inspection 03 August 2026. Girth derived from the register's trunk width. Wider: LANDSD TP/1 (She Shan) and AFCD/LK/009 (Lai Chi Wo). Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "hkg_028",
+      "name": "The Rain Tree of Wong Chuk Hang",
+      "species": "Rain Tree (Samanea saman)",
+      "age_estimate": "not documented",
+      "girth_cm": 597,
+      "height_m": 21,
+      "location": {
+        "address": "Wong Chuk Hang Road, at the corner of Shouson Hill Road",
+        "latitude": 22.24813,
+        "longitude": 114.17665,
+        "neighbourhood": "Wong Chuk Hang"
+      },
+      "story": "This rain tree is twice as wide as it is tall. The crown is 44 metres across, one of the widest on Hong Kong's register of old trees. The species comes from Central and South America.",
+      "how_to_recognise": "You can recognise it by its flat, wide crown, 44 metres across. It stands beside Wong Chuk Hang Road at the junction with Shouson Hill Road.",
+      "verified_sources": [
+        "https://ovt.greening.gov.hk/detail.aspx?id=733&m=12",
+        "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+      ],
+      "official_register": {
+        "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD S/9",
+        "url": "https://ovt.greening.gov.hk/detail.aspx?id=733&m=12"
+      },
+      "access": "Free, beside a public road.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "OVT LCSD S/9",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register status Alive, last inspection 20 June 2026. Girth derived from the register's trunk width.  Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }

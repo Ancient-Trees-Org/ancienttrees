@@ -813,6 +813,61 @@
 "ja": "ヒネワイの大きなトタラ",
 "ko": "히네와이의 큰 토타라"
 },
+"akr_003": {
+"en": "The Norfolk Pine of Akaroa House",
+"nl": "De norfolkden van Akaroa House",
+"de": "Die Norfolktanne von Akaroa House",
+"fr": "Le pin de Norfolk d'Akaroa House",
+"es": "La araucaria de Norfolk de Akaroa House",
+"it": "Il pino di Norfolk di Akaroa House",
+"pt": "A araucária-de-norfolk de Akaroa House",
+"ja": "アカロア・ハウスのノーフォークマツ",
+"ko": "아카로아 하우스의 노퍽소나무"
+},
+"akr_004": {
+"en": "The Giant Sequoia of the Garden of Tāne",
+"nl": "De mammoetboom van de Garden of Tāne",
+"de": "Der Riesenmammutbaum im Garden of Tāne",
+"fr": "Le séquoia géant du Garden of Tāne",
+"es": "La secuoya gigante del Garden of Tāne",
+"it": "La sequoia gigante del Garden of Tāne",
+"pt": "A sequoia-gigante do Garden of Tāne",
+"ja": "ガーデン・オブ・タネのジャイアントセコイア",
+"ko": "가든 오브 타네의 자이언트세쿼이아"
+},
+"akr_005": {
+"en": "The Rātā from a Matchbox",
+"nl": "De rātā uit een luciferdoosje",
+"de": "Der Rātā aus der Streichholzschachtel",
+"fr": "Le rātā venu dans une boîte d'allumettes",
+"es": "El rātā de la caja de cerillas",
+"it": "Il rātā della scatola di fiammiferi",
+"pt": "O rātā da caixa de fósforos",
+"ja": "マッチ箱から育ったラータ",
+"ko": "성냥갑에서 자란 라타"
+},
+"akr_006": {
+"en": "The Tōtara of Le Bons Bay",
+"nl": "De tōtara van Le Bons Bay",
+"de": "Der Tōtara von Le Bons Bay",
+"fr": "Le tōtara de Le Bons Bay",
+"es": "El tōtara de Le Bons Bay",
+"it": "Il tōtara di Le Bons Bay",
+"pt": "O tōtara de Le Bons Bay",
+"ja": "ル・ボンズ・ベイのトタラ",
+"ko": "르 본스 베이의 토타라"
+},
+"akr_007": {
+"en": "The Red Beech of Tutakakahikura",
+"nl": "De rode schijnbeuk van Tutakakahikura",
+"de": "Die Rote Scheinbuche von Tutakakahikura",
+"fr": "Le hêtre rouge de Tutakakahikura",
+"es": "El haya roja de Tutakakahikura",
+"it": "Il faggio rosso di Tutakakahikura",
+"pt": "A faia-vermelha de Tutakakahikura",
+"ja": "トゥタカカヒクラのアカブナ",
+"ko": "투타카카히쿠라의 붉은너도밤나무"
+},
 "aku_001": {
 "en": "The Weeping Birch of the Museum Garden",
 "nl": "De treurberk van de museumtuin",
@@ -11931,6 +11986,116 @@
 "pt": "O ulmeiro-holandês de Rutherford Cemetery",
 "ja": "ラザフォード墓地のオランダニレ",
 "ko": "러더퍼드 묘지 네덜란드느릅나무"
+},
+"chc_013": {
+"en": "The Gallipoli Oak",
+"nl": "De eik van Gallipoli",
+"de": "Die Eiche von Gallipoli",
+"fr": "Le chêne de Gallipoli",
+"es": "El roble de Galípoli",
+"it": "La quercia di Gallipoli",
+"pt": "O carvalho de Galípoli",
+"ja": "ガリポリのオーク",
+"ko": "갈리폴리의 참나무"
+},
+"chc_014": {
+"en": "The Cathedral Plane",
+"nl": "De plataan bij de kathedraal",
+"de": "Die Platane an der Kathedrale",
+"fr": "Le platane de la cathédrale",
+"es": "El plátano de la catedral",
+"it": "Il platano della cattedrale",
+"pt": "O plátano da catedral",
+"ja": "大聖堂のプラタナス",
+"ko": "대성당의 플라타너스"
+},
+"chc_015": {
+"en": "The Six-stemmed Plane of St Michael's",
+"nl": "De plataan met zes stammen bij St Michael's",
+"de": "Die sechsstämmige Platane von St Michael's",
+"fr": "Le platane à six troncs de St Michael's",
+"es": "El plátano de seis troncos de St Michael's",
+"it": "Il platano a sei tronchi di St Michael's",
+"pt": "O plátano de seis troncos de St Michael's",
+"ja": "セント・マイケル教会の六本幹のプラタナス",
+"ko": "세인트 마이클 교회의 여섯 줄기 플라타너스"
+},
+"chc_016": {
+"en": "Prince Alfred's Oak",
+"nl": "De eik van prins Alfred",
+"de": "Die Eiche von Prinz Alfred",
+"fr": "Le chêne du prince Alfred",
+"es": "El roble del príncipe Alfredo",
+"it": "La quercia del principe Alfredo",
+"pt": "O carvalho do príncipe Alfredo",
+"ja": "アルフレッド王子のオーク",
+"ko": "앨프리드 왕자의 참나무"
+},
+"chc_017": {
+"en": "The Golden Elm by the Peace Bell",
+"nl": "De goudiep bij de Peace Bell",
+"de": "Die Goldulme an der Peace Bell",
+"fr": "L'orme doré de la Peace Bell",
+"es": "El olmo dorado de la Peace Bell",
+"it": "L'olmo dorato della Peace Bell",
+"pt": "O ulmeiro-dourado da Peace Bell",
+"ja": "平和の鐘のそばの黄金ニレ",
+"ko": "평화의 종 옆 황금느릅나무"
+},
+"chc_018": {
+"en": "The Macrocarpa of the Botanic Gardens",
+"nl": "De Montereycipres van de botanische tuin",
+"de": "Die Monterey-Zypresse im Botanischen Garten",
+"fr": "Le cyprès de Monterey du jardin botanique",
+"es": "El ciprés de Monterrey del jardín botánico",
+"it": "Il cipresso di Monterey dell'orto botanico",
+"pt": "O cipreste-de-monterey do jardim botânico",
+"ja": "植物園のモントレーイトスギ",
+"ko": "식물원의 몬터레이사이프러스"
+},
+"chc_019": {
+"en": "The Weeping Lime of Riccarton House",
+"nl": "De treurlinde van Riccarton House",
+"de": "Die Hänge-Silberlinde von Riccarton House",
+"fr": "Le tilleul pleureur de Riccarton House",
+"es": "El tilo llorón de Riccarton House",
+"it": "Il tiglio piangente di Riccarton House",
+"pt": "A tília-chorona de Riccarton House",
+"ja": "リカートン・ハウスのシダレギンヨウボダイジュ",
+"ko": "리카턴 하우스의 처진은피나무"
+},
+"chc_020": {
+"en": "The Giant Sequoia of Ilam Homestead",
+"nl": "De mammoetboom van Ilam Homestead",
+"de": "Der Riesenmammutbaum von Ilam Homestead",
+"fr": "Le séquoia géant d'Ilam Homestead",
+"es": "La secuoya gigante de Ilam Homestead",
+"it": "La sequoia gigante di Ilam Homestead",
+"pt": "A sequoia-gigante de Ilam Homestead",
+"ja": "アイラム・ホームステッドのジャイアントセコイア",
+"ko": "아일람 홈스테드의 자이언트세쿼이아"
+},
+"chc_021": {
+"en": "The Macrocarpa at New Brighton Pier",
+"nl": "De Montereycipres bij de pier van New Brighton",
+"de": "Die Monterey-Zypresse am Pier von New Brighton",
+"fr": "Le cyprès de Monterey de la jetée de New Brighton",
+"es": "El ciprés de Monterrey del muelle de New Brighton",
+"it": "Il cipresso di Monterey del molo di New Brighton",
+"pt": "O cipreste-de-monterey do cais de New Brighton",
+"ja": "ニューブライトン桟橋のモントレーイトスギ",
+"ko": "뉴브라이턴 부두의 몬터레이사이프러스"
+},
+"chc_022": {
+"en": "The Gum Tree for Baby Jack",
+"nl": "De eucalyptus voor baby Jack",
+"de": "Der Eukalyptus für Baby Jack",
+"fr": "L'eucalyptus du petit Jack",
+"es": "El eucalipto del pequeño Jack",
+"it": "L'eucalipto del piccolo Jack",
+"pt": "O eucalipto do pequeno Jack",
+"ja": "赤ん坊ジャックのユーカリ",
+"ko": "아기 잭의 유칼립투스"
 },
 "chd_001": {
 "en": "The Chudobín Pine",
@@ -25704,6 +25869,72 @@
 "ja": "ヴィクトリア公園のフィカス・アルティシマ",
 "ko": "빅토리아 공원 알티시마고무나무"
 },
+"hkg_023": {
+"en": "The Hollow Tree of Lai Chi Wo",
+"nl": "De holle boom van Lai Chi Wo",
+"de": "Der hohle Baum von Lai Chi Wo",
+"fr": "L'arbre creux de Lai Chi Wo",
+"es": "El árbol hueco de Lai Chi Wo",
+"it": "L'albero cavo di Lai Chi Wo",
+"pt": "A árvore oca de Lai Chi Wo",
+"ja": "茘枝窩の空洞の木",
+"ko": "라이치워의 속 빈 나무"
+},
+"hkg_024": {
+"en": "The Rubber Fig of Law Uk",
+"nl": "De rubberboom van Law Uk",
+"de": "Der Gummibaum von Law Uk",
+"fr": "Le caoutchouc de Law Uk",
+"es": "El árbol del caucho de Law Uk",
+"it": "L'albero della gomma di Law Uk",
+"pt": "A árvore-da-borracha de Law Uk",
+"ja": "羅屋のインドゴムノキ",
+"ko": "로욱의 인도고무나무"
+},
+"hkg_025": {
+"en": "The Twin Rubber Figs of Kwan Mun Hau",
+"nl": "De twee rubberbomen van Kwan Mun Hau",
+"de": "Die zwei Gummibäume von Kwan Mun Hau",
+"fr": "Les deux caoutchoucs de Kwan Mun Hau",
+"es": "Los dos árboles del caucho de Kwan Mun Hau",
+"it": "I due alberi della gomma di Kwan Mun Hau",
+"pt": "As duas árvores-da-borracha de Kwan Mun Hau",
+"ja": "関門口村の二本のインドゴムノキ",
+"ko": "관문하우의 두 인도고무나무"
+},
+"hkg_026": {
+"en": "The Wall Banyan of Stanley Market Road",
+"nl": "De muurbanyan van Stanley Market Road",
+"de": "Der Mauer-Banyan der Stanley Market Road",
+"fr": "Le banian mural de Stanley Market Road",
+"es": "El baniano del muro de Stanley Market Road",
+"it": "Il baniano del muro di Stanley Market Road",
+"pt": "O baniano do muro de Stanley Market Road",
+"ja": "スタンレー・マーケット・ロードの石垣のガジュマル",
+"ko": "스탠리 마켓 로드의 돌담 벵골고무나무"
+},
+"hkg_027": {
+"en": "The Camphor of Fan Leng Lau",
+"nl": "De kamferboom van Fan Leng Lau",
+"de": "Der Kampferbaum von Fan Leng Lau",
+"fr": "Le camphrier de Fan Leng Lau",
+"es": "El alcanforero de Fan Leng Lau",
+"it": "La canfora di Fan Leng Lau",
+"pt": "A canforeira de Fan Leng Lau",
+"ja": "粉嶺楼のクスノキ",
+"ko": "판렝라우의 녹나무"
+},
+"hkg_028": {
+"en": "The Rain Tree of Wong Chuk Hang",
+"nl": "De regenboom van Wong Chuk Hang",
+"de": "Der Regenbaum von Wong Chuk Hang",
+"fr": "L'arbre à pluie de Wong Chuk Hang",
+"es": "El árbol de la lluvia de Wong Chuk Hang",
+"it": "L'albero della pioggia di Wong Chuk Hang",
+"pt": "A árvore-da-chuva de Wong Chuk Hang",
+"ja": "黄竹坑のアメリカネムノキ",
+"ko": "웡척항의 레인트리"
+},
 "hkw_001": {
 "en": "The Woodville Big Tree",
 "nl": "De Grote Boom van Woodville",
@@ -34492,6 +34723,72 @@
 "pt": "O pinheiro junto ao portão dos Jephson Gardens",
 "ja": "ジェフソン・ガーデンズの門のそばの松",
 "ko": "제프슨 가든스 문 옆의 소나무"
+},
+"lth_001": {
+"en": "The Macrocarpa at Reuben's Swings",
+"nl": "De Montereycipres bij Reuben's Swings",
+"de": "Die Monterey-Zypresse bei Reuben's Swings",
+"fr": "Le cyprès de Monterey de Reuben's Swings",
+"es": "El ciprés de Monterrey de Reuben's Swings",
+"it": "Il cipresso di Monterey di Reuben's Swings",
+"pt": "O cipreste-de-monterey de Reuben's Swings",
+"ja": "ルーベンズ・スウィングスのモントレーイトスギ",
+"ko": "루벤스 스윙스의 몬터레이사이프러스"
+},
+"lth_002": {
+"en": "The Roadside Cypress of Cass Bay",
+"nl": "De cipres langs de weg in Cass Bay",
+"de": "Die Zypresse an der Straße in Cass Bay",
+"fr": "Le cyprès au bord de la route de Cass Bay",
+"es": "El ciprés junto a la carretera de Cass Bay",
+"it": "Il cipresso lungo la strada di Cass Bay",
+"pt": "O cipreste à beira da estrada de Cass Bay",
+"ja": "カス・ベイの道沿いのイトスギ",
+"ko": "캐스 베이 길가의 사이프러스"
+},
+"lth_003": {
+"en": "The Blue Gum of Jetty Road",
+"nl": "De blauwe gomboom van Jetty Road",
+"de": "Der Blaue Eukalyptus der Jetty Road",
+"fr": "Le gommier bleu de Jetty Road",
+"es": "El eucalipto azul de Jetty Road",
+"it": "L'eucalipto blu di Jetty Road",
+"pt": "O eucalipto-azul de Jetty Road",
+"ja": "ジェティ・ロードのユーカリ",
+"ko": "제티 로드의 블루검 유칼립투스"
+},
+"lth_004": {
+"en": "The Oak of St Cuthbert's",
+"nl": "De eik van St Cuthbert's",
+"de": "Die Eiche von St Cuthbert's",
+"fr": "Le chêne de St Cuthbert's",
+"es": "El roble de St Cuthbert's",
+"it": "La quercia di St Cuthbert's",
+"pt": "O carvalho de St Cuthbert's",
+"ja": "セント・カスバート教会のオーク",
+"ko": "세인트 커스버트 교회의 참나무"
+},
+"lth_005": {
+"en": "The Mountain Ash of Orton Bradley Park",
+"nl": "De reuzeneucalyptus van Orton Bradley Park",
+"de": "Der Rieseneukalyptus im Orton Bradley Park",
+"fr": "L'eucalyptus géant d'Orton Bradley Park",
+"es": "El eucalipto gigante de Orton Bradley Park",
+"it": "L'eucalipto gigante di Orton Bradley Park",
+"pt": "O eucalipto-gigante de Orton Bradley Park",
+"ja": "オートン・ブラッドリー・パークのセイタカユーカリ",
+"ko": "오턴 브래들리 파크의 거대 유칼립투스"
+},
+"lth_006": {
+"en": "The Brown Barrel of Orton Bradley Park",
+"nl": "De brown barrel van Orton Bradley Park",
+"de": "Der Brown Barrel im Orton Bradley Park",
+"fr": "Le brown barrel d'Orton Bradley Park",
+"es": "El brown barrel de Orton Bradley Park",
+"it": "Il brown barrel di Orton Bradley Park",
+"pt": "O brown barrel de Orton Bradley Park",
+"ja": "オートン・ブラッドリー・パークのブラウンバレル",
+"ko": "오턴 브래들리 파크의 브라운배럴"
 },
 "ltn_001": {
 "en": "The Lorton Yew (Pride of Lorton Vale)",
