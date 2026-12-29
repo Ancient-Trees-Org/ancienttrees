@@ -20,6 +20,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session with Hidde: the Feed in both apps fetches the small photographs too
+
+- **iPhone and Android, in their next versions** (Hidde: "Pas beide apps aan"): the Feed's grid loads the 400 pixel copy, as the website does since this afternoon, about a quarter of the bytes. If it does not come, the 800 one is fetched. One by one stays 800, and so does an Android screen wider than 460.
+- All 423 feed photographs checked have their small copy. Looked at on the iPhone 17 simulator and the Android emulator: sharp, nothing moved. A test on each phone; all unit tests pass on both. The long button and screen walks were not run here.
+
 ## 2026-12-29 session: Android build 21 submitted to Google Play
 
 - **Build 21 (0.1.1) was submitted for Google's review at about 22:10, on Hidde's yes, with a rollout to 20% once it is approved.** That is about 235 of 1,177 installs; build 16 stays for the rest. Release notes in ten language versions, Korean new.

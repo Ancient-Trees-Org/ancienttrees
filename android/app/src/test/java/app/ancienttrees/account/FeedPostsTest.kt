@@ -31,6 +31,14 @@ class FeedPostsTest {
         assertEquals(3, FeedPosts.parse(page)!!.size)
     }
 
+    /** The grid takes the 400 pixel copy; a picture outside the feed bucket has none (2026-12-29). */
+    @Test fun aGridTileTakesTheSmallCopy() {
+        val host = "https://x/storage/v1/object/public/"
+        fun tile(path: String) = FeedPosts.parse(page.replace("https://x/feed/a.jpg", host + path))!![0].tilePhoto
+        assertEquals(host + "feed/s/a-x1.jpg", tile("feed/a-x1.jpg"))
+        assertEquals(host + "shared-sightings/u/b.jpg", tile("shared-sightings/u/b.jpg"))
+    }
+
     @Test fun aCheckedPhotoKeepsItsHeart() {
         val p = FeedPosts.parse(page)!![0]
         assertTrue(p.checked)

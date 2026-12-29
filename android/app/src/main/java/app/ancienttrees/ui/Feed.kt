@@ -638,7 +638,9 @@ private fun FeedTile(p: FeedPosts.Post, known: Tree?, host: FeedHost, onAuthor: 
             .semantics { contentDescription = if (p.place.isEmpty()) title else "$title, ${PlaceShown.name(p.place)}" }
             .testTag("feed-tile")
         Box(if (p.likeId != null) photoMod.doubleTapHeart(p.likeId!!) { open() } else photoMod.clickable(role = Role.Button) { open() }) {
-            p.photoUrl?.let { RemoteImage(it, null, Modifier.fillMaxSize()) }
+            // The 400 pixel copy is sharp enough up to a 210 dp tile; a tablet's wider one takes the full file.
+            val narrow = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp <= 460
+            (if (narrow) p.tilePhoto else p.photoUrl)?.let { RemoteImage(it, null, Modifier.fillMaxSize(), orElse = p.photoUrl) }
             if (p.place.isNotEmpty()) TagPill(PlaceShown.name(p.place), Modifier.align(Alignment.BottomStart).padding(6.dp))
             // First find on a tree somebody added, at a collection tile's size, clear
             // of the save beside it (FeedView.tile; Hidde, 2026-12-27).
