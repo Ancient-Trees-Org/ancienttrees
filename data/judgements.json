@@ -18,6 +18,43 @@
    "agreed": null
   },
   {
+   "id": "sight:1fb5b40e-1424-4c1a-a451-08e09107699f",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "El Palo Alto",
+   "city": "Palo Alto",
+   "species": "Coast Redwood (Sequoia sempervirens)",
+   "photo": "out/sightings/1fb5b40e-1424-4c1a-a451-08e09107699f.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8146,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Coast Redwood (Sequoia sempervirens)"
+   },
+   "verdict": "reject",
+   "reason": "wrong_subject: the Android emulator's built-in fake camera scene (a pixel-art house), sent from the emulator's default spot in Mountain View; no tree in frame, test data",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "tip:3256",
+   "seen": "2026-12-29",
+   "kind": "a tip without a photograph",
+   "tree": "D46731C7-AB82-45FD-BE0D-C13E78665CCF",
+   "city": "",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "hold",
+   "reason": "wrong_subject: no tree and no photograph, a send from the Android emulator's default location in Mountain View (test data, like row 3250)",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

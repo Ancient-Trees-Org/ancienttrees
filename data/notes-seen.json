@@ -417,7 +417,8 @@
   "p_bf90bfc272642bdc75f51047|per_005": "2026-12-28T05:10:17.21886+00:00",
   "p_a30725b92f30d3f70303155e|tro_014": "2026-12-28T16:29:52.010446+00:00",
   "p_0bbc2c501b4d6b44de83cfd5|gnt_006": "2026-12-28T15:09:42.548006+00:00",
-  "p_bbdee5b7a8f38ffa1b4a1176|tgr_004": "2026-12-28T22:11:01.632112+00:00"
+  "p_bbdee5b7a8f38ffa1b4a1176|tgr_004": "2026-12-28T22:11:01.632112+00:00",
+  "p_33c504312d19f75408a4108c|pla_001": "2026-12-29T00:54:52.877+00:00"
  },
  "taken_down": [
   {
@@ -426,6 +427,13 @@
    "hidden": true,
    "why": "a test line, no words about the tree (spam)",
    "on": "2026-11-17"
+  },
+  {
+   "code": "p_33c504312d19f75408a4108c",
+   "tree_id": "pla_001",
+   "hidden": true,
+   "why": "test data from the Android emulator account that sent a fake camera picture from the emulator's default spot the same day (spam)",
+   "on": "2026-12-29"
   }
  ],
  "moved": [

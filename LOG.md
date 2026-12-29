@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 reader judge: Android emulator test data turned away, and its note on El Palo Alto hidden
+
+- Nothing changed in the product. Everything waiting was test data from the Android emulator.
+- Sighting 1fb5b40e was sent for El Palo Alto (palo-alto/pla_001), which has no photograph yet. It is the emulator's built-in fake camera scene, a pixel-art house, sent from the emulator's default spot in Mountain View, 8 km from the tree. Rejected as `wrong_subject` through sightings_publish.py. No mail went out.
+- The same account left the note "Magnificent giant redwood!" under El Palo Alto, and it was public on the page. It is hidden as spam (test data), as the sev_009 test line was on 2026-11-17.
+- Tip 3256 was a tree with no photograph from the same emulator spot (37.42200,-122.08406). It is held as `wrong_subject`, like row 3250 yesterday.
+- For Hidde: this is the second emulator upload in two days, and the first that wrote a public note on a live tree. An Android test sends photographs, trees and notes to production. It needs a test account the judge can filter out, or a test that does not upload for real.
+- The 12 waiting leads in data/leads/_sightings.json are still all our own account's photographs and stay leads. No copyright notices, reports, note checks, reader edits, open feedback or readers' words. The backlog was empty at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean.
+
 ## 2026-12-28 reader judge: Kludeegen, the Rag Oak, live near Præstø; the Pitau Road pin given back to its reader
 
 - New place, Præstø (Denmark): Kludeegen, the Rag Oak (praesto/pst_001). It is an old oak in Leestrup Forest hung with cloth. The pin comes from the photograph's own GPS. VisitDenmark confirms it as a folk healing tree, and that the private forest is open on its roads and paths in daylight. The age is the reader's "up to 400 years", given as theirs. The reader's typed text reads as a chatbot summary, so it is kept off as a note (`left`). Its rickets claim has no source and is left out. Titles are in eight languages.
