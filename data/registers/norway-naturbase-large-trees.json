@@ -2,6 +2,7 @@
  "source": "Miljødirektoratet, Naturbase: naturtyper DN-håndbok 13, D12 store gamle trær, and naturminner (vern)",
  "endpoint": "https://kart2.miljodirektoratet.no/arcgis/rest/services/faktaark/naturtyper/MapServer/0/query (naturtype='D12') and .../faktaark/vern/MapServer/0/query (verneform='Naturminne')",
  "licence": "NLOD",
+ "metadata_url": "https://kartkatalog.geonorge.no/metadata/d776ff93-104d-4aa5-a8d9-276df01eb51c",
  "licence_proof": "Geonorge metadata d776ff93-104d-4aa5-a8d9-276df01eb51c (Naturtyper på land og i ferskvann, HB13, Miljødirektoratet), marked open data, constraints read 2026-12-29; the monuments: data.norge.no, Naturvernområder, NLOD (OPEN_DATA_SURVEY.md, Norway).",
  "designation": "Store gamle trær (D12) and naturminne",
  "country": "Norway",
