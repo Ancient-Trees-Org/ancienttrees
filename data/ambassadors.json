@@ -5319,6 +5319,16 @@
         "The Weeping Tree of Umm Suqeim"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_582b5f9fd57bec439d07e6e1",
+      "place_slug": "petaluma",
+      "place_name": "Petaluma",
+      "date": "2026-12-29",
+      "trees": [
+        "The Pepper Tree of Eighth Street"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
