@@ -1,0 +1,211 @@
+{
+  "city": "Ribeauvillé",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The forest of Ribeauvillé has some of the tallest trees in France. A giant sequoia planted for the birth of Napoleon III's son in 1856 was measured at 58.1 metres, and a group of Douglas firs nearby goes higher still. Down on the wine road, Bergheim has a lime that the town says was planted in 1313. A mountain beech on the Taennchel and an old service tree above the vineyards of Riquewihr stand further out.",
+  "meta_description": "Old trees around Ribeauvillé, Alsace: the lime Bergheim says it planted in 1313, a sequoia of 58 metres and Douglas firs of 60 metres and more.",
+  "question_meta": "The oldest is the lime in the Herrengarten at Bergheim. The town says it was planted in 1313.",
+  "question_answer": "The oldest tree around Ribeauvillé is the lime of Bergheim, in the public garden at the entrance of the old town. Bergheim says it was planted in 1313, which would make it more than 700 years old.",
+  "question_context": "The date of 1313 comes from the town's own walking guide. The survey of remarkable trees of the Haut-Rhin, the southern half of Alsace, says close to 700 years, and no source we found explains how the year is known. The sequoia is the one with a firm date. A forestry document names 1856 and the birth of the Prince Imperial as the reason for planting it. Its height and those of the Douglas firs were taken with laser instruments in 2013, so today they may well be taller. Both stand in the state forest along the road from Ribeauvillé towards Sainte-Marie-aux-Mines. The sequoia is not signposted and asks for a climb of more than a kilometre. The beech on the Taennchel needs a longer walk along the ridge. The lime at Bergheim is right beside the road and the easiest of the five to visit. The pins of the Douglas fir, the beech and the service tree are approximate, because they stand in closed forest.",
+  "faq": [
+    {
+      "q": "Is the lime of Bergheim the oldest tree in Alsace?",
+      "a": "The town says so. By its account the tree was planted in 1313."
+    },
+    {
+      "q": "Can you visit the tall sequoia of Ribeauvillé?",
+      "a": "Yes, it is in a public forest. There is no signpost, and the last part is a steep path of about 900 metres."
+    },
+    {
+      "q": "How tall are the Douglas firs of Ribeauvillé?",
+      "a": "More than ten of them are above 50 metres. The tallest was measured at 62.5 metres in 2013."
+    }
+  ],
+  "hero_tree_id": "rbv_001",
+  "trees": [
+    {
+      "id": "rbv_001",
+      "name": "The Bergheim Lime",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "Bergheim says this lime was planted in 1313, which would make it the oldest tree in Alsace. In the survey it carries the name Tanzlinden, the dancing lime. It is 6.3 metres round, it still flowers, and it stands in the town garden just outside the medieval walls.",
+      "how_to_recognise": "You can recognise it by its very thick old trunk, 6.3 metres round. It stands in the Herrengarten, near the roundabout on the wine road.",
+      "access": "Free, in the public garden at the entrance of the old town.",
+      "location": {
+        "address": "Bergheim, France",
+        "latitude": 48.205652,
+        "longitude": 7.357797,
+        "neighbourhood": "Bergheim"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://indico.in2p3.fr/event/29792/sessions/21466/attachments/85134/127576/Circuit-de-decouverte-de-bergheim.pdf",
+        "https://www.lonelyplanet.fr/destinations/france/alsace/bergheim"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 650,
+      "age_max": 715,
+      "age_estimate": "about 700 years",
+      "age_basis": "source",
+      "girth_cm": 630,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 8",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "rbv_002",
+      "name": "The Prince Imperial's Sequoia",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "This sequoia was planted in 1856 to celebrate the birth of the Prince Imperial, the son of Napoleon III. Six went into the forest and this one outgrew them all. In 2013 two measurers with lasers found it 58.1 metres high, at that time the tallest giant sequoia recorded outside the United States. The first branch is more than 35 metres up.",
+      "how_to_recognise": "You can recognise it by the soft red bark, on a trunk 4.76 metres round. It stands in a bend, about twenty metres below the forest path.",
+      "access": "Free, in a public forest. A climb of over a kilometre on forest tracks from the D416, and the tree is not signposted.",
+      "location": {
+        "address": "Riquewihr, France",
+        "latitude": 48.200134,
+        "longitude": 7.268735,
+        "neighbourhood": "Riquewihr"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The tree's own point in the sources, compared with the IGN aerial photograph.",
+      "verified_sources": [
+        "https://www.sequoias.eu/Pages/Locations/Alsace/ribeauville_foret_domaniale.htm"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 170,
+      "age_max": 170,
+      "age_estimate": "planted in 1856",
+      "age_basis": "source",
+      "girth_cm": 476,
+      "height_m": 58.1,
+      "verify_notes": "Not in the register's rows; from its own sources. Compared with the IGN aerial photograph, 2026-12-29."
+    },
+    {
+      "id": "rbv_003",
+      "name": "The Giant Douglas Fir of Ribeauvillé",
+      "species": "Douglas Fir (Pseudotsuga menziesii)",
+      "story": "The county survey puts this Douglas fir at 60 metres. It belongs to a group of more than ten above 50 metres in the forest of Ribeauvillé, and in 2013 the tallest of them was measured at 62.5 metres by laser, then the second tallest tree in France.",
+      "how_to_recognise": "You can recognise it by its height and its straight trunk, 3.35 metres round. It stands about 200 metres uphill from the D416, above the parking place of the old Haas sawmill.",
+      "access": "Free, in a public forest. A short climb from the road towards Aubure.",
+      "location": {
+        "address": "Ribeauvillé, France",
+        "latitude": 48.20398,
+        "longitude": 7.282357,
+        "neighbourhood": "Ribeauvillé"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://www.sequoias.eu/Pages/Locations/Alsace/ribeauville_foret_domaniale.htm"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 120,
+      "age_max": 170,
+      "age_estimate": "over 120 years",
+      "age_basis": "source",
+      "girth_cm": 335,
+      "height_m": 60.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 7",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "rbv_004",
+      "name": "The Kutzig Buech Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "High on the ridge of the Taennchel, along the long-distance path GR 532, grows a beech 5.7 metres round and only 21 metres high. Its Alsatian name is Kutzig Buech, and a hikers' shelter carries the same name.",
+      "how_to_recognise": "You can recognise it by the short, very thick trunk, 5.7 metres round. It stands on the ridge near the spring called Source des Corbeaux.",
+      "access": "Free, on open mountain ground beside a marked footpath. A long walk is needed.",
+      "location": {
+        "address": "Ribeauvillé, France",
+        "latitude": 48.237422,
+        "longitude": 7.269722,
+        "neighbourhood": "Ribeauvillé"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://www.visorando.com/en/walk-abri-kutzig-buech.html"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 570,
+      "height_m": 21.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 4",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "rbv_005",
+      "name": "The Service Tree of Riquewihr",
+      "species": "Service Tree (Sorbus domestica)",
+      "story": "Above the vineyards between Riquewihr and Hunawihr stands a service tree 2.5 metres round and nearly 16 metres high. The county survey gives it about 170 years. Its small fruits look like pears.",
+      "how_to_recognise": "You can recognise it by its feathered leaves, much like a rowan's, and its rough bark. It stands about 100 metres below the road, at the highest point of the Kobelsberg.",
+      "access": "Free, on foot from the small road between Riquewihr and Hunawihr.",
+      "location": {
+        "address": "Riquewihr, France",
+        "latitude": 48.173101,
+        "longitude": 7.297113,
+        "neighbourhood": "Riquewihr"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 170,
+      "age_max": 185,
+      "age_estimate": "about 170 years",
+      "age_basis": "source",
+      "girth_cm": 250,
+      "height_m": 15.7,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 10",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ],
+  "oldest_tree_id": "rbv_001"
+}

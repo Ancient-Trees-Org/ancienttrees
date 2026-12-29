@@ -46,14 +46,15 @@ def test_a_glyph_and_its_word_centred_together_are_not_a_drift():
 
 def test_words_beside_an_icon_end_where_their_line_breaks():
     # Your own tree's "Saved in your trees" behind its check mark (2026-12-29).
-    row = ("StaticText, 0x6, {{17.3, 470.0}, {333.7, 38.0}}, identifier: 'mine-awaits', label: 'Saved in your trees.'",
-           "  Image, 0x7, {{17.3, 471.7}, {15.0, 15.0}}, identifier: 'checkmark.circle.fill'",
-           "  StaticText, 0x8, {{40.7, 470.0}, {310.3, 38.0}}, label: 'Saved in your trees.'")
-    assert drift(*row) == []
-    # Without an icon the same box is a near miss, and a card beside one still is.
-    assert drift("StaticText, 0x8, {{40.7, 470.0}, {310.3, 38.0}}, label: 'Saved in your trees.'")
-    assert drift("Image, 0x7, {{17.3, 471.7}, {15.0, 15.0}}",
-                 "Button, 0x8, {{40.7, 470.0}, {310.3, 38.0}}, label: 'A card'")
+    rows = ("Button, 0xa, {{16.0, 520.0}, {343.0, 50.0}}, label: 'Species'",
+            "Button, 0xb, {{16.0, 575.0}, {343.0, 50.0}}, label: 'Age'")
+    icon = "Image, 0x7, {{17.3, 471.7}, {15.0, 15.0}}, identifier: 'checkmark.circle.fill'"
+    words = "StaticText, 0x8, {{41.0, 470.0}, {310.0, 38.0}}, label: 'Saved in your trees.'"
+    whole = "StaticText, 0x6, {{17.3, 470.0}, {333.7, 38.0}}, identifier: 'mine-awaits', label: 'Saved in your trees.'"
+    assert drift(*rows, whole, "  " + icon, "  " + words) == []
+    # Without the icon the same box is a near miss, and so is a card beside one.
+    assert [f[0] for f in drift(*rows, words)] == ["TRAIL"]
+    assert [f[0] for f in drift(*rows, icon, words.replace("StaticText", "Button"))] == ["TRAIL"]
 
 
 def test_a_wide_photo_cropped_by_its_card_is_not_a_drift():

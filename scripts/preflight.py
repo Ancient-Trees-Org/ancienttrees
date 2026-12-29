@@ -2403,8 +2403,10 @@ def check_one_latin_name_per_common_name():
     Only the first half was ported here, so on 2026-12-15 a reader's plane in
     Bradford on Avon went in as Platanus x hispanica against x acerifolia
     everywhere else, preflight said 0 problems, and the site build refused it:
-    every other new tree waited with it. Only trees with a web page count, as
-    in the build: an app-only tree cannot stop it.
+    every other new tree waited with it. Counted as the build counts: every
+    tree in the feed, app-only ones too (mapTrees, APP_ONLY_PINS), of a place
+    that has a page. Until 2026-12-29 only trees with a page counted here, and
+    an app-only Schinus areira in Buenos Aires stopped the whole site.
     """
     from thin_pages import renderable
     names = collections.defaultdict(lambda: collections.defaultdict(set))
@@ -2412,8 +2414,11 @@ def check_one_latin_name_per_common_name():
         with open(path, encoding="utf-8") as fh:
             city = json.load(fh)
         slug = os.path.basename(path)[:-5]
+        if not any(renderable(tree) for tree in city.get("trees", [])):
+            continue
         for tree in city.get("trees", []):
-            if not renderable(tree):
+            loc = tree.get("location") or {}
+            if not tree.get("story") or loc.get("latitude") is None or loc.get("longitude") is None:
                 continue
             m = re.search(r"\(([^)]+)\)", tree.get("species") or "")
             if not m or "," in m.group(1) or " and " in m.group(1):

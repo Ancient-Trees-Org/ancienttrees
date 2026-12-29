@@ -1,0 +1,85 @@
+{
+ "place": "Plymouth",
+ "country": "United Kingdom",
+ "note": "What the pick of 2026-12-29 from the city's ancient trees survey (data/registers/plymouth-ancient-trees.json) left lying and why. The council also names a veteran oak in Budshead Wood on the Thunderbird and Forefeathers trail, without a size or point.",
+ "leads": [
+  {
+   "name": "Lucombe Oak of Widey Woods",
+   "lat": 50.403693,
+   "lng": -4.1276703,
+   "reason": "Row 8. 6.15 m, huge hollow at the foot, very good. No dated sign of life of its own: on the aerial pictures one crown cannot be told from the next. Goes live on one photograph or a visit. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sweet Chestnut behind the garages, Pode Drive",
+   "lat": 50.384667,
+   "lng": -4.0297542,
+   "reason": "Row 37. 6.4 m. The wood edge still stands on the pictures of 2024, this trunk cannot be told apart. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sweet Chestnut in the wood behind Pode Drive",
+   "lat": 50.3837,
+   "lng": -4.028461,
+   "reason": "Row 100. 5.25 m. Dense wood, no sign of life since 2013. Looked at 2026-12-29."
+  },
+  {
+   "name": "Hedgebank Oak of Chaddlewood",
+   "lat": 50.387066,
+   "lng": -4.0421943,
+   "reason": "Row 115. 6 m. The hedge row still stands in 2024, this oak cannot be told apart. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sweet Chestnut by the Chaddlewood playing fields",
+   "lat": 50.38697,
+   "lng": -4.026631,
+   "reason": "Row 103. 5.8 m, hollow. A bleached, bare crown at the point in June 2024: may be dead. Looked at 2026-12-29."
+  },
+  {
+   "name": "Lucombe Oak of Saltram Park",
+   "lat": 50.382837,
+   "lng": -4.0798238,
+   "reason": "Row 66. 5 m, big crown standing in June 2024. Good tree, left out because Saltram already has seven. Looked at 2026-12-29."
+  },
+  {
+   "name": "Pollard Oak of Saltram Park",
+   "lat": 50.384702,
+   "lng": -4.0811715,
+   "reason": "Row 61. 7.3 m, hollow. Mentioned in ply_007. A crown stands 15 m from the point; access not known. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cedar of Lebanon, Saltram Park",
+   "lat": 50.38201,
+   "lng": -4.081349,
+   "reason": "Row 64. 5.5 m in 2010. A fallen or dead tree lies about 10 m from the point on the pictures of June 2024: probably gone. Looked at 2026-12-29."
+  },
+  {
+   "name": "Monterey Pine of Saltram",
+   "lat": 50.382117,
+   "lng": -4.0803691,
+   "reason": "Row 92. 5.7 m, the tallest tree in the garden. The National Trust announced it would be felled for safety; do not publish. Looked at 2026-12-29."
+  },
+  {
+   "name": "Yew of St Pancras, Pennycross",
+   "lat": 50.40111,
+   "lng": -4.1511959,
+   "reason": "Row 10. 4.4 m, two entwined stems at the churchyard entrance. Evergreen crowns stand there in 2024, no photograph or visit since 2011. Looked at 2026-12-29."
+  },
+  {
+   "name": "Elms of the Riverside Walk, Tamerton Foliot",
+   "lat": 50.42759,
+   "lng": -4.1584646,
+   "reason": "Row 25. Smooth-leaved elms of 4.5 and 4.25 m, one hollow, one dying back in 2011. Elm disease makes a dated sign of life a must. Looked at 2026-12-29."
+  },
+  {
+   "name": "Wych Elm of Hartley Pleasure Grounds",
+   "lat": 50.392225,
+   "lng": -4.1301254,
+   "reason": "Row 2. About 6 m by estimate. Elm, no sign of life since 2011. Looked at 2026-12-29."
+  },
+  {
+   "name": "Oaks of Widey School",
+   "lat": 50.402503,
+   "lng": -4.1283206,
+   "reason": "Row 132. 6.05 and 5.32 m. In a school ground, not open. Looked at 2026-12-29."
+  }
+ ]
+}

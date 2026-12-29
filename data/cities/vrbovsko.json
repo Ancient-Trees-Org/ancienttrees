@@ -1,0 +1,61 @@
+{
+  "city": "Vrbovsko",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Vrbovsko lies in Gorski Kotar, the wooded mountains between Zagreb and the sea. In the hamlet of Međedi, near Moravice, stands a yew that is thought to date from the 17th century. Lightning has left its scars on the trunk. It was protected in 1965, when it was 15 metres tall, and it is the only yew in the county of Primorje and Gorski Kotar that is a natural monument.",
+  "meta_description": "The old yew of Međedi near Vrbovsko, Croatia: dated to the 17th century, scarred by lightning and protected since 1965.",
+  "question_meta": "The old yew of Međedi near Vrbovsko, Croatia: dated to the 17th century, scarred by lightning and protected since 1965.",
+  "question_answer": "The oldest known tree near Vrbovsko is the yew of Međedi, dated to the 17th century. It has been a natural monument since 1965.",
+  "question_context": "Međedi lies at about 615 metres, on a walking trail from Litorić by way of Topolovica. The county's nature service writes that very old yews grow in several places in Gorski Kotar and are probably among its oldest living things, though their age is hard to tell. Croatia protects single trees as natural monuments, and the state's register holds only about fifty entries for trees in the whole country. The entries give a name, a place and a date of protection, but no size and no age. Numbers on this page therefore come from the sources named with the tree, and where those disagree we say so. Ages of old trees are rarely measured. Most are handed down, or estimated from the trunk. Many old trees rot from the inside, so even a drill cannot always tell their years. A tape round the trunk at chest height and a new photograph help more than a guess at the age.",
+  "faq": [
+    {
+      "q": "Where is the old yew of Međedi?",
+      "a": "In the hamlet of Međedi near Moravice, in the municipality of Vrbovsko, beside a walking trail."
+    },
+    {
+      "q": "How tall is it?",
+      "a": "It was 15 metres tall when it was protected in 1965. We have no newer figure."
+    }
+  ],
+  "hero_tree_id": "vbq_001",
+  "trees": [
+    {
+      "id": "vbq_001",
+      "name": "The Old Yew of Međedi",
+      "species": "European Yew (Taxus baccata)",
+      "story": "Lightning has struck this yew more than once, and it is still growing. It stands in the hamlet of Međedi in Gorski Kotar, about 615 metres up, and it is thought to date from the 17th century. It was 15 metres tall when it was protected in 1965. Of all the old yews in this county, it is the only one with that protection.",
+      "how_to_recognise": "You can recognise it by the dark evergreen needles and the old lightning scars. It stands near an information board, close to the track through the hamlet.",
+      "access": "On the walking trail through Međedi, near Moravice. Free to see from the trail.",
+      "location": {
+        "address": "Međedi, Vrbovsko, Croatia",
+        "latitude": 45.429592,
+        "longitude": 15.050786,
+        "neighbourhood": "Međedi, Vrbovsko"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The published point (state register or European Tree of the Year), compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://ju-priroda.hr/en/?p=3040",
+        "https://en.wikipedia.org/wiki/Me%C4%91edi",
+        "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 326,
+      "age_max": 426,
+      "verify_notes": "Outside the Istrian catalogue; from its own sources. No visit report of 2026 found.",
+      "age_estimate": "from the 17th century",
+      "age_basis": "source",
+      "official_register": {
+        "name": "Registar zaštićenih područja, Croatia: TISA U MORAVICAMA",
+        "url": "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      }
+    }
+  ],
+  "oldest_tree_id": "vbq_001"
+}

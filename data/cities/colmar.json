@@ -1,0 +1,185 @@
+{
+  "city": "Colmar",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Colmar keeps an old Judas tree in a courtyard of its old centre, a few steps from the collegiate church. Two more trees are a short walk away in the public parks, a great plane beside the prefecture and a weeping beech in the Parc Saint-François d'Assise. The biggest of all grows outside the town. In the Niederwald, the city's own lowland forest, stands an oak six metres round that everybody simply calls the Gros Chêne.",
+  "meta_description": "Old trees in Colmar, Alsace: a Judas tree of 200 to 250 years in a courtyard of the old town, the plane by the prefecture and an oak six metres round.",
+  "question_meta": "The oldest are the Judas tree of the Cour Waldner-Stephan, 200 to 250 years, and the Gros Chêne in the Niederwald, about 225.",
+  "question_answer": "The oldest trees of Colmar are close together in age. The Judas tree in the Cour Waldner-Stephan is put at 200 to 250 years and the Gros Chêne in the Niederwald forest at about 225.",
+  "question_context": "The ages and sizes on this page come from the survey of remarkable trees made by the Haut-Rhin, the southern half of Alsace. Its trees were visited between 2006 and 2011, so every one of them has grown a little since. The ages are estimates, and nobody has counted rings. The Judas tree, the plane and the weeping beech can be seen in one walk of about half an hour through the centre. Go in April or May if you can, when the Judas tree flowers on its bare wood. The Gros Chêne is a separate trip. It stands in the forest between Ostheim and Jebsheim, north of the town, near the line between two numbered forest plots. We checked every tree on a recent aerial photograph. The three in town show clearly. In the closed forest one crown cannot be told from the next, so the pin of the big oak is approximate and you will need to look for the thickest trunk.",
+  "faq": [
+    {
+      "q": "Where is the old Judas tree of Colmar?",
+      "a": "In the Cour Waldner-Stephan, a courtyard in the old town a few steps from the collegiate church of Saint-Martin."
+    },
+    {
+      "q": "When does the Judas tree flower?",
+      "a": "Judas trees flower in April and May, with pink flowers straight on the old wood before the leaves are out."
+    },
+    {
+      "q": "What is the thickest tree in Colmar?",
+      "a": "In this survey it is the Gros Chêne in the Niederwald forest, six metres round."
+    }
+  ],
+  "hero_tree_id": "cmj_001",
+  "trees": [
+    {
+      "id": "cmj_001",
+      "name": "The Judas Tree of Colmar",
+      "species": "Judas Tree (Cercis siliquastrum)",
+      "story": "In spring this Judas tree flowers straight from its old bark. It fills a courtyard in the old centre of Colmar, a few steps from the collegiate church of Saint-Martin. It is only about six metres high and four metres round, and the county survey puts it at 200 to 250 years.",
+      "how_to_recognise": "You can recognise it by its low, broad crown over the courtyard and its heart-shaped leaves. It stands in the Cour Waldner-Stephan, just off the church square.",
+      "access": "Free, in a courtyard of the old town that people walk into.",
+      "location": {
+        "address": "Colmar, France",
+        "latitude": 48.077314,
+        "longitude": 7.35711,
+        "neighbourhood": "Colmar"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://fr.wikipedia.org/wiki/Liste_des_arbres_remarquables_de_France",
+        "https://www.komoot.com/highlight/4710914"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 250,
+      "age_estimate": "200 to 250 years",
+      "age_basis": "source",
+      "girth_cm": 400,
+      "height_m": 6.0,
+      "best_time": {
+        "months": [
+          4,
+          5
+        ],
+        "kind": "bloom",
+        "label": "Pink flowers on the bare wood"
+      },
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 29",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "cmj_002",
+      "name": "The Gros Chêne of the Niederwald",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "People here simply call it the Gros Chêne, the big oak. It stands in the Niederwald, the lowland forest that belongs to the city of Colmar, six metres round and about 30 metres high. The county survey gives it 225 years.",
+      "how_to_recognise": "You can recognise it by its girth, six metres round, far more than the oaks around it. It stands near the line between forest plots 22 and 23, beside the forest road off the D3.",
+      "access": "Free, in a public forest between Ostheim and Jebsheim.",
+      "location": {
+        "address": "Colmar, France",
+        "latitude": 48.157582,
+        "longitude": 7.40721,
+        "neighbourhood": "Colmar"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 225,
+      "age_max": 240,
+      "age_estimate": "about 225 years",
+      "age_basis": "source",
+      "girth_cm": 600,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 22",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "cmj_003",
+      "name": "The Plane of the Square Méquillet",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "Beside the prefecture in Colmar stands a plane 30 metres high and 4.05 metres round. The county survey gives it 200 years. It stands in the Square Méquillet, a small public park.",
+      "how_to_recognise": "You can recognise it by the widest crown in the square, close to the entrance on the Rue Schlumberger.",
+      "access": "Free, in a public park.",
+      "location": {
+        "address": "Colmar, France",
+        "latitude": 48.073148,
+        "longitude": 7.35176,
+        "neighbourhood": "Colmar"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 220,
+      "age_estimate": "about 200 years",
+      "age_basis": "source",
+      "girth_cm": 405,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 28",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "cmj_004",
+      "name": "The Weeping Beech of Colmar",
+      "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+      "story": "A weeping beech of about 150 years, 3.49 metres round and 16 metres high. It stands in the Parc Saint-François d'Assise in Colmar.",
+      "how_to_recognise": "You can recognise it by the branches that hang like a curtain. It stands on its own in the grass near the park's northern edge.",
+      "access": "Free, in a public park.",
+      "location": {
+        "address": "Colmar, France",
+        "latitude": 48.072655,
+        "longitude": 7.363302,
+        "neighbourhood": "Colmar"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": 170,
+      "age_estimate": "about 150 years",
+      "age_basis": "source",
+      "girth_cm": 349,
+      "height_m": 16.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 26",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ]
+}

@@ -1330,8 +1330,8 @@
   {
    "place": "Noumea",
    "country": "New Caledonia",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 144 described trees, use allowed with source and date, no girth."
+   "status": "imported",
+   "note": "PICKED 2026-12-29: 25 trees live (Noumea 22, Yate, Prony, Farino), register in data/registers/noumea-arbres-remarquables.json, what was left in data/leads/noumea.json. The atlas PDF (PUD annexes, tome 2) has a photograph and a map per tree. WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 144 described trees, use allowed with source and date, no girth."
   },
   {
    "place": "Ballarat",
@@ -1342,8 +1342,8 @@
   {
    "place": "Plymouth",
    "country": "United Kingdom",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 153 ancient trees, OGL, girth, access and life, surveyed 2011."
+   "status": "imported",
+   "note": "PICKED 2026-12-29: 14 trees from it live in data/cities/plymouth.json, plus the Belvedere cypress. 153 trees, OGL v3, surveyed 2010 to 2013. Garden points at Saltram are about 250 m off. Good ones left without a sign of life: data/leads/plymouth.json."
   },
   {
    "place": "Turkey",
@@ -1366,14 +1366,14 @@
   {
    "place": "Haut-Rhin",
    "country": "France",
-   "status": "found",
-   "note": "CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "status": "imported",
+   "note": "IMPORTED 2026-12-29: 40 of the 137 published (42 trees with two from other sources), the rest with reasons in data/leads/_haut-rhin-register.json. CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Istria",
    "country": "Croatia",
    "status": "found",
-   "note": "CHECKED TWICE 2026-12-29. Free: CC BY article 10.3389/fenvs.2023.1154101, 64 trees with point, girth and age in Supplementary Table S1 (not opened yet). Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "note": "CHECKED TWICE 2026-12-29. Free: CC BY article 10.3389/fenvs.2023.1154101, opened: 64 trees with point and girth in Table S2 (S1 only lists the fields); names and told ages stand in its online catalogue, 75 trees. DONE 2026-12-29: 36 published, 35 in data/leads/_istria-register.json. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Exmoor and Dartmoor",

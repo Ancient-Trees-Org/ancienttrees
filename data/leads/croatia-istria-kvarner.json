@@ -39,21 +39,25 @@
    "species": "Cypress (Cupressus sp.)",
    "place": "pazin",
    "coordinates": "45.30297,13.900533",
-   "reason": "Register point, protected 1972, village 15 km north of Pazin. Protected Planet files it as a horticultural monument. No page found with age, size, location (churchyard? garden?), access or any dated sighting; Wikipedia, central-istria and searches silent. Cannot place or life-check. Needs a Croatian register detail sheet (bioportal) or a visit report.",
+   "reason": "Register point, protected 1972, village 15 km north of Pazin. Protected Planet files it as a horticultural monument. No page found with age, size, location (churchyard? garden?), access or any dated sighting; Wikipedia, central-istria and searches silent. Cannot place or life-check. Needs a Croatian register detail sheet (bioportal) or a visit report. 2026-12-29: published as pzi_007, girth, point and access from the Istrian catalogue (no 36).",
    "sources": [
     "https://protectedplanet.net/377985 (search listing only, page 500)",
     "data/registers/croatia-spomenici-prirode.json ps.4534"
-   ]
+   ],
+   "status": "published",
+   "mapped_as": "pzi_007"
   },
   {
    "name": "Four Pines of Karojba (Cetiri pinije, register ps.4385 PINIJE U KAROJBI)",
    "species": "Stone Pine (Pinus pinea)",
    "place": "pazin",
    "coordinates": "45.299651,13.822757",
-   "reason": "Four umbrella pines at a crossroads in Karojba, said to be over 200 years old by a Komoot guide (not fetched, blogs are not sources). Register protected 1966, point row but publishable=false in our register file. Ensemble of four at a crossroads; no source fetched, no girth, no recent sighting, roadside access not confirmed. Karojba is about 15 km from Pazin, nearer Motovun/Pazin by road. Lead for a session.",
+   "reason": "Four umbrella pines at a crossroads in Karojba, said to be over 200 years old by a Komoot guide (not fetched, blogs are not sources). Register protected 1966, point row but publishable=false in our register file. Ensemble of four at a crossroads; no source fetched, no girth, no recent sighting, roadside access not confirmed. Karojba is about 15 km from Pazin, nearer Motovun/Pazin by road. Lead for a session. 2026-12-29: published as mvq_001, girths and points from the Istrian catalogue (nos 38 and 39).",
    "sources": [
     "data/registers/croatia-spomenici-prirode.json ps.4385"
-   ]
+   ],
+   "status": "published",
+   "mapped_as": "mvq_001"
   },
   {
    "name": "Debela lipa - Velika Rebar (register ps.4333)",

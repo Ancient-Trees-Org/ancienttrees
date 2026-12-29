@@ -1,0 +1,112 @@
+{
+ "city": "Noumea",
+ "country": "New Caledonia",
+ "note": "What the pick of 2026-12-29 left lying and why. The full list of 144 is in data/registers/noumea-arbres-remarquables.json; most of the rest are small, private or in gardens. Photograph candidate for fno_001: iNaturalist 321790052 (CC0), a hollow strangler fig on the same trail, not shown to be the cathedral banyan.",
+ "leads": [
+  {
+   "name": "The two gnarled flamboyants of Nouville",
+   "species": "Delonix regia",
+   "lat": -22.266948,
+   "lng": 166.41144,
+   "register": "A108",
+   "reason": "The city describes a pair (A108, A109) at the bend of Avenue James Cook, but the aerial image shows no crowns at the point. Publish when a photograph or a recent image shows them standing. Looked at 2026-12-29."
+  },
+  {
+   "name": "The giant mangroves of Rivière Salée",
+   "species": "Rhizophora selala",
+   "lat": -22.245416,
+   "lng": 166.464068,
+   "register": "A92",
+   "reason": "A mangrove wood with trees over 20 m, not one tree. Good if one trunk or one viewing place can be named. Looked at 2026-12-29."
+  },
+  {
+   "name": "The two baobabs of the High Commission",
+   "species": "Adansonia digitata",
+   "lat": -22.268353,
+   "lng": 166.443203,
+   "register": "A75",
+   "reason": "A75 and A76, big and side by side, but inside closed state grounds. Not shown that they can be seen from the street. Looked at 2026-12-29."
+  },
+  {
+   "name": "The banyan of Montravel",
+   "species": "Ficus sp",
+   "lat": -22.24999,
+   "lng": 166.452893,
+   "register": "A103",
+   "reason": "Very wide crown, on private ground behind a fence, no story yet. Seen from the street: publishable when more is known. Looked at 2026-12-29."
+  },
+  {
+   "name": "The white banyan of Anse Vata",
+   "species": "Ficus sp",
+   "lat": -22.303022,
+   "lng": 166.444633,
+   "register": "A36",
+   "reason": "On the seaside promenade, all five of the city's criteria. Left out only because Nouméa already has eight figs. Looked at 2026-12-29."
+  },
+  {
+   "name": "The rubber fig of Anse Vata",
+   "species": "Ficus elastica",
+   "lat": -22.303399,
+   "lng": 166.437199,
+   "register": "A1",
+   "reason": "On the promenade, free. Left out only because Nouméa already has eight figs. Looked at 2026-12-29."
+  },
+  {
+   "name": "The raised banyan of Anse Vata",
+   "species": "Ficus sp",
+   "lat": -22.30276,
+   "lng": 166.442659,
+   "register": "A29",
+   "reason": "On the promenade opposite the Pacific Community. Left out only because Nouméa already has eight figs. Looked at 2026-12-29."
+  },
+  {
+   "name": "The mango by the American monument",
+   "species": "Mangifera indica",
+   "lat": -22.27715,
+   "lng": 166.442904,
+   "register": "A46",
+   "reason": "Free, city land. Would be worth it with the history of the mangoes round the monument. Looked at 2026-12-29."
+  },
+  {
+   "name": "The mountain kauri of Septième Kilomètre",
+   "species": "Agathis moorei",
+   "lat": -22.235391,
+   "lng": 166.477286,
+   "register": "A128",
+   "reason": "A native Agathis moorei in a roadside ditch. Good species, poor place to stand. Looked at 2026-12-29."
+  },
+  {
+   "name": "The luxurians pine of Lycée Lapérouse",
+   "species": "Araucaria luxurians",
+   "lat": -22.280483,
+   "lng": 166.442138,
+   "register": "A39",
+   "reason": "Handsome endemic, inside a school. Looked at 2026-12-29."
+  },
+  {
+   "name": "The false kamani of the former military court",
+   "species": "Terminalia catappa",
+   "lat": -22.275279,
+   "lng": 166.448093,
+   "register": "A43",
+   "reason": "Wide and free-standing on government ground; whether one may enter is not known. Looked at 2026-12-29."
+  },
+  {
+   "name": "The banyan of the Pic Monnier trail, Farino",
+   "species": "Ficus sp.",
+   "lat": -21.6179,
+   "lng": 165.7614,
+   "reason": "The second banyan on the map of the Grandes Fougères park (marker 31). Own source with a size or story needed. Looked at 2026-12-29."
+  },
+  {
+   "name": "Kaori Pisani, Tiendanite, Hienghène",
+   "species": "Agathis sp.",
+   "reason": "A white kauri where, by a province leaflet, Edgard Pisani and Jean-Marie Tjibaou talked during the events of the 1980s. Tribal land: access and place not settled. Looked at 2026-12-29."
+  },
+  {
+   "name": "The kauris of the Sentier des Kaoris, Rivière Bleue",
+   "species": "Agathis lanceolata",
+   "reason": "The province's trail sheet calls the surviving kauris impressive; no single tree is named. Looked at 2026-12-29."
+  }
+ ]
+}

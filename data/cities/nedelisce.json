@@ -1,0 +1,61 @@
+{
+  "city": "Nedelišće",
+  "country": "Croatia",
+  "status": "needs_curation",
+  "intro": "Nedelišće is a large village in Međimurje, the northern tip of Croatia between the Mura and the Drava. Its symbol is a plane tree on Trg Republike, in the centre. The tree measures six and a half metres round the foot. In February 1963 it became a natural monument, and with it the protection of nature in Međimurje began. Sources give it anything from about 214 to 300 years.",
+  "meta_description": "The plane of Nedelišće in Međimurje, Croatia: 6.5 metres round the foot and the first protected natural monument of the region.",
+  "question_meta": "The plane of Nedelišće in Međimurje, Croatia: 6.5 metres round the foot and the first protected natural monument of the region.",
+  "question_answer": "The oldest known tree in Nedelišće is the plane on Trg Republike. Sources differ about its age, from about 214 to 300 years.",
+  "question_context": "The plane stands beside the street in the middle of the village, and its crown covers the grass in front of the houses. After it, other trees in Međimurje were protected too, among them a ginkgo in Donja Dubrava and a tulip tree in Vučetinec. Croatia protects single trees as natural monuments, and the state's register holds only about fifty entries for trees in the whole country. The entries give a name, a place and a date of protection, but no size and no age. Numbers on this page therefore come from the sources named with the tree, and where those disagree we say so. Ages of old trees are rarely measured. Most are handed down, or estimated from the trunk. Many old trees rot from the inside, so even a drill cannot always tell their years. A tape round the trunk at chest height and a new photograph help more than a guess at the age.",
+  "faq": [
+    {
+      "q": "How old is the plane of Nedelišće?",
+      "a": "Sources differ. The village speaks of 300 years, an interview with the region's nature service gives about 214."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "Six and a half metres round, measured at the foot of the trunk."
+    }
+  ],
+  "hero_tree_id": "ndq_001",
+  "trees": [
+    {
+      "id": "ndq_001",
+      "name": "The Plane of Nedelišće",
+      "species": "Plane (Platanus sp.)",
+      "story": "Nature protection in Međimurje began with this tree. The plane of Nedelišće became a natural monument in February 1963, before anything else in the region, and it has become the symbol of the village. Around the foot it measures 6.5 metres. The village says it is 300 years old; an interview with the region's nature service gives about 214.",
+      "how_to_recognise": "You can recognise it by the huge crown over the street, the largest in the village. It stands on Trg Republike, in the centre.",
+      "access": "Free, always open: on Trg Republike in the middle of Nedelišće.",
+      "location": {
+        "address": "Nedelišće, Croatia",
+        "latitude": 46.377347,
+        "longitude": 16.385696,
+        "neighbourhood": "Nedelišće"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The published point (state register or European Tree of the Year), compared with the state's aerial photograph of 2022/23.",
+      "verified_sources": [
+        "https://hr.wikipedia.org/wiki/Nedeli%C5%A1%C4%87e",
+        "https://www.aem.hr/wp-content/uploads/2025/03/4.-Ovo-je-pitom-kraj-tako-pitom-da-u.pdf",
+        "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 214,
+      "age_max": 300,
+      "verify_notes": "Outside the Istrian catalogue; from its own sources. No visit report of 2026 found.",
+      "age_estimate": "between about 214 and 300 years, sources differ",
+      "age_basis": "source",
+      "official_register": {
+        "name": "Registar zaštićenih područja, Croatia: NEDELIŠĆE - PLATANA",
+        "url": "https://services.bioportal.hr/inspire/geos1/ps/wfs"
+      }
+    }
+  ],
+  "oldest_tree_id": "ndq_001"
+}

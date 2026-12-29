@@ -1,0 +1,55 @@
+{
+  "city": "Farino",
+  "country": "New Caledonia",
+  "status": "needs_curation",
+  "intro": "Farino is a small mountain commune in the middle of New Caledonia's main island. Above it lies the Parc des Grandes Fougères, a rainforest of tree ferns with a banyan they call the cathedral. It is a chimney of roots about 25 metres high, just off a loop of 10.6 kilometres that also passes a group of tall kauris and an old bread oven.",
+  "meta_description": "The cathedral banyan of Farino, New Caledonia: a chimney of roots 25 metres high in the Parc des Grandes Fougères.",
+  "question_meta": "The cathedral banyan near Farino: a 25-metre chimney of roots in the rainforest of the Grandes Fougères park.",
+  "question_answer": "The cathedral banyan stands in the Parc des Grandes Fougères above Farino. It is a chimney of roots about 25 metres high, on a short detour from the Grand Kaori trail.",
+  "question_context": "The Parc provincial des Grandes Fougères is named after its giant tree ferns. Its trails start at the Col d'Ouano, about 6 kilometres from Farino, and the Grand Kaori loop of 10.6 kilometres passes the banyan, a group of kauris and an old bread oven from colonial days. Mountain bikers use part of the same route. The pin was read from the park's map and is good to about a hundred metres; the signs on the trail do the rest. The whole loop takes about four hours, and the banyan lies on a detour of about three minutes, so it adds very little to the walk. The park opens from Wednesday to Sunday, from seven in the morning until five, and lets the last visitors in at three. With four hours of walking ahead, that is too late for this loop: start in the morning, and take water with you.",
+  "faq": [
+    {
+      "q": "How long is the walk to the cathedral banyan?",
+      "a": "It lies on a loop of 10.6 kilometres that takes about four hours, on a detour of about three minutes."
+    },
+    {
+      "q": "When is the park open?",
+      "a": "Wednesday to Sunday from 7:00 to 17:00, with the last entry at 15:00."
+    }
+  ],
+  "hero_tree_id": "fno_001",
+  "trees": [
+    {
+      "id": "fno_001",
+      "name": "The Cathedral Banyan of Farino",
+      "species": "Fig (Ficus sp.)",
+      "story": "They call it the cathedral banyan. It is a chimney of roots about 25 metres high in the rainforest above Farino. The tourist board calls it the highlight of the Grand Kaori loop, which passes under tree ferns on the way.",
+      "how_to_recognise": "You can recognise it by the tall chimney of roots. It stands on a signposted detour of about three minutes, after the carpolepis picnic area, marker 4.",
+      "access": "Park ticket. Open Wednesday to Sunday from 7:00 to 17:00, last entry 15:00, closed on 1 January and 25 December. The full loop is 10.6 kilometres, about four hours.",
+      "location": {
+        "address": "Sentier du Grand Kaori, Parc provincial des Grandes Fougères, Farino, New Caledonia",
+        "latitude": -21.61116,
+        "longitude": 165.77358,
+        "neighbourhood": "Farino"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Read off the park's own map against the province's trail file; good to about 100 metres.",
+      "verified_sources": [
+        "https://www.newcaledonia.travel/offers/sentier-pedestre-du-grand-kaori-parc-provincial-des-grandes-fougeres-farino-en-5715271/",
+        "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/82/228/33023058/Carte+sentier+VTT.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "verify_notes": "The source page calls it 25 m high. An open photograph of a hollow strangler fig (iNaturalist 321790052, CC0, 2025-10-15) was taken 180 m away on the same trail; it could not be shown to be this tree and is not used.",
+      "height_m": 25,
+      "paid_entry": true
+    }
+  ]
+}
