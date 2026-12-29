@@ -34,6 +34,13 @@
       "by": "session-ab331ec7",
       "claimed_at": "2026-12-29T11:44:41+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "south-africa",
+      "kind": "verify",
+      "by": "session-8bdbd08c",
+      "claimed_at": "2026-12-29T11:48:09+00:00",
+      "trees_at_claim": null
     }
   ]
 }
