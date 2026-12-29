@@ -791,10 +791,10 @@
    "what": "A searched country is named in the map's own language (Deutschland on /de/explore)",
    "since": "2026-12-21",
    "web": "world-js.ts _headFor and atPlaceLabel read countryNames (countries.ts countryInLanguage), in the head, the crumb and on the map",
-   "ios": "the country under the English name the feed carries",
-   "android": "the same as the iPhone",
-   "status": "one-sided",
-   "why": "The website has whole pages in seven languages with their own place names; the apps leave place names untranslated (CLAUDE.md, Every language, 2026-12-14)"
+   "ios": "PlaceShown.country, in 1.1.1",
+   "android": "the same as the iPhone, build 20",
+   "status": "done",
+   "why": "The same on all three since 2026-12-29"
   },
   {
    "what": "A tree's title and species on a map card, in the list under it and in the species filter are in the reader's language",
@@ -853,8 +853,8 @@
    "what": "A place's name is printed in the reader's language on the map, in the map's search and on the card (Kopenhagen on a Dutch phone); a search finds both names",
    "since": "2026-12-28",
    "web": "English pages only: the translated pages are parked, so there is no other language to print",
-   "ios": "PlaceShown in Kit/SpeciesSearch.swift, used by TreeMap.swift, MapTab.swift and MapSearch.swift (in the build after 1.1.1)",
-   "android": "PlaceShown in feed/SpeciesSearch.kt, used by TreeMapView.kt, MapTab.kt and MapSearch.kt: the same as the iPhone (after build 18)",
+   "ios": "PlaceShown in Kit/SpeciesSearch.swift, used by TreeMap.swift, MapTab.swift and MapSearch.swift (in 1.1.1)",
+   "android": "PlaceShown in feed/SpeciesSearch.kt, used by TreeMapView.kt, MapTab.kt and MapSearch.kt: the same as the iPhone (build 20). A recent search printed the tree and the species in English on Android only; build 20 prints them as the iPhone does (2026-12-29)",
    "status": "one-sided",
    "why": "The names travel in the feed (browse.json), so a translated page can print them the day one returns"
   }
