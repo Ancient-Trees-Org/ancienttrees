@@ -18022,6 +18022,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "ballarat",
+      "tokens": 200000,
+      "trees": 14,
+      "note": "An estimate by the session, no agents. The 16 leads of the same day finished: 14 in, 2 out. About 14,000 a tree. The gardens' own dated plant list settled seven at once; older aerial releases showed what the storm took."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "christchurch, lyttelton, akaroa, hong kong",
       "tokens": 230000,
