@@ -2974,6 +2974,25 @@
     "species": "Ginkgo"
    }
   },
+  "52c65597-666d-40e0-b5e1-eaf68edd8a23": {
+   "seen_at": "2026-12-29T21:47:26",
+   "tree": "le-haut-breda/lhb_001",
+   "values": {
+    "age": "400",
+    "girth_cm": 549,
+    "lat": 45.331408,
+    "lng": 6.115509,
+    "months": [
+     12,
+     12,
+     12,
+     12
+    ],
+    "name": "Silver Fir in Le Haut-Bréda",
+    "note": "a99bb6bcd95516dc",
+    "species": "Silver Fir"
+   }
+  },
   "52ceb8b6-3376-431c-9e8f-bfc3e33ab508": {
    "seen_at": "2026-12-28T08:37:47",
    "tree": "jeonju/jju_001",
