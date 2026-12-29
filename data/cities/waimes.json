@@ -1,0 +1,62 @@
+{
+  "city": "Waimes",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Waimes, or Weismes in German, lies on the edge of the Hautes Fagnes. In the hamlet of Walk a lime of 30 metres stands beside the chapel. It turns up in one book after another, always a little thicker, from 4.30 metres round in 1977 to 5.13 metres in 2003. The register calls the tree very beautiful. It is a small-leaved lime.",
+  "meta_description": "The Lime of Walk, near Waimes in Wallonia, Belgium: 5.13 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Lime of Walk, near Waimes in Wallonia, Belgium: 5.13 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Waimes is the Lime of Walk, a trunk 5.13 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "Walk is a handful of houses on the road between Waimes and the lake of Robertville. There are other trees around the chapel, so look for the thickest trunk. The hills behind it lead up to the open moor of the Fagnes. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Lime of Walk?",
+      "a": "Free. Beside the chapel, on the road through Walk."
+    },
+    {
+      "q": "How thick is the Lime of Walk?",
+      "a": "It was 5.13 metres round when Wallonia's register last measured it, in 2003."
+    }
+  ],
+  "hero_tree_id": "wms_001",
+  "oldest_tree_id": "wms_001",
+  "trees": [
+    {
+      "id": "wms_001",
+      "name": "The Lime of Walk",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "girth_cm": 513,
+      "height_m": 30,
+      "location": {
+        "address": "Walk, Waimes",
+        "latitude": 50.445982,
+        "longitude": 6.103185,
+        "neighbourhood": "Waimes"
+      },
+      "story": "This lime has been measured again and again: 4.30 metres round in 1977, 4.56 in 1989 and 5.13 in 2003. It is 30 metres tall and grows beside the chapel of Walk, a hamlet of Waimes.",
+      "how_to_recognise": "You can recognise it by its size, 30 metres tall on a trunk of more than five metres round. It stands beside the chapel in Walk.",
+      "access": "Free. Beside the chapel, on the road through Walk.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1130&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1130&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 26, tree 1, last measured 2003. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "The chapel of Walk",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
