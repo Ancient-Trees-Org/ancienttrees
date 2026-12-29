@@ -26341,9 +26341,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole lower tree of a veteran oak in winter, a short, very thick, burred and swollen trunk splitting low into several great limbs, bare crown against a blue sky, thin saplings and a cut stump at its foot, a green field behind, daylight, colour. Sent inside plain white page margins, cut off with photo_checks --allow bars. Live as north-walsham/nwa_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "north-walsham/nwa_001"
   }
  ]
 }

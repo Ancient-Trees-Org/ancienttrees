@@ -1,0 +1,80 @@
+{
+  "city": "North Walsham",
+  "country": "United Kingdom",
+  "status": "needs_curation",
+  "intro": "North Walsham is a market town in the North Norfolk district of England, 13 kilometres south of Cromer and 24 kilometres north of Norwich. About two kilometres north-east of its centre, at the edge of a field near the hamlet of Old Hall Street, grows a veteran pedunculate oak with a short, enormously thick trunk. A visitor puts it at about 450 years old.",
+  "meta_description": "The old oak near North Walsham in Norfolk: a veteran pedunculate oak at a field edge by Old Hall Street, about 450 years old by a visitor's estimate.",
+  "hero_tree_id": "nwa_001",
+  "oldest_tree_id": "nwa_001",
+  "trees": [
+    {
+      "id": "nwa_001",
+      "name": "The Old Oak of Old Hall Street",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 450 years, by a reader's estimate",
+      "age_min": null,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Field edge near Old Hall Street, Knapton parish, north of North Walsham, Norfolk",
+        "latitude": 52.8378967675724,
+        "longitude": 1.4051372757814,
+        "neighbourhood": "Old Hall Street"
+      },
+      "how_to_recognise": "A short, enormously thick oak trunk, swollen and knobbly at its foot, that splits low into several great limbs, at the edge of a field among thin saplings, with a cut stump standing beside its base.",
+      "access": "At the edge of a field near Old Hall Street, with public footpaths close by; we do not know whether a path passes the trunk itself.",
+      "verified_sources": [
+        "A reader's photograph and the pin they placed, sent through the Ancient Trees app on 2026-12-29",
+        "https://en.wikipedia.org/wiki/North_Walsham (North Walsham: market town in the North Norfolk district, 13 km south of Cromer, 24 km north of Norwich)",
+        "https://www.openstreetmap.org/#map=17/52.83790/1.40514 (OpenStreetMap: the pin lies in Knapton parish near the hamlet of Old Hall Street; paths within about 30 m, a public footpath about 50 m off)"
+      ],
+      "story": "A visitor puts this pedunculate oak at about 450 years old. It stands at the edge of a field near the hamlet of Old Hall Street, about two kilometres north-east of the centre of North Walsham in Norfolk.",
+      "found_by_reader": {
+        "sighting_id": "cd0b9102-2b68-4dc6-8acc-83a24031a381",
+        "date": "2026-12-29"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "reader's hand-placed pin",
+        "sighting_id": "cd0b9102-2b68-4dc6-8acc-83a24031a381",
+        "date": "2026-12-29",
+        "note": "The reader placed this pin on the map in the app; not a GPS fix."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (cd0b9102-2b68-4dc6-8acc-83a24031a381), location_kind placed. Photograph viewed: the whole lower tree of a veteran oak in winter, a short, very thick, burred and swollen trunk splitting low into several great limbs, bare crown against a blue sky, thin saplings and a cut stump at its foot, a green field behind, daylight, colour. Sent inside plain white page margins, cut off with photo_checks --allow bars. Live under the closed list for a reader's tree: a visibly big, old oak. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. OpenStreetMap: the pin is in Knapton parish near Old Hall Street, about 2 km north-east of North Walsham's centre; unnamed paths about 30 m off and a public footpath about 50 m off. Whether the trunk stands on a path is not known, so the access line says so (Hidde, 2026-12-07: unsure means live). Species as the reader gave it; a bare winter crown cannot tell pedunculate from sessile oak, readers may correct it. The reader's own figures: name 'Pedunculate Oak in North Walsham', species 'Pedunculate Oak', age '450', no girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nwa_001-old-oak-of-old-hall-street.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 950,
+        "height": 1107,
+        "source": "contributor",
+        "contributor_user_id": "p_4adad69f8c04d2fbf26b2208",
+        "sighting_id": "cd0b9102-2b68-4dc6-8acc-83a24031a381",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-29); viewed and approved on 2026-12-29: the whole lower tree of a veteran oak in winter, a short, very thick, burred and swollen trunk splitting low into several great limbs, bare crown against a blue sky, thin saplings and a cut stump at its foot, a green field behind, daylight, colour. Sent inside plain white page margins, cut off with photo_checks --allow bars. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A remarkable tree near North Walsham, Norfolk: the old pedunculate oak by Old Hall Street, how old it may be and where it stands.",
+  "question_answer": "The tree we map near North Walsham is a veteran pedunculate oak at the edge of a field near the hamlet of Old Hall Street, about two kilometres north-east of the town centre. A visitor puts it at about 450 years old.",
+  "question_context": "North Walsham is a market town and civil parish in the North Norfolk district of Norfolk, in the east of England. It lies 13 kilometres south of Cromer on the coast and 24 kilometres north of Norwich. North-east of the town the land opens into fields towards the parish of Knapton, crossed by public footpaths, and near the hamlet of Old Hall Street one old oak stands at the edge of a field. It is a pedunculate oak, Quercus robur, the large oak native to Europe and western Asia, and one of the species that supports the greatest variety of insects, birds, mammals and fungi. Oaks in the open lay on girth slowly and keep living long after their crowns begin to shrink, which is why the oldest ones are usually short, very thick trunks rather than tall ones. This one has that build: a squat, swollen, knobbly trunk that splits low into several heavy limbs. A visitor who sent it to us puts it at about 450 years old. We have no measured girth yet. Public footpaths pass close by, but we do not know whether one reaches the trunk itself.",
+  "faq": [
+    {
+      "q": "Where is the old oak near North Walsham?",
+      "a": "At the edge of a field near the hamlet of Old Hall Street, about two kilometres north-east of the centre of North Walsham, in Knapton parish."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 450 years, by the estimate of a visitor who sent it to us. No measured girth or record of its age is known to us yet."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Public footpaths run close to it, but we do not know whether a path passes the trunk itself. Keep to the paths and field edges."
+    }
+  ]
+}

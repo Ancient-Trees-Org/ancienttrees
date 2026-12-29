@@ -83,6 +83,34 @@
    "agreed": null
   },
   {
+   "id": "lead:cd0b9102-2b68-4dc6-8acc-83a24031a381",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Pedunculate Oak in North Walsham",
+   "city": null,
+   "species": "Pedunculate Oak",
+   "photo": "p_4adad69f8c04d2fbf26b2208/CD0B9102-2B68-4DC6-8ACC-83A24031A381.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Pedunculate Oak"
+   },
+   "verdict": "publish",
+   "reason": "A veteran oak with a short, very thick, burred trunk splitting low into great limbs, at a field edge near Old Hall Street north-east of North Walsham; visibly big and old, a reader's photograph, hand-placed pin near public footpaths. Live as north-walsham/nwa_001, pin approximate, access says we do not know whether a path passes the trunk.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

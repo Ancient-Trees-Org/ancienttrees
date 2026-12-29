@@ -13,6 +13,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 reader judge: an old oak near North Walsham is live, a new place
+
+- **New on the map: North Walsham, Norfolk.** The Old Oak of Old Hall Street (north-walsham/nwa_001) is a reader's tree. It is a veteran pedunculate oak with a short, very thick, knobbly trunk that splits low into great limbs, at a field edge about 2 km north-east of the town centre. The reader's age of about 450 years is on the page as their estimate. They placed the pin by hand, so it is approximate. OpenStreetMap shows paths about 30 m from the pin and a public footpath about 50 m off. The access line says we do not know whether a path passes the trunk. The photograph came inside plain white page margins with nothing written on them. I cut the margins off (photo_checks --allow bars --crop) and it leads the page. It shows the tree bare, filed as `bare` with no month. Titles are in all eight languages, and the search names are set (city_names.py). The congratulation mail goes once the deploy is out.
+- No copyright notices, reports, note checks, reader edits, new notes or open feedback. The backlog was empty at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean. season_seen --check clean.
+
 ## 2026-12-29 release check: iPhone 1.1.1 is ready, 27 of 27
 
 - **Ready to release: yes.** Every stage passed the first time, on commit b98c879d6, which already has "the first tree opens by itself". Nothing had to be fixed, and the app code on main is still exactly what was checked.

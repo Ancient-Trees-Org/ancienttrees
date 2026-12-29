@@ -255,6 +255,18 @@
    "photo": "mnu_005-the-victoria-lime-50b071cf",
    "why": "The tree lit with coloured lights at night: a black picture with thin lines, sharp",
    "date": "2026-12-27"
+  },
+  {
+   "rule": "bars",
+   "photo": "cd0b9102-2b68-4dc6-8acc-83a24031a381",
+   "why": "plain white page margins round their own photograph, no text, name or app around it",
+   "date": "2026-12-29",
+   "crop": [
+    80,
+    299,
+    1030,
+    1406
+   ]
   }
  ]
 }

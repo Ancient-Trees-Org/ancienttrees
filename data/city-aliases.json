@@ -5321,6 +5321,9 @@
       "노스밴쿠버",
       "Vancouver Utara"
     ],
+    "north-walsham": [
+      "Walsham Thuaidh"
+    ],
     "norwich": [
       "ノリッジ",
       "노리치",
@@ -9080,6 +9083,7 @@
     "norre-lyndelse": "Nørre Lyndelse",
     "north-berwick": "North Berwick",
     "north-vancouver": "North Vancouver (city)",
+    "north-walsham": "North Walsham",
     "norwich": "Norwich",
     "noto": "Noto",
     "nottingham": "Nottingham",
