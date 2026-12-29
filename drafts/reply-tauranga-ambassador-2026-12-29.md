@@ -12,10 +12,10 @@ Hi [first name],
 Thanks for telling us, and sorry about the pin. The Pitau Road Pohutukawa is in the right spot now:
 https://ancienttrees.app/tauranga/pitau-road-pohutukawa
 
-I'm afraid you will have to download the new app for it to be fixed on your phone:
+Do you still have the old version of the app on your phone? If so, please remove it and download the new one, where moving the pin works:
 https://play.google.com/store/apps/details?id=app.ancienttrees.map
 
-Sign in with the same Google account and everything you collected is there. You can remove the old app.
+Sign in with the same Google account and everything you collected is there.
 
 We don't have aerial photography on the map for now, but if you have aerial photos of your own, you're very welcome to add them to a tree.
 

@@ -47,7 +47,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **For Hidde:** this reader needs the new app from Google Play, and only a mail by hand can say so (nothing was sent). Five phones on the old app opened it since 27 December.
 - **Aerial photos while placing a pin:** looked up, not built (CONVENTIONS.md "Satellite view while placing a pin"). It no longer needs a paid provider: Esri's imagery works in our own map on all three, free up to 2 million tiles a month. One thing to ask Esri in writing first: whether we may keep the pins readers place on it.
 - Found beside it, filed and not fixed: on Android's Move the pin the address field lies hidden behind the title bar (ESC-2026-12-29).
-- **Aerial photos parked the same day**, after Hidde asked whether they are really needed: one reader asked, and readers can already add extra photographs. A reply asking them to install the new app is drafted (drafts/reply-tauranga-ambassador-2026-12-29.md) and waits for his yes.
+- **Aerial photos parked the same day**, after Hidde asked whether they are really needed: one reader asked, and readers can already add extra photographs. A reply asking them to install the new app went out on his yes (drafts/reply-tauranga-ambassador-2026-12-29.md); they are off the waiting "The Android app is out" mail.
 
 ## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood
 
