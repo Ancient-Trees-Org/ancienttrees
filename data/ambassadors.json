@@ -7111,10 +7111,20 @@
         "sof_001",
         "sof_002",
         "sof_003",
-        "sof_004"
+        "sof_004",
+        "sof_005"
       ],
       "since": "2026-11-17",
-      "mailed": []
+      "mailed": [
+        {
+          "date": "2026-12-29",
+          "trees": [
+            "sof_005"
+          ],
+          "to": "p_52c4a67f36dbda49cf4ec44b"
+        }
+      ],
+      "owed": {}
     },
     "budapest": {
       "trees": [
