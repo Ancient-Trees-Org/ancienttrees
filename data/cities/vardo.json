@@ -1,0 +1,64 @@
+{
+  "city": "Vardø",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Vardø is an island town in the far north-east of Norway, too cold and windy for trees. The exception is a rowan at the fortress, named Rogna, which is wrapped up every winter and unpacked by kindergarten children in June. In fact it is three small trees. The first was planted in the 1950s, beside the house of the commander.",
+  "meta_description": "In Vardø, Norway, a rowan at the fortress is wrapped up every winter. Kindergarten children unpack it again in June.",
+  "hero_tree_id": "vdo_001",
+  "oldest_tree_id": "vdo_001",
+  "question_meta": "Vardø's best known tree is Rogna, a rowan at the fortress that is wrapped up every winter.",
+  "question_answer": "The tree to see in Vardø is Rogna, the rowan of Vardøhus Fortress. It is not old. The first one was planted in the 1950s. It is known because it stands where no tree grows by itself, and it only survives because people wrap it up every winter.",
+  "question_context": "Two things make Vardø hard for a tree. The summers are too short and cool, and the wind carries salt from the sea. The wrapping helps against both the cold and the salt.\n\nThe house behind the rowan was built in 1737 for the commander of the fortress and is one of the oldest in Vardø. The unpacking in June has become an official ceremony at the start of the summer season.\n\nThe fortress around it is the northernmost in the world. The eight-sided walls date from the 1730s, but the first fortress in Vardø was built around 1300, on the orders of King Håkon V.\n\nThe tree has been replaced and added to over the years, which is why the plants you see are still slim. The tallest in our photograph from August 2020 only reaches the top of the window behind it. Come for the story, and for the idea that a whole town looks after a rowan that would go unnoticed further south.",
+  "faq": [
+    {
+      "q": "When can you see it without its wrapping?",
+      "a": "From June, when it is unpacked, until it is wrapped again for the winter."
+    },
+    {
+      "q": "Is it the original tree?",
+      "a": "Not all of it. Today there are three small trees, and the first was planted in the 1950s."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vdo_001",
+      "name": "Rogna, the Rowan of Vardøhus",
+      "species": "Rowan (Sorbus aucuparia)",
+      "location": {
+        "address": "Vardøhus festning, Vardø",
+        "latitude": 70.37222,
+        "longitude": 31.09548,
+        "neighbourhood": "Vardøhus"
+      },
+      "story": "Every winter this rowan is wrapped up against the cold and the salt wind. In June children from the kindergarten unpack it at an official ceremony. No trees grow by themselves in Vardø, in the far north-east of Norway, and this one has a name of its own, Rogna, the rowan. In fact it is three small trees. The original was planted in the 1950s, beside the house of the fortress commander.",
+      "how_to_recognise": "You can recognise it by the yellow wooden house behind it. It stands beside the front steps of the commandant's house, inside the fortress. In winter, look for the wrapping.",
+      "verified_sources": [
+        "https://lokalhistoriewiki.no/wiki/Vard%C3%B8hus_festning_(kulturminnel%C3%B8ype)",
+        "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_at_Vard%C3%B8hus_Fortress,_Vard%C3%B8.jpg"
+      ],
+      "access": "Inside Vardøhus Fortress. Check the opening hours of the fortress before you go.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "aerial imagery",
+        "ref": "Front of the commandant's house on Esri World Imagery, August 2024",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Lokalhistoriewiki: wrapped each winter, unwrapped by kindergarten children in June, in practice three trees. The 1950s planting comes from a Commons caption (Hans Olav Lien, 2007). The tree in the photograph of 11 August 2020 is young. The pin is placed from aerial imagery of August 2024 beside the house.",
+      "location_site": "Vardøhus Fortress",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Commander%27s_residence_at_Vard%C3%B8hus_Fortress.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Frankemann, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Commander%27s_residence_at_Vard%C3%B8hus_Fortress.jpg",
+        "status": "approved",
+        "width": 4896,
+        "height": 3264,
+        "taken_month": 8,
+        "taken_month_basis": "file date 2020-08-11"
+      }
+    }
+  ]
+}

@@ -166,6 +166,36 @@ class PushWalk {
         rule.waitUntilAtLeastOneExists(hasTestTag("push-yes"), 10_000)
     }
 
+    /** Two new trees in one notification: Activity holds a row for each, a second tap puts no
+     *  second Activity over it, and a row opens its tree (ios ActivityWalk; a reader, 2026-12-29). */
+    @Test fun several_new_trees_open_the_list_of_them() {
+        launch("-tab=0")
+        rule.waitUntilAtLeastOneExists(hasTestTag("tab-map"), 30_000)
+        val at = java.time.Instant.now().minusSeconds(3600).toString()
+        fun row(tree: String?, kind: String, new: Boolean, names: List<String> = emptyList()) = app.ancienttrees.ui.ActivityStore.Row(
+            photoId = "demo", treeId = tree, hearts = names.size, latestAt = at, names = names, avatars = names.map { "" },
+            isNew = new, kind = kind, userId = "demo", treeName = "The Oak Nobody Heard Of")
+        rule.runOnIdle {
+            app.ancienttrees.ui.ActivityStore.rows.clear()
+            app.ancienttrees.ui.ActivityStore.rows.addAll(listOf(row("ath_004", "tree", true), row("demo", "tree", true),
+                row(null, "follow", false, listOf("Sanne")), row("ath_004", "heart", false, listOf("Sanne", "Miguel P."))))
+            Push.tapped = "/activity"
+        }
+        rule.waitUntilAtLeastOneExists(hasTestTag("activity-tree"), 20_000)
+        rule.runOnIdle { Push.tapped = "/activity" }
+        rule.waitUntil(10_000) { Push.tapped == null }
+        rule.waitForIdle()
+        assertEquals(2, rule.onAllNodes(hasTestTag("activity-tree")).fetchSemanticsNodes().size)
+        shoot("activity")
+        rule.onAllNodes(hasTestTag("activity-tree")).onFirst().performClick()
+        rule.waitUntilAtLeastOneExists(hasTestTag("tree-page"), 20_000)
+        back()
+        rule.waitUntilAtLeastOneExists(hasTestTag("activity-tree"), 10_000)
+        back()
+        rule.waitUntilDoesNotExist(hasTestTag("activity-tree"), 10_000)
+        app.ancienttrees.ui.ActivityStore.rows.clear()
+    }
+
     private fun back() = InstrumentationRegistry.getInstrumentation().uiAutomation
         .performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK)
 

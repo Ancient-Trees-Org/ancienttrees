@@ -1,0 +1,56 @@
+{
+  "city": "Shishijima",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Shishijima is an island of less than one square kilometre, 20 minutes by ferry from Mitoyo in Kagawa. Fewer than twenty people live here, with a camphor said to be 1200 years old. It stands in a clearing halfway up the hill, 12 metres round, with limbs that run out low over the slope. From the harbour it is about 20 minutes uphill along a path with signs.",
+  "meta_description": "Shishijima is an island of less than one square kilometre, 20 minutes by ferry from Mitoyo in Kagawa. The Great Camphor of Shishijima, 12 metres round.",
+  "question_meta": "In Shishijima it is the Great Camphor of Shishijima, 12 metres round. The age given for it is roughly 1200 years, by tradition.",
+  "question_answer": "In Shishijima it is the Great Camphor of Shishijima, 12 metres round. The age given for it is roughly 1200 years, by tradition.",
+  "question_context": "The ferry leaves from Miyanoshita harbour in Takuma. There are only a few a day, so look up the last one back before you go. Take water with you. The tree has been a natural monument of the prefecture since 1970. Fewer than twenty people live on the island, so do not count on a shop. The camphor is an evergreen of the warm coast. In spring the fresh leaves are light green, sometimes reddish, while the old ones drop. The wood was once used to make camphor. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Great Camphor of Shishijima?",
+      "a": "You can recognise it by the huge limbs that run out low over the slope. It stands halfway up the island, along the signposted path. Free. About 20 minutes by ferry from Miyanoshita harbour in Takuma, then 20 minutes uphill. There are few ferries, so check the last one back."
+    }
+  ],
+  "oldest_tree_id": "ssk_001",
+  "hero_tree_id": "ssk_001",
+  "trees": [
+    {
+      "id": "ssk_001",
+      "name": "The Great Camphor of Shishijima",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "Roughly 1200 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 1200,
+      "height_m": 22.5,
+      "location": {
+        "address": "Shishijima, Takuma, Mitoyo, Kagawa, Japan",
+        "latitude": 34.27258,
+        "longitude": 133.67919,
+        "neighbourhood": "Shishijima, Mitoyo"
+      },
+      "story": "Fewer than twenty people live on this island, and most visitors come for the tree. The camphor stands halfway up the hill, 12 metres round, with limbs that run out low over the slope. It has been a natural monument of Kagawa since 1970.",
+      "how_to_recognise": "You can recognise it by the huge limbs that run out low over the slope. It stands halfway up the island, along the signposted path.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/shishijima-kusu.htm",
+        "https://www.nippon.com/ja/views/b08404/",
+        "https://ja.wikipedia.org/wiki/志々島",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free. About 20 minutes by ferry from Miyanoshita harbour in Takuma, then 20 minutes uphill. There are few ferries, so check the last one back.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-05-05.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-05-05. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

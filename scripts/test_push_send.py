@@ -43,6 +43,14 @@ class Push(unittest.TestCase):
                          ("Your tree is on the map", "The Weeping Cedar", "/x/the-weeping-cedar"))
         self.assertEqual(plan(settings(told_trees=got[0][5]["told_trees"]), trees=[TREE]), [])
 
+    def test_two_trees_open_the_list_of_them(self):
+        two = [TREE, TREE | {"sighting_id": "b", "tree_id": "x_002", "url": "/x/second"}]
+        m = P.message(plan(settings(), trees=two)[0], "en", {})
+        self.assertEqual((m["link"], m["list"]), (TREE["url"], "/activity"))
+        self.assertEqual((P.apns_body(m)["list"], P.fcm_body("t", m)["message"]["data"]["list"]), ("/activity", "/activity"))
+        one = P.message(plan(settings(), trees=[TREE])[0], "en", {})
+        self.assertNotIn("list", P.apns_body(one))
+
     def test_nothing_at_night_on_the_phones_clock(self):
         for hour, tz, quiet in ((20, "UTC", False), (21, "UTC", True), (8, "UTC", True), (9, "UTC", False),
                                 (12, "America/Los_Angeles", True), (12, "Nowhere/Wrong", False)):

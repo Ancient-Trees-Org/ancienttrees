@@ -1595,6 +1595,7 @@ a.nfv-who:hover .nfv-name, button.nfv-who:hover .nfv-name { text-decoration: und
 .act-face:first-child { left: 0; top: 0; }
 .act-face + .act-face { left: 14px; top: 10px; }
 .act-faces:has(.act-face:only-child) .act-face { top: 5px; }
+.act-pin svg { width: 16px; height: 16px; }
 .act-text { flex: 1; min-width: 0; font-size: 14px; line-height: 1.4; }
 .act-when { color: var(--ink-light); }
 .act-ph { flex: none; width: 48px; height: 48px; object-fit: cover; border-radius: 8px; }

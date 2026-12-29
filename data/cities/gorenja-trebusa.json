@@ -48,7 +48,7 @@
         "note": "Within 3 m of the OSM node; the register lies 32 m off."
       },
       "photo": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Javor_nad_mojsko_drago_1.jpg?width=1280",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Javor_nad_mojsko_drago_1.jpg",
         "license": "CC BY-SA 4.0",
         "attribution": "Bojan Marušič",
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Javor_nad_mojsko_drago_1.jpg",
@@ -61,7 +61,7 @@
       },
       "photos": [
         {
-          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Javor_nad_mojsko_drago_2.jpg?width=1280",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Javor_nad_mojsko_drago_2.jpg",
           "license": "CC BY-SA 4.0",
           "attribution": "Bojan Marušič",
           "attribution_url": "https://commons.wikimedia.org/wiki/File:Javor_nad_mojsko_drago_2.jpg",

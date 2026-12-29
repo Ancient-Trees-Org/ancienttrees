@@ -1,0 +1,63 @@
+{
+  "city": "Maniwa",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Maniwa is in the hills of northern Okayama. On a hilltop at Bessho one old cherry stands alone, and in early April people come from all over Japan to see it. It is said to be named after the emperor Go-Daigo, who admired it in 1332 on his way into exile. A path goes around the hill, so you can see the tree from every side, and a younger cherry stands ready to follow it.",
+  "meta_description": "Maniwa is in the hills of northern Okayama. The Daigo Cherry, 7.1 metres round.",
+  "question_meta": "In Maniwa it is the Daigo Cherry, 7.1 metres round. The age given for it is between 700 and 1000 years, by tradition.",
+  "question_answer": "In Maniwa it is the Daigo Cherry, 7.1 metres round. The age given for it is between 700 and 1000 years, by tradition.",
+  "question_context": "While it blooms there are stalls with local food, and the tree is lit until nine in the evening. The festival was held again in 2026. The date depends on the flowers, so check the city's website before you go. The car parks cost money in that time and the road becomes one way. From Mimasaka-Ochiai Station it is about 40 minutes by taxi. The Edo-higan is a wild cherry with small pale flowers that open before the leaves. It can grow very old for a cherry, and many of the famous old cherries belong to it. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2023 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Daigo Cherry?",
+      "a": "You can recognise it by its place, alone on top of a small round hill with a path around it. A younger cherry, planted as its successor, stands nearby. Free. A mountain village; expect traffic when it blooms."
+    }
+  ],
+  "oldest_tree_id": "mnj_001",
+  "hero_tree_id": "mnj_001",
+  "trees": [
+    {
+      "id": "mnj_001",
+      "name": "The Daigo Cherry",
+      "species": "Edo-higan Cherry (Prunus itosakura)",
+      "age_estimate": "Between 700 and 1000 years, by tradition",
+      "age_min": 700,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 710,
+      "height_m": 18.0,
+      "location": {
+        "address": "Bessho 2277, Maniwa, Okayama, Japan",
+        "latitude": 35.024,
+        "longitude": 133.64722,
+        "neighbourhood": "Bessho"
+      },
+      "story": "It is named after an emperor on his way into exile. The story is that Go-Daigo stopped here in 1332, on the road to the Oki islands, and admired this cherry. People in the village just call it the big cherry. It stands alone on top of a hill, 18 metres high and seven metres round, and is lit in the evening while it blooms.",
+      "how_to_recognise": "You can recognise it by its place, alone on top of a small round hill with a path around it. A younger cherry, planted as its successor, stands nearby.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/daigozakura.htm",
+        "https://ja.wikipedia.org/wiki/醍醐桜",
+        "https://www.okayama-kanko.jp/event/detail_12878.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free. A mountain village; expect traffic when it blooms.",
+      "best_time": {
+        "months": [
+          4
+        ],
+        "kind": "flowers",
+        "label": "early April, when it blooms and is lit in the evening"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2023-03-05.",
+      "verify_notes": "Alive: the 2026 cherry festival is announced by the prefecture tourist board for the time it blooms. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

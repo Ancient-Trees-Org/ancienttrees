@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "rns_001",
+  "oldest_tree_id": "rns_001",
+  "city": "Årnäs",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak stands among tall trees at Årnäs, in the woods along lake Vänern. It is 7.45 metres round, was healthy in 2007 and has been protected since 1958. In Sweden you may walk through the woods freely. Leave the car at the public road. You can recognise it by the trunk, 7.45 metres round, far thicker than the trees around it. It stands among taller, thinner trees, about nine metres from the small road.",
+  "meta_description": "The Great Oak of Årnäs, 7.45 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Årnäs: The Great Oak of Årnäs.",
+  "question_answer": "In Årnäs we map The Great Oak of Årnäs, 7.45 metres round. It stands here: Årnäs, Götene.",
+  "question_context": "The Great Oak of Årnäs was 7.45 metres round when the county measured it in November 2007. It has been a protected natural monument since 1958, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In Sweden you may walk through the woods freely. Leave the car at the public road. The nearest other trees on our map are The Great Oak of Trästena in Trästena, about 24 km away in a straight line, and The Great Oak of Läckö in Läckö, about 26 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+    {
+      "q": "Can you visit it?",
+      "a": "In Sweden you may walk through the woods freely. Leave the car at the public road."
+    },
+    {
+      "q": "How do you recognise The Great Oak of Årnäs?",
+      "a": "You can recognise it by the trunk, 7.45 metres round, far thicker than the trees around it. It stands among taller, thinner trees, about nine metres from the small road."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "7.45 metres round, measured by the county in November 2007."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rns_001",
+      "name": "The Great Oak of Årnäs",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 745,
+      "location": {
+        "address": "Årnäs, Götene",
+        "latitude": 58.669954,
+        "longitude": 13.590521,
+        "neighbourhood": "Årnäs"
+      },
+      "story": "This oak stands among tall trees at Årnäs, in the woods along lake Vänern. It is 7.45 metres round, was healthy in 2007 and has been protected since 1958.",
+      "how_to_recognise": "You can recognise it by the trunk, 7.45 metres round, far thicker than the trees around it. It stands among taller, thinner trees, about nine metres from the small road.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2040299",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "In Sweden you may walk through the woods freely. Leave the car at the public road.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstO.36, Länsstyrelsen Västra Götaland tree inventory; the natural monument's own position agrees within 35 m",
+      "verify_notes": "Register LstO.36, 745 cm, November 2007. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

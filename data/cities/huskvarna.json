@@ -1,0 +1,69 @@
+{
+  "hero_tree_id": "hkv_001",
+  "oldest_tree_id": "hkv_001",
+  "city": "Huskvarna",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Huskvarna's cemetery grew up around this oak, which is several hundred years old. The city protected it in 2019 and noted that it was in very good health, 5.77 metres round. No other tree in the area is like it, the city wrote. Free, in the cemetery, beside the footpaths. You can recognise it by the trunk, 5.77 metres round. It stands among the graves, about 175 metres north-west of the church.",
+  "meta_description": "The Churchyard Oak of Huskvarna (Kyrkogårdseken): Huskvarna's cemetery grew up around this oak, which is several hundred years.",
+  "question_meta": "The remarkable tree we map in Huskvarna: The Churchyard Oak of Huskvarna (Kyrkogårdseken).",
+  "question_answer": "In Huskvarna we map The Churchyard Oak of Huskvarna (Kyrkogårdseken). Huskvarna kyrkogård, Huskvarna, 5.77 metres round.",
+  "question_context": "The Churchyard Oak of Huskvarna was 5.77 metres round when it was measured in 2019. It has been a protected natural monument since 2019, which in Sweden is a decision about this one tree and not about the ground around it. Free, in the cemetery, beside the footpaths. The nearest other trees on our map are The Oak of Kumlaby in Visingsö, about 30 km away in a straight line, and Hjälmseryds lind in Nässjö, about 43 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
+  "faq": [
+    {
+      "q": "Can you visit The Churchyard Oak of Huskvarna?",
+      "a": "Free, in the cemetery, beside the footpaths."
+    },
+    {
+      "q": "How do you recognise The Churchyard Oak of Huskvarna?",
+      "a": "You can recognise it by the trunk, 5.77 metres round. It stands among the graves, about 175 metres north-west of the church."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Churchyard Oak of Huskvarna was 5.77 metres round when it was measured in 2019."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The sources say several hundred years."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hkv_001",
+      "name": "The Churchyard Oak of Huskvarna (Kyrkogårdseken)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "several hundred years",
+      "age_min": 200,
+      "age_basis": "source",
+      "girth_cm": 577,
+      "location": {
+        "address": "Huskvarna kyrkogård, Huskvarna",
+        "latitude": 57.788655,
+        "longitude": 14.271329,
+        "neighbourhood": "Huskvarna kyrkogård"
+      },
+      "story": "Huskvarna's cemetery grew up around this oak, which is several hundred years old. The city protected it in 2019 and noted that it was in very good health, 5.77 metres round. No other tree in the area is like it, the city wrote.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.77 metres round. It stands among the graves, about 175 metres north-west of the church.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+        "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1036139"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2052322",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Free, in the cemetery, beside the footpaths.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstF.12209, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstF.12209, 577 cm, last visit 2009-06-08. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: City decision of 29 August 2019: 'hög vitalitet', 577 cm; it names the same inventory number, 12209. A single full crown lies on the point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

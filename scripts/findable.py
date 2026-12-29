@@ -194,9 +194,25 @@ OWN_RESEARCH_PAUSED = True
 # The four British cities done and closed the same day: 13 trees.
 # Switzerland (Bern, Lucerne, Lugano) closed again the same day: 15 trees.
 # Slovenia done and closed the same day: 23 trees, 5 to 28.
+# Sweden once more the same day, from the county registers (Hidde: "Zet ze live"): 33 trees.
 # Norway and South Korea open once more on 2026-12-29, to pick the best trees out
 # of their national registers (Hidde: "ja start noorwegen en zuid-korea").
-RESEARCH_OPEN_COUNTRIES = {"Norway", "Poland", "South Korea"}
+# Japan from its giant-tree survey, done and closed the same day: 37 trees.
+# Norway done and closed the same day: 25 trees from the national register.
+# Piedmont and Geneva from their registers, 2026-12-29 (Hidde, after seeing the
+# list: "Zet ze live"), done and closed the same day: 22 trees.
+# The registers the world search of 2026-12-29 found, one session each (Hidde the
+# same day: "ik denk dat we wel een hoop kunnen gaan toevoegen", up to about 100
+# good trees a country). Each closes when its session is done; France when its
+# three are.
+# New Zealand (Christchurch, Lyttelton, Akaroa) and Hong Kong: 27 trees picked from
+# their registers on 2026-12-29, on Hidde's yes to the list; not opened further.
+# South Korea done and closed the same day: 28 trees, 67 to 95.
+RESEARCH_OPEN_COUNTRIES = {
+    "Poland",
+    "Latvia", "Bulgaria", "Belgium", "France", "Colombia", "Argentina",
+    "Switzerland", "Australia", "New Caledonia", "United Kingdom",
+}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

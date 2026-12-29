@@ -1,0 +1,66 @@
+{
+  "city": "Asker",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Asker stretches from the edge of Oslo down to Holmsbu on the Drammensfjord. In Holmsbu, beside the art museum, stands an oak that a whole colony of painters put on canvas. When a returned emigrant wanted to fell it for his view, the village rose up, and it has been protected since 1958. It is free to visit. The beach at Støa lies just below it.",
+  "meta_description": "The oak of Holmsbu, in Asker, was painted by Henrik Sørensen and his friends, and saved when an owner wanted it felled.",
+  "hero_tree_id": "ask_001",
+  "oldest_tree_id": "ask_001",
+  "question_meta": "The Painters' Oak of Holmsbu is Asker's most remarkable old tree on our map, put at 300 to 500 years.",
+  "question_answer": "The most remarkable old tree we know in Asker is the oak of Holmsbu, beside the art museum. Sources put it at more than 300 years or at 400 to 500, and it has been protected since 1958.",
+  "question_context": "From 1911 on, painters spent their summers in Holmsbu. Henrik Sørensen had his summer house at Støa, close to the oak, and more than forty artists worked in the area over fifty years. The museum on the slope opened to show their pictures, so you can look at the oak in paint and then walk out to the real one.\n\nIn 2024 sculptures were placed beside it for an exhibition.\n\nThe tree has a second name in Norwegian, the Sørensen oak, after the painter who used it most. He painted it more than once, and so did others in the colony. The first of them to find Holmsbu was Oluf Wold-Torne, who invited his friends Thorvald Erichsen and Henrik Sørensen to come and see it.\n\nThe register describes the oak as a beautiful old tree with a large, wide crown. The beach below it is secured as public ground as well, so the tree, the shore and the museum can be seen in one visit.",
+  "faq": [
+    {
+      "q": "Do you need a ticket to see the oak?",
+      "a": "No. It stands beside the car park, outside the museum."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Sources disagree. One says more than 300 years, another 400 to 500."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ask_001",
+      "name": "The Painters' Oak of Holmsbu",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "300 to 500 years",
+      "age_min": 300,
+      "age_max": 500,
+      "age_basis": "source",
+      "location": {
+        "address": "Støaveien, Holmsbu",
+        "latitude": 59.552291,
+        "longitude": 10.421031,
+        "neighbourhood": "Holmsbu"
+      },
+      "story": "A man came home from America and wanted to fell this oak for a better view. The village rose up, and the oak was protected in 1958. By then Henrik Sørensen and the other painters of the Holmsbu colony had painted it countless times. It stands by the car park of the museum that now shows their work. One source gives it more than 300 years, another 400 to 500.",
+      "how_to_recognise": "You can recognise it by the large, wide crown beside the car park of the Holmsbu art museum. It stands above the beach at Støa.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002048",
+        "https://www.visitnorway.no/listings/holmsbu-kunstmuseum/506082/",
+        "https://www.asker.kommune.no/holmsbukunstner-2024/"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002048"
+      },
+      "access": "Free. Beside the museum car park; you need no museum ticket.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002048, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Visit Norway: painted countless times, protected after a returned Norwegian-American wanted it felled, over 300 years. no.wikipedia (Holmsbu billedgalleri): 400 to 500 years, protected 1958. Sculptures were placed beside the oak for Holmsbukunstner 2024 (Asker municipality). Aerial imagery (Esri World Imagery) of May 2025 shows a green crown at the point.",
+      "location_site": "Holmsbu Kunstmuseum",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "city": "Yecheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Yecheon is a county in the south-east of South Korea, and it has two trees that own land and pay tax. The pine Seoksongnyeong got 6,600 square metres from a villager, registered in its own name. The village uses the income for scholarships. The hackberry Hwang Mokgeun was given the common land of its village in 1939, with a surname and a first name for the papers. The pine is about 600 years old, the hackberry about 500. Both are free to see.",
+  "meta_description": "Two trees in Yecheon, South Korea, that own land and pay tax: the pine Seoksongnyeong and the hackberry Hwang Mokgeun.",
+  "hero_tree_id": "ycn_001",
+  "oldest_tree_id": "ycn_001",
+  "question_meta": "The oldest mapped tree in Yecheon, South Korea, is the pine Seoksongnyeong, about 600 years old. It owns land.",
+  "question_answer": "The oldest tree we have mapped in Yecheon is the pine Seoksongnyeong, estimated at about 600 years. It owns 6,600 square metres of land and pays tax on it.",
+  "question_context": "The man behind the first one was Yi Su-mok, who lived in the village of Seokpyeong. He named the pine Seoksongnyeong, the pine with a spirit of Seokpyeong, and left it his land. In 2026 the county looked back on a hundred years of that registration and ordered a study of what it means. President Park Chung-hee once gave the tree five million won. The village holds a rite for it at the first full moon. It is a low pine, 9.2 metres tall and 4.2 metres round, with side branches so long that stone pillars carry them. Hwang Mokgeun stands about 25 kilometres to the west, in the rice fields of Geumwon village. In 1939 the people there wanted to put their shared land in one name and chose the tree. It flowers yellow in May, so its surname became Hwang, yellow, and Mokgeun means tree root. It is 14.8 metres tall and 5.8 metres round.",
+  "faq": [
+    {
+      "q": "How can a tree own land?",
+      "a": "A villager left his land to the pine and had it registered in the tree's name. The village looks after the income and uses it for scholarships."
+    },
+    {
+      "q": "How old is Seoksongnyeong?",
+      "a": "About 600 years, according to the national heritage register."
+    },
+    {
+      "q": "How far apart are the two trees?",
+      "a": "About 25 kilometres. You need a car or a taxi to see both."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ycn_001",
+      "name": "The Seoksongnyeong Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 650,
+      "age_basis": "source",
+      "girth_cm": 420,
+      "height_m": 9.2,
+      "location": {
+        "address": "804 Cheonhyang-ri, Gamcheon-myeon, Yecheon, North Gyeongsang",
+        "latitude": 36.727,
+        "longitude": 128.49195,
+        "neighbourhood": "Seokpyeong village"
+      },
+      "story": "This pine owns land and pays tax on it. A villager named Yi Su-mok gave the tree a name, Seoksongnyeong, and left it 6,600 square metres, registered in the tree's own name. The village uses its income for scholarships.\n\nIt is about 600 years old. The story goes that it came floating down the stream in a great flood, and that a passer-by pulled it out and planted it here.\n\nThe pine is only 9.2 metres tall but very wide. Stone pillars hold up its long side branches.",
+      "how_to_recognise": "You can recognise it by the low, wide crown resting on dozens of posts and stone pillars. It stands inside a fence in front of the village hall of Seokpyeong.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702940000",
+        "https://ko.wikipedia.org/wiki/예천_천향리_석송령"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 294 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702940000"
+      },
+      "access": "Free, always open. Beside the road, in front of the village hall.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Yonhap 2026-10-07, study for the centenary of the tree's land registration; Kyungnam Shinmun 2026-11-27. The crown on aerial imagery lies just north-east of the register point.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ycn_001-the-seoksongnyeong-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702940000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021041210341002.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ycn_001-the-seoksongnyeong-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702940000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021041210340900.jpg",
+          "status": "approved",
+          "width": 1600,
+          "height": 1062
+        }
+      ],
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ycn_002",
+      "name": "The Hwangmokgeun Hackberry",
+      "species": "Chinese Hackberry (Celtis sinensis)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 530,
+      "age_basis": "source",
+      "girth_cm": 576,
+      "height_m": 14.8,
+      "location": {
+        "address": "696 Geumnam-ri, Yonggung-myeon, Yecheon, North Gyeongsang",
+        "latitude": 36.603787,
+        "longitude": 128.271139,
+        "neighbourhood": "Geumwon village"
+      },
+      "story": "Yecheon has a second tree that pays tax. In 1939 the village of Geumwon put its common land in the name of this hackberry, and for that it needed a full name. They called it Hwang, yellow, for its flowers in May, and Mokgeun, tree root.\n\nHwang Mokgeun is about 500 years old, 14.8 metres tall and 5.8 metres round, and stands alone in the rice fields. The village holds a rite for it at the first full moon of the year.",
+      "how_to_recognise": "You can recognise it from the road, a single round tree in the middle of flat rice fields. The trunk is 5.8 metres round.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704000000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 400 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704000000"
+      },
+      "access": "Free, always open. In the fields outside the village.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: named in the county's own listing of 2026-11-24. Crown visible at the register point on aerial imagery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ycn_002-the-hwangmokgeun-hackberry.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704000000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631782.jpg",
+        "status": "approved",
+        "width": 538,
+        "height": 800,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/ycn_002-the-hwangmokgeun-hackberry-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704000000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631779.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 531,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -228,7 +228,7 @@
    "longitude": 14.778594,
    "neighbourhood": "Nové Hrady"
   },
-  "story": "An oak nearly eight metres round, standing in the woods outside Nové Hrady beside a nature trail. The Czech list of memorial trees knows it plainly as Nové Hrady Oak II.",
+  "story": "An oak nearly eight metres round, standing in the woods outside Nové Hrady beside a nature trail. The Czech list of memorial trees knows it plainly as Nové Hrady Oak II. The latest photograph we found of it is from 2020.",
   "how_to_recognise": "You can recognise it by the trunk, 7.92 metres round, far thicker than the trees around it. It stands just off the path, near stop 15 of the nature trail.",
   "official_register": {
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
@@ -809,7 +809,7 @@
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
    "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102497&outFields=*&f=html"
   },
-  "access": "In the abbey garden, beside the convent building.",
+  "access": "In the abbey garden, beside the convent building. We have not checked when the garden is open, so ask at the abbey.",
   "location_precision": "confirmed",
   "pin_source": "State register point (AOPK ČR, code 102497), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
   "curation_status": "flagged",
@@ -1342,7 +1342,7 @@
    "longitude": 14.39332,
    "neighbourhood": "Babí"
   },
-  "story": "Babí had six farms when this sycamore was young, and in 1930 ninety-one people lived there. The village was emptied in 1946 and the farms were pulled down from 1952. The sycamore and a lime nearby are what is left. It stands alone in the meadows, with a crown 28 metres wide.",
+  "story": "Babí had six farms when this sycamore was young, and in 1930 ninety-one people lived there. The village was emptied in 1946 and the farms were pulled down from 1952. The sycamore and a lime nearby are what is left. It stands alone in the meadows, with a crown 28 metres wide. We found no recent photograph from the ground. From the air there was a crown at this spot in June 2025.",
   "how_to_recognise": "You can recognise it by the crown, 28 metres wide, and the trunk that splits into five limbs at two metres. It stands alone beside a farm track.",
   "official_register": {
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
@@ -1377,7 +1377,7 @@
    "longitude": 18.195027,
    "neighbourhood": "Třebovice"
   },
-  "story": "Among the 139 single ashes measured for the Czech list of memorial trees, none is thicker than this one. It is 7.5 metres round and stands beside a path in the park of Třebovice, in the west of Ostrava.",
+  "story": "Among the 139 single ashes measured for the Czech list of memorial trees, none is thicker than this one. It is 7.5 metres round and stands beside a path in the park of Třebovice, in the west of Ostrava. We found no recent photograph from the ground. From the air there was a crown at this spot in May 2024.",
   "how_to_recognise": "You can recognise it by the trunk, 7.5 metres round, the thickest in the park. It stands right beside the footpath.",
   "official_register": {
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
@@ -1615,7 +1615,7 @@
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
    "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101083&outFields=*&f=html"
   },
-  "access": "In the garden of the abbey on Mendlovo náměstí, beside the street.",
+  "access": "In the garden of the abbey on Mendlovo náměstí. The crown shows from the street beside it. We have not checked when the garden is open.",
   "location_precision": "approximate",
   "pin_source": "State register point (AOPK ČR, code 101083), checked on the state aerial photograph of 2024-06-17 (ČÚZK).",
   "curation_status": "flagged",
@@ -1799,13 +1799,13 @@
    "longitude": 17.395421,
    "neighbourhood": "Castle garden"
   },
-  "story": "The castle and gardens of Kroměříž are a World Heritage site, and this tulip tree is one of the giants of the garden below the castle. It is 5.1 metres round. None of the other seventeen single tulip trees measured for the Czech list is as thick.",
+  "story": "The castle and gardens of Kroměříž are a World Heritage site, and this tulip tree is one of the giants of the garden below the castle. It is 5.1 metres round. None of the other seventeen single tulip trees measured for the Czech list is as thick. The latest photograph we found is from 2012. From the air there was a crown at this spot in May 2024.",
   "how_to_recognise": "You can recognise it by the leaves, which look as if the tip has been cut off, and the yellow-green flowers in early summer. The trunk is 5.1 metres round.",
   "official_register": {
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
    "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100864&outFields=*&f=html"
   },
-  "access": "In the castle garden of Kroměříž. Check the opening hours before you go.",
+  "access": "In the castle garden of Kroměříž. We have not checked the opening hours or whether there is a ticket.",
   "location_precision": "approximate",
   "pin_source": "State register point (AOPK ČR, code 100864), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
   "curation_status": "flagged",
@@ -2043,7 +2043,7 @@
    "longitude": 15.000594,
    "neighbourhood": "Castle park"
   },
-  "story": "Hornbeams stay slim, and this one is 4.41 metres round. None of the other single hornbeams on the Czech list comes near it. It stands on the lawn of the castle park in Pacov, below the building that is now the town hall, the library and the museum.",
+  "story": "Hornbeams stay slim, and this one is 4.41 metres round. None of the other single hornbeams on the Czech list comes near it. It stands on the lawn of the castle park in Pacov, below the building that is now the town hall, the library and the museum. We found no photograph of it from the ground. From the air there was a crown at this spot in April 2024.",
   "how_to_recognise": "You can recognise it by the smooth grey bark, ridged like muscle, on a trunk 4.41 metres round. It stands on the lawn inside the bend of the path.",
   "official_register": {
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
@@ -2077,13 +2077,13 @@
    "longitude": 14.209514,
    "neighbourhood": "Děčín Castle"
   },
-  "story": "The leaves of this beech look as if somebody had gone at them with scissors. It is a rare garden form, narrow-leaved and deeply cut. The tree fills the middle of a courtyard of Děčín Castle, high above the Elbe. It is 3.78 metres round.",
+  "story": "The leaves of this beech look as if somebody had gone at them with scissors. It is a rare garden form, narrow-leaved and deeply cut. The tree fills the middle of a courtyard of Děčín Castle, high above the Elbe. It is 3.78 metres round. We found no recent photograph from the ground. From the air there was a crown at this spot in June 2025.",
   "how_to_recognise": "You can recognise it by the narrow, deeply cut leaves. It is the big round tree in the middle of the castle courtyard.",
   "official_register": {
    "name": "Memorial trees register (AOPK ČR), Czech Republic",
    "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102152&outFields=*&f=html"
   },
-  "access": "In the courtyard of Děčín Castle. Check the castle's opening hours.",
+  "access": "In a courtyard of Děčín Castle. We have not checked when the courtyard is open.",
   "location_precision": "confirmed",
   "pin_source": "State register point (AOPK ČR, code 102152), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
   "curation_status": "flagged",

@@ -1,14 +1,9 @@
-"""Merge the staged 2026-12-29 Czech trees into data/cities/.
+"""Merge the 2026-12-29 Czech trees into data/cities/.
 
     python3 scripts/build_czech_2026_12_29.py [--check]
 
-STAGED, NOT PUBLISHED: Hidde sees the list first. After his yes:
-1. open "Czech Republic" in findable.RESEARCH_OPEN_COUNTRIES,
-2. run this script,
-3. python3 scripts/tree_titles.py --apply data/research/czech-dec29-titles.json
-4. preflight, merge, then close the country again if it was opened for this only.
-To leave a tree out: take its object out of data/research/czech-dec29-written.json
-(and its place out of czech-dec29-places.json when it was the only one there).
+Live on Hidde's yes ("en publiceer ze", DECISIONS.md 2026-12-29). The titles went
+in through tree_titles.py.
 
 Facts: the AOPK CR register of memorial trees (CC BY 4.0, a point per tree),
 Czech Wikipedia, Ziva (Academy of Sciences) and tourist boards. That a tree

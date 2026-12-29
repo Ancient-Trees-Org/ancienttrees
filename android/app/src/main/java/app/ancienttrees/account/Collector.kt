@@ -240,6 +240,24 @@ object Collector {
     fun freeExtraPath(userId: String, id: String, taken: List<String>): String =
         (1..taken.size + 1).map { extraPath(userId, id, it) }.first { it !in taken }
 
+    /**
+     * What `sightings` takes at most, in characters as Postgres counts them (the checks in
+     * supabase/sightings.sql before sighting-longer-words.sql). SightingSync.words.
+     */
+    val WORDS = mapOf("name" to 120, "species" to 120, "age" to 60, "note" to 2000)
+
+    /** Cuts what is too long in [row] to size; true when something was (SightingSync.fitted). */
+    fun fit(row: JSONObject): Boolean {
+        var cut = false
+        for ((key, most) in WORDS) {
+            val text = row.opt(key) as? String ?: continue
+            if (text.codePointCount(0, text.length) <= most) continue
+            row.put(key, text.substring(0, text.offsetByCodePoints(0, most)))
+            cut = true
+        }
+        return cut
+    }
+
     /** A new sighting's id, upper case as the iPhone's UUID().uuidString writes it. */
     fun newId(): String = UUID.randomUUID().toString().uppercase()
 
@@ -327,6 +345,8 @@ object Collector {
         // Until supabase/sightings.sql's `client` column is live, a row carrying it is
         // refused; the photograph matters more than the label, so it goes again without.
         val ok = Supa.upsert(url, s.accessToken, JSONArray().put(full)) ||
+            // Words longer than the table takes refuse the whole tree (2026-12-29).
+            (fit(full) && Supa.upsert(url, s.accessToken, JSONArray().put(full))) ||
             // Until supabase/sighting-location-basis.sql is pasted: first without that key alone.
             (full.has("location_basis") &&
                 Supa.upsert(url, s.accessToken, JSONArray().put(full.apply { remove("location_basis") }))) ||

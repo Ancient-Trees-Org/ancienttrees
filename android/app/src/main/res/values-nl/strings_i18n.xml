@@ -5,27 +5,28 @@
     <string name="activity_new_label">Activiteit, nieuw</string>
     <string name="activity_day_new">Nieuw</string>
     <string name="activity_day_earlier">Eerder</string>
-    <string name="activity_empty">Nog niets. Als iemand een van je foto\'s een hartje geeft of je volgt, zie je dat hier.</string>
+    <string name="activity_empty">Nog niets. Likes, nieuwe volgers en bomen die je toevoegde zie je hier.</string>
     <string name="activity_followed">**%1$s** volgt je nu.</string>
+    <string name="activity_tree_live">Je boom **%1$s** staat op de kaart.</string>
     <string name="activity_a_tree">een boom</string>
-    <string name="activity_heart_one">**%1$s** gaf je foto van **%2$s** een hartje.</string>
-    <string name="activity_heart_two">**%1$s** en **%2$s** gaven je foto van **%3$s** een hartje.</string>
+    <string name="activity_heart_one">**%1$s** vindt je foto van **%2$s** leuk.</string>
+    <string name="activity_heart_two">**%1$s** en **%2$s** vinden je foto van **%3$s** leuk.</string>
     <plurals name="activity_heart_many">
-        <item quantity="one">**%1$s** en **%2$d ander** gaven je foto van **%3$s** een hartje.</item>
-        <item quantity="other">**%1$s** en **%2$d anderen** gaven je foto van **%3$s** een hartje.</item>
+        <item quantity="one">**%1$s** en **%2$d ander** vinden je foto van **%3$s** leuk.</item>
+        <item quantity="other">**%1$s** en **%2$d anderen** vinden je foto van **%3$s** leuk.</item>
     </plurals>
-    <string name="likes_you_liked">Je gaf deze foto een hartje</string>
-    <string name="likes_note_like">Geef deze notitie een hartje</string>
-    <string name="likes_note_you_liked">Je gaf deze notitie een hartje</string>
-    <string name="likes_like">Geef deze foto een hartje</string>
+    <string name="likes_you_liked">Je vindt deze foto leuk</string>
+    <string name="likes_note_like">Vind deze notitie leuk</string>
+    <string name="likes_note_you_liked">Je vindt deze notitie leuk</string>
+    <string name="likes_like">Vind deze foto leuk</string>
     <string name="likes_you">Jij</string>
     <plurals name="likes_hearts">
-        <item quantity="one">%1$d hartje</item>
-        <item quantity="other">%1$d hartjes</item>
+        <item quantity="one">%1$d like</item>
+        <item quantity="other">%1$d likes</item>
     </plurals>
     <plurals name="likes_see_who">
-        <item quantity="one">%1$d hartje. Bekijk wie een hartje gaf</item>
-        <item quantity="other">%1$d hartjes. Bekijk wie een hartje gaf</item>
+        <item quantity="one">%1$d like. Bekijk wie dit leuk vindt</item>
+        <item quantity="other">%1$d likes. Bekijk wie dit leuk vindt</item>
     </plurals>
     <string name="search_lane_top">Beste resultaten</string>
     <string name="search_lane_places">Plaatsen</string>

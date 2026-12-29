@@ -1,0 +1,990 @@
+[
+ {
+  "slug": "christchurch",
+  "id": "chc_013",
+  "name": "The Gallipoli Oak",
+  "species": "Hartwiss Oak (Quercus hartwissiana)",
+  "age_estimate": "planted in 1924",
+  "girth_cm": 336,
+  "height_m": 22.0,
+  "location": {
+   "address": "Park of Remembrance, Cambridge Terrace, 35 metres north of the Bridge of Remembrance, Christchurch",
+   "latitude": -43.532748,
+   "longitude": 172.633153,
+   "neighbourhood": "Central City"
+  },
+  "story": "This oak came from Gallipoli in a tobacco tin. Douglas Deans, a Canterbury soldier who had fought there, sent home a few acorns from the battlefield in 1918, and his brother James raised them on the family farm at Homebush. A 1982 newspaper says another brother, Colin, had picked them up on Hill 60. On 4 August 1924, ten years after the war began, the mayor planted one of the young oaks here by the Avon. The Bridge of Remembrance next to it was not finished yet.",
+  "how_to_recognise": "You can recognise it by the trunk, 3.4 metres round. It stands on the river bank 35 metres north of the Bridge of Remembrance, between Cambridge Terrace and the Avon.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1848",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 32239, status Current)",
+   "https://www.peelingbackhistory.co.nz/the-anzac-oak-planted-4th-august-1924/",
+   "https://paperspast.natlib.govt.nz/newspapers/CHP19820529.2.62",
+   "https://nzhistory.net.nz/media/photo/christchurch-memorial-oak",
+   "https://www.inaturalist.org/observations/342679204"
+  ],
+  "access": "Free, in a public park beside the river.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1848; council tree 32239 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured January 2023; council point at 1 m; alive on iNaturalist 13 March 2026. Sources differ on who picked the acorns up. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 102,
+  "age_max": 102,
+  "age_basis": "source"
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_014",
+  "name": "The Cathedral Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "planted in 1898",
+  "girth_cm": 722,
+  "height_m": 20.0,
+  "location": {
+   "address": "Cathedral Square, southwest of ChristChurch Cathedral, Christchurch",
+   "latitude": -43.531227,
+   "longitude": 172.636721,
+   "neighbourhood": "Central City"
+  },
+  "story": "The 2011 earthquake brought down the spire of ChristChurch Cathedral. The plane tree beside it still stands. The Christchurch Beautifying Society planted it in 1898, and its trunk is now 7.2 metres round. It is the largest of the three planes left beside the cathedral; a fourth was removed in 1997.",
+  "how_to_recognise": "You can recognise it as the largest plane at the cathedral, 7.2 metres round, with a low trunk that soon divides. It stands off the southwest corner of the church.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1677",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 3275, status Current)",
+   "https://en.wikipedia.org/wiki/ChristChurch_Cathedral",
+   "https://www.inaturalist.org/observations/33506475"
+  ],
+  "access": "Free to see from Cathedral Square. The cathedral grounds may be fenced off, so look from the square.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1677; council tree 3275 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register measured 2014 (722 cm); council layer 722 cm, 3 m from the pin. Removed fourth tree is council tree 32776 (1997). Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 128,
+  "age_max": 128,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  },
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52629371/large.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Jon Sullivan, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/33506475",
+   "status": "approved",
+   "approved_by": "viewing pass",
+   "approved_on": "2026-12-29",
+   "width": 1024,
+   "height": 683,
+   "taken_month": 9,
+   "taken_month_basis": "the observation's date, 2019-09-27"
+  }
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_015",
+  "name": "The Six-stemmed Plane of St Michael's",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "girth_cm": 771,
+  "height_m": 16.8,
+  "location": {
+   "address": "St Michael and All Angels Church, 90 Oxford Terrace, Christchurch",
+   "latitude": -43.534388,
+   "longitude": 172.632607,
+   "neighbourhood": "Central City"
+  },
+  "story": "Six stems rise from one base at the entrance of St Michael and All Angels, together 7.7 metres round. The present church dates from 1872, but the plane is younger. Photographs from 1910 still show it as a small tree.",
+  "how_to_recognise": "You can recognise it by its six stems and low, heavy limbs. It stands at the entrance to the church, on the Oxford Terrace side.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2267",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 3337, status Current)",
+   "https://www.inaturalist.org/observations/413472095"
+  ],
+  "access": "Free to see from Oxford Terrace, at the entrance of the church.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2267; council tree 3337 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured 5 July 2026 at 1.6 m, multi-stemmed; council 735 cm, 5 m from the pin. Late 19th or early 20th century according to the register. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  }
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_016",
+  "name": "Prince Alfred's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "planted in 1869",
+  "girth_cm": 350,
+  "height_m": 18.0,
+  "location": {
+   "address": "Christchurch Botanic Gardens, south of the Peacock Fountain, Rolleston Avenue, Christchurch",
+   "latitude": -43.531721,
+   "longitude": 172.626904,
+   "neighbourhood": "Botanic Gardens"
+  },
+  "story": "Prince Alfred, Queen Victoria's second son, planted five trees here on 24 April 1869, on the first royal visit to New Zealand. Two are left, this oak and the giant sequoia close by. The tōtara, the cedar of Lebanon and the Himalayan cedar were already gone by 1919. The curator John Armstrong is said to have refused to let anyone prune the prince's oak, however badly it needed it.",
+  "how_to_recognise": "You can recognise it by the low chain fence and the plaque at its foot, which names the Duke of Edinburgh. It stands just south of the Peacock Fountain, near the Rolleston Avenue entrance.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1845",
+   "https://www.treeregister.nz/tree/view/1074",
+   "https://www.inaturalist.org/observations/331125081"
+  ],
+  "access": "Free, in the public botanic gardens.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1845",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed November 2022: good vigour, perhaps a slow decline. Alive on iNaturalist 18 December 2025. The register gives 24 April here and 25 April for the sequoia; the plaque says 24 April. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 157,
+  "age_max": 157,
+  "age_basis": "source"
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_017",
+  "name": "The Golden Elm by the Peace Bell",
+  "species": "Golden Elm (Ulmus 'Louis van Houtte')",
+  "age_estimate": "not documented",
+  "girth_cm": 566,
+  "height_m": 20.9,
+  "location": {
+   "address": "Christchurch Botanic Gardens, near the World Peace Bell, Christchurch",
+   "latitude": -43.531089,
+   "longitude": 172.621738,
+   "neighbourhood": "Botanic Gardens"
+  },
+  "story": "This may be one of the two largest golden elms of its kind in the world. The other one is in Christchurch too, on Lincoln Road. That is the judgement of the British elm specialist Peter Bourne, given to the national tree register in 2016. The tree divides close to the ground, and below the fork the trunk is 5.7 metres round.",
+  "how_to_recognise": "You can recognise it by its yellow-green leaves and a wide crown that starts low on a short trunk. It stands beside the path, a short walk from the Peace Bell.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1380",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 115259, status Current)",
+   "https://www.inaturalist.org/observations/349955150"
+  ],
+  "access": "Free, in the public botanic gardens.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1380; council tree 115259 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Girth 566 cm at 0.6 m, observed 21 October 2025; council calls it Golden Elm, 534 cm, 4 m from the pin. Crown seen at the pin on aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_018",
+  "name": "The Macrocarpa of the Botanic Gardens",
+  "species": "Monterey Cypress (Cupressus macrocarpa)",
+  "age_estimate": "not documented",
+  "girth_cm": 1036,
+  "height_m": 36.0,
+  "location": {
+   "address": "Christchurch Botanic Gardens, by the large lawn near the rose garden, Christchurch",
+   "latitude": -43.530051,
+   "longitude": 172.621829,
+   "neighbourhood": "Botanic Gardens"
+  },
+  "story": "The council gives this cypress a trunk 3.3 metres across, which comes to more than ten metres round. Only the great Alpine Ash in the same gardens is much thicker. The trunk is a mass of grey folds and ribs that splits into several upright stems. It is 36 metres tall, with a crown 30 metres wide.",
+  "how_to_recognise": "You can recognise it by the pale, deeply folded trunk that divides into several upright stems. It stands at the edge of the large lawn, beside the path.",
+  "verified_sources": [
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 115515, status Current)",
+   "https://www.inaturalist.org/observations/213374306",
+   "https://www.inaturalist.org/observations/421891169"
+  ],
+  "access": "Free, in the public botanic gardens.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "Christchurch City Council tree 115515; iNaturalist 213374306 geotagged 13 m away",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Council layer, observed 4 March 2024: DBH 3.30 m, so 1036 cm derived. No page on the national register was found. Alive on iNaturalist 25 December 2026. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377080350/large.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Jon Sullivan, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/213374306",
+   "status": "approved",
+   "approved_by": "viewing pass",
+   "approved_on": "2026-12-29",
+   "width": 683,
+   "height": 1024,
+   "taken_month": 4,
+   "taken_month_basis": "the observation's date, 2024-04-28"
+  }
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_019",
+  "name": "The Weeping Lime of Riccarton House",
+  "species": "Weeping Silver Lime (Tilia tomentosa 'Petiolaris')",
+  "age_estimate": "planted around 1855",
+  "girth_cm": 553,
+  "height_m": 28.8,
+  "location": {
+   "address": "Riccarton House, 16 Kahu Road, Riccarton, Christchurch",
+   "latitude": -43.526755,
+   "longitude": 172.59816,
+   "neighbourhood": "Riccarton"
+  },
+  "story": "This lime is as old as the city around it, planted around 1855 on the farm of the Deans family. John and William Deans had settled here in 1843, seven years before the main group of colonists. When John lay dying in 1854 he asked that the native forest beside the farm be kept, and that forest is still there, a few steps from the tree. The lime is now 29 metres tall and 5.5 metres round. It was in excellent condition when it was checked in 2025.",
+  "how_to_recognise": "You can recognise it by its hanging branches and leaves with pale undersides. It stands at the southeast corner of Riccarton House.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/570",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 1299, status Current)",
+   "https://en.wikipedia.org/wiki/Riccarton_House",
+   "https://ccc.govt.nz/riccarton-bush/",
+   "https://www.inaturalist.org/observations/413135085"
+  ],
+  "access": "Free. The grounds are open every day until dusk.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/0570; council tree 1299 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed 20 October 2025, excellent condition. Council 515 cm, 31 m, 4 m from the pin. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 165,
+  "age_max": 175,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  }
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_020",
+  "name": "The Giant Sequoia of Ilam Homestead",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "not documented",
+  "girth_cm": 861,
+  "height_m": 30.2,
+  "location": {
+   "address": "Ilam Gardens, 87 Ilam Road, across the footbridge north of the homestead, Christchurch",
+   "latitude": -43.523648,
+   "longitude": 172.576938,
+   "neighbourhood": "Ilam"
+  },
+  "story": "This sequoia stands behind the house where Peter Jackson filmed Heavenly Creatures. Juliet Hulme lived at Ilam Homestead, the home of the college rector, when she and her friend Pauline murdered Pauline's mother in 1954. The trunk is 8.6 metres round and divides into three at eleven metres up. A second sequoia by the drive is a little thinner and five metres taller.",
+  "how_to_recognise": "You can recognise it by its three tops and the trunk 8.6 metres round. It stands north of the homestead, just across the footbridge.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/959",
+   "https://en.wikipedia.org/wiki/Heavenly_Creatures",
+   "https://www.treeregister.nz/tree/view/1635",
+   "https://www.inaturalist.org/observations/404323454"
+  ],
+  "access": "Free. The university's Ilam Gardens are open to walk through.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/0959",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed January 2020; alive on iNaturalist 29 September 2026. Crown seen at the pin on aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_021",
+  "name": "The Macrocarpa at New Brighton Pier",
+  "species": "Monterey Cypress (Cupressus macrocarpa)",
+  "age_estimate": "probably planted around 1906",
+  "girth_cm": 860,
+  "height_m": 20.0,
+  "location": {
+   "address": "In front of the library and the pier, 195 Marine Parade, New Brighton, Christchurch",
+   "latitude": -43.506594,
+   "longitude": 172.731088,
+   "neighbourhood": "New Brighton"
+  },
+  "story": "This cypress leans away from the sea at the foot of New Brighton Pier. A local story says Ted Howard planted it around 1910; his daughter Mabel became New Zealand's first woman cabinet minister. The tree register thinks it is a little older. In 1906 the paper reported that the new enclosure on the beach was ready for planting and that a Mr Jekyll had given macrocarpas for it. The trunk is now 8.6 metres round.",
+  "how_to_recognise": "You can recognise it by its lean, away from the sea, and two bare branches left on the trunk. It stands between the library and the playground at the entrance to the pier.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2115",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 6221, status Current)",
+   "https://www.inaturalist.org/observations/140301492",
+   "https://www.inaturalist.org/observations/407164533"
+  ],
+  "access": "Free, on the public seafront.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2115; council tree 6221 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured 23 October 2025; council layer 672 cm. Pin set between the register's coordinate and the crown on the aerial image, about 4 m. Alive 10 October 2026 on iNaturalist. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 116,
+  "age_max": 120,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  },
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240145245/large.jpg",
+   "license": "CC0",
+   "attribution": "Katrina Muir, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/140301492",
+   "status": "approved",
+   "approved_by": "viewing pass",
+   "approved_on": "2026-12-29",
+   "width": 768,
+   "height": 1024,
+   "taken_month": 10,
+   "taken_month_basis": "the observation's date, 2022-10-29"
+  }
+ },
+ {
+  "slug": "christchurch",
+  "id": "chc_022",
+  "name": "The Gum Tree for Baby Jack",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "planted in 1912",
+  "girth_cm": 610,
+  "height_m": 29.0,
+  "location": {
+   "address": "End of Butts Valley Road, off Horotane Valley Road, Heathcote, Christchurch",
+   "latitude": -43.5755,
+   "longitude": 172.696693,
+   "neighbourhood": "Heathcote"
+  },
+  "story": "Bill Bate planted this gum in 1912, when his first child Jack was born. He had come to New Zealand on the Morning, the supply ship of Scott's Antarctic expedition, and fell for a Lyttelton girl called Fanny Salt. On his second voyage he signed off, married her and settled in this valley. Fruit trees once grew around the gum, on what the family called the orchard. The trunk is now 6.1 metres round.",
+  "how_to_recognise": "You can recognise it by its size, 29 metres high, and a trunk that forks at three metres and again at five. It stands beside the road at the end of Butts Valley Road.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1248",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 107944, status Current)"
+  ],
+  "access": "Free to see from the public road. The houses around it are private.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1248; council tree 107944 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Family account in the register, measured 2014; council layer observed 19 September 2024, Current, point 11 m away. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 114,
+  "age_max": 114,
+  "age_basis": "source"
+ },
+ {
+  "slug": "lyttelton",
+  "id": "lth_001",
+  "name": "The Macrocarpa at Reuben's Swings",
+  "species": "Monterey Cypress (Cupressus macrocarpa)",
+  "age_estimate": "not documented",
+  "girth_cm": 960,
+  "height_m": 24.4,
+  "location": {
+   "address": "Track at the top of College Road, Lyttelton",
+   "latitude": -43.598462,
+   "longitude": 172.73086,
+   "neighbourhood": "Lyttelton"
+  },
+  "story": "Lyttelton's children come up here to climb. The cypress stands on the hillside above the port, with a single fluted trunk 9.6 metres round. There are traces of a dwelling underneath it, thought to be about a hundred years old.",
+  "how_to_recognise": "You can recognise it by its single, deeply ribbed trunk, 9.6 metres round. It stands beside the track that goes up from the top of College Road to Reuben's swings.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1757"
+  ],
+  "access": "Free, on foot. The land belongs to the port, and a public track goes past.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1757",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed 19 August 2021, in good health; the register marks it Public Walkway. One source only. The register's 1920 seems to refer to the dwelling, so no age is given. Crown seen at the pin on aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "lyttelton",
+  "id": "lth_002",
+  "name": "The Roadside Cypress of Cass Bay",
+  "species": "Monterey Cypress (Cupressus macrocarpa)",
+  "age_estimate": "planted in 1899",
+  "girth_cm": 911,
+  "height_m": 21.0,
+  "location": {
+   "address": "Park Terrace, Cass Bay, Lyttelton",
+   "latitude": -43.605636,
+   "longitude": 172.700463,
+   "neighbourhood": "Cass Bay"
+  },
+  "story": "Asphalt covers much of the ground over its roots, and this cypress is in good health all the same. E. Sinclair planted it beside the road in 1899. The council gives the trunk as 2.9 metres across, about nine metres round, and five stems rise from it.",
+  "how_to_recognise": "You can recognise it by its five stems and the asphalt around its foot. It stands right beside Park Terrace, at the bend.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2130",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 65881, status Current)"
+  ],
+  "access": "Free, beside the public road. Mind the traffic on the bend.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2130; council tree 65881 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register observed 12 November 2025, good vigour, no girth. Council DBH 2.90 m (911 cm derived), 13 November 2023, 2 m from the pin. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 127,
+  "age_max": 127,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  }
+ },
+ {
+  "slug": "lyttelton",
+  "id": "lth_003",
+  "name": "The Blue Gum of Jetty Road",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "not documented",
+  "girth_cm": 852,
+  "height_m": 33.4,
+  "location": {
+   "address": "Jetty Road, Governors Bay, Lyttelton Harbour",
+   "latitude": -43.624079,
+   "longitude": 172.650648,
+   "neighbourhood": "Governors Bay"
+  },
+  "story": "The blue gums of Governors Bay are said to have begun as a mistake. John Dyer, who settled here in 1851, traded with a ship from Hobart for what he took to be vegetable seed. Gum trees came up, and he planted them around the bay. That is how a local historian tells it, and this may be one of them. It is 33 metres tall and 8.5 metres round, on the bank above the school.",
+  "how_to_recognise": "You can recognise it by the large second stem that swells the trunk, 8.5 metres round. It stands on the steep bank next to Jetty Road, above the school.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2129",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 142128, status Current)"
+  ],
+  "access": "Free, beside a public road and walkway.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2129; council tree 142128 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured 12 November 2025, fair to good vigour. Council 1099 cm, 36 m, 9 m from the pin. The register also suggests about 1880, so no age is given. Crown seen at the pin on aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "lyttelton",
+  "id": "lth_004",
+  "name": "The Oak of St Cuthbert's",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "girth_cm": 593,
+  "height_m": 26.6,
+  "location": {
+   "address": "St Cuthbert's Church, 8 Governors Bay-Teddington Road, Governors Bay",
+   "latitude": -43.632706,
+   "longitude": 172.644786,
+   "neighbourhood": "Governors Bay"
+  },
+  "story": "This oak spreads over a small stone church at the head of Lyttelton Harbour. The trunk is 5.9 metres round and the tree is nearly 27 metres tall, far higher than the roof beside it.",
+  "how_to_recognise": "You can recognise it by its width and the trunk 5.9 metres round. It stands just off the northwest corner of the church.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1521"
+  ],
+  "access": "Free, in a churchyard beside the road.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1521",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed 13 February 2015, good health; crown whole on current aerial imagery. The register's circa 1917 does not fit easily with the girth, so no age is given. Crown seen at the pin on aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "lyttelton",
+  "id": "lth_005",
+  "name": "The Mountain Ash of Orton Bradley Park",
+  "species": "Mountain Ash (Eucalyptus regnans)",
+  "age_estimate": "not documented",
+  "girth_cm": 1257,
+  "height_m": 52.6,
+  "location": {
+   "address": "Orton Bradley Park, Marine Drive, Charteris Bay, Lyttelton Harbour",
+   "latitude": -43.654146,
+   "longitude": 172.704924,
+   "neighbourhood": "Charteris Bay"
+  },
+  "story": "This gum is 52 metres tall and 12.6 metres round, one of the largest trees in New Zealand. Orton Bradley took over his father's farm here in 1892 and planted 150 species from around the world. When he died in 1943, aged 86, he left the whole place in trust so that everybody could come.",
+  "how_to_recognise": "You can recognise it by its broad, spreading foot, 12.6 metres round. It is the largest of the gums along the drive, about 120 metres in on the right.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1268",
+   "https://www.lytteltoninfocentre.nz/orton-bradley-park",
+   "https://www.treeregister.nz/tree/view/1279",
+   "https://www.inaturalist.org/observations/76898921"
+  ],
+  "access": "Paid entry: about 5 dollars for an adult and 10 for a full car. The park is open every day.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1268",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed 15 November 2025, mature and healthy. Girth at 1.4 m from the side nearest the road. 'One of the largest trees in New Zealand': Lyttelton information centre. Which of its trees the centre means is not named; this is the park's tallest and thickest on the register. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "paid_entry": true
+ },
+ {
+  "slug": "lyttelton",
+  "id": "lth_006",
+  "name": "The Brown Barrel of Orton Bradley Park",
+  "species": "Brown Barrel (Eucalyptus fastigata)",
+  "age_estimate": "not documented",
+  "girth_cm": 820,
+  "height_m": 33.8,
+  "location": {
+   "address": "Orton Bradley Park, by the creek near the upper toilets, Charteris Bay, Lyttelton Harbour",
+   "latitude": -43.662635,
+   "longitude": 172.708511,
+   "neighbourhood": "Charteris Bay"
+  },
+  "story": "The New Zealand Tree Register has this brown barrel as the national champion of its species. It grows on the edge of a small drop above a creek, 8.2 metres round, under a wide crown on heavy limbs. In the park's own list it is tree number 109.",
+  "how_to_recognise": "You can recognise it by its place on the edge of the bank above the creek, and the trunk 8.2 metres round. It stands near the upper toilets.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2236",
+   "https://www.lytteltoninfocentre.nz/orton-bradley-park",
+   "https://www.treeregister.nz/tree/view/1279"
+  ],
+  "access": "Paid entry: about 5 dollars for an adult and 10 for a full car. The park is open every day.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2236",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured 3 February 2026, good vigour, circa 1880 according to the register, which does not sit well with Bradley's own planting dates, so no age is given. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "paid_entry": true
+ },
+ {
+  "slug": "akaroa",
+  "id": "akr_003",
+  "name": "The Norfolk Pine of Akaroa House",
+  "species": "Norfolk Island Pine (Araucaria heterophylla)",
+  "age_estimate": "planted around 1880",
+  "girth_cm": 450,
+  "height_m": 23.0,
+  "location": {
+   "address": "Behind Akaroa House, 13 Aylmers Valley Road, Akaroa",
+   "latitude": -43.813108,
+   "longitude": 172.96136,
+   "neighbourhood": "Akaroa"
+  },
+  "story": "You can see this Norfolk pine from two kilometres away. It stands behind Akaroa House, built in 1884 for William Tosswill, who became mayor of the town. Jessie Buckland, who sold postcards of the town, photographed the place in the early 1930s. It dates from about 1880, a long way south for a tree from a warm Pacific island.",
+  "how_to_recognise": "You can recognise it by its straight trunk and even tiers of branches above the roofs. It stands on the lawn behind Akaroa House, on the corner of Aylmers Valley Road.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 65792, status Current)"
+  ],
+  "access": "See it from the street. The garden around it is private.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/0002; council tree 65792 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register photographs to December 2019; council layer 34 m high and 534 cm, 6 m away. The crown is there on the aerial image, a few metres southeast of the pin. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 140,
+  "age_max": 150,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  }
+ },
+ {
+  "slug": "akaroa",
+  "id": "akr_004",
+  "name": "The Giant Sequoia of the Garden of Tāne",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "not documented",
+  "girth_cm": 627,
+  "height_m": 38.3,
+  "location": {
+   "address": "Garden of Tāne, Onuku Road, Akaroa",
+   "latitude": -43.813877,
+   "longitude": 172.960076,
+   "neighbourhood": "Akaroa"
+  },
+  "story": "Bees have a very large nest in the foot of this sequoia. It is probably the biggest tree in the Garden of Tāne, 38 metres tall. Around 1876 this was a bare, grassy hillside set aside as a public domain, and many of its oldest trees were planted around 1880. A Himalayan cedar and a ponderosa pine nearly as tall grow close by.",
+  "how_to_recognise": "You can recognise it by its thick reddish bark and its height, 38 metres. It stands to the left of the top path.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/1725",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 135636, status Current)",
+   "https://www.treeregister.nz/tree/view/1840",
+   "https://www.treeregister.nz/tree/view/1722",
+   "https://www.treeregister.nz/tree/view/1726"
+  ],
+  "access": "Free, in a public reserve with walking paths.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/1725; council tree 135636 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed 30 January 2021, healthy; council layer 600 cm, 38 m, 6 m away. The planting date is the reserve's, not this tree's. Crown seen at the pin on aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "akaroa",
+  "id": "akr_005",
+  "name": "The Rātā from a Matchbox",
+  "species": "Northern Rata (Metrosideros robusta)",
+  "age_estimate": "about 150 years, by local account",
+  "girth_cm": 600,
+  "height_m": 15.0,
+  "location": {
+   "address": "Beside 898 Le Bons Bay Road, Le Bons Bay, Banks Peninsula",
+   "latitude": -43.742258,
+   "longitude": 173.090138,
+   "neighbourhood": "Le Bons Bay"
+  },
+  "story": "William Symes is said to have carried this tree to Le Bons Bay in a matchbox. He came to New Zealand in 1874, aged 21, and settled here a few years later. The seedling he brought has become a northern rātā with four stems, together six metres round at the foot.",
+  "how_to_recognise": "You can recognise it by its four stems, joined at the foot. It stands in the grass right beside Le Bons Bay Road.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2073",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 65788, status Current)",
+   "https://www.inaturalist.org/observations/106211710"
+  ],
+  "access": "Free to see from the public road. It stands in a private garden.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2073; council tree 65788 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed 10 May 2025, excellent health. Girth 600 cm at 0.45 m over four stems; council 584 cm, 7 m away. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 140,
+  "age_max": 150,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  }
+ },
+ {
+  "slug": "akaroa",
+  "id": "akr_006",
+  "name": "The Tōtara of Le Bons Bay",
+  "species": "Tōtara (Podocarpus totara)",
+  "age_estimate": "roughly 500 years, estimated by a local botanist",
+  "girth_cm": 787,
+  "height_m": 25.0,
+  "location": {
+   "address": "Opposite 592 Le Bons Bay Road, Le Bons Bay, Banks Peninsula",
+   "latitude": -43.761902,
+   "longitude": 173.068081,
+   "neighbourhood": "Le Bons Bay"
+  },
+  "story": "A fire burned in the crown of this tōtara some thirty years ago, and the blackened wood is still there. The tree is in good health. Forest like it once covered these valleys, and this is a leftover. Hugh Wilson, the botanist who brought back the forest of nearby Hinewai, puts it at roughly 500 years old. The trunk is 7.9 metres round.",
+  "how_to_recognise": "You can recognise it by the dead, blackened wood in its crown, and a trunk that divides about three metres up. It stands at the edge of the paddock opposite number 592.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2060",
+   "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 65898, status Current)",
+   "https://en.wikipedia.org/wiki/Hinewai_Reserve"
+  ],
+  "access": "See it from the public road. The paddock is private.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2060; council tree 65898 close by",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Observed 13 April 2025. Council 776 cm, 24 m, 5 m from the pin. About 35 m from the road on the aerial image. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "official_register": {
+   "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+   "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+  }
+ },
+ {
+  "slug": "akaroa",
+  "id": "akr_007",
+  "name": "The Red Beech of Tutakakahikura",
+  "species": "Red Beech (Nothofagus fusca)",
+  "age_estimate": "about 400 years, by the sign",
+  "girth_cm": 611,
+  "height_m": 35.8,
+  "location": {
+   "address": "Tutakakahikura Scenic Reserve, Flea Bay Road, south of Akaroa",
+   "latitude": -43.850829,
+   "longitude": 172.984658,
+   "neighbourhood": "Flea Bay"
+  },
+  "story": "The sign in this reserve gives the beech about 400 years. Red beech grows in very few places on Banks Peninsula, and this narrow valley is one of them. The tree is one of the largest here, 36 metres tall and 6.1 metres round, on the bank of a stream.",
+  "how_to_recognise": "You can recognise it by its long, straight trunk, 6.1 metres round, beside the stream. It stands at the lower end of the reserve, ten minutes up the valley floor from the sign.",
+  "verified_sources": [
+   "https://www.treeregister.nz/tree/view/2219",
+   "https://www.inaturalist.org/observations/73915612"
+  ],
+  "access": "Free, in a Department of Conservation reserve. It is about ten minutes on foot from the sign at the bottom.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "New Zealand Tree Register CR/2219",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Measured 14 January 2026, good vigour. iNaturalist 73915612 (2021-04-11, '400 years old') is geotagged 16 m away. Crown seen at the pin on aerial imagery, 2026-12-29.",
+  "age_min": 350,
+  "age_max": 450,
+  "age_basis": "source",
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120744501/large.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "rempson, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/73915612",
+   "status": "approved",
+   "approved_by": "viewing pass",
+   "approved_on": "2026-12-29",
+   "width": 768,
+   "height": 1024,
+   "taken_month": 4,
+   "taken_month_basis": "the observation's date, 2021-04-11"
+  }
+ },
+ {
+  "slug": "hong-kong",
+  "id": "hkg_024",
+  "name": "The Hollow Tree of Lai Chi Wo",
+  "species": "Bishop Wood (Bischofia javanica)",
+  "age_estimate": "disputed, 100 to 250 years or more",
+  "girth_cm": 974,
+  "height_m": 18,
+  "location": {
+   "address": "Fung shui wood behind Lai Chi Wo village, Sha Tau Kok",
+   "latitude": 22.52714,
+   "longitude": 114.25876,
+   "neighbourhood": "Lai Chi Wo"
+  },
+  "story": "This tree is hollow enough for a person to fit inside, and it is still growing. An infection probably began the hole, and it has grown along with the tree. The trunk is 3.1 metres across, the widest of its kind on Hong Kong's register of old trees. Its age is disputed. The government is said to give it about 100 years, while tree lovers argue for at least 250. It stands behind Lai Chi Wo, a walled Hakka village that was almost empty for decades.",
+  "how_to_recognise": "You can recognise it by the opening in its trunk, wide enough for a person. It stands in the wood behind the village; the Five-Finger Camphor is about 100 metres away.",
+  "verified_sources": [
+   "https://ovt.greening.gov.hk/detail.aspx?id=3&m=12",
+   "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+   "https://www.discoverhongkong.com/us/explore/great-outdoor/wellness/lai-chi-wo.html",
+   "https://www.scmp.com/magazines/hk-magazine/article/2031744/tree-hugging",
+   "https://greenearth.org.hk/naturetrails/?p=542",
+   "https://www.inaturalist.org/observations/397409868",
+   "https://www.inaturalist.org/observations/263479170"
+  ],
+  "official_register": {
+   "name": "Register of Old and Valuable Trees (Hong Kong Government), no. AFCD/LK/004",
+   "url": "https://ovt.greening.gov.hk/detail.aspx?id=3&m=12"
+  },
+  "access": "Free, on the Lai Chi Wo Nature Trail. The village is reached by ferry on some days or on foot, so check the ferry first.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "OVT AFCD/LK/004",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register status Alive, last inspection 22 April 2026. Girth derived from the register's trunk width. Alive on iNaturalist 5 September 2026. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29.",
+  "age_min": 100,
+  "age_max": 250,
+  "age_basis": "source"
+ },
+ {
+  "slug": "hong-kong",
+  "id": "hkg_025",
+  "name": "The Rubber Fig of Law Uk",
+  "species": "Rubber Fig (Ficus elastica)",
+  "age_estimate": "not documented",
+  "girth_cm": 1257,
+  "height_m": 20,
+  "location": {
+   "address": "Beside Law Uk Folk Museum, 14 Kut Shing Street, Chai Wan",
+   "latitude": 22.26423,
+   "longitude": 114.23513,
+   "neighbourhood": "Chai Wan"
+  },
+  "story": "The last old Hakka house of Chai Wan stands beside this rubber fig. The Law family built it in the eighteenth century, and it is now a small museum among the tower blocks. The fig's trunk is four metres across and its crown is 39 metres wide.",
+  "how_to_recognise": "You can recognise it by its crown, 39 metres wide, and a trunk four metres across. It stands beside the low white Law Uk house on Kut Shing Street.",
+  "verified_sources": [
+   "https://ovt.greening.gov.hk/detail.aspx?id=788&m=12",
+   "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+   "https://learning.hku.hk/ccch9051/group-41/items/show/50"
+  ],
+  "official_register": {
+   "name": "Register of Old and Valuable Trees (Hong Kong Government), no. ARCHSD E/2",
+   "url": "https://ovt.greening.gov.hk/detail.aspx?id=788&m=12"
+  },
+  "access": "Free to see from the street and the garden beside the museum.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "OVT ARCHSD E/2",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register status Alive, last inspection 11 August 2026. Girth derived from the register's trunk width. Which side of the museum the trunk stands on was not seen; the aerial image is hazy. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "hong-kong",
+  "id": "hkg_026",
+  "name": "The Twin Rubber Figs of Kwan Mun Hau",
+  "species": "Rubber Fig (Ficus elastica)",
+  "age_estimate": "not documented",
+  "girth_cm": 1319,
+  "height_m": 26,
+  "location": {
+   "address": "Kwan Mun Hau village, Tsuen Wan",
+   "latitude": 22.37237,
+   "longitude": 114.12365,
+   "neighbourhood": "Tsuen Wan"
+  },
+  "story": "From above this looks like one enormous tree. There are two, seven metres apart, and their crowns have grown together into one. The trunks are 4.2 and 3.4 metres across. They grow in Kwan Mun Hau, a village that was moved to this spot from elsewhere in Tsuen Wan.",
+  "how_to_recognise": "You can recognise them by the shared crown, up to 40 metres wide, over two trunks seven metres apart. They stand on a slope between the houses and the road of Kwan Mun Hau village.",
+  "verified_sources": [
+   "https://ovt.greening.gov.hk/detail.aspx?id=679&m=12",
+   "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+   "https://ovt.greening.gov.hk/detail.aspx?id=680&m=12",
+   "https://www.inaturalist.org/observations/35370076"
+  ],
+  "official_register": {
+   "name": "Register of Old and Valuable Trees (Hong Kong Government), no. ARCHSD TW/2",
+   "url": "https://ovt.greening.gov.hk/detail.aspx?id=679&m=12"
+  },
+  "access": "Free to see from the village road.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "OVT ARCHSD TW/2",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register status Alive, last inspection 10 April 2026. Girth derived from the register's trunk width. The second trunk is ARCHSD TW/1. Whether you can walk right up to the trunks was not confirmed. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "hong-kong",
+  "id": "hkg_027",
+  "name": "The Wall Banyan of Stanley Market Road",
+  "species": "Indian Laurel Fig (Ficus microcarpa)",
+  "age_estimate": "not documented",
+  "girth_cm": 942,
+  "height_m": 16,
+  "location": {
+   "address": "Stanley Market Road, Stanley",
+   "latitude": 22.21889,
+   "longitude": 114.21182,
+   "neighbourhood": "Stanley"
+  },
+  "story": "Hong Kong keeps a separate list of banyans that grow out of old masonry walls, and no tree on it has a wider trunk than this one. It measures three metres across. The tree is held up with cables or braces and stands close to Stanley's market.",
+  "how_to_recognise": "You can recognise it by the masonry wall it grows on and a trunk three metres across. It stands beside Stanley Market Road, between low buildings.",
+  "verified_sources": [
+   "https://ovt.greening.gov.hk/detail.aspx?id=721&m=12",
+   "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall",
+   "https://www.inaturalist.org/observations/9027561"
+  ],
+  "official_register": {
+   "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD S/31",
+   "url": "https://ovt.greening.gov.hk/detail.aspx?id=721&m=12"
+  },
+  "access": "Free, beside a public street.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "OVT LCSD S/31",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register status Alive, last inspection 19 May 2026. Girth derived from the register's trunk width. Type OVT and SWT; the next stonewall tree is 2.9 m across. Condition notes: cable or brace. Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "hong-kong",
+  "id": "hkg_028",
+  "name": "The Camphor of Fan Leng Lau",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "not documented",
+  "girth_cm": 873,
+  "height_m": 10,
+  "location": {
+   "address": "Fan Leng Lau Pleasure Ground, Fanling",
+   "latitude": 22.49683,
+   "longitude": 114.1402,
+   "neighbourhood": "Fanling"
+  },
+  "story": "This camphor has a trunk 2.8 metres across and is only ten metres tall. Two camphors on Hong Kong's register have a wider trunk, and both are far out in the countryside. This one grows in a small neighbourhood park, held up with cables or braces.",
+  "how_to_recognise": "You can recognise it by its build, a trunk 2.8 metres across under a crown only ten metres high. It stands in the Fan Leng Lau Pleasure Ground.",
+  "verified_sources": [
+   "https://ovt.greening.gov.hk/detail.aspx?id=607&m=12",
+   "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+  ],
+  "official_register": {
+   "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD N/11",
+   "url": "https://ovt.greening.gov.hk/detail.aspx?id=607&m=12"
+  },
+  "access": "Free, in a public park.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "OVT LCSD N/11",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register status Alive, last inspection 03 August 2026. Girth derived from the register's trunk width. Wider: LANDSD TP/1 (She Shan) and AFCD/LK/009 (Lai Chi Wo). Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29."
+ },
+ {
+  "slug": "hong-kong",
+  "id": "hkg_029",
+  "name": "The Rain Tree of Wong Chuk Hang",
+  "species": "Rain Tree (Samanea saman)",
+  "age_estimate": "not documented",
+  "girth_cm": 597,
+  "height_m": 21,
+  "location": {
+   "address": "Wong Chuk Hang Road, at the corner of Shouson Hill Road",
+   "latitude": 22.24813,
+   "longitude": 114.17665,
+   "neighbourhood": "Wong Chuk Hang"
+  },
+  "story": "This rain tree is twice as wide as it is tall. The crown is 44 metres across, one of the widest on Hong Kong's register of old trees. The species comes from Central and South America.",
+  "how_to_recognise": "You can recognise it by its flat, wide crown, 44 metres across. It stands beside Wong Chuk Hang Road at the junction with Shouson Hill Road.",
+  "verified_sources": [
+   "https://ovt.greening.gov.hk/detail.aspx?id=733&m=12",
+   "https://data.gov.hk/en-data/dataset/hk-devb-ovt-ovt-and-stonewall"
+  ],
+  "official_register": {
+   "name": "Register of Old and Valuable Trees (Hong Kong Government), no. LCSD S/9",
+   "url": "https://ovt.greening.gov.hk/detail.aspx?id=733&m=12"
+  },
+  "access": "Free, beside a public road.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "register tree coordinate",
+   "ref": "OVT LCSD S/9",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Register status Alive, last inspection 20 June 2026. Girth derived from the register's trunk width.  Crown seen at the pin on the Lands Department's aerial imagery, 2026-12-29."
+ }
+]

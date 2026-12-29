@@ -104,6 +104,217 @@
         "taken_month": 8,
         "taken_month_basis": "the observation's date, 2023-08-12"
       }
+    },
+    {
+      "id": "akr_003",
+      "name": "The Norfolk Pine of Akaroa House",
+      "species": "Norfolk Island Pine (Araucaria heterophylla)",
+      "age_estimate": "planted around 1880",
+      "girth_cm": 450,
+      "height_m": 23.0,
+      "location": {
+        "address": "Behind Akaroa House, 13 Aylmers Valley Road, Akaroa",
+        "latitude": -43.813108,
+        "longitude": 172.96136,
+        "neighbourhood": "Akaroa"
+      },
+      "story": "You can see this Norfolk pine from two kilometres away. It stands behind Akaroa House, built in 1884 for William Tosswill, who became mayor of the town. Jessie Buckland, who sold postcards of the town, photographed the place in the early 1930s. It dates from about 1880, a long way south for a tree from a warm Pacific island.",
+      "how_to_recognise": "You can recognise it by its straight trunk and even tiers of branches above the roofs. It stands on the lawn behind Akaroa House, on the corner of Aylmers Valley Road.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/2",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 65792, status Current)"
+      ],
+      "access": "See it from the street. The garden around it is private.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/0002; council tree 65792 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register photographs to December 2019; council layer 34 m high and 534 cm, 6 m away. The crown is there on the aerial image, a few metres southeast of the pin. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 140,
+      "age_max": 150,
+      "age_basis": "source",
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "akr_004",
+      "name": "The Giant Sequoia of the Garden of Tāne",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "not documented",
+      "girth_cm": 627,
+      "height_m": 38.3,
+      "location": {
+        "address": "Garden of Tāne, Onuku Road, Akaroa",
+        "latitude": -43.813877,
+        "longitude": 172.960076,
+        "neighbourhood": "Akaroa"
+      },
+      "story": "Bees have a very large nest in the foot of this sequoia. It is probably the biggest tree in the Garden of Tāne, 38 metres tall. Around 1876 this was a bare, grassy hillside set aside as a public domain, and many of its oldest trees were planted around 1880. A Himalayan cedar and a ponderosa pine nearly as tall grow close by.",
+      "how_to_recognise": "You can recognise it by its thick reddish bark and its height, 38 metres. It stands to the left of the top path.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1725",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 135636, status Current)",
+        "https://www.treeregister.nz/tree/view/1840",
+        "https://www.treeregister.nz/tree/view/1722",
+        "https://www.treeregister.nz/tree/view/1726"
+      ],
+      "access": "Free, in a public reserve with walking paths.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/1725; council tree 135636 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Observed 30 January 2021, healthy; council layer 600 cm, 38 m, 6 m away. The planting date is the reserve's, not this tree's. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "akr_005",
+      "name": "The Rātā from a Matchbox",
+      "species": "Northern Rata (Metrosideros robusta)",
+      "age_estimate": "about 150 years, by local account",
+      "girth_cm": 600,
+      "height_m": 15.0,
+      "location": {
+        "address": "Beside 898 Le Bons Bay Road, Le Bons Bay, Banks Peninsula",
+        "latitude": -43.742258,
+        "longitude": 173.090138,
+        "neighbourhood": "Le Bons Bay"
+      },
+      "story": "William Symes is said to have carried this tree to Le Bons Bay in a matchbox. He came to New Zealand in 1874, aged 21, and settled here a few years later. The seedling he brought has become a northern rātā with four stems, together six metres round at the foot.",
+      "how_to_recognise": "You can recognise it by its four stems, joined at the foot. It stands in the grass right beside Le Bons Bay Road.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/2073",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 65788, status Current)",
+        "https://www.inaturalist.org/observations/106211710"
+      ],
+      "access": "Free to see from the public road. It stands in a private garden.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/2073; council tree 65788 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Observed 10 May 2025, excellent health. Girth 600 cm at 0.45 m over four stems; council 584 cm, 7 m away. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 140,
+      "age_max": 150,
+      "age_basis": "source",
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "akr_006",
+      "name": "The Tōtara of Le Bons Bay",
+      "species": "Tōtara (Podocarpus totara)",
+      "age_estimate": "roughly 500 years, estimated by a local botanist",
+      "girth_cm": 787,
+      "height_m": 25.0,
+      "location": {
+        "address": "Opposite 592 Le Bons Bay Road, Le Bons Bay, Banks Peninsula",
+        "latitude": -43.761902,
+        "longitude": 173.068081,
+        "neighbourhood": "Le Bons Bay"
+      },
+      "story": "A fire burned in the crown of this tōtara some thirty years ago, and the blackened wood is still there. The tree is in good health. Forest like it once covered these valleys, and this is a leftover. Hugh Wilson, the botanist who brought back the forest of nearby Hinewai, puts it at roughly 500 years old. The trunk is 7.9 metres round.",
+      "how_to_recognise": "You can recognise it by the dead, blackened wood in its crown, and a trunk that divides about three metres up. It stands at the edge of the paddock opposite number 592.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/2060",
+        "https://gis.ccc.govt.nz/server/rest/services/OpenData/Tree/FeatureServer/0 (Christchurch City Council tree layer, CC BY 4.0; tree 65898, status Current)",
+        "https://en.wikipedia.org/wiki/Hinewai_Reserve"
+      ],
+      "access": "See it from the public road. The paddock is private.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/2060; council tree 65898 close by",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Observed 13 April 2025. Council 776 cm, 24 m, 5 m from the pin. About 35 m from the road on the aerial image. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 400,
+      "age_max": 600,
+      "age_basis": "source",
+      "official_register": {
+        "name": "Christchurch District Plan, Appendix 9.4.7.1 schedule of significant trees",
+        "url": "https://gis.ccc.govt.nz/server/rest/services/OpenData/DistrictPlanB/FeatureServer/54"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "akr_007",
+      "name": "The Red Beech of Tutakakahikura",
+      "species": "Red Beech (Nothofagus fusca)",
+      "age_estimate": "about 400 years, by the sign",
+      "girth_cm": 611,
+      "height_m": 35.8,
+      "location": {
+        "address": "Tutakakahikura Scenic Reserve, Flea Bay Road, south of Akaroa",
+        "latitude": -43.850829,
+        "longitude": 172.984658,
+        "neighbourhood": "Flea Bay"
+      },
+      "story": "The sign in this reserve gives the beech about 400 years. Red beech grows in very few places on Banks Peninsula, and this narrow valley is one of them. The tree is one of the largest here, 36 metres tall and 6.1 metres round, on the bank of a stream.",
+      "how_to_recognise": "You can recognise it by its long, straight trunk, 6.1 metres round, beside the stream. It stands at the lower end of the reserve, ten minutes up the valley floor from the sign.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/2219",
+        "https://www.inaturalist.org/observations/73915612"
+      ],
+      "access": "Free, in a Department of Conservation reserve. It is about ten minutes on foot from the sign at the bottom.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "New Zealand Tree Register CR/2219",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 14 January 2026, good vigour. iNaturalist 73915612 (2021-04-11, '400 years old') is geotagged 16 m away. Crown seen at the pin on aerial imagery, 2026-12-29.",
+      "age_min": 350,
+      "age_max": 450,
+      "age_basis": "source",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120744501/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "rempson, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/73915612",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 4,
+        "taken_month_basis": "the observation's date, 2021-04-11"
+      }
     }
   ],
   "question_meta": "The giant tōtara of Montgomery Park on Banks Peninsula, which DOC says may be 2,000 years old: where it stands and how to walk to it.",

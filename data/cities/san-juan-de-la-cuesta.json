@@ -1,0 +1,61 @@
+{
+  "city": "San Juan de la Cuesta",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "San Juan de la Cuesta is a small village in Sanabria, in the west of Zamora province, where chestnuts were grown for food and timber. The largest stands at the edge of the village, by the old threshing ground. The Chestnut of San Juan de la Cuesta is 10.1 metres round and about 23 metres tall. You can recognise it by the hollow trunk, about ten metres round, which looks like several trees from afar. It stands at the old threshing ground, where the path to Rozas leaves the village.",
+  "meta_description": "The tree to see in San Juan de la Cuesta is the Chestnut of San Juan de la Cuesta, a sweet chestnut 10.1 metres round.",
+  "question_meta": "The tree to see in San Juan de la Cuesta is the Chestnut of San Juan de la Cuesta, a sweet chestnut 10.1 metres round.",
+  "question_answer": "The tree to see in San Juan de la Cuesta is the Chestnut of San Juan de la Cuesta, a sweet chestnut 10.1 metres round.",
+  "question_context": "A walking route links Robleda, Cervantes and San Juan through the chestnut groves. The Chestnut of San Juan de la Cuesta is 10.1 metres round and about 23 metres tall. We found no reliable age for it, only its size.\n\nYou can recognise it by the hollow trunk, about ten metres round, which looks like several trees from afar. It stands at the old threshing ground, where the path to Rozas leaves the village. The pin is close to the tree but not exactly on it, so use the description to find the right one.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree, at the edge of the village, by the path to Rozas. The tree is privately owned, so leave the chestnuts.",
+  "faq": [
+    {
+      "q": "How big is the Chestnut of San Juan de la Cuesta?",
+      "a": "The trunk is 10.1 metres round and the tree is about 23 metres tall."
+    },
+    {
+      "q": "Can you visit the Chestnut of San Juan de la Cuesta?",
+      "a": "Free, at the edge of the village, by the path to Rozas. The tree is privately owned, so leave the chestnuts."
+    }
+  ],
+  "hero_tree_id": "sjq_001",
+  "oldest_tree_id": "sjq_001",
+  "trees": [
+    {
+      "id": "sjq_001",
+      "name": "The Chestnut of San Juan de la Cuesta",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "not documented",
+      "girth_cm": 1010,
+      "height_m": 23.0,
+      "location": {
+        "address": "Era del Pozo, San Juan de la Cuesta, Robleda-Cervantes, Zamora",
+        "latitude": 42.107055,
+        "longitude": -6.604383,
+        "neighbourhood": "San Juan de la Cuesta"
+      },
+      "story": "From a distance you would count several trees. It is one chestnut, hollow and more than ten metres round, at the old threshing ground where the path to Rozas leaves the village. When José Ignacio Regueras measured it in October 1998, it was in good health and dropping chestnuts in the wind. It has several owners.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, about ten metres round, which looks like several trees from afar. It stands at the old threshing ground, where the path to Rozas leaves the village.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://dialnet.unirioja.es/descarga/articulo/4848345.pdf"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free, at the edge of the village, by the path to Rozas. The tree is privately owned, so leave the chestnuts.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+      "verify_notes": "2026-12-29 register run, AS-ZA-10. Study in Brigecio 23 (2013): 10.10 m at breast height and 22 to 25 m on 1998-10-24, condition good. Alive: large crown in the current national orthophoto; outside the mapped 2025 burnt area (EFFIS). No dated photograph found: the thinnest life sign of the Spanish list.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "msk_001",
+  "oldest_tree_id": "msk_001",
+  "city": "Maškovice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Maškovice was a German-speaking village in the hills above the Elbe, east of Ústí nad Labem. After 1945 its people had to leave, and most of the houses came down. Six limes had stood around the inn. One of them is still there, beside the track, with a hollow shell over nine metres round and two younger trunks growing out of it as if nothing had happened.",
+  "meta_description": "The Last Lime of Maškovice: over nine metres round, the only one left of six that stood around a vanished inn.",
+  "question_meta": "The remarkable tree of Maškovice is the Last Lime of Maškovice, 9.33 metres round and 18 metres tall.",
+  "question_answer": "The remarkable tree of Maškovice is the Last Lime of Maškovice, a small-leaved lime, 9.33 metres round and 18 metres tall. Free, beside a track in the former village.",
+  "question_context": "Some sources give the lime 500 years and others 900, so nobody knows. The old shell is only two or three metres high. The trunks inside it are much younger, and together they carry a complete crown. The newest ground photographs we found are from 2011, so the aerial photograph is the better proof that it lives. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Last Lime of Maškovice?",
+      "a": "About 500 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 9.33 metres round and 18 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside a track in the former village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "msk_001",
+      "name": "The Last Lime of Maškovice",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 900,
+      "girth_cm": 933,
+      "height_m": 18,
+      "location": {
+        "address": "Maškovice, Povrly",
+        "latitude": 50.70239,
+        "longitude": 14.166167,
+        "neighbourhood": "Maškovice"
+      },
+      "story": "Six limes once stood around the inn of Maškovice. The village was emptied after 1945 and most of its houses were pulled down, the inn too. This is the last of the six. Only a shell two or three metres high is left of the old trunk, and two new trunks have grown out of it to make a whole crown.",
+      "how_to_recognise": "You can recognise it by the low hollow shell, over nine metres round, with younger trunks rising out of it. It stands on the slope beside the track.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101787&outFields=*&f=html"
+      },
+      "access": "Free, beside a track in the former village.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 101787), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Ages of 500 and 900 years are given. Photographs of 2011.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Ma%C5%A1kovick%C3%A1_l%C3%ADpa",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101787&outFields=*&f=html"
+      ]
+    }
+  ]
+}

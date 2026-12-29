@@ -1,0 +1,79 @@
+{
+  "city": "Namhae",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Namhae is a group of islands off the south coast of South Korea, joined to the mainland by bridges. In the fields of Changseondo stands an evergreen with eleven stems, about 500 years old. The story says that it grew from a seed that an old fishing couple found in the belly of a big fish. The village holds a rite under it every year for a good catch. It is 11 metres tall, stands beside a farm road and is free to visit.",
+  "meta_description": "The bay tree of Changseondo in Namhae, South Korea, about 500 years old, said to have grown from a seed found inside a fish.",
+  "hero_tree_id": "nmh_001",
+  "oldest_tree_id": "nmh_001",
+  "question_meta": "The oldest mapped tree in Namhae, South Korea, is the bay tree of Changseondo, estimated at about 500 years.",
+  "question_answer": "The oldest tree we have mapped in Namhae is the bay tree of Changseondo, estimated at about 500 years. It has eleven stems and stands in the fields by Daebyeok-ri.",
+  "question_context": "Its Korean name is wanghubaknamu, a form of the Japanese bay tree with broader leaves than usual. The species keeps its leaves in winter and likes the warm coasts and islands of the south, where it was often planted against the wind. This one does not have a trunk to measure. Between the ground and a height of about one metre it parts into eleven stems, and they carry one round crown that you can see from far across the fields. In the legend an old couple lived from fishing here about 500 years ago. One day they caught a very big fish and found a seed in it. They thought that was strange, sowed it in the yard, and it became this tree. The village of Daebyeok-ri has treated it as holy since then. It has been a natural monument since 1982. You can drive to Changseondo over the bridges from Sacheon. The road there and on to Namhae is known as one of the prettiest in the country.",
+  "faq": [
+    {
+      "q": "How old is the bay tree of Changseondo?",
+      "a": "About 500 years, according to the national heritage register."
+    },
+    {
+      "q": "Why does it have so many stems?",
+      "a": "It parts into eleven stems within a metre of the ground, so there is no single trunk."
+    },
+    {
+      "q": "Do I need a boat to get there?",
+      "a": "No. Bridges connect Changseondo with the mainland at Sacheon and with Namhae."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nmh_001",
+      "name": "The Changseondo Bay Tree",
+      "species": "Japanese Bay Tree (Machilus thunbergii)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 540,
+      "age_basis": "source",
+      "height_m": 11,
+      "location": {
+        "address": "669-1 Daebyeok-ri, Changseon-myeon, Namhae, South Gyeongsang",
+        "latitude": 34.916175,
+        "longitude": 128.012604,
+        "neighbourhood": "Daebyeok-ri, Changseondo"
+      },
+      "story": "This tree came out of a fish. An old couple who lived from fishing caught a very big one about 500 years ago and found a seed in its belly. They planted it in the yard, and this is what grew.\n\nIt has no single trunk. Eleven stems rise from the ground, and together they make one evergreen dome, 11 metres tall. It stands in the fields in front of the village. People hold a rite here every year for a quiet village and a good catch.",
+      "how_to_recognise": "You can recognise it by its eleven stems, all parting within a metre of the ground, under one round evergreen dome. It stands alone in the fields by Daebyeok-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802990000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 299 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802990000"
+      },
+      "access": "Free, always open. In the fields, beside a farm road.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: travel piece 2026-11-21. The register names it as a broad-leaved form of the species (wanghubaknamu). OpenStreetMap has a tree 2 m from the register point.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/nmh_001-the-changseondo-bay-tree.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802990000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632080.jpg",
+        "status": "approved",
+        "width": 750,
+        "height": 530
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/nmh_001-the-changseondo-bay-tree-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802990000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632081.jpg",
+          "status": "approved",
+          "width": 750,
+          "height": 503
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

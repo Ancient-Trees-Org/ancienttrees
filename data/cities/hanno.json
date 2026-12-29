@@ -1,0 +1,60 @@
+{
+  "city": "Hanno",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Hanno is where the hills begin west of Tokyo. High above the valley, on the path to the temple of Takayama Fudo, stands a ginkgo ten metres round. Thick growths hang from its branches, and it stands on such a steep slope that you first see it from below. You get there on foot along the hiking route from Nishi-Agano Station.",
+  "meta_description": "Hanno is where the hills begin west of Tokyo. The Great Ginkgo of Takayama Fudo, 10 metres round.",
+  "question_meta": "In Hanno it is the Great Ginkgo of Takayama Fudo, 10 metres round. The age given for it is roughly 800 years.",
+  "question_answer": "In Hanno it is the Great Ginkgo of Takayama Fudo, 10 metres round. The age given for it is roughly 800 years.",
+  "question_context": "The temple used to have a larger hall higher on the mountain. It burned down in the sixteenth century, and the new one was built further down. The ginkgo stands beside the path between the main temple building and the Fudo hall. It turns gold in late November. This is a walk in the hills, so wear good shoes and keep an eye on the time in autumn, when it gets dark early. The growths that hang from old ginkgos are called chichi in Japanese, which means breasts. They grow down from the branches, and in many places mothers prayed to such a tree for milk. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+    {
+      "q": "How do I find the Great Ginkgo of Takayama Fudo?",
+      "a": "You can recognise it by the growths hanging from its branches and by the steep slope it stands on, beside the path from the main temple building up to the Fudo hall. Free. A mountain temple on the hiking route from Nishi-Agano Station on the Seibu Line."
+    }
+  ],
+  "oldest_tree_id": "hnn_001",
+  "hero_tree_id": "hnn_001",
+  "trees": [
+    {
+      "id": "hnn_001",
+      "name": "The Great Ginkgo of Takayama Fudo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Roughly 800 years",
+      "age_basis": "source",
+      "girth_cm": 1000,
+      "location": {
+        "address": "Takayama Fudoson, Takayama, Hanno, Saitama, Japan",
+        "latitude": 35.93964,
+        "longitude": 139.21903,
+        "neighbourhood": "Takayama"
+      },
+      "story": "You meet this ginkgo from below, on the way up to a mountain temple. It stands on a steep slope, about ten metres round, with thick growths hanging from its branches. The temple's old hall burned down in the sixteenth century and was rebuilt here, further down the mountain.",
+      "how_to_recognise": "You can recognise it by the growths hanging from its branches and by the steep slope it stands on, beside the path from the main temple building up to the Fudo hall.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/takayamafudou-ichou.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free. A mountain temple on the hiking route from Nishi-Agano Station on the Seibu Line.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late November, when it turns gold"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-06-29.",
+      "verify_notes": "Alive: a report of its autumn colour in November 2023 came up in a search, the page itself could not be opened. Pin stays approximate: other crowns close by on the image of 2025-06-29. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
