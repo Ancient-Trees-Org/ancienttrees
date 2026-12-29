@@ -9,6 +9,11 @@
 - **Weak spots**: the newest sign of life is the aerial of 2023, and for the trees in dense wood that shows living forest, not the one tree. None has a photograph.
 - Left over, with reasons: 32 leads in data/leads/_fribourg-register.json.
 
+## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
+
+- Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
+- The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
+
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
 - Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
