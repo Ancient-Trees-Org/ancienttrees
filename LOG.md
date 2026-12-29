@@ -6,6 +6,12 @@
 - Four have a photograph. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
 - Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
 
+## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
+
+- **The Oak Avenue of Via Lame (Volta Reno) follows its reader's edited text.** Their note on the page now shows the new words. The story now says the avenue is more than two kilometres long and that a provision of 27 January 1943 first described it as an avenue of centuries-old oaks. It also says today's oaks were planted more than fifty years ago. The heritage line they no longer give is gone, and the age reads "more than 50 years, by a reader's estimate". Their Pending clears after the deploy.
+- Nothing else was waiting: no photographs in the queue, no reports, no note checks, no new notes, no feedback, no copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
+- The 12 leads in data/leads/_sightings.json that still read `lead` are all from Hidde's own account (`mine`). Those are never published by a run, so they were left as they are.
+
 ## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
 
 - **Nothing changed on the product.** Search only; no tree chosen, imported or published.
