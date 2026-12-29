@@ -3,7 +3,7 @@
   "country": "Mexico",
   "status": "needs_curation",
   "oldest_tree_id": "mex_002",
-  "intro": "The giant ahuehuete of Chapultepec dried up in 1969, and the tree Cortes is said to have wept under in 1520 is a ruin the city's own website calls one. The Chapultepec trunk still stands, and it is on this page, but the rest is about the survivors, and in 2025 the city finally named them: twelve Arboles Patrimoniales, declared in the official gazette with their trunks measured. Nine of them are here, joined by two ahuehuetes the gazette added in May 2026, and the trunks are the point. The one in Xochimilco measures more than eighteen metres around.",
+  "intro": "The giant ahuehuete of Chapultepec dried up in 1969, and its trunk still stands. The rest of this page is about the survivors, and in 2025 the city named them: twelve Arboles Patrimoniales, declared in the official gazette with their trunks measured. Nine of them are here, joined by two ahuehuetes the gazette added in May 2026, by the old olives of a churchyard and by a jacaranda covered in chewing gum. The trunks are the point. The one in Xochimilco measures more than eighteen metres around.",
   "meta_description": "Mexico City's patrimonial trees, declared since 2025: ahuehuetes with trunks of ten and eighteen metres round, in Xochimilco, Tacuba and Coyoacan.",
   "question_answer": "The oldest tree in Mexico City is El Viejo del Agua, the ahuehuete of Santa Catarina in Azcapotzalco, which the city estimates at around 700 years, with a trunk 13.8 metres around. Treat that number as the city's own figure rather than a measured age: SEDEMA repeats it without publishing how it was reached, which is why we give it as a band of 500 to 700 years on the tree's own page.",
   "question_meta": "El Viejo del Agua in Azcapotzalco, an ahuehuete of around 700 years with a trunk 13.8 metres round, is Mexico City's oldest tree.",
@@ -19,7 +19,7 @@
     },
     {
       "q": "Are these trees walkable from one another?",
-      "a": "Mostly not, and the pages say so per tree. Only the two in Coyoacan's Barrio Santa Catarina are a real pair, about 700 metres apart. The rest are borough-level stops linked by metro."
+      "a": "Mostly not, and the pages say so per tree. In Coyoacan the ash of Avenida Francisco Sosa, the ahuehuete of the Callejon del Rio and the chewing gum tree lie within about 1.6 kilometres. The rest are borough-level stops linked by metro."
     },
     {
       "q": "What is an ahuehuete?",
@@ -511,6 +511,73 @@
         "license": null,
         "attribution": null,
         "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mex_014",
+      "name": "The Olives of Santa Cruz Atoyac",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "said to be from the 16th century",
+      "location": {
+        "address": "Atrium of the parish of Santa Cruz Atoyac",
+        "latitude": 19.36991,
+        "longitude": -99.16109,
+        "neighbourhood": "Santa Cruz Atoyac"
+      },
+      "location_site": {
+        "name": "Atrium of Santa Cruz Atoyac",
+        "radius_m": 30
+      },
+      "story": "The parish priest told a magazine in 2010 that Franciscan friars planted these olives in the 16th century, when they built the church. Nobody has proved the age. The old trees stand in the atrium, in beds of dark stone. The city's own guide to the church calls them very old and leaves it there.",
+      "how_to_recognise": "You can recognise them by the round beds of dark volcanic stone and the thick, knotted trunks. They stand in the atrium of the church of Santa Cruz Atoyac.",
+      "verified_sources": [
+        "https://www.proceso.com.mx/nacional/2010/4/4/santa-cruz-atoyac-exige-su-cristo-negro-14.html",
+        "https://mexicocity.cdmx.gob.mx/venues/santa-cruz-jerusalem/?lang=en",
+        "https://www.inaturalist.org/observations/232384198",
+        "https://www.inaturalist.org/observations/1849424"
+      ],
+      "access": "Free, in the churchyard, when the gate is open.",
+      "location_precision": "confirmed",
+      "verify_notes": "Planting by Franciscans is a statement in Proceso (April 2010) by the parish priest, not a dated record. The city's venue page speaks of very old olive trees. Pin: iNaturalist fixes from March 2026, October 2025 and July 2024 agree within about 15 m; the October 2025 photograph shows one olive in a stone bed. Opening hours not found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "mex_015",
+      "name": "El Árbol de los Chicles",
+      "species": "Blue Jacaranda (Jacaranda mimosifolia)",
+      "location": {
+        "address": "Calle Cuauhtémoc, near the Jardín Centenario, Coyoacán",
+        "latitude": 19.3511099,
+        "longitude": -99.1628366,
+        "neighbourhood": "Coyoacán"
+      },
+      "story": "For years people have pressed their chewing gum onto this jacaranda, until the trunk was covered in coloured dots. The borough has had the gum taken off several times, and each time it came back within days. In 2005 one citizen went at it with his own spatula. The authorities say that the gum harms the tree, so look at it and keep yours in your pocket.",
+      "how_to_recognise": "You can recognise it by the coloured dots of chewing gum all over the trunk. It stands on Calle Cuauhtémoc in Coyoacán, close to the Jardín Centenario.",
+      "verified_sources": [
+        "https://www.maspormas.com/ciudad/arbol-los-chicles-coyoacan/",
+        "https://www.openstreetmap.org/node/3717467381",
+        "https://www.inaturalist.org/observations/370239231"
+      ],
+      "access": "Free, at any hour, on the street.",
+      "location_precision": "confirmed",
+      "verify_notes": "Pin: OSM node 3717467381; an iNaturalist jacaranda of June 2026 lies about 15 m away, alive and in leaf. No age or girth found. Included for its story, not its age.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Arbol_de_chicles.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Sebastianwsk, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 960,
+        "height": 1280,
+        "taken_month": 10
       },
       "curation_status": "ai_generated"
     }

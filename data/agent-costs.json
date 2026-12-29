@@ -17811,6 +17811,14 @@
       "tokens": 200000,
       "trees": 12,
       "note": "One session, no agents, estimate: 4 trees photographed (5 photographs), 8 pins confirmed. Much of it went on reading long Commons listings."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "mexico-cities",
+      "tokens": 420000,
+      "trees": 15,
+      "note": "An estimate by the session, over the 300k asked for: two page-reading agents (144k) are in it, and many Mexican sites refuse automated reading. 2 of 15 with a photograph."
     }
   ]
 }

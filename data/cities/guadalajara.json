@@ -2,11 +2,11 @@
   "city": "Guadalajara",
   "country": "Mexico",
   "status": "needs_curation",
-  "intro": "A tree in Guadalajara grows on the tomb of a vampire, if you believe the legend. It is a big fig in the Panteón de Belén, a cemetery that is now a museum, and people call it El Árbol del Vampiro. The city made it part of its tree heritage in 2021, when it was said to be more than 110 years old. You can see it on a guided visit, by day or by night.",
-  "meta_description": "El Árbol del Vampiro in Guadalajara is a fig over 110 years old in the Panteón de Belén, said to grow from the stake of a vampire.",
-  "question_meta": "El Árbol del Vampiro, a fig in Guadalajara's Panteón de Belén, is given more than 110 years by the city.",
-  "question_answer": "The oldest tree on this page is El Árbol del Vampiro, a fig in the Panteón de Belén that was given more than 110 years when the city recognised it as heritage in 2021. We have found no date of planting for it.",
-  "question_context": "The legend is about the Conde de Baldor, a vampire, and the stake of green wood that was driven into him. It took root on his tomb and became this tree. The tree has cracked the slab, and if the stone breaks completely or the tree dies, he returns for his revenge. The true part is that visitors hacked at the trunk to see it bleed, and that is why there is a fence around it now. In 2023 a guide told the newspaper Milenio that it is the thickest and tallest tree in the cemetery. It is a fig of the kind that people here call camichín. The Panteón de Belén is at Calle Belén 684. It is a museum cemetery, so you pay to enter and you join a guided visit. There are visits during the day and at night. Check the hours with the museum before you go. When the city put the tree on its heritage list in June 2021, it was described as more than 110 years old, and no exact year of planting is given.",
+  "intro": "A tree in Guadalajara grows on the tomb of a vampire, if you believe the legend. It is a big fig in the Panteón de Belén, a cemetery that is now a museum, and people call it El Árbol del Vampiro. Another fig, in front of the church of Huentitán el Bajo, is said to be about 280 years old. A laurel survived the gas explosions of 1992, and a fig in Zapopan fell over and grew on sideways.",
+  "meta_description": "Four trees in Guadalajara with a story: the vampire's fig, a fig of about 280 years, a laurel that survived the 1992 explosions and the tree that walked.",
+  "question_meta": "The Higuera Negra of Huentitán el Bajo is the oldest tree on Guadalajara's heritage list, at about 280 years.",
+  "question_answer": "The oldest tree in Guadalajara is said to be the Higuera Negra of Huentitán el Bajo, a fig of about 280 years. The city used that figure when it put the tree on its heritage list in 2021. The tree is said to be older than the chapel beside it, and the vault of that chapel carries the year 1735.",
+  "question_context": "The legend of the cemetery fig is about the Conde de Baldor, a vampire, and the stake of green wood that was driven into him. It took root on his tomb and became this tree. If the stone breaks completely or the tree dies, he returns for his revenge. The true part is that visitors hacked at the trunk to see it bleed, and that is why there is a fence around it now. The Panteón de Belén is at Calle Belén 684. You pay to enter and join a guided visit, by day or at night, so check the hours with the museum. The other three trees are free to visit. The fig of Huentitán el Bajo stands in front of the parish church in the north of the city. The laurel of the explosions is on the corner of Calzada del Ejército and Calle Gante, about three kilometres south-east of the cemetery in a straight line. The tree that walked is in the Parque Metropolitano in Zapopan, on the west side. The city put the two figs in Guadalajara and the laurel on its heritage list in 2021.",
   "faq": [
     {
       "q": "What is the legend of the Árbol del Vampiro?",
@@ -19,10 +19,14 @@
     {
       "q": "Why is there a fence around the tree?",
       "a": "Visitors hacked at the trunk to see it bleed."
+    },
+    {
+      "q": "What is the tree of the explosions?",
+      "a": "A laurel at Calzada del Ejército and Calle Gante. It survived the gas explosions of 22 April 1992."
     }
   ],
   "hero_tree_id": "gdl_001",
-  "oldest_tree_id": "gdl_001",
+  "oldest_tree_id": "gdl_002",
   "trees": [
     {
       "id": "gdl_001",
@@ -51,6 +55,115 @@
       "access": "The Panteón de Belén is a museum cemetery with paid entry and guided visits by day and by night. Check the opening hours before you go.",
       "location_precision": "approximate",
       "verify_notes": "City recognised the camichín of the Panteón de Belén as patrimonial heritage in June 2021, more than 110 years old. Legend: a stake of green wood driven into the vampire Conde de Baldor took root on his tomb; the tree has cracked the slab, and his revenge comes if it breaks fully or the tree dies. Guide (Milenio, 2023): thickest and tallest tree in the cemetery, fenced after visitors hacked at it to see it bleed. No recent dated photo of the tree checked. Note: a 2021 list also names a zalate 'accompanying' it (17 m, 110 years), a different tree. Latin name is the usual one for camichín, not stated by these sources.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gdl_002",
+      "name": "Higuera Negra of Huentitán el Bajo",
+      "species": "Valley Fig (Ficus crocata)",
+      "age_estimate": "said to be about 280 years",
+      "age_min": 280,
+      "girth_cm": 424,
+      "height_m": 19,
+      "location": {
+        "address": "Atrium of the Parroquia del Señor de la Ascensión, Calle Volcán San Francisco",
+        "latitude": 20.7320826,
+        "longitude": -103.3152689,
+        "neighbourhood": "Huentitán el Bajo"
+      },
+      "story": "Guadalajara counts this fig as the oldest of its heritage trees, at about 280 years. It grows in front of the parish church of Huentitán el Bajo, on ground that was a graveyard until the 1960s. The story goes that it was already growing there when Franciscans built the chapel, and the chapel vault carries the year 1735. The tree was 19 metres tall when the city put it on its heritage list in 2021.",
+      "how_to_recognise": "You can recognise it by the thick grey trunk that flares into broad roots, with iron benches round it. It stands in the atrium of the parish church of Huentitán el Bajo.",
+      "verified_sources": [
+        "https://www.informador.mx/jalisco/el-abuelo-de-guadalajara-este-es-el-arbol-mas-viejo-de-la-ciudad-20260211-0062.html",
+        "https://ntrguadalajara.com/post.php?id_nota=200459",
+        "https://www.milenio.com/politica/comunidad/arbol-nombra-guadalara-11-arboles-patrimonio",
+        "http://minervamultimedios.com/2021/07/09/declara-guadalajara-11-arboles-como-patrimoniales/",
+        "https://www.informador.mx/Primavera-2024-Guia-para-conocer-los-arboles-patrimoniales-de-Guadalajara-t202403220001.html",
+        "https://www.inaturalist.org/observations/103059751"
+      ],
+      "official_register": {
+        "name": "Árboles patrimoniales de Guadalajara (city declaration, 2021)",
+        "url": "https://www.milenio.com/politica/comunidad/arbol-nombra-guadalara-11-arboles-patrimonio"
+      },
+      "access": "Free. It stands in the open ground in front of the church.",
+      "location_precision": "confirmed",
+      "verify_notes": "Was a lead for want of proof of life: Informador of 11 February 2026 writes of it as standing. Pin: iNaturalist fix with 8 m accuracy (December 2021) about 30 m from the parish on OSM; a second photographer's point lies 40 m off. Both photographs show the same flared trunk with benches. Age 280 (city, 2021) to 284 (press); diameter 1.35 m in the press. Milenio and NTR say higuera negra, Minerva Ficus crocata, one iNaturalist observer F. cotinifolia.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "gdl_003",
+      "name": "El Árbol de las Explosiones",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "about 60 years",
+      "age_min": 60,
+      "height_m": 20,
+      "location": {
+        "address": "Calzada del Ejército and Calle Gante",
+        "latitude": 20.6608885,
+        "longitude": -103.3344553,
+        "neighbourhood": "Las Conchas"
+      },
+      "location_site": {
+        "name": "Corner of Calzada del Ejército and Calle Gante",
+        "radius_m": 40
+      },
+      "story": "On 22 April 1992 gas in the sewers blew up the streets of this neighbourhood, and Calle Gante was one of them. This laurel survived, and the people here call it the tree of the explosions. It is about 60 years old and 20 metres tall. Guadalajara put it on its list of heritage trees in 2021.",
+      "how_to_recognise": "You can recognise it by its height, about 20 metres, with a dense evergreen crown. It stands at the corner of Calzada del Ejército and Calle Gante.",
+      "verified_sources": [
+        "https://www.informador.mx/Primavera-2024-Guia-para-conocer-los-arboles-patrimoniales-de-Guadalajara-t202403220001.html",
+        "https://www.milenio.com/politica/comunidad/arbol-nombra-guadalara-11-arboles-patrimonio",
+        "http://minervamultimedios.com/2021/07/09/declara-guadalajara-11-arboles-como-patrimoniales/"
+      ],
+      "official_register": {
+        "name": "Árboles patrimoniales de Guadalajara (city declaration, 2021)",
+        "url": "https://www.milenio.com/politica/comunidad/arbol-nombra-guadalara-11-arboles-patrimonio"
+      },
+      "access": "Free, at any hour, on the street.",
+      "location_precision": "approximate",
+      "verify_notes": "Pin is the street corner on OSM (node), not the trunk. Last written as standing in Informador, March 2024. City declaration July 2021: 20 m, 60 years.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "gdl_004",
+      "name": "El Árbol que Caminó",
+      "species": "Camichín (Ficus pertusa)",
+      "age_estimate": "80 to 100 years",
+      "age_min": 80,
+      "age_max": 100,
+      "location": {
+        "address": "Parque Metropolitano, towards Independencia and Beethoven, Zapopan",
+        "latitude": 20.6749583,
+        "longitude": -103.4392167,
+        "neighbourhood": "Parque Metropolitano"
+      },
+      "story": "This fig fell over at some point in its life and did not die. It rooted again and grew on sideways, so people call it the tree that walked. Two clumps of trunks now stand a few metres apart, joined by roots along the ground. It is between 80 and 100 years old, and it stands in the Parque Metropolitano in Zapopan, beside Guadalajara.",
+      "how_to_recognise": "You can recognise it by two clumps of trunks joined by thick roots along the ground. It stands on a low rise in the Parque Metropolitano, towards the corner of Independencia and Beethoven.",
+      "verified_sources": [
+        "https://www.informador.mx/Primavera-2024-Guia-para-conocer-los-arboles-patrimoniales-de-Guadalajara-t202403220001.html",
+        "https://www.inaturalist.org/observations/209947217",
+        "https://www.inaturalist.org/observations/340070093"
+      ],
+      "access": "Free. A public park, open during the day.",
+      "location_precision": "confirmed",
+      "verify_notes": "Text: Informador, March 2024. Pin: iNaturalist fix with 4 m accuracy (April 2024). The photograph of 7 December 2025 at the same spot (340070093, NC, viewed only) shows two clumps of trunks joined by surface roots, which fits the written account; the observers do not name the tree, so the match is ours.",
       "photo": {
         "url": null,
         "license": null,

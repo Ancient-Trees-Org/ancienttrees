@@ -2,11 +2,11 @@
   "city": "Oaxaca",
   "country": "Mexico",
   "status": "needs_curation",
-  "intro": "An ahuehuete with a hollow trunk about 14.5 metres round stands at the old railway station of Oaxaca, and a register of the state repeats a claim of 1,564 years for it. Across the centre, by the park of El Llano, grows a fig that General Morelos is said to have planted. The coquitos in the churchyard of Jalatlaco flower pink on bare branches in the dry season. From the fig to the coquitos is only a few hundred metres.",
-  "meta_description": "Old trees in Oaxaca, among them a hollow ahuehuete at the former railway station, a fig linked to General Morelos and the coquitos of Jalatlaco.",
+  "intro": "An ahuehuete with a hollow trunk about 14.5 metres round stands at the old railway station of Oaxaca, and a register of the state repeats a claim of 1,564 years for it. A great fig from the first days of the railway grows beside it. Two more figs in the centre are linked to generals of the war of independence, Morelos and Bravo. The coquitos in the churchyard of Jalatlaco flower pink on bare branches in the dry season.",
+  "meta_description": "Old trees in Oaxaca: a hollow ahuehuete and a fig at the former railway station, two figs linked to generals, and the coquitos of Jalatlaco.",
   "question_meta": "Oaxaca's oldest recorded tree is the ahuehuete of the old railway station, claimed to be about 1,500 years old.",
   "question_answer": "The oldest recorded tree in Oaxaca is the ahuehuete at the old railway station, now the children's museum. The state's register of notable trees repeats a claim of 1,564 years, and the figure is said to come from counting rings on a limb that lightning took off. Treat it as a claim, since we have not found the count itself.",
-  "question_context": "Oaxaca state published a catalogue of its notable trees in 2020, called Nuestras Raíces, and the ahuehuete, the fig and the coquitos are all in it. Its ages are often local tradition, so read them with some care. For the coquitos of Jalatlaco the catalogue says over 50 years, while the neighbourhood dates one of them to about 1660. For the fig by El Llano it says over 100 years, while the city chronicler has General Morelos planting it in 1813. The railway station ahuehuete went through a bad spell from lack of water and recovered with care. It stands inside the grounds of the children's museum, so you need the museum to be open. The fig is always reachable, in a raised planter on a street corner beside the Capilla de Belén. For the coquitos you need the church of San Matías Jalatlaco to be open, because they grow in its atrium. The fig and the coquitos are about 400 metres apart in a straight line, and the ahuehuete is about two kilometres west of them.",
+  "question_context": "Oaxaca state published a catalogue of its notable trees in 2020, called Nuestras Raíces, and all the trees on this page are in it. Its ages are often local tradition. For the coquitos of Jalatlaco the catalogue says over 50 years, while the neighbourhood dates one of them to about 1660. For the fig by El Llano it says over 100 years, while the city chronicler has General Morelos planting it in 1813. It stands inside the grounds of the children's museum, with the second fig about 100 metres away, so you need the museum to be open. The fig by El Llano is always reachable, in a raised planter on a street corner beside the Capilla de Belén. For the coquitos you need the church of San Matías Jalatlaco to be open, because they grow in its atrium. The fig and the coquitos are about 400 metres apart, and the ahuehuete is about two kilometres west of them. The Higo de Libres is on a street corner about 500 metres south of El Llano, so you can see it on the same walk.",
   "faq": [
     {
       "q": "Did General Morelos really plant the fig by El Llano?",
@@ -18,7 +18,7 @@
     },
     {
       "q": "Which of these trees can I walk between?",
-      "a": "The fig by El Llano and the coquitos of Jalatlaco are about 400 metres apart in a straight line. The ahuehuete at the old station is about two kilometres further west."
+      "a": "The fig by El Llano, the Higo de Libres and the coquitos of Jalatlaco all lie within about 500 metres of each other. The ahuehuete and the second fig at the old station are about two kilometres further west."
     }
   ],
   "hero_tree_id": "oax_001",
@@ -141,6 +141,79 @@
         "width": 375,
         "height": 500,
         "taken_month": 10
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "oax_004",
+      "name": "Higo de Libres",
+      "species": "Valley Fig (Ficus crocata)",
+      "age_estimate": "over 100 years",
+      "age_min": 100,
+      "girth_cm": 314,
+      "height_m": 16.2,
+      "location": {
+        "address": "Calle de los Libres and Calle de la Constitución",
+        "latitude": 17.0650464,
+        "longitude": -96.7187203,
+        "neighbourhood": "Centro"
+      },
+      "story": "By tradition General Miguel Bravo planted this fig after Morelos's army took Oaxaca at the end of 1812. The state register gives it about 100 years. It is one of the city's official notable trees, and in February 2026 six of the seven were still standing. The tree is 16 metres tall, with a trunk one metre through, on a street corner in the old centre.",
+      "how_to_recognise": "You can recognise it by its height, about 16 metres, with a trunk one metre through. It stands at the corner of Libres and Constitución, in the old centre.",
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://imparcialoaxaca.mx/wp-content/uploads/2026/02/Oaxaca-27480.pdf",
+        "https://dialogosoaxaca.com/a-211-anos-de-la-independencia-en-oaxaca-se-derrumba-el-legado-de-morelos-y-victoria/",
+        "https://www.openstreetmap.org/node/4783310721"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "Free, at any hour, on the street.",
+      "location_precision": "confirmed",
+      "verify_notes": "Also called the Higo de Miguel Bravo. Passed over earlier because the register prints a wrong coordinate; the OSM tree node 4783310721 stands at the corner the register and the paper name. El Imparcial de Oaxaca, February 2026: still standing, neglected. The planting by Bravo is tradition (article of 2021), the register says about 100 years. Girth from the diameter of 1 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "oax_005",
+      "name": "The Fig of the Old Railway Station",
+      "species": "Valley Fig (Ficus crocata)",
+      "age_estimate": "over 100 years",
+      "age_min": 100,
+      "girth_cm": 543,
+      "height_m": 29.3,
+      "location": {
+        "address": "Museo Infantil de Oaxaca, former railway station, Calzada Francisco I. Madero",
+        "latitude": 17.0691949,
+        "longitude": -96.7373732,
+        "neighbourhood": "Ex Marquesado"
+      },
+      "story": "The last stationmaster of Oaxaca told that this fig was planted for the opening of the railway terminal, on 13 November 1892. A study of one of its limbs gave more than 100 years, so the story could be true. It has grown to 29 metres, with a crown 28 metres wide. It stands in the grounds of the children's museum, about 100 metres from the great ahuehuete.",
+      "how_to_recognise": "You can recognise it by its very broad crown, 28 metres across, and a trunk 1.7 metres through. It stands in the grounds of the old railway station, about 100 metres from the ahuehuete.",
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://fahho.mx/riqueza-arborea-de-la-antigua-estacion-del-ferrocarril/",
+        "https://www.openstreetmap.org/node/12772918435"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "In the grounds of the Museo Infantil de Oaxaca, so you visit during museum hours. Check the opening hours before you go.",
+      "location_precision": "confirmed",
+      "verify_notes": "Register AHNE-IEEO-017 (5 December 2009): 29.3 m, crown 28.25 m, diameter 1.73 m; girth computed from that. Pin: OSM tree node 12772918435, at the register point, where aerial imagery of January 2025 shows one crown of that size. FAHHO, which runs the museum, calls the 1892 date an anecdote without historical proof.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
       },
       "curation_status": "ai_generated"
     }
