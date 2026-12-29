@@ -1,0 +1,258 @@
+{
+ "country": "Belgium",
+ "note": "Wallonia's register of remarkable trees (data/registers/wallonia-ahrem.json), what the pick of 2026-12-29 left lying. Judged on the region's aerial photographs of 2023 and spring 2026.",
+ "leads": [
+  {
+   "name": "Tilia platyphyllos, Rue D'Emptinne - Maibelle",
+   "lat": 50.358796,
+   "lng": 5.083069,
+   "reason": "AHREM 14357, 757 cm in 1992: no crown at the point, only a house and garden; dated 1270 in the register, so worth a look on the spot. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia platyphyllos, Rue Des Ecoles",
+   "lat": 50.440121,
+   "lng": 5.148889,
+   "reason": "AHREM 14034, 623 cm in 1998: no crown at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia x europaea, Place De Bois-De-Lessines",
+   "lat": 50.696728,
+   "lng": 3.888528,
+   "reason": "AHREM 19454, 596 cm in 1995: liberty tree of 1792; no crown at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Rue Brihi Tiyou",
+   "lat": 50.445499,
+   "lng": 5.46996,
+   "reason": "AHREM 14635, 520 cm in 1997: a house at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Fagus sylvatica, N 675 - Lieu-Dit \"Buchenberg\"",
+   "lat": 50.290944,
+   "lng": 6.054032,
+   "reason": "AHREM 3201, 526 cm in 1997: not seen at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia cordata, Rue Joseph Triffaux",
+   "lat": 50.691275,
+   "lng": 5.011986,
+   "reason": "AHREM 1807, 820 cm in 1997: not seen at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia platyphyllos, Rue De L'Eglise",
+   "lat": 49.71626,
+   "lng": 5.729689,
+   "reason": "AHREM 18904, 605 cm in 1992: not seen at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Fagus sylvatica, Lieu-Dit \"Aux Bruyeres\" - Wahardai",
+   "lat": 50.221,
+   "lng": 5.442631,
+   "reason": "AHREM 7393, 540 cm in 2001: not seen at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia platyphyllos, N 833 - Bois De Saint-Thibaut",
+   "lat": 50.209879,
+   "lng": 5.516689,
+   "reason": "AHREM 10603, 420 cm in 1997: a white, dead tree at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia x europaea, Ferage",
+   "lat": 50.184948,
+   "lng": 4.966393,
+   "reason": "AHREM 9440, 683 cm in 2007: only a stub left. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia cordata, Tienne De Renival",
+   "lat": 50.681784,
+   "lng": 4.492081,
+   "reason": "AHREM 9280, 363 cm in 1994: not seen at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Chemin Du Moulin",
+   "lat": 50.696207,
+   "lng": 4.478297,
+   "reason": "AHREM 12976, 402 cm in 1994: building work at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Chemin Du Vieux Chêne - Longfaye",
+   "lat": 50.481682,
+   "lng": 6.079192,
+   "reason": "AHREM 4903, 310 cm in 2003: hollow oak in woodland, not proven alive. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus x rosacea, N 990 - Lieu-Dit \"Les Prés Coliches\"",
+   "lat": 50.054952,
+   "lng": 4.607498,
+   "reason": "AHREM 11881, 815 cm in 1992: in woodland, not proven alive. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Lieu-Dit \"Le Hultai\"",
+   "lat": 49.80071,
+   "lng": 5.163832,
+   "reason": "AHREM 339, 558 cm in 1995: in woodland, not proven alive. Looked at 2026-12-29."
+  },
+  {
+   "name": "Fagus sylvatica, Lieu-Dit \"Libehan\" (Fort-Le-Duc)",
+   "lat": 49.789305,
+   "lng": 5.162538,
+   "reason": "AHREM 19294, 528 cm in 1995: in woodland, not proven alive. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Voie Du Banel - Lieu-Dit \"Saint-Lanbert\"",
+   "lat": 49.653209,
+   "lng": 5.553345,
+   "reason": "AHREM 13821, 418 cm in 2001: in woodland, not proven alive. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Lieu Dit \"Le Gros Chene\"",
+   "lat": 49.775625,
+   "lng": 5.711182,
+   "reason": "AHREM 17007, 500 cm in 2001: in woodland, not proven alive. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Rue De La Station",
+   "lat": 50.164304,
+   "lng": 4.228006,
+   "reason": "AHREM 19718, 530 cm in 1993: the best story of all: planted where a lost child was found; the point lies in back gardens and the tree could not be told apart. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Avenue Elisabeth",
+   "lat": 50.683329,
+   "lng": 4.045147,
+   "reason": "AHREM 15014, 774 cm in 2013: beside the great oak we published (egh_001); not looked at closely. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Ferage, 2",
+   "lat": 50.181986,
+   "lng": 4.967201,
+   "reason": "AHREM 8397, 787 cm in 2007: access uncertain. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Sur Les Thiers, 21 - Trou De Bra",
+   "lat": 50.344708,
+   "lng": 5.727574,
+   "reason": "AHREM 8370, 608 cm in 2012: access uncertain. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia platyphyllos, Cordemois",
+   "lat": 49.798052,
+   "lng": 5.049732,
+   "reason": "AHREM 17001, 574 cm in 2013: access uncertain. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia platyphyllos, Chemin Du Vallon",
+   "lat": 50.538387,
+   "lng": 5.589802,
+   "reason": "AHREM 16002, 530 cm in 1993: access uncertain. Looked at 2026-12-29."
+  },
+  {
+   "name": "Ulmus laevis, Route De Barisart - Berinzenne",
+   "lat": 50.459891,
+   "lng": 5.884796,
+   "reason": "AHREM 18484, 475 cm in 2000: access uncertain. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus petraea, Foret De Harnoncourt",
+   "lat": 49.522399,
+   "lng": 5.506109,
+   "reason": "AHREM 15370, 590 cm in 2016: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus x rosacea, Rue Du Lua",
+   "lat": 49.565386,
+   "lng": 5.698502,
+   "reason": "AHREM 218, 448 cm in 2016: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Rue Des Carrieres - Lieu-Dit \"Bois Noe\"",
+   "lat": 50.059303,
+   "lng": 4.586075,
+   "reason": "AHREM 12006, 362 cm in 2007: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Rue Maronet - Lieu-Dit \"Les Frais Corneaux\"",
+   "lat": 50.094398,
+   "lng": 4.302451,
+   "reason": "AHREM 19325, 451 cm in 2008: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, Launoy",
+   "lat": 49.883766,
+   "lng": 5.141912,
+   "reason": "AHREM 5739, 465 cm in 2002: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Carpinus betulus, Avenue Des Combattants",
+   "lat": 50.650376,
+   "lng": 4.562937,
+   "reason": "AHREM 8089, 449 cm in 2000: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platanus x acerifolia, Avenue Elisabeth",
+   "lat": 50.687056,
+   "lng": 4.053191,
+   "reason": "AHREM 18364, 747 cm in 1993: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Ginkgo biloba, Rue De L'Hulpeau",
+   "lat": 50.68048,
+   "lng": 4.957834,
+   "reason": "AHREM 5232, 480 cm in 2012: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia cordata, Grand Houmart",
+   "lat": 50.392814,
+   "lng": 5.479168,
+   "reason": "AHREM 4004, 455 cm in 1999: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia platyphyllos, Les Fermes",
+   "lat": 50.07132,
+   "lng": 4.238025,
+   "reason": "AHREM 5212, 590 cm in 1994: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Robinia pseudoacacia, Chaussee De Bruxelles, 308",
+   "lat": 50.712582,
+   "lng": 4.399113,
+   "reason": "AHREM 16683, 488 cm in 1997: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sequoiadendron giganteum, Avenue Elisabeth",
+   "lat": 50.684719,
+   "lng": 4.041959,
+   "reason": "AHREM 6921, 762 cm in 2009: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cedrus atlantica, Avenue Elisabeth",
+   "lat": 50.684731,
+   "lng": 4.046222,
+   "reason": "AHREM 7263, 680 cm in 2013: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Fagus sylvatica, Rue Du Parc",
+   "lat": 50.466166,
+   "lng": 4.23055,
+   "reason": "AHREM 15208, 644 cm in 1993: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Castanea sativa, Rue Du Parc",
+   "lat": 50.47001,
+   "lng": 4.23404,
+   "reason": "AHREM 10684, 607 cm in 2006: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platanus orientalis, Rue De La Place",
+   "lat": 50.332677,
+   "lng": 3.695798,
+   "reason": "AHREM 10581, 340 cm in 1992: public, but no exact pin: the crown could not be told from its neighbours. Looked at 2026-12-29."
+  },
+  {
+   "name": "The Lime of Parc Philippart, Durbuy",
+   "lat": 50.350074,
+   "lng": 5.451931,
+   "reason": "AHREM 16867, 610 cm at the foot in 1999, many-stemmed, in a public park: the only crown at the point is purple, so the lime was not found there. Looked at 2026-12-29."
+  }
+ ]
+}

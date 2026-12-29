@@ -1,0 +1,63 @@
+{
+  "city": "Warsage",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Warsage lies near the point where Belgium, the Netherlands and Germany come close together. Outside the village stands the Appelboom, which is a lime and not an apple tree. People gathered here for a procession until 1860. Bad weather broke it in two in 2020, and it has started again. The tree is on private land, but it can be seen from the lane.",
+  "meta_description": "The Appelboom, near Warsage in Wallonia, Belgium: 5.40 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Appelboom, near Warsage in Wallonia, Belgium: 5.40 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Warsage is the Appelboom, a trunk 5.40 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The lime is thought to go back to the first half of the fifteenth century, when the land belonged to the abbey of Val-Dieu. That age is a tradition, and nobody has counted rings. It has been protected since 1964, and walk number 13 passes its board. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Appelboom?",
+      "a": "It stands on private land. Look at it from Chemin du Sart, where there is a board."
+    },
+    {
+      "q": "How thick is the Appelboom?",
+      "a": "It was 5.40 metres round when Wallonia's register last measured it, in 1992."
+    }
+  ],
+  "hero_tree_id": "wsx_001",
+  "oldest_tree_id": "wsx_001",
+  "trees": [
+    {
+      "id": "wsx_001",
+      "name": "The Appelboom",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "girth_cm": 540,
+      "height_m": 20,
+      "location": {
+        "address": "Chemin du Sart, Warsage",
+        "latitude": 50.715692,
+        "longitude": 5.809418,
+        "neighbourhood": "Warsage"
+      },
+      "story": "The name sounds like apple tree, but this is a lime. It is explained as the tree of the call: until 1860 a procession came here from Sint-Martens-Voeren, and the people of Saint-Jean-Sart gathered at the tree for the feast afterwards. It also marked the border between Aubel and Warsage. Lightning has struck it, and in 2020 bad weather broke it in two. It has put out new shoots.",
+      "how_to_recognise": "You can recognise it by the information board beside the lane, on walk number 13. Look for the broken, hollow trunk with young shoots.",
+      "access": "It stands on private land. Look at it from Chemin du Sart, where there is a board.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2996&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+        "https://www.parismatch.be/lifestyle/voyages/2022/10/08/plongee-sur-les-arbres-classes-et-remarquables-de-wallonie-BP2ROKQN6RAW3LCKELB4ACH7VM/"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2996&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 3, tree 1, last measured 1992. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "The Appelboom, beside Chemin du Sart",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

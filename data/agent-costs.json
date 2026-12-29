@@ -17958,6 +17958,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "wallonia",
+      "tokens": 420000,
+      "trees": 42,
+      "note": "The session's own estimate, no agents. About 10k a tree. Reading 20,000 remarks and judging the aerial photographs cost most; a second look at the pins in summer 2023 moved six and dropped one."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "piedmont+geneva",
       "tokens": 300000,
