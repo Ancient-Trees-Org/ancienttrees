@@ -1,0 +1,310 @@
+{
+  "city": "Guillestre",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The mountains around Guillestre hold some of the oldest living wood in France. On a dry slope above Saint-Crépin grow Spanish junipers that are thought to have passed a thousand years. Higher up, near the tree line of the Queyras and Vars, larches and Swiss pines hang on in scree and on bare rock, each with a shape of its own. Most of them take a real mountain walk, and the paths are free of snow only from about June to October.",
+  "meta_description": "The oldest trees of the Queyras and Guillestre: a Spanish juniper of more than 1,000 years, great larches and Swiss pines that grow on bare rock.",
+  "question_meta": "The oldest is l'Éléphante, a Spanish juniper above Saint-Crépin, estimated at 1,000 to 1,400 years. A large part of it broke off in 2017.",
+  "question_answer": "The oldest tree we know around Guillestre is l'Éléphante, a Spanish juniper on the slope above Saint-Crépin. Its age is estimated at 1,000 to 1,400 years. A large part of it broke off in April 2017, and the base and the upright trunk were still there afterwards.",
+  "question_context": "Trees grow very slowly up here, which is why a trunk of ordinary width can be so old. Near the great larch of Ceillac the survey counted 662 rings in a stump, and in the Val d'Escreins 560 in a larch that had been felled. A stump next to the Swiss pine at Vars had 200 rings in only twenty centimetres of wood. Those counts belong to the neighbours, so we give no age for the living trees themselves. The juniper is the exception, and its figure is an estimate too. The easiest walk is the one at Bramousse, where signs lead to the larch. The juniper trail starts in the village of Saint-Crépin, and it is steep and hot in summer. For the trees at Ceillac, Vars and Aiguilles, take a map and a full day, and expect the last part to be off the path. Most pins here are approximate. Two old larches in the valley of Freissinières were left out because their crowns looked brown on the aerial photograph.",
+  "faq": [
+    {
+      "q": "Can I walk to the junipers of Saint-Crépin?",
+      "a": "Yes. A signed trail of about five kilometres starts in the village. It is steep and has little shade, so go early on a summer day."
+    },
+    {
+      "q": "Which great larch is easiest to find?",
+      "a": "The one at Bramousse. It has signs from the chapel and is marked on the national hiking map."
+    },
+    {
+      "q": "When can I see the high trees?",
+      "a": "From about June to October. The Swiss pines and larches stand near the tree line, where snow lies for much of the year. Larches turn gold in October."
+    }
+  ],
+  "hero_tree_id": "glt_003",
+  "trees": [
+    {
+      "id": "glt_001",
+      "name": "L'Éléphante, the Juniper of Saint-Crépin",
+      "species": "Spanish Juniper (Juniperus thurifera)",
+      "story": "Local people call this Spanish juniper l'Éléphante, the elephant, or la Mère, the mother. Estimates of its age run from 1,000 to 1,400 years. In April 2017 a large part of it broke off, and a hiker who went to look reported that the base and the upright trunk were still there. It measured seven metres round before that, on a stony slope with one of the largest woods of its species in Europe.",
+      "how_to_recognise": "You can recognise it by the massive trunk with bark that runs in waves, and by the break of 2017. It stands on the right in a bend of the juniper trail above Saint-Crépin, with a sign pointing to it.",
+      "access": "Free, on a steep signed trail that starts in the village of Saint-Crépin.",
+      "location": {
+        "address": "Saint-Crépin, France",
+        "latitude": 44.713397,
+        "longitude": 6.607396,
+        "neighbourhood": "Saint-Crépin"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a",
+        "https://www.altituderando.com/Sentier-decouverte-des-Thuriferes-a-Saint-Crepin"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 1000,
+      "age_max": 1400,
+      "age_estimate": "more than 1,000 years",
+      "age_basis": "source",
+      "height_m": 8.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-136-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "glt_002",
+      "name": "The Larch of Bramousse",
+      "species": "European Larch (Larix decidua)",
+      "story": "This larch has its own signposted walk and its own mark on the national hiking map. It is 6.06 metres round and 23 metres high and divides in two three metres up, on a slope of old scree above the chalets of Bramousse.",
+      "how_to_recognise": "You can recognise it by the sign that says 'arbre remarquable' and by the trunk that divides three metres up. The marked path goes right after the chapel of Bramousse.",
+      "access": "Free, on a signed footpath from the chalets of Bramousse.",
+      "location": {
+        "address": "Guillestre, France",
+        "latitude": 44.696537,
+        "longitude": 6.751112,
+        "neighbourhood": "Guillestre"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 606,
+      "height_m": 23.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-065-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "glt_003",
+      "name": "The Swiss Pine of the Lac Miroir",
+      "species": "Swiss Pine (Pinus cembra)",
+      "story": "The roots of this Swiss pine run over a boulder and hold it. Fire once opened a window at the foot of its trunk, and part of the first trunk is dead. It is 5.32 metres round and grows alone on open ground above the forest of Ceillac.",
+      "how_to_recognise": "You can recognise it because it stands alone on the open shelf above the forest, with its roots wrapped around a rock and a burnt opening at its foot.",
+      "access": "Free, on open mountain ground beside a footpath. A walk is needed. From the Lac Miroir path at Ceillac, towards the Pas du Curé.",
+      "location": {
+        "address": "Ceillac, France",
+        "latitude": 44.636721,
+        "longitude": 6.778921,
+        "neighbourhood": "Ceillac"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 532,
+      "height_m": 14.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-026-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "glt_004",
+      "name": "The Great Larch of Ceillac",
+      "species": "European Larch (Larix decidua)",
+      "story": "Somebody once cut a notch in this larch with an axe, and the survey counted 173 rings in the first twelve centimetres of wood. A stump in the wood just below had 662. The tree is 4.57 metres round and is known as the thickest larch around Ceillac.",
+      "how_to_recognise": "You can recognise it by the axe cut in the trunk and the dry top. It stands ahead of the other old larches, at the foot of the ridge called Les Crestettes.",
+      "access": "Free, on open mountain ground beside a footpath. A walk is needed. Off the path from the Lac Miroir to the Pas du Curé, above Ceillac.",
+      "location": {
+        "address": "Ceillac, France",
+        "latitude": 44.637977,
+        "longitude": 6.780574,
+        "neighbourhood": "Ceillac"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 457,
+      "height_m": 25.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-026-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "glt_005",
+      "name": "The Larch of the Val d'Escreins",
+      "species": "European Larch (Larix decidua)",
+      "story": "Four big limbs spread from this larch only a metre above the ground, on loose scree above the forest. It is 6.46 metres round, measured low because of them. On a larch felled a few hundred metres away the survey counted 560 rings.",
+      "how_to_recognise": "You can recognise it by its four spreading limbs, which start a metre above the ground. It stands alone in the scree above the trees on the Fontsancte path.",
+      "access": "Free, on open mountain ground beside a footpath. A walk is needed. Val d'Escreins, Vars, on the marked Fontsancte path.",
+      "location": {
+        "address": "Vars, France",
+        "latitude": 44.614197,
+        "longitude": 6.749888,
+        "neighbourhood": "Vars"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 646,
+      "height_m": 14.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-177-08",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "glt_006",
+      "name": "The Dancing Pine of Vars",
+      "species": "Swiss Pine (Pinus cembra)",
+      "story": "The person who found this Swiss pine named it the dancer on a stiletto heel. Shepherds' fires burnt its base and the ground washed away, so it now holds on by the tips of a few roots. It was already losing branches when the survey saw it. A stump close by had 200 rings in twenty centimetres of wood.",
+      "how_to_recognise": "You can recognise it by the burnt base, open like lace, which hardly touches the ground. It is the last big tree beside the path before bare stone begins.",
+      "access": "Free, on open mountain ground beside a footpath. A walk is needed. Val d'Escreins, Vars, on the path to the Col des Houerts.",
+      "location": {
+        "address": "Vars, France",
+        "latitude": 44.604508,
+        "longitude": 6.760954,
+        "neighbourhood": "Vars"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 430,
+      "height_m": 8.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-177-10",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "glt_007",
+      "name": "The Larch of La Got",
+      "species": "European Larch (Larix decidua)",
+      "story": "A larch 5.92 metres round among the ruins of the hamlet of La Got, above Les Viollins in the valley of Freissinières. It divides in two at two metres, and two of its large limbs have been torn off.",
+      "how_to_recognise": "You can recognise it by the trunk that divides two metres up, among the ruined houses of La Got.",
+      "access": "Free, on foot, on the path signed La Got from Les Viollins.",
+      "location": {
+        "address": "Freissinières, France",
+        "latitude": 44.748021,
+        "longitude": 6.486441,
+        "neighbourhood": "Freissinières"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 592,
+      "height_m": 14.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-058-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "glt_008",
+      "name": "The Candlestick Pine of Aiguilles",
+      "species": "Swiss Pine (Pinus cembra)",
+      "story": "Two matching branches make this Swiss pine look like a candlestick. It is 5.83 metres round and 19 metres high, near the upper edge of a mixed wood of larch and pine in the Queyras.",
+      "how_to_recognise": "You can recognise it by two large branches that rise evenly on either side of the trunk. It stands past the crest of the Pré du Serre, near the tree line.",
+      "access": "Free, on open mountain ground. A long walk from the Peynin refuge at Aiguilles, the last part off the path.",
+      "location": {
+        "address": "Aiguilles, France",
+        "latitude": 44.77194,
+        "longitude": 6.89719,
+        "neighbourhood": "Aiguilles"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 583,
+      "height_m": 19.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-003-09",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ],
+  "oldest_tree_id": "glt_001"
+}

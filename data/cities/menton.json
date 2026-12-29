@@ -1,0 +1,98 @@
+{
+  "city": "Menton",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "In the hills behind Menton two old trees have a village around them. On a path outside Roquebrune-Cap-Martin an olive pours its roots over a stone wall, and it is often called the oldest tree in France. In Gorbio, a village on a ridge a few kilometres inland, an elm planted in 1713 still shades the square. Most of Europe's great elms died of disease in the last hundred years, and this one did not.",
+  "meta_description": "The thousand-year-old olive of Roquebrune-Cap-Martin, often called the oldest tree in France, and the elm that Gorbio planted in 1713.",
+  "question_meta": "The oldest is the olive of Roquebrune-Cap-Martin, usually put at about 2,000 years and often called the oldest tree in France.",
+  "question_answer": "The oldest tree near Menton is the olive on the Chemin de Menton in Roquebrune-Cap-Martin. Its age is usually put at 2,000 years or more, and it is often called the oldest tree in France. Nobody can prove the figure, because the heart of the trunk is long gone.",
+  "question_context": "Old olives rot from the inside, so there are no rings left to count, and every age you read for this one is an estimate from its size. The tree expert Robert Bourdu thought it was older than 2,000 years, and signs and guidebooks go up to 2,800. Even the size depends on who measures, because the trunk has split into several and it is hard to say where roots end. You will find figures from 16 to 23.5 metres round. What is certain is that it was nearly lost. Gabriel Hanotaux bought the land early in the twentieth century to stop the owners from felling it, and in 2016 it was given the 'remarkable tree of France' label. To see it, walk from the old village of Roquebrune along the Chemin de Menton, a few minutes on a paved path. The elm of Gorbio is easier still, right on the village square. Please do not climb on the olive's roots or take a twig home. It gets a great many visitors.",
+  "faq": [
+    {
+      "q": "How do I get to the old olive tree of Roquebrune?",
+      "a": "Walk from the old village of Roquebrune along the Chemin de Menton. The tree is beside the path after a few minutes."
+    },
+    {
+      "q": "Is it really the oldest tree in France?",
+      "a": "It is often called that. The estimates start at about 2,000 years, but the heart of the trunk is gone and nobody can count its rings."
+    },
+    {
+      "q": "What is the elm of Gorbio?",
+      "a": "An elm on the village square, planted in 1713. It is 5.6 metres round and its trunk is hollow."
+    }
+  ],
+  "hero_tree_id": "mtx_001",
+  "trees": [
+    {
+      "id": "mtx_001",
+      "name": "The Olive of Roquebrune-Cap-Martin",
+      "species": "Olive (Olea europaea)",
+      "story": "In the early twentieth century the owners of this olive wanted to cut it down. The historian and former minister Gabriel Hanotaux bought the land to save it. It is often called the oldest tree in France, and its age is put at 2,000 years or more, though nobody can count the rings. The mass of trunks and roots is 23.5 metres round and has swallowed much of the wall it grows on.",
+      "how_to_recognise": "You can recognise it by the roots, which pour over the stone wall beside the path. It stands on the Chemin de Menton, just outside the old village.",
+      "access": "Free, beside a public path, a few minutes on foot from the old village.",
+      "location": {
+        "address": "Roquebrune-Cap-Martin, France",
+        "latitude": 43.764345,
+        "longitude": 7.46333,
+        "neighbourhood": "Roquebrune-Cap-Martin"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The tree's own point on OpenStreetMap or in the sources, and one crown stands there on the IGN aerial photograph.",
+      "verified_sources": [
+        "https://fr.wikipedia.org/wiki/Olivier_mill%C3%A9naire_de_Roquebrune-Cap-Martin",
+        "https://provence-alpes-cotedazur.com/en/get-inspired/natural-areas/natural-wealth/olivier-millenaire-roquebrune-cap-martin-en-3261018"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Olivier_de_Roquebrune_Cap-Martin.jpg",
+        "license": "Public domain",
+        "attribution": "Tangopaso, Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Olivier_de_Roquebrune_Cap-Martin.jpg",
+        "status": "approved",
+        "width": 2112,
+        "height": 2816,
+        "taken_month": 4
+      },
+      "age_min": 1500,
+      "age_max": 2800,
+      "age_estimate": "about 2,000 years, by estimate",
+      "age_basis": "source",
+      "height_m": 15,
+      "verify_notes": "Not in the register's rows; from its own sources. Crown on the IGN aerial photograph, 2026-12-29."
+    },
+    {
+      "id": "mtx_002",
+      "name": "The Elm of Gorbio",
+      "species": "Field Elm (Ulmus minor)",
+      "story": "'Every man under the elm is a man with his rights' was the saying in Gorbio. The elm was planted in 1713, by local account to celebrate the Treaty of Utrecht. It is 5.6 metres round and still shades the village square.",
+      "how_to_recognise": "You can recognise it by its short, very thick trunk. It stands at the top end of the village square.",
+      "access": "Free, on the village square.",
+      "location": {
+        "address": "Gorbio, France",
+        "latitude": 43.786704,
+        "longitude": 7.443589,
+        "neighbourhood": "Gorbio"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The tree's own point on OpenStreetMap or in the sources, and one crown stands there on the IGN aerial photograph.",
+      "verified_sources": [
+        "https://www.beyond.fr/villages/gorbio.html",
+        "https://provence-alpes-cotedazur.com/en/get-inspired/natural-areas/natural-wealth/the-tercentenary-elm-of-gorbio-village-gorbio-en-3261378"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 312,
+      "age_max": 314,
+      "age_estimate": "planted in 1713",
+      "age_basis": "source",
+      "girth_cm": 560,
+      "verify_notes": "Not in the register's rows; from its own sources. Crown on the IGN aerial photograph, 2026-12-29."
+    }
+  ],
+  "oldest_tree_id": "mtx_001"
+}

@@ -1,0 +1,135 @@
+{
+  "city": "Digne-les-Bains",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Digne-les-Bains is the end of the line for the Train des Pignes, the small railway from Nice. One of its stations, Barrême, has a giant sequoia that was planted when the track arrived. Two more sequoias stand by a foresters' house on the road north to Seyne, from the years when the state replanted these bare mountains. In the fields near Tartonne a lone church has two old pollard willows for company.",
+  "meta_description": "A giant sequoia planted with the railway at Barrême in 1886, two more at the forest house of Labouret, and the pollard willows of Tartonne.",
+  "question_meta": "The oldest with a date is the giant sequoia at Barrême station, planted when the railway arrived in 1886.",
+  "question_answer": "The only tree around Digne-les-Bains with a planting date is the giant sequoia at Barrême station. It was planted when the railway reached the village in 1886, so it is about 140 years old.",
+  "question_context": "At 140 years a giant sequoia is young. In California the species lives for more than two thousand years, and the trees of Barrême and Labouret are thick because they grow fast, with soft bark that adds to the measure. The two at Labouret stand beside a forest house of 1873. That was the time when foresters were planting the slopes above Digne to stop floods and landslides, and they often set out a few showy trees beside their own front door. We have not found a year for these two. The willows of Notre-Dame d'Entraigues are the other extreme, a tree that rarely lives long but is kept going by the axe. Cutting the top every few years keeps the crown light, so the old trunk does not split. The church and its willows stand by themselves in the meadows near Tartonne. Barrême is the one to visit without a car, since the train between Nice and Digne stops a few steps from the sequoia.",
+  "faq": [
+    {
+      "q": "Can I reach an old tree near Digne by train?",
+      "a": "Yes. The Train des Pignes between Nice and Digne stops at Barrême, and the giant sequoia stands at the station."
+    },
+    {
+      "q": "How big is the sequoia of Barrême?",
+      "a": "It measured 7.62 metres round and about 30 metres high."
+    },
+    {
+      "q": "Why are the willows of Tartonne so thick and short?",
+      "a": "They were pollarded. Their tops were cut every few years for the shoots, and the trunk went on growing thicker."
+    }
+  ],
+  "hero_tree_id": "dgn_001",
+  "trees": [
+    {
+      "id": "dgn_001",
+      "name": "The Railway Sequoia of Barrême",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "The railway planted this giant sequoia when it reached Barrême in 1886, and the little train from Nice to Digne still stops beside it. It is 7.62 metres round and about 30 metres high.",
+      "how_to_recognise": "You can recognise it by the thick reddish trunk that widens at the foot. It stands at the station, among cedars.",
+      "access": "Free, next to Barrême station on the Nice to Digne line.",
+      "location": {
+        "address": "Barrême, France",
+        "latitude": 43.951018,
+        "longitude": 6.370231,
+        "neighbourhood": "Barrême"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 139,
+      "age_max": 141,
+      "age_estimate": "planted in 1886",
+      "age_basis": "source",
+      "girth_cm": 762,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-022-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "dgn_002",
+      "name": "The Sequoias of Labouret",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "Two giant sequoias stand by the foresters' house of Le Labouret, which dates from 1873. The larger measured 7.35 metres round and 37 metres high in 2006.",
+      "how_to_recognise": "You can recognise them as the two tallest conifers beside the forest house. The larger has a trunk of more than seven metres round.",
+      "access": "Free to see from the road at the forest house on the Col du Labouret, Beaujeu.",
+      "location": {
+        "address": "Beaujeu, France",
+        "latitude": 44.234083,
+        "longitude": 6.358247,
+        "neighbourhood": "Beaujeu"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 735,
+      "height_m": 37.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-024-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "dgn_003",
+      "name": "The Willows of Notre-Dame d'Entraigues",
+      "species": "White Willow (Salix alba)",
+      "story": "White willows were once cut every few years for their long shoots. These two at the lone church of Notre-Dame d'Entraigues still have the short, thick shape that comes from it, and one is 5.6 metres round. Most of the willow hedges around here were cleared when the fields were joined together in 1972.",
+      "how_to_recognise": "You can recognise them as the two round crowns at the south-western corner of the church, alone in the meadows.",
+      "access": "Free, beside the church in the fields near Tartonne.",
+      "location": {
+        "address": "Tartonne, France",
+        "latitude": 44.065299,
+        "longitude": 6.392451,
+        "neighbourhood": "Tartonne"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 560,
+      "height_m": 12.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 04-214-08",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ],
+  "oldest_tree_id": "dgn_001"
+}

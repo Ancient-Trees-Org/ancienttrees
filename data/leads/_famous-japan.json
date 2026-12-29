@@ -873,6 +873,123 @@
       "lng": 140.6804,
       "status": "held",
       "reason": "Verified 2026-09-18 (famous-japan-batch-d, id TBD_001): real, named tree #1 on Taiwa Town's own 'Mahoroba Hyakusen' heritage list, but town-level recognition only (no national or prefectural Natural Monument), age/girth single-sourced to a now-offline town page, reached only by a 40-minute car ride with no public transport. Held rather than published as its own single-tree place: no festival, no record-holder claim, no strong legend beyond a Date-era distance marker. Does not clearly clear the single-tree-destination bar on the evidence found. Earlier pass (2026-09-17) on this same tree, then filed under \"The Kaya of Sawatari\": roughly 450-500 years by the town's own figures, girth ~310cm, height ~16m; a Date-era distance-marker tree and travellers' rest stop on the old Yoshioka-Yamagata road. Same verdict both times: held, not published."
+    },
+    {
+      "name": "Great Camphor of Kamiyatsu, Ogose, Saitama",
+      "name_ja": "上谷の大クス",
+      "species": "Camphor (Camphora officinarum)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Privately owned, crown unclear on imagery of 2024, no recent proof that it stands.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 35.98031,
+      "lng": 139.25372
+    },
+    {
+      "name": "Great Cedar of Mushigawa, Joetsu, Niigata",
+      "name_ja": "虫川の大杉",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Newest imagery 2018, last dated visit found 2010.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 37.154,
+      "lng": 138.44781
+    },
+    {
+      "name": "Great Cedar of Tenjinsha, Myoko, Niigata",
+      "name_ja": "天神社の大杉",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "No dated proof that it stands.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 36.862,
+      "lng": 138.20206
+    },
+    {
+      "name": "Camphor of Fujishiro Shrine, Kainan, Wakayama",
+      "name_ja": "藤白神社のクス",
+      "species": "Camphor (Camphora officinarum)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "No dated proof that it stands.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 34.14472,
+      "lng": 135.20944
+    },
+    {
+      "name": "Chinquapin of Shomyo-ji, Watari, Miyagi",
+      "name_ja": "称名寺のシイノキ",
+      "species": "Japanese Chinquapin (Castanopsis sieboldii)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Last visit found 2016, crown unclear on imagery.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 38.02756,
+      "lng": 140.85117
+    },
+    {
+      "name": "Ginkgo of Amagoi, Shibata, Miyagi",
+      "name_ja": "雨乞のイチョウ",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Last visit found 2006, crown unclear on imagery.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 38.11567,
+      "lng": 140.79625
+    },
+    {
+      "name": "Great Chinaberry of Nogami, Awa, Tokushima",
+      "name_ja": "野神の大センダン",
+      "species": "Chinaberry (Melia azedarach)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Looks to stand in or beside school grounds: needs evidence that the public may come.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 34.08508,
+      "lng": 134.25217
+    },
+    {
+      "name": "Great Ginkgo of Joman-ji, Kaminoseki, Yamaguchi",
+      "name_ja": "常満寺の大イチョウ",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Survey visit 2017, not checked further.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 33.83369,
+      "lng": 132.11792
+    },
+    {
+      "name": "Milk Ginkgo of Hiraishi, Tosa, Kochi",
+      "name_ja": "平石の乳イチョウ",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "In decline, nothing recent found.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey.",
+      "lat": 33.71547,
+      "lng": 133.48842
+    },
+    {
+      "name": "Wisteria of Takimae Fudo, Kawasaki, Miyagi",
+      "name_ja": "滝前不動のフジ",
+      "species": "Japanese Wisteria (Wisteria floribunda)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Last visit found 2006, nothing recent.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey."
+    },
+    {
+      "name": "Great Zelkova of Ukawa Shrine, Kashiwazaki, Niigata",
+      "name_ja": "鵜川神社の大ケヤキ",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "status": "lead",
+      "source": "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0",
+      "why_not_published": "Nothing recent found.",
+      "note": "Finalist of the 2026-12-29 pick from the national giant-tree survey."
     }
   ],
   "blocked": [

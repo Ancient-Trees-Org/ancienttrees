@@ -1,0 +1,95 @@
+{
+  "city": "Salon-de-Provence",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Nostradamus spent the last part of his life in Salon-de-Provence, and one tree near the town is part of his legend. The giant plane of Lamanon, a few kilometres to the north, is said to have been planted by Catherine de' Medici when she came to see him. To the south, on the road up to the walled village of Miramas-le-Vieux, an old pine grows almost flat out of the rock.",
+  "meta_description": "The Giant of Provence near Salon, an Oriental plane whose crown covers 1,250 square metres, and the leaning pine of Miramas-le-Vieux.",
+  "question_meta": "The oldest is probably the giant plane of Lamanon, by legend planted for Catherine de' Medici in the sixteenth century.",
+  "question_answer": "The oldest tree near Salon-de-Provence is probably the giant plane of Lamanon. Legend says Catherine de' Medici planted it when she visited Nostradamus in the sixteenth century. There is no proof of that, and nobody has dated the tree.",
+  "question_context": "Catherine de' Medici did come to Salon, in 1564, with her son King Charles IX, on a long journey through the kingdom. They met Nostradamus there. Whether anyone planted a tree at Lamanon on that occasion is another question, and the story appears without any source from the time. What is on record is the protection. The plane was listed as a natural monument in February 1918, which was early for a single tree. It stands on private ground, on a lawn beside the D23, and you see it well from the road. Go in winter to see how the lowest limbs come down to the grass, or in summer for the great dome of leaves. The pine of Miramas-le-Vieux is to the south, beyond Salon. It carries the label of the French society for remarkable trees, given in 2000. Do not lean on it or sit on the trunk, however much it looks like a bench. The walled village above it has a ruined castle and a wide view over the Étang de Berre.",
+  "faq": [
+    {
+      "q": "Can I visit the giant plane of Lamanon?",
+      "a": "You can see it well from the D23. It stands on private ground, so please stay outside the field."
+    },
+    {
+      "q": "Did Catherine de' Medici plant it?",
+      "a": "So the legend says. She did visit Nostradamus in Salon in 1564, but no document from the time mentions the tree."
+    },
+    {
+      "q": "Where is the leaning pine?",
+      "a": "Beside the road up to Miramas-le-Vieux, at the foot of the ramparts."
+    }
+  ],
+  "hero_tree_id": "sdp_001",
+  "trees": [
+    {
+      "id": "sdp_001",
+      "name": "The Giant Plane of Lamanon",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "story": "They call it the Giant of Provence. The crown of this Oriental plane covers 1,250 square metres, and its lowest limbs lie on the grass. It is eight metres round and has been a protected monument since 1918. People say Catherine de' Medici planted it on a visit to Nostradamus, who lived nearby in Salon.",
+      "how_to_recognise": "You can recognise it as one enormous crown alone on a lawn beside the D23, with limbs that reach the ground.",
+      "access": "On private land, seen from the D23 at Lamanon.",
+      "location": {
+        "address": "Lamanon, France",
+        "latitude": 43.700286,
+        "longitude": 5.085077,
+        "neighbourhood": "Lamanon"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The tree's own point on OpenStreetMap or in the sources, and one crown stands there on the IGN aerial photograph.",
+      "verified_sources": [
+        "https://fr.wikipedia.org/wiki/Platane_g%C3%A9ant_de_Lamanon",
+        "https://provence-alpes-cotedazur.com/en/get-inspired/natural-areas/natural-wealth/le-geant-de-provence-lamanon-en-3261389/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Le_Platane_G%C3%A9ant_De_Provence_%C3%A0_Lamanon.JPG",
+        "license": "Public domain",
+        "attribution": "Nemausquale, Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Le_Platane_G%C3%A9ant_De_Provence_%C3%A0_Lamanon.JPG",
+        "status": "approved",
+        "width": 3721,
+        "height": 2103,
+        "taken_month": 11
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 800,
+      "height_m": 25,
+      "verify_notes": "Not in the register's rows; from its own sources. Crown on the IGN aerial photograph, 2026-12-29."
+    },
+    {
+      "id": "sdp_002",
+      "name": "Le Quillé, the Leaning Pine of Miramas-le-Vieux",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "story": "Its nickname is Le Quillé. This Aleppo pine leans out from the rock below the walls of Miramas-le-Vieux, its trunk almost lying down over the road up to the village. It is said to be more than 200 years old and was one of the first trees in France to be given the 'remarkable tree' label, in 2000.",
+      "how_to_recognise": "You can recognise it by the trunk that lies nearly flat. It grows beside the road at the foot of the ramparts, just before the village.",
+      "access": "Free, beside the road up to the old village.",
+      "location": {
+        "address": "Miramas, France",
+        "latitude": 43.564055,
+        "longitude": 5.024094,
+        "neighbourhood": "Miramas"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The tree's own point on OpenStreetMap or in the sources, and one crown stands there on the IGN aerial photograph.",
+      "verified_sources": [
+        "https://www.provence7.com/portails/nature-en-provence/forets-de-provence/arbres-remarquables-en-provence/",
+        "https://fr.wikipedia.org/wiki/Arbres_remarquables_de_France"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 300,
+      "age_estimate": "more than 200 years",
+      "age_basis": "source",
+      "verify_notes": "Not in the register's rows; from its own sources. Crown on the IGN aerial photograph, 2026-12-29."
+    }
+  ]
+}

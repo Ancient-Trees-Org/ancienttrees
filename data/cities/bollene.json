@@ -1,0 +1,61 @@
+{
+  "city": "Bollène",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Just north of Bollène, under a cliff of soft sandstone, lies Barry, a village of houses cut into the rock. People lived in it into the twentieth century and then left. At the foot of the hill, where visitors now park before they climb up to the ruins, stands a downy oak that has seen most of that. It is 5.54 metres round and has the whole car park to itself.",
+  "meta_description": "The great downy oak of Barry near Bollène, 5.54 metres round, at the foot of the abandoned village of houses cut into the rock.",
+  "question_meta": "The oldest tree we know near Bollène is probably the downy oak of Barry, 5.54 metres round. Nobody has dated it.",
+  "question_answer": "The downy oak at the foot of the abandoned village of Barry is probably the oldest tree near Bollène. It is 5.54 metres round, and nobody has published an age for it.",
+  "question_context": "Downy oaks are the common oak of the dry hills of Provence. Most of them were cut every twenty or thirty years for firewood and charcoal, so nearly all the oaks you see here are thin and have several stems. A single trunk of more than five metres round means that somebody spared the tree for a very long time, usually for shade or for the acorns that fed the pigs. We do not know who did so at Barry, or when it began. The girth is from the regional survey of remarkable trees, and the crown stands out clearly on the aerial photograph, by itself among the parked cars. Cars are also the main thing that can harm it, because the weight of a wheel presses the soil together over the roots. If you come by car, leave a few metres between it and the trunk. From here a path leads up to the cave houses, the chapel and the ruined castle, with a view over the Rhône valley. The ground is uneven, so bring good shoes.",
+  "faq": [
+    {
+      "q": "Where is the great oak of Barry?",
+      "a": "In the car park at the foot of the troglodyte village of Barry, a few kilometres north of Bollène."
+    },
+    {
+      "q": "What else is there to see at Barry?",
+      "a": "The abandoned village itself, with houses cut into the rock, a chapel and the ruins of a castle on the hill."
+    },
+    {
+      "q": "How can I recognise a downy oak?",
+      "a": "The underside of the young leaves is covered with soft hairs, and many dead leaves stay on the tree in winter."
+    }
+  ],
+  "hero_tree_id": "bln_001",
+  "trees": [
+    {
+      "id": "bln_001",
+      "name": "The Oak of Barry",
+      "species": "Downy Oak (Quercus pubescens)",
+      "story": "Cars park around this downy oak at Barry, under the hill where people lived in cave houses into the twentieth century. It is 5.54 metres round.",
+      "how_to_recognise": "You can recognise it as the one big oak standing free in the car park.",
+      "access": "Free, in the car park at Barry, north of Bollène.",
+      "location": {
+        "address": "Bollène, France",
+        "latitude": 44.306629,
+        "longitude": 4.750517,
+        "neighbourhood": "Bollène"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 554,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-019-01",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}
