@@ -134,10 +134,17 @@
       ],
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Wroc%C5%82aw%2C_D%C4%85b_Piotra_W%C5%82osta_-_fotopolska.eu_%2889125%29.jpg",
+        "license": "Public domain",
+        "attribution": "Julo, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1200,
+        "height": 900,
+        "taken_month": 5,
+        "season_seen": "green",
+        "note": "The whole oak in leaf, name and street corner in the caption."
       },
       "best_time": {
         "months": [
@@ -304,10 +311,17 @@
       "curation_status": "flagged",
       "verify_notes": "Named by the city in September 2025 among its monument trees. Access from OpenStreetMap: a public path within 35 m, track access=private.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Quercus_robur_D%C4%85b_szypu%C5%82kowy_So%C5%82tys_2018-07-15_Wroc%C5%82aw_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Agnieszka Kwiecień, Nova, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 4608,
+        "height": 3456,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The whole oak in its meadow, name in the title."
       }
     },
     {
@@ -445,10 +459,17 @@
       "curation_status": "flagged",
       "verify_notes": "Girth 495 cm (2016 list), 538 cm (city, 2025). The list says in front of the cathedral, the city says behind; the register point is behind.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Platan_pl_katedralny_wroc%C5%82aw.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Panek, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3399,
+        "height": 4585,
+        "taken_month": 10,
+        "season_seen": "turning",
+        "note": "The whole plane in autumn leaf; the same photographer took its monument plaque the same day."
       }
     },
     {

@@ -72,7 +72,19 @@
         "qid": "Q891397",
         "views": 129
       },
-      "height_m": 28
+      "height_m": 28,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/2016_The_Oak_of_Bolko_PL.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Grzegorz Chwesiuk, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 800,
+        "height": 530,
+        "season_seen": "green",
+        "note": "The whole oak in low sun, name in the title, geotag on the pin."
+      }
     }
   ]
 }

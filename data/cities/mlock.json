@@ -56,10 +56,16 @@
       "curation_status": "flagged",
       "verify_notes": "Girth 900 cm and crown 32 x 27 m (2014). No dated photograph of the last years found.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dab_uparty_mazur.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Dwarfy, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 2816,
+        "height": 2112,
+        "season_seen": "green",
+        "note": "The whole spreading oak inside its little fence, name in the title."
       }
     }
   ]
