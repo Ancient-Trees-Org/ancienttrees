@@ -1,0 +1,776 @@
+[
+ {
+  "slug": "hjo",
+  "id": "hjo_001",
+  "name": "The Great Alder of Hjo",
+  "species": "Black Alder (Alnus glutinosa)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 560,
+  "height_m": 21.7,
+  "location": {
+   "address": "Hjoån, opposite Gula Paviljongen, Hjo",
+   "latitude": 58.302808,
+   "longitude": 14.290011,
+   "neighbourhood": "opposite Gula Paviljongen"
+  },
+  "story": "This is Sweden's largest alder according to Guinness, the town's tourist office says. It is 5.6 metres round and 21.7 metres tall, with a crown 21 metres across. It stands beside the river Hjoån and has been protected since 1966.",
+  "how_to_recognise": "You can recognise it by the thickest trunk along the river, 5.6 metres round. It stands beside the Hjoån, opposite Gula Paviljongen.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+   "https://www.vastsverige.com/hjo/artiklar/naturminnen/"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2040314",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Free, in the Hjoån valley nature reserve in the town, with footpaths beside the river.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstO.237, Länsstyrelsen Västra Götaland tree inventory",
+  "verify_notes": "Register LstO.237, 639 cm, last visit 2005-08-03. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Tourist office page updated 13 February 2025 describes it as growing. An alder photographed 14 m away on 2022-07-29 (iNaturalist 128504020). The county measured 639 cm in 2005, the tourist office gives 5.6 m; the lower figure is used."
+ },
+ {
+  "slug": "eksjo",
+  "id": "ekj_001",
+  "name": "The Eksjö Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 570,
+  "height_m": null,
+  "location": {
+   "address": "former I 12 barracks, Kaserngatan, Eksjö",
+   "latitude": 57.671352,
+   "longitude": 14.975339,
+   "neighbourhood": "Kaserngatan"
+  },
+  "story": "Eksjö may have this oak on its coat of arms. An old text and picture call it Eksjö vapen, the arms of Eksjö, from before the I 12 barracks were built around it, and the town council took that as a sign that it was the model. In 2005 pupils of the local school asked for it to be protected, and the council agreed. The trunk was 5.7 metres round in 2006.",
+  "how_to_recognise": "You can recognise it by its wide crown, alone on the lawn. It stands just south of the former canteen of the I 12 barracks.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+   "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1035529"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2004538",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "On the lawn of the former barracks, now used by schools and businesses, with a cycle path close by.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstF.4767, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstF.4767, 570 cm, last visit 2006-01-01. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A single full crown lies on the point. Council decision of 2005 read in full. No dated sign of life after 2006 found."
+ },
+ {
+  "slug": "huskvarna",
+  "id": "hkv_001",
+  "name": "The Churchyard Oak of Huskvarna (Kyrkogårdseken)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "several hundred years",
+  "age_min": 200,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 577,
+  "height_m": null,
+  "location": {
+   "address": "Huskvarna kyrkogård, Huskvarna",
+   "latitude": 57.788655,
+   "longitude": 14.271329,
+   "neighbourhood": "Huskvarna kyrkogård"
+  },
+  "story": "Huskvarna's cemetery grew up around this oak, which is several hundred years old. The city protected it in 2019 and noted that it was in very good health, 5.77 metres round. No other tree in the area is like it, the city wrote.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.77 metres round. It stands among the graves, about 175 metres north-west of the church.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+   "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1036139"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2052322",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Free, in the cemetery, beside the footpaths.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstF.12209, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstF.12209, 577 cm, last visit 2009-06-08. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: City decision of 29 August 2019: 'hög vitalitet', 577 cm; it names the same inventory number, 12209. A single full crown lies on the point."
+ },
+ {
+  "slug": "knislinge",
+  "id": "knl_001",
+  "name": "Snapphaneeken, Wanås",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 753,
+  "height_m": null,
+  "location": {
+   "address": "Wanås nature reserve, Knislinge",
+   "latitude": 56.181272,
+   "longitude": 14.047195,
+   "neighbourhood": "Wanås nature reserve"
+  },
+  "story": "There are more than 1,100 big old trees in the Wanås reserve, and this oak has a name. Snapphaneeken is nearly 7.5 metres round, which the county calls the fifth stoutest oak in Skåne. The snapphanar were the men who fought a guerrilla war against the Swedes here in the seventeenth century.",
+  "how_to_recognise": "You can recognise it by the trunk, nearly 7.5 metres round. It stands beside a footpath in the woods of Wanås.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/ostra-goinge/wanas.html"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Skåne tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+  },
+  "access": "On a footpath in the reserve. The part beside the castle belongs to the Wanås sculpture park, which charges entry; check which side you come from.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstM.12244, Länsstyrelsen Skåne tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstM.12244, 753 cm, last visit 2007-11-29. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: OpenStreetMap has a tree with this name 6 m from the county's point. The county's page on the reserve describes it as standing (read 2026-12-29)."
+ },
+ {
+  "slug": "langhem",
+  "id": "lgm_001",
+  "name": "Vasaeken, Torpa",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 687,
+  "height_m": null,
+  "location": {
+   "address": "pasture south of Djurgården, Torpa, Länghem",
+   "latitude": 57.634426,
+   "longitude": 13.253431,
+   "neighbourhood": "Torpa"
+  },
+  "story": "This oak carries the name of the royal family of Vasa, and it stands on the land of Torpa, the childhood home of Katarina Stenbock, who became the third wife of King Gustav Vasa. When it was protected in 1959 it was about 30 metres tall and 6.1 metres round. By 2005 it was 6.87 metres round.",
+  "how_to_recognise": "You can recognise it by the straight trunk, 6.87 metres round, that divides in two at eight metres. It stands in the pasture about 100 metres south of Djurgården.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+   "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1040878",
+   "https://en.wikipedia.org/wiki/Torpa_Castle"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2040236",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstO.183, Länsstyrelsen Västra Götaland tree inventory",
+  "verify_notes": "Register LstO.183, 687 cm, last visit 2005-03-29. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A single wide crown with its shadow stands about 6 m east of the point. Protection decision of 25 April 1959 read. No source says why it has the name. No dated sign of life after 2005 found."
+ },
+ {
+  "slug": "tjornerod",
+  "id": "bsp_001",
+  "name": "The Beech of Tjörneröd",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 774,
+  "height_m": null,
+  "location": {
+   "address": "Tjörneröd, Tomelilla",
+   "latitude": 55.68463,
+   "longitude": 14.01238,
+   "neighbourhood": "Tjörneröd"
+  },
+  "story": "This beech has several stems and measures 7.74 metres round, taken together. It stands alone in a pasture, so the crown could spread to every side. The county made it a natural monument in 2019.",
+  "how_to_recognise": "You can recognise it by its several stems and its wide, round crown. It stands alone in the middle of the pasture.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2051579",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstM.40816, Länsstyrelsen Skåne tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstM.40816, 774 cm, last visit 2008-05-07. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: One round, solitary crown lies exactly on the point. Protected by the county on 29 May 2019, so standing then. The girth covers all stems (2008)."
+ },
+ {
+  "slug": "ulricehamn",
+  "id": "ulh_002",
+  "name": "The Oak of Näsboholm",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 780,
+  "height_m": null,
+  "location": {
+   "address": "road junction at Näsboholm, Marbäck, Ulricehamn",
+   "latitude": 57.720221,
+   "longitude": 13.40168,
+   "neighbourhood": "Marbäck"
+  },
+  "story": "At 7.8 metres round, this is one of the stoutest oaks in the county's lists. There is a hole at the foot of the trunk. It has been protected since 2000 and stands at a fork in the road by Näsboholm.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.8 metres round, with a hole at the foot. It stands right at the fork in the road.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+   "https://www.inaturalist.org/observations/85769597"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2040212",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands on open ground beside a public road, so you can always see it.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstO.25, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstO.25, 780 cm, last visit 2005-03-15. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: An oak was photographed 2 m from the county's point on 2021-07-05 (iNaturalist 85769597, 9 m accuracy). Large crown at the fork."
+ },
+ {
+  "slug": "linkoping",
+  "id": "lkg_001",
+  "name": "The Roadside Oak of Stjärnorp",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 772,
+  "height_m": null,
+  "location": {
+   "address": "road 1136, Stjärnorp, Linköping",
+   "latitude": 58.53473,
+   "longitude": 15.585435,
+   "neighbourhood": "Stjärnorp"
+  },
+  "story": "This oak was protected in 1931 and the road still runs right past it. The trunk was 7.72 metres round when the county measured it in 2000 and checked again in 2007.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.72 metres round. It stands on the north side of road 1136, between the road and the field.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2011246",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands on open ground beside a public road, so you can always see it.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstE.858747t1, Länsstyrelsen Östergötland tree inventory",
+  "verify_notes": "Register LstE.858747t1, 772 cm, last visit 05-dec-00. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A large green crown stands about 8 m from the point, at the roadside. No dated sign of life after 2007 found."
+ },
+ {
+  "slug": "linkoping",
+  "id": "lkg_002",
+  "name": "The Great Ash of Västerlösa",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 694,
+  "height_m": null,
+  "location": {
+   "address": "hembygdsgården, Hölja, Västerlösa, Linköping",
+   "latitude": 58.419741,
+   "longitude": 15.3502,
+   "neighbourhood": "Västerlösa"
+  },
+  "story": "A trunk of 6.94 metres round is rare for an ash. Out of some 24,000 ashes in the lists of seven Swedish counties, only a handful are thicker. It stands at the local heritage farm of Västerlösa.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.94 metres round. It stands at the fork in the road beside the heritage farm.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Östergötland tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+  },
+  "access": "Seen from the road beside the heritage farm (hembygdsgård).",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstE.855419t1, Länsstyrelsen Östergötland tree inventory",
+  "verify_notes": "Register LstE.855419t1, 694 cm, last visit 2007-01-22. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Green crowns at the point. The girth is from 2007 and we found no later sign of life; ash dieback has killed many ashes in Sweden since."
+ },
+ {
+  "slug": "hassleholm",
+  "id": "hsl_001",
+  "name": "Sparreken, Jeppatorp",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 724,
+  "height_m": null,
+  "location": {
+   "address": "Sparrsjövägen, Jeppatorp, Hässleholm",
+   "latitude": 56.247562,
+   "longitude": 13.732767,
+   "neighbourhood": "Jeppatorp"
+  },
+  "story": "This oak has its own name, Sparreken, and the road beside it is called Sparrsjövägen. It was protected in 1955 and was 7.24 metres round in 2003.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.24 metres round. It stands in the bend of Sparrsjövägen.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2012401",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Look at it from the road. The house beside it is private.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstM.52668, Länsstyrelsen Skåne tree inventory",
+  "verify_notes": "Register LstM.52668, 724 cm, last visit 2004. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Crowns meet over the bend, so the trunk cannot be singled out from the air. No dated sign of life after 2004 found."
+ },
+ {
+  "slug": "hassleholm",
+  "id": "hsl_002",
+  "name": "The Great Oak of Maglö",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 730,
+  "height_m": null,
+  "location": {
+   "address": "Maglö ekar nature reserve, Sösdala, Hässleholm",
+   "latitude": 56.053156,
+   "longitude": 13.628558,
+   "neighbourhood": "Sösdala"
+  },
+  "story": "Some of the oaks in this pasture are more than 500 years old, the county says. This one, by the road opposite the manor of Maglö, is 7.3 metres round.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.3 metres round. It stands beside the road, near the small car park opposite the manor.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hassleholm/maglo-ekar.html"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Skåne tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+  },
+  "access": "Free, in the Maglö ekar nature reserve, with a small car park opposite the manor. Leave the dog at home when cattle graze.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstM.18749, Länsstyrelsen Skåne tree inventory",
+  "verify_notes": "Register LstM.18749, 730 cm, last visit undated. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Several large crowns stand around the point. The county gives no date for the measurement. The age is for some oaks of the reserve, not this one."
+ },
+ {
+  "slug": "kisa",
+  "id": "ksa_001",
+  "name": "Domareken, Bjärkeryd",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 699,
+  "height_m": null,
+  "location": {
+   "address": "road 539, Bjärkeryd, Kisa",
+   "latitude": 57.97386,
+   "longitude": 15.638459,
+   "neighbourhood": "Bjärkeryd"
+  },
+  "story": "Domareken means the judge's oak. We have not found which judge. It stands beside the road at Bjärkeryd, was protected in 1958 and was 6.99 metres round when the county measured it in 2003.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.99 metres round. It stands on the wooded side of road 539, across from the houses.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2011306",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands on open ground beside a public road, so you can always see it.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstE.755861t4, Länsstyrelsen Östergötland tree inventory",
+  "verify_notes": "Register LstE.755861t4, 699 cm, last visit 27-mar-03. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Closed green canopy, the trunk cannot be singled out from the air. Healthy in 2003, no later sign of life found."
+ },
+ {
+  "slug": "urshult",
+  "id": "ush_001",
+  "name": "The Oak of Urshult",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 690,
+  "height_m": null,
+  "location": {
+   "address": "road 120, Urshult",
+   "latitude": 56.529173,
+   "longitude": 14.797822,
+   "neighbourhood": "road 120"
+  },
+  "story": "Three heavy stems grow out of the trunk of this oak, which is 6.9 metres round. It has been protected since 1959 and stands between the main road and the footpath, at the edge of the village.",
+  "how_to_recognise": "You can recognise it by its three heavy stems on one trunk, 6.9 metres round. It stands beside the footpath along road 120.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/e7b410db-ab55-442c-8b4f-fc3c5281b412",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2004932",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Free, beside the footpath along road 120.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstG.12247, Länsstyrelsen Kronoberg tree inventory",
+  "verify_notes": "Register LstG.12247, 690 cm, last visit 2009-06-09. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Full green canopy at the point. Alive in 2009, no later sign of life found."
+ },
+ {
+  "slug": "savsjostrom",
+  "id": "svj_001",
+  "name": "Kungseken, Sävsjöström",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 525,
+  "height_m": null,
+  "location": {
+   "address": "road 930, Sävsjöström",
+   "latitude": 57.013421,
+   "longitude": 15.388321,
+   "neighbourhood": "road 930"
+  },
+  "story": "Kungseken, the King's Oak, stands beside the road at Sävsjöström. The trunk is 5.25 metres round and there is a hollow at its foot. It was protected in 1966. We have not found which king it is named after.",
+  "how_to_recognise": "You can recognise it by the hollow at the foot of the trunk, 5.25 metres round. It stands between road 930 and the open field.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/e7b410db-ab55-442c-8b4f-fc3c5281b412",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2004959",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands on open ground beside a public road, so you can always see it.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstG.12242, Länsstyrelsen Kronoberg tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstG.12242, 525 cm, last visit 2009-06-11. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A single crown with its shadow stands at the point, between road and field. Alive in 2009, no later sign of life found."
+ },
+ {
+  "slug": "vesslarp",
+  "id": "gkr_001",
+  "name": "Vesslarpsboken",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 510,
+  "height_m": null,
+  "location": {
+   "address": "road junction at Vesslarp, Östra Göinge",
+   "latitude": 56.337339,
+   "longitude": 14.275487,
+   "neighbourhood": "road junction at Vesslarp"
+  },
+  "story": "Three country roads meet at this beech, and it has its own name, Vesslarpsboken, the beech of Vesslarp. It was protected in 1944 and was 5.1 metres round in 2004.",
+  "how_to_recognise": "You can recognise it by the wide crown hanging over the junction. It stands where the three roads meet.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2012396",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Free, at a road junction with room to stop.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstM.52671, Länsstyrelsen Skåne tree inventory",
+  "verify_notes": "Register LstM.52671, 510 cm, last visit 2004. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A wide crown spreads over the junction, its trunk about 8 m from the point. Alive in 2004, no later sign of life found."
+ },
+ {
+  "slug": "uddevalla",
+  "id": "udv_001",
+  "name": "The Oak of Gustafsberg",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "600 to 700 years, the town's estimate",
+  "age_min": 600,
+  "age_max": 700,
+  "age_basis": "source",
+  "girth_cm": 575,
+  "height_m": null,
+  "location": {
+   "address": "Strandpromenaden, Gustafsberg, Uddevalla",
+   "latitude": 58.330696,
+   "longitude": 11.905242,
+   "neighbourhood": "Gustafsberg"
+  },
+  "story": "The town of Uddevalla thinks this oak is between 600 and 700 years old, which makes it one of the oldest in the municipality. It is 5.75 metres round. The town protected it in 2020, and the seaside walk from the centre to Gustafsberg goes right past it.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.75 metres round. It stands beside the Strandpromenaden, close to Villa Ekudden.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+   "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1046499"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2063205",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Free, beside the Strandpromenaden, the walk along the water from the centre of Uddevalla.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstO.426, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstO.426, 574 cm, last visit 2005-10-13. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Council decision of 8 April 2020 read: about 575 cm, estimated at 600 to 700 years. A crown lies on the point, between the walk and the villa."
+ },
+ {
+  "slug": "askekarr",
+  "id": "aek_001",
+  "name": "The 600-Year Oak of Äskekärr",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "over 200 years, 600 by the farm's name for it",
+  "age_min": 200,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 620,
+  "height_m": null,
+  "location": {
+   "address": "Äskekärr Säteri, by lake Lygnern, Mark",
+   "latitude": 57.475942,
+   "longitude": 12.379077,
+   "neighbourhood": "by lake Lygnern"
+  },
+  "story": "On the farm they call it the 600-year oak. That is not unreasonable, says the municipality of Mark, but nobody has proof. It protected the oak in April 2026, after measuring it at 6.2 metres round, the fourth stoutest it knows in Mark. Big branches have broken off and left holes in the trunk.",
+  "how_to_recognise": "You can recognise it by the large holes in the trunk where branches broke off. It stands beside a brook near lake Lygnern, about 150 metres north-north-west of the manor house.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+   "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1046907",
+   "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1046908"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2066683",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. The farm track is private, so come on foot.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstO.409, Länsstyrelsen Västra Götaland tree inventory",
+  "verify_notes": "Register LstO.409, 579 cm, last visit 2007-10-19. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Decision of 16 April 2026 and its report read: 620 cm, seems healthy. It was 579 cm in 2007. Several crowns stand around the point."
+ },
+ {
+  "slug": "finspang",
+  "id": "fsp_001",
+  "name": "The Three Oaks of Finspång",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 546,
+  "height_m": null,
+  "location": {
+   "address": "field by Vibjörnsparken, Finspång",
+   "latitude": 58.705142,
+   "longitude": 15.794687,
+   "neighbourhood": "field by Vibjörnsparken"
+  },
+  "story": "These three oaks have been protected since 1914. They stand close together in an open field beside Vibjörnsparken, and the county found iron plates fixed to the trunks. The thickest is 5.46 metres round and divides at 1.4 metres.",
+  "how_to_recognise": "You can recognise them as the only trees in the open field, three oaks close together. The thickest divides at 1.4 metres.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2011234",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Free, on open ground beside the park, about 60 metres from the footpath.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstE.95191t1, Länsstyrelsen Östergötland tree inventory",
+  "verify_notes": "Register LstE.95191t1, 546 cm, last visit 2005-04-19. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: The group stands alone in the field, all green. Healthy in 2005, no later sign of life found."
+ },
+ {
+  "slug": "froderyd",
+  "id": "fdy_001",
+  "name": "The Ash of Fröderyd",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 545,
+  "height_m": null,
+  "location": {
+   "address": "Fröderydsvägen, by the church of Fröderyd",
+   "latitude": 57.320948,
+   "longitude": 14.868192,
+   "neighbourhood": "Fröderydsvägen"
+  },
+  "story": "This ash was protected in 1951 and still looked healthy when the county came by in January 2017. It is 5.45 metres round and stands across the road from the churchyard.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.45 metres round. It stands beside the road, across from the churchyard wall.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2003533",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands on open ground beside a public road, so you can always see it.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstF.121435, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstF.121435, 545 cm, last visit 2017-01-16. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: One full green crown at the point. Healthy on 2017-01-16. Ash dieback is the risk."
+ },
+ {
+  "slug": "lacko",
+  "id": "lck_001",
+  "name": "The Great Oak of Läckö",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 930,
+  "height_m": null,
+  "location": {
+   "address": "road 2581, Torsängen, near Läckö Castle",
+   "latitude": 58.622152,
+   "longitude": 13.149334,
+   "neighbourhood": "Torsängen"
+  },
+  "story": "At 9.3 metres round, this is one of the stoutest oaks in the lists of seven Swedish counties, and you pass it on the way to Läckö Castle. It has been protected since 1938. In 2006 the county found that the crown had clearly declined and that there was a hole at the foot of the trunk.",
+  "how_to_recognise": "You can recognise it by the enormous trunk, 9.3 metres round, with a hole at the foot. It stands about ten metres from the road.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2040276",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "It stands on open ground beside a public road, so you can always see it.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstO.7, Länsstyrelsen Västra Götaland tree inventory",
+  "verify_notes": "Register LstO.7, 930 cm, last visit 2006-12-18. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Large crown with its shadow at the roadside. Declining in 2006 (20 to 50 per cent of the crown alive), no later sign of life found."
+ },
+ {
+  "slug": "vastra-tunhem",
+  "id": "vtu_001",
+  "name": "The Great Oak of Tunhem",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 741,
+  "height_m": null,
+  "location": {
+   "address": "Tunhems ekhagar nature reserve, Västra Tunhem",
+   "latitude": 58.305982,
+   "longitude": 12.407283,
+   "neighbourhood": "Tunhems ekhagar nature reserve"
+  },
+  "story": "The oak pastures of Tunhem look almost the same today as at the end of the eighteenth century, the county says. This is the biggest oak we found there, 7.41 metres round in 2019, with a hole at the foot of the trunk. The pastures lie at the foot of the Hunneberg.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.41 metres round, with a hole at the foot. It stands at the edge of the pasture, beside the field.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://www.lansstyrelsen.se/vastra-gotaland/besoksmal/naturreservat/tunhems-ekhagar.html"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Västra Götaland tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34"
+  },
+  "access": "Free, in the Tunhems ekhagar nature reserve. A path passes about 30 metres away.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstO.38, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstO.38, 741 cm, last visit 2019-04-30. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Healthy on 2019-04-30. One crown lies on the point."
+ },
+ {
+  "slug": "visingso",
+  "id": "vsg_001",
+  "name": "The Oak of Kumlaby",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 545,
+  "height_m": null,
+  "location": {
+   "address": "hembygdsgården, Kumlaby, Visingsö",
+   "latitude": 58.054645,
+   "longitude": 14.347527,
+   "neighbourhood": "Kumlaby"
+  },
+  "story": "This oak stands at the heritage farm of Kumlaby, on the island of Visingsö in lake Vättern. It is 5.45 metres round.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.45 metres round, and the widest crown on the site. It stands at the heritage farm in Kumlaby.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Jönköping tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f"
+  },
+  "access": "At the heritage farm (hembygdsgård) of Kumlaby, beside the road. You reach the island by ferry from Gränna.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstF.45473, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstF.45473, 545 cm, last visit 2012-06-12. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A wide green crown lies on the point. Healthy in 2012, no later sign of life found."
+ },
+ {
+  "slug": "baldersnas",
+  "id": "bdn_001",
+  "name": "The Great Elm of Baldersnäs",
+  "species": "Wych Elm (Ulmus glabra)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 580,
+  "height_m": null,
+  "location": {
+   "address": "park of Baldersnäs Herrgård, Dals Långed",
+   "latitude": 58.962859,
+   "longitude": 12.278452,
+   "neighbourhood": "park of Baldersnäs Herrgård"
+  },
+  "story": "Big elms have become rare because of elm disease. This one, 5.8 metres round, was still healthy when the county measured it in 2012. It stands in the park of the manor of Baldersnäs, which is now a hotel.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.8 metres round. It stands on the open lawn of the manor park, about 30 metres from the path.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Västra Götaland tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34"
+  },
+  "access": "In the park of the manor hotel, a nature reserve with footpaths.",
+  "location_precision": "confirmed",
+  "pin_source": "register coordinate LstO.404, Länsstyrelsen Västra Götaland tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+  "verify_notes": "Register LstO.404, 580 cm, last visit 2012-01-14. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A full, pale crown on the lawn at the point, with the look of an elm in spring. Healthy in 2012; elm disease is the risk."
+ },
+ {
+  "slug": "braheberg",
+  "id": "bhb_001",
+  "name": "The Great Oak of Braheberg",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 975,
+  "height_m": null,
+  "location": {
+   "address": "Braheberg, Norrtälje",
+   "latitude": 59.68445,
+   "longitude": 18.163132,
+   "neighbourhood": "Braheberg"
+  },
+  "story": "At 9.75 metres round, this is the stoutest oak in the county of Stockholm's list that we have found still in good health. It has been protected since 1921 and stands beside a farm track at the edge of the wood.",
+  "how_to_recognise": "You can recognise it by the enormous trunk, 9.75 metres round. It stands on the wooded side of the track, about eight metres from it.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/076dbf8c-3d5e-4dd4-8e22-3100b4ee77a3",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2003341",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "Beside a farm track at the edge of a wood. In Sweden you may walk there; leave the car at the public road.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstAB.30002483, Länsstyrelsen Stockholm tree inventory",
+  "verify_notes": "Register LstAB.30002483, 975 cm, last visit 2007-10-18. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Green crowns beside the track at the point. Healthy in 2007, no later sign of life found."
+ }
+]

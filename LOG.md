@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-29 session: register trial Sweden, 24 trees staged, nothing published
+
+- **Nothing changed in the product.** 24 Swedish trees wait for Hidde's look on branch claude/vigilant-faraday-6e8aa1: scripts/build_sweden_register_2026_12_29.py puts them in, preflight was at 0 problems with them in place, and they were taken out again.
+- **Funnel**: 207,130 measured trees over two metres round in seven counties, 1,889 healthy and in the thickest 1% of their species, 73 looked at from the air and on the map, 24 kept, 49 to data/leads/sweden-register-dec29.json with the reason.
+- **What made it cheap**: Sweden's list of natural monuments joined to the county measurements. 18 of the 24 come from it. OPEN_DATA_SURVEY.md, "Sweden, second route".
+- **Weak spot**: signs of life. 8 of 24 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
+- About 230k tokens, 9.6k per tree.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.

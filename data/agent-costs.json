@@ -17923,6 +17923,14 @@
       "tokens": 330000,
       "trees": 23,
       "note": "An estimate by the session, no agents, a little over the 300k asked for. Eight of 23 with a photograph. Long search answers and the 15 place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "sweden-register",
+      "tokens": 231000,
+      "trees": 24,
+      "note": "Trial, one session, no agents, tokens read from the session's own counter. Staged, not published. 73 candidates looked at. The join of natural monuments and county girths did the choosing; web searches (12, about 3k each) and place texts cost most."
     }
   ]
 }
