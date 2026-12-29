@@ -3141,27 +3141,8 @@
    ]
   },
   "p_4064b82aff8911752e244c2a": {
-   "last": "2026-12-22",
-   "pending": [
-    {
-     "sighting_id": "2a336125-bcdf-4ccc-b4a4-2ae803071b31",
-     "tree_id": "cmn_002",
-     "tree_name": "The Forked Stone Pine of Castlemaine",
-     "city": "Castlemaine",
-     "city_slug": "castlemaine",
-     "display_name": null,
-     "live": "2026-12-23"
-    },
-    {
-     "sighting_id": "7ac50a32-e6bd-40c8-b115-ca589f0246a9",
-     "tree_id": "cmn_002",
-     "tree_name": "The Forked Stone Pine of Castlemaine",
-     "city": "Castlemaine",
-     "city_slug": "castlemaine",
-     "display_name": null,
-     "live": "2026-12-23"
-    }
-   ],
+   "last": "2026-12-29",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "dcffbd99-b1c4-403e-87c3-48ae83bf6d51",
@@ -3182,6 +3163,16 @@
      "sighting_id": "84031c2b-d4a2-4005-aaa0-384cc4f7a7a4",
      "tree_id": "hkg_022",
      "mailed": "2026-12-22"
+    },
+    {
+     "sighting_id": "2a336125-bcdf-4ccc-b4a4-2ae803071b31",
+     "tree_id": "cmn_002",
+     "mailed": "2026-12-29"
+    },
+    {
+     "sighting_id": "7ac50a32-e6bd-40c8-b115-ca589f0246a9",
+     "tree_id": "cmn_002",
+     "mailed": "2026-12-29"
     }
    ]
   },
@@ -5283,23 +5274,18 @@
    ]
   },
   "p_4ada88f99abaf1d75c2590c1": {
-   "last": "2026-12-22",
-   "pending": [
-    {
-     "sighting_id": "60037d4e-9cbb-4c48-99b8-8380cc58096e",
-     "tree_id": "mad_007",
-     "tree_name": "The Holm Oak of the Trillo Roundabout",
-     "city": "Madrid",
-     "city_slug": "madrid",
-     "display_name": null,
-     "live": "2026-12-22"
-    }
-   ],
+   "last": "2026-12-29",
+   "pending": [],
    "sent": [
     {
      "sighting_id": "280f49f4-17ff-4e65-8b35-058ccdc89729",
      "tree_id": "mad_009",
      "mailed": "2026-12-22"
+    },
+    {
+     "sighting_id": "60037d4e-9cbb-4c48-99b8-8380cc58096e",
+     "tree_id": "mad_007",
+     "mailed": "2026-12-29"
     }
    ]
   },
@@ -5639,82 +5625,50 @@
    ]
   },
   "p_563e66eb1aa32638ed26aa65": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-29",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "7b8ec583-d4bb-4b60-a21a-cbef9107b204",
      "tree_id": "amb_001",
-     "tree_name": "Ambrosius-egen",
-     "city": "Taasinge",
-     "city_slug": "taasinge",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     },
     {
      "sighting_id": "ac315ad4-b56f-4d4b-9dce-ab99edb59770",
      "tree_id": "cop_014",
-     "tree_name": "Skovfogedegen",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     },
     {
      "sighting_id": "0135b697-8142-438d-b4d5-bf359cf2ddff",
      "tree_id": "cop_014",
-     "tree_name": "Skovfogedegen",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     },
     {
      "sighting_id": "5363c696-c569-4b72-a122-c3eaebf4d143",
      "tree_id": "cop_014",
-     "tree_name": "Skovfogedegen",
-     "city": "Copenhagen",
-     "city_slug": "copenhagen",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     },
     {
      "sighting_id": "ab34344b-5d50-4ba6-ad4a-f1e7ace2c798",
      "tree_id": "hbg_002",
-     "tree_name": "The Hollow Oak of Jenischpark",
-     "city": "Hamburg",
-     "city_slug": "hamburg",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     },
     {
      "sighting_id": "c91b3d24-f1f7-40d7-91d8-aedd792cce05",
      "tree_id": "hbg_003",
-     "tree_name": "The Birch-in-Oak of Jenischpark",
-     "city": "Hamburg",
-     "city_slug": "hamburg",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     },
     {
      "sighting_id": "64e29857-98fa-4d69-9193-42cbd52e8f07",
      "tree_id": "hbg_003",
-     "tree_name": "The Birch-in-Oak of Jenischpark",
-     "city": "Hamburg",
-     "city_slug": "hamburg",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     },
     {
      "sighting_id": "47831bdb-5a23-4c6b-a3cb-1ec1f20b35c6",
      "tree_id": "hbg_003",
-     "tree_name": "The Birch-in-Oak of Jenischpark",
-     "city": "Hamburg",
-     "city_slug": "hamburg",
-     "display_name": null,
-     "live": "2026-12-26"
+     "mailed": "2026-12-29"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_26cca6c5ec6d65489d668c41": {
    "last": "2026-12-26",
@@ -5944,19 +5898,15 @@
    ]
   },
   "p_4742ea3ce47e72678734a89c": {
-   "last": null,
-   "pending": [
+   "last": "2026-12-29",
+   "pending": [],
+   "sent": [
     {
      "sighting_id": "fc7289bf-d47a-4645-b025-0719b63e9f82",
      "tree_id": "enk_001",
-     "tree_name": "The Tallest Tree in Ireland, Powerscourt",
-     "city": "Enniskerry",
-     "city_slug": "enniskerry",
-     "display_name": null,
-     "live": "2026-12-28"
+     "mailed": "2026-12-29"
     }
-   ],
-   "sent": []
+   ]
   },
   "p_5115be720cafafdb3001a27b": {
    "last": "2026-12-28",

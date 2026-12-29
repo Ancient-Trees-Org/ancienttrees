@@ -5239,6 +5239,26 @@
         "Kludeegen, the Rag Oak"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_4ada88f99abaf1d75c2590c1",
+      "place_slug": "madrid",
+      "place_name": "Madrid",
+      "date": "2026-12-29",
+      "trees": [
+        "The Holm Oak of the Trillo Roundabout"
+      ],
+      "note": "asked in the invitation; the badge waits for their yes"
+    },
+    {
+      "user_id": "p_563e66eb1aa32638ed26aa65",
+      "place_slug": "taasinge",
+      "place_name": "Taasinge",
+      "date": "2026-12-29",
+      "trees": [
+        "Ambrosius-egen"
+      ],
+      "note": "asked in a P.S. under the photo-live mail (sightings_publish.py)"
     }
   ],
   "requested": [
@@ -6770,13 +6790,16 @@
             "mel_029"
           ],
           "to": "p_b9ead67390290dbda0c4d2e0"
+        },
+        {
+          "date": "2026-12-29",
+          "trees": [
+            "mel_029"
+          ],
+          "to": "p_208e853a0292b8f518700a87"
         }
       ],
-      "owed": {
-        "p_208e853a0292b8f518700a87": [
-          "mel_029"
-        ]
-      }
+      "owed": {}
     },
     "toronto": {
       "trees": [
@@ -7188,23 +7211,27 @@
             "ist_025"
           ],
           "to": "p_4f64496a1aa7d576bbdb483e"
+        },
+        {
+          "date": "2026-12-29",
+          "trees": [
+            "ist_015",
+            "ist_016",
+            "ist_017",
+            "ist_018",
+            "ist_019",
+            "ist_020",
+            "ist_021",
+            "ist_022",
+            "ist_023",
+            "ist_024",
+            "ist_025",
+            "ist_026"
+          ],
+          "to": "p_53b5a350aca5fce36f859ffc"
         }
       ],
       "owed": {
-        "p_53b5a350aca5fce36f859ffc": [
-          "ist_015",
-          "ist_016",
-          "ist_017",
-          "ist_018",
-          "ist_019",
-          "ist_020",
-          "ist_021",
-          "ist_022",
-          "ist_023",
-          "ist_024",
-          "ist_025",
-          "ist_026"
-        ],
         "p_4f64496a1aa7d576bbdb483e": [
           "ist_026"
         ]
