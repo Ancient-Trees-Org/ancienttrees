@@ -39,11 +39,13 @@ final class MapOnTheWayTests: XCTestCase {
         defer { window.isHidden = true }
         try await Task.sleep(for: .seconds(2))
         s.said = []
-        // MapTab.fly and take, in one update: the place, the list on it, the sheet.
+        // MapTab.take: the place, the list on it, then the sheet.
         let there = MKCoordinateRegion(center: .init(latitude: lat, longitude: lng),
                                        latitudinalMeters: 3000, longitudinalMeters: 3000)
         s.move = (UUID(), there)
         s.region = there
+        // A moment later, as on the phone: the card or the search is still going down.
+        try await Task.sleep(for: .milliseconds(100))
         s.sheet = .half
         try await Task.sleep(for: .seconds(5))
         XCTAssertFalse(s.said.isEmpty, "the map never said where it landed")
