@@ -4,6 +4,7 @@ what the judge looked at, never our own accounts, a reader's tree once."""
 import os
 import sys
 
+os.environ.setdefault("SUPABASE_SERVICE_KEY", "test-service-key")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import feed_publish as fp  # noqa: E402
 
