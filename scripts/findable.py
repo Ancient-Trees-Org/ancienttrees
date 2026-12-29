@@ -188,7 +188,8 @@ OWN_RESEARCH_PAUSED = True
 # Slovenia, and the big cities of the other six, opened on 2026-12-29 (Hidde: "ik
 # zou slovenie doen en dan de lege steden die je net noemt"). Close when run.
 # South Africa the same day (Hidde: "en doe ook maar zuid afrika joh").
-RESEARCH_OPEN_COUNTRIES = {"Norway", "Poland", "Slovenia", "South Africa", "Sweden", "Switzerland", "United Kingdom"}
+# Norway's big cities done and closed the same day: 17 trees in three cities.
+RESEARCH_OPEN_COUNTRIES = {"Poland", "Slovenia", "South Africa", "Sweden", "Switzerland", "United Kingdom"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 
