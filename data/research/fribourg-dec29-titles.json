@@ -29,7 +29,7 @@
   "vdc_003": "L'Ambassadeur, de alpenden van Fréjima",
   "jnn_001": "Säule, de es van de Stützli",
   "jnn_002": "Drehling, de gedraaide esdoorn",
-  "lbz_001": "Le Roi des Rosys, de eik die ijzer eet"
+  "lbq_001": "Le Roi des Rosys, de eik die ijzer eet"
  },
  "de": {
   "mub_001": "Die Trolle von Löwenberg",
@@ -61,7 +61,7 @@
   "vdc_003": "L'Ambassadeur, die Arve von Fréjima",
   "jnn_001": "Säule, die Esche vom Stützli",
   "jnn_002": "Drehling, der gedrehte Bergahorn",
-  "lbz_001": "Le Roi des Rosys, die Eiche, die Eisen frisst"
+  "lbq_001": "Le Roi des Rosys, die Eiche, die Eisen frisst"
  },
  "fr": {
   "mub_001": "Les Trolls de Löwenberg",
@@ -93,7 +93,7 @@
   "vdc_003": "L'Ambassadeur, l'arolle de Fréjima",
   "jnn_001": "Säule, le frêne du Stützli",
   "jnn_002": "Drehling, l'érable torsadé",
-  "lbz_001": "Le Roi des Rosys, le chêne mangeur de fer"
+  "lbq_001": "Le Roi des Rosys, le chêne mangeur de fer"
  },
  "es": {
   "mub_001": "Los Trolls de Löwenberg",
@@ -125,7 +125,7 @@
   "vdc_003": "L'Ambassadeur, el pino cembro de Fréjima",
   "jnn_001": "Säule, el fresno del Stützli",
   "jnn_002": "Drehling, el arce retorcido",
-  "lbz_001": "Le Roi des Rosys, el roble que come hierro"
+  "lbq_001": "Le Roi des Rosys, el roble que come hierro"
  },
  "it": {
   "mub_001": "I Troll di Löwenberg",
@@ -157,7 +157,7 @@
   "vdc_003": "L'Ambassadeur, il cirmolo di Fréjima",
   "jnn_001": "Säule, il frassino dello Stützli",
   "jnn_002": "Drehling, l'acero ritorto",
-  "lbz_001": "Le Roi des Rosys, la quercia che mangia il ferro"
+  "lbq_001": "Le Roi des Rosys, la quercia che mangia il ferro"
  },
  "pt": {
   "mub_001": "Os Trolls de Löwenberg",
@@ -189,7 +189,7 @@
   "vdc_003": "L'Ambassadeur, o pinheiro-cembro de Fréjima",
   "jnn_001": "Säule, o freixo do Stützli",
   "jnn_002": "Drehling, o bordo retorcido",
-  "lbz_001": "Le Roi des Rosys, o carvalho que come ferro"
+  "lbq_001": "Le Roi des Rosys, o carvalho que come ferro"
  },
  "ja": {
   "mub_001": "レーヴェンベルクのトロールたち",
@@ -221,7 +221,7 @@
   "vdc_003": "フレジマのスイスマツ「大使」",
   "jnn_001": "シュテュッツリのトネリコ「柱」",
   "jnn_002": "ねじれたカエデ「ドレーリング」",
-  "lbz_001": "鉄を食べるオーク「ロジの王」"
+  "lbq_001": "鉄を食べるオーク「ロジの王」"
  },
  "ko": {
   "mub_001": "뢰벤베르크의 트롤들",
@@ -253,6 +253,6 @@
   "vdc_003": "프레지마의 스위스잣나무 '대사'",
   "jnn_001": "슈튀츨리의 물푸레나무 '기둥'",
   "jnn_002": "뒤틀린 단풍나무 '드렐링'",
-  "lbz_001": "쇠를 먹는 참나무 '로지의 왕'"
+  "lbq_001": "쇠를 먹는 참나무 '로지의 왕'"
  }
 }

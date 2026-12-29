@@ -17,11 +17,11 @@
       "a": "Yes, it stands in the fields just off the small road at La Malaterra."
     }
   ],
-  "hero_tree_id": "lbz_001",
-  "oldest_tree_id": "lbz_001",
+  "hero_tree_id": "lbq_001",
+  "oldest_tree_id": "lbq_001",
   "trees": [
     {
-      "id": "lbz_001",
+      "id": "lbq_001",
       "name": "Le Roi des Rosys, the Oak that Eats Iron",
       "species": "Sessile Oak (Quercus petraea)",
       "age_estimate": "not documented",

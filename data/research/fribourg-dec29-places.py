@@ -95,7 +95,7 @@ p("la-brillaz", "La Brillaz", "La Brillaz is a municipality west of Fribourg, ma
   "Le Roi des Rosys, a wide old oak near Lentigny whose fallen neighbour broke a saw with barbed wire inside it.",
   "The tree to see in La Brillaz is Le Roi des Rosys, a sessile oak about 4.5 metres round in the fields by La Malaterra near Lentigny.",
   "Trees grow around the wire that is nailed to them, and after some decades nothing shows on the outside. Old field trees along former fences are known for it, and sawmills do not like them.",
-  ("What happened to the second oak?", "Lightning struck it, and barbed wire inside the trunk damaged the saw."), ("Can you see it from the road?", "Yes, it stands in the fields just off the small road at La Malaterra."), hero="lbz_001")
+  ("What happened to the second oak?", "Lightning struck it, and barbed wire inside the trunk damaged the saw."), ("Can you see it from the road?", "Yes, it stands in the fields just off the small road at La Malaterra."), hero="lbq_001")
 json.dump(P, open("data/research/fribourg-dec29-places.json", "w"), ensure_ascii=False, indent=1)
 for k, v in P.items(): print(k, len(v["intro"].split()), len(v["meta_description"]), len(v["question_answer"].split()))
 
@@ -130,7 +130,7 @@ TT = {
 "vdc_003": ["L'Ambassadeur, de alpenden van Fréjima", "L'Ambassadeur, die Arve von Fréjima", "L'Ambassadeur, l'arolle de Fréjima", "L'Ambassadeur, el pino cembro de Fréjima", "L'Ambassadeur, il cirmolo di Fréjima", "L'Ambassadeur, o pinheiro-cembro de Fréjima", "フレジマのスイスマツ「大使」", "프레지마의 스위스잣나무 '대사'"],
 "jnn_001": ["Säule, de es van de Stützli", "Säule, die Esche vom Stützli", "Säule, le frêne du Stützli", "Säule, el fresno del Stützli", "Säule, il frassino dello Stützli", "Säule, o freixo do Stützli", "シュテュッツリのトネリコ「柱」", "슈튀츨리의 물푸레나무 '기둥'"],
 "jnn_002": ["Drehling, de gedraaide esdoorn", "Drehling, der gedrehte Bergahorn", "Drehling, l'érable torsadé", "Drehling, el arce retorcido", "Drehling, l'acero ritorto", "Drehling, o bordo retorcido", "ねじれたカエデ「ドレーリング」", "뒤틀린 단풍나무 '드렐링'"],
-"lbz_001": ["Le Roi des Rosys, de eik die ijzer eet", "Le Roi des Rosys, die Eiche, die Eisen frisst", "Le Roi des Rosys, le chêne mangeur de fer", "Le Roi des Rosys, el roble que come hierro", "Le Roi des Rosys, la quercia che mangia il ferro", "Le Roi des Rosys, o carvalho que come ferro", "鉄を食べるオーク「ロジの王」", "쇠를 먹는 참나무 '로지의 왕'"],
+"lbq_001": ["Le Roi des Rosys, de eik die ijzer eet", "Le Roi des Rosys, die Eiche, die Eisen frisst", "Le Roi des Rosys, le chêne mangeur de fer", "Le Roi des Rosys, el roble que come hierro", "Le Roi des Rosys, la quercia che mangia il ferro", "Le Roi des Rosys, o carvalho que come ferro", "鉄を食べるオーク「ロジの王」", "쇠를 먹는 참나무 '로지의 왕'"],
 }
 assert all(len(v) == 8 for v in TT.values()) and len(TT) == 30
 json.dump({l: {k: v[n] for k, v in TT.items()} for n, l in enumerate(L)}, open("data/research/fribourg-dec29-titles.json", "w"), ensure_ascii=False, indent=1)

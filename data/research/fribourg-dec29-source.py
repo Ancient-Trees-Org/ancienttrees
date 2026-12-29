@@ -209,7 +209,7 @@ t("jnn_002", "jaun", "drehling", 10, "sy", 46.62204079, 7.30389915, (4, 2), 140,
   "Free to see from the track to the chalet, about 30 metres away. It stands beside a private alp chalet at the end of that track.",
   "")
 
-t("lbz_001", "la-brillaz", "le_roi_des_rosys", 29, "qp", 46.75796062, 6.99520303, (22, 28), 143, 22, "approximate", "Le Roi des Rosys, the Oak that Eats Iron",
+t("lbq_001", "la-brillaz", "le_roi_des_rosys", 29, "qp", 46.75796062, 6.99520303, (22, 28), 143, 22, "approximate", "Le Roi des Rosys, the Oak that Eats Iron",
   "La Malaterra, 1745 Lentigny, La Brillaz, Switzerland", "Le Rosy",
   "A second oak used to stand next to this one, until lightning struck it. When the sawyer tried to use the heartwood, barbed wire buried inside ruined his blade. The canton of Fribourg is sure the survivor has swallowed iron too. It is about 4.5 metres round, and its crown was once so wide that the weight of snow pressed the branches to the ground.",
   "You can recognise it by the wide, round crown. It is the large oak standing in the fields just off the road, beside the start of a farm track.",
