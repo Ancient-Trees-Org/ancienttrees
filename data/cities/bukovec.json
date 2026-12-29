@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "bkv_001",
+  "oldest_tree_id": "bkv_001",
+  "city": "Bukovec",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Bukovec is as far east as you can go in the Czech Republic. It is a mountain village in the Beskids, on the Polish border. The red hiking trail outside it passes an elm 38 metres tall, which people call the Border Guard. Elm disease has killed almost all of the big elms of Europe. This one has been standing here for more than 360 years.",
+  "meta_description": "The Border Guard of Bukovec: an elm over 360 years old and 38 metres tall, in the easternmost village of the country.",
+  "question_meta": "The remarkable tree of Bukovec is the Border Guard of Bukovec, 8.1 metres round and 38 metres tall.",
+  "question_answer": "The remarkable tree of Bukovec is the Border Guard of Bukovec, a wych elm, 8.1 metres round and 38 metres tall. Free, on the red hiking trail about 70 metres from the signpost Bukovec, U Turka.",
+  "question_context": "The elm has been protected since 18 February 1972, and in 2017 it was a finalist for Czech Tree of the Year. In the local Polish dialect it is also called the old man of Bukovec. Its trunk is given as 7.3 metres round by one source and 8.1 by the national list. The signpost to look for is Bukovec, U Turka. The crown shows on the state's aerial photograph of May 2024. The spot on our map comes from the national list and can be a few metres off. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Border Guard of Bukovec?",
+      "a": "Over 360 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.1 metres round and 38 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the red hiking trail about 70 metres from the signpost Bukovec, U Turka."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bkv_001",
+      "name": "The Border Guard of Bukovec",
+      "species": "Wych Elm (Ulmus glabra)",
+      "age_estimate": "over 360 years",
+      "age_min": 360,
+      "age_max": 400,
+      "girth_cm": 810,
+      "height_m": 38,
+      "location": {
+        "address": "On the red hiking trail, Bukovec",
+        "latitude": 49.558165,
+        "longitude": 18.819716,
+        "neighbourhood": "Bukovec"
+      },
+      "story": "Bukovec is the easternmost village in the Czech Republic, and this elm by the Polish border is known as the Border Guard. It is probably the largest elm in the country, at least 7.3 metres round and 38 metres tall. Dutch elm disease has killed most of the big elms of Europe. This one is more than 360 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, more than seven metres round, and a crown that towers over the house beside it. It stands by the red hiking trail.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100447&outFields=*&f=html"
+      },
+      "access": "Free, on the red hiking trail about 70 metres from the signpost Bukovec, U Turka.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 100447), checked on the state aerial photograph of 2024-05-10 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-10. Register 810 cm, Wikipedia 730 cm. Protected since 18 February 1972. Tree of the Year finalist 2017.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Bukoveck%C3%BD_hrani%C4%8D%C3%A1%C5%99",
+        "https://www.bukovec.cz/for-tourists/tips-for-a-trip/memorial-tree-elm/memorial-tree-elm-95en.html",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100447&outFields=*&f=html"
+      ]
+    }
+  ]
+}

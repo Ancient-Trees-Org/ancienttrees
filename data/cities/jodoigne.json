@@ -1,0 +1,58 @@
+{
+  "city": "Jodoigne",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Jodoigne is a small town in the open farmland of Walloon Brabant. North of it, near the hamlet of Sart-Mélin, five tracks come together at a single lime. It can be seen from every one of them. It may have been a tree of justice, though nobody is certain. It is a common lime of 20 metres, more than four metres round.",
+  "meta_description": "The Crossroads Lime of Sart-Mélin, near Jodoigne in Wallonia, Belgium: 4.40 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Crossroads Lime of Sart-Mélin, near Jodoigne in Wallonia, Belgium: 4.40 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Jodoigne is the Crossroads Lime of Sart-Mélin, a trunk 4.40 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The tracks are flat and quiet, and good on foot or by bicycle. A tree at a crossing helped travellers to find the way before there were signs. The register puts a question mark after its note about justice, and we have left it there. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Crossroads Lime of Sart-Mélin?",
+      "a": "Free, at all times, along the farm tracks north of Jodoigne."
+    },
+    {
+      "q": "How thick is the Crossroads Lime of Sart-Mélin?",
+      "a": "It was 4.40 metres round when Wallonia's register last measured it, in 2000."
+    }
+  ],
+  "hero_tree_id": "jdg_001",
+  "oldest_tree_id": "jdg_001",
+  "trees": [
+    {
+      "id": "jdg_001",
+      "name": "The Crossroads Lime of Sart-Mélin",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 440,
+      "height_m": 20,
+      "location": {
+        "address": "Rue de Sclimpré, Sart-Mélin, Jodoigne",
+        "latitude": 50.751353,
+        "longitude": 4.822159,
+        "neighbourhood": "Jodoigne"
+      },
+      "story": "Five farm tracks meet at this lime, and there is nothing else around it but fields. The register asks, with a question mark, whether it was a tree of justice, the kind under which people were once tried. It was 4.40 metres round in 2000 and 20 metres tall.",
+      "how_to_recognise": "You can recognise it from far away: it is the only tree at the crossing of Rue de Sclimpré and Chemin des Hougardiers.",
+      "access": "Free, at all times, along the farm tracks north of Jodoigne.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4265&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4265&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 49, tree 1, last measured 2000. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

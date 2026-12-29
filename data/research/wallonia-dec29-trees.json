@@ -1,0 +1,1251 @@
+[
+ {
+  "id": "egh_001",
+  "slug": "enghien",
+  "name": "The Great Oak of Enghien Park",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "girth_cm": 786,
+  "height_m": 33,
+  "location": {
+   "address": "Avenue Elisabeth, Enghien",
+   "latitude": 50.683058,
+   "longitude": 4.044726,
+   "neighbourhood": "Enghien"
+  },
+  "story": "In 2020 this oak measured 7.86 metres round, the thickest of the great oaks on the register in the park of Enghien. Its crown reaches about sixteen metres from the trunk on average, and there was a cavity at its foot. It is 33 metres tall.",
+  "how_to_recognise": "You can recognise it by the trunk, almost eight metres round, and a crown that has room on every side. It stands in the grass on the south side of a path, a few steps from a second oak almost as thick.",
+  "access": "In the Park of Enghien, on Avenue Elisabeth. A path runs past the tree. The park's opening times change with the season, so look them up before you go.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2447&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2447&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 41, tree 2, last measured 2020. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "egh_002",
+  "slug": "enghien",
+  "name": "Le Vieux Cèdre of Enghien",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "girth_cm": 615,
+  "height_m": 18,
+  "location": {
+   "address": "Avenue du Vieux Cèdre, Enghien",
+   "latitude": 50.693687,
+   "longitude": 4.045167,
+   "neighbourhood": "Enghien"
+  },
+  "story": "The street was named after this cedar: Avenue du Vieux Cèdre. The register, which calls it Le Gros Cèdre, put it at 250 to 300 years old in 1993. It was 6.15 metres round then and only 18 metres high.",
+  "how_to_recognise": "You can recognise it by the wide, flat, dark green crown on a trunk more than six metres round. It stands beside the flats and the sports pitch on Avenue du Vieux Cèdre.",
+  "access": "It stands among the flats on Avenue du Vieux Cèdre, beside the park of Enghien. Look at it from the street.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19187&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19187&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap node 14096486101, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+  "verify_notes": "AHREM site 2, tree 1, last measured 1993. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "age_estimate": "250 to 300 years in 1993, by the register",
+  "age_min": 280,
+  "age_max": 340,
+  "age_basis": "source"
+ },
+ {
+  "id": "mrw_001",
+  "slug": "morlanwelz",
+  "name": "The Cork Tree of Mariemont",
+  "species": "Amur Cork Tree (Phellodendron amurense)",
+  "girth_cm": 445,
+  "height_m": 21,
+  "location": {
+   "address": "Parc de Mariemont, Rue du Parc, Morlanwelz",
+   "latitude": 50.467296,
+   "longitude": 4.231297,
+   "neighbourhood": "Morlanwelz"
+  },
+  "story": "Wallonia's register says this Amur cork tree may be the thickest in Europe. It was 4.45 metres round in 2012 and 21 metres tall. The species comes from the far east of Russia, China and Korea, and is named after its soft, corky bark. It grows in the park of the old royal estate of Mariemont.",
+  "how_to_recognise": "You can recognise it by the pale, corky, deeply furrowed bark on a trunk 4.45 metres round. It stands at the edge of a large lawn, next to a dark purple beech.",
+  "access": "Free. The Mariemont park is open all year; the museum in it has its own hours and tickets.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D20240&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+   "https://www.info-lux.com/domaine-de-mariemont-morlanwelz/"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D20240&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 22, tree 35, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "sfq_001",
+  "slug": "sivry-rance",
+  "name": "L'Arbre des Quatre Frères",
+  "species": "Sessile Oak (Quercus petraea)",
+  "girth_cm": 601,
+  "height_m": 27,
+  "location": {
+   "address": "Bois Massart, Rue de la Fagne, Sivry-Rance",
+   "latitude": 50.123315,
+   "longitude": 4.255278,
+   "neighbourhood": "Sivry-Rance"
+  },
+  "story": "Around 1860 almost the whole wood was cleared to grow grain, and the head forester asked to spare one oak. Its trunk splits into four, all alike, so people called it the Four Brothers. In 1870 it stood alone in the middle of the fields. The wood has since closed around it again. It has been protected since 1944 and was six metres round in 1993.",
+  "how_to_recognise": "You can recognise it by the four equal trunks that rise from one base, six metres round. It stands in the Bois Massart, the wood along Rue de la Fagne.",
+  "access": "Free. In the communal wood of Bois Massart, on foot. A memorial stone marks the entrance.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12176&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+   "https://www.parismatch.be/lifestyle/voyages/2022/10/08/plongee-sur-les-arbres-classes-et-remarquables-de-wallonie-BP2ROKQN6RAW3LCKELB4ACH7VM/",
+   "http://lampspw.wallonie.be/dgo4/site_thema/index.php/dossier/view/BC_PAT/56016-CLT-0003-01"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12176&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap node 5282754331, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+  "verify_notes": "AHREM site 2, tree 1, last measured 1993. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "vrv_001",
+  "slug": "viroinval",
+  "name": "The Lightning Lime of Le Mesnil",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "girth_cm": 460,
+  "height_m": 22,
+  "location": {
+   "address": "Rue de Oignies, Le Mesnil, Viroinval",
+   "latitude": 50.03105,
+   "longitude": 4.668434,
+   "neighbourhood": "Viroinval"
+  },
+  "story": "On 18 June 1838 lightning killed a man of 78, and the register of remarkable trees has kept the day beside this lime. The trunk is hollow. It was 4.60 metres round when it was measured in 1992.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, more than four and a half metres round. It stands near the wayside cross where Rue Trieux de la Balle meets Rue de Oignies.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5469&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5469&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 5, tree 1, last measured 1992. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "Wayside cross on Rue de Oignies, Le Mesnil",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "cmy_001",
+  "slug": "chimay",
+  "name": "The Lime of the Moulin à Vent",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "girth_cm": 545,
+  "height_m": 18,
+  "location": {
+   "address": "Route de Salles, Bailièvre, Chimay",
+   "latitude": 50.06328,
+   "longitude": 4.240682,
+   "neighbourhood": "Chimay"
+  },
+  "story": "Fire took most of this lime in 1918. Two branches lived, and between them they grew a whole new crown. It has been protected since 1986, and in 2008 it was 5.45 metres round. The spot is called Moulin à Vent, the windmill.",
+  "how_to_recognise": "You can recognise it at once: it is the only tree in the meadow, a round crown on a trunk about five and a half metres round, a few steps from the lane.",
+  "access": "It stands in a private meadow at Bailièvre. Look at it from the lane that passes beside it, off the Route de Salles.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5812&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5812&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 27, tree 1, last measured 2008. DOMAINE V. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "flu_001",
+  "slug": "feluy",
+  "name": "The Hollow Lime of Feluy",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "girth_cm": 552,
+  "height_m": 28,
+  "location": {
+   "address": "Square du Centenaire, Feluy",
+   "latitude": 50.564526,
+   "longitude": 4.251791,
+   "neighbourhood": "Feluy"
+  },
+  "story": "This lime was hollow once, and the opening has almost grown shut again. In twenty years it put on 32 centimetres, from 5.20 metres round in 1992 to 5.52 in 2012. It is 28 metres tall.",
+  "how_to_recognise": "You can recognise it by the seam on the trunk where the hollow has nearly closed. It stands beside no. 1 on Square du Centenaire; the dark purple tree up the road is the beech.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12836&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12836&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 9, tree 1, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "flu_002",
+  "slug": "feluy",
+  "name": "The 1830 Beech of Feluy",
+  "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+  "girth_cm": 440,
+  "height_m": 18,
+  "location": {
+   "address": "Square du Centenaire, Feluy",
+   "latitude": 50.565055,
+   "longitude": 4.252273,
+   "neighbourhood": "Feluy"
+  },
+  "story": "The register says this beech was planted in 1830, the year Belgium became independent. The memorial for both world wars has been put beside it since. It has a short trunk, and between 1992 and 2012 that trunk grew from 3.57 to 4.40 metres round.",
+  "how_to_recognise": "You can recognise it by the dark purple leaves and the short trunk, 4.40 metres round. It stands in the triangle between two streets, behind the war memorial.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6221&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6221&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 9, tree 2, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29). The purple leaves show on the 2023 aerial photograph.",
+  "age_estimate": "planted in 1830, by the register",
+  "age_min": 190,
+  "age_max": 200,
+  "age_basis": "source"
+ },
+ {
+  "id": "lgb_001",
+  "slug": "liege",
+  "name": "The Plane of the Botanical Garden",
+  "species": "London Plane (Platanus x acerifolia)",
+  "girth_cm": 492,
+  "height_m": 38,
+  "location": {
+   "address": "Jardin botanique, Rue Louvrex, Liège",
+   "latitude": 50.634307,
+   "longitude": 5.563709,
+   "neighbourhood": "Liège"
+  },
+  "story": "This plane has been here as long as Liège's botanical garden: it was planted when the garden was laid out. By 1993 it was 38 metres tall and 4.92 metres round.",
+  "how_to_recognise": "You can recognise it by the pale, flaking bark on a trunk about five metres round. It stands beside the path on the Rue Louvrex side of the garden, with another plane next to it.",
+  "access": "Free. In the Jardin botanique, a public park in Liège, near Rue Louvrex.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1735&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1735&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap node 11445937091, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+  "verify_notes": "AHREM site 65, tree 15, last measured 1993. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "srg_001",
+  "slug": "seraing",
+  "name": "The Plane of Val Saint-Lambert",
+  "species": "London Plane (Platanus x acerifolia)",
+  "girth_cm": 530,
+  "height_m": 25,
+  "location": {
+   "address": "Cour du Val, Val Saint-Lambert, Seraing",
+   "latitude": 50.592072,
+   "longitude": 5.482141,
+   "neighbourhood": "Seraing"
+  },
+  "story": "In twenty-one years this plane put on 1.20 metres, from 4.10 metres round in 2001 to 5.30 in 2022. It is partly hollow. It stands in the old courtyard of Val Saint-Lambert, a protected site known for its crystal.",
+  "how_to_recognise": "You can recognise it by the hollow in a trunk 5.30 metres round. It stands between the long buildings of Cour du Val, and a second plane, 5.13 metres round, is close by.",
+  "access": "Free. On Cour du Val in Seraing.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1971&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1971&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 17, tree 1, last measured 2022. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "lmx_001",
+  "slug": "limbourg",
+  "name": "The Hollow Lime of Place Saint-Georges",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 464,
+  "height_m": 20,
+  "location": {
+   "address": "Place Saint-Georges, Limbourg",
+   "latitude": 50.613444,
+   "longitude": 5.940548,
+   "neighbourhood": "Limbourg"
+  },
+  "story": "The trunk of this lime is hollow from top to bottom. When the botanist Jean Chalon wrote it down in 1910 it was 3.95 metres round, and by 1997 it had reached 4.64. It stands on Place Saint-Georges, in the old upper town of Limbourg.",
+  "how_to_recognise": "You can recognise it by the completely hollow trunk, 4.64 metres round. It stands in the small patch of green at the end of Place Saint-Georges.",
+  "access": "Free. On a public square, Place Saint-Georges in Limbourg.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18445&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18445&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 1, tree 1, last measured 1997. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "chf_001",
+  "slug": "chaudfontaine",
+  "name": "The Copper Beech of Avenue des Thermes",
+  "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+  "girth_cm": 542,
+  "height_m": 29,
+  "location": {
+   "address": "Avenue des Thermes, Chaudfontaine",
+   "latitude": 50.587136,
+   "longitude": 5.650849,
+   "neighbourhood": "Chaudfontaine"
+  },
+  "story": "This beech was protected as a site of its own in 1958. Half a metre above the ground it was 5.42 metres round in 2015, against 4.88 in 1998. It is 29 metres tall. It stands across the road from the Vesdre, the river of the spa town of Chaudfontaine.",
+  "how_to_recognise": "You can recognise it by the wide, dark purple crown that hangs towards the road. It is the largest tree on the grass beside Avenue des Thermes, on the side away from the river.",
+  "access": "Look at it from Avenue des Thermes and its cycle path. The ground under the tree is listed as private.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D7944&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D7944&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 4, tree 1, last measured 2015. DOMAINE V. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29). The purple leaves show on the 2023 aerial photograph."
+ },
+ {
+  "id": "tnx_001",
+  "slug": "tournai",
+  "name": "The Wingnut of Square Marie-Louise",
+  "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+  "girth_cm": 501,
+  "height_m": 19,
+  "location": {
+   "address": "Square Marie-Louise, Tournai",
+   "latitude": 50.602359,
+   "longitude": 3.39171,
+   "neighbourhood": "Tournai"
+  },
+  "story": "This wingnut grew almost a metre and a half in twenty-one years, from 3.58 metres round in 1992 to 5.01 in 2013. The species comes from the Caucasus. It stands on Square Marie-Louise, opposite the law courts of Tournai.",
+  "how_to_recognise": "You can recognise it by the long feathered leaves, and in summer by the strings of small winged nuts. It stands on the little triangle of Square Marie-Louise, on a trunk about five metres round.",
+  "access": "Free. On a public square, opposite the Palais de Justice in Tournai.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D9816&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D9816&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 6, tree 1, last measured 2013. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "Square Marie-Louise",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "lsx_001",
+  "slug": "lasne",
+  "name": "The Lime of the Chapelle Robert",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 380,
+  "height_m": null,
+  "location": {
+   "address": "Chemin de la Chapelle Robert, Lasne",
+   "latitude": 50.691791,
+   "longitude": 4.524569,
+   "neighbourhood": "Lasne"
+  },
+  "story": "The old stump of this lime has grown around a small stone shrine. It was put up in 1756 in memory of a shepherd who had been murdered. The lime holds it in its wood, at a crossing of farm tracks among the fields.",
+  "how_to_recognise": "You can recognise it by the shrine of 1756, held tight in the old stump. It is the clump of green where the farm tracks meet, with open fields on every side.",
+  "access": "Free, on foot, along the farm tracks. It stands beside Chemin de la Chapelle Robert.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10503&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10503&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 32, tree 1, last measured 1995. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "jdg_001",
+  "slug": "jodoigne",
+  "name": "The Crossroads Lime of Sart-Mélin",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 440,
+  "height_m": 20,
+  "location": {
+   "address": "Rue de Sclimpré, Sart-Mélin, Jodoigne",
+   "latitude": 50.751353,
+   "longitude": 4.822159,
+   "neighbourhood": "Jodoigne"
+  },
+  "story": "Five farm tracks meet at this lime, and there is nothing else around it but fields. The register asks, with a question mark, whether it was a tree of justice, the kind under which people were once tried. It was 4.40 metres round in 2000 and 20 metres tall.",
+  "how_to_recognise": "You can recognise it from far away: it is the only tree at the crossing of Rue de Sclimpré and Chemin des Hougardiers.",
+  "access": "Free, at all times, along the farm tracks north of Jodoigne.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4265&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4265&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 49, tree 1, last measured 2000. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "vrl_001",
+  "slug": "verlaine",
+  "name": "The Tilleul del Motte",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "girth_cm": 780,
+  "height_m": 14,
+  "location": {
+   "address": "Rue Tilleul del Motte, Bodegnée, Verlaine",
+   "latitude": 50.58093,
+   "longitude": 5.31166,
+   "neighbourhood": "Verlaine"
+  },
+  "story": "The trunk of this lime has split in two and is hollow through and through. It was already on the maps of Belgium's National Geographic Institute, and the street is named after it. In 1910 it was three metres round; in 2001 the two halves together measured 7.80.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, split into two halves. It stands alone between the lane and the field on Rue Tilleul del Motte.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15000&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15000&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 1, tree 1, last measured 2001. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "rhr_001",
+  "slug": "rahier",
+  "name": "The Church Oak of Rahier",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "girth_cm": 595,
+  "height_m": 25,
+  "location": {
+   "address": "Église Saint-Paul, Rahier",
+   "latitude": 50.385896,
+   "longitude": 5.777935,
+   "neighbourhood": "Rahier"
+  },
+  "story": "The register gives this oak more than 370 years. It stands at the door of the church of Saint Paul in Rahier, a place that has been protected since 1977. Four metres up it divides into its great branches, and in 2008 it was 5.95 metres round.",
+  "how_to_recognise": "You can recognise it by the trunk, almost six metres round, which divides four metres up. It is the one large tree by the church, beside the wall of the churchyard.",
+  "access": "Free. Beside the church of Saint-Paul in Rahier.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14959&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14959&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 12, tree 1, last measured 2008. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "age_estimate": "more than 370 years, by the register",
+  "age_min": 370,
+  "age_max": 450,
+  "age_basis": "source"
+ },
+ {
+  "id": "wsx_001",
+  "slug": "warsage",
+  "name": "The Appelboom",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "girth_cm": 540,
+  "height_m": 20,
+  "location": {
+   "address": "Chemin du Sart, Warsage",
+   "latitude": 50.715692,
+   "longitude": 5.809418,
+   "neighbourhood": "Warsage"
+  },
+  "story": "The name sounds like apple tree, but this is a lime. It is explained as the tree of the call: until 1860 a procession came here from Sint-Martens-Voeren, and the people of Saint-Jean-Sart gathered at the tree for the feast afterwards. It also marked the border between Aubel and Warsage. Lightning has struck it, and in 2020 bad weather broke it in two. It has put out new shoots.",
+  "how_to_recognise": "You can recognise it by the information board beside the lane, on walk number 13. Look for the broken, hollow trunk with young shoots.",
+  "access": "It stands on private land. Look at it from Chemin du Sart, where there is a board.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2996&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+   "https://www.parismatch.be/lifestyle/voyages/2022/10/08/plongee-sur-les-arbres-classes-et-remarquables-de-wallonie-BP2ROKQN6RAW3LCKELB4ACH7VM/"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2996&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 3, tree 1, last measured 1992. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "The Appelboom, beside Chemin du Sart",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "wms_001",
+  "slug": "waimes",
+  "name": "The Lime of Walk",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "girth_cm": 513,
+  "height_m": 30,
+  "location": {
+   "address": "Walk, Waimes",
+   "latitude": 50.445982,
+   "longitude": 6.103185,
+   "neighbourhood": "Waimes"
+  },
+  "story": "This lime has been measured again and again: 4.30 metres round in 1977, 4.56 in 1989 and 5.13 in 2003. It is 30 metres tall and grows beside the chapel of Walk, a hamlet of Waimes.",
+  "how_to_recognise": "You can recognise it by its size, 30 metres tall on a trunk of more than five metres round. It stands beside the chapel in Walk.",
+  "access": "Free. Beside the chapel, on the road through Walk.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1130&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1130&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 26, tree 1, last measured 2003. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "The chapel of Walk",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "fss_001",
+  "slug": "fosse-sur-salm",
+  "name": "The Oak of Saint-Jacques",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "girth_cm": 436,
+  "height_m": 8,
+  "location": {
+   "address": "Saint-Jacques, Fosse-sur-Salm",
+   "latitude": 50.348332,
+   "longitude": 5.860624,
+   "neighbourhood": "Fosse-sur-Salm"
+  },
+  "story": "This oak is completely hollow and was only eight metres high when it was measured in 1994, on a trunk of 4.36 metres round. It is said to have been planted in the seventeenth century. It stands at the entrance of the churchyard of Saint-Jacques.",
+  "how_to_recognise": "You can recognise it by the hollow trunk. It stands at the corner of the churchyard wall, right by the entrance.",
+  "access": "Free. At the churchyard entrance in Saint-Jacques, by the road.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17391&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17391&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 57, tree 1, last measured 1994. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "age_estimate": "said to be of the 17th century",
+  "age_min": 325,
+  "age_max": 425,
+  "age_basis": "source"
+ },
+ {
+  "id": "smg_001",
+  "slug": "soumagne",
+  "name": "The Churchyard Lime of Évegnée",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "girth_cm": 500,
+  "height_m": 17,
+  "location": {
+   "address": "Rue du Thier, Évegnée, Soumagne",
+   "latitude": 50.641909,
+   "longitude": 5.707541,
+   "neighbourhood": "Soumagne"
+  },
+  "story": "This lime is built into the churchyard wall. It has been protected since 1936, and an old book about the historic trees of the Liège region already had it. It was about five metres round in 2001, by an estimate. The trunk is hollow, and in 2006 it had to be cut back.",
+  "how_to_recognise": "You can recognise it by the wall: the trunk is set into the churchyard wall of Notre-Dame, on the side of the road.",
+  "access": "Free. By the road, at the church of Notre-Dame in Évegnée.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14425&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14425&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 73, tree 1, last measured 2001. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "smg_002",
+  "slug": "soumagne",
+  "name": "The Justice Lime of Tignée",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "girth_cm": 324,
+  "height_m": 20,
+  "location": {
+   "address": "Rue Champs de Tignée, Tignée, Soumagne",
+   "latitude": 50.651271,
+   "longitude": 5.701558,
+   "neighbourhood": "Soumagne"
+  },
+  "story": "In Tignée this lime is known as the Tree of Justice. It was 3.24 metres round in 2001 and 20 metres tall, and the register calls it very beautiful.",
+  "how_to_recognise": "You can recognise it by the full, round crown between the houses. It is the largest tree at the bend on Rue Champs de Tignée.",
+  "access": "Free, from the street. It stands between houses, so stay on the road.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15280&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15280&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 75, tree 1, last measured 2001. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "clx_001",
+  "slug": "clavier",
+  "name": "The Two Limes of Pair",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 496,
+  "height_m": 26,
+  "location": {
+   "address": "Rue de Pair, Pair, Clavier",
+   "latitude": 50.441986,
+   "longitude": 5.402358,
+   "neighbourhood": "Clavier"
+  },
+  "story": "These two limes have been protected since 1937. The botanist Jean Chalon measured them in 1911, just above the roots, and found 4.50 and 4.40 metres. In 1997 the thicker one was 4.96 metres round and the other 4.53. They are 26 metres tall and stand beside the church of Pair.",
+  "how_to_recognise": "You can recognise them by their size, two tall crowns side by side at the church. The thicker trunk is almost five metres round.",
+  "access": "Free. Beside the church in Pair.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6286&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6286&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 38, tree 1, last measured 1997. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "anx_001",
+  "slug": "anthisnes",
+  "name": "The Lime of Les Floxhes",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 463,
+  "height_m": 30,
+  "location": {
+   "address": "Les Floxhes, Anthisnes",
+   "latitude": 50.469545,
+   "longitude": 5.495783,
+   "neighbourhood": "Anthisnes"
+  },
+  "story": "A boundary stone of 1768 stands with this lime on a small green island between the roads. Steel cables hold the crown together. It has been protected since 1966, was 4.63 metres round in 2020 and is 30 metres tall.",
+  "how_to_recognise": "You can recognise it by the cables in the crown and the stone of 1768. It stands on the island in the middle of the junction.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18186&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18186&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 28, tree 1, last measured 2020. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "grh_001",
+  "slug": "grace-hollogne",
+  "name": "The Hollow Oak of Rue du Vieux Chêne",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "girth_cm": 561,
+  "height_m": 15,
+  "location": {
+   "address": "Rue du Vieux Chêne, Grâce-Hollogne",
+   "latitude": 50.645735,
+   "longitude": 5.428888,
+   "neighbourhood": "Grâce-Hollogne"
+  },
+  "story": "The street is called Rue du Vieux Chêne, and this is the old oak. The trunk is completely hollow, yet the tree was still growing strongly in 2022. It put on 51 centimetres in twenty years and is now 5.61 metres round.",
+  "how_to_recognise": "You can recognise it by the hollow trunk under a small, low crown. It stands beside no. 10.",
+  "access": "Free, from Rue du Vieux Chêne. It stands next to a house, so stay on the road.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4291&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4291&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 23, tree 1, last measured 2022. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "spx_001",
+  "slug": "sippenaeken",
+  "name": "The Border Oak of Beusdael",
+  "species": "Sessile Oak (Quercus petraea)",
+  "girth_cm": 383,
+  "height_m": 22,
+  "location": {
+   "address": "Rue de Beusdael, Sippenaeken",
+   "latitude": 50.750464,
+   "longitude": 5.91507,
+   "neighbourhood": "Sippenaeken"
+  },
+  "story": "This oak stands on the border of Belgium and the Netherlands, at boundary post number 12. The post dates from 1843. The spot is called De Eik, the oak, and the tree was 3.83 metres round in 1994.",
+  "how_to_recognise": "You can recognise it by the broad crown, the largest beside the road here, and by border post number 12.",
+  "access": "Free. On Rue de Beusdael, at the Dutch border.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4431&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4431&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 5, tree 1, last measured 1994. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "sly_001",
+  "slug": "sarolay",
+  "name": "The Lime of Sarolay",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 454,
+  "height_m": 15,
+  "location": {
+   "address": "Rue de Sarolay, Sarolay",
+   "latitude": 50.699552,
+   "longitude": 5.686358,
+   "neighbourhood": "Sarolay"
+  },
+  "story": "The register says this lime was planted in 1532. If that is right it is nearly five hundred years old, and it was only 4.54 metres round when it was measured in 1993.",
+  "how_to_recognise": "You can recognise it by the trunk, about four and a half metres round. It stands in the bend of Rue de Sarolay, on the corner.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D9102&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D9102&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 22, tree 1, last measured 1993. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "age_estimate": "planted in 1532, by the register",
+  "age_min": 490,
+  "age_max": 500,
+  "age_basis": "source"
+ },
+ {
+  "id": "nmx_001",
+  "slug": "nisramont",
+  "name": "The Beech of Nisramont",
+  "species": "European Beech (Fagus sylvatica)",
+  "girth_cm": 533,
+  "height_m": 25,
+  "location": {
+   "address": "Croix Saint-Martin, Nisramont",
+   "latitude": 50.129221,
+   "longitude": 5.634315,
+   "neighbourhood": "Nisramont"
+  },
+  "story": "This beech stands with a cross at the Croix Saint-Martin, and its trunk has been filled with masonry. It was 5.33 metres round in 1994. It is the only tree along this piece of road, above the valley of the Ourthe.",
+  "how_to_recognise": "You can recognise it by the masonry in the trunk and the cross beside it. It stands right on the edge of the road, with open fields on both sides.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19186&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19186&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 24, tree 1, last measured 1994. DOMAINE I. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "rnx_001",
+  "slug": "rendeux",
+  "name": "The Old Beech of the Bois des Fanges",
+  "species": "European Beech (Fagus sylvatica)",
+  "girth_cm": 500,
+  "height_m": 24,
+  "location": {
+   "address": "Bois des Fanges, Gênes, Rendeux",
+   "latitude": 50.16703,
+   "longitude": 5.470234,
+   "neighbourhood": "Rendeux"
+  },
+  "story": "Its trunk is hollow and has come apart in two halves, but this beech was still in leaf in the spring of 2026. It stands on the boundary between two communes, all alone in a dark spruce wood. It was five metres round in 1997.",
+  "how_to_recognise": "You can recognise it easily: it is the only broad-leaved tree among the spruces. It stands beside the ride through the wood, with a trunk split in two.",
+  "access": "On foot, along the forest ride in the Bois des Fanges, near Gênes. Keep to the tracks.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D16860&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D16860&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 36, tree 1, last measured 1997. DOMAINE I. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "oiz_001",
+  "slug": "oizy",
+  "name": "The Chapel Limes of Oizy",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 704,
+  "height_m": 27,
+  "location": {
+   "address": "Rue de la Chapelle, Oizy",
+   "latitude": 49.888812,
+   "longitude": 5.021374,
+   "neighbourhood": "Oizy"
+  },
+  "story": "The thicker of these two limes is 7.04 metres round, one of the thickest in Belgium by the register. In 1900 it was 5.10. They stand before the chapel of Notre-Dame du Bon Secours, and the second one was 3.92 metres round in 2012.",
+  "how_to_recognise": "You can recognise them by the chapel behind them, at a bend in the road. The thick one is seven metres round, almost twice the other.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1628&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1628&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 11, tree 1, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "The Chapelle Notre-Dame du Bon Secours, Oizy",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "fnx_001",
+  "slug": "furnaux",
+  "name": "The Tchabotte de Saint-Nicolas",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "girth_cm": 716,
+  "height_m": 20,
+  "location": {
+   "address": "Rue du Gros Tilleul, Furnaux",
+   "latitude": 50.307803,
+   "longitude": 4.725441,
+   "neighbourhood": "Furnaux"
+  },
+  "story": "This lime is called the clog of Saint Nicholas. It is one of the thickest in Belgium, 7.16 metres round in 2009, and has been a protected monument since 2011. Around 1900, when somebody photographed it, it was still 6.10.",
+  "how_to_recognise": "You can recognise it by the trunk, more than seven metres round. It stands beside a path at the edge of the wood, Sentier no. 36.",
+  "access": "Free, on foot, along the public path at the end of Rue du Gros Tilleul in Furnaux.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3127&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3127&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap node 6720970411, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+  "verify_notes": "AHREM site 6, tree 1, last measured 2009. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "fnf_001",
+  "slug": "fenffe",
+  "name": "The Justice Oak of Fenffe",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "girth_cm": 563,
+  "height_m": 18,
+  "location": {
+   "address": "Fenffe, near Ciergnon, Fenffe",
+   "latitude": 50.183312,
+   "longitude": 5.088158,
+   "neighbourhood": "Fenffe"
+  },
+  "story": "People call this oak the Chêne de la Justice. A cross stands with it, opposite no. 7 in the hamlet of Fenffe. The register found dead wood in it in 2000, but in the summer of 2025 the oaks at this corner were green. It was 5.63 metres round.",
+  "how_to_recognise": "You can recognise it by the trunk, more than five and a half metres round, and by the cross. It stands at the corner where the lane meets the road.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10799&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10799&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 64, tree 1, last measured 2000. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "The wayside cross of Fenffe",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "mhv_001",
+  "slug": "mohiville",
+  "name": "The Church Lime of Mohiville",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "girth_cm": 482,
+  "height_m": 16,
+  "location": {
+   "address": "Rue de Scy, Mohiville",
+   "latitude": 50.319582,
+   "longitude": 5.190653,
+   "neighbourhood": "Mohiville"
+  },
+  "story": "The trunk of this lime is hollow like a chimney and splits in two at two metres. One of its main branches broke in 2005. It stands beside the church of 1765 and was already in a photograph of 1900. In 2007 it was 4.82 metres round.",
+  "how_to_recognise": "You can recognise it by the hollow trunk that splits at two metres. It stands right beside the church.",
+  "access": "Free. At the church of Mohiville.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12310&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12310&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 14, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "ohy_001",
+  "slug": "ohey",
+  "name": "The Chapel Lime of Ohey",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 450,
+  "height_m": 11,
+  "location": {
+   "address": "Rue du Tilleul, Ohey",
+   "latitude": 50.43836,
+   "longitude": 5.122111,
+   "neighbourhood": "Ohey"
+  },
+  "story": "Young shoots have taken root and now help to hold this old lime up. It is only eleven metres high on a trunk of 4.50 metres round, and beside it is a small chapel of Our Lady of Lourdes. In 1900 it was already on a photograph, and it was almost as thick then, 4.37 metres.",
+  "how_to_recognise": "You can recognise it by the short, thick shape and the shoots around the trunk. It stands beside the small chapel on Rue du Tilleul.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D13672&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D13672&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 14, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "frx_001",
+  "slug": "franchimont",
+  "name": "The Chapel Lime of Franchimont",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "girth_cm": 590,
+  "height_m": 24,
+  "location": {
+   "address": "Rue de Franchimont, Franchimont",
+   "latitude": 50.188352,
+   "longitude": 4.629547,
+   "neighbourhood": "Franchimont"
+  },
+  "story": "Each time somebody came back this lime was thicker: 4.70 metres round in 1900, 5.56 in 1992, 5.74 in 2000 and 5.90 in 2007. It stands by the chapel of Saint Anne, alone between the fields.",
+  "how_to_recognise": "You can recognise it from far away. It is the only large tree beside the road here, with the chapel of Saint Anne at its foot.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17827&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17827&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 11, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "lnf_001",
+  "slug": "laneffe",
+  "name": "The Two Limes of La Salette",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "girth_cm": 465,
+  "height_m": 27,
+  "location": {
+   "address": "Rue Saint-Marcoux, Laneffe",
+   "latitude": 50.274584,
+   "longitude": 4.489163,
+   "neighbourhood": "Laneffe"
+  },
+  "story": "Two limes stand with the chapel of Our Lady of La Salette, built in 1861. They were photographed in 1900, when they were 3.40 and 3.22 metres round. By 2007 the thicker one had reached 4.65 metres. The other is hollow.",
+  "how_to_recognise": "You can recognise them by the chapel of 1861 beside them. The hollow one is the thinner of the two.",
+  "access": "Free. On Rue Saint-Marcoux in Laneffe, by the road.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10778&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10778&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 48, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29)."
+ },
+ {
+  "id": "crp_001",
+  "slug": "crupet",
+  "name": "The Lime of Jassogne",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "girth_cm": 427,
+  "height_m": 11,
+  "location": {
+   "address": "Rue Jassogne, Crupet",
+   "latitude": 50.352847,
+   "longitude": 4.985393,
+   "neighbourhood": "Crupet"
+  },
+  "story": "Around 1780 the Count de Ferraris had the whole of the Austrian Netherlands mapped, and this lime is on his map. It stands on a small island in the road, opposite the farm of Jassogne. In 2000 it was 4.27 metres round and only eleven metres high.",
+  "how_to_recognise": "You can recognise it by its place, on the island in the middle of the road, opposite the great farm.",
+  "access": "Free, at all times. It stands beside a public road or path.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15562&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15562&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 8, tree 1, last measured 2000. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "age_estimate": "on a map of about 1780",
+  "age_min": 250,
+  "age_max": 400,
+  "age_basis": "source"
+ },
+ {
+  "id": "hlx_001",
+  "slug": "haut-le-wastia",
+  "name": "The Lime of Place des Français",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 547,
+  "height_m": 26,
+  "location": {
+   "address": "Place des Français, Haut-le-Wastia",
+   "latitude": 50.305229,
+   "longitude": 4.843511,
+   "neighbourhood": "Haut-le-Wastia"
+  },
+  "story": "Iron collars once held this lime together, and newer straps have taken over the work. In 1900, when it was photographed, it was 3.85 metres round. By 2007 it had reached 5.47 metres.",
+  "how_to_recognise": "You can recognise it by the old iron collars on a trunk almost five and a half metres round. It stands on the green of Place des Français, where there is another tree close by.",
+  "access": "Free. On the village square of Haut-le-Wastia.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1149&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1149&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 3, tree 2, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "The green of Place des Français",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "hmo_001",
+  "slug": "hamois",
+  "name": "The Revolution Lime of Hamois",
+  "species": "Common Lime (Tilia x europaea)",
+  "girth_cm": 342,
+  "height_m": 17,
+  "location": {
+   "address": "Rue Pire Fosse, Hamois",
+   "latitude": 50.332851,
+   "longitude": 5.155455,
+   "neighbourhood": "Hamois"
+  },
+  "story": "A villager planted this lime to mark the year 1789, by order of the French revolutionary government. A storm damaged it in 2010. There is a bench beside it, among the fields, and in 1999 it was 3.42 metres round.",
+  "how_to_recognise": "You can recognise it by the bench. It is the large tree beside the farm track, with open fields around it.",
+  "access": "Free, at all times, on Rue Pire Fosse, a farm road.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6938&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6938&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 74, tree 1, last measured 1999. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "age_estimate": "planted soon after 1789",
+  "age_min": 225,
+  "age_max": 237,
+  "age_basis": "source"
+ },
+ {
+  "id": "hsx_001",
+  "slug": "hastiere",
+  "name": "The Red Cedar of Hastière",
+  "species": "Western Red Cedar (Thuja plicata)",
+  "girth_cm": 580,
+  "height_m": 30,
+  "location": {
+   "address": "Rue Moussia, Hastière-par-delà, Hastière",
+   "latitude": 50.214815,
+   "longitude": 4.827819,
+   "neighbourhood": "Hastière"
+  },
+  "story": "Three enormous limbs leave the trunk of this red cedar at one metre from the ground. Down at the roots it was 6.10 metres round in 2013. The species comes from the west coast of North America, and this one is 30 metres tall, close to the church of Saint-Pierre.",
+  "how_to_recognise": "You can recognise it by the three huge limbs that start at one metre from the ground, under flat, scaly green sprays. It stands close to the church.",
+  "access": "Free. By the church and cemetery of Hastière-par-delà.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6986&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6986&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 2, tree 1, last measured 2013. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "The churchyard of Saint-Pierre, Hastière-par-delà",
+   "radius_m": 40
+  }
+ },
+ {
+  "id": "pgx_001",
+  "slug": "presgaux",
+  "name": "The Oak of Notre-Dame de Messine",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "girth_cm": 522,
+  "height_m": 12,
+  "location": {
+   "address": "Place Notre-Dame de Messine, Presgaux",
+   "latitude": 50.024602,
+   "longitude": 4.419406,
+   "neighbourhood": "Presgaux"
+  },
+  "story": "This oak is said to be as old as the chapel beside it, which is from 1671. It is only twelve metres high, on a trunk of 5.22 metres round. There is a photograph of it from 1900, when it was 3.90. The square around it has the name of the chapel, Notre-Dame de Messine.",
+  "how_to_recognise": "You can recognise it by the low crown on a very thick trunk. It is the tree on the green in the middle of the square.",
+  "access": "Free. On Place Notre-Dame de Messine in Presgaux.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15392&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15392&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+  "verify_notes": "AHREM site 47, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "age_estimate": "from 1671, by the register",
+  "age_min": 340,
+  "age_max": 360,
+  "age_basis": "source"
+ },
+ {
+  "id": "sbx_001",
+  "slug": "stambruges",
+  "name": "The Nail Oak of Stambruges",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "girth_cm": 345,
+  "height_m": 24,
+  "location": {
+   "address": "Rue du Grippet, Stambruges",
+   "latitude": 50.498499,
+   "longitude": 3.717881,
+   "neighbourhood": "Stambruges"
+  },
+  "story": "People come to this oak to leave an illness behind, with a nail in the bark. The nail tree here used to be a black locust, but it fell, and the oak has taken over. It stands by the chapel of Notre-Dame de l'Arconpuits and was 3.45 metres round in 2019.",
+  "how_to_recognise": "You can recognise it by the nails in the bark. It stands in the wood, right by the small chapel.",
+  "access": "Free, on foot. A path through the wood leads to the chapel.",
+  "verified_sources": [
+   "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3749&outFields=*&outSR=4326&f=html",
+   "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+   "https://www.komoot.com/highlight/2571987"
+  ],
+  "official_register": {
+   "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+   "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3749&outFields=*&outSR=4326&f=html"
+  },
+  "location_precision": "approximate",
+  "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+  "verify_notes": "AHREM site 16, tree 2, last measured 2019. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+  "location_site": {
+   "name": "The chapel of Notre-Dame de l'Arconpuits",
+   "radius_m": 40
+  }
+ }
+]

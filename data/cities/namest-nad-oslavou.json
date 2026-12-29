@@ -1,0 +1,72 @@
+{
+  "hero_tree_id": "nno_001",
+  "oldest_tree_id": "nno_001",
+  "city": "Náměšť nad Oslavou",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Náměšť nad Oslavou is a small town west of Brno, with a castle on the hill above the river Oslava. The thickest oak in the country stands in the lower part of the castle grounds. It is more than ten metres round and wears a shingled roof over its open trunk. People here link it to Jan Žižka, the one-eyed general of the Hussites, who is said to have tied his horse to it.",
+  "meta_description": "Žižka's Oak of Náměšť: the thickest oak in the Czech Republic, more than ten metres round, in the grounds of the castle.",
+  "question_meta": "The remarkable tree of Náměšť nad Oslavou is Žižka's Oak of Náměšť, 10.31 metres round and 23 metres tall.",
+  "question_answer": "The remarkable tree of Náměšť nad Oslavou is Žižka's Oak of Náměšť, a pedunculate oak, 10.31 metres round and 23 metres tall. In the lower part of the castle grounds, close to the road.",
+  "question_context": "Two surveyors of record trees measured the oak on 17 May 2023 and got 10.31 metres round and 23 metres tall. The national list has 10.21 metres. In 2019 the oak came second in the Czech Tree of the Year. Dozens of old oaks in the country are linked to Jan Žižka, and most of the stories cannot be checked. The crown shows on the state's aerial photograph of April 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Žižka's Oak of Náměšť?",
+      "a": "800 to 1,000 years by local estimate. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 10.31 metres round and 23 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the lower part of the castle grounds, close to the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nno_001",
+      "name": "Žižka's Oak of Náměšť",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "800 to 1,000 years by local estimate",
+      "age_min": 800,
+      "age_max": 1000,
+      "girth_cm": 1031,
+      "height_m": 23,
+      "location": {
+        "address": "Castle grounds, Náměšť nad Oslavou",
+        "latitude": 49.209302,
+        "longitude": 16.166756,
+        "neighbourhood": "Castle"
+      },
+      "story": "The trunk of this oak wears a shingled roof, because the hollow inside is open in so many places. At 10.31 metres round in 2023 it is the thickest oak in the Czech Republic. Nobody planted it. It is left over from the oak woods that once covered the hills here. The Hussite general Jan Žižka is said to have tied his horse to it, a story told of no other Žižka oak.",
+      "how_to_recognise": "You can recognise it by the shingled roof built around the hollow trunk, which is more than ten metres round. It stands in the lower castle grounds, near the road.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100783&outFields=*&f=html"
+      },
+      "access": "In the lower part of the castle grounds, close to the road.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100783), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Girth 10.31 m and height 23 m measured 17 May 2023 (Živa 1/2025, which calls it the thickest oak in the country). Register 1021 cm. Second in Tree of the Year 2019.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%C5%BDi%C5%BEk%C5%AFv_dub_in_2013_in_N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou%2C_T%C5%99eb%C3%AD%C4%8D_District.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jiří Sedláček",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEk%C5%AFv_dub_in_2013_in_N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou,_T%C5%99eb%C3%AD%C4%8D_District.JPG",
+        "status": "approved",
+        "width": 2592,
+        "height": 3888,
+        "taken_month": 8
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/%C5%BDi%C5%BEk%C5%AFv_dub_(N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou)",
+        "https://www.ziva.avcr.cz/files/ziva/pdf/lovci-stromovych-rekordu.pdf",
+        "https://www.kudyznudy.cz/aktivity/zizkuv-dub-v-namesti-nad-oslavou",
+        "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEk%C5%AFv_dub_in_2013_in_N%C3%A1m%C4%9B%C5%A1%C5%A5_nad_Oslavou,_T%C5%99eb%C3%AD%C4%8D_District.JPG",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100783&outFields=*&f=html"
+      ]
+    }
+  ]
+}

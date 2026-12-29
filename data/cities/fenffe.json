@@ -1,0 +1,62 @@
+{
+  "city": "Fenffe",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Fenffe is a hamlet of a few farms near Ciergnon, in the south of Namur. At the corner of its lane stands an oak that is called the Chêne de la Justice, with a cross beside it. It was 5.63 metres round when it was last measured, in the year 2000. The name means the oak of justice, and nothing more is written about it.",
+  "meta_description": "The Justice Oak of Fenffe in Wallonia, Belgium: 5.63 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Justice Oak of Fenffe in Wallonia, Belgium: 5.63 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Fenffe is the Justice Oak of Fenffe, a trunk 5.63 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "There are two large trees at this corner, and the cross helps to tell which one is meant. The register advised care for the oak in 2000, because of the dead wood. The country around it is quiet, with the valley of the Lesse a short way off. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Justice Oak of Fenffe?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Justice Oak of Fenffe?",
+      "a": "It was 5.63 metres round when Wallonia's register last measured it, in 2000."
+    }
+  ],
+  "hero_tree_id": "fnf_001",
+  "oldest_tree_id": "fnf_001",
+  "trees": [
+    {
+      "id": "fnf_001",
+      "name": "The Justice Oak of Fenffe",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 563,
+      "height_m": 18,
+      "location": {
+        "address": "Fenffe, near Ciergnon, Fenffe",
+        "latitude": 50.183312,
+        "longitude": 5.088158,
+        "neighbourhood": "Fenffe"
+      },
+      "story": "People call this oak the Chêne de la Justice. A cross stands with it, opposite no. 7 in the hamlet of Fenffe. The register found dead wood in it in 2000, but in the summer of 2025 the oaks at this corner were green. It was 5.63 metres round.",
+      "how_to_recognise": "You can recognise it by the trunk, more than five and a half metres round, and by the cross. It stands at the corner where the lane meets the road.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10799&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D10799&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 64, tree 1, last measured 2000. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "The wayside cross of Fenffe",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
