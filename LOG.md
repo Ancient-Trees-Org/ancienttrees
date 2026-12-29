@@ -9,6 +9,13 @@
 - **Weak spots**: nobody has been on the spot. The department's fact sheets are offline, so sizes are missing for a few trees. The age of 1313 at Bergheim is the town's word. The survey's 200 years for the sequoia of Orbey cannot be right and is left out.
 - Left lying, with the reason: data/leads/_haut-rhin-register.json.
 
+## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
+
+- **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
+- **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
+- **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
+- Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+
 ## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
 
 - **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
@@ -17,6 +24,9 @@
 - **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
 - **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
 - Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+## 2026-12-29 session: the Reykjavik whitebeam is the city's oldest tree, not the country's
+
+- **Corrected on the page and in the app:** we called the whitebeam of 1884 (rey_001) the oldest planted tree in Iceland, in nine places. The rowans in the farm garden of Skriða in Hörgárdalur were planted around 1825 and still stand (Bændablaðið, on Iceland's old gardens). The whitebeam keeps "the oldest tree in Reykjavik". Found by the Iceland run this morning.
 
 ## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
 
