@@ -29,6 +29,27 @@
       "trees_at_claim": null
     },
     {
+      "target": "Oaxaca",
+      "kind": "verify",
+      "by": "session-8e2b99ab",
+      "claimed_at": "2026-12-29T09:05:22+00:00",
+      "trees_at_claim": null
+    },
+    {
+      "target": "Cuernavaca",
+      "kind": "verify",
+      "by": "session-8e2b99ab",
+      "claimed_at": "2026-12-29T09:05:52+00:00",
+      "trees_at_claim": null
+    },
+    {
+      "target": "Aguascalientes",
+      "kind": "verify",
+      "by": "session-8e2b99ab",
+      "claimed_at": "2026-12-29T09:06:09+00:00",
+      "trees_at_claim": null
+    },
+    {
       "target": "Israel",
       "kind": "verify",
       "by": "session-7e61be43",
