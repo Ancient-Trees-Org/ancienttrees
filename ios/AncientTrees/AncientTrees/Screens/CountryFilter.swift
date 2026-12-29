@@ -67,7 +67,7 @@ struct CountryFilter: View {
 
     /// The country in the phone's language.
     static func shown(_ name: String) -> String {
-        PinStart.code(country: name).flatMap { Locale.current.localizedString(forRegionCode: $0) } ?? name
+        PlaceShown.country(name)
     }
 
     static func counted(_ names: [String]) -> [(name: String, count: Int)] {

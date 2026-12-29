@@ -85,7 +85,7 @@
         <item>ouest</item>
         <item>nord-ouest</item>
     </string-array>
-    <string name="cf_your_tree_at">Ton arbre · %1$s</string>
+    <string name="cf_your_tree_at">Votre arbre · %1$s</string>
     <string name="cf_added_title">Votre arbre est enregistré</string>
     <string name="pin_address_search">Rechercher un lieu ou une adresse</string>
     <string name="pin_address_none">Aucune adresse trouvée. Déplacez la carte jusqu\'à l\'endroit.</string>
@@ -94,14 +94,14 @@
 
     <!-- Which one is it?, redesigned (Hidde, 2026-12-01). -->
     <string name="cf_new_tree_q">Un nouvel arbre ?</string>
-    <string name="cf_your_photo">Ta photo</string>
+    <string name="cf_your_photo">Votre photo</string>
     <string name="cf_near_one">L\'un de nos arbres se trouve à moins de %1$s.</string>
     <string name="cf_near_many">%1$s de nos arbres se trouvent à moins de %2$s.</string>
     <string name="cf_far_intro">Nous n\'avons pas encore d\'arbre ici. Le plus proche est à %1$s.</string>
     <string name="cf_or_ours">Ou est-ce l\'un des nôtres ?</string>
     <string name="cf_unsure_title">Je ne sais pas lequel</string>
-    <string name="cf_unsure_card">Tu ne savais pas lequel de ceux-ci c\'est</string>
-    <string name="cf_unsure_card_sub">Nous le retrouverons grâce à ta photo.</string>
+    <string name="cf_unsure_card">Vous ne saviez pas lequel c\'était</string>
+    <string name="cf_unsure_card_sub">Nous le retrouverons grâce à votre photo.</string>
     <string name="cf_tells_apart">Un détail qui le distingue ?</string>
     <string-array name="cf_count"><item>Deux</item><item>Trois</item><item>Quatre</item><item>Cinq</item></string-array>
     <string name="own_photo_title">Avez-vous pris cette photo vous-même ?</string>

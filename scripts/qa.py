@@ -5850,13 +5850,21 @@ def check_the_apps_print_places_in_the_readers_language():
             problems.append("/api/browse.json: only %d places carry their names, so the apps print English ones" % len(named))
     printed = re.compile(
         r"""(?:\bText|TagPill|FeedPill|CollectedTile|IndexRow|PlaceLink|placeButton)\((?:text: |kind: [^,]+, city: )?(?:\w+\.)*(?:city|placeName|place_name)\s*[,)]"""
-        r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·| in) (?:\\\(|\$\{)(?:\w+\.)+city[)}]""")
-    # The iPhone joins with branch place-names-apps, after 1.1.1 (its session, 2026-12-28).
-    for base, ext in (("android/app/src/main/java", "*.kt"),):
+        r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·| in) (?:\\\(|\$\{)(?:\w+\.)+city[)}]"""
+        r"""|\bText\(p\.(?:treeName|tree_name)\b"""  # a feed post's English title: postTitle() (2026-12-29)
+        r"""|\bname = n\.name,"""  # the nearest tree under an empty map (2026-12-29)
+        r"""|RecentRow\(e, (?:e\.ref|it\.name),""")  # a recent search in English (2026-12-29)
+    for base, ext in (("ios/AncientTrees/AncientTrees", "*.swift"), ("android/app/src/main/java", "*.kt")):
         for f in sorted((ROOT / base).rglob(ext)):
             for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
                 if printed.search(line) and not line.lstrip().startswith("//"):
-                    problems.append("%s:%d prints a place's English name; use shownCity or PlaceShown.name()" % (f.relative_to(ROOT), i))
+                    problems.append("%s:%d prints an English name; use shownCity, PlaceShown.name() or postTitle()" % (f.relative_to(ROOT), i))
+    # French says "vous", as the iPhone does; Android mixed 35 "tu" texts in (2026-12-29).
+    tu = re.compile(r"\b(?:ton|ta|tes|tu|toi)\b", re.I)
+    for f in sorted((ROOT / "android/app/src/main/res/values-fr").glob("*.xml")):
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if tu.search(re.sub(r"<[^>]*>|<!--.*?-->", " ", line)):
+                problems.append("%s:%d says tu; French says vous" % (f.relative_to(ROOT), i))
     return problems
 
 

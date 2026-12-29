@@ -17,6 +17,7 @@
 // button is the sheet button's 48 point capsule, and the row is MapSearch's
 // row (14 between icon and words, a 24 point icon column, 56 tall).
 
+import MapKit
 import SwiftUI
 
 /// A place in the world, ours or not, as the list gives it.
@@ -120,6 +121,16 @@ enum EmptyPlace {
     /// With one of our trees closer than this a place is not empty, in the
     /// search and under the map alike.
     static let emptyKm: Double = 5
+
+    /// Whether the map is still flying to the region asked for: the list stands
+    /// on that region until the map says what the screen really shows, which is
+    /// more. Santa Rosa from England read "No trees mapped in Santa Rosa yet"
+    /// until the map landed on two trees (2026-12-29).
+    static func onTheWay(asked: MKCoordinateRegion?, region: MKCoordinateRegion?) -> Bool {
+        guard let a = asked, let r = region else { return false }
+        return a.center.latitude == r.center.latitude && a.center.longitude == r.center.longitude
+            && a.span.latitudeDelta == r.span.latitudeDelta && a.span.longitudeDelta == r.span.longitudeDelta
+    }
 
     /// Whether the map asks for a first tree: only where there is plainly
     /// nothing (Hidde, 2026-12-29), never for a searched place, which has trees,

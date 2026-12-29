@@ -421,6 +421,10 @@ fun MapTab(
             .minByOrNull { it.second }?.first
     }
     val nothingInView = inReach == 0 && arrived == null && selected == null && !filters.isOn
+    // THE MAP IS STILL ON ITS WAY: the list goes by the box asked for, and the screen shows more
+    // than that box, so two trees beside Santa Rosa were "No trees mapped yet" until it landed
+    // (2026-12-29). Until the map says where it stands, nothing is called empty.
+    val onTheWay = EmptyPlace.onTheWay(asked = moveTo?.box, region = region)
     // The town's name while the map still looks at the town a search flew to.
     val placeInView = flownPlace?.let { p -> if (Geo.km(focus.lat, focus.lng, p.lat, p.lng) < 15) p.name else null }
 
@@ -696,7 +700,7 @@ fun MapTab(
                     if (t == null && d != null) {
                         DroppedPinHeader(d, onClose = { clearDropped() })
                     } else if (t == null) {
-                        CountStrip(inReach, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeShown)
+                        CountStrip(inReach, onTheWay, fold = sheet.pageProgress, atBar = sheet.height == SheetHeight.BAR, place = placeShown)
                     } else {
                         TreePlaceHeader(
                             t, onOpen = { openCard(t) }, onClose = { selected = null }, own = ownOf(t), mine = myTrees, tab = 0,
@@ -743,7 +747,9 @@ fun MapTab(
                             onMine = onMine,
                         )
                     }
-                    if (nothingInView) {
+                    if (nothingInView && onTheWay) {
+                        // Nothing yet: the map has not landed.
+                    } else if (nothingInView) {
                         catalogue?.let { c ->
                             val nearest = c.trees.minByOrNull { Geo.km(focus.lat, focus.lng, it.lat, it.lng) }
                             val km = nearest?.let { Geo.km(focus.lat, focus.lng, it.lat, it.lng) }
@@ -754,7 +760,7 @@ fun MapTab(
                                 Column {
                                     Eyebrow(stringResource(R.string.map_nearest), Modifier.padding(vertical = 6.dp))
                                     PlainResultRow(
-                                        name = n.name,
+                                        name = n.shownName,
                                         sub = "${far(Geo.km(focus.lat, focus.lng, n.lat, n.lng))} · ${n.shownCity}",
                                         icon = Sym.Park,
                                         inset = 0,
@@ -975,13 +981,14 @@ internal fun treesInReach(
 
 /** The count, small and centred under the grip; its words go at full height, the strip stays. */
 @Composable
-private fun CountStrip(inReach: Int, fold: Float, atBar: Boolean = false, place: String = "") {
+private fun CountStrip(inReach: Int, onTheWay: Boolean, fold: Float, atBar: Boolean = false, place: String = "") {
     // AT FULL HEIGHT THE STRIP GOES, words and room alike, folding with the sheet
     // frame by frame (Hidde, 2026-11-08, Airbnb, build 42; MapTab.swift countStrip).
     Text(
         // The searched place in the count while the search holds (Airbnb's "in
         // Ede", 2026-12-17), the bare count once you move the map yourself.
-        if (inReach == 0) stringResource(R.string.map_no_trees_in_view)
+        if (inReach == 0 && onTheWay) ""
+        else if (inReach == 0) stringResource(R.string.map_no_trees_in_view)
         else if (place.isNotEmpty()) androidx.compose.ui.res.pluralStringResource(R.plurals.trees_in_place, inReach, inReach, place)
         else androidx.compose.ui.res.pluralStringResource(R.plurals.trees_in_view, inReach, inReach),
         fontFamily = BrandFace,

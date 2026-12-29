@@ -93,7 +93,7 @@ struct TreeMap: UIViewRepresentable {
     /// time (MapLayers.cityNames and its neighbours).
     /// `overOneTree`: the place holds one tree, so its middle is that tree and
     /// the name stands above the pin, not across it (world-js.ts atPlaceLabel).
-    var placeLabel: (name: String, at: CLLocationCoordinate2D, own: [String], overOneTree: Bool)? = nil
+    var placeLabel: (name: String, shown: String, at: CLLocationCoordinate2D, own: [String], overOneTree: Bool)? = nil
     /// A new token presses the map's own locate button: tapping the Map tab
     /// while on it (Hidde, 2026-11-22, "3 makes sense").
     var recentreToken: UUID? = nil
@@ -1134,7 +1134,7 @@ struct TreeMap: UIViewRepresentable {
         @MainActor
         func syncPlaceLabel(on map: MLNMapView) {
             let want = parent.placeLabel
-            if let pin = placePin, let w = want, pin.title == w.name,
+            if let pin = placePin, let w = want, pin.title == w.shown,
                pin.coordinate.latitude == w.at.latitude, pin.coordinate.longitude == w.at.longitude { return }
             if want == nil, placePin == nil { return }
             if let style = map.style { MapLayers.hideOwnName(want?.name, in: want?.own ?? [], on: style, base: &nameFilters) }
@@ -1144,7 +1144,7 @@ struct TreeMap: UIViewRepresentable {
                 // Before it is added: the map leaves it off the VoiceOver list.
                 (map as? LaidOutMapView)?.placeName = pin
                 pin.coordinate = w.at
-                pin.title = w.name
+                pin.title = w.shown
                 placePin = pin
                 map.addAnnotation(pin)
             }

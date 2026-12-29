@@ -7302,6 +7302,20 @@
   ]
  },
  "Carpinus laxiflora,": {},
+ "Carpinus turczaninovii": {
+  "en": [
+   "Korean hornbeam",
+   "Turczaninow hornbeam",
+   "Turczaninow's Hornbeam",
+   "Turczaninow's hornbeam"
+  ],
+  "de": [
+   "Turczaninows Hainbuche"
+  ],
+  "ko": [
+   "소사나무"
+  ]
+ },
  "Carya": {
   "en": [
    "Carya",
@@ -10643,6 +10657,35 @@
  },
  "Citrus sinensis": {},
  "Citrus tachibana": {},
+ "Citrus trifoliata": {
+  "ja": [
+   "カラタチ"
+  ],
+  "de": [
+   "Citrus trifoliata"
+  ],
+  "en": [
+   "Citrus trifoliata"
+  ],
+  "es": [
+   "Citrus trifoliata"
+  ],
+  "fr": [
+   "Citrus trifoliata"
+  ],
+  "it": [
+   "Citrus trifoliata"
+  ],
+  "ko": [
+   "탱자나무"
+  ],
+  "nl": [
+   "Citrus trifoliata"
+  ],
+  "pt": [
+   "Citrus trifoliata"
+  ]
+ },
  "Citrus × paradisi": {},
  "Citrus × sinensis": {
   "ko": [
@@ -13232,6 +13275,57 @@
    "Cupressus torulosa"
   ]
  },
+ "Cussonia": {
+  "es": [
+   "Cussonia",
+   "Sphaerodendron"
+  ],
+  "de": [
+   "Cussonia"
+  ],
+  "en": [
+   "Cussonia"
+  ],
+  "fr": [
+   "Cussonia"
+  ],
+  "it": [
+   "Cussonia"
+  ],
+  "nl": [
+   "Cussonia"
+  ],
+  "pt": [
+   "Cussonia"
+  ]
+ },
+ "Cussonia spicata": {
+  "en": [
+   "Cabbage tree",
+   "Common cabbage tree",
+   "Cussonia spicata",
+   "Lowveld cabbage tree",
+   "Spiked cabbage tree"
+  ],
+  "de": [
+   "Cussonia spicata"
+  ],
+  "es": [
+   "Cussonia spicata"
+  ],
+  "fr": [
+   "Cussonia spicata"
+  ],
+  "it": [
+   "Cussonia spicata"
+  ],
+  "nl": [
+   "Cussonia spicata"
+  ],
+  "pt": [
+   "Cussonia spicata"
+  ]
+ },
  "Cycas": {
   "pt": [
    "Cicadácea",
@@ -15101,6 +15195,35 @@
   ],
   "nl": [
    "Encephalartos altensteinii"
+  ]
+ },
+ "Encephalartos woodii": {
+  "en": [
+   "Encephalartos woodii",
+   "Wood's Cycad",
+   "Wood's cycad",
+   "Woodis cycad"
+  ],
+  "de": [
+   "Encephalartos woodii"
+  ],
+  "es": [
+   "Encephalartos woodii"
+  ],
+  "fr": [
+   "Encephalartos woodii"
+  ],
+  "it": [
+   "Encephalartos woodii"
+  ],
+  "nl": [
+   "Encephalartos woodii"
+  ],
+  "pt": [
+   "Encephalartos woodii"
+  ],
+  "ko": [
+   "우디소철"
   ]
  },
  "Enterolobium": {
@@ -17277,6 +17400,29 @@
    "Ficus altissima"
   ]
  },
+ "Ficus annulata": {
+  "de": [
+   "Ficus annulata"
+  ],
+  "en": [
+   "Ficus annulata"
+  ],
+  "es": [
+   "Ficus annulata"
+  ],
+  "fr": [
+   "Ficus annulata"
+  ],
+  "it": [
+   "Ficus annulata"
+  ],
+  "nl": [
+   "Ficus annulata"
+  ],
+  "pt": [
+   "Ficus annulata"
+  ]
+ },
  "Ficus aurea": {
   "en": [
    "Ficus aurea",
@@ -17408,6 +17554,29 @@
    "벤자민고무나무"
   ]
  },
+ "Ficus burkei": {
+  "de": [
+   "Ficus burkei"
+  ],
+  "en": [
+   "Ficus burkei"
+  ],
+  "es": [
+   "Ficus burkei"
+  ],
+  "fr": [
+   "Ficus burkei"
+  ],
+  "it": [
+   "Ficus burkei"
+  ],
+  "nl": [
+   "Ficus burkei"
+  ],
+  "pt": [
+   "Ficus burkei"
+  ]
+ },
  "Ficus carica": {
   "en": [
    "Ficus carica",
@@ -17464,6 +17633,32 @@
   "ko": [
    "무화과",
    "무화과나무"
+  ]
+ },
+ "Ficus caulocarpa": {
+  "de": [
+   "Ficus caulocarpa"
+  ],
+  "en": [
+   "Ficus caulocarpa"
+  ],
+  "es": [
+   "Ficus caulocarpa"
+  ],
+  "fr": [
+   "Ficus caulocarpa"
+  ],
+  "it": [
+   "Ficus caulocarpa"
+  ],
+  "ja": [
+   "オオバアコウ"
+  ],
+  "nl": [
+   "Ficus caulocarpa"
+  ],
+  "pt": [
+   "Ficus caulocarpa"
   ]
  },
  "Ficus concinna": {
@@ -17742,6 +17937,52 @@
   ]
  },
  "Ficus nekbuda": {},
+ "Ficus nervosa": {
+  "de": [
+   "Ficus nervosa"
+  ],
+  "en": [
+   "Ficus nervosa"
+  ],
+  "es": [
+   "Ficus nervosa"
+  ],
+  "fr": [
+   "Ficus nervosa"
+  ],
+  "it": [
+   "Ficus nervosa"
+  ],
+  "nl": [
+   "Ficus nervosa"
+  ],
+  "pt": [
+   "Ficus nervosa"
+  ]
+ },
+ "Ficus pertusa": {
+  "de": [
+   "Ficus pertusa"
+  ],
+  "en": [
+   "Ficus pertusa"
+  ],
+  "es": [
+   "Ficus pertusa"
+  ],
+  "fr": [
+   "Ficus pertusa"
+  ],
+  "it": [
+   "Ficus pertusa"
+  ],
+  "nl": [
+   "Ficus pertusa"
+  ],
+  "pt": [
+   "Ficus pertusa"
+  ]
+ },
  "Ficus petiolaris": {
   "de": [
    "Ficus petiolaris"
@@ -17875,6 +18116,34 @@
   ],
   "pt": [
    "Ficus rubiginosa"
+  ]
+ },
+ "Ficus salicifolia": {
+  "en": [
+   "Ficus (cordata) salicifolia",
+   "Ficus salicifolia",
+   "Wonderboom fig"
+  ],
+  "fr": [
+   "Ficus cordata salicifolia",
+   "Ficus salicifolia",
+   "Ficus teloukat"
+  ],
+  "nl": [
+   "Ficus salicifolia",
+   "Wilgenbladige vijgenboom"
+  ],
+  "de": [
+   "Ficus salicifolia"
+  ],
+  "es": [
+   "Ficus salicifolia"
+  ],
+  "it": [
+   "Ficus salicifolia"
+  ],
+  "pt": [
+   "Ficus salicifolia"
   ]
  },
  "Ficus superba": {
@@ -20612,6 +20881,43 @@
   "pt": [
    "Ilex aquifolium",
    "azevinho"
+  ]
+ },
+ "Ilex cornuta": {
+  "en": [
+   "Chinese holly",
+   "Horned Holly",
+   "Ilex cornuta",
+   "horned holly"
+  ],
+  "ja": [
+   "シナヒイラギ",
+   "チャイニーズホーリー",
+   "ヒイラギモチ",
+   "ヒイラギモドキ",
+   "ヤバネヒイラギモチ"
+  ],
+  "ko": [
+   "호랑가시나무"
+  ],
+  "de": [
+   "Chinesische Stechpalme",
+   "Ilex cornuta"
+  ],
+  "es": [
+   "Ilex cornuta"
+  ],
+  "fr": [
+   "Ilex cornuta"
+  ],
+  "it": [
+   "Ilex cornuta"
+  ],
+  "nl": [
+   "Ilex cornuta"
+  ],
+  "pt": [
+   "Ilex cornuta"
   ]
  },
  "Ilex integra": {
@@ -24315,6 +24621,37 @@
   ],
   "pt": [
    "Melaleuca armillaris"
+  ]
+ },
+ "Melaleuca cajuputi": {
+  "en": [
+   "Melaleuca cajeputi",
+   "Melaleuca cajuputi",
+   "cajeput",
+   "cajuput",
+   "white samet"
+  ],
+  "fr": [
+   "Cajeput",
+   "Melaleuca cajuputi"
+  ],
+  "de": [
+   "Melaleuca cajuputi"
+  ],
+  "es": [
+   "Melaleuca cajuputi"
+  ],
+  "it": [
+   "Melaleuca cajuputi"
+  ],
+  "ja": [
+   "カユプテ"
+  ],
+  "nl": [
+   "Melaleuca cajuputi"
+  ],
+  "pt": [
+   "Melaleuca cajuputi"
   ]
  },
  "Melaleuca linariifolia": {
@@ -38847,6 +39184,30 @@
   ],
   "nl": [
    "Sideroxylon foetidissimum"
+  ]
+ },
+ "Sideroxylon inerme": {
+  "en": [
+   "Sideroxylon inerme",
+   "white milkwood"
+  ],
+  "de": [
+   "Sideroxylon inerme"
+  ],
+  "es": [
+   "Sideroxylon inerme"
+  ],
+  "fr": [
+   "Sideroxylon inerme"
+  ],
+  "it": [
+   "Sideroxylon inerme"
+  ],
+  "nl": [
+   "Sideroxylon inerme"
+  ],
+  "pt": [
+   "Sideroxylon inerme"
   ]
  },
  "Sideroxylon lanuginosum": {

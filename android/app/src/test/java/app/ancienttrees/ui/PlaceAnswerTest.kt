@@ -77,6 +77,15 @@ class PlaceAnswerTest {
         assertEquals(false, EmptyPlace.asks(null, searching = false))
     }
 
+    // Santa Rosa from England read "No trees mapped in Santa Rosa yet" until the map landed on two (2026-12-29).
+    @Test fun nothingIsCalledEmptyBeforeTheMapHasLanded() {
+        val asked = app.ancienttrees.feed.ViewBox(38.35, -122.83, 38.53, -122.60)
+        assertTrue(EmptyPlace.onTheWay(asked, asked))
+        assertEquals(false, EmptyPlace.onTheWay(asked, app.ancienttrees.feed.ViewBox(38.30, -122.85, 38.55, -122.58)))
+        assertEquals(false, EmptyPlace.onTheWay(null, asked))
+        assertEquals(false, EmptyPlace.onTheWay(null, null))
+    }
+
     @Test fun theServersRowReads() {
         val got = EmptyPlace.read("""[{"kind":"t","name":"Akron","region":"Ohio","country":"United States","lat":41.08,"lng":-81.51,"zoom":11,"how":"area"}]""")
         assertEquals("Ohio, United States", got.single().place)

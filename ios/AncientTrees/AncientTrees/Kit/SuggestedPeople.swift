@@ -109,7 +109,7 @@ public enum SuggestedPeople {
         let others = ambassadors.filter { rank[$0.placeSlug] == nil }
         func row(_ a: Ambassador) -> SuggestedPerson {
             SuggestedPerson(profile: .init(user_id: a.userId, display_name: a.name, avatar_url: nil),
-                            reason: reason(ambassadorOf: a.placeName), ambassador: true)
+                            reason: reason(ambassadorOf: PlaceShown.name(a.placeName)), ambassador: true)
         }
         let shots = photographers.sorted {
             let l = rank[$0.place] ?? Int.max, r = rank[$1.place] ?? Int.max

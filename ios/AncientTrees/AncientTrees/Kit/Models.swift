@@ -501,6 +501,10 @@ public struct BrowseFacet: Codable, Hashable, Sendable, Identifiable {
     /// only. The website's list, sent in the feed, so both searches find the
     /// same places. Absent on every facet but cities.
     public let aka: [String]?
+    /// A city's name per app language, only where it differs from ours
+    /// ({"nl": "Kopenhagen"}), for printing (PlaceShown). Cities only; absent
+    /// on a snapshot from before 2026-12-28.
+    public var names: [String: String]? = nil
     /// Where a country's map opens, [[west, south], [east, north]], when its
     /// trees would frame an ocean: France's Martinique, Spain's Tenerife,
     /// Hawaii. Decided on the website (data/countries map_focus). Countries only.

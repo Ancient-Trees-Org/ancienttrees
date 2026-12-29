@@ -190,6 +190,25 @@
 - Nothing else was waiting: no photographs in the queue, no reports, no note checks, no new notes, no feedback, no copyright notices. reader_backlog.py --unjudged was empty at the start and the end.
 - The 12 leads in data/leads/_sightings.json that still read `lead` are all from Hidde's own account (`mine`). Those are never published by a run, so they were left as they are.
 
+## 2026-12-29 session: Android build 21 takes the place of 20
+
+- **Build 20 was fully green and is not sent.** Hidde asked whether to wait; three things of today were not in it: a tree refused for a long age goes again cut to size, Activity shows each new tree of yours, and adding a tree says it is saved. Build 21 is build 20 plus main of this afternoon. He puts Android before the iPhone tonight if it needs the night.
+- **Two online checks were red on main since this morning's "Saved in your trees" line**, both about that one line. Android was held against an iPhone measurement of 24 December (15.7 high, now 38, Android 36.5): the own tree page is measured again. On the iPhone the sentence stopped 8 points short of the margin where it wraps; it runs to the margin now.
+- **French on Android said "tu" in 35 texts and "vous" in the rest**; the iPhone says "vous" everywhere. Android has the iPhone's words now, and qa refuses a "tu". Seen on the new screens' photographs in French, Japanese and Korean, which otherwise read right.
+- Still open: the iPhone's translations were read again and Android's wording lags in about 50 to 100 texts per language (Nadel for Markierung, épingle for repère). Style, not faults; not in 21.
+
+## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
+
+- **Android build 20 = build 19 plus place names in the reader's language.** Hidde wants them in before the press mails to France, Japan and Korea. Build 19 was fully green but is not sent. The release walk of 20 passed on the emulator, and Discover, a tree page and the feed were looked at in French, Japanese and Korean (Londres, ロンドン, 런던). The full online run is 52479290385. Nothing of the app is sent to Google yet.
+- **The Korean store text went to Google Play for review** (Hidde: "Ja, zet erop"). The other nine languages were compared with drafts/play-store-listing.md and are the same, word for word. The store pictures are English in every language.
+- **The iPhone gets the names in 1.1.1 too** (Hidde: rather everything in, then one release). Branch place-names-apps is merged, so the check of last night no longer covers what goes out; a new one is needed.
+- **The feed printed trees' English titles on both phones** while Discover had them translated: the server sends a post's English title. Both feeds now take the reader's own title from the catalogue (`postTitle`), with a test on each phone, and qa refuses the old line.
+- **Every other spot was walked for English** (Hidde: "zijn er nog andere vertaal plekken die we over het hoofd hebben gezien"). App texts are complete in all languages on both phones, tree titles too. Fixed on Android: a recent search printed the tree and the species in English, and Japanese times read "2h". 182 everyday species names added in seven languages where phones showed the Latin (data/species-names-hand.json; no native speaker has read them); that is data, so installed apps get it as well.
+- Still English, on purpose or open: notifications (`push_langs` is English only, Hidde's choice of 2026-12-21), the story line under a post in the feed's list view, American states, and places we know no other name for.
+- **Also in 20 and 1.1.1**: the last app words (Opslaan) and the empty card that showed while the map was still on its way to a searched place (Hidde: "neem mee in nieuwe builds"). The local checks passed on 9f884a62d, the version before that last fix: walk, coming back after Android ended the app, 3,000 random touches.
+- **The empty card still flashed on a far search**: Santa Rosa from England read "No trees mapped in Santa Rosa yet" for two seconds and then landed on two trees, because the list counts inside the box asked for and the screen shows more. Until the map has landed nothing is called empty now, on both phones (`EmptyPlace.onTheWay`, tested on each). Found by watching three searches on the emulator. The "Nearest" row there printed an English tree name on Android; fixed.
+- **"Signed out after a restart" was our own test account**, not the app: every online check that starts gives it a new password, which ends its other sessions. A second session that only watched fell away at the same moment, and the app stayed in through nine restarts between checks.
+
 ## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
 
 - **Nothing changed on the product.** Search only; no tree chosen, imported or published.

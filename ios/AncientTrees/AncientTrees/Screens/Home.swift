@@ -521,7 +521,7 @@ struct HomeView: View {
                             .font(.brand(16, .bold, relativeTo: .headline))
                             .foregroundStyle(Brand.ink)
                             .lineLimit(dynamicTypeSize.isAccessibilitySize ? 3 : 1)
-                        Text(t.city)
+                        Text(t.shownCity)
                             .font(.subheadline).foregroundStyle(Brand.inkSoft)
                             .lineLimit(dynamicTypeSize.isAccessibilitySize ? 2 : 1)
                     }
@@ -533,7 +533,7 @@ struct HomeView: View {
             .buttonStyle(.plain)
             .opensTree(from: "discover/trending")
             .accessibilityElement(children: .combine)
-            .accessibilityLabel(String(localized: "\(rank). \(t.shownName), \(t.city)"))
+            .accessibilityLabel(String(localized: "\(rank). \(t.shownName), \(t.shownCity)"))
             Menu {
                 Button {
                     guard account.isSignedIn else { nudge.require(.general); return }
@@ -656,9 +656,9 @@ struct HomeView: View {
     /// The tag on a tree tile: its city, and the distance when it is within a
     /// day trip of you (Hidde, 2026-10-10: "the first trees can be city · 1.2km").
     private func tag(_ t: Tree) -> String {
-        guard location.known else { return t.city }
+        guard location.known else { return t.shownCity }
         let d = t.distanceKm(from: origin.lat, origin.lng)
-        guard d <= 30 else { return t.city }
+        guard d <= 30 else { return t.shownCity }
         // The app's one distance format (Units.short): "400 m", and miles
         // where the person chose them (build 45 pass 3: this line alone said
         // "0.4 km" and ignored the setting).
@@ -667,7 +667,7 @@ struct HomeView: View {
         // No-break spaces tie the dot to the place and the number to its unit,
         // as on Android (2026-12-14: at the tile's 96 points TextKit wrapped
         // "Santiago de / Compostela · 12 / km" and "Wells · 800 / m").
-        return "\(t.city)\u{00A0}· " + distance.replacingOccurrences(of: " ", with: "\u{00A0}")
+        return "\(t.shownCity)\u{00A0}· " + distance.replacingOccurrences(of: " ", with: "\u{00A0}")
     }
 
     private static let visitorLineRoom: CGFloat = 28
@@ -936,7 +936,7 @@ struct HomeView: View {
                     ForEach(fresh, id: \.row.id) { f in
                         VStack(alignment: .leading, spacing: 7) {
                             NavigationLink(value: Route.tree(f.tree.id)) {
-                                CollectedTile(kind: .ours(f.tree), city: f.tree.city,
+                                CollectedTile(kind: .ours(f.tree), city: f.tree.shownCity,
                                               shot: f.shot)
                                     .frame(width: Self.tileWidth).clipShape(Self.tileShape)
                             }
@@ -1034,7 +1034,7 @@ struct HomeView: View {
             section(String(localized: "Tree countries"), more: .index(.countries)) {
                 placeRow(Array(deck.countries.prefix(14)), id: \.name) { c in
                     PlaceLink(route: .country(c.name)) {
-                        placeCard(c.name, treesLabel(c.count), cover: c.photo)
+                        placeCard(PlaceShown.country(c.name), treesLabel(c.count), cover: c.photo)
                     }
                     .buttonStyle(.plain)
                     .countsDiscoverTap("countries")
@@ -1099,7 +1099,7 @@ struct HomeView: View {
         section(String(localized: "Our favourite tree cities"), more: .index(.cities)) {
             placeRow(Array(cities.prefix(14)), id: \.slug) { c in
                 PlaceLink(route: .city(c.slug)) {
-                    placeCard(c.name, treesLabel(c.count), cover: catalogue.face(city: c.slug))
+                    placeCard(PlaceShown.name(c.name), treesLabel(c.count), cover: catalogue.face(city: c.slug))
                 }
                 .buttonStyle(.plain)
                 .countsDiscoverTap("cities")

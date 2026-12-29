@@ -745,11 +745,11 @@ struct CollectView: View {
                     ForEach(shownTimeline) { item in
                         switch item {
                         case .mine(let s):
-                            SheetLink(route: .mine(s.id)) { CollectedTile(kind: .mine(s), city: cityOf(item), pending: s.awaitsLook).clipShape(Self.tileShape) }
+                            SheetLink(route: .mine(s.id)) { CollectedTile(kind: .mine(s), city: cityOf(item).map(PlaceShown.name), pending: s.awaitsLook).clipShape(Self.tileShape) }
                         case .sent(let t):
-                            CollectedTile(kind: .sent(t), city: t.city, pending: t.status == .sent).clipShape(Self.tileShape)
+                            CollectedTile(kind: .sent(t), city: PlaceShown.name(t.city), pending: t.status == .sent).clipShape(Self.tileShape)
                         case .tree(let t, _):
-                            SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.city, ownShot: shots[t.id], approved: approvedIds.contains(t.id)).clipShape(Self.tileShape) }
+                            SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.shownCity, ownShot: shots[t.id], approved: approvedIds.contains(t.id)).clipShape(Self.tileShape) }
                                 .accessibilityIdentifier("tree-card")
                                 .accessibilityLabel(approvedIds.contains(t.id) ? "\(t.shownName), First find" : t.shownName)
                         }
@@ -772,7 +772,7 @@ struct CollectView: View {
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 3),
                           spacing: 6) {
                     ForEach(list) { t in
-                        SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.city, ownShot: wantShots[t.id]).clipShape(Self.tileShape) }
+                        SheetLink(route: .tree(t.id)) { CollectedTile(kind: .ours(t), city: t.shownCity, ownShot: wantShots[t.id]).clipShape(Self.tileShape) }
                             .accessibilityIdentifier("tree-card")
                             .accessibilityLabel(t.shownName)
                             // THE FILLED BOOKMARK, top right as on every card
@@ -1259,7 +1259,7 @@ struct CollectView: View {
             ZStack {
                 ForEach(Array(trees.enumerated()), id: \.element.id) { i, t in
                     let side = CGFloat(i - 1)
-                    CollectedTile(kind: .ours(t), city: i == 1 ? t.city : nil)
+                    CollectedTile(kind: .ours(t), city: i == 1 ? t.shownCity : nil)
                         .frame(width: 118)
                         .clipShape(Self.tileShape)
                         .overlay(alignment: .topTrailing) {

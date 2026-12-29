@@ -3,6 +3,7 @@
 // PlaceAnswerTest.kt, case for case.
 import Testing
 import Foundation
+import MapKit
 @testable import AncientTrees
 
 struct PlaceAnswerTests {
@@ -55,6 +56,15 @@ struct PlaceAnswerTests {
         #expect(!EmptyPlace.asks(nearestKm: 1.2, searching: false))
         #expect(!EmptyPlace.asks(nearestKm: 300, searching: true))
         #expect(!EmptyPlace.asks(nearestKm: nil, searching: false))
+    }
+    @Test func nothingIsCalledEmptyBeforeTheMapHasLanded() {
+        let there = CLLocationCoordinate2D(latitude: 38.44, longitude: -122.71)
+        let asked = MKCoordinateRegion(center: there, latitudinalMeters: 20_000, longitudinalMeters: 20_000)
+        let seen = MKCoordinateRegion(center: there, latitudinalMeters: 24_000, longitudinalMeters: 26_000)
+        #expect(EmptyPlace.onTheWay(asked: asked, region: asked))
+        #expect(!EmptyPlace.onTheWay(asked: asked, region: seen))
+        #expect(!EmptyPlace.onTheWay(asked: nil, region: seen))
+        #expect(!EmptyPlace.onTheWay(asked: asked, region: nil))
     }
     @Test func theServersRowReads() throws {
         let json = #"[{"kind":"t","name":"Akron","region":"Ohio","country":"United States","lat":41.08,"lng":-81.51,"zoom":11,"how":"area"}]"#

@@ -101,6 +101,13 @@ object EmptyPlace {
     fun asks(nearestKm: Double?, searching: Boolean): Boolean = nearestKm != null && !searching && nearestKm >= EMPTY_KM
 
     /**
+     * Whether the map is still flying to [asked]: the list stands on the box asked for until
+     * the map says what the screen really shows (EmptyPlace.swift onTheWay).
+     */
+    fun onTheWay(asked: app.ancienttrees.feed.ViewBox?, region: app.ancienttrees.feed.ViewBox?): Boolean =
+        asked != null && asked == region
+
+    /**
      * Places matching the query, best first. Empty on any failure (offline), which
      * the screen reads as "nothing matches", the honest thing to say when nothing
      * came back. Nothing typed is kept, here or on the server.
