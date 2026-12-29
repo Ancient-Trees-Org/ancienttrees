@@ -17855,6 +17855,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write+photo",
+      "target": "canada-cities",
+      "tokens": 330000,
+      "trees": 18,
+      "note": "One session, no agents, an estimate. The four cities own tree inventories (exact position and trunk size) did most of the finding; long page dumps cost the most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
       "target": "norway-cities",
       "tokens": 210000,
       "trees": 17,

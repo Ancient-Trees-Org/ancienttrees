@@ -2,11 +2,11 @@
   "city": "Halifax",
   "country": "Canada",
   "status": "needs_curation",
-  "intro": "The Halifax Public Gardens keep a tree you can walk into. The branches of this weeping beech grow up, then out, then down to the ground, and under them it is quiet enough that people come to sing or play an instrument. The gardens' own audio tour says the tree is known for its acoustics and puts it at 130 to 160 years old. The gardens are free, with gate hours set by the city.",
-  "meta_description": "The weeping beech of the Halifax Public Gardens, where people come to sing under the branches.",
-  "question_meta": "The weeping beech of the Halifax Public Gardens is most likely 130 to 160 years old and known for its acoustics.",
-  "question_answer": "The remarkable tree of Halifax is the weeping beech in the Public Gardens, most likely between 130 and 160 years old according to the gardens' own audio tour. Its branches hang to the ground and hide the trunk, and the space underneath is known for its acoustics.",
-  "question_context": "The tree was grafted, and the scar is still there as a bulging ring around the middle of the trunk. Many names and initials have been carved into the bark over the years. Visitors have reported a barred owl asleep in the crown. In autumn the dark green leaves turn copper. From the outside you see a wide dome of leaves and no trunk at all. You have to step under the branches to find it, with two benches and a label at its foot. The crown is so dense that it keeps out much of the noise of the city, and that is why people come here to sing, to play an instrument or to read a book. The audio tour that the Public Gardens made about their trees stops here too. The gardens lie in the south end of Halifax, close to the centre, and they are free. The city decides when the gates open and close, so check the season before you go in winter.",
+  "intro": "The Halifax Public Gardens keep a tree you can walk into, a weeping beech where people come to sing. Close to it stands a weeping ash that an arborist refused to cut down, and at the corners of Horticultural Hall grow the oldest trees of the gardens. The gardens are free, with gate hours set by the city. A good kilometre and a half to the west, a big oak stands alone in the grass of Conrose Park.",
+  "meta_description": "Old trees in Halifax: the weeping beech, the elms and the spared weeping ash of the Public Gardens, and the Horsefield Oak.",
+  "question_meta": "The oldest trees of the Halifax Public Gardens are the elms at Horticultural Hall, planted before the city took the grounds over in 1874.",
+  "question_answer": "The oldest trees in the Halifax Public Gardens are the elms at the corners of Horticultural Hall, planted before the city took over the grounds in 1874. The Horsefield Oak in Conrose Park may be older, but nobody has settled its age.",
+  "question_context": "The weeping beech in the Public Gardens is the tree people come to Halifax to stand under. The tree was grafted, and the scar is still there as a bulging ring around the middle of the trunk. Many names and initials have been carved into the bark over the years. Visitors have reported a barred owl asleep in the crown. In autumn the dark green leaves turn copper. From the outside you see a wide dome of leaves and no trunk at all. You have to step under the branches to find it, with two benches and a label at its foot. The crown is so dense that it keeps out much of the noise of the city, and that is why people come here to sing, to play an instrument or to read a book. The audio tour that the Public Gardens made about their trees stops here too. The gardens lie in the south end of Halifax, close to the centre, and they are free. The city decides when the gates open and close, so check the season before you go in winter.",
   "faq": [
     {
       "q": "Where is the weeping beech in Halifax?",
@@ -22,7 +22,7 @@
     }
   ],
   "hero_tree_id": "hfx_001",
-  "oldest_tree_id": "hfx_001",
+  "oldest_tree_id": "hfx_003",
   "trees": [
     {
       "id": "hfx_001",
@@ -55,6 +55,135 @@
       },
       "location_precision": "confirmed",
       "verify_notes": "One source: the Public Gardens' own weeping-tree audio tour (halifaxpublicgardens.ca, 2022). The large weeping European beech stands between two benches, labelled, 'most likely somewhere within the range of 130-160 years old'; a broad umbrella dome with twisting branches reaching toward the ground, trunk visible only from inside; visible graft scar as a bulging ring around the trunk; bark carved with initials and names; known for its acoustics, people sing or play instruments or read under it; leaves turn copper in fall (tour's wording). Alive: iNaturalist 386647273 (2026-07-30, weeping beech with a bench beneath, 4 m) and 224675002 (2024-06-23, 4 m), pin from these. That this cluster of observations is the toured tree rather than another weeping beech is inferred from the bench and the size; no girth.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "hfx_002",
+      "name": "The Weeping Ash the Arborist Spared",
+      "species": "Weeping Ash (Fraxinus excelsior 'Pendula')",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Halifax Public Gardens, Halifax, Nova Scotia",
+        "latitude": 44.64392,
+        "longitude": -63.58138,
+        "neighbourhood": "South End"
+      },
+      "story": "The arborist who came to cut this weeping ash down refused to do it. It had grown frail with age, but they found it too beautiful and trimmed it back instead. That is how the Halifax Public Gardens tell it in their audio tour. It is one of only two weeping ashes left from the garden's original design, when a group of them stood around the fountain. The gardeners have planted a young one in its shade to take over one day.",
+      "how_to_recognise": "You can recognise it by the branches that hang down from an old, thick trunk, with a young weeping ash growing in its shade. It stands close to the big weeping beech.",
+      "verified_sources": [
+        "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+        "https://www.inaturalist.org/observations/386647395",
+        "https://www.inaturalist.org/observations/224674485",
+        "https://www.inaturalist.org/observations/129285158"
+      ],
+      "access": "Free public garden; gate hours and season set by the city",
+      "location_precision": "confirmed",
+      "verify_notes": "Public Gardens' weeping-tree audio tour (2022). Two old weeping European ashes remain of the original fountain planting plus a young replacement; one of the two was the spared one, and the tour does not say which trunk, so the pin is on the pair's spot from three iNaturalist fixes within 15 m (2022-08-03, 2024-06-23 at 5 m, 2026-07-30). Alive 2026-07-30.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "hfx_003",
+      "name": "The Horticultural Hall Elms",
+      "species": "Elm (Ulmus sp.)",
+      "age_estimate": "over 150 years",
+      "age_min": 152,
+      "age_max": 185,
+      "age_basis": "derived",
+      "location": {
+        "address": "Horticultural Hall, Halifax Public Gardens, Halifax, Nova Scotia",
+        "latitude": 44.64225,
+        "longitude": -63.58185,
+        "neighbourhood": "South End"
+      },
+      "story": "These elms are the oldest trees in the Halifax Public Gardens, by the gardens' own account. One was planted at each corner of Horticultural Hall, back when this was a private garden and you needed a membership to get in. The city took the grounds over in 1874 and opened them to everybody. The path around the hall passes two of them.",
+      "how_to_recognise": "You can recognise them by where they stand, at the corners of Horticultural Hall. The path around the hall passes one, and about twenty metres on a second on the north side.",
+      "verified_sources": [
+        "https://halifaxpublicgardens.ca/s/Royal-Connections-Audio-Tour-Transcript.pdf",
+        "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+        "https://www.inaturalist.org/observations/389669686"
+      ],
+      "access": "Free public garden; gate hours and season set by the city",
+      "location_precision": "approximate",
+      "verify_notes": "Public Gardens' Royal Connections audio tour: a large elm by Horticultural Hall and a second on its north side; 'the oldest in the Gardens', planted at each corner of the hall as part of the original Horticultural Gardens. Weeping-tree tour: the society's garden, members only, absorbed in 1874. Age derived from that: planted before 1874. How many of the corner elms still stand is not stated; the tour passes two. iNaturalist Ulmus glabra 389669686 (2026-08-09, 4 m) and U. americana 304334801 (2025) beside the hall; species left at genus. Pin approximate.",
+      "location_site": {
+        "name": "Horticultural Hall",
+        "radius_m": 30
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "hfx_004",
+      "name": "The Sackville Gate Tulip Tree",
+      "species": "Tulip Tree (Liriodendron tulipifera)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Halifax Public Gardens, corner of Sackville Street and South Park Street, Halifax, Nova Scotia",
+        "latitude": 44.64408,
+        "longitude": -63.58099,
+        "neighbourhood": "South End"
+      },
+      "story": "Visitors to the Halifax Public Gardens sometimes find yellow-green petals on the path and cannot see where they came from. They fall from this tulip tree, which holds its flowers high up in the crown. Tulip trees grow wild no closer than southern Ontario and the United States. This tall one stands just inside the gate at Sackville Street and South Park Street, in the part of the gardens where the city laid out its first public garden in 1867.",
+      "how_to_recognise": "You can recognise it by its height and by the label 'tulip tree' at the base. It stands on the leftmost path, a few metres past the map, inside the gate at Sackville and South Park Street.",
+      "verified_sources": [
+        "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+        "https://www.inaturalist.org/observations/273829287"
+      ],
+      "access": "Free public garden; gate hours and season set by the city",
+      "location_precision": "confirmed",
+      "verify_notes": "Public Gardens' weeping-tree audio tour: 'a very tall tree' with the label tulip tree, a few metres beyond the map signpost, 13 m inside the Sackville/South Park gate on the leftmost path; petals puzzle visitors. Pin: iNaturalist 273829287 (2025-04-26, 4 m). No height, girth or age given; 1867 is the garden's date, not the tree's.",
+      "best_time": {
+        "months": [
+          6
+        ],
+        "kind": "flowers",
+        "label": "June, when petals of the yellow-green flowers fall on the path"
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "hfx_005",
+      "name": "The Horsefield Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Conrose Park, Halifax, Nova Scotia",
+        "latitude": 44.63865,
+        "longitude": -63.60153,
+        "neighbourhood": "South End"
+      },
+      "story": "In 2025 a neighbour measured this oak with hugs and came to a trunk about six feet through. It splits into three stems and stands alone in Conrose Park, which people here still call the Horsefields, from the days when the thousands of horses of Halifax needed pasture. By that measurement and the growth rate of a white oak, the neighbour puts it at 320 to 400 years, older than the city. Others have recorded the oak here as a pedunculate oak, which is a European species.",
+      "how_to_recognise": "You can recognise it by the trunk that splits into three stems. It stands alone on the grass of Conrose Park, by the outfield of the ball diamond.",
+      "verified_sources": [
+        "https://thebeens.substack.com/p/forget-the-oak-island-mystery-this",
+        "https://www.inaturalist.org/observations/135684257"
+      ],
+      "access": "Free; public city park",
+      "location_precision": "confirmed",
+      "verify_notes": "The Beens (Substack, 2025-07-21), written by a neighbour: measured by hugs, about 6 ft diameter, triple stem, identified as Quercus alba, 320 to 400 years by the growth-factor method. iNaturalist 135684257 (2022-09-19, 7 m) and 57726192 (2020) record Quercus robur in the same park. Species at genus and no age field, because the estimate stands or falls with white oak. Pin: the single large crown standing free in the field in aerial imagery (Esri), 18 m from the iNaturalist fix. That both sources mean this same tree is inferred from the field and the leaf.",
       "photo": {
         "url": null,
         "license": null,

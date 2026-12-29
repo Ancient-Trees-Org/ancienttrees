@@ -398,10 +398,15 @@
       "pin_source": "BC BigTree Registry point #469 (verifier's GPS), matched by an iNaturalist observation at the trunk",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202797332/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Jens-Christian Svenning, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/119935267",
+        "status": "approved",
+        "taken_month": 6,
+        "taken_month_basis": "the observation's date, 2022-06-02",
+        "width": 768,
+        "height": 1024
       }
     },
     {
@@ -435,10 +440,15 @@
       "pin_source": "BC BigTree Registry point #481 (verifier's GPS), matched by an iNaturalist observation at the trunk",
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285868299/large.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Tristan Jobin, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/165164373",
+        "status": "approved",
+        "taken_month": 6,
+        "taken_month_basis": "the observation's date, 2023-06-02",
+        "width": 768,
+        "height": 1024
       }
     },
     {

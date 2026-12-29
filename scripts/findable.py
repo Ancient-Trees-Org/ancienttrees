@@ -188,7 +188,7 @@ OWN_RESEARCH_PAUSED = True
 # zou slovenie doen en dan de lege steden die je net noemt"). Close when run.
 # South Africa the same day (Hidde: "en doe ook maar zuid afrika joh").
 # Norway's big cities done and closed the same day: 17 trees in three cities.
-RESEARCH_OPEN_COUNTRIES = {"Canada", "New Zealand", "Poland", "Slovenia", "South Africa", "Sweden", "Switzerland", "United Kingdom"}
+RESEARCH_OPEN_COUNTRIES = {"New Zealand", "Poland", "Slovenia", "South Africa", "Sweden", "Switzerland", "United Kingdom"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

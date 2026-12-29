@@ -11514,6 +11514,61 @@
 "ja": "リーダー・ロック・ガーデンのコロラドトウヒ",
 "ko": "리더 록 가든의 콜로라도가문비나무"
 },
+"cgy_002": {
+"en": "The Fish Creek Giant",
+"nl": "De reus van Fish Creek",
+"de": "Der Riese von Fish Creek",
+"fr": "Le géant de Fish Creek",
+"es": "El gigante de Fish Creek",
+"it": "Il gigante di Fish Creek",
+"pt": "O gigante de Fish Creek",
+"ja": "フィッシュ・クリークの巨木",
+"ko": "피시 크리크의 거목"
+},
+"cgy_003": {
+"en": "The Carburn Park Giant",
+"nl": "De reus van Carburn Park",
+"de": "Der Riese im Carburn Park",
+"fr": "Le géant de Carburn Park",
+"es": "El gigante de Carburn Park",
+"it": "Il gigante di Carburn Park",
+"pt": "O gigante de Carburn Park",
+"ja": "カーバーン・パークの巨木",
+"ko": "카번 파크의 거목"
+},
+"cgy_004": {
+"en": "The Crescent Heights Cottonwood",
+"nl": "De Amerikaanse populier van Crescent Heights",
+"de": "Die Kanadische Schwarzpappel von Crescent Heights",
+"fr": "Le peuplier deltoïde de Crescent Heights",
+"es": "El álamo de Virginia de Crescent Heights",
+"it": "Il pioppo americano di Crescent Heights",
+"pt": "O choupo-americano de Crescent Heights",
+"ja": "クレセント・ハイツのヒロハハコヤナギ",
+"ko": "크레센트 하이츠의 미루나무"
+},
+"cgy_005": {
+"en": "The Cliff Bungalow Cottonwood",
+"nl": "De Amerikaanse populier van Cliff Bungalow",
+"de": "Die Kanadische Schwarzpappel von Cliff Bungalow",
+"fr": "Le peuplier deltoïde de Cliff Bungalow",
+"es": "El álamo de Virginia de Cliff Bungalow",
+"it": "Il pioppo americano di Cliff Bungalow",
+"pt": "O choupo-americano de Cliff Bungalow",
+"ja": "クリフ・バンガローのヒロハハコヤナギ",
+"ko": "클리프 방갈로의 미루나무"
+},
+"cgy_006": {
+"en": "The 15 Avenue Poplar",
+"nl": "De populier van 15 Avenue",
+"de": "Die Pappel an der 15 Avenue",
+"fr": "Le peuplier de la 15 Avenue",
+"es": "El álamo de 15 Avenue",
+"it": "Il pioppo di 15 Avenue",
+"pt": "O choupo da 15 Avenue",
+"ja": "15番アベニューのポプラ",
+"ko": "15번 애비뉴의 포플러"
+},
 "cha_001": {
 "en": "El Ahuehuete de Chalma",
 "nl": "De ahuehuete van Chalma",
@@ -17354,6 +17409,50 @@
 "pt": "A árvore Holowach",
 "ja": "ホロワッチの木",
 "ko": "홀로와치 나무"
+},
+"edt_002": {
+"en": "The Tuck Shop Tree",
+"nl": "De boom van de Tuck Shop",
+"de": "Der Baum des Tuck Shop",
+"fr": "L'arbre du Tuck Shop",
+"es": "El árbol del Tuck Shop",
+"it": "L'albero del Tuck Shop",
+"pt": "A árvore da Tuck Shop",
+"ja": "タック・ショップの木",
+"ko": "턱 숍의 나무"
+},
+"edt_003": {
+"en": "The Westmount Silver Maple",
+"nl": "De zilveresdoorn van Westmount",
+"de": "Der Silberahorn von Westmount",
+"fr": "L'érable argenté de Westmount",
+"es": "El arce plateado de Westmount",
+"it": "L'acero argentato di Westmount",
+"pt": "O bordo-prateado de Westmount",
+"ja": "ウェストマウントのギンカエデ",
+"ko": "웨스트마운트의 은단풍"
+},
+"edt_004": {
+"en": "The Downtown Cottonwood",
+"nl": "De Amerikaanse populier in het centrum",
+"de": "Die Kanadische Schwarzpappel in der Innenstadt",
+"fr": "Le peuplier deltoïde du centre-ville",
+"es": "El álamo de Virginia del centro",
+"it": "Il pioppo americano del centro",
+"pt": "O choupo-americano do centro",
+"ja": "ダウンタウンのヒロハハコヤナギ",
+"ko": "다운타운의 미루나무"
+},
+"edt_005": {
+"en": "The Victoria Park Poplar",
+"nl": "De populier van Victoria Park",
+"de": "Die Pappel im Victoria Park",
+"fr": "Le peuplier de Victoria Park",
+"es": "El álamo de Victoria Park",
+"it": "Il pioppo di Victoria Park",
+"pt": "O choupo de Victoria Park",
+"ja": "ビクトリア・パークのポプラ",
+"ko": "빅토리아 파크의 포플러"
 },
 "edw_001": {
 "en": "The Major Oak",
@@ -24229,6 +24328,50 @@
 "pt": "A faia-chorona dos Public Gardens",
 "ja": "パブリック・ガーデンズのシダレブナ",
 "ko": "퍼블릭 가든스 처진너도밤나무"
+},
+"hfx_002": {
+"en": "The Weeping Ash the Arborist Spared",
+"nl": "De treures die de boomverzorger spaarde",
+"de": "Die Trauer-Esche, die der Baumpfleger verschonte",
+"fr": "Le frêne pleureur épargné par l'arboriste",
+"es": "El fresno llorón que el arborista salvó",
+"it": "Il frassino piangente risparmiato dall'arboricoltore",
+"pt": "O freixo-chorão que o arborista poupou",
+"ja": "樹木医が切らなかったシダレトネリコ",
+"ko": "수목 관리사가 살려 둔 처진물푸레나무"
+},
+"hfx_003": {
+"en": "The Horticultural Hall Elms",
+"nl": "De iepen van de Horticultural Hall",
+"de": "Die Ulmen an der Horticultural Hall",
+"fr": "Les ormes du Horticultural Hall",
+"es": "Los olmos del Horticultural Hall",
+"it": "Gli olmi della Horticultural Hall",
+"pt": "Os ulmeiros do Horticultural Hall",
+"ja": "ホーティカルチュラル・ホールのニレ",
+"ko": "호티컬처럴 홀의 느릅나무"
+},
+"hfx_004": {
+"en": "The Sackville Gate Tulip Tree",
+"nl": "De tulpenboom bij de poort aan Sackville Street",
+"de": "Der Tulpenbaum am Tor zur Sackville Street",
+"fr": "Le tulipier de la porte de Sackville Street",
+"es": "El tulipero de la puerta de Sackville Street",
+"it": "Il tulipifero del cancello di Sackville Street",
+"pt": "O tulipeiro do portão da Sackville Street",
+"ja": "サックビル・ストリート門のユリノキ",
+"ko": "색빌 스트리트 문의 튤립나무"
+},
+"hfx_005": {
+"en": "The Horsefield Oak",
+"nl": "De eik van de Horsefields",
+"de": "Die Eiche der Horsefields",
+"fr": "Le chêne des Horsefields",
+"es": "El roble de los Horsefields",
+"it": "La quercia degli Horsefields",
+"pt": "O carvalho dos Horsefields",
+"ja": "ホースフィールズのオーク",
+"ko": "호스필즈의 참나무"
 },
 "hga_001": {
 "en": "Minamihanazawa no Hananoki",
@@ -64265,6 +64408,61 @@
 "pt": "That Wānaka Tree",
 "ja": "あのワナカの木",
 "ko": "그 와나카 나무"
+},
+"wnp_001": {
+"en": "Bessie Goodman's Cottonwood",
+"nl": "De populier van Bessie Goodman",
+"de": "Bessie Goodmans Pappel",
+"fr": "Le peuplier de Bessie Goodman",
+"es": "El álamo de Bessie Goodman",
+"it": "Il pioppo di Bessie Goodman",
+"pt": "O choupo de Bessie Goodman",
+"ja": "ベッシー・グッドマンのポプラ",
+"ko": "베시 굿맨의 미루나무"
+},
+"wnp_002": {
+"en": "The Stephen Street Cottonwood",
+"nl": "De Amerikaanse populier van Stephen Street",
+"de": "Die Kanadische Schwarzpappel an der Stephen Street",
+"fr": "Le peuplier deltoïde de Stephen Street",
+"es": "El álamo de Virginia de Stephen Street",
+"it": "Il pioppo americano di Stephen Street",
+"pt": "O choupo-americano da Stephen Street",
+"ja": "スティーブン・ストリートのヒロハハコヤナギ",
+"ko": "스티븐 스트리트의 미루나무"
+},
+"wnp_003": {
+"en": "The Point Douglas Park Cottonwood",
+"nl": "De Amerikaanse populier van Point Douglas Park",
+"de": "Die Kanadische Schwarzpappel im Point Douglas Park",
+"fr": "Le peuplier deltoïde de Point Douglas Park",
+"es": "El álamo de Virginia de Point Douglas Park",
+"it": "Il pioppo americano di Point Douglas Park",
+"pt": "O choupo-americano de Point Douglas Park",
+"ja": "ポイント・ダグラス・パークのヒロハハコヤナギ",
+"ko": "포인트 더글러스 파크의 미루나무"
+},
+"wnp_004": {
+"en": "The West Gate Cottonwood",
+"nl": "De Amerikaanse populier van West Gate",
+"de": "Die Kanadische Schwarzpappel am West Gate",
+"fr": "Le peuplier deltoïde de West Gate",
+"es": "El álamo de Virginia de West Gate",
+"it": "Il pioppo americano di West Gate",
+"pt": "O choupo-americano de West Gate",
+"ja": "ウェスト・ゲートのヒロハハコヤナギ",
+"ko": "웨스트 게이트의 미루나무"
+},
+"wnp_005": {
+"en": "The Kildonan Park Cottonwood",
+"nl": "De Amerikaanse populier van Kildonan Park",
+"de": "Die Kanadische Schwarzpappel im Kildonan Park",
+"fr": "Le peuplier deltoïde de Kildonan Park",
+"es": "El álamo de Virginia de Kildonan Park",
+"it": "Il pioppo americano di Kildonan Park",
+"pt": "O choupo-americano de Kildonan Park",
+"ja": "キルドナン・パークのヒロハハコヤナギ",
+"ko": "킬도넌 파크의 미루나무"
 },
 "wns_001": {
 "en": "The Willow Oak of Magnolia Street",
