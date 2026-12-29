@@ -1,0 +1,61 @@
+{
+  "city": "Châtel-sur-Montsalvens",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Châtel-sur-Montsalvens is a small village above the Lac de Montsalvens, east of Bulle. On the ridge above it, at Sur les Sauts, a Scots pine grows on the edge of the cliff. It is only eight metres high. Lightning has torn a long scar down its trunk. It is still alive, and from where it stands you look straight down on the Lac de la Gruyère. A marked footpath runs along the crest.",
+  "meta_description": "Le Perché, a pine split by lightning on the edge of a cliff above the Lac de la Gruyère.",
+  "question_meta": "Le Perché, a pine split by lightning on the edge of a cliff above the Lac de la Gruyère.",
+  "question_answer": "The tree to see at Châtel-sur-Montsalvens is Le Perché, a Scots pine eight metres high on the cliff edge at Sur les Sauts, scarred by lightning.",
+  "question_context": "The crest is warm and dry compared with the forest around it. That suits the pine, and it is also why an Italian maple, a southern tree that is uncommon in the canton, grows close by. The pine stands at 1,231 metres.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How big is the pine?",
+      "a": "Eight metres high and about 1.9 metres round."
+    },
+    {
+      "q": "Is there a path?",
+      "a": "Yes, the marked footpath along the ridge passes a few metres away. The other side is a cliff."
+    }
+  ],
+  "hero_tree_id": "cvm_001",
+  "oldest_tree_id": "cvm_001",
+  "trees": [
+    {
+      "id": "cvm_001",
+      "name": "Le Perché, the Pine on the Ridge",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 190,
+      "height_m": 8,
+      "location": {
+        "address": "Sur les Sauts, 1653 Châtel-sur-Montsalvens, Switzerland",
+        "latitude": 46.623212,
+        "longitude": 7.123456,
+        "neighbourhood": "Sur les Sauts"
+      },
+      "story": "Lightning split this Scots pine down the trunk and it kept growing. It is only eight metres high and balances on the edge of the cliff at Sur les Sauts, 1,231 metres up, looking down on the Lac de la Gruyère. The canton of Fribourg calls it Le Perché, the one on its perch. An Italian maple, uncommon in this canton, has settled near it.",
+      "how_to_recognise": "You can recognise it by the long lightning scar down the trunk. It stands right on the crest beside the path, with the lake far below.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_perche_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_perche_FICHE_FR.pdf"
+      },
+      "access": "Free. The marked footpath along the ridge passes a few metres away. The far side of the crest is a cliff, so mind children and wet ground.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 38. Diameter 60 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Érable à feuilles d'obier is Acer opalus, Italian maple. Aerial: dark ridge, crown not separable.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

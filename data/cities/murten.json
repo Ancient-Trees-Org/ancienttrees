@@ -1,0 +1,61 @@
+{
+  "city": "Murten",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Murten is a walled town on the lake of the same name, in the north of the canton of Fribourg. Its big trees stand just outside, at Schloss Löwenberg. Three plane trees, nicknamed the Trolls, close over a picnic place there with a large lime beside them. The one that was measured is about 5.5 metres round and 30 metres high. You can walk there from Muntelier-Löwenberg station and sit down under them for lunch.",
+  "meta_description": "Three giant plane trees, the Trolls, roof over a picnic place at Schloss Löwenberg near Murten in Switzerland.",
+  "question_meta": "Three giant plane trees, the Trolls, roof over a picnic place at Schloss Löwenberg near Murten in Switzerland.",
+  "question_answer": "The trees to see near Murten are the Trolls, three huge planes around a picnic place at Schloss Löwenberg. The measured one is about 5.5 metres round.",
+  "question_context": "The planes are London planes, a cross between the American and the oriental plane. The tree is mostly planted in towns, because it copes with road salt and dry ground, so a group this size among fields is unusual.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "How big are the Trolls?",
+      "a": "The measured one is about 5.5 metres round and 30 metres high."
+    },
+    {
+      "q": "Can you picnic there?",
+      "a": "Yes. The planes stand around a picnic place."
+    }
+  ],
+  "hero_tree_id": "mub_001",
+  "oldest_tree_id": "mub_001",
+  "trees": [
+    {
+      "id": "mub_001",
+      "name": "The Trolls of Löwenberg",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 555,
+      "height_m": 30,
+      "location": {
+        "address": "Schloss Löwenberg, 3280 Murten, Switzerland",
+        "latitude": 46.938244,
+        "longitude": 7.137637,
+        "neighbourhood": "Löwenberg"
+      },
+      "story": "Three enormous plane trees stand around a picnic place near Schloss Löwenberg, and together they roof it over. The canton of Fribourg calls them the Trolls. The one it measured is about 5.5 metres round and 30 metres high. A large lime stands with them. Planes are city trees here, so three of this size out in the country are a rare sight.",
+      "how_to_recognise": "You can recognise them by the flaking, patchy bark and by standing as three around the picnic place, their crowns grown into one roof. The big lime beside them has furrowed bark.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_trolls_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_trolls_FICHE_FR.pdf"
+      },
+      "access": "Free. Beside a picnic place, a few steps from the lanes at Schloss Löwenberg and about 350 metres in a straight line from Muntelier-Löwenberg station.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 26. Diameter 177 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Three planes, one destination with one place to stand; girth is of the one the canton measured.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

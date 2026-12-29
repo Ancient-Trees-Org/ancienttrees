@@ -1,0 +1,98 @@
+{
+  "city": "Jaun",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Jaun is the only German-speaking village in the Gruyère district, high in the valley that leads to the Jaun pass. Two trees stand beside its alp buildings. Säule, the pillar, is an ash above Im Fang that once held up the goods lift to the alp. Drehling, the twisted one, is a sycamore with a trunk like a wrung cloth, at a chalet at 1,361 metres.",
+  "meta_description": "An ash that once held up a goods lift and a sycamore with a twisted trunk, both in the mountains of Jaun.",
+  "question_meta": "An ash that once held up a goods lift and a sycamore with a twisted trunk, both in the mountains of Jaun.",
+  "question_answer": "The trees to see in Jaun are Säule, an ash about five metres round above Im Fang that once carried a goods lift, and Drehling, a sycamore with a twisted trunk.",
+  "question_context": "Säule can be reached on the marked path that climbs from Im Fang. Drehling stands higher and further east, at the end of the track to Unter Münchenberg. The two are about 5 kilometres apart in a straight line.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "What was the ash used for?",
+      "a": "It was the support of a goods lift between the valley and the alp, before there was a road."
+    },
+    {
+      "q": "Which tree is twisted?",
+      "a": "Drehling, the sycamore at Unter Münchenberg."
+    }
+  ],
+  "hero_tree_id": "jnn_001",
+  "oldest_tree_id": "jnn_001",
+  "trees": [
+    {
+      "id": "jnn_001",
+      "name": "Säule, the Ash of the Stützli",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 505,
+      "height_m": 25,
+      "location": {
+        "address": "Stutzli, Im Fang, 1656 Jaun, Switzerland",
+        "latitude": 46.601706,
+        "longitude": 7.239412,
+        "neighbourhood": "Im Fang"
+      },
+      "story": "Before there was a road, this ash held up the goods lift that hauled supplies from the valley to the alp of Stützli. The canton of Fribourg calls it Säule, the pillar. It is about five metres round, stands beside the alp building above Im Fang and can be seen from far down the valley. A little spruce grows between two of its mossy limbs.",
+      "how_to_recognise": "You can recognise it by the small spruce growing in a fork between two mossy limbs. It stands alone beside the alp building, high on the slope.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saule_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/saule_FICHE_FR.pdf"
+      },
+      "access": "Free. The marked footpath from Im Fang passes about 25 metres below it. The village bus stop is about 240 metres off in a straight line, with a steep climb between.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 11. Diameter 160 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Full crown on the 2023 aerial.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "jnn_002",
+      "name": "Drehling, the Twisted Sycamore",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 440,
+      "height_m": 21,
+      "location": {
+        "address": "Unter Münchenberg, 1656 Jaun, Switzerland",
+        "latitude": 46.622059,
+        "longitude": 7.303951,
+        "neighbourhood": "Unter Münchenberg"
+      },
+      "story": "The trunk of this sycamore is twisted like a wrung cloth. Moss, lichen and grass have filled its many hollows. It stands beside a chalet above Jaun at 1,361 metres, the only maple there, with small woods of spruce all around. It is about 4.4 metres round, and the canton of Fribourg calls it Drehling, the twisted one.",
+      "how_to_recognise": "You can recognise it by the spiral in the trunk. It stands right beside the chalet of Unter Münchenberg and is the only maple there.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/drehling_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/drehling_FICHE_FR.pdf"
+      },
+      "access": "Free to see from the track to the chalet, about 30 metres away. It stands beside a private alp chalet at the end of that track.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 10. Diameter 140 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. ",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
