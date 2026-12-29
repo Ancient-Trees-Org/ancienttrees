@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 reader judge: two signed trees on the forest trail at Stelle, south of Hamburg
+
+- **What changed in the product:** a new place, Stelle (Landkreis Harburg, Germany), with two trees one reader sent from the Waldlehrpfad Buchwedel. The trees are a mossy European beech (sle_001) and a western red cedar (sle_002). Each has a wooden trail sign at its foot, "Rotbuche 1860" and "Riesen-Lebensbaum 1897". The signs give the ages as plain fact, and the reader's own ages agree. Both further photographs went up as the same trunks, and titles are in eight languages.
+- **Pins:** the cedar has the photo's own fix, 5 m from the trail, so it is confirmed. The beech's pin was placed by hand about 780 m off the trail the reader named. It now stands on the trail, approximate, with the sign as its recognition line. If the reader's spot was right after all, a report moves it.
+- **Caught before the push:** the prefix `stl` belongs to St. Louis. Applying titles under it had overwritten St. Louis's stl_001 and stl_002 titles in data/tree-titles.json. Restored from git, and Stelle's trees are now `sle_`.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged is empty at start and end. The congratulation mail goes by itself after the deploy (tell-readers.yml).
+
 ## 2026-12-29 session: the first 16 trees in Israel, app first
 
 - **What changed in the product:** Israel is on the map in both apps, with 16 trees in 15 places, titles in eight languages and no web pages. Ashkelon, Netanya, Tel Aviv, Jerusalem, Tzuba (2), Beit Shemesh, Ben Shemen, Hatzeva, Sde Boker, Eilat, Ginosar, Karkur, Ramot Menashe, Amiad and Deir Hanna. Eleven have a photograph.

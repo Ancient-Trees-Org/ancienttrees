@@ -26450,9 +26450,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole lower trunk of a big beech in winter forest, grey bark green with moss, a large burr partway up, the crown opening above, a small wooden sign with a peaked roof at its foot reading 'ROTBUCHE 1860', brown beech leaves on the ground, daylight, colour. Live as stelle/sle_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "stelle/sle_001"
   },
   {
    "sighting_id": "23df3bbb-6e28-49fe-8edd-220e983915dd",
@@ -26485,9 +26487,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the thick red-brown trunk of a western red cedar flaring into ribs at the ground, fern-like evergreen sprays around it, younger cedars and a small wooden hut behind, a wooden sign with a peaked roof in front reading 'RIESEN-LEBENSBAUM 1897', daylight, colour. Live as stelle/sle_002 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "stelle/sle_002"
   }
  ]
 }
