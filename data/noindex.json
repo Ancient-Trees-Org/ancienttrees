@@ -8,7 +8,7 @@
   "question_pages": 0,
   "weak_trees": 0,
   "strict_cut": 388,
-  "reader_cut": 261,
+  "reader_cut": 260,
   "release_wait": 0
  },
  "google_only": [
@@ -127,7 +127,6 @@
   "/effeltrich/tanzlinde-effeltrich",
   "/eindhoven/box-elder-of-antonius-kerkhof",
   "/eisolzried/schlosseiche-bei-eisolzried",
-  "/enniskerry/tallest-tree-in-ireland-powerscourt",
   "/erdmannrode/gerichtslinde-of-erdmannrode",
   "/estonia",
   "/exeter/kenn-yew",
@@ -778,7 +777,6 @@
   "/effeltrich/tanzlinde-effeltrich",
   "/eindhoven/box-elder-of-antonius-kerkhof",
   "/eisolzried/schlosseiche-bei-eisolzried",
-  "/enniskerry/tallest-tree-in-ireland-powerscourt",
   "/erdmannrode/gerichtslinde-of-erdmannrode",
   "/estonia",
   "/exeter/kenn-yew",
@@ -1429,7 +1427,6 @@
   "/effeltrich/tanzlinde-effeltrich": "2026-12-24",
   "/eindhoven/box-elder-of-antonius-kerkhof": "2026-10-18",
   "/eisolzried/schlosseiche-bei-eisolzried": "2026-12-24",
-  "/enniskerry/tallest-tree-in-ireland-powerscourt": "2026-12-06",
   "/erdmannrode/gerichtslinde-of-erdmannrode": "2026-12-24",
   "/estonia": "2026-10-22",
   "/exeter/kenn-yew": "2026-12-24",

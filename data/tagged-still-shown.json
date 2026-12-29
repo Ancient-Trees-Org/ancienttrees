@@ -1,9 +1,9 @@
 {
  "generated": "scripts/tagged_shown.py",
  "since": "2026-11-01",
- "google_data_through": "2026-12-27",
+ "google_data_through": "2026-12-28",
  "tagged_pages_shown": 168,
- "impressions": 990,
+ "impressions": 998,
  "clicks": 28,
  "pages": [
   {
@@ -63,7 +63,7 @@
   },
   {
    "path": "/oslo",
-   "impressions": 17,
+   "impressions": 18,
    "clicks": 2,
    "days": [
     "2026-11-02",
@@ -486,7 +486,7 @@
   },
   {
    "path": "/species/moreton-bay-fig",
-   "impressions": 12,
+   "impressions": 13,
    "clicks": 0,
    "days": [
     "2026-11-02",
@@ -494,10 +494,11 @@
     "2026-11-08",
     "2026-11-09",
     "2026-12-11",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-12-26"
+   "last_day": "2026-12-27"
   },
   {
    "path": "/palermo/white-fig-of-villino-favaloro",
@@ -872,6 +873,18 @@
    "last_day": "2026-11-02"
   },
   {
+   "path": "/himmelsberg/tanzlinde-himmelsberg",
+   "impressions": 5,
+   "clicks": 0,
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "first_day": "2026-12-26",
+   "last_day": "2026-12-28"
+  },
+  {
    "path": "/oslo/ginkgo-of-botanisk-hage",
    "impressions": 5,
    "clicks": 0,
@@ -998,6 +1011,18 @@
    "last_day": "2026-12-27"
   },
   {
+   "path": "/copenhagen/beech-of-holmens-kirkegard",
+   "impressions": 4,
+   "clicks": 0,
+   "days": [
+    "2026-11-02",
+    "2026-12-15",
+    "2026-12-27"
+   ],
+   "first_day": "2026-11-02",
+   "last_day": "2026-12-27"
+  },
+  {
    "path": "/copenhagen/vorteegen-the-wart-oak-of-dyrehaven",
    "impressions": 4,
    "clicks": 0,
@@ -1007,17 +1032,6 @@
     "2026-12-27"
    ],
    "first_day": "2026-11-02",
-   "last_day": "2026-12-27"
-  },
-  {
-   "path": "/himmelsberg/tanzlinde-himmelsberg",
-   "impressions": 4,
-   "clicks": 0,
-   "days": [
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "first_day": "2026-12-26",
    "last_day": "2026-12-27"
   },
   {
@@ -1126,6 +1140,17 @@
    ],
    "first_day": "2026-12-14",
    "last_day": "2026-12-15"
+  },
+  {
+   "path": "/hainich-national-park/betteleiche",
+   "impressions": 3,
+   "clicks": 0,
+   "days": [
+    "2026-12-22",
+    "2026-12-27"
+   ],
+   "first_day": "2026-12-22",
+   "last_day": "2026-12-27"
   },
   {
    "path": "/paris/sequoia-of-the-champs-elysees-gardens",
@@ -1249,17 +1274,6 @@
    ],
    "first_day": "2026-11-09",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/copenhagen/beech-of-holmens-kirkegard",
-   "impressions": 2,
-   "clicks": 0,
-   "days": [
-    "2026-11-02",
-    "2026-12-15"
-   ],
-   "first_day": "2026-11-02",
-   "last_day": "2026-12-15"
   },
   {
    "path": "/effeltrich/tanzlinde-effeltrich",
@@ -1453,6 +1467,17 @@
    "last_day": "2026-11-30"
   },
   {
+   "path": "/wessobrunn/marienlinde-of-linden",
+   "impressions": 2,
+   "clicks": 0,
+   "days": [
+    "2026-11-01",
+    "2026-12-27"
+   ],
+   "first_day": "2026-11-01",
+   "last_day": "2026-12-27"
+  },
+  {
    "path": "/aachen/forster-linde",
    "impressions": 1,
    "clicks": 0,
@@ -1571,16 +1596,6 @@
    ],
    "first_day": "2026-11-03",
    "last_day": "2026-11-03"
-  },
-  {
-   "path": "/hainich-national-park/betteleiche",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-12-22"
-   ],
-   "first_day": "2026-12-22",
-   "last_day": "2026-12-22"
   },
   {
    "path": "/heidelberg",
@@ -2001,16 +2016,6 @@
    ],
    "first_day": "2026-11-09",
    "last_day": "2026-11-09"
-  },
-  {
-   "path": "/wessobrunn/marienlinde-of-linden",
-   "impressions": 1,
-   "clicks": 0,
-   "days": [
-    "2026-11-01"
-   ],
-   "first_day": "2026-11-01",
-   "last_day": "2026-11-01"
   }
  ]
 }
