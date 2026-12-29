@@ -2,13 +2,13 @@
   "city": "Cape Town",
   "country": "South Africa",
   "status": "needs_curation",
-  "intro": "Arderne Gardens in Claremont, in Cape Town's southern suburbs, was started in 1845 by a timber merchant from Cheshire and now holds more than 300 trees on 4.5 hectares, six of them national champion trees. The biggest is the Wedding Tree, a Moreton Bay fig by the entrance that the national register lists as the largest tree in the Western Cape. A visitor sent it to us. Entry to the garden is free.",
-  "meta_description": "The Wedding Tree in Arderne Gardens, Claremont: a Moreton Bay fig listed as the largest tree in the Western Cape. Free entry, where it stands.",
+  "intro": "Cape Town's oldest trees are a milkwood in Woodstock, said to be over 500 years old, and a pear in the Company's Garden that came with the first Dutch settlers. The biggest is the Wedding Tree in Arderne Gardens, Claremont, a Moreton Bay fig that the national register lists as the largest tree in the Western Cape and that a visitor sent to us. A Norfolk Island pine, an Aleppo pine and a Queensland kauri stand within a short walk of it, and entry to the garden is free.",
+  "meta_description": "Cape Town's remarkable trees: the Wedding Tree of Arderne Gardens, the 1806 Treaty Tree in Woodstock and the old pear of the Company's Garden.",
   "question_meta": "Cape Town's tree to see is the Wedding Tree in Arderne Gardens, Claremont, a Moreton Bay fig listed as the Western Cape's largest tree.",
   "question_answer": "The tree to see in Cape Town is the Wedding Tree in Arderne Gardens, Claremont: a Moreton Bay fig 32.5 metres tall with a crown 44.3 metres across, which South Africa's champion tree register lists as the largest tree in the Western Cape.",
   "question_context": "The fig stands near the entrance of Arderne Gardens on Main Road, where wedding parties have posed among its surface roots for decades. Its trunk is 11.89 metres round by the register's measurement, its crown 44.3 metres across, and its branches reach out more than 30 metres. The species is native to Australia. The garden was founded in 1845 by Ralph Henry Arderne, a timber merchant from Cheshire, and declared a National Monument in 1979, but no record dates the fig's own planting; the register puts the Arderne trees at about 160 years and the visitor who sent it to us says 180. More than 300 trees grow on the garden's 4.5 hectares, six of them designated champion trees. Two other champions have been lost, a cork oak that fell and a Turkey oak that collapsed in October 2023. The garden is at 222 Main Road, Claremont, free to enter and published as open daily from 8am to 6pm.",
   "hero_tree_id": "cpt_001",
-  "oldest_tree_id": "cpt_001",
+  "oldest_tree_id": "cpt_007",
   "trees": [
     {
       "id": "cpt_001",
@@ -47,6 +47,291 @@
       },
       "location_precision": "approximate",
       "pin_source": "Plus code 2F77+3X (reader, Google Maps) recovered to -33.98731,18.46494 (cell about 14 m); Heritage Portal gives a garden coordinate -33.987276,18.465053 and Wikipedia -33.987281,18.464864; all within about 15 m, but the tree is not mapped as a point by any source, so kept approximate; the tree is the big fig by the entrance"
+    },
+    {
+      "id": "cpt_002",
+      "name": "The Norfolk Island Pine of Arderne Gardens",
+      "species": "Norfolk Island Pine (Araucaria heterophylla)",
+      "age_estimate": "not documented",
+      "girth_cm": 575,
+      "height_m": 42.6,
+      "location": {
+        "address": "Arderne Gardens, 222 Main Road, Claremont, Cape Town",
+        "latitude": -33.987578,
+        "longitude": 18.4644,
+        "neighbourhood": "Claremont"
+      },
+      "story": "South Africa's champion tree register calls this Norfolk Island pine exceptionally tall, even for its kind. It gives the tree 42.6 metres of height and a trunk 5.75 metres round. It stands in the garden that the timber merchant Ralph Henry Arderne started in 1845, where he and his son planted trees from all over the world.",
+      "how_to_recognise": "You can recognise it by its straight single trunk and the tiers of branches that make a tall, pointed crown. It carries the name label Norfolk Island Pine.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://getaway.co.za/?p=15470168",
+        "https://www.inaturalist.org/observations/28885881"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 35, The Grand Norfolk Pine",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free entry. Arderne Gardens is a public park, published as open daily 8am to 6pm; check before going.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29257913/original.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tony Rebelo, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/19070658",
+        "status": "approved",
+        "width": 1365,
+        "height": 2048,
+        "taken_month": 12,
+        "taken_month_basis": "the observation's date, 2018-12-14"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2019-07-12 (iNaturalist 28885881, 5 m accuracy), by an observer walking the register.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 35 (124). Several Norfolk pines stand in the garden; this is the one the observer matched to the register entry. Not bridged to 1845.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cpt_003",
+      "name": "The Aleppo Pine of Arderne Gardens",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "age_estimate": "not documented",
+      "girth_cm": 546,
+      "height_m": 35,
+      "location": {
+        "address": "Arderne Gardens, 222 Main Road, Claremont, Cape Town",
+        "latitude": -33.987175,
+        "longitude": 18.463756,
+        "neighbourhood": "Claremont"
+      },
+      "story": "Getaway magazine thinks this may be the largest Aleppo pine in the world. South Africa's champion tree register measured it at 35 metres tall and 5.46 metres round, with a crown 32 metres across. The species comes from the Mediterranean and was planted here by the Arderne family, father and son.",
+      "how_to_recognise": "You can recognise it by the long bare trunk, 5.46 metres round, widening into thick roots at the foot. It stands on the side of the garden away from Main Road and has a name label.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://getaway.co.za/?p=15470168",
+        "https://www.inaturalist.org/observations/28885911"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 38, Arderne Aleppo Pine",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free entry. Arderne Gardens is a public park, published as open daily 8am to 6pm; check before going.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29257828/original.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tony Rebelo, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/19070623",
+        "status": "approved",
+        "width": 1365,
+        "height": 2048,
+        "taken_month": 12,
+        "taken_month_basis": "the observation's date, 2018-12-14"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2019-07-12 (iNaturalist 28885911, 5 m accuracy); a second observer's point is 26 m off.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 38. 'Quite possibly the largest in the world' is Getaway's wording, attributed.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cpt_004",
+      "name": "The Queensland Kauri of Arderne Gardens",
+      "species": "Queensland Kauri (Agathis robusta)",
+      "age_estimate": "not documented",
+      "girth_cm": 494,
+      "height_m": 27.7,
+      "location": {
+        "address": "Arderne Gardens, 222 Main Road, Claremont, Cape Town",
+        "latitude": -33.987161,
+        "longitude": 18.464084,
+        "neighbourhood": "Claremont"
+      },
+      "story": "This kauri comes from Queensland and is one of the largest and oldest trees in Arderne Gardens. South Africa's champion tree register gives it 27.7 metres of height and a trunk 4.94 metres round. It was planted by the Arderne family, who filled their garden with trees from other continents.",
+      "how_to_recognise": "You can recognise it by the smooth grey trunk that rises like a column before the first branches, 4.94 metres round. The Aleppo pine stands about 30 metres away.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://getaway.co.za/?p=15470168",
+        "https://www.inaturalist.org/observations/28885909",
+        "https://www.inaturalist.org/observations/405436757"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 39, Arderne Kauri",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free entry. Arderne Gardens is a public park, published as open daily 8am to 6pm; check before going.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29257796/original.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tony Rebelo, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/19070603",
+        "status": "approved",
+        "width": 1365,
+        "height": 2048,
+        "taken_month": 12,
+        "taken_month_basis": "the observation's date, 2018-12-14"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2026-10-03 (iNaturalist 405436757, 4 m accuracy); a 2019 point is 6 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 39. Alive October 2026.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cpt_005",
+      "name": "The Saffron Pear of the Company's Garden",
+      "species": "European Pear (Pyrus communis)",
+      "age_estimate": "300 to 370 years",
+      "age_min": 300,
+      "age_max": 375,
+      "age_basis": "source",
+      "location": {
+        "address": "Company's Garden, Queen Victoria Street, Cape Town",
+        "latitude": -33.926288,
+        "longitude": 18.417392,
+        "neighbourhood": "City centre"
+      },
+      "story": "This pear tree still bears fruit every autumn and is taken to be the oldest cultivated tree in South Africa. It came from the Netherlands as a seedling in the time of Jan van Riebeeck, whose men laid out the Company's Garden in 1652 to feed passing ships. Estimates of its age run from 300 to about 370 years. Its old stems are braced and it stands behind a fence.",
+      "how_to_recognise": "You can recognise it by the fence around it and the braces that hold its old stems. It stands in the middle of the Company's Garden.",
+      "verified_sources": [
+        "https://getaway.co.za/?p=15470168",
+        "https://capetownccid.org/news/touring-trees-companys-garden",
+        "https://faolex.fao.org/docs/pdf/saf104503.pdf",
+        "https://www.inaturalist.org/observations/153030598"
+      ],
+      "access": "Free. The Company's Garden is a public park in the city centre, open in the daytime. The tree is fenced and seen from the path.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of photographs taken at the tree on 2023-04-01 (iNaturalist 153030598, 4 m accuracy) and 2025-06-30, 10 m apart.",
+      "verify_notes": "2026-12-29 South Africa run. Gazette notice 733 of 2011 lists it as 'Company's Garden Pear Tree', about 3 centuries; Getaway about 370 years; the city improvement district more than 360. 'Fenced and braced' is the improvement district's description. Photographs found are non-commercial only.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cpt_006",
+      "name": "The Rubber Fig of the Company's Garden",
+      "species": "Rubber Fig (Ficus elastica)",
+      "age_estimate": "not documented",
+      "height_m": 27,
+      "location": {
+        "address": "Company's Garden, near the northern entrance, Cape Town",
+        "latitude": -33.92582,
+        "longitude": 18.41832,
+        "neighbourhood": "City centre"
+      },
+      "story": "The crown of this rubber fig spreads 38.4 metres, wider than the tree is tall. It stands almost 27 metres high near the northern entrance of the Company's Garden and was declared a national champion tree in 2019. It belongs to the same species as the pot plant, which in the wild grows in northeast India and Indonesia.",
+      "how_to_recognise": "You can recognise it by the roots that spread over the ground from the trunk and by the green Rubber Tree label. It stands beside the path near the garden's northern entrance.",
+      "verified_sources": [
+        "https://mapmyway.co.za/?p=37826",
+        "https://capetownccid.org/news/touring-trees-companys-garden",
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.inaturalist.org/observations/391947636"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 84, The Company's Garden Giant",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free. The Company's Garden is a public park in the city centre, open in the daytime.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718228199/original.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Mark Clarke, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/391947636",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 7,
+        "taken_month_basis": "the observation's date, 2026-07-26"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed on two iNaturalist observations of the great fig by the northern entrance (153071215 and 23120231, 10 m apart). Both are filed as a Moreton Bay fig and the labelled photograph has only a rough position, so it is not certain they show this tree.",
+      "verify_notes": "2026-12-29 South Africa run. Height 27 m from the 2019 news; Wikipedia's register table says 36.7, not used. Alive July 2026.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cpt_007",
+      "name": "The Treaty Tree",
+      "species": "White Milkwood (Sideroxylon inerme)",
+      "age_estimate": "said to be over 500 years",
+      "age_min": 500,
+      "age_basis": "source",
+      "location": {
+        "address": "Treaty Road, Woodstock, Cape Town",
+        "latitude": -33.926255,
+        "longitude": 18.451278,
+        "neighbourhood": "Woodstock"
+      },
+      "story": "The Dutch gave up the Cape under this milkwood. On 10 January 1806, after the Battle of Blaauwberg, the terms of peace were made here and the second British occupation began. Before that it was called the Old Slave Tree, because people were sold in its shade. It is said to be more than 500 years old. When it was young it stood on the beach, and the city has since pushed the sea away.",
+      "how_to_recognise": "You can recognise it by its low, leaning trunk and dense dark crown behind a fence. It stands on the corner of Treaty Road, south of the railway line.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Treaty_Tree",
+        "https://www.currentconservation.org/?p=1438",
+        "https://getaway.co.za/?p=15470168",
+        "https://www.inaturalist.org/observations/406495382"
+      ],
+      "access": "Free. On the street in Woodstock, behind a fence and seen from the pavement.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node, within 5 m of a GPS photograph of 2023 (iNaturalist 190681775, 4 m accuracy) and of Wikipedia's coordinate.",
+      "verify_notes": "2026-12-29 South Africa run. Alive October 2026 (iNaturalist 406495382). Commons photographs are CC BY-SA 3.0, not usable. The claim of hangings is left out.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cpt_008",
+      "name": "The Fernwood Figs",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "about 160 years",
+      "age_min": 150,
+      "age_max": 170,
+      "age_basis": "source",
+      "height_m": 27.5,
+      "location": {
+        "address": "Fernwood Avenue at Boshof Avenue, Newlands, Cape Town",
+        "latitude": -33.98146,
+        "longitude": 18.45303,
+        "neighbourhood": "Newlands"
+      },
+      "story": "These Moreton Bay figs in Newlands are of the same age as the great fig of Arderne Gardens, about 160 years by South Africa's champion tree register. The register gives a height of 27.5 metres and a crown 45.5 metres across. Their roots run over the ground between one trunk and the next.",
+      "how_to_recognise": "You can recognise them by the long surface roots and the grey trunks that divide low. They stand where Fernwood Avenue meets Boshof Avenue.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://getaway.co.za/?p=15470168",
+        "https://www.inaturalist.org/observations/263936680",
+        "https://www.inaturalist.org/observations/148436008"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 75, The Fernwood Trees",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "Free. In a residential street in Newlands, seen from the road.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255612973/original.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tony Rebelo, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/148436008",
+        "status": "approved",
+        "width": 2048,
+        "height": 1365,
+        "taken_month": 2,
+        "taken_month_basis": "the observation's date, 2023-02-05"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the trees on 2025-02-27 (iNaturalist 263936680, 5 m accuracy); a 2023 point is 33 m away.",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 75. Its 'stem size 3.29 m' is too small for this crown and probably a diameter, so no girth is given. Alive February 2025.",
+      "curation_status": "flagged"
     }
   ],
   "faq": [

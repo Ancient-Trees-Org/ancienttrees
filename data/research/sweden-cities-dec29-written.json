@@ -1,0 +1,505 @@
+[
+ {
+  "slug": "malmo",
+  "id": "mlm_002",
+  "name": "The Great Plane of Raoul Wallenbergs Park",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "about 165 years",
+  "age_min": 160,
+  "age_max": 170,
+  "age_basis": "source",
+  "girth_cm": 625,
+  "height_m": null,
+  "location": {
+   "address": "Raoul Wallenbergs park, Lilla Nygatan, Malmö",
+   "latitude": 55.601928,
+   "longitude": 13.002408,
+   "neighbourhood": "Gamla Staden"
+  },
+  "location_site": null,
+  "story": "A 2003 book on the giant trees of Skåne called this the largest plane in Sweden, at 5.36 metres round. Ten years later a student with a tape measure got more than 5.7. The city's own inventory of 2023 gives a trunk almost two metres across, which works out at about 6.25 metres round.\n\nThe city dates it to about 1860. The crown is 34 metres wide and covers a good part of this small park beside the canal. Malmö has another plane with an even wider base, out in Limhamn, though that one splits into several stems near the ground.",
+  "how_to_recognise": "You can recognise it by the single trunk, about 6.25 metres round, under a crown 34 metres wide. It stands on the lawn beside the path in the small park between Lilla Nygatan and the canal.",
+  "verified_sources": [
+   "https://stud.epsilon.slu.se/6301/1/ingemansson_k_131125.pdf",
+   "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+   "https://www.inaturalist.org/observations/186994334"
+  ],
+  "official_register": {
+   "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+   "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+  },
+  "access": "Free, in an open city park in the old town.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Malmö city tree inventory (CC0), object 173938, read 2026-12-29; the city measures the position of each tree it manages",
+  "verify_notes": "Diameter 199 cm (2023-06-26), planting year 1860, crown 34.1 m, vitality 2, type 'särskilt skyddsvärda'. Girth is computed from the diameter. SLU thesis p.53 cites Billqvist & Blomberg 2003:131. A 2023 iNaturalist photograph shows a single trunk in leaf."
+ },
+ {
+  "slug": "malmo",
+  "id": "mlm_003",
+  "name": "The Bald Cypresses of Kungsparken",
+  "species": "Bald Cypress (Taxodium distichum)",
+  "age_estimate": "about 155 years",
+  "age_min": 150,
+  "age_max": 160,
+  "age_basis": "source",
+  "girth_cm": 581,
+  "height_m": null,
+  "location": {
+   "address": "Kungsparken, Malmö",
+   "latitude": 55.60364,
+   "longitude": 12.99212,
+   "neighbourhood": "Kungsparken"
+  },
+  "location_site": null,
+  "story": "Three bald cypresses, trees from the swamps of the American South, have stood within a few metres of each other in Malmö's oldest park since about 1870. The park was laid out in 1869 and opened in 1872, and it was meant to resemble a botanical garden.\n\nThe thickest of the three has a trunk 1.85 metres across by the city's measurement, about 5.8 metres round, and the second is nearly as big. The city lists all three among its specially protected trees. Bald cypresses are conifers that drop their needles in winter.",
+  "how_to_recognise": "You can recognise them by their number, three conifers within a few metres of each other, and by the soft flat needles that fall in autumn. The thickest trunk is about 5.8 metres round.",
+  "verified_sources": [
+   "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+   "https://malmo.se/Uppleva-och-gora/Natur-och-parker/Parker-i-Malmo/Kungsparken.html",
+   "https://stud.epsilon.slu.se/6301/1/ingemansson_k_131125.pdf",
+   "https://www.inaturalist.org/observations/239605343"
+  ],
+  "official_register": {
+   "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+   "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+  },
+  "access": "Free, in an open city park.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "November, before the needles fall"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Malmö city tree inventory (CC0), object 174770, with 174769 and 174771 beside it, read 2026-12-29; the city measures the position of each tree it manages",
+  "verify_notes": "Diameters 185, 178 and 124 cm (2024), planting year 1870 for all three, vitality 2, 'särskilt skyddsvärda'. girth_cm is the thickest, computed from the diameter. iNaturalist 2024 within 9 m."
+ },
+ {
+  "slug": "malmo",
+  "id": "mlm_004",
+  "name": "The Old Yew of Kungsparken",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "about 155 years",
+  "age_min": 150,
+  "age_max": 160,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Kungsparken, near Kommendantstigen, Malmö",
+   "latitude": 55.604789,
+   "longitude": 12.992032,
+   "neighbourhood": "Kungsparken"
+  },
+  "location_site": null,
+  "story": "Yews grow slowly, and this one has built a base two metres across by the city's measurement. The city dates it to about 1870, when Kungsparken, Malmö's oldest park, was being planted. A second yew of the same age and nearly the same size stands about 40 metres away.\n\nThe bald cypresses of the same planting are a little over a hundred metres to the south.",
+  "how_to_recognise": "You can recognise it by the dark evergreen needles and a base two metres across. It stands in the northern part of the park, near Kommendantstigen; its twin is about 40 metres to the north-west.",
+  "verified_sources": [
+   "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+   "https://malmo.se/Uppleva-och-gora/Natur-och-parker/Parker-i-Malmo/Kungsparken.html"
+  ],
+  "official_register": {
+   "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+   "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+  },
+  "access": "Free, in an open city park.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Malmö city tree inventory (CC0), object 170530, read 2026-12-29; the city measures the position of each tree it manages",
+  "verify_notes": "Diameter 200 cm (2013), planting year 1870, vitality 1; twin 168627 with 186 cm. No girth given: whether it is one stem or several is not recorded."
+ },
+ {
+  "slug": "malmo",
+  "id": "mlm_005",
+  "name": "The Great Wingnut of Kronborg",
+  "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+  "age_estimate": "about 100 years",
+  "age_min": 97,
+  "age_max": 99,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "By Roskildevägen, Kronborg, Malmö",
+   "latitude": 55.593645,
+   "longitude": 12.992878,
+   "neighbourhood": "Kronborg"
+  },
+  "location_site": null,
+  "story": "No tree in Malmö's inventory has a wider base than this Caucasian wingnut, 3.6 metres across. The city dates it to 1928, so it has done that in about a century. Its crown is 24 metres wide.\n\nIn summer long green strings of winged seeds hang from the branches, which is where the name comes from.",
+  "how_to_recognise": "You can recognise it by the long green strings of seeds that hang from it in summer and by a base 3.6 metres across, the widest in the city's inventory. It stands by Roskildevägen.",
+  "verified_sources": [
+   "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+   "https://www.inaturalist.org/observations/300348976",
+   "https://www.inaturalist.org/observations/240172807"
+  ],
+  "official_register": {
+   "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+   "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+  },
+  "access": "Free, on open city ground.",
+  "best_time": {
+   "months": [
+    7,
+    8
+   ],
+   "kind": "fruit",
+   "label": "July and August, when the strings of winged seeds hang down"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "Malmö city tree inventory (CC0), object 174853, read 2026-12-29; the city measures the position of each tree it manages; iNaturalist sightings of 2023 to 2025 fall within 20 m",
+  "verify_notes": "Diameter 360 cm (2013), the largest of 72,518 measured, planting year 1928, vitality 2. No girth given: a figure like this is probably several stems measured together. Seen alive in July 2025."
+ },
+ {
+  "slug": "malmo",
+  "id": "mlm_006",
+  "name": "The Many-Stemmed Plane of Limhamn",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "about 145 years",
+  "age_min": 140,
+  "age_max": 150,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "By Kalkbrottsgatan, Limhamn, Malmö",
+   "latitude": 55.571043,
+   "longitude": 12.922297,
+   "neighbourhood": "Limhamn"
+  },
+  "location_site": null,
+  "story": "This plane opens near the ground into a fan of heavy stems, and below the split the city measured 2.55 metres across. That makes its base wider than the plane in Raoul Wallenbergs park, which a 2003 book called the largest in Sweden and which has one single trunk.\n\nThe crown is more than 35 metres wide. The city dates the tree to about 1880, rates its health as good and lists it among its specially protected trees.",
+  "how_to_recognise": "You can recognise it by the fan of thick stems rising from one base 2.55 metres across, under a crown 35 metres wide. It stands on grass by Kalkbrottsgatan.",
+  "verified_sources": [
+   "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3",
+   "https://www.inaturalist.org/observations/369833569",
+   "https://stud.epsilon.slu.se/6301/1/ingemansson_k_131125.pdf"
+  ],
+  "official_register": {
+   "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+   "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+  },
+  "access": "Free, on open grass managed by the city.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Malmö city tree inventory (CC0), object 175925, read 2026-12-29; the city measures the position of each tree it manages; an iNaturalist sighting of June 2026 falls within 15 m",
+  "verify_notes": "Diameter 255 cm (2024-04-24), planting year 1880, crown 35.2 m, vitality 1, 'särskilt skyddsvärda'. The 2026 photograph shows several stems from a common base, in leaf. No girth given because of the split."
+ },
+ {
+  "slug": "malmo",
+  "id": "mlm_007",
+  "name": "The Great Oak of Torup",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 275 years",
+  "age_min": 250,
+  "age_max": 300,
+  "age_basis": "source",
+  "girth_cm": 707,
+  "height_m": null,
+  "location": {
+   "address": "Torupsvägen, Torup, Bara, Svedala, about 15 km east of central Malmö",
+   "latitude": 55.567873,
+   "longitude": 13.211422,
+   "neighbourhood": "Torup"
+  },
+  "location_site": null,
+  "story": "The city of Malmö's inventory holds tens of thousands of trees, and the oldest date in it belongs to this oak at Torup, about 15 kilometres east of the centre. The city puts it at about 1750 and its trunk at 2.25 metres across, about seven metres round.\n\nIt does not stand alone. More than ten other oaks dated between 1770 and 1800 grow within about 200 metres.",
+  "how_to_recognise": "You can recognise it by the trunk, about seven metres round, clearly thicker than the other old oaks near it. It stands by Torupsvägen in Torup.",
+  "verified_sources": [
+   "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+  ],
+  "official_register": {
+   "name": "Träd, Malmö stad (the city's own tree inventory, open data)",
+   "url": "https://opendata-api.malmo.se/dataset/0d9523fd-40da-4e6f-8a90-981f61034ff3"
+  },
+  "access": "Free, on ground managed by the city of Malmö, about 15 km east of the centre.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Malmö city tree inventory (CC0), object 243283, read 2026-12-29; the city measures the position of each tree it manages",
+  "verify_notes": "Diameter 225 cm (2024-08-19), planting year 1750 (an estimate by the city), crown 23 m, vitality 2. Girth computed from the diameter. Neighbours 243277 to 243296, planting years 1770 to 1800."
+ },
+ {
+  "slug": "uppsala",
+  "id": "upp_001",
+  "name": "Vretatallen, the Toothache Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": null,
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 370,
+  "height_m": 25,
+  "location": {
+   "address": "Vreta sjöväg, Vreta, Uppsala",
+   "latitude": 59.769149,
+   "longitude": 17.603405,
+   "neighbourhood": "Ytternäs and Vreta"
+  },
+  "location_site": null,
+  "story": "People once brought their toothache to this pine. You poked the sore tooth with a nail and hammered the nail into the trunk, and the pain was supposed to stay in the tree. Whoever cut a toothache pine down would suffer all the toothache it carried.\n\nThe county made it a nature monument in 1992, when it was about 25 metres high and 3.7 metres round. Five metres above the ground it divides into five stems. In 2013 the county still found it healthy.",
+  "how_to_recognise": "You can recognise it by the five stems it splits into, about five metres up, on a trunk 3.7 metres round. It stands beside a path in Vreta, south of Uppsala near Lake Ekoln.",
+  "verified_sources": [
+   "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1045629",
+   "https://catalog.lansstyrelsen.se/store/33/resource/2013_11",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Naturminne 2011085, Vretatallen (Länsstyrelsen Uppsala, 1992)",
+   "url": "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1045629"
+  },
+  "access": "Free. It stands on common land among the houses of Vreta, with a path beside it.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Naturvårdsverket's register of natural monuments (CC0), object 2011085 Vretatallen, point position, read 2026-12-29",
+  "verify_notes": "Decision 231-2117-92 of 1992-12-23: about 25 m high, girth about 3.7 m, five stems at about 5 m. County survey 2013: vital, owner a samfällighet, dead branch over a path. Register status 'Gällande' in December 2026. No age in any source."
+ },
+ {
+  "slug": "uppsala",
+  "id": "upp_002",
+  "name": "The Great Spruce of Stadsskogen",
+  "species": "Norway Spruce (Picea abies)",
+  "age_estimate": null,
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 410,
+  "height_m": 36,
+  "location": {
+   "address": "Stadsskogen nature reserve, Uppsala",
+   "latitude": 59.842385,
+   "longitude": 17.625349,
+   "neighbourhood": "Stadsskogen"
+  },
+  "location_site": null,
+  "story": "The tallest spruce in Uppsala's town forest is 36 metres high and 4.1 metres round, by the figures walkers and mappers pass on. One of them puts it at over 400 years old. We have not found where that age comes from.\n\nLinnaeus often came through Stadsskogen with his students, and one of the city's Linnaeus trails starts there. Most of the forest is pine, 150 to 200 years old.",
+  "how_to_recognise": "You can recognise it by the trunk, 4.1 metres round and flaring at the roots, far thicker than the trees around it, with branches almost down to the ground. It stands beside a small path in Stadsskogen.",
+  "verified_sources": [
+   "https://www.openstreetmap.org/node/12208817988",
+   "https://www.komoot.com/highlight/5605400",
+   "https://www.inaturalist.org/observations/214361809",
+   "https://www.uppsala.se/globalassets/dokument/friluftsomraden/stadsskogen_folder_12s_dec2017.pdf"
+  ],
+  "official_register": null,
+  "access": "Free and always open, on foot in the city's forest reserve.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap node 12208817988 (Stadsskogens högsta gran); two iNaturalist sightings with 2 m and 8 m GPS accuracy (2020, 2024) fall within 20 m",
+  "verify_notes": "Height and girth from OSM and a komoot tip, which may share one origin. The age is a komoot tip only, so it stays out of the age fields. Photograph viewed: living tree, May 2024. The forest's pine age is from the reserve's management plan."
+ },
+ {
+  "slug": "uppsala",
+  "id": "upp_003",
+  "name": "Sparbankseken, the Savings Bank Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": null,
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "By road 255, south of Uppsala",
+   "latitude": 59.784524,
+   "longitude": 17.664615,
+   "neighbourhood": "South of Uppsala"
+  },
+  "location_site": null,
+  "story": "Swedes know the outline of an oak from the savings banks, which have used one as their sign since 1928. When Lars Hall redrew it in 1997, he is said to have taken a lone tree in a field just south of Uppsala as his model. This is the tree that carries the name on the map, Sparbankseken.",
+  "how_to_recognise": "You can recognise it by its position, a single oak in the open field beside road 255, south of Uppsala.",
+  "verified_sources": [
+   "https://sv.wikipedia.org/wiki/Sparbankseken",
+   "https://www.openstreetmap.org/node/7453389734"
+  ],
+  "official_register": null,
+  "access": "Seen from the road. It stands in farmland, so stay off the field when there is a crop on it.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "OpenStreetMap node 7453389734, named Sparbankseken",
+  "verify_notes": "Swedish Wikipedia: Lars Hall's 1997 version 'lär' (is said to) have had a lone tree in a field just south of Uppsala as its model. OSM maps the tree by name. No girth, age or recent photograph found, and it is not among the county's natural monuments. Species: the name says oak; the only common oak in open fields here is Quercus robur."
+ },
+ {
+  "slug": "uppsala",
+  "id": "upp_004",
+  "name": "The Laurels of Linnaeus",
+  "species": "Bay Laurel (Laurus nobilis)",
+  "age_estimate": "about 250 years, by the garden's estimate",
+  "age_min": 240,
+  "age_max": 280,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Orangery in Linneanum, Botanical Garden, Villavägen 6, Uppsala",
+   "latitude": 59.852259,
+   "longitude": 17.627571,
+   "neighbourhood": "Botanical Garden"
+  },
+  "location_site": "Orangery in Linneanum, Uppsala Botanical Garden",
+  "story": "Leaves from these three laurels are still woven into the wreaths of Uppsala's honorary doctors. They survive from the time of Linnaeus, are probably about 250 years old and have spent all of it in tubs, which the university counts among the oldest pot-grown plants in the world.\n\nUntil 1983 every new doctor in Uppsala wore their leaves. Then there were too many doctors for three trees, and the other wreaths now come from Italy. The laurels spend the winter in the orangery, and the orangery's plants stand outside from May to October.",
+  "how_to_recognise": "You can recognise them by the large tubs they grow in and their dark, leathery evergreen leaves. Look in the orangery of the Linneanum building in winter, and in the garden outside it from May to October.",
+  "verified_sources": [
+   "https://www.uu.se/en/botanical-garden/our-plants-and-attractions/our-plants/the-linnaeus-bay-trees",
+   "https://www.uu.se/botaniska-tradgarden/vara-vaxter-och-sevardheter/sevardheter/orangeriet-i-linneanum"
+  ],
+  "official_register": null,
+  "access": "In the university's Botanical Garden. The orangery closes on some days, so check its opening hours before you go.",
+  "best_time": null,
+  "location_precision": "approximate",
+  "pin_source": "OpenStreetMap, the Linneanum building; the tubs move outside from May to October",
+  "verify_notes": "The owner's own pages, present tense, read 2026-12-29: three trees, 'probably about 250 years old'. One ensemble with one place to stand. iNaturalist 179311254 (August 2023) is a laurel at the same building."
+ },
+ {
+  "slug": "lund",
+  "id": "lud_001",
+  "name": "The Great Ginkgo of Lund",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "at least 100 years, by the garden's own worksheet",
+  "age_min": 100,
+  "age_max": 130,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Botaniska trädgården, Lund",
+   "latitude": 55.703785,
+   "longitude": 13.204867,
+   "neighbourhood": "Botanical Garden"
+  },
+  "location_site": "Botaniska trädgården, Lund",
+  "story": "Lund's botanical garden calls this the largest and oldest ginkgo in Sweden and gives it a number of its own on the garden map. A worksheet the garden made for school classes puts it at a hundred years old, which is young for a species whose relatives lived more than 100 million years ago.",
+  "how_to_recognise": "You can recognise it by the leaves, shaped like small fans. It is number 13 on the garden's own map and carries a name sign.",
+  "verified_sources": [
+   "https://www.botan.lu.se/sites/botan.lu.se/files/bara_kartan_v1.pdf",
+   "https://www.botan.lu.se/sites/botan.lu.se/files/botan_program_2018_klar.pdf",
+   "https://www.botan.lu.se/sites/botan.lu.se/files/hitta_ratt_trad.v2.pdf",
+   "https://www.inaturalist.org/observations/297235699"
+  ],
+  "official_register": null,
+  "access": "In the university's botanical garden, near the centre of Lund.",
+  "best_time": {
+   "months": [
+    10,
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "late October and early November, when the leaves turn yellow"
+  },
+  "location_precision": "approximate",
+  "pin_source": "iNaturalist sighting 297235699 (12 July 2025), a position rough to 58 m, inside the garden",
+  "verify_notes": "The claim is the garden's own (map and 2018 programme). Age from an undated worksheet ('100 år gammalt'), so kept broad. Seen in leaf in July 2025."
+ },
+ {
+  "slug": "lund",
+  "id": "lud_002",
+  "name": "The Tulip Trees of Lund Botanical Garden",
+  "species": "Tulip Tree (Liriodendron tulipifera)",
+  "age_estimate": "more than 150 years",
+  "age_min": 150,
+  "age_max": 165,
+  "age_basis": "source",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "The central circle, Botaniska trädgården, Lund",
+   "latitude": 55.704258,
+   "longitude": 13.203192,
+   "neighbourhood": "Botanical Garden"
+  },
+  "location_site": "Botaniska trädgården, Lund",
+  "story": "The flower of these trees is the logo of Lund's botanical garden. The garden says they went in when it was established here in the 1860s, which makes them more than 150 years old. They stand in its central circle.\n\nMany of the garden's old trees have died in recent years and it expects to lose more. It props and braces the ones it can keep.",
+  "how_to_recognise": "You can recognise them by the leaves, which look as if the tip has been cut off straight, and by the greenish-yellow tulip-shaped flowers in early summer. They stand in the central circle of the garden.",
+  "verified_sources": [
+   "https://botan.lu.se/en/garden-and-plants/plants-outdoors/trees-and-shrubs",
+   "https://www.botan.lu.se/sites/botan.lu.se/files/botan_program_2018_klar.pdf"
+  ],
+  "official_register": null,
+  "access": "In the university's botanical garden, near the centre of Lund.",
+  "best_time": {
+   "months": [
+    6,
+    7
+   ],
+   "kind": "flowers",
+   "label": "June and early July, when the tulip-shaped flowers open"
+  },
+  "location_precision": "approximate",
+  "pin_source": "OpenStreetMap, the middle of the garden; the garden says the trees stand in its central circle",
+  "verify_notes": "The garden's own page (last updated January 2023): 'more than 150 years old and were planted at the time when the garden was established. Examples are the tulip trees in the central circle'. One ensemble with one place to stand."
+ },
+ {
+  "slug": "gothenburg",
+  "id": "got_006",
+  "name": "The Great Beech of Kungsparken",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": null,
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 463,
+  "height_m": null,
+  "location": {
+   "address": "Kungsparken, Göteborg",
+   "latitude": 57.701262,
+   "longitude": 11.967756,
+   "neighbourhood": "Kungsparken"
+  },
+  "location_site": null,
+  "story": "In 2011 the county measured the old trees of Kungsparken, the green strip along Gothenburg's moat, and this was its thickest beech, 4.63 metres round. It had no hollows and its crown was in good health. Two more beeches in the same park are over four metres round.",
+  "how_to_recognise": "You can recognise it by the smooth grey trunk, 4.63 metres round when it was measured in 2011, the thickest of the big beeches in Kungsparken.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://www.inaturalist.org/observations/305816168",
+   "https://www.inaturalist.org/observations/225875887"
+  ],
+  "official_register": {
+   "name": "Skyddsvärda träd, Länsstyrelsen Västra Götaland, LstO.1867",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34"
+  },
+  "access": "Free, in an open city park in the centre.",
+  "best_time": null,
+  "location_precision": "confirmed",
+  "pin_source": "Länsstyrelsen Västra Götaland, Skyddsvärda träd (CC0), LstO.1867; beech sightings on iNaturalist of June 2024 and August 2025 fall within 20 m",
+  "verify_notes": "Girth 463 cm, inventoried 2011-10-12, no hollows, more than half the crown alive. Other beeches in Kungsparken: 415, 411 and 400 cm. No age in any source."
+ },
+ {
+  "slug": "gothenburg",
+  "id": "got_007",
+  "name": "The Handkerchief Tree of Botaniska",
+  "species": "Handkerchief Tree (Davidia involucrata)",
+  "age_estimate": "about 65 years",
+  "age_min": 63,
+  "age_max": 75,
+  "age_basis": "derived",
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Japandalen, Göteborgs botaniska trädgård, Göteborg",
+   "latitude": 57.676984,
+   "longitude": 11.953477,
+   "neighbourhood": "Botaniska trädgården"
+  },
+  "location_site": "Göteborgs botaniska trädgård",
+  "story": "When this tree flowers, the garden says, visitors stream in to see it. White leaves hang around each flower like handkerchiefs on a washing line, and they stay for about three weeks. In 2026 the garden announced the bloom on 26 May.\n\nThe tree carries the garden number 1963-0001, so it has been in its records since 1963. Handkerchief trees come from China, where they are rare. A second one grows in the garden's bamboo grove, but this is the one where the flowers are easiest to see.",
+  "how_to_recognise": "You can recognise it in late May by the white leaves that hang around the flowers. It stands in Japandalen, on the right of the main path just after the pond on the left.",
+  "verified_sources": [
+   "https://via.tt.se/pressmeddelande/4401488/nu-blommar-nasdukstraden-i-botaniska?lang=sv",
+   "https://www.openstreetmap.org/node/10934980932",
+   "https://www.inaturalist.org/observations/379178589"
+  ],
+  "official_register": null,
+  "access": "In Gothenburg's botanical garden, on the main path. Check the garden's opening hours before you go.",
+  "best_time": {
+   "months": [
+    5,
+    6
+   ],
+   "kind": "flowers",
+   "label": "late May and early June, for about three weeks"
+  },
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap node 10934980932 with the garden's own number 1963-0001/1; iNaturalist sightings of 2022 to 2026 with 4 to 7 m accuracy fall within 25 m",
+  "verify_notes": "Press release of the garden, 26 May 2026. Accession year from the garden number on OSM. Seen alive 26 June 2026."
+ }
+]

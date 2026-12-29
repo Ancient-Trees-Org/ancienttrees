@@ -1,0 +1,593 @@
+[
+ {
+  "id": "bgo_002",
+  "slug": "bergen",
+  "name": "Fosswinckel's Limes",
+  "species": "Lime (Tilia sp.)",
+  "age_estimate": "planted in 1753",
+  "age_min": 273,
+  "age_max": 273,
+  "location": {
+   "address": "Allégaten 70, Bergen",
+   "latitude": 60.383709,
+   "longitude": 5.331801,
+   "neighbourhood": "Nygård"
+  },
+  "story": "The weather service moved in behind these limes, 175 years after they were planted. Johan Fredrik Fosswinckel had them shipped from Holland, and most of the trees in this avenue go back to 1753, says the botanist Dagfinn Moe. The avenue once ran the whole length of Allégaten. In 1928 the middle part of the Geophysical Institute was finished at the end of what was left of it, and its architect lined the building up with the old trees.",
+  "how_to_recognise": "You can recognise it by the old limes leading up to the entrance of the Geophysical Institute. It stands at Allégaten 70.",
+  "verified_sources": [
+   "https://ekstern.filer.uib.no/matnat/gfi/media/PDF/2013/GFI_BT_15102013.pdf",
+   "https://riksantikvaren.no/content/uploads/2019/10/14allegaten_bergen.pdf"
+  ],
+  "access": "Free. The avenue is the approach to the institute's entrance, on university ground.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "address",
+   "ref": "Allégaten 70, OpenStreetMap address point; the avenue leads to its entrance",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Bergens Tidende 15 October 2013 with Dagfinn Moe, professor emeritus of botany: Dutch limes, most of the trees 1753. The grounds are protected with the building (Riksantikvaren). The source says Dutch limes and names no species. Moe also says limes are hard to date. Newest evidence that they stand is 2013.",
+  "age_basis": "source",
+  "location_site": "Geophysical Institute, University of Bergen"
+ },
+ {
+  "id": "bgo_003",
+  "slug": "bergen",
+  "name": "The Sailors' Cedar of Laksevåg",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "about 107 years",
+  "age_min": 100,
+  "age_max": 115,
+  "location": {
+   "address": "Nylundsveien 40, Laksevåg, Bergen",
+   "latitude": 60.383079,
+   "longitude": 5.308848,
+   "neighbourhood": "Laksevåg"
+  },
+  "story": "English sailors are said to have given this Japanese cedar as thanks for being allowed to moor at the quay of the Frydenbø estate. That was around 1919. When a block of flats replaced the manor in 1966, the builder got permission on one condition, that the tree could stay. More than two metres of the trunk are hidden below the level of the street. In 1999 it was 16.5 metres high and 2.76 metres around, and it has been protected since 1964.",
+  "how_to_recognise": "You can recognise it by the niche it has in the wall on the lower side of the road, with its lowest branches cut away over the pavement. It stands beside Nylundsveien 40.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002185",
+   "https://felles.naturbase.no/api/dokument/hent/37198.PDF"
+  ],
+  "access": "Free, from the pavement of Nylundsveien.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002185, centre of the protected point",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 1964. Age and the sailors' story from a 1989 letter to the municipality, quoted by the register and by Salvesen & Natlandsmyr (Årringen 2014), who add that the plant may have come from a nursery. Photographed standing by the nature inspectorate on 19 January 2015; no licence stated for that photograph.",
+  "age_basis": "source",
+  "girth_cm": 276,
+  "height_m": 16.5,
+  "official_register": {
+   "name": "Norwegian nature monument, Naturbase (VV00002185)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002185"
+  }
+ },
+ {
+  "id": "bgo_004",
+  "slug": "bergen",
+  "name": "The Japanese Cedar of Nygårdsparken",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "about 110 years",
+  "age_min": 105,
+  "age_max": 115,
+  "location": {
+   "address": "Nygårdsparken, above Hulen, Bergen",
+   "latitude": 60.3848,
+   "longitude": 5.3248,
+   "neighbourhood": "Nygårdsparken"
+  },
+  "story": "In 1960 this was reckoned the largest Japanese cedar in Norway, at sixteen metres. By April 2014 it had grown to twenty-four. It was planted around 1916 and came from Åstveit, where the art collector Rasmus Meyer kept small plants brought in from Holland.",
+  "how_to_recognise": "You can recognise it by its height and its single straight trunk, 2.05 metres around in 2014. It stands in Nygårdsparken, just above the music club Hulen.",
+  "verified_sources": [
+   "https://felles.naturbase.no/api/dokument/hent/37198.PDF"
+  ],
+  "access": "Free, in a public park.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "written description",
+   "ref": "'like ovenfor Hulen' in Årringen 2014; pin set on the park side of Hulen",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Salvesen & Natlandsmyr, Årringen 2014: measured April 2014, 24.0 m and 2.05 m around; planted about 1916 according to Wendelbo 1963. The exact spot is not published.",
+  "age_basis": "source",
+  "girth_cm": 205,
+  "height_m": 24,
+  "location_site": "Nygårdsparken"
+ },
+ {
+  "id": "bgo_005",
+  "slug": "bergen",
+  "name": "The Oak of Gamle Bergen",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Gamle Bergen, Elsesro, Sandviken, Bergen",
+   "latitude": 60.41755,
+   "longitude": 5.310064,
+   "neighbourhood": "Sandviken"
+  },
+  "story": "Among the wooden houses of the Gamle Bergen open-air museum stands an oak 3.72 metres around. A second one, only seven centimetres thinner, stands about fifteen metres to the south. The thicker oak lost its north branch to make room for a building.",
+  "how_to_recognise": "You can recognise it by the cut on its north side, where a branch was taken off for a building. It is the thicker of the two big oaks in the western part of the museum garden.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00113651",
+   "https://faktaark.naturbase.no/?id=BN00113674"
+  ],
+  "access": "Free, in the open grounds of the museum.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00113651, surveyed point",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2016 (Håland) for the municipality's oak survey: 3.72 m, good vitality, not hollow. Its neighbour BN00113674 is 3.65 m.",
+  "girth_cm": 372,
+  "location_site": "Gamle Bergen Museum",
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00113651)",
+   "url": "https://faktaark.naturbase.no/?id=BN00113651"
+  }
+ },
+ {
+  "id": "bgo_006",
+  "slug": "bergen",
+  "name": "The Alrekstad Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Corner of Fløenbakken and Årstadgeilen, Bergen",
+   "latitude": 60.381111,
+   "longitude": 5.353762,
+   "neighbourhood": "Årstad"
+  },
+  "story": "This oak carries the name of Alrekstad, the royal farm that stood at Årstad in the Middle Ages. It is about seventeen metres high and 3.95 metres around, and telephone wires run straight through its crown. The survey of 2013 found it clearly the largest of the three big oaks here.",
+  "how_to_recognise": "You can recognise it by the telephone wires through its crown. It stands right beside the footpath where Fløenbakken meets Årstadgeilen.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00097409",
+   "https://en.wikipedia.org/wiki/Alrekstad"
+  ],
+  "access": "Free, beside the footpath.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00097409, surveyed point",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 20 June 2013: about 17 m, 395 cm, not visibly hollow, some dead twigs, good vitality.",
+  "girth_cm": 395,
+  "height_m": 17,
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00097409)",
+   "url": "https://faktaark.naturbase.no/?id=BN00097409"
+  }
+ },
+ {
+  "id": "bgo_007",
+  "slug": "bergen",
+  "name": "The Ginkgo of Muséhagen",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "about 96 years",
+  "age_min": 90,
+  "age_max": 100,
+  "location": {
+   "address": "Muséhagen, Muséplassen 3, Bergen",
+   "latitude": 60.38751,
+   "longitude": 5.3215,
+   "neighbourhood": "Nygårdshøyden"
+  },
+  "story": "The university says this may be the largest ginkgo in Norway. It was planted around 1930 against the south side of the natural history museum, in a botanical garden that opened in 1898.",
+  "how_to_recognise": "You can recognise it by the fan-shaped leaves, split in two. It stands close to the south wall of the natural history museum, near the Victoria house; number 2 on the garden's own map.",
+  "verified_sources": [
+   "https://www.uib.no/sites/w3.uib.no/files/attachments/musehagen_brosjyre.pdf"
+  ],
+  "access": "Free. Open daily from 6.30, until 20.00 from June to August and until 18.00 the rest of the year. No dogs or bicycles.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "garden map",
+   "ref": "number 2 on the map in the Muséhagen brochure, placed against the museum building",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Muséhagen brochure, University of Bergen: 'plantet rundt 1930 og sies å være det største i Norge'. No measurement found.",
+  "age_basis": "source",
+  "location_site": "Muséhagen"
+ },
+ {
+  "id": "bgo_008",
+  "slug": "bergen",
+  "name": "The Stend Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Fanavegen, Stend, Bergen",
+   "latitude": 60.272408,
+   "longitude": 5.332315,
+   "neighbourhood": "Fana"
+  },
+  "story": "A cycle path runs right past this hollow oak at Stend, on the slope between the path and the main road. It is 4.65 metres around. The hollow has only a small opening, and when the county measured the tree in 2015 it looked healthy. A second oak of nearly four metres stands just north of it.",
+  "how_to_recognise": "You can recognise it by the size, 4.65 metres around, with a small opening into a hollow trunk. It is the southern and larger of two oaks between the cycle path and Fanavegen.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00107166",
+   "https://faktaark.naturbase.no/?id=BN00107167"
+  ],
+  "access": "Free, from the cycle path along Fanavegen.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00107166, surveyed point",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed by the county governor in 2015: 4.65 m at breast height, hollow, never pollarded. About 13 km south of the city centre, inside the municipality.",
+  "girth_cm": 465,
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00107166)",
+   "url": "https://faktaark.naturbase.no/?id=BN00107166"
+  }
+ },
+ {
+  "id": "trd_001",
+  "slug": "trondheim",
+  "name": "The Grilstad Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 320 years, estimated",
+  "age_min": 280,
+  "age_max": 360,
+  "location": {
+   "address": "Grilstadvegen, Grilstad, Trondheim",
+   "latitude": 63.431584,
+   "longitude": 10.498379,
+   "neighbourhood": "Ranheim"
+  },
+  "story": "When oaks were surveyed across Sør-Trøndelag in 2010, this was the largest anybody knew of. It was 4.40 metres around. In 1976 it had been 3.60, and it was then guessed to be 270 years old, which would make it about 320 now. Four metres up, where the trunk splits in a V, there is a hollow.",
+  "how_to_recognise": "You can recognise it by the trunk, 4.40 metres around, that splits in a V four metres up. A smaller oak stands right beside it.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00067475",
+   "https://faktaark.naturbase.no/?id=BN00067474"
+  ],
+  "access": "At Grilstad farm, among other trees, about thirty metres from Grilstadvegen. Look from the road if the farm is in use.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00067475, GPS point, stated accuracy under 10 m",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed by Irvin Kilde on 23 September 2010: 440 cm, looks healthy. 360 cm and an estimated 270 years in 1976 (Borander 1977). Whether visitors may walk up to it is not documented.",
+  "age_basis": "source",
+  "girth_cm": 440,
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00067475)",
+   "url": "https://faktaark.naturbase.no/?id=BN00067475"
+  }
+ },
+ {
+  "id": "trd_002",
+  "slug": "trondheim",
+  "name": "The Oak at Bishop Gunnerus's Grave",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 165 years, estimated",
+  "age_min": 140,
+  "age_max": 190,
+  "location": {
+   "address": "Domkirkegården, Bispegata, Trondheim",
+   "latitude": 63.427436,
+   "longitude": 10.396501,
+   "neighbourhood": "Midtbyen"
+  },
+  "story": "Two oaks grow at the grave of Johan Ernst Gunnerus, bishop of Trondheim and botanist, in the cathedral churchyard. The northern one is the thicker, 2.56 metres around in 2010. A study from 1977 put it at 115 years old, so it was planted long after the bishop died in 1773.",
+  "how_to_recognise": "You can recognise it by its twin. The two oaks stand five metres apart at the grave of Gunnerus, and this is the northern, thicker one.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00067468",
+   "https://faktaark.naturbase.no/?id=BN00067467",
+   "https://lex.dk/Johan_Ernst_Gunnerus"
+  ],
+  "access": "Free, in the churchyard beside Nidaros Cathedral.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00067468, GPS point, stated accuracy under 10 m",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 22 September 2010: 256 cm, healthy. Borander 1977: 218 cm at 0.5 m above ground, estimated 115 years.",
+  "age_basis": "source",
+  "girth_cm": 256,
+  "location_site": "Domkirkegården",
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00067468)",
+   "url": "https://faktaark.naturbase.no/?id=BN00067468"
+  }
+ },
+ {
+  "id": "trd_003",
+  "slug": "trondheim",
+  "name": "The Cathedral Oak of Trondheim",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Domkirkegården, east side, Trondheim",
+   "latitude": 63.427461,
+   "longitude": 10.399428,
+   "neighbourhood": "Midtbyen"
+  },
+  "story": "Four oaks in the churchyard of Nidaros Cathedral are more than two metres around, and this is the thickest, at 2.82 metres in 2010. It stands on the east side, towards the river.",
+  "how_to_recognise": "You can recognise it by the trunk, 2.82 metres around, with deep cracks in the bark. It stands in the eastern part of the churchyard, with another big oak about thirty metres to the west.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00067465",
+   "https://faktaark.naturbase.no/?id=BN00067466",
+   "https://www.kirken.no/globalassets/fellesrad/trondheim/gravferd-gravplass-krematoriet/dokumenter/verneplangravplass2021.pdf"
+  ],
+  "access": "Free, in the churchyard.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00067465, GPS point, stated accuracy under 10 m",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 22 September 2010: 282 cm, healthy, high crown. The churchyard plan of 2021 still lists four oaks over 200 cm.",
+  "girth_cm": 282,
+  "location_site": "Domkirkegården",
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00067465)",
+   "url": "https://faktaark.naturbase.no/?id=BN00067465"
+  }
+ },
+ {
+  "id": "trd_004",
+  "slug": "trondheim",
+  "name": "The Oak of Elvegata",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Elvegata 17, Trondheim",
+   "latitude": 63.429211,
+   "longitude": 10.380074,
+   "neighbourhood": "Ila"
+  },
+  "story": "This broad, low oak was in the garden of the office that keeps Norway's records of species when it was measured in 2010. It was 3.40 metres around, thicker than any oak at the cathedral.",
+  "how_to_recognise": "You can recognise it by the low, wide crown and the deeply cracked bark. It stands in the garden of Elvegata 17, a little under twenty metres from the street.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00067463"
+  ],
+  "access": "In the garden of an office building. Look from Elvegata.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00067463, GPS point, stated accuracy under 10 m",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 22 September 2010: 340 cm, no hollows, healthy. The garden belonged to the office of Artsdatabanken then.",
+  "girth_cm": 340,
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00067463)",
+   "url": "https://faktaark.naturbase.no/?id=BN00067463"
+  }
+ },
+ {
+  "id": "trd_005",
+  "slug": "trondheim",
+  "name": "The Falkenborg Avenue",
+  "species": "Mixed species (protected farm avenue)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Falkenborgvegen, Trondheim",
+   "latitude": 63.436891,
+   "longitude": 10.455434,
+   "neighbourhood": "Falkenborg"
+  },
+  "story": "Eighty metres of farm avenue survive beside one of Trondheim's big shopping centres. Birch, ash, oak, elm, chestnut, Douglas fir, blue spruce and maple line the drive to Falkenborg farm. It has been protected since 1968. An arborist later counted 22 trees of ten kinds.",
+  "how_to_recognise": "You can recognise it by the mix, conifers and broadleaved trees in one short avenue. It runs from the entrance by Sirkus Shopping up to Falkenborg farm.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002088",
+   "https://www.trondheim.kommune.no/globalassets/10-bilder-og-filer/10-byutvikling/byplankontoret/1b_off-ettersyn/2019/leangen-senteromrade-felt-b2-og-b3-detaljregulering-r20180010/15.-arboristuttalelse-og-byggegrense-ved-alle.pdf"
+  ],
+  "access": "Free. A road runs through the avenue.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002088, centre of the protected strip",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 1968. The register warns of building next door, asphalt and little room for the roots. The arborist's count comes from the plan papers for Leangen (published 2019).",
+  "official_register": {
+   "name": "Norwegian nature monument, Naturbase (VV00002088)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002088"
+  }
+ },
+ {
+  "id": "trd_006",
+  "slug": "trondheim",
+  "name": "The Jutul Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "about 400 years or a little more",
+  "age_min": 390,
+  "age_max": 440,
+  "location": {
+   "address": "Near Lysklettvollen, Klæbu, Trondheim",
+   "latitude": 63.300055,
+   "longitude": 10.560821,
+   "neighbourhood": "Klæbu"
+  },
+  "story": "A core taken from the lowest branch of this pine showed 290 years. The tree must have stood for 70 to 100 years before that branch grew, so in 1989 it was put at about 400. It grows in the forest near Lysklettvollen, south-east of the city.",
+  "how_to_recognise": "You can recognise it only by going to the map point, near Lysklettvollen in the forest. No measurement of the trunk has been published.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00083151"
+  ],
+  "access": "In open forest, with no road close by. Bring a map.",
+  "location_precision": "approximate",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00083151, surveyed point; forest, no second source for the spot",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Seen 11 June 2009 by Gaarder and Mikalsen; age from Thun 1989. One source. No newer sign of life found.",
+  "age_basis": "source",
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00083151)",
+   "url": "https://faktaark.naturbase.no/?id=BN00083151"
+  }
+ },
+ {
+  "id": "svg_001",
+  "slug": "stavanger",
+  "name": "The Protected Cedar of Olavskleivå",
+  "species": "Cedar (Cedrus sp.)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Olavskleivå 22, Stavanger",
+   "latitude": 58.968017,
+   "longitude": 5.729217,
+   "neighbourhood": "Sentrum"
+  },
+  "story": "This cedar has been protected by name since 1960, one of the first pieces of nature in Stavanger to be. It stands beside the street a few hundred metres from the cathedral, with a small sign on the trunk that says it is protected.",
+  "how_to_recognise": "You can recognise it by the evergreen crown reaching low over the wall by the road. It stands just south of Olavskleivå 22.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002018",
+   "https://faktaark.naturbase.no/?id=BN00061770"
+  ],
+  "access": "Free, from the street.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002018, centre of the protected point; OpenStreetMap maps the cedar 9 m west of it",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 5 August 1960. The register says only 'et sedertre'; the county's photographs of 14 July 1999 show a cedar with a sign. Also mapped as a protected cedar in OpenStreetMap. Age and girth not published.",
+  "official_register": {
+   "name": "Norwegian nature monument, Naturbase (VV00002018)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002018"
+  }
+ },
+ {
+  "id": "svg_002",
+  "slug": "stavanger",
+  "name": "The Two Pines of Holbergs gate",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Holbergs gate 84, Stavanger",
+   "latitude": 58.966757,
+   "longitude": 5.711429,
+   "neighbourhood": "Eiganes"
+  },
+  "story": "Two pines on a street corner have been protected since 1950, ten years before the cedar near the cathedral. They stand among the houses where Holbergs gate meets Steingata.",
+  "how_to_recognise": "You can recognise it by the bare trunks with the crowns high above the hedge, two pines close together. A metal sign on one trunk says Naturminne.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=VV00002036",
+   "https://faktaark.naturbase.no/?id=BN00061823"
+  ],
+  "access": "Free, from the pavement.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "VV00002036, centre of the protected point",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Protected 27 September 1950. The register says 'to furuer'. The county's photographs of 14 July 1999 show both, with a sign. The survey note of 2005 still lists them. Age and girth not published.",
+  "official_register": {
+   "name": "Norwegian nature monument, Naturbase (VV00002036)",
+   "url": "https://faktaark.naturbase.no/?id=VV00002036"
+  }
+ },
+ {
+  "id": "svg_003",
+  "slug": "stavanger",
+  "name": "The Våland School Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Våland skole, corner of Schives gate and Sigurds gate, Stavanger",
+   "latitude": 58.961613,
+   "longitude": 5.733582,
+   "neighbourhood": "Våland"
+  },
+  "story": "The oak in the yard of Våland school is probably the largest in the city, the county's surveyors wrote in 2014. It is tall, with a single trunk 3.62 metres around.",
+  "how_to_recognise": "You can recognise it by the tall single trunk in the schoolyard. It stands about eight metres from Schives gate, near the corner with Sigurds gate.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00105517"
+  ],
+  "access": "In the yard of a primary school. Look from Schives gate; the map position is on the street.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00105517 at 58.961585, 5.73346; the pin is moved 8 m to the street",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2014: 362 cm, never pollarded, 'truleg den største eika i Stavanger'. That was before Finnøy, with its many old oaks, joined the municipality in 2020.",
+  "girth_cm": 362,
+  "location_site": "Våland skole",
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00105517)",
+   "url": "https://faktaark.naturbase.no/?id=BN00105517"
+  }
+ },
+ {
+  "id": "svg_004",
+  "slug": "stavanger",
+  "name": "The Mostun Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Mostun, Mosvatnet, Stavanger",
+   "latitude": 58.955713,
+   "longitude": 5.702374,
+   "neighbourhood": "Mosvatnet"
+  },
+  "story": "By the lake Mosvatnet, just south of the nature centre Mostun, stands an oak 3.24 metres around. A hollow is starting five metres up the trunk. The surveyors of 2014 knew of no other big oak within half a kilometre.",
+  "how_to_recognise": "You can recognise it by the size, 3.24 metres around, and by the hollow starting five metres up on the south-west side. It stands in the park just south of Mostun.",
+  "verified_sources": [
+   "https://faktaark.naturbase.no/?id=BN00105428"
+  ],
+  "access": "Free, in the park around Mosvatnet.",
+  "location_precision": "confirmed",
+  "pin_source": {
+   "kind": "official register coordinate",
+   "ref": "BN00105428, surveyed point",
+   "date": "2026-12-29"
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Surveyed 2014 by Erik Thoring: 324 cm.",
+  "girth_cm": 324,
+  "location_site": "Mosvatnet",
+  "official_register": {
+   "name": "Norwegian nature survey, large old trees, Naturbase (BN00105428)",
+   "url": "https://faktaark.naturbase.no/?id=BN00105428"
+  }
+ }
+]

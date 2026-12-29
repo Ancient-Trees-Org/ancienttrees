@@ -2,27 +2,27 @@
   "city": "Calgary",
   "country": "Canada",
   "status": "needs_curation",
-  "intro": "Reader Rock Garden, a free public garden in Calgary, was built by William Reader, the city's parks superintendent. On the corner of its main lawn, by the house, stands a Colorado blue spruce planted in 1918. Back then a blue spruce counted as an exotic tree in Calgary. More than a century later, the city's own walking tour of the garden still points it out.",
-  "meta_description": "A Colorado blue spruce planted in 1918 in Reader Rock Garden, Calgary.",
-  "question_meta": "Calgary's Reader Rock Garden holds a Colorado blue spruce planted in 1918, over a century old.",
-  "question_answer": "The remarkable tree in Calgary is the Colorado blue spruce in Reader Rock Garden, planted in 1918 and now over 100 years old. It stands on the corner of the main lawn by the house.",
-  "question_context": "The City of Calgary, which owns the garden, records that the spruce was planted in 1918, so its age comes from a date rather than an estimate. When it went in, a blue spruce counted as an exotic tree in Calgary. The species is native to the Rocky Mountains further south, in the United States, and its name comes from Colorado. The garden around it was the work of William Reader, Calgary's parks superintendent, whom the city credits with over 800 acres of park space and tens of thousands of trees. His rock garden was restored in 2006 and is now a Provincial Historic Resource. The spruce stands on the corner of the main lawn, beside the house, and the city's walking tour of the garden names it as one of the things to see there. Reader Rock Garden is a public city park garden and free to enter. The map pin marks the garden rather than the tree itself, so look for the blue spruce at the corner of the lawn by the house.",
+  "intro": "Two balsam poplars beside the Bow River are the giants of Calgary. The Fish Creek Giant is 5.28 metres round and the one in Carburn Park 5.25 metres. Closer to the centre stand two cottonwoods and a poplar from the city's own list of heritage trees. In Reader Rock Garden you can visit a blue spruce that was planted in 1918, when it still counted as exotic here.",
+  "meta_description": "Old trees in Calgary: two giant balsam poplars beside the Bow River, big cottonwoods near the centre and a blue spruce from 1918.",
+  "question_meta": "The Fish Creek Giant, a balsam poplar about 120 years old and 5.28 metres round, is the oldest tree on our map of Calgary.",
+  "question_answer": "The oldest tree on our map of Calgary is the Fish Creek Giant, a balsam poplar of roughly 120 years in Fish Creek Provincial Park. It is 5.28 metres round. The Carburn Park Giant, further up the Bow River, carries a sign with the year 1907.",
+  "question_context": "Calgary's best dated tree is a Colorado blue spruce in Reader Rock Garden. The City of Calgary, which owns the garden, records that it was planted in 1918, so its age comes from a date rather than an estimate. When it went in, a blue spruce counted as an exotic tree in Calgary. The species is native to the Rocky Mountains further south, in the United States, and its name comes from Colorado. The garden around it was the work of William Reader, Calgary's parks superintendent, whom the city credits with over 800 acres of park space and tens of thousands of trees. His rock garden was restored in 2006 and is now a Provincial Historic Resource. The spruce stands on the corner of the main lawn, beside the house, and the city's walking tour of the garden names it as one of the things to see there. Reader Rock Garden is a public city park garden and free to enter. For the spruce the map pin marks the garden rather than the tree itself, so look for the blue spruce at the corner of the lawn by the house.",
   "faq": [
     {
-      "q": "Where is the old blue spruce in Calgary?",
-      "a": "On the corner of the main lawn by the house in Reader Rock Garden."
+      "q": "Where are the biggest trees in Calgary?",
+      "a": "Beside the Bow River, in Fish Creek Provincial Park and Carburn Park. Both are balsam poplars more than five metres round."
     },
     {
-      "q": "How old is it?",
-      "a": "It was planted in 1918, so it is over 100 years old."
+      "q": "Is there a big old tree near the centre?",
+      "a": "Yes. A cottonwood almost five metres round stands in a park at 1201 2 Street NW in Crescent Heights."
     },
     {
-      "q": "Can I visit it?",
-      "a": "Yes, for free. Reader Rock Garden is a public city park garden."
+      "q": "Are they free to visit?",
+      "a": "Yes. They stand in public parks and along public streets."
     }
   ],
-  "hero_tree_id": "cgy_001",
-  "oldest_tree_id": "cgy_001",
+  "hero_tree_id": "cgy_002",
+  "oldest_tree_id": "cgy_002",
   "trees": [
     {
       "id": "cgy_001",
@@ -46,6 +46,158 @@
       "access": "Free; public city park garden",
       "location_precision": "approximate",
       "verify_notes": "City of Calgary walking tour (ground's owner): a Colorado blue spruce on the corner of the lawn, planted in 1918, over 100 years old, considered exotic in Calgary then. It is in the garden built by William Reader, parks superintendent, credited by the city with over 800 acres of park space and tens of thousands of trees; do not state he planted this tree himself unless another source says so. Garden restored 2006, Provincial Historic Resource. Flagged: one owner source, and no dated observation of this particular spruce (city page current; iNaturalist has Picea pungens in the garden 2023-05-01, ids 158996741 and 158989110, not proven to be this tree). Pin is the OpenStreetMap garden centre, not the tree. To tell apart: blue spruce at the corner of the main lawn. No photo found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cgy_002",
+      "name": "The Fish Creek Giant",
+      "species": "Balsam Poplar (Populus balsamifera)",
+      "age_estimate": "roughly 120 years",
+      "age_min": 100,
+      "age_max": 140,
+      "age_basis": "source",
+      "girth_cm": 528,
+      "location": {
+        "address": "Hull's Wood, Fish Creek Provincial Park, Calgary, Alberta",
+        "latitude": 50.90307,
+        "longitude": -114.01042,
+        "neighbourhood": "Fish Creek Provincial Park"
+      },
+      "story": "The Alberta Tree Register calls this the largest balsam poplar recorded in the province, as of August 2024. The trunk is 5.28 metres round. It stands in Hull's Wood in Fish Creek Provincial Park, close to the Bow River, and the register puts it at about 120 years old. A second giant, only three centimetres less round, stands about eight kilometres up the river in Carburn Park.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.28 metres round. It stands in Hull's Wood, in Fish Creek Provincial Park.",
+      "verified_sources": [
+        "https://albertatreeregister.github.io/Map/",
+        "https://www.inaturalist.org/observations/241735571",
+        "https://www.inaturalist.org/observations/130723255"
+      ],
+      "access": "Free; provincial park, open to the public",
+      "location_precision": "confirmed",
+      "verify_notes": "Alberta Tree Register (facts only, public map): girth 5.28 m, condition excellent, age 121, 'as of August 2024 the largest recorded Balsam Poplar in Alberta'. Photographed on iNaturalist 2020-01-20, 2022-08-10 (Hull's Wood) and 2024-09-14, all within 30 m of the pin. One observer names it Populus trichocarpa. Age is the register's, method not stated.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cgy_003",
+      "name": "The Carburn Park Giant",
+      "species": "Balsam Poplar (Populus balsamifera)",
+      "age_estimate": "about 119 years",
+      "age_min": 110,
+      "age_max": 125,
+      "age_basis": "source",
+      "girth_cm": 525,
+      "location": {
+        "address": "Carburn Park, Calgary, Alberta",
+        "latitude": 50.97837,
+        "longitude": -114.03259,
+        "neighbourhood": "Riverbend"
+      },
+      "story": "The heritage tree sign by this balsam poplar in Carburn Park carries the year 1907. The trunk is 5.25 metres round, three centimetres short of the biggest one recorded in Alberta, which stands further down the same river in Fish Creek Provincial Park. It grows beside the Bow, and the Alberta Tree Register puts its size down to that water.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.25 metres round, and by the heritage tree sign with the year 1907. It stands beside the Bow River in Carburn Park.",
+      "verified_sources": [
+        "https://albertatreeregister.github.io/Map/",
+        "https://www.inaturalist.org/observations/315364156",
+        "https://www.inaturalist.org/observations/402898384"
+      ],
+      "access": "Free; public city park",
+      "location_precision": "confirmed",
+      "verify_notes": "Alberta Tree Register: girth 5.25 m, excellent, age 119, beside the river. iNaturalist 315364156 (2025-09-20, 3 m accuracy) records 'Heritage tree year on sign 1907'. 18 observations within 80 m, newest 2026-09-23: alive. What exactly the 1907 marks was not seen.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cgy_004",
+      "name": "The Crescent Heights Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 490,
+      "location": {
+        "address": "1201 2 Street NW, Calgary, Alberta",
+        "latitude": 51.0622,
+        "longitude": -114.06906,
+        "neighbourhood": "Crescent Heights"
+      },
+      "story": "This cottonwood in a Crescent Heights park is 1.56 metres through the trunk, and none of the other trees on Calgary's heritage list has a thicker one. That makes it close to five metres round. The list holds more than two thousand of the city's trees, most of them street elms and poplars.",
+      "how_to_recognise": "You can recognise it by the trunk, almost five metres round. It stands in the park at 1201 2 Street NW.",
+      "verified_sources": [
+        "https://data.calgary.ca/Environment/Public-Trees/tfs4-3wwa",
+        "https://www.inaturalist.org/observations/163051145"
+      ],
+      "access": "Free; public city park",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Calgary Public Trees (the ground's owner), T-32503019: Populus deltoides, dbh 156 cm, condition 66, heritage_trees Y, dedicated park. Tied at 156 cm with T-32020634, a poplar at 1110 Prospect Av SW. 2,451 trees flagged heritage on 2026-12-29. iNaturalist 163051145, 2023-05-21, on the spot. Girth = dbh x pi.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cgy_005",
+      "name": "The Cliff Bungalow Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 481,
+      "location": {
+        "address": "316 20 Avenue SW, Calgary, Alberta",
+        "latitude": 51.03537,
+        "longitude": -114.07008,
+        "neighbourhood": "Mission"
+      },
+      "story": "A street tree with a trunk 1.53 metres thick, on Calgary's own list of heritage trees. This cottonwood stands on the verge at 316 20 Avenue SW, among houses in the old inner city. It is about 4.8 metres round, and the city's records gave it a better condition score than its neighbours on this block.",
+      "how_to_recognise": "You can recognise it by the trunk, about 4.8 metres round, far thicker than the maple and the elm nearby. It stands on the verge in front of 316 20 Avenue SW.",
+      "verified_sources": [
+        "https://data.calgary.ca/Environment/Public-Trees/tfs4-3wwa",
+        "https://albertatreeregister.github.io/Map/"
+      ],
+      "access": "Free; on the public street",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Calgary Public Trees T-32052013: Populus deltoides, dbh 153 cm, condition 63, heritage Y, blockside. Neighbours within 40 m: Manitoba maple 108 cm (53), American elm 86 cm (59). Alberta Tree Register: dbh 1.58 m, excellent, same tree id. Girth = dbh x pi.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cgy_006",
+      "name": "The 15 Avenue Poplar",
+      "species": "Poplar (Populus sp.)",
+      "age_estimate": "not documented",
+      "girth_cm": 456,
+      "location": {
+        "address": "15 Avenue NW, Calgary, Alberta",
+        "latitude": 51.06588,
+        "longitude": -114.06711,
+        "neighbourhood": "Crescent Heights"
+      },
+      "story": "Among the street trees on Calgary's heritage list, only a few have a trunk like this. It is 1.45 metres through, about 4.5 metres round, and the city keeps it on its list of heritage trees. It is a poplar cultivar called Brooks number 6, and it stands along 15 Avenue NW, about 400 metres north of the big cottonwood of Crescent Heights.",
+      "how_to_recognise": "You can recognise it by the trunk, about 4.5 metres round. It stands on the verge of 15 Avenue NW.",
+      "verified_sources": [
+        "https://data.calgary.ca/Environment/Public-Trees/tfs4-3wwa"
+      ],
+      "access": "Free; on the public street",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Calgary Public Trees (ground's owner) T-32394500: 'Poplar, Brooks, number 6', dbh 145 cm, condition 66, heritage Y, blockside. One source, the owner's own inventory. Girth = dbh x pi.",
       "photo": {
         "url": null,
         "license": null,

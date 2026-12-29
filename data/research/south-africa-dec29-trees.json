@@ -1,0 +1,982 @@
+[
+ {
+  "slug": "cape-town",
+  "id": "cpt_002",
+  "name": "The Norfolk Island Pine of Arderne Gardens",
+  "species": "Norfolk Island Pine (Araucaria heterophylla)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Arderne Gardens, 222 Main Road, Claremont, Cape Town",
+   "latitude": -33.987578,
+   "longitude": 18.4644,
+   "neighbourhood": "Claremont"
+  },
+  "story": "South Africa's champion tree register calls this Norfolk Island pine exceptionally tall, even for its kind. It gives the tree 42.6 metres of height and a trunk 5.75 metres round. It stands in the garden that the timber merchant Ralph Henry Arderne started in 1845, where he and his son planted trees from all over the world.",
+  "how_to_recognise": "You can recognise it by its straight single trunk and the tiers of branches that make a tall, pointed crown. It carries the name label Norfolk Island Pine.",
+  "access": "Free entry. Arderne Gardens is a public park, published as open daily 8am to 6pm; check before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://getaway.co.za/?p=15470168",
+   "https://www.inaturalist.org/observations/28885881"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2019-07-12 (iNaturalist 28885881, 5 m accuracy), by an observer walking the register.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 35 (124). Several Norfolk pines stand in the garden; this is the one the observer matched to the register entry. Not bridged to 1845.",
+  "girth_cm": 575,
+  "height_m": 42.6,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29257913/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tony Rebelo, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/19070658",
+   "status": "approved",
+   "width": 1365,
+   "height": 2048,
+   "taken_month": 12,
+   "taken_month_basis": "the observation's date, 2018-12-14"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 35, The Grand Norfolk Pine",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "cape-town",
+  "id": "cpt_003",
+  "name": "The Aleppo Pine of Arderne Gardens",
+  "species": "Aleppo Pine (Pinus halepensis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Arderne Gardens, 222 Main Road, Claremont, Cape Town",
+   "latitude": -33.987175,
+   "longitude": 18.463756,
+   "neighbourhood": "Claremont"
+  },
+  "story": "Getaway magazine thinks this may be the largest Aleppo pine in the world. South Africa's champion tree register measured it at 35 metres tall and 5.46 metres round, with a crown 32 metres across. The species comes from the Mediterranean and was planted here by the Arderne family, father and son.",
+  "how_to_recognise": "You can recognise it by the long bare trunk, 5.46 metres round, widening into thick roots at the foot. It stands on the side of the garden away from Main Road and has a name label.",
+  "access": "Free entry. Arderne Gardens is a public park, published as open daily 8am to 6pm; check before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://getaway.co.za/?p=15470168",
+   "https://www.inaturalist.org/observations/28885911"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2019-07-12 (iNaturalist 28885911, 5 m accuracy); a second observer's point is 26 m off.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 38. 'Quite possibly the largest in the world' is Getaway's wording, attributed.",
+  "girth_cm": 546,
+  "height_m": 35,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29257828/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tony Rebelo, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/19070623",
+   "status": "approved",
+   "width": 1365,
+   "height": 2048,
+   "taken_month": 12,
+   "taken_month_basis": "the observation's date, 2018-12-14"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 38, Arderne Aleppo Pine",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "cape-town",
+  "id": "cpt_004",
+  "name": "The Queensland Kauri of Arderne Gardens",
+  "species": "Queensland Kauri (Agathis robusta)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Arderne Gardens, 222 Main Road, Claremont, Cape Town",
+   "latitude": -33.987161,
+   "longitude": 18.464084,
+   "neighbourhood": "Claremont"
+  },
+  "story": "This kauri comes from Queensland and is one of the largest and oldest trees in Arderne Gardens. South Africa's champion tree register gives it 27.7 metres of height and a trunk 4.94 metres round. It was planted by the Arderne family, who filled their garden with trees from other continents.",
+  "how_to_recognise": "You can recognise it by the smooth grey trunk that rises like a column before the first branches, 4.94 metres round. The Aleppo pine stands about 30 metres away.",
+  "access": "Free entry. Arderne Gardens is a public park, published as open daily 8am to 6pm; check before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://getaway.co.za/?p=15470168",
+   "https://www.inaturalist.org/observations/28885909",
+   "https://www.inaturalist.org/observations/405436757"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2026-10-03 (iNaturalist 405436757, 4 m accuracy); a 2019 point is 6 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 39. Alive October 2026.",
+  "girth_cm": 494,
+  "height_m": 27.7,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29257796/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tony Rebelo, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/19070603",
+   "status": "approved",
+   "width": 1365,
+   "height": 2048,
+   "taken_month": 12,
+   "taken_month_basis": "the observation's date, 2018-12-14"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 39, Arderne Kauri",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "cape-town",
+  "id": "cpt_005",
+  "name": "The Saffron Pear of the Company's Garden",
+  "species": "European Pear (Pyrus communis)",
+  "age_estimate": "300 to 370 years",
+  "age_min": 300,
+  "age_max": 375,
+  "location": {
+   "address": "Company's Garden, Queen Victoria Street, Cape Town",
+   "latitude": -33.926288,
+   "longitude": 18.417392,
+   "neighbourhood": "City centre"
+  },
+  "story": "This pear tree still bears fruit every autumn and is taken to be the oldest cultivated tree in South Africa. It came from the Netherlands as a seedling in the time of Jan van Riebeeck, whose men laid out the Company's Garden in 1652 to feed passing ships. Estimates of its age run from 300 to about 370 years. Its old stems are braced and it stands behind a fence.",
+  "how_to_recognise": "You can recognise it by the fence around it and the braces that hold its old stems. It stands in the middle of the Company's Garden.",
+  "access": "Free. The Company's Garden is a public park in the city centre, open in the daytime. The tree is fenced and seen from the path.",
+  "verified_sources": [
+   "https://getaway.co.za/?p=15470168",
+   "https://capetownccid.org/news/touring-trees-companys-garden",
+   "https://faolex.fao.org/docs/pdf/saf104503.pdf",
+   "https://www.inaturalist.org/observations/153030598"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of photographs taken at the tree on 2023-04-01 (iNaturalist 153030598, 4 m accuracy) and 2025-06-30, 10 m apart.",
+  "verify_notes": "2026-12-29 South Africa run. Gazette notice 733 of 2011 lists it as 'Company's Garden Pear Tree', about 3 centuries; Getaway about 370 years; the city improvement district more than 360. 'Fenced and braced' is the improvement district's description. Photographs found are non-commercial only.",
+  "age_basis": "source"
+ },
+ {
+  "slug": "cape-town",
+  "id": "cpt_006",
+  "name": "The Rubber Fig of the Company's Garden",
+  "species": "Rubber Fig (Ficus elastica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Company's Garden, near the northern entrance, Cape Town",
+   "latitude": -33.92582,
+   "longitude": 18.41832,
+   "neighbourhood": "City centre"
+  },
+  "story": "The crown of this rubber fig spreads 38.4 metres, wider than the tree is tall. It stands almost 27 metres high near the northern entrance of the Company's Garden and was declared a national champion tree in 2019. It belongs to the same species as the pot plant, which in the wild grows in northeast India and Indonesia.",
+  "how_to_recognise": "You can recognise it by the roots that spread over the ground from the trunk and by the green Rubber Tree label. It stands beside the path near the garden's northern entrance.",
+  "access": "Free. The Company's Garden is a public park in the city centre, open in the daytime.",
+  "verified_sources": [
+   "https://mapmyway.co.za/?p=37826",
+   "https://capetownccid.org/news/touring-trees-companys-garden",
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/391947636"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Placed on two iNaturalist observations of the great fig by the northern entrance (153071215 and 23120231, 10 m apart). Both are filed as a Moreton Bay fig and the labelled photograph has only a rough position, so it is not certain they show this tree.",
+  "verify_notes": "2026-12-29 South Africa run. Height 27 m from the 2019 news; Wikipedia's register table says 36.7, not used. Alive July 2026.",
+  "height_m": 27,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718228199/original.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Mark Clarke, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/391947636",
+   "status": "approved",
+   "width": 1536,
+   "height": 2048,
+   "taken_month": 7,
+   "taken_month_basis": "the observation's date, 2026-07-26"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 84, The Company's Garden Giant",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "cape-town",
+  "id": "cpt_007",
+  "name": "The Treaty Tree",
+  "species": "White Milkwood (Sideroxylon inerme)",
+  "age_estimate": "said to be over 500 years",
+  "age_min": 500,
+  "age_max": null,
+  "location": {
+   "address": "Treaty Road, Woodstock, Cape Town",
+   "latitude": -33.926255,
+   "longitude": 18.451278,
+   "neighbourhood": "Woodstock"
+  },
+  "story": "The Dutch gave up the Cape under this milkwood. On 10 January 1806, after the Battle of Blaauwberg, the terms of peace were made here and the second British occupation began. Before that it was called the Old Slave Tree, because people were sold in its shade. It is said to be more than 500 years old. When it was young it stood on the beach, and the city has since pushed the sea away.",
+  "how_to_recognise": "You can recognise it by its low, leaning trunk and dense dark crown behind a fence. It stands on the corner of Treaty Road, south of the railway line.",
+  "access": "Free. On the street in Woodstock, behind a fence and seen from the pavement.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Treaty_Tree",
+   "https://www.currentconservation.org/?p=1438",
+   "https://getaway.co.za/?p=15470168",
+   "https://www.inaturalist.org/observations/406495382"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node, within 5 m of a GPS photograph of 2023 (iNaturalist 190681775, 4 m accuracy) and of Wikipedia's coordinate.",
+  "verify_notes": "2026-12-29 South Africa run. Alive October 2026 (iNaturalist 406495382). Commons photographs are CC BY-SA 3.0, not usable. The claim of hangings is left out.",
+  "age_basis": "source"
+ },
+ {
+  "slug": "cape-town",
+  "id": "cpt_008",
+  "name": "The Fernwood Figs",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "age_estimate": "about 160 years",
+  "age_min": 150,
+  "age_max": 170,
+  "location": {
+   "address": "Fernwood Avenue at Boshof Avenue, Newlands, Cape Town",
+   "latitude": -33.98146,
+   "longitude": 18.45303,
+   "neighbourhood": "Newlands"
+  },
+  "story": "These Moreton Bay figs in Newlands are of the same age as the great fig of Arderne Gardens, about 160 years by South Africa's champion tree register. The register gives a height of 27.5 metres and a crown 45.5 metres across. Their roots run over the ground between one trunk and the next.",
+  "how_to_recognise": "You can recognise them by the long surface roots and the grey trunks that divide low. They stand where Fernwood Avenue meets Boshof Avenue.",
+  "access": "Free. In a residential street in Newlands, seen from the road.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://getaway.co.za/?p=15470168",
+   "https://www.inaturalist.org/observations/263936680",
+   "https://www.inaturalist.org/observations/148436008"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the trees on 2025-02-27 (iNaturalist 263936680, 5 m accuracy); a 2023 point is 33 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 75. Its 'stem size 3.29 m' is too small for this crown and probably a diameter, so no girth is given. Alive February 2025.",
+  "age_basis": "source",
+  "height_m": 27.5,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255612973/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tony Rebelo, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/148436008",
+   "status": "approved",
+   "width": 2048,
+   "height": 1365,
+   "taken_month": 2,
+   "taken_month_basis": "the observation's date, 2023-02-05"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 75, The Fernwood Trees",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "stellenbosch",
+  "id": "sbs_001",
+  "name": "The Kweekskoolboom",
+  "species": "Norfolk Island Pine (Araucaria heterophylla)",
+  "age_estimate": "planted in 1826",
+  "age_min": 200,
+  "age_max": 201,
+  "location": {
+   "address": "Faculty of Theology (Kweekskool), Dorp Street, Stellenbosch",
+   "latitude": -33.938653,
+   "longitude": 18.86438,
+   "neighbourhood": "Town centre"
+  },
+  "story": "In 1928 a young man climbed this tree to raise South Africa's new flag from the top, and damaged its crown doing it. The wife of the magistrate, D.J. van Ryneveld, had planted it in the garden of the old drostdy in 1826. The champion tree register calls it the tallest Norfolk Island pine in the country, at 46 metres. Its trunk is 5.98 metres round.",
+  "how_to_recognise": "You can recognise it as the tallest tree in the centre of Stellenbosch, a pointed Norfolk Island pine with a trunk 5.98 metres round. It stands in the garden of the Faculty of Theology.",
+  "access": "In the garden of the university's Faculty of Theology, on Dorp Street. The crown is seen from the street.",
+  "verified_sources": [
+   "https://af.wikipedia.org/wiki/Kweekskoolboom",
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/396084867"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2026-08-31 (iNaturalist 396084867, 3 m accuracy), 7 m from the register's coordinate.",
+  "verify_notes": "2026-12-29 South Africa run. Afrikaans Wikipedia gives 42 m, the register 46. Alive August 2026. Photographs found are non-commercial only. The climber: 'ene Morison', grandson of Ds. D.S. Botha, 31 May 1928.",
+  "age_basis": "source",
+  "girth_cm": 598,
+  "height_m": 46,
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 20, Kweekskoolboom",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "stellenbosch",
+  "id": "sbs_002",
+  "name": "The Bergzicht Market Gum",
+  "species": "River Red Gum (Eucalyptus camaldulensis)",
+  "age_estimate": "planted in 1880",
+  "age_min": 145,
+  "age_max": 147,
+  "location": {
+   "address": "Corner of Bird Street and Merriman Avenue, Stellenbosch",
+   "latitude": -33.93254,
+   "longitude": 18.858545,
+   "neighbourhood": "Bergzicht"
+  },
+  "story": "This river red gum gives shade to a whole open-air market. It was planted in 1880 and measured at 34.5 metres tall and 7.3 metres round, with a crown almost 36 metres wide. The species comes from Australia.",
+  "how_to_recognise": "You can recognise it by the wide crown over the market square, much the largest there. It stands at the corner of Bird Street and Merriman Avenue.",
+  "access": "Free, on a public square in the centre of town, day and night.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.birdsofeden.co.za/storage/media/2024/09/declared-list-champion-trees.pdf",
+   "https://www.inaturalist.org/observations/182241700",
+   "https://www.inaturalist.org/observations/11003332"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2014-08-01 (iNaturalist 11003332), 13 m from the register's coordinate; seen again in August 2023 21 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 21 (50). Alive August 2023.",
+  "age_basis": "source",
+  "girth_cm": 730,
+  "height_m": 34.5,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15506205/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tony Rebelo, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/11003332",
+   "status": "approved",
+   "width": 1844,
+   "height": 2048,
+   "taken_month": 8,
+   "taken_month_basis": "the observation's date, 2014-08-01"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 21, Bergzicht Market Trees",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "somerset-west",
+  "id": "swz_001",
+  "name": "The Camphor Trees of Vergelegen",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "planted between 1700 and 1706",
+  "age_min": 320,
+  "age_max": 326,
+  "location": {
+   "address": "Vergelegen Wine Estate, Lourensford Road, Somerset West",
+   "latitude": -34.07685,
+   "longitude": 18.88982,
+   "neighbourhood": "Vergelegen"
+  },
+  "story": "Willem Adriaan van der Stel, governor of the Cape, planted these camphor trees between 1700 and 1706. Five of them still stand in front of his homestead. They are more than 26 metres tall, and their trunks are about seven metres round at three metres above the ground. At the foot one trunk measures 12.62 metres.",
+  "how_to_recognise": "You can recognise them by the swollen feet of the trunks, up to 12.62 metres round. They stand in front of the old homestead of Vergelegen.",
+  "access": "Paid entry. Vergelegen wine estate is open daily 08:30 to 17:00, last entry 16:00, at R40 a person and R20 for pensioners and scholars (December 2026).",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://vergelegen.co.za/contact"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "The champion tree register's coordinate for the group. The five trees stand spread out in front of the homestead.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 14. Girth at breast height 12.62 m is a flared foot; 7 m from 3 m height. Alive September 2026 (iNaturalist, camphors on the estate).",
+  "age_basis": "source",
+  "girth_cm": 1262,
+  "height_m": 26.3,
+  "paid_entry": true,
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 14, The Vergelegen trees",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  },
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cinnamomum_camphora_Vergelegen.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Martinvl, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora_Vergelegen.jpg",
+   "status": "approved",
+   "width": 3441,
+   "height": 4460,
+   "taken_month": 10,
+   "taken_month_basis": "the photograph's date, 2015-10-25"
+  }
+ },
+ {
+  "slug": "somerset-west",
+  "id": "swz_002",
+  "name": "Van der Stel's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 300 years",
+  "age_min": 300,
+  "age_max": 326,
+  "location": {
+   "address": "Vergelegen Wine Estate, Lourensford Road, Somerset West",
+   "latitude": -34.076,
+   "longitude": 18.889867,
+   "neighbourhood": "Vergelegen"
+  },
+  "story": "South Africa's champion tree register calls this the largest and oldest oak in the country. It was planted some three centuries ago, when Willem Adriaan van der Stel, governor of the Cape, farmed at Vergelegen. It is only 14 metres tall, but its trunk is 10.73 metres round.",
+  "how_to_recognise": "You can recognise it by the trunk, 10.73 metres round, under a crown only 14 metres high. It stands about a hundred metres north of the camphor trees.",
+  "access": "Paid entry. Vergelegen wine estate is open daily 08:30 to 17:00, last entry 16:00, at R40 a person and R20 for pensioners and scholars (December 2026).",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://vergelegen.co.za/contact",
+   "https://www.inaturalist.org/observations/76926407"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The champion tree register's coordinate, 7 m from a GPS photograph taken at the tree on 2021-05-03 (iNaturalist 76926407, 8 m accuracy).",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 42. The observer writes 'planted between 1700 and 1706'; the register only 'three centuries ago'. Last seen May 2021. Photographs non-commercial or CC BY-SA 3.0.",
+  "age_basis": "source",
+  "girth_cm": 1073,
+  "height_m": 14,
+  "paid_entry": true,
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 42, Van der Stel's Oak Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "houwhoek",
+  "id": "hwk_001",
+  "name": "The Blue Gum of the Houw Hoek Hotel",
+  "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+  "age_estimate": "planted on 28 August 1850",
+  "age_min": 176,
+  "age_max": 177,
+  "location": {
+   "address": "Houw Hoek Hotel, off the N2, Houwhoek, Western Cape",
+   "latitude": -34.205224,
+   "longitude": 19.150924,
+   "neighbourhood": "Houwhoek"
+  },
+  "story": "Johann Paul Beyers, the German former missionary who ran this inn, planted the blue gum on 28 August 1850 for the birth of his fifth child, Maria Gertrude. She is said to have been born in the room opposite. The hotel's sign gives a trunk 11 metres round and still growing. The hotel dates from 1779 and calls itself the oldest licensed hotel in South Africa.",
+  "how_to_recognise": "You can recognise it by the trunk, about 11 metres round, and the plaque that tells its story. It stands at the entrance of the Houw Hoek Hotel.",
+  "access": "At the entrance of a working hotel, just off the N2 about 80 km from Cape Town.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.houwhoekinn.co.za/",
+   "https://www.inaturalist.org/observations/256507045"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2024-12-28 (iNaturalist 256507045, 1 m accuracy).",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 80, 27 m. Story read from the plaque in the observation's photographs. Alive December 2024.",
+  "age_basis": "source",
+  "girth_cm": 1100,
+  "height_m": 27,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459920943/original.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Shaun Swanepoel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/256507045",
+   "status": "approved",
+   "width": 1536,
+   "height": 2048,
+   "taken_month": 12,
+   "taken_month_basis": "the observation's date, 2024-12-28"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 80, Houwhoek Inn Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "albertinia",
+  "id": "abz_001",
+  "name": "The Whispering Tree",
+  "species": "Common Wild Fig (Ficus burkei)",
+  "age_estimate": "about 200 years",
+  "age_min": 150,
+  "age_max": 250,
+  "location": {
+   "address": "Voëlroepersfontein Guest House, 4 George Street, Albertinia",
+   "latitude": -34.206014,
+   "longitude": 21.58241,
+   "neighbourhood": "Albertinia"
+  },
+  "story": "This wild fig is 14.6 metres round and only 17 metres tall, with a crown more than twice as wide as it is high. The town of Albertinia knows it as the Fluisterboom, the Whispering Tree. It was declared a national champion tree in 2017 and its age is put at about 200 years. It grows in the garden of a guest house that lets anyone in to see it.",
+  "how_to_recognise": "You can recognise it by the mass of roots grown together into one trunk, 14.6 metres round. It stands in the garden of the Voëlroepersfontein guest house.",
+  "access": "Free. The tree is in the garden of a guest house that welcomes visitors to the tree at any time; keep quiet for the guests.",
+  "verified_sources": [
+   "https://gobirding.birdlife.org.za/albertinia-and-surrounding-area/",
+   "https://www.suidkaapforum.com/News/Article/General/fluisterboom-lok-baie-besoekers-20180131",
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/50172634"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2020-06-19 (iNaturalist 50172634, 5 m accuracy); OpenStreetMap's node is 3 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 86 lists it as Ficus thonningii, an older name for the wild fig here. Crown 36.4 m. Alive in Getaway's 2024 article.",
+  "age_basis": "source",
+  "girth_cm": 1460,
+  "height_m": 17,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79667601/original.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Shaun Swanepoel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/50172634",
+   "status": "approved",
+   "width": 2048,
+   "height": 1536,
+   "taken_month": 6,
+   "taken_month_basis": "the observation's date, 2020-06-19"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 86, The Whisper Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "mossel-bay",
+  "id": "mby_001",
+  "name": "The Post Office Tree",
+  "species": "White Milkwood (Sideroxylon inerme)",
+  "age_estimate": "over 500 years, by the museum's sign",
+  "age_min": 500,
+  "age_max": null,
+  "location": {
+   "address": "Bartolomeu Dias Museum Complex, 1 Market Street, Mossel Bay",
+   "latitude": -34.180497,
+   "longitude": 22.141433,
+   "neighbourhood": "Santos Bay"
+  },
+  "story": "In 1501 a Portuguese sailor left a letter about a fleet lost in a storm in an old shoe, hung from a milkwood by the spring at Mossel Bay. Another Portuguese navigator found it, and sailors are said to have used the tree as a post office from then on. The museum's sign says this may well be the same tree and puts it at over 500 years. It is 8.5 metres tall, with a crown 33 metres across.",
+  "how_to_recognise": "You can recognise it by its low, wide crown over a paved spot with a stone monument and a bench. It stands in the grounds of the Dias Museum, near the spring.",
+  "access": "In the grounds of the Bartolomeu Dias Museum Complex on Market Street. Check the museum's hours before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Post_Office_Tree",
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/70998205",
+   "https://www.inaturalist.org/observations/314048776"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2021-03-09 (iNaturalist 70998205, 5 m accuracy); OpenStreetMap and two more points lie within 5 m.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 13: multi-stemmed, 2.3 and 2.66 m. The letter was Pero de Ataide's, found by Joao da Nova. Alive September 2025.",
+  "age_basis": "source",
+  "height_m": 8.5,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115520074/original.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Shaun Swanepoel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/70998205",
+   "status": "approved",
+   "width": 2048,
+   "height": 1536,
+   "taken_month": 3,
+   "taken_month_basis": "the observation's date, 2021-03-09"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 13, Post Office Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "hoekwil",
+  "id": "hkw_001",
+  "name": "The Woodville Big Tree",
+  "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Woodville Big Tree, near Hoekwil, Garden Route National Park",
+   "latitude": -33.93428,
+   "longitude": 22.64494,
+   "neighbourhood": "Woodville"
+  },
+  "story": "This is one of the largest yellowwoods in the forests between George and Knysna. South Africa's champion tree register measured it at 33.5 metres tall and 8.9 metres round, with a crown almost 30 metres across. It draws a steady stream of visitors.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.9 metres round, behind a wooden railing. It stands beside the short forest walk that starts at the Woodville parking place.",
+  "access": "Paid: SANParks charges a conservation fee in the Garden Route National Park. Check the current fee and hours before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/357060203",
+   "https://www.inaturalist.org/observations/165896020"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "More than ten GPS photographs taken at the tree lie within 10 m of this point (among them iNaturalist 165896020, 2 m accuracy).",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 26. Its rounded coordinate is 700 m off and not used. Alive April 2026. An observer notes a SANParks permit is required.",
+  "girth_cm": 890,
+  "height_m": 33.5,
+  "paid_entry": true,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651198660/original.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Christiaan Viljoen, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/357060203",
+   "status": "approved",
+   "width": 858,
+   "height": 2048,
+   "taken_month": 4,
+   "taken_month_basis": "the observation's date, 2026-04-25"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 26, Woodville Big Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "knysna",
+  "id": "kny_001",
+  "name": "The King Edward VII Tree",
+  "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+  "age_estimate": "over 600 years, by the park's sign",
+  "age_min": 600,
+  "age_max": null,
+  "location": {
+   "address": "Diepwalle Forest, north of Knysna, Garden Route National Park",
+   "latitude": -33.956611,
+   "longitude": 23.15245,
+   "neighbourhood": "Diepwalle"
+  },
+  "story": "The trunk of this yellowwood in the Knysna forest rises 22 metres before the crown begins. The national park's sign says the tree is more than 600 years old. It is almost 37 metres tall and seven metres round, and it is named after the British king Edward VII.",
+  "how_to_recognise": "You can recognise it by the boardwalk that leads to the foot of the trunk, seven metres round, and by the park's sign beside it. It stands near the Diepwalle forest station.",
+  "access": "Paid: SANParks charges a conservation fee in the Garden Route National Park. Check the current fee and hours before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/107620708",
+   "https://www.inaturalist.org/observations/340478248"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS photographs taken at the tree on 2026-02-27 (iNaturalist 340478248, 4 m accuracy) and 2022; OpenStreetMap's node is 6 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 9: 39 m, 6.92 m round. The sign: 600+ years, 36.9 m, 7 m, bole 22 m. Alive February 2026.",
+  "age_basis": "source",
+  "girth_cm": 700,
+  "height_m": 36.9,
+  "paid_entry": true,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15449304/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Nicola van Berkel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/10973597",
+   "status": "approved",
+   "width": 1286,
+   "height": 1715,
+   "taken_month": 2,
+   "taken_month_basis": "the observation's date, 2014-02-01"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 9, King Edward VII Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "knysna",
+  "id": "kny_002",
+  "name": "The Dalene Matthee Big Tree",
+  "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+  "age_estimate": "about 880 years, by the park's sign",
+  "age_min": 800,
+  "age_max": 900,
+  "location": {
+   "address": "Krisjan-se-Nek, Goudveld, Garden Route National Park, near Rheenendal",
+   "latitude": -33.91668,
+   "longitude": 22.95787,
+   "neighbourhood": "Goudveld"
+  },
+  "story": "This yellowwood is a memorial to Dalene Matthee, the writer of Circles in a Forest, a novel about the Knysna woodcutters and the elephants. The sign at the tree puts it at about 880 years old and 40 metres tall. The trunk is 1.72 metres through, and the Circles in a Forest trail starts here.",
+  "how_to_recognise": "You can recognise it by the green sign with Dalene Matthee's name and the wooden railing round the trunk. It stands at the Krisjan-se-Nek picnic site in the Goudveld forest.",
+  "access": "Paid: SANParks charges a conservation fee in the Garden Route National Park. Check the current fee and hours before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/10969577",
+   "https://www.inaturalist.org/observations/417701017"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "Five GPS photographs taken at the tree between 2021 and 2026 lie within 5 m of this point (latest iNaturalist 417701017); OpenStreetMap's node is 10 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 28: 35.4 m, 5.4 m round. Alive November 2026.",
+  "age_basis": "source",
+  "girth_cm": 540,
+  "height_m": 40,
+  "paid_entry": true,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15442113/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Nicola van Berkel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/10969577",
+   "status": "approved",
+   "width": 1286,
+   "height": 1715,
+   "taken_month": 3,
+   "taken_month_basis": "the observation's date, 2014-03-19"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 28, The Dalene Matthee Big Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "hogsback",
+  "id": "hgb_001",
+  "name": "The Eastern Monarch",
+  "species": "Outeniqua Yellowwood (Afrocarpus falcatus)",
+  "age_estimate": "about 800 years, by the sign",
+  "age_min": 700,
+  "age_max": 900,
+  "location": {
+   "address": "Auckland Nature Reserve, Hogsback, Eastern Cape",
+   "latitude": -32.60224,
+   "longitude": 26.94439,
+   "neighbourhood": "Hogsback"
+  },
+  "story": "The first 13 metres of this yellowwood have no branches at all. The sign at its foot gives a trunk 8.5 metres round, a height of 38 metres and an age of about 800 years. It is one of the largest trees in the Eastern Cape and stands on a forest path that goes on to the waterfalls of Hogsback.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.5 metres round, and the green Eastern Cape Monarch sign. It stands on the Big Tree trail near the village of Hogsback.",
+  "access": "Free. A forest walk from Main Road in Hogsback; parts of the path beyond the tree are steep.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.sa-venues.com/things-to-do/easterncape/big-tree",
+   "https://www.inaturalist.org/observations/8285772",
+   "https://www.inaturalist.org/observations/341664635"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS photographs taken at the tree in 2014 and 2017 (iNaturalist 10948792 and 8285772) lie within 5 m; seen again in February 2026.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 27: 39.4 m. Sign: 8.5 m, 38.0 m, bole 13.0 m, approx 800 years.",
+  "age_basis": "source",
+  "girth_cm": 850,
+  "height_m": 38,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15399321/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Nicola van Berkel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/10948792",
+   "status": "approved",
+   "width": 1200,
+   "height": 1600,
+   "taken_month": 3,
+   "taken_month_basis": "the observation's date, 2014-03-14"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 27, Eastern Monarch",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "durban",
+  "id": "drb_001",
+  "name": "The Banyan of Durban Botanic Gardens",
+  "species": "Indian Banyan (Ficus benghalensis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Durban Botanic Gardens, Berea, Durban",
+   "latitude": -29.84538,
+   "longitude": 31.00606,
+   "neighbourhood": "Berea"
+  },
+  "story": "One banyan here has grown into a thicket of its own, on roots that came down from the branches and turned into trunks. It is a national champion tree, 31 metres tall. The garden around it was opened in 1851 and is the oldest surviving botanic garden in Africa.",
+  "how_to_recognise": "You can recognise it by the curtain of grey trunks under one crown. It stands on the western side of the garden; a second, similar banyan grows about 150 metres to the east.",
+  "access": "A public botanic garden. Check the opening hours before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://en.wikipedia.org/wiki/Durban_Botanic_Gardens",
+   "https://www.inaturalist.org/observations/191337838"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2023-11-11 (iNaturalist 191337838, 5 m accuracy); two other observers of the champion banyan stand within 30 m.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 92, 31 m. Two banyans stand in the garden and the photographer was not sure which is the listed one; two other observers point to this one.",
+  "height_m": 31,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335630939/original.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Shaun Swanepoel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/191337838",
+   "status": "approved",
+   "width": 2048,
+   "height": 1536,
+   "taken_month": 11,
+   "taken_month_basis": "the observation's date, 2023-11-11"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 92, The Durban Banyan Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "pretoria",
+  "id": "ptr_001",
+  "name": "The Wonderboom",
+  "species": "Wonderboom Fig (Ficus salicifolia)",
+  "age_estimate": "about 1,000 years",
+  "age_min": 900,
+  "age_max": 1100,
+  "location": {
+   "address": "Wonderboom Nature Reserve, Lavender Road, Pretoria",
+   "latitude": -25.687292,
+   "longitude": 28.191775,
+   "neighbourhood": "Annlin West"
+  },
+  "story": "What looks like a small wood is one fig tree. Its branches bent down to the ground, took root and grew new trunks, and those did the same again, until 13 trunks stood in rings around the first. The register puts it at about 1,000 years old and 22 metres tall, with a crown 61 metres across. Ox wagons used to rest here, and legend has a chief buried under the tree.",
+  "how_to_recognise": "You can recognise it by the ring of trunks around one centre, with a wooden walkway around them. It stands at the foot of the hill, near the entrance of the reserve.",
+  "access": "In a municipal nature reserve with its entrance on Lavender Road. Check the hours and the fee before going.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Wonderboom_Nature_Reserve",
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/9155467",
+   "https://www.inaturalist.org/observations/375535824"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node; six GPS photographs taken at the tree lie within 10 m (among them iNaturalist 9155467, 5 m accuracy).",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 3; the trunks measure 2 to 7.14 m round. Alive June 2026.",
+  "age_basis": "source",
+  "height_m": 22,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12868498/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Tony Rebelo, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/9460142",
+   "status": "approved",
+   "width": 2048,
+   "height": 1365,
+   "taken_month": 1,
+   "taken_month_basis": "the observation's date, 2018-01-08"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 3, Wonderboom fig of Pretoria",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "pretoria",
+  "id": "ptr_002",
+  "name": "The Moreton Bay Fig of Pretoria Zoo",
+  "species": "Moreton Bay Fig (Ficus macrophylla)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "National Zoological Garden, Boom Street, Pretoria",
+   "latitude": -25.737804,
+   "longitude": 28.189061,
+   "neighbourhood": "Pretoria Central"
+  },
+  "story": "The figs on this tree do not ripen, because the tiny Australian wasp that pollinates it does not live in South Africa. In summer the unripe ones cover the ground. The trunk is 11.94 metres round and the crown more than 40 metres wide. The zoo's sign calls it the second largest of its kind in the country.",
+  "how_to_recognise": "You can recognise it by the trunk, 11.94 metres round, and the wooden Moreton Bay Fig sign. It stands near the entrance of the zoo.",
+  "access": "Paid entry: the tree stands inside Pretoria Zoo, near the entrance.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.inaturalist.org/observations/11278570",
+   "https://www.inaturalist.org/observations/277937033"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2017-03-11 (iNaturalist 11278570, 1 m accuracy); seen again on 2025-05-02, 26 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 64, The Zoo Giant, 27 m. Facts on the wasp from the zoo's sign in the photographs.",
+  "girth_cm": 1194,
+  "height_m": 27,
+  "paid_entry": true,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16035746/original.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Shaun Swanepoel, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/11278570",
+   "status": "approved",
+   "width": 577,
+   "height": 1024,
+   "taken_month": 3,
+   "taken_month_basis": "the observation's date, 2017-03-11"
+  },
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 64, The Zoo Giant",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "johannesburg",
+  "id": "jnb_001",
+  "name": "The Ruth Fischer Tree",
+  "species": "Lombardy Poplar (Populus nigra 'Italica')",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Corner of Fawley and Lothbury Avenue, Auckland Park, Johannesburg",
+   "latitude": -26.18264,
+   "longitude": 28.006523,
+   "neighbourhood": "Auckland Park"
+  },
+  "story": "People on the run from the apartheid police looked for this poplar. It marked the way to the safe house of Ruth Fischer, daughter of Bram Fischer, the lawyer who was sentenced to life for his part in the struggle. It is 22 metres tall, 3.52 metres round, and a national champion tree for its history rather than its size.",
+  "how_to_recognise": "You can recognise it by its tall, narrow shape and a trunk 3.52 metres round, grown over with climbers. It stands at the corner of Fawley and Lothbury, in Auckland Park.",
+  "access": "Free, on the street.",
+  "verified_sources": [
+   "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+   "https://www.lucilledavie.co.za/post/jozi-s-champion-tree-dies-but-acorns-exist",
+   "https://www.jhbcityparksandzoo.com/services-facilities/urban-forestry/champion-trees",
+   "https://www.inaturalist.org/observations/247076011"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the poplar on 2024-10-13 (iNaturalist 247076011, 14 m accuracy). The register's coordinate is 35 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Register no. 24. Alive October 2024.",
+  "girth_cm": 352,
+  "height_m": 22,
+  "official_register": {
+   "name": "South African Champion Trees (National Forests Act): no. 24, Ruth Fischer Tree",
+   "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+  }
+ },
+ {
+  "slug": "kruger-national-park",
+  "id": "krp_001",
+  "name": "The Southernmost Baobab",
+  "species": "Baobab (Adansonia digitata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Off the H1-3 between Satara and Tshokwane, Kruger National Park",
+   "latitude": -24.618412,
+   "longitude": 31.787038,
+   "neighbourhood": "Satara"
+  },
+  "story": "This is the southernmost wild baobab in Africa. It stands in the bush between the camps of Satara and Tshokwane in Kruger National Park, and the park's maps mark it as a landmark.",
+  "how_to_recognise": "You can recognise it by its broad, folded trunk and round crown, the only baobab around. It stands at the end of a short side road off the main road between Satara and Tshokwane.",
+  "access": "Paid: inside Kruger National Park, reached by car. Stay in the car except where the park allows getting out.",
+  "verified_sources": [
+   "https://janemming.com/2018/10/08/the-worlds-southernmost-baobab-trees/",
+   "https://www.inaturalist.org/observations/103210308",
+   "https://www.inaturalist.org/observations/118659999"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2021-12-16 (iNaturalist 103210308, 9 m accuracy); OpenStreetMap's node 'Most Southerly Baobab' is 34 m away.",
+  "verify_notes": "2026-12-29 South Africa run. Southernmost wild baobab: Jan Emming, a botanist's travel notes, and the park's maps. Alive December 2025. No measurements found.",
+  "paid_entry": true,
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172686665/original.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Manuel R Popp, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/103210308",
+   "status": "approved",
+   "width": 2048,
+   "height": 1536,
+   "taken_month": 12,
+   "taken_month_basis": "the observation's date, 2021-12-16"
+  }
+ },
+ {
+  "slug": "leydsdorp",
+  "id": "lyd_001",
+  "name": "The Leydsdorp Baobab",
+  "species": "Baobab (Adansonia digitata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Off the R71 near Gravelotte, Leydsdorp, Limpopo",
+   "latitude": -23.957066,
+   "longitude": 30.575097,
+   "neighbourhood": "Leydsdorp"
+  },
+  "story": "This baobab takes its name from Leydsdorp, the gold-rush town next to it. It stands about halfway between Tzaneen and Hoedspruit. An age of 2,000 to 2,500 years is often given for it, without a measurement behind it.",
+  "how_to_recognise": "You can recognise it by its thick, reddish trunk leaning to one side on bare red ground. It stands just off the road between Gravelotte and Tzaneen.",
+  "access": "Visited in daylight, with a small fee for the caretaker. Ask locally before going.",
+  "verified_sources": [
+   "https://portfoliocollection.com/attractions/south-africa/kruger-national-park/leydsdorp-baobab-tree/",
+   "https://www.sa-venues.com/things-to-do/limpopo/hug-the-big-baobab",
+   "https://www.inaturalist.org/observations/103239677",
+   "https://www.inaturalist.org/observations/396440383"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 2021-12-18 (iNaturalist 103239677, 9 m accuracy); three later points lie within 30 m, the latest of August 2026.",
+  "verify_notes": "2026-12-29 South Africa run. No measurement found. The often quoted 2,000 to 2,500 years has no dating behind it. Alive August 2026. The fee: a 2019 Getaway piece (R10) and visitor reviews of 2023.",
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172740385/original.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Manuel R Popp, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/103239677",
+   "status": "approved",
+   "width": 1536,
+   "height": 2048,
+   "taken_month": 12,
+   "taken_month_basis": "the observation's date, 2021-12-18"
+  }
+ }
+]

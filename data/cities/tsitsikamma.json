@@ -22,8 +22,8 @@
       "height_m": 36,
       "location": {
         "address": "Plaatbos Nature Reserve, near Storms River Village, Garden Route National Park (Tsitsikamma), Eastern Cape",
-        "latitude": -33.96606,
-        "longitude": 23.89531,
+        "latitude": -33.96476,
+        "longitude": 23.89936,
         "neighbourhood": "Storms River"
       },
       "story": "More than 80,000 people a year walk a short trail near Storms River to see this Outeniqua yellowwood. South Africa's champion tree register gives it 36 metres tall and about nine metres round. Estimates of its age run from 600 to more than 1,000 years. It has its own car park just off the N2, and a boardwalk leads to it through the Garden Route National Park.",
@@ -46,8 +46,8 @@
         "name": "South African Champion Trees (National Forests Act; entry 25, Tsitsikamma Big Tree, size index 379)",
         "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
       },
-      "location_precision": "approximate",
-      "pin_source": "Plus code 2VMW+H4 (reader, Google Maps) recovered to -33.96606,23.89531; Wikipedia's champion register list gives -33.96583,23.89667 (arcsecond rounded). The two differ by about 125 m, so kept approximate; tree stands at the end of a short signed forest boardwalk trail"
+      "location_precision": "confirmed",
+      "pin_source": "GPS photographs taken at the tree (iNaturalist 338051340, 343303388 and 268371466, each 4 m accuracy) lie within 20 m of this point, and OpenStreetMap's node is 18 m away. Moved about 400 m on 2026-12-29 from the plus code first sent, which marks the car park side of the trail."
     }
   ],
   "faq": [

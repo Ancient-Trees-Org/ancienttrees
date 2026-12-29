@@ -53,10 +53,17 @@
       "curation_status": "flagged",
       "story": "According to local legend, horses that died on the Dzieduszycki estate were buried at the foot of this plane tree. Harvest feasts are said to have been held under it every year, and women from the village are remembered learning to read, sew and dance in its shade.\n\nIt is a London plane, 5.6 metres round and about 26 metres high. The park's own history says it is almost 300 years old, the regional tourist board says 200. The family laid out the park around 1820 in front of their palace, now a museum. In 2017 the plane was entered in Poland's Tree of the Year contest.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Monumental_Platan_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Ivan Ruggiero, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3072,
+        "height": 4080,
+        "taken_month": 6,
+        "season_seen": "green",
+        "note": "Trunk and crown in evening sun on the round bed before the palace, geotag 38 m."
       },
       "how_to_recognise": "You can recognise it by its size alone, 5.6 metres round, easily the largest tree in the park. It stands dead centre of the grounds, directly in front of the Dzieduszycki Palace entrance.",
       "verify_notes": "Source 1 (Zycie Podkarpackie, 2017-06-15, live URL 403s, fetched via Wayback Machine): girth 5.6m, height ~26m, 'around 300 years old', entered into Poland's 2017 Tree of the Year contest; local folklore says horses that died on the estate were buried under it as feed for the tree, and Dzieduszycki family harvest feasts were held under its crown, village women reportedly learned reading/sewing/dancing in its shade. Source 2 (Powiat Przeworski tourist-board article): describes 'a 200-year-old plane tree preserved in front of the palace', conflicting on age; both figures recorded, no winner picked. DESTINATION CALL: published as a single-famous-tree place (2026-08-31 exception) on the strength of its own folklore, size and national contest entry, a close call recorded in LOG.md 2026-09-17. The same park reportedly also holds a large American tulip tree near the orangery, a possible second specimen worth checking for a future two-tree cluster; not verified this pass."

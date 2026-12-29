@@ -1,0 +1,578 @@
+{
+ "places": {
+  "calgary": {
+   "trees": [
+    {
+     "id": "cgy_002",
+     "name": "The Fish Creek Giant",
+     "species": "Balsam Poplar (Populus balsamifera)",
+     "age_estimate": "roughly 120 years",
+     "age_min": 100,
+     "age_max": 140,
+     "age_basis": "source",
+     "girth_cm": 528,
+     "location": {
+      "address": "Hull's Wood, Fish Creek Provincial Park, Calgary, Alberta",
+      "latitude": 50.90307,
+      "longitude": -114.01042,
+      "neighbourhood": "Fish Creek Provincial Park"
+     },
+     "story": "The Alberta Tree Register calls this the largest balsam poplar recorded in the province, as of August 2024. The trunk is 5.28 metres round. It stands in Hull's Wood in Fish Creek Provincial Park, close to the Bow River, and the register puts it at about 120 years old. A second giant, only three centimetres less round, stands about eight kilometres up the river in Carburn Park.",
+     "how_to_recognise": "You can recognise it by the trunk, 5.28 metres round. It stands in Hull's Wood, in Fish Creek Provincial Park.",
+     "verified_sources": [
+      "https://albertatreeregister.github.io/Map/",
+      "https://www.inaturalist.org/observations/241735571",
+      "https://www.inaturalist.org/observations/130723255"
+     ],
+     "access": "Free; provincial park, open to the public",
+     "location_precision": "confirmed",
+     "verify_notes": "Alberta Tree Register (facts only, public map): girth 5.28 m, condition excellent, age 121, 'as of August 2024 the largest recorded Balsam Poplar in Alberta'. Photographed on iNaturalist 2020-01-20, 2022-08-10 (Hull's Wood) and 2024-09-14, all within 30 m of the pin. One observer names it Populus trichocarpa. Age is the register's, method not stated."
+    },
+    {
+     "id": "cgy_003",
+     "name": "The Carburn Park Giant",
+     "species": "Balsam Poplar (Populus balsamifera)",
+     "age_estimate": "about 119 years",
+     "age_min": 110,
+     "age_max": 125,
+     "age_basis": "source",
+     "girth_cm": 525,
+     "location": {
+      "address": "Carburn Park, Calgary, Alberta",
+      "latitude": 50.97837,
+      "longitude": -114.03259,
+      "neighbourhood": "Riverbend"
+     },
+     "story": "The heritage tree sign by this balsam poplar in Carburn Park carries the year 1907. The trunk is 5.25 metres round, three centimetres short of the biggest one recorded in Alberta, which stands further down the same river in Fish Creek Provincial Park. It grows beside the Bow, and the Alberta Tree Register puts its size down to that water.",
+     "how_to_recognise": "You can recognise it by the trunk, 5.25 metres round, and by the heritage tree sign with the year 1907. It stands beside the Bow River in Carburn Park.",
+     "verified_sources": [
+      "https://albertatreeregister.github.io/Map/",
+      "https://www.inaturalist.org/observations/315364156",
+      "https://www.inaturalist.org/observations/402898384"
+     ],
+     "access": "Free; public city park",
+     "location_precision": "confirmed",
+     "verify_notes": "Alberta Tree Register: girth 5.25 m, excellent, age 119, beside the river. iNaturalist 315364156 (2025-09-20, 3 m accuracy) records 'Heritage tree year on sign 1907'. 18 observations within 80 m, newest 2026-09-23: alive. What exactly the 1907 marks was not seen."
+    },
+    {
+     "id": "cgy_004",
+     "name": "The Crescent Heights Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "not documented",
+     "girth_cm": 490,
+     "location": {
+      "address": "1201 2 Street NW, Calgary, Alberta",
+      "latitude": 51.0622,
+      "longitude": -114.06906,
+      "neighbourhood": "Crescent Heights"
+     },
+     "story": "This cottonwood in a Crescent Heights park is 1.56 metres through the trunk, and none of the other trees on Calgary's heritage list has a thicker one. That makes it close to five metres round. The list holds more than two thousand of the city's trees, most of them street elms and poplars.",
+     "how_to_recognise": "You can recognise it by the trunk, almost five metres round. It stands in the park at 1201 2 Street NW.",
+     "verified_sources": [
+      "https://data.calgary.ca/Environment/Public-Trees/tfs4-3wwa",
+      "https://www.inaturalist.org/observations/163051145"
+     ],
+     "access": "Free; public city park",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Calgary Public Trees (the ground's owner), T-32503019: Populus deltoides, dbh 156 cm, condition 66, heritage_trees Y, dedicated park. Tied at 156 cm with T-32020634, a poplar at 1110 Prospect Av SW. 2,451 trees flagged heritage on 2026-12-29. iNaturalist 163051145, 2023-05-21, on the spot. Girth = dbh x pi."
+    },
+    {
+     "id": "cgy_005",
+     "name": "The Cliff Bungalow Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "not documented",
+     "girth_cm": 481,
+     "location": {
+      "address": "316 20 Avenue SW, Calgary, Alberta",
+      "latitude": 51.03537,
+      "longitude": -114.07008,
+      "neighbourhood": "Mission"
+     },
+     "story": "A street tree with a trunk 1.53 metres thick, on Calgary's own list of heritage trees. This cottonwood stands on the verge at 316 20 Avenue SW, among houses in the old inner city. It is about 4.8 metres round, and the city's records gave it a better condition score than its neighbours on this block.",
+     "how_to_recognise": "You can recognise it by the trunk, about 4.8 metres round, far thicker than the maple and the elm nearby. It stands on the verge in front of 316 20 Avenue SW.",
+     "verified_sources": [
+      "https://data.calgary.ca/Environment/Public-Trees/tfs4-3wwa",
+      "https://albertatreeregister.github.io/Map/"
+     ],
+     "access": "Free; on the public street",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Calgary Public Trees T-32052013: Populus deltoides, dbh 153 cm, condition 63, heritage Y, blockside. Neighbours within 40 m: Manitoba maple 108 cm (53), American elm 86 cm (59). Alberta Tree Register: dbh 1.58 m, excellent, same tree id. Girth = dbh x pi."
+    },
+    {
+     "id": "cgy_006",
+     "name": "The 15 Avenue Poplar",
+     "species": "Poplar (Populus sp.)",
+     "age_estimate": "not documented",
+     "girth_cm": 456,
+     "location": {
+      "address": "15 Avenue NW, Calgary, Alberta",
+      "latitude": 51.06588,
+      "longitude": -114.06711,
+      "neighbourhood": "Crescent Heights"
+     },
+     "story": "Among the street trees on Calgary's heritage list, only a few have a trunk like this. It is 1.45 metres through, about 4.5 metres round, and the city keeps it on its list of heritage trees. It is a poplar cultivar called Brooks number 6, and it stands along 15 Avenue NW, about 400 metres north of the big cottonwood of Crescent Heights.",
+     "how_to_recognise": "You can recognise it by the trunk, about 4.5 metres round. It stands on the verge of 15 Avenue NW.",
+     "verified_sources": [
+      "https://data.calgary.ca/Environment/Public-Trees/tfs4-3wwa"
+     ],
+     "access": "Free; on the public street",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Calgary Public Trees (ground's owner) T-32394500: 'Poplar, Brooks, number 6', dbh 145 cm, condition 66, heritage Y, blockside. One source, the owner's own inventory. Girth = dbh x pi."
+    }
+   ],
+   "page": {
+    "city": "Calgary",
+    "country": "Canada",
+    "status": "needs_curation",
+    "intro": "Two balsam poplars beside the Bow River are the giants of Calgary. The Fish Creek Giant is 5.28 metres round and the one in Carburn Park 5.25 metres. Closer to the centre stand two cottonwoods and a poplar from the city's own list of heritage trees. In Reader Rock Garden you can visit a blue spruce that was planted in 1918, when it still counted as exotic here.",
+    "meta_description": "Old trees in Calgary: two giant balsam poplars beside the Bow River, big cottonwoods near the centre and a blue spruce from 1918.",
+    "question_meta": "The Fish Creek Giant, a balsam poplar about 120 years old and 5.28 metres round, is the oldest tree on our map of Calgary.",
+    "question_answer": "The oldest tree on our map of Calgary is the Fish Creek Giant, a balsam poplar of roughly 120 years in Fish Creek Provincial Park. It is 5.28 metres round. The Carburn Park Giant, further up the Bow River, carries a sign with the year 1907.",
+    "question_context": "Calgary's best dated tree is a Colorado blue spruce in Reader Rock Garden. The City of Calgary, which owns the garden, records that it was planted in 1918, so its age comes from a date rather than an estimate. When it went in, a blue spruce counted as an exotic tree in Calgary. The species is native to the Rocky Mountains further south, in the United States, and its name comes from Colorado. The garden around it was the work of William Reader, Calgary's parks superintendent, whom the city credits with over 800 acres of park space and tens of thousands of trees. His rock garden was restored in 2006 and is now a Provincial Historic Resource. The spruce stands on the corner of the main lawn, beside the house, and the city's walking tour of the garden names it as one of the things to see there. Reader Rock Garden is a public city park garden and free to enter. For the spruce the map pin marks the garden rather than the tree itself, so look for the blue spruce at the corner of the lawn by the house.",
+    "faq": [
+     {
+      "q": "Where are the biggest trees in Calgary?",
+      "a": "Beside the Bow River, in Fish Creek Provincial Park and Carburn Park. Both are balsam poplars more than five metres round."
+     },
+     {
+      "q": "Is there a big old tree near the centre?",
+      "a": "Yes. A cottonwood almost five metres round stands in a park at 1201 2 Street NW in Crescent Heights."
+     },
+     {
+      "q": "Are they free to visit?",
+      "a": "Yes. They stand in public parks and along public streets."
+     }
+    ],
+    "hero_tree_id": "cgy_002",
+    "oldest_tree_id": "cgy_002"
+   }
+  },
+  "edmonton": {
+   "trees": [
+    {
+     "id": "edt_002",
+     "name": "The Tuck Shop Tree",
+     "species": "Butternut (Juglans cinerea)",
+     "age_estimate": "about 86 years",
+     "age_min": 75,
+     "age_max": 95,
+     "age_basis": "source",
+     "girth_cm": 168,
+     "height_m": 13,
+     "location": {
+      "address": "Faculty Club, 11435 Saskatchewan Drive NW, Edmonton, Alberta",
+      "latitude": 53.52998,
+      "longitude": -113.52877,
+      "neighbourhood": "University of Alberta"
+     },
+     "story": "Generations of students drank their coffee at the Tuck Shop on the University of Alberta campus. The shop is gone, and the tree from its back yard is still here. Hugh Knowles, who looked after the campus grounds, had it moved to the Faculty Club. For years people took it for a black walnut, the only one on campus. The Alberta Tree Register lists it as a butternut, about 86 years old and 13 metres tall.",
+     "how_to_recognise": "You can recognise it by the trunk, about 1.7 metres round. It stands beside the Faculty Club on Saskatchewan Drive.",
+     "verified_sources": [
+      "https://albertatreeregister.github.io/Map/",
+      "https://www.csla-aapc.ca/awards/college-fellows/hugh-knowles"
+     ],
+     "access": "Free; open university campus",
+     "location_precision": "confirmed",
+     "verify_notes": "Two sources: Alberta Tree Register (butternut, girth 1.68 m, 13 m, age 86, excellent; transplanted from the Tuck Shop's back yard, misidentified as black walnut, plaque made) and the Canadian Society of Landscape Architects on Hugh Knowles ('the only black walnut on campus, transplanted from the backyard of a former tuck shop to the Faculty Club'). Species follows the register. Pin: register coordinate, on a crown beside the club in aerial imagery (Esri)."
+    },
+    {
+     "id": "edt_003",
+     "name": "The Westmount Silver Maple",
+     "species": "Silver Maple (Acer saccharinum)",
+     "age_estimate": "not documented",
+     "girth_cm": 390,
+     "location": {
+      "address": "Villa Avenue NW, Edmonton, Alberta",
+      "latitude": 53.545527,
+      "longitude": -113.540719,
+      "neighbourhood": "Westmount"
+     },
+     "story": "Silver maples belong a long way east of Edmonton. This one on Villa Avenue has reached 1.24 metres through the trunk all the same, about 3.9 metres round. It stands on the verge in Westmount, and the city's tree records list only one other silver maple on its streets that is thicker, a few streets away and in poor condition.",
+     "how_to_recognise": "You can recognise it by the trunk, about 3.9 metres round. It stands on the verge at 10312 Villa Avenue NW.",
+     "verified_sources": [
+      "https://data.edmonton.ca/Environmental-Services/Trees/eecg-fc54",
+      "https://albertatreeregister.github.io/Map/"
+     ],
+     "access": "Free; on the public street",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Edmonton trees (ground's owner) id 443048: silver maple, dbh 124 cm, condition 65, boulevard. Id 443613, 141 cm, condition 30, 125 Street, is the thicker one. Alberta Tree Register lists the same tree at 10312 Villa Ave; its 13 m girth is an error. Girth = dbh x pi."
+    },
+    {
+     "id": "edt_004",
+     "name": "The Downtown Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "not documented",
+     "girth_cm": 399,
+     "location": {
+      "address": "Downtown Edmonton, Alberta, about 300 metres south of the Holowach Tree",
+      "latitude": 53.537776,
+      "longitude": -113.502827,
+      "neighbourhood": "Downtown"
+     },
+     "story": "No other cottonwood in the city's tree records is as thick as this one, and it stands on a downtown street. The trunk is 1.27 metres through, about four metres round. The Holowach Tree, the horse chestnut that Edmonton saved from felling, is a walk of about 300 metres to the north.",
+     "how_to_recognise": "You can recognise it by the trunk, about four metres round. It stands on the verge of a downtown street, about 300 metres south of the Holowach Tree.",
+     "verified_sources": [
+      "https://data.edmonton.ca/Environmental-Services/Trees/eecg-fc54"
+     ],
+     "access": "Free; on the public street",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Edmonton trees (ground's owner) id 154290: 'Poplar, Cottonwood', dbh 127 cm, condition 65, boulevard. One source, the owner's own inventory. Girth = dbh x pi."
+    },
+    {
+     "id": "edt_005",
+     "name": "The Victoria Park Poplar",
+     "species": "Poplar (Populus sp.)",
+     "age_estimate": "not documented",
+     "girth_cm": 521,
+     "location": {
+      "address": "Victoria Park, River Valley Road, Edmonton, Alberta",
+      "latitude": 53.53782,
+      "longitude": -113.535605,
+      "neighbourhood": "River Valley Victoria"
+     },
+     "story": "This is the thickest poplar in Edmonton's tree records, 1.66 metres through and about 5.2 metres round. It stands in Victoria Park, down in the river valley below downtown. It is a hybrid poplar.",
+     "how_to_recognise": "You can recognise it by the trunk, about 5.2 metres round. It stands in Victoria Park, in the river valley.",
+     "verified_sources": [
+      "https://data.edmonton.ca/Environmental-Services/Trees/eecg-fc54"
+     ],
+     "access": "Free; public city park",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Edmonton trees (ground's owner) id 416237: 'Poplar, Hybrid', dbh 166 cm, condition 65, park, River Valley Victoria. Thickest poplar in the dataset on 2026-12-29. One source, the owner's own inventory. Girth = dbh x pi."
+    }
+   ],
+   "page": {
+    "city": "Edmonton",
+    "country": "Canada",
+    "status": "needs_curation",
+    "intro": "In downtown Edmonton a horse chestnut stands in the middle of a back alley, grown from a seed that came from Vienna. It was saved from felling in 1998. A short walk south stands the thickest cottonwood in the city's records. Across the river, the university moved a tree from the yard of its old coffee shop to the Faculty Club. A poplar more than five metres round grows down in Victoria Park.",
+    "meta_description": "Old trees in Edmonton: the Holowach Tree in its downtown alley, the Tuck Shop Tree on campus and a giant poplar in Victoria Park.",
+    "question_meta": "Edmonton's Holowach Tree is a horse chestnut about 100 years old, grown from a Viennese seed and saved from felling in 1998.",
+    "question_answer": "Edmonton's best known old tree is the Holowach Tree, a horse chestnut about 100 years old in the alley south of Jasper Avenue, between 105 and 106 Street. It grew from a seed that Walter Holowach brought home from Vienna.",
+    "question_context": "The horse chestnut in the alley off Jasper Avenue is the city's best known tree, and it is a family story. Walter's father Sam was a Ukrainian immigrant who had given up homesteading for a business in the city. Walter went on to play in the Edmonton Symphony Orchestra, and his brother Ambrose became Alberta's first cabinet minister of Ukrainian origin in 1962. When the tree was due to be cut down in 1998, the city stepped in after residents rallied to save it. The family had their shop and their home here, just off Jasper Avenue, and they planted the tree behind it. Today it stands in the middle of a downtown alley, about a hundred years after it went into the ground as a seed from another continent. There is a wrought iron fence around the trunk and a bench to sit on. Horse chestnuts are not native to Alberta. The best time to come is late spring, when it is in flower. It stands in a public alley, so you can visit it at any time for free.",
+    "faq": [
+     {
+      "q": "Where is the Holowach Tree?",
+      "a": "In the alley south of Jasper Avenue, between 105 and 106 Street, in downtown Edmonton."
+     },
+     {
+      "q": "What is the Tuck Shop Tree?",
+      "a": "A butternut on the University of Alberta campus. It stood in the back yard of the students' coffee shop and was moved to the Faculty Club."
+     },
+     {
+      "q": "Where is the biggest poplar?",
+      "a": "In Victoria Park, in the river valley. It is about 5.2 metres round."
+     }
+    ],
+    "hero_tree_id": "edt_001",
+    "oldest_tree_id": "edt_001"
+   }
+  },
+  "halifax": {
+   "trees": [
+    {
+     "id": "hfx_002",
+     "name": "The Weeping Ash the Arborist Spared",
+     "species": "Weeping Ash (Fraxinus excelsior 'Pendula')",
+     "age_estimate": "not documented",
+     "location": {
+      "address": "Halifax Public Gardens, Halifax, Nova Scotia",
+      "latitude": 44.64392,
+      "longitude": -63.58138,
+      "neighbourhood": "South End"
+     },
+     "story": "The arborist who came to cut this weeping ash down refused to do it. It had grown frail with age, but they found it too beautiful and trimmed it back instead. That is how the Halifax Public Gardens tell it in their audio tour. It is one of only two weeping ashes left from the garden's original design, when a group of them stood around the fountain. The gardeners have planted a young one in its shade to take over one day.",
+     "how_to_recognise": "You can recognise it by the branches that hang down from an old, thick trunk, with a young weeping ash growing in its shade. It stands close to the big weeping beech.",
+     "verified_sources": [
+      "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+      "https://www.inaturalist.org/observations/386647395",
+      "https://www.inaturalist.org/observations/224674485",
+      "https://www.inaturalist.org/observations/129285158"
+     ],
+     "access": "Free public garden; gate hours and season set by the city",
+     "location_precision": "confirmed",
+     "verify_notes": "Public Gardens' weeping-tree audio tour (2022). Two old weeping European ashes remain of the original fountain planting plus a young replacement; one of the two was the spared one, and the tour does not say which trunk, so the pin is on the pair's spot from three iNaturalist fixes within 15 m (2022-08-03, 2024-06-23 at 5 m, 2026-07-30). Alive 2026-07-30."
+    },
+    {
+     "id": "hfx_003",
+     "name": "The Horticultural Hall Elms",
+     "species": "Elm (Ulmus sp.)",
+     "age_estimate": "over 150 years",
+     "age_min": 152,
+     "age_max": 185,
+     "age_basis": "derived",
+     "location": {
+      "address": "Horticultural Hall, Halifax Public Gardens, Halifax, Nova Scotia",
+      "latitude": 44.64225,
+      "longitude": -63.58185,
+      "neighbourhood": "South End"
+     },
+     "story": "These elms are the oldest trees in the Halifax Public Gardens, by the gardens' own account. One was planted at each corner of Horticultural Hall, back when this was a private garden and you needed a membership to get in. The city took the grounds over in 1874 and opened them to everybody. The path around the hall passes two of them.",
+     "how_to_recognise": "You can recognise them by where they stand, at the corners of Horticultural Hall. The path around the hall passes one, and about twenty metres on a second on the north side.",
+     "verified_sources": [
+      "https://halifaxpublicgardens.ca/s/Royal-Connections-Audio-Tour-Transcript.pdf",
+      "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+      "https://www.inaturalist.org/observations/389669686"
+     ],
+     "access": "Free public garden; gate hours and season set by the city",
+     "location_precision": "approximate",
+     "verify_notes": "Public Gardens' Royal Connections audio tour: a large elm by Horticultural Hall and a second on its north side; 'the oldest in the Gardens', planted at each corner of the hall as part of the original Horticultural Gardens. Weeping-tree tour: the society's garden, members only, absorbed in 1874. Age derived from that: planted before 1874. How many of the corner elms still stand is not stated; the tour passes two. iNaturalist Ulmus glabra 389669686 (2026-08-09, 4 m) and U. americana 304334801 (2025) beside the hall; species left at genus. Pin approximate.",
+     "location_site": {
+      "name": "Horticultural Hall",
+      "radius_m": 30
+     }
+    },
+    {
+     "id": "hfx_004",
+     "name": "The Sackville Gate Tulip Tree",
+     "species": "Tulip Tree (Liriodendron tulipifera)",
+     "age_estimate": "not documented",
+     "location": {
+      "address": "Halifax Public Gardens, corner of Sackville Street and South Park Street, Halifax, Nova Scotia",
+      "latitude": 44.64408,
+      "longitude": -63.58099,
+      "neighbourhood": "South End"
+     },
+     "story": "Visitors to the Halifax Public Gardens sometimes find yellow-green petals on the path and cannot see where they came from. They fall from this tulip tree, which holds its flowers high up in the crown. Tulip trees grow wild no closer than southern Ontario and the United States. This tall one stands just inside the gate at Sackville Street and South Park Street, in the part of the gardens where the city laid out its first public garden in 1867.",
+     "how_to_recognise": "You can recognise it by its height and by the label 'tulip tree' at the base. It stands on the leftmost path, a few metres past the map, inside the gate at Sackville and South Park Street.",
+     "verified_sources": [
+      "https://halifaxpublicgardens.ca/s/1_HPG_Weeping-Tree_Audio-2022_Final.pdf",
+      "https://www.inaturalist.org/observations/273829287"
+     ],
+     "access": "Free public garden; gate hours and season set by the city",
+     "location_precision": "confirmed",
+     "verify_notes": "Public Gardens' weeping-tree audio tour: 'a very tall tree' with the label tulip tree, a few metres beyond the map signpost, 13 m inside the Sackville/South Park gate on the leftmost path; petals puzzle visitors. Pin: iNaturalist 273829287 (2025-04-26, 4 m). No height, girth or age given; 1867 is the garden's date, not the tree's.",
+     "best_time": {
+      "months": [
+       6
+      ],
+      "kind": "flowers",
+      "label": "June, when petals of the yellow-green flowers fall on the path"
+     }
+    },
+    {
+     "id": "hfx_005",
+     "name": "The Horsefield Oak",
+     "species": "Oak (Quercus sp.)",
+     "age_estimate": "not documented",
+     "location": {
+      "address": "Conrose Park, Halifax, Nova Scotia",
+      "latitude": 44.63865,
+      "longitude": -63.60153,
+      "neighbourhood": "South End"
+     },
+     "story": "In 2025 a neighbour measured this oak with hugs and came to a trunk about six feet through. It splits into three stems and stands alone in Conrose Park, which people here still call the Horsefields, from the days when the thousands of horses of Halifax needed pasture. By that measurement and the growth rate of a white oak, the neighbour puts it at 320 to 400 years, older than the city. Others have recorded the oak here as a pedunculate oak, which is a European species.",
+     "how_to_recognise": "You can recognise it by the trunk that splits into three stems. It stands alone on the grass of Conrose Park, by the outfield of the ball diamond.",
+     "verified_sources": [
+      "https://thebeens.substack.com/p/forget-the-oak-island-mystery-this",
+      "https://www.inaturalist.org/observations/135684257"
+     ],
+     "access": "Free; public city park",
+     "location_precision": "confirmed",
+     "verify_notes": "The Beens (Substack, 2025-07-21), written by a neighbour: measured by hugs, about 6 ft diameter, triple stem, identified as Quercus alba, 320 to 400 years by the growth-factor method. iNaturalist 135684257 (2022-09-19, 7 m) and 57726192 (2020) record Quercus robur in the same park. Species at genus and no age field, because the estimate stands or falls with white oak. Pin: the single large crown standing free in the field in aerial imagery (Esri), 18 m from the iNaturalist fix. That both sources mean this same tree is inferred from the field and the leaf."
+    }
+   ],
+   "page": {
+    "city": "Halifax",
+    "country": "Canada",
+    "status": "needs_curation",
+    "intro": "The Halifax Public Gardens keep a tree you can walk into, a weeping beech where people come to sing. Close to it stands a weeping ash that an arborist refused to cut down, and at the corners of Horticultural Hall grow the oldest trees of the gardens. The gardens are free, with gate hours set by the city. A good kilometre and a half to the west, a big oak stands alone in the grass of Conrose Park.",
+    "meta_description": "Old trees in Halifax: the weeping beech, the elms and the spared weeping ash of the Public Gardens, and the Horsefield Oak.",
+    "question_meta": "The oldest trees of the Halifax Public Gardens are the elms at Horticultural Hall, planted before the city took the grounds over in 1874.",
+    "question_answer": "The oldest trees in the Halifax Public Gardens are the elms at the corners of Horticultural Hall, planted before the city took over the grounds in 1874. The Horsefield Oak in Conrose Park may be older, but nobody has settled its age.",
+    "question_context": "The weeping beech in the Public Gardens is the tree people come to Halifax to stand under. The tree was grafted, and the scar is still there as a bulging ring around the middle of the trunk. Many names and initials have been carved into the bark over the years. Visitors have reported a barred owl asleep in the crown. In autumn the dark green leaves turn copper. From the outside you see a wide dome of leaves and no trunk at all. You have to step under the branches to find it, with two benches and a label at its foot. The crown is so dense that it keeps out much of the noise of the city, and that is why people come here to sing, to play an instrument or to read a book. The audio tour that the Public Gardens made about their trees stops here too. The gardens lie in the south end of Halifax, close to the centre, and they are free. The city decides when the gates open and close, so check the season before you go in winter.",
+    "faq": [
+     {
+      "q": "Where is the weeping beech in Halifax?",
+      "a": "In the Halifax Public Gardens. Look for a wide dome of branches that reaches the ground; a label stands at the trunk, between two benches."
+     },
+     {
+      "q": "How old is it?",
+      "a": "Most likely between 130 and 160 years, according to the gardens' audio tour."
+     },
+     {
+      "q": "Is it free to visit?",
+      "a": "Yes. The gardens are free, and the city sets the opening hours and the season."
+     }
+    ],
+    "hero_tree_id": "hfx_001",
+    "oldest_tree_id": "hfx_003"
+   }
+  },
+  "winnipeg": {
+   "trees": [
+    {
+     "id": "wnp_001",
+     "name": "Bessie Goodman's Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "135 years",
+     "age_min": 135,
+     "age_max": 145,
+     "age_basis": "source",
+     "girth_cm": 355,
+     "height_m": 20.6,
+     "location": {
+      "address": "Argyle School, 30 Argyle Street, Winnipeg, Manitoba",
+      "latitude": 49.90217,
+      "longitude": -97.12926,
+      "neighbourhood": "Point Douglas"
+     },
+     "story": "Nine-year-old Bessie Goodman misunderstood her principal. Trees were to be planted at school for Arbor Day in May 1891, so she dug one up on the riverbank and brought it along. City officials were doing the planting. When they had left, her teachers let her put the little cottonwood by the water pump, and the spilled water kept it alive until it had outgrown everything else in the yard. In 2015 it was the first tree in Manitoba's heritage tree programme.",
+     "how_to_recognise": "You can recognise it by the trunk, about 3.5 metres round. It stands next to Argyle School, on the side of the road.",
+     "verified_sources": [
+      "https://www.manitobatreeregister.ca/tree/view/4",
+      "https://mhs.mb.ca/docs/sites/heritagetreeprogram.shtml",
+      "https://news.gov.mb.ca/news/index.html?item=36272"
+     ],
+     "access": "School grounds; look at it from Argyle Street, do not enter the yard",
+     "location_precision": "confirmed",
+     "verify_notes": "Manitoba Tree Register WPR/0004 (girth 354.8 cm, 20.6 m, planted 1891), Manitoba Historical Society (plaque, first of three trees, October 2015; plaque gone between 2018 and 2020), Government of Manitoba release 2015-10-01. Called Point Douglas School cottonwood there; the school is now Argyle. Alive: photographed 2018; a large crown stands on the coordinate in current aerial imagery (Esri), date not known. View from the street."
+    },
+    {
+     "id": "wnp_002",
+     "name": "The Stephen Street Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "over 140 years",
+     "age_min": 140,
+     "age_max": 180,
+     "age_basis": "derived",
+     "girth_cm": 534,
+     "height_m": 27,
+     "location": {
+      "address": "Rover-Stephens Park, end of Stephen Street, Winnipeg, Manitoba",
+      "latitude": 49.90539,
+      "longitude": -97.11744,
+      "neighbourhood": "Point Douglas"
+     },
+     "story": "In 1985 the people of Point Douglas said that this cottonwood was already there when the parents of one of their neighbours built their house, more than a hundred years earlier. It stands at the end of the street, in a small park above the Red River, and it is a landmark for the neighbourhood. The trunk is 5.3 metres round and the tree was measured at 27 metres tall. In 1987 the city's parks department recognised it as a heritage tree.",
+     "how_to_recognise": "You can recognise it by the trunk, 5.3 metres round, the thicker of two big poplars here. It stands in the small park at the end of Stephen Street.",
+     "verified_sources": [
+      "https://www.manitobatreeregister.ca/tree/view/3",
+      "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h"
+     ],
+     "access": "Free; public city park",
+     "location_precision": "confirmed",
+     "verify_notes": "Manitoba Tree Register WPR/0003 (girth 533.8 cm, 27 m, municipal park; Winnipeg Sun, February 1985, via the Point Douglas Historical Society; recognised 1987 by the city's parks department). City of Winnipeg tree inventory id 36893: 172 cm, Rover-Stephens Park, second one 120 cm 12 m away. Pin from the inventory. Age derived from the 1985 account."
+    },
+    {
+     "id": "wnp_003",
+     "name": "The Point Douglas Park Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "not documented",
+     "girth_cm": 628,
+     "location": {
+      "address": "Point Douglas Park, Higgins Avenue, Winnipeg, Manitoba",
+      "latitude": 49.90354,
+      "longitude": -97.11257,
+      "neighbourhood": "Point Douglas"
+     },
+     "story": "Two metres through the trunk, by the city's own measurement. That makes this cottonwood about 6.3 metres round, thicker than the famous one at the end of Stephen Street, which is a walk of some 400 metres. It stands in Point Douglas Park, inside a bend of the Red River, with several other big cottonwoods around it.",
+     "how_to_recognise": "You can recognise it by the trunk, about 6.3 metres round, much the thickest of the cottonwoods in Point Douglas Park.",
+     "verified_sources": [
+      "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h"
+     ],
+     "access": "Free; public city park",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Winnipeg tree inventory (ground's owner) id 547202: Cottonwood, dbh 200 cm, Point Douglas Park; neighbours 130, 120 and 110 cm within 45 m. One source, the owner's own inventory; some diameters in it are plainly typing errors, this one is plausible beside the register's 185 and 170 cm trees. Girth = dbh x pi."
+    },
+    {
+     "id": "wnp_004",
+     "name": "The West Gate Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "not documented",
+     "girth_cm": 597,
+     "location": {
+      "address": "West Gate, Armstrong Point, Winnipeg, Manitoba",
+      "latitude": 49.87441,
+      "longitude": -97.15432,
+      "neighbourhood": "Armstrong Point"
+     },
+     "story": "This cottonwood on the verge at Armstrong Point is almost two metres through, about six metres round. The city looks after it as a street tree. Armstrong Point lies in a loop of the Assiniboine River.",
+     "how_to_recognise": "You can recognise it by the trunk, about six metres round. It stands on the verge by West Gate, in Armstrong Point.",
+     "verified_sources": [
+      "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h"
+     ],
+     "access": "Free; on the public street",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Winnipeg tree inventory (ground's owner) id 574391: Cottonwood, dbh 190 cm, boulevard, West Gate. One source, the owner's own inventory. Girth = dbh x pi."
+    },
+    {
+     "id": "wnp_005",
+     "name": "The Kildonan Park Cottonwood",
+     "species": "Eastern Cottonwood (Populus deltoides)",
+     "age_estimate": "not documented",
+     "girth_cm": 531,
+     "location": {
+      "address": "Kildonan Park, 2015 Main Street, Winnipeg, Manitoba",
+      "latitude": 49.94328,
+      "longitude": -97.10108,
+      "neighbourhood": "Kildonan Park"
+     },
+     "story": "Kildonan Park is known for some of Manitoba's oldest and biggest trees, and this cottonwood is the thickest of its kind in the park by the city's records. The trunk is 1.69 metres through, about 5.3 metres round. It stands on the river side of the park.",
+     "how_to_recognise": "You can recognise it by the trunk, about 5.3 metres round. It stands among other trees on the river side of Kildonan Park.",
+     "verified_sources": [
+      "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h",
+      "https://heritagewinnipeg.com/blogs/kildonan-park-strolling-through-history/"
+     ],
+     "access": "Free; public city park",
+     "location_precision": "confirmed",
+     "verify_notes": "City of Winnipeg tree inventory (ground's owner) id 354094: Cottonwood, dbh 169 cm, Kildonan Park. Thicker poplars stand on the golf course next door (register WPR/0006, 5.81 m), not walkable. Girth = dbh x pi."
+    }
+   ],
+   "page": {
+    "city": "Winnipeg",
+    "country": "Canada",
+    "status": "needs_curation",
+    "intro": "In 1891 a nine-year-old girl in Winnipeg dug a small cottonwood out of the riverbank and took it to school. It still stands there, next to Argyle School. Point Douglas, the old neighbourhood in a bend of the Red River, has two more that are much thicker, within walking distance. The others stand in Kildonan Park and on the verge at Armstrong Point.",
+    "meta_description": "Old trees in Winnipeg: the cottonwood a schoolgirl planted in 1891 and four giants near the Red and Assiniboine rivers.",
+    "question_meta": "Winnipeg's Stephen Street Cottonwood, 5.3 metres round, was there before the houses and is over 140 years old by local accounts.",
+    "question_answer": "The oldest tree on our map of Winnipeg is the Stephen Street Cottonwood in Point Douglas, over 140 years old by the neighbourhood's own account. The best documented one is Bessie Goodman's Cottonwood at Argyle School, planted in May 1891.",
+    "question_context": "All five are eastern cottonwoods, a tree that grows wild along the rivers here. Three of them stand in Point Douglas, so you can see them in one walk. Start at Argyle School, where you look at the 1891 tree from the street. The Stephen Street Cottonwood is less than a kilometre to the east, in a small park above the Red River. From there it is about 400 metres to Point Douglas Park, where the city measured a trunk two metres thick. The city's parks department recognised the Stephen Street tree as a heritage tree in 1987, and the school tree became the first in the province's heritage tree programme in 2015. Kildonan Park lies further north along the river. Armstrong Point is on the Assiniboine, west of downtown. The cottonwood there is a street tree on West Gate, about six metres round. The sizes come from the city's own tree inventory and from the Manitoba Tree Register.",
+    "faq": [
+     {
+      "q": "Can I walk past several old trees in Winnipeg?",
+      "a": "Yes. Three big cottonwoods stand in Point Douglas, within about a kilometre and a half of each other."
+     },
+     {
+      "q": "Who planted the tree at Argyle School?",
+      "a": "Bessie Goodman, a nine-year-old pupil, in May 1891."
+     },
+     {
+      "q": "Which one is the thickest?",
+      "a": "The cottonwood in Point Douglas Park, about 6.3 metres round by the city's measurement."
+     }
+    ],
+    "hero_tree_id": "wnp_001",
+    "oldest_tree_id": "wnp_002"
+   }
+  }
+ },
+ "photos": {
+  "van_009": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202797332/large.jpeg",
+   "license": "CC BY 4.0",
+   "attribution": "Jens-Christian Svenning, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/119935267",
+   "status": "approved",
+   "taken_month": 6,
+   "taken_month_basis": "the observation's date, 2022-06-02",
+   "width": 768,
+   "height": 1024
+  },
+  "van_010": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285868299/large.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Tristan Jobin, via iNaturalist",
+   "attribution_url": "https://www.inaturalist.org/observations/165164373",
+   "status": "approved",
+   "taken_month": 6,
+   "taken_month_basis": "the observation's date, 2023-06-02",
+   "width": 768,
+   "height": 1024
+  }
+ },
+ "photos_refused": {
+  "van_001": "iNaturalist 295002797 (CC BY): two trunks in frame, observer names Quercus garryana, 31 m from the pin",
+  "cgy_002": "only CC BY-NC",
+  "hfx_002": "iNaturalist 129285158 (CC BY): leaves and bark only, no view of the tree"
+ }
+}
