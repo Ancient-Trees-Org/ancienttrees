@@ -4021,7 +4021,7 @@ Free, so nobody is asked:
 - **Recife (Brazil): free, ODbL** (share-alike on the database, as with Paris). The portal timed out again; its own page as archived on 2026-02-10 says "Licenca Aberta para Bases de Dados (ODbL) do Open Data Commons": https://web.archive.org/web/20260210015144/http://www.dados.recife.pe.gov.br/dataset/arvores-tombadas. 54 trees, CSV and GeoJSON with points. The files themselves were not opened.
 - **Istria (Croatia): free, CC BY.** The article states it is "an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY)" and that the data are "included in the article/Supplementary Material": https://www.frontiersin.org/articles/10.3389/fenvs.2023.1154101/full. 64 trees; Table S1 holds the points, girth, height, age and health. The table itself was not opened.
 
-Permission needed. **One mail each is written and none has gone out**: they wait for Hidde's own yes (batch register-permission-2026-12-29, private). To each body's public address.
+Permission needed. **One mail each went out on 2026-12-29** on Hidde's yes (batch register-permission-2026-12-29, private); no answer yet. To each body's public address.
 
 - **Turkey**: the site's footer says "Copyright (c) 2019 Her hakki saklidir" (all rights reserved), https://anitagaclar.gov.tr. No open copy found.
 - **Peru**: SERFOR's geoportal says "TODOS LOS DERECHOS RESERVADOS", https://geo.serfor.gob.pe/geoserfor/; the register's own page and its map layer (253 rows today) state no terms. The national open data portal refused us, so it is not checked for a copy.
