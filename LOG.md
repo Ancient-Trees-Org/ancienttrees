@@ -70,6 +70,7 @@
 - **What was wrong:** another tree than the Latin says (a sweet chestnut for a horse chestnut, a common fig for a Moreton Bay fig, cedar for Cryptomeria and Thuja), literal lines ("De kampioens-Mexicaanse plataan", "(nummer twee)"), English place names left in, lost accents (Güell, Náměstí), and Japanese and Korean titles with names in Latin letters. The same place is now spelled one way per language.
 - **Species names the apps print:** about 50 corrected through data/species-names-hand.json, which now wins over our pages and Wikipedia: Kokosnoot for a coconut palm, Appel for an apple tree, German plurals, "Olijfwilg, waarschijnlijk smalbladige olijfwilg".
 - **App strings, with the next build:** the last "Bewaar" is "Opslaan", Portuguese "você" is "tu", Spanish "viejo" is "antiguo".
+- **Measured afterwards:** a fresh sample of 520 live titles held about eight real mistakes (1.5 percent), none of them embarrassing, all mild; those are corrected too. A second full pass is not worth its tokens.
 - **Not certain:** proofread by AI, no native speaker has read them. Small Dutch, Polish, Baltic and Scandinavian names in Japanese and Korean are transliterated from knowledge, not looked up. Shrine characters that a search did not confirm (hir_022, hir_033) went back to katakana. War_001's notification line waits because its story changed; that was so before.
 
 ## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1

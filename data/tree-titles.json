@@ -3059,7 +3059,7 @@
 },
 "atl_006": {
 "en": "Louise G. Howard Park champion white ash",
-"nl": "De recordboom van Louise G. Howard Park, een Amerikaanse es",
+"nl": "De grootste Amerikaanse es van Louise G. Howard Park",
 "de": "Rekord-Weißesche im Louise G. Howard Park",
 "fr": "Le frêne blanc champion de Louise G. Howard Park",
 "es": "Fresno blanco campeón de Louise G. Howard Park",
@@ -7140,7 +7140,7 @@
 "en": "The Grey Walnut of the Botanical Garden",
 "it": "Il noce cinerino dell'Orto Botanico",
 "nl": "De grijze walnoot van de Botanische Tuin",
-"de": "Die Butternuss im Botanischen Garten",
+"de": "Der Butternussbaum im Botanischen Garten",
 "fr": "Le noyer cendré du jardin botanique",
 "es": "El nogal gris del jardín botánico",
 "pt": "A nogueira-cinzenta do Jardim Botânico",
@@ -12089,7 +12089,7 @@
 "chi_051": {
 "en": "The Champion Butternut of Busse Forest South",
 "nl": "De recordboom van Busse Forest South, een grijze walnoot",
-"de": "Die Rekord-Butternuss im Busse Forest South",
+"de": "Der größte Butternussbaum im Busse Forest South",
 "fr": "Le noyer cendré champion de Busse Forest South",
 "es": "El nogal gris campeón de Busse Forest South",
 "it": "Il noce cinerino campione di Busse Forest South",
@@ -15703,7 +15703,7 @@
 "it": "Le sequoie giganti presso le pietre di Dunsfold",
 "pt": "As sequoias-gigantes junto às pedras de Dunsfold",
 "ja": "ダンズフォールドの立石群のそばのジャイアントセコイア",
-"ko": "던스폴드 선돌 곁의 자이언트세쿼이아"
+"ko": "던스폴드 선돌 곁의 거삼나무"
 },
 "dnk_001": {
 "en": "Niel Gow's Oak",
@@ -34133,11 +34133,11 @@
 "lyo_001": {
 "en": "The Pin de Bunge, or Pin de Napoléon",
 "fr": "Le Pin de Bunge, ou Pin de Napoléon",
-"nl": "De Pin de Bunge, of Pin de Napoléon",
-"de": "Der Pin de Bunge oder Pin de Napoléon",
-"es": "El Pin de Bunge, o Pin de Napoléon",
-"it": "Il Pin de Bunge, o Pin de Napoléon",
-"pt": "O Pin de Bunge, ou Pin de Napoléon",
+"nl": "De den van Bunge, of den van Napoleon",
+"de": "Bunges Kiefer, auch Napoleonskiefer",
+"es": "El pino de Bunge, o pino de Napoleón",
+"it": "Il pino di Bunge, o pino di Napoleone",
+"pt": "O pinheiro-de-bunge, ou pinheiro de Napoleão",
 "ja": "シロマツ「ナポレオンの松」",
 "ko": "백송 '나폴레옹의 소나무'"
 },
@@ -44807,7 +44807,7 @@
 "it": "O Patriarca (Patriarca da Floresta)",
 "pt": "O Patriarca (Patriarca da Floresta)",
 "ja": "森の家長（オ・パトリアルカ）",
-"ko": "숲의 가장 (우 파트리아르카)"
+"ko": "숲의 가부장 (우 파트리아르카)"
 },
 "pbh_001": {
 "en": "The Royal Poinciana Chapel Kapok",
@@ -47655,7 +47655,7 @@
 "es": "Los nogales del Cáucaso de Knott Street",
 "it": "Le pterocarie di Knott Street",
 "pt": "As pterocárias da Knott Street",
-"ja": "ノット通りのサワグルミ",
+"ja": "ノット通りのコーカサスサワグルミ",
 "ko": "노트 거리 캅카스굴피나무"
 },
 "ptl_015": {
@@ -57258,7 +57258,7 @@
 "it": "La sequoia gigante dello Château de Tannay",
 "pt": "A sequoia-gigante do Château de Tannay",
 "ja": "タネ城のジャイアントセコイア",
-"ko": "타네 성의 자이언트세쿼이아"
+"ko": "타네 성의 거삼나무"
 },
 "tob_001": {
 "en": "Kozoji no Kotsubugaya",
@@ -57493,7 +57493,7 @@
 "tok_021": {
 "en": "The Child-Rearing Ginkgo of Zoshigaya Kishimojin",
 "ja": "雑司ヶ谷鬼子母神の子育て銀杏",
-"nl": "De kinderginkgo van Zoshigaya Kishimojin",
+"nl": "De ginkgo van het ouderschap bij Zoshigaya Kishimojin",
 "de": "Der Kinder-Ginkgo von Zoshigaya Kishimojin",
 "fr": "Le ginkgo des mères du Zoshigaya Kishimojin",
 "es": "El ginkgo de la crianza del Zoshigaya Kishimojin",
