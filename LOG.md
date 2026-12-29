@@ -1,12 +1,10 @@
 # LOG
 
-## 2026-12-29 session: 37 Japanese trees go to the app
+## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
 
-- **New in the app: 37 trees in 35 Japanese places**, 34 of the places new, with names in eight languages. Miyagi and Tochigi had no tree at all. Hidde saw the list: "Alle 37 erin". No web pages, app first.
-- 23 pins fall on the crown in an aerial photograph, 14 are approximate. None has a photograph of ours yet.
-- For 7 the proof that the tree still stands is thin, and their pages say so: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji.
-- 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
-- The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
+- **In the app after the next deploy, no web pages**: Christchurch 12 to 22 trees, Lyttelton new with 6, Akaroa 2 to 7, Hong Kong 23 to 29. Hidde saw the list first and said all 27. Among them the oak from Gallipoli, the 52 metre mountain ash of Orton Bradley Park, the rātā that came in a matchbox and the hollow tree of Lai Chi Wo.
+- Four have a photograph. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
+- Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
 
 ## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
 
@@ -26,6 +24,14 @@
 - **First look from outside: clean.** 38 tables, 7 buckets, 148 photographs, 62 logs, 12 workflow files.
 - An ambassador without a public profile now stands in data/ambassadors.json as a code. Three old mail scripts with addresses in them are gone; their batches are in the private store.
 - **Not certain**: `git pull` in the reader judge's step "Readers' words become their note" sometimes fails on a missing password. It did so before this work and was not looked into.
+## 2026-12-29 session: 37 Japanese trees go to the app
+
+- **New in the app: 37 trees in 35 Japanese places**, 34 of the places new, with names in eight languages. Miyagi and Tochigi had no tree at all. Hidde saw the list: "Alle 37 erin". No web pages, app first.
+- 23 pins fall on the crown in an aerial photograph, 14 are approximate. None has a photograph of ours yet.
+- For 7 the proof that the tree still stands is thin, and their pages say so: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji.
+- 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
+- The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
+
 ## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
 
 - Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.
