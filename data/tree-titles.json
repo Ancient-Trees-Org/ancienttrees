@@ -17531,6 +17531,116 @@
 "ja": "エスタヴァイエ・ル・ラックのボダイジュの古木",
 "ko": "에스타바예르라크 피나무 고목"
 },
+"esp_001": {
+"en": "The Träskända Oak",
+"nl": "De eik van Träskända",
+"de": "Die Eiche von Träskända",
+"fr": "Le chêne de Träskända",
+"es": "El roble de Träskända",
+"it": "La quercia di Träskända",
+"pt": "O carvalho de Träskända",
+"ja": "Träskändaのオーク",
+"ko": "Träskända 참나무"
+},
+"esp_002": {
+"en": "The Koivuranta Oak",
+"nl": "De eik van Koivuranta",
+"de": "Die Eiche von Koivuranta",
+"fr": "Le chêne de Koivuranta",
+"es": "El roble de Koivuranta",
+"it": "La quercia di Koivuranta",
+"pt": "O carvalho de Koivuranta",
+"ja": "Koivurantaのオーク",
+"ko": "Koivuranta 참나무"
+},
+"esp_003": {
+"en": "The Leino Oak",
+"nl": "De eik van Leino",
+"de": "Die Leino-Eiche",
+"fr": "Le chêne de Leino",
+"es": "El roble de Leino",
+"it": "La quercia di Leino",
+"pt": "O carvalho de Leino",
+"ja": "Leinoのオーク",
+"ko": "Leino 참나무"
+},
+"esp_004": {
+"en": "The Niipperi Oak",
+"nl": "De eik van Niipperi",
+"de": "Die Eiche von Niipperi",
+"fr": "Le chêne de Niipperi",
+"es": "El roble de Niipperi",
+"it": "La quercia di Niipperi",
+"pt": "O carvalho de Niipperi",
+"ja": "Niipperiのオーク",
+"ko": "Niipperi 참나무"
+},
+"esp_005": {
+"en": "The Vanhakartano Oak",
+"nl": "De eik van Vanhakartano",
+"de": "Die Eiche von Vanhakartano",
+"fr": "Le chêne de Vanhakartano",
+"es": "El roble de Vanhakartano",
+"it": "La quercia di Vanhakartano",
+"pt": "O carvalho de Vanhakartano",
+"ja": "Vanhakartanoのオーク",
+"ko": "Vanhakartano 참나무"
+},
+"esp_006": {
+"en": "The Vallikallio Oak",
+"nl": "De eik van Vallikallio",
+"de": "Die Eiche von Vallikallio",
+"fr": "Le chêne de Vallikallio",
+"es": "El roble de Vallikallio",
+"it": "La quercia di Vallikallio",
+"pt": "O carvalho de Vallikallio",
+"ja": "Vallikallioのオーク",
+"ko": "Vallikallio 참나무"
+},
+"esp_007": {
+"en": "The Ekbacka Oak",
+"nl": "De eik van Ekbacka",
+"de": "Die Eiche von Ekbacka",
+"fr": "Le chêne d'Ekbacka",
+"es": "El roble de Ekbacka",
+"it": "La quercia di Ekbacka",
+"pt": "O carvalho de Ekbacka",
+"ja": "Ekbackaのオーク",
+"ko": "Ekbacka 참나무"
+},
+"esp_008": {
+"en": "The Punatorppa Lime",
+"nl": "De linde van Punatorppa",
+"de": "Die Linde von Punatorppa",
+"fr": "Le tilleul de Punatorppa",
+"es": "El tilo de Punatorppa",
+"it": "Il tiglio di Punatorppa",
+"pt": "A tília de Punatorppa",
+"ja": "Punatorppaのボダイジュ",
+"ko": "Punatorppa 피나무"
+},
+"esp_009": {
+"en": "The Four-Stemmed Birch",
+"nl": "De berk met vier stammen",
+"de": "Die vierstämmige Birke",
+"fr": "Le bouleau à quatre troncs",
+"es": "El abedul de cuatro troncos",
+"it": "La betulla dai quattro tronchi",
+"pt": "A bétula de quatro troncos",
+"ja": "4本幹のシラカバ",
+"ko": "네 줄기 자작나무"
+},
+"esp_010": {
+"en": "The Luukki Limes",
+"nl": "De linden van Luukki",
+"de": "Die Linden von Luukki",
+"fr": "Les tilleuls de Luukki",
+"es": "Los tilos de Luukki",
+"it": "I tigli di Luukki",
+"pt": "As tílias de Luukki",
+"ja": "Luukkiのボダイジュ",
+"ko": "Luukki 피나무"
+},
 "esr_001": {
 "en": "The Burred Oak of Esbønderup Kohave",
 "nl": "De knoestige eik van Esbønderup Kohave",
@@ -24582,6 +24692,28 @@
 "ja": "ヒンメルスベルクの踊りのボダイジュ",
 "ko": "힘멜스베르크 춤의 피나무"
 },
+"hmk_001": {
+"en": "Timi's Pine",
+"nl": "De den van Timi",
+"de": "Die Kiefer von Timi",
+"fr": "Le pin de Timi",
+"es": "El pino de Timi",
+"it": "Il pino di Timi",
+"pt": "O pinheiro de Timi",
+"ja": "Timiのマツ",
+"ko": "Timi 소나무"
+},
+"hml_001": {
+"en": "The Emperor's Pine",
+"nl": "De den van de keizer",
+"de": "Die Kaiserkiefer",
+"fr": "Le pin de l'Empereur",
+"es": "El pino del Emperador",
+"it": "Il pino dell'Imperatore",
+"pt": "O pinheiro do Imperador",
+"ja": "皇帝のマツ",
+"ko": "황제의 소나무"
+},
 "hmp_001": {
 "en": "The Emancipation Oak",
 "nl": "De emancipatie-eik",
@@ -25032,6 +25164,17 @@
 "pt": "O banuyo da Sinclair Library",
 "ja": "シンクレア図書館のバヌヨ",
 "ko": "싱클레어 도서관 바누요"
+},
+"hnm_001": {
+"en": "The Tsar's Poplar",
+"nl": "De populier van de tsaar",
+"de": "Die Zarenpappel",
+"fr": "Le peuplier du Tsar",
+"es": "El álamo del Zar",
+"it": "Il pioppo dello Zar",
+"pt": "O choupo do Czar",
+"ja": "皇帝のポプラ",
+"ko": "차르의 포플러"
 },
 "hno_001": {
 "en": "Kumano no Hidarimakigaya",
@@ -26892,6 +27035,17 @@
 "ja": "カニェプユのオーク",
 "ko": "카녜퓨 참나무"
 },
+"jyv_001": {
+"en": "The Cygnaeus Oak",
+"nl": "De eik van Cygnaeus",
+"de": "Die Cygnaeus-Eiche",
+"fr": "Le chêne de Cygnaeus",
+"es": "El roble de Cygnaeus",
+"it": "La quercia di Cygnaeus",
+"pt": "O carvalho de Cygnaeus",
+"ja": "Cygnaeusのオーク",
+"ko": "Cygnaeus 참나무"
+},
 "kag_001": {
 "en": "The Camphor of Shiroyama",
 "ja": "城山のクスノキ",
@@ -28530,6 +28684,17 @@
 "pt": "Cis Bolko (o teixo Bolko)",
 "ja": "ボルコのイチイ",
 "ko": "볼코 주목"
+},
+"kte_001": {
+"en": "Lönnrot's Pine",
+"nl": "De den van Lönnrot",
+"de": "Die Lönnrot-Kiefer",
+"fr": "Le pin de Lönnrot",
+"es": "El pino de Lönnrot",
+"it": "Il pino di Lönnrot",
+"pt": "O pinheiro de Lönnrot",
+"ja": "Lönnrotのマツ",
+"ko": "Lönnrot 소나무"
 },
 "ktg_001": {
 "en": "The first rubber tree of Thailand, Kantang",
@@ -44897,6 +45062,17 @@
 "ja": "レンネの松",
 "ko": "렌네 소나무"
 },
+"pll_001": {
+"en": "Eero's Path Pine",
+"nl": "De den van Eeronpolku",
+"de": "Die Kiefer am Eeronpolku",
+"fr": "Le pin d'Eeronpolku",
+"es": "El pino de Eeronpolku",
+"it": "Il pino di Eeronpolku",
+"pt": "O pinheiro de Eeronpolku",
+"ja": "Eeronpolkuのマツ",
+"ko": "Eeronpolku 소나무"
+},
 "plm_001": {
 "en": "S'Olivera de Cort",
 "nl": "S'Olivera de Cort",
@@ -46117,6 +46293,17 @@
 "pt": "O carvalho de Kobylisy",
 "ja": "コビリシのオーク",
 "ko": "코빌리시 참나무"
+},
+"prh_001": {
+"en": "Runeberg's Spruce",
+"nl": "De spar van Runeberg",
+"de": "Die Runeberg-Fichte",
+"fr": "L'épicéa de Runeberg",
+"es": "La pícea de Runeberg",
+"it": "L'abete rosso di Runeberg",
+"pt": "O abeto de Runeberg",
+"ja": "Runebergのトウヒ",
+"ko": "Runeberg 가문비나무"
 },
 "pri_001": {
 "en": "Šperberiai Oak",
@@ -52046,6 +52233,17 @@
 "ja": "ウィラメット大学の星の木",
 "ko": "윌래밋 대학교 별 나무"
 },
+"slp_001": {
+"en": "The Rotomänty Pine",
+"nl": "De den Rotomänty",
+"de": "Die Kiefer Rotomänty",
+"fr": "Le pin Rotomänty",
+"es": "El pino Rotomänty",
+"it": "Il pino Rotomänty",
+"pt": "O pinheiro Rotomänty",
+"ja": "Rotomäntyのマツ",
+"ko": "Rotomänty 소나무"
+},
 "slq_001": {
 "en": "The Queen Olive of Siliqua",
 "nl": "De Koningin, olijfboom van Siliqua",
@@ -55797,6 +55995,17 @@
 "ja": "ター・マカ、木のうろの祠のフィカス・アルティシマ",
 "ko": "타마까 나무 구멍 사당의 알티시마고무나무"
 },
+"tmp_001": {
+"en": "The Viikinsaari Lime",
+"nl": "De linde van Viikinsaari",
+"de": "Die Linde von Viikinsaari",
+"fr": "Le tilleul de Viikinsaari",
+"es": "El tilo de Viikinsaari",
+"it": "Il tiglio di Viikinsaari",
+"pt": "A tília de Viikinsaari",
+"ja": "Viikinsaariのボダイジュ",
+"ko": "Viikinsaari 피나무"
+},
 "tmr_001": {
 "en": "Jiji Sugi and Baba Sugi of Suwa Shrine",
 "nl": "Jiji Sugi en Baba Sugi van het Suwa-heiligdom",
@@ -57951,6 +58160,17 @@
 "pt": "Os plátanos do tribunal da Hamburgerstraat",
 "ja": "ハンブルガー通りの裁判所のプラタナス",
 "ko": "함뷔르허르 거리 법원 플라타너스"
+},
+"uur_001": {
+"en": "Esa's Pine",
+"nl": "De den van Esa",
+"de": "Die Kiefer von Esa",
+"fr": "Le pin d'Esa",
+"es": "El pino de Esa",
+"it": "Il pino di Esa",
+"pt": "O pinheiro de Esa",
+"ja": "Esaのマツ",
+"ko": "Esa 소나무"
 },
 "uvg_001": {
 "en": "Brureika, the Bride's Oak",

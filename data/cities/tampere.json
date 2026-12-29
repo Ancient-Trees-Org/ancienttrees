@@ -1,0 +1,57 @@
+{
+  "city": "Tampere",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Tampere lies between two lakes. On Viikinsaari, an island in the southern one, a large lime stands beside the ferry landing. The city protects it as a natural monument. The boat from the centre takes about twenty minutes and sails in summer. There used to be two limes here. The smaller one fell in 2010, so the tree you see is the last of the pair. The island is a place for a day out, with the lime as the first thing you meet.",
+  "meta_description": "The Viikinsaari Lime stands beside the ferry landing on an island off Tampere, twenty minutes by boat from the centre.",
+  "hero_tree_id": "tmp_001",
+  "oldest_tree_id": "tmp_001",
+  "question_meta": "Tampere's protected lime stands beside the ferry landing on Viikinsaari, twenty minutes by boat from Laukontori.",
+  "question_answer": "A remarkable tree to visit in Tampere is the Viikinsaari Lime, right beside the ferry landing on the island of Viikinsaari. You get there by boat from Laukontori in summer.",
+  "question_context": "The city protected two limes at the landing in May 1995, together with their roots. The smaller one fell on 15 July 2010, and in October of that year its protection was lifted.\n\nThe boat to Viikinsaari puts you ashore almost beside this lime. There used to be two of them at the landing, both protected by the city in 1995. The smaller one came down in July 2010, and this is the one that is left.\n\nViikinsaari is a recreation island in lake Pyhäjärvi, twenty minutes by ferry from Laukontori in the centre of Tampere.\n\nYou can recognise it by where it stands, right beside the ferry landing on Viikinsaari. It is the large lime nearest the pier.\n\nPublic recreation island; 20-minute ferry from Laukontori, Tampere (paid, Hopealinjat, summer season). The tree is by the landing.\n\nA remarkable tree to visit in Tampere is the Viikinsaari Lime, right beside the ferry landing on the island of Viikinsaari. You get there by boat from Laukontori in summer.",
+  "faq": [
+    {
+      "q": "How do I get to the Viikinsaari Lime?",
+      "a": "By ferry from Laukontori in the centre of Tampere, about twenty minutes. The ferry is paid and runs in the summer season."
+    },
+    {
+      "q": "Is there one lime or two?",
+      "a": "One. The smaller of the two fell in July 2010."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tmp_001",
+      "name": "The Viikinsaari Lime",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Beside the ferry landing, Viikinsaari, Tampere",
+        "latitude": 61.484418,
+        "longitude": 23.6989582,
+        "neighbourhood": "Viikinsaari"
+      },
+      "story": "The boat to Viikinsaari puts you ashore almost beside this lime. There used to be two of them at the landing, both protected by the city in 1995. The smaller one came down in July 2010, and this is the one that is left.\n\nViikinsaari is a recreation island in lake Pyhäjärvi, twenty minutes by ferry from Laukontori in the centre of Tampere.",
+      "how_to_recognise": "You can recognise it by where it stands, right beside the ferry landing on Viikinsaari. It is the large lime nearest the pier.",
+      "verified_sources": [
+        "https://data.tampere.fi/data/en_GB/dataset/tampereen-luonnonmuistomerkit"
+      ],
+      "official_register": {
+        "name": "City of Tampere natural monuments (Tampereen luonnonmuistomerkit), no. 95/321/yvi 343",
+        "url": "https://data.tampere.fi/data/en_GB/dataset/tampereen-luonnonmuistomerkit"
+      },
+      "access": "Public recreation island; 20-minute ferry from Laukontori, Tampere (paid, Hopealinjat, summer season). The tree is by the landing.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "Register only. Decision 4 May 1995 protected two large small-leaved limes at the Viikinsaari boat landing with their roots; the smaller fell 15 July 2010 and its protection was lifted 6 October 2010, so one remains. No girth, height or age. Alive not directly shown: iNaturalist activity at the spot 15 June 2024 is of another plant; OSM maps the tree as a natural monument. Pin: OSM natural=tree node named Viikinsaaren laivarannan lehmus, next to the ferry pier. Ferry season not checked against a timetable.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

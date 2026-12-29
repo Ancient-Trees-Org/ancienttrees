@@ -1266,6 +1266,12 @@
    "country": "Canada",
    "status": "empty",
    "note": "SCOUTED 2026-12-11. HRM's heritage registry covers buildings and sites, trees are protected only by by-law T-600; no notable-tree list found. From-zero research only (Point Pleasant Park, the Public Gardens, Camp Hill and Old Burying Ground)."
+  },
+  {
+   "place": "Espoo",
+   "country": "Finland",
+   "status": "found",
+   "note": "FOUND 2026-12-29. City of Espoo natural monuments, WFS https://kartat.espoo.fi/teklaogcweb/wfs.ashx layer GIS:Luonnonmuistomerkit, CC BY 4.0 per the avoindata.fi listing \"Espoon luontoaineistot\": 48 trees or groups with a point per tree, girth, age and health, decisions up to 2026. Kept in data/research/espoo-natural-monuments.json, nine published after an OSM check for a street or path. Not imported as dots. Tampere (opendata.navici.com, no DNS that day) and Oulu (e-kartta.ouka.fi, timed out) publish the same kind of list, CC BY 4.0: try again."
   }
  ],
  "out_of_focus": {

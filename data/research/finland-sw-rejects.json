@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Kuninkaanmänty, Köyliö",
+  "reason": "Dead: Säkylä's own information board says the pine became a snag (kelottui) in 1940 and was cut to about 5 m in 2005; a stump, not a striking standing tree. https://www.sakyla.fi/wp-content/uploads/2019/06/opastaulut2015-1.pdf",
+  "latitude": 61.20414,
+  "longitude": 22.27809
+ },
+ {
+  "name": "Ruissalo golf course oak (501 cm), Turku",
+  "reason": "One hobby source only (turunpuut.fi 'suurimmat puut', 3.4.2021, 20 m), no coordinate, on Aura Golf's course; access and pin not settled."
+ },
+ {
+  "name": "Ruissalo kansanpuisto oaks (443 cm, 426 cm), Turku",
+  "reason": "One hobby source only (turunpuut.fi), no coordinate, no name. Lead: public park, would need an on-site GPS or photo."
+ },
+ {
+  "name": "Wijk manor giant oak (676 cm), Kemiönsaari",
+  "reason": "Lead, very worth chasing: Metsämiesten Säätiö 25.1.2016 and fi.wikipedia 'Tammi' give c. 650-676 cm, 28 m, probably Finland's largest tree by volume; 1982 photo finna.fi/Record/lusto.knp-119293. No coordinate, private farm/manor, public access and alive-since-2016 not shown.",
+  "sources": [
+   "https://www.mmsaatio.fi/rahoituksen-tuloksia/suomen-suurimmat-puut-mitattu.html",
+   "https://fi.wikipedia.org/wiki/Tammi"
+  ]
+ },
+ {
+  "name": "Linnankatu wych elms, Turku",
+  "reason": "Lead: planted 1832, 434-437 cm, 24-25 m, pin 60.45194,22.27411, public riverside, but only turunpuut.fi (hobby site); the city tree-policy PDF it cites could not be fetched. A row, not one tree.",
+  "sources": [
+   "https://turunpuut.fi/ulmus/ulmus-glabra/709/"
+  ]
+ },
+ {
+  "name": "Qwensel House courtyard wych elm, Turku",
+  "reason": "Lead: three-stemmed, 401 cm at base, 25 m (turunpuut.fi 17.4.2021 only); no second source.",
+  "sources": [
+   "https://turunpuut.fi/ulmus/ulmus-glabra/3048/"
+  ]
+ },
+ {
+  "name": "Lyydikkälä oak, Piikkiö",
+  "reason": "Gone: only a stump remains (fi.wikipedia 'Tammi')."
+ }
+]
