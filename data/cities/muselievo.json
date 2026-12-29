@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "msv_001",
+  "oldest_tree_id": "msv_001",
+  "city": "Muselievo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Muselievo is a village about 32 kilometres north-east of Pleven. It lies on the river Osam, a few kilometres before it meets the Danube. The old tree here is the Oak of Muselievo, a pedunculate oak 6 metres round and 23 metres tall. The state register puts it at about 776 years. It is number 189 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Oak of Muselievo: 6 metres round and 23 metres tall, about 776 years old by the state register. In Muselievo, Bulgaria.",
+  "question_meta": "The old tree of Muselievo is the Oak of Muselievo, 6 metres round and 23 metres tall.",
+  "question_answer": "The old tree of Muselievo is the Oak of Muselievo, a pedunculate oak 6 metres round and 23 metres tall. Free, about forty metres from the main road at the edge of the village.",
+  "question_context": "The Oak of Muselievo is number 189 on the state register of ancient trees. It was put at 700 years old when it was protected, and the register has added the years since, which makes about 776 now. Its size on that register is 6 metres round and 23 metres tall. On the aerial photograph of August 2010 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Muselievo?",
+      "a": "About 776 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6 metres round and 23 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, about forty metres from the main road at the edge of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "msv_001",
+      "name": "The Oak of Muselievo",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 776 years, by the state register",
+      "age_min": 776,
+      "age_max": 776,
+      "age_basis": "source",
+      "girth_cm": 600,
+      "height_m": 23,
+      "location": {
+        "address": "Muselievo, Bulgaria",
+        "latitude": 43.641728,
+        "longitude": 24.853622,
+        "neighbourhood": "Muselievo"
+      },
+      "story": "The state register put this oak at 700 years old in 1950, in the first years that Bulgaria protected old trees. It is six metres round and 23 metres tall, and it stands at the edge of Muselievo, a village on the river Osam near the Danube.",
+      "how_to_recognise": "You can recognise it by the wide crown on the grass near the main road. The trunk is six metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=189"
+      },
+      "access": "Free, about forty metres from the main road at the edge of the village.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 189, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2010 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2010. Not struck off the state register when read on 2026-12-29. Register no. 189: put at 700 years when protected, 776 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=189",
+        "https://www.wikidata.org/wiki/Q106523396"
+      ]
+    }
+  ]
+}

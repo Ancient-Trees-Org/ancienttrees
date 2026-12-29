@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "dsk_001",
+  "oldest_tree_id": "dsk_001",
+  "city": "Dolna Sekirna",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Dolna Sekirna is a village about 27 kilometres west of Pernik. It lies in the hills around Breznik. The old tree here is the Pear of Dolna Sekirna, a pear 2.75 metres round and 10 metres tall. The state register puts it at about 157 years. It is number 186 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of July 2020.",
+  "meta_description": "The Pear of Dolna Sekirna: 2.75 metres round and 10 metres tall, about 157 years old by the state register. In Dolna Sekirna, Bulgaria.",
+  "question_meta": "The old tree of Dolna Sekirna is the Pear of Dolna Sekirna, 2.75 metres round and 10 metres tall.",
+  "question_answer": "The old tree of Dolna Sekirna is the Pear of Dolna Sekirna, a pear 2.75 metres round and 10 metres tall. Free, beside the village lane.",
+  "question_context": "The Pear of Dolna Sekirna is number 186 on the state register of ancient trees. It was put at 100 years old when it was protected, and the register has added the years since, which makes about 157 now. Its size on that register is 2.75 metres round and 10 metres tall. On the aerial photograph of July 2020 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Pear of Dolna Sekirna?",
+      "a": "About 157 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 2.75 metres round and 10 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the village lane."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dsk_001",
+      "name": "The Pear of Dolna Sekirna",
+      "species": "Pear (Pyrus sp.)",
+      "age_estimate": "about 157 years, by the state register",
+      "age_min": 157,
+      "age_max": 157,
+      "age_basis": "source",
+      "girth_cm": 275,
+      "height_m": 10,
+      "location": {
+        "address": "Dolna Sekirna, Bulgaria",
+        "latitude": 42.668199,
+        "longitude": 22.722029,
+        "neighbourhood": "Dolna Sekirna"
+      },
+      "story": "A pear tree 2.75 metres round, beside the lane of a village in the hills. Pear wood is slow and pear trees rarely reach this size. The state register puts it at about 157 years.",
+      "how_to_recognise": "You can recognise it by the dark bark, cracked into small squares, on a trunk 2.75 metres round. It stands right beside the lane.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=186"
+      },
+      "access": "Free, beside the village lane.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 186, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2020 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2020. Not struck off the state register when read on 2026-12-29. Register no. 186: put at 100 years when protected, 157 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=186",
+        "https://www.wikidata.org/wiki/Q106523393"
+      ]
+    }
+  ]
+}

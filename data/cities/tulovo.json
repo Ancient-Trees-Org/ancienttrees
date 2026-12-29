@@ -1,0 +1,58 @@
+{
+  "hero_tree_id": "tuv_001",
+  "oldest_tree_id": "tuv_001",
+  "city": "Tulovo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Tulovo is a village about 17 kilometres north-west of Stara Zagora. An old oak forest survives beside the village, in the middle of the Rose Valley. The old tree here is the Tsar's Oak of Tulovo, a pedunculate oak 8.6 metres round and 20 metres tall. The register gives no age for it. Bulgaria protects it as an ancient tree, under number 382.",
+  "meta_description": "The Tsar's Oak of Tulovo: 8.6 metres round and 20 metres tall, old and worth the walk. In Tulovo, Bulgaria.",
+  "question_meta": "The old tree of Tulovo is the Tsar's Oak of Tulovo, 8.6 metres round and 20 metres tall.",
+  "question_answer": "The old tree of Tulovo is the Tsar's Oak of Tulovo, a pedunculate oak 8.6 metres round and 20 metres tall. Free, in a protected wood, a few steps from a track.",
+  "question_context": "The Tsar's Oak of Tulovo is number 382 on the state register of ancient trees. The register gives its size but no age. Its size on that register is 8.6 metres round and 20 metres tall. We looked at an aerial photograph of October 2018, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Tsar's Oak of Tulovo?",
+      "a": "The state register gives no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.6 metres round and 20 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in a protected wood, a few steps from a track."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tuv_001",
+      "name": "The Tsar's Oak of Tulovo",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not recorded",
+      "girth_cm": 860,
+      "height_m": 20,
+      "location": {
+        "address": "Tulovo, Bulgaria",
+        "latitude": 42.565205,
+        "longitude": 25.551948,
+        "neighbourhood": "Tulovo"
+      },
+      "story": "The Tsar's Oak was protected in 1948, two years after Bulgaria sent its last tsar away. It is 8.6 metres round, the thickest pedunculate oak on the state list. It stands in Tulovska koria, a piece of old oak forest that survived in the middle of the Rose Valley.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.6 metres round, far thicker than any other in the wood. It stands close to a forest track.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=382"
+      },
+      "access": "Free, in a protected wood, a few steps from a track.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 382, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of October 2018. Not struck off the state register when read on 2026-12-29. Register no. 382: put at no age years when protected, no age now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=382",
+        "https://www.wikidata.org/wiki/Q106523606",
+        "https://bg.wikipedia.org/wiki/%D0%A2%D1%83%D0%BB%D0%BE%D0%B2%D0%BE"
+      ]
+    }
+  ]
+}

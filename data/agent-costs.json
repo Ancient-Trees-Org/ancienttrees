@@ -18015,6 +18015,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write",
+      "target": "Ille-et-Vilaine (Mce register)",
+      "tokens": 400000,
+      "trees": 28,
+      "note": "session: 207 rows, 28 trees in 6 places, aerial photograph of May 2026 for every one, 16 leads. Token figure is an estimate."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
       "target": "provence-alpes-cote-d-azur",
       "tokens": 400000,
       "trees": 66,

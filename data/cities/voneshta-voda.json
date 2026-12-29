@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "vnv_001",
+  "oldest_tree_id": "vnv_001",
+  "city": "Voneshta Voda",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Voneshta Voda is a village about 23 kilometres south of Veliko Tarnovo. It is known for its mineral springs. The old tree here is Filip Totyu's Oak, a sessile oak 4.8 metres round and 10 metres tall. The state register puts it at about 542 years. Bulgaria protects it as an ancient tree, under number 1624. Its crown shows clearly on an aerial photograph of August 2017.",
+  "meta_description": "Filip Totyu's Oak: 4.8 metres round and 10 metres tall, about 542 years old by the state register. In Voneshta Voda, Bulgaria.",
+  "question_meta": "The old tree of Voneshta Voda is Filip Totyu's Oak, 4.8 metres round and 10 metres tall.",
+  "question_answer": "The old tree of Voneshta Voda is Filip Totyu's Oak, a sessile oak 4.8 metres round and 10 metres tall. On open grassland outside the village, with no marked path.",
+  "question_context": "Filip Totyu's Oak is number 1624 on the state register of ancient trees. It was put at 500 years old when it was protected, and the register has added the years since, which makes about 542 now. Its size on that register is 4.8 metres round and 10 metres tall. On the aerial photograph of August 2017 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is Filip Totyu's Oak?",
+      "a": "About 542 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.8 metres round and 10 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On open grassland outside the village, with no marked path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vnv_001",
+      "name": "Filip Totyu's Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 542 years, by the state register",
+      "age_min": 542,
+      "age_max": 542,
+      "age_basis": "source",
+      "girth_cm": 480,
+      "height_m": 10,
+      "location": {
+        "address": "Voneshta Voda, Bulgaria",
+        "latitude": 42.866839,
+        "longitude": 25.656524,
+        "neighbourhood": "Voneshta Voda"
+      },
+      "story": "This oak carries the name of Filip Totyu, who led armed bands against the Ottomans and was born in one of the hamlets around Voneshta Voda in 1830. The oak was already about 340 years old then, if the state register is right. It is 4.8 metres round and only ten metres tall.",
+      "how_to_recognise": "You can recognise it by the short, broad crown standing alone in a clearing. The trunk is 4.8 metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1624"
+      },
+      "access": "On open grassland outside the village, with no marked path.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1624, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2017 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2017. Not struck off the state register when read on 2026-12-29. Register no. 1624: put at 500 years when protected, 542 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1624",
+        "https://www.wikidata.org/wiki/Q106523715",
+        "https://bg.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF_%D0%A2%D0%BE%D1%82%D1%8E"
+      ]
+    }
+  ]
+}

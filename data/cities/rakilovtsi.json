@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "rkl_001",
+  "oldest_tree_id": "rkl_001",
+  "city": "Rakilovtsi",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Rakilovtsi is a village about 22 kilometres west of Pernik. The old tree here is the Oak of Rakilovtsi, a sessile oak 8 metres round and 35 metres tall. The state register puts it at about 846 years. It is number 1196 on Bulgaria's state register of ancient trees. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Oak of Rakilovtsi: 8 metres round and 35 metres tall, about 846 years old by the state register. In Rakilovtsi, Bulgaria.",
+  "question_meta": "The old tree of Rakilovtsi is the Oak of Rakilovtsi, 8 metres round and 35 metres tall.",
+  "question_answer": "The old tree of Rakilovtsi is the Oak of Rakilovtsi, a sessile oak 8 metres round and 35 metres tall. Free, at the edge of the wood beside a village lane.",
+  "question_context": "The Oak of Rakilovtsi is number 1196 on the state register of ancient trees. It was put at 800 years old when it was protected, and the register has added the years since, which makes about 846 now. Its size on that register is 8 metres round and 35 metres tall. We looked at an aerial photograph of June 2022, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Rakilovtsi?",
+      "a": "About 846 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8 metres round and 35 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the edge of the wood beside a village lane."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rkl_001",
+      "name": "The Oak of Rakilovtsi",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "about 846 years, by the state register",
+      "age_min": 846,
+      "age_max": 846,
+      "age_basis": "source",
+      "girth_cm": 800,
+      "height_m": 35,
+      "location": {
+        "address": "Rakilovtsi, Bulgaria",
+        "latitude": 42.542059,
+        "longitude": 22.785429,
+        "neighbourhood": "Rakilovtsi"
+      },
+      "story": "Eight metres round and 35 metres tall, this is the thickest sessile oak on Bulgaria's state list. It was put at 800 years old when it was protected in 1980.",
+      "how_to_recognise": "You can recognise it by the trunk, eight metres round and 35 metres high. It stands at the edge of the wood, just above the last lane of the village.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1196"
+      },
+      "access": "Free, at the edge of the wood beside a village lane.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1196, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2022. Not struck off the state register when read on 2026-12-29. Register no. 1196: put at 800 years when protected, 846 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1196",
+        "https://www.wikidata.org/wiki/Q106633650"
+      ]
+    }
+  ]
+}

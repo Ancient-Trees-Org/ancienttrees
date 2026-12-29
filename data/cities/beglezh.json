@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "bgx_001",
+  "oldest_tree_id": "bgx_001",
+  "city": "Beglezh",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Beglezh is a village about 21 kilometres south-west of Pleven. The old tree here is the Tsar's Tree of Beglezh, a pedunculate oak 3.04 metres round and 16 metres tall. The state register puts it at about 254 years. Bulgaria protects it as an ancient tree, under number 526. Its crown shows clearly on an aerial photograph of April 2025. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Tsar's Tree of Beglezh: 3.04 metres round and 16 metres tall, about 254 years old by the state register. In Beglezh, Bulgaria.",
+  "question_meta": "The old tree of Beglezh is the Tsar's Tree of Beglezh, 3.04 metres round and 16 metres tall.",
+  "question_answer": "The old tree of Beglezh is the Tsar's Tree of Beglezh, a pedunculate oak 3.04 metres round and 16 metres tall. Free to see from the grass around it, about fifty metres from the street.",
+  "question_context": "The Tsar's Tree of Beglezh is number 526 on the state register of ancient trees. It was put at 200 years old when it was protected, and the register has added the years since, which makes about 254 now. Its size on that register is 3.04 metres round and 16 metres tall. On the aerial photograph of April 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Tsar's Tree of Beglezh?",
+      "a": "About 254 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3.04 metres round and 16 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see from the grass around it, about fifty metres from the street."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bgx_001",
+      "name": "The Tsar's Tree of Beglezh",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 254 years, by the state register",
+      "age_min": 254,
+      "age_max": 254,
+      "age_basis": "source",
+      "girth_cm": 304,
+      "height_m": 16,
+      "location": {
+        "address": "Beglezh, Bulgaria",
+        "latitude": 43.244962,
+        "longitude": 24.484951,
+        "neighbourhood": "Beglezh"
+      },
+      "story": "People in Beglezh call this oak Tsarskoto darvo, the Tsar's tree. It stands in the grass between the houses, wider than it is tall, and the state register puts it at about 250 years.",
+      "how_to_recognise": "You can recognise it by the low, very wide crown over the grass between the houses.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=526"
+      },
+      "access": "Free to see from the grass around it, about fifty metres from the street.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 526, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of April 2025. Not struck off the state register when read on 2026-12-29. Register no. 526: put at 200 years when protected, 254 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/-Quercus_robur_in_Begle%C5%BE_%28Q106523963%29_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Christo Tzontchev",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:-Quercus_robur_in_Begle%C5%BE_%28Q106523963%29_2.jpg",
+        "status": "approved",
+        "width": 3648,
+        "height": 2736
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=526",
+        "https://www.wikidata.org/wiki/Q106523963",
+        "https://commons.wikimedia.org/wiki/File:-Quercus_robur_in_Begle%C5%BE_%28Q106523963%29_2.jpg"
+      ]
+    }
+  ]
+}
