@@ -244,7 +244,7 @@ def pulls():
         return h[0], any(github("contents/%s?ref=%s" % (f, h[1]))[0] == 200 for f in PRIVATE_FILES)
     with ThreadPoolExecutor(8) as ex:
         bad = sorted({n for n, hit in ex.map(one, heads) if hit}, key=int)
-    return (["%d pull request(s) still hold a private file%s; only GitHub's support can delete them"
+    return (["%d pull request(s) hold a private file%s"
              % (len(bad), " " + ", ".join(bad) if WHERE else "")] if bad else []), "%d pull requests" % len({h[0] for h in heads})
 
 

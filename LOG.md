@@ -6,6 +6,13 @@
 - **First look from outside: clean.** 38 tables, 7 buckets, 148 photographs, 62 logs, 12 workflow files.
 - An ambassador without a public profile now stands in data/ambassadors.json as a code. Three old mail scripts with addresses in them are gone; their batches are in the private store.
 - **Not certain**: `git pull` in the reader judge's step "Readers' words become their note" sometimes fails on a missing password. It did so before this work and was not looked into.
+## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
+
+- **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
+- **Sign of life**: Piedmont approved its list again on 23 July 2026 and marks dying trees on it. All 15 are on it. In Geneva each crown stands on the swisstopo aerial photograph.
+- **Five have a photograph** (Santena, Isola Madre, Carcoforo, Cimamulera, Meinier), all CC BY-SA 4.0 and looked at.
+- **Weak spots**: six pins in Piedmont are approximate (Monteu Roero, Mergozzo, Bergemolo, Rio Freddo, Crodo, Rima). At Bergemolo two crowns stand 25 m apart and which is the elm is not settled.
+- Left lying, with the reason: data/leads/_piedmont-register.json and geneva.json.
 
 ## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
 

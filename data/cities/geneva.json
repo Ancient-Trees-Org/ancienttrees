@@ -939,6 +939,272 @@
         "name": "Inventaire des arbres isolés (SITG, République et canton de Genève), no. 94697",
         "url": null
       }
+    },
+    {
+      "id": "gen_022",
+      "name": "The Atlas Cedar of Parc Trembley",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "age_estimate": "about 160 years",
+      "age_min": 130,
+      "age_max": 190,
+      "age_basis": "source",
+      "girth_cm": 597,
+      "height_m": 30,
+      "location": {
+        "address": "Parc Trembley, Avenue Trembley, 1209 Geneva, Switzerland",
+        "latitude": 46.220847,
+        "longitude": 6.122978,
+        "neighbourhood": "Petit-Saconnex"
+      },
+      "story": "An Atlas cedar thirty metres tall, alone on the lawn of Parc Trembley. The canton's tree survey calls it remarkable, measured it at almost six metres round in 2014 and put it at about 150 years old.",
+      "how_to_recognise": "You can recognise it by the wide, dark crown, about thirty metres high. It stands by itself on the lawn, on the inside of a bend in the path.",
+      "verified_sources": [
+        "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+        "https://www.openstreetmap.org/#map=19/46.22085/6.12298"
+      ],
+      "official_register": {
+        "name": "Inventaire cantonal des arbres isoles, tree 152604",
+        "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+      },
+      "access": "Free. Public city park.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Canton of Geneva tree 152604, flagged remarkable, vitality Bon, surveyed 2014-01-29. Seen standing on swisstopo's aerial photograph. The planting date in the survey, 1 April 1864, is 150 years before the survey, so it is an estimate. The city writes of a famous cedar of Lebanon in this park; nothing says it is this tree, so the story leaves it out.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gen_023",
+      "name": "The Cedar by the Rose Garden of La Grange",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "girth_cm": 600,
+      "height_m": 30,
+      "location": {
+        "address": "Parc La Grange, 1207 Geneva, Switzerland",
+        "latitude": 46.208309,
+        "longitude": 6.166951,
+        "neighbourhood": "Eaux-Vives"
+      },
+      "story": "This Atlas cedar rises thirty metres beside the rose garden of Parc La Grange. It is six metres round, thicker than the park's other great Atlas cedar, and the canton found it in good health in 2024.",
+      "how_to_recognise": "You can recognise it by its place, on the grass just east of the rose garden, and by a trunk six metres round.",
+      "verified_sources": [
+        "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+        "https://www.openstreetmap.org/#map=19/46.20831/6.16695"
+      ],
+      "official_register": {
+        "name": "Inventaire cantonal des arbres isoles, tree 220645",
+        "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+      },
+      "access": "Free. Public city park.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Canton of Geneva tree 220645, flagged remarkable, vitality Bon, surveyed 2024-06-19. Seen standing on swisstopo's aerial photograph. No planting date. Compared with gen_021 (553 cm).",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gen_024",
+      "name": "The Walnut of Meinier",
+      "species": "Hybrid Walnut (Juglans x intermedia)",
+      "age_estimate": "planted in 1863",
+      "age_min": 163,
+      "age_max": 163,
+      "age_basis": "source",
+      "girth_cm": 647,
+      "height_m": 25,
+      "location": {
+        "address": "Route de Gy, 1252 Meinier, Switzerland",
+        "latitude": 46.246218,
+        "longitude": 6.234766,
+        "neighbourhood": "Meinier"
+      },
+      "story": "The crown of this walnut measures 113 metres around its edge. The tree was planted in 1863 and is a cross between the common walnut and the black walnut of North America. It is considered the oldest hybrid walnut in Switzerland. Such crosses are mostly grown for their wood.",
+      "how_to_recognise": "You can recognise it by the enormous low crown inside a round fence. It stands alone in the meadow beside the houses on the Route de Gy.",
+      "verified_sources": [
+        "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+        "https://www.fibl.org/fileadmin/documents/shop/1758-la-noix.pdf",
+        "https://commons.wikimedia.org/wiki/File:Noyer_de_Meinier_2025.jpg"
+      ],
+      "official_register": {
+        "name": "Inventaire cantonal des arbres isoles, tree 118877",
+        "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+      },
+      "access": "Seen from the edge of the meadow, where a low fence keeps people off the roots.",
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noyer_de_Meinier_2025.jpg?width=1280",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lafaze3",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Noyer_de_Meinier_2025.jpg",
+        "status": "approved",
+        "width": 5712,
+        "height": 4284,
+        "season_seen": "green",
+        "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree in leaf behind its fence, 4 May 2025"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Canton of Geneva tree 118877, flagged remarkable, vitality Bon, surveyed 2014-01-21. Seen standing on swisstopo's aerial photograph. Planting year, crown and rank from FiBL, La noix. FiBL gives 35 m of height, the canton 25 m. Who owns the meadow is not known; OpenStreetMap has the tree by name.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gen_025",
+      "name": "The Cedar on Place Duchêne",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "girth_cm": 635,
+      "height_m": 30,
+      "location": {
+        "address": "Place Duchêne, 1213 Onex, Switzerland",
+        "latitude": 46.182081,
+        "longitude": 6.101256,
+        "neighbourhood": "Onex"
+      },
+      "story": "The canton of Geneva marks 205 trees as remarkable, and this is the only one where the reason given is its size. The Atlas cedar is 6.35 metres round and its crown fills the space between the old village houses of Onex and the new buildings behind them.",
+      "how_to_recognise": "You can recognise it by its crown, which fills the whole space between the old houses and the modern buildings beside Place Duchêne.",
+      "verified_sources": [
+        "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+        "https://www.openstreetmap.org/#map=19/46.18208/6.10126"
+      ],
+      "official_register": {
+        "name": "Inventaire cantonal des arbres isoles, tree 321108",
+        "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+      },
+      "access": "Free to see from Place Duchêne, a pedestrian square in the old village.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Canton of Geneva tree 321108, flagged remarkable, vitality Bon, surveyed 2016-02-03. Seen standing on swisstopo's aerial photograph. REMARQUABLE reads Dimension on this tree and Autre on the other 204. Exact ownership under the crown not checked.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gen_026",
+      "name": "The Cedar of Lebanon at Onex Town Hall",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "about 200 years",
+      "age_min": 170,
+      "age_max": 240,
+      "age_basis": "source",
+      "girth_cm": 578,
+      "height_m": 20,
+      "location": {
+        "address": "Parc de la Mairie, Chemin Charles-Borgeaud 27, 1213 Onex, Switzerland",
+        "latitude": 46.181418,
+        "longitude": 6.102189,
+        "neighbourhood": "Onex"
+      },
+      "story": "A cedar of Lebanon beside the town hall of Onex, 5.78 metres round and twenty metres high. The canton's survey put it at about 200 years old in 2016. The largest cedar in the village, on Place Duchêne, is a hundred metres away.",
+      "how_to_recognise": "You can recognise it by the broad, flat crown. It stands between the town hall and the gravel court in the park.",
+      "verified_sources": [
+        "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+        "https://www.openstreetmap.org/#map=19/46.18142/6.10219"
+      ],
+      "official_register": {
+        "name": "Inventaire cantonal des arbres isoles, tree 27319",
+        "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+      },
+      "access": "Free. Public park beside the town hall.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Canton of Geneva tree 27319, flagged remarkable, vitality Bon, surveyed 2016-09-29. Seen standing on swisstopo's aerial photograph. Planting date in the survey, 1 January 1816, is 200 years before the survey, so it is an estimate.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gen_027",
+      "name": "The Blue Cedar of Parc des Délices",
+      "species": "Atlas Cedar (Cedrus atlantica 'Glauca')",
+      "girth_cm": 570,
+      "height_m": 27,
+      "location": {
+        "address": "Parc des Délices, Route de Colovrex 18, 1218 Le Grand-Saconnex, Switzerland",
+        "latitude": 46.235579,
+        "longitude": 6.126528,
+        "neighbourhood": "Le Grand-Saconnex"
+      },
+      "story": "A blue Atlas cedar behind the town hall of Le Grand-Saconnex, between the building and the playground of Parc des Délices. It is 5.70 metres round and 27 metres high, and the canton found it in good health in September 2025.",
+      "how_to_recognise": "You can recognise it by the blue-grey needles. It is the big cedar right behind the town hall; a second, smaller one stands nearer the playground.",
+      "verified_sources": [
+        "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+        "https://www.openstreetmap.org/#map=19/46.23558/6.12653"
+      ],
+      "official_register": {
+        "name": "Inventaire cantonal des arbres isoles, tree 7457",
+        "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+      },
+      "access": "Free. Public park beside the town hall.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Canton of Geneva tree 7457, flagged remarkable, vitality Bon, surveyed 2025-09-29. Seen standing on swisstopo's aerial photograph. Park and town hall from OpenStreetMap.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gen_028",
+      "name": "The Great Cedar of Genthod",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "about 200 years",
+      "age_min": 170,
+      "age_max": 240,
+      "age_basis": "source",
+      "girth_cm": 879,
+      "height_m": 29,
+      "location": {
+        "address": "Route du Saugy, 1294 Genthod, Switzerland",
+        "latitude": 46.261372,
+        "longitude": 6.157023,
+        "neighbourhood": "Genthod"
+      },
+      "story": "The footpath makes a loop around this cedar of Lebanon, between the vineyards of Genthod and Parc Lullin. It is 8.79 metres round, one of the thickest cedars in the canton's survey, and was put at about 200 years old.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.79 metres round, right beside the Route du Saugy. The path bends around it, with vines on the other side of the road.",
+      "verified_sources": [
+        "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+        "https://www.openstreetmap.org/#map=19/46.26137/6.15702"
+      ],
+      "official_register": {
+        "name": "Inventaire cantonal des arbres isoles, tree 50049",
+        "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+      },
+      "access": "Free. Beside the public road and a footpath.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Canton of Geneva tree 50049, flagged remarkable, vitality Bon, surveyed 2014-01-29. Seen standing on swisstopo's aerial photograph. Planting date in the survey, 1 January 1813, is about 200 years before the survey, so it is an estimate.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }
