@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: Auckland and Wellington, 14 new trees in the app
+
+- **New in the app**: Auckland from 7 to 14 trees, Wellington from 1 to 8. All seven new Auckland trees stand in the centre, from Myers Park through Albert Park and the university to the Domain, so they make one walk. Six of the seven in Wellington stand between Parliament, the Botanic Garden and Plimmer Steps. App first, so no web page.
+- **The three best**: the ombu of Albert Park (cut down in the early 1970s, it grew back with ten trunks from a hollow base), the pōhutukawa of The Terrace (an office building was given a curved front to spare its branches), the Royal Pōhutukawa of Parliament (planted by the Prince of Wales in 1920, burned on one side in the occupation of 2022, recovered).
+- **Photographs**: 4 of the 14 have one (cork oak, bald cypress, Domain fig, Soundshell pōhutukawa). For the ombu and the Parliament pōhutukawa there were open pictures, but not certainly of this trunk.
+- **Not certain**: Plimmer's Oak is in poor health and its newest news is from 2023. The Selwyn Oak has no dated sign of life after 2010 beyond the cemetery's trail leaflet. The Waterloo Quadrant oak's age is the register's guess.
+- **Left out, in data/leads/_famous-new-zealand.json**: a 57 metre mountain ash in Central Park, Wellington (one source, from 2016), a sparse Sitka spruce, the Windsor and Boscobel oaks (no exact spot), the Glendowie fig and a small kauri of 1901. Dunedin and Hamilton were not reached.
+- New Zealand is closed again in findable.py. No press work, no mails. About 230k tokens by estimate.
+
 ## 2026-12-29 session: no address in what the workflows print
 
 - **Nothing changed in the product.** On GitHub every address a script prints now becomes a code (`scripts/log_safe.py`), error texts included; on the Mac you still read the address. `python3 scripts/log_safe.py --code <address>` says which code is whose.

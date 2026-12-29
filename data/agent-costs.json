@@ -17843,6 +17843,14 @@
       "tokens": 420000,
       "trees": 15,
       "note": "An estimate by the session, over the 300k asked for: two page-reading agents (144k) are in it, and many Mexican sites refuse automated reading. 2 of 15 with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "new-zealand-cities",
+      "tokens": 230000,
+      "trees": 14,
+      "note": "An estimate by the session, no agents. Auckland 7, Wellington 7; 4 with a photograph. The New Zealand Tree Register, read one tree at a time, gave most facts; Commons gave almost nothing."
     }
   ]
 }
