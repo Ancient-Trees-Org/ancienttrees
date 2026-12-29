@@ -1928,19 +1928,23 @@ def check_no_address_in_a_public_log():
 
 
 def check_nobody_reaches_the_public_repo():
-    """The two nets of 2026-12-29 (Hidde: "Ja, bouw ze") stay up: the push hook
-    runs scripts/publiccheck.py, and outsider.yml looks from outside every
+    """The two nets of 2026-12-29 (Hidde: "Ja, bouw ze") stay up: every push is
+    read by scripts/publiccheck.py, called from here because a worktree runs
+    the hook of the main folder, which can be days old; and outsider.yml looks from outside every
     week, watched by health.py. Runs both tests. Removing one needs Hidde."""
     root = Path(__file__).resolve().parent.parent
     out = []
     for f, want, why in (
-            ("scripts/hooks/pre-push", "scripts/publiccheck.py", "no longer reads a push for people's addresses"),
+            ("scripts/hooks/pre-push", "scripts/qa.py --source-only", "no longer reads a push for people's addresses"),
             (".github/workflows/outsider.yml", "python3 scripts/outsider.py", "no longer looks from outside"),
             (".github/workflows/outsider.yml", "cron:", "no longer runs every week"),
             ("scripts/health.py", '"outsider.yml"', "no longer watches the look from outside")):
         p = root / f
         if not p.is_file() or want not in p.read_text(encoding="utf-8"):
             out.append("%s %s" % (f, why))
+    r = subprocess.run([sys.executable, str(root / "scripts" / "publiccheck.py")], capture_output=True, text=True, cwd=root, timeout=60)
+    if r.returncode:
+        out.append((r.stdout + r.stderr).strip()[-900:])
     for t in ("test_publiccheck.py", "test_outsider.py"):
         r = subprocess.run([sys.executable, str(root / "scripts" / t)], capture_output=True, text=True, cwd=root, timeout=120)
         if r.returncode:
