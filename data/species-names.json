@@ -785,6 +785,20 @@
    }
   },
   {
+   "common": "Athel Tamarisk",
+   "latin": "Tamarix aphylla",
+   "names": {
+    "en": [
+     "Athel pine",
+     "Athel tree",
+     "tamarisk"
+    ],
+    "pt": [
+     "Tamarisco"
+    ]
+   }
+  },
+  {
    "common": "Atlantic White Cedar",
    "latin": "Chamaecyparis thyoides",
    "names": {
@@ -20851,6 +20865,39 @@
    }
   },
   {
+   "common": "White Acacia",
+   "latin": "Faidherbia albida",
+   "names": {
+    "en": [
+     "Ana tree",
+     "applering acacia"
+    ],
+    "nl": [
+     "Faidherbia"
+    ],
+    "de": [
+     "Anabaum",
+     "Weiße Akazie"
+    ],
+    "es": [
+     "Espina de invierno"
+    ],
+    "fr": [
+     "Balanzan"
+    ],
+    "pt": [
+     "Faidherbia"
+    ],
+    "ja": [
+     "シロアカシア"
+    ]
+   },
+   "shown": {
+    "nl": "Faidherbia",
+    "pt": "Faidherbia"
+   }
+  },
+  {
    "common": "White Ash",
    "latin": "Fraxinus americana",
    "names": {
@@ -24167,6 +24214,16 @@
    "mapped": false
   },
   {
+   "common": "Syrian Ash",
+   "latin": "Fraxinus syriaca",
+   "mapped": false,
+   "names": {
+    "fr": [
+     "Frêne de Syrie"
+    ]
+   }
+  },
+  {
    "common": "Common Garcinia",
    "latin": "Garcinia subelliptica",
    "mapped": false,
@@ -24462,6 +24519,33 @@
    "shown": {
     "de": "Zedern-Wacholder",
     "pt": "Cedro-da-madeira"
+   }
+  },
+  {
+   "common": "Greek Juniper",
+   "latin": "Juniperus excelsa",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Crimean Juniper",
+     "Grecian Juniper"
+    ],
+    "nl": [
+     "Griekse jeneverbes"
+    ],
+    "de": [
+     "Griechischer Wacholder"
+    ],
+    "fr": [
+     "Genévrier grec"
+    ],
+    "ja": [
+     "ギリシャビャクシン"
+    ]
+   },
+   "shown": {
+    "nl": "Griekse jeneverbes",
+    "de": "Griechischer Wacholder"
    }
   },
   {
@@ -26741,6 +26825,31 @@
    "shown": {
     "de": "Amerikanische Schwarz-Weide",
     "fr": "Saule noir"
+   }
+  },
+  {
+   "common": "Toothbrush Tree",
+   "latin": "Salvadora persica",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Peelo fruit",
+     "kikul oil plant",
+     "mustard tree",
+     "tooth brush tree"
+    ],
+    "nl": [
+     "tandenborstelboom"
+    ],
+    "de": [
+     "Zahnbürstenbaum"
+    ],
+    "ja": [
+     "サルバドラ・ペルシカ"
+    ]
+   },
+   "shown": {
+    "de": "Zahnbürstenbaum"
    }
   },
   {
@@ -29807,6 +29916,11 @@
     "ja": "ブナ属",
     "ko": "너도밤나무"
    }
+  },
+  {
+   "common": "Acacia",
+   "latin": "Faidherbia",
+   "genus": true
   },
   {
    "common": "Fig",

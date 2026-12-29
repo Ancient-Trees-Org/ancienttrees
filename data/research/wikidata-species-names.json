@@ -17148,6 +17148,67 @@
   ]
  },
  "Fagus sylvatica,": {},
+ "Faidherbia": {
+  "en": [
+   "Faidherbia",
+   "acacia"
+  ],
+  "pt": [
+   "Faidherbia"
+  ],
+  "de": [
+   "Faidherbia"
+  ],
+  "es": [
+   "Faidherbia"
+  ],
+  "fr": [
+   "Faidherbia"
+  ],
+  "it": [
+   "Faidherbia"
+  ],
+  "nl": [
+   "Faidherbia"
+  ]
+ },
+ "Faidherbia albida": {
+  "en": [
+   "Ana tree",
+   "Faidherbia albida",
+   "applering acacia"
+  ],
+  "de": [
+   "Acacia albida",
+   "Anabaum",
+   "Faidherbia albida",
+   "Weiße Akazie"
+  ],
+  "es": [
+   "Acacia albida",
+   "Espina de invierno",
+   "Faidherbia albida"
+  ],
+  "fr": [
+   "Acacia albida",
+   "Balanzan",
+   "Faidherbia Albida",
+   "Faidherbia albida"
+  ],
+  "it": [
+   "Acacia albida",
+   "Faidherbia albida"
+  ],
+  "nl": [
+   "Faidherbia albida"
+  ],
+  "ja": [
+   "シロアカシア"
+  ],
+  "pt": [
+   "Faidherbia"
+  ]
+ },
  "Ficus": {
   "en": [
    "Ficus",
@@ -18652,6 +18713,31 @@
   ],
   "pt": [
    "Fraxinus quadrangulata"
+  ]
+ },
+ "Fraxinus syriaca": {
+  "en": [
+   "Fraxinus angustifolia",
+   "Fraxinus syriaca"
+  ],
+  "fr": [
+   "Fraxinus syriaca",
+   "Frêne de Syrie"
+  ],
+  "de": [
+   "Fraxinus syriaca"
+  ],
+  "es": [
+   "Fraxinus syriaca"
+  ],
+  "it": [
+   "Fraxinus syriaca"
+  ],
+  "nl": [
+   "Fraxinus syriaca"
+  ],
+  "pt": [
+   "Fraxinus syriaca"
   ]
  },
  "Fraxinus texensis": {
@@ -20301,6 +20387,30 @@
    "Hymenaea courbaril"
   ]
  },
+ "Hyphaene": {
+  "en": [
+   "Hyphaene",
+   "hyphaene"
+  ],
+  "de": [
+   "Doumpalmen"
+  ],
+  "es": [
+   "Hyphaene"
+  ],
+  "fr": [
+   "Hyphaene"
+  ],
+  "it": [
+   "Hyphaene"
+  ],
+  "nl": [
+   "Hyphaene"
+  ],
+  "pt": [
+   "Hyphaene"
+  ]
+ },
  "Hyphaene thebaica": {
   "en": [
    "Dom palm",
@@ -21136,6 +21246,36 @@
   ],
   "ko": [
    "향나무"
+  ]
+ },
+ "Juniperus excelsa": {
+  "en": [
+   "Crimean Juniper",
+   "Grecian Juniper",
+   "Grecian juniper",
+   "Greek Juniper",
+   "Juniperus excelsa"
+  ],
+  "de": [
+   "Griechischer Wacholder"
+  ],
+  "es": [
+   "Juniperus excelsa"
+  ],
+  "fr": [
+   "Genévrier grec"
+  ],
+  "it": [
+   "Juniperus excelsa"
+  ],
+  "ja": [
+   "ギリシャビャクシン"
+  ],
+  "nl": [
+   "Juniperus excelsa"
+  ],
+  "pt": [
+   "Juniperus excelsa"
   ]
  },
  "Juniperus grandis": {
@@ -22175,6 +22315,49 @@
   ],
   "pt": [
    "Larix occidentalis"
+  ]
+ },
+ "Larix sibirica": {
+  "en": [
+   "Larix siberica",
+   "Larix sibirica",
+   "Siberian Larch"
+  ],
+  "de": [
+   "Abies ledebourii",
+   "Larix decidua var. russica",
+   "Larix decidua var. sibirica",
+   "Larix intermedia",
+   "Larix russica",
+   "Larix sibirica",
+   "Larix sukaczewii",
+   "Pinus intermedia",
+   "Pinus larix",
+   "Pinus larix var. russica",
+   "Pinus ledebouri",
+   "Sibirische Lärche"
+  ],
+  "es": [
+   "Alerce de Siberia",
+   "Alerce siberiano",
+   "Larix sibirica"
+  ],
+  "fr": [
+   "Larix sibirica",
+   "Mélèze de Sibérie"
+  ],
+  "ja": [
+   "シベリアカラマツ",
+   "西伯利亜落葉松"
+  ],
+  "it": [
+   "Larix sibirica"
+  ],
+  "nl": [
+   "Larix sibirica"
+  ],
+  "pt": [
+   "Larix sibirica"
   ]
  },
  "Laureliopsis": {
@@ -29448,6 +29631,34 @@
   ],
   "pt": [
    "Pinus sabineana"
+  ]
+ },
+ "Pinus sibirica": {
+  "en": [
+   "Pinus sibirica",
+   "Siberian Pine"
+  ],
+  "ja": [
+   "シベリアマツ",
+   "ベニマツ"
+  ],
+  "de": [
+   "Sibirische Zirbelkiefer"
+  ],
+  "es": [
+   "Pinus sibirica"
+  ],
+  "fr": [
+   "Pin de Sibérie"
+  ],
+  "it": [
+   "Pinus sibirica"
+  ],
+  "nl": [
+   "Siberische den"
+  ],
+  "pt": [
+   "Pinus sibirica"
   ]
  },
  "Pinus strobiformis": {
@@ -37186,6 +37397,38 @@
    "Salix caroliniana"
   ]
  },
+ "Salix chaenomeloides": {
+  "ja": [
+   "アカメヤナギ",
+   "ケアカメヤナギ",
+   "マルバヤナギ"
+  ],
+  "ko": [
+   "Salix chaenomeloides",
+   "왕버들"
+  ],
+  "de": [
+   "Salix chaenomeloides"
+  ],
+  "en": [
+   "Salix chaenomeloides"
+  ],
+  "es": [
+   "Salix chaenomeloides"
+  ],
+  "fr": [
+   "Salix chaenomeloides"
+  ],
+  "it": [
+   "Salix chaenomeloides"
+  ],
+  "nl": [
+   "Salix chaenomeloides"
+  ],
+  "pt": [
+   "Salix chaenomeloides"
+  ]
+ },
  "Salix fragilis": {
   "pt": [
    "vime",
@@ -37322,6 +37565,63 @@
  },
  "Salix × pendulina": {},
  "Salix × sepulcralis": {},
+ "Salvadora": {
+  "en": [
+   "Salvadora"
+  ],
+  "de": [
+   "Salvadora"
+  ],
+  "es": [
+   "Salvadora"
+  ],
+  "fr": [
+   "Salvadora"
+  ],
+  "it": [
+   "Salvadora"
+  ],
+  "nl": [
+   "Salvadora"
+  ],
+  "pt": [
+   "Salvadora"
+  ]
+ },
+ "Salvadora persica": {
+  "en": [
+   "Peelo fruit",
+   "Salvadora persica",
+   "Toothbrush tree",
+   "kikul oil plant",
+   "mustard tree",
+   "tooth brush tree",
+   "toothbrush tree"
+  ],
+  "nl": [
+   "Salvadora persica",
+   "tandenborstelboom"
+  ],
+  "de": [
+   "Salvadora persica",
+   "Zahnbürstenbaum"
+  ],
+  "es": [
+   "Salvadora persica"
+  ],
+  "fr": [
+   "Salvadora persica"
+  ],
+  "it": [
+   "Salvadora persica"
+  ],
+  "ja": [
+   "サルバドラ・ペルシカ"
+  ],
+  "pt": [
+   "Salvadora persica"
+  ]
+ },
  "Samanea": {
   "en": [
    "Samanea",
@@ -40192,6 +40492,33 @@
   ],
   "ko": [
    "위성류속"
+  ]
+ },
+ "Tamarix aphylla": {
+  "en": [
+   "Athel pine",
+   "Athel tamarisk",
+   "Athel tree",
+   "Tamarix aphylla",
+   "tamarisk"
+  ],
+  "de": [
+   "Tamarix aphylla"
+  ],
+  "es": [
+   "Tamarix aphylla"
+  ],
+  "fr": [
+   "Tamarix aphylla"
+  ],
+  "it": [
+   "Tamarix aphylla"
+  ],
+  "nl": [
+   "Tamarix aphylla"
+  ],
+  "pt": [
+   "Tamarisco"
   ]
  },
  "Tamarix canariensis": {

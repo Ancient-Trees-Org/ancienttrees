@@ -1,0 +1,127 @@
+{
+  "city": "Haifa",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "The golden dome of Haifa was built beside a circle of cypresses, and the cypresses are still there. Bahá'u'lláh stood by them in 1891 and chose the place for the shrine. Lower down, in front of the old Technion, grows a palm that Albert Einstein planted in 1923. Up on Mount Carmel, south of the university, about forty old oaks form a grove that is holy to the Druze.",
+  "meta_description": "Old trees in Haifa, Israel: the cypresses of the Shrine of the Báb, the palm Albert Einstein planted and the Forty Oaks of Mount Carmel.",
+  "question_meta": "Old trees in Haifa, Israel: the cypresses of the Shrine of the Báb, the palm Albert Einstein planted and the Forty Oaks of Mount Carmel.",
+  "question_answer": "The remarkable trees of Haifa are the circle of cypresses behind the Shrine of the Báb, the palm that Albert Einstein planted in 1923 and the Forty Oaks, a Druze holy grove on Mount Carmel.",
+  "question_context": "The cypresses and the palm are about a kilometre apart, both on the lower slopes of Mount Carmel. The Bahá'í gardens run down the hill in terraces, and the shrine with the golden dome is in the middle. You enter that part at 80 Hatzionut Avenue. The inner gardens are only open in the morning, so start there. The old Technion is in the Hadar quarter. It is now MadaTech, a science museum, and the palm stands outside in front of it with a sign. The Forty Oaks are a trip of their own, in Carmel Park about a kilometre south of the University of Haifa. There is a camping ground beside the grove, and from the edge of the hill you look out over the fields of the valley below.",
+  "faq": [
+    {
+      "q": "Where is the tree that Einstein planted?",
+      "a": "In front of the old Technion building on Balfour Street, which is now the MadaTech science museum. A sign stands beside it."
+    },
+    {
+      "q": "Can you visit the cypresses of the Shrine of the Báb?",
+      "a": "Yes, for free. The inner gardens are open from 9:00 to 12:00, with the entrance at 80 Hatzionut Avenue."
+    },
+    {
+      "q": "What are the Forty Oaks?",
+      "a": "A grove of about forty old oaks on Mount Carmel that is holy to the Druze."
+    }
+  ],
+  "hero_tree_id": "hfa_001",
+  "oldest_tree_id": "hfa_001",
+  "trees": [
+    {
+      "id": "hfa_001",
+      "name": "The Cypresses of the Shrine of the Báb",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "age_estimate": "at least 135 years",
+      "age_min": 135,
+      "age_max": 160,
+      "age_basis": "derived",
+      "height_m": 20,
+      "location": {
+        "address": "Bahá'í Gardens, 80 Hatzionut Avenue, Haifa",
+        "latitude": 32.814385,
+        "longitude": 34.98711,
+        "neighbourhood": "Mount Carmel"
+      },
+      "story": "The golden dome of Haifa stands where it does because of these cypresses. In the summer of 1891 Bahá'u'lláh, the founder of the Bahá'í Faith, stood beside a circle of them on what was then a bare slope. He pointed out to his son the place where the Báb should be buried. The shrine was built there, and the circle of cypresses still stands behind it.",
+      "how_to_recognise": "You can recognise them by the tight circle they form, tall and dark, unlike the clipped cypresses along the terraces. They stand uphill of the shrine with the golden dome.",
+      "verified_sources": [
+        "https://www.bahai.org/the-bab/shrine",
+        "https://bahai-library.com/chronology/1891-06-27",
+        "https://www.ganbahai.org.il/en/visiting/"
+      ],
+      "access": "Free. Come in at 80 Hatzionut Avenue. The shrine and inner gardens are open in the morning, 9:00 to 12:00, and the outer gardens until 17:00. They close on some holy days, so check the dates.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap, six cypresses mapped one by one beside the shrine",
+      "verify_notes": "One account says there were fifteen tiny trees in 1891, each the size of a finger; bahai.org speaks of a circle of cypress trees. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "hfa_002",
+      "name": "Einstein's Palm",
+      "species": "California Fan Palm (Washingtonia filifera)",
+      "age_estimate": "planted in 1923",
+      "age_min": 103,
+      "age_max": 103,
+      "age_basis": "source",
+      "height_m": 8,
+      "girth_cm": 320,
+      "location": {
+        "address": "In front of MadaTech, the old Technion building, 12 Balfour Street, Haifa",
+        "latitude": 32.810436,
+        "longitude": 34.996511,
+        "neighbourhood": "Hadar HaCarmel"
+      },
+      "story": "Albert Einstein planted this palm in 1923, on his only visit to the country. It stands in front of the old Technion, which is now a science museum. The museum put up a sign with his portrait beside it.",
+      "how_to_recognise": "You can recognise it by the sign with Einstein's portrait and by its thick straight trunk, stouter than the tall thin palms behind it. It stands by the path in front of the old Technion.",
+      "verified_sources": [
+        "https://commons.wikimedia.org/wiki/File:134167_albert_einstein_tree_PikiWiki_Israel.jpg",
+        "https://www.biblewalks.com/wp-content/uploads/2019/09/hoveret_seker_etizim.pdf",
+        "https://www.jewishnewsva.org/for-tu-bshvat-5-of-israels-must-see-trees/"
+      ],
+      "access": "In the garden in front of the science museum. You can see it from the path to the entrance.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of photographs taken at the tree and its sign on 20 July 2025",
+      "verify_notes": "The museum's own sign, photographed 20 July 2025: planted by Professor Albert Einstein during his only visit to Israel in 1923. Survey of 2005: 8 m high, 3.2 m round. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "hfa_003",
+      "name": "The Forty Oaks of Carmel",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "height_m": 12,
+      "girth_cm": 230,
+      "location": {
+        "address": "Hurshat HaArba'im, Carmel Park, near the University of Haifa",
+        "latitude": 32.754696,
+        "longitude": 35.027584,
+        "neighbourhood": "Mount Carmel"
+      },
+      "story": "On one Friday night a year, the legend goes, forty holy fathers meet under these oaks and decide the fate of the world for the year to come. There are about forty trees, hundreds of years old. The grove is sacred to the Druze, and that is why nobody cut it. In April 2005 a fire burned part of the forest next to it, and the oaks came through.",
+      "how_to_recognise": "You can recognise it by the dense group of tall evergreen oaks with thick trunks and deep shade, with a blue-marked trail through it. It stands next to the camping ground.",
+      "verified_sources": [
+        "https://he.wikipedia.org/wiki/חורשת_הארבעים",
+        "https://www.biblewalks.com/wp-content/uploads/2019/09/hoveret_seker_etizim.pdf"
+      ],
+      "access": "Free, in Carmel Park, about a kilometre south of the University of Haifa. The grove is holy to the Druze, so leave everything as you find it.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap, the outline of the grove",
+      "verify_notes": "Survey of 2005: 12 m high, crown 10 m, trunk 2.3 m round. The land belongs to the municipality of Nesher. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

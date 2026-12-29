@@ -1,0 +1,67 @@
+{
+  "city": "Beersheba",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "In the Book of Genesis Abraham digs a well at Beersheba and plants a tamarisk. The city still has a well with his name, on the edge of the Old City, and beside it grows a tamarisk that people call Abraham's. It is about 80 years old, so it is the name that is ancient and not the tree. A visitor centre around the well tells the story.",
+  "meta_description": "Abraham's Tamarisk in Beersheba, Israel, the tree beside Abraham's Well that carries on a story from the Book of Genesis.",
+  "question_meta": "Abraham's Tamarisk in Beersheba, Israel, the tree beside Abraham's Well that carries on a story from the Book of Genesis.",
+  "question_answer": "The remarkable tree of Beersheba is Abraham's Tamarisk, which grows beside the visitor centre of Abraham's Well at the edge of the Old City.",
+  "question_context": "The well lies on the north bank of the Beersheba stream, at 2 Hebron Road. You visit it with a guided tour in five stops, the courtyard of the well among them, in Hebrew or English, and the centre asks you to book. The tamarisk stands at the side of the building. Scholars think the tree in the Bible was this same species, the athel, which grows along dry river beds in the desert and can take salty ground. Its leaves are so small that the twigs look like pine needles.",
+  "faq": [
+    {
+      "q": "Where is Abraham's Tamarisk?",
+      "a": "Beside the visitor centre of Abraham's Well, 2 Hebron Road, Beersheba."
+    },
+    {
+      "q": "Did Abraham plant it?",
+      "a": "No. The Bible says he planted a tamarisk here, and this tree is named after that story. It is about 80 years old."
+    },
+    {
+      "q": "Do you need to book?",
+      "a": "Yes, the well is visited with a guided tour."
+    }
+  ],
+  "hero_tree_id": "brs_001",
+  "oldest_tree_id": "brs_001",
+  "trees": [
+    {
+      "id": "brs_001",
+      "name": "Abraham's Tamarisk",
+      "species": "Athel Tamarisk (Tamarix aphylla)",
+      "age_estimate": "about 80 years, from a survey in 2005",
+      "age_min": 75,
+      "age_max": 90,
+      "age_basis": "derived",
+      "height_m": 10,
+      "girth_cm": 250,
+      "location": {
+        "address": "Abraham's Well visitor centre, 2 Hebron Road, Beersheba",
+        "latitude": 31.23721,
+        "longitude": 34.793079,
+        "neighbourhood": "Old City"
+      },
+      "story": "The Book of Genesis says that Abraham planted a tamarisk in Beersheba. People here call this one Abraham's Tamarisk, as it grows beside the well that carries his name. The tree itself is young for such a name, about 60 years old when a survey counted it in 2005. By then it already needed care, and the foresters of the Jewish National Fund treated it.",
+      "how_to_recognise": "You can recognise it by its thin grey-green twigs that look like the needles of a pine, and by its rough thick trunk. It stands at the side of the visitor centre of Abraham's Well.",
+      "verified_sources": [
+        "https://www.biblewalks.com/wp-content/uploads/2019/09/hoveret_seker_etizim.pdf",
+        "https://www.biblewalks.com/abrahamswell",
+        "https://abraham.org.il"
+      ],
+      "access": "At the visitor centre of Abraham's Well, which you visit with a guided tour. Book before you go.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Abraham's Well visitor centre",
+        "radius_m": 40
+      },
+      "pin_source": "OpenStreetMap, the visitor centre; the tree stands beside it",
+      "verify_notes": "Survey of 2005: 60 years, 10 m high, crown 10 m, trunk 2.5 m round. The story of Abraham is told as the tradition it is. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -20,6 +20,20 @@
       "by": "session-f79fbb8b",
       "claimed_at": "2026-12-29T09:19:10+00:00",
       "trees_at_claim": 5
+    },
+    {
+      "target": "tel-aviv",
+      "kind": "verify",
+      "by": "session-9a4f20f7",
+      "claimed_at": "2026-12-29T10:22:46+00:00",
+      "trees_at_claim": 1
+    },
+    {
+      "target": "jerusalem",
+      "kind": "verify",
+      "by": "session-9a4f20f7",
+      "claimed_at": "2026-12-29T10:22:47+00:00",
+      "trees_at_claim": 1
     }
   ]
 }

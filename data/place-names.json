@@ -360,6 +360,16 @@
 "beechworth": {
 "ja": "ビーチワース"
 },
+"beersheba": {
+"nl": "Beër Sjeva",
+"de": "Be’er Scheva",
+"es": "Beerseba",
+"it": "Be'er Sheva",
+"pt": "Bersebá",
+"fr": "Beer-Sheva",
+"ja": "ベエルシェバ",
+"ko": "베르셰바"
+},
 "beijing": {
 "nl": "Peking",
 "de": "Peking",
@@ -1625,6 +1635,11 @@
 "haarlemmermeer": {
 "ja": "ハーレマーメール",
 "ko": "하를레메르메이르"
+},
+"haifa": {
+"fr": "Haïfa",
+"ja": "ハイファ",
+"ko": "하이파"
 },
 "hainich-national-park": {
 "nl": "Nationaal Park Hainich",

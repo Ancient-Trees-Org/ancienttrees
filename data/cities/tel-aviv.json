@@ -2,23 +2,23 @@
   "city": "Tel Aviv",
   "country": "Israel",
   "status": "needs_curation",
-  "intro": "Tel Aviv was founded in the dunes in 1909, and some of the sycamore figs that were already growing there are still alive. Three old ones stand in Gan Yaakov, the garden between Habima Theatre and the concert hall. When the garden was drawn in 1963 the trees came first, and the paths, stairs and walls were fitted round them. They stand on what is left of the original hill, and one gate opens on Dizengoff Street.",
-  "meta_description": "The old sycamore figs of Gan Yaakov in Tel Aviv, Israel, three trees that a whole garden was designed around in 1963.",
-  "question_meta": "The old sycamore figs of Gan Yaakov in Tel Aviv, Israel, three trees that a whole garden was designed around in 1963.",
-  "question_answer": "The remarkable trees of Tel Aviv are the three old sycamore figs of Gan Yaakov, the garden beside Habima Theatre. The garden was designed around them in 1963.",
-  "question_context": "The garden was made by the architects Rechter, Zarhy and Peri with the city's landscape architect Avraham Karavan, and it won the city's Rokach prize in 1965. It joins the theatre, the concert hall and the art pavilion on two levels. In 2010 it was restored and linked to the new Habima Square. The sycamores were here before all of it. There are more old ones in the city, among them a row on King George Street, so keep an eye out as you walk. Give yourself time to walk round all three. The lower level opens on Habima Square, and stairs lead up from there to the slopes with the sycamores and on to Dizengoff Street. Its figs grow in clusters on the trunk and the thick branches, not on the twigs, and fruit bats come for them at night. The city's art pavilion next door dates from 1960 and its concert hall from 1957. There are benches in shady corners. The sign at the entrance tells the story of the garden in Hebrew, English and Arabic, with a drawing of one of the trees.",
+  "intro": "Tel Aviv was founded in the dunes in 1909, and some of the sycamore figs that already grew there are still alive. Three stand in Gan Yaakov beside Habima Theatre, and a row of them holds the middle of King George Street. There are two great banyans as well. One grows behind what was the hotel of a Russian baron in Jaffa, and the one at the farm school of Mikveh Israel has grown into a small wood.",
+  "meta_description": "Old trees in Tel Aviv, Israel: sycamore figs from before the city, the banyan of Beit Immanuel and the giant banyan of Mikveh Israel.",
+  "question_meta": "Old trees in Tel Aviv, Israel: sycamore figs from before the city, the banyan of Beit Immanuel and the giant banyan of Mikveh Israel.",
+  "question_answer": "The remarkable trees of Tel Aviv are the old sycamore figs of Gan Yaakov and King George Street, which were here before the city, and two great banyans, at Beit Immanuel in Jaffa and at Mikveh Israel.",
+  "question_context": "The garden was made by the architects Rechter, Zarhy and Peri with the city's landscape architect Avraham Karavan, and it won the city's Rokach prize in 1965. It joins the theatre, the concert hall and the art pavilion on two levels. In 2010 it was restored and linked to the new Habima Square. The sycamores were here before all of it. More old ones stand a short walk away on King George Street. Give yourself time to walk round all three. The lower level opens on Habima Square, and stairs lead up from there to the slopes with the sycamores and on to Dizengoff Street. Its figs grow in clusters on the trunk and the thick branches, not on the twigs, and fruit bats come for them at night. The city's art pavilion next door dates from 1960 and its concert hall from 1957. There are benches in shady corners. The sign at the entrance tells the story of the garden in Hebrew, English and Arabic, with a drawing of one of the trees.",
   "faq": [
     {
       "q": "Where are the old sycamores of Tel Aviv?",
-      "a": "Three of them stand in Gan Yaakov, between Habima Theatre and the Charles Bronfman Auditorium."
+      "a": "In Gan Yaakov, beside Habima Theatre, and in the middle of King George Street. The two are a ten-minute walk apart."
     },
     {
-      "q": "Is the garden free?",
-      "a": "Yes, it is a public garden."
+      "q": "Where are the big banyans?",
+      "a": "One is in the garden of the guest house Beit Immanuel in the American-German Colony. The other is at Mikveh Israel, just south of the city, which you visit with a guided tour."
     },
     {
-      "q": "What kind of tree is it?",
-      "a": "The sycamore fig, a fig tree with thick pale limbs that bears its fruit straight on the branches."
+      "q": "Which old trees are free to visit?",
+      "a": "The sycamores, the acacia at the Suzanne Dellal Centre and the fig of Weiner Garden all stand in streets, squares and public gardens."
     }
   ],
   "hero_tree_id": "tva_001",
@@ -54,6 +54,177 @@
         "width": 1653,
         "height": 1467,
         "taken_month": 6,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tva_002",
+      "name": "The Sycamores of King George Street",
+      "species": "Sycamore Fig (Ficus sycomorus)",
+      "location": {
+        "address": "King George Street, opposite Metzudat Ze'ev and Gan Meir, Tel Aviv",
+        "latitude": 32.0727193,
+        "longitude": 34.7743603,
+        "neighbourhood": "City centre"
+      },
+      "story": "The street was built around these trees. They stood along the old sandy road from Jaffa to the village of Sumail, and today they grow on traffic islands in the middle of King George Street, with cars on both sides. In the 1930s the city planned more than once to cut them down. Poets and painters spoke up for them, Bialik and Tchernichovsky among them, and the trees stayed.",
+      "how_to_recognise": "You can recognise them by the broad old trunks on islands in the middle of the road. They stand in a row opposite the tower of Metzudat Ze'ev, close to Gan Meir.",
+      "verified_sources": [
+        "https://he.wikipedia.org/wiki/עצי_שקמה_בתל_אביב",
+        "https://archive.israel21c.org/?p=73859"
+      ],
+      "access": "Free, on a public street. Look at them from the pavement, as there is traffic on both sides of the islands.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree in the row",
+      "verify_notes": "Hebrew Wikipedia: six on the islands and a seventh near the corner of Dizengoff Street, felling planned in 1933, 1936 and 1940. israel21c (2016): five trees dating back hundreds of years. The two counts differ, so no number is given in the story. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tva_003",
+      "name": "The White Acacia of Neve Tzedek",
+      "species": "White Acacia (Faidherbia albida)",
+      "location": {
+        "address": "Suzanne Dellal Centre, Yehieli Street, Neve Tzedek, Tel Aviv",
+        "latitude": 32.0604158,
+        "longitude": 34.7639944,
+        "neighbourhood": "Neve Tzedek"
+      },
+      "story": "This thorny tree is a last witness of the wild trees that grew here before Tel Aviv. When the schools of Neve Tzedek were built around it in 1908, the builders probably just could not get rid of it. The schools are now the Suzanne Dellal Centre for dance, and the acacia still stands at the south side of the courtyard.",
+      "how_to_recognise": "You can recognise it by its thorny branches and small feathery leaves, unlike the palms close by. It stands at the south side of the courtyard of the Suzanne Dellal Centre.",
+      "verified_sources": [
+        "https://archive.israel21c.org/?p=73859",
+        "https://www.openstreetmap.org/node/5605113504"
+      ],
+      "access": "Free. The courtyard of the dance centre is an open square.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree, tagged with this species, at the south side of the courtyard",
+      "verify_notes": "israel21c (2016), quoting the tree researcher Shkolnik. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tva_004",
+      "name": "The Banyan of Beit Immanuel",
+      "species": "Indian Banyan (Ficus benghalensis)",
+      "location": {
+        "address": "Beit Immanuel, 8 Auerbach Street, American-German Colony, Tel Aviv-Jaffa",
+        "latitude": 32.056797,
+        "longitude": 34.762563,
+        "neighbourhood": "American-German Colony"
+      },
+      "story": "Kaiser Wilhelm II slept beside this garden in 1898. The house was then the Hôtel du Parc of Baron Plato von Ustinov, grandfather of the actor Peter Ustinov, who had plants and trees brought from all over the world for its grounds. Most of that park is gone. The banyan is still here, on a thicket of trunks that began as roots hanging from its branches. The house is a guest house again, and people have breakfast under the tree.",
+      "how_to_recognise": "You can recognise it by the hanging roots and the many pale trunks that hold up its long branches. It stands in the garden behind the guest house, in a bed of ferns.",
+      "verified_sources": [
+        "https://www.cmj-israel.org/beit-immanuel",
+        "https://he.wikipedia.org/wiki/בית_עמנואל",
+        "https://en.wikipedia.org/wiki/Plato_von_Ustinov",
+        "https://commons.wikimedia.org/wiki/File:AmericanGermanTree1.jpg"
+      ],
+      "access": "In the garden of a guest house, which also has a coffee shop and a heritage centre. Ask at the entrance if you are not staying there.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of the photograph taken at the tree on 8 September 2023",
+      "verify_notes": "The guest house calls it its centuries-old banyan; that age is not repeated in the story, because the garden dates from the 19th century. The Baslev survey of old trees of Tel Aviv (SPNI, 2012) lists it as a tree of Ustinov's garden. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/AmericanGermanTree1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "attribution": "כובש המלפפונים, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:AmericanGermanTree1.jpg",
+        "status": "approved",
+        "width": 4320,
+        "height": 2880,
+        "taken_month": 9,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tva_005",
+      "name": "The Fig of Weiner Garden",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "more than 80 years in 2016",
+      "age_min": 90,
+      "age_max": 110,
+      "age_basis": "derived",
+      "height_m": 13,
+      "girth_cm": 220,
+      "location": {
+        "address": "Weiner Garden, between Dizengoff Street and Mandelstam Street, Tel Aviv",
+        "latitude": 32.0907,
+        "longitude": 34.7764,
+        "neighbourhood": "Old North"
+      },
+      "story": "In 2014 the city wanted to build on this small garden, and the neighbours signed a petition. The plan was dropped and the fig kept its place. It is said to be the largest and oldest of its kind in the city, about 13 metres high, with three huge arms that carry the crown over the garden.",
+      "how_to_recognise": "You can recognise it by its three huge arms that rise from one trunk, and by its small glossy leaves. It stands in the small garden between Dizengoff Street and Mandelstam Street.",
+      "verified_sources": [
+        "https://archive.israel21c.org/?p=73859",
+        "https://he.wikipedia.org/wiki/גינת_וינר",
+        "https://herzl.haifa.ac.il/images/Item_31267259_20251123113714.pdf"
+      ],
+      "access": "Free, in a small public garden.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Weiner Garden",
+        "radius_m": 40
+      },
+      "pin_source": "OpenStreetMap, the garden itself",
+      "verify_notes": "israel21c (2016): 2.2 m round, about 13 m high, over 80 years old. Described as standing by Avraham Balaban in 2025. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tva_006",
+      "name": "The Banyan of Mikveh Israel",
+      "species": "Indian Banyan (Ficus benghalensis)",
+      "age_estimate": "planted in 1888",
+      "age_min": 138,
+      "age_max": 138,
+      "age_basis": "source",
+      "height_m": 17,
+      "girth_cm": 450,
+      "location": {
+        "address": "Mikveh Israel, beside the synagogue, Holon",
+        "latitude": 32.029861,
+        "longitude": 34.782589,
+        "neighbourhood": "Mikveh Israel, Holon"
+      },
+      "story": "One tree covers about a thousand square metres here. It was planted in 1888 at Mikveh Israel, the first agricultural school in the country, and its hanging roots took hold in the ground and became trunks of their own. Israel's survey of heritage trees gives it the largest crown of all the trees it counted. You can walk in between the trunks as if it were a small wood.",
+      "how_to_recognise": "You can recognise it by its many trunks and the curtains of roots between them, all under one roof of leaves. It stands next to the old synagogue of the school.",
+      "verified_sources": [
+        "https://shimur.org/sites/mikveh-israel-visitors-center/?lang=en",
+        "https://he.wikipedia.org/wiki/מקווה_ישראל",
+        "https://www.ynet.co.il/news/article/BJWT00RJlO",
+        "https://www.biblewalks.com/wp-content/uploads/2019/09/hoveret_seker_etizim.pdf"
+      ],
+      "access": "On the grounds of a working school. You visit with a guided tour of the visitors' centre: groups by arrangement, and single visitors and families on holidays. Book before you go.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of photographs taken under the tree on 26 May 2016",
+      "verify_notes": "Survey of 2005: 17 m high, crown 40 m across, trunk 4.5 m round. ynet: about one dunam of crown. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D7%99%D7%A2%D7%A8_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Limor Noah, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:יער_הפיקוס.jpg",
+        "status": "approved",
+        "width": 3872,
+        "height": 2592,
+        "taken_month": 5,
         "taken_month_basis": "date on the Commons file page"
       },
       "curation_status": "flagged"

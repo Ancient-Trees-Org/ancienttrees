@@ -2,10 +2,10 @@
   "city": "Jerusalem",
   "country": "Israel",
   "status": "needs_curation",
-  "intro": "In a valley below the Israel Museum stands the Monastery of the Cross, built like a small fortress. Christian legend says that the tree from which the cross was made grew on this spot. Two tall cypresses rise from the inner courtyard, and their dark tops show above the walls beside the dome. A pilgrim is said to have brought them from Mount Athos in Greece in the middle of the 19th century. You can visit the courtyard, the church and a small museum for a small fee.",
-  "meta_description": "The cypresses in the courtyard of the Monastery of the Cross in Jerusalem, said to have come from Mount Athos in Greece.",
-  "question_meta": "The cypresses in the courtyard of the Monastery of the Cross in Jerusalem, said to have come from Mount Athos in Greece.",
-  "question_answer": "The remarkable trees here are the two old cypresses of the Monastery of the Cross, in the valley below the Israel Museum. A pilgrim is said to have brought them from Mount Athos.",
+  "intro": "In a valley below the Israel Museum stands the Monastery of the Cross, built like a small fortress, with two tall cypresses in its courtyard. Christian legend says the tree of the cross grew on this spot. The other old trees lie to the west and in the centre. In Ein Karem a carob stands in the garden of the sisters of Notre Dame de Sion, and a larger one leans on an iron post in the forest close by. Three cedars from France shade King George Street.",
+  "meta_description": "Old trees in Jerusalem: the cypresses of the Monastery of the Cross, the carobs of Ein Karem and the cedars of King George Street.",
+  "question_meta": "Old trees in Jerusalem: the cypresses of the Monastery of the Cross, the carobs of Ein Karem and the cedars of King George Street.",
+  "question_answer": "The remarkable trees of Jerusalem are the two cypresses of the Monastery of the Cross, the old carobs in and near Ein Karem, the three cedars of the National Institutions and the oaks around the ruin of Khirbet Sa'adim.",
   "question_context": "The legend behind the monastery is about a tree. Lot, it says, planted three staffs that Abraham had been given, and they grew together into one tree of cypress, pine and cedar. Paintings in the monastery tell the story, and a room beside the church has a mark in the floor where it is said to have grown. Some take the cypresses in the courtyard for a remnant of it. They have become the sign of the monastery and appear in the pictures that show it. The monastery was founded long before the Crusades and belonged to Georgian monks for centuries. The poet Shota Rustaveli is said to have spent his last years here, and the street outside has his name. Later it passed to the Greek Orthodox Church, which still owns it. You go in through a very low door in a thick wall, and then stand in a paved courtyard with stairs and the bare trunk of an old cypress. The crowns are far above you, so step back on to the road outside to see them whole. Dress for a church, with shoulders and knees covered.",
   "faq": [
     {
@@ -49,6 +49,157 @@
       "location_precision": "approximate",
       "pin_source": "OpenStreetMap, the monastery; the trees stand in its courtyard",
       "verify_notes": "Jerusalem Post, January 2010: twin cypresses brought by a pilgrim from Mount Athos some 150 years earlier. Trunk and crowns seen on photographs of 25 October 2019. West Jerusalem. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "jrs_002",
+      "name": "The Cedars of the National Institutions",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "age_estimate": "planted in 1931",
+      "age_min": 95,
+      "age_max": 95,
+      "age_basis": "source",
+      "height_m": 14,
+      "girth_cm": 190,
+      "location": {
+        "address": "National Institutions, King George Street, Jerusalem",
+        "latitude": 31.776591,
+        "longitude": 35.215896,
+        "neighbourhood": "Rehavia"
+      },
+      "story": "Three cedars were brought here from France and planted in 1931, in front of the building of the Jewish Agency. They were 12 metres high in 2005 and 14 metres in 2021. Their lowest branches hang over the edge of King George Street.",
+      "how_to_recognise": "You can recognise them by their drooping branches in wide dark layers. They stand together between King George Street and the round forecourt of the long stone building.",
+      "verified_sources": [
+        "https://www.biblewalks.com/wp-content/uploads/2019/09/hoveret_seker_etizim.pdf",
+        "https://www.jpost.com/israel-news/tu-bishvat-trees-in-jerusalem-and-the-judean-hills-656152",
+        "https://commons.wikimedia.org/wiki/File:TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg"
+      ],
+      "access": "Easy to see from the pavement of King George Street. The forecourt belongs to offices.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Forecourt of the National Institutions",
+        "radius_m": 50
+      },
+      "pin_source": "OpenStreetMap, the building; the trees stand along the street in front of it",
+      "verify_notes": "Survey of 2005: 12 m high, 1.9 m round. Jerusalem Post, 2021: 14 m. In full leaf on the photograph of 6 May 2023. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg",
+        "status": "approved",
+        "width": 3490,
+        "height": 2326,
+        "taken_month": 5,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "jrs_003",
+      "name": "The Carob of Notre Dame de Sion",
+      "species": "Carob (Ceratonia siliqua)",
+      "age_estimate": "about 165 years, by the sisters' account",
+      "age_min": 160,
+      "age_max": 170,
+      "age_basis": "source",
+      "height_m": 10,
+      "girth_cm": 190,
+      "location": {
+        "address": "Notre Dame de Sion, Ein Karem, Jerusalem",
+        "latitude": 31.768611,
+        "longitude": 35.158803,
+        "neighbourhood": "Ein Karem"
+      },
+      "story": "The sisters of this convent say the carob was planted when their house was founded, in 1859. Their founder, Alphonse Ratisbonne, was born to a Jewish family and is buried in the garden. The house began as an orphanage. Carobs, oaks and cedars still grow behind its walls, and there is a second carob at the other end of the church.",
+      "how_to_recognise": "You can recognise it by its broad dark crown, its leathery round leaflets and an old trunk nearly two metres round. It stands in front of the dining room of the guest house.",
+      "verified_sources": [
+        "https://www.biblewalks.com/wp-content/uploads/2019/09/hoveret_seker_etizim.pdf",
+        "https://www.notredamedesion.org/centres/ein-kerem-guest-house/",
+        "https://www.biblewalks.com/sistersladyzioneinkerem"
+      ],
+      "access": "In the walled garden of a convent with a guest house. The public can come in through the main gate during visiting hours. Check them before you go.",
+      "location_precision": "approximate",
+      "location_site": {
+        "name": "Courtyard of Notre Dame de Sion",
+        "radius_m": 50
+      },
+      "pin_source": "GPS of a photograph of an old carob in the courtyard, 27 May 2011",
+      "verify_notes": "Survey of 2005: 10 m high, 1.9 m round, planted 1859 according to the nuns, in front of the dining room, with a second carob at the other end of the church. The guest house names its carob trees on its own page today. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "jrs_004",
+      "name": "The Giant Carob of the Jerusalem Forest",
+      "species": "Carob (Ceratonia siliqua)",
+      "location": {
+        "address": "Carob Trail, Jerusalem Forest, Jerusalem",
+        "latitude": 31.7710513,
+        "longitude": 35.1652502,
+        "neighbourhood": "Jerusalem Forest"
+      },
+      "story": "One limb of this carob leaves the trunk, bends over like a bridge and rests on an iron post. The tree grows against a low rock face on the Carob Trail, and its trunk is a row of thick folds. There is so much shade below it that walkers have left a chair.",
+      "how_to_recognise": "You can recognise it by the long limb that arches over the open ground and rests on an iron post. It stands against a low rock face beside the trail.",
+      "verified_sources": [
+        "https://www.openstreetmap.org/node/8711324317",
+        "https://commons.wikimedia.org/wiki/File:IHM_חרוב_ענק.jpeg"
+      ],
+      "access": "Free, on foot, on a forest path.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree, with the GPS of the photograph taken there on 8 May 2021 within ten metres",
+      "verify_notes": "Mapped and photographed by two walkers as the giant carob of the Carob Trail. In leaf on 8 May 2021. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/IHM_%D7%97%D7%A8%D7%95%D7%91_%D7%A2%D7%A0%D7%A7.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Yoram Yekutieli, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_חרוב_ענק.jpeg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 5,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "jrs_005",
+      "name": "The Oaks of Khirbet Sa'adim",
+      "species": "Palestine Oak (Quercus calliprinos)",
+      "height_m": 15,
+      "girth_cm": 170,
+      "location": {
+        "address": "Khirbet Sa'adim, Jerusalem Hills, west of Jerusalem",
+        "latitude": 31.751,
+        "longitude": 35.129394,
+        "neighbourhood": "Jerusalem Hills"
+      },
+      "story": "Oaks of this kind are mostly shrubs, but around this ruin they grew into real trees, up to 15 metres high. They stand among the fallen walls of Khirbet Sa'adim, which is now a small nature reserve in the hills west of Jerusalem.",
+      "how_to_recognise": "You can recognise them by their small prickly evergreen leaves and by their height, well above the scrub on the slopes. They stand around the ruined walls on the hilltop.",
+      "verified_sources": [
+        "https://www.biblewalks.com/wp-content/uploads/2019/09/hoveret_seker_etizim.pdf",
+        "https://commons.wikimedia.org/wiki/File:IHM_חורבת_סעדים.jpeg",
+        "https://commons.wikimedia.org/wiki/File:חורבת_סעדים.jpg"
+      ],
+      "access": "Free, on foot by a marked trail through the hills. The ruin has loose walls and holes, so watch your step.",
+      "location_precision": "confirmed",
+      "location_site": {
+        "name": "Ruin of Khirbet Sa'adim",
+        "radius_m": 50
+      },
+      "pin_source": "GPS of photographs taken at the ruin on 9 January 2022; the oaks stand around it",
+      "verify_notes": "Survey of 2005: 15 m high, crown 10 m, trunk 1.7 m round. Oaks seen around the ruin on photographs of 2016 and 2022. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
       "photo": {
         "url": null,
         "license": null,
