@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: 53 Czech trees from the national register go live
+
+Hidde, asked "Zal ik de 53 Tsjechische bomen publiceren in de app?" after the list was ready: "en publiceer ze". All 53, app first. The ones with thin proof of life and the four gardens whose opening hours nobody checked say so on their pages.
+
 ## 2026-12-29: a good location is enough, also in a dense wood
 
 The Swedish register trial had dropped 21 trees because they stand in closed wood and no aerial photograph shows the trunk. Hidde: "Maakt een dicht bos heel erg uit? Ik bedoel, als een boom 6 meter optrek is, dan zie je hem echt wel staan in een dicht bos", and what counts is "Of de locatie gewoon goed is. En mocht je het met me eens zijn, onthoud dit dan als regel." Agreed: a surveyor's own point is a good location. Nine of the 21 were staged after all. `check_a_wood_is_no_reason()` in preflight refuses a lead of 6 metres round or more, with a position, whose reason is the wood.

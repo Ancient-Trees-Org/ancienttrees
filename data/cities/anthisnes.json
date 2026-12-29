@@ -1,0 +1,58 @@
+{
+  "city": "Anthisnes",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Anthisnes is a village of farms and castles in the Condroz, between the Ourthe and the Hoyoux. In its hamlet Les Floxhes a lime of 30 metres stands on an island between the roads, together with a boundary stone from 1768. Cables in the crown keep the heavy branches safe. It has been a protected tree since 1966. It is 4.63 metres round.",
+  "meta_description": "The Lime of Les Floxhes, near Anthisnes in Wallonia, Belgium: 4.63 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Lime of Les Floxhes, near Anthisnes in Wallonia, Belgium: 4.63 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Anthisnes is the Lime of Les Floxhes, a trunk 4.63 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The register looked at this lime again in 2020, so its numbers are fresh. It had grown 27 centimetres since 1993. The stone at its foot is older than Belgium, from the time when the prince-bishops of Liège ruled a good part of this country. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Lime of Les Floxhes?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Lime of Les Floxhes?",
+      "a": "It was 4.63 metres round when Wallonia's register last measured it, in 2020."
+    }
+  ],
+  "hero_tree_id": "anx_001",
+  "oldest_tree_id": "anx_001",
+  "trees": [
+    {
+      "id": "anx_001",
+      "name": "The Lime of Les Floxhes",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 463,
+      "height_m": 30,
+      "location": {
+        "address": "Les Floxhes, Anthisnes",
+        "latitude": 50.469545,
+        "longitude": 5.495783,
+        "neighbourhood": "Anthisnes"
+      },
+      "story": "A boundary stone of 1768 stands with this lime on a small green island between the roads. Steel cables hold the crown together. It has been protected since 1966, was 4.63 metres round in 2020 and is 30 metres tall.",
+      "how_to_recognise": "You can recognise it by the cables in the crown and the stone of 1768. It stands on the island in the middle of the junction.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18186&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18186&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 28, tree 1, last measured 2020. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

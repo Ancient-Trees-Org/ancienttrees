@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "sud_001",
+  "oldest_tree_id": "sud_001",
+  "city": "Sudslavice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Sudslavice is a hamlet near Vimperk, at the foot of the Šumava mountains. Its lime stands beside the mill, almost twelve metres round, the mightiest in South Bohemia. The hollow is so big that goats are said to have lived in it. A nature trail along the rocks and the little river Volyňka starts right at the tree, so you can make a morning of it.",
+  "meta_description": "The Lime of Sudslavice: almost twelve metres round, the mightiest in South Bohemia, at the start of a nature trail.",
+  "question_meta": "The remarkable tree of Sudslavice is the Lime of Sudslavice, 11.8 metres round and 30 metres tall.",
+  "question_answer": "The remarkable tree of Sudslavice is the Lime of Sudslavice, a small-leaved lime, 11.8 metres round and 30 metres tall. Free, at the start of the Sudslavice nature trail.",
+  "question_context": "The lime was already famous in the nineteenth century. It was 11 metres round in 1897, 11.77 in 2001 and 11.8 since. The new trunk inside the old one grew from a root that came down through the hollow. The crown was treated in 2011. Jan Hus was born in Husinec, not far from here, which is why the tree is also called after him. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Lime of Sudslavice?",
+      "a": "About 600 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 11.8 metres round and 30 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the start of the Sudslavice nature trail."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sud_001",
+      "name": "The Lime of Sudslavice",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 650,
+      "girth_cm": 1180,
+      "height_m": 30,
+      "location": {
+        "address": "By the mill, Sudslavice, Vimperk",
+        "latitude": 49.087173,
+        "longitude": 13.794809,
+        "neighbourhood": "Sudslavice"
+      },
+      "story": "The hollow of this lime is said to have housed goats. A new trunk has since grown down through the middle of it. At almost twelve metres round it is the mightiest lime in South Bohemia. People call it Hus's Lime, after the preacher Jan Hus. Accordion players meet under it, and the nature trail through the Sudslavice rocks starts here.",
+      "how_to_recognise": "You can recognise it by the enormous trunk, almost twelve metres round, with small roofs over the holes. It stands beside the mill at the start of the nature trail.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102800&outFields=*&f=html"
+      },
+      "access": "Free, at the start of the Sudslavice nature trail.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102800), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 1100 cm (1897), 1177 (2001), 1180. Treated in 2011. Regional tourist board page of 2023 describes it standing.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Sudslavick%C3%A1_l%C3%ADpa",
+        "https://www.jiznicechy.cz/en/targets/793-sudslavicka-lipa",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102800&outFields=*&f=html"
+      ]
+    }
+  ]
+}

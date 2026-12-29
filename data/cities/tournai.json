@@ -1,0 +1,62 @@
+{
+  "city": "Tournai",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Tournai is one of the oldest towns in Belgium, with a cathedral that has five towers. Near the law courts, on the small Square Marie-Louise, stands a wingnut from the Caucasus. It has grown very fast, from 3.58 to 5.01 metres round in twenty-one years. In summer long strings of green, winged nuts hang from its branches. It is 19 metres tall.",
+  "meta_description": "The Wingnut of Square Marie-Louise, near Tournai in Wallonia, Belgium: 5.01 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Wingnut of Square Marie-Louise, near Tournai in Wallonia, Belgium: 5.01 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Tournai is the Wingnut of Square Marie-Louise, a trunk 5.01 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The square is a triangle of grass between two streets, with several trees on it. The wingnut is the one with the long leaves made of many leaflets. In 1992 the tree was already 19 metres tall, and it had the same height in 2013, so it has only grown thicker. The Caucasian wingnut belongs to the walnut family and comes from the wet valleys south of the Caucasus. It grows fast and likes to stand near water. The green strings of fruit hang down from June until the autumn and can be half a metre long. Most in Belgium stand in parks. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Wingnut of Square Marie-Louise?",
+      "a": "Free. On a public square, opposite the Palais de Justice in Tournai."
+    },
+    {
+      "q": "How thick is the Wingnut of Square Marie-Louise?",
+      "a": "It was 5.01 metres round when Wallonia's register last measured it, in 2013."
+    }
+  ],
+  "hero_tree_id": "tnx_001",
+  "oldest_tree_id": "tnx_001",
+  "trees": [
+    {
+      "id": "tnx_001",
+      "name": "The Wingnut of Square Marie-Louise",
+      "species": "Caucasian Wingnut (Pterocarya fraxinifolia)",
+      "girth_cm": 501,
+      "height_m": 19,
+      "location": {
+        "address": "Square Marie-Louise, Tournai",
+        "latitude": 50.602359,
+        "longitude": 3.39171,
+        "neighbourhood": "Tournai"
+      },
+      "story": "This wingnut grew almost a metre and a half in twenty-one years, from 3.58 metres round in 1992 to 5.01 in 2013. The species comes from the Caucasus. It stands on Square Marie-Louise, opposite the law courts of Tournai.",
+      "how_to_recognise": "You can recognise it by the long feathered leaves, and in summer by the strings of small winged nuts. It stands on the little triangle of Square Marie-Louise, on a trunk about five metres round.",
+      "access": "Free. On a public square, opposite the Palais de Justice in Tournai.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D9816&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D9816&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 6, tree 1, last measured 2013. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "Square Marie-Louise",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
