@@ -1693,6 +1693,17 @@
 "ja": "アメロンゲンの養子縁組のオーク",
 "ko": "아메롱언 입양의 참나무"
 },
+"amj_001": {
+"en": "The Oak of Rocmignon",
+"nl": "De eik van Rocmignon",
+"de": "Die Eiche von Rocmignon",
+"fr": "Le chêne de Rocmignon",
+"es": "El roble de Rocmignon",
+"it": "La quercia di Rocmignon",
+"pt": "O carvalho de Rocmignon",
+"ja": "ロクミニョンのオーク",
+"ko": "로크미뇽의 참나무"
+},
 "amn_001": {
 "en": "Eiche am Forsthaus Gruener Jaeger",
 "nl": "De eik bij Forsthaus Grüner Jäger",
@@ -30511,6 +30522,39 @@
 "ja": "フランス将軍のオーク",
 "ko": "프랑스 장군의 참나무"
 },
+"ifs_001": {
+"en": "The Hollow Yew of Saint-Brieuc-des-Iffs",
+"nl": "De holle taxus van Saint-Brieuc-des-Iffs",
+"de": "Die hohle Eibe von Saint-Brieuc-des-Iffs",
+"fr": "L'if creux de Saint-Brieuc-des-Iffs",
+"es": "El tejo hueco de Saint-Brieuc-des-Iffs",
+"it": "Il tasso cavo di Saint-Brieuc-des-Iffs",
+"pt": "O teixo oco de Saint-Brieuc-des-Iffs",
+"ja": "サン・ブリウー・デ・ジフの洞のあるイチイ",
+"ko": "생브리외데지프의 속 빈 주목"
+},
+"ifs_002": {
+"en": "The Yew of Les Iffs",
+"nl": "De taxus van Les Iffs",
+"de": "Die Eibe von Les Iffs",
+"fr": "L'if des Iffs",
+"es": "El tejo de Les Iffs",
+"it": "Il tasso di Les Iffs",
+"pt": "O teixo de Les Iffs",
+"ja": "レ・ジフのイチイ",
+"ko": "레지프의 주목"
+},
+"ifs_003": {
+"en": "The Pear Tree of La Tréhonais",
+"nl": "De perenboom van La Tréhonais",
+"de": "Der Birnbaum von La Tréhonais",
+"fr": "Le poirier de La Tréhonais",
+"es": "El peral de La Tréhonais",
+"it": "Il pero di La Tréhonais",
+"pt": "A pereira de La Tréhonais",
+"ja": "ラ・トレオネのセイヨウナシ",
+"ko": "라트레오네의 서양배나무"
+},
 "iga_001": {
 "en": "Takakura Jinja no Shibunashigaya",
 "ja": "高倉神社のシブナシガヤ",
@@ -35691,6 +35735,50 @@
 "pt": "A amoreira de Southover Grange",
 "ja": "サウスオーバー・グレンジのクワ",
 "ko": "사우스오버 그레인지 뽕나무"
+},
+"lff_001": {
+"en": "The Roundabout Plane of Liffré",
+"nl": "De plataan op de rotonde van Liffré",
+"de": "Die Platane im Kreisverkehr von Liffré",
+"fr": "Le platane du rond-point de Liffré",
+"es": "El plátano de la rotonda de Liffré",
+"it": "Il platano della rotonda di Liffré",
+"pt": "O plátano da rotunda de Liffré",
+"ja": "リフレのロータリーのプラタナス",
+"ko": "리프레 로터리의 플라타너스"
+},
+"lff_002": {
+"en": "The Calvary Lime of Ercé-près-Liffré",
+"nl": "De linde bij de calvarie van Ercé-près-Liffré",
+"de": "Die Linde am Kalvarienkreuz von Ercé-près-Liffré",
+"fr": "Le tilleul du calvaire d'Ercé-près-Liffré",
+"es": "El tilo del calvario de Ercé-près-Liffré",
+"it": "Il tiglio del calvario di Ercé-près-Liffré",
+"pt": "A tília do calvário de Ercé-près-Liffré",
+"ja": "エルセ・プレ・リフレの十字架のシナノキ",
+"ko": "에르세프레리프레 십자가 옆 피나무"
+},
+"lff_003": {
+"en": "The Redwood of Saint-Aubin-d'Aubigné",
+"nl": "De sequoia van Saint-Aubin-d'Aubigné",
+"de": "Der Mammutbaum von Saint-Aubin-d'Aubigné",
+"fr": "Le séquoia de Saint-Aubin-d'Aubigné",
+"es": "La secuoya de Saint-Aubin-d'Aubigné",
+"it": "La sequoia di Saint-Aubin-d'Aubigné",
+"pt": "A sequoia de Saint-Aubin-d'Aubigné",
+"ja": "サン・トーバン・ドービニェのセコイア",
+"ko": "생토뱅도비녜의 세쿼이아"
+},
+"lff_004": {
+"en": "The Cypress of Saint-Germain-sur-Ille",
+"nl": "De cipres van Saint-Germain-sur-Ille",
+"de": "Die Zypresse von Saint-Germain-sur-Ille",
+"fr": "Le cyprès de Saint-Germain-sur-Ille",
+"es": "El ciprés de Saint-Germain-sur-Ille",
+"it": "Il cipresso di Saint-Germain-sur-Ille",
+"pt": "O cipreste de Saint-Germain-sur-Ille",
+"ja": "サン・ジェルマン・シュル・イルのイトスギ",
+"ko": "생제르맹쉬르일의 사이프러스"
 },
 "lfy_001": {
 "en": "St. John Cathedral Oak",
@@ -52311,6 +52399,28 @@
 "ja": "ラ・リョッチャのフィカス",
 "ko": "라 료차 고무나무"
 },
+"plq_001": {
+"en": "The Breslon Oak",
+"nl": "De eik van Breslon",
+"de": "Die Eiche von Breslon",
+"fr": "Le chêne de Breslon",
+"es": "El roble de Breslon",
+"it": "La quercia di Breslon",
+"pt": "O carvalho de Breslon",
+"ja": "ブレロンのオーク",
+"ko": "브렐롱의 참나무"
+},
+"plq_002": {
+"en": "The Chestnut of Notre-Dame du Désert",
+"nl": "De kastanje van Notre-Dame du Désert",
+"de": "Die Kastanie von Notre-Dame du Désert",
+"fr": "Le châtaignier de Notre-Dame du Désert",
+"es": "El castaño de Notre-Dame du Désert",
+"it": "Il castagno di Notre-Dame du Désert",
+"pt": "O castanheiro de Notre-Dame du Désert",
+"ja": "ノートルダム・デュ・デゼールのヨーロッパグリ",
+"ko": "노트르담뒤데제르의 유럽밤나무"
+},
 "plr_001": {
 "en": "The Cedar of Place Henri Barbusse",
 "nl": "De ceder van de Place Henri Barbusse",
@@ -53124,6 +53234,28 @@
 "pt": "A faia de Proseč pod Ještědem",
 "ja": "プロセチ・ポト・イェシュチェデムのブナ",
 "ko": "프로세치포트예슈테뎀 너도밤나무"
+},
+"ppt_001": {
+"en": "The Hindrés Oak",
+"nl": "De eik van Les Hindrés",
+"de": "Die Eiche von Les Hindrés",
+"fr": "Le chêne des Hindrés",
+"es": "El roble de Les Hindrés",
+"it": "La quercia di Les Hindrés",
+"pt": "O carvalho de Les Hindrés",
+"ja": "レ・ザンドレのオーク",
+"ko": "레쟁드레의 참나무"
+},
+"ppt_002": {
+"en": "The Yew of Le Verger",
+"nl": "De taxus van Le Verger",
+"de": "Die Eibe von Le Verger",
+"fr": "L'if du Verger",
+"es": "El tejo de Le Verger",
+"it": "Il tasso di Le Verger",
+"pt": "O teixo de Le Verger",
+"ja": "ル・ヴェルジェのイチイ",
+"ko": "르베르제의 주목"
 },
 "ppv_001": {
 "en": "The Mill Oak of Popovice",
@@ -55676,6 +55808,182 @@
 "pt": "O grande lariço de Artalle",
 "ja": "アルタルの大カラマツ",
 "ko": "아르탈의 큰 잎갈나무"
+},
+"rnq_001": {
+"en": "The Coast Redwood of the Thabor",
+"nl": "De kustsequoia van de Thabor",
+"de": "Der Küstenmammutbaum im Thabor",
+"fr": "Le séquoia à feuilles d'if du Thabor",
+"es": "La secuoya roja del Thabor",
+"it": "La sequoia costiera del Thabor",
+"pt": "A sequoia-vermelha do Thabor",
+"ja": "タボール公園のセコイア",
+"ko": "타보르 공원의 세쿼이아"
+},
+"rnq_002": {
+"en": "The Atlas Cedar of the Thabor",
+"nl": "De atlasceder van de Thabor",
+"de": "Die Atlaszeder im Thabor",
+"fr": "Le cèdre de l'Atlas du Thabor",
+"es": "El cedro del Atlas del Thabor",
+"it": "Il cedro dell'Atlante del Thabor",
+"pt": "O cedro-do-atlas do Thabor",
+"ja": "タボール公園のアトラスシーダー",
+"ko": "타보르 공원의 아틀라스시더"
+},
+"rnq_003": {
+"en": "The Cork Oak of the Thabor",
+"nl": "De kurkeik van de Thabor",
+"de": "Die Korkeiche im Thabor",
+"fr": "Le chêne-liège du Thabor",
+"es": "El alcornoque del Thabor",
+"it": "La quercia da sughero del Thabor",
+"pt": "O sobreiro do Thabor",
+"ja": "タボール公園のコルクガシ",
+"ko": "타보르 공원의 코르크참나무"
+},
+"rnq_004": {
+"en": "The Turkish Hazel of the Thabor",
+"nl": "De boomhazelaar van de Thabor",
+"de": "Die Baumhasel im Thabor",
+"fr": "Le noisetier de Byzance du Thabor",
+"es": "El avellano turco del Thabor",
+"it": "Il nocciolo di Costantinopoli del Thabor",
+"pt": "A aveleira-turca do Thabor",
+"ja": "タボール公園のトルコハシバミ",
+"ko": "타보르 공원의 터키개암나무"
+},
+"rnq_005": {
+"en": "The Lebanon Cedar of the Parc Oberthür",
+"nl": "De libanonceder van het Parc Oberthür",
+"de": "Die Libanonzeder im Parc Oberthür",
+"fr": "Le cèdre du Liban du parc Oberthür",
+"es": "El cedro del Líbano del Parc Oberthür",
+"it": "Il cedro del Libano del Parc Oberthür",
+"pt": "O cedro-do-líbano do Parc Oberthür",
+"ja": "オベルチュール公園のレバノンシーダー",
+"ko": "오베르튀르 공원의 레바논시더"
+},
+"rnq_006": {
+"en": "The Bald Cypress of the Parc Oberthür",
+"nl": "De moerascipres van het Parc Oberthür",
+"de": "Die Sumpfzypresse im Parc Oberthür",
+"fr": "Le cyprès chauve du parc Oberthür",
+"es": "El ciprés calvo del Parc Oberthür",
+"it": "Il cipresso calvo del Parc Oberthür",
+"pt": "O cipreste-calvo do Parc Oberthür",
+"ja": "オベルチュール公園のラクウショウ",
+"ko": "오베르튀르 공원의 낙우송"
+},
+"rnq_007": {
+"en": "The Sequoia of the Trois-Croix",
+"nl": "De mammoetboom van de Trois-Croix",
+"de": "Der Mammutbaum von Trois-Croix",
+"fr": "Le séquoia des Trois-Croix",
+"es": "La secuoya de Trois-Croix",
+"it": "La sequoia di Trois-Croix",
+"pt": "A sequoia de Trois-Croix",
+"ja": "トロワ・クロワのジャイアントセコイア",
+"ko": "트루아크루아의 자이언트세쿼이아"
+},
+"rnq_008": {
+"en": "The Oak of La Prévalaye",
+"nl": "De eik van La Prévalaye",
+"de": "Die Eiche von La Prévalaye",
+"fr": "Le chêne de La Prévalaye",
+"es": "El roble de La Prévalaye",
+"it": "La quercia di La Prévalaye",
+"pt": "O carvalho de La Prévalaye",
+"ja": "ラ・プレヴァレのオーク",
+"ko": "라프레발레의 참나무"
+},
+"rnq_009": {
+"en": "The Holm Oak of the Parc des Tanneurs",
+"nl": "De steeneik van het Parc des Tanneurs",
+"de": "Die Steineiche am Parc des Tanneurs",
+"fr": "Le chêne vert du parc des Tanneurs",
+"es": "La encina del Parc des Tanneurs",
+"it": "Il leccio del Parc des Tanneurs",
+"pt": "A azinheira do Parc des Tanneurs",
+"ja": "タヌール公園のセイヨウヒイラギガシ",
+"ko": "타뇌르 공원의 홀름참나무"
+},
+"rnq_010": {
+"en": "The Lookout Cedar of Kermaria",
+"nl": "De uitkijkboom van Kermaria",
+"de": "Der Ausguckbaum von Kermaria",
+"fr": "Le thuya vigie de Kermaria",
+"es": "El árbol vigía de Kermaria",
+"it": "L'albero vedetta di Kermaria",
+"pt": "A árvore de vigia de Kermaria",
+"ja": "ケルマリアの見張りの木",
+"ko": "케르마리아의 망루 나무"
+},
+"rnq_011": {
+"en": "The Copper Beech of Kermaria",
+"nl": "De rode beuk van Kermaria",
+"de": "Die Blutbuche von Kermaria",
+"fr": "Le hêtre pourpre de Kermaria",
+"es": "El haya roja de Kermaria",
+"it": "Il faggio rosso di Kermaria",
+"pt": "A faia-púrpura de Kermaria",
+"ja": "ケルマリアの紫葉ブナ",
+"ko": "케르마리아의 자주잎너도밤나무"
+},
+"rnq_012": {
+"en": "The Holly of Milon",
+"nl": "De hulst van Milon",
+"de": "Die Stechpalme von Milon",
+"fr": "Le houx de Milon",
+"es": "El acebo de Milon",
+"it": "L'agrifoglio di Milon",
+"pt": "O azevinho de Milon",
+"ja": "ミロンのセイヨウヒイラギ",
+"ko": "밀롱의 서양호랑가시나무"
+},
+"rnq_013": {
+"en": "The Monterey Pine of Bruz",
+"nl": "De montereyden van Bruz",
+"de": "Die Monterey-Kiefer von Bruz",
+"fr": "Le pin de Monterey de Bruz",
+"es": "El pino de Monterrey de Bruz",
+"it": "Il pino di Monterey di Bruz",
+"pt": "O pinheiro-de-monterey de Bruz",
+"ja": "ブリュのモントレーマツ",
+"ko": "브뤼의 몬터레이소나무"
+},
+"rnq_014": {
+"en": "The Lone Oak of Gévezé",
+"nl": "De eenzame eik van Gévezé",
+"de": "Die einsame Eiche von Gévezé",
+"fr": "Le chêne solitaire de Gévezé",
+"es": "El roble solitario de Gévezé",
+"it": "La quercia solitaria di Gévezé",
+"pt": "O carvalho solitário de Gévezé",
+"ja": "ジェヴゼの一本オーク",
+"ko": "제브제의 외딴 참나무"
+},
+"rnq_015": {
+"en": "The Oak of Le Bobéril",
+"nl": "De eik van Le Bobéril",
+"de": "Die Eiche von Le Bobéril",
+"fr": "Le chêne du Bobéril",
+"es": "El roble de Le Bobéril",
+"it": "La quercia di Le Bobéril",
+"pt": "O carvalho de Le Bobéril",
+"ja": "ル・ボベリルのオーク",
+"ko": "르보베릴의 참나무"
+},
+"rnq_016": {
+"en": "The Chestnut of Les Hauts Ruisseaux",
+"nl": "De kastanje van Les Hauts Ruisseaux",
+"de": "Die Kastanie von Les Hauts Ruisseaux",
+"fr": "Le châtaignier des Hauts Ruisseaux",
+"es": "El castaño de Les Hauts Ruisseaux",
+"it": "Il castagno di Les Hauts Ruisseaux",
+"pt": "O castanheiro de Les Hauts Ruisseaux",
+"ja": "レ・オー・リュイソーのヨーロッパグリ",
+"ko": "레오뤼소의 유럽밤나무"
 },
 "rns_001": {
 "en": "The Great Oak of Årnäs",

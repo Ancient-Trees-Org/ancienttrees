@@ -31,6 +31,18 @@
 - **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
 - Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
 
+## 2026-12-29 session: Rennes and around, 28 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 28 trees in 6 places in Ille-et-Vilaine, Brittany, all new on the map: Rennes and its ring (16), Liffré (4), Les Iffs (3), Paimpont (2), Pléchâtel (2) and Amanlis (1). Twenty species, from oaks and yews to a cork oak and a Turkish hazel.
+- **The three best:** the oak of Rocmignon at Amanlis, 7.4 metres round and saved from felling in 1970; the red cedar in Saint-Grégoire with the metal rungs of a lookout post of 1944; the hollow churchyard yew of Saint-Brieuc-des-Iffs, about 7 metres round.
+- **Sign of life:** each was looked at on the French aerial photograph, flown here in May 2026, after storm Ciarán. The survey itself is undated and runs from 1993 to about 2020.
+- **Not certain:** six pins say approximate. The ages are estimates by the surveyors, not counts. The holly of Milon, 7 metres round, may be several stems. The rungs at Saint-Grégoire and the rescue at Amanlis rest on the survey alone. The Japanese and Korean names were not read by native speakers.
+- **One photograph**, the Chêne des Hindrés (CC BY-SA 4.0, looked at). Free photographs of the others were only partly searched, because Wikimedia Commons refused further requests.
+- **Three are seen from the road or path only**, and their pins stand on the viewing place: the redwood of Saint-Aubin-d'Aubigné, the pear of La Tréhonais, the holm oak by the Parc des Tanneurs.
+- **Left out:** 16 with reasons in data/leads/_ille-et-vilaine-register.json. Among them the oak grown against the chapel of Tertre Alix (no known public path) and the yew with an oak and a holly in its trunk at La Chapelle-Bouëxic (not checked since 1993).
+- **The register:** 207 trees, 26 used. Most of the rest are in private gardens or of ordinary size. It is ODbL, so we take facts only, show no dots and credit it on the sources page.
+- No press work, no mails. About 400k tokens, an estimate.
+
 ## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
 
 - **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
