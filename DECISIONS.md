@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: a country is measured by its big cities, not by its total
+
+Hidde: "hoe kijk je naar bomen per land wanneer is het een acceptabele hoeveelheid", "je wil mss een boom per grote stad ofzo". The session's rule of thumb, not a measured limit: 15 to 20 trees in the largest city, at least 4 and rather 8 to 10 in the other big ones with a few within walking distance, the 10 to 20 most famous trees elsewhere, and a photograph on half. Measured that way Seoul (9), Taipei (5), Jerusalem and Tel Aviv (1 each) and Mexico's cities after the capital were thin, and Singapore (5 of 34), Hong Kong (7 of 22) and Poland (about a third) lacked photographs. On his "start ze allemaal apart" each got a run of its own: trees for the cities, photographs for the other three. South Korea, Taiwan and Mexico open again for it and close when their run is done.
+
 ## 2026-12-29: three countries filled before their press mails, as an exception
 
 The rule of the day before was no new trees of our own without a press appointment. Asked which countries on the January press list were too thin, Hidde chose to fill South Korea (13 trees, 33 mails), Finland (14, 9 mails) and Mexico (18, 6 mails) before the mails go: "korea is al bezig dus doe finland", "do a mexico run in a separate chat". The rule itself stands; each country closes again after its run.
