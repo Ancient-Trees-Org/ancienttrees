@@ -1,7 +1,7 @@
 // Small text-derivation helpers ported from build_site.py:927-961, 2433-2437, 2782-2789.
 import { DESC_MAX, DESC_MIN } from "./site-config";
 import type { Tree } from "./trees";
-import { statedAge } from "./age-short";
+import { agesDisagree, statedAge } from "./age-short";
 
 /** The number a page's title quotes for this tree's age: the figure the
  * age_estimate text itself states, even when a qualifier ("roughly", "over",
@@ -195,7 +195,8 @@ export function metaForTree(tree: {
   const species = rawSpecies && !/^mixed species$/i.test(rawSpecies) ? rawSpecies : "";
   // The number the English sentence states as an age, in every language: it is
   // the same number, and only English is written to one pattern (age-short.ts).
-  const age = String(statedAge(tree)?.lo ?? "");
+  // Two sources that disagree: no age here, the page gives both.
+  const age = agesDisagree(tree) ? "" : String(statedAge(tree)?.lo ?? "");
 
   const loc = tree.location ?? {};
   const raw = (loc.neighbourhood ?? "").split("/")[0].split(",")[0].trim()
