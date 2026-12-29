@@ -27,6 +27,13 @@
       "by": "session-8bd202d3",
       "claimed_at": "2026-12-29T14:02:22+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "Buenos Aires",
+      "kind": "verify",
+      "by": "session-d5be9366",
+      "claimed_at": "2026-12-29T14:09:42+00:00",
+      "trees_at_claim": 5
     }
   ]
 }
