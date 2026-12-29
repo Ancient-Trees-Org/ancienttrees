@@ -17811,6 +17811,14 @@
       "tokens": 480000,
       "trees": 16,
       "note": "whole run in one session, all steps; an estimate, over the 300k asked for because many Hebrew sources had to be read in full; one page-reading agent (71k) is in it"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "photo",
+      "target": "hong-kong",
+      "tokens": 200000,
+      "trees": 12,
+      "note": "One session, no agents, estimate: 4 trees photographed (5 photographs), 8 pins confirmed. Much of it went on reading long Commons listings."
     }
   ]
 }
