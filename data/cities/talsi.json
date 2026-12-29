@@ -1,0 +1,184 @@
+{
+  "city": "Talsi",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Talsi is a small town on hills around two lakes. Beside a road out of town stands a North American red oak, and an ash of almost six metres round grows towards Stende. Around the town lie a manor park with a great spruce and, near Sabile, the open-air art museum of Pedvāle with its beech. Four trees, four species, and no two of them in the same place.",
+  "meta_description": "A great beech, ash, red oak and spruce around Talsi in Latvia.",
+  "question_meta": "A great beech, ash, red oak and spruce around Talsi in Latvia.",
+  "question_answer": "The beech at Pedvāle, near Sabile, is 30 metres tall and more than five metres round.",
+  "question_context": "The red oak is the easiest to reach, right beside the road at Talsi. For the beech you drive to Pedvāle, across the river Abava from Sabile. The spruce stands in the park of the ruined manor of Īve. In figures, the Great Beech of Pedvāle measures 5.17 metres round and 30 metres tall. The Vīceži Ash measures 5.92 metres round and 23 metres tall. The Red Oak of Talsi measures 3.68 metres round and 26 metres tall. The Spruce of Īve measures 4.00 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "Which great tree is closest to Talsi?",
+      "a": "The red oak, on the road from Talsi towards Šķēde."
+    }
+  ],
+  "hero_tree_id": "tll_001",
+  "trees": [
+    {
+      "id": "tll_001",
+      "name": "The Great Beech of Pedvāle",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "not documented",
+      "girth_cm": 517,
+      "height_m": 30,
+      "location": {
+        "address": "Pedvāle, near Sabile, Latvia",
+        "latitude": 57.032997,
+        "longitude": 22.568105,
+        "neighbourhood": "Pedvāle"
+      },
+      "story": "One of the two thickest beeches on Latvia's register, 30 metres tall and more than five metres round. Around it lies the open-air art museum of Pedvāle, with sculptures in the hills above Sabile.",
+      "how_to_recognise": "You can recognise it by its smooth grey bark and very thick trunk. It stands about 20 metres from the road at Pedvāle.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 920228)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 920228",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "By the public road at Pedvāle. The open-air museum around it charges for entry.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 920228, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-04. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tll_002",
+      "name": "The Vīceži Ash",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 592,
+      "height_m": 23,
+      "location": {
+        "address": "Vīceži, Lībagi parish, Talsi, Latvia",
+        "latitude": 57.213392,
+        "longitude": 22.578083,
+        "neighbourhood": "Vīceži"
+      },
+      "story": "An ash almost six metres round, on the land of a former small manor called Vīceži. Latvia's countryside guide calls it a very beautiful and expressive tree.",
+      "how_to_recognise": "You can recognise it by the deeply ridged bark on a trunk almost six metres round. It stands beside a small building near the Talsi to Stende road.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 702054)",
+        "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 702054",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the Talsi to Stende road, about 30 metres away. Stay out of the yard.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 702054, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-04. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tll_003",
+      "name": "The Red Oak of Talsi",
+      "species": "Northern Red Oak (Quercus rubra)",
+      "age_estimate": "not documented",
+      "girth_cm": 368,
+      "height_m": 26,
+      "location": {
+        "address": "Road from Talsi towards Šķēde, Talsi, Latvia",
+        "latitude": 57.24808,
+        "longitude": 22.675043,
+        "neighbourhood": "Road from Talsi towards Šķēde"
+      },
+      "story": "Red oaks come from North America and were planted here. This one is 26 metres tall and nearly 3.7 metres round. Its large pointed leaves turn red in autumn.",
+      "how_to_recognise": "You can recognise it by its big leaves with pointed lobes and its smooth grey bark. It stands beside the road from Talsi towards Šķēde.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 573538)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 573538",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside the road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 573538, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-04. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tll_004",
+      "name": "The Spruce of Īve",
+      "species": "Norway Spruce (Picea abies)",
+      "age_estimate": "not documented",
+      "girth_cm": 400,
+      "location": {
+        "address": "Īve manor park, Īve, Latvia",
+        "latitude": 57.428012,
+        "longitude": 22.530842,
+        "neighbourhood": "Īve manor park"
+      },
+      "story": "The manor house of Īve is a ruin, but its park still has this spruce, four metres round. Latvia's countryside guide lists it among the country's great trees.",
+      "how_to_recognise": "You can recognise it by its straight, unusually thick trunk with flaky bark. It stands in the old manor park of Īve.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34984)",
+        "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34984",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on foot through the old manor park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 34984, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2020-06-03. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

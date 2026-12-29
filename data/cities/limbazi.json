@@ -1,0 +1,144 @@
+{
+  "city": "Limbaži",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "South-west of Limbaži, on the bank of the river Aģe, stands an oak that came ninth in the European Tree of the Year in 2022. Around the town also grow a lime where the old gods were honoured and a great wych elm. The oak has a walking trail along the river, the elm a path, and the lime is seen from the road.",
+  "meta_description": "The Aģe Oak, a holy lime and a great elm around Limbaži.",
+  "question_meta": "The Aģe Oak, a holy lime and a great elm around Limbaži.",
+  "question_answer": "The Aģe Oak was found in the undergrowth in 1995 and now stands on a walking trail.",
+  "question_context": "The family that found the Aģe Oak also laid out the trail around it. The lime of Skomaki stands in farmland and is seen from the road. The elm is in the parish of Viļķene, to the north. In figures, the Aģe Oak measures 5.50 metres round and 16 metres tall. The Holy Lime of Skomaki measures 7.64 metres round. The Zaķi Elm measures 5.76 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+    {
+      "q": "How was the Aģe Oak found?",
+      "a": "A family got their farm back in 1995 and found the oak on the overgrown riverbank. They cleared the bushes in 2005."
+    }
+  ],
+  "hero_tree_id": "lbz_001",
+  "trees": [
+    {
+      "id": "lbz_001",
+      "name": "The Aģe Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 260 years, by estimate",
+      "age_min": 260,
+      "age_basis": "Sources: https://lv.wikipedia.org/wiki/A%C4%A3es_di%C5%BEozols, https://jauns.lv/raksts/maja-un-darzs/734702-nobalso-par-savu-latvijas-koku-kurs-piedalisies-eirovizijas-finala-par-gada-dizaka-koka-statusu",
+      "girth_cm": 550,
+      "height_m": 16,
+      "location": {
+        "address": "Bank of the Aģe, Vidriži parish, Limbaži, Latvia",
+        "latitude": 57.37755,
+        "longitude": 24.631881,
+        "neighbourhood": "Bank of the Aģe"
+      },
+      "story": "This oak was lost in the undergrowth until 1995, when a family got their farm back after the Soviet years and found it on the riverbank. Ten years later they cleared the bushes around it. In 2022 it came ninth in the European Tree of the Year.",
+      "how_to_recognise": "You can recognise it by the limbs that spread low over the river, from a man's height upwards. It stands on the steep bank of the Aģe.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35150)",
+        "https://lv.wikipedia.org/wiki/A%C4%A3es_di%C5%BEozols",
+        "https://jauns.lv/raksts/maja-un-darzs/734702-nobalso-par-savu-latvijas-koku-kurs-piedalisies-eirovizijas-finala-par-gada-dizaka-koka-statusu"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35150",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on the walking trail along the river Aģe.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 35150, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-16. Access read from the map and the sources; nobody has been on the spot.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lbz_002",
+      "name": "The Holy Lime of Skomaki",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "not documented",
+      "girth_cm": 764,
+      "location": {
+        "address": "Skomaki, Limbaži parish, Latvia",
+        "latitude": 57.436003,
+        "longitude": 24.7973,
+        "neighbourhood": "Skomaki"
+      },
+      "story": "Latvian has a word for limes like this, elku liepa, a lime where the old gods were honoured. This one near Limbaži is more than seven and a half metres round.",
+      "how_to_recognise": "You can recognise it by its very broad old trunk. It stands about 50 metres from the country road near Skomaki.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32349)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32349",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the country road, about 50 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 32349, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2021-06-17. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lbz_003",
+      "name": "The Zaķi Elm",
+      "species": "Wych Elm (Ulmus glabra)",
+      "age_estimate": "not documented",
+      "girth_cm": 576,
+      "location": {
+        "address": "Zaķi, Viļķene parish, Limbaži, Latvia",
+        "latitude": 57.635119,
+        "longitude": 24.648761,
+        "neighbourhood": "Zaķi"
+      },
+      "story": "Elm disease has killed most of Europe's great elms, and this wych elm is still standing. It is almost six metres round. A path passes nine metres from the trunk.",
+      "how_to_recognise": "You can recognise it by its rough, lopsided leaves and its broad trunk. It stands beside a path near the Zaķi farm in the parish of Viļķene.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32004)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32004",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, nine metres from a path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 32004, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-02. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

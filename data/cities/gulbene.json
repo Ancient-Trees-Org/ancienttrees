@@ -1,0 +1,101 @@
+{
+  "city": "Gulbene",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "In the country around Gulbene stands the larch of Silmači, beside a farm museum where one of Latvia's best-known plays is still performed. In the parish of Beļava an oak of almost seven metres round stands alone in a field. The larch is the one to plan a trip around, the oak is a stop along the way, seen from the road.",
+  "meta_description": "The larch of Silmači and a great field oak near Gulbene.",
+  "question_meta": "The larch of Silmači and a great field oak near Gulbene.",
+  "question_answer": "The larch of Silmači is more than five metres round and stands beside the farm museum.",
+  "question_context": "Silmači lies near Druviena, to the south-west of Gulbene. The museum is about the play Tailors' Days at Silmači by Rūdolfs Blaumanis. The oak is seen from the road in Beļava. In figures, the Larch of Silmači measures 5.13 metres round. The Ozoli Oak measures 6.92 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "What is Silmači known for?",
+      "a": "For the play Tailors' Days at Silmači by Rūdolfs Blaumanis, still performed there in summer."
+    }
+  ],
+  "hero_tree_id": "glb_001",
+  "trees": [
+    {
+      "id": "glb_001",
+      "name": "The Larch of Silmači",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "not documented",
+      "girth_cm": 513,
+      "location": {
+        "address": "Silmači, Druviena parish, Gulbene, Latvia",
+        "latitude": 57.09021,
+        "longitude": 26.16382,
+        "neighbourhood": "Silmači"
+      },
+      "story": "Tailors' Days at Silmači is one of Latvia's best-known plays, and it is still performed in summer beside this larch, at the farm museum of Silmači. The trunk is more than five metres round.",
+      "how_to_recognise": "You can recognise it by its thick reddish trunk and soft needles that turn gold in autumn. It stands about 20 metres from the museum.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1345355)",
+        "https://www.celotajs.lv/en/e/druvienassilmaci"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1345355",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside the Silmači museum near Druviena.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1345355, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-09. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "glb_002",
+      "name": "The Ozoli Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 692,
+      "location": {
+        "address": "Ozoli, Beļava parish, Gulbene, Latvia",
+        "latitude": 57.21049,
+        "longitude": 26.785473,
+        "neighbourhood": "Ozoli"
+      },
+      "story": "Ozoli means oaks, and the farm lives up to its name. The great oak in the field is almost seven metres round.",
+      "how_to_recognise": "You can recognise it by its broad trunk alone in the field. It stands about 40 metres from the country road in the parish of Beļava.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 335776)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 335776",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the country road and a track, about 40 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 335776, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-05-23. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

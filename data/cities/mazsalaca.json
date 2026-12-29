@@ -1,0 +1,182 @@
+{
+  "city": "Mazsalaca",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Mazsalaca is a small town on the river Salaca, near the Estonian border. The Werewolf Pine stands on the trail through its nature park. In the farmland around the town stand the Sacrifice Oak of Ceipi, a white willow at the very edge of the road and a great white poplar at Rūjiena. Only the pine asks for a walk. The others you see from the road.",
+  "meta_description": "The Werewolf Pine, a sacrifice oak and two giants by the road near Mazsalaca.",
+  "question_meta": "The Werewolf Pine, a sacrifice oak and two giants by the road near Mazsalaca.",
+  "question_answer": "The Werewolf Pine stands right on the Skaņaiskalns trail outside Mazsalaca.",
+  "question_context": "The pine is the one to walk to. The oak and the willow are seen from the road, and Rūjiena is the next town to the east. In figures, the Sacrifice Oak of Ceipi measures 7.42 metres round. The Werewolf Pine of Mazsalaca measures 3.30 metres round and 24.1 metres tall. The Roadside Willow of Vilpulka measures 8.50 metres round. The White Poplar of Rūjiena Manor measures 6.22 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+    {
+      "q": "Where is the Werewolf Pine?",
+      "a": "On the Skaņaiskalns trail in the nature park outside Mazsalaca."
+    }
+  ],
+  "hero_tree_id": "mzs_001",
+  "trees": [
+    {
+      "id": "mzs_001",
+      "name": "The Sacrifice Oak of Ceipi",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 742,
+      "location": {
+        "address": "Ceipi, Mazsalaca parish, Latvia",
+        "latitude": 57.901463,
+        "longitude": 25.046818,
+        "neighbourhood": "Ceipi"
+      },
+      "story": "This oak in an open field is a protected archaeological monument as well as a protected tree. People also call it the King of Sweden's Oak. The trunk is 7.4 metres round.",
+      "how_to_recognise": "You can recognise it by its great crown alone in the field. It stands about 100 metres from the road from Mazsalaca to Ramata.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35059)",
+        "https://lv.wikipedia.org/wiki/Ceipu_upurozols"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35059",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the road, about 100 metres away, five kilometres from Mazsalaca. Do not cross the crop.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 35059, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2017-06-16. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "mzs_002",
+      "name": "The Werewolf Pine of Mazsalaca",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 330,
+      "height_m": 24.1,
+      "location": {
+        "address": "Skaņaiskalns trail, Mazsalaca, Latvia",
+        "latitude": 57.862996,
+        "longitude": 25.022896,
+        "neighbourhood": "Skaņaiskalns trail"
+      },
+      "story": "In Latvian this is Vilkaču priede, the werewolf pine. It stands along the trail of Skaņaiskalns, the Sounding Hill, in the nature park on the river Salaca. It is 24 metres tall and more than three metres round.",
+      "how_to_recognise": "You can recognise it by its thick trunk right on the trail. It stands on the Skaņaiskalns trail outside Mazsalaca.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35709)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35709",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside the trail in the nature park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 35709, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "mzs_003",
+      "name": "The Roadside Willow of Vilpulka",
+      "species": "White Willow (Salix alba)",
+      "age_estimate": "not documented",
+      "girth_cm": 850,
+      "location": {
+        "address": "Vilpulka parish, road from Rūjiena to the border, Latvia",
+        "latitude": 57.990558,
+        "longitude": 25.288656,
+        "neighbourhood": "Vilpulka parish"
+      },
+      "story": "The road from Rūjiena to the Estonian border passes one metre from this white willow. The trunk is eight and a half metres round, and there is only a strip of grass between it and the cars.",
+      "how_to_recognise": "You can recognise it by its huge, broad trunk at the very edge of the road. It stands in the parish of Vilpulka.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1408780)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1408780",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside the road. Mind the traffic.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1408780, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-21. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "mzs_004",
+      "name": "The White Poplar of Rūjiena Manor",
+      "species": "White Poplar (Populus alba)",
+      "age_estimate": "not documented",
+      "girth_cm": 622,
+      "location": {
+        "address": "Rūjiena manor, Rūjiena, Latvia",
+        "latitude": 57.885175,
+        "longitude": 25.32227,
+        "neighbourhood": "Rūjiena manor"
+      },
+      "story": "On the old manor land of Rūjiena stands a white poplar more than six metres round. When the wind turns its leaves, the whole crown flashes white.",
+      "how_to_recognise": "You can recognise it by the white felt on the underside of its leaves. It stands about 60 metres from Ezeru iela.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 33366)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 33366",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from Ezeru iela, with a path about 75 metres from the tree.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 33366, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

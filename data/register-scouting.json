@@ -1277,7 +1277,7 @@
    "place": "Latvia",
    "country": "Latvia",
    "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". data.gov.lv aizsargajamie-koki, CC0 1.0, 26,323 trees with girth and exact points; 684 of 6 m or more. No life or owner field. Not imported."
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". data.gov.lv aizsargajamie-koki, CC0 1.0, 26,323 trees with girth and exact points; 684 of 6 m or more. USED 2026-12-29: 80 trees picked and written, not imported as a file. Correction: the live register (ozols.gov.lv map service) does carry a category for dead, fallen and cancelled trees; there is no owner field. Left lying, with reasons: data/leads/_latvia-register.json."
   },
   {
    "place": "Bulgaria",
@@ -1349,13 +1349,13 @@
    "place": "Turkey",
    "country": "Turkey",
    "status": "stalled",
-   "note": "CHECKED TWICE 2026-12-29. Permission needed: anitagaclar.gov.tr says all rights reserved. About 900 trees with age, girth and point. A permission mail is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: anitagaclar.gov.tr says all rights reserved. About 900 trees with age, girth and point. Permission mail sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Peru",
    "country": "Peru",
    "status": "stalled",
-   "note": "CHECKED TWICE 2026-12-29. Permission needed: SERFOR's geoportal says all rights reserved. 253 rows on its map layer. A permission mail is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: SERFOR's geoportal says all rights reserved. 253 rows on its map layer. Permission mail sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Murcia",
@@ -1379,7 +1379,7 @@
    "place": "Exmoor and Dartmoor",
    "country": "United Kingdom",
    "status": "stalled",
-   "note": "CHECKED TWICE 2026-12-29. Exmoor: permission needed, its terms name the OGL and then forbid commercial use. Dartmoor: probably free (CC BY on data.gov.uk, own agreement allows commercial use), but the set's metadata names an INSPIRE end user licence. A mail to each is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "note": "CHECKED TWICE 2026-12-29. Exmoor: permission needed, its terms name the OGL and then forbid commercial use. Dartmoor: probably free (CC BY on data.gov.uk, own agreement allows commercial use), but the set's metadata names an INSPIRE end user licence. A mail to each sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Recife",
@@ -1391,7 +1391,7 @@
    "place": "Quito",
    "country": "Ecuador",
    "status": "stalled",
-   "note": "CHECKED TWICE 2026-12-29. Permission needed: city sites refuse us, terms unread; the one copy found (2013 catalogue) is CC BY-NC-SA, non-commercial. A permission mail is written, not sent; it waits for Hidde. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: city sites refuse us, terms unread; the one copy found (2013 catalogue) is CC BY-NC-SA, non-commercial. Permission mail sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "La Rioja",
