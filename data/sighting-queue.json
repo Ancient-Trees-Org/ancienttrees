@@ -1,5 +1,54 @@
 {
  "_note": "Photographs readers sent through the app, matched to a tree we map, waiting for a viewing pass. Judge with the photo-judge agent and apply with scripts/sightings_publish.py. Rebuilt on every knock from the rows without a verdict.",
- "written": "2026-12-28",
- "queue": []
+ "written": "2026-12-29",
+ "queue": [
+  {
+   "sighting_id": "1fb5b40e-1424-4c1a-a451-08e09107699f",
+   "user_id": "p_33c504312d19f75408a4108c",
+   "tree_id": "pla_001",
+   "city_slug": "palo-alto",
+   "city": "Palo Alto",
+   "tree_name": "El Palo Alto",
+   "match": "app",
+   "distance_m": 8146,
+   "mine": false,
+   "location_kind": "device",
+   "current_photo": "none",
+   "current_source": null,
+   "tree_species": "Coast Redwood (Sequoia sempervirens)",
+   "recognise": "You can recognise it by its dead top and 33.5-metre crown, shorter now than the 49 metres it once reached. It stands in El Palo Alto Park on the bank of San Francisquito Creek, by Alma Street.",
+   "tree_girth_cm": 686,
+   "tree_height_m": 33.5,
+   "story": "Palo Alto is named after this tree. The words are Spanish for \"the tall stick\", and the redwood is on the city seal. In 1930 it was 49 metres tall. Now it is about 33.5 metres with a dead top, because the groundwater under San Francisquito Creek was drawn down between 1865 and 1955.\n\nEstimates put its age at a thousand years and a little more. A Spanish expedition is recorded camping by this creek in 1769. In March 2025 specialists checked the tree with ground radar and a drone. They found decay in it, but the buttress roots are sound.",
+   "name": "El Palo Alto",
+   "species": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "taken_at": "2026-12-29",
+   "photo_path": "p_33c504312d19f75408a4108c/1FB5B40E-1424-4C1A-A451-08E09107699F.jpg",
+   "long_edge": 1600,
+   "age": null,
+   "sign_path": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "latitude": 37.4220008850098,
+   "longitude": -122.084060668945,
+   "file": "out/sightings/1fb5b40e-1424-4c1a-a451-08e09107699f.jpg",
+   "light": {
+    "verdict": "WEAK: usable, but the light is working against it",
+    "brightness": 202.6,
+    "contrast": 57.9,
+    "colour": 0.28,
+    "blown": 0.4,
+    "dark": 0.01,
+    "subject": 171.3,
+    "subject_colour": 0.45
+   },
+   "vouched": null,
+   "rank": 0,
+   "worth": "closes a gap: this tree has no photograph at all"
+  }
+ ]
 }
