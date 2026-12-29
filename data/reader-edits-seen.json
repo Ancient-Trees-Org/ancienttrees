@@ -9481,6 +9481,22 @@
     "species": "Indian Banyan (Ficus benghalensis)"
    }
   },
+  "f0f0f0f0-0000-4000-8000-000000003238": {
+   "seen_at": "2026-12-29T12:38:20",
+   "tree": "petaluma/pmc_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 38.22675,
+    "lng": -122.63802,
+    "months": [
+     12
+    ],
+    "name": "The Pepper Tree of Eighth Street",
+    "note": "5b1cfeb483aee517",
+    "species": "Peruvian Pepper (Schinus molle)"
+   }
+  },
   "f104bd47-5f3a-47df-b794-3fa042f14dd3": {
    "seen_at": "2026-12-05T13:33:34",
    "tree": "new-york/nyc_145",

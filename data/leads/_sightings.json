@@ -26727,6 +26727,41 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "stockholm/sto_020"
+  },
+  {
+   "sighting_id": "dfe89b8c-6825-4903-8097-4a578f90650e",
+   "user_id": "p_0b60c590628f46a49a24673b",
+   "mine": false,
+   "name": "Pedunculate Oak",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "aman",
+   "girth_cm": 855,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 31.2448338,
+   "longitude": 76.3203252,
+   "location_kind": "device",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_0b60c590628f46a49a24673b/DFE89B8C-6825-4903-8097-4A578F90650E.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/dfe89b8c-6825-4903-8097-4a578f90650e-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
