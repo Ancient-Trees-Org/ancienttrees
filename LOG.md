@@ -8,6 +8,12 @@
 - 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
 - The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
 
+## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
+
+- Singapore (9 mails), Hong Kong (3, new) and Taiwan (3, new) go on 5 January, the day the press pause ends, and Korea's 33 on 6, 7 and 8 January. They stood on 1 to 5 February. I had moved them to after Lunar New Year; Hidde wants them out as soon as possible.
+- Checked with the sender's own gate: each list goes on its day, no address was mailed before, no dead link.
+- Taiwan was to have five to eight: the other English titles publish no editorial address, or refused our fetch.
+
 ## 2026-12-29 session: which tree registers really need permission
 
 - **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
