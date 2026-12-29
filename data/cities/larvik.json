@@ -65,6 +65,52 @@
         "taken_month": 10,
         "taken_month_basis": "file date 2011-10-12"
       }
+    },
+    {
+      "id": "lvk_002",
+      "name": "The Commandant's Oaks of Stavern",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 351,
+      "height_m": 17,
+      "location": {
+        "address": "Fredriksvern verft, Stavern",
+        "latitude": 58.996675,
+        "longitude": 10.037387,
+        "neighbourhood": "Stavern"
+      },
+      "story": "Two oaks were part of the commandant's garden at Fredriksvern, the old naval yard of Stavern. They were protected in 1930 together with a lime and two ash trees elsewhere in the yard. They were measured again in 2022, the northern oak at 3.24 metres around and the southern one at 3.51.",
+      "how_to_recognise": "You can recognise it by the two broad oaks side by side, seen between low red wooden buildings with tiled roofs. They stand in the garden of the commandant's house.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002111",
+        "https://no.wikipedia.org/wiki/Fredriksvern_verft_naturminne"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002111"
+      },
+      "access": "The yard at Fredriksvern is open to walk through. The oaks stand in the garden of the commandant's house.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002111, western of the register's three areas; two crowns there on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 1930. 2022: 3.24 and 3.51 m; 17 m high in 1991. The pin is the western of the register's three areas, which matches the two crowns on imagery of May 2025. Photograph of 19 May 2011.",
+      "location_site": "Fredriksvern verft",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fredriksvern-medium-eik-Birgit-Broso.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Natur og Miljø, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fredriksvern-medium-eik-Birgit-Broso.jpg",
+        "status": "approved",
+        "width": 1200,
+        "height": 795,
+        "taken_month": 5,
+        "taken_month_basis": "file date 2011-05-19"
+      }
     }
   ]
 }

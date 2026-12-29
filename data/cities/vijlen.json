@@ -1,0 +1,98 @@
+{
+  "city": "Vijlen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Around Vijlen, in the hills of South Limburg, two hollow limes from the seventeenth century still stand beside the road. One is already on a map of 1805. This lime is already marked on a map of 1805 and is probably from the seventeenth century. It is completely hollow. The thick side branches grow out flat, which suggests it was once trimmed into tiers, perhaps as a landmark for travellers.",
+  "meta_description": "The Hopsetere Lime in Vijlen: a large-leaved lime, roughly 325 to 425 years old.",
+  "question_meta": "The Hopsetere Lime in Vijlen: a large-leaved lime, roughly 325 to 425 years old.",
+  "question_answer": "The oldest tree on our map in Vijlen is the Hopsetere Lime. It is a large-leaved lime, roughly 325 to 425 years old.",
+  "question_context": "The Hopsetere Lime stands at this address: Vijlenberg, opposite number 6, Vijlen. Free, beside the public road. You can recognise it by the open, hollow trunk and the low pollarded crown, about seven metres high. It stands at the corner of Cottessen and the Belleterweg. The large-leaved lime has soft hairs under its leaves and flowers a little earlier than other limes, in June. In South Limburg old limes often stood at crossings and farms, many of them with a crucifix on the trunk. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Hopsetere Lime in April 2022. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "vjl_001",
+  "faq": [
+    {
+      "q": "Can you visit the Hopsetere Lime?",
+      "a": "Free, beside the public road."
+    },
+    {
+      "q": "How do you recognise the Hopsetere Lime?",
+      "a": "You can recognise it by the thick side branches that grow out flat from a hollow trunk, 5.48 metres round. It stands beside the road on the Vijlenberg."
+    }
+  ],
+  "hero_tree_id": "vjl_001",
+  "trees": [
+    {
+      "id": "vjl_001",
+      "name": "The Hopsetere Lime",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "roughly 325 to 425 years",
+      "age_min": 326,
+      "age_max": 426,
+      "age_basis": "source",
+      "girth_cm": 548,
+      "height_m": 18,
+      "location": {
+        "address": "Vijlenberg, opposite number 6, Vijlen",
+        "latitude": 50.782924,
+        "longitude": 5.965478,
+        "neighbourhood": "Vaals, Limburg"
+      },
+      "story": "This lime is already marked on a map of 1805 and is probably from the seventeenth century. It is completely hollow. The thick side branches grow out flat, which suggests it was once trimmed into tiers, perhaps as a landmark for travellers.\n\nThe house behind it was built in 1904 for Schone Anna, the mistress of Prince Hendrik, the husband of Queen Wilhelmina. The name Hopsetere is a worn-down form of Hebscheid, an estate near Aachen.",
+      "how_to_recognise": "You can recognise it by the thick side branches that grow out flat from a hollow trunk, 5.48 metres round. It stands beside the road on the Vijlenberg.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686962&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1686962&outFields=*&f=json"
+      },
+      "access": "Free, beside the public road.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1686962, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1686962, status 3 (monumental, not dead). Last inspected 2022-04-11, condition: Goed. Planted band 1600-1700. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "vjl_002",
+      "name": "The Hollow Lime of Bellet",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "roughly 325 to 425 years",
+      "age_min": 326,
+      "age_max": 426,
+      "age_basis": "source",
+      "girth_cm": 502,
+      "height_m": 7,
+      "location": {
+        "address": "Cottessen 10, corner of the Belleterweg, Vijlen",
+        "latitude": 50.762528,
+        "longitude": 5.938177,
+        "neighbourhood": "Cottessen, Vaals, Limburg"
+      },
+      "story": "You can see right into this lime. The trunk is 5.02 metres round and so hollow that little more than the shell is left, but it still comes into leaf every year on a crown only seven metres high.\n\nIt is one of a few old limes around Vijlen, probably from the seventeenth century. They were long said to mark the border with the Austrian Netherlands. There was never a border here, and it was more likely a landmark to find your way by.",
+      "how_to_recognise": "You can recognise it by the open, hollow trunk and the low pollarded crown, about seven metres high. It stands at the corner of Cottessen and the Belleterweg.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1683950&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1683950&outFields=*&f=json"
+      },
+      "access": "Free, beside the public road.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1683950, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1683950, status 3 (monumental, not dead). Last inspected 2026-05-17, condition: Redelijk. Planted band 1600-1700. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
