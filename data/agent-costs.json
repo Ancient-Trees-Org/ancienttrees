@@ -17923,6 +17923,14 @@
       "tokens": 330000,
       "trees": 23,
       "note": "An estimate by the session, no agents, a little over the 300k asked for. Eight of 23 with a photograph. Long search answers and the 15 place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "christchurch, lyttelton, akaroa, hong kong (staged, not published)",
+      "tokens": 230000,
+      "trees": 27,
+      "note": "An estimate by the session, no agents. The council's live tree layer and the national tree register, joined by coordinate, gave life, spot and story in a few calls; aerial contact sheets of 20 trees at a time did the pins."
     }
   ]
 }

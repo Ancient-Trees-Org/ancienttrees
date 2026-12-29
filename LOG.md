@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session: Christchurch and Hong Kong picked from their registers, 27 trees staged, nothing published
+
+- **Nothing changed on the product.** Hidde looks at the list first. Staged: Christchurch 10, Lyttelton 6 (a new place), Akaroa 5, Hong Kong 6. Four have a photograph.
+- To publish after his word: open the two countries in findable.py, `python3 scripts/build_christchurch_hongkong_2026_12_29.py` (`--only` for a part of the list), then the steps in its docstring. A trial run passed preflight with 0 problems and was undone.
+- Every tree is on a register as standing. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
+- Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.
