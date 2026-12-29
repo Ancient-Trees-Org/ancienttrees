@@ -9,6 +9,16 @@
 - **Not read:** Tel Aviv city's own tree files refuse our requests.
 - Israel is closed again for research of our own (scripts/findable.py). About 450,000 tokens by estimate, over the 300,000 asked for.
 
+## 2026-12-29 session: Taiwan's big cities, 25 more trees, app first
+
+- **What changed in the product:** 25 trees in both apps, titles in eight languages, no web pages. Taipei goes from 5 to 13, Taichung from 4 to 9, Tainan from 2 to 5. New Taipei (5) and Kaohsiung (4) are new places.
+- **The three best:** the banyans of the old Customs Wharf in Tamsui (15.4 metres round), the Bishop Wood King of Houlongzai in Taichung (14.71 metres, on its county sign), the banyans that grew through the Anping warehouse in Tainan (paid entry).
+- **Photographs:** 15 of 25, each looked at. Ten have none: tpe_008 to tpe_013, ntp_005, tnn_004, khh_003 and khh_004.
+- **Pins:** 21 confirmed, on the government's surveyed points, a photograph's own fix or the crown on the 2024 aerial photographs. Four are approximate: Fu Garden, Muzha Park, the Botanical Garden and Xizi Bay.
+- **Not certain:** the married banyans of Taichung Port, the green banyan of Zhenping, Xizi Bay and the kamani of Luodi Hill rest on one source each. Titles were written by AI and not read by native speakers.
+- **Fewer than asked in Taipei and Tainan** (13 of about 15, 5 of about 6), on purpose: what was left had no photograph, no sure trunk or no sure access. All of it waits with its reason in data/leads/_famous-taiwan.json.
+- **New source:** New Taipei's register of 1,275 protected trees with surveyed points, open licence, in OPEN_DATA_SURVEY.md. Taiwan is closed again in findable.py.
+
 ## 2026-12-29 reader judge: Bredevoort's first tree, a lime by the tea pavilion in the Tuinen van St. Bernardus
 
 - **What changed in the product:** Bredevoort, the book town in the Achterhoek, is a new place on the map. Its one tree is a reader's: bredevoort/bdv_001, "The Lime by the Tea Pavilion". It is a big burred trunk on the water's edge beside the little white tea pavilion in the Tuinen van St. Bernardus, off the Landstraat. The pin is confirmed from the phone's own fix, and the reader's photograph leads. The story says only where it stands and that the beeches and oaks around it are in the national register. It has no age, because none is known. Titles are in eight languages.
@@ -25,6 +35,7 @@
 - **Weakest:** two pins are a street corner, not the trunk (the laurel of the explosions in Guadalajara, the rain tree in Mérida). The tree that walked is matched to its spot by its shape. The burnt ash in Puebla is about 30 percent alive. Puebla's four are a council proposal, not yet heritage.
 - **Caught by looking:** the plate at the Monterrey oak gives 1610 and 1639, so "older than Monterrey" (founded 1596) did not go in.
 - Left out, with reasons: data/leads/_mexico-cities.json, 12 leads and 4 blocked. Among them El Tlatoani in Chapultepec (no source says where it stands) and Mérida's first heritage ceibas (park not found on the map). Mexico is closed again in findable.py.
+
 ## 2026-12-29 session: Hong Kong gets four more photographs and eight exact pins
 
 - **What changed in the product:** 11 of our 22 Hong Kong trees now have a photograph, it was 7. New: the Rubber Fig of Lugard Road, the Pink Shower Tree of The Murray in flower (two), the Camphor of Kowloon Park Drive and the Banyan of Signal Hill Garden.

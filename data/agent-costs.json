@@ -15187,6 +15187,14 @@
         "tokens": 370000,
         "trees": 25,
         "note": "One session, no agents: 7 in Wroclaw, 1 in Łódź, 17 single trees in 17 new places, 8 photographs. The session's own estimate, about 15k a tree."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "taiwan big cities",
+        "tokens": 400000,
+        "trees": 25,
+        "note": "One session, no agents: 8 in Taipei, 5 in New Taipei, 5 in Taichung, 3 in Tainan, 4 in Kaohsiung, 15 photographs. A rough estimate, no meter; probably over the 300k that was planned."
       }
     ]
   },

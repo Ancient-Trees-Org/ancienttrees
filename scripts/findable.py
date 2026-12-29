@@ -180,9 +180,10 @@ OWN_RESEARCH_PAUSED = True
 # Mexico was open on 2026-12-29 for one run ("do a mexico run"): 18 to 42 trees.
 # South Korea, Taiwan and Mexico open again on 2026-12-29 for their big cities
 # only (Hidde: "je wil mss een boom per grote stad", "start ze allemaal apart").
+# Taiwan closed again the same day: 28 to 53 trees, five cities.
 # Mexico's big cities done and closed the same day: 42 to 57 trees.
 # Israel's big cities done and closed the same day: 16 to 29 trees.
-RESEARCH_OPEN_COUNTRIES = {"Poland", "South Korea", "Taiwan"}
+RESEARCH_OPEN_COUNTRIES = {"Poland", "South Korea"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 

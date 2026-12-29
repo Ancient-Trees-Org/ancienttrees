@@ -28421,6 +28421,50 @@
 "ja": "キングリー・ヴェールのイチイの古木",
 "ko": "킹리 베일 주목 고목"
 },
+"khh_001": {
+"en": "The Bo Gum Tree of Central Park",
+"nl": "De Bo-gum-boom van Central Park",
+"de": "Der Bo-gum-Baum im Central Park",
+"fr": "L'arbre Bo-gum de Central Park",
+"es": "El árbol Bo-gum de Central Park",
+"it": "L'albero di Bo-gum del Central Park",
+"pt": "A árvore Bo-gum do Central Park",
+"ja": "中央公園のパク・ボゴムの木",
+"ko": "중앙공원의 박보검 나무"
+},
+"khh_002": {
+"en": "The Banyans of Weiwuying",
+"nl": "De banyans van Weiwuying",
+"de": "Die Banyans von Weiwuying",
+"fr": "Les banians de Weiwuying",
+"es": "Los banianos de Weiwuying",
+"it": "I baniani di Weiwuying",
+"pt": "As figueiras de Weiwuying",
+"ja": "衛武営のガジュマル",
+"ko": "웨이우잉의 반얀나무들"
+},
+"khh_003": {
+"en": "The Banyans of Xizi Bay",
+"nl": "De banyans van Xizi Bay",
+"de": "Die Banyans der Xizi-Bucht",
+"fr": "Les banians de la baie de Xizi",
+"es": "Los banianos de la bahía de Xizi",
+"it": "I baniani della baia di Xizi",
+"pt": "As figueiras da baía de Xizi",
+"ja": "西子湾のガジュマル",
+"ko": "시쯔완의 반얀나무들"
+},
+"khh_004": {
+"en": "The False Kamani of Luodi Hill",
+"nl": "De Indische amandelboom van Luodi Hill",
+"de": "Der Katappenbaum vom Luodi-Hügel",
+"fr": "Le badamier de la colline Luodi",
+"es": "El almendro malabar de la colina Luodi",
+"it": "Il mandorlo indiano della collina Luodi",
+"pt": "A amendoeira-da-praia da colina Luodi",
+"ja": "漯底山のモモタマナ",
+"ko": "뤄디산의 인도아몬드나무"
+},
 "kin_001": {
 "en": "The Great Thuja of Kintai",
 "nl": "De grote levensboom van Kintai",
@@ -41035,6 +41079,61 @@
 "pt": "As árvores mãe e filha",
 "ja": "母娘の木",
 "ko": "어머니와 딸 나무"
+},
+"ntp_001": {
+"en": "The Banyans of the Customs Wharf",
+"nl": "De banyans van de douanekade",
+"de": "Die Banyans am Zollkai",
+"fr": "Les banians du quai des douanes",
+"es": "Los banianos del muelle de la aduana",
+"it": "I baniani del molo della dogana",
+"pt": "As figueiras do cais da alfândega",
+"ja": "淡水税関埠頭のガジュマル",
+"ko": "단수이 세관 부두의 반얀나무들"
+},
+"ntp_002": {
+"en": "The Temple Keeper Tree of Pingguang",
+"nl": "De tempelwachterboom van Pingguang",
+"de": "Der Tempelhüterbaum von Pingguang",
+"fr": "L'arbre gardien du temple de Pingguang",
+"es": "El árbol guardián del templo de Pingguang",
+"it": "L'albero custode del tempio di Pingguang",
+"pt": "A árvore guardiã do templo de Pingguang",
+"ja": "平広の廟公樹",
+"ko": "핑광의 묘공수"
+},
+"ntp_003": {
+"en": "The Crossroads Fig of Wulai",
+"nl": "De vijg op het kruispunt van Wulai",
+"de": "Der Feigenbaum auf der Kreuzung von Wulai",
+"fr": "Le figuier du carrefour de Wulai",
+"es": "La higuera del cruce de Wulai",
+"it": "Il fico dell'incrocio di Wulai",
+"pt": "A figueira do cruzamento de Wulai",
+"ja": "烏来の交差点のオオバアコウ",
+"ko": "우라이 교차로의 무화과나무"
+},
+"ntp_004": {
+"en": "The Bishop Wood of Shenkeng Old Street",
+"nl": "De bischofia van de oude straat van Shenkeng",
+"de": "Die Bischofia in der alten Straße von Shenkeng",
+"fr": "Le bischofia de la vieille rue de Shenkeng",
+"es": "El bischofia de la calle vieja de Shenkeng",
+"it": "Il bischofia della vecchia via di Shenkeng",
+"pt": "O bischofia da rua velha de Shenkeng",
+"ja": "深坑老街のアカギ",
+"ko": "선컹 옛 거리의 비숍우드"
+},
+"ntp_005": {
+"en": "The Lone Banyan of Dinggu Park",
+"nl": "De eenzame banyan van Dinggu Park",
+"de": "Der einsame Banyan im Dinggu-Park",
+"fr": "Le banian solitaire du parc Dinggu",
+"es": "El baniano solitario del parque Dinggu",
+"it": "Il baniano solitario del parco Dinggu",
+"pt": "A figueira solitária do parque Dinggu",
+"ja": "頂罟公園の一本ガジュマル",
+"ko": "딩구 공원의 외딴 반얀나무"
 },
 "ntt_001": {
 "en": "The Yew of Mt Sentsu (Sentsuzan no Ichii)",
@@ -56402,6 +56501,61 @@
 "ja": "梅子のマンゴーの木",
 "ko": "메이쯔의 망고나무"
 },
+"tcg_005": {
+"en": "The Bishop Wood King of Houlongzai",
+"nl": "De bischofiakoning van Houlongzai",
+"de": "Der Bischofiakönig von Houlongzai",
+"fr": "Le roi bischofia de Houlongzai",
+"es": "El rey bischofia de Houlongzai",
+"it": "Il re bischofia di Houlongzai",
+"pt": "O rei bischofia de Houlongzai",
+"ja": "後壠仔のアカギの王",
+"ko": "허우룽짜이의 비숍우드 왕"
+},
+"tcg_006": {
+"en": "The Xinyi Gong Banyan of Qingshui",
+"nl": "De Xinyi Gong-banyan van Qingshui",
+"de": "Der Xinyi-Gong-Banyan von Qingshui",
+"fr": "Le banian Xinyi Gong de Qingshui",
+"es": "El baniano Xinyi Gong de Qingshui",
+"it": "Il baniano Xinyi Gong di Qingshui",
+"pt": "A figueira Xinyi Gong de Qingshui",
+"ja": "清水の信義公ガジュマル",
+"ko": "칭수이의 신이공 반얀나무"
+},
+"tcg_007": {
+"en": "The Married Banyans of Taichung Port",
+"nl": "De getrouwde banyans van de haven van Taichung",
+"de": "Die verheirateten Banyans am Hafen von Taichung",
+"fr": "Les banians mariés du port de Taichung",
+"es": "Los banianos casados del puerto de Taichung",
+"it": "I baniani sposati del porto di Taichung",
+"pt": "As figueiras casadas do porto de Taichung",
+"ja": "台中港の夫婦ガジュマル",
+"ko": "타이중항의 부부 반얀나무"
+},
+"tcg_008": {
+"en": "The Green Banyan of Zhenping",
+"nl": "De groene banyan van Zhenping",
+"de": "Der Grüne Banyan von Zhenping",
+"fr": "Le banian vert de Zhenping",
+"es": "El baniano verde de Zhenping",
+"it": "Il baniano verde di Zhenping",
+"pt": "A figueira verde de Zhenping",
+"ja": "鎮平の青榕公",
+"ko": "전핑의 푸른 반얀나무"
+},
+"tcg_009": {
+"en": "The Upside-Down Banyan of Dali",
+"nl": "De ondersteboven geplante banyan van Dali",
+"de": "Der kopfüber gepflanzte Banyan von Dali",
+"fr": "Le banian planté à l'envers de Dali",
+"es": "El baniano plantado al revés de Dali",
+"it": "Il baniano capovolto di Dali",
+"pt": "A figueira de cabeça para baixo de Dali",
+"ja": "大里の逆さガジュマル",
+"ko": "다리의 거꾸로 심은 반얀나무"
+},
 "tco_001": {
 "en": "The Silver Lime of Santa Maria",
 "nl": "De zilverlinde van Santa Maria",
@@ -57568,6 +57722,39 @@
 "ja": "国立成功大学のガジュマル",
 "ko": "국립성공대학의 반얀나무"
 },
+"tnn_003": {
+"en": "The Banyans of Anping Tree House",
+"nl": "De banyans van het boomhuis van Anping",
+"de": "Die Banyans am Baumhaus von Anping",
+"fr": "Les banians de la maison-arbre d'Anping",
+"es": "Los banianos de la casa del árbol de Anping",
+"it": "I baniani della casa sull'albero di Anping",
+"pt": "As figueiras da casa da árvore de Anping",
+"ja": "安平樹屋のガジュマル",
+"ko": "안핑수우의 반얀나무들"
+},
+"tnn_004": {
+"en": "The Bodhi Tree of Tainan Park",
+"nl": "De bodhiboom van Tainan Park",
+"de": "Der Bodhibaum im Tainan-Park",
+"fr": "L'arbre de la Bodhi du parc de Tainan",
+"es": "El árbol bodhi del parque de Tainan",
+"it": "L'albero della Bodhi del parco di Tainan",
+"pt": "A árvore bodhi do parque de Tainan",
+"ja": "台南公園のインドボダイジュ",
+"ko": "타이난 공원의 인도보리수"
+},
+"tnn_005": {
+"en": "The Madras Thorn of Tainan Park",
+"nl": "De Madrasdoorn van Tainan Park",
+"de": "Der Madras-Dorn im Tainan-Park",
+"fr": "Le pithecellobium du parc de Tainan",
+"es": "El guamúchil del parque de Tainan",
+"it": "La spina di Madras del parco di Tainan",
+"pt": "O espinho-de-madras do parque de Tainan",
+"ja": "台南公園のキンキジュ",
+"ko": "타이난 공원의 마드라스가시나무"
+},
 "tnw_001": {
 "en": "The Tomnafinnoge Oak",
 "nl": "De eik van Tomnafinnoge",
@@ -58160,6 +58347,94 @@
 "pt": "O crateva do parque Wenzhou",
 "ja": "温州公園のギョボク",
 "ko": "원저우 공원의 크라테바"
+},
+"tpe_006": {
+"en": "The Rubber Fig of Yuanshan Park",
+"nl": "De rubbervijg van Yuanshan Park",
+"de": "Der Gummibaum im Yuanshan-Park",
+"fr": "Le caoutchouc du parc Yuanshan",
+"es": "El árbol del caucho del parque Yuanshan",
+"it": "L'albero della gomma del parco Yuanshan",
+"pt": "A árvore-da-borracha do parque Yuanshan",
+"ja": "圓山公園のインドゴムノキ",
+"ko": "위안산 공원의 인도고무나무"
+},
+"tpe_007": {
+"en": "The Rubber Fig of Jiancheng Park",
+"nl": "De rubbervijg van Jiancheng Park",
+"de": "Der Gummibaum im Jiancheng-Park",
+"fr": "Le caoutchouc du parc Jiancheng",
+"es": "El árbol del caucho del parque Jiancheng",
+"it": "L'albero della gomma del parco Jiancheng",
+"pt": "A árvore-da-borracha do parque Jiancheng",
+"ja": "建成公園のインドゴムノキ",
+"ko": "젠청 공원의 인도고무나무"
+},
+"tpe_008": {
+"en": "The Council Tree of Fu Garden",
+"nl": "De altissima-vijg van Fu Garden",
+"de": "Die Altissima-Feige im Fu-Garten",
+"fr": "Le grand figuier du jardin Fu",
+"es": "El gran ficus del jardín Fu",
+"it": "Il grande fico del giardino Fu",
+"pt": "A grande figueira do jardim Fu",
+"ja": "傅園の高榕",
+"ko": "푸위안의 고용나무"
+},
+"tpe_009": {
+"en": "The Red Fruit Fig of Muzha Park",
+"nl": "De wilde vijg van Muzha Park",
+"de": "Der wilde Feigenbaum im Muzha-Park",
+"fr": "Le figuier sauvage du parc Muzha",
+"es": "La higuera silvestre del parque Muzha",
+"it": "Il fico selvatico del parco Muzha",
+"pt": "A figueira-brava do parque Muzha",
+"ja": "木柵公園のオオバアコウ",
+"ko": "무자 공원의 큰잎무화과나무"
+},
+"tpe_010": {
+"en": "The River Banyan of Dadaocheng",
+"nl": "De rivierbanyan van Dadaocheng",
+"de": "Der Banyan am Fluss in Dadaocheng",
+"fr": "Le banian du fleuve à Dadaocheng",
+"es": "El baniano del río en Dadaocheng",
+"it": "Il baniano sul fiume a Dadaocheng",
+"pt": "A figueira-de-bengala do rio em Dadaocheng",
+"ja": "大稻埕の川辺のガジュマル",
+"ko": "다다오청 강가의 반얀나무"
+},
+"tpe_011": {
+"en": "The Banyan of Xu Yingma Temple",
+"nl": "De banyan van de Xu Yingma-tempel",
+"de": "Der Banyan am Xu-Yingma-Tempel",
+"fr": "Le banian du temple Xu Yingma",
+"es": "El baniano del templo de Xu Yingma",
+"it": "Il baniano del tempio di Xu Yingma",
+"pt": "A figueira do templo de Xu Yingma",
+"ja": "許英媽廟のガジュマル",
+"ko": "쉬잉마 사당의 반얀나무"
+},
+"tpe_012": {
+"en": "The Cajuput Tree of the Botanical Garden",
+"nl": "De kajapoetboom van de botanische tuin",
+"de": "Der Cajeputbaum im Botanischen Garten",
+"fr": "Le cajeputier du jardin botanique",
+"es": "El cayeputi del jardín botánico",
+"it": "Il cajeput dell'orto botanico",
+"pt": "O cajepute do jardim botânico",
+"ja": "台北植物園のカユプテ",
+"ko": "타이베이 식물원의 카유푸테나무"
+},
+"tpe_013": {
+"en": "The Baobab of Guandu",
+"nl": "De baobab van Guandu",
+"de": "Der Baobab von Guandu",
+"fr": "Le baobab de Guandu",
+"es": "El baobab de Guandu",
+"it": "Il baobab di Guandu",
+"pt": "O baobá de Guandu",
+"ja": "関渡のバオバブ",
+"ko": "관두의 바오바브나무"
 },
 "trc_001": {
 "en": "Quercia Vallonea di Tricase",

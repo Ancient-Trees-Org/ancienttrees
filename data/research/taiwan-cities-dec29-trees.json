@@ -1,0 +1,873 @@
+[
+  {
+    "id": "tpe_006",
+    "slug": "taipei",
+    "name": "The Rubber Fig of Yuanshan Park",
+    "species": "Rubber Fig (Ficus elastica)",
+    "location": {
+      "address": "Yuanshan Park, Yumen Street, Zhongshan District, Taipei, Taiwan",
+      "latitude": 25.071939,
+      "longitude": 121.521923,
+      "neighbourhood": "Yuanshan, Zhongshan"
+    },
+    "story": "Most people know this species as a houseplant in a corner of the living room. Here it stands on a lawn, 5.73 metres round, its trunk wrapped in dozens of its own aerial roots. The ground was a cemetery of the Japanese army before it became Yuanshan Park, and in 2010 it was part of the Taipei flower expo.",
+    "how_to_recognise": "You can recognise it by the large, stiff, glossy leaves and the skirt of roots around the trunk. It stands alone on a lawn and carries a green city tag with number 414.",
+    "access": "Free. Open park beside Yuanshan metro station.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://zh.wikipedia.org/wiki/圓山公園_(臺北市)",
+      "https://www.inaturalist.org/observations/197865792"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of a photograph taken at the tree on 29 January 2024 that shows register tag 414, 30 metres from the register's point.",
+    "verify_notes": "Register 414, girth 5.73 m. About 600 metres on foot from tpe_003 at the Confucius Temple.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 573,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    },
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348605029/original.jpeg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/197865792",
+      "status": "approved",
+      "width": 2048,
+      "height": 1536,
+      "taken_month": 1
+    }
+  },
+  {
+    "id": "tpe_007",
+    "slug": "taipei",
+    "name": "The Rubber Fig of Jiancheng Park",
+    "species": "Rubber Fig (Ficus elastica)",
+    "location": {
+      "address": "Jiancheng Park, Section 2, Chengde Road, Datong District, Taipei, Taiwan",
+      "latitude": 25.053843,
+      "longitude": 121.518221,
+      "neighbourhood": "Chifeng Street, Datong"
+    },
+    "story": "This rubber fig stands on its roots as if on stilts, between the traffic of Chengde Road and the lanes of Chifeng Street. The city measured it at 4.66 metres round. Its aerial roots have run down the trunk and fused into thick grey columns.",
+    "how_to_recognise": "You can recognise it by the grey columns of root that make up the lower trunk. It stands on the pavement edge of Jiancheng Park, by the corner of Chengde Road and Lane 1.",
+    "access": "Free. On the street side of the park, between Zhongshan and Shuanglian metro stations.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://www.inaturalist.org/observations/167496248"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of a photograph taken at the tree in June 2023, five metres from the register's point.",
+    "verify_notes": "Register 4026, girth 4.66 m.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 466,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    },
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290166465/original.jpeg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/167496248",
+      "status": "approved",
+      "width": 1153,
+      "height": 2048,
+      "taken_month": 6
+    }
+  },
+  {
+    "id": "tpe_008",
+    "slug": "taipei",
+    "name": "The Council Tree of Fu Garden",
+    "species": "Council Tree (Ficus altissima)",
+    "location": {
+      "address": "Fu Garden, National Taiwan University, 1 Section 4, Roosevelt Road, Da'an District, Taipei, Taiwan",
+      "latitude": 25.0161,
+      "longitude": 121.534,
+      "neighbourhood": "National Taiwan University campus"
+    },
+    "story": "A university president is buried beside this tree. When Fu Ssu-nien died in 1950, National Taiwan University chose to lay him to rest on campus, following the example of Thomas Jefferson's University of Virginia, and built him a Roman-style temple in its tropical botanic garden. The garden's council tree, 8.42 metres round, is the thickest tree the city has registered on the campus. A second fig in the garden measures 7.03 metres.",
+    "how_to_recognise": "You can recognise it by its trunk, 8.42 metres round, the thickest in Fu Garden. It stands in the trees east of the round fountain.",
+    "access": "Free. The campus is open; Fu Garden is just inside the main gate, near Gongguan metro station.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://zh.wikipedia.org/wiki/傅園"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "Point in the city register, four decimals (about ten metres). The aerial photograph of 2024 shows closed canopy there, so the trunk itself was not singled out.",
+    "verify_notes": "Register 731, Ficus altissima, 8.42 m; 729 is Ficus caulocarpa, 7.03 m; register updated October 2026. Same campus as tpe_002 and tpe_004, a short walk from tpe_005.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 842,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    }
+  },
+  {
+    "id": "tpe_009",
+    "slug": "taipei",
+    "name": "The Red Fruit Fig of Muzha Park",
+    "species": "Red Fruit Fig (Ficus caulocarpa)",
+    "location": {
+      "address": "Muzha Park No. 2, Xialun Road, Wenshan District, Taipei, Taiwan",
+      "latitude": 24.9867,
+      "longitude": 121.5589,
+      "neighbourhood": "Muzha, Wenshan"
+    },
+    "story": "At 10.74 metres round, this is one of the thickest trees in Taipei's register of protected trees. It is a wild fig that fruits straight from its branches, and it stands in the wood beside the pond of Muzha Park.",
+    "how_to_recognise": "You can recognise it by the trunk, 10.74 metres round, far thicker than anything else in the wood. It stands on the Xialun Road side of the park.",
+    "access": "Free. Open public park.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "Point in the city register, four decimals (about ten metres), inside closed canopy on the aerial photograph of 2024.",
+    "verify_notes": "Register 1336. Register only; updated October 2026. No photograph with an open licence found.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 1074,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    }
+  },
+  {
+    "id": "tpe_010",
+    "slug": "taipei",
+    "name": "The River Banyan of Dadaocheng",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Yanping Riverside Park, by Tianshui Temple, Datong District, Taipei, Taiwan",
+      "latitude": 25.0579,
+      "longitude": 121.5079,
+      "neighbourhood": "Dadaocheng, Datong"
+    },
+    "story": "This banyan grows on the river side of Taipei's flood wall, so close to the Tamsui River that its crown hangs over the water. It is 8.81 metres round and stands beside the riverside cycle path, next to a small temple.",
+    "how_to_recognise": "You can recognise it by where it stands, right on the water's edge west of Tianshui Temple, where the cycle path runs out onto a red bridge over the river.",
+    "access": "Free. On the riverside cycle path, outside the flood wall.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://www.inaturalist.org/observations/105496958"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The register's point falls on one crown at the river's edge on the 2024 aerial photograph (NLSC); an observation of the species was made 15 metres away in 2021.",
+    "verify_notes": "Register 4719, girth 8.81 m, managed by the city's hydraulic engineering office.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 881,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    }
+  },
+  {
+    "id": "tpe_011",
+    "slug": "taipei",
+    "name": "The Banyan of Xu Yingma Temple",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "96, Alley 106, Section 7, Yanping North Road, Shilin District, Taipei, Taiwan",
+      "latitude": 25.099,
+      "longitude": 121.4956,
+      "neighbourhood": "Shezi, Shilin"
+    },
+    "story": "In Shezi, the low tongue of land between two rivers, a banyan 8.9 metres round stands in front of the small temple of Xu Yingma. The nearest bus stop is named after the temple.",
+    "how_to_recognise": "You can recognise it by the wide crown over the lane in front of Xu Yingma Temple. Its trunk is 8.9 metres round.",
+    "access": "Free. On the lane in front of the temple, by the bus stop Xuyingma Temple.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://www.openstreetmap.org/#map=19/25.099/121.4956"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The register's point falls on the single large crown beside the temple on the 2024 aerial photograph (NLSC).",
+    "verify_notes": "Register 951, girth 8.9 m, privately managed, in front of the temple. Register updated October 2026.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 890,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    }
+  },
+  {
+    "id": "tpe_012",
+    "slug": "taipei",
+    "name": "The Cajuput Tree of the Botanical Garden",
+    "species": "Cajuput Tree (Melaleuca cajuputi)",
+    "location": {
+      "address": "Taipei Botanical Garden, 53 Nanhai Road, Zhongzheng District, Taipei, Taiwan",
+      "latitude": 25.0335,
+      "longitude": 121.5104,
+      "neighbourhood": "Taipei Botanical Garden"
+    },
+    "story": "The bark of this tree comes off in sheets like paper, layer under layer. It is 6.4 metres round, in a garden that began in 1896 as a nursery under Japanese rule and now grows more than 2,000 kinds of plant.",
+    "how_to_recognise": "You can recognise it by the pale, papery bark that peels in layers, on a trunk 6.4 metres round. It stands in the northern part of the garden.",
+    "access": "Free. The garden is open to the public, near Xiaonanmen metro station.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://en.wikipedia.org/wiki/Taipei_Botanical_Garden"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "Point in the city register, four decimals (about ten metres), in closed canopy on the 2024 aerial photograph.",
+    "verify_notes": "Register 126, Melaleuca cajuputi, 6.4 m.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 640,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    }
+  },
+  {
+    "id": "tpe_013",
+    "slug": "taipei",
+    "name": "The Baobab of Guandu",
+    "species": "Baobab (Adansonia digitata)",
+    "location": {
+      "address": "Section 3, Dadu Road, Beitou District, Taipei, Taiwan",
+      "latitude": 25.123303,
+      "longitude": 121.465697,
+      "neighbourhood": "Guandu, Beitou"
+    },
+    "story": "A baobab, the tree of the African savannah, bears fruit beside a busy road in the north of Taipei. In November 2026 its big green pods were hanging on long stalks. The trunk is 4.01 metres round, and another baobab on the same road measures 4.2.",
+    "how_to_recognise": "You can recognise it in autumn by the big green pods that hang on long stalks. It stands on the south side of Dadu Road, beside a small footbridge.",
+    "access": "Free. Seen from the public footpath along Dadu Road, near Guandu metro station.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://www.inaturalist.org/observations/413772576"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of photographs taken at the tree on 9 November 2026, 23 metres from the register's point.",
+    "verify_notes": "Registers 2973 (4.01 m) and 1000 (4.2 m). The open photographs carry a printed date, so none is used.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 401,
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    },
+    "best_time": {
+      "months": [
+        11
+      ],
+      "kind": "fruit",
+      "label": "November, when the big pods hang on their stalks"
+    }
+  },
+  {
+    "id": "ntp_001",
+    "slug": "new-taipei",
+    "name": "The Banyans of the Customs Wharf",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Tamsui Customs Wharf, Zhongzheng Road, Tamsui District, New Taipei, Taiwan",
+      "latitude": 25.174487,
+      "longitude": 121.431498,
+      "neighbourhood": "Tamsui"
+    },
+    "story": "The thickest tree in New Taipei's register stands with its roots at the water, on the wharf where Tamsui opened its customs harbour in 1862. It is a banyan 15.4 metres round, a wall of roots and trunks grown together. Three others within about forty metres measure 14.92, 12.8 and 9.8 metres. The city puts them at about 100 years.",
+    "how_to_recognise": "You can recognise it by the wall of tangled roots on the river side of the old customs wharf. It stands at the western end, facing the river.",
+    "access": "The wharf is run by Tamsui's museum of historic sites and has opening hours, so check before you go. The banyans stand along the open quay.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/125615",
+      "https://en.wikipedia.org/wiki/Tamsui_Customs_Wharf",
+      "https://www.inaturalist.org/observations/198205893"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The city register's surveyed point, seven metres from the GPS of photographs taken at the tree on 2 February 2024.",
+    "verify_notes": "Register 107-淡-140 (1540 cm); also 134 (1492), 142 (1280), 138 (980). Register age 100 years. Girths are of root and trunk masses.",
+    "age_estimate": "about 100 years",
+    "age_min": 80,
+    "age_max": 130,
+    "girth_cm": 1540,
+    "official_register": {
+      "name": "New Taipei City register of precious trees",
+      "url": "https://data.gov.tw/dataset/125615"
+    },
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349290008/original.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Cesar Ormazabal, via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/198205893",
+      "status": "approved",
+      "width": 2048,
+      "height": 1536,
+      "taken_month": 2
+    }
+  },
+  {
+    "id": "ntp_002",
+    "slug": "new-taipei",
+    "name": "The Temple Keeper Tree of Pingguang",
+    "species": "Nerved Fig (Ficus nervosa)",
+    "location": {
+      "address": "50, Section 1, Pingguang Road, Xindian District, New Taipei, Taiwan",
+      "latitude": 24.90064,
+      "longitude": 121.533636,
+      "neighbourhood": "Pingguang, Xindian"
+    },
+    "story": "The city's own register gives this fig an age of 1,017 years, an oddly exact figure that nobody has explained. The post beside it is more careful and says a thousand years. What can be measured is large enough: 7.95 metres round and 25 metres high. People call it the temple keeper tree, and the shrine built at its foot has a red railing and a row of lanterns.",
+    "how_to_recognise": "You can recognise it by the roadside shrine with a red railing and lanterns at its foot, and the white and blue post that reads 千年老樹, thousand-year-old tree.",
+    "access": "Free. Beside Pingguang Road, in the hills south of Xindian.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/125615",
+      "https://www.inaturalist.org/observations/169175333"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The city register's surveyed point, matching the coordinates printed on the post at the tree and the GPS of photographs from April 2023.",
+    "verify_notes": "Register 107-店-10: Ficus nervosa, 795 cm, age 1017. Post at the tree: thousand-year-old tree, 25 m high. The age has no published basis.",
+    "age_estimate": "1,000 years by local account",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 795,
+    "height_m": 25,
+    "official_register": {
+      "name": "New Taipei City register of precious trees",
+      "url": "https://data.gov.tw/dataset/125615"
+    },
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293272870/original.jpeg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/169175333",
+      "status": "approved",
+      "width": 1536,
+      "height": 2048,
+      "taken_month": 4
+    }
+  },
+  {
+    "id": "ntp_003",
+    "slug": "new-taipei",
+    "name": "The Crossroads Fig of Wulai",
+    "species": "Red Fruit Fig (Ficus caulocarpa)",
+    "location": {
+      "address": "45 Wulai Street, Wulai District, New Taipei, Taiwan",
+      "latitude": 24.864912,
+      "longitude": 121.551899,
+      "neighbourhood": "Wulai"
+    },
+    "story": "In the hot spring village of Wulai the traffic goes around this tree. The fig stands on its own island in the road in front of the police station, 7.13 metres round, with creepers climbing the trunk. The city puts it at a little over 100 years.",
+    "how_to_recognise": "You can recognise it by the traffic island it stands on, in the middle of the road in front of Wulai police station. A city plaque on the trunk reads number 0104.",
+    "access": "Free. In the middle of the road, so look from the pavement. Buses to Wulai leave from Xindian metro station.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/125615",
+      "https://www.inaturalist.org/observations/336793722"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The city register's surveyed point, 15 metres from the GPS of photographs taken on 30 November 2025.",
+    "verify_notes": "Register 107-烏-01, 713 cm, age 107; plaque 0104 in the photographs.",
+    "age_estimate": "a little over 100 years",
+    "age_min": 100,
+    "age_max": 130,
+    "girth_cm": 713,
+    "official_register": {
+      "name": "New Taipei City register of precious trees",
+      "url": "https://data.gov.tw/dataset/125615"
+    },
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612104458/original.jpg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/336793722",
+      "status": "approved",
+      "width": 1536,
+      "height": 2048,
+      "taken_month": 11
+    }
+  },
+  {
+    "id": "ntp_004",
+    "slug": "new-taipei",
+    "name": "The Bishop Wood of Shenkeng Old Street",
+    "species": "Bishop Wood (Bischofia javanica)",
+    "location": {
+      "address": "162 Shenkeng Street, Shenkeng District, New Taipei, Taiwan",
+      "latitude": 25.001207,
+      "longitude": 121.612659,
+      "neighbourhood": "Shenkeng"
+    },
+    "story": "Shenkeng is known for tofu, and its old street begins at this tree. The bishop wood stands in a fenced ring in the middle of the junction, 3.62 metres round, with old brick shophouses on both sides. In 2017 it was full of dead branches, and because the street is too crowded by day, the city sent its tree surgeons at seven in the morning. It soon put out new shoots.",
+    "how_to_recognise": "You can recognise it by the round wooden fence in the middle of the T-junction where the old street begins, with ferns hanging from the trunk. The city plaque reads number 0106.",
+    "access": "Free. In the road at the start of Shenkeng Old Street, reached by bus from Taipei.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/125615",
+      "https://news.tvbs.com.tw/life/792790",
+      "https://www.inaturalist.org/observations/420829113"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The city register's surveyed point, 11 metres from the GPS of photographs taken on 1 September 2026; also a mapped tree in OpenStreetMap.",
+    "verify_notes": "Register 107-深-02, 362 cm, age 117; plaque 0106. Pruning: TVBS, 2017, quoting the city.",
+    "age_estimate": "over 100 years",
+    "age_min": 100,
+    "age_max": 130,
+    "girth_cm": 362,
+    "height_m": 12.9,
+    "official_register": {
+      "name": "New Taipei City register of precious trees",
+      "url": "https://data.gov.tw/dataset/125615"
+    },
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775815262/original.jpg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/420829113",
+      "status": "approved",
+      "width": 2048,
+      "height": 1152,
+      "taken_month": 9
+    }
+  },
+  {
+    "id": "ntp_005",
+    "slug": "new-taipei",
+    "name": "The Lone Banyan of Dinggu Park",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Dinggu Park, 216 Section 2, Zhongshan Road, Bali District, New Taipei, Taiwan",
+      "latitude": 25.152975,
+      "longitude": 121.404354,
+      "neighbourhood": "Bali"
+    },
+    "story": "On the flat ground at Bali, across the river mouth from Tamsui, one banyan stands by itself where the paths of the park meet. From the air it is a single dark circle on the grass. It is 9.6 metres round, and the city puts it at about 100 years.",
+    "how_to_recognise": "You can recognise it at once, the only big tree on this lawn, where two straight paths come together.",
+    "access": "Free. Open public park beside Zhongshan Road.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/125615"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "The city register's surveyed point falls on one free-standing crown on the 2024 aerial photograph (NLSC).",
+    "verify_notes": "Register 107-八-38, 960 cm, age 100. Register only, no photograph with an open licence found.",
+    "age_estimate": "about 100 years",
+    "age_min": 80,
+    "age_max": 130,
+    "girth_cm": 960,
+    "official_register": {
+      "name": "New Taipei City register of precious trees",
+      "url": "https://data.gov.tw/dataset/125615"
+    }
+  },
+  {
+    "id": "tcg_005",
+    "slug": "taichung",
+    "name": "The Bishop Wood King of Houlongzai",
+    "species": "Bishop Wood (Bischofia javanica)",
+    "location": {
+      "address": "Qiedong Park, 121 Section 1, Meichuan West Road, West District, Taichung, Taiwan",
+      "latitude": 24.14866,
+      "longitude": 120.67147,
+      "neighbourhood": "West District"
+    },
+    "story": "In 2013 a developer had sold all 310 flats in a tower planned beside this tree when a heart doctor and his neighbours started a campaign. The builder cancelled the project and gave every buyer their money back. The city's sign puts the bishop wood at 14.71 metres round and 30 metres high. Its first three metres are underground, buried when the ditch it grew beside was filled in. Its age is given as a thousand years, an estimate from 1978 that foresters have since doubted. Parents still bring children here to be adopted by the tree.",
+    "how_to_recognise": "You can recognise it by the enormous low branches resting on props behind a rope fence, next to the small Bishop Wood King temple. The city's green sign reads number 0422007.",
+    "access": "Free. Open park near Taiwan Boulevard, about half an hour on foot from Taichung station.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/後壠仔茄苳公",
+      "https://news.tvbs.com.tw/life/754528",
+      "https://travel.yam.com/article/78868"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Centre of the crown on the 2024 aerial photograph (NLSC), among the GPS positions of photographs taken at the tree.",
+    "verify_notes": "Girth and height from the city sign 0422007 of July 2016, read from a photograph. Another source gives 11 m and 21 m (2013). Close on 1,000 years: professors of Chung Hsing University, 1978, called unreasonable by forest experts in the early 1990s.",
+    "age_estimate": "1,000 years by a disputed estimate",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 1471,
+    "height_m": 30,
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/%E5%BE%8C%E5%A3%A0%E4%BB%94%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF2.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%BE%8C%E5%A3%A0%E4%BB%94%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF2.jpg",
+      "status": "approved",
+      "width": 3264,
+      "height": 2448,
+      "taken_month": 7
+    }
+  },
+  {
+    "id": "tcg_006",
+    "slug": "taichung",
+    "name": "The Xinyi Gong Banyan of Qingshui",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Haibin Village, Qingshui District, Taichung, Taiwan",
+      "latitude": 24.28928,
+      "longitude": 120.5456,
+      "neighbourhood": "Qingshui"
+    },
+    "story": "The spirits in the little temple under this banyan would not move house. When the temple was rebuilt in 1987 the villagers wanted to shift it forward, asked permission with divination blocks, and got no for an answer. So it still stands against the trunk. Sea wind has pushed the tree flat, and dozens of its aerial roots have become new trunks, until the crown covered some 1,300 to 1,400 square metres. The county's sign from 2003 gives 11.8 metres round and about 300 years.",
+    "how_to_recognise": "You can recognise it by the broad, low crown that hides a red-pillared temple, at the edge of a paved square with a round pattern in the middle, among fields.",
+    "access": "Free. A small community park near the coast at Qingshui.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/信義公老榕樹",
+      "https://commons.wikimedia.org/wiki/File:信義公老榕樹珍貴老樹解說牌.jpg"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Centre of the crown on the 2024 aerial photograph (NLSC), beside the GPS positions of photographs taken in October 2024.",
+    "verify_notes": "Sign by Taichung County, May 2003, read from a photograph: 20 m high, about 300 years, girth 11.8 m, crown about 400 ping, the refusal of 1987.",
+    "age_estimate": "about 300 years",
+    "age_min": 200,
+    "age_max": 350,
+    "girth_cm": 1180,
+    "height_m": 20,
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E4%BF%A1%E7%BE%A9%E5%85%AC%E8%80%81%E6%A6%95%E6%A8%B9%E4%B8%80%E6%99%AF.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E4%BF%A1%E7%BE%A9%E5%85%AC%E8%80%81%E6%A6%95%E6%A8%B9%E4%B8%80%E6%99%AF.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 10
+    }
+  },
+  {
+    "id": "tcg_007",
+    "slug": "taichung",
+    "name": "The Married Banyans of Taichung Port",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Banyan Park, Lingang Road, Wuqi District, Taichung, Taiwan",
+      "latitude": 24.2716,
+      "longitude": 120.53178,
+      "neighbourhood": "Wuqi"
+    },
+    "story": "The port road swerves for these two banyans. They stood here as a married couple among fish ponds before the harbour was built, and Chiang Ching-kuo, premier at the time, said that trees that were not in the way should stay. When a new road came later, the port bent it around them. In 2010 their leaves shrank and yellowed, and the cause was brown root rot. The port paid 1.8 million Taiwan dollars for treatment, and by 2017 they were reported to be growing well again.",
+    "how_to_recognise": "You can recognise them by the green temple roof built in under their crowns, on the oval island where the road curves around the trees.",
+    "access": "Free. In a small park along Lingang Road, beside the port's cycle path.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/臺中港大樹公"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, on the oval island with the crowns on the 2024 aerial photograph (NLSC).",
+    "verify_notes": "One written source with press references. Two trunks grown into each other, one place to stand.",
+    "age_estimate": "over 100 years",
+    "age_min": 100,
+    "age_max": null,
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E8%87%BA%E4%B8%AD%E6%B8%AF%E5%A4%A7%E6%A8%B9%E5%85%AC%E4%B8%80%E6%99%AF.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E4%B8%AD%E6%B8%AF%E5%A4%A7%E6%A8%B9%E5%85%AC%E4%B8%80%E6%99%AF.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 12
+    }
+  },
+  {
+    "id": "tcg_008",
+    "slug": "taichung",
+    "name": "The Green Banyan of Zhenping",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Xinzhenhe Road, Zhenping, Nantun District, Taichung, Taiwan",
+      "latitude": 24.13309,
+      "longitude": 120.6216,
+      "neighbourhood": "Nantun"
+    },
+    "story": "Farmers sent for machines to clear this banyan from the rice fields more than once, and each time, the village elders say, the machine broke down as it came close. After that nobody dared. When the land around the high-speed rail station was replanned, tree campaigners asked for it to be saved, and in 2017 the city said about 0.1 hectare around the tree would stay open.",
+    "how_to_recognise": "You can recognise it by its position, alone among small fields beside the raised expressway, with a little shrine at the foot of the trunk.",
+    "access": "Free. On a farm track beside Xinzhenhe Road, near Taichung's high-speed rail station.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/青榕公"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, on the single free-standing crown on the aerial photograph (NLSC).",
+    "verify_notes": "One written source with press references. Photographs from November 2018; the crown is still there on the current aerial photograph.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E9%9D%92%E6%A6%95%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E6%A6%95%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 11
+    }
+  },
+  {
+    "id": "tcg_009",
+    "slug": "taichung",
+    "name": "The Upside-Down Banyan of Dali",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Dali Old Street, Dali District, Taichung, Taiwan",
+      "latitude": 24.09643,
+      "longitude": 120.67716,
+      "neighbourhood": "Dali"
+    },
+    "story": "This banyan was planted upside down, or so the story goes. Dali's river port was dying at the end of the nineteenth century, and a geomancer advised turning the luck of the place around by planting a tree head first. The rich families paid a bachelor to do it. He died soon after, and people said he had gone against heaven. The port never came back, but the tree is 5.81 metres round now, at the end of the old street where the wharf once was. A reversing concrete lorry broke off one of its four trunks in 2021.",
+    "how_to_recognise": "You can recognise it by its place at the bend at the end of Dali Old Street, filling the gap between low houses. The city's green sign reads number 2802004.",
+    "access": "Free. On the street at the end of Dali Old Street.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/大里倒栽榕",
+      "https://commons.wikimedia.org/wiki/File:大里倒栽榕珍貴樹木牌.jpg"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of photographs taken at the tree on 1 September 2024.",
+    "verify_notes": "City sign 2802004, July 2016, read from a photograph: 9.5 m high, 5.81 m round. Planted in the Guangxu reign (1875 to 1908) by tradition.",
+    "age_estimate": "120 to 150 years by tradition",
+    "age_min": 118,
+    "age_max": 151,
+    "girth_cm": 581,
+    "height_m": 9.5,
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%E5%A4%A7%E9%87%8C%E5%80%92%E6%A0%BD%E6%A6%95%28%E5%BE%80%E5%A4%A7%E9%87%8C%E6%9D%99%E7%A6%8F%E8%88%88%E5%AE%AE%E6%96%B9%E5%90%91%29.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%87%8C%E5%80%92%E6%A0%BD%E6%A6%95(%E5%BE%80%E5%A4%A7%E9%87%8C%E6%9D%99%E7%A6%8F%E8%88%88%E5%AE%AE%E6%96%B9%E5%90%91).jpg",
+      "status": "approved",
+      "width": 5712,
+      "height": 4284,
+      "taken_month": 9
+    }
+  },
+  {
+    "id": "tnn_003",
+    "slug": "tainan",
+    "name": "The Banyans of Anping Tree House",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Anping Tree House, 108 Gubao Street, Anping District, Tainan, Taiwan",
+      "latitude": 23.003841,
+      "longitude": 120.15957,
+      "neighbourhood": "Anping"
+    },
+    "story": "Nobody planted this one. A British trading firm, Tait and Company, stored its goods here in a warehouse from the late nineteenth century. After the Second World War the salt company that had taken it over let it go, and banyans moved in. Their roots run down the brick walls and their branches took the place of the roof. For years it was a dare for the young people of Tainan. In 2004 the city built steel walkways through it, so you can look into the crowns from above.",
+    "how_to_recognise": "You can recognise it by the roofless brick warehouse whose walls are covered in roots, next door to the white Tait and Company merchant house.",
+    "access": "Paid entry, one ticket for the tree house and the merchant house.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/安平樹屋",
+      "https://travel.yam.com/article/137870"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of a photograph taken at the tree on 7 September 2026.",
+    "verify_notes": "Warehouse dated to the late 19th century from its lintel, window stone and timber. An ensemble of banyans with one place to stand.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "paid_entry": true,
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Anping_Tree_House%2C_banyan_tree%2C_Tainan_City_%28Taiwan%29.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Mkoo2010, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:Anping_Tree_House,_banyan_tree,_Tainan_City_(Taiwan).jpg",
+      "status": "approved",
+      "width": 3681,
+      "height": 2072,
+      "taken_month": 9
+    }
+  },
+  {
+    "id": "tnn_004",
+    "slug": "tainan",
+    "name": "The Bodhi Tree of Tainan Park",
+    "species": "Bodhi Tree (Ficus religiosa)",
+    "location": {
+      "address": "Tainan Park, Gongyuan South Road, North District, Tainan, Taiwan",
+      "latitude": 23.00096,
+      "longitude": 120.21119,
+      "neighbourhood": "Tainan Park"
+    },
+    "story": "This bodhi is generally held to be the oldest in Taiwan. It was planted in 1901, sixteen years before the park around it opened as a trial ground for tropical trees. When Tainan celebrated its 400th birthday in 2024, the city began its programme of old-tree walks under this one.",
+    "how_to_recognise": "You can recognise it by the heart-shaped leaves with a long thin tip. It is the big old bodhi in the southern part of the park, on the Gongyuan South Road side.",
+    "access": "Free. Open public park, about ten minutes on foot from Tainan station.",
+    "verified_sources": [
+      "https://www.businesstoday.com.tw/article/category/80730/post/201812280010/",
+      "https://www.cna.com.tw/news/aloc/202407100145.aspx",
+      "https://zh.wikipedia.org/wiki/臺南公園"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Five GPS positions of the species within about ten metres of each other on iNaturalist, 2020 to 2025, one of them noted as the old tree.",
+    "verify_notes": "Oldest: Business Today, 2018. Planted 1901 and largest known: Chinese Wikipedia. Alive: CNA, 10 July 2024, and observations to 2025. No photograph with an open licence found.",
+    "age_estimate": "planted in 1901",
+    "age_min": 125,
+    "age_max": 125,
+    "age_basis": "source"
+  },
+  {
+    "id": "tnn_005",
+    "slug": "tainan",
+    "name": "The Madras Thorn of Tainan Park",
+    "species": "Madras Thorn (Pithecellobium dulce)",
+    "location": {
+      "address": "Tainan Park, Gongyuan Road, North District, Tainan, Taiwan",
+      "latitude": 23.002788,
+      "longitude": 120.212012,
+      "neighbourhood": "Tainan Park"
+    },
+    "story": "The trunk looks as if it has boiled over. It is covered from top to bottom in knots and swellings, and two yellow props hold up what is left of the crown. About a hundred Madras thorns were planted when Tainan Park was laid out, between 1912 and 1917, as part of a collection of tropical trees brought in to test in Taiwan.",
+    "how_to_recognise": "You can recognise it by the lumpy brown trunk that forks low and the yellow steel props on both sides. It stands on bare earth near the pond.",
+    "access": "Free. Open public park, about ten minutes on foot from Tainan station.",
+    "verified_sources": [
+      "https://par.npac-ntch.org/article/tag/20666",
+      "https://www.inaturalist.org/observations/271899940"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of photographs taken at the tree on 5 April 2025.",
+    "verify_notes": "PAR magazine: about a hundred planted when the park was laid out. No source dates this individual tree, so the age stays empty.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489131968/original.jpeg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/271899940",
+      "status": "approved",
+      "width": 1153,
+      "height": 2048,
+      "taken_month": 4
+    }
+  },
+  {
+    "id": "khh_001",
+    "slug": "kaohsiung",
+    "name": "The Bo Gum Tree of Central Park",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Central Park, Zhongshan 1st Road, Qianjin District, Kaohsiung, Taiwan",
+      "latitude": 22.626185,
+      "longitude": 120.300145,
+      "neighbourhood": "Central Park, Qianjin"
+    },
+    "story": "A retired tailor made this tree into furniture. In the 1990s Lin Ching-yi began leading its aerial roots into the ground through paper tubes, bending them into V, U and L shapes, until people could lie back in them. His wife complained that he spent his days on that tree instead of working. The park's own foreman thought it had grown that way by itself. In August 2025 the Korean actor Park Bo-gum came past on a morning run and showed a photograph of it to his fans that afternoon, and it has carried his name since.",
+    "how_to_recognise": "You can recognise it by the ring of bent roots around the trunk, like a crowd of low chairs. It stands in the north-east of Central Park.",
+    "access": "Free. Open park at Central Park metro station.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/朴寶劍樹",
+      "https://www.inaturalist.org/observations/197971604",
+      "https://commons.wikimedia.org/wiki/Category:Bogeom_Tree"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Mapped by name in OpenStreetMap, matching the GPS positions of photographs taken at the tree in 2024 and 2026.",
+    "verify_notes": "Chinese Wikipedia with press references from 2013, 2023 and 2025. Photographs to May 2026.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348821410/original.jpeg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/197971604",
+      "status": "approved",
+      "width": 2048,
+      "height": 1153,
+      "taken_month": 1
+    }
+  },
+  {
+    "id": "khh_002",
+    "slug": "kaohsiung",
+    "name": "The Banyans of Weiwuying",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Weiwuying Metropolitan Park, Fengshan District, Kaohsiung, Taiwan",
+      "latitude": 22.6187,
+      "longitude": 120.34136,
+      "neighbourhood": "Weiwuying, Fengshan"
+    },
+    "story": "The largest performing arts centre under one roof in the world was modelled on trees like these. The Dutch architect Francine Houben came to this former army camp and saw children and grown-ups playing and resting under its banyans. Her building next door has the same shape, one wide roof with open space beneath it, and the hall you walk through is called Banyan Plaza.",
+    "how_to_recognise": "You can recognise them by the broad dome of leaves over a paved path, several crowns grown into one, with roots hanging under it.",
+    "access": "Free. Open park beside the arts centre, at Weiwuying metro station.",
+    "verified_sources": [
+      "https://www.taipeitimes.com/News/feat/archives/2018/10/18/2003702584",
+      "https://www.domusweb.it/en/architecture/2018/09/25/kaohsiung-mecanoos-huge-performing-arts-centre-is-inspired-by-banyan-trees.html",
+      "https://www.inaturalist.org/observations/149129650"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "GPS of a photograph taken on the path in February 2023, moved 27 metres to the crowns it shows on the aerial photograph (NLSC).",
+    "verify_notes": "The sources speak of the park's banyans, not of this group in particular.",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256928129/original.jpeg",
+      "license": "CC0",
+      "attribution": "Via iNaturalist",
+      "attribution_url": "https://www.inaturalist.org/observations/149129650",
+      "status": "approved",
+      "width": 2048,
+      "height": 1536,
+      "taken_month": 2
+    }
+  },
+  {
+    "id": "khh_003",
+    "slug": "kaohsiung",
+    "name": "The Banyans of Xizi Bay",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "location": {
+      "address": "Forecourt of the former Kaohsiung Tourism Hall, National Sun Yat-sen University, 70 Lianhai Road, Gushan District, Kaohsiung, Taiwan",
+      "latitude": 22.6275,
+      "longitude": 120.2648,
+      "neighbourhood": "Xizi Bay, Gushan"
+    },
+    "story": "Old photographs of a tourist hall gave these three banyans away. The hall was built in 1935 for the great Taiwan Exposition, and pictures taken between then and 1941 already show the trees in front of it. The bay became a closed military area and later a university campus, and buildings came and went around them. In November 2026 the city gave all three legal protection, which only 18 of its 734 listed trees have, and the paving around their roots was loosened.",
+    "how_to_recognise": "You can recognise them by the forecourt they share, in front of the low old hall called the Xizi Bay residence on the university campus, a few minutes from the beach.",
+    "access": "Free. The campus is open to visitors.",
+    "verified_sources": [
+      "https://news.ltn.com.tw/news/life/breakingnews/5638652"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "Placed at the hall in OpenStreetMap; the three trunks were not told apart on the aerial photograph.",
+    "verify_notes": "Kaohsiung agriculture bureau, reported by Liberty Times: protected trees Gushan 002, 003 and 004.",
+    "age_estimate": "over 85 years",
+    "age_min": 85,
+    "age_max": null,
+    "location_site": {
+      "name": "Forecourt of the Xizi Bay residence",
+      "radius_m": 50
+    }
+  },
+  {
+    "id": "khh_004",
+    "slug": "kaohsiung",
+    "name": "The False Kamani of Luodi Hill",
+    "species": "False Kamani (Terminalia catappa)",
+    "location": {
+      "address": "Entrance of Luodishan Nature Park, Mituo District, Kaohsiung, Taiwan",
+      "latitude": 22.77133,
+      "longitude": 120.25338,
+      "neighbourhood": "Mituo"
+    },
+    "story": "One neighbour says he used to study under this tree with his schoolboy's shaved head, and the falling seeds kept him awake. It stands at the entrance of Luodi Hill, an army camp until 2006, and most visitors walk straight past it into the park. The trunk is more than 1.5 metres thick, and the village head thinks it may be the biggest of its kind in Taiwan. It is put at over 100 years, because the elders already called it old when he was a boy. In winter the whole crown turns red.",
+    "how_to_recognise": "You can recognise it by the wide umbrella crown right in front of the park entrance, and by the water pump that was built against the trunk and now touches it.",
+    "access": "Free. At the entrance of the nature park in Mituo, on the coast north of the city.",
+    "verified_sources": [
+      "https://n.yam.com/Article/20260726308186"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "One broad crown, turning red, right at the park entrance on the 2024 aerial photograph (NLSC), with an observation of the species 12 metres away.",
+    "verify_notes": "One source, a local news report of July 2026: diameter over 1.5 m (girth about 4.7 m), about four storeys high, conservatively over 100 years by a botanist. Not on the city's list.",
+    "age_estimate": "over 100 years",
+    "age_min": 100,
+    "age_max": null,
+    "girth_cm": 471,
+    "best_time": {
+      "months": [
+        12,
+        1
+      ],
+      "kind": "autumn colour",
+      "label": "midwinter, when the big leaves turn red"
+    }
+  }
+]
