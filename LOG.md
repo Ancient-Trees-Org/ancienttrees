@@ -1,5 +1,18 @@
 # LOG
 
+## 2026-12-29 session with Hidde: where the registers have photographs we may use
+
+- **Nothing changed in the product.** Every register we hold was checked for photographs of our trees without one. Only Hauts-de-Seine has them free, and those were placed today.
+- Paris, Brussels, Ballarat and Rouen link to a photograph for up to 92 of our trees, but nothing found says the pictures are free. The Bomenstichting could be the largest: about 500 of our Dutch trees. Each needs one mail; none was written or sent.
+- **New rule (Hidde)**: a free licence is added to the list without asking him.
+
+## 2026-12-29 session: sixteen trees beside Paris get their photograph
+
+- **Sixteen of the 37 trees of Hauts-de-Seine now show a photograph**, from the department's own register, among them Joséphine's Cedar of Marengo and the great plane of Villeneuve-l'Étang. With the bamboo-leaved oak that makes 17 of 37. The credit names the department and links the register and its licence.
+- Hidde said yes to the French state's open licence (Licence Ouverte), so it stands in rules/photos.md for a photograph that is part of the licensed dataset.
+- **Two were left off**: the Greek fir of Sceaux is a dark silhouette, the tall plane of Suresnes hides behind leaves. At Asnières the frame is cut to the tree, because a person beside it was blurred out.
+- The photographs are from 2013 and 2014. The other nineteen trees have none in the register.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
@@ -13,6 +26,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session with Hidde: the Feed in both apps fetches the small photographs too
+
+- **iPhone and Android, in their next versions** (Hidde: "Pas beide apps aan"): the Feed's grid loads the 400 pixel copy, as the website does since this afternoon, about a quarter of the bytes. If it does not come, the 800 one is fetched. One by one stays 800, and so does an Android screen wider than 460.
+- All 423 feed photographs checked have their small copy. Looked at on the iPhone 17 simulator and the Android emulator: sharp, nothing moved. A test on each phone; all unit tests pass on both. The long button and screen walks were not run here.
+
 ## 2026-12-29 session: Android build 21 submitted to Google Play
 
 - **Build 21 (0.1.1) was submitted for Google's review at about 22:10, on Hidde's yes, with a rollout to 20% once it is approved.** That is about 235 of 1,177 installs; build 16 stays for the rest. Release notes in ten language versions, Korean new.

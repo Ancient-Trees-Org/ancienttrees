@@ -351,7 +351,7 @@ struct FeedView: View {
         let name = p.author_name ?? String(localized: "A visitor", comment: "byline for a person whose profile is private")
         return VStack(alignment: .leading, spacing: 6) {
             NavigationLink(value: route) {
-                TreePhoto(url: p.photo) { Brand.surfaceMuted }
+                TreePhoto(url: p.tilePhoto, fallback: p.photo) { Brand.surfaceMuted }
                     .frame(width: width, height: width * ratio)
                     .overlay(alignment: .bottomLeading) {
                         if !p.place.isEmpty { TagPill(text: PlaceShown.name(p.place)).padding(6) }

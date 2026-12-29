@@ -50,6 +50,17 @@ object FeedPosts {
         val likeId: String?
             get() = if (checked && key.isNotEmpty()) key.lowercase() else null
 
+        /**
+         * The 400 pixel copy for a tile of the grid, a quarter of the bytes (Hidde, 2026-12-29);
+         * a post not checked yet has none and keeps its own file. FeedPosts.Post.tilePhoto in ios.
+         */
+        val tilePhoto: String?
+            get() {
+                val mark = "/object/public/feed/"
+                val u = photoUrl ?: return null
+                return if (mark in u && '/' !in u.substringAfter(mark)) u.replace(mark, mark + "s/") else u
+            }
+
         /** The shared sighting behind an unchecked post (its key). */
         val sharedId: String? get() = if (!checked && UUID_RE.matches(key)) key.lowercase() else null
     }
