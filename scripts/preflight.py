@@ -2008,6 +2008,38 @@ def check_every_further_photo_has_a_verdict():
             for sid, n, tree in reader_extras.check()]
 
 
+# A lead whose only reason is the wood around it, or that no aerial shows the trunk.
+WOOD_REASON = re.compile(r"closed (wood|forest|canopy)|dense (wood|forest)|deep in (the|a) (wood|forest)|trunk cannot be singled out"
+                         r"|(not|cannot be) (visible|seen|singled out) (from the air|on (the )?aerial)", re.I)
+
+
+def check_a_wood_is_no_reason():
+    """A big tree with a position is not left out because it stands in a wood.
+
+    Hidde, 2026-12-29, on 21 Swedish register trees dropped for "closed wood,
+    the trunk cannot be singled out": "als een boom 6 meter omtrek is, dan zie
+    je hem echt wel staan in een dicht bos", and what counts is "of de locatie
+    gewoon goed is". So a lead of 6 metres round or more with a coordinate needs
+    another reason, in a field of its own: `other_reason`.
+    """
+    out = []
+    for path in sorted(glob.glob("data/leads/*.json")):
+        with open(path, encoding="utf-8") as fh:
+            d = json.load(fh)
+        for r in (d.get("leads") or []) if isinstance(d, dict) else []:
+            if not isinstance(r, dict) or r.get("status") in ("published", "delivered") or r.get("other_reason"):
+                continue
+            loc = r.get("location") if isinstance(r.get("location"), dict) else r
+            girth = r.get("girth_cm")
+            if not isinstance(girth, (int, float)) or girth < 600 or not (loc.get("lat") or loc.get("latitude")):
+                continue
+            if WOOD_REASON.search(" ".join(str(r.get(k) or "") for k in ("why", "reason", "hold"))):
+                out.append("%s: lead '%s' (%d cm) is left out for standing in a wood. A good location is enough "
+                           "(rules/research.md): ship it, or name what else is wrong in `other_reason`."
+                           % (os.path.basename(path), r.get("name") or r.get("candidate"), girth))
+    return out
+
+
 def check_a_reader_lead_names_a_closed_reason():
     """A stranger's tree that stays a lead names why, from a closed list.
 
@@ -4504,6 +4536,7 @@ def main():
                 + check_a_new_tree_is_rich_or_a_readers()
                 + check_a_new_tree_has_a_photograph()
                 + check_a_reader_lead_names_a_closed_reason()
+                + check_a_wood_is_no_reason()
                 + check_not_public_names_what_shows_it()
                 + check_a_duplicate_names_its_tree()
                 + check_a_published_readers_photo_is_on_the_page()

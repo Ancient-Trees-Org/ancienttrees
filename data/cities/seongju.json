@@ -1,0 +1,80 @@
+{
+  "city": "Seongju",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Seongju is a small town west of Daegu, in the south-east of South Korea. Just outside its old west gate, beside the river, stand 52 old willows on an open lawn. They are between 300 and 500 years old. The town is said to have planted them because small children there kept dying, and a wood was meant to turn the bad luck. Seongbaksup means the wood outside the wall. It is a park now, free and always open.",
+  "meta_description": "The old willows of Seongbaksup in Seongju, South Korea, near Daegu, 300 to 500 years old, planted to protect the town's children.",
+  "hero_tree_id": "sju_001",
+  "oldest_tree_id": "sju_001",
+  "question_meta": "The oldest mapped trees in Seongju, South Korea, are the willows of Seongbaksup, 300 to 500 years old.",
+  "question_answer": "The oldest trees we have mapped in Seongju are the 52 willows of Seongbaksup, between 300 and 500 years old. They stand in a free public park beside the river.",
+  "question_context": "Korea has a tradition of planting woods to repair a place. Pungsu, the Korean form of geomancy, looks at how hills and water lie around a town, and where something is missing or threatening, trees can make up for it. In Seongju the trouble was outside the west gate. In the middle of the Joseon period children were dying there without a cause that anybody could find, and the town planted a wood. The trees are giant pussy willows, a species that likes wet ground, and many of them lean. The heritage register counts 52 old ones and 25 that were added later. The wood has been a natural monument since 1999. People use it as their park. In October 2026 there were evenings with light and music under the trees, and newspapers wrote about them as an outing from Daegu. That city is about 40 minutes away by car. Come early in the morning if you want the lawn to yourself.",
+  "faq": [
+    {
+      "q": "How old are the willows?",
+      "a": "Between 300 and 500 years, according to the national heritage register."
+    },
+    {
+      "q": "Why were they planted?",
+      "a": "To protect the children of the town. Many had died outside the west gate, and a wood was meant to turn the bad luck."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, free and always open."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sju_001",
+      "name": "The Willows of Seongbaksup",
+      "species": "Giant Pussy Willow (Salix chaenomeloides)",
+      "age_estimate": "300 to 500 years",
+      "age_min": 300,
+      "age_max": 500,
+      "age_basis": "source",
+      "location": {
+        "address": "446-1 Gyeongsan-ri, Seongju-eup, Seongju, North Gyeongsang",
+        "latitude": 35.915523,
+        "longitude": 128.279631,
+        "neighbourhood": "Seongbaksup"
+      },
+      "story": "Seongju planted these willows to save its children. In the middle of the Joseon period small children outside the west gate kept dying and nobody knew why. The town followed the rules of pungsu, Korean geomancy, and put a wood there.\n\nSeongbaksup means the wood outside the wall. Fifty-two of the old willows are still alive, between 300 and 500 years of age, thick and leaning, on a flat lawn beside the river. Another 25 were planted later.",
+      "how_to_recognise": "You can recognise them by their thick, leaning trunks, spread over an open lawn beside the river. The wood lies just west of the centre of Seongju.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704030000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 403 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704030000"
+      },
+      "access": "Free, always open. A public park beside the river, a short walk from the town centre.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Vegan News 2026-12-19; night events under the trees, October 2026. An ensemble: one lawn, taken in from one place. The count of 52 is the register's.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/sju_001-the-willows-of-seongbaksup.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704030000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021040710520400.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/sju_001-the-willows-of-seongbaksup-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704030000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021040710520300.jpg",
+          "status": "approved",
+          "width": 1600,
+          "height": 1068,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

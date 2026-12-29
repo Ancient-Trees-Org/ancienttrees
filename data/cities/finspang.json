@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "fsp_001",
+  "oldest_tree_id": "fsp_001",
+  "city": "Finspång",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "These three oaks have been protected since 1914. They stand close together in an open field beside Vibjörnsparken, and the county found iron plates fixed to the trunks. The thickest is 5.46 metres round and divides at 1.4 metres. Free, on open ground beside the park, about 60 metres from the footpath. You can recognise them as the only trees in the open field, three oaks close together. The thickest divides at 1.4 metres.",
+  "meta_description": "The Three Oaks of Finspång: These three oaks have been protected since.",
+  "question_meta": "The remarkable tree we map in Finspång: The Three Oaks of Finspång.",
+  "question_answer": "In Finspång we map The Three Oaks of Finspång. field by Vibjörnsparken, Finspång, 5.46 metres round.",
+  "question_context": "The thickest of the three was 5.46 metres round when it was measured in 2005. They have been a protected natural monument since 1914, which in Sweden is a decision about this one group and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. Free, on open ground beside the park, about 60 metres from the footpath. The nearest other trees on our map are The Roadside Oak of Stjärnorp in Linköping, about 22 km away in a straight line, and The Great Ash of Västerlösa in Linköping, about 41 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit The Three Oaks of Finspång?",
+      "a": "Free, on open ground beside the park, about 60 metres from the footpath."
+    },
+    {
+      "q": "How do you recognise The Three Oaks of Finspång?",
+      "a": "You can recognise them as the only trees in the open field, three oaks close together. The thickest divides at 1.4 metres."
+    },
+    {
+      "q": "How thick are they?",
+      "a": "The thickest of the three was 5.46 metres round when it was measured in 2005."
+    },
+    {
+      "q": "How old are they?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "fsp_001",
+      "name": "The Three Oaks of Finspång",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 546,
+      "location": {
+        "address": "field by Vibjörnsparken, Finspång",
+        "latitude": 58.705142,
+        "longitude": 15.794687,
+        "neighbourhood": "field by Vibjörnsparken"
+      },
+      "story": "These three oaks have been protected since 1914. They stand close together in an open field beside Vibjörnsparken, and the county found iron plates fixed to the trunks. The thickest is 5.46 metres round and divides at 1.4 metres.",
+      "how_to_recognise": "You can recognise them as the only trees in the open field, three oaks close together. The thickest divides at 1.4 metres.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2011234",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Free, on open ground beside the park, about 60 metres from the footpath.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstE.95191t1, Länsstyrelsen Östergötland tree inventory",
+      "verify_notes": "Register LstE.95191t1, 546 cm, last visit 2005-04-19. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: The group stands alone in the field, all green. Healthy in 2005, no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
