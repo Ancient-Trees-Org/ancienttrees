@@ -94,6 +94,17 @@ if ! out=$(python3 scripts/personalcheck.py "${base:-origin/main}" "${local_sha:
     exit 1
 fi
 
+# NOBODY ELSE'S DETAILS EITHER (Hidde, 2026-12-29: "Ja, bouw ze"). An address
+# or a raw account id in a line this push adds, in any file or commit message.
+if ! out=$(python3 scripts/publiccheck.py "${base:-origin/main}" "${local_sha:-HEAD}" 2>&1); then
+    echo ""
+    echo "pre-push: a person in the public repository"
+    echo "$out" | sed 's/^/  /'
+    echo ""
+    echo "Nothing was pushed."
+    exit 1
+fi
+
 # THE RULEBOOK STAYS SHORT (2026-12-28). It grew from 5,000 words to 18,417 in
 # eleven weeks, every ruling added beside the one it replaced.
 if ! out=$(python3 scripts/rulebookcheck.py 2>&1); then
