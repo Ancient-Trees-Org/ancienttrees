@@ -330,6 +330,43 @@
    "agreed": null
   },
   {
+   "id": "lead:7ecc7b6e-3561-409e-b5d8-d7de4ace712b",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "A tree in Bredevoort",
+   "city": null,
+   "species": null,
+   "photo": "p_c838434a1234a476b3f63e04/7ECC7B6E-3561-409E-B5D8-D7DE4ACE712B.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "designated",
+    "why": "a register entry sits 7 m away (netherlands-lrmb, Noorse esdoorn): an official body already calls this one remarkable",
+    "nearest": [
+     {
+      "lat": 51.944305,
+      "lng": 6.615361,
+      "source": "netherlands-lrmb",
+      "designation": "",
+      "name": "Noorse esdoorn",
+      "species": "",
+      "girth_cm": null,
+      "height_m": null,
+      "distance_m": 7.2
+     }
+    ]
+   },
+   "measure": null,
+   "verdict": "publish",
+   "reason": "A big burred lime on the water's edge beside the tea pavilion in the Tuinen van St. Bernardus, Bredevoort, photographed at the tree with the phone's own fix. The register maple 7 m off is felled (LRMB status 5 since March 2025), so this living tree is not it and carries none of its facts. Live as bredevoort/bdv_001, the reader's photograph leading.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

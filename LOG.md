@@ -9,6 +9,13 @@
 - **Not read:** Tel Aviv city's own tree files refuse our requests.
 - Israel is closed again for research of our own (scripts/findable.py). About 450,000 tokens by estimate, over the 300,000 asked for.
 
+## 2026-12-29 reader judge: Bredevoort's first tree, a lime by the tea pavilion in the Tuinen van St. Bernardus
+
+- **What changed in the product:** Bredevoort, the book town in the Achterhoek, is a new place on the map. Its one tree is a reader's: bredevoort/bdv_001, "The Lime by the Tea Pavilion". It is a big burred trunk on the water's edge beside the little white tea pavilion in the Tuinen van St. Bernardus, off the Landstraat. The pin is confirmed from the phone's own fix, and the reader's photograph leads. The story says only where it stands and that the beeches and oaks around it are in the national register. It has no age, because none is known. Titles are in eight languages.
+- **A near miss, caught by preflight:** a register entry 7 m from the fix is a Norway maple planted 1900-1910, "along the water by the music pavilion". My first version made the tree that maple. Preflight refused it: the live register marks that maple Dood/geveld since its March 2025 inspection. So the living tree in this December photograph is another tree. The bark (burrs with sprout tufts) reads as a lime, given as the genus only. The pavilion fits the register's "theekoepeltje" beside the living beech group (no. 1692673), which stands on the right of the photo. Nothing of the maple stayed on the page. The register's facts did not fit the photograph, and only the check stopped them.
+- **Demo upload again:** sighting f3c6f5f6 was one more "Demo" photograph for the Totteridge Yew (lon_001) from our own UI-test account, sent from the test phone's Amsterdam point. It shows the same Japanese shrine camphor. Rejected as `wrong_subject`, no mail. For Hidde: an app test still uploads to the live database. data/code-audit.json has no BUG row for it yet.
+- Nothing else waited: no reports, note checks, reader edits, new notes, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
 ## 2026-12-29 session: 15 old trees in the big cities of Mexico, app first
 
 - **What changed in the product:** Mexico goes from 42 to 57 trees. New places: Puebla (4), Monterrey (2) and Mérida (2). Added to: Guadalajara (1 to 4), Oaxaca (3 to 5) and Mexico City (12 to 14). Titles in eight languages, no web pages.
