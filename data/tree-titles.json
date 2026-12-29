@@ -1418,6 +1418,17 @@
 "ja": "アルヴィル・ベルフォスのオーク（礼拝堂のオーク）",
 "ko": "알루빌벨포스 참나무 (예배당 참나무)"
 },
+"alx_001": {
+"en": "Glück's Oaks",
+"nl": "De eiken van Glück",
+"de": "Die Glück-Eichen",
+"fr": "Les chênes de Glück",
+"es": "Los robles de Glück",
+"it": "Le querce di Glück",
+"pt": "Os carvalhos de Glück",
+"ja": "グリュックのオーク",
+"ko": "글뤼크의 참나무"
+},
 "amb_001": {
 "en": "Ambrosius-egen",
 "nl": "Ambrosius-egen",
@@ -2286,6 +2297,28 @@
 "pt": "O amieiro do jardim de esculturas",
 "ja": "彫刻庭園のセイヨウハンノキ",
 "ko": "조각 정원 검은오리나무"
+},
+"ape_001": {
+"en": "The Dzenīši Willow",
+"nl": "De wilg van Dzenīši",
+"de": "Die Weide von Dzenīši",
+"fr": "Le saule de Dzenīši",
+"es": "El sauce de Dzenīši",
+"it": "Il salice di Dzenīši",
+"pt": "O salgueiro de Dzenīši",
+"ja": "ゼニーシのヤナギ",
+"ko": "제니시의 버드나무"
+},
+"ape_002": {
+"en": "The Wild Apple of Vireši",
+"nl": "De wilde appel van Vireši",
+"de": "Der Wildapfel von Vireši",
+"fr": "Le pommier sauvage de Vireši",
+"es": "El manzano silvestre de Vireši",
+"it": "Il melo selvatico di Vireši",
+"pt": "A macieira-brava de Vireši",
+"ja": "ヴィレシの野生リンゴ",
+"ko": "비레시의 야생 사과나무"
 },
 "apj_001": {
 "en": "The Hackberry of Fuente del Portillon",
@@ -3244,6 +3277,39 @@
 "ja": "国立庭園のオンブー",
 "ko": "국립정원 옴부나무"
 },
+"atk_001": {
+"en": "The Oak of Hirtzbach",
+"nl": "De eik van Hirtzbach",
+"de": "Die Eiche von Hirtzbach",
+"fr": "Le chêne de Hirtzbach",
+"es": "El roble de Hirtzbach",
+"it": "La quercia di Hirtzbach",
+"pt": "O carvalho de Hirtzbach",
+"ja": "イルツバッハのオーク",
+"ko": "이르츠바흐의 참나무"
+},
+"atk_002": {
+"en": "The Oak of Saint-Ulrich",
+"nl": "De eik van Saint-Ulrich",
+"de": "Die Eiche von Saint-Ulrich",
+"fr": "Le chêne de Saint-Ulrich",
+"es": "El roble de Saint-Ulrich",
+"it": "La quercia di Saint-Ulrich",
+"pt": "O carvalho de Saint-Ulrich",
+"ja": "サン＝チュルリックのオーク",
+"ko": "생튈리크의 참나무"
+},
+"atk_003": {
+"en": "The Pollard Willow of Tagsdorf",
+"nl": "De knotwilg van Tagsdorf",
+"de": "Die Kopfweide von Tagsdorf",
+"fr": "Le saule têtard de Tagsdorf",
+"es": "El sauce desmochado de Tagsdorf",
+"it": "Il salice capitozzato di Tagsdorf",
+"pt": "O salgueiro podado de Tagsdorf",
+"ja": "タグスドルフの刈り込みヤナギ",
+"ko": "타그스도르프의 버드나무"
+},
 "atl_001": {
 "en": "Herbert Taylor Park champion silver maple",
 "nl": "De kampioenszilveresdoorn van Herbert Taylor Park",
@@ -3782,6 +3848,39 @@
 "pt": "A araucária do Jardim António Borges",
 "ja": "アントニオ・ボルジェス庭園のシマナンヨウスギ",
 "ko": "안토니우 보르즈스 정원 노퍽소나무"
+},
+"azp_001": {
+"en": "The Copper Beech of Aizpute",
+"nl": "De rode beuk van Aizpute",
+"de": "Die Blutbuche von Aizpute",
+"fr": "Le hêtre pourpre d'Aizpute",
+"es": "El haya roja de Aizpute",
+"it": "Il faggio rosso di Aizpute",
+"pt": "A faia-roxa de Aizpute",
+"ja": "アイズプテのムラサキブナ",
+"ko": "아이즈푸테의 자주잎너도밤나무"
+},
+"azp_002": {
+"en": "Charlotte's Oak of Vecpils",
+"nl": "De eik van Charlotte in Vecpils",
+"de": "Charlottes Eiche in Vecpils",
+"fr": "Le chêne de Charlotte à Vecpils",
+"es": "El roble de Carlota en Vecpils",
+"it": "La quercia di Carlotta a Vecpils",
+"pt": "O carvalho de Carlota em Vecpils",
+"ja": "ヴェツピルスのシャルロッテのオーク",
+"ko": "베츠필스의 샤를로테 참나무"
+},
+"azp_003": {
+"en": "The Ash of Bakūze Manor",
+"nl": "De es van Bakūze",
+"de": "Die Esche von Bakūze",
+"fr": "Le frêne de Bakūze",
+"es": "El fresno de Bakūze",
+"it": "Il frassino di Bakūze",
+"pt": "O freixo de Bakūze",
+"ja": "バクーゼのトネリコ",
+"ko": "바쿠제의 물푸레나무"
 },
 "azw_001": {
 "en": "The Great Zelkova of Takase",
@@ -10161,6 +10260,50 @@
 "ja": "聖ヴィクトル教会のムラサキブナ",
 "ko": "성 빅토르 교회 자엽너도밤나무"
 },
+"btk_001": {
+"en": "The Dambji Oak",
+"nl": "De eik van Dambji",
+"de": "Die Eiche von Dambji",
+"fr": "Le chêne de Dambji",
+"es": "El roble de Dambji",
+"it": "La quercia di Dambji",
+"pt": "O carvalho de Dambji",
+"ja": "ダンビのオーク",
+"ko": "담비의 참나무"
+},
+"btk_002": {
+"en": "The Great Lime of Burtnieki",
+"nl": "De linde van Burtnieki",
+"de": "Die Linde von Burtnieki",
+"fr": "Le tilleul de Burtnieki",
+"es": "El tilo de Burtnieki",
+"it": "Il tiglio di Burtnieki",
+"pt": "A tília de Burtnieki",
+"ja": "ブルトニエキのシナノキ",
+"ko": "부르트니에키의 피나무"
+},
+"btk_003": {
+"en": "The Great Lime of Dikļi",
+"nl": "De linde van Dikļi",
+"de": "Die Linde von Dikļi",
+"fr": "Le tilleul de Dikļi",
+"es": "El tilo de Dikļi",
+"it": "Il tiglio di Dikļi",
+"pt": "A tília de Dikļi",
+"ja": "ディクリのシナノキ",
+"ko": "디클리의 피나무"
+},
+"btk_004": {
+"en": "The Budenbroka Pine",
+"nl": "De den van Budenbroka",
+"de": "Die Kiefer von Budenbroka",
+"fr": "Le pin de Budenbroka",
+"es": "El pino de Budenbroka",
+"it": "Il pino di Budenbroka",
+"pt": "O pinheiro de Budenbroka",
+"ja": "ブデンブロカのマツ",
+"ko": "부덴브로카의 소나무"
+},
 "btn_001": {
 "en": "Oak No. 1577 of Belton Park",
 "nl": "Eik nr. 1577 van Belton Park",
@@ -13648,6 +13791,50 @@
 "ja": "コーハンプトンのイチイ",
 "ko": "코햄프턴 주목"
 },
+"cmj_001": {
+"en": "The Judas Tree of Colmar",
+"nl": "De judasboom van Colmar",
+"de": "Der Judasbaum von Colmar",
+"fr": "L'arbre de Judée de Colmar",
+"es": "El árbol de Judas de Colmar",
+"it": "L'albero di Giuda di Colmar",
+"pt": "A árvore-de-judas de Colmar",
+"ja": "コルマールのセイヨウハナズオウ",
+"ko": "콜마르의 유다나무"
+},
+"cmj_002": {
+"en": "The Gros Chêne of the Niederwald",
+"nl": "De Gros Chêne van het Niederwald",
+"de": "Der Gros Chêne im Niederwald",
+"fr": "Le Gros Chêne du Niederwald",
+"es": "El Gros Chêne del Niederwald",
+"it": "Il Gros Chêne del Niederwald",
+"pt": "O Gros Chêne do Niederwald",
+"ja": "ニーデルヴァルトのグロ・シェーヌ",
+"ko": "니더발트의 그로 셴"
+},
+"cmj_003": {
+"en": "The Plane of the Square Méquillet",
+"nl": "De plataan van de Square Méquillet",
+"de": "Die Platane am Square Méquillet",
+"fr": "Le platane du square Méquillet",
+"es": "El plátano de la plaza Méquillet",
+"it": "Il platano dello Square Méquillet",
+"pt": "O plátano da praça Méquillet",
+"ja": "メキエ広場のプラタナス",
+"ko": "메키예 광장의 플라타너스"
+},
+"cmj_004": {
+"en": "The Weeping Beech of Colmar",
+"nl": "De treurbeuk van Colmar",
+"de": "Die Trauerbuche von Colmar",
+"fr": "Le hêtre pleureur de Colmar",
+"es": "El haya llorona de Colmar",
+"it": "Il faggio piangente di Colmar",
+"pt": "A faia-chorona de Colmar",
+"ja": "コルマールのシダレブナ",
+"ko": "콜마르의 처진너도밤나무"
+},
 "cml_001": {
 "en": "Castagno Miraglia",
 "nl": "Castagno Miraglia",
@@ -15562,6 +15749,50 @@
 "ja": "クロウハーストのイチイ",
 "ko": "크로허스트 주목"
 },
+"css_001": {
+"en": "The Kvēpene Oak",
+"nl": "De eik van Kvēpene",
+"de": "Die Eiche von Kvēpene",
+"fr": "Le chêne de Kvēpene",
+"es": "El roble de Kvēpene",
+"it": "La quercia di Kvēpene",
+"pt": "O carvalho de Kvēpene",
+"ja": "クヴェーペネのオーク",
+"ko": "크베페네의 참나무"
+},
+"css_002": {
+"en": "The Swedish Pine of Āraiši",
+"nl": "De Zweedse den van Āraiši",
+"de": "Die Schwedenkiefer von Āraiši",
+"fr": "Le pin suédois d'Āraiši",
+"es": "El pino sueco de Āraiši",
+"it": "Il pino svedese di Āraiši",
+"pt": "O pinheiro sueco de Āraiši",
+"ja": "アーライシのスウェーデン松",
+"ko": "아라이시의 스웨덴 소나무"
+},
+"css_003": {
+"en": "The Valdens Oak of Ungurmuiža",
+"nl": "De eik van Valdens in Ungurmuiža",
+"de": "Die Valdens-Eiche in Ungurmuiža",
+"fr": "Le chêne de Valdens à Ungurmuiža",
+"es": "El roble de Valdens en Ungurmuiža",
+"it": "La quercia di Valdens a Ungurmuiža",
+"pt": "O carvalho de Valdens em Ungurmuiža",
+"ja": "ウングルムイジャのヴァルデンスのオーク",
+"ko": "운구르무이자의 발덴스 참나무"
+},
+"css_004": {
+"en": "The Ķiguri Oak",
+"nl": "De eik van Ķiguri",
+"de": "Die Eiche von Ķiguri",
+"fr": "Le chêne de Ķiguri",
+"es": "El roble de Ķiguri",
+"it": "La quercia di Ķiguri",
+"pt": "O carvalho de Ķiguri",
+"ja": "チグリのオーク",
+"ko": "키구리의 참나무"
+},
 "cst_001": {
 "en": "The Great Chestnut of Časta",
 "nl": "De grote kastanje van Časta",
@@ -15726,6 +15957,17 @@
 "pt": "As copas gémeas sobre o muro do Paseo Méndez",
 "ja": "パセオ・メンデスの壁の上の双子の樹冠",
 "ko": "파세오 멘데스 담장 위의 쌍둥이 수관"
+},
+"cvk_001": {
+"en": "The Great Pine of Carnikava",
+"nl": "De den van Carnikava",
+"de": "Die Kiefer von Carnikava",
+"fr": "Le pin de Carnikava",
+"es": "El pino de Carnikava",
+"it": "Il pino di Carnikava",
+"pt": "O pinheiro de Carnikava",
+"ja": "ツァルニカヴァのマツ",
+"ko": "차르니카바의 소나무"
 },
 "cvq_001": {
 "en": "Caesar of Calvert",
@@ -16694,6 +16936,17 @@
 "pt": "O teixo de Defynnog",
 "ja": "デヴァノグのイチイ",
 "ko": "데버노그 주목"
+},
+"dgd_001": {
+"en": "The Lime of Murāni",
+"nl": "De linde van Murāni",
+"de": "Die Linde von Murāni",
+"fr": "Le tilleul de Murāni",
+"es": "El tilo de Murāni",
+"it": "Il tiglio di Murāni",
+"pt": "A tília de Murāni",
+"ja": "ムラーニのシナノキ",
+"ko": "무라니의 피나무"
 },
 "dgk_001": {
 "en": "Adam, the Daruvar Ginkgo",
@@ -18124,6 +18377,39 @@
 "pt": "O túnel de cedros-chorões de Glasnevin",
 "ja": "グラスネヴィンのシダレシーダーのトンネル",
 "ko": "글래스네빈의 처진 시다 터널"
+},
+"dug_001": {
+"en": "The Rīgzemji Oak",
+"nl": "De eik van Rīgzemji",
+"de": "Die Eiche von Rīgzemji",
+"fr": "Le chêne de Rīgzemji",
+"es": "El roble de Rīgzemji",
+"it": "La quercia di Rīgzemji",
+"pt": "O carvalho de Rīgzemji",
+"ja": "リーグゼムィのオーク",
+"ko": "리그제미의 참나무"
+},
+"dug_002": {
+"en": "The Grīvas Lime",
+"nl": "De linde van Grīvas",
+"de": "Die Linde von Grīvas",
+"fr": "Le tilleul de Grīvas",
+"es": "El tilo de Grīvas",
+"it": "Il tiglio di Grīvas",
+"pt": "A tília de Grīvas",
+"ja": "グリーヴァスのシナノキ",
+"ko": "그리바스의 피나무"
+},
+"dug_003": {
+"en": "The Money Oak of Dundaga",
+"nl": "De geldeik van Dundaga",
+"de": "Die Geldeiche von Dundaga",
+"fr": "Le chêne de l'argent de Dundaga",
+"es": "El roble del dinero de Dundaga",
+"it": "La quercia dei soldi di Dundaga",
+"pt": "O carvalho do dinheiro de Dundaga",
+"ja": "ドゥンダガのお金のオーク",
+"ko": "둔다가의 돈 참나무"
 },
 "dvn_001": {
 "en": "The Giant Chestnut of Mont Mourex",
@@ -21029,6 +21315,72 @@
 "ja": "フォントネー修道院のプラタナス",
 "ko": "퐁트네 수도원 플라타너스"
 },
+"ftt_001": {
+"en": "The Napoleon Oak of Sondersdorf",
+"nl": "De Napoleonseik van Sondersdorf",
+"de": "Die Napoleonseiche von Sondersdorf",
+"fr": "Le chêne Napoléon de Sondersdorf",
+"es": "El roble de Napoleón de Sondersdorf",
+"it": "La quercia di Napoleone di Sondersdorf",
+"pt": "O carvalho de Napoleão de Sondersdorf",
+"ja": "ゾンデルスドルフのナポレオンのオーク",
+"ko": "존더스도르프의 나폴레옹 참나무"
+},
+"ftt_002": {
+"en": "The Oak of Morimont",
+"nl": "De eik van Morimont",
+"de": "Die Eiche von Morimont",
+"fr": "Le chêne du Morimont",
+"es": "El roble de Morimont",
+"it": "La quercia di Morimont",
+"pt": "O carvalho de Morimont",
+"ja": "モリモンのオーク",
+"ko": "모리몽의 참나무"
+},
+"ftt_003": {
+"en": "The Beech of Les Ebourbettes",
+"nl": "De beuk van Les Ebourbettes",
+"de": "Die Buche von Les Ebourbettes",
+"fr": "Le hêtre des Ebourbettes",
+"es": "El haya de Les Ebourbettes",
+"it": "Il faggio di Les Ebourbettes",
+"pt": "A faia de Les Ebourbettes",
+"ja": "エブルベットのブナ",
+"ko": "에부르베트의 너도밤나무"
+},
+"ftt_004": {
+"en": "The Great Larch of Durmenach",
+"nl": "De grote lariks van Durmenach",
+"de": "Die große Lärche von Durmenach",
+"fr": "Le grand mélèze de Durmenach",
+"es": "El gran alerce de Durmenach",
+"it": "Il grande larice di Durmenach",
+"pt": "O grande lariço de Durmenach",
+"ja": "デュルメナックの大カラマツ",
+"ko": "뒤르메나크의 큰 낙엽송"
+},
+"ftt_005": {
+"en": "The Pear Tree of Muespach",
+"nl": "De perenboom van Muespach",
+"de": "Der Birnbaum von Muespach",
+"fr": "Le poirier de Muespach",
+"es": "El peral de Muespach",
+"it": "Il pero di Muespach",
+"pt": "A pereira de Muespach",
+"ja": "ミュスパックの梨の木",
+"ko": "뮈스파크의 배나무"
+},
+"ftt_006": {
+"en": "The Tafelbaum of Stetten",
+"nl": "De Tafelbaum van Stetten",
+"de": "Der Tafelbaum von Stetten",
+"fr": "Le Tafelbaum de Stetten",
+"es": "El Tafelbaum de Stetten",
+"it": "Il Tafelbaum di Stetten",
+"pt": "O Tafelbaum de Stetten",
+"ja": "シュテッテンのターフェルバウム",
+"ko": "슈테텐의 타펠바움"
+},
 "ftw_001": {
 "en": "The Jujube of the Botanic Garden",
 "nl": "De jujube van de botanische tuin",
@@ -21820,6 +22172,61 @@
 "pt": "Cipreste Farroupilha",
 "ja": "ファロウピーリャのイトスギ",
 "ko": "파호필랴 사이프러스"
+},
+"gbw_001": {
+"en": "The Douglas Fir of La Rolle",
+"nl": "De douglas van La Rolle",
+"de": "Die Douglasie von La Rolle",
+"fr": "Le douglas de la Rolle",
+"es": "El abeto de Douglas de La Rolle",
+"it": "La douglasia di La Rolle",
+"pt": "O abeto-de-douglas de La Rolle",
+"ja": "ラ・ロルのダグラスファー",
+"ko": "라 롤의 미송"
+},
+"gbw_002": {
+"en": "The Pasture Beech of Linthal",
+"nl": "De weidebeuk van Linthal",
+"de": "Die Weidbuche von Linthal",
+"fr": "Le hêtre de pâturage de Linthal",
+"es": "El haya de los pastos de Linthal",
+"it": "Il faggio dei pascoli di Linthal",
+"pt": "A faia dos pastos de Linthal",
+"ja": "リンタルの牧場のブナ",
+"ko": "린탈의 목장 너도밤나무"
+},
+"gbw_003": {
+"en": "The Planes of Issenheim",
+"nl": "De platanen van Issenheim",
+"de": "Die Platanen von Issenheim",
+"fr": "Les platanes d'Issenheim",
+"es": "Los plátanos de Issenheim",
+"it": "I platani di Issenheim",
+"pt": "Os plátanos de Issenheim",
+"ja": "イッセンハイムのプラタナス",
+"ko": "이센하임의 플라타너스"
+},
+"gbw_004": {
+"en": "The Bald Cypress of Hartmannswiller",
+"nl": "De moerascipres van Hartmannswiller",
+"de": "Die Sumpfzypresse von Hartmannswiller",
+"fr": "Le cyprès chauve de Hartmannswiller",
+"es": "El ciprés calvo de Hartmannswiller",
+"it": "Il cipresso calvo di Hartmannswiller",
+"pt": "O cipreste-calvo de Hartmannswiller",
+"ja": "アルトマンスヴィレールのラクウショウ",
+"ko": "아르트만스빌레르의 낙우송"
+},
+"gbw_005": {
+"en": "The Sycamore of the Molkenrain",
+"nl": "De esdoorn van de Molkenrain",
+"de": "Der Bergahorn am Molkenrain",
+"fr": "L'érable du Molkenrain",
+"es": "El arce del Molkenrain",
+"it": "L'acero del Molkenrain",
+"pt": "O bordo do Molkenrain",
+"ja": "モルケンラインのカエデ",
+"ko": "몰켄라인의 단풍나무"
 },
 "gby_001": {
 "en": "The Sickles Witness Tree",
@@ -22920,6 +23327,28 @@
 "pt": "A conífera vermelha junto ao lago",
 "ja": "池のそばの赤い針葉樹",
 "ko": "연못 옆의 붉은 침엽수"
+},
+"glb_001": {
+"en": "The Larch of Silmači",
+"nl": "De lariks van Silmači",
+"de": "Die Lärche von Silmači",
+"fr": "Le mélèze de Silmači",
+"es": "El alerce de Silmači",
+"it": "Il larice di Silmači",
+"pt": "O lariço de Silmači",
+"ja": "シルマチのカラマツ",
+"ko": "실마치의 낙엽송"
+},
+"glb_002": {
+"en": "The Ozoli Oak",
+"nl": "De eik van Ozoli",
+"de": "Die Eiche von Ozoli",
+"fr": "Le chêne d'Ozoli",
+"es": "El roble de Ozoli",
+"it": "La quercia di Ozoli",
+"pt": "O carvalho de Ozoli",
+"ja": "オゾリのオーク",
+"ko": "오졸리의 참나무"
 },
 "gld_001": {
 "en": "Cart War Oak (Goliad Hanging Tree)",
@@ -29191,6 +29620,17 @@
 "ja": "レトネスの野生リンゴ",
 "ko": "레트네스 야생 사과나무"
 },
+"iec_001": {
+"en": "The French General's Oak",
+"nl": "De eik van de Franse generaal",
+"de": "Die Eiche des französischen Generals",
+"fr": "Le chêne du général français",
+"es": "El roble del general francés",
+"it": "La quercia del generale francese",
+"pt": "O carvalho do general francês",
+"ja": "フランス将軍のオーク",
+"ko": "프랑스 장군의 참나무"
+},
 "iga_001": {
 "en": "Takakura Jinja no Shibunashigaya",
 "ja": "高倉神社のシブナシガヤ",
@@ -30181,6 +30621,39 @@
 "ja": "全州韓屋村の樹齢600年のイチョウ",
 "ko": "전주한옥마을 600년 은행나무"
 },
+"jkb_001": {
+"en": "The Putraimiņi Lime",
+"nl": "De linde van Putraimiņi",
+"de": "Die Linde von Putraimiņi",
+"fr": "Le tilleul de Putraimiņi",
+"es": "El tilo de Putraimiņi",
+"it": "Il tiglio di Putraimiņi",
+"pt": "A tília de Putraimiņi",
+"ja": "プトライミニのシナノキ",
+"ko": "푸트라이미니의 피나무"
+},
+"jlg_001": {
+"en": "Ģederts Eliass's Ash",
+"nl": "De es van Ģederts Eliass",
+"de": "Die Esche von Ģederts Eliass",
+"fr": "Le frêne de Ģederts Eliass",
+"es": "El fresno de Ģederts Eliass",
+"it": "Il frassino di Ģederts Eliass",
+"pt": "O freixo de Ģederts Eliass",
+"ja": "ゲデルツ・エリアスのトネリコ",
+"ko": "게데르츠 엘리아스의 물푸레나무"
+},
+"jlg_002": {
+"en": "The Willow of Līvbērze",
+"nl": "De wilg van Līvbērze",
+"de": "Die Weide von Līvbērze",
+"fr": "Le saule de Līvbērze",
+"es": "El sauce de Līvbērze",
+"it": "Il salice di Līvbērze",
+"pt": "O salgueiro de Līvbērze",
+"ja": "リーヴベールゼのヤナギ",
+"ko": "리브베르제의 버드나무"
+},
 "jls_001": {
 "en": "The Open-Grown Oak of Jelašnica",
 "nl": "De vrijstaande eik van Jelašnica",
@@ -30246,6 +30719,28 @@
 "pt": "O carvalho de Kaņepju",
 "ja": "カニェプユのオーク",
 "ko": "카녜퓨 참나무"
+},
+"jrm_001": {
+"en": "The Butternut of Ķemeri",
+"nl": "De boternoot van Ķemeri",
+"de": "Die Butternuss von Ķemeri",
+"fr": "Le noyer cendré de Ķemeri",
+"es": "El nogal blanco de Ķemeri",
+"it": "Il noce bianco di Ķemeri",
+"pt": "A nogueira-branca de Ķemeri",
+"ja": "チェメリのバターナット",
+"ko": "케메리의 버터호두나무"
+},
+"jrm_002": {
+"en": "The Great Pine of Bigauņciems",
+"nl": "De den van Bigauņciems",
+"de": "Die Kiefer von Bigauņciems",
+"fr": "Le pin de Bigauņciems",
+"es": "El pino de Bigauņciems",
+"it": "Il pino di Bigauņciems",
+"pt": "O pinheiro de Bigauņciems",
+"ja": "ビガウニュツィエムスのマツ",
+"ko": "비가운치엠스의 소나무"
 },
 "jrs_001": {
 "en": "The Cypresses of the Monastery of the Cross",
@@ -30698,6 +31193,61 @@
 "ja": "本願寺のアメリカネム",
 "ko": "혼간지 레인트리"
 },
+"kay_001": {
+"en": "The Lime of Kientzheim",
+"nl": "De linde van Kientzheim",
+"de": "Die Linde von Kientzheim",
+"fr": "Le tilleul de Kientzheim",
+"es": "El tilo de Kientzheim",
+"it": "Il tiglio di Kientzheim",
+"pt": "A tília de Kientzheim",
+"ja": "キーンツハイムの菩提樹",
+"ko": "킨츠하임의 피나무"
+},
+"kay_002": {
+"en": "The Sequoia of Lapoutroie",
+"nl": "De sequoia van Lapoutroie",
+"de": "Der Mammutbaum von Lapoutroie",
+"fr": "Le séquoia de Lapoutroie",
+"es": "La secuoya de Lapoutroie",
+"it": "La sequoia di Lapoutroie",
+"pt": "A sequoia de Lapoutroie",
+"ja": "ラプトロワのセコイア",
+"ko": "라푸트루아의 세쿼이아"
+},
+"kay_003": {
+"en": "The Sequoia of Orbey",
+"nl": "De sequoia van Orbey",
+"de": "Der Mammutbaum von Orbey",
+"fr": "Le séquoia d'Orbey",
+"es": "La secuoya de Orbey",
+"it": "La sequoia di Orbey",
+"pt": "A sequoia de Orbey",
+"ja": "オルベのセコイア",
+"ko": "오르베의 세쿼이아"
+},
+"kay_004": {
+"en": "The Lime of Creux d'Argent",
+"nl": "De linde van Creux d'Argent",
+"de": "Die Linde von Creux d'Argent",
+"fr": "Le tilleul du Creux d'Argent",
+"es": "El tilo de Creux d'Argent",
+"it": "Il tiglio di Creux d'Argent",
+"pt": "A tília de Creux d'Argent",
+"ja": "クルー・ダルジャンの菩提樹",
+"ko": "크뢰 다르장의 피나무"
+},
+"kay_005": {
+"en": "The Twisted Beech of Ammerschwihr",
+"nl": "De gedraaide beuk van Ammerschwihr",
+"de": "Die Drehbuche von Ammerschwihr",
+"fr": "Le hêtre vrillé d'Ammerschwihr",
+"es": "El haya retorcida de Ammerschwihr",
+"it": "Il faggio ritorto di Ammerschwihr",
+"pt": "A faia retorcida de Ammerschwihr",
+"ja": "アンメルシュヴィルのねじれブナ",
+"ko": "아메르슈비르의 뒤틀린 너도밤나무"
+},
 "kbg_001": {
 "en": "The Kells Bay Chilean Wine Palm",
 "nl": "De Chileense wijnpalm van Kells Bay",
@@ -31038,6 +31588,39 @@
 "pt": "O carvalho de Cvelbar",
 "ja": "ツヴェルバルのオーク",
 "ko": "츠벨바르의 참나무"
+},
+"kld_001": {
+"en": "The Upati Oak",
+"nl": "De eik van Upati",
+"de": "Die Eiche von Upati",
+"fr": "Le chêne d'Upati",
+"es": "El roble de Upati",
+"it": "La quercia di Upati",
+"pt": "O carvalho de Upati",
+"ja": "ウパティのオーク",
+"ko": "우파티의 참나무"
+},
+"kld_002": {
+"en": "The Wild Apple of Ciemgaļi",
+"nl": "De wilde appel van Ciemgaļi",
+"de": "Der Wildapfel von Ciemgaļi",
+"fr": "Le pommier sauvage de Ciemgaļi",
+"es": "El manzano silvestre de Ciemgaļi",
+"it": "Il melo selvatico di Ciemgaļi",
+"pt": "A macieira-brava de Ciemgaļi",
+"ja": "ツィエムガリの野生リンゴ",
+"ko": "치엠갈리의 야생 사과나무"
+},
+"kld_003": {
+"en": "The Silver Fir of Īvande",
+"nl": "De zilverspar van Īvande",
+"de": "Die Weißtanne von Īvande",
+"fr": "Le sapin d'Īvande",
+"es": "El abeto de Īvande",
+"it": "L'abete bianco di Īvande",
+"pt": "O abeto de Īvande",
+"ja": "イーヴァンデのモミ",
+"ko": "이반데의 전나무"
 },
 "klg_001": {
 "en": "The Killeighter Graveyard Ash",
@@ -33140,6 +33723,39 @@
 "ja": "友情のオーク",
 "ko": "우정의 참나무"
 },
+"lbz_001": {
+"en": "The Aģe Oak",
+"nl": "De eik van Aģe",
+"de": "Die Eiche von Aģe",
+"fr": "Le chêne d'Aģe",
+"es": "El roble de Aģe",
+"it": "La quercia di Aģe",
+"pt": "O carvalho de Aģe",
+"ja": "アジェのオーク",
+"ko": "아제의 참나무"
+},
+"lbz_002": {
+"en": "The Holy Lime of Skomaki",
+"nl": "De heilige linde van Skomaki",
+"de": "Die heilige Linde von Skomaki",
+"fr": "Le tilleul sacré de Skomaki",
+"es": "El tilo sagrado de Skomaki",
+"it": "Il tiglio sacro di Skomaki",
+"pt": "A tília sagrada de Skomaki",
+"ja": "スコマキの聖なるシナノキ",
+"ko": "스코마키의 신성한 피나무"
+},
+"lbz_003": {
+"en": "The Zaķi Elm",
+"nl": "De iep van Zaķi",
+"de": "Die Ulme von Zaķi",
+"fr": "L'orme de Zaķi",
+"es": "El olmo de Zaķi",
+"it": "L'olmo di Zaķi",
+"pt": "O ulmeiro de Zaķi",
+"ja": "ザキのニレ",
+"ko": "자키의 느릅나무"
+},
 "lcc_001": {
 "en": "Ombu of Viale Marconi",
 "nl": "De ombú van de Viale Marconi",
@@ -33260,6 +33876,17 @@
 "pt": "O carvalho da rainha Isabel",
 "ja": "エリザベス女王のオーク",
 "ko": "엘리자베스 여왕의 참나무"
+},
+"ldz_001": {
+"en": "The Barisi Elm",
+"nl": "De iep van Barisi",
+"de": "Die Ulme von Barisi",
+"fr": "L'orme de Barisi",
+"es": "El olmo de Barisi",
+"it": "L'olmo di Barisi",
+"pt": "O ulmeiro de Barisi",
+"ja": "バリシのニレ",
+"ko": "바리시의 느릅나무"
 },
 "leb_001": {
 "en": "The Peter Lebeck Oak",
@@ -35724,6 +36351,28 @@
 "pt": "A árvore khajao de Wat Phra That Lampang Luang",
 "ja": "ワット・プラタート・ランパン・ルアンのカジャオの木",
 "ko": "왓 프라탓 람빵 루앙 카자오 나무"
+},
+"lpj_001": {
+"en": "The Manchurian Walnut of Liepāja",
+"nl": "De Mantsjoerijse walnoot van Liepāja",
+"de": "Die Mandschurische Walnuss von Liepāja",
+"fr": "Le noyer de Mandchourie de Liepāja",
+"es": "El nogal de Manchuria de Liepāja",
+"it": "Il noce della Manciuria di Liepāja",
+"pt": "A nogueira-da-manchúria de Liepāja",
+"ja": "リエパーヤのマンシュウグルミ",
+"ko": "리에파야의 가래나무"
+},
+"lpj_002": {
+"en": "The Great Beech of Kalēti",
+"nl": "De beuk van Kalēti",
+"de": "Die Buche von Kalēti",
+"fr": "Le hêtre de Kalēti",
+"es": "El haya de Kalēti",
+"it": "Il faggio di Kalēti",
+"pt": "A faia de Kalēti",
+"ja": "カレーティのブナ",
+"ko": "칼레티의 너도밤나무"
 },
 "lpo_001": {
 "en": "The Plane Tree of Place Saint-Seurin",
@@ -38639,6 +39288,17 @@
 "ja": "マンドレムの大きなベンガルボダイジュ",
 "ko": "만드렘의 큰 벵골보리수"
 },
+"mdn_001": {
+"en": "The Great Oak of Sauleskalns",
+"nl": "De eik van Sauleskalns",
+"de": "Die Eiche von Sauleskalns",
+"fr": "Le chêne de Sauleskalns",
+"es": "El roble de Sauleskalns",
+"it": "La quercia di Sauleskalns",
+"pt": "O carvalho de Sauleskalns",
+"ja": "サウレスカルンスのオーク",
+"ko": "사울레스칼른스의 참나무"
+},
 "mdp_001": {
 "en": "Tyler Arboretum Giant Sequoia",
 "nl": "De mammoetboom van het Tyler Arboretum",
@@ -40322,6 +40982,61 @@
 "ja": "ホトロンのオンブー",
 "ko": "호트론 옴부나무"
 },
+"mlh_001": {
+"en": "The Planes of the Commandery at Rixheim",
+"nl": "De platanen van de commanderij in Rixheim",
+"de": "Die Platanen der Kommende in Rixheim",
+"fr": "Les platanes de la Commanderie de Rixheim",
+"es": "Los plátanos de la Encomienda de Rixheim",
+"it": "I platani della Commenda di Rixheim",
+"pt": "Os plátanos da Comenda de Rixheim",
+"ja": "リクスハイム騎士団領のプラタナス",
+"ko": "릭스하임 기사단 영지의 플라타너스"
+},
+"mlh_002": {
+"en": "The Plane of Lutterbach",
+"nl": "De plataan van Lutterbach",
+"de": "Die Platane von Lutterbach",
+"fr": "Le platane de Lutterbach",
+"es": "El plátano de Lutterbach",
+"it": "Il platano di Lutterbach",
+"pt": "O plátano de Lutterbach",
+"ja": "リュッテルバッハのプラタナス",
+"ko": "뤼테르바흐의 플라타너스"
+},
+"mlh_003": {
+"en": "The Big Oak of Pfastatt",
+"nl": "De dikke eik van Pfastatt",
+"de": "Die dicke Eiche von Pfastatt",
+"fr": "Le Gros Chêne de Pfastatt",
+"es": "El gran roble de Pfastatt",
+"it": "La grande quercia di Pfastatt",
+"pt": "O grande carvalho de Pfastatt",
+"ja": "プファスタットの大オーク",
+"ko": "파스타트의 큰 참나무"
+},
+"mlh_004": {
+"en": "The Oak of Saint Louis",
+"nl": "De eik van de heilige Lodewijk",
+"de": "Die Sankt-Ludwigs-Eiche",
+"fr": "Le chêne de Saint-Louis",
+"es": "El roble de San Luis",
+"it": "La quercia di San Luigi",
+"pt": "O carvalho de São Luís",
+"ja": "聖ルイのオーク",
+"ko": "성왕 루이의 참나무"
+},
+"mlh_005": {
+"en": "The Chapel Lime of Dietwiller",
+"nl": "De kapellinde van Dietwiller",
+"de": "Die Kapellenlinde von Dietwiller",
+"fr": "Le tilleul de la chapelle de Dietwiller",
+"es": "El tilo de la capilla de Dietwiller",
+"it": "Il tiglio della cappella di Dietwiller",
+"pt": "A tília da capela de Dietwiller",
+"ja": "ディートヴィレール礼拝堂の菩提樹",
+"ko": "디트빌레르 예배당의 피나무"
+},
 "mlk_001": {
 "en": "The Stubborn Mazur (Dąb Uparty Mazur)",
 "nl": "De koppige Mazur (Dąb Uparty Mazur)",
@@ -41278,6 +41993,39 @@
 "pt": "O carvalho de Helgerødgata",
 "ja": "ヘルゲロー通りのオーク",
 "ko": "헬게뢰 거리의 참나무"
+},
+"mst_001": {
+"en": "The Four-Trunked Chestnut of Griesbach",
+"nl": "De vierstammige kastanje van Griesbach",
+"de": "Die vierstämmige Kastanie von Griesbach",
+"fr": "Le châtaignier à quatre troncs de Griesbach",
+"es": "El castaño de cuatro troncos de Griesbach",
+"it": "Il castagno dai quattro tronchi di Griesbach",
+"pt": "O castanheiro de quatro troncos de Griesbach",
+"ja": "グリースバッハの四本幹のクリ",
+"ko": "그리스바흐의 네 줄기 밤나무"
+},
+"mst_002": {
+"en": "The Chêne Millet",
+"nl": "De Chêne Millet",
+"de": "Der Chêne Millet",
+"fr": "Le Chêne Millet",
+"es": "El Chêne Millet",
+"it": "Lo Chêne Millet",
+"pt": "O Chêne Millet",
+"ja": "シェーヌ・ミレ",
+"ko": "셴 미예"
+},
+"mst_003": {
+"en": "The Mountain Beech of Mittlach",
+"nl": "De bergbeuk van Mittlach",
+"de": "Die Bergbuche von Mittlach",
+"fr": "Le hêtre de montagne de Mittlach",
+"es": "El haya de montaña de Mittlach",
+"it": "Il faggio di montagna di Mittlach",
+"pt": "A faia de montanha de Mittlach",
+"ja": "ミットラックの山のブナ",
+"ko": "미틀라크의 산 너도밤나무"
 },
 "msz_001": {
 "en": "The Ancient Olive of Monsaraz",
@@ -42542,6 +43290,50 @@
 "pt": "A faia de Žehrovice",
 "ja": "ジェフロヴィツェのブナ",
 "ko": "제흐로비체 너도밤나무"
+},
+"mzs_001": {
+"en": "The Sacrifice Oak of Ceipi",
+"nl": "De offereik van Ceipi",
+"de": "Die Opfereiche von Ceipi",
+"fr": "Le chêne des sacrifices de Ceipi",
+"es": "El roble de los sacrificios de Ceipi",
+"it": "La quercia dei sacrifici di Ceipi",
+"pt": "O carvalho dos sacrifícios de Ceipi",
+"ja": "ツェイピの生贄のオーク",
+"ko": "체이피의 제물 참나무"
+},
+"mzs_002": {
+"en": "The Werewolf Pine of Mazsalaca",
+"nl": "De weerwolfden van Mazsalaca",
+"de": "Die Werwolfkiefer von Mazsalaca",
+"fr": "Le pin du loup-garou de Mazsalaca",
+"es": "El pino del hombre lobo de Mazsalaca",
+"it": "Il pino del lupo mannaro di Mazsalaca",
+"pt": "O pinheiro do lobisomem de Mazsalaca",
+"ja": "マズサラツァの人狼の松",
+"ko": "마즈살라차의 늑대인간 소나무"
+},
+"mzs_003": {
+"en": "The Roadside Willow of Vilpulka",
+"nl": "De wilg van Vilpulka",
+"de": "Die Weide von Vilpulka",
+"fr": "Le saule de Vilpulka",
+"es": "El sauce de Vilpulka",
+"it": "Il salice di Vilpulka",
+"pt": "O salgueiro de Vilpulka",
+"ja": "ヴィルプルカのヤナギ",
+"ko": "빌풀카의 버드나무"
+},
+"mzs_004": {
+"en": "The White Poplar of Rūjiena Manor",
+"nl": "De witte abeel van Rūjiena",
+"de": "Die Silberpappel von Rūjiena",
+"fr": "Le peuplier blanc de Rūjiena",
+"es": "El álamo blanco de Rūjiena",
+"it": "Il pioppo bianco di Rūjiena",
+"pt": "O choupo-branco de Rūjiena",
+"ja": "ルーイエナのウラジロハコヤナギ",
+"ko": "루이에나의 은백양나무"
 },
 "nag_001": {
 "en": "Nago no Hinpun Gajumaru",
@@ -44336,6 +45128,28 @@
 "ja": "ノイエンラーデの裁判のボダイジュ",
 "ko": "노이엔라데 재판 피나무"
 },
+"nrl_001": {
+"en": "The Willow of Grīcgale",
+"nl": "De wilg van Grīcgale",
+"de": "Die Weide von Grīcgale",
+"fr": "Le saule de Grīcgale",
+"es": "El sauce de Grīcgale",
+"it": "Il salice di Grīcgale",
+"pt": "O salgueiro de Grīcgale",
+"ja": "グリーツガレのヤナギ",
+"ko": "그리츠갈레의 버드나무"
+},
+"nrl_002": {
+"en": "The White Poplar of Nokalni",
+"nl": "De witte abeel van Nokalni",
+"de": "Die Silberpappel von Nokalni",
+"fr": "Le peuplier blanc de Nokalni",
+"es": "El álamo blanco de Nokalni",
+"it": "Il pioppo bianco di Nokalni",
+"pt": "O choupo-branco de Nokalni",
+"ja": "ノカルニのウラジロハコヤナギ",
+"ko": "노칼니의 은백양나무"
+},
 "nrt_001": {
 "en": "The Great Cedar of Makata Shrine",
 "nl": "De grote sikkelcipres van het Makata-heiligdom",
@@ -46095,6 +46909,39 @@
 "pt": "Shimojo no Oichou (o grande ginkgo de Shimojo)",
 "ja": "下城の大イチョウ",
 "ko": "시모조의 큰 은행나무"
+},
+"ogr_001": {
+"en": "The Zāģeri Elm",
+"nl": "De iep van Zāģeri",
+"de": "Die Ulme von Zāģeri",
+"fr": "L'orme de Zāģeri",
+"es": "El olmo de Zāģeri",
+"it": "L'olmo di Zāģeri",
+"pt": "O ulmeiro de Zāģeri",
+"ja": "ザージェリのニレ",
+"ko": "자제리의 느릅나무"
+},
+"ogr_002": {
+"en": "The Vecogre Elm",
+"nl": "De iep van Vecogre",
+"de": "Die Ulme von Vecogre",
+"fr": "L'orme de Vecogre",
+"es": "El olmo de Vecogre",
+"it": "L'olmo di Vecogre",
+"pt": "O ulmeiro de Vecogre",
+"ja": "ヴェツォグレのニレ",
+"ko": "베초그레의 느릅나무"
+},
+"ogr_003": {
+"en": "The Gāguļi Oak",
+"nl": "De eik van Gāguļi",
+"de": "Die Eiche von Gāguļi",
+"fr": "Le chêne de Gāguļi",
+"es": "El roble de Gāguļi",
+"it": "La quercia di Gāguļi",
+"pt": "O carvalho de Gāguļi",
+"ja": "ガーグリのオーク",
+"ko": "가굴리의 참나무"
 },
 "oit_001": {
 "en": "The Camphor of Yusuhara Hachimangu",
@@ -52366,6 +53213,61 @@
 "ja": "ラインボルンの千年ボダイジュ",
 "ko": "라인보른 천년 피나무"
 },
+"rbv_001": {
+"en": "The Bergheim Lime",
+"nl": "De linde van Bergheim",
+"de": "Die Linde von Bergheim",
+"fr": "Le tilleul de Bergheim",
+"es": "El tilo de Bergheim",
+"it": "Il tiglio di Bergheim",
+"pt": "A tília de Bergheim",
+"ja": "ベルクハイムの菩提樹",
+"ko": "베르크하임의 피나무"
+},
+"rbv_002": {
+"en": "The Prince Imperial's Sequoia",
+"nl": "De sequoia van de keizerlijke prins",
+"de": "Der Mammutbaum des kaiserlichen Prinzen",
+"fr": "Le séquoia du Prince impérial",
+"es": "La secuoya del Príncipe Imperial",
+"it": "La sequoia del Principe Imperiale",
+"pt": "A sequoia do Príncipe Imperial",
+"ja": "皇太子のセコイア",
+"ko": "황태자의 세쿼이아"
+},
+"rbv_003": {
+"en": "The Giant Douglas Fir of Ribeauvillé",
+"nl": "De reuzendouglas van Ribeauvillé",
+"de": "Die Riesendouglasie von Ribeauvillé",
+"fr": "Le douglas géant de Ribeauvillé",
+"es": "El abeto de Douglas gigante de Ribeauvillé",
+"it": "La douglasia gigante di Ribeauvillé",
+"pt": "O abeto-de-douglas gigante de Ribeauvillé",
+"ja": "リボヴィレの巨大ダグラスファー",
+"ko": "리보빌레의 거대한 미송"
+},
+"rbv_004": {
+"en": "The Kutzig Buech Beech",
+"nl": "De beuk Kutzig Buech",
+"de": "Die Kutzig Buech",
+"fr": "Le hêtre Kutzig Buech",
+"es": "El haya Kutzig Buech",
+"it": "Il faggio Kutzig Buech",
+"pt": "A faia Kutzig Buech",
+"ja": "クッツィヒ・ブエヒのブナ",
+"ko": "쿠치히 부에흐 너도밤나무"
+},
+"rbv_005": {
+"en": "The Service Tree of Riquewihr",
+"nl": "De peervormige lijsterbes van Riquewihr",
+"de": "Der Speierling von Riquewihr",
+"fr": "Le cormier de Riquewihr",
+"es": "El serbal común de Riquewihr",
+"it": "Il sorbo domestico di Riquewihr",
+"pt": "A sorveira de Riquewihr",
+"ja": "リクヴィルのナナカマド",
+"ko": "리크비르의 마가목"
+},
 "rcm_001": {
 "en": "The Mote Park Oak",
 "nl": "De eik van Mote Park",
@@ -52772,6 +53674,39 @@
 "pt": "O carvalho de Kanālmalas",
 "ja": "カナールマラスのオーク",
 "ko": "카날말라스 참나무"
+},
+"rig_006": {
+"en": "The Ozolaine Oak of Sarkandaugava",
+"nl": "De eik van Ozolaine in Sarkandaugava",
+"de": "Die Eiche von Ozolaine in Sarkandaugava",
+"fr": "Le chêne d'Ozolaine à Sarkandaugava",
+"es": "El roble de Ozolaine en Sarkandaugava",
+"it": "La quercia di Ozolaine a Sarkandaugava",
+"pt": "O carvalho de Ozolaine em Sarkandaugava",
+"ja": "サルカンダウガヴァのオゾライネのオーク",
+"ko": "사르칸다우가바의 오졸라이네 참나무"
+},
+"rig_007": {
+"en": "The Great Pine of Mežaparks",
+"nl": "De den van Mežaparks",
+"de": "Die Kiefer von Mežaparks",
+"fr": "Le pin de Mežaparks",
+"es": "El pino de Mežaparks",
+"it": "Il pino di Mežaparks",
+"pt": "O pinheiro de Mežaparks",
+"ja": "メジャパルクスのマツ",
+"ko": "메자파르크스의 소나무"
+},
+"rig_008": {
+"en": "The Ginkgo by the City Canal",
+"nl": "De ginkgo aan het stadskanaal",
+"de": "Der Ginkgo am Stadtkanal",
+"fr": "Le ginkgo du canal de la ville",
+"es": "El ginkgo del canal de la ciudad",
+"it": "Il ginkgo sul canale cittadino",
+"pt": "O ginkgo do canal da cidade",
+"ja": "市内運河のイチョウ",
+"ko": "도시 운하의 은행나무"
 },
 "rim_001": {
 "en": "The Linden of Jan Gurre",
@@ -56534,6 +57469,28 @@
 "ja": "ヨールクレットゥルのトウヒ",
 "ko": "요루클레투르의 가문비나무"
 },
+"sga_001": {
+"en": "The Spruce of Alciems",
+"nl": "De spar van Alciems",
+"de": "Die Fichte von Alciems",
+"fr": "L'épicéa d'Alciems",
+"es": "La pícea de Alciems",
+"it": "L'abete rosso di Alciems",
+"pt": "O abeto-vermelho de Alciems",
+"ja": "アルツィエムスのトウヒ",
+"ko": "알치엠스의 가문비나무"
+},
+"sga_002": {
+"en": "The Černauskas Oak",
+"nl": "De eik van Černauskas",
+"de": "Die Eiche von Černauskas",
+"fr": "Le chêne de Černauskas",
+"es": "El roble de Černauskas",
+"it": "La quercia di Černauskas",
+"pt": "O carvalho de Černauskas",
+"ja": "チェルナウスカスのオーク",
+"ko": "체르나우스카스의 참나무"
+},
 "sgd_001": {
 "en": "The Gerichtslinde of Schlagsdorf",
 "nl": "De Gerichtslinde van Schlagsdorf",
@@ -57502,6 +58459,17 @@
 "ja": "ワット・シーチュムのマンゴーの木",
 "ko": "왓 시춤 망고나무"
 },
+"skv_001": {
+"en": "Big Andrew, the Oak of Skrīveri",
+"nl": "Grote Andrejs, de eik van Skrīveri",
+"de": "Der Große Andrejs, die Eiche von Skrīveri",
+"fr": "Le Grand Andrejs, chêne de Skrīveri",
+"es": "El Gran Andrejs, roble de Skrīveri",
+"it": "Il Grande Andrejs, quercia di Skrīveri",
+"pt": "O Grande Andrejs, carvalho de Skrīveri",
+"ja": "スクリーヴェリのオーク「大アンドレイス」",
+"ko": "스크리베리의 참나무 ‘큰 안드레이스’"
+},
 "slc_001": {
 "en": "The Liberty Park London Planetree",
 "nl": "De plataan van Liberty Park",
@@ -57721,6 +58689,39 @@
 "pt": "O castanheiro-da-índia vermelho da Universidade do Utah",
 "ja": "ユタ大学のベニバナトチノキ",
 "ko": "유타 대학교 붉은꽃칠엽수"
+},
+"sld_001": {
+"en": "The Oak of Love in Saldus",
+"nl": "De liefdeseik van Saldus",
+"de": "Die Liebeseiche von Saldus",
+"fr": "Le chêne de l'amour de Saldus",
+"es": "El roble del amor de Saldus",
+"it": "La quercia dell'amore di Saldus",
+"pt": "O carvalho do amor de Saldus",
+"ja": "サルドゥスの愛のオーク",
+"ko": "살두스의 사랑의 참나무"
+},
+"sld_002": {
+"en": "The Sacrifice Oak of Satiķi",
+"nl": "De offereik van Satiķi",
+"de": "Die Opfereiche von Satiķi",
+"fr": "Le chêne des sacrifices de Satiķi",
+"es": "El roble de los sacrificios de Satiķi",
+"it": "La quercia dei sacrifici di Satiķi",
+"pt": "O carvalho dos sacrifícios de Satiķi",
+"ja": "サティキの生贄のオーク",
+"ko": "사티키의 제물 참나무"
+},
+"sld_003": {
+"en": "The Silver Maple of Lielauce",
+"nl": "De zilveresdoorn van Lielauce",
+"de": "Der Silberahorn von Lielauce",
+"fr": "L'érable argenté de Lielauce",
+"es": "El arce plateado de Lielauce",
+"it": "L'acero argentato di Lielauce",
+"pt": "O bordo-prateado de Lielauce",
+"ja": "リエラウツェのギンカエデ",
+"ko": "리엘라우체의 은단풍나무"
 },
 "sle_001": {
 "en": "The Beech of 1860 in the Buchwedel",
@@ -58095,6 +59096,72 @@
 "pt": "A faia de Smokovec (a árvore dos namorados)",
 "ja": "スモコヴェツのブナ（恋人たちの木）",
 "ko": "스모코베츠 너도밤나무 (연인들의 나무)"
+},
+"smt_001": {
+"en": "The Three-Pronged Pine of Smiltene",
+"nl": "De drietandden van Smiltene",
+"de": "Die dreigabelige Kiefer von Smiltene",
+"fr": "Le pin trident de Smiltene",
+"es": "El pino de tres brazos de Smiltene",
+"it": "Il pino a tre rami di Smiltene",
+"pt": "O pinheiro de três ramos de Smiltene",
+"ja": "スミルテネの三つ又の松",
+"ko": "스밀테네의 세 갈래 소나무"
+},
+"smt_002": {
+"en": "The White Pine of Kalnamuiža",
+"nl": "De weymouthden van Kalnamuiža",
+"de": "Die Weymouthkiefer von Kalnamuiža",
+"fr": "Le pin blanc de Kalnamuiža",
+"es": "El pino blanco de Kalnamuiža",
+"it": "Il pino bianco di Kalnamuiža",
+"pt": "O pinheiro-branco de Kalnamuiža",
+"ja": "カルナムイジャのストローブマツ",
+"ko": "칼나무이자의 스트로브잣나무"
+},
+"smt_003": {
+"en": "The Mēri Oak",
+"nl": "De eik van Mēri",
+"de": "Die Eiche von Mēri",
+"fr": "Le chêne de Mēri",
+"es": "El roble de Mēri",
+"it": "La quercia di Mēri",
+"pt": "O carvalho de Mēri",
+"ja": "メーリのオーク",
+"ko": "메리의 참나무"
+},
+"smt_004": {
+"en": "The Sacrifice Oak of Kalnaegļi",
+"nl": "De offereik van Kalnaegļi",
+"de": "Die Opfereiche von Kalnaegļi",
+"fr": "Le chêne des sacrifices de Kalnaegļi",
+"es": "El roble de los sacrificios de Kalnaegļi",
+"it": "La quercia dei sacrifici di Kalnaegļi",
+"pt": "O carvalho dos sacrifícios de Kalnaegļi",
+"ja": "カルナエグリの生贄のオーク",
+"ko": "칼나에글리의 제물 참나무"
+},
+"smt_005": {
+"en": "The Fairytale Oak of Blome",
+"nl": "De sprookjeseik van Blome",
+"de": "Die Märcheneiche von Blome",
+"fr": "Le chêne des contes de Blome",
+"es": "El roble de los cuentos de Blome",
+"it": "La quercia delle fiabe di Blome",
+"pt": "O carvalho dos contos de fadas de Blome",
+"ja": "ブロメのおとぎ話のオーク",
+"ko": "블로메의 동화 참나무"
+},
+"smt_006": {
+"en": "The Goat Willow of Žīdakalns",
+"nl": "De boswilg van Žīdakalns",
+"de": "Die Salweide von Žīdakalns",
+"fr": "Le saule marsault de Žīdakalns",
+"es": "El sauce cabruno de Žīdakalns",
+"it": "Il salicone di Žīdakalns",
+"pt": "O salgueiro-caprino de Žīdakalns",
+"ja": "ジーダカルンスのバッコヤナギ",
+"ko": "지다칼른스의 호랑버들"
 },
 "smz_001": {
 "en": "The Great Cycad of Ryuge-ji",
@@ -61363,6 +62430,72 @@
 "ja": "ミンチャウン僧院の大きなフィカス",
 "ko": "민짜웅 수도원의 큰 고무나무"
 },
+"tha_001": {
+"en": "The Poplar of the Witches' Tower",
+"nl": "De populier van de Heksentoren",
+"de": "Die Pappel am Hexenturm",
+"fr": "Le peuplier de la tour des Sorcières",
+"es": "El chopo de la Torre de las Brujas",
+"it": "Il pioppo della Torre delle Streghe",
+"pt": "O choupo da Torre das Bruxas",
+"ja": "魔女の塔のポプラ",
+"ko": "마녀의 탑 포플러"
+},
+"tha_002": {
+"en": "The Six-Trunked Oak of Thann",
+"nl": "De zesstammige eik van Thann",
+"de": "Die sechsstämmige Eiche von Thann",
+"fr": "Le chêne à six troncs de Thann",
+"es": "El roble de seis troncos de Thann",
+"it": "La quercia dai sei tronchi di Thann",
+"pt": "O carvalho de seis troncos de Thann",
+"ja": "タンの六本幹のオーク",
+"ko": "탄의 여섯 줄기 참나무"
+},
+"tha_003": {
+"en": "The Elm of Wesserling",
+"nl": "De iep van Wesserling",
+"de": "Die Ulme von Wesserling",
+"fr": "L'orme de Wesserling",
+"es": "El olmo de Wesserling",
+"it": "L'olmo di Wesserling",
+"pt": "O ulmeiro de Wesserling",
+"ja": "ヴェッセルリングのニレ",
+"ko": "베세를링의 느릅나무"
+},
+"tha_004": {
+"en": "The White Pine of Wesserling",
+"nl": "De weymouthden van Wesserling",
+"de": "Die Weymouthkiefer von Wesserling",
+"fr": "Le pin de Weymouth de Wesserling",
+"es": "El pino blanco de Wesserling",
+"it": "Il pino strobo di Wesserling",
+"pt": "O pinheiro-branco de Wesserling",
+"ja": "ヴェッセルリングのストローブマツ",
+"ko": "베세를링의 스트로브잣나무"
+},
+"tha_005": {
+"en": "The Silver Fir of Oderen",
+"nl": "De zilverspar van Oderen",
+"de": "Die Weißtanne von Oderen",
+"fr": "Le sapin d'Oderen",
+"es": "El abeto de Oderen",
+"it": "L'abete bianco di Oderen",
+"pt": "O abeto de Oderen",
+"ja": "オードランのモミ",
+"ko": "오드랑의 전나무"
+},
+"tha_006": {
+"en": "The Beech of the Lochberg",
+"nl": "De beuk van de Lochberg",
+"de": "Die Buche am Lochberg",
+"fr": "Le hêtre du Lochberg",
+"es": "El haya del Lochberg",
+"it": "Il faggio del Lochberg",
+"pt": "A faia do Lochberg",
+"ja": "ロッホベルクのブナ",
+"ko": "로흐베르크의 너도밤나무"
+},
 "the_001": {
 "en": "The Kastro Plane",
 "nl": "De plataan van Kastro",
@@ -61715,6 +62848,39 @@
 "ja": "安良川の爺杉",
 "ko": "아라카와 할아버지 삼나무"
 },
+"tkm_001": {
+"en": "The Senči Oak of Kaive",
+"nl": "De eik van Kaive",
+"de": "Die Eiche von Kaive",
+"fr": "Le chêne de Kaive",
+"es": "El roble de Kaive",
+"it": "La quercia di Kaive",
+"pt": "O carvalho de Kaive",
+"ja": "カイヴェのオーク",
+"ko": "카이베의 참나무"
+},
+"tkm_002": {
+"en": "The Great Yew of Zentene",
+"nl": "De taxus van Zentene",
+"de": "Die Eibe von Zentene",
+"fr": "L'if de Zentene",
+"es": "El tejo de Zentene",
+"it": "Il tasso di Zentene",
+"pt": "O teixo de Zentene",
+"ja": "ゼンテネのイチイ",
+"ko": "젠테네의 주목"
+},
+"tkm_003": {
+"en": "The Wild Pear of Kandava",
+"nl": "De wilde peer van Kandava",
+"de": "Die Wildbirne von Kandava",
+"fr": "Le poirier sauvage de Kandava",
+"es": "El peral silvestre de Kandava",
+"it": "Il pero selvatico di Kandava",
+"pt": "A pereira-brava de Kandava",
+"ja": "カンダヴァの野生ナシ",
+"ko": "칸다바의 야생 배나무"
+},
 "tkp_001": {
 "en": "Fig tunnel of Khlong Sang Ne, Takua Pa",
 "nl": "De vijgentunnel van Khlong Sang Ne, Takua Pa",
@@ -61824,6 +62990,50 @@
 "pt": "A árvore-polvo",
 "ja": "オクトパス・ツリー",
 "ko": "문어 나무"
+},
+"tll_001": {
+"en": "The Great Beech of Pedvāle",
+"nl": "De beuk van Pedvāle",
+"de": "Die Buche von Pedvāle",
+"fr": "Le hêtre de Pedvāle",
+"es": "El haya de Pedvāle",
+"it": "Il faggio di Pedvāle",
+"pt": "A faia de Pedvāle",
+"ja": "ペドヴァーレのブナ",
+"ko": "페드발레의 너도밤나무"
+},
+"tll_002": {
+"en": "The Vīceži Ash",
+"nl": "De es van Vīceži",
+"de": "Die Esche von Vīceži",
+"fr": "Le frêne de Vīceži",
+"es": "El fresno de Vīceži",
+"it": "Il frassino di Vīceži",
+"pt": "O freixo de Vīceži",
+"ja": "ヴィーツェジのトネリコ",
+"ko": "비체지의 물푸레나무"
+},
+"tll_003": {
+"en": "The Red Oak of Talsi",
+"nl": "De Amerikaanse eik van Talsi",
+"de": "Die Roteiche von Talsi",
+"fr": "Le chêne rouge de Talsi",
+"es": "El roble rojo de Talsi",
+"it": "La quercia rossa di Talsi",
+"pt": "O carvalho-vermelho de Talsi",
+"ja": "タルシのアカガシワ",
+"ko": "탈시의 루브라참나무"
+},
+"tll_004": {
+"en": "The Spruce of Īve",
+"nl": "De spar van Īve",
+"de": "Die Fichte von Īve",
+"fr": "L'épicéa d'Īve",
+"es": "La pícea de Īve",
+"it": "L'abete rosso di Īve",
+"pt": "O abeto-vermelho de Īve",
+"ja": "イーヴェのトウヒ",
+"ko": "이베의 가문비나무"
 },
 "tlm_001": {
 "en": "King Oak",
@@ -66510,6 +67720,17 @@
 "ja": "ベレットの空洞のボダイジュ",
 "ko": "벨레트의 속 빈 피나무"
 },
+"vka_001": {
+"en": "The Naglas Willow",
+"nl": "De wilg van Naglas",
+"de": "Die Weide von Naglas",
+"fr": "Le saule de Naglas",
+"es": "El sauce de Naglas",
+"it": "Il salice di Naglas",
+"pt": "O salgueiro de Naglas",
+"ja": "ナグラスのヤナギ",
+"ko": "나글라스의 버드나무"
+},
 "vlb_001": {
 "en": "The Giant Sequoia of the Vallombrosa Arboretum",
 "nl": "De mammoetboom van het Arboretum van Vallombrosa",
@@ -66928,6 +68149,50 @@
 "ja": "フォルケンローダの王のオーク",
 "ko": "폴켄로다 왕의 참나무"
 },
+"vlm_001": {
+"en": "Rieteklis's Juniper",
+"nl": "De jeneverbes van Rieteklis",
+"de": "Der Wacholder des Dichters Rieteklis",
+"fr": "Le genévrier de Rieteklis",
+"es": "El enebro de Rieteklis",
+"it": "Il ginepro di Rieteklis",
+"pt": "O zimbro de Rieteklis",
+"ja": "詩人リエテクリスのネズ",
+"ko": "시인 리에테클리스의 노간주나무"
+},
+"vlm_002": {
+"en": "The Staiši Oak",
+"nl": "De eik van Staiši",
+"de": "Die Eiche von Staiši",
+"fr": "Le chêne de Staiši",
+"es": "El roble de Staiši",
+"it": "La quercia di Staiši",
+"pt": "O carvalho de Staiši",
+"ja": "スタイシのオーク",
+"ko": "스타이시의 참나무"
+},
+"vlm_003": {
+"en": "The Rūtiņas Maple",
+"nl": "De esdoorn van Rūtiņas",
+"de": "Der Ahorn von Rūtiņas",
+"fr": "L'érable de Rūtiņas",
+"es": "El arce de Rūtiņas",
+"it": "L'acero di Rūtiņas",
+"pt": "O bordo de Rūtiņas",
+"ja": "ルーティニャスのカエデ",
+"ko": "루티냐스의 단풍나무"
+},
+"vlm_004": {
+"en": "The Swedish Pine of Vaidava",
+"nl": "De Zweedse den van Vaidava",
+"de": "Die Schwedenkiefer von Vaidava",
+"fr": "Le pin suédois de Vaidava",
+"es": "El pino sueco de Vaidava",
+"it": "Il pino svedese di Vaidava",
+"pt": "O pinheiro sueco de Vaidava",
+"ja": "ヴァイダヴァのスウェーデン松",
+"ko": "바이다바의 스웨덴 소나무"
+},
 "vln_001": {
 "en": "The Oldest Oak of Vilnius",
 "nl": "De oudste eik van Vilnius",
@@ -67257,6 +68522,61 @@
 "pt": "O carvalho de Venon",
 "ja": "ヴノンのオーク",
 "ko": "브농 참나무"
+},
+"vnt_001": {
+"en": "The Norway Maple of Ventspils",
+"nl": "De esdoorn van Ventspils",
+"de": "Der Ahorn von Ventspils",
+"fr": "L'érable de Ventspils",
+"es": "El arce de Ventspils",
+"it": "L'acero di Ventspils",
+"pt": "O bordo de Ventspils",
+"ja": "ヴェンツピルスのカエデ",
+"ko": "벤츠필스의 단풍나무"
+},
+"vnt_002": {
+"en": "The Horse Chestnut of Kuldīgas iela",
+"nl": "De paardenkastanje van Kuldīgas iela",
+"de": "Die Rosskastanie an der Kuldīgas iela",
+"fr": "Le marronnier de Kuldīgas iela",
+"es": "El castaño de Indias de Kuldīgas iela",
+"it": "L'ippocastano di Kuldīgas iela",
+"pt": "O castanheiro-da-índia da Kuldīgas iela",
+"ja": "クルディーガス通りのマロニエ",
+"ko": "쿨디가스 거리의 마로니에"
+},
+"vnt_003": {
+"en": "The Church Lime of Landze",
+"nl": "De kerklinde van Landze",
+"de": "Die Kirchenlinde von Landze",
+"fr": "Le tilleul de l'église de Landze",
+"es": "El tilo de la iglesia de Landze",
+"it": "Il tiglio della chiesa di Landze",
+"pt": "A tília da igreja de Landze",
+"ja": "ランゼ教会のシナノキ",
+"ko": "란제 교회의 피나무"
+},
+"vnt_004": {
+"en": "The Aļļi Pine",
+"nl": "De den van Aļļi",
+"de": "Die Kiefer von Aļļi",
+"fr": "Le pin d'Aļļi",
+"es": "El pino de Aļļi",
+"it": "Il pino di Aļļi",
+"pt": "O pinheiro de Aļļi",
+"ja": "アッリのマツ",
+"ko": "알리의 소나무"
+},
+"vnt_005": {
+"en": "The Birch of Puze",
+"nl": "De berk van Puze",
+"de": "Die Birke von Puze",
+"fr": "Le bouleau de Puze",
+"es": "El abedul de Puze",
+"it": "La betulla di Puze",
+"pt": "A bétula de Puze",
+"ja": "プゼのシラカバ",
+"ko": "푸제의 자작나무"
 },
 "vny_001": {
 "en": "The Plane Tree of the Ile de Peilz",
@@ -70195,6 +71515,28 @@
 "ja": "植物園のニワウルシ",
 "ko": "식물원 가죽나무"
 },
+"zbe_001": {
+"en": "The Jaunpils Oak of Zaube",
+"nl": "De Jaunpils-eik van Zaube",
+"de": "Die Jaunpils-Eiche von Zaube",
+"fr": "Le chêne de Jaunpils à Zaube",
+"es": "El roble de Jaunpils en Zaube",
+"it": "La quercia di Jaunpils a Zaube",
+"pt": "O carvalho de Jaunpils em Zaube",
+"ja": "ザウベのヤウンピルスのオーク",
+"ko": "자우베의 야운필스 참나무"
+},
+"zbe_002": {
+"en": "The Griķi Oak",
+"nl": "De eik van Griķi",
+"de": "Die Eiche von Griķi",
+"fr": "Le chêne de Griķi",
+"es": "El roble de Griķi",
+"it": "La quercia di Griķi",
+"pt": "O carvalho de Griķi",
+"ja": "グリチのオーク",
+"ko": "그리키의 참나무"
+},
 "zbg_001": {
 "en": "The Meadow Beech near Zierenberg",
 "nl": "De weidebeuk bij Zierenberg",
@@ -70645,885 +71987,5 @@
 "pt": "Dąb Franciszek (o carvalho Franciszek)",
 "ja": "フランチシェクのオーク",
 "ko": "프란치셰크 참나무"
-},
-"alx_001": {
-"en": "Glück's Oaks",
-"nl": "De eiken van Glück",
-"de": "Die Glück-Eichen",
-"fr": "Les chênes de Glück",
-"es": "Los robles de Glück",
-"it": "Le querce di Glück",
-"pt": "Os carvalhos de Glück",
-"ja": "グリュックのオーク",
-"ko": "글뤼크의 참나무"
-},
-"ape_001": {
-"en": "The Dzenīši Willow",
-"nl": "De wilg van Dzenīši",
-"de": "Die Weide von Dzenīši",
-"fr": "Le saule de Dzenīši",
-"es": "El sauce de Dzenīši",
-"it": "Il salice di Dzenīši",
-"pt": "O salgueiro de Dzenīši",
-"ja": "ゼニーシのヤナギ",
-"ko": "제니시의 버드나무"
-},
-"ape_002": {
-"en": "The Wild Apple of Vireši",
-"nl": "De wilde appel van Vireši",
-"de": "Der Wildapfel von Vireši",
-"fr": "Le pommier sauvage de Vireši",
-"es": "El manzano silvestre de Vireši",
-"it": "Il melo selvatico di Vireši",
-"pt": "A macieira-brava de Vireši",
-"ja": "ヴィレシの野生リンゴ",
-"ko": "비레시의 야생 사과나무"
-},
-"azp_001": {
-"en": "The Copper Beech of Aizpute",
-"nl": "De rode beuk van Aizpute",
-"de": "Die Blutbuche von Aizpute",
-"fr": "Le hêtre pourpre d'Aizpute",
-"es": "El haya roja de Aizpute",
-"it": "Il faggio rosso di Aizpute",
-"pt": "A faia-roxa de Aizpute",
-"ja": "アイズプテのムラサキブナ",
-"ko": "아이즈푸테의 자주잎너도밤나무"
-},
-"azp_002": {
-"en": "Charlotte's Oak of Vecpils",
-"nl": "De eik van Charlotte in Vecpils",
-"de": "Charlottes Eiche in Vecpils",
-"fr": "Le chêne de Charlotte à Vecpils",
-"es": "El roble de Carlota en Vecpils",
-"it": "La quercia di Carlotta a Vecpils",
-"pt": "O carvalho de Carlota em Vecpils",
-"ja": "ヴェツピルスのシャルロッテのオーク",
-"ko": "베츠필스의 샤를로테 참나무"
-},
-"azp_003": {
-"en": "The Ash of Bakūze Manor",
-"nl": "De es van Bakūze",
-"de": "Die Esche von Bakūze",
-"fr": "Le frêne de Bakūze",
-"es": "El fresno de Bakūze",
-"it": "Il frassino di Bakūze",
-"pt": "O freixo de Bakūze",
-"ja": "バクーゼのトネリコ",
-"ko": "바쿠제의 물푸레나무"
-},
-"btk_001": {
-"en": "The Dambji Oak",
-"nl": "De eik van Dambji",
-"de": "Die Eiche von Dambji",
-"fr": "Le chêne de Dambji",
-"es": "El roble de Dambji",
-"it": "La quercia di Dambji",
-"pt": "O carvalho de Dambji",
-"ja": "ダンビのオーク",
-"ko": "담비의 참나무"
-},
-"btk_002": {
-"en": "The Great Lime of Burtnieki",
-"nl": "De linde van Burtnieki",
-"de": "Die Linde von Burtnieki",
-"fr": "Le tilleul de Burtnieki",
-"es": "El tilo de Burtnieki",
-"it": "Il tiglio di Burtnieki",
-"pt": "A tília de Burtnieki",
-"ja": "ブルトニエキのシナノキ",
-"ko": "부르트니에키의 피나무"
-},
-"btk_003": {
-"en": "The Great Lime of Dikļi",
-"nl": "De linde van Dikļi",
-"de": "Die Linde von Dikļi",
-"fr": "Le tilleul de Dikļi",
-"es": "El tilo de Dikļi",
-"it": "Il tiglio di Dikļi",
-"pt": "A tília de Dikļi",
-"ja": "ディクリのシナノキ",
-"ko": "디클리의 피나무"
-},
-"btk_004": {
-"en": "The Budenbroka Pine",
-"nl": "De den van Budenbroka",
-"de": "Die Kiefer von Budenbroka",
-"fr": "Le pin de Budenbroka",
-"es": "El pino de Budenbroka",
-"it": "Il pino di Budenbroka",
-"pt": "O pinheiro de Budenbroka",
-"ja": "ブデンブロカのマツ",
-"ko": "부덴브로카의 소나무"
-},
-"css_001": {
-"en": "The Kvēpene Oak",
-"nl": "De eik van Kvēpene",
-"de": "Die Eiche von Kvēpene",
-"fr": "Le chêne de Kvēpene",
-"es": "El roble de Kvēpene",
-"it": "La quercia di Kvēpene",
-"pt": "O carvalho de Kvēpene",
-"ja": "クヴェーペネのオーク",
-"ko": "크베페네의 참나무"
-},
-"css_002": {
-"en": "The Swedish Pine of Āraiši",
-"nl": "De Zweedse den van Āraiši",
-"de": "Die Schwedenkiefer von Āraiši",
-"fr": "Le pin suédois d'Āraiši",
-"es": "El pino sueco de Āraiši",
-"it": "Il pino svedese di Āraiši",
-"pt": "O pinheiro sueco de Āraiši",
-"ja": "アーライシのスウェーデン松",
-"ko": "아라이시의 스웨덴 소나무"
-},
-"css_003": {
-"en": "The Valdens Oak of Ungurmuiža",
-"nl": "De eik van Valdens in Ungurmuiža",
-"de": "Die Valdens-Eiche in Ungurmuiža",
-"fr": "Le chêne de Valdens à Ungurmuiža",
-"es": "El roble de Valdens en Ungurmuiža",
-"it": "La quercia di Valdens a Ungurmuiža",
-"pt": "O carvalho de Valdens em Ungurmuiža",
-"ja": "ウングルムイジャのヴァルデンスのオーク",
-"ko": "운구르무이자의 발덴스 참나무"
-},
-"css_004": {
-"en": "The Ķiguri Oak",
-"nl": "De eik van Ķiguri",
-"de": "Die Eiche von Ķiguri",
-"fr": "Le chêne de Ķiguri",
-"es": "El roble de Ķiguri",
-"it": "La quercia di Ķiguri",
-"pt": "O carvalho de Ķiguri",
-"ja": "チグリのオーク",
-"ko": "키구리의 참나무"
-},
-"cvk_001": {
-"en": "The Great Pine of Carnikava",
-"nl": "De den van Carnikava",
-"de": "Die Kiefer von Carnikava",
-"fr": "Le pin de Carnikava",
-"es": "El pino de Carnikava",
-"it": "Il pino di Carnikava",
-"pt": "O pinheiro de Carnikava",
-"ja": "ツァルニカヴァのマツ",
-"ko": "차르니카바의 소나무"
-},
-"dgd_001": {
-"en": "The Lime of Murāni",
-"nl": "De linde van Murāni",
-"de": "Die Linde von Murāni",
-"fr": "Le tilleul de Murāni",
-"es": "El tilo de Murāni",
-"it": "Il tiglio di Murāni",
-"pt": "A tília de Murāni",
-"ja": "ムラーニのシナノキ",
-"ko": "무라니의 피나무"
-},
-"dug_001": {
-"en": "The Rīgzemji Oak",
-"nl": "De eik van Rīgzemji",
-"de": "Die Eiche von Rīgzemji",
-"fr": "Le chêne de Rīgzemji",
-"es": "El roble de Rīgzemji",
-"it": "La quercia di Rīgzemji",
-"pt": "O carvalho de Rīgzemji",
-"ja": "リーグゼムィのオーク",
-"ko": "리그제미의 참나무"
-},
-"dug_002": {
-"en": "The Grīvas Lime",
-"nl": "De linde van Grīvas",
-"de": "Die Linde von Grīvas",
-"fr": "Le tilleul de Grīvas",
-"es": "El tilo de Grīvas",
-"it": "Il tiglio di Grīvas",
-"pt": "A tília de Grīvas",
-"ja": "グリーヴァスのシナノキ",
-"ko": "그리바스의 피나무"
-},
-"dug_003": {
-"en": "The Money Oak of Dundaga",
-"nl": "De geldeik van Dundaga",
-"de": "Die Geldeiche von Dundaga",
-"fr": "Le chêne de l'argent de Dundaga",
-"es": "El roble del dinero de Dundaga",
-"it": "La quercia dei soldi di Dundaga",
-"pt": "O carvalho do dinheiro de Dundaga",
-"ja": "ドゥンダガのお金のオーク",
-"ko": "둔다가의 돈 참나무"
-},
-"glb_001": {
-"en": "The Larch of Silmači",
-"nl": "De lariks van Silmači",
-"de": "Die Lärche von Silmači",
-"fr": "Le mélèze de Silmači",
-"es": "El alerce de Silmači",
-"it": "Il larice di Silmači",
-"pt": "O lariço de Silmači",
-"ja": "シルマチのカラマツ",
-"ko": "실마치의 낙엽송"
-},
-"glb_002": {
-"en": "The Ozoli Oak",
-"nl": "De eik van Ozoli",
-"de": "Die Eiche von Ozoli",
-"fr": "Le chêne d'Ozoli",
-"es": "El roble de Ozoli",
-"it": "La quercia di Ozoli",
-"pt": "O carvalho de Ozoli",
-"ja": "オゾリのオーク",
-"ko": "오졸리의 참나무"
-},
-"iec_001": {
-"en": "The French General's Oak",
-"nl": "De eik van de Franse generaal",
-"de": "Die Eiche des französischen Generals",
-"fr": "Le chêne du général français",
-"es": "El roble del general francés",
-"it": "La quercia del generale francese",
-"pt": "O carvalho do general francês",
-"ja": "フランス将軍のオーク",
-"ko": "프랑스 장군의 참나무"
-},
-"jkb_001": {
-"en": "The Putraimiņi Lime",
-"nl": "De linde van Putraimiņi",
-"de": "Die Linde von Putraimiņi",
-"fr": "Le tilleul de Putraimiņi",
-"es": "El tilo de Putraimiņi",
-"it": "Il tiglio di Putraimiņi",
-"pt": "A tília de Putraimiņi",
-"ja": "プトライミニのシナノキ",
-"ko": "푸트라이미니의 피나무"
-},
-"jlg_001": {
-"en": "Ģederts Eliass's Ash",
-"nl": "De es van Ģederts Eliass",
-"de": "Die Esche von Ģederts Eliass",
-"fr": "Le frêne de Ģederts Eliass",
-"es": "El fresno de Ģederts Eliass",
-"it": "Il frassino di Ģederts Eliass",
-"pt": "O freixo de Ģederts Eliass",
-"ja": "ゲデルツ・エリアスのトネリコ",
-"ko": "게데르츠 엘리아스의 물푸레나무"
-},
-"jlg_002": {
-"en": "The Willow of Līvbērze",
-"nl": "De wilg van Līvbērze",
-"de": "Die Weide von Līvbērze",
-"fr": "Le saule de Līvbērze",
-"es": "El sauce de Līvbērze",
-"it": "Il salice di Līvbērze",
-"pt": "O salgueiro de Līvbērze",
-"ja": "リーヴベールゼのヤナギ",
-"ko": "리브베르제의 버드나무"
-},
-"jrm_001": {
-"en": "The Butternut of Ķemeri",
-"nl": "De boternoot van Ķemeri",
-"de": "Die Butternuss von Ķemeri",
-"fr": "Le noyer cendré de Ķemeri",
-"es": "El nogal blanco de Ķemeri",
-"it": "Il noce bianco di Ķemeri",
-"pt": "A nogueira-branca de Ķemeri",
-"ja": "チェメリのバターナット",
-"ko": "케메리의 버터호두나무"
-},
-"jrm_002": {
-"en": "The Great Pine of Bigauņciems",
-"nl": "De den van Bigauņciems",
-"de": "Die Kiefer von Bigauņciems",
-"fr": "Le pin de Bigauņciems",
-"es": "El pino de Bigauņciems",
-"it": "Il pino di Bigauņciems",
-"pt": "O pinheiro de Bigauņciems",
-"ja": "ビガウニュツィエムスのマツ",
-"ko": "비가운치엠스의 소나무"
-},
-"kld_001": {
-"en": "The Upati Oak",
-"nl": "De eik van Upati",
-"de": "Die Eiche von Upati",
-"fr": "Le chêne d'Upati",
-"es": "El roble de Upati",
-"it": "La quercia di Upati",
-"pt": "O carvalho de Upati",
-"ja": "ウパティのオーク",
-"ko": "우파티의 참나무"
-},
-"kld_002": {
-"en": "The Wild Apple of Ciemgaļi",
-"nl": "De wilde appel van Ciemgaļi",
-"de": "Der Wildapfel von Ciemgaļi",
-"fr": "Le pommier sauvage de Ciemgaļi",
-"es": "El manzano silvestre de Ciemgaļi",
-"it": "Il melo selvatico di Ciemgaļi",
-"pt": "A macieira-brava de Ciemgaļi",
-"ja": "ツィエムガリの野生リンゴ",
-"ko": "치엠갈리의 야생 사과나무"
-},
-"kld_003": {
-"en": "The Silver Fir of Īvande",
-"nl": "De zilverspar van Īvande",
-"de": "Die Weißtanne von Īvande",
-"fr": "Le sapin d'Īvande",
-"es": "El abeto de Īvande",
-"it": "L'abete bianco di Īvande",
-"pt": "O abeto de Īvande",
-"ja": "イーヴァンデのモミ",
-"ko": "이반데의 전나무"
-},
-"lbz_001": {
-"en": "The Aģe Oak",
-"nl": "De eik van Aģe",
-"de": "Die Eiche von Aģe",
-"fr": "Le chêne d'Aģe",
-"es": "El roble de Aģe",
-"it": "La quercia di Aģe",
-"pt": "O carvalho de Aģe",
-"ja": "アジェのオーク",
-"ko": "아제의 참나무"
-},
-"lbz_002": {
-"en": "The Holy Lime of Skomaki",
-"nl": "De heilige linde van Skomaki",
-"de": "Die heilige Linde von Skomaki",
-"fr": "Le tilleul sacré de Skomaki",
-"es": "El tilo sagrado de Skomaki",
-"it": "Il tiglio sacro di Skomaki",
-"pt": "A tília sagrada de Skomaki",
-"ja": "スコマキの聖なるシナノキ",
-"ko": "스코마키의 신성한 피나무"
-},
-"lbz_003": {
-"en": "The Zaķi Elm",
-"nl": "De iep van Zaķi",
-"de": "Die Ulme von Zaķi",
-"fr": "L'orme de Zaķi",
-"es": "El olmo de Zaķi",
-"it": "L'olmo di Zaķi",
-"pt": "O ulmeiro de Zaķi",
-"ja": "ザキのニレ",
-"ko": "자키의 느릅나무"
-},
-"ldz_001": {
-"en": "The Barisi Elm",
-"nl": "De iep van Barisi",
-"de": "Die Ulme von Barisi",
-"fr": "L'orme de Barisi",
-"es": "El olmo de Barisi",
-"it": "L'olmo di Barisi",
-"pt": "O ulmeiro de Barisi",
-"ja": "バリシのニレ",
-"ko": "바리시의 느릅나무"
-},
-"lpj_001": {
-"en": "The Manchurian Walnut of Liepāja",
-"nl": "De Mantsjoerijse walnoot van Liepāja",
-"de": "Die Mandschurische Walnuss von Liepāja",
-"fr": "Le noyer de Mandchourie de Liepāja",
-"es": "El nogal de Manchuria de Liepāja",
-"it": "Il noce della Manciuria di Liepāja",
-"pt": "A nogueira-da-manchúria de Liepāja",
-"ja": "リエパーヤのマンシュウグルミ",
-"ko": "리에파야의 가래나무"
-},
-"lpj_002": {
-"en": "The Great Beech of Kalēti",
-"nl": "De beuk van Kalēti",
-"de": "Die Buche von Kalēti",
-"fr": "Le hêtre de Kalēti",
-"es": "El haya de Kalēti",
-"it": "Il faggio di Kalēti",
-"pt": "A faia de Kalēti",
-"ja": "カレーティのブナ",
-"ko": "칼레티의 너도밤나무"
-},
-"mdn_001": {
-"en": "The Great Oak of Sauleskalns",
-"nl": "De eik van Sauleskalns",
-"de": "Die Eiche von Sauleskalns",
-"fr": "Le chêne de Sauleskalns",
-"es": "El roble de Sauleskalns",
-"it": "La quercia di Sauleskalns",
-"pt": "O carvalho de Sauleskalns",
-"ja": "サウレスカルンスのオーク",
-"ko": "사울레스칼른스의 참나무"
-},
-"mzs_001": {
-"en": "The Sacrifice Oak of Ceipi",
-"nl": "De offereik van Ceipi",
-"de": "Die Opfereiche von Ceipi",
-"fr": "Le chêne des sacrifices de Ceipi",
-"es": "El roble de los sacrificios de Ceipi",
-"it": "La quercia dei sacrifici di Ceipi",
-"pt": "O carvalho dos sacrifícios de Ceipi",
-"ja": "ツェイピの生贄のオーク",
-"ko": "체이피의 제물 참나무"
-},
-"mzs_002": {
-"en": "The Werewolf Pine of Mazsalaca",
-"nl": "De weerwolfden van Mazsalaca",
-"de": "Die Werwolfkiefer von Mazsalaca",
-"fr": "Le pin du loup-garou de Mazsalaca",
-"es": "El pino del hombre lobo de Mazsalaca",
-"it": "Il pino del lupo mannaro di Mazsalaca",
-"pt": "O pinheiro do lobisomem de Mazsalaca",
-"ja": "マズサラツァの人狼の松",
-"ko": "마즈살라차의 늑대인간 소나무"
-},
-"mzs_003": {
-"en": "The Roadside Willow of Vilpulka",
-"nl": "De wilg van Vilpulka",
-"de": "Die Weide von Vilpulka",
-"fr": "Le saule de Vilpulka",
-"es": "El sauce de Vilpulka",
-"it": "Il salice di Vilpulka",
-"pt": "O salgueiro de Vilpulka",
-"ja": "ヴィルプルカのヤナギ",
-"ko": "빌풀카의 버드나무"
-},
-"mzs_004": {
-"en": "The White Poplar of Rūjiena Manor",
-"nl": "De witte abeel van Rūjiena",
-"de": "Die Silberpappel von Rūjiena",
-"fr": "Le peuplier blanc de Rūjiena",
-"es": "El álamo blanco de Rūjiena",
-"it": "Il pioppo bianco di Rūjiena",
-"pt": "O choupo-branco de Rūjiena",
-"ja": "ルーイエナのウラジロハコヤナギ",
-"ko": "루이에나의 은백양나무"
-},
-"nrl_001": {
-"en": "The Willow of Grīcgale",
-"nl": "De wilg van Grīcgale",
-"de": "Die Weide von Grīcgale",
-"fr": "Le saule de Grīcgale",
-"es": "El sauce de Grīcgale",
-"it": "Il salice di Grīcgale",
-"pt": "O salgueiro de Grīcgale",
-"ja": "グリーツガレのヤナギ",
-"ko": "그리츠갈레의 버드나무"
-},
-"nrl_002": {
-"en": "The White Poplar of Nokalni",
-"nl": "De witte abeel van Nokalni",
-"de": "Die Silberpappel von Nokalni",
-"fr": "Le peuplier blanc de Nokalni",
-"es": "El álamo blanco de Nokalni",
-"it": "Il pioppo bianco di Nokalni",
-"pt": "O choupo-branco de Nokalni",
-"ja": "ノカルニのウラジロハコヤナギ",
-"ko": "노칼니의 은백양나무"
-},
-"ogr_001": {
-"en": "The Zāģeri Elm",
-"nl": "De iep van Zāģeri",
-"de": "Die Ulme von Zāģeri",
-"fr": "L'orme de Zāģeri",
-"es": "El olmo de Zāģeri",
-"it": "L'olmo di Zāģeri",
-"pt": "O ulmeiro de Zāģeri",
-"ja": "ザージェリのニレ",
-"ko": "자제리의 느릅나무"
-},
-"ogr_002": {
-"en": "The Vecogre Elm",
-"nl": "De iep van Vecogre",
-"de": "Die Ulme von Vecogre",
-"fr": "L'orme de Vecogre",
-"es": "El olmo de Vecogre",
-"it": "L'olmo di Vecogre",
-"pt": "O ulmeiro de Vecogre",
-"ja": "ヴェツォグレのニレ",
-"ko": "베초그레의 느릅나무"
-},
-"ogr_003": {
-"en": "The Gāguļi Oak",
-"nl": "De eik van Gāguļi",
-"de": "Die Eiche von Gāguļi",
-"fr": "Le chêne de Gāguļi",
-"es": "El roble de Gāguļi",
-"it": "La quercia di Gāguļi",
-"pt": "O carvalho de Gāguļi",
-"ja": "ガーグリのオーク",
-"ko": "가굴리의 참나무"
-},
-"rig_006": {
-"en": "The Ozolaine Oak of Sarkandaugava",
-"nl": "De eik van Ozolaine in Sarkandaugava",
-"de": "Die Eiche von Ozolaine in Sarkandaugava",
-"fr": "Le chêne d'Ozolaine à Sarkandaugava",
-"es": "El roble de Ozolaine en Sarkandaugava",
-"it": "La quercia di Ozolaine a Sarkandaugava",
-"pt": "O carvalho de Ozolaine em Sarkandaugava",
-"ja": "サルカンダウガヴァのオゾライネのオーク",
-"ko": "사르칸다우가바의 오졸라이네 참나무"
-},
-"rig_007": {
-"en": "The Great Pine of Mežaparks",
-"nl": "De den van Mežaparks",
-"de": "Die Kiefer von Mežaparks",
-"fr": "Le pin de Mežaparks",
-"es": "El pino de Mežaparks",
-"it": "Il pino di Mežaparks",
-"pt": "O pinheiro de Mežaparks",
-"ja": "メジャパルクスのマツ",
-"ko": "메자파르크스의 소나무"
-},
-"rig_008": {
-"en": "The Ginkgo by the City Canal",
-"nl": "De ginkgo aan het stadskanaal",
-"de": "Der Ginkgo am Stadtkanal",
-"fr": "Le ginkgo du canal de la ville",
-"es": "El ginkgo del canal de la ciudad",
-"it": "Il ginkgo sul canale cittadino",
-"pt": "O ginkgo do canal da cidade",
-"ja": "市内運河のイチョウ",
-"ko": "도시 운하의 은행나무"
-},
-"sga_001": {
-"en": "The Spruce of Alciems",
-"nl": "De spar van Alciems",
-"de": "Die Fichte von Alciems",
-"fr": "L'épicéa d'Alciems",
-"es": "La pícea de Alciems",
-"it": "L'abete rosso di Alciems",
-"pt": "O abeto-vermelho de Alciems",
-"ja": "アルツィエムスのトウヒ",
-"ko": "알치엠스의 가문비나무"
-},
-"sga_002": {
-"en": "The Černauskas Oak",
-"nl": "De eik van Černauskas",
-"de": "Die Eiche von Černauskas",
-"fr": "Le chêne de Černauskas",
-"es": "El roble de Černauskas",
-"it": "La quercia di Černauskas",
-"pt": "O carvalho de Černauskas",
-"ja": "チェルナウスカスのオーク",
-"ko": "체르나우스카스의 참나무"
-},
-"skv_001": {
-"en": "Big Andrew, the Oak of Skrīveri",
-"nl": "Grote Andrejs, de eik van Skrīveri",
-"de": "Der Große Andrejs, die Eiche von Skrīveri",
-"fr": "Le Grand Andrejs, chêne de Skrīveri",
-"es": "El Gran Andrejs, roble de Skrīveri",
-"it": "Il Grande Andrejs, quercia di Skrīveri",
-"pt": "O Grande Andrejs, carvalho de Skrīveri",
-"ja": "スクリーヴェリのオーク「大アンドレイス」",
-"ko": "스크리베리의 참나무 ‘큰 안드레이스’"
-},
-"sld_001": {
-"en": "The Oak of Love in Saldus",
-"nl": "De liefdeseik van Saldus",
-"de": "Die Liebeseiche von Saldus",
-"fr": "Le chêne de l'amour de Saldus",
-"es": "El roble del amor de Saldus",
-"it": "La quercia dell'amore di Saldus",
-"pt": "O carvalho do amor de Saldus",
-"ja": "サルドゥスの愛のオーク",
-"ko": "살두스의 사랑의 참나무"
-},
-"sld_002": {
-"en": "The Sacrifice Oak of Satiķi",
-"nl": "De offereik van Satiķi",
-"de": "Die Opfereiche von Satiķi",
-"fr": "Le chêne des sacrifices de Satiķi",
-"es": "El roble de los sacrificios de Satiķi",
-"it": "La quercia dei sacrifici di Satiķi",
-"pt": "O carvalho dos sacrifícios de Satiķi",
-"ja": "サティキの生贄のオーク",
-"ko": "사티키의 제물 참나무"
-},
-"sld_003": {
-"en": "The Silver Maple of Lielauce",
-"nl": "De zilveresdoorn van Lielauce",
-"de": "Der Silberahorn von Lielauce",
-"fr": "L'érable argenté de Lielauce",
-"es": "El arce plateado de Lielauce",
-"it": "L'acero argentato di Lielauce",
-"pt": "O bordo-prateado de Lielauce",
-"ja": "リエラウツェのギンカエデ",
-"ko": "리엘라우체의 은단풍나무"
-},
-"smt_001": {
-"en": "The Three-Pronged Pine of Smiltene",
-"nl": "De drietandden van Smiltene",
-"de": "Die dreigabelige Kiefer von Smiltene",
-"fr": "Le pin trident de Smiltene",
-"es": "El pino de tres brazos de Smiltene",
-"it": "Il pino a tre rami di Smiltene",
-"pt": "O pinheiro de três ramos de Smiltene",
-"ja": "スミルテネの三つ又の松",
-"ko": "스밀테네의 세 갈래 소나무"
-},
-"smt_002": {
-"en": "The White Pine of Kalnamuiža",
-"nl": "De weymouthden van Kalnamuiža",
-"de": "Die Weymouthkiefer von Kalnamuiža",
-"fr": "Le pin blanc de Kalnamuiža",
-"es": "El pino blanco de Kalnamuiža",
-"it": "Il pino bianco di Kalnamuiža",
-"pt": "O pinheiro-branco de Kalnamuiža",
-"ja": "カルナムイジャのストローブマツ",
-"ko": "칼나무이자의 스트로브잣나무"
-},
-"smt_003": {
-"en": "The Mēri Oak",
-"nl": "De eik van Mēri",
-"de": "Die Eiche von Mēri",
-"fr": "Le chêne de Mēri",
-"es": "El roble de Mēri",
-"it": "La quercia di Mēri",
-"pt": "O carvalho de Mēri",
-"ja": "メーリのオーク",
-"ko": "메리의 참나무"
-},
-"smt_004": {
-"en": "The Sacrifice Oak of Kalnaegļi",
-"nl": "De offereik van Kalnaegļi",
-"de": "Die Opfereiche von Kalnaegļi",
-"fr": "Le chêne des sacrifices de Kalnaegļi",
-"es": "El roble de los sacrificios de Kalnaegļi",
-"it": "La quercia dei sacrifici di Kalnaegļi",
-"pt": "O carvalho dos sacrifícios de Kalnaegļi",
-"ja": "カルナエグリの生贄のオーク",
-"ko": "칼나에글리의 제물 참나무"
-},
-"smt_005": {
-"en": "The Fairytale Oak of Blome",
-"nl": "De sprookjeseik van Blome",
-"de": "Die Märcheneiche von Blome",
-"fr": "Le chêne des contes de Blome",
-"es": "El roble de los cuentos de Blome",
-"it": "La quercia delle fiabe di Blome",
-"pt": "O carvalho dos contos de fadas de Blome",
-"ja": "ブロメのおとぎ話のオーク",
-"ko": "블로메의 동화 참나무"
-},
-"smt_006": {
-"en": "The Goat Willow of Žīdakalns",
-"nl": "De boswilg van Žīdakalns",
-"de": "Die Salweide von Žīdakalns",
-"fr": "Le saule marsault de Žīdakalns",
-"es": "El sauce cabruno de Žīdakalns",
-"it": "Il salicone di Žīdakalns",
-"pt": "O salgueiro-caprino de Žīdakalns",
-"ja": "ジーダカルンスのバッコヤナギ",
-"ko": "지다칼른스의 호랑버들"
-},
-"tkm_001": {
-"en": "The Senči Oak of Kaive",
-"nl": "De eik van Kaive",
-"de": "Die Eiche von Kaive",
-"fr": "Le chêne de Kaive",
-"es": "El roble de Kaive",
-"it": "La quercia di Kaive",
-"pt": "O carvalho de Kaive",
-"ja": "カイヴェのオーク",
-"ko": "카이베의 참나무"
-},
-"tkm_002": {
-"en": "The Great Yew of Zentene",
-"nl": "De taxus van Zentene",
-"de": "Die Eibe von Zentene",
-"fr": "L'if de Zentene",
-"es": "El tejo de Zentene",
-"it": "Il tasso di Zentene",
-"pt": "O teixo de Zentene",
-"ja": "ゼンテネのイチイ",
-"ko": "젠테네의 주목"
-},
-"tkm_003": {
-"en": "The Wild Pear of Kandava",
-"nl": "De wilde peer van Kandava",
-"de": "Die Wildbirne von Kandava",
-"fr": "Le poirier sauvage de Kandava",
-"es": "El peral silvestre de Kandava",
-"it": "Il pero selvatico di Kandava",
-"pt": "A pereira-brava de Kandava",
-"ja": "カンダヴァの野生ナシ",
-"ko": "칸다바의 야생 배나무"
-},
-"tll_001": {
-"en": "The Great Beech of Pedvāle",
-"nl": "De beuk van Pedvāle",
-"de": "Die Buche von Pedvāle",
-"fr": "Le hêtre de Pedvāle",
-"es": "El haya de Pedvāle",
-"it": "Il faggio di Pedvāle",
-"pt": "A faia de Pedvāle",
-"ja": "ペドヴァーレのブナ",
-"ko": "페드발레의 너도밤나무"
-},
-"tll_002": {
-"en": "The Vīceži Ash",
-"nl": "De es van Vīceži",
-"de": "Die Esche von Vīceži",
-"fr": "Le frêne de Vīceži",
-"es": "El fresno de Vīceži",
-"it": "Il frassino di Vīceži",
-"pt": "O freixo de Vīceži",
-"ja": "ヴィーツェジのトネリコ",
-"ko": "비체지의 물푸레나무"
-},
-"tll_003": {
-"en": "The Red Oak of Talsi",
-"nl": "De Amerikaanse eik van Talsi",
-"de": "Die Roteiche von Talsi",
-"fr": "Le chêne rouge de Talsi",
-"es": "El roble rojo de Talsi",
-"it": "La quercia rossa di Talsi",
-"pt": "O carvalho-vermelho de Talsi",
-"ja": "タルシのアカガシワ",
-"ko": "탈시의 루브라참나무"
-},
-"tll_004": {
-"en": "The Spruce of Īve",
-"nl": "De spar van Īve",
-"de": "Die Fichte von Īve",
-"fr": "L'épicéa d'Īve",
-"es": "La pícea de Īve",
-"it": "L'abete rosso di Īve",
-"pt": "O abeto-vermelho de Īve",
-"ja": "イーヴェのトウヒ",
-"ko": "이베의 가문비나무"
-},
-"vka_001": {
-"en": "The Naglas Willow",
-"nl": "De wilg van Naglas",
-"de": "Die Weide von Naglas",
-"fr": "Le saule de Naglas",
-"es": "El sauce de Naglas",
-"it": "Il salice di Naglas",
-"pt": "O salgueiro de Naglas",
-"ja": "ナグラスのヤナギ",
-"ko": "나글라스의 버드나무"
-},
-"vlm_001": {
-"en": "Rieteklis's Juniper",
-"nl": "De jeneverbes van Rieteklis",
-"de": "Der Wacholder des Dichters Rieteklis",
-"fr": "Le genévrier de Rieteklis",
-"es": "El enebro de Rieteklis",
-"it": "Il ginepro di Rieteklis",
-"pt": "O zimbro de Rieteklis",
-"ja": "詩人リエテクリスのネズ",
-"ko": "시인 리에테클리스의 노간주나무"
-},
-"vlm_002": {
-"en": "The Staiši Oak",
-"nl": "De eik van Staiši",
-"de": "Die Eiche von Staiši",
-"fr": "Le chêne de Staiši",
-"es": "El roble de Staiši",
-"it": "La quercia di Staiši",
-"pt": "O carvalho de Staiši",
-"ja": "スタイシのオーク",
-"ko": "스타이시의 참나무"
-},
-"vlm_003": {
-"en": "The Rūtiņas Maple",
-"nl": "De esdoorn van Rūtiņas",
-"de": "Der Ahorn von Rūtiņas",
-"fr": "L'érable de Rūtiņas",
-"es": "El arce de Rūtiņas",
-"it": "L'acero di Rūtiņas",
-"pt": "O bordo de Rūtiņas",
-"ja": "ルーティニャスのカエデ",
-"ko": "루티냐스의 단풍나무"
-},
-"vlm_004": {
-"en": "The Swedish Pine of Vaidava",
-"nl": "De Zweedse den van Vaidava",
-"de": "Die Schwedenkiefer von Vaidava",
-"fr": "Le pin suédois de Vaidava",
-"es": "El pino sueco de Vaidava",
-"it": "Il pino svedese di Vaidava",
-"pt": "O pinheiro sueco de Vaidava",
-"ja": "ヴァイダヴァのスウェーデン松",
-"ko": "바이다바의 스웨덴 소나무"
-},
-"vnt_001": {
-"en": "The Norway Maple of Ventspils",
-"nl": "De esdoorn van Ventspils",
-"de": "Der Ahorn von Ventspils",
-"fr": "L'érable de Ventspils",
-"es": "El arce de Ventspils",
-"it": "L'acero di Ventspils",
-"pt": "O bordo de Ventspils",
-"ja": "ヴェンツピルスのカエデ",
-"ko": "벤츠필스의 단풍나무"
-},
-"vnt_002": {
-"en": "The Horse Chestnut of Kuldīgas iela",
-"nl": "De paardenkastanje van Kuldīgas iela",
-"de": "Die Rosskastanie an der Kuldīgas iela",
-"fr": "Le marronnier de Kuldīgas iela",
-"es": "El castaño de Indias de Kuldīgas iela",
-"it": "L'ippocastano di Kuldīgas iela",
-"pt": "O castanheiro-da-índia da Kuldīgas iela",
-"ja": "クルディーガス通りのマロニエ",
-"ko": "쿨디가스 거리의 마로니에"
-},
-"vnt_003": {
-"en": "The Church Lime of Landze",
-"nl": "De kerklinde van Landze",
-"de": "Die Kirchenlinde von Landze",
-"fr": "Le tilleul de l'église de Landze",
-"es": "El tilo de la iglesia de Landze",
-"it": "Il tiglio della chiesa di Landze",
-"pt": "A tília da igreja de Landze",
-"ja": "ランゼ教会のシナノキ",
-"ko": "란제 교회의 피나무"
-},
-"vnt_004": {
-"en": "The Aļļi Pine",
-"nl": "De den van Aļļi",
-"de": "Die Kiefer von Aļļi",
-"fr": "Le pin d'Aļļi",
-"es": "El pino de Aļļi",
-"it": "Il pino di Aļļi",
-"pt": "O pinheiro de Aļļi",
-"ja": "アッリのマツ",
-"ko": "알리의 소나무"
-},
-"vnt_005": {
-"en": "The Birch of Puze",
-"nl": "De berk van Puze",
-"de": "Die Birke von Puze",
-"fr": "Le bouleau de Puze",
-"es": "El abedul de Puze",
-"it": "La betulla di Puze",
-"pt": "A bétula de Puze",
-"ja": "プゼのシラカバ",
-"ko": "푸제의 자작나무"
-},
-"zbe_001": {
-"en": "The Jaunpils Oak of Zaube",
-"nl": "De Jaunpils-eik van Zaube",
-"de": "Die Jaunpils-Eiche von Zaube",
-"fr": "Le chêne de Jaunpils à Zaube",
-"es": "El roble de Jaunpils en Zaube",
-"it": "La quercia di Jaunpils a Zaube",
-"pt": "O carvalho de Jaunpils em Zaube",
-"ja": "ザウベのヤウンピルスのオーク",
-"ko": "자우베의 야운필스 참나무"
-},
-"zbe_002": {
-"en": "The Griķi Oak",
-"nl": "De eik van Griķi",
-"de": "Die Eiche von Griķi",
-"fr": "Le chêne de Griķi",
-"es": "El roble de Griķi",
-"it": "La quercia di Griķi",
-"pt": "O carvalho de Griķi",
-"ja": "グリチのオーク",
-"ko": "그리키의 참나무"
 }
 }

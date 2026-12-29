@@ -18003,6 +18003,14 @@
       "tokens": 500000,
       "trees": 80,
       "note": "Estimate, over the budget of 400k; the session was summarised halfway, so there is no exact count. No agents. About 6,300 a tree. 80 trees in 32 places, eight with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "haut-rhin-register",
+      "tokens": 400000,
+      "trees": 42,
+      "note": "An estimate by the session, summarised halfway, so there is no exact count. One small web-fetch agent (12.6k). About 9,500 a tree. The aerial check of about 100 points cost most."
     }
   ]
 }
