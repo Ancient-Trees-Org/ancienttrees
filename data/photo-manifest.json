@@ -3070,6 +3070,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cbt_003-cathedral-precincts-baobab-plane.jpg": {
+   "base": "cbt_003-cathedral-precincts-baobab-plane",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E5%9D%AA%E9%A0%82%E4%B8%83%E8%82%A1%E7%A5%9E%E6%9C%A8.jpg": {
    "base": "cto_001-the-pingding-camphor",
    "widths": [
@@ -15114,6 +15120,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/33/Cedro_del_Libano%2C_laghetto_di_Villa_Borghese.jpg": {
    "base": "rom_015-the-cedar-above-the-lake",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/rom_017-the-magnolia-of-via-corsini.jpg": {
+   "base": "rom_017-the-magnolia-of-via-corsini",
    "widths": [
     500
    ]
