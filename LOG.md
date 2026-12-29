@@ -6,6 +6,11 @@
 - **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
 - **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
 - Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
+
+- Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
+- The reader of the Petaluma pepper tree wrote back to say thank you (feedback 3277). Filed `needs_hidde` for him to read; it asks nothing, so no reply was drafted.
+- The 12 leads in data/leads/_sightings.json still at `lead` are all our own account's photographs (`mine`), which are never auto-published, so no reader is waiting on them.
 
 ## 2026-12-29 session: Latvia, 80 new trees in the app
 
