@@ -172,6 +172,8 @@ def fetch(url, tries=3):
                 print("    429, backing off %ds" % wait, flush=True)
                 time.sleep(wait)
                 continue
+            if e.code in (400, 404):
+                return None
             raise
         except Exception:
             time.sleep(4 * (a + 1))
@@ -614,6 +616,14 @@ def main():
             src = wm or (p.get("hero") if w >= 960 else p.get("thumb")) or url
             blob = fetch(src)
             time.sleep(RATE)
+            if not blob and wm:
+                # Wikimedia has no rendering wider than its original, so a
+                # small file answers 404 at 500px and one of them stopped the
+                # whole run (2026-12-29, a 480 pixel poplar). Take the original.
+                print("  %-9s no rendering at w=%d, taking the original" % (tid, w), flush=True)
+                wm, src = None, url
+                blob = fetch(src)
+                time.sleep(RATE)
             if not blob or len(blob) < 1000:
                 print("  %-9s FETCH FAILED w=%d %s" % (tid, w, str(src)[:60]), flush=True)
                 continue

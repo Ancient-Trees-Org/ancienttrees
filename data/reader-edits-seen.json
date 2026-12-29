@@ -6805,6 +6805,23 @@
     "species": "Weeping Beech"
    }
   },
+  "b6abde74-c2b1-43a5-be88-04235ca3ba3a": {
+   "seen_at": "2026-12-29T12:03:49",
+   "tree": "stockholm/sto_020",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 59.363722,
+    "lng": 17.850268,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Oak in Hässelby",
+    "note": null,
+    "species": "Oak"
+   }
+  },
   "b6c42a88-4f55-4e46-89f5-1acdf5703851": {
    "seen_at": "2026-12-27T20:10:07",
    "tree": "lincoln-nebraska/lne_001",

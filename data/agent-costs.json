@@ -17851,6 +17851,22 @@
       "tokens": 230000,
       "trees": 14,
       "note": "An estimate by the session, no agents. Auckland 7, Wellington 7; 4 with a photograph. The New Zealand Tree Register, read one tree at a time, gave most facts; Commons gave almost nothing."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "photo",
+      "target": "poland",
+      "tokens": 300000,
+      "trees": 36,
+      "note": "One session, no agents; an estimate, not metered. Register-matched photographs from Polish Wikipedia's monument lists did most of the work."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "canada-cities",
+      "tokens": 330000,
+      "trees": 18,
+      "note": "One session, no agents, an estimate. The four cities own tree inventories (exact position and trunk size) did most of the finding; long page dumps cost the most."
     }
   ]
 }

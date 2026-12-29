@@ -5176,6 +5176,23 @@
    },
    "tree": "vojens/voj_002"
   },
+  "b6abde74-c2b1-43a5-be88-04235ca3ba3a": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "sto_020-the-three-stemmed-oak-of-vinsta-b6abde74-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the trunk splitting into three stems above a moss patch, the right stem leaning out",
+     "in_new": "centre, the three stems rising from the mossy fork, a bin to the left by the path",
+     "in_old": "centre, the same mossy fork and three stems, a bin to the left by the path"
+    }
+   },
+   "tree": "stockholm/sto_020"
+  },
   "b724f1db-2429-4905-a291-fa1bf50132cd": {
    "extras": {
     "1": {

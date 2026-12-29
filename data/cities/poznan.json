@@ -234,10 +234,17 @@
       ],
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/D%C4%85b_Cytadelski_w_Poznaniu_%28quercus%2C_cytadela%2C_oak%29_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "MOs810, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3648,
+        "height": 2736,
+        "taken_month": 10,
+        "season_seen": "green",
+        "note": "The whole oak at the corner of the citadel, its name in the caption."
       },
       "best_time": {
         "months": [
@@ -279,10 +286,17 @@
       ],
       "curation_status": "ai_generated",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Oak_Cytadela_Posnan.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Drumeros, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3264,
+        "height": 2448,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The whole oak above its low wall; the Polish list of Poznan monuments shows this photograph for the Chuikov oak."
       },
       "best_time": {
         "months": [
@@ -364,10 +378,17 @@
       ],
       "curation_status": "flagged",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Oak_Posnan_Pradzynskiego.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Drumeros, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3264,
+        "height": 2448,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The oak in its fenced playground, street in the caption."
       },
       "best_time": {
         "months": [
