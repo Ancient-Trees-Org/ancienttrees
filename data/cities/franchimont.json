@@ -1,0 +1,58 @@
+{
+  "city": "Franchimont",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Franchimont is a village near Philippeville, in the province of Namur. Along the road outside it stands a single lime with a chapel of Saint Anne. It has been measured four times since 1900 and has grown by 1.20 metres. In 2007 it was 5.90 metres round and in fine shape. It is 24 metres tall. It is a large-leaved lime with a wide crown.",
+  "meta_description": "The Chapel Lime of Franchimont in Wallonia, Belgium: 5.90 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Chapel Lime of Franchimont in Wallonia, Belgium: 5.90 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Franchimont is the Chapel Lime of Franchimont, a trunk 5.90 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The register calls it a very fine tree, and also warns that the plough comes too close to its roots. If you walk up to it, keep to the road side. The fields around it are open, so the crown can be seen from a distance. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Chapel Lime of Franchimont?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Chapel Lime of Franchimont?",
+      "a": "It was 5.90 metres round when Wallonia's register last measured it, in 2007."
+    }
+  ],
+  "hero_tree_id": "frx_001",
+  "oldest_tree_id": "frx_001",
+  "trees": [
+    {
+      "id": "frx_001",
+      "name": "The Chapel Lime of Franchimont",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "girth_cm": 590,
+      "height_m": 24,
+      "location": {
+        "address": "Rue de Franchimont, Franchimont",
+        "latitude": 50.188352,
+        "longitude": 4.629547,
+        "neighbourhood": "Franchimont"
+      },
+      "story": "Each time somebody came back this lime was thicker: 4.70 metres round in 1900, 5.56 in 1992, 5.74 in 2000 and 5.90 in 2007. It stands by the chapel of Saint Anne, alone between the fields.",
+      "how_to_recognise": "You can recognise it from far away. It is the only large tree beside the road here, with the chapel of Saint Anne at its foot.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17827&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17827&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 11, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

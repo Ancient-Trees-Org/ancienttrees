@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "ppv_001",
+  "oldest_tree_id": "ppv_001",
+  "city": "Popovice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Popovice is a hamlet near Strakonice in South Bohemia, and its oak is older than the mill it stands beside. The mill dates from 1804. In the summer of 1866, during the war with Prussia, soldiers set up a field kitchen inside the hollow trunk and let the crown hide the smoke. The trunk is more than eight metres round, and only one big branch is still growing from it.",
+  "meta_description": "The Mill Oak of Popovice: a hollow oak where soldiers cooked in the war of 1866, beside a mill from 1804.",
+  "question_meta": "The remarkable tree of Popovice is the Mill Oak of Popovice, 8.23 metres round and 16 metres tall.",
+  "question_answer": "The remarkable tree of Popovice is the Mill Oak of Popovice, a pedunculate oak, 8.23 metres round and 16 metres tall. Free to see, on the grass beside the old mill in the village.",
+  "question_context": "The oak has been measured for over a century. It was 6.4 metres round in 1907, 7.8 in 1983 and 8.23 in 1997. The last big branch is anchored from outside, because the trunk is too hollow to carry it. A photograph of 2017 shows it green above the wooden buildings of the mill. The crown shows on the state's aerial photograph of July 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Mill Oak of Popovice?",
+      "a": "Over 600 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.23 metres round and 16 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see, on the grass beside the old mill in the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ppv_001",
+      "name": "The Mill Oak of Popovice",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 600 years",
+      "age_min": 600,
+      "age_max": 900,
+      "girth_cm": 823,
+      "height_m": 16,
+      "location": {
+        "address": "By the mill, Popovice, Třesovice",
+        "latitude": 50.255707,
+        "longitude": 15.680901,
+        "neighbourhood": "Popovice"
+      },
+      "story": "In the summer of 1866 soldiers put a field kitchen inside this hollow oak, so that the crown would spread the smoke and hide it. After the battle against Prussia was lost, a group of them is said to have hidden in the trunk. The oak was here before the mill beside it, which dates from 1804. Its last big branch is now anchored from outside, because the trunk can no longer hold it.",
+      "how_to_recognise": "You can recognise it by the hollow, twisted trunk with a single leafy crown above it. It stands on the grass beside the wooden buildings of the old mill.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101665&outFields=*&f=html"
+      },
+      "access": "Free to see, on the grass beside the old mill in the village.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 101665), checked on the state aerial photograph of 2024-07-15 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-15. Girth 640 cm (1907), 780 (1983), 823 (1997). Photograph of 2017.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Popovick%C3%BD_dub.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jiří Nedas",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Popovick%C3%BD_dub.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 8
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Popovick%C3%BD_dub",
+        "https://commons.wikimedia.org/wiki/File:Popovick%C3%BD_dub.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101665&outFields=*&f=html"
+      ]
+    }
+  ]
+}

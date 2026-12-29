@@ -1,0 +1,59 @@
+{
+  "city": "Morlanwelz",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Mariemont, in Morlanwelz, was a country estate of the rulers of the Low Countries, and later of a family of coal owners who planted trees from all over the world. The park is now public. One of its trees, a cork tree from the Amur, may be the thickest of its kind in Europe. It was 4.45 metres round in 2012.",
+  "meta_description": "The Cork Tree of Mariemont, near Morlanwelz in Wallonia, Belgium: 4.45 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Cork Tree of Mariemont, near Morlanwelz in Wallonia, Belgium: 4.45 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Morlanwelz is the Cork Tree of Mariemont, a trunk 4.45 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The park is about 45 hectares large, with the Musée royal de Mariemont in the middle. The cork tree stands at the edge of a lawn. The register also names a tulip tree, ginkgos and a cucumber magnolia here. The Amur cork tree is seldom planted in Belgium, and mostly in old collections like this one. Its leaves are feathered, a little like those of an ash, and turn yellow early in the autumn. The bark is soft enough to give under a thumb. It is not the cork oak that wine corks come from. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Cork Tree of Mariemont?",
+      "a": "Free. The Mariemont park is open all year; the museum in it has its own hours and tickets."
+    },
+    {
+      "q": "How thick is the Cork Tree of Mariemont?",
+      "a": "It was 4.45 metres round when Wallonia's register last measured it, in 2012."
+    }
+  ],
+  "hero_tree_id": "mrw_001",
+  "oldest_tree_id": "mrw_001",
+  "trees": [
+    {
+      "id": "mrw_001",
+      "name": "The Cork Tree of Mariemont",
+      "species": "Amur Cork Tree (Phellodendron amurense)",
+      "girth_cm": 445,
+      "height_m": 21,
+      "location": {
+        "address": "Parc de Mariemont, Rue du Parc, Morlanwelz",
+        "latitude": 50.467296,
+        "longitude": 4.231297,
+        "neighbourhood": "Morlanwelz"
+      },
+      "story": "Wallonia's register says this Amur cork tree may be the thickest in Europe. It was 4.45 metres round in 2012 and 21 metres tall. The species comes from the far east of Russia, China and Korea, and is named after its soft, corky bark. It grows in the park of the old royal estate of Mariemont.",
+      "how_to_recognise": "You can recognise it by the pale, corky, deeply furrowed bark on a trunk 4.45 metres round. It stands at the edge of a large lawn, next to a dark purple beech.",
+      "access": "Free. The Mariemont park is open all year; the museum in it has its own hours and tickets.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D20240&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+        "https://www.info-lux.com/domaine-de-mariemont-morlanwelz/"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D20240&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 22, tree 35, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

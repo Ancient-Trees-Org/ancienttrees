@@ -1,0 +1,63 @@
+{
+  "city": "Stambruges",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Stambruges lies at the edge of a large wood in Hainaut, near the castle of Beloeil. A path leads to a little chapel where people still ask for a cure. They leave the illness in a tree, with a nail. The old nail tree there has fallen, and an oak beside it has taken over. It is an ordinary oak of 24 metres.",
+  "meta_description": "The Nail Oak of Stambruges in Wallonia, Belgium: 3.45 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Nail Oak of Stambruges in Wallonia, Belgium: 3.45 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Stambruges is the Nail Oak of Stambruges, a trunk 3.45 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The custom is an old one in Wallonia. In 2003 there were still 57 trees with nails or rags, and ten years later 28. The nail was first rubbed on the sore place and then driven into the bark. The oak at Herchies, also in Hainaut, is the best known of those that are left. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Nail Oak of Stambruges?",
+      "a": "Free, on foot. A path through the wood leads to the chapel."
+    },
+    {
+      "q": "How thick is the Nail Oak of Stambruges?",
+      "a": "It was 3.45 metres round when Wallonia's register last measured it, in 2019."
+    }
+  ],
+  "hero_tree_id": "sbx_001",
+  "oldest_tree_id": "sbx_001",
+  "trees": [
+    {
+      "id": "sbx_001",
+      "name": "The Nail Oak of Stambruges",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 345,
+      "height_m": 24,
+      "location": {
+        "address": "Rue du Grippet, Stambruges",
+        "latitude": 50.498499,
+        "longitude": 3.717881,
+        "neighbourhood": "Stambruges"
+      },
+      "story": "People come to this oak to leave an illness behind, with a nail in the bark. The nail tree here used to be a black locust, but it fell, and the oak has taken over. It stands by the chapel of Notre-Dame de l'Arconpuits and was 3.45 metres round in 2019.",
+      "how_to_recognise": "You can recognise it by the nails in the bark. It stands in the wood, right by the small chapel.",
+      "access": "Free, on foot. A path through the wood leads to the chapel.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3749&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+        "https://www.komoot.com/highlight/2571987"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D3749&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 16, tree 2, last measured 2019. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "The chapel of Notre-Dame de l'Arconpuits",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

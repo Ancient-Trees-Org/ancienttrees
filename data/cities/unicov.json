@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "unv_001",
+  "oldest_tree_id": "unv_001",
+  "city": "Uničov",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Uničov is an old walled town north-west of Olomouc. On one of its smaller squares, Bezručovo náměstí, stands a single plane with a trunk 6.1 metres round. It has the whole square to itself. The crown reaches over the road on one side and the parked cars on the other. On a hot day it keeps most of the square in the shade.",
+  "meta_description": "The Plane on Bezručovo náměstí in Uničov: 6.1 metres round, filling a small square on its own.",
+  "question_meta": "The remarkable tree of Uničov is the Plane on Bezručovo náměstí, 6.1 metres round.",
+  "question_answer": "The remarkable tree of Uničov is the Plane on Bezručovo náměstí, a London Plane, 6.1 metres round. Free, on a square in the town.",
+  "question_context": "On the national list the tree is called the Římských plane. We could not find out where that name comes from, and we found no age for it either. A photograph of 28 July 2026 shows it in full leaf. Planes do well in towns because they put up with dry soil, dust and pruning. The crown shows on the state's aerial photograph of June 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Plane on Bezručovo náměstí?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.1 metres round. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on a square in the town."
+    }
+  ],
+  "trees": [
+    {
+      "id": "unv_001",
+      "name": "The Plane on Bezručovo náměstí",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 610,
+      "location": {
+        "address": "Bezručovo náměstí, Uničov",
+        "latitude": 49.769155,
+        "longitude": 17.124916,
+        "neighbourhood": "Centre"
+      },
+      "story": "This plane fills a small square in Uničov on its own. The trunk is 6.1 metres round, and the crown reaches over the road on one side and the parked cars on the other. The Czech list of memorial trees calls it the Římských plane.",
+      "how_to_recognise": "You can recognise it by the crown that spreads over the whole road junction and the trunk, 6.1 metres round. It stands on Bezručovo náměstí.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100255&outFields=*&f=html"
+      },
+      "access": "Free, on a square in the town.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100255), checked on the state aerial photograph of 2024-06-15 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-15. Photograph of 28 July 2026 shows it in full leaf. Nothing found about the name.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Uni%C4%8Dov%2C_Bezru%C4%8Dovo_n%C3%A1m%C4%9Bst%C3%AD_%282%29.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Palickap",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Uni%C4%8Dov,_Bezru%C4%8Dovo_n%C3%A1m%C4%9Bst%C3%AD_(2).jpg",
+        "status": "approved",
+        "width": 2794,
+        "height": 2027,
+        "taken_month": 7
+      },
+      "verified_sources": [
+        "https://commons.wikimedia.org/wiki/File:Uni%C4%8Dov,_Bezru%C4%8Dovo_n%C3%A1m%C4%9Bst%C3%AD_(2).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100255&outFields=*&f=html"
+      ]
+    }
+  ]
+}
