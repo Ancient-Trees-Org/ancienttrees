@@ -2,21 +2,21 @@
   "city": "Bergen",
   "country": "Norway",
   "status": "needs_curation",
-  "intro": "Bergen is Norway's second city, on the west coast. South of the lake Nesttunvatnet, at the edge of a garden, stands an oak that has been protected since 1967. It is called the Tveiterås Oak, it is four metres around, and it is in good health. It stands in a private garden, but you can see it well from the lane called Grønnegrend.",
-  "meta_description": "The Tveiterås Oak in Bergen has been protected since 1967. It is four metres around and stands beside a lane in Nesttun.",
-  "hero_tree_id": "bgo_001",
-  "oldest_tree_id": "bgo_001",
-  "question_meta": "The Tveiterås Oak, four metres around and protected since 1967, is the most remarkable old tree we know in Bergen.",
-  "question_answer": "The most remarkable old tree we know in Bergen is the Tveiterås Oak, four metres around and protected since 1967. It stands at the edge of a private garden on Grønnegrend, south of Nesttunvatnet, and you can see it from the lane.",
-  "question_context": "Norway protected a number of single trees in the twentieth century, and this is one of the later ones. The register does not say why this oak was chosen, only that it is large and old. It is a sound tree, with no hollow to be seen. A survey in 2013 listed the mosses and lichens on its bark. No source we know of gives its age. Dead branches are normal on an oak of this size, and because it stands in a garden, the larger ones are taken out.\n\nIn 2014 a hen of the woods was found on this oak, a frilly mushroom that was on Norway's red list at the time. The tree itself is four metres around and in good shape, with no hollow in sight. Its crown suggests that somebody cut it back when it was younger, but nobody is sure. It has been protected since 1967, and its dead branches are taken out regularly.",
+  "intro": "The oldest trees we know in Bergen are the limes in front of the Geophysical Institute. They were brought from Holland, and most of them go back to 1753. A Japanese cedar in Laksevåg is said to be a present from English sailors. The oaks are native, and two big ones stand in the garden of the Gamle Bergen museum. Another, the Tveiterås Oak in Nesttun, has been protected since 1967.",
+  "meta_description": "Old trees in Bergen: limes from 1753, a Japanese cedar given by English sailors, the oaks of Gamle Bergen and the Tveiterås Oak.",
+  "hero_tree_id": "bgo_002",
+  "oldest_tree_id": "bgo_002",
+  "question_meta": "The oldest trees we know in Bergen are the limes in front of the Geophysical Institute, brought from Holland and planted in 1753.",
+  "question_answer": "The most remarkable old trees we know in Bergen are the limes at Allégaten 70, brought from Holland and planted in 1753. The thickest is an oak at Stend, 4.65 metres around.",
+  "question_context": "Limes were the fashion in eighteenth-century Bergen, and they had a use as well. A royal decree of 1757 ordered public places planted with them, against fire and for ornament. The avenue that Johan Fredrik Fosswinckel planted once ran the whole of Allégaten.\n\nJapanese cedars are rare in Norway, and Bergen has several big ones. The one in Nygårdsparken was reckoned the largest in the country in 1960. The one on Nylundsveien has been protected since 1964.\n\nThe city has counted hundreds of large oaks. The Alrekstad Oak stands beside a footpath, and the Stend Oak beside a cycle path. The Tveiterås Oak is in a private garden, but you can see it well from the lane.",
   "faq": [
     {
       "q": "Can you visit the Tveiterås Oak?",
       "a": "Look from the lane. The tree stands at the edge of a private garden."
     },
     {
-      "q": "How old is it?",
-      "a": "No source we know of says."
+      "q": "Which old trees are in the centre of Bergen?",
+      "a": "The limes at Allégaten 70, the ginkgo in Muséhagen and the Japanese cedar in Nygårdsparken. They are within a few minutes' walk of each other."
     }
   ],
   "trees": [
@@ -50,6 +50,281 @@
       },
       "curation_status": "flagged",
       "verify_notes": "Protected 2 January 1967. Girth 4 m, not visibly hollow, good condition (register text after the 2013 and 2014 visits). Grifola frondosa recorded 2014, vulnerable on the 2010 red list. No open photograph found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bgo_002",
+      "name": "Fosswinckel's Limes",
+      "species": "Lime (Tilia sp.)",
+      "age_estimate": "planted in 1753",
+      "age_min": 273,
+      "age_max": 273,
+      "age_basis": "source",
+      "location": {
+        "address": "Allégaten 70, Bergen",
+        "latitude": 60.383709,
+        "longitude": 5.331801,
+        "neighbourhood": "Nygård"
+      },
+      "story": "The weather service moved in behind these limes, 175 years after they were planted. Johan Fredrik Fosswinckel had them shipped from Holland, and most of the trees in this avenue go back to 1753, says the botanist Dagfinn Moe. The avenue once ran the whole length of Allégaten. In 1928 the middle part of the Geophysical Institute was finished at the end of what was left of it, and its architect lined the building up with the old trees.",
+      "how_to_recognise": "You can recognise it by the old limes leading up to the entrance of the Geophysical Institute. It stands at Allégaten 70.",
+      "verified_sources": [
+        "https://ekstern.filer.uib.no/matnat/gfi/media/PDF/2013/GFI_BT_15102013.pdf",
+        "https://riksantikvaren.no/content/uploads/2019/10/14allegaten_bergen.pdf"
+      ],
+      "access": "Free. The avenue is the approach to the institute's entrance, on university ground.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "address",
+        "ref": "Allégaten 70, OpenStreetMap address point; the avenue leads to its entrance",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Bergens Tidende 15 October 2013 with Dagfinn Moe, professor emeritus of botany: Dutch limes, most of the trees 1753. The grounds are protected with the building (Riksantikvaren). The source says Dutch limes and names no species. Moe also says limes are hard to date. Newest evidence that they stand is 2013.",
+      "location_site": "Geophysical Institute, University of Bergen",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bgo_003",
+      "name": "The Sailors' Cedar of Laksevåg",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "about 107 years",
+      "age_min": 100,
+      "age_max": 115,
+      "age_basis": "source",
+      "girth_cm": 276,
+      "height_m": 16.5,
+      "location": {
+        "address": "Nylundsveien 40, Laksevåg, Bergen",
+        "latitude": 60.383079,
+        "longitude": 5.308848,
+        "neighbourhood": "Laksevåg"
+      },
+      "story": "English sailors are said to have given this Japanese cedar as thanks for being allowed to moor at the quay of the Frydenbø estate. That was around 1919. When a block of flats replaced the manor in 1966, the builder got permission on one condition, that the tree could stay. More than two metres of the trunk are hidden below the level of the street. In 1999 it was 16.5 metres high and 2.76 metres around, and it has been protected since 1964.",
+      "how_to_recognise": "You can recognise it by the niche it has in the wall on the lower side of the road, with its lowest branches cut away over the pavement. It stands beside Nylundsveien 40.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002185",
+        "https://felles.naturbase.no/api/dokument/hent/37198.PDF"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002185)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002185"
+      },
+      "access": "Free, from the pavement of Nylundsveien.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002185, centre of the protected point",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 1964. Age and the sailors' story from a 1989 letter to the municipality, quoted by the register and by Salvesen & Natlandsmyr (Årringen 2014), who add that the plant may have come from a nursery. Photographed standing by the nature inspectorate on 19 January 2015; no licence stated for that photograph.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bgo_004",
+      "name": "The Japanese Cedar of Nygårdsparken",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "about 110 years",
+      "age_min": 105,
+      "age_max": 115,
+      "age_basis": "source",
+      "girth_cm": 205,
+      "height_m": 24,
+      "location": {
+        "address": "Nygårdsparken, above Hulen, Bergen",
+        "latitude": 60.3848,
+        "longitude": 5.3248,
+        "neighbourhood": "Nygårdsparken"
+      },
+      "story": "In 1960 this was reckoned the largest Japanese cedar in Norway, at sixteen metres. By April 2014 it had grown to twenty-four. It was planted around 1916 and came from Åstveit, where the art collector Rasmus Meyer kept small plants brought in from Holland.",
+      "how_to_recognise": "You can recognise it by its height and its single straight trunk, 2.05 metres around in 2014. It stands in Nygårdsparken, just above the music club Hulen.",
+      "verified_sources": [
+        "https://felles.naturbase.no/api/dokument/hent/37198.PDF"
+      ],
+      "access": "Free, in a public park.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "written description",
+        "ref": "'like ovenfor Hulen' in Årringen 2014; pin set on the park side of Hulen",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Salvesen & Natlandsmyr, Årringen 2014: measured April 2014, 24.0 m and 2.05 m around; planted about 1916 according to Wendelbo 1963. The exact spot is not published.",
+      "location_site": "Nygårdsparken",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bgo_005",
+      "name": "The Oak of Gamle Bergen",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 372,
+      "location": {
+        "address": "Gamle Bergen, Elsesro, Sandviken, Bergen",
+        "latitude": 60.41755,
+        "longitude": 5.310064,
+        "neighbourhood": "Sandviken"
+      },
+      "story": "Among the wooden houses of the Gamle Bergen open-air museum stands an oak 3.72 metres around. A second one, only seven centimetres thinner, stands about fifteen metres to the south. The thicker oak lost its north branch to make room for a building.",
+      "how_to_recognise": "You can recognise it by the cut on its north side, where a branch was taken off for a building. It is the thicker of the two big oaks in the western part of the museum garden.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00113651",
+        "https://faktaark.naturbase.no/?id=BN00113674"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00113651)",
+        "url": "https://faktaark.naturbase.no/?id=BN00113651"
+      },
+      "access": "Free, in the open grounds of the museum.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00113651, surveyed point",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2016 (Håland) for the municipality's oak survey: 3.72 m, good vitality, not hollow. Its neighbour BN00113674 is 3.65 m.",
+      "location_site": "Gamle Bergen Museum",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bgo_006",
+      "name": "The Alrekstad Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 395,
+      "height_m": 17,
+      "location": {
+        "address": "Corner of Fløenbakken and Årstadgeilen, Bergen",
+        "latitude": 60.381111,
+        "longitude": 5.353762,
+        "neighbourhood": "Årstad"
+      },
+      "story": "This oak carries the name of Alrekstad, the royal farm that stood at Årstad in the Middle Ages. It is about seventeen metres high and 3.95 metres around, and telephone wires run straight through its crown. The survey of 2013 found it clearly the largest of the three big oaks here.",
+      "how_to_recognise": "You can recognise it by the telephone wires through its crown. It stands right beside the footpath where Fløenbakken meets Årstadgeilen.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00097409",
+        "https://en.wikipedia.org/wiki/Alrekstad"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00097409)",
+        "url": "https://faktaark.naturbase.no/?id=BN00097409"
+      },
+      "access": "Free, beside the footpath.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00097409, surveyed point",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 20 June 2013: about 17 m, 395 cm, not visibly hollow, some dead twigs, good vitality.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bgo_007",
+      "name": "The Ginkgo of Muséhagen",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 96 years",
+      "age_min": 90,
+      "age_max": 100,
+      "age_basis": "source",
+      "location": {
+        "address": "Muséhagen, Muséplassen 3, Bergen",
+        "latitude": 60.38751,
+        "longitude": 5.3215,
+        "neighbourhood": "Nygårdshøyden"
+      },
+      "story": "The university says this may be the largest ginkgo in Norway. It was planted around 1930 against the south side of the natural history museum, in a botanical garden that opened in 1898.",
+      "how_to_recognise": "You can recognise it by the fan-shaped leaves, split in two. It stands close to the south wall of the natural history museum, near the Victoria house; number 2 on the garden's own map.",
+      "verified_sources": [
+        "https://www.uib.no/sites/w3.uib.no/files/attachments/musehagen_brosjyre.pdf"
+      ],
+      "access": "Free. Open daily from 6.30, until 20.00 from June to August and until 18.00 the rest of the year. No dogs or bicycles.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "garden map",
+        "ref": "number 2 on the map in the Muséhagen brochure, placed against the museum building",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Muséhagen brochure, University of Bergen: 'plantet rundt 1930 og sies å være det største i Norge'. No measurement found.",
+      "location_site": "Muséhagen",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "bgo_008",
+      "name": "The Stend Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 465,
+      "location": {
+        "address": "Fanavegen, Stend, Bergen",
+        "latitude": 60.272408,
+        "longitude": 5.332315,
+        "neighbourhood": "Fana"
+      },
+      "story": "A cycle path runs right past this hollow oak at Stend, on the slope between the path and the main road. It is 4.65 metres around. The hollow has only a small opening, and when the county measured the tree in 2015 it looked healthy. A second oak of nearly four metres stands just north of it.",
+      "how_to_recognise": "You can recognise it by the size, 4.65 metres around, with a small opening into a hollow trunk. It is the southern and larger of two oaks between the cycle path and Fanavegen.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00107166",
+        "https://faktaark.naturbase.no/?id=BN00107167"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00107166)",
+        "url": "https://faktaark.naturbase.no/?id=BN00107166"
+      },
+      "access": "Free, from the cycle path along Fanavegen.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00107166, surveyed point",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed by the county governor in 2015: 4.65 m at breast height, hollow, never pollarded. About 13 km south of the city centre, inside the municipality.",
       "age_min": null,
       "age_max": null,
       "photo": {

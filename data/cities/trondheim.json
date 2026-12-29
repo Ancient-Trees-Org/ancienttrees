@@ -1,0 +1,267 @@
+{
+  "city": "Trondheim",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Four big oaks grow in the churchyard of Nidaros Cathedral in Trondheim. Two stand at a bishop's grave and the thickest of the four stands on the river side. The largest oak we know in the city is at Grilstad farm in the east of the city, 4.40 metres around. The oldest tree is a pine in the forest at Klæbu, about 400 years old.",
+  "meta_description": "Old trees in Trondheim: the oaks beside Nidaros Cathedral, the big oak of Grilstad and a pine of about 400 years in the forest at Klæbu.",
+  "hero_tree_id": "trd_001",
+  "oldest_tree_id": "trd_006",
+  "question_meta": "The largest old tree we know in Trondheim is the Grilstad Oak, 4.40 metres around. The oldest is a pine of about 400 years at Klæbu.",
+  "question_answer": "The most remarkable old tree we know in Trondheim is the Grilstad Oak, 4.40 metres around in 2010 and the largest oak then known in Sør-Trøndelag. The oldest is the Jutul Pine in the forest at Klæbu, about 400 years old.",
+  "question_context": "Most of what is known about these oaks comes from one man's autumn. In September 2010 Irvin Kilde went round Trondheim for the county and measured every big oak he could find. The Grilstad Oak was the largest. An earlier study, from 1977, had already measured it and guessed its age.\n\nThe easiest ones to visit stand in the churchyard of Nidaros Cathedral, where four oaks are more than two metres around. A short walk west, a broader one stands in a garden on Elvegata.",
+  "faq": [
+    {
+      "q": "Where are the old trees nearest the cathedral?",
+      "a": "In the churchyard itself. Two oaks stand at the grave of Bishop Gunnerus, and the thickest stands on the east side."
+    },
+    {
+      "q": "What is the oldest tree in Trondheim?",
+      "a": "The oldest we know is the Jutul Pine near Lysklettvollen in Klæbu. A core from its lowest branch, taken by 1989, put it at about 400 years."
+    }
+  ],
+  "trees": [
+    {
+      "id": "trd_001",
+      "name": "The Grilstad Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 320 years, estimated",
+      "age_min": 280,
+      "age_max": 360,
+      "age_basis": "source",
+      "girth_cm": 440,
+      "location": {
+        "address": "Grilstadvegen, Grilstad, Trondheim",
+        "latitude": 63.431584,
+        "longitude": 10.498379,
+        "neighbourhood": "Ranheim"
+      },
+      "story": "When oaks were surveyed across Sør-Trøndelag in 2010, this was the largest anybody knew of. It was 4.40 metres around. In 1976 it had been 3.60, and it was then guessed to be 270 years old, which would make it about 320 now. Four metres up, where the trunk splits in a V, there is a hollow.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.40 metres around, that splits in a V four metres up. A smaller oak stands right beside it.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00067475",
+        "https://faktaark.naturbase.no/?id=BN00067474"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00067475)",
+        "url": "https://faktaark.naturbase.no/?id=BN00067475"
+      },
+      "access": "At Grilstad farm, among other trees, about thirty metres from Grilstadvegen. Look from the road if the farm is in use.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00067475, GPS point, stated accuracy under 10 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed by Irvin Kilde on 23 September 2010: 440 cm, looks healthy. 360 cm and an estimated 270 years in 1976 (Borander 1977). Whether visitors may walk up to it is not documented.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "trd_002",
+      "name": "The Oak at Bishop Gunnerus's Grave",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 165 years, estimated",
+      "age_min": 140,
+      "age_max": 190,
+      "age_basis": "source",
+      "girth_cm": 256,
+      "location": {
+        "address": "Domkirkegården, Bispegata, Trondheim",
+        "latitude": 63.427436,
+        "longitude": 10.396501,
+        "neighbourhood": "Midtbyen"
+      },
+      "story": "Two oaks grow at the grave of Johan Ernst Gunnerus, bishop of Trondheim and botanist, in the cathedral churchyard. The northern one is the thicker, 2.56 metres around in 2010. A study from 1977 put it at 115 years old, so it was planted long after the bishop died in 1773.",
+      "how_to_recognise": "You can recognise it by its twin. The two oaks stand five metres apart at the grave of Gunnerus, and this is the northern, thicker one.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00067468",
+        "https://faktaark.naturbase.no/?id=BN00067467",
+        "https://lex.dk/Johan_Ernst_Gunnerus"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00067468)",
+        "url": "https://faktaark.naturbase.no/?id=BN00067468"
+      },
+      "access": "Free, in the churchyard beside Nidaros Cathedral.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00067468, GPS point, stated accuracy under 10 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 22 September 2010: 256 cm, healthy. Borander 1977: 218 cm at 0.5 m above ground, estimated 115 years.",
+      "location_site": "Domkirkegården",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "trd_003",
+      "name": "The Cathedral Oak of Trondheim",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 282,
+      "location": {
+        "address": "Domkirkegården, east side, Trondheim",
+        "latitude": 63.427461,
+        "longitude": 10.399428,
+        "neighbourhood": "Midtbyen"
+      },
+      "story": "Four oaks in the churchyard of Nidaros Cathedral are more than two metres around, and this is the thickest, at 2.82 metres in 2010. It stands on the east side, towards the river.",
+      "how_to_recognise": "You can recognise it by the trunk, 2.82 metres around, with deep cracks in the bark. It stands in the eastern part of the churchyard, with another big oak about thirty metres to the west.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00067465",
+        "https://faktaark.naturbase.no/?id=BN00067466",
+        "https://www.kirken.no/globalassets/fellesrad/trondheim/gravferd-gravplass-krematoriet/dokumenter/verneplangravplass2021.pdf"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00067465)",
+        "url": "https://faktaark.naturbase.no/?id=BN00067465"
+      },
+      "access": "Free, in the churchyard.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00067465, GPS point, stated accuracy under 10 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 22 September 2010: 282 cm, healthy, high crown. The churchyard plan of 2021 still lists four oaks over 200 cm.",
+      "location_site": "Domkirkegården",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "trd_004",
+      "name": "The Oak of Elvegata",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 340,
+      "location": {
+        "address": "Elvegata 17, Trondheim",
+        "latitude": 63.429211,
+        "longitude": 10.380074,
+        "neighbourhood": "Ila"
+      },
+      "story": "This broad, low oak was in the garden of the office that keeps Norway's records of species when it was measured in 2010. It was 3.40 metres around, thicker than any oak at the cathedral.",
+      "how_to_recognise": "You can recognise it by the low, wide crown and the deeply cracked bark. It stands in the garden of Elvegata 17, a little under twenty metres from the street.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00067463"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00067463)",
+        "url": "https://faktaark.naturbase.no/?id=BN00067463"
+      },
+      "access": "In the garden of an office building. Look from Elvegata.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00067463, GPS point, stated accuracy under 10 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 22 September 2010: 340 cm, no hollows, healthy. The garden belonged to the office of Artsdatabanken then.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "trd_005",
+      "name": "The Falkenborg Avenue",
+      "species": "Mixed species (protected farm avenue)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Falkenborgvegen, Trondheim",
+        "latitude": 63.436891,
+        "longitude": 10.455434,
+        "neighbourhood": "Falkenborg"
+      },
+      "story": "Eighty metres of farm avenue survive beside one of Trondheim's big shopping centres. Birch, ash, oak, elm, chestnut, Douglas fir, blue spruce and maple line the drive to Falkenborg farm. It has been protected since 1968. An arborist later counted 22 trees of ten kinds.",
+      "how_to_recognise": "You can recognise it by the mix, conifers and broadleaved trees in one short avenue. It runs from the entrance by Sirkus Shopping up to Falkenborg farm.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002088",
+        "https://www.trondheim.kommune.no/globalassets/10-bilder-og-filer/10-byutvikling/byplankontoret/1b_off-ettersyn/2019/leangen-senteromrade-felt-b2-og-b3-detaljregulering-r20180010/15.-arboristuttalelse-og-byggegrense-ved-alle.pdf"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002088)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002088"
+      },
+      "access": "Free. A road runs through the avenue.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002088, centre of the protected strip",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 1968. The register warns of building next door, asphalt and little room for the roots. The arborist's count comes from the plan papers for Leangen (published 2019).",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "trd_006",
+      "name": "The Jutul Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "about 400 years or a little more",
+      "age_min": 390,
+      "age_max": 440,
+      "age_basis": "source",
+      "location": {
+        "address": "Near Lysklettvollen, Klæbu, Trondheim",
+        "latitude": 63.300055,
+        "longitude": 10.560821,
+        "neighbourhood": "Klæbu"
+      },
+      "story": "A core taken from the lowest branch of this pine showed 290 years. The tree must have stood for 70 to 100 years before that branch grew, so in 1989 it was put at about 400. It grows in the forest near Lysklettvollen, south-east of the city.",
+      "how_to_recognise": "You can recognise it only by going to the map point, near Lysklettvollen in the forest. No measurement of the trunk has been published.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00083151"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00083151)",
+        "url": "https://faktaark.naturbase.no/?id=BN00083151"
+      },
+      "access": "In open forest, with no road close by. Bring a map.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00083151, surveyed point; forest, no second source for the spot",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Seen 11 June 2009 by Gaarder and Mikalsen; age from Thun 1989. One source. No newer sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

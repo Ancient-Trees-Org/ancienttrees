@@ -3007,6 +3007,14 @@ condition the normal from-zero way, the dokument API's photos as a
 first check on whether the tree is even still alive before spending time on
 it.
 
+**Solved on 2026-12-29: the descriptions are reachable.** The fact sheets read
+`kart2.miljodirektoratet.no/arcgis/rest/services/faktaark/vern/MapServer/0/query`
+(`naturvern_id`) and `.../faktaark/naturtyper/MapServer/0/query` (`naturtype_id`),
+plain JSON with species, girth, health and setting. The list comes from
+`kart.miljodirektoratet.no/arcgis/rest/services/naturtyper_hb13/MapServer/0`
+with `naturtype='D12'` (large old trees): 309 in Bergen, 33 in Trondheim, 264 in
+Stavanger municipality. Same licence, NLOD. Works for all of Norway.
+
 ## Edmonton, Alberta: found, stalled on licence and reliability (2026-08-23)
 
 `scout_next.py --target` moved to Edmonton next (#67, not published, no

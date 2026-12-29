@@ -1,0 +1,46 @@
+{
+ "trondheim": {
+  "city": "Trondheim",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Four big oaks grow in the churchyard of Nidaros Cathedral in Trondheim. Two stand at a bishop's grave and the thickest of the four stands on the river side. The largest oak we know in the city is at Grilstad farm in the east of the city, 4.40 metres around. The oldest tree is a pine in the forest at Klæbu, about 400 years old.",
+  "meta_description": "Old trees in Trondheim: the oaks beside Nidaros Cathedral, the big oak of Grilstad and a pine of about 400 years in the forest at Klæbu.",
+  "hero_tree_id": "trd_001",
+  "oldest_tree_id": "trd_006",
+  "question_meta": "The largest old tree we know in Trondheim is the Grilstad Oak, 4.40 metres around. The oldest is a pine of about 400 years at Klæbu.",
+  "question_answer": "The most remarkable old tree we know in Trondheim is the Grilstad Oak, 4.40 metres around in 2010 and the largest oak then known in Sør-Trøndelag. The oldest is the Jutul Pine in the forest at Klæbu, about 400 years old.",
+  "question_context": "Most of what is known about these oaks comes from one man's autumn. In September 2010 Irvin Kilde went round Trondheim for the county and measured every big oak he could find. The Grilstad Oak was the largest. An earlier study, from 1977, had already measured it and guessed its age.\n\nThe easiest ones to visit stand in the churchyard of Nidaros Cathedral, where four oaks are more than two metres around. A short walk west, a broader one stands in a garden on Elvegata.",
+  "faq": [
+   {
+    "q": "Where are the old trees nearest the cathedral?",
+    "a": "In the churchyard itself. Two oaks stand at the grave of Bishop Gunnerus, and the thickest stands on the east side."
+   },
+   {
+    "q": "What is the oldest tree in Trondheim?",
+    "a": "The oldest we know is the Jutul Pine near Lysklettvollen in Klæbu. A core from its lowest branch, taken by 1989, put it at about 400 years."
+   }
+  ]
+ },
+ "stavanger": {
+  "city": "Stavanger",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Stavanger protected two pines on Holbergs gate in 1950 and a cedar near the cathedral in 1960, and all three stand beside the street. The big oaks are at Våland school and in the park at Mosvatnet. The four places lie within about two kilometres of each other.",
+  "meta_description": "Old trees in Stavanger: a cedar and two pines protected by name, the big oak of Våland school and the oak at Mosvatnet.",
+  "hero_tree_id": "svg_001",
+  "oldest_tree_id": "svg_003",
+  "question_meta": "Stavanger's best known old trees are the cedar of Olavskleivå, protected since 1960, and the oak of Våland school, 3.62 metres around.",
+  "question_answer": "The largest old tree we know in Stavanger is the oak in the yard of Våland school, 3.62 metres around. The cedar at Olavskleivå near the cathedral has been protected by name since 1960.",
+  "question_context": "The pines and the cedar were among the first pieces of nature that Stavanger protected. The register says little more about them than what they are, and nobody has published their age. Both still carried their sign when the county photographed them in 1999.\n\nThe oaks were measured in 2014, when the county went looking for large and hollow oaks in the city. The surveyors thought the one at Våland school was probably the largest in Stavanger.",
+  "faq": [
+   {
+    "q": "Can you walk past all four?",
+    "a": "Yes. They lie within about two kilometres of each other, all visible from a street or a park path."
+   },
+   {
+    "q": "How old are they?",
+    "a": "Nobody has published an age for any of the four."
+   }
+  ]
+ }
+}
