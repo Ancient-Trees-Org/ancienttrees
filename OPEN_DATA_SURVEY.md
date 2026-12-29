@@ -165,6 +165,13 @@ habitat, characteristics, last updated 2021), which may or may not carry
 coordinates; not checked this pass. Prefer the CHA spatial API first since it
 is the authoritative designating body's own coordinates.
 
+**The protected-tree register (보호수), sampled 2026-12-29: a lead list, never dots.** A second, much larger register: 13,833 trees (Korea Forest Service, end of 2025), national open file data.go.kr/data/15013194 (11,843 rows). Licence: "이용허락범위 제한 없음" (no restriction on use). The national file answers 403 from here (file.localdata.go.kr); regional parts download without an account, 27 found by searching 보호수 there. Ten were read, 2,263 rows (Gwangju's, 84 rows, is KOGL Type 4, non-commercial: read to measure, never used). Findings:
+- **Pins do not hold.** Only 6 of the 10 files carry coordinates (454 rows). Of 24 drawn at random (4 per file) and looked at on aerial imagery, about 11 stand on or within some 50 m of a plausible tree; the rest show none or cannot be told, four of them in closed forest or an open field (Gimcheon Gwandeok-ri, Incheon Geomam-dong, Namyangju Yeonpyeong-ri, Hwaseong Yongpo-ri).
+- **Units lie.** Namyangju's and Hwaseong's "girth" reads like a diameter; Incheon has none; North Gyeongsang rounds to whole metres and holds impossible rows (1,000 years at 1 m girth, a first row with its columns shifted).
+- **Most are ordinary village trees**, typically a zelkova of about 300 years and 4 m. The top is good: 236 of North Gyeongsang's 1,612 (data.go.kr/data/15063140, no coordinates) are 6 m or more in girth, 29 are 8 m or more.
+- **A second source is thin.** Of six standouts searched, two were found described elsewhere: the "talking ginkgo" of Gisan-myeon, Chilgok, and the ginkgo of Goneung-ri, Bureun-myeon, Ganghwa.
+Way in if Korea is opened again: start from the 6 m and larger trees, then one pass per tree, with the Forest Service's "이야기가 있는 보호수" (protected trees with a story) as second source.
+
 ## Texas Big Tree Registry: non-commercial licence, real API, and a good yield once the units are read right (scouted 2026-08-20, corrected the same day)
 
 Found while `scout_next.py --target` pointed at Houston (#36, one of Hidde's

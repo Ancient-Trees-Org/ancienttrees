@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-29 session: a sample of South Korea's protected-tree registers (Hidde: "Doe de steekproef")
+
+- Nothing changed in the product. Ten regional files, 2,263 trees, were read; the national file refuses us. They are a lead list, not dots for the map: of 24 random pins about 11 are on or near a plausible tree, judged by eye from aerial photographs. Most trees are ordinary village zelkovas; 236 in North Gyeongsang are 6 metres round or more. Findings: OPEN_DATA_SURVEY.md, South Korea.
+- No Korean app like ours was found. Closest: Namu Sarang (iPhone, 0 ratings) and N Heritage (all heritage, trees a small part).
+
 ## 2026-12-29 session with Hidde: where the registers have photographs we may use
 
 - **Nothing changed in the product.** Every register we hold was checked for photographs of our trees without one. Only Hauts-de-Seine has them free, and those were placed today.
