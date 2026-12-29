@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "dky_001",
+  "oldest_tree_id": "dky_001",
+  "city": "Dokyovtsi",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Dokyovtsi is a village about 37 kilometres west of Pernik. It has only a handful of houses, in the hills around Tran. The tree to walk to is the Turkey Oak of Dokyovtsi, a Turkey oak 6.6 metres round and 25 metres tall. On the state register it is about 1,043 years old. It is number 1496 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Turkey Oak of Dokyovtsi: 6.6 metres round and 25 metres tall, about 1,043 years old by the state register. In Dokyovtsi, Bulgaria.",
+  "question_meta": "The old tree of Dokyovtsi is the Turkey Oak of Dokyovtsi, 6.6 metres round and 25 metres tall.",
+  "question_answer": "The old tree of Dokyovtsi is the Turkey Oak of Dokyovtsi, a Turkey oak 6.6 metres round and 25 metres tall. Free, beside the church, a short walk from the road.",
+  "question_context": "The Turkey Oak of Dokyovtsi is number 1496 on the state register of ancient trees. It was put at 1,000 years old when it was protected, and the register has added the years since, which makes about 1,043 now. Its size on that register is 6.6 metres round and 25 metres tall. On the aerial photograph of August 2020 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Turkey Oak of Dokyovtsi?",
+      "a": "About 1,043 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.6 metres round and 25 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the church, a short walk from the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dky_001",
+      "name": "The Turkey Oak of Dokyovtsi",
+      "species": "Turkey Oak (Quercus cerris)",
+      "age_estimate": "about 1,043 years, by the state register",
+      "age_min": 1043,
+      "age_max": 1043,
+      "age_basis": "source",
+      "girth_cm": 660,
+      "height_m": 25,
+      "location": {
+        "address": "Dokyovtsi, Bulgaria",
+        "latitude": 42.647702,
+        "longitude": 22.594198,
+        "neighbourhood": "Dokyovtsi"
+      },
+      "story": "The state register says this Turkey oak was a thousand years old in 1983. A Turkey oak rarely gets anywhere near that age, so take the number with care. It is 6.6 metres round and 25 metres tall. It stands beside the small church of the Mother of God, in the hills near the Serbian border.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.6 metres round. It is the big oak beside the small church outside the village.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1496"
+      },
+      "access": "Free, beside the church, a short walk from the road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1496, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2020 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2020. Not struck off the state register when read on 2026-12-29. Register no. 1496: put at 1000 years when protected, 1043 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1496",
+        "https://www.wikidata.org/wiki/Q106523482"
+      ]
+    }
+  ]
+}

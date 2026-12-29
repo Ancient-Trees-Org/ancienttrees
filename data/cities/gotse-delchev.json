@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "gcd_001",
+  "oldest_tree_id": "gcd_001",
+  "city": "Gotse Delchev",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Gotse Delchev is a town about 37 kilometres east of Sandanski. It used to be called Nevrokop. The old tree here is the Old Plane of Gotse Delchev, a plane 7.6 metres round and 24 metres tall. The state register puts it at about 558 years. It is number 14 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of February 2023.",
+  "meta_description": "The Old Plane of Gotse Delchev: 7.6 metres round and 24 metres tall, about 558 years old by the state register. In Gotse Delchev, Bulgaria.",
+  "question_meta": "The old tree of Gotse Delchev is the Old Plane of Gotse Delchev, 7.6 metres round and 24 metres tall.",
+  "question_answer": "The old tree of Gotse Delchev is the Old Plane of Gotse Delchev, a plane 7.6 metres round and 24 metres tall. Free, in the street in the old part of the town.",
+  "question_context": "The Old Plane of Gotse Delchev is number 14 on the state register of ancient trees. It was put at 500 years old when it was protected, and the register has added the years since, which makes about 558 now. Its size on that register is 7.6 metres round and 24 metres tall. On the aerial photograph of February 2023 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Old Plane of Gotse Delchev?",
+      "a": "About 558 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.6 metres round and 24 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the street in the old part of the town."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gcd_001",
+      "name": "The Old Plane of Gotse Delchev",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 558 years, by the state register",
+      "age_min": 558,
+      "age_max": 558,
+      "age_basis": "source",
+      "girth_cm": 760,
+      "height_m": 24,
+      "location": {
+        "address": "Gotse Delchev, Bulgaria",
+        "latitude": 41.572222,
+        "longitude": 23.721111,
+        "neighbourhood": "Gotse Delchev"
+      },
+      "story": "This plane stands in the middle of a street, with a wooden fence around its feet and the traffic going round it. It is 7.6 metres round and 24 metres tall. The state register puts it at about 560 years, from the days when the town was called Nevrokop.",
+      "how_to_recognise": "You can recognise it by the wooden fence around the foot of the trunk. It stands in the street itself, between the old houses.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=14"
+      },
+      "access": "Free, in the street in the old part of the town.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 14, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of February 2023 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of February 2023. Not struck off the state register when read on 2026-12-29. Register no. 14: put at 500 years when protected, 558 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Old_Plane_Tree%2C_Gotse_Delchev_Iz2.jpg",
+        "license": "Public domain",
+        "attribution": "Izvora",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree%2C_Gotse_Delchev_Iz2.jpg",
+        "status": "approved",
+        "width": 2128,
+        "height": 2800
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=14",
+        "https://www.wikidata.org/wiki/Q45826851",
+        "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree%2C_Gotse_Delchev_Iz2.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "gtv_001",
+  "oldest_tree_id": "gtv_001",
+  "city": "Gortalovo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Gortalovo is a village about 11 kilometres south-west of Pleven. It lies at the start of the Chernelka canyon walk. The old tree here is the Black Poplar of Chernelka Canyon, a black poplar 2.7 metres round and 23 metres tall. The state register puts it at about 201 years. It is number 728 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of July 2024.",
+  "meta_description": "The Black Poplar of Chernelka Canyon: 2.7 metres round and 23 metres tall, about 201 years old by the state register. In Gortalovo, Bulgaria.",
+  "question_meta": "The old tree of Gortalovo is the Black Poplar of Chernelka Canyon, 2.7 metres round and 23 metres tall.",
+  "question_answer": "The old tree of Gortalovo is the Black Poplar of Chernelka Canyon, a black poplar 2.7 metres round and 23 metres tall. Free, at the start of the Chernelka eco path.",
+  "question_context": "The Black Poplar of Chernelka Canyon is number 728 on the state register of ancient trees. It was put at 150 years old when it was protected, and the register has added the years since, which makes about 201 now. Its size on that register is 2.7 metres round and 23 metres tall. On the aerial photograph of July 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Black Poplar of Chernelka Canyon?",
+      "a": "About 201 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 2.7 metres round and 23 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the start of the Chernelka eco path."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gtv_001",
+      "name": "The Black Poplar of Chernelka Canyon",
+      "species": "Black Poplar (Populus nigra)",
+      "age_estimate": "about 201 years, by the state register",
+      "age_min": 201,
+      "age_max": 201,
+      "age_basis": "source",
+      "girth_cm": 270,
+      "height_m": 23,
+      "location": {
+        "address": "Gortalovo, Bulgaria",
+        "latitude": 43.324106,
+        "longitude": 24.550927,
+        "neighbourhood": "Gortalovo"
+      },
+      "story": "The walk through the Chernelka canyon starts at this poplar. The signpost of the path was nailed to its trunk. It is 23 metres tall, and the state register puts it at about 200 years, a great age for a poplar.",
+      "how_to_recognise": "You can recognise it as the great loose crown beside the parking place where the Chernelka path begins.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=728"
+      },
+      "access": "Free, at the start of the Chernelka eco path.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 728, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2024. Not struck off the state register when read on 2026-12-29. Register no. 728: put at 150 years when protected, 201 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Populus_nigra_in_Gortalovo_%28Q106524694%29_4.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Christo Tzontchev",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Populus_nigra_in_Gortalovo_%28Q106524694%29_4.jpg",
+        "status": "approved",
+        "width": 2736,
+        "height": 3648
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=728",
+        "https://www.wikidata.org/wiki/Q106524694",
+        "https://commons.wikimedia.org/wiki/File:Populus_nigra_in_Gortalovo_%28Q106524694%29_4.jpg"
+      ]
+    }
+  ]
+}

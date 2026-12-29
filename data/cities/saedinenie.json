@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "sae_001",
+  "oldest_tree_id": "sae_001",
+  "city": "Saedinenie",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Saedinenie is a town about 20 kilometres north-east of Pazardzhik. The name of the town means union, for the joining of the two Bulgarias in 1885. The tree to walk to is Sabev's Oak, a pedunculate oak 5 metres round and 21 metres tall. On the state register it is about 232 years old. It is number 1890 on Bulgaria's state register of ancient trees.",
+  "meta_description": "Sabev's Oak: 5 metres round and 21 metres tall, about 232 years old by the state register. In Saedinenie, Bulgaria.",
+  "question_meta": "The old tree of Saedinenie is Sabev's Oak, 5 metres round and 21 metres tall.",
+  "question_answer": "The old tree of Saedinenie is Sabev's Oak, a pedunculate oak 5 metres round and 21 metres tall. On farmland outside the town, with no path to it. See it from the field edge.",
+  "question_context": "Sabev's Oak is number 1890 on the state register of ancient trees. It was put at 200 years old when it was protected, and the register has added the years since, which makes about 232 now. Its size on that register is 5 metres round and 21 metres tall. On the aerial photograph of June 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is Sabev's Oak?",
+      "a": "About 232 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5 metres round and 21 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On farmland outside the town, with no path to it. See it from the field edge."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sae_001",
+      "name": "Sabev's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 232 years, by the state register",
+      "age_min": 232,
+      "age_max": 232,
+      "age_basis": "source",
+      "girth_cm": 500,
+      "height_m": 21,
+      "location": {
+        "address": "Saedinenie, Bulgaria",
+        "latitude": 42.269244,
+        "longitude": 24.558796,
+        "neighbourhood": "Saedinenie"
+      },
+      "story": "Sabeviya dab, Sabev's oak, is the name on the state list, and it stands on the boundary between two fields outside Saedinenie. It is five metres round and 21 metres tall, and is put at about 230 years. The town's name means union. Its people marched on Plovdiv in September 1885, when the two halves of Bulgaria joined.",
+      "how_to_recognise": "You can recognise it as the lone oak on the line between two fields, beside the ditch.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1890"
+      },
+      "access": "On farmland outside the town, with no path to it. See it from the field edge.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1890, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 1890: put at 200 years when protected, 232 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1890",
+        "https://www.wikidata.org/wiki/Q106524214",
+        "https://bg.wikipedia.org/wiki/%D0%A1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%B3%D1%80%D0%B0%D0%B4%29"
+      ]
+    }
+  ]
+}

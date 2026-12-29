@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "pdy_001",
+  "oldest_tree_id": "pdy_001",
+  "city": "Polkovnik Dyakovo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Polkovnik Dyakovo is a village about 30 kilometres north of Dobrich. It lies in Dobrudzha, the grain country of the north-east. The tree to walk to is the Oak of Polkovnik Dyakovo, a pedunculate oak 5.5 metres round and 15 metres tall. On the state register it is about 261 years old. It is number 2147 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Oak of Polkovnik Dyakovo: 5.5 metres round and 15 metres tall, about 261 years old by the state register. In Polkovnik Dyakovo, Bulgaria.",
+  "question_meta": "The old tree of Polkovnik Dyakovo is the Oak of Polkovnik Dyakovo, 5.5 metres round and 15 metres tall.",
+  "question_answer": "The old tree of Polkovnik Dyakovo is the Oak of Polkovnik Dyakovo, a pedunculate oak 5.5 metres round and 15 metres tall. In a working field, about eighty metres from the road. See it from the roadside.",
+  "question_context": "The Oak of Polkovnik Dyakovo is number 2147 on the state register of ancient trees. It was put at 250 years old when it was protected, and the register has added the years since, which makes about 261 now. Its size on that register is 5.5 metres round and 15 metres tall. On the aerial photograph of June 2021 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Polkovnik Dyakovo?",
+      "a": "About 261 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.5 metres round and 15 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In a working field, about eighty metres from the road. See it from the roadside."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pdy_001",
+      "name": "The Oak of Polkovnik Dyakovo",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 261 years, by the state register",
+      "age_min": 261,
+      "age_max": 261,
+      "age_basis": "source",
+      "girth_cm": 550,
+      "height_m": 15,
+      "location": {
+        "address": "Polkovnik Dyakovo, Bulgaria",
+        "latitude": 43.839011,
+        "longitude": 27.783591,
+        "neighbourhood": "Polkovnik Dyakovo"
+      },
+      "story": "The tractors plough a circle around this oak. It is 5.5 metres round, stands by itself in the grain land of Dobrudzha, and was protected in 2015 at about 250 years old.",
+      "how_to_recognise": "You can recognise it as the single round crown in the middle of a field, close to the road.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2147"
+      },
+      "access": "In a working field, about eighty metres from the road. See it from the roadside.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2147, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2147: put at 250 years when protected, 261 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2147",
+        "https://www.wikidata.org/wiki/Q106523887"
+      ]
+    }
+  ]
+}
