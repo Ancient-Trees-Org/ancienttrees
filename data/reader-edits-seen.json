@@ -1767,6 +1767,22 @@
     "species": "Karri"
    }
   },
+  "3343d2b8-d7d5-4946-b099-f6cef5b370b9": {
+   "seen_at": "2026-12-29T17:22:02",
+   "tree": "campo-nell-elba/cne_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 42.770307,
+    "lng": 10.206619,
+    "months": [
+     12
+    ],
+    "name": "Un albero a Campo nell'Elba",
+    "note": null,
+    "species": null
+   }
+  },
   "340d13e5-d031-448e-9595-daff201bbb9e": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "brisbane/bne_022",
