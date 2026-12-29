@@ -17926,6 +17926,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "norway (national register)",
+      "tokens": 350000,
+      "trees": 25,
+      "note": "An estimate by the session, no agents, over the 300k budget; includes parsing the national list (20,808 records). 7 of 25 with a photograph."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "scout",
       "target": "overlooked registers, whole world",
       "tokens": 390000,
@@ -17947,14 +17955,6 @@
       "tokens": 230000,
       "trees": 0,
       "note": "An estimate by the session, no agents. Four free, five need permission, mails drafted and not sent. Long page dumps cost most."
-    },
-    {
-      "date": "2026-12-29",
-      "kind": "verify+write+photo",
-      "target": "norway (national register)",
-      "tokens": 350000,
-      "trees": 25,
-      "note": "An estimate by the session, no agents, over the 300k budget; includes parsing the national list (20,808 records). 7 of 25 with a photograph."
     }
   ]
 }
