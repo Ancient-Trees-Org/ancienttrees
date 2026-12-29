@@ -1,0 +1,61 @@
+{
+  "city": "Niebert",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "There were once about 160 stone tower houses in the province of Groningen, and this beech stands in the garden of the only one left, built around 1400. Two or three young beeches were probably put in one hole, between 1810 and 1820, to get a thick tree quickly. It worked, because the trunk is now 6.7 metres round. Fungi are now hollowing it out and the decline has been speeding up since 2019.",
+  "meta_description": "The Beech of the Iwema Steenhuis in Niebert: a copper beech, roughly 210 years old.",
+  "question_meta": "The Beech of the Iwema Steenhuis in Niebert: a copper beech, roughly 210 years old.",
+  "question_answer": "The oldest tree on our map in Niebert is the Beech of the Iwema Steenhuis. It is a copper beech, roughly 210 years old.",
+  "question_context": "The Beech of the Iwema Steenhuis stands at this address: Garden of the Iwema Steenhuis, Het Pad 15, Niebert. Free, in the garden of the Iwema Steenhuis. The house itself is lived in and not open. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Beech of the Iwema Steenhuis in September 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "nbt_001",
+  "faq": [
+    {
+      "q": "Can you visit the Beech of the Iwema Steenhuis?",
+      "a": "Free, in the garden of the Iwema Steenhuis. The house itself is lived in and not open."
+    },
+    {
+      "q": "How do you recognise the Beech of the Iwema Steenhuis?",
+      "a": "You can recognise it by its dark red leaves and a trunk 6.7 metres round. It fills the middle of the garden with old fruit trees beside the Iwema Steenhuis."
+    }
+  ],
+  "hero_tree_id": "nbt_001",
+  "trees": [
+    {
+      "id": "nbt_001",
+      "name": "The Beech of the Iwema Steenhuis",
+      "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+      "age_estimate": "roughly 210 years",
+      "age_min": 206,
+      "age_max": 216,
+      "age_basis": "source",
+      "girth_cm": 670,
+      "height_m": 23,
+      "location": {
+        "address": "Garden of the Iwema Steenhuis, Het Pad 15, Niebert",
+        "latitude": 53.156386,
+        "longitude": 6.326661,
+        "neighbourhood": "Westerkwartier, Groningen"
+      },
+      "story": "There were once about 160 stone tower houses in the province of Groningen, and this beech stands in the garden of the only one left, built around 1400. Two or three young beeches were probably put in one hole, between 1810 and 1820, to get a thick tree quickly. It worked, because the trunk is now 6.7 metres round.\n\nFungi are now hollowing it out and the decline has been speeding up since 2019. The trunk is so thick that it may take years yet.",
+      "how_to_recognise": "You can recognise it by its dark red leaves and a trunk 6.7 metres round. It fills the middle of the garden with old fruit trees beside the Iwema Steenhuis.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688362&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688362&outFields=*&f=json"
+      },
+      "access": "Free, in the garden of the Iwema Steenhuis. The house itself is lived in and not open.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1688362, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1688362, status 3 (monumental, not dead). Last inspected 2025-09-27, condition: Redelijk. Planted band 1810-1820. Visitable: ja, owner category natuurbeschermingsorganisatie.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

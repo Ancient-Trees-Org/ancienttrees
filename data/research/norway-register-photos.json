@@ -1,0 +1,77 @@
+{
+ "osl_011": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/John_Collets_alle_6_naturminne_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Far min, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:John_Collets_alle_6_naturminne_01.jpg",
+  "status": "approved",
+  "width": 3234,
+  "height": 2252,
+  "taken_month": 8,
+  "taken_month_basis": "file date 2023-08-16"
+ },
+ "osl_012": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sognsveien_92.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Jan-Tore Egge, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Sognsveien_92.jpg",
+  "status": "approved",
+  "width": 1887,
+  "height": 1686,
+  "taken_month": 5,
+  "taken_month_basis": "file date 2016-05-10"
+ },
+ "osl_013": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Risall%C3%A9en_8B_naturminne_02.jpg",
+  "license": "CC BY 4.0",
+  "attribution": "Far min, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Risall%C3%A9en_8B_naturminne_02.jpg",
+  "status": "approved",
+  "width": 2252,
+  "height": 4000,
+  "taken_month": 12,
+  "taken_month_basis": "file date 2023-12-28"
+ },
+ "drm_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Skalstad_naturminne_i_Drammen.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "TigerfraMars, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Skalstad_naturminne_i_Drammen.jpg",
+  "status": "approved",
+  "width": 811,
+  "height": 999
+ },
+ "lvk_002": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fredriksvern-medium-eik-Birgit-Broso.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Natur og Miljø, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Fredriksvern-medium-eik-Birgit-Broso.jpg",
+  "status": "approved",
+  "width": 1200,
+  "height": 795,
+  "taken_month": 5,
+  "taken_month_basis": "file date 2011-05-19"
+ },
+ "vdo_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Commander%27s_residence_at_Vard%C3%B8hus_Fortress.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Frankemann, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Commander%27s_residence_at_Vard%C3%B8hus_Fortress.jpg",
+  "status": "approved",
+  "width": 4896,
+  "height": 3264,
+  "taken_month": 8,
+  "taken_month_basis": "file date 2020-08-11"
+ },
+ "rgk_001": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Galgefurua%2C_Ringerike.jpg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Ssu, via Wikimedia Commons",
+  "attribution_url": "https://commons.wikimedia.org/wiki/File:Galgefurua,_Ringerike.jpg",
+  "status": "approved",
+  "width": 4032,
+  "height": 3024,
+  "taken_month": 11,
+  "taken_month_basis": "file date 2020-11-27"
+ }
+}
