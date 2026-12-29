@@ -2502,6 +2502,8 @@ struct TreeDetail: View {
                 Image(systemName: "checkmark.circle.fill").foregroundStyle(Brand.moss).accessibilityHidden(true)
                 Text("Saved in your trees. We're looking into it for the map.").foregroundStyle(Brand.ink)
                     .fixedSize(horizontal: false, vertical: true)
+                    // To the margin, wherever the line breaks (appfit TRAIL, 2026-12-29).
+                    .frame(maxWidth: .infinity, alignment: .leading)
             }
                 .font(.subheadline)
                 .accessibilityElement(children: .combine)
