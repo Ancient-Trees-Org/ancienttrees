@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 reader judge: a test photograph refused, one edit kept back
+
+- **Nothing changed in the product.** One photograph waited, sent for the Valley Oak of O'Hair Park in Novato (nvt_001). It is a drawn placeholder house, not a photograph, sent from the iPhone simulator's default spot in Mountain View. It looks like an app test. Rejected as `wrong_subject`, and no mail went out.
+- A suggested edit on El Árbol del Tule (tul_001) cleared its age and gave none in its place. Kept back (`holds`): the age range comes from sources, and the edit was not from an ambassador. It came in minutes after the test photograph, so it may be part of the same test.
+- Two new notes on the Bournemouth yew and monkey puzzle (bmh_001, bmh_002) were read. Nothing to hide, and the facts they give (church of 1891, Grade II listed) are already in both stories. Marked read.
+- No note checks, no readers' edits, no feedback and no copyright notices were open. The twelve `lead` rows in _sightings.json without a `hold` are all our own account's photographs, not readers'. `reader_backlog.py --unjudged` is empty at the start and at the end.
+
 ## 2026-12-29 session: a sample of South Korea's protected-tree registers (Hidde: "Doe de steekproef")
 
 - Nothing changed in the product. Ten regional files, 2,263 trees, were read; the national file refuses us. They are a lead list, not dots for the map: of 24 random pins about 11 are on or near a plausible tree, judged by eye from aerial photographs. Most trees are ordinary village zelkovas; 236 in North Gyeongsang are 6 metres round or more. Findings: OPEN_DATA_SURVEY.md, South Korea.
