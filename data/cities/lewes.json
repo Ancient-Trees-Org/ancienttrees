@@ -16,8 +16,8 @@
       "age_basis": "source",
       "location": {
         "address": "Southover Grange Gardens, Southover Road, Lewes, East Sussex",
-        "latitude": 50.870629,
-        "longitude": 0.007758,
+        "latitude": 50.870879,
+        "longitude": 0.007486,
         "neighbourhood": "Southover"
       },
       "story": "This mulberry is thought to be more than 350 years old, so it was probably already growing when Charles II was on the throne. Several of its limbs have come down to rest on the grass, and railings run round the whole tree. It stands near the terrace by the Ainsworth Room in Southover Grange Gardens, which is free to enter. A visitor knows it as a black mulberry.",
@@ -35,9 +35,11 @@
       "curation_status": "flagged",
       "location_precision": "approximate",
       "pin_source": {
-        "kind": "reader's hand-placed pin",
-        "date": "2026-11-15",
-        "note": "The reader's Google Maps pin, inside Southover Grange Gardens; approximate."
+        "kind": "reader's photo position, kind of fix not recorded",
+        "sighting_id": "30ce5c18-ae40-49ed-bc8b-d537d297ecae",
+        "moved_m": 34,
+        "date": "2026-12-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it. The sighting carries no location_kind, so the pin stays approximate (BRIEF_READER_JUDGE.md 2026-11-20). It replaces a hand-moved pin 35 m off (report 1000253): a photograph's position beats a pin moved by hand."
       },
       "photo": {
         "url": "https://ancienttrees.app/photos/lew_001-the-southover-grange-mulberry.jpg",
@@ -53,7 +55,37 @@
         "sighting_id": "tip-807",
         "note": "Photographed by a reader and sent through the website; looked at 2026-11-15: the whole railed mulberry, bare, in daylight with a rainbow. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
         "season_seen": "turning"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lew_001-the-southover-grange-mulberry-30ce5c18.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_118bbdcc945959a2a7172801",
+          "sighting_id": "30ce5c18-ae40-49ed-bc8b-d537d297ecae",
+          "note": "Photographed by a reader and sent through the app (2026-12-29); a viewing pass approved it on 2026-12-29: The whole railed mulberry in Southover Grange Gardens, bare in winter, the ring of black railings round it and the stone garden building behind. A good photograph of the tree from the other side; the reader's rainbow photograph already on the page shows it better in warm light, so this goes in the gallery. Turned 270 degrees first: it lay on its side. Species seen: bare, low sprawling tree with a short burred, twisted orange-brown trunk and limbs propped along the grass: an old mulberry. Fits the description: black railings round the whole tree, heavy limbs lying along the grass, in a town garden by a stone building. Beside the photographs on the page: One short massive trunk with twisted fluted bark, splitting low into several limbs that sprawl down to the grass, inside a round black railing, in both. Taken from roughly the opposite side, in grey winter light against the warm autumn evening of ours.. The same trunk by: the short burred main trunk splitting low into limbs that lie on the grass. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lew_001-the-southover-grange-mulberry-ec41caf3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "source": "contributor",
+          "contributor_user_id": "p_118bbdcc945959a2a7172801",
+          "sighting_id": "ec41caf3-b2bb-4163-8412-9fbdadb960c7",
+          "note": "Photographed by a reader and sent through the app (2026-12-29); a viewing pass approved it on 2026-12-29: A closer view of the mulberry's twisted orange trunk and the heavy limb arching out low, inside the railings, bare in winter, a small do-not-climb sign at its foot. Same reader, same visit and same position as the whole-tree photograph just added. A view of the trunk for the gallery, behind the whole-tree lead. Species seen: deeply fissured, twisted rusty-orange mulberry bark, bare thin twigs. Fits the description: the heavy limbs lying along the grass and the black railings behind, in Southover Grange Gardens. Beside the photographs on the page: The same orange, deeply fissured twisted trunk with one upright stem and a heavy limb arching out low, inside the round black railing; the two page photographs show it whole from further off. Taken by the same reader in the same visit, from the same position, as the second page photograph.. The same trunk by: the heavy limb arching out low from the twisted orange trunk. The blind look could not tell; nothing about its place speaks against it.. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04). Comes off the page when the account is deleted (scripts/photo_takedown.py)."
+        }
+      ]
     }
   ],
   "question_meta": "The old mulberry in Southover Grange Gardens, Lewes: how old it is and where to find it.",
