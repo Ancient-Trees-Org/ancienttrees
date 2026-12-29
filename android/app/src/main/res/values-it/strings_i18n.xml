@@ -5,27 +5,28 @@
     <string name="activity_new_label">Attività, novità</string>
     <string name="activity_day_new">Nuove</string>
     <string name="activity_day_earlier">Precedenti</string>
-    <string name="activity_empty">Ancora niente. Quando qualcuno mette un cuore a una tua fotografia o ti segue, lo vedrai qui.</string>
+    <string name="activity_empty">Ancora niente. Qui vedrai i mi piace, i nuovi follower e gli alberi che hai aggiunto.</string>
     <string name="activity_followed">**%1$s** ha iniziato a seguirti.</string>
+    <string name="activity_tree_live">Il tuo albero **%1$s** è sulla mappa.</string>
     <string name="activity_a_tree">un albero</string>
-    <string name="activity_heart_one">**%1$s** ha messo un cuore alla tua fotografia di **%2$s**.</string>
-    <string name="activity_heart_two">**%1$s** e **%2$s** hanno messo un cuore alla tua fotografia di **%3$s**.</string>
+    <string name="activity_heart_one">A **%1$s** piace la tua foto di **%2$s**.</string>
+    <string name="activity_heart_two">A **%1$s** e **%2$s** piace la tua foto di **%3$s**.</string>
     <plurals name="activity_heart_many">
-        <item quantity="one">**%1$s** e **%2$d altro** hanno messo un cuore alla tua fotografia di **%3$s**.</item>
-        <item quantity="other">**%1$s** e **altri %2$d** hanno messo un cuore alla tua fotografia di **%3$s**.</item>
+        <item quantity="one">A **%1$s** e **%2$d altro** piace la tua foto di **%3$s**.</item>
+        <item quantity="other">A **%1$s** e **altri %2$d** piace la tua foto di **%3$s**.</item>
     </plurals>
-    <string name="likes_you_liked">Hai messo un cuore a questa foto</string>
-    <string name="likes_note_like">Metti un cuore a questa nota</string>
-    <string name="likes_note_you_liked">Hai messo un cuore a questa nota</string>
-    <string name="likes_like">Metti un cuore a questa foto</string>
+    <string name="likes_you_liked">Ti piace questa foto</string>
+    <string name="likes_note_like">Metti mi piace a questa nota</string>
+    <string name="likes_note_you_liked">Ti piace questa nota</string>
+    <string name="likes_like">Metti mi piace a questa foto</string>
     <string name="likes_you">Tu</string>
     <plurals name="likes_hearts">
-        <item quantity="one">%1$d cuore</item>
-        <item quantity="other">%1$d cuori</item>
+        <item quantity="one">%1$d mi piace</item>
+        <item quantity="other">%1$d mi piace</item>
     </plurals>
     <plurals name="likes_see_who">
-        <item quantity="one">%1$d cuore. Vedi chi ha messo un cuore</item>
-        <item quantity="other">%1$d cuori. Vedi chi ha messo un cuore</item>
+        <item quantity="one">%1$d mi piace. Vedi a chi piace</item>
+        <item quantity="other">%1$d mi piace. Vedi a chi piace</item>
     </plurals>
     <string name="search_lane_top">Risultati migliori</string>
     <string name="search_lane_places">Luoghi</string>

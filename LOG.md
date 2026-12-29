@@ -10,6 +10,15 @@
 - The register holds 20,571 old trees; about 190 more or less fit what we look for (four metres round, top grade, near a church, park, school or path). Kept in data/research/norway-register-shortlist.json.
 - App first, no web page. Norway is closed again for our own research. Not checked: the deploy and the live app.
 
+## 2026-12-29 session: Activity shows your new trees, and "like" instead of "give a heart"
+
+- **Found by a reader**: "2 trees you added are on the map" opened Activity, and Activity had no trees in it. With Activity already open the tap looked like it did nothing.
+- **In the next app builds and on the website**: Activity has a row per tree, "Your tree X is on the map", with its photograph; a tap opens the tree. Activity refreshes when the app comes back with it open, and a tap no longer puts a second Activity over the first.
+- **For apps already installed**: a notification about several trees now opens the first of them instead of a list without trees.
+- **"Like" everywhere** (Hidde): "Sanne liked your photo of X", "2 likes", "See who liked it", in every language, on web, iPhone, Android and in the weekly mail. The heart stays as the icon.
+- One face in Activity now stands at the same left edge in every row.
+- **Waits for Hidde**: paste supabase/activity-trees.sql once. Until then Activity works as before, without the tree rows.
+
 ## 2026-12-29 reader judge: first photographs for the Canterbury baobab plane and the Rome magnolia
 
 - **Two trees that had no photograph now have one, from readers in the app.** The Cathedral Precincts Baobab Plane in Canterbury (cbt_003): the swollen trunk in winter, with the Cathedral's "The Plane Tree" board at its foot. Its approximate pin moved 70 m to the photograph's GPS and is now confirmed. The Magnolia of Via Corsini in Rome (rom_017): the whole evergreen crown over the street. Its confirmed pin stays.

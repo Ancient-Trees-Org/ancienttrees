@@ -284,6 +284,9 @@ object Push {
         data object Add : To()
     }
 
+    /** Several new trees at once carry a "list" beside their link: Activity (Push.swift link). */
+    fun link(data: Map<String, String>): String = data["list"] ?: data["link"] ?: "/activity"
+
     /** Null when the app has not heard of the tree yet, never its city instead. */
     fun route(link: String, lookup: WebLink.Lookup): To? {
         val path = link.substringBefore('#').substringBefore('?')

@@ -202,7 +202,7 @@ struct PhotoHeart: View {
                 // and appfit called it CLIPPED on every phone. 16 is the margin,
                 // so the tap area ends on the screen's edge and no further.
                 .padding(.trailing, -16)
-                .accessibilityLabel(s.count == 1 ? String(localized: "1 heart. See who gave a heart") : String(localized: "\(s.count) hearts. See who gave a heart"))
+                .accessibilityLabel(s.count == 1 ? String(localized: "1 like. See who liked it") : String(localized: "\(s.count) likes. See who liked it"))
                 .accessibilityIdentifier("photo-like-count")
             }
         }
@@ -211,7 +211,7 @@ struct PhotoHeart: View {
         }
         .sheet(isPresented: $showingLikers) {
             // The one sheet (BrandSheet), the list as its extra.
-            BrandSheet(title: s.count == 1 ? String(localized: "1 heart") : String(localized: "\(s.count) hearts"), buttons: []) {
+            BrandSheet(title: s.count == 1 ? String(localized: "1 like") : String(localized: "\(s.count) likes"), buttons: []) {
                 PhotoLikersList(photoId: photoId)
             }
         }
