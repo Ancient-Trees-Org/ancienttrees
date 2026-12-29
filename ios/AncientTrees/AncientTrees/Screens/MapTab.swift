@@ -280,6 +280,9 @@ struct MapTab: View {
             && !filters.isOn
     }
 
+    /// The map is still flying to a searched place: nothing is called empty yet.
+    private var onTheWay: Bool { EmptyPlace.onTheWay(asked: moveRequest?.region, region: mapRegion) }
+
     /// The town's name while the map still looks at the town a search flew to.
     private var placeInView: String? {
         guard let p = flownPlace else { return nil }
@@ -1274,7 +1277,7 @@ struct MapTab: View {
     /// the map".
     private var countStrip: some View {
         Text(inReach == 0
-             ? String(localized: "No trees in view")
+             ? (onTheWay ? " " : String(localized: "No trees in view"))
              // Just the count (Hidde, 2026-10-13, chose "6 trees" over
              // "6 trees you can see"), komoot's "511 routes".
              // THE PLACE IN THE COUNT WHILE THE SEARCH HOLDS (Hidde,
@@ -1540,7 +1543,9 @@ struct MapTab: View {
                         .id(hit.tree.id)
                 }
                 }
-                if nothingInView {
+                if nothingInView && onTheWay {
+                    EmptyView()      // the map has not landed
+                } else if nothingInView {
                     emptyHere
                 } else if listedHere.isEmpty && minesInView.isEmpty {
                     Text(query.isEmpty

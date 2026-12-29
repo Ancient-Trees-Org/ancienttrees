@@ -5779,6 +5779,7 @@ def check_the_apps_print_places_in_the_readers_language():
         r"""(?:\bText|TagPill|FeedPill|CollectedTile|IndexRow|PlaceLink|placeButton)\((?:text: |kind: [^,]+, city: )?(?:\w+\.)*(?:city|placeName|place_name)\s*[,)]"""
         r"""|(?:shownName|shownCommonName)\)?\}?(?:,| ·| in) (?:\\\(|\$\{)(?:\w+\.)+city[)}]"""
         r"""|\bText\(p\.(?:treeName|tree_name)\b"""  # a feed post's English title: postTitle() (2026-12-29)
+        r"""|\bname = n\.name,"""  # the nearest tree under an empty map (2026-12-29)
         r"""|RecentRow\(e, (?:e\.ref|it\.name),""")  # a recent search in English (2026-12-29)
     for base, ext in (("ios/AncientTrees/AncientTrees", "*.swift"), ("android/app/src/main/java", "*.kt")):
         for f in sorted((ROOT / base).rglob(ext)):
