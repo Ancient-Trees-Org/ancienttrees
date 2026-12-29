@@ -1061,6 +1061,78 @@
           "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-06 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
         }
       ]
+    },
+    {
+      "id": "hkg_023",
+      "name": "The Banyan of Pak Tai Temple",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "location": {
+        "address": "Beside Pak Tai Temple (Yuk Hui Temple), Lung On Street, Wan Chai",
+        "latitude": 22.27306,
+        "longitude": 114.17405,
+        "neighbourhood": "Wan Chai"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The photograph's own location (submission 2200)."
+      },
+      "story": "The temple this banyan leans over keeps a statue of the god Pak Tai with the year 1603 on it. The tree has let its roots down from the branches in curtains, and many have reached the ground and thickened into trunks of their own. The temple was begun in 1862 and finished a year later. How old the banyan is, nobody has written down that we could find.",
+      "how_to_recognise": "The big banyan beside the temple, a column of hanging roots behind a small white pavilion with a green roof. A small tag on it reads T01.",
+      "access": "Free to see from the temple forecourt on Lung On Street. The temple is open daily from 8:00 to 17:00.",
+      "verified_sources": [
+        "Tag on the trunk reading T01, photographed by a reader 2026-12-06",
+        "https://www.devb.gov.hk/en/home/my_blog/index_id_375.html (Development Bureau: the temple built 1862 to 1863, the statue of 1603)",
+        "https://digitalrepository.lib.hku.hk/catalog/cc08pt94x (HKU: a venerable banyan overlooks the temple)",
+        "https://i-discoverasia.com/walks/ding-ding/locations/wan-chai-pak-tai-temple (banyans at the temple, opening hours)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 session: sent by a reader through the app 2026-12-06 (submission 2200). Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there. Photograph viewed: the whole banyan above the temple forecourt, a thick bundle of aerial roots grown into a trunk, people walking past, daylight, colour. Species: the reader's 'likely Ficus microcarpa', and the dense curtains of aerial roots and small glossy leaves in the photographs fit it; no register names this tree. NOT register entry HYD WCH/2, a Ficus virens on a retaining wall on Kennedy Street, 34 m away. Tag: 'T01'. Plaque at the gate is the temple's: 'Declared Monument, Yuk Hui Temple'.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+        "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1",
+        "note": "Sent through the app 2026-12-06; viewed and approved 2026-12-29: the whole banyan above the temple forecourt, a thick bundle of aerial roots grown into a trunk, people walking past, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+          "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1-extra-1",
+          "note": "The same reader's further photograph, viewed 2026-12-29. Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "source": "contributor",
+          "contributor_user_id": "p_83b252f779cc6037a8bb01c4",
+          "sighting_id": "906aa288-77ba-41d3-8a2a-523401d251c1-extra-3",
+          "note": "The same reader's further photograph, viewed 2026-12-29. Not an open licence: ask before reuse elsewhere."
+        }
+      ]
     }
   ]
 }
