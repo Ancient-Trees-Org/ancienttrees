@@ -1,0 +1,63 @@
+{
+  "city": "Alessandria",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "On the road from Alessandria to Marengo stands a plane tree that legend gives to Napoleon. It is 7.60 metres round and over 200 years old, and the battlefield of 1800 is about 900 metres away. A plaque stands near the tree. It stands against the guard rail of a busy road, so look at it with care for the traffic.",
+  "meta_description": "The Plane Tree of Napoleon near Marengo, Alessandria: 7.60 metres round and over 200 years old.",
+  "question_meta": "The Plane Tree of Napoleon near Marengo, Alessandria: 7.60 metres round and over 200 years old.",
+  "question_answer": "The best-known tree of Alessandria is the Plane Tree of Napoleon on Via Marengo, 7.60 metres round and over 200 years old.",
+  "question_context": "The battle of Marengo was fought on 14 June 1800, and the museum of the battle is about 900 metres from the tree. One account says Napoleon planted the plane to honour the dead. Another says it is what remains of a whole avenue of planes. Today the main road runs right past the trunk, so this is a tree to look at with care for the traffic.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "Did Napoleon plant it?",
+      "a": "That is the legend. No document we have read proves it."
+    },
+    {
+      "q": "Can you stop there?",
+      "a": "It stands on the verge of a busy road, with no proper place to park beside it."
+    }
+  ],
+  "hero_tree_id": "als_001",
+  "oldest_tree_id": "als_001",
+  "trees": [
+    {
+      "id": "als_001",
+      "name": "The Plane Tree of Napoleon",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "over 200 years",
+      "age_min": 200,
+      "age_basis": "source",
+      "girth_cm": 760,
+      "height_m": 37,
+      "location": {
+        "address": "Via Marengo, 15122 Alessandria, Italy",
+        "latitude": 44.90789,
+        "longitude": 8.64007,
+        "neighbourhood": "Marengo"
+      },
+      "story": "Napoleon planted this plane tree in 1800 to honour the men who fell at Marengo, or so the story goes. The battlefield is about 900 metres away. Another account makes it the last of an avenue between Alessandria and Marengo. It is 7.60 metres round and now stands hard against the guard rail of the main road.",
+      "how_to_recognise": "You can recognise it by its place: it stands right against the guard rail of Via Marengo, on the field side, with its crown hanging over the road. A plaque stands near it.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://fondoambiente.it/luoghi/albero-di-napoleone",
+        "https://luoghi.italianbotanicalheritage.com/en/napoleons-old-world-sycamore"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/A182/AL/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Free, on the verge of a busy main road between Alessandria and Spinetta Marengo. Mind the traffic.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29. The FAI publishes the same position.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. The planting by Napoleon is a legend: 1800 in FAI, 1799 in Italian Botanical Heritage, which also calls it Platanus orientalis. The register has acerifolia.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

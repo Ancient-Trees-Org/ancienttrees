@@ -1,0 +1,109 @@
+{
+  "city": "Stresa",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Two of the Borromean Islands off Stresa each have a giant. On Isola Madre a Kashmir cypress was lifted upright again after a whirlwind tore it out in 2006. On Isola Bella a camphor tree from around 1820 gives its name to the first terrace of the garden. Both gardens are open with a ticket, and boats leave from Stresa.",
+  "meta_description": "Two island giants off Stresa on Lake Maggiore: the Kashmir cypress of Isola Madre and the camphor tree of Isola Bella.",
+  "question_meta": "Two island giants off Stresa on Lake Maggiore: the Kashmir cypress of Isola Madre and the camphor tree of Isola Bella.",
+  "question_answer": "The two trees to see are the Kashmir cypress on Isola Madre, saved after a whirlwind in 2006, and the camphor tree on Isola Bella, 7.20 metres round.",
+  "question_context": "Both islands belong to the Borromeo family and both gardens are open with a ticket. Boats leave from Stresa, and the two islands can be seen in one day. The storm of June 2006 brought down more than 200 trees on Isola Madre. The cypress was the one that was put back.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "Is the Kashmir cypress of Isola Madre still alive?",
+      "a": "Yes. It was photographed in full leaf in October 2025."
+    },
+    {
+      "q": "Do you need a ticket?",
+      "a": "Yes, for the palace and garden of each island, and a boat to get there."
+    }
+  ],
+  "hero_tree_id": "stx_001",
+  "oldest_tree_id": "stx_001",
+  "trees": [
+    {
+      "id": "stx_001",
+      "name": "The Kashmir Cypress of Isola Madre",
+      "species": "Kashmir Cypress (Cupressus cashmeriana)",
+      "age_estimate": "said to be over 200 years",
+      "age_min": 200,
+      "age_basis": "source",
+      "girth_cm": 450,
+      "height_m": 25,
+      "location": {
+        "address": "Palazzo Borromeo gardens, Isola Madre, 28838 Stresa (VB), Italy",
+        "latitude": 45.91112,
+        "longitude": 8.5378,
+        "neighbourhood": "Isola Madre"
+      },
+      "story": "A whirlwind tore this cypress out of the ground one night in June 2006. Three cranes lifted it upright again, and the gardeners kept its roots wet and sprayed the crown while they worked. The tree weighs about 45 tonnes, by a report of that summer. It is still growing beside the palace on Isola Madre, held by steel cables.",
+      "how_to_recognise": "You can recognise it by the blue-grey foliage that hangs down like a curtain, and by the cables that hold it. It stands on the lawn beside the palace.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://www.montagna.tv/1979/stresa-salvato-il-cipresso-dellhimalaya/amp/",
+        "https://www.varesenews.it/2006/07/un-equipe-di-esperti-salvera-il-cipresso-centenario/251649/",
+        "https://commons.wikimedia.org/wiki/File:Cipresso_del_Cashmere_monumentale_(Stresa)_01.jpg"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 004/I976/VB/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Ticket for the palace and gardens of Isola Madre, reached by boat from Stresa. Check the opening dates before you go.",
+      "paid_entry": true,
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cipresso_del_Cashmere_monumentale_(Stresa)_01.jpg?width=1280",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Ivan Ruggiero",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Cipresso_del_Cashmere_monumentale_(Stresa)_01.jpg",
+        "status": "approved",
+        "width": 3072,
+        "height": 4080,
+        "season_seen": "evergreen",
+        "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree beside the palace, 13 October 2025"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 13 October 2025, 22 metres from the register point.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Age: register over 200 years, VareseNews 200 years, montagna.tv 18th century. Cables: photograph of 2019 titled Stabilising Cupressus cashmeriana, and visible in 2025.",
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "stx_002",
+      "name": "The Camphor Tree of Isola Bella",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "planted around 1820",
+      "age_min": 205,
+      "age_max": 208,
+      "age_basis": "source",
+      "girth_cm": 720,
+      "height_m": 30,
+      "location": {
+        "address": "Palazzo Borromeo gardens, Isola Bella, 28838 Stresa (VB), Italy",
+        "latitude": 45.89548,
+        "longitude": 8.52722,
+        "neighbourhood": "Isola Bella"
+      },
+      "story": "The first terrace you reach from the palace on Isola Bella is named after this tree, the Piano della Canfora. The camphor was planted around 1820. Its trunk is 7.20 metres round and its crown covers most of the terrace, just before the garden's great stone theatre.",
+      "how_to_recognise": "You can recognise it by its size: it is the giant on the first terrace after the palace, 7.20 metres round, with thick limbs that spread low and wide.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://www.museionline.info/musei/palazzo-borromeo-isola-bella"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/I976/VB/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "Ticket for the palace and gardens of Isola Bella, reached by boat from Stresa. Check the opening dates before you go.",
+      "paid_entry": true,
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Museionline gives 1820, OpenStreetMap 1819. The only Commons photograph found is CC BY-SA 3.0, which we do not use.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
