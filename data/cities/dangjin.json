@@ -1,0 +1,87 @@
+{
+  "city": "Dangjin",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Dangjin lies on the west coast of South Korea, about an hour and a half from Seoul. In the old fortress town of Myeoncheon stand two ginkgos that a daughter is said to have planted to save her sick father, a general of the early Goryeo kingdom. By that story they are about 1,100 years old. They grow on the grounds of a former primary school inside the town wall. In the middle of November both turn gold, and anyone can walk in.",
+  "meta_description": "The two ginkgos of Myeoncheon in Dangjin, South Korea, planted by a daughter to save her father, according to a legend of 1,100 years.",
+  "hero_tree_id": "djg_001",
+  "oldest_tree_id": "djg_001",
+  "question_meta": "The oldest mapped trees in Dangjin, South Korea, are the two ginkgos of Myeoncheon, about 1,100 years old by tradition.",
+  "question_answer": "The oldest trees we have mapped in Dangjin are the two ginkgos of Myeoncheon, about 1,100 years old by tradition. The heritage register does not give an age.",
+  "question_context": "The father in the story is Bok Ji-gyeom, one of the generals who put Wang Geon on the throne as the first king of Goryeo in 918. He came home to Myeoncheon and fell ill, and nobody knew what it was. His daughter Yeongnang prayed for him every day. A mountain spirit told her in a dream what to do. She had to plant two ginkgos and brew wine from azalea petals and the water of a certain spring. Her father drank it and was cured. The azalea wine is still made in Myeoncheon today. The trees are 23.2 and 20.6 metres tall, and 5.8 and 6.1 metres round. A primary school was built around them, and it has since moved. They became a natural monument in 2016. The wall and the gate of the little town have been rebuilt, and the ginkgos stand just inside. On 17 November 2026 the city reported that the colour was at its best. Go in that week if you can.",
+  "faq": [
+    {
+      "q": "How old are the Myeoncheon ginkgos?",
+      "a": "About 1,100 years, if you follow the legend. The national heritage register gives no age."
+    },
+    {
+      "q": "When do they turn gold?",
+      "a": "In the middle of November. In 2026 the colour was at its best on 17 November."
+    },
+    {
+      "q": "Can I walk up to them?",
+      "a": "Yes. The old school grounds are open and free."
+    }
+  ],
+  "trees": [
+    {
+      "id": "djg_001",
+      "name": "The Myeoncheon Ginkgos",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 1,100 years by tradition",
+      "girth_cm": 610,
+      "height_m": 23.2,
+      "location": {
+        "address": "3 Dongmun 1-gil, Myeoncheon-myeon, Dangjin, South Chungcheong",
+        "latitude": 36.817438,
+        "longitude": 126.668131,
+        "neighbourhood": "Myeoncheon fortress town"
+      },
+      "story": "A daughter is said to have planted these two ginkgos to save her father. Bok Ji-gyeom was a general who helped to found the kingdom of Goryeo, and he fell ill at home in Myeoncheon. His daughter Yeongnang prayed for him. In a dream a mountain spirit told her to plant two ginkgos and to brew wine from azalea petals, and to let it stand for a hundred days. He drank it and got well.\n\nThe trees stand on the ground of the old primary school. One is 23.2 metres tall and 5.8 metres round, the other 20.6 metres tall and 6.1 metres round.",
+      "how_to_recognise": "You can recognise them as a pair of tall ginkgos close together. They stand on the open ground of the old Myeoncheon primary school, inside the fortress wall.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405510000",
+        "https://ko.wikipedia.org/wiki/당진_면천_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 551 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405510000"
+      },
+      "access": "Free, always open. On the grounds of the former primary school, inside the old town wall.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "mid-November, when both turn gold"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "Alive: city of Dangjin, colour at its best, 2026-11-17. The register gives no age; the legend would make them about 1,100 years. The school has moved out. Korean Wikipedia is 65 m from the register point.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/djg_001-the-myeoncheon-ginkgos.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405510000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711335700.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/djg_001-the-myeoncheon-ginkgos-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405510000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711330501.jpg",
+          "status": "approved",
+          "width": 1068,
+          "height": 1600,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "city": "Geochang",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Geochang is a county among high mountains in the south of South Korea. In the village of Dangsan-ri stands a pine that is said to hum when something big is about to happen. It cried at night for months before 1910, before 1945 and before 1950, the village says. The pine is about 600 years old and 13 metres tall, with an axe mark near the foot. It stands among the houses, and you can see it at any time for free.",
+  "meta_description": "The Dangsong pine in Geochang, South Korea, about 600 years old and said to hum at night before big events.",
+  "hero_tree_id": "geo_001",
+  "oldest_tree_id": "geo_001",
+  "question_meta": "The oldest mapped tree in Geochang, South Korea, is the Dangsong pine of Dangsan-ri, estimated at about 600 years.",
+  "question_answer": "The oldest tree we have mapped in Geochang is the Dangsong pine of Dangsan-ri, estimated at about 600 years. It stands in the middle of the village and is free to visit.",
+  "question_context": "Three dates belong to this tree. In 1910 Korea was annexed by Japan, in 1945 it became free again, and in 1950 the war broke out. Each time, people in Dangsan-ri say, the pine had been humming for months, always at night. That is why it is also called Yeongsong, the pine with a spirit. It is a red pine, 13 metres tall and 4.1 metres round. The bark is cracked like the back of a turtle. There is an old axe mark at the base, and one limb on the south side is dead, but the shape is still good. It became a natural monument in 1999. In October 2025 the tree was in the national news for something quieter. Songi, the pine mushroom that sells for a lot of money, came up at its foot for the first time in five years. The village lies in Wicheon-myeon, west of the town of Geochang.",
+  "faq": [
+    {
+      "q": "Why is the pine said to hum?",
+      "a": "The village tells that it makes a deep sound at night before big events, and names 1910, 1945 and 1950."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 600 years, according to the national heritage register."
+    },
+    {
+      "q": "Where does it stand?",
+      "a": "In the middle of the village of Dangsan-ri in Wicheon-myeon, in the west of Geochang."
+    }
+  ],
+  "trees": [
+    {
+      "id": "geo_001",
+      "name": "The Dangsong Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 630,
+      "age_basis": "source",
+      "girth_cm": 410,
+      "height_m": 13,
+      "location": {
+        "address": "331 Dangsan-ri, Wicheon-myeon, Geochang, South Gyeongsang",
+        "latitude": 35.749629,
+        "longitude": 127.857245,
+        "neighbourhood": "Dangsan-ri"
+      },
+      "story": "This pine hums. The village of Dangsan-ri says that it warns of big events with a deep sound, and that it cried at night for months before Korea lost its independence in 1910, before the liberation in 1945 and before the war in 1950.\n\nIt is about 600 years old, 13 metres tall and 4.1 metres round. Near the foot you can still see the mark of an axe. In October 2025 pine mushrooms came up beside it for the first time in five years, and that made the national news.",
+      "how_to_recognise": "You can recognise it by its bark, cracked like a turtle's shell, and an old axe mark near the foot. It stands among the houses of Dangsan-ri, 13 metres tall.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804100000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 410 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804100000"
+      },
+      "access": "Free, always open. In the middle of the village.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Yonhap News TV and Money Today, October 2025. One southern limb is dead. Crown visible at the register point on aerial imagery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/geo_001-the-dangsong-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804100000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632211.jpg",
+        "status": "approved",
+        "width": 1573,
+        "height": 1045
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/geo_001-the-dangsong-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804100000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632215.jpg",
+          "status": "approved",
+          "width": 932,
+          "height": 1399
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}
