@@ -1,5 +1,17 @@
 # LOG
 
+## 2026-12-29 session: Rennes and around, 28 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 28 trees in 6 places in Ille-et-Vilaine, Brittany, all new on the map: Rennes and its ring (16), Liffré (4), Les Iffs (3), Paimpont (2), Pléchâtel (2) and Amanlis (1). Twenty species, from oaks and yews to a cork oak and a Turkish hazel.
+- **The three best:** the oak of Rocmignon at Amanlis, 7.4 metres round and saved from felling in 1970; the red cedar in Saint-Grégoire with the metal rungs of a lookout post of 1944; the hollow churchyard yew of Saint-Brieuc-des-Iffs, about 7 metres round.
+- **Sign of life:** each was looked at on the French aerial photograph, flown here in May 2026, after storm Ciarán. The survey itself is undated and runs from 1993 to about 2020.
+- **Not certain:** six pins say approximate. The ages are estimates by the surveyors, not counts. The holly of Milon, 7 metres round, may be several stems. The rungs at Saint-Grégoire and the rescue at Amanlis rest on the survey alone. The Japanese and Korean names were not read by native speakers.
+- **One photograph**, the Chêne des Hindrés (CC BY-SA 4.0, looked at). Free photographs of the others were only partly searched, because Wikimedia Commons refused further requests.
+- **Three are seen from the road or path only**, and their pins stand on the viewing place: the redwood of Saint-Aubin-d'Aubigné, the pear of La Tréhonais, the holm oak by the Parc des Tanneurs.
+- **Left out:** 16 with reasons in data/leads/_ille-et-vilaine-register.json. Among them the oak grown against the chapel of Tertre Alix (no known public path) and the yew with an oak and a holly in its trunk at La Chapelle-Bouëxic (not checked since 1993).
+- **The register:** 207 trees, 26 used. Most of the rest are in private gardens or of ordinary size. It is ODbL, so we take facts only, show no dots and credit it on the sources page.
+- No press work, no mails. About 400k tokens, an estimate.
+
 ## 2026-12-29 session: Latvia, 80 new trees in the app
 
 - **In the app after the next deploy, no web pages.** Latvia goes from 9 trees to 89: 77 in 31 new places and 3 more in Riga. From the national register of protected trees (CC0). The best: the Senči Oak of Kaive (10.5 metres round, the thickest tree in the Baltic states), Rieteklis's Juniper near Valmiera and Glück's Oaks in Alūksne (1685 and 1689).
