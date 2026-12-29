@@ -1,0 +1,55 @@
+{
+  "city": "Tanabe",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Tanabe is where the Nakahechi, the best known route of the Kumano Kodo, begins. At Nonaka the path passes old cedars whose branches all point one way. The cedars line the stone steps up to a small shrine, Tsugizakura-oji. You can stop there on the walk itself, or come by road and climb the steps. It is free and always open.",
+  "meta_description": "Tanabe is where the Nakahechi, the best known route of the Kumano Kodo, begins. The One-sided Cedars of Nonaka, 7.5 metres round.",
+  "question_meta": "In Tanabe it is the One-sided Cedars of Nonaka, 7.5 metres round. The age given for it is roughly 800 years, by tradition.",
+  "question_answer": "In Tanabe it is the One-sided Cedars of Nonaka, 7.5 metres round. The age given for it is roughly 800 years, by tradition.",
+  "question_context": "Pilgrims saw a sign in it: the branches point southeast, towards Nachi, where they were going. The real reason is the light and the shape of the hill. Early in the twentieth century many shrine woods in Kumano were cut down. The naturalist Minakata Kumagusu fought against it, and these cedars were saved. The largest is about 7.5 metres round and they are said to be 800 years old. Sugi is an evergreen, and it is a relative of the American redwoods rather than a true cedar. The bark is reddish and comes off in long strips. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2023 other crowns stand close to it, so look around you when you arrive.",
+  "faq": [
+    {
+      "q": "How do I find the One-sided Cedars of Nonaka?",
+      "a": "You can recognise them by the branches, which all grow to one side. They stand around Tsugizakura-oji, a small shrine on the Kumano Kodo. Free, always open. On the Nakahechi route of the Kumano Kodo."
+    }
+  ],
+  "oldest_tree_id": "tnb_001",
+  "hero_tree_id": "tnb_001",
+  "trees": [
+    {
+      "id": "tnb_001",
+      "name": "The One-sided Cedars of Nonaka",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "Roughly 800 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 750,
+      "height_m": 32.0,
+      "location": {
+        "address": "Tsugizakura-oji, Nonaka, Nakahechi, Tanabe, Wakayama, Japan",
+        "latitude": 33.82833,
+        "longitude": 135.63417,
+        "neighbourhood": "Nonaka, Nakahechi"
+      },
+      "story": "All the branches of these cedars point the same way, southeast, towards Nachi, where the pilgrims on this road were going. Light and the shape of the hill explain it. They still stand because the naturalist Minakata Kumagusu fought the felling of shrine woods in Kumano early in the twentieth century.",
+      "how_to_recognise": "You can recognise them by the branches, which all grow to one side. They stand around Tsugizakura-oji, a small shrine on the Kumano Kodo.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/nonaka-ippousugi.htm",
+        "https://ja.wikipedia.org/wiki/継桜王子",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open. On the Nakahechi route of the Kumano Kodo.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2023-03-14.",
+      "verify_notes": "Alive: Commons photographs up to August 2023. Pin stays approximate: other crowns close by on the image of 2023-03-14. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

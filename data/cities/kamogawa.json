@@ -1,0 +1,55 @@
+{
+  "city": "Kamogawa",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Above the fishing town of Kamogawa in Chiba is Seicho-ji, the temple where Nichiren became a monk. The cedar in its grounds is about 15 metres round. Nichiren entered this temple as a boy of twelve in 1233. People call the tree the thousand year cedar, though the estimates of its age run from 400 years to 800. It stands behind a fence, in grounds that are free to enter.",
+  "meta_description": "Above the fishing town of Kamogawa in Chiba is Seicho-ji, the temple where Nichiren became a monk. The Thousand Year Cedar of Seicho-ji, 15.1 metres round.",
+  "question_meta": "In Kamogawa it is the Thousand Year Cedar of Seicho-ji, 15.1 metres round. The age given for it is between 400 and 800 years.",
+  "question_answer": "In Kamogawa it is the Thousand Year Cedar of Seicho-ji, 15.1 metres round. The age given for it is between 400 and 800 years.",
+  "question_context": "When the cedar was protected in 1924 the trunk was about 12 metres round, and in 2000 it was about 15. Part of that difference is where they held the tape, because the second time was a little lower down and this trunk widens sharply near the ground. It is about 47 metres high, so step back to see the top. Sugi is an evergreen, and it is a relative of the American redwoods rather than a true cedar. The bark is reddish and comes off in long strips. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+    {
+      "q": "How do I find the Thousand Year Cedar of Seicho-ji?",
+      "a": "You can recognise it by the trunk, about 15 metres round, which widens sharply near the ground. It stands behind a fence in the temple grounds. Free, open temple grounds on Mount Kiyosumi."
+    }
+  ],
+  "oldest_tree_id": "kgw_001",
+  "hero_tree_id": "kgw_001",
+  "trees": [
+    {
+      "id": "kgw_001",
+      "name": "The Thousand Year Cedar of Seicho-ji",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "Between 400 and 800 years",
+      "age_min": 400,
+      "age_max": 800,
+      "age_basis": "source",
+      "girth_cm": 1510,
+      "height_m": 47.0,
+      "location": {
+        "address": "Seicho-ji, Kiyosumi 322-1, Kamogawa, Chiba, Japan",
+        "latitude": 35.16006,
+        "longitude": 140.1515,
+        "neighbourhood": "Kiyosumi"
+      },
+      "story": "People here call it the thousand year cedar, though the estimates run from 400 years to 800. When it was protected in 1924 its trunk was measured at about 12 metres round, and in 2000 at about 15, a little lower down. It stands at the temple where the monk Nichiren entered as a boy of twelve in 1233.",
+      "how_to_recognise": "You can recognise it by the trunk, about 15 metres round, which widens sharply near the ground. It stands behind a fence in the temple grounds.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/kiyosumi-oosugi.htm",
+        "https://ja.wikipedia.org/wiki/清澄の大スギ",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open temple grounds on Mount Kiyosumi.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-01-30.",
+      "verify_notes": "Alive: listed as open to visitors by the Chiba tourist board; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2025-01-30. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

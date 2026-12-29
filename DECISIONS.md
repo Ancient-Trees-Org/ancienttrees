@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-29: 37 Japanese trees from the national giant-tree survey go live
+
+Hidde, on the list of 37 with how sure we were of each: "Alle 37 erin". That includes the seven with thin proof that they still stand (Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo, Yakusho-ji); their pages say no recent photograph was found. App first, and Japan is not open for more.
+
 ## 2026-12-29: Norway and South Korea once more, from their national registers
 
 Hidde: "ja start noorwegen en zuid-korea", on the proposal to pick the best trees out of the two registers that are national and open. Norway stood at 47 trees and South Korea at 67. About 300k tokens each, app first, and both close again after their run.

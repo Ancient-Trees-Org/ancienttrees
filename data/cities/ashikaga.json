@@ -1,0 +1,62 @@
+{
+  "city": "Ashikaga",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Ashikaga in Tochigi gave its name to a line of shoguns. Their family temple, Banna-ji, is in the middle of town, with a double ginkgo in front of the pagoda. The temple began as the private chapel in the family's own house. The ginkgo is two trunks that grew into one, 8.5 metres round, with a single round crown above them.",
+  "meta_description": "Ashikaga in Tochigi gave its name to a line of shoguns. The Great Ginkgo of Banna-ji, 8.5 metres round.",
+  "question_meta": "In Ashikaga it is the Great Ginkgo of Banna-ji, 8.5 metres round. The age given for it is roughly 550 years.",
+  "question_answer": "In Ashikaga it is the Great Ginkgo of Banna-ji, 8.5 metres round. The age given for it is roughly 550 years.",
+  "question_context": "You can walk in for free, and the tree is easy to find in front of the small two-storey pagoda. The age of about 550 years is an estimate. The last ten days of November are the best time, when the crown and the ground below it are both yellow. The temple is in the middle of the old town, so a visit fits in a walk through the streets around it. Old ginkgos send up new stems from the base, which is why a very old one often looks like several trees standing close together. The leaves turn clear yellow in autumn and then fall almost all at once. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown.",
+  "faq": [
+    {
+      "q": "How do I find the Great Ginkgo of Banna-ji?",
+      "a": "You can recognise it by the double trunk under a single round crown. It stands in front of the small two-storey pagoda in the temple grounds. Free, open temple grounds in the centre of Ashikaga."
+    }
+  ],
+  "oldest_tree_id": "ask_001",
+  "hero_tree_id": "ask_001",
+  "trees": [
+    {
+      "id": "ask_001",
+      "name": "The Great Ginkgo of Banna-ji",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Roughly 550 years",
+      "age_basis": "source",
+      "girth_cm": 850,
+      "height_m": 30.0,
+      "location": {
+        "address": "Banna-ji, Ietomicho, Ashikaga, Tochigi, Japan",
+        "latitude": 36.33737,
+        "longitude": 139.45197,
+        "neighbourhood": "Ietomicho"
+      },
+      "story": "Banna-ji began as the private chapel in the house of the Ashikaga, the family that later gave Japan its shoguns. This ginkgo stands in front of the temple's pagoda. It is two trunks that grew together, 8.5 metres round, with one crown between them.",
+      "how_to_recognise": "You can recognise it by the double trunk under a single round crown. It stands in front of the small two-storey pagoda in the temple grounds.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/bannaji-ichou.html",
+        "https://weathernews.jp/koyo/spot/24886/",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open temple grounds in the centre of Ashikaga.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "the last ten days of November, when it is at its most golden"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 5 m onto the crown seen on Esri World Imagery, image of 2025-06-07.",
+      "verify_notes": "Alive: Commons photographs up to May 2025. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

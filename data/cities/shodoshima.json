@@ -1,0 +1,94 @@
+{
+  "city": "Shodoshima",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Shodoshima is an island in the Seto Inland Sea with olives, a pilgrimage of 88 temples and two trees that look like small woods: a juniper at Hosho-in and a cycad at Seigan-ji. The juniper is 16.9 metres round at the base and splits into three great limbs. The cycad is about six metres round and five metres high, and it stands close to the harbour of Futaomote.",
+  "meta_description": "Two old trees on an island in the Seto Inland Sea: The Juniper of Hosho-in, 16.9 metres round.",
+  "question_meta": "Two trees: the Juniper of Hosho-in and the Cycad of Seigan-ji. You can walk up to both of them.",
+  "question_answer": "Two trees: the Juniper of Hosho-in and the Cycad of Seigan-ji. You can walk up to both of them.",
+  "question_context": "Legend says that the emperor Ojin planted the juniper, more than 1500 years ago. In August 2025 the island celebrated that it had been a special natural monument for 70 years, and every December the people of the area hang a new straw rope on it. The cycad is on the other side of the island, at stop 31 of the pilgrimage. It is a female plant and has been a national monument since 1924. This is a Chinese juniper, a slow evergreen with twisted wood that is often planted at temples. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. Both pins were measured at the trees and fall on their crowns in aerial photographs. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Juniper of Hosho-in?",
+      "a": "You can recognise it by the three great limbs that split near the ground, and by the thick straw rope. It stands in the grounds of Hosho-in, beside the temple buildings. Open temple grounds on the island of Shodoshima."
+    },
+    {
+      "q": "How do I find the Cycad of Seigan-ji?",
+      "a": "You can recognise it by the many trunks that all come out of one base. It fills the middle of the small temple yard, in front of the hall. Free, open temple grounds about 200 metres from the harbour of Futaomote."
+    }
+  ],
+  "oldest_tree_id": "sds_001",
+  "hero_tree_id": "sds_001",
+  "trees": [
+    {
+      "id": "sds_001",
+      "name": "The Juniper of Hosho-in",
+      "species": "Chinese Juniper (Juniperus chinensis)",
+      "age_estimate": "Over 1500 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 1690,
+      "height_m": 20.9,
+      "location": {
+        "address": "Hosho-in, Kamisho, Tonosho, Shozu, Kagawa, Japan",
+        "latitude": 34.49319,
+        "longitude": 134.19747,
+        "neighbourhood": "Kamisho, Tonosho"
+      },
+      "story": "Three huge limbs leave the trunk close to the ground and go their own way, so that one juniper looks like a small wood. The base is 16.9 metres round. Legend says the emperor Ojin planted it. In August 2025 the island celebrated 70 years of its rank as a special natural monument, and every December people hang a new straw rope.",
+      "how_to_recognise": "You can recognise it by the three great limbs that split near the ground, and by the thick straw rope. It stands in the grounds of Hosho-in, beside the temple buildings.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/houshouin-shinpaku.htm",
+        "https://www.pref.kagawa.lg.jp/kocho/chijipage/chijicolumn/202511.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Open temple grounds on the island of Shodoshima.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-10-17.",
+      "verify_notes": "Alive: the governor attended its anniversary on 22 August 2025. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sds_002",
+      "name": "The Cycad of Seigan-ji",
+      "species": "Sago Palm (Cycas revoluta)",
+      "age_estimate": "Over 1000 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 600,
+      "height_m": 5.0,
+      "location": {
+        "address": "Seigan-ji, Futaomote, Shodoshima, Shozu, Kagawa, Japan",
+        "latitude": 34.46156,
+        "longitude": 134.24356,
+        "neighbourhood": "Futaomote"
+      },
+      "story": "It looks like a planted group, but at the root it is one cycad, about six metres round. It is a female plant with many trunks, five metres high, and has been a national monument since 1924. Seigan-ji is stop 31 of the 88 on the pilgrimage around Shodoshima.",
+      "how_to_recognise": "You can recognise it by the many trunks that all come out of one base. It fills the middle of the small temple yard, in front of the hall.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/seiganji-sotetsu.htm",
+        "https://www.pref.kagawa.lg.jp/kenkyoui/shogaigakushu/bunkazai/culturalassets/culturalassets_14.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open temple grounds about 200 metres from the harbour of Futaomote.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2021-05-23.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2021-05-23. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 # LOG
 
-## 2026-12-29 session: 37 Japanese trees ready for Hidde to look at, nothing published
+## 2026-12-29 session: 37 Japanese trees go to the app
 
-- **Nothing changed on the product.** 37 trees in 35 places are written and staged, 34 of the places new. Miyagi and Tochigi had no tree at all, most of the other prefectures one or two. They wait for his yes.
-- 23 pins fall on the crown in an aerial photograph, 14 are approximate. For 7 the proof that the tree still stands is thin: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji. Each of those pages says so.
+- **New in the app: 37 trees in 35 Japanese places**, 34 of the places new, with names in eight languages. Miyagi and Tochigi had no tree at all. Hidde saw the list: "Alle 37 erin". No web pages, app first.
+- 23 pins fall on the crown in an aerial photograph, 14 are approximate. None has a photograph of ours yet.
+- For 7 the proof that the tree still stands is thin, and their pages say so: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji.
 - 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
 - The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
-- To publish: scripts/build_japan_kyoju_2026_12_29.py says how. Japan is not open for our own research in findable.py yet.
+
 ## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
 
 - **The Oak Avenue of Via Lame (Volta Reno) follows its reader's edited text.** Their note on the page now shows the new words. The story now says the avenue is more than two kilometres long and that a provision of 27 January 1943 first described it as an avenue of centuries-old oaks. It also says today's oaks were planted more than fifty years ago. The heritage line they no longer give is gone, and the age reads "more than 50 years, by a reader's estimate". Their Pending clears after the deploy.

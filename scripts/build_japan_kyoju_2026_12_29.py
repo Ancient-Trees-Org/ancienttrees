@@ -1,4 +1,4 @@
-"""STAGED, NOT RUN: 37 Japanese trees for Hidde to look at first.
+"""37 Japanese trees. Hidde saw the list and said yes to all of them.
 
     python3 scripts/build_japan_kyoju_2026_12_29.py [--check]
 
@@ -7,8 +7,7 @@ apart, and he sees the list before anything goes live. Picked from the
 Environment Ministry's giant-tree survey (scripts/jp_kyoju_layer.py) and the
 national natural monuments, in the prefectures where we had none or one or two.
 Reads japan-kyoju-dec29-trees.json and -places.json in data/research/.
-Without --check it writes data/cities/, so that waits for his yes. Then:
-    "Japan" goes into findable.RESEARCH_OPEN_COUNTRIES, app first
+APP FIRST: the app gets these, the web not. The names in eight languages:
     python3 scripts/tree_titles.py --apply data/research/japan-kyoju-dec29-titles.json
 Re-runnable: a tree already in its place is left alone.
 """

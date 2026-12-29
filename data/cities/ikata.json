@@ -1,0 +1,55 @@
+{
+  "city": "Ikata",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Ikata runs along the thin Sadamisaki peninsula, the most westerly point of Shikoku. By the ferry harbour of Misaki stand fig trees of a kind that needs the warmth of the south. Six of them stood here when they were protected in 1921. Those that are left stand in a row beside the coast road, with their roots over a stone wall. They are free to see, just northwest of the ferry terminal.",
+  "meta_description": "Ikata runs along the thin Sadamisaki peninsula, the most westerly point of Shikoku. The Akou Trees of Misaki, 7 metres round.",
+  "question_meta": "In Ikata it is the Akou Trees of Misaki, 7 metres round. The age given for it is 300 to 600 years, depending on the source.",
+  "question_answer": "In Ikata it is the Akou Trees of Misaki, 7 metres round. The age given for it is 300 to 600 years, depending on the source.",
+  "question_context": "This is close to the northern edge of where the akou can live. The largest is about seven metres round and 14 metres high. The sources do not agree on the age, and give anything from 300 to 600 years. If you are waiting for the ferry to Kyushu, you have time to walk over and see how the roots hold the wall. The akou is a fig that drops roots from its branches and trunk. The small figs grow straight on the wood, and the tree can shed its leaves and grow new ones at almost any time of year. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2023 other crowns stand close to it, so look around you when you arrive. We found no dated photograph of the last few years, so a picture from you would help the next visitor.",
+  "faq": [
+    {
+      "q": "How do I find the Akou Trees of Misaki?",
+      "a": "You can recognise them by the row they stand in, evergreen crowns side by side along prefectural road 256, just northwest of the ferry terminal. Free, always open. Beside the harbour where the ferry leaves for Kyushu."
+    }
+  ],
+  "oldest_tree_id": "ikt_001",
+  "hero_tree_id": "ikt_001",
+  "trees": [
+    {
+      "id": "ikt_001",
+      "name": "The Akou Trees of Misaki",
+      "species": "Akou (Ficus superba var. japonica)",
+      "age_estimate": "300 to 600 years, depending on the source",
+      "age_min": 300,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 700,
+      "height_m": 14.0,
+      "location": {
+        "address": "Misaki, Ikata, Nishiuwa, Ehime, Japan",
+        "latitude": 33.39175,
+        "longitude": 132.11756,
+        "neighbourhood": "Misaki"
+      },
+      "story": "Akou are figs of the warm south, and this is close to the northern edge of where they grow. There were six when they were protected in 1921. Those that are left stand in a row along the road by the ferry harbour. The largest is seven metres round.",
+      "how_to_recognise": "You can recognise them by the row they stand in, evergreen crowns side by side along prefectural road 256, just northwest of the ferry terminal.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/misaki-akou.htm",
+        "https://rurubu.jp/andmore/spot/80037026",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open. Beside the harbour where the ferry leaves for Kyushu.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2023-11-22.",
+      "verify_notes": "Alive: crowns on imagery of November 2023; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2023-11-22. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
