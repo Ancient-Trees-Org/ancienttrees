@@ -784,6 +784,21 @@
    "agreed": null
   },
   {
+   "id": "tip:3281",
+   "seen": "2026-12-29",
+   "kind": "a tip without a photograph",
+   "tree": "A46BE0D0-19B1-4990-B50D-50477DBCB706",
+   "city": "Leesburg",
+   "species": null,
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "verdict": "lead",
+   "reason": "App tree whose sighting and photograph had not reached the database 25 minutes after the submission; filed in data/leads/leesburg.json and judged from the photograph when the intake brings it in, not blind (as tip:3151).",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
