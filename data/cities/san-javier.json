@@ -1,0 +1,64 @@
+{
+  "city": "San Javier",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Behind the mission church of San Javier, in Baja California Sur, grows an olive of about 300 years that still bears fruit. It was part of the first mission orchard, and it has a huge twisted trunk and low, spreading limbs. Accounts differ on which Jesuit planted it, in 1699 or in 1700. The village is about 35 kilometres by road from Loreto, and the church and its museum are open during the day.",
+  "meta_description": "The old olive behind Mission San Javier in Baja California Sur was planted around 1700 and still bears fruit. It is 35 km from Loreto.",
+  "question_meta": "The oldest known tree in San Javier is the olive behind the mission church, planted around 1700 and still bearing fruit.",
+  "question_answer": "The oldest known tree in San Javier is the old olive behind the mission church, about 300 years old. One account says the Jesuit Juan María de Salvatierra planted it in 1700, another that Francisco María Piccolo did so in 1699.",
+  "question_context": "The full name of the church is Misión de San Francisco Javier de Viggé-Biaundó. Walk around to the back and you come to the old orchard, which was part of the first orchard of the mission. The olive is there. You will know it by the trunk, which is huge, gnarled and twisted, and by the limbs that spread low over the ground. The local press reports that it still carries olives. The two planting stories are only a year apart. A news report from 2025, which refers to historical records, gives 1700 and Juan María de Salvatierra. The other account gives 1699 and Francisco María Piccolo. The church and the museum are open from roughly nine in the morning until five in the afternoon. One source mentions a fee of about 20 pesos for the church, the museum and the olive area, and another says it is free, so bring some cash. San Javier belongs to the municipality of Loreto, and the road from Loreto is about 35 kilometres.",
+  "faq": [
+    {
+      "q": "How old is the olive of San Javier?",
+      "a": "About 300 years. The two accounts of its planting give 1699 and 1700."
+    },
+    {
+      "q": "How do I get there?",
+      "a": "By road from Loreto, about 35 kilometres. The olive stands in the old orchard behind the mission church."
+    },
+    {
+      "q": "Is there an entry fee?",
+      "a": "Sources differ. One says about 20 pesos for the church, the museum and the olive area, another says it is free."
+    }
+  ],
+  "hero_tree_id": "sjv_001",
+  "oldest_tree_id": "sjv_001",
+  "trees": [
+    {
+      "id": "sjv_001",
+      "name": "The Old Olive of Mission San Javier",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "roughly 300 years",
+      "age_min": 280,
+      "age_max": 330,
+      "location": {
+        "address": "Behind the Misión de San Francisco Javier de Viggé-Biaundó, San Javier, Municipio de Loreto, Baja California Sur",
+        "latitude": 25.85937,
+        "longitude": -111.544931,
+        "neighbourhood": "San Javier"
+      },
+      "story": "This olive still bears fruit after about 300 years. It grows in the old orchard behind the mission church of San Javier. One account says the Jesuit Juan María de Salvatierra planted it in 1700, another gives the credit to Francisco María Piccolo in 1699. The trunk is huge and twisted, with low, spreading limbs.",
+      "how_to_recognise": "You can recognise it by its huge, twisted trunk and low, spreading limbs. It stands in the old orchard behind the mission church.",
+      "verified_sources": [
+        "https://www.tusbuenasnoticias.com/noticias/turismo/2025/05/12/45059-como-llegar-a-san-javier-baja-california-para-ver-el-arbol-de-olivo-de-300-anos-",
+        "https://programadestinosmexico.com/2/es/arquitectura-religiosa/mision-de-san-francisco-javier-biaundo-bcs",
+        "https://www.inaturalist.org/observations/152324559"
+      ],
+      "access": "In the old orchard behind the mission church, about 35 km by road from Loreto. The church and museum are open from roughly 9:00 to 17:00. Sources differ on the fee, about 20 pesos or free.",
+      "location_precision": "confirmed",
+      "verify_notes": "Huge twisted, gnarled trunk with low spreading limbs. News report (2025): planted 1700 per historical records, attributed to Jesuit Juan María de Salvatierra; another account credits Francisco María Piccolo, 1699. Part of the first mission orchard. Still bears olives (local press). Fee sources conflict. Pin = geotag of CC BY-SA iNaturalist photo of the trunk (2023-03-25); many observations cluster there, latest 2026-09. Other photo leads CC BY: observations 346383117 (2026), 195242437.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262940788/medium.jpeg",
+        "license": "CC BY-SA",
+        "attribution": "Juan Cruzado Cortés, via iNaturalist",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 375,
+        "height": 500,
+        "taken_month": 3
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

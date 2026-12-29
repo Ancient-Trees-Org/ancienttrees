@@ -12417,6 +12417,68 @@
   ]
  },
  "Crataegus × lavallei": {},
+ "Crateva": {
+  "en": [
+   "Crateva",
+   "crateva"
+  ],
+  "de": [
+   "Crateva"
+  ],
+  "es": [
+   "Crateva"
+  ],
+  "fr": [
+   "Crateva"
+  ],
+  "it": [
+   "Crateva"
+  ],
+  "ja": [
+   "ギョボク属"
+  ],
+  "nl": [
+   "Crateva"
+  ],
+  "pt": [
+   "Crateva"
+  ]
+ },
+ "Crateva religiosa": {
+  "en": [
+   "Balai Lamok",
+   "Crateva religiosa",
+   "abiyuch",
+   "barna",
+   "bidasi",
+   "sacred garlic pear",
+   "spider tree",
+   "temple plant",
+   "varuna"
+  ],
+  "ja": [
+   "ギョボク",
+   "ギョボク属"
+  ],
+  "fr": [
+   "Crateva religiosa"
+  ],
+  "it": [
+   "Crateva religiosa"
+  ],
+  "nl": [
+   "Crateva religiosa"
+  ],
+  "pt": [
+   "Crateva"
+  ],
+  "de": [
+   "Crateva religiosa"
+  ],
+  "es": [
+   "Crateva"
+  ]
+ },
  "Crescentia": {
   "en": [
    "Crescentia",
@@ -17364,6 +17426,29 @@
   ],
   "pt": [
    "Ficus concinna"
+  ]
+ },
+ "Ficus crocata": {
+  "de": [
+   "Ficus crocata"
+  ],
+  "en": [
+   "Ficus crocata"
+  ],
+  "es": [
+   "Ficus crocata"
+  ],
+  "fr": [
+   "Ficus crocata"
+  ],
+  "it": [
+   "Ficus crocata"
+  ],
+  "nl": [
+   "Ficus crocata"
+  ],
+  "pt": [
+   "Ficus crocata"
   ]
  },
  "Ficus elastica": {
@@ -24666,6 +24751,54 @@
   ]
  },
  "Millettia or": {},
+ "Mimosa": {
+  "en": [
+   "Mimosa",
+   "mimosas",
+   "sensitive plant"
+  ],
+  "fr": [
+   "Mimosa",
+   "Mimosa hostilis",
+   "Mimosas"
+  ],
+  "de": [
+   "Mimosa",
+   "Mimosen",
+   "Sinnpflanzen"
+  ],
+  "ja": [
+   "Mimosa",
+   "オジギソウ属",
+   "ミモサ",
+   "ミモザ"
+  ],
+  "es": [
+   "Acanthopteron",
+   "Haitimimosa",
+   "Leptoglottis",
+   "Lomoplis",
+   "Mimosa",
+   "Mimosopsis",
+   "Morongia",
+   "Neomimosa",
+   "Pteromimosa",
+   "Schranckiastrum",
+   "Schrankia"
+  ],
+  "pt": [
+   "Mimosa"
+  ],
+  "it": [
+   "Mimosa"
+  ],
+  "ko": [
+   "미모사속"
+  ],
+  "nl": [
+   "Mimosa"
+  ]
+ },
  "Morella": {
   "en": [
    "Morella",
@@ -31338,6 +31471,7 @@
   ]
  },
  "Populus × canescens": {},
+ "Populus × petrowskiana": {},
  "Pouteria": {
   "it": [
    "Aningeria",
@@ -31575,6 +31709,31 @@
   ],
   "nl": [
    "Neltuma glandulosa"
+  ]
+ },
+ "Prosopis laevigata": {
+  "en": [
+   "Prosopis laevigata",
+   "smooth mesquite"
+  ],
+  "es": [
+   "Prosopis laevigata",
+   "mezquite blanco"
+  ],
+  "fr": [
+   "Prosopis laevigata"
+  ],
+  "it": [
+   "Prosopis laevigata"
+  ],
+  "nl": [
+   "Prosopis laevigata"
+  ],
+  "pt": [
+   "Prosopis laevigata"
+  ],
+  "de": [
+   "Prosopis laevigata"
   ]
  },
  "Prosopis pallida": {

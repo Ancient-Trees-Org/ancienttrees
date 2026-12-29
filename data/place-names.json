@@ -656,6 +656,10 @@
 "ja": "キャンベラ",
 "ko": "캔버라"
 },
+"cancun": {
+"ja": "カンクン",
+"ko": "캉쿤"
+},
 "canicosa-de-la-sierra": {},
 "cannock-chase": {
 "ja": "キャノック・チェイス"
@@ -663,6 +667,10 @@
 "canterbury": {
 "ja": "カンタベリー",
 "ko": "캔터베리"
+},
+"caotun": {
+"ja": "草屯鎮",
+"ko": "차오툰진"
 },
 "cape-neddick": {},
 "cape-town": {
@@ -713,6 +721,10 @@
 "fr": "Castelló de la Plana",
 "ja": "カステリョン・デ・ラ・プラナ",
 "ko": "카스테욘데라플라나"
+},
+"castelo-branco": {
+"ja": "カステロ・ブランコ",
+"ko": "카스텔루브랑쿠"
 },
 "castle-donington": {
 "ja": "キャッスル・ドニントン",
@@ -781,6 +793,10 @@
 "ko": "체스키크룸로프"
 },
 "chadds-ford": {},
+"changhua": {
+"ja": "彰化",
+"ko": "장화"
+},
 "chapel-hill-north-carolina": {},
 "charleston": {
 "ja": "チャールストン",
@@ -1200,6 +1216,10 @@
 "ko": "판햄"
 },
 "felsomocsolad": {},
+"fenglin": {
+"ja": "鳳林鎮",
+"ko": "펑린진"
+},
 "ferrara": {
 "fr": "Ferrare",
 "ja": "フェラーラ",
@@ -1445,6 +1465,10 @@
 "gliniak": {},
 "goliad": {},
 "goll-woods": {},
+"gongguan": {
+"ja": "公館郷",
+"ko": "궁관향"
+},
 "gonzales-texas": {},
 "goose-island-state-park": {
 "fr": "Parc d'État de Goose Island"
@@ -1552,6 +1576,10 @@
 "fr": "Guimarães",
 "ja": "ギマランイス",
 "ko": "기마랑이스"
+},
+"gukeng": {
+"ja": "古坑郷",
+"ko": "구컹향"
 },
 "gumeli": {
 "nl": "Gümeli",
@@ -1904,6 +1932,7 @@
 "ja": "イフラヴァ",
 "ko": "이흘라바"
 },
+"jiji": {},
 "johnstown-castle": {},
 "kaga": {
 "ja": "加賀",
@@ -2241,6 +2270,10 @@
 "lexington-kentucky": {},
 "liberia-costa-rica": {},
 "liernu": {},
+"ligang": {
+"ja": "里港郷",
+"ko": "리강향"
+},
 "lightning-ridge": {
 "ja": "ライトニング・リッジ"
 },
@@ -2394,6 +2427,7 @@
 "ja": "前橋",
 "ko": "마에바시"
 },
+"mafra": {},
 "magescq": {},
 "magliano-in-toscana": {
 "ja": "マリアーノ・イン・トスカーナ",
@@ -2526,6 +2560,7 @@
 "ja": "マーリー",
 "ko": "메를리"
 },
+"mesquitela": {},
 "messina": {
 "es": "Mesina",
 "fr": "Messine",
@@ -2633,6 +2668,7 @@
 },
 "monchique": {},
 "monroe-wisconsin": {},
+"monsaraz": {},
 "monte-faito": {},
 "monterey": {
 "ja": "モントレー",
@@ -2744,6 +2780,7 @@
 "ja": "ナント",
 "ko": "낭트"
 },
+"nantou": {},
 "naples": {
 "nl": "Napels",
 "de": "Neapel",
@@ -2875,6 +2912,10 @@
 "north-vancouver": {
 "ja": "ノース・バンクーバー",
 "ko": "노스밴쿠버"
+},
+"north-walsham": {
+"ja": "北ワルシャム",
+"ko": "노스 월샴"
 },
 "norwich": {
 "ja": "ノリッジ",
@@ -3217,6 +3258,7 @@
 "ja": "ポズナン",
 "ko": "포즈난"
 },
+"praesto": {},
 "prague": {
 "nl": "Praag",
 "de": "Prag",
@@ -3306,6 +3348,7 @@
 "ja": "レーゲンスブルク",
 "ko": "레겐스부르크"
 },
+"reguengo-do-fetal": {},
 "renavas": {},
 "reyersviller": {},
 "reykjavik": {
@@ -3874,6 +3917,14 @@
 "ko": "시라쿠사"
 },
 "taasinge": {},
+"taichung": {
+"ja": "台中",
+"ko": "타이중"
+},
+"tainan": {
+"ja": "台南",
+"ko": "타이난"
+},
 "taipei": {
 "de": "Taipeh",
 "es": "Taipéi",
@@ -3944,6 +3995,14 @@
 "fr": "Taormine",
 "ja": "タオルミーナ",
 "ko": "타오르미나"
+},
+"taos": {
+"ja": "タオス",
+"ko": "타오스"
+},
+"taoyuan": {
+"ja": "桃園",
+"ko": "타오위안"
 },
 "tarragona": {
 "fr": "Tarragone",
@@ -4073,6 +4132,7 @@
 "ja": "トゥールーズ",
 "ko": "툴루즈"
 },
+"trancoso": {},
 "tranekaer": {},
 "trate": {},
 "trencianske-stankovce": {},
@@ -4240,6 +4300,9 @@
 "ja": "ビクトリア",
 "ko": "빅토리아"
 },
+"vieira-do-minho": {
+"ja": "ヴィエラ・ド・ミーニョ"
+},
 "vienna": {
 "nl": "Wenen",
 "de": "Wien",
@@ -4255,6 +4318,10 @@
 },
 "vigeois": {
 "ja": "ヴィジョワ"
+},
+"vila-real": {
+"ja": "ヴィラ・レアル",
+"ko": "빌라헤알"
 },
 "vilafant": {
 "ja": "ビラファント"

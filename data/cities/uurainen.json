@@ -1,0 +1,56 @@
+{
+  "city": "Uurainen",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Uurainen is a rural municipality north-west of Jyväskylä. In the forest at Kyynämöinen stands a thick pine with a twisted trunk, called Esan petäjä. A short trail marked with blue paint leads to it from the road. The trunk is about three and a half metres round. The municipality looks after the trail, which is half a kilometre long and free to walk, but it does not clear it in winter.",
+  "meta_description": "Esa's Pine near Uurainen has a twisted trunk about three and a half metres round. A half-kilometre trail leads to it.",
+  "hero_tree_id": "uur_001",
+  "oldest_tree_id": "uur_001",
+  "question_meta": "Uurainen's most remarkable old tree is Esa's Pine, a twisted pine about three and a half metres round at the end of a short trail.",
+  "question_answer": "The most remarkable old tree in Uurainen is Esa's Pine, at the end of a trail of about half a kilometre from Muuraismäentie. It is free to visit.",
+  "question_context": "The municipality looks after the trail. In winter it is not cleared. The pine was once measured at 113 centimetres across, which comes to about three and a half metres round.\n\nThe trunk of this pine has turned as it grew. On one side the bark has come away, and there you can see the grain of the wood winding round to the left. It is about three and a half metres round.\n\nIt is a protected natural monument, and a trail of about half a kilometre leads to it from Muuraismäentie, west of Uurainen.\n\nYou can recognise it by the strip without bark, where the wood twists round the trunk. It stands at the end of the trail marked with blue paint, much thicker than the trees around it.\n\nFree, marked nature trail of about 0.5 km one way (blue paint) from a narrow lay-by on Muuraismäentie; maintained by Uurainen municipality; no winter maintenance.",
+  "faq": [
+    {
+      "q": "How long is the walk to Esa's Pine?",
+      "a": "About half a kilometre each way, from a small lay-by on Muuraismäentie. Follow the blue paint marks."
+    },
+    {
+      "q": "Can you go in winter?",
+      "a": "The trail is not maintained in winter, so expect snow."
+    }
+  ],
+  "trees": [
+    {
+      "id": "uur_001",
+      "name": "Esa's Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 355,
+      "location": {
+        "address": "Muuraismäentie 340, 41220 Uurainen",
+        "latitude": 62.456944,
+        "longitude": 25.3075,
+        "neighbourhood": "Kyynämöinen"
+      },
+      "story": "The trunk of this pine has turned as it grew. On one side the bark has come away, and there you can see the grain of the wood winding round to the left. It is about three and a half metres round.\n\nIt is a protected natural monument, and a trail of about half a kilometre leads to it from Muuraismäentie, west of Uurainen.",
+      "how_to_recognise": "You can recognise it by the strip without bark, where the wood twists round the trunk. It stands at the end of the trail marked with blue paint, much thicker than the trees around it.",
+      "verified_sources": [
+        "https://visitjyvaskyla.fi/en/attractions/esan-petaja-nature-trail/",
+        "https://retkipaikka.fi/esan-petaja-uurainen/",
+        "https://fi.wikipedia.org/wiki/Kyyn%C3%A4m%C3%B6inen"
+      ],
+      "access": "Free, marked nature trail of about 0.5 km one way (blue paint) from a narrow lay-by on Muuraismäentie; maintained by Uurainen municipality; no winter maintenance.",
+      "location_precision": "approximate",
+      "curation_status": "flagged",
+      "verify_notes": "Protected natural monument. Girth 355 cm is computed from the published diameter 113 cm (retkipaikka, wikipedia: 'once measured'). Trunk twisted counterclockwise; thick plated bark, peeled on one side showing the spiral grain; tall (retkipaikka, published 31.5.2014, author wondered whether it was starting to turn into a dead snag). Alive: newest direct observation is that 2014 article; current Visit Jyväskylä listing still presents the trail to the pine; lifecheck NONE. Pin is Wikidata Q18681727; Visit Jyväskylä gives 62.45517, 25.30560 (probably the trail start).",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

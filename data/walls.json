@@ -330,6 +330,11 @@
       "slug": "nuremberg",
       "kind": "verify",
       "released_at": "2026-11-24T06:36:04+00:00"
+    },
+    {
+      "slug": "turku",
+      "kind": "verify",
+      "released_at": "2026-12-29T09:17:44+00:00"
     }
   ]
 }

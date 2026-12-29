@@ -2344,6 +2344,17 @@
  "Crataegus × lavallei": {
   "de": "Lederblättriger Weißdorn"
  },
+ "Crateva": {
+  "de": "Crateva",
+  "es": "Crateva",
+  "pt": "Crateva"
+ },
+ "Crateva religiosa": {
+  "de": "Crateva religiosa",
+  "es": "Crateva religiosa",
+  "fr": "Crateva religiosa",
+  "ja": "ギョボク"
+ },
  "Crescentia": {
   "nl": "Crescentia",
   "es": "Crescentia",
@@ -3256,6 +3267,7 @@
   "ko": "무화과나무"
  },
  "Ficus concinna": {},
+ "Ficus crocata": {},
  "Ficus elastica": {
   "nl": "Indische rubberboom",
   "de": "Gummibaum",
@@ -4556,6 +4568,15 @@
   "pt": "Millettia"
  },
  "Millettia or": {},
+ "Mimosa": {
+  "nl": "Mimosa",
+  "de": "Mimosen",
+  "es": "Mimosa",
+  "it": "Mimosa",
+  "fr": "Mimosa",
+  "pt": "Mimosa",
+  "ko": "미모사속"
+ },
  "Morella": {
   "de": "Morella",
   "fr": "Morella"
@@ -5812,6 +5833,7 @@
   "fr": "Populus ×canadensis"
  },
  "Populus × canescens": {},
+ "Populus × petrowskiana": {},
  "Pouteria": {
   "nl": "Pouteria",
   "es": "Pouteria",
@@ -5855,6 +5877,7 @@
   "fr": "Prosopis glandulosa",
   "pt": "Prosopis glandulosa"
  },
+ "Prosopis laevigata": {},
  "Prosopis pallida": {
   "es": "Prosopis pallida",
   "it": "Neltuma pallida",

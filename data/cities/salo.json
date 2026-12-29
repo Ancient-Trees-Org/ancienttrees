@@ -1,0 +1,57 @@
+{
+  "city": "Salo",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Salo lies halfway between Helsinki and Turku. In the woods at Lahnajärvi, in the east of the municipality, a road sign points to a single tree: Rotomänty, a straight pine 18 metres high. You can park almost beside it. The pine is about 200 years old and has been protected since 1959. It is only a short detour if you are driving between the two cities, and you can visit it for free.",
+  "meta_description": "The Rotomänty Pine near Salo, about 200 years old and 18 metres high, has its own road sign just off the Helsinki to Turku motorway.",
+  "hero_tree_id": "slp_001",
+  "oldest_tree_id": "slp_001",
+  "question_meta": "Salo's most remarkable old tree is the Rotomänty Pine at Lahnajärvi, about 200 years old and 18 metres high.",
+  "question_answer": "The most remarkable old tree in Salo is the Rotomänty Pine at Lahnajärvi, about 200 years old. It is signposted and free to visit.",
+  "question_context": "The name may come from roto, an old word for good breeding, or from the hill beside it, Rotonmäki. Two people who went there in March 2025 describe a massive trunk and a high crown.\n\nThe editor of a book about the landscape trees of south-west Finland called this one the pine of pines. It goes up 18 metres on a straight, heavy trunk and opens into a wide crown at the top.\n\nIt is about 200 years old and has been protected since 1959. A road sign with its name points to it from Varesjärventie, a short detour from the motorway between Turku and Helsinki.\n\nYou can recognise it by the straight trunk covered in thick plates of bark, much heavier than the pines around it. It stands beside the small parking place at the end of the signposted gravel road.\n\nFree. Signposted from Varesjärventie; a short gravel road ends at a small parking space (about one car) next to the tree. Snow may close the parking space in winter.",
+  "faq": [
+    {
+      "q": "How do I get to the Rotomänty Pine?",
+      "a": "Take the Lahnajärvi exit from the motorway between Helsinki and Turku and follow the sign from Varesjärventie. There is room for about one car."
+    },
+    {
+      "q": "Is it free?",
+      "a": "Yes."
+    }
+  ],
+  "trees": [
+    {
+      "id": "slp_001",
+      "name": "The Rotomänty Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "roughly 200 years",
+      "age_min": 180,
+      "age_max": 260,
+      "height_m": 18,
+      "location": {
+        "address": "near Varesjärventie 84 (approximate), 25420 Suomusjärvi",
+        "latitude": 60.381588,
+        "longitude": 23.72527,
+        "neighbourhood": "Lahnajärvi, Suomusjärvi"
+      },
+      "story": "The editor of a book about the landscape trees of south-west Finland called this one the pine of pines. It goes up 18 metres on a straight, heavy trunk and opens into a wide crown at the top.\n\nIt is about 200 years old and has been protected since 1959. A road sign with its name points to it from Varesjärventie, a short detour from the motorway between Turku and Helsinki.",
+      "how_to_recognise": "You can recognise it by the straight trunk covered in thick plates of bark, much heavier than the pines around it. It stands beside the small parking place at the end of the signposted gravel road.",
+      "verified_sources": [
+        "https://fi.wikipedia.org/wiki/Rotom%C3%A4nty",
+        "https://finlandnaturally.com/nature-sites/a-majestic-giant-the-rotomanty-pine-salo/",
+        "https://www.outinthenature.com/visiting-impressive-rotomanty-pine-tree-in-suomusjarvi-salo",
+        "https://web.archive.org/web/20140502032931/http://www.ts.fi/teemat/extra/1074192497/Maisemapuut+ovat+ympariston+komistus"
+      ],
+      "access": "Free. Signposted from Varesjärventie; a short gravel road ends at a small parking space (about one car) next to the tree. Snow may close the parking space in winter.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "Protected natural monument since 1959 (fi.wikipedia citing Varsinais-Suomi regional council inventory 2000; outinthenature). 18 m, about 200 years (Suomusjärvi Seura, via outinthenature; fi.wikipedia). Alive: two visit reports March 2025 (finlandnaturally 24.3.2025, outinthenature 20.3.2025): straight massive trunk, plated bark, round holes in bark, lofty crown. Editor of the book 'Varsinaissuomalaisia maisemapuita', Markku Lappalainen, named it one of his favourites, calling it 'the pine of pines' (Turun Sanomat 7.4.2007); says the prefix 'Roto' is said to refer to hereditary excellence (other explanation: Rotonmäki hill beside it). Short detour off the Turku-Helsinki motorway, Lahnajärvi exit. No signboard at the tree, only the road sign. Girth not found. Pin: Commons photo geotag 60.381588,23.725270 (File:Rotomänty 1.JPG, CC BY-SA 3.0, not an accepted licence); OSM natural=tree node 1397745163 within 15 m.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}
