@@ -227,6 +227,326 @@
         "label": "clear yellow autumn colour",
         "kind": "colour"
       }
+    },
+    {
+      "id": "cma_004",
+      "name": "The Four-Trunked Plane of the Roseraie",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "not documented",
+      "girth_cm": 940,
+      "height_m": 30,
+      "location": {
+        "address": "Parc départemental de la Roseraie, 92290 Châtenay-Malabry, France",
+        "latitude": 48.76597,
+        "longitude": 2.27826,
+        "neighbourhood": "Parc de la Roseraie"
+      },
+      "story": "This plane has four trunks and measures 9.40 metres round. The park around it was laid out as an English garden in the 1850s by Louis-Sulpice Varé, who also worked on the Bois de Boulogne, and only opened to the public in August 2025. A year later the tree got the national label Arbre remarquable de France.",
+      "how_to_recognise": "You can recognise it by the four trunks that rise from one foot, 9.40 metres round together. It stands a few steps from the path in the Parc de la Roseraie.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+        "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/331547-parc-de-la-roseraie-chatenay-malabry-hauts-de-seine-92-8-hectares-historic-monument",
+        "https://www.pariszigzag.fr/sortir-paris/balade-paris/parc-chatenay-malabry/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 2215",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public Parc départemental de la Roseraie, open in daytime.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. A wide crown stands at the point on the IGN aerial photograph of August 2024, touching its neighbours.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The four trunks come from a press article on the park; the register gives one girth.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cma_005",
+      "name": "The Pine of the Roseraie",
+      "species": "Austrian Pine (Pinus nigra)",
+      "age_estimate": "planted around 1857, about 169 years old",
+      "age_min": 164,
+      "age_max": 174,
+      "age_basis": "source",
+      "girth_cm": 450,
+      "height_m": 28,
+      "location": {
+        "address": "Parc départemental de la Roseraie, 92290 Châtenay-Malabry, France",
+        "latitude": 48.76621,
+        "longitude": 2.27582,
+        "neighbourhood": "Parc de la Roseraie"
+      },
+      "story": "This pine was planted in 1857, when the landscape gardener Louis-Sulpice Varé was laying out the grounds. It is now 4.50 metres round and 28 metres tall, with a crown almost as wide as the tree is high. In 2026 it was named an Arbre remarquable de France.",
+      "how_to_recognise": "You can recognise it by the thick trunk, 4.50 metres round, under a dark crown 26 metres wide. It stands at the edge of an open lawn in the Parc de la Roseraie.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+        "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/331547-parc-de-la-roseraie-chatenay-malabry-hauts-de-seine-92-8-hectares-historic-monument",
+        "https://www.pariszigzag.fr/sortir-paris/balade-paris/parc-chatenay-malabry/",
+        "https://www.openstreetmap.org/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 15",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public Parc départemental de la Roseraie, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point and an OpenStreetMap tree node stand 12 metres apart at the same crown, which is clear on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The press calls it a Corsican pine; the register says Pinus nigra.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cma_006",
+      "name": "The Bamboo-Leaved Oak of the Arboretum",
+      "species": "Bamboo-leaved Oak (Quercus myrsinifolia)",
+      "age_estimate": "planted around 1895, about 131 years old",
+      "age_min": 126,
+      "age_max": 136,
+      "age_basis": "source",
+      "girth_cm": 405,
+      "height_m": 19,
+      "location": {
+        "address": "Arboretum de la Vallée-aux-Loups, 102 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+        "latitude": 48.77223,
+        "longitude": 2.2715,
+        "neighbourhood": "Arboretum de la Vallée-aux-Loups"
+      },
+      "story": "This is an oak that keeps its leaves in winter, and they look nothing like oak leaves: narrow, pointed and glossy. The species comes from East Asia and is rare in Europe. This one was planted in 1895 and has grown to 19 metres, on several stems that measure 4.05 metres round together. It got the national label Arbre remarquable de France in 2026.",
+      "how_to_recognise": "You can recognise it by the narrow glossy leaves, green all year, on a round crown with several stems. It stands alone between two paths in the arboretum.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+        "https://fr.wikipedia.org/wiki/Arboretum_de_la_Vall%C3%A9e-aux-Loups"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 4",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public arboretum of the Domaine départemental de la Vallée-aux-Loups, open in daytime.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ch%C3%AAne_%C3%A0_feuilles_de_myrsine_%40_Arboretum_de_la_Vall%C3%A9e-aux-Loups_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Rémih, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%AAne_%C3%A0_feuilles_de_myrsine_@_Arboretum_de_la_Vall%C3%A9e-aux-Loups_01.jpg",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 5184,
+        "height": 3888,
+        "taken_month": 4
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Photographed alive on 4 April 2026 (Wikimedia Commons). Girth is of the whole multi-stemmed stool.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cma_007",
+      "name": "The Bald Cypress by the Water",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "planted around 1895, about 131 years old",
+      "age_min": 126,
+      "age_max": 136,
+      "age_basis": "source",
+      "girth_cm": 530,
+      "height_m": 36,
+      "location": {
+        "address": "Arboretum de la Vallée-aux-Loups, 102 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+        "latitude": 48.77177,
+        "longitude": 2.27039,
+        "neighbourhood": "Arboretum de la Vallée-aux-Loups"
+      },
+      "story": "Bald cypresses come from the swamps of the American South, and this one stands with its feet by the pond. It was planted in 1895 and is 36 metres tall and 5.30 metres round. It drops its needles in autumn, which is where the bald comes from. In 2026 it was named an Arbre remarquable de France.",
+      "how_to_recognise": "You can recognise it by the tall narrow crown of fine soft needles, bare in winter, at 36 metres. It stands on the bank of the water in the arboretum.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 50",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in the public arboretum of the Domaine départemental de la Vallée-aux-Loups, open in daytime.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. The crowns along the bank touch on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cma_008",
+      "name": "The Catalpa of the Maison de Chateaubriand",
+      "species": "Southern Catalpa (Catalpa bignonioides)",
+      "age_estimate": "planted around 1810, about 216 years old",
+      "age_min": 211,
+      "age_max": 221,
+      "age_basis": "source",
+      "girth_cm": 260,
+      "height_m": 9,
+      "location": {
+        "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+        "latitude": 48.77151,
+        "longitude": 2.26378,
+        "neighbourhood": "Parc de la Maison de Chateaubriand"
+      },
+      "story": "This catalpa is only 9 metres tall, but its crown is 33 metres wide. The department dates it to around 1810, the years when the writer Chateaubriand lived here and planted the park himself. It was named an Arbre remarquable de France in 2026.",
+      "how_to_recognise": "You can recognise it by its shape, far wider than it is tall, with large heart-shaped leaves in summer. It stands in the park of the Maison de Chateaubriand.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.jds.fr/actu/onze-arbres-remarquables-labellises-dans-les-hauts-de-seine-1765808_A",
+        "https://fr.wikipedia.org/wiki/Maison_de_Chateaubriand"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 411",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. Closed canopy on the IGN aerial photograph of August 2024, so the single crown cannot be told apart.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cma_009",
+      "name": "Chateaubriand's Bald Cypress",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "planted around 1810, about 216 years old",
+      "age_min": 211,
+      "age_max": 221,
+      "age_basis": "source",
+      "girth_cm": 472,
+      "height_m": 36,
+      "location": {
+        "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+        "latitude": 48.77069,
+        "longitude": 2.26268,
+        "neighbourhood": "Parc de la Maison de Chateaubriand"
+      },
+      "story": "The writer Chateaubriand planted this tree with his own park around it, around 1810. It is a bald cypress, a swamp tree from the American South, where part of his novel Atala is set. It now stands 36 metres tall and 4.72 metres round.",
+      "how_to_recognise": "You can recognise it by the fine soft needles, light green in summer and gone in winter, on a tree 36 metres tall. It stands in the park of the Maison de Chateaubriand.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.hauts-de-seine.fr/fileadmin/user_upload/Mon_departement/01_Missions_et_actions/01.5_Gestion_environnementale/PG_VL_Printw.pdf",
+        "https://fr.wikipedia.org/wiki/Maison_de_Chateaubriand"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 44",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Planted by Chateaubriand according to the department's management plan; the register calls it historic.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cma_010",
+      "name": "Chateaubriand's Cedar",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "planted around 1810, about 216 years old",
+      "age_min": 211,
+      "age_max": 221,
+      "age_basis": "source",
+      "girth_cm": 469,
+      "height_m": 28,
+      "location": {
+        "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+        "latitude": 48.77226,
+        "longitude": 2.26322,
+        "neighbourhood": "Parc de la Maison de Chateaubriand"
+      },
+      "story": "Chateaubriand planted this cedar of Lebanon around 1810, a few years after his journey to Jerusalem. He filled his park with trees that reminded him of his travels. The cedar is now 28 metres tall, 4.69 metres round and 31 metres wide.",
+      "how_to_recognise": "You can recognise it by the wide flat layers of blue-green needles, 31 metres across. It stands at the edge of the lawn in the park of the Maison de Chateaubriand.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.euromanticism.org/tag/cedar/",
+        "https://fr.wikipedia.org/wiki/Maison_de_Chateaubriand",
+        "https://www.openstreetmap.org/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 43",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point and an OpenStreetMap tree node stand 8 metres apart on one clear crown on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register calls it an Atlas cedar; the museum's own account and OpenStreetMap say cedar of Lebanon, planted by Chateaubriand.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "cma_011",
+      "name": "Chateaubriand's Horse Chestnut",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "planted around 1810, about 216 years old",
+      "age_min": 211,
+      "age_max": 221,
+      "age_basis": "source",
+      "girth_cm": 589,
+      "height_m": 31,
+      "location": {
+        "address": "Maison de Chateaubriand, 87 Rue de Chateaubriand, 92290 Châtenay-Malabry, France",
+        "latitude": 48.77262,
+        "longitude": 2.26352,
+        "neighbourhood": "Parc de la Maison de Chateaubriand"
+      },
+      "story": "Chateaubriand planted this horse chestnut around 1810, and it has outgrown his other trees in the department's register: 5.89 metres round. It is 31 metres tall, higher than the writer's cedar nearby.",
+      "how_to_recognise": "You can recognise it by the thick trunk, 5.89 metres round, and the large leaves in groups of leaflets like a hand. It stands beside the path in the park of the Maison de Chateaubriand.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.hauts-de-seine.fr/fileadmin/user_upload/Mon_departement/01_Missions_et_actions/01.5_Gestion_environnementale/PG_VL_Printw.pdf",
+        "https://www.openstreetmap.org/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 402",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "The park of the Maison de Chateaubriand is free and open in daytime. The house has a separate ticket.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point and an OpenStreetMap tree node stand 9 metres apart on the same crown on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Planted by Chateaubriand according to the department's management plan.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

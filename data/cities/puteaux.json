@@ -1,0 +1,64 @@
+{
+  "city": "Puteaux",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Across the water from the towers of La Défense, on an island in the Seine, stands a black poplar 28 metres tall. Black poplars once belonged along every river here and have become rare, and that is why the department put this one on its register. The trunk is 4.50 metres round. The tree stands between the open grass and the path on the Île de Puteaux, which is public and free, and mostly given over to sport and gardens.",
+  "meta_description": "A black poplar 28 metres tall on the Île de Puteaux in the Seine, across the water from La Défense.",
+  "question_meta": "A black poplar 28 metres tall on the Île de Puteaux in the Seine, across the water from La Défense.",
+  "question_answer": "The tree to see in Puteaux is the black poplar on the Île de Puteaux, 28 metres tall and 4.50 metres round. Its age is not known.",
+  "question_context": "The register lists 11 entries in Puteaux, and more than half of them are oriental planes. The poplar is the thickest tree among them and the only one of its species. The department listed it for its rarity and measured it in December 2013. You reach the island by the Pont de Puteaux.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "Why is a black poplar special?",
+      "a": "The species has become rare along the Seine, and the department listed this one for its rarity."
+    },
+    {
+      "q": "How big is it?",
+      "a": "28 metres tall and 4.50 metres round in the department's survey of 2013."
+    },
+    {
+      "q": "Is the island free?",
+      "a": "Yes, it is public."
+    }
+  ],
+  "hero_tree_id": "pux_001",
+  "oldest_tree_id": "pux_001",
+  "trees": [
+    {
+      "id": "pux_001",
+      "name": "The Black Poplar of the Île de Puteaux",
+      "species": "Black Poplar (Populus nigra)",
+      "age_estimate": "not documented",
+      "girth_cm": 450,
+      "height_m": 28,
+      "location": {
+        "address": "Île de Puteaux, 92800 Puteaux, France",
+        "latitude": 48.88528,
+        "longitude": 2.25308,
+        "neighbourhood": "Île de Puteaux"
+      },
+      "story": "Black poplars once lined rivers like the Seine and have become rare, which is why the department listed this one. It stands on an island in the river, across the water from the towers of La Défense. It is 28 metres tall and 4.50 metres round.",
+      "how_to_recognise": "You can recognise it by the dark, deeply cracked trunk, 4.50 metres round. It stands between the open grass and the path on the Île de Puteaux.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 3548",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, on a public island in the Seine.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

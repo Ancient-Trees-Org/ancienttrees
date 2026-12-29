@@ -1,5 +1,34 @@
 # LOG
 
+## 2026-12-29 session: the region of Murcia in Spain, 51 old trees
+
+- **In the app after the next deploy, no web pages.** 51 trees: 49 in 13 new places (Moratalla, Caravaca de la Cruz, Murcia, the Ricote Valley, Lorca, Sierra Espuña, Cieza, Mula, Calasparra, Cartagena, Cehegín, Jumilla, Abanilla) and two more in Águilas. 50 come from the list of monumental trees in the region's own tree law (Ley 14/2016), one from other sources, the fig of Plaza Santo Domingo.
+- **The best**: the Olivera Gorda in Ricote, where the donkeys could not move Saint Sebastian; the Fat Plane of Avilés, 33 metres tall in a dry streambed; the Pine of the Eagles near Mula, the thickest Aleppo pine in the law, alone among the almonds.
+- **Sign of life**: about 105 trees were looked at on aerial photographs. For the 50 law trees that went in, those photographs are from June or July 2025. At least a dozen others turned out to be dead or gone and were left out.
+- **Weak spots**: the update of the list from June 2020 was not read, because the official site asks for a bot check and we do not pass those. A tree the region removed then can still be among ours. Nobody has been on the spot. The law has no access field, so access was read from maps and aerial photographs. The fig of Santo Domingo has no news after 2017. Ten pins are approximate. No tree has a photograph. The girths are the law's and at least ten years old.
+- Left out, with the reason: data/leads/_murcia-register.json. The best of them is the wild olive of Ríos in Abarán, which has no exact pin. About 220 rows of the law were never judged; all 324 are in data/registers/murcia-ley-14-2016.json.
+
+## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
+
+- **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
+- **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
+- **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
+- Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+
+## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
+
+- **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
+- **The best**: Joséphine's Cedar of Marengo at Malmaison, the plane of Villeneuve-l'Étang with a crown 45 metres wide, and the Chêne des Missions in its ring of fake standing stones.
+- **Sign of life**: a crown at the point on the government's aerial photograph of August 2024. The register itself was measured in 2013 and 2014. Trees with no crown there were left out.
+- **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
+- **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
+- Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+
+## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
+
+- Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
+- The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
+
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
 - Nothing changed on the site. No reader's tree, photograph, report, note check, edit or new note was waiting; reader_backlog.py names none, at the start and at the end.
@@ -316,7 +345,6 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
-
 
 ## 2026-12-29 session: no address in what the workflows print
 

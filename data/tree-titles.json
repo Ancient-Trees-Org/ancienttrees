@@ -2969,6 +2969,17 @@
 "ja": "ホルムスブーの画家たちのオーク",
 "ko": "홀름스부의 화가들의 참나무"
 },
+"asn_001": {
+"en": "The Six Planes of Asnières",
+"nl": "De zes platanen van Asnières",
+"de": "Die sechs Platanen von Asnières",
+"fr": "Les six platanes d'Asnières",
+"es": "Los seis plátanos de Asnières",
+"it": "I sei platani di Asnières",
+"pt": "Os seis plátanos de Asnières",
+"ja": "アニエールの六本のプラタナス",
+"ko": "아니에르의 여섯 플라타너스"
+},
 "asp_001": {
 "en": "Gornelle Beech",
 "nl": "De beuk van Gornelle",
@@ -3463,6 +3474,17 @@
 "pt": "O pinheiro-silvestre de Altamont",
 "ja": "アルタモントのヨーロッパアカマツ",
 "ko": "알타몬트 구주소나무"
+},
+"aty_001": {
+"en": "The Himalayan Cedar of Antony",
+"nl": "De himalayaceder van Antony",
+"de": "Die Himalaya-Zeder von Antony",
+"fr": "Le cèdre de l'Himalaya d'Antony",
+"es": "El cedro del Himalaya de Antony",
+"it": "Il cedro dell'Himalaya di Antony",
+"pt": "O cedro-do-himalaia de Antony",
+"ja": "アントニーのヒマラヤスギ",
+"ko": "앙토니의 개잎갈나무"
 },
 "aug_001": {
 "en": "The Ginkgo of Old Government House",
@@ -7036,6 +7058,39 @@
 "pt": "O carvalho que atravessa o telhado",
 "ja": "屋根を突き抜けるオーク",
 "ko": "지붕을 뚫고 자란 참나무"
+},
+"blb_001": {
+"en": "The Lime of the Grande Pelouse",
+"nl": "De linde van de Grande Pelouse",
+"de": "Die Linde auf der Grande Pelouse",
+"fr": "Le tilleul de la Grande Pelouse",
+"es": "El tilo de la Grande Pelouse",
+"it": "Il tiglio della Grande Pelouse",
+"pt": "A tília da Grande Pelouse",
+"ja": "大芝生のナツボダイジュ",
+"ko": "큰 잔디밭의 큰잎피나무"
+},
+"blb_002": {
+"en": "The Catalpa of the Rothschild Park",
+"nl": "De catalpa van het Rothschildpark",
+"de": "Der Trompetenbaum im Rothschild-Park",
+"fr": "Le catalpa du parc Rothschild",
+"es": "La catalpa del parque Rothschild",
+"it": "La catalpa del parco Rothschild",
+"pt": "A catalpa do parque Rothschild",
+"ja": "ロスチャイルド公園のアメリカキササゲ",
+"ko": "로스차일드 공원의 꽃개오동"
+},
+"blb_003": {
+"en": "The Oriental Plane of the Rothschild Park",
+"nl": "De oosterse plataan van het Rothschildpark",
+"de": "Die Morgenländische Platane im Rothschild-Park",
+"fr": "Le platane d'Orient du parc Rothschild",
+"es": "El plátano oriental del parque Rothschild",
+"it": "Il platano orientale del parco Rothschild",
+"pt": "O plátano-oriental do parque Rothschild",
+"ja": "ロスチャイルド公園のスズカケノキ",
+"ko": "로스차일드 공원의 버즘나무"
 },
 "blc_001": {
 "en": "The Oak of Balloch Castle Park",
@@ -13351,6 +13406,17 @@
 "ja": "宝厳寺のモチノキ",
 "ko": "호곤지 감탕나무"
 },
+"chl_001": {
+"en": "The Three Cedars of Châtillon",
+"nl": "De drie ceders van Châtillon",
+"de": "Die drei Zedern von Châtillon",
+"fr": "Les trois cèdres de Châtillon",
+"es": "Los tres cedros de Châtillon",
+"it": "I tre cedri di Châtillon",
+"pt": "Os três cedros de Châtillon",
+"ja": "シャティヨンの三本のレバノンスギ",
+"ko": "샤티용의 세 레바논시다"
+},
 "chp_001": {
 "en": "Chilcompton Yew",
 "nl": "De taxus van Chilcompton",
@@ -13813,6 +13879,94 @@
 "ja": "ヴァレ・オ・ルーの象の足のユリノキ",
 "ko": "발레오루의 코끼리 발 백합나무"
 },
+"cma_004": {
+"en": "The Four-Trunked Plane of the Roseraie",
+"nl": "De plataan met vier stammen van de Roseraie",
+"de": "Die viertriebige Platane der Roseraie",
+"fr": "Le platane à quatre troncs de la Roseraie",
+"es": "El plátano de cuatro troncos de la Roseraie",
+"it": "Il platano a quattro tronchi della Roseraie",
+"pt": "O plátano de quatro troncos da Roseraie",
+"ja": "ロズレ公園の四本幹のプラタナス",
+"ko": "로즈레 공원의 네 줄기 플라타너스"
+},
+"cma_005": {
+"en": "The Pine of the Roseraie",
+"nl": "De den van de Roseraie",
+"de": "Die Kiefer der Roseraie",
+"fr": "Le pin de la Roseraie",
+"es": "El pino de la Roseraie",
+"it": "Il pino della Roseraie",
+"pt": "O pinheiro da Roseraie",
+"ja": "ロズレ公園のマツ",
+"ko": "로즈레 공원의 소나무"
+},
+"cma_006": {
+"en": "The Bamboo-Leaved Oak of the Arboretum",
+"nl": "De bamboebladige eik van het Arboretum",
+"de": "Die Bambusblättrige Eiche des Arboretums",
+"fr": "Le chêne à feuilles de bambou de l'Arboretum",
+"es": "El roble de hojas de bambú del Arboretum",
+"it": "La quercia a foglie di bambù dell'Arboretum",
+"pt": "O carvalho de folhas de bambu do Arboretum",
+"ja": "樹木園のシラカシ",
+"ko": "수목원의 가시나무"
+},
+"cma_007": {
+"en": "The Bald Cypress by the Water",
+"nl": "De moerascipres aan het water",
+"de": "Die Sumpfzypresse am Wasser",
+"fr": "Le cyprès chauve au bord de l'eau",
+"es": "El ciprés calvo junto al agua",
+"it": "Il cipresso calvo sull'acqua",
+"pt": "O cipreste-calvo à beira da água",
+"ja": "水辺のラクウショウ",
+"ko": "물가의 낙우송"
+},
+"cma_008": {
+"en": "The Catalpa of the Maison de Chateaubriand",
+"nl": "De catalpa van het Maison de Chateaubriand",
+"de": "Der Trompetenbaum der Maison de Chateaubriand",
+"fr": "Le catalpa de la Maison de Chateaubriand",
+"es": "La catalpa de la Maison de Chateaubriand",
+"it": "La catalpa della Maison de Chateaubriand",
+"pt": "A catalpa da Maison de Chateaubriand",
+"ja": "シャトーブリアンの家のアメリカキササゲ",
+"ko": "샤토브리앙의 집 꽃개오동"
+},
+"cma_009": {
+"en": "Chateaubriand's Bald Cypress",
+"nl": "De moerascipres van Chateaubriand",
+"de": "Chateaubriands Sumpfzypresse",
+"fr": "Le cyprès chauve de Chateaubriand",
+"es": "El ciprés calvo de Chateaubriand",
+"it": "Il cipresso calvo di Chateaubriand",
+"pt": "O cipreste-calvo de Chateaubriand",
+"ja": "シャトーブリアンのラクウショウ",
+"ko": "샤토브리앙의 낙우송"
+},
+"cma_010": {
+"en": "Chateaubriand's Cedar",
+"nl": "De ceder van Chateaubriand",
+"de": "Chateaubriands Zeder",
+"fr": "Le cèdre de Chateaubriand",
+"es": "El cedro de Chateaubriand",
+"it": "Il cedro di Chateaubriand",
+"pt": "O cedro de Chateaubriand",
+"ja": "シャトーブリアンのレバノンスギ",
+"ko": "샤토브리앙의 레바논시다"
+},
+"cma_011": {
+"en": "Chateaubriand's Horse Chestnut",
+"nl": "De paardenkastanje van Chateaubriand",
+"de": "Chateaubriands Rosskastanie",
+"fr": "Le marronnier de Chateaubriand",
+"es": "El castaño de Indias de Chateaubriand",
+"it": "L'ippocastano di Chateaubriand",
+"pt": "O castanheiro-da-índia de Chateaubriand",
+"ja": "シャトーブリアンのセイヨウトチノキ",
+"ko": "샤토브리앙의 가시칠엽수"
+},
 "cmd_001": {
 "en": "The Black Poplar of San Michele di Piave",
 "nl": "De zwarte populier van San Michele di Piave",
@@ -13823,6 +13977,17 @@
 "pt": "O choupo-negro de San Michele di Piave",
 "ja": "サン・ミケーレ・ディ・ピアーヴェのクロポプラ",
 "ko": "산미켈레 디 피아베 유럽흑포플러"
+},
+"cmf_001": {
+"en": "The Sessile Oak of Bel-Ébat",
+"nl": "De wintereik van Bel-Ébat",
+"de": "Die Traubeneiche von Bel-Ébat",
+"fr": "Le chêne sessile de Bel-Ébat",
+"es": "El roble albar de Bel-Ébat",
+"it": "La rovere di Bel-Ébat",
+"pt": "O carvalho-séssil de Bel-Ébat",
+"ja": "ベレバのフユナラ",
+"ko": "벨에바의 페트라참나무"
 },
 "cmh_001": {
 "en": "Corhampton Yew",
@@ -22096,6 +22261,17 @@
 "ja": "ジム・ウォーレン公園のアメリカエノキ",
 "ko": "짐 워런 공원 미국팽나무"
 },
+"fxr_001": {
+"en": "The Phillyrea of Fontenay-aux-Roses",
+"nl": "De steenlinde van Fontenay-aux-Roses",
+"de": "Die Steinlinde von Fontenay-aux-Roses",
+"fr": "Le filaire de Fontenay-aux-Roses",
+"es": "El labiérnago de Fontenay-aux-Roses",
+"it": "La fillirea di Fontenay-aux-Roses",
+"pt": "O aderno de Fontenay-aux-Roses",
+"ja": "フォントネー・オー・ローズのフィリレア",
+"ko": "퐁트네오로즈의 필리레아"
+},
 "fzz_001": {
 "en": "Minicucco di Fornazzo",
 "nl": "Minicucco di Fornazzo",
@@ -22304,6 +22480,17 @@
 "pt": "O cinamomo da sede do condado de Gochang",
 "ja": "高敞郡庁のセンダン",
 "ko": "고창군청 멀구슬나무"
+},
+"gch_001": {
+"en": "The Bald Cypress of Garches",
+"nl": "De moerascipres van Garches",
+"de": "Die Sumpfzypresse von Garches",
+"fr": "Le cyprès chauve de Garches",
+"es": "El ciprés calvo de Garches",
+"it": "Il cipresso calvo di Garches",
+"pt": "O cipreste-calvo de Garches",
+"ja": "ガルシュのラクウショウ",
+"ko": "가르슈의 낙우송"
 },
 "gcn_001": {
 "en": "Pino de Casandra",
@@ -30048,6 +30235,17 @@
 "pt": "A figueira do Banyan Tree Garden",
 "ja": "バニヤン・ツリー・ガーデンのバニヤン",
 "ko": "반얀 트리 가든 반얀나무"
+},
+"ism_001": {
+"en": "The Riverside Planes of the Île Saint-Germain",
+"nl": "De platanen aan de oever van het Île Saint-Germain",
+"de": "Die Uferplatanen der Île Saint-Germain",
+"fr": "Les platanes de la berge de l'île Saint-Germain",
+"es": "Los plátanos de la orilla de la Île Saint-Germain",
+"it": "I platani sulla riva dell'Île Saint-Germain",
+"pt": "Os plátanos da margem da Île Saint-Germain",
+"ja": "サンジェルマン島の川辺のプラタナス",
+"ko": "생제르맹섬 강가의 플라타너스"
 },
 "isp_001": {
 "en": "The Plane of Çınar Sokak",
@@ -41851,6 +42049,17 @@
 "ja": "デルフ・ウッズの根上がりのイチイ",
 "ko": "델프 우즈의 뿌리 위에 선 주목"
 },
+"mrn_001": {
+"en": "The Great Plane of Villeneuve-l'Étang",
+"nl": "De grote plataan van Villeneuve-l'Étang",
+"de": "Die große Platane von Villeneuve-l'Étang",
+"fr": "Le grand platane de Villeneuve-l'Étang",
+"es": "El gran plátano de Villeneuve-l'Étang",
+"it": "Il grande platano di Villeneuve-l'Étang",
+"pt": "O grande plátano de Villeneuve-l'Étang",
+"ja": "ヴィルヌーヴ・レタンの大プラタナス",
+"ko": "빌뇌브레탕의 큰 플라타너스"
+},
 "mrr_001": {
 "en": "The Castagna Granda of Monteu Roero",
 "nl": "De Castagna Granda van Monteu Roero",
@@ -43125,6 +43334,17 @@
 "pt": "O pinheiro-das-canárias dos Leighton Gardens",
 "ja": "レイトン庭園のカナリーマツ",
 "ko": "레이턴 가든스 카나리아소나무"
+},
+"mxd_001": {
+"en": "The Chêne des Missions",
+"nl": "De Chêne des Missions",
+"de": "Die Chêne des Missions",
+"fr": "Le chêne des Missions",
+"es": "El Chêne des Missions",
+"it": "La Chêne des Missions",
+"pt": "O Chêne des Missions",
+"ja": "ミッションのオーク",
+"ko": "미시옹 참나무"
 },
 "myj_001": {
 "en": "The Linden at U Belanských",
@@ -44918,6 +45138,17 @@
 "pt": "O zimbro das Seis Dinastias",
 "ja": "六朝のビャクシン",
 "ko": "육조 향나무"
+},
+"nnt_001": {
+"en": "The California Nutmeg of Nanterre",
+"nl": "De Californische nootmuskaat van Nanterre",
+"de": "Die Kalifornische Nusseibe von Nanterre",
+"fr": "Le torreya de Californie de Nanterre",
+"es": "La torreya de California de Nanterre",
+"it": "La torreya della California di Nanterre",
+"pt": "A torreia-da-califórnia de Nanterre",
+"ja": "ナンテールのカリフォルニアガヤ",
+"ko": "낭테르의 캘리포니아비자나무"
 },
 "nol_001": {
 "en": "The McDonogh Oak",
@@ -50969,6 +51200,28 @@
 "ja": "ラ・リョッチャのフィカス",
 "ko": "라 료차 고무나무"
 },
+"plr_001": {
+"en": "The Cedar of Place Henri Barbusse",
+"nl": "De ceder van de Place Henri Barbusse",
+"de": "Die Zeder der Place Henri Barbusse",
+"fr": "Le cèdre de la place Henri-Barbusse",
+"es": "El cedro de la Place Henri Barbusse",
+"it": "Il cedro di Place Henri Barbusse",
+"pt": "O cedro da Place Henri Barbusse",
+"ja": "アンリ・バルビュス広場のレバノンスギ",
+"ko": "앙리 바르뷔스 광장의 레바논시다"
+},
+"plr_002": {
+"en": "The Giant Sequoia of the Parc Henri Sellier",
+"nl": "De mammoetboom van het Parc Henri Sellier",
+"de": "Der Riesenmammutbaum im Parc Henri Sellier",
+"fr": "Le séquoia géant du parc Henri-Sellier",
+"es": "La secuoya gigante del Parc Henri Sellier",
+"it": "La sequoia gigante del Parc Henri Sellier",
+"pt": "A sequoia-gigante do Parc Henri Sellier",
+"ja": "アンリ・セリエ公園のセコイアオスギ",
+"ko": "앙리 셀리에 공원의 자이언트세쿼이아"
+},
 "plw_001": {
 "en": "The Platteville Campus Catalpa",
 "nl": "De trompetboom van de campus van Platteville",
@@ -53059,6 +53312,17 @@
 "ja": "ビエケスのセイバ",
 "ko": "비에케스 케이폭나무"
 },
+"pux_001": {
+"en": "The Black Poplar of the Île de Puteaux",
+"nl": "De zwarte populier van het Île de Puteaux",
+"de": "Die Schwarzpappel der Île de Puteaux",
+"fr": "Le peuplier noir de l'île de Puteaux",
+"es": "El chopo negro de la Île de Puteaux",
+"it": "Il pioppo nero dell'Île de Puteaux",
+"pt": "O choupo-negro da Île de Puteaux",
+"ja": "ピュトー島のヨーロッパクロヤマナラシ",
+"ko": "퓌토섬의 검은포플러"
+},
 "pvd_001": {
 "en": "The Betsey Williams Sycamore",
 "nl": "De Betsey Williams-plataan",
@@ -53905,6 +54169,28 @@
 "pt": "Grandmother, o segundo castanheiro de Roslin Glen",
 "ja": "おばあさん、ロスリン・グレンのもう一本のヨーロッパグリ",
 "ko": "할머니, 로슬린 글렌의 또 다른 유럽밤나무"
+},
+"rml_001": {
+"en": "The Cedar of Marengo",
+"nl": "De ceder van Marengo",
+"de": "Die Zeder von Marengo",
+"fr": "Le cèdre de Marengo",
+"es": "El cedro de Marengo",
+"it": "Il cedro di Marengo",
+"pt": "O cedro de Marengo",
+"ja": "マレンゴのレバノンスギ",
+"ko": "마렝고의 레바논시다"
+},
+"rml_002": {
+"en": "The Straight Oak of Malmaison Forest",
+"nl": "De rechte eik van het bos van Malmaison",
+"de": "Die gerade Eiche im Wald von Malmaison",
+"fr": "Le chêne droit de la forêt de la Malmaison",
+"es": "El roble recto del bosque de Malmaison",
+"it": "La quercia dritta del bosco di Malmaison",
+"pt": "O carvalho reto da floresta de Malmaison",
+"ja": "マルメゾンの森のまっすぐなオーク",
+"ko": "말메종 숲의 곧은 참나무"
 },
 "rmn_001": {
 "en": "The Big Cypress of Ramot Menashe",
@@ -55765,6 +56051,61 @@
 "ja": "コスタ通りのプラタナス",
 "ko": "코스타 거리 플라타너스"
 },
+"sce_001": {
+"en": "The Cherry Grove of Sceaux",
+"nl": "Het kersenbos van Sceaux",
+"de": "Der Kirschhain von Sceaux",
+"fr": "Le bosquet de cerisiers de Sceaux",
+"es": "El bosque de cerezos de Sceaux",
+"it": "Il boschetto di ciliegi di Sceaux",
+"pt": "O bosque de cerejeiras de Sceaux",
+"ja": "ソー公園の桜の林",
+"ko": "소 공원의 벚나무 숲"
+},
+"sce_002": {
+"en": "The Planes of the Ménagerie",
+"nl": "De platanen van de Ménagerie",
+"de": "Die Platanen der Ménagerie",
+"fr": "Les platanes de la Ménagerie",
+"es": "Los plátanos de la Ménagerie",
+"it": "I platani della Ménagerie",
+"pt": "Os plátanos da Ménagerie",
+"ja": "メナジュリー庭園のプラタナス",
+"ko": "메나주리 정원의 플라타너스"
+},
+"sce_003": {
+"en": "The Black Walnut of Sceaux",
+"nl": "De zwarte walnoot van Sceaux",
+"de": "Die Schwarznuss von Sceaux",
+"fr": "Le noyer noir de Sceaux",
+"es": "El nogal negro de Sceaux",
+"it": "Il noce nero di Sceaux",
+"pt": "A nogueira-preta de Sceaux",
+"ja": "ソーのクロクルミ",
+"ko": "소의 검은호두나무"
+},
+"sce_004": {
+"en": "The Greek Fir of the Château",
+"nl": "De Griekse spar van het kasteel",
+"de": "Die Griechische Tanne am Schloss",
+"fr": "Le sapin de Céphalonie du château",
+"es": "El abeto griego del castillo",
+"it": "L'abete greco del castello",
+"pt": "O abeto-grego do castelo",
+"ja": "城館のギリシャモミ",
+"ko": "성의 그리스전나무"
+},
+"sce_005": {
+"en": "The Cork Oak of Sceaux",
+"nl": "De kurkeik van Sceaux",
+"de": "Die Korkeiche von Sceaux",
+"fr": "Le chêne-liège de Sceaux",
+"es": "El alcornoque de Sceaux",
+"it": "La quercia da sughero di Sceaux",
+"pt": "O sobreiro de Sceaux",
+"ja": "ソーのコルクガシ",
+"ko": "소의 코르크참나무"
+},
 "sch_001": {
 "en": "The Gerichtslinde of Scheessel",
 "nl": "De Gerichtslinde van Scheeßel",
@@ -55775,6 +56116,28 @@
 "pt": "A Gerichtslinde de Scheeßel",
 "ja": "シェーセルの裁判のボダイジュ",
 "ko": "셰셀 재판 피나무"
+},
+"scl_001": {
+"en": "The Cedar of the Trocadéro Garden",
+"nl": "De ceder van de Trocadérotuin",
+"de": "Die Zeder im Trocadéro-Garten",
+"fr": "Le cèdre du jardin du Trocadéro",
+"es": "El cedro del jardín del Trocadéro",
+"it": "Il cedro del giardino del Trocadéro",
+"pt": "O cedro do jardim do Trocadéro",
+"ja": "トロカデロ庭園のアトラスシーダー",
+"ko": "트로카데로 정원의 아틀라스시다"
+},
+"scl_002": {
+"en": "The Oak of the Jardin du Piqueur",
+"nl": "De eik van de Jardin du Piqueur",
+"de": "Die Eiche im Jardin du Piqueur",
+"fr": "Le chêne du jardin du Piqueur",
+"es": "El roble del Jardin du Piqueur",
+"it": "La quercia del Jardin du Piqueur",
+"pt": "O carvalho do Jardin du Piqueur",
+"ja": "ピクール庭園のオーク",
+"ko": "피쾨르 정원의 참나무"
 },
 "scm_001": {
 "en": "The Capitol Park Moon Tree",
@@ -59416,6 +59779,28 @@
 "ja": "ラルターレ、カヴールのプラタナス",
 "ko": "랄타레, 카보우르의 플라타너스"
 },
+"sns_001": {
+"en": "The Planes of the American Cemetery",
+"nl": "De platanen van de Amerikaanse begraafplaats",
+"de": "Die Platanen des Amerikanischen Friedhofs",
+"fr": "Les platanes du cimetière américain",
+"es": "Los plátanos del cementerio americano",
+"it": "I platani del cimitero americano",
+"pt": "Os plátanos do cemitério americano",
+"ja": "アメリカ人墓地のプラタナス",
+"ko": "미국인 묘지의 플라타너스"
+},
+"sns_002": {
+"en": "The Tall Plane of the Parc du Château",
+"nl": "De hoge plataan van het Parc du Château",
+"de": "Die hohe Platane im Parc du Château",
+"fr": "Le grand platane du parc du Château",
+"es": "El plátano alto del Parc du Château",
+"it": "L'alto platano del Parc du Château",
+"pt": "O plátano alto do Parc du Château",
+"ja": "シャトー公園の高いプラタナス",
+"ko": "샤토 공원의 키 큰 플라타너스"
+},
 "snx_001": {
 "en": "The Yew of Strane",
 "nl": "De taxus van Strane",
@@ -61373,6 +61758,17 @@
 "pt": "O carvalho de Brudenell",
 "ja": "ブルデネルのオーク",
 "ko": "브루드넬 참나무"
+},
+"svr_001": {
+"en": "The Empress Tree of Sèvres",
+"nl": "De anna-paulownaboom van Sèvres",
+"de": "Der Blauglockenbaum von Sèvres",
+"fr": "Le paulownia de Sèvres",
+"es": "La paulonia de Sèvres",
+"it": "La paulonia di Sèvres",
+"pt": "A paulównia de Sèvres",
+"ja": "セーヴルのキリ",
+"ko": "세브르의 참오동나무"
 },
 "swd_001": {
 "en": "The Buttressed Giant of Radhanagar Beach",
@@ -68885,6 +69281,17 @@
 "pt": "O grande carvalho de Tunhem",
 "ja": "Tunhemの大オーク",
 "ko": "Tunhem의 큰 참나무"
+},
+"vvs_001": {
+"en": "The Cedar of the Parc Frédéric Pic",
+"nl": "De ceder van het Parc Frédéric Pic",
+"de": "Die Zeder im Parc Frédéric Pic",
+"fr": "Le cèdre du parc Frédéric-Pic",
+"es": "El cedro del Parc Frédéric Pic",
+"it": "Il cedro del Parc Frédéric Pic",
+"pt": "O cedro do Parc Frédéric Pic",
+"ja": "フレデリック・ピック公園のレバノンスギ",
+"ko": "프레데리크 피크 공원의 레바논시다"
 },
 "vwa_001": {
 "en": "American Chestnuts at the O. O. Howard House",
