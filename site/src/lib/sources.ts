@@ -75,6 +75,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "bordeaux-metropole-remarquables": { name: "Patrimoine arboré de Bordeaux Métropole", attribution: "Bordeaux Métropole", licence: "Licence Ouverte (Etalab)" },
   "brisbane-significant-landscape-trees": { name: "Significant landscape trees, City Plan 2014", attribution: "Brisbane City Council", licence: "CC BY 4.0" },
   "brussels-arbres-remarquables": { name: "Remarkable trees of Brussels", attribution: "heritage.brussels", licence: "CC BY 4.0" },
+  "buenos-aires-arbolado": { name: "Árboles Históricos y Notables and Arbolado en Espacios Verdes, Buenos Aires", attribution: "Gobierno de la Ciudad de Buenos Aires", licence: "CC BY 2.5 AR" },
   "canada-capital-ncc-remarkable-trees": { name: "A Living Legacy: Remarkable Trees of Canada's Capital", attribution: "National Capital Commission / Commission de la capitale nationale", licence: "Open Government Licence - Canada 2.0" },
   "castilla-leon-arboles-notables": { name: "Árboles Notables de Castilla y León", attribution: "Junta de Castilla y León, freely available at https://idecyl.jcyl.es", licence: "Free use with attribution" },
   "christchurch-district-plan-trees": { name: "Significant trees, Christchurch District Plan", attribution: "Christchurch City Council", licence: "CC BY 4.0" },

@@ -17991,6 +17991,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write+photo",
+      "target": "buenos-aires+argentina",
+      "tokens": 450000,
+      "trees": 40,
+      "note": "An estimate by the session, no agents. 36 in the city, 4 elsewhere. Reading the scanned books and matching the list to the park census cost most; long page dumps came second."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
       "target": "piedmont+geneva",
       "tokens": 300000,
       "trees": 22,
