@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "ptv_001",
+  "oldest_tree_id": "ptv_001",
+  "city": "Petrovice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Petrovice is a village north of Ústí nad Labem, right on the German border, where the sandstone rocks of Tisá begin. At the edge of the village, a few steps from Germany, stands a larch 6.83 metres round. The trunk splits low down into several stems, so it looks like a small group of trees. Come in autumn, when the needles turn gold.",
+  "meta_description": "The Larch of Petrovice: the thickest larch on the Czech list, 6.83 metres round, a few steps from Germany.",
+  "question_meta": "The remarkable tree of Petrovice is the Larch of Petrovice, 6.83 metres round and 28 metres tall.",
+  "question_answer": "The remarkable tree of Petrovice is the Larch of Petrovice, a European Larch, 6.83 metres round and 28 metres tall. Free, at the edge of the village, by the German border.",
+  "question_context": "The national list gives the larch 5.5 metres and another source 6.83. That can happen when a trunk splits so low, because the figure depends on where the tape goes. By either one it is a giant for its kind. We found no age for it. Photographs of July 2014 show it at the edge of the village. The rocks of Tisá are close by for a longer walk. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and can be a few metres off. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate.",
+  "faq": [
+    {
+      "q": "How old is the Larch of Petrovice?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.83 metres round and 28 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, at the edge of the village, by the German border."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ptv_001",
+      "name": "The Larch of Petrovice",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "not documented",
+      "girth_cm": 683,
+      "height_m": 28,
+      "location": {
+        "address": "Edge of the village by the German border, Petrovice",
+        "latitude": 50.810634,
+        "longitude": 13.982605,
+        "neighbourhood": "Petrovice"
+      },
+      "story": "The thickest larch on the Czech list stands a few steps from Germany. It is 6.83 metres round and 28 metres tall, and the trunk splits low down into several stems. The larch is the only native conifer here that drops its needles in winter, after turning gold.",
+      "how_to_recognise": "You can recognise it by the low fork, where one short trunk becomes several stems, and by its soft needles in tufts. It stands at the edge of the village.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101766&outFields=*&f=html"
+      },
+      "access": "Free, at the edge of the village, by the German border.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 101766), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Wikipedia 683 cm, register 550. Photographs of July 2014.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mod%C5%99%C3%ADn_v_Petrovic%C3%ADch2.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tomas62",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mod%C5%99%C3%ADn_v_Petrovic%C3%ADch2.JPG",
+        "status": "approved",
+        "width": 2304,
+        "height": 3072,
+        "taken_month": 7
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Mod%C5%99%C3%ADn_u_Petrovic",
+        "https://commons.wikimedia.org/wiki/File:Mod%C5%99%C3%ADn_v_Petrovic%C3%ADch2.JPG",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101766&outFields=*&f=html"
+      ]
+    }
+  ]
+}

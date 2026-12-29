@@ -1,0 +1,62 @@
+{
+  "city": "Crupet",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Crupet is counted among the most beautiful villages of Wallonia, with a tower house in a pond. A short way outside it, at the farm of Jassogne, a lime stands on a small island in the road. It was already drawn on a map of about 1780. It is 4.27 metres round and only eleven metres high. It is a large-leaved lime.",
+  "meta_description": "The Lime of Jassogne, near Crupet in Wallonia, Belgium: 4.27 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Lime of Jassogne, near Crupet in Wallonia, Belgium: 4.27 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Crupet is the Lime of Jassogne, a trunk 4.27 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The Ferraris map was made for the army between 1770 and 1778, and it shows single trees when they were useful as landmarks. This one still is. The farm on the other side of the road is a large old one, and a good walk leads back to Crupet. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Lime of Jassogne?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Lime of Jassogne?",
+      "a": "It was 4.27 metres round when Wallonia's register last measured it, in 2000."
+    }
+  ],
+  "hero_tree_id": "crp_001",
+  "oldest_tree_id": "crp_001",
+  "trees": [
+    {
+      "id": "crp_001",
+      "name": "The Lime of Jassogne",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "girth_cm": 427,
+      "height_m": 11,
+      "location": {
+        "address": "Rue Jassogne, Crupet",
+        "latitude": 50.352847,
+        "longitude": 4.985393,
+        "neighbourhood": "Crupet"
+      },
+      "story": "Around 1780 the Count de Ferraris had the whole of the Austrian Netherlands mapped, and this lime is on his map. It stands on a small island in the road, opposite the farm of Jassogne. In 2000 it was 4.27 metres round and only eleven metres high.",
+      "how_to_recognise": "You can recognise it by its place, on the island in the middle of the road, opposite the great farm.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15562&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15562&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 8, tree 1, last measured 2000. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "age_estimate": "on a map of about 1780",
+      "age_min": 250,
+      "age_max": 400,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

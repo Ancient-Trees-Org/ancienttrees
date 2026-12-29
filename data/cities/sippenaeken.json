@@ -1,0 +1,58 @@
+{
+  "city": "Sippenaeken",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Sippenaeken is a village in the valley of the Geul, close to the place where Belgium, the Netherlands and Germany meet. On the road to Beusdael an oak stands right on the Dutch border, at post number 12 of 1843. The place is called De Eik, which is Dutch for the oak. Its trunk was 3.83 metres round in 1994.",
+  "meta_description": "The Border Oak of Beusdael, near Sippenaeken in Wallonia, Belgium: 3.83 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Border Oak of Beusdael, near Sippenaeken in Wallonia, Belgium: 3.83 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Sippenaeken is the Border Oak of Beusdael, a trunk 3.83 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The border posts were set after Belgium and the Netherlands had agreed on their frontier, and many of them are still in place. The castle of Beusdael is close by. This is walking country, with paths that cross from one country to the other without a sign. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Border Oak of Beusdael?",
+      "a": "Free. On Rue de Beusdael, at the Dutch border."
+    },
+    {
+      "q": "How thick is the Border Oak of Beusdael?",
+      "a": "It was 3.83 metres round when Wallonia's register last measured it, in 1994."
+    }
+  ],
+  "hero_tree_id": "spx_001",
+  "oldest_tree_id": "spx_001",
+  "trees": [
+    {
+      "id": "spx_001",
+      "name": "The Border Oak of Beusdael",
+      "species": "Sessile Oak (Quercus petraea)",
+      "girth_cm": 383,
+      "height_m": 22,
+      "location": {
+        "address": "Rue de Beusdael, Sippenaeken",
+        "latitude": 50.750464,
+        "longitude": 5.91507,
+        "neighbourhood": "Sippenaeken"
+      },
+      "story": "This oak stands on the border of Belgium and the Netherlands, at boundary post number 12. The post dates from 1843. The spot is called De Eik, the oak, and the tree was 3.83 metres round in 1994.",
+      "how_to_recognise": "You can recognise it by the broad crown, the largest beside the road here, and by border post number 12.",
+      "access": "Free. On Rue de Beusdael, at the Dutch border.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4431&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4431&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 5, tree 1, last measured 1994. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

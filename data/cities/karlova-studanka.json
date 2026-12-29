@@ -1,0 +1,116 @@
+{
+  "hero_tree_id": "kst_001",
+  "oldest_tree_id": "kst_001",
+  "city": "Karlova Studánka",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Karlova Studánka is a small spa of wooden houses in the Jeseníky mountains, on the road up to Praděd, the highest hill of Moravia. Two great silver firs grow here. The Duchess stands by the road below the spa and is the thickest fir on the national list. The other one is in the spa park, 49 metres tall, just above the pavilion where you can taste the water.",
+  "meta_description": "The firs of Karlova Studánka: the Duchess, the thickest on the Czech list, and a 49-metre giant in the spa park.",
+  "question_meta": "The remarkable trees of Karlova Studánka: the Duchess and the Spa Fir of Karlova Studánka.",
+  "question_answer": "The remarkable trees of Karlova Studánka are the Duchess and the Spa Fir of Karlova Studánka. The Duchess is 4.73 metres round. The Spa Fir of Karlova Studánka is 4.44 metres round.",
+  "question_context": "Both firs are given 180 to 230 years, about as old as the spa itself, which belonged to the Teutonic Knights. Silver firs used to be common in these hills, and most were replaced by spruce. The Duchess was 4.5 metres round in 2009. The one in the park was put on the national list again on 10 July 2024. Photographs of 12 August 2024 show them both green. Both crowns show on the state's aerial photographs of 2024 and 2025. The spots on our map come from the national list. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Duchess?",
+      "a": "180 to 230 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "Can I visit the Duchess?",
+      "a": "Free, beside the road about a kilometre below the spa."
+    },
+    {
+      "q": "How old is the Spa Fir of Karlova Studánka?",
+      "a": "180 to 230 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "Can I visit the Spa Fir of Karlova Studánka?",
+      "a": "Free, in the spa park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kst_001",
+      "name": "The Duchess",
+      "species": "Silver Fir (Abies alba)",
+      "age_estimate": "180 to 230 years",
+      "age_min": 180,
+      "age_max": 230,
+      "girth_cm": 473,
+      "height_m": 44,
+      "location": {
+        "address": "By the road between Karlova Studánka and Ludvíkov",
+        "latitude": 50.083816,
+        "longitude": 17.32248,
+        "neighbourhood": "Bílá Opava valley"
+      },
+      "story": "Archduke Eugen of Austria, grand master of the Teutonic Knights, is said to have liked to stop under this fir. It is called the Duchess all the same. At 4.73 metres round it is the thickest fir on the Czech list, and it is 44 metres tall. It stands by the road about a kilometre below the spa of Karlova Studánka.",
+      "how_to_recognise": "You can recognise it by the straight pale trunk, 4.73 metres round, with a sign on a post beside it. It stands on the slope beside the road.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100503&outFields=*&f=html"
+      },
+      "access": "Free, beside the road about a kilometre below the spa.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 100503), checked on the state aerial photograph of 2024-07-10 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-10. Girth 450 cm (2009), register 473. Photographs of 12 August 2024.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jedle_V%C3%A9vodkyn%C4%9B_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Stribrohorak",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Jedle_V%C3%A9vodkyn%C4%9B_01.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 8
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Jedle_V%C3%A9vodkyn%C4%9B",
+        "https://commons.wikimedia.org/wiki/File:Jedle_V%C3%A9vodkyn%C4%9B_01.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100503&outFields=*&f=html"
+      ]
+    },
+    {
+      "id": "kst_002",
+      "name": "The Spa Fir of Karlova Studánka",
+      "species": "Silver Fir (Abies alba)",
+      "age_estimate": "180 to 230 years",
+      "age_min": 180,
+      "age_max": 230,
+      "girth_cm": 444,
+      "height_m": 49,
+      "location": {
+        "address": "Spa park, above the Drinking Pavilion, Karlova Studánka",
+        "latitude": 50.073885,
+        "longitude": 17.302552,
+        "neighbourhood": "Spa park"
+      },
+      "story": "At 49 metres this is the second-tallest fir on the Czech list, and the tallest protected tree in Karlova Studánka. It is really two trunks that have grown together in places and part at about two metres. It stands some ninety metres above the pavilion where visitors come to drink the spa water.",
+      "how_to_recognise": "You can recognise it by the trunk that divides in two at head height, with a sign on a post beside it. It stands above the Drinking Pavilion.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100504&outFields=*&f=html"
+      },
+      "access": "Free, in the spa park.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100504), checked on the state aerial photograph of 2024-07-10 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-10. Listed again on 10 July 2024. Photographs of 12 August 2024.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Karlova_Stud%C3%A1nka%2C_Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku_%282024%29_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Stribrohorak",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Karlova_Stud%C3%A1nka,_Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku_(2024)_01.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 8
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku",
+        "https://commons.wikimedia.org/wiki/File:Karlova_Stud%C3%A1nka,_Jedle_v_l%C3%A1ze%C5%88sk%C3%A9m_parku_(2024)_01.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100504&outFields=*&f=html"
+      ]
+    }
+  ]
+}

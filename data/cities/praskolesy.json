@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "prk_001",
+  "oldest_tree_id": "prk_001",
+  "city": "Praskolesy",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Praskolesy is a hamlet in the hills near Telč, with a green in the middle and a lime on the green. The tree is more than nine metres round and hollow. Go in through the crack and there is room for twelve people, with a small bell hanging above them. Protestants are said to have prayed inside it when they were not allowed a church.",
+  "meta_description": "The Lime of Praskolesy: more than nine metres round, with a small bell inside and room for twelve people.",
+  "question_meta": "The remarkable tree of Praskolesy is the Lime of Praskolesy, 9.27 metres round and 23 metres tall.",
+  "question_answer": "The remarkable tree of Praskolesy is the Lime of Praskolesy, a large-leaved lime, 9.27 metres round and 23 metres tall. Free, in the middle of the hamlet.",
+  "question_context": "A magazine measured the lime in 1874 at 7.9 metres round. In 2004 it was 9.27. That is slow growth for a lime, and it fits a tree that was already old then. In 2020 it was a finalist for Czech Tree of the Year. Ages from 500 to 800 years are given for it. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Lime of Praskolesy?",
+      "a": "500 to 800 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 9.27 metres round and 23 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the middle of the hamlet."
+    }
+  ],
+  "trees": [
+    {
+      "id": "prk_001",
+      "name": "The Lime of Praskolesy",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "500 to 800 years",
+      "age_min": 500,
+      "age_max": 800,
+      "girth_cm": 927,
+      "height_m": 23,
+      "location": {
+        "address": "Village green, Praskolesy, Mrákotín",
+        "latitude": 49.175397,
+        "longitude": 15.354808,
+        "neighbourhood": "Praskolesy"
+      },
+      "story": "There is a small bell inside this lime. You reach it through a tall crack in the trunk, which opens into a hollow where twelve people fit. When their faith was forbidden, Protestants are said to have held services in there. The trunk is over nine metres round, and a magazine was already writing about the tree in 1874.",
+      "how_to_recognise": "You can recognise it by the tall crack that opens the trunk down to the ground, with a small bell inside. It stands in the middle of the hamlet.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100950&outFields=*&f=html"
+      },
+      "access": "Free, in the middle of the hamlet.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100950), checked on the state aerial photograph of 2025-06-15 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-15. Girth 790 cm (1874), 927 (2004). Tree of the Year finalist 2020.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Praskolesk%C3%A1_l%C3%ADpa",
+        "https://www.kudyznudy.cz/aktivity/praskoleska-lipa-v-mrakotine",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100950&outFields=*&f=html"
+      ]
+    }
+  ]
+}

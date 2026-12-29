@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "nyk_001",
+  "oldest_tree_id": "nyk_001",
+  "city": "Nymburk",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Nymburk is an old town on the Elbe, east of Prague, with a piece of its brick wall still standing. A cycle path follows the river from here to the spa town of Poděbrady. Part of the way along, right at the edge of the path, stands a black poplar 7.66 metres round. It towers over everything else on the bank, so you see it coming from a long way off.",
+  "meta_description": "The Cycle Path Poplar of Nymburk: 7.66 metres round, right beside the path along the Elbe to Poděbrady.",
+  "question_meta": "The remarkable tree of Nymburk is the Cycle Path Poplar of Nymburk, 7.66 metres round and 33 metres tall.",
+  "question_answer": "The remarkable tree of Nymburk is the Cycle Path Poplar of Nymburk, a black poplar, 7.66 metres round and 33 metres tall. Free, right beside the cycle path along the Elbe.",
+  "question_context": "The poplar grows on the right bank, between the weir and the place where the paths meet at the Sánský canal. It is protected for its size and because you can see it from so far away. Photographs of 14 August 2024 show it in full leaf. We found no age for it. Black poplars grow fast, so it may be younger than it looks. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Cycle Path Poplar of Nymburk?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.66 metres round and 33 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, right beside the cycle path along the Elbe."
+    }
+  ],
+  "trees": [
+    {
+      "id": "nyk_001",
+      "name": "The Cycle Path Poplar of Nymburk",
+      "species": "Black Poplar (Populus nigra)",
+      "age_estimate": "not documented",
+      "girth_cm": 766,
+      "height_m": 33,
+      "location": {
+        "address": "Right bank of the Elbe, Nymburk",
+        "latitude": 50.179886,
+        "longitude": 15.066773,
+        "neighbourhood": "Riverside"
+      },
+      "story": "The cycle path along the Elbe from Nymburk to Poděbrady passes within arm's reach of this poplar. It is 7.66 metres round, thicker than any other single black poplar on the Czech list, and 33 metres tall. Seen from the river it stands well above everything around it.",
+      "how_to_recognise": "You can recognise it by the trunk right at the edge of the cycle path, 7.66 metres round. It stands about halfway between the weir and the Sánský kanál signpost.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106022&outFields=*&f=html"
+      },
+      "access": "Free, right beside the cycle path along the Elbe.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 106022), checked on the state aerial photograph of 2025-06-21 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-21. Photographs of 14 August 2024 show it in leaf.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Topol_%C4%8Dern%C3%BD_v_Nymburce%2C_Nymburk%2C_okres_Nymburk%2C_St%C5%99edo%C4%8Desk%C3%BD_kraj_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Fry72",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Topol_%C4%8Dern%C3%BD_v_Nymburce,_Nymburk,_okres_Nymburk,_St%C5%99edo%C4%8Desk%C3%BD_kraj_02.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 8
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Topol_%C4%8Dern%C3%BD_v_Nymburce",
+        "https://commons.wikimedia.org/wiki/File:Topol_%C4%8Dern%C3%BD_v_Nymburce,_Nymburk,_okres_Nymburk,_St%C5%99edo%C4%8Desk%C3%BD_kraj_02.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106022&outFields=*&f=html"
+      ]
+    }
+  ]
+}

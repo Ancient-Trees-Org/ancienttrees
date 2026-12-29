@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "mks_001",
+  "oldest_tree_id": "mks_001",
+  "city": "Mokrosuky",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Mokrosuky is a village near Sušice, on the way into the Šumava. At its western edge, right beside the road, a lime grows on top of a stone terrace and lets its roots hang down over it. A little chapel is built into the hollow. The family next door once used the same hollow to hide grain in wartime. The tree is more than eight metres round.",
+  "meta_description": "The Lime at Zelených in Mokrosuky: roots like stilts, a chapel in the hollow, and more than eight metres round.",
+  "question_meta": "The remarkable tree of Mokrosuky is the Lime at Zelených, 8.35 metres round and 27 metres tall.",
+  "question_answer": "The remarkable tree of Mokrosuky is the Lime at Zelených, a large-leaved lime, 8.35 metres round and 27 metres tall. Free to see, right beside the road at the western edge of the village.",
+  "question_context": "Zelených is the name of the house the lime belongs to. The trunk was 8.37 metres round in 1977, 8.5 in 1998 and 8.35 in 2004, so it has all but stopped getting thicker. Photographs of December 2020 show the roots, the terrace and the chapel. You can see all of it from the road, without going into the yard. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Lime at Zelených?",
+      "a": "500 to 600 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.35 metres round and 27 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see, right beside the road at the western edge of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mks_001",
+      "name": "The Lime at Zelených",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "500 to 600 years",
+      "age_min": 500,
+      "age_max": 600,
+      "girth_cm": 835,
+      "height_m": 27,
+      "location": {
+        "address": "By house 6, Mokrosuky, near Sušice",
+        "latitude": 49.275627,
+        "longitude": 13.453498,
+        "neighbourhood": "Mokrosuky"
+      },
+      "story": "There is a little chapel inside this lime, and in wartime the hollow hid the family's grain. Its roots spill over a stone terrace like stilts. A lord of the manor is said to have thrown out his daughter for loving a serf. When he went looking for her, he saw her standing at this lime, and then she was gone.",
+      "how_to_recognise": "You can recognise it by the roots that climb over the low stone wall below it. It stands at a farmhouse beside the road.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102463&outFields=*&f=html"
+      },
+      "access": "Free to see, right beside the road at the western edge of the village.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102463), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Girth 837 cm (1977), 850 (1998), 835 (2004). Photographs of December 2020.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/L%C3%ADpa_u_Zelen%C3%BDch_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Klokan1988",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_u_Zelen%C3%BDch_01.jpg",
+        "status": "approved",
+        "width": 3547,
+        "height": 4695,
+        "taken_month": 12
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/L%C3%ADpa_u_Zelen%C3%BDch",
+        "https://commons.wikimedia.org/wiki/File:L%C3%ADpa_u_Zelen%C3%BDch_01.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102463&outFields=*&f=html"
+      ]
+    }
+  ]
+}

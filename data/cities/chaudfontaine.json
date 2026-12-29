@@ -1,0 +1,58 @@
+{
+  "city": "Chaudfontaine",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Chaudfontaine is a spa town in the valley of the Vesdre, near Liège, and its spring water is sold all over Belgium. Beside the road along the river stands a copper beech that was protected in 1958. Its trunk is 5.42 metres round and the crown hangs out towards the road. It is 29 metres tall and has dark purple leaves.",
+  "meta_description": "The Copper Beech of Avenue des Thermes, near Chaudfontaine in Wallonia, Belgium: 5.42 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Copper Beech of Avenue des Thermes, near Chaudfontaine in Wallonia, Belgium: 5.42 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Chaudfontaine is the Copper Beech of Avenue des Thermes, a trunk 5.42 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The beech stands on Avenue des Thermes, where the road and the cycle path run between the tree and the river. In seventeen years it grew more than half a metre in girth, which is a lot for a beech of this size. The ground belongs to a private owner. A beech rarely grows as old as an oak or a lime, so a trunk of five metres round is a rare thing. The bark stays smooth and grey all its life. The new leaves open in the last days of April, and in late October they turn copper and stay on the lower branches. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Copper Beech of Avenue des Thermes?",
+      "a": "Look at it from Avenue des Thermes and its cycle path. The ground under the tree is listed as private."
+    },
+    {
+      "q": "How thick is the Copper Beech of Avenue des Thermes?",
+      "a": "It was 5.42 metres round when Wallonia's register last measured it, in 2015."
+    }
+  ],
+  "hero_tree_id": "chf_001",
+  "oldest_tree_id": "chf_001",
+  "trees": [
+    {
+      "id": "chf_001",
+      "name": "The Copper Beech of Avenue des Thermes",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "girth_cm": 542,
+      "height_m": 29,
+      "location": {
+        "address": "Avenue des Thermes, Chaudfontaine",
+        "latitude": 50.587136,
+        "longitude": 5.650849,
+        "neighbourhood": "Chaudfontaine"
+      },
+      "story": "This beech was protected as a site of its own in 1958. Half a metre above the ground it was 5.42 metres round in 2015, against 4.88 in 1998. It is 29 metres tall. It stands across the road from the Vesdre, the river of the spa town of Chaudfontaine.",
+      "how_to_recognise": "You can recognise it by the wide, dark purple crown that hangs towards the road. It is the largest tree on the grass beside Avenue des Thermes, on the side away from the river.",
+      "access": "Look at it from Avenue des Thermes and its cycle path. The ground under the tree is listed as private.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D7944&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D7944&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 4, tree 1, last measured 2015. DOMAINE V. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29). The purple leaves show on the 2023 aerial photograph.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
