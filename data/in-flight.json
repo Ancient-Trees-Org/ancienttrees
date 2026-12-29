@@ -13,13 +13,6 @@
       "by": "session-7d5ae7ca",
       "claimed_at": "2026-12-29T13:44:54+00:00",
       "trees_at_claim": null
-    },
-    {
-      "target": "Ballarat",
-      "kind": "verify",
-      "by": "session-ccc30800",
-      "claimed_at": "2026-12-29T14:52:57+00:00",
-      "trees_at_claim": null
     }
   ]
 }

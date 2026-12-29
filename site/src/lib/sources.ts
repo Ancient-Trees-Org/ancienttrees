@@ -67,6 +67,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "auckland-notable-trees": { name: "Notable Trees, Auckland Unitary Plan", attribution: "Auckland Council", licence: "CC BY 4.0" },
   "azores-aip": { name: "Exemplares Arbóreos, classified trees of the Azores", attribution: "Governo dos Açores, Direção Regional da Cultura / SRAAC, Património Classificado dos Açores", licence: "CC BY 4.0" },
   "balears-arbres-singulars": { name: "Catàleg d'Arbres Singulars", attribution: "Govern de les Illes Balears (SITIBSA)", licence: "CC BY" },
+  "ballarat-exceptional-trees": { name: "Exceptional Tree Register, Ballarat", attribution: "City of Ballarat", licence: "CC BY 3.0 AU" },
   "barcelona-ail": { name: "Arbres d'interès local", attribution: "Ajuntament de Barcelona", licence: "CC BY 4.0" },
   "bayern-naturdenkmale": { name: "Naturdenkmale in Bayern", attribution: "Datenquelle: Bayerisches Landesamt für Umwelt, www.lfu.bayern.de", licence: "CC BY 4.0" },
   "berlin-naturdenkmale": { name: "Naturdenkmale in Berlin", attribution: "Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt", licence: "Datenlizenz Deutschland Zero 2.0" },
