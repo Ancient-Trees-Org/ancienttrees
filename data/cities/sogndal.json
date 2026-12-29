@@ -60,6 +60,41 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "sog_002",
+      "name": "The State Elm of Leikanger",
+      "species": "Wych Elm (Ulmus glabra)",
+      "girth_cm": 550,
+      "location": {
+        "address": "Sognefjordvegen, Leikanger",
+        "latitude": 61.186021,
+        "longitude": 6.825347,
+        "neighbourhood": "Leikanger"
+      },
+      "story": "Locals call it Statsalmen, the State Elm, because it grows in front of the old government offices. When those were extended in 2013, the diggers had to work around it. It is 5.50 metres around, without a hollow, and it has never been pollarded.",
+      "how_to_recognise": "You can recognise it by the tall single trunk, 5.50 metres round. It stands alone in the strip of park between the old Statens Hus and the main road.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00099871"
+      ],
+      "access": "Free, from the pavement of the main road.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00099871, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2013: 550 cm, healthy, no hollow, never pollarded, care taken during the building work. Aerial imagery (Esri World Imagery) of July 2025 shows a green crown at the point.",
+      "location_site": "Statens Hus",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
     }
   ]
 }
