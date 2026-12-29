@@ -8395,6 +8395,18 @@
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/348821410/original.jpeg": {
+   "base": "khh_001-the-bo-gum-tree-of-central-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/256928129/original.jpeg": {
+   "base": "khh_002-the-banyans-of-weiwuying",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/462591651/large.jpeg": {
    "base": "krm_001-the-walking-tree",
    "widths": [
@@ -12478,6 +12490,30 @@
   },
   "https://ancienttrees.app/photos/nol_011-the-oaks-on-the-city-park-train-line-pair.jpg": {
    "base": "nol_011-the-oaks-on-the-city-park-train-line-pair",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/349290008/original.jpg": {
+   "base": "ntp_001-the-banyans-of-the-customs-wharf",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/293272870/original.jpeg": {
+   "base": "ntp_002-the-temple-keeper-tree-of-pingguang",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/612104458/original.jpg": {
+   "base": "ntp_003-the-crossroads-fig-of-wulai",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/775815262/original.jpg": {
+   "base": "ntp_004-the-bishop-wood-of-shenkeng-old-street",
    "widths": [
     500
    ]
@@ -16610,6 +16646,36 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/29/%E5%BE%8C%E5%A3%A0%E4%BB%94%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF2.jpg": {
+   "base": "tcg_005-the-bishop-wood-king-of-houlongzai",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/60/%E4%BF%A1%E7%BE%A9%E5%85%AC%E8%80%81%E6%A6%95%E6%A8%B9%E4%B8%80%E6%99%AF.jpg": {
+   "base": "tcg_006-the-xinyi-gong-banyan-of-qingshui",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E8%87%BA%E4%B8%AD%E6%B8%AF%E5%A4%A7%E6%A8%B9%E5%85%AC%E4%B8%80%E6%99%AF.jpg": {
+   "base": "tcg_007-the-married-banyans-of-taichung-port",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/40/%E9%9D%92%E6%A6%95%E5%85%AC%E4%B8%80%E6%99%AF1.jpg": {
+   "base": "tcg_008-the-green-banyan-of-zhenping",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e7/%E5%A4%A7%E9%87%8C%E5%80%92%E6%A0%BD%E6%A6%95%28%E5%BE%80%E5%A4%A7%E9%87%8C%E6%9D%99%E7%A6%8F%E8%88%88%E5%AE%AE%E6%96%B9%E5%90%91%29.jpg": {
+   "base": "tcg_009-the-upside-down-banyan-of-dali",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/54/%E5%8D%81%E4%BA%8C%E4%BD%83%E7%A5%9E%E6%A6%95%E5%85%AC%E5%9C%92%E5%BA%AD%E5%9C%92.jpg": {
    "base": "tnn_001-the-banyan-forest-of-shierdian",
    "widths": [
@@ -16622,8 +16688,32 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/31/Anping_Tree_House%2C_banyan_tree%2C_Tainan_City_%28Taiwan%29.jpg": {
+   "base": "tnn_003-the-banyans-of-anping-tree-house",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/489131968/original.jpeg": {
+   "base": "tnn_005-the-madras-thorn-of-tainan-park",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/48/20260411_%E5%8A%A0%E7%BE%85%E6%9E%97%E9%AD%9A%E6%9C%A8_%E5%8F%B0%E5%8C%97%E5%B8%82%E6%BA%AB%E5%B7%9E%E8%A1%97-2.jpg": {
    "base": "tpe_005-the-garlic-pear-of-wenzhou-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/348605029/original.jpeg": {
+   "base": "tpe_006-the-rubber-fig-of-yuanshan-park",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/290166465/original.jpeg": {
+   "base": "tpe_007-the-rubber-fig-of-jiancheng-park",
    "widths": [
     500
    ]

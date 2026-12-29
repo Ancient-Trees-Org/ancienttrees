@@ -77,15 +77,7 @@
       "lng": 120.66405,
       "photos": [],
       "status": "lead",
-      "note": "Over 800 years by Liberty Times, OSM tree node, famous temple tree. No photo or girth looked at yet; best next one in Taichung. Checked 2026-12-29."
-    },
-    {
-      "name": "Fig of Muzha Park No. 2, Taipei",
-      "lat": 24.9867,
-      "lng": 121.5589,
-      "photos": [],
-      "status": "lead",
-      "note": "Taipei register 1336, Ficus caulocarpa 10.74 m round, public park. No photo and a register coordinate of four decimals only. Checked 2026-12-29."
+      "note": "Over 800 years by Liberty Times, OSM tree node, famous temple tree; zh.wikipedia tells its story, burnt in 2004 and attacked with acid. Searched again for the big-cities run: still no girth and no photograph with an open licence. Checked 2026-12-29."
     },
     {
       "name": "Tree of 45 Zhenxing Street, Beitou, Taipei",
@@ -102,6 +94,110 @@
       "photos": [],
       "status": "lead",
       "note": "Named trees with their own Wikidata item and geotagged Commons photos by Outlookxp (CC BY-SA 4.0 or CC BY 4.0), not worked through in this pass. Checked 2026-12-29."
+    },
+    {
+      "name": "Banyan of the NTU dormitory, Taipei",
+      "lat": 25.0242,
+      "lng": 121.5325,
+      "photos": [],
+      "status": "lead",
+      "note": "Taipei register 584, Indian laurel fig 10.3 m round. Whether a visitor may walk in is unclear. No photo. Checked 2026-12-29."
+    },
+    {
+      "name": "Banyan of Xinxing Park, Taipei",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "Taipei register 2788, 7.77 m round. No photo. Checked 2026-12-29."
+    },
+    {
+      "name": "Banyan of Changqing temple, Taipei",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "Taipei register 186, 6.61 m round. No photo. Checked 2026-12-29."
+    },
+    {
+      "name": "Red fruit fig of Yuantong temple, Zhonghe, New Taipei",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "New Taipei register 107-中-04, 14 m round. The trunk could not be singled out on the 2024 aerial photograph. Checked 2026-12-29."
+    },
+    {
+      "name": "Rubber fig of Jiasui Park, Zhonghe, New Taipei",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "New Taipei register 107-中-13, 12.5 m round. The trunk could not be singled out on the 2024 aerial photograph. Checked 2026-12-29."
+    },
+    {
+      "name": "Banyan of Fuzhou Park, Banqiao, New Taipei",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "New Taipei register 107-板-25, 13.3 m round. The trunk could not be singled out on the 2024 aerial photograph. Checked 2026-12-29."
+    },
+    {
+      "name": "Fig of Dharma Drum Mountain, Jinshan, New Taipei",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "New Taipei register 107-金-05, 8.8 m round. CC0 photograph at iNaturalist observation 338435000. Sources disagree on the species. Checked 2026-12-29."
+    },
+    {
+      "name": "Old banyan of Zhongdu Wetland and Banyan Park, Kaohsiung",
+      "lat": 22.6441,
+      "lng": 120.2892,
+      "photos": [],
+      "status": "lead",
+      "note": "Listed tree 三民008, 138 years. Toppled by the typhoon of October 2024 and put upright again; which crown it is today is unclear. Checked 2026-12-29."
+    },
+    {
+      "name": "Banyan of Fengshan Baxian Park, Kaohsiung",
+      "lat": 22.61602,
+      "lng": 120.35505,
+      "photos": [],
+      "status": "lead",
+      "note": "CC0 photograph at iNaturalist observation 149546931. No written source found. Checked 2026-12-29."
+    },
+    {
+      "name": "Bao Fu banyan of Ziguan, Kaohsiung",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "Brown root rot, breaking apart in August 2026. Look for its state before anything else. Checked 2026-12-29."
+    },
+    {
+      "name": "Banyan of Zhonglu school, Alian, Kaohsiung",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "Stands inside a school. Needs evidence that the grounds are open. Checked 2026-12-29."
+    },
+    {
+      "name": "Rain trees of Tainan Park",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "Only photographs with a non-commercial licence found. Checked 2026-12-29."
+    },
+    {
+      "name": "Plum of the God of War temple (Wumiao), Tainan",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "note": "No source found for its age. Checked 2026-12-29."
     }
   ],
   "blocked": [
