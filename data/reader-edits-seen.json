@@ -1092,6 +1092,23 @@
     "species": "Pedunculate Oak"
    }
   },
+  "23df3bbb-6e28-49fe-8edd-220e983915dd": {
+   "seen_at": "2026-12-29T10:08:17",
+   "tree": "stelle/sle_002",
+   "values": {
+    "age": "129",
+    "girth_cm": null,
+    "lat": 53.356105,
+    "lng": 10.084258,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Western red cedar near Kieselhöh",
+    "note": null,
+    "species": "Western Red Cedar"
+   }
+  },
   "24c1e280-6404-4056-af86-c3ac625d6e16": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "london/lon_053",
@@ -5370,6 +5387,23 @@
     "name": "Ginkgo near Ueki",
     "note": null,
     "species": "Ginkgo"
+   }
+  },
+  "9ca76254-70bb-4092-9776-99b7b798c502": {
+   "seen_at": "2026-12-29T10:08:17",
+   "tree": "stelle/sle_001",
+   "values": {
+    "age": "166",
+    "girth_cm": null,
+    "lat": 53.357054,
+    "lng": 10.086301,
+    "months": [
+     12,
+     12
+    ],
+    "name": "European beech at “Waldlehrpfad” near Kieselhöh",
+    "note": null,
+    "species": "European Beech"
    }
   },
   "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c": {
