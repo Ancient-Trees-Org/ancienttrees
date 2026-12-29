@@ -1733,8 +1733,7 @@
    }
   },
   "325df70b-f50c-4b6c-9db6-52f70390d362": {
-   "edit_since": "2026-12-29T13:31:59",
-   "seen_at": "2026-12-23T15:42:18",
+   "seen_at": "2026-12-29T13:34:04",
    "tree": "volta-reno/vre_002",
    "values": {
     "age": "75",
@@ -1748,7 +1747,7 @@
      12
     ],
     "name": "Pedunculate Oak",
-    "note": "b7ac2da1d9bd1697",
+    "note": "e5cc9f0913c6bb5c",
     "species": "Pedunculate Oak"
    }
   },
