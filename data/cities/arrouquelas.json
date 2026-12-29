@@ -1,0 +1,64 @@
+{
+  "city": "Arrouquelas",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Arrouquelas is a village near Rio Maior, about an hour north of Lisbon. A cork oak five metres round stands beside its church. The Cork Oak of Arrouquelas is 5.1 metres round and about 19 metres tall. You can recognise it by the thick, corky bark and the trunk, five metres round. It stands beside the church, at the edge of the churchyard.",
+  "meta_description": "The tree to see in Arrouquelas is the Cork Oak of Arrouquelas, a cork oak 5.1 metres round.",
+  "question_meta": "The tree to see in Arrouquelas is the Cork Oak of Arrouquelas, a cork oak 5.1 metres round.",
+  "question_answer": "The tree to see in Arrouquelas is the Cork Oak of Arrouquelas, a cork oak 5.1 metres round.",
+  "question_context": "The church is dedicated to Our Lady of the Incarnation. The Cork Oak of Arrouquelas is 5.1 metres round and about 19 metres tall. The register last measured the Cork Oak of Arrouquelas in 2019, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the thick, corky bark and the trunk, five metres round. It stands beside the church, at the edge of the churchyard. The pin is close to the tree but not exactly on it, so use the description to find the right one.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, beside the village church.",
+  "faq": [
+    {
+      "q": "How big is the Cork Oak of Arrouquelas?",
+      "a": "The trunk is 5.1 metres round and the tree is about 19 metres tall."
+    },
+    {
+      "q": "Can you visit the Cork Oak of Arrouquelas?",
+      "a": "Free, beside the village church."
+    }
+  ],
+  "hero_tree_id": "arq_001",
+  "oldest_tree_id": "arq_001",
+  "trees": [
+    {
+      "id": "arq_001",
+      "name": "The Cork Oak of Arrouquelas",
+      "species": "Cork Oak (Quercus suber)",
+      "age_estimate": "not documented",
+      "girth_cm": 509,
+      "height_m": 19,
+      "location": {
+        "address": "Church of Nossa Senhora da Encarnação, Arrouquelas, Rio Maior, Santarém",
+        "latitude": 39.258811,
+        "longitude": -8.888533,
+        "neighbourhood": "Arrouquelas"
+      },
+      "story": "A cork oak five metres round and nineteen tall stands beside the village church of Arrouquelas. Portugal's forest institute last measured it in 2019.",
+      "how_to_recognise": "You can recognise it by the thick, corky bark and the trunk, five metres round. It stands beside the church, at the edge of the churchyard.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, beside the village church.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate; aerial imagery shows a closed or shared canopy there, so the single crown is not told apart.",
+      "verify_notes": "2026-12-29 register run, AIP14140275I. Last measured 2019, 5.09 m, 19 m. Alive: crown beside the church in current imagery; no dated photograph found.",
+      "location_site": {
+        "name": "the churchyard of Arrouquelas",
+        "radius_m": 40
+      },
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

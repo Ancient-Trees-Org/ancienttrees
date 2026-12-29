@@ -1,0 +1,60 @@
+{
+  "city": "Blijham",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "On the night of 29 September 1941 a bomber crashed and exploded beside the church of Blijham. The church tower burned out and the whole crew died. Their grave is here, and so is the lime. It was struck by lightning in 1955, a storm in 2013 tore out a large part of the trunk, and another heavy piece came down in 2026.",
+  "meta_description": "The Silver Lime of Blijham in Blijham: a silver lime, roughly 225 to 275 years old.",
+  "question_meta": "The Silver Lime of Blijham in Blijham: a silver lime, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Blijham is the Silver Lime of Blijham. It is a silver lime, roughly 225 to 275 years old.",
+  "question_context": "The Silver Lime of Blijham stands at this address: By the churchyard, Oosteinde 31, Blijham. Free, beside a path at the churchyard. The silver lime comes from south-eastern Europe. The underside of its leaves is covered in white felt, so the whole crown flickers when the wind turns them over. It flowers later than other limes, in July. An inspector last visited the Silver Lime of Blijham in July 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "blj_001",
+  "faq": [
+    {
+      "q": "Can you visit the Silver Lime of Blijham?",
+      "a": "Free, beside a path at the churchyard."
+    },
+    {
+      "q": "How do you recognise the Silver Lime of Blijham?",
+      "a": "You can recognise it by the torn, hollow trunk with new wood growing inside it, and by leaves that are silvery white underneath. It stands beside the churchyard, near the pond."
+    }
+  ],
+  "hero_tree_id": "blj_001",
+  "trees": [
+    {
+      "id": "blj_001",
+      "name": "The Silver Lime of Blijham",
+      "species": "Silver Lime (Tilia tomentosa)",
+      "age_estimate": "roughly 225 to 275 years",
+      "age_min": 226,
+      "age_max": 276,
+      "age_basis": "source",
+      "height_m": 15,
+      "location": {
+        "address": "By the churchyard, Oosteinde 31, Blijham",
+        "latitude": 53.110472,
+        "longitude": 7.086841,
+        "neighbourhood": "Westerwolde, Groningen"
+      },
+      "story": "On the night of 29 September 1941 a bomber crashed and exploded beside the church of Blijham. The church tower burned out and the whole crew died. Their grave is here, and so is the lime.\n\nIt was struck by lightning in 1955, a storm in 2013 tore out a large part of the trunk, and another heavy piece came down in 2026. New wood is growing inside the hollow trunk, where bees have nested. Before the latest damage it was close to seven metres round, one of the thickest silver limes in the country. It was probably planted in the late eighteenth century.",
+      "how_to_recognise": "You can recognise it by the torn, hollow trunk with new wood growing inside it, and by leaves that are silvery white underneath. It stands beside the churchyard, near the pond.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1679751&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1679751&outFields=*&f=json"
+      },
+      "access": "Free, beside a path at the churchyard.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1679751, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1679751, status 3 (monumental, not dead). Last inspected 2026-07-23, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category publiekrechtelijke organisatie.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

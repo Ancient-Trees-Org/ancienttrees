@@ -453,6 +453,11 @@ exists and costs nothing: we are already corresponding with Bomenstichting
 Amsterdam, who wrote in this week to correct two of our own pages. Ask them.
 Until an answer arrives this stays a lead list, exactly as before.
 
+**2026-12-29, settled:** the register is used with the Bomenstichting named as source, as its
+catalogue asks and as RULINGS.md records since 2026-08-18; the "do not import" above is history.
+The live layer also gives girth, height, species and `Laatste_waarneming` per tree, and
+its inspection layer the condition on that date, which is a life check for nearly every row.
+
 ## Spain: the regional registers, scouted 2026-08-04
 
 Spain has no national register; every autonomous community keeps its own, and they differ in quality, licence and whether the file even downloads. Scouted for the cities we publish and the ones we might.
@@ -3030,6 +3035,15 @@ plain JSON with species, girth, health and setting. The list comes from
 `kart.miljodirektoratet.no/arcgis/rest/services/naturtyper_hb13/MapServer/0`
 with `naturtype='D12'` (large old trees): 309 in Bergen, 33 in Trondheim, 264 in
 Stavanger municipality. Same licence, NLOD. Works for all of Norway.
+
+**Used for the whole country on 2026-12-29 (25 trees).** 20,571 large old trees and
+237 natural monuments, fetched in under a minute with `returnGeometry=false`; the
+coordinate comes per tree from the same query with `returnGeometry=true&outSR=4326`.
+The shortlist of 903 records with a girth of 4 m or more is kept in
+data/research/norway-register-shortlist.json; 187 of them are top-graded and mention
+a church, park, school or path (49 of 5 m or more). Girths are read from free text, so
+open the fact sheet first. A quick sign of life: Esri World Imagery tiles (z18) with
+the date from its identify call, 2023 to 2025 for most of the south.
 
 ## Edmonton, Alberta: found, stalled on licence and reliability (2026-08-23)
 

@@ -1,0 +1,60 @@
+{
+  "city": "Ribas",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Ribas is a parish of Celorico de Basto, in the green hills between Guimarães and the Tâmega. A blue gum of almost fourteen metres round rises beside the main road. The Eucalyptus of Ribas is 13.8 metres round and about 47 metres tall. You can recognise it by the trunk, almost fourteen metres round, beside a house on the N206. Its crown reaches over the road.",
+  "meta_description": "The tree to see in Ribas is the Eucalyptus of Ribas, a Tasmanian blue gum 13.8 metres round.",
+  "question_meta": "The tree to see in Ribas is the Eucalyptus of Ribas, a Tasmanian blue gum 13.8 metres round.",
+  "question_answer": "The tree to see in Ribas is the Eucalyptus of Ribas, a Tasmanian blue gum 13.8 metres round.",
+  "question_context": "The tree stands at kilometre 69.5 of the N206. The Eucalyptus of Ribas is 13.8 metres round and about 47 metres tall. The register last measured the Eucalyptus of Ribas in 2006, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the trunk, almost fourteen metres round, beside a house on the N206. Its crown reaches over the road. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nSeen from the N206. It stands beside a house, so stay on the road side and mind the traffic. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Eucalyptus of Ribas?",
+      "a": "The trunk is 13.8 metres round and the tree is about 47 metres tall."
+    },
+    {
+      "q": "Can you visit the Eucalyptus of Ribas?",
+      "a": "Seen from the N206. It stands beside a house, so stay on the road side and mind the traffic."
+    }
+  ],
+  "hero_tree_id": "clb_001",
+  "oldest_tree_id": "clb_001",
+  "trees": [
+    {
+      "id": "clb_001",
+      "name": "The Eucalyptus of Ribas",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "not documented",
+      "girth_cm": 1375,
+      "height_m": 47,
+      "location": {
+        "address": "N206 km 69.5, Lugar Novo, Ribas, Celorico de Basto, Braga",
+        "latitude": 41.4592,
+        "longitude": -8.0263,
+        "neighbourhood": "Lugar Novo"
+      },
+      "story": "Almost fourteen metres round, this blue gum has a thicker trunk than the famous one at Contige. It rises 47 metres beside the N206, its branches reaching over the road and the roof of the house next door.",
+      "how_to_recognise": "You can recognise it by the trunk, almost fourteen metres round, beside a house on the N206. Its crown reaches over the road.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Seen from the N206. It stands beside a house, so stay on the road side and mind the traffic.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, KNJ1/126. Last measured 2006, 13.75 m, 47 m. Alive: very large crown over the road in the 2021 national orthophoto; no dated photograph found. The ground is probably private, so the access says to look from the road.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

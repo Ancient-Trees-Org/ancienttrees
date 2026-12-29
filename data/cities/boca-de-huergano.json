@@ -1,0 +1,62 @@
+{
+  "city": "Boca de Huérgano",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Boca de Huérgano is a village in the mountains of eastern León. A day's walk through its woods goes past the Roblón del Sestil, an oak six and a half metres round. El Roblón del Sestil is 6.6 metres round and about 24.5 metres tall. You can recognise it by the trunk, 6.6 metres round, far thicker than the oaks around it. It stands a few steps from the track on the Roblón route.",
+  "meta_description": "The tree to see in Boca de Huérgano is El Roblón del Sestil, a sessile oak 6.6 metres round.",
+  "question_meta": "The tree to see in Boca de Huérgano is El Roblón del Sestil, a sessile oak 6.6 metres round.",
+  "question_answer": "The tree to see in Boca de Huérgano is El Roblón del Sestil, a sessile oak 6.6 metres round.",
+  "question_context": "The circular walk is 13.5 kilometres and takes about four hours. El Roblón del Sestil is 6.6 metres round and about 24.5 metres tall. We found no reliable age for it, only its size.\n\nYou can recognise it by the trunk, 6.6 metres round, far thicker than the oaks around it. It stands a few steps from the track on the Roblón route. The pin is on the tree itself.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree. On a circular walk of 13.5 km from Boca de Huérgano, about four hours. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees. Stay off the roots where you can, because trampled soil is what old trees suffer from most.",
+  "faq": [
+    {
+      "q": "How big is El Roblón del Sestil?",
+      "a": "The trunk is 6.6 metres round and the tree is about 24.5 metres tall."
+    },
+    {
+      "q": "Can you visit El Roblón del Sestil?",
+      "a": "Free. On a circular walk of 13.5 km from Boca de Huérgano, about four hours."
+    }
+  ],
+  "hero_tree_id": "bhn_001",
+  "oldest_tree_id": "bhn_001",
+  "trees": [
+    {
+      "id": "bhn_001",
+      "name": "El Roblón del Sestil",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "not documented",
+      "girth_cm": 664,
+      "height_m": 24.5,
+      "location": {
+        "address": "Sestil de la Mata, Boca de Huérgano, León",
+        "latitude": 42.990903,
+        "longitude": -4.926537,
+        "neighbourhood": "Sestil de la Mata"
+      },
+      "story": "This oak has a walking route named after it. The Roblón del Sestil de la Mata is a sessile oak more than six and a half metres round and over 24 tall, beside a track in the woods above Boca de Huérgano.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.6 metres round, far thicker than the oaks around it. It stands a few steps from the track on the Roblón route.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://www.terranostrum.es/senderismo/sendero-al-roblon-de-sestil-de-la-mata",
+        "https://www.inaturalist.org/observations/382345372"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free. On a circular walk of 13.5 km from Boca de Huérgano, about four hours.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, 9 m from a 2026 GPS fix on a sessile oak (iNaturalist 382345372, 2 m accuracy).",
+      "verify_notes": "2026-12-29 register run, AS-LE-07. Alive: fresh sessile oak leaves photographed at this spot 2026-07-17 (iNaturalist 382345372); the photo shows leaves, not the trunk.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

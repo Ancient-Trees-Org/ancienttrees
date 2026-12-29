@@ -1,0 +1,61 @@
+{
+  "city": "Sint Jansteen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "When new homes were planned here, the residents asked for the beech to stay, and the homes were built around it. The street is called Rond den Boom, around the tree. It stood in the garden of the priest's house, next to a convent and a girls' school. In the 1930s the local drama club performed its plays around the trunk, with the permission of the bishop of Breda.",
+  "meta_description": "The Beech with Its Own Street in Sint Jansteen: a copper beech, roughly 190 years old.",
+  "question_meta": "The Beech with Its Own Street in Sint Jansteen: a copper beech, roughly 190 years old.",
+  "question_answer": "The oldest tree on our map in Sint Jansteen is the Beech with Its Own Street. It is a copper beech, roughly 190 years old.",
+  "question_context": "The Beech with Its Own Street stands at this address: Rond den Boom, Sint Jansteen. Free, in the middle of a residential street with footpaths around it. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Beech with Its Own Street in February 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "sjt_001",
+  "faq": [
+    {
+      "q": "Can you visit the Beech with Its Own Street?",
+      "a": "Free, in the middle of a residential street with footpaths around it."
+    },
+    {
+      "q": "How do you recognise the Beech with Its Own Street?",
+      "a": "You can recognise it by its place: one great copper beech in the middle of the houses, with the street running around it."
+    }
+  ],
+  "hero_tree_id": "sjt_001",
+  "trees": [
+    {
+      "id": "sjt_001",
+      "name": "The Beech with Its Own Street",
+      "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+      "age_estimate": "roughly 190 years",
+      "age_min": 186,
+      "age_max": 196,
+      "age_basis": "source",
+      "girth_cm": 430,
+      "height_m": 16,
+      "location": {
+        "address": "Rond den Boom, Sint Jansteen",
+        "latitude": 51.263422,
+        "longitude": 4.052103,
+        "neighbourhood": "Hulst, Zeeland"
+      },
+      "story": "When new homes were planned here, the residents asked for the beech to stay, and the homes were built around it. The street is called Rond den Boom, around the tree.\n\nIt stood in the garden of the priest's house, next to a convent and a girls' school. In the 1930s the local drama club performed its plays around the trunk, with the permission of the bishop of Breda. The beech is close to 200 years old and 4.3 metres round.",
+      "how_to_recognise": "You can recognise it by its place: one great copper beech in the middle of the houses, with the street running around it.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688760&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688760&outFields=*&f=json"
+      },
+      "access": "Free, in the middle of a residential street with footpaths around it.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1688760, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1688760, status 3 (monumental, not dead). Last inspected 2024-02-22, condition: None. Planted band 1830-1840. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
