@@ -20,6 +20,12 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session: seven Portuguese trees live from a tip by mail
+
+- **New on the map**: the King's Cork Oak in Mafra (maf_001), the Silver Lime of Trancoso (tco_001), the Giant Cedar of Casa de Mateus (vlr_001, with a CC0 photograph), the Carvalho do Padre Zé near Batalha (rdf_001), the Ancient Olive of Monsaraz (msz_001), the Pine of Penedo João Pires in Mesquitela (mqt_001) and the Tulip Tree of Casa de Lamas in Vieira do Minho (vdm_001).
+- A reader sent the ten candidates for Portuguese Tree of the Year 2027; three were already ours. The contest's own pages give a GPS position per tree, by its owner or municipality, and recent photographs. Six still need a photograph of their own: the contest's are not free to use.
+- The Batalha oak was held up by a slip in the article ("half a century"); the parish says 467 years. The olive's 3,000 years is the municipality's figure and is written that way.
+
 ## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
 
 - **Live**: bangkok/bkk_007, The Cloth-Wrapped Fig of Talat Noi, a big fig whose trunk is bound in coloured cloth, beside the So Heng Tai mansion on a public lane. The reader's photograph leads and the pin is the photograph's own GPS fix. Species given as the genus. The reader's text with it was one line of their own followed by a bulleted explainer that reads as copied from a chatbot, so it stays off as a note (`left` in data/reader-text-notes.json).
