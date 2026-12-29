@@ -1,0 +1,61 @@
+{
+  "city": "Valbuena de Duero",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "San Bernardo, in the municipality of Valbuena de Duero, is a village wrapped around a Cistercian monastery among the vineyards of the Ribera del Duero. A big holm oak shades the corner of its square. The Holm Oak of Valbuena Monastery is 3.8 metres round and about 20 metres tall. You can recognise it by the wide, dark evergreen crown, 20 metres tall. It stands on the corner of the Plaza Mayor and Calle José Antonio, opposite the monastery.",
+  "meta_description": "The tree to see in Valbuena de Duero is the Holm Oak of Valbuena Monastery, a holm oak 3.8 metres round.",
+  "question_meta": "The tree to see in Valbuena de Duero is the Holm Oak of Valbuena Monastery, a holm oak 3.8 metres round.",
+  "question_answer": "The tree to see in Valbuena de Duero is the Holm Oak of Valbuena Monastery, a holm oak 3.8 metres round.",
+  "question_context": "The oak is one stop on the wine route's own trail of remarkable trees. The Holm Oak of Valbuena Monastery is 3.8 metres round and about 20 metres tall. We found no reliable age for it, only its size.\n\nYou can recognise it by the wide, dark evergreen crown, 20 metres tall. It stands on the corner of the Plaza Mayor and Calle José Antonio, opposite the monastery. The pin is on the tree itself.\n\nThe tree is on the list of notable trees kept by the regional government of Castile and León, which has 138 entries. The list was drawn up by order in 2006 and names each tree by its municipality.\n\nFree, on the village square. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees. Stay off the roots where you can, because trampled soil is what old trees suffer from most.",
+  "faq": [
+    {
+      "q": "How big is the Holm Oak of Valbuena Monastery?",
+      "a": "The trunk is 3.8 metres round and the tree is about 20 metres tall."
+    },
+    {
+      "q": "Can you visit the Holm Oak of Valbuena Monastery?",
+      "a": "Free, on the village square."
+    }
+  ],
+  "hero_tree_id": "vbd_001",
+  "oldest_tree_id": "vbd_001",
+  "trees": [
+    {
+      "id": "vbd_001",
+      "name": "The Holm Oak of Valbuena Monastery",
+      "species": "Holm Oak (Quercus ilex)",
+      "age_estimate": "not documented",
+      "girth_cm": 375,
+      "height_m": 20,
+      "location": {
+        "address": "Plaza Mayor, San Bernardo, Valbuena de Duero, Valladolid",
+        "latitude": 41.630298,
+        "longitude": -4.262226,
+        "neighbourhood": "San Bernardo"
+      },
+      "story": "Holm oaks usually stand out in the dry pastures. This one has a village square, in front of the monastery of Santa María de Valbuena, with vineyards starting right behind it. It is twenty metres tall and 3.75 metres round, and its crown covers the corner of the square.",
+      "how_to_recognise": "You can recognise it by the wide, dark evergreen crown, 20 metres tall. It stands on the corner of the Plaza Mayor and Calle José Antonio, opposite the monastery.",
+      "verified_sources": [
+        "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html",
+        "https://rutadelvinoriberadelduero.es/wp-content/uploads/2025/03/Catalogo-Arboles-vertical.pdf"
+      ],
+      "official_register": {
+        "name": "Junta de Castilla y León, Árboles Notables",
+        "url": "https://medioambiente.jcyl.es/web/es/medio-natural/arboles-notables.html"
+      },
+      "access": "Free, on the village square.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate and the 2025 catalogue's GPS agree on one large crown in aerial imagery.",
+      "verify_notes": "2026-12-29 register run, AS-VA-08. Alive: in the wine route's tree catalogue of March 2025, which lists fallen trees separately. 3.75 m, 20 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

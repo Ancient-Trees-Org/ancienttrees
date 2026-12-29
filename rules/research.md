@@ -1,6 +1,6 @@
 # Rules: research
 
-What holds today. How a pass works: BRIEF_RESEARCH.md and BRIEF_WRITING.md. The text this replaces, with Hidde's words and dates: archive/rules-before-2026-12-28/evening/.
+How a pass works: BRIEF_RESEARCH.md and BRIEF_WRITING.md. Older text: archive/rules-before-2026-12-28/evening/.
 
 **No new trees of our own unless there is a press appointment.** What readers and ambassadors send is always finished.
 
@@ -41,6 +41,7 @@ No girth, age, source, site name or "a later pass" is ever a reason.
 - Which trunk is worth the visit, not which has the name: a famous young tree hides the ancient one beside it, and that one is recorded as a lead with a coordinate (`note_a_young_tree_is_not_ancient()`). `python3 scripts/species_size.py` scores against the species worldwide (best of girth, sourced age, height; never summed); the cut is the city's target. People count as a source: two accounts within 30 m, one contributor plus a source, or one whose photo shows a visibly big tree.
 - **Alive only.** One reported dead is checked and removed the same day; thin confirmation is stated on the page and holds nothing back. **One exception**: a standing dead tree still worth the detour, when a photograph shows it standing and striking, its pin comes from that photo or a GPS fix, and the page says plainly it is dead. Never a stump or a fallen trunk; a live tree of ours that dies still comes off unless Hidde keeps it.
 - **A tree that should not be visited comes off the same day**: its owner asks, or an arborist or the site's keeper says visitors harm it.
+- **A good location is enough, also in a dense wood**: "not visible from the air" is never a reason (`check_a_wood_is_no_reason()`).
 - One tree, or an ensemble only when the ensemble is the destination with one place to stand.
 - Four to eight trees inside about two kilometres is a walk and beats famous singletons (`scripts/cluster_register.py`); rank by cheapest walk, not cheapest tree. Day trips: within about 30 minutes by public transport, labelled with the real place and travel time.
 - A city page needs four trees; its ceiling is the target in data/city-queue.json, never padded, and no good tree is held back for being one too many. A single epic tree ships on its own. When a city passes ten, titles stop saying ten. At most about a third behind a ticket (`check_paid_share()`, a note, never a gate), fixed by adding free trees.
@@ -59,7 +60,7 @@ No girth, age, source, site name or "a later pass" is ever a reason.
 
 ## Stories
 
-- **Only what is known, as short or long as the facts carry it.** Every sentence is a sourced fact worth reading, and the text stops when the facts do. Most trees need one to five sentences; when a written source gives a real story it may run to about 150 words, never as filling (the build refuses above 250). When a visitor's note already tells it well, two or three are enough. Before cutting a fact, ask whether somebody would retell it.
+- **Only what is known, as short or long as the facts carry it.** Every sentence is a sourced fact worth reading. Most trees need one to five sentences; when a written source gives a real story it may run to about 150 words, never as filling (the build refuses above 250). When a visitor's note already tells it well, two or three are enough. Before cutting a fact, ask whether somebody would retell it.
 - **Open with the thing somebody would tell a friend about this tree**, then what it is, where it stands, how old. Never end on what is not known.
 - No mood, no description of the photograph, no walking instruction. Never "hidden gem", "must-see", "breathtaking", "nestled", no em dashes, no colon reveal (`check_no_colon_reveal_in_an_indexed_story()`).
 - **The story is ours, a note is one person's**: never quote or retell a visitor (one exception, mailed words with their yes: rules/readers.md), never write "a reader". A fact only a visitor gave says so: "about five metres round, as a visitor measured it". A sign at the tree is plain fact (rules/readers.md).
@@ -69,7 +70,7 @@ No girth, age, source, site name or "a later pass" is ever a reason.
 - Write the superlative you believe with its source; two of our pages never claim the same crown (`python3 scripts/superlatives.py`).
 - Trees live before 2026-12-15 keep their text until Hidde says otherwise. Voice: TONE_OF_VOICE.md; the page: SEO_GEO_BLUEPRINT.md.
 
-**Season**: phenology per species in data/phenology/ with `intensity` (`unseen|nice|striking|worth the trip`); no file means no calendar, and none below 25N. `best_time` only for a real peak, one per tree, scarce. Lowest priority: a run never researches phenology from scratch.
+**Season**: phenology per species in data/phenology/ with `intensity` (`unseen|nice|striking|worth the trip`); no file means no calendar, and none below 25N. `best_time` only for a real peak, one per tree, scarce. A run never researches phenology from scratch.
 
 ## Registers
 

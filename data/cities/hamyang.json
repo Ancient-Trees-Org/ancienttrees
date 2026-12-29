@@ -2,12 +2,12 @@
   "city": "Hamyang",
   "country": "South Korea",
   "status": "needs_curation",
-  "intro": "Hamyang is a county in the south of South Korea, and its old pine has a name that promises more than one tree. Gusong means nine pines. It is a single red pine beside a stream at Mokhyeon-ri that split into nine limbs close to the ground, of which seven are still alive. The Jinyang Jeong family are said to have planted it about 300 years ago, when they were the first to settle in the village. It stands about 500 metres from the road.",
-  "meta_description": "The Nine Pine of Hamyang, South Korea, is one tree that split into nine limbs. Seven are left, beside a stream at Mokhyeon-ri.",
+  "intro": "Hamyang is a county in the south of South Korea. At the entrance of Ungok-ri stands a ginkgo of about 800 years, 31 metres tall, which people call the mast of their boat-shaped village. The Nine Pine of Mokhyeon-ri is a single red pine beside a stream. It split into nine limbs close to the ground, and seven are still alive. It was planted about 300 years ago by the first family of the village. Both are free to visit.",
+  "meta_description": "Old trees in Hamyang, South Korea: the 800-year ginkgo of Ungok-ri and the Nine Pine, one tree that split into nine limbs.",
   "hero_tree_id": "hyn_001",
-  "oldest_tree_id": "hyn_001",
-  "question_meta": "The oldest mapped tree in Hamyang, South Korea, is the Nine Pine of Mokhyeon-ri, one tree with many limbs, about 300 years old.",
-  "question_answer": "The oldest tree we have mapped in Hamyang is the Nine Pine of Mokhyeon-ri, called Gusong in Korean and estimated at about 300 years. It stands beside a stream in Hyucheon-myeon, about 500 metres from the road.",
+  "oldest_tree_id": "hyn_002",
+  "question_meta": "The oldest mapped tree in Hamyang, South Korea, is the ginkgo of Ungok-ri, estimated at about 800 years.",
+  "question_answer": "The oldest tree we have mapped in Hamyang is the ginkgo of Ungok-ri, estimated at about 800 years. The Nine Pine of Mokhyeon-ri is about 300 years old.",
   "question_context": "Most red pines grow one trunk and branch high up. The Nine Pine divides almost at the ground, a form that Koreans call bansong and that is uncommon among pines. Nine limbs gave it its name, and two of them have since died. At chest height the tree is three stems, 2.1, 1.7 and 3.4 metres round, and the whole is 11.2 metres high. The planting is part of the history of Mokhyeon-ri. The Jinyang Jeong family are said to have put the pine in the ground when they came to live here about 300 years ago, as the first people of the village. That link with the founding of the village is one of the reasons it was made a Natural Monument in 1988. The other is its shape, which the heritage service calls beautiful. The Korean tourist board describes the tree as healthy, though that page carries no date. To see it, leave the road and go about 500 metres to the stream where it grows. It stands outdoors, and we have found no ticket or opening hours.",
   "faq": [
     {
@@ -77,6 +77,68 @@
           "height": 1034
         }
       ]
+    },
+    {
+      "id": "hyn_002",
+      "name": "The Ungok-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 800 years",
+      "age_min": 800,
+      "age_max": 830,
+      "age_basis": "source",
+      "girth_cm": 900,
+      "height_m": 31.2,
+      "location": {
+        "address": "779 Ungok-ri, Seoha-myeon, Hamyang, South Gyeongsang",
+        "latitude": 35.633473,
+        "longitude": 127.687652,
+        "neighbourhood": "Ungok-ri"
+      },
+      "story": "The village of Ungok-ri is shaped like a boat, people say, and this ginkgo is the mast. It was planted when the village began, and the village is called Eunhaengjeong after it, the ginkgo pavilion.\n\nIt is 31.2 metres tall and 9 metres round, and about 800 years old. The trunk splits in two one metre above the ground and closes again at three metres. Whoever walked past without a bow was thought to bring bad luck on the house and on the village.",
+      "how_to_recognise": "You can recognise it by the trunk, which splits one metre above the ground and joins again at three. It stands at the entrance of the village, 31 metres tall.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804060000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 406 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804060000"
+      },
+      "access": "Free, always open. At the entrance of the village.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October to early November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: feature dated 2025-10-24. On aerial imagery the ground at the register point is yellow with fallen leaves.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hyn_002-the-ungok-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804060000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632199.jpg",
+        "status": "approved",
+        "width": 750,
+        "height": 534,
+        "season_seen": "turning"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hyn_002-the-ungok-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804060000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632197.jpg",
+          "status": "approved",
+          "width": 750,
+          "height": 497,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
     }
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "lbc_001",
+  "oldest_tree_id": "lbc_001",
+  "city": "Liberec",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Liberec is the big town of northern Bohemia, below the Ještěd mountain. The Old Synagogue stood in the centre until it was burned down in November 1938. The regional library stands there now, and a new synagogue was built together with it. The lime on the north side is known as the Jewish Lime. It is 28.5 metres tall and stands right beside the pavement.",
+  "meta_description": "The Jewish Lime of Liberec: a tall lime where the Old Synagogue stood, beside the library and the new synagogue.",
+  "question_meta": "The remarkable tree of Liberec is the Jewish Lime of Liberec, 5.55 metres round and 28 metres tall.",
+  "question_answer": "The remarkable tree of Liberec is the Jewish Lime of Liberec, a common lime, 5.55 metres round and 28 metres tall. Free, outside the library in the centre of town.",
+  "question_context": "The city protected the lime on 27 September 2008. How old it is we could not find. It is a common lime, the natural cross between the small-leaved and the large-leaved lime, and at 5.55 metres round it is a big one for the middle of a town. Photographs of October 2017 show it in autumn colour next to the glass and stone of the library. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Jewish Lime of Liberec?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.55 metres round and 28 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, outside the library in the centre of town."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lbc_001",
+      "name": "The Jewish Lime of Liberec",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "not documented",
+      "girth_cm": 555,
+      "height_m": 28,
+      "location": {
+        "address": "North side of the Regional Research Library, Liberec",
+        "latitude": 50.772106,
+        "longitude": 15.058512,
+        "neighbourhood": "City centre"
+      },
+      "story": "The Old Synagogue of Liberec stood here, and the lime beside it still carries the name. The library that now fills the site was built together with a new synagogue. The tree is 28.5 metres tall and 5.55 metres round, and the city protected it in 2008.",
+      "how_to_recognise": "You can recognise it by the wide round crown pressed up against the glass wall of the library. It stands on the north side of the building.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105522&outFields=*&f=html"
+      },
+      "access": "Free, outside the library in the centre of town.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 105522), checked on the state aerial photograph of 2025-06-14 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-14. Protected from 27 September 2008. Photographs of October 2017.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Liberec_-_%C5%BDidovsk%C3%A1_l%C3%ADpa_v_%C5%99%C3%ADjnu_2017_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "MartinVeselka",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Liberec_-_%C5%BDidovsk%C3%A1_l%C3%ADpa_v_%C5%99%C3%ADjnu_2017_(1).jpg",
+        "status": "approved",
+        "width": 2592,
+        "height": 1944,
+        "taken_month": 10
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/%C5%BDidovsk%C3%A1_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Liberec_-_%C5%BDidovsk%C3%A1_l%C3%ADpa_v_%C5%99%C3%ADjnu_2017_(1).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D105522&outFields=*&f=html"
+      ]
+    }
+  ]
+}

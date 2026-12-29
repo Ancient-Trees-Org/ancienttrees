@@ -1,0 +1,58 @@
+{
+  "city": "Limbourg",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "The old town of Limbourg stands on a rock above the Vesdre, around one long cobbled square. At the end of Place Saint-Georges grows a lime with a trunk that is completely hollow. It was already a known tree in 1910, when the botanist Jean Chalon measured it for his book. By 1997 it was 4.64 metres round. It is 20 metres tall.",
+  "meta_description": "The Hollow Lime of Place Saint-Georges, near Limbourg in Wallonia, Belgium: 4.64 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Hollow Lime of Place Saint-Georges, near Limbourg in Wallonia, Belgium: 4.64 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Limbourg is the Hollow Lime of Place Saint-Georges, a trunk 4.64 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "Limbourg was once the capital of a duchy, and the lower town of Dolhain lies at its foot. The square is the reason most people climb up here, and the lime is at the end of it. The register gives 1910 as a year of planting too, which cannot be right for a tree that was almost four metres round that year. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Hollow Lime of Place Saint-Georges?",
+      "a": "Free. On a public square, Place Saint-Georges in Limbourg."
+    },
+    {
+      "q": "How thick is the Hollow Lime of Place Saint-Georges?",
+      "a": "It was 4.64 metres round when Wallonia's register last measured it, in 1997."
+    }
+  ],
+  "hero_tree_id": "lmx_001",
+  "oldest_tree_id": "lmx_001",
+  "trees": [
+    {
+      "id": "lmx_001",
+      "name": "The Hollow Lime of Place Saint-Georges",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 464,
+      "height_m": 20,
+      "location": {
+        "address": "Place Saint-Georges, Limbourg",
+        "latitude": 50.613444,
+        "longitude": 5.940548,
+        "neighbourhood": "Limbourg"
+      },
+      "story": "The trunk of this lime is hollow from top to bottom. When the botanist Jean Chalon wrote it down in 1910 it was 3.95 metres round, and by 1997 it had reached 4.64. It stands on Place Saint-Georges, in the old upper town of Limbourg.",
+      "how_to_recognise": "You can recognise it by the completely hollow trunk, 4.64 metres round. It stands in the small patch of green at the end of Place Saint-Georges.",
+      "access": "Free. On a public square, Place Saint-Georges in Limbourg.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18445&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D18445&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 1, tree 1, last measured 1997. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

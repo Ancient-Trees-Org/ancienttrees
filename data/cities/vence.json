@@ -1,0 +1,60 @@
+{
+  "city": "Vence",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The old town of Vence is a ring of houses with a square outside its gate, and the square is named after a tree. The ash on the Place du Frêne is said to be a present from King François I, who came to the area for peace talks in 1538. It has been part of the town ever since, and in 2022 it was voted tree of the year in a national contest.",
+  "meta_description": "The ash of Vence on the Place du Frêne: by legend a gift from King François I in 1538, and voted tree of the year in 2022.",
+  "question_meta": "The oldest tree in Vence is the ash on the Place du Frêne, by legend a gift from King François I in 1538, nearly 490 years ago.",
+  "question_answer": "The oldest tree in Vence is the ash on the Place du Frêne. Legend says King François I gave it to the town in 1538, which would make it nearly 490 years old. That is a very great age for an ash, and no document proves it.",
+  "question_context": "In June 1538 Pope Paul III brought François I of France and the emperor Charles V together near Nice to end their war. The two rivals would not meet face to face, and the Pope went from one to the other. The French king stayed in Villeneuve-Loubet, and part of his company was housed in Vence. The ash is remembered as his thanks to the town. It makes a good story, and we tell it as one. Ash trees usually live for two or three hundred years, so a tree of nearly five hundred would be exceptional, and the present trunk may have grown again from an older root. The square lies just outside the wall of the old town, beside the château that is now an art museum. You can walk around the tree at any hour. It stands at the south end of the square, and the lanes of the old town begin a few steps away. In autumn it drops its leaves early, often while they are still green, as ashes do.",
+  "faq": [
+    {
+      "q": "Who planted the ash of Vence?",
+      "a": "By legend it was a gift from King François I in 1538. No document from the time proves it."
+    },
+    {
+      "q": "Where is it?",
+      "a": "On the Place du Frêne, the square that is named after it, just outside the wall of the old town."
+    },
+    {
+      "q": "Did it win a prize?",
+      "a": "Yes. In 2022 it was voted tree of the year in the French contest."
+    }
+  ],
+  "hero_tree_id": "vnc_001",
+  "trees": [
+    {
+      "id": "vnc_001",
+      "name": "The Ash of Vence",
+      "species": "European Ash (Fraxinus excelsior)",
+      "story": "Legend says King François I gave this ash to Vence in 1538, to thank the town for housing his men during the peace talks at Nice. The king himself stayed in Villeneuve. The tree gave the Place du Frêne its name, and in 2022 it was voted tree of the year.",
+      "how_to_recognise": "You can recognise it as the great old tree on the Place du Frêne, just outside the old town wall.",
+      "access": "Free, on a public square.",
+      "location": {
+        "address": "Vence, France",
+        "latitude": 43.722895,
+        "longitude": 7.112423,
+        "neighbourhood": "Vence"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The tree's own point on OpenStreetMap or in the sources, and one crown stands there on the IGN aerial photograph.",
+      "verified_sources": [
+        "https://www.explorenicecotedazur.com/en/culture/le-frene/",
+        "https://vence.fr/02-the-ash-tree/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 400,
+      "age_max": 488,
+      "age_estimate": "nearly 490 years, by legend",
+      "age_basis": "source",
+      "verify_notes": "Not in the register's rows; from its own sources. Crown on the IGN aerial photograph, 2026-12-29."
+    }
+  ],
+  "oldest_tree_id": "vnc_001"
+}

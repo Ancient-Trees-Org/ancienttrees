@@ -1,0 +1,68 @@
+{
+  "city": "Santena",
+  "country": "Italy",
+  "status": "needs_curation",
+  "intro": "Santena, south-east of Turin, is where the Cavour family had its castle. In the castle park stands a plane tree nicknamed L'altare, the altar, where Camillo Cavour is said to have taken his coffee. The tree is 6.80 metres round and older than the park itself: it belonged to a group already drawn on a plan of 1762. A sign beside it tells the story.",
+  "meta_description": "L'altare in Santena near Turin: the plane tree where Camillo Cavour is said to have taken his coffee.",
+  "question_meta": "L'altare in Santena near Turin: the plane tree where Camillo Cavour is said to have taken his coffee.",
+  "question_answer": "The tree to see in Santena is L'altare, a plane 6.80 metres round in the park of Castello Cavour. It belonged to a group of trees already drawn on a plan of 1762.",
+  "question_context": "The park was laid out in 1800 by the Abbé d'Avillars and changed by the landscape designer Xavier Kurten in 1830. The plane is older than both designs. A sign beside it tells its story. Another plane in the same park is even thicker, 7.81 metres round, and is on the region's list as well.\n\nPiedmont keeps its own register of monumental trees. The region approves the list again every year or two, adds new trees and takes off the ones that have died or fallen. This tree is on the list of 23 July 2026. To get in, a tree has to stand out for its age, its size, its shape, its rarity or its history, and the trunk is measured at 1.3 metres above the ground. The first list, in 2015, held 82 trees and groups of trees. By January 2025 there were 378. Specialists of the regional forest service and its institute for trees visit every candidate before it is added, and a tree on the list may not be felled or damaged.",
+  "faq": [
+    {
+      "q": "How old is the plane tree of Cavour?",
+      "a": "It belonged to a group already drawn on a plan of 1762, so it is over 260 years old."
+    },
+    {
+      "q": "How big is it?",
+      "a": "6.80 metres round and 40 metres tall, by the sign at the tree."
+    }
+  ],
+  "hero_tree_id": "snr_001",
+  "oldest_tree_id": "snr_001",
+  "trees": [
+    {
+      "id": "snr_001",
+      "name": "L'Altare, the Plane Tree of Cavour",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "over 260 years",
+      "age_min": 264,
+      "age_basis": "source",
+      "girth_cm": 680,
+      "height_m": 40,
+      "location": {
+        "address": "Parco Cavour, 10026 Santena (TO), Italy",
+        "latitude": 44.95064,
+        "longitude": 7.77644,
+        "neighbourhood": "Castello Cavour"
+      },
+      "story": "Camillo Cavour, the first prime minister of Italy, is said to have taken his coffee under this plane tree with friends and family. It stands in the park of his family's castle and is nicknamed L'altare, the altar. The sign beside it says it belonged to a group of trees already drawn on a plan of 1762. The trunk is 6.80 metres round and splits into three limbs, each the size of a large tree.",
+      "how_to_recognise": "You can recognise it by the three huge limbs that carry the crown, on a trunk 6.80 metres round. It stands at the edge of the castle park, near the street, with a sign that calls it L'altare.",
+      "verified_sources": [
+        "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+        "https://commons.wikimedia.org/wiki/File:Targa_di_presentazione_del_platano_di_Santena.jpg",
+        "https://commons.wikimedia.org/wiki/File:Platano_di_Cavour_a_Santena.jpg"
+      ],
+      "official_register": {
+        "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/I327/TO/01",
+        "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+      },
+      "access": "In the park of Castello Cavour, which is open to visitors. Check the park's opening hours.",
+      "photo": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Platano_di_Cavour_a_Santena.jpg?width=1280",
+        "license": "CC BY-SA 4.0",
+        "attribution": "MadBob",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Platano_di_Cavour_a_Santena.jpg",
+        "status": "approved",
+        "width": 2304,
+        "height": 4096,
+        "season_seen": "green",
+        "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the named plane in leaf, trunk and limbs in view, May 2026"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on the edge of one large crown on the Esri aerial photograph; the OpenStreetMap node Platano di Cavour is at the same spot.",
+      "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Everything in the story is on the sign of the Region and IPLA at the tree, photographed 24 May 2026. A second plane in the same park is thicker (7.81 m, register 004/I327/TO/01) but has no story.",
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}

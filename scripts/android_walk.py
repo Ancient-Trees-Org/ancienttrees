@@ -158,6 +158,10 @@ def install(apk):
         print("another build's signature on the phone; uninstalling it for the debug build")
         adb("uninstall", PACKAGE)
         r = adb("install", "-r", "-t", str(apk))
+    if "VERSION_DOWNGRADE" in r.stdout + r.stderr:
+        # A newer version from another branch is on the phone (2026-12-29: 21 there, 19 here).
+        print("a newer version was on the phone; the build under test goes over it")
+        r = adb("install", "-r", "-t", "-d", str(apk))
     if "Success" not in r.stdout:
         sys.exit(f"adb install {apk.name} failed:\n{r.stdout[-800:]}{r.stderr[-800:]}")
 

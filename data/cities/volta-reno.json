@@ -2,7 +2,7 @@
   "city": "Volta Reno",
   "country": "Italy",
   "status": "needs_curation",
-  "intro": "Volta Reno is a hamlet of Argelato on the flat farmland of the Po plain, about fifteen kilometres north of Bologna, and a visitor has sent us two of its trees, a few steps apart. Beside the little oratory of San Donnino stands a London plane far taller than the chapel. From the edge of the hamlet an avenue of oaks runs for two kilometres along Via Lame towards Savignano di Piano, past Villa Talon.",
+  "intro": "Volta Reno is a hamlet of Argelato on the flat farmland of the Po plain, about fifteen kilometres north of Bologna, and a visitor has sent us two of its trees, a few steps apart. Beside the little oratory of San Donnino stands a London plane far taller than the chapel. From the edge of the hamlet an avenue of oaks runs for more than two kilometres along Via Lame towards Savignano di Piano, past Villa Talon.",
   "meta_description": "Two trees at Volta Reno, north of Bologna, sent by a visitor: the tall plane of San Donnino and the two-kilometre oak avenue of Via Lame.",
   "hero_tree_id": "vre_001",
   "oldest_tree_id": "vre_001",
@@ -120,7 +120,7 @@
       "id": "vre_002",
       "name": "The Oak Avenue of Via Lame",
       "species": "Pedunculate Oak (Quercus robur)",
-      "age_estimate": "about 50 years, by a reader's estimate",
+      "age_estimate": "more than 50 years, by a reader's estimate",
       "age_basis": "source",
       "location": {
         "address": "Via Lame at Volta Reno, towards Savignano di Piano, Argelato, Metropolitan City of Bologna",
@@ -133,7 +133,7 @@
       "verified_sources": [
         "Photographs and note sent by a reader through the Ancient Trees app, 2026-12-23: a two-kilometre avenue of oaks along Via Lame from Volta Reno"
       ],
-      "story": "Two kilometres of pedunculate oaks line Via Lame from Volta Reno to Savignano di Piano, passing Villa Talon on the way. By a visitor's account the oaks standing today were planted about fifty years ago in place of an avenue that had stood for centuries, and the avenue is counted among the area's environmental heritage.",
+      "story": "More than two kilometres of pedunculate oaks line the old Via Lame from Volta Reno to Savignano di Piano, passing Villa Talon on the way. By a visitor's account, a provision of 27 January 1943 first described the road as an avenue of centuries-old oaks, and the oaks standing today were planted more than fifty years ago in their place.",
       "found_by_reader": {
         "sighting_id": "325df70b-f50c-4b6c-9db6-52f70390d362",
         "date": "2026-12-23"
@@ -146,7 +146,7 @@
         "note": "The reader placed this pin on the map in the app; not a GPS fix."
       },
       "curation_status": "flagged",
-      "verify_notes": "2026-12-23 reader judge: sent by a reader (325df70b-f50c-4b6c-9db6-52f70390d362, through the app). Photographs viewed: a long straight road between two rows of tall bare oaks running to a vanishing point across flat ploughed fields, a parking sign on one trunk and a car at the verge, overcast daylight, colour; further photographs show the rows from the verge, the Volta Reno town sign beside the first oaks and ivy on several trunks. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak', species 'Pedunculate Oak', age '75', girth None cm (kept in the story as theirs, not in girth_cm).",
+      "verify_notes": "2026-12-23 reader judge: sent by a reader (325df70b-f50c-4b6c-9db6-52f70390d362, through the app). Photographs viewed: a long straight road between two rows of tall bare oaks running to a vanishing point across flat ploughed fields, a parking sign on one trunk and a car at the verge, overcast daylight, colour; further photographs show the rows from the verge, the Volta Reno town sign beside the first oaks and ivy on several trunks. Published under the closed list for a reader's tree (Hidde, 2026-11-17). The reader's own figures: name 'Pedunculate Oak', species 'Pedunculate Oak', age '75', girth None cm (kept in the story as theirs, not in girth_cm). 2026-12-29 reader judge: the reader edited their text: the avenue is more than 2 km, a provision of 27 January 1943 first described it as an avenue of centuries-old oaks beside the communal road, and today's oaks were planted more than 50 years ago in place of them; the heritage line they no longer give was dropped from the story, and the age follows their 'more than 50 years'.",
       "photo": {
         "url": "https://ancienttrees.app/photos/vre_002-oak-avenue-of-via-lame.jpg",
         "license": "Provided by a reader through Ancient Trees, all rights reserved",

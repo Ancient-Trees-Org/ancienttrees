@@ -1,0 +1,55 @@
+{
+  "city": "Tsuyama",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Tsuyama is an old castle town in Okayama. On the approach to Takano Shrine stands what is said to be the last tree of a wood named in Japan's oldest poems. Several trunks rise from one base, together 12 metres round. It stands beside the road near the start of the long way up to the shrine, about ten minutes on foot from Innosho Station.",
+  "meta_description": "Tsuyama is an old castle town in Okayama. The Muku Tree of Unade Wood, 12 metres round.",
+  "question_meta": "In Tsuyama it is the Muku Tree of Unade Wood, 12 metres round. The age given for it is roughly 700 years.",
+  "question_answer": "In Tsuyama it is the Muku Tree of Unade Wood, 12 metres round. The age given for it is roughly 700 years.",
+  "question_context": "The wood was called Unade, and it is named in the Manyoshu, a collection of poems from the eighth century. In the wars of the sixteenth century the Ukita clan needed timber for a fort and cut the wood down. The story is that one muku tree was left, and that would make this one about 700 years old. It is about 13 metres high now, so it is wider than you expect and lower. The muku tree is related to the elms and the hackberries. It loses its leaves in winter, and its small dark fruits are sweet and loved by birds. The rough leaves were once used for polishing wood. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown.",
+  "faq": [
+    {
+      "q": "How do I find the Muku Tree of Unade Wood?",
+      "a": "You can recognise it by the several trunks that rise from one base. It stands near the start of the long approach to Takano Shrine, beside the road. Free, always open. The shrine is about 10 minutes on foot from Innosho Station."
+    }
+  ],
+  "oldest_tree_id": "tsy_001",
+  "hero_tree_id": "tsy_001",
+  "trees": [
+    {
+      "id": "tsy_001",
+      "name": "The Muku Tree of Unade Wood",
+      "species": "Muku Tree (Aphananthe aspera)",
+      "age_estimate": "Roughly 700 years",
+      "age_basis": "source",
+      "girth_cm": 1200,
+      "height_m": 13.0,
+      "location": {
+        "address": "Takano Shrine, Ninomiya 601, Tsuyama, Okayama, Japan",
+        "latitude": 35.05945,
+        "longitude": 133.96791,
+        "neighbourhood": "Ninomiya"
+      },
+      "story": "A whole wood stood here once, known well enough to be named in the Manyoshu, Japan's oldest collection of poems. In the wars of the sixteenth century the Ukita clan cut it down for timber to build a fort. The story is that they left one tree, and this is it.",
+      "how_to_recognise": "You can recognise it by the several trunks that rise from one base. It stands near the start of the long approach to Takano Shrine, beside the road.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/unadegamori-muku.htm",
+        "https://www.okayama-kanko.jp/spot/detail_10491.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open. The shrine is about 10 minutes on foot from Innosho Station.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 7 m onto the crown seen on Esri World Imagery, image of 2025-03-31.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-03-31. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "city": "Châtillon",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Three cedars of Lebanon stand together in the Parc Henri Matisse in Châtillon. The department dates them to around 1790, the first years of the French Revolution. They have grown to 26 metres, with a crown 28 metres wide, and the thickest trunk is 3.41 metres round. From above, their crowns make one dark green roof at the corner of the park. The park is public and free, and Paris is two kilometres away.",
+  "meta_description": "Three cedars of Lebanon from around 1790 in the Parc Henri Matisse in Châtillon, just south of Paris.",
+  "question_meta": "Three cedars of Lebanon from around 1790 in the Parc Henri Matisse in Châtillon, just south of Paris.",
+  "question_answer": "The oldest trees we map in Châtillon are the three cedars of Lebanon in the Parc Henri Matisse, planted around 1790. The thickest is 3.41 metres round.",
+  "question_context": "The three cedars are one entry in the register, listed for their age. It gives one trunk size, 3.41 metres, one height, 26 metres, and a crown 28 metres wide. They were measured in October 2013. They stand by the street corner, so the crowns can be seen from outside the park as well.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How old are the cedars?",
+      "a": "They were planted around 1790, so they are about 236 years old."
+    },
+    {
+      "q": "How many are there?",
+      "a": "Three, standing close together."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, it is a town park."
+    }
+  ],
+  "hero_tree_id": "chl_001",
+  "oldest_tree_id": "chl_001",
+  "trees": [
+    {
+      "id": "chl_001",
+      "name": "The Three Cedars of Châtillon",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "planted around 1790, about 236 years old",
+      "age_min": 231,
+      "age_max": 241,
+      "age_basis": "source",
+      "girth_cm": 341,
+      "height_m": 26,
+      "location": {
+        "address": "Parc Henri Matisse, 92320 Châtillon, France",
+        "latitude": 48.80006,
+        "longitude": 2.29188,
+        "neighbourhood": "Parc Henri Matisse"
+      },
+      "story": "These three cedars were planted around 1790, in the first years of the French Revolution. The tallest is 26 metres, and the thickest trunk is 3.41 metres round.",
+      "how_to_recognise": "You can recognise them by the flat dark layers of needles, three trees close together. They stand by the street corner of the Parc Henri Matisse.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1502",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on the edge of the joined cedar crowns on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register entry for three trees, one girth given.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

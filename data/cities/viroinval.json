@@ -1,0 +1,62 @@
+{
+  "city": "Viroinval",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Viroinval is a commune of eight villages along the river Viroin, in the south of Namur. In one of them, Le Mesnil, an old hollow lime stands near a wayside cross. In June 1838 a man of 78 was killed there by lightning. The register of remarkable trees still gives the date. The trunk is more than four and a half metres round.",
+  "meta_description": "The Lightning Lime of Le Mesnil, near Viroinval in Wallonia, Belgium: 4.60 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Lightning Lime of Le Mesnil, near Viroinval in Wallonia, Belgium: 4.60 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Viroinval is the Lightning Lime of Le Mesnil, a trunk 4.60 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "Le Mesnil lies on the plateau above the valley, close to France, and the lime stands where two roads of the village meet. It was measured in 1992, and we have found no newer figure. The register also has an oak with a crucifix in a niche, in the woods of nearby Olloy. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Lightning Lime of Le Mesnil?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Lightning Lime of Le Mesnil?",
+      "a": "It was 4.60 metres round when Wallonia's register last measured it, in 1992."
+    }
+  ],
+  "hero_tree_id": "vrv_001",
+  "oldest_tree_id": "vrv_001",
+  "trees": [
+    {
+      "id": "vrv_001",
+      "name": "The Lightning Lime of Le Mesnil",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "girth_cm": 460,
+      "height_m": 22,
+      "location": {
+        "address": "Rue de Oignies, Le Mesnil, Viroinval",
+        "latitude": 50.03105,
+        "longitude": 4.668434,
+        "neighbourhood": "Viroinval"
+      },
+      "story": "On 18 June 1838 lightning killed a man of 78, and the register of remarkable trees has kept the day beside this lime. The trunk is hollow. It was 4.60 metres round when it was measured in 1992.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, more than four and a half metres round. It stands near the wayside cross where Rue Trieux de la Balle meets Rue de Oignies.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5469&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5469&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 5, tree 1, last measured 1992. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "Wayside cross on Rue de Oignies, Le Mesnil",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

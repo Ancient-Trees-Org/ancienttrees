@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "knz_001",
+  "oldest_tree_id": "knz_001",
+  "city": "Kněžice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Kněžice is a hamlet near Sušice, at about 600 metres in the foothills of the Šumava. It has a small chateau, and beside the lane that leads on to Strunkov stands a sycamore 34 metres tall. The trunk is covered in burrs, and all of its big limbs start from one single point. Somebody measured it in 2009 and put it at about 240 years.",
+  "meta_description": "The Sycamore of Kněžice: 34 metres tall, with a trunk covered in burrs, beside a small chateau near Sušice.",
+  "question_meta": "The remarkable tree of Kněžice is the Sycamore of Kněžice, 5.6 metres round and 34 metres tall.",
+  "question_answer": "The remarkable tree of Kněžice is the Sycamore of Kněžice, a sycamore, 5.6 metres round and 34 metres tall. Free to see beside the lane to Strunkov.",
+  "question_context": "The sycamore has been protected since 26 May 1992, for its looks, its age and its size. Some of the branches were cut back in 2009. The national list gives a thicker trunk than the 5.6 metres of that year, but we use the measured figure. Photographs of April 2017 show it before the leaves came out, when the burrs are easiest to see. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Sycamore of Kněžice?",
+      "a": "About 240 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.6 metres round and 34 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see beside the lane to Strunkov."
+    }
+  ],
+  "trees": [
+    {
+      "id": "knz_001",
+      "name": "The Sycamore of Kněžice",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "about 240 years",
+      "age_min": 240,
+      "age_max": 260,
+      "girth_cm": 560,
+      "height_m": 34,
+      "location": {
+        "address": "By the small chateau, Kněžice, Petrovice u Sušice",
+        "latitude": 49.222643,
+        "longitude": 13.439895,
+        "neighbourhood": "Kněžice"
+      },
+      "story": "All the limbs of this sycamore spring from one point, above a trunk covered in burrs. It was about 240 years old when it was measured in 2009, 34 metres tall and 5.6 metres round. It stands beside the small chateau of Kněžice, in the foothills of the Šumava.",
+      "how_to_recognise": "You can recognise it by the burrs on the trunk and the limbs that all fork from one point. It stands to the left of the lane to Strunkov, beside the chateau.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102432&outFields=*&f=html"
+      },
+      "access": "Free to see beside the lane to Strunkov.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102432), checked on the state aerial photograph of 2025-06-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-12. Register 730 cm against 560 cm in 2009, so the lower one is used. Photographs of April 2017.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Knezicky_klen_20170417_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Krvesaj",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Knezicky_klen_20170417_-_01.jpg",
+        "status": "approved",
+        "width": 3000,
+        "height": 4000,
+        "taken_month": 4
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Kn%C4%9B%C5%BEick%C3%BD_klen",
+        "https://commons.wikimedia.org/wiki/File:Knezicky_klen_20170417_-_01.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102432&outFields=*&f=html"
+      ]
+    }
+  ]
+}

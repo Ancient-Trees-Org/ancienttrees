@@ -1,0 +1,282 @@
+{
+ "country": "Latvia",
+ "note": "Latvia's national register of protected trees, what the pick of 2026-12-29 left lying. The live register (ozols.gov.lv) is fresher than the download and has a category for dead, fallen, cancelled and duplicate trees (5, 4, 8, 9). 26,873 trees are open in it, 621 of six metres or more. Never copy the observer column. The database of daba.dziedava.lv has its own terms and nothing was taken from it.",
+ "leads": [
+  {
+   "name": "Līču goba",
+   "lat": 57.45951,
+   "lng": 25.40483,
+   "reason": "Register no. 34429, Ulmus glabra, 580 cm: no crown seen on the aerial photograph; needs a look on the spot. Looked at 2026-12-29."
+  },
+  {
+   "name": "Veidu 1, ozols",
+   "lat": 56.40265,
+   "lng": 24.0458,
+   "reason": "Register no. 216282, Quercus robur, 713 cm: no crown seen on the aerial photograph; needs a look on the spot. Looked at 2026-12-29."
+  },
+  {
+   "name": "Laukezera bērzs",
+   "lat": 56.48996,
+   "lng": 25.99726,
+   "reason": "Register no. 1398174, Betula pendula, 382 cm: no crown seen on the aerial photograph; needs a look on the spot. Looked at 2026-12-29."
+  },
+  {
+   "name": "Aptiekas ozols",
+   "lat": 56.72771,
+   "lng": 21.38494,
+   "reason": "Register no. 153706, Quercus robur, 582 cm: no crown seen on the aerial photograph; needs a look on the spot. Looked at 2026-12-29."
+  },
+  {
+   "name": "Kalnziednieku dižozols",
+   "lat": 56.81106,
+   "lng": 22.28323,
+   "reason": "Register no. 36237, Quercus robur, 825 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Enģeļdārza ozols",
+   "lat": 57.7616,
+   "lng": 24.39189,
+   "reason": "Register no. 368492, Quercus robur, 700 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Quercus robur, unnamed",
+   "lat": 57.30648,
+   "lng": 25.31758,
+   "reason": "Register no. 954393, Quercus robur, 675 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Krastiņu dižpriede",
+   "lat": 56.11711,
+   "lng": 25.85036,
+   "reason": "Register no. 1348119, Pinus sylvestris, 446 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Akotu ozols",
+   "lat": 56.76688,
+   "lng": 25.05859,
+   "reason": "Register no. 349783, Quercus robur, 830 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Zaķu ozols",
+   "lat": 56.42471,
+   "lng": 24.9255,
+   "reason": "Register no. 105870, Quercus robur, 781 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilia cordata, unnamed",
+   "lat": 56.99516,
+   "lng": 23.52141,
+   "reason": "Register no. 35603, Tilia cordata, 440 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Pļavenieku Lielā priede",
+   "lat": 56.49506,
+   "lng": 23.38887,
+   "reason": "Register no. 1372208, Pinus sylvestris, 455 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Dubes priede",
+   "lat": 56.40698,
+   "lng": 24.16236,
+   "reason": "Register no. 636805, Pinus nigra, 331 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Iecavas parka ciedrupriede",
+   "lat": 56.59424,
+   "lng": 24.20338,
+   "reason": "Register no. 228682, Pinus cembra, 233 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Atvaru duglāzija",
+   "lat": 57.49103,
+   "lng": 25.94702,
+   "reason": "Register no. 32862, Pseudotsuga menziesii, 387 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Dukstigala Liepa",
+   "lat": 56.3547,
+   "lng": 27.42091,
+   "reason": "Register no. 468619, Tilia cordata, 669 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Lizdēnu liepa",
+   "lat": 57.68999,
+   "lng": 25.41576,
+   "reason": "Register no. 33387, Tilia cordata, 650 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Kurpnieku vīksna",
+   "lat": 57.15881,
+   "lng": 22.29423,
+   "reason": "Register no. 533723, Ulmus laevis, 675 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Kalna Jēkuļu vītols",
+   "lat": 57.3323,
+   "lng": 25.31793,
+   "reason": "Register no. 35160, Salix alba, 885 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Fraxinus excelsior, unnamed",
+   "lat": 57.34802,
+   "lng": 22.51084,
+   "reason": "Register no. 462612, Fraxinus excelsior, 567 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Fraxinus excelsior, unnamed",
+   "lat": 56.73352,
+   "lng": 21.78633,
+   "reason": "Register no. 1276964, Fraxinus excelsior, 534 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Krustceļu egle",
+   "lat": 57.69938,
+   "lng": 25.56991,
+   "reason": "Register no. 225083, Picea abies, 420 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Pinus sylvestris, unnamed",
+   "lat": 57.12054,
+   "lng": 24.57146,
+   "reason": "Register no. 509258, Pinus sylvestris, 252 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Dauguļu muižas lapegle",
+   "lat": 57.52011,
+   "lng": 25.06975,
+   "reason": "Register no. 33506, Larix decidua, 450 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Eiropas lapegle",
+   "lat": 57.4452,
+   "lng": 26.09243,
+   "reason": "Register no. 32405, Larix decidua, 448 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Duntes skolas lapegle",
+   "lat": 57.44238,
+   "lng": 24.42696,
+   "reason": "Register no. 32952, Larix decidua, 440 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Alnus glutinosa, unnamed",
+   "lat": 57.00525,
+   "lng": 24.2666,
+   "reason": "Register no. 489708, Alnus glutinosa, 488 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Laucienes Kalniņu skabārdis",
+   "lat": 57.20276,
+   "lng": 22.7327,
+   "reason": "Register no. 356509, Fagus sylvatica, 468 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Populus tremula, unnamed",
+   "lat": 57.41023,
+   "lng": 22.60463,
+   "reason": "Register no. 812331, Populus tremula, 672 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Andrejsārtu bērzs",
+   "lat": 57.6758,
+   "lng": 22.34643,
+   "reason": "Register no. 1338775, Betula pendula, 442 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Kalnķimburu bērzs",
+   "lat": 57.80657,
+   "lng": 26.03514,
+   "reason": "Register no. 272685, Betula pendula, 423 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Augļēnu kalna ozols",
+   "lat": 56.88275,
+   "lng": 25.65776,
+   "reason": "Register no. 213882, Quercus robur, 694 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Žuburu ozols",
+   "lat": 57.13529,
+   "lng": 26.59889,
+   "reason": "Register no. 244686, Quercus robur, 731 cm: in or behind a farmyard, no evidence that a visitor may come close. Looked at 2026-12-29."
+  },
+  {
+   "name": "Bekuru ozols",
+   "lat": 57.54744,
+   "lng": 25.48961,
+   "reason": "Register no. 33703, Quercus robur, 650 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Upurozols",
+   "lat": 56.92536,
+   "lng": 22.81024,
+   "reason": "Register no. 1376275, Quercus robur, 490 cm: fine tree, but passed over for a bigger or better reached one nearby. Looked at 2026-12-29."
+  },
+  {
+   "name": "Velēnu ozols",
+   "lat": 56.88966,
+   "lng": 26.04919,
+   "reason": "Register no. 293890, Quercus robur, 780 cm: no path or road reaches it. Looked at 2026-12-29."
+  },
+  {
+   "name": "Turbu ozols",
+   "lat": 56.86227,
+   "lng": 24.71136,
+   "reason": "Register no. 457384, Quercus robur, 744 cm: inside a recreation complex, access not established. Looked at 2026-12-29."
+  },
+  {
+   "name": "Smilgu ozols",
+   "lat": 57.09746,
+   "lng": 24.32402,
+   "reason": "Register no. 394927, Quercus robur, 705 cm: inside an allotment area, seen only from the lane. Looked at 2026-12-29."
+  },
+  {
+   "name": "Fagus sylvatica, unnamed",
+   "lat": 56.73025,
+   "lng": 21.81506,
+   "reason": "Register no. 356247, Fagus sylvatica, 502 cm: the pin lies on a building. Looked at 2026-12-29."
+  },
+  {
+   "name": "Allažu Svētliepa",
+   "lat": 57.08667,
+   "lng": 21.70139,
+   "reason": "Register no. 36470, Tilia cordata, 449 cm: mostly dead lime on farmland, no path. Looked at 2026-12-29."
+  },
+  {
+   "name": "Turaidas Maijas kapa liepa",
+   "lat": 57.18554,
+   "lng": 24.84872,
+   "reason": "Register no. 105718, Tilia cordata, 0 cm: the lime on the grave of the Rose of Turaida: register gives no girth and a height of 3 m, so what still stands is not clear; in the paid museum reserve. Looked at 2026-12-29."
+  },
+  {
+   "name": "Zviedru priede",
+   "lat": 57.33221,
+   "lng": 24.44459,
+   "reason": "Register no. 1341132, Pinus sylvestris, 360 cm: inside a kart track, private. Looked at 2026-12-29."
+  },
+  {
+   "name": "Barona ozols",
+   "lat": 56.54679,
+   "lng": 21.54372,
+   "reason": "Register no. 151696, Quercus robur, 540 cm: roadside oak, no story, undecided. Looked at 2026-12-29."
+  },
+  {
+   "name": "Zviedru ozols",
+   "lat": 57.36093,
+   "lng": 25.10655,
+   "reason": "Register no. 3065238, Quercus robur, 650 cm: undecided, near Ungurmuiža. Looked at 2026-12-29."
+  },
+  {
+   "name": "Zviedru blīgzna",
+   "lat": 57.38385,
+   "lng": 26.12293,
+   "reason": "Register no. 32537, Salix caprea, 546 cm: undecided, goat willow. Looked at 2026-12-29."
+  },
+  {
+   "name": "Vilciņu Ozols milzis",
+   "lat": 57.33471,
+   "lng": 26.17601,
+   "reason": "847 cm, register no. 250286: stands against the wall of a private farmhouse; photographed alive May 2023. Looked at 2026-12-29."
+  }
+ ]
+}

@@ -624,6 +624,144 @@
    "agreed": null
   },
   {
+   "id": "sight:9afe30a5-f521-4d85-8842-61c2aad8f8fe",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Twin Planes of the Eleven Fountains",
+   "city": "Rome",
+   "species": "Oriental Plane (Platanus orientalis)",
+   "photo": "out/sightings/9afe30a5-f521-4d85-8842-61c2aad8f8fe.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 238,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Oriental Plane (Platanus orientalis)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: both planes flanking the eleven-fountain staircase, bare, daylight; leads, the stock view to the gallery. Our old pin stood 270 m off near the entrance; moved onto the staircase by OSM's fountain node and this photo's position.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:30ce5c18-ae40-49ed-bc8b-d537d297ecae",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Southover Grange Mulberry",
+   "city": "Lewes",
+   "species": "Mulberry (Morus sp.)",
+   "photo": "out/sightings/30ce5c18-ae40-49ed-bc8b-d537d297ecae.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mulberry (Morus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: the whole railed mulberry from the far side, bare, daylight; turned upright first. Gallery behind the reader's rainbow lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:ec41caf3-b2bb-4163-8412-9fbdadb960c7",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Southover Grange Mulberry",
+   "city": "Lewes",
+   "species": "Mulberry (Morus sp.)",
+   "photo": "out/sightings/ec41caf3-b2bb-4163-8412-9fbdadb960c7.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 34,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mulberry (Morus sp.)"
+   },
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: closer view of the twisted orange trunk and its low arching limb, same visit; gallery.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:580f9c29-b43a-4003-b07d-455ed3165ef5",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Roadside Banyan of Garden Road",
+   "city": "Hong Kong",
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "photo": "out/sightings/580f9c29-b43a-4003-b07d-455ed3165ef5.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 23,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Laurel Fig (Ficus microcarpa)"
+   },
+   "verdict": "publish",
+   "reason": "The whole roadside banyan behind its railing on Garden Road, aerial roots on the trunk, through a vehicle window with a small reflection; first photograph of this tree, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:3bd8ca1b-a104-4c74-89c8-42ad73ff13eb",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Cork Oak of the Orangery",
+   "city": "Rome",
+   "species": "Cork Oak (Quercus suber)",
+   "photo": "out/sightings/3bd8ca1b-a104-4c74-89c8-42ad73ff13eb.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 13,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Cork Oak (Quercus suber)"
+   },
+   "verdict": "publish",
+   "reason": "Looking up the deeply fissured cork trunk into the tall evergreen crown in the botanical garden; first photograph of this tree, now its lead.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:8908e08e-e5a9-4b95-a087-8b08dc9c207c",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Ceratonia siliqua",
+   "city": null,
+   "species": "Ceratonia siliqua",
+   "photo": "p_df00ba826f2865861ce97d61/8908E08E-E5A9-4B95-A087-8B08DC9C207C.jpg",
+   "reader_note": "Carob tree, but known locally as algorobo in Andalucia when it is occasionally used in village names.\nUsed as food stuff and alternative to chocolate",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Ceratonia siliqua"
+   },
+   "verdict": "publish",
+   "reason": "A visibly big old carob with a twisted fluted trunk against a whitewashed building above Lobres, photograph GPS fix; live as molvizar/mol_001 with all three photographs, access stated as seen from the track.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

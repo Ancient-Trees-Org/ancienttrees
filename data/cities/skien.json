@@ -1,0 +1,100 @@
+{
+  "city": "Skien",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Skien has two protected oaks that inspectors called magnificent when they visited in 2022. One stands alone in farmland beside a riding arena at Melfall. The other has a car park around it at Klyve. They lie about ten kilometres apart, and you can see both from the side of the road. A third, the old oak of Veholt, was found dead the same year.",
+  "meta_description": "Two protected oaks in Skien, Norway: the wide Melfald Oak in open farmland and the Dyrendal Oak beside a car park at Klyve.",
+  "hero_tree_id": "skn_002",
+  "oldest_tree_id": "skn_002",
+  "question_meta": "The Melfald Oak, 4.90 metres around, is one of two protected oaks in Skien that were called magnificent in 2022.",
+  "question_answer": "The most remarkable old trees we know in Skien are the Melfald Oak and the Dyrendal Oak. Both are protected. The Melfald Oak was measured at 4.90 metres around in 2010. Nobody has published an age for either.",
+  "question_context": "In 2022 all protected trees in the region were inspected for health. Not every visit ended well. The famous oak of Veholt, also in Skien and once one of the largest in the country, was found dead, with its great pieces held together by wire. The oaks of Melfall and Klyve were called magnificent the same year.\n\nThe Dyrendal Oak was protected in 1968. The Melfald Oak stands on the boundary between two farms.\n\nSkien had more trees like these, and the inspectors saw most of them on the same round. The oak at Borgestad, by the entrance to the estate, splits into three stems a metre and a half above the ground.\n\nThe papers of the Melfald Oak contain a practical detail. The local power company kept the right to trim it, because a power line ran past. The line was a low-voltage one that crossed the field, and the clause is still in the register today.",
+  "faq": [
+    {
+      "q": "Is the Veholt Oak still alive?",
+      "a": "No. The inspection of 2022 found it dead."
+    },
+    {
+      "q": "Can you walk up to the oaks?",
+      "a": "You can see both from the roadside. The Melfald Oak stands on farmland, so stay off the crops."
+    }
+  ],
+  "trees": [
+    {
+      "id": "skn_001",
+      "name": "The Dyrendal Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "location": {
+        "address": "Nedre Frydenlund 32, Klyve, Skien",
+        "latitude": 59.14892,
+        "longitude": 9.625451,
+        "neighbourhood": "Klyve"
+      },
+      "story": "A car park was laid out around this oak, and it still has a crown spreading in every direction. The inspector who checked the protected trees of the region in 2022 called it a magnificent tree. It has been protected since 1968.",
+      "how_to_recognise": "You can recognise it by the broad, even crown between the road and the car park. It stands alone at Klyve.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002189"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002189"
+      },
+      "access": "Free to see from the road and the car park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002189, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 6 June 1968. 2022 inspection: magnificent tree with a wide crown in all directions. Aerial imagery (Esri World Imagery) of August 2025 shows a green crown at the point.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "skn_002",
+      "name": "The Melfald Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 490,
+      "location": {
+        "address": "Melfall, Skien",
+        "latitude": 59.18967,
+        "longitude": 9.478833,
+        "neighbourhood": "Melfall"
+      },
+      "story": "The big low branches of this oak begin only two and a half metres above the ground. It stands alone in farmland next to a riding arena, 4.90 metres around. In 2022 an inspector called it a magnificent tree. When it was protected, the local power company kept the right to trim it for the line running past.",
+      "how_to_recognise": "You can recognise it by the wide crown on its own in the open, with branches starting low. It stands beside a riding arena, north of road 36.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002052",
+        "https://faktaark.naturbase.no/?id=BN00070921"
+      ],
+      "official_register": {
+        "name": "Naturminne (Naturbase, Miljødirektoratet)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002052"
+      },
+      "access": "On farmland. Look from the edge of the riding arena and stay off the crops.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002052, centre of the registered tree; crown seen on aerial imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "490 cm at the 2010 survey (BN00070921). 2022 inspection: magnificent, crown wide in all directions, starting about 2.5 m up. Aerial imagery of September 2021 shows the crown.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

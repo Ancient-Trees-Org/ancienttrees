@@ -24,6 +24,9 @@ than 40 GB is free):
 5. Under 40 GB free: devices_tidy.py, which has its own rules for simulators,
    Android snapshots and worktrees that are clean and on origin/main.
 
+And without deleting anything: share_photos.py lets every worktree's
+photographs share their disk space with the main folder's (2026-12-29).
+
 It never works beside a build or test: it waits up to 6 hours for the heavy
 lock and for xcodebuild and Gradle builds to end, else leaves it to the next
 run. Under 15 GB free it does not wait, because a full disk breaks that build
@@ -49,6 +52,7 @@ import sys
 import time
 
 import heavy_lock
+import share_photos
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IDLE_HOURS = 48
@@ -239,6 +243,7 @@ def main():
     if a.dry_run:
         low = free_gb() < LOW_GB
         code = clean(ROOT, True, IDLE_HOURS_LOW if low else IDLE_HOURS)
+        code = max(code, share_photos.share(ROOT, True))
         return max(code, tidy_devices(True)) if low else code
     give_up = time.time() + 6 * 3600
     while True:
@@ -257,6 +262,7 @@ def main():
         code = clean(ROOT, False, IDLE_HOURS_LOW if low else IDLE_HOURS)
         if low:
             code = max(code, tidy_devices(False))
+        code = max(code, share_photos.share(ROOT))
         STAMP.parent.mkdir(exist_ok=True)
         STAMP.touch()
         print(f"  free space: {before:.1f} GB before, {free_gb():.1f} GB after")

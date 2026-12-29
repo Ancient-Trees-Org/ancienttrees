@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "lkv_001",
+  "oldest_tree_id": "lkv_001",
+  "city": "Lázně Kynžvart",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Lázně Kynžvart is a small spa town in the west of Bohemia, not far from Mariánské Lázně. The castle belonged to the family of the Austrian chancellor Metternich, and its big park runs over into a golf course. By a stream in that park stands the thickest spruce in the country. Nobody gave it any protection until March 2025. It is 39 metres tall.",
+  "meta_description": "The Spruce of Kynžvart: the thickest spruce in the Czech Republic, 5.31 metres round, in a castle park.",
+  "question_meta": "The remarkable tree of Lázně Kynžvart is the Spruce of Kynžvart, 5.31 metres round and 39 metres tall.",
+  "question_answer": "The remarkable tree of Lázně Kynžvart is the Spruce of Kynžvart, a Norway Spruce, 5.31 metres round and 39 metres tall. Free, in the park north of the castle, by the edge of the golf course.",
+  "question_context": "The spruce was measured in 2025, when it was put on the national list. Photographs of 1 April 2025 show it by the stream. Spruces are the most common tree in Czech forests, but they are felled young, and many of the older ones have been lost to drought and bark beetles in the past years. One of this size is very rare. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and can be a few metres off. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Spruce of Kynžvart?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.31 metres round and 39 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the park north of the castle, by the edge of the golf course."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lkv_001",
+      "name": "The Spruce of Kynžvart",
+      "species": "Norway Spruce (Picea abies)",
+      "age_estimate": "not documented",
+      "girth_cm": 531,
+      "height_m": 39,
+      "location": {
+        "address": "Castle park, Lázně Kynžvart",
+        "latitude": 50.005944,
+        "longitude": 12.607393,
+        "neighbourhood": "Castle park"
+      },
+      "story": "The thickest spruce in the Czech Republic went unprotected until March 2025. It is 5.31 metres round and 39 metres tall, and it stands by a stream in the park of Kynžvart Castle, where the golf course begins.",
+      "how_to_recognise": "You can recognise it by the branches that sweep down almost to the lawn around a trunk 5.31 metres round. It stands by the stream north of the castle.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106547&outFields=*&f=html"
+      },
+      "access": "Free, in the park north of the castle, by the edge of the golf course.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 106547), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Measured 2025. Photographs of 1 April 2025.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kyn%C5%BEvartsk%C3%BD_smrk_duben_2025_%281%29.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Lubor Ferenc",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Kyn%C5%BEvartsk%C3%BD_smrk_duben_2025_(1).jpg",
+        "status": "approved",
+        "width": 4850,
+        "height": 7276,
+        "taken_month": 4
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Kyn%C5%BEvartsk%C3%BD_smrk",
+        "https://commons.wikimedia.org/wiki/File:Kyn%C5%BEvartsk%C3%BD_smrk_duben_2025_(1).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D106547&outFields=*&f=html"
+      ]
+    }
+  ]
+}

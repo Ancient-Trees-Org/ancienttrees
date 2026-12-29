@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "klk_001",
+  "oldest_tree_id": "klk_001",
+  "city": "Klokočov",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Klokočov is a village in the Iron Mountains, above the Seč reservoir. The Royal Lime stands on its green, close to nine metres round, with a low fence around its roots. Emperor Charles IV is said to have rested under it in 1370, on his way to a healing spring in Modletín. If you want to do the same walk, the forest around the village is full of paths.",
+  "meta_description": "The Royal Lime of Klokočov: close to nine metres round, where Emperor Charles IV is said to have rested in 1370.",
+  "question_meta": "The remarkable tree of Klokočov is the Royal Lime of Klokočov, 8.9 metres round and 20 metres tall.",
+  "question_answer": "The remarkable tree of Klokočov is the Royal Lime of Klokočov, a large-leaved lime, 8.9 metres round and 20 metres tall. Free, on the village green, with a low fence around the roots.",
+  "question_context": "The lime used to be thicker. It was 10.5 metres round in 1913 and 8.88 in 2001, because part of the shell has gone. There was a fire in the hollow before 1989, and the whole tree was treated in 1995. The thousand years people give it is a tradition, nobody has counted. Photographs of 2017 show a full, green crown. The crown shows on the state's aerial photograph of July 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Royal Lime of Klokočov?",
+      "a": "Up to 1,000 years by tradition. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.9 metres round and 20 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the village green, with a low fence around the roots."
+    }
+  ],
+  "trees": [
+    {
+      "id": "klk_001",
+      "name": "The Royal Lime of Klokočov",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "up to 1,000 years by tradition",
+      "girth_cm": 890,
+      "height_m": 20,
+      "location": {
+        "address": "Village green, Klokočov",
+        "latitude": 49.80137,
+        "longitude": 15.674594,
+        "neighbourhood": "Klokočov"
+      },
+      "story": "Emperor Charles IV is said to have rested in the shade of this lime in 1370. His old wounds were hurting and he was on his way to a healing spring in Modletín. The tree was already big then, by that story, and it has been called the Royal Lime ever since. The trunk is close to nine metres round, and one of its limbs now grows out sideways.",
+      "how_to_recognise": "You can recognise it by the low fence and the stone cross beside it. One limb grows out almost level with the ground.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101740&outFields=*&f=html"
+      },
+      "access": "Free, on the village green, with a low fence around the roots.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 101740), checked on the state aerial photograph of 2024-07-06 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-07-06. Girth 1050 cm (1913), 888 (2001). Fire in the hollow before 1989, full treatment 1995. Photographs of 2017.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa2017_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hadonos",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa2017_02.jpg",
+        "status": "approved",
+        "width": 2112,
+        "height": 2816,
+        "taken_month": 8
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Kloko%C4%8Dovsk%C3%A1_l%C3%ADpa2017_02.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D101740&outFields=*&f=html"
+      ]
+    }
+  ]
+}

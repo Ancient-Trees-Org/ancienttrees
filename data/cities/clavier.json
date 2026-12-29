@@ -1,0 +1,58 @@
+{
+  "city": "Clavier",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Clavier lies in the Condroz, the rolling farmland south of Huy. In the hamlet of Pair two limes stand beside the church, side by side. They have been protected since 1937. The thicker one is almost five metres round, and both are about 26 metres tall. A botanist measured them as early as 1911. The numbers he wrote down are still in the register today.",
+  "meta_description": "The Two Limes of Pair, near Clavier in Wallonia, Belgium: 4.96 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Two Limes of Pair, near Clavier in Wallonia, Belgium: 4.96 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Clavier is the Two Limes of Pair, a trunk 4.96 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The botanist Jean Chalon had the pair in his list as number 308. He measured just above the roots, where a trunk is widest, and that is why his numbers from 1911 look so close to those of today. The church and the trees are in the middle of the hamlet. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Two Limes of Pair?",
+      "a": "Free. Beside the church in Pair."
+    },
+    {
+      "q": "How thick is the Two Limes of Pair?",
+      "a": "It was 4.96 metres round when Wallonia's register last measured it, in 1997."
+    }
+  ],
+  "hero_tree_id": "clx_001",
+  "oldest_tree_id": "clx_001",
+  "trees": [
+    {
+      "id": "clx_001",
+      "name": "The Two Limes of Pair",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 496,
+      "height_m": 26,
+      "location": {
+        "address": "Rue de Pair, Pair, Clavier",
+        "latitude": 50.441986,
+        "longitude": 5.402358,
+        "neighbourhood": "Clavier"
+      },
+      "story": "These two limes have been protected since 1937. The botanist Jean Chalon measured them in 1911, just above the roots, and found 4.50 and 4.40 metres. In 1997 the thicker one was 4.96 metres round and the other 4.53. They are 26 metres tall and stand beside the church of Pair.",
+      "how_to_recognise": "You can recognise them by their size, two tall crowns side by side at the church. The thicker trunk is almost five metres round.",
+      "access": "Free. Beside the church in Pair.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6286&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6286&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 38, tree 1, last measured 1997. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "city": "Paço de Sousa",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Paço de Sousa, east of Porto, has a Romanesque monastery church where Egas Moniz is buried, the tutor of Portugal's first king. A plane tree seven metres round stands on the square in front. The Plane of Paço de Sousa is 7 metres round and about 37 metres tall. You can recognise it by the trunk, seven metres round, the thickest on the square. It stands on the Largo do Mosteiro, in front of the monastery church.",
+  "meta_description": "The tree to see in Paço de Sousa is the Plane of Paço de Sousa, a London plane 7 metres round.",
+  "question_meta": "The tree to see in Paço de Sousa is the Plane of Paço de Sousa, a London plane 7 metres round.",
+  "question_answer": "The tree to see in Paço de Sousa is the Plane of Paço de Sousa, a London plane 7 metres round.",
+  "question_context": "The church is a stop on the Route of the Romanesque. The Plane of Paço de Sousa is 7 metres round and about 37 metres tall. The register last measured the Plane of Paço de Sousa in 2021, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the trunk, seven metres round, the thickest on the square. It stands on the Largo do Mosteiro, in front of the monastery church. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, on the square in front of the monastery. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Plane of Paço de Sousa?",
+      "a": "The trunk is 7 metres round and the tree is about 37 metres tall."
+    },
+    {
+      "q": "Can you visit the Plane of Paço de Sousa?",
+      "a": "Free, on the square in front of the monastery."
+    }
+  ],
+  "hero_tree_id": "pso_001",
+  "oldest_tree_id": "pso_001",
+  "trees": [
+    {
+      "id": "pso_001",
+      "name": "The Plane of Paço de Sousa",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 702,
+      "height_m": 37,
+      "location": {
+        "address": "Largo do Mosteiro, Paço de Sousa, Penafiel, Porto",
+        "latitude": 41.1662,
+        "longitude": -8.344936,
+        "neighbourhood": "Paço de Sousa"
+      },
+      "story": "Somebody asked the state to protect this plane, and in 2021 it did. The request pointed to its size, its age and what it adds to the view of the monastery. It is seven metres round and 37 tall.",
+      "how_to_recognise": "You can recognise it by the trunk, seven metres round, the thickest on the square. It stands on the Largo do Mosteiro, in front of the monastery church.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html",
+        "https://snit-mais.dgterritorio.gov.pt/SRUP/DESP%2012599_2021.pdf"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, on the square in front of the monastery.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, AIP131122112I. Alive: classified 2021-12 after inspection; big crown in the 2021 orthophoto. 7.02 m, 37 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

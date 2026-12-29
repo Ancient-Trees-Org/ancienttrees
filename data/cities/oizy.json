@@ -1,0 +1,62 @@
+{
+  "city": "Oizy",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Oizy is a village in the Ardennes, in the commune of Bièvre. Just outside it two limes stand before the chapel of Notre-Dame du Bon Secours. The thicker one is more than seven metres round. It was measured in 1900 as well, and the register follows its growth since that year. The second lime is almost four metres round. A road passes right beside them.",
+  "meta_description": "The Chapel Limes of Oizy in Wallonia, Belgium: 7.04 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Chapel Limes of Oizy in Wallonia, Belgium: 7.04 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Oizy is the Chapel Limes of Oizy, a trunk 7.04 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The thick lime went from 5.10 metres round in 1900 to 6.40 in 1989 and 7.04 in 2012. The chapel is small and stands at a bend of the road. Behind it the woods begin that run south to the Semois. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Chapel Limes of Oizy?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Chapel Limes of Oizy?",
+      "a": "It was 7.04 metres round when Wallonia's register last measured it, in 2012."
+    }
+  ],
+  "hero_tree_id": "oiz_001",
+  "oldest_tree_id": "oiz_001",
+  "trees": [
+    {
+      "id": "oiz_001",
+      "name": "The Chapel Limes of Oizy",
+      "species": "Common Lime (Tilia x europaea)",
+      "girth_cm": 704,
+      "height_m": 27,
+      "location": {
+        "address": "Rue de la Chapelle, Oizy",
+        "latitude": 49.888812,
+        "longitude": 5.021374,
+        "neighbourhood": "Oizy"
+      },
+      "story": "The thicker of these two limes is 7.04 metres round, one of the thickest in Belgium by the register. In 1900 it was 5.10. They stand before the chapel of Notre-Dame du Bon Secours, and the second one was 3.92 metres round in 2012.",
+      "how_to_recognise": "You can recognise them by the chapel behind them, at a bend in the road. The thick one is seven metres round, almost twice the other.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1628&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D1628&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The register's point. The trees at the site stand on the region's aerial photograph of spring 2026, but the trunk could not be told from its neighbours.",
+      "verify_notes": "AHREM site 11, tree 1, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "location_site": {
+        "name": "The Chapelle Notre-Dame du Bon Secours, Oizy",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

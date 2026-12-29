@@ -1,0 +1,143 @@
+{
+  "city": "Uiryeong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Uiryeong is a small county in the south of South Korea. In the village of Segan-ri you can see two old trees in a few minutes' walk, and both belong to the story of Gwak Jae-u, the general in the red coat. A ginkgo of about 600 years stands beside the house where he was born. The zelkova at the edge of the village is said to have carried the drum with which he called up volunteers against the Japanese invasion of 1592.",
+  "meta_description": "Two old trees in Uiryeong, South Korea: the ginkgo by General Gwak Jae-u's birthplace and the zelkova where his drum hung in 1592.",
+  "hero_tree_id": "uir_001",
+  "oldest_tree_id": "uir_001",
+  "question_meta": "The oldest mapped tree in Uiryeong, South Korea, is the ginkgo of Segan-ri, estimated at about 600 years.",
+  "question_answer": "The oldest tree we have mapped in Uiryeong is the ginkgo of Segan-ri, estimated at about 600 years. It stands beside the birthplace of General Gwak Jae-u.",
+  "question_context": "Gwak Jae-u was not a soldier when the Japanese army landed in 1592. He came from this village, and he raised his own men. By tradition they gathered under the zelkova, where a big drum hung, and trained there. That is why the tree is called Hyeongosu, the tree where the drum hung. It was estimated at about 520 years. It once stood 20 metres tall, and 8.9 metres of that is left, on a trunk 9.2 metres round. The heritage service has been treating it, because it is weak. The ginkgo is much taller, 21 metres tall and 10.1 metres round. On its south side it has two pegs that look like breasts, and mothers who had no milk came to pray there. The house of the Gwak family next to it has been rebuilt and can be visited. In April the county holds a festival for the volunteers. The ginkgo turns gold in the middle of November, and that is the best time to walk between the two.",
+  "faq": [
+    {
+      "q": "Who was Gwak Jae-u?",
+      "a": "A man from Segan-ri who raised the first volunteer army against the Japanese invasion of 1592."
+    },
+    {
+      "q": "How far apart are the two trees?",
+      "a": "About 240 metres, a walk of a few minutes through the village."
+    },
+    {
+      "q": "Is there a ticket?",
+      "a": "No, both trees stand in the open and are free to see."
+    }
+  ],
+  "trees": [
+    {
+      "id": "uir_001",
+      "name": "The Segan-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 640,
+      "age_basis": "source",
+      "girth_cm": 1010,
+      "height_m": 21,
+      "location": {
+        "address": "808 Segan-ri, Yugok-myeon, Uiryeong, South Gyeongsang",
+        "latitude": 35.438831,
+        "longitude": 128.344372,
+        "neighbourhood": "Segan-ri"
+      },
+      "story": "Two short stumps of wood on the south side of this ginkgo look like breasts. Mothers without milk used to come and pray to them.\n\nThe tree is about 600 years old, 21 metres tall and 10.1 metres round. It stands beside the house where Gwak Jae-u was born, the general who raised a volunteer army against the Japanese invasion of 1592. The zelkova where he hung his drum is a few minutes' walk away.",
+      "how_to_recognise": "You can recognise it by the trunk, 10.1 metres round, and two short pegs of wood on a south branch. It stands beside the house where Gwak Jae-u was born.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803020000",
+        "https://ko.wikipedia.org/wiki/의령_세간리_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 302 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803020000"
+      },
+      "access": "Free, always open. Beside the birthplace of Gwak Jae-u.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "mid-November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: OhmyNews 2026-11-15. Register, Korean Wikipedia (18 m) and aerial imagery agree. The age was estimated at designation in 1982.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/uir_001-the-segan-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803020000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632087.jpg",
+        "status": "approved",
+        "width": 750,
+        "height": 522,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/uir_001-the-segan-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803020000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632088.jpg",
+          "status": "approved",
+          "width": 670,
+          "height": 800,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    },
+    {
+      "id": "uir_002",
+      "name": "The Drum Tree of Segan-ri",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 520 years",
+      "age_min": 520,
+      "age_max": 540,
+      "age_basis": "source",
+      "girth_cm": 920,
+      "height_m": 8.9,
+      "location": {
+        "address": "1000 Segan-ri, Yugok-myeon, Uiryeong, South Gyeongsang",
+        "latitude": 35.436688,
+        "longitude": 128.344676,
+        "neighbourhood": "Segan-ri"
+      },
+      "story": "In 1592 a drum hung from this zelkova. By tradition General Gwak Jae-u beat it to call people together when Japan invaded, and trained the first volunteer army of the war here. The name Hyeongosu means the tree where the drum hung.\n\nIt is about 520 years old. The trunk is 9.2 metres round, but the tree has lost much of its height, from 20 metres to 8.9, and it is in poor health and under treatment. Every spring the county still starts its festival for the volunteers with a ceremony about them.",
+      "how_to_recognise": "You can recognise it by a very thick trunk, 9.2 metres round, on a tree less than nine metres tall. It stands beside the road in front of the village of Segan-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804930000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 493 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804930000"
+      },
+      "access": "Free, always open. Beside the road in the village.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: OhmyNews 2026-11-15 and Uiryeong news 2026-04-17. The register reports weak health. Korean Wikipedia's point is 440 m away in open fields; the register's, at the village junction, fits the register's text and is used.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/uir_002-the-drum-tree-of-segan-ri.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804930000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632263.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/uir_002-the-drum-tree-of-segan-ri-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804930000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632265.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 531
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

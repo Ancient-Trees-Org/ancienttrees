@@ -1102,6 +1102,55 @@
         "status": "missing"
       },
       "how_to_recognise": "You can recognise it as the tall elm on the open lawn behind the former manor house, now an office building. It stands in Park Middenburg, Voorburg, open at any hour."
+    },
+    {
+      "id": "hag_034",
+      "name": "The Pear of the Heilige Geesthofje",
+      "species": "European Pear (Pyrus communis)",
+      "age_estimate": "roughly 380 years",
+      "age_min": 379,
+      "age_max": 388,
+      "age_basis": "source",
+      "girth_cm": 400,
+      "height_m": 8,
+      "location": {
+        "address": "Courtyard of the Heilige Geesthofje, Paviljoensgracht 125, The Hague",
+        "latitude": 52.073258,
+        "longitude": 4.31285,
+        "neighbourhood": "Centrum"
+      },
+      "location_site": {
+        "name": "Heilige Geesthofje",
+        "radius_m": 30
+      },
+      "story": "The philosopher Spinoza lived almost opposite this pear tree. It was planted in 1647 in the courtyard of the Heilige Geesthofje, almshouses for poor women founded in 1616, and it still bears fruit. The city's own visitor site makes it a little older and says 1638.\n\nIt is thought to be the oldest pear tree in the Netherlands. The variety is called the Juttepeer.",
+      "how_to_recognise": "You can recognise it by the thick old trunk under a low crown, only about eight metres high. It stands near the middle of the courtyard garden.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694719&outFields=*&f=json",
+        "https://denhaag.com/en/heilige-geest-courtyard"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1694719&outFields=*&f=json"
+      },
+      "access": "Free. The courtyard is listed as open on weekdays from 9 to 12. People live around it, so keep quiet.",
+      "best_time": {
+        "months": [
+          4
+        ],
+        "kind": "flowers",
+        "label": "April, when the pear is in blossom"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1694719, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1694719, status 3 (monumental, not dead). Last inspected 2023-10-19, condition: Matig. Planted band 1600-1700. Visitable: ja, owner category stichting.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
     }
   ],
   "oldest_tree_id": "hag_002"

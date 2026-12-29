@@ -1,0 +1,97 @@
+{
+  "city": "Briançon",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Briançon is a fortified town at more than 1,300 metres, and its old trees have a mountain climate to live with. Two broad sycamores stand at the top gate, where visitors park for the old town. In the next valley, above the hamlets of Vallouise, a single tall larch looks out over an avalanche slope, and the people there tell a story about wolves to explain why it is alone.",
+  "meta_description": "Two broad sycamores at the gate of Briançon's old town, and the lone larch of Chambran that is said to have survived a fire set against wolves.",
+  "question_meta": "No old tree here has a dated age. The larch of Chambran, said to have survived a fire set against wolves, is probably the oldest.",
+  "question_answer": "The larch of Chambran is probably the oldest tree on this page, but nobody has dated it. The local story says it is the only one that lived through a fire that villagers lit to drive out wolves.",
+  "question_context": "The two sycamores are in the car park above the old town of Briançon, so most visitors to the citadel walk past them without knowing that anyone has measured them. They are nearly the same size, which suggests that they were planted together, and we have not found out when. The larch is a different kind of visit. It stands near the Eychauda lodge at Chambran, above Pelvoux in the valley of Vallouise, and the road there is closed by snow for a large part of the year. You see the tree from the GR 54 long-distance path, because the slope it grows on is private. The story of the wolves was written down by the people who surveyed the tree, who heard it locally, and there is no document behind it that we know of. What can be seen is that the larches around it are all much younger. Its pin is approximate, so look for the one that rises well above the others.",
+  "faq": [
+    {
+      "q": "Where are the old sycamores of Briançon?",
+      "a": "In the upper car park at the top gate of the fortified town. They stand side by side at the far end."
+    },
+    {
+      "q": "Can I get close to the larch of Chambran?",
+      "a": "The slope is private, so look at it from the GR 54 footpath below. It is the tallest larch above the path."
+    },
+    {
+      "q": "When is the road to Chambran open?",
+      "a": "In the snow-free months, roughly from late spring to autumn. Check locally before you drive up."
+    }
+  ],
+  "hero_tree_id": "bcx_001",
+  "trees": [
+    {
+      "id": "bcx_001",
+      "name": "The Sycamores of Briançon",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "story": "Two broad sycamores shade the car park at the top gate of the old fortified town of Briançon. They are 3.85 and 3.8 metres round, with short trunks and even, spreading crowns.",
+      "how_to_recognise": "You can recognise them as the two broad trees side by side at the far end of the upper car park, left of the gate to the old town.",
+      "access": "Free, in the car park above the old town.",
+      "location": {
+        "address": "Briançon, France",
+        "latitude": 44.901159,
+        "longitude": 6.646243,
+        "neighbourhood": "Briançon"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 385,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-023-11",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "bcx_002",
+      "name": "The Wolf Larch of Chambran",
+      "species": "European Larch (Larix decidua)",
+      "story": "The story here is that villagers burnt the forest to drive away the wolves, and that this larch alone survived. The younger larches around it would then be its descendants. It is four metres round and about 30 metres high, on an avalanche slope.",
+      "how_to_recognise": "You can recognise it by its height among much younger larches. It stands above the hiking path, on the right after the first larch wood past the Eychauda lodge.",
+      "access": "The slope is private. The tree is seen from the GR 54 footpath below it.",
+      "location": {
+        "address": "Vallouise-Pelvoux, France",
+        "latitude": 44.903309,
+        "longitude": 6.495,
+        "neighbourhood": "Vallouise-Pelvoux"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 400,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-101-03",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "city": "Rahier",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Rahier is a village of grey stone in the hills above the Amblève. An oak of almost six metres round stands beside its church. The register of remarkable trees gives it more than 370 years, and the place around it has been protected since 1977. It is the only large tree by the churchyard. Four metres above the ground it divides into large branches.",
+  "meta_description": "The Church Oak of Rahier in Wallonia, Belgium: 5.95 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Church Oak of Rahier in Wallonia, Belgium: 5.95 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Rahier is the Church Oak of Rahier, a trunk 5.95 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The botanist Jean Chalon put this oak in his list of Belgium's old trees as number 925, more than a hundred years ago. It was pruned with care in 1998. The village lies between Stoumont and Trois-Ponts, in good walking country. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Church Oak of Rahier?",
+      "a": "Free. Beside the church of Saint-Paul in Rahier."
+    },
+    {
+      "q": "How thick is the Church Oak of Rahier?",
+      "a": "It was 5.95 metres round when Wallonia's register last measured it, in 2008."
+    }
+  ],
+  "hero_tree_id": "rhr_001",
+  "oldest_tree_id": "rhr_001",
+  "trees": [
+    {
+      "id": "rhr_001",
+      "name": "The Church Oak of Rahier",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 595,
+      "height_m": 25,
+      "location": {
+        "address": "Église Saint-Paul, Rahier",
+        "latitude": 50.385896,
+        "longitude": 5.777935,
+        "neighbourhood": "Rahier"
+      },
+      "story": "The register gives this oak more than 370 years. It stands at the door of the church of Saint Paul in Rahier, a place that has been protected since 1977. Four metres up it divides into its great branches, and in 2008 it was 5.95 metres round.",
+      "how_to_recognise": "You can recognise it by the trunk, almost six metres round, which divides four metres up. It is the one large tree by the church, beside the wall of the churchyard.",
+      "access": "Free. Beside the church of Saint-Paul in Rahier.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14959&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D14959&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 12, tree 1, last measured 2008. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "age_estimate": "more than 370 years, by the register",
+      "age_min": 370,
+      "age_max": 450,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

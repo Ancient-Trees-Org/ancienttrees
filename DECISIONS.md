@@ -6,6 +6,18 @@ Hidde, before a night's check of the iPhone: "het product verandert de hele tijd
 
 Two quotes moved here from rules/qa.md to make room: the weekly compliance check (2026-11-10, "hoe zorgen we dat er om de zoveel tijd een compliancy check is") and the fixed set of test phones (2026-11-26, a full disk, "hoe zorgen we dat dit niet steeds gebeurt").
 
+## 2026-12-29: 53 Czech trees from the national register go live
+
+Hidde, asked "Zal ik de 53 Tsjechische bomen publiceren in de app?" after the list was ready: "en publiceer ze". All 53, app first. The ones with thin proof of life and the four gardens whose opening hours nobody checked say so on their pages.
+
+## 2026-12-29: a good location is enough, also in a dense wood
+
+The Swedish register trial had dropped 21 trees because they stand in closed wood and no aerial photograph shows the trunk. Hidde: "Maakt een dicht bos heel erg uit? Ik bedoel, als een boom 6 meter optrek is, dan zie je hem echt wel staan in een dicht bos", and what counts is "Of de locatie gewoon goed is. En mocht je het met me eens zijn, onthoud dit dan als regel." Agreed: a surveyor's own point is a good location. Nine of the 21 were staged after all. `check_a_wood_is_no_reason()` in preflight refuses a lead of 6 metres round or more, with a position, whose reason is the wood.
+
+## 2026-12-29: every register the world search found gets its own run, and we ask for the closed ones
+
+Hidde, on the table of overlooked registers: "alle nieuwe registers die je hebt gevonden hierboven, allemaal, zou je daar voor allemaal 1 aparte chat kunnen beginnen. Waar je dus kwalitatief met een nieuwe hoop bomen komt", with "elk land tot minstens 100 bomen" as the direction, good trees only. On a register without exact points (Buenos Aires): "Ook al weet je niet de precieze plek, zeg gewoon dat je niet de precieze plek weet", so `location_precision` says it. Opened: Latvia, Bulgaria, Belgium, France, Colombia, Argentina, Switzerland, Australia, New Caledonia, United Kingdom; each closes after its run. For the registers that need permission he said to check twice whether that is really so and then: "stuur maar gewoon een mail, dat kun je wel".
+
 ## 2026-12-29: Norway and South Korea once more, from their national registers
 
 Hidde: "ja start noorwegen en zuid-korea", on the proposal to pick the best trees out of the two registers that are national and open. Norway stood at 47 trees and South Korea at 67. About 300k tokens each, app first, and both close again after their run.
@@ -21,6 +33,10 @@ Hidde, on a table of thin cities and one of new countries: "ik zou slovenie doen
 ## 2026-12-29: a country is measured by its big cities, not by its total
 
 Hidde: "hoe kijk je naar bomen per land wanneer is het een acceptabele hoeveelheid", "je wil mss een boom per grote stad ofzo". The session's rule of thumb, not a measured limit: 15 to 20 trees in the largest city, at least 4 and rather 8 to 10 in the other big ones with a few within walking distance, the 10 to 20 most famous trees elsewhere, and a photograph on half. Measured that way Seoul (9), Taipei (5), Jerusalem and Tel Aviv (1 each) and Mexico's cities after the capital were thin, and Singapore (5 of 34), Hong Kong (7 of 22) and Poland (about a third) lacked photographs. On his "start ze allemaal apart" each got a run of its own: trees for the cities, photographs for the other three. South Korea, Taiwan and Mexico open again for it and close when their run is done.
+
+## 2026-12-29: 37 Japanese trees from the national giant-tree survey go live
+
+Hidde, on the list of 37 with how sure we were of each: "Alle 37 erin". That includes the seven with thin proof that they still stand (Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo, Yakusho-ji); their pages say no recent photograph was found. App first, and Japan is not open for more.
 
 ## 2026-12-29: three countries filled before their press mails, as an exception
 

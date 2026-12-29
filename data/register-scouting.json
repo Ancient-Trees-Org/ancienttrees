@@ -160,7 +160,7 @@
    "country": "United Kingdom",
    "status": "stalled",
    "retried": "2026-10-27",
-   "note": "SCOUTED 2026-10-15 on scout_next.py --target (#277). Two searches: Canterbury City Council publishes no notable or heritage tree register. planning.data.gov.uk carries its Tree Preservation Order points (OGL v3.0, WGS84 points, e.g. 3/1993/CAN/T1) but a TPO is protection, not remarkableness, and group orders have no geometry, so not a register under our rule. Woodland Trust Ancient Tree Inventory has Kent records but no reuse licence seen. Next angle: ask ancienttreeinventory@woodlandtrust.org.uk for terms; Kent Downs North Kent Woods veteran tree survey (2024-25, 907 ancient/veteran trees on 18 sites) is a finding aid for sites near Canterbury."
+   "note": "SCOUTED 2026-10-15 on scout_next.py --target (#277). Two searches: Canterbury City Council publishes no notable or heritage tree register. planning.data.gov.uk carries its Tree Preservation Order points (OGL v3.0, WGS84 points, e.g. 3/1993/CAN/T1) but a TPO is protection, not remarkableness, and group orders have no geometry, so not a register under our rule. Woodland Trust Ancient Tree Inventory has Kent records but no reuse licence seen. Next angle: ask an address at woodlandtrust.org.uk for terms; Kent Downs North Kent Woods veteran tree survey (2024-25, 907 ancient/veteran trees on 18 sites) is a finding aid for sites near Canterbury."
   },
   {
    "place": "Middletown",
@@ -768,7 +768,7 @@
    "place": "South Korea",
    "country": "South Korea",
    "status": "stalled",
-   "note": "NOT BLOCKED ANY MORE (2026-12-29): the Korea Heritage Service's own search service needs no account. List: https://www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaKdcd=16&pageUnit=700&pageIndex=1 (615 Natural Monuments with coordinates and a cancellation flag); detail (girth, height, age, address): SearchKindOpenapiDt.do?ccbaKdcd=16&ccbaAsno=<13 digits>&ccbaCtcd=<2>; photographs with their licence code: SearchImageOpenapi.do. 31 trees taken from it that day after a verify pass each. The remaining Natural Monument trees are the next supply. Its photographs marked A are KOGL Type 1 and used since 2026-12-29 (scripts/korea_photos_2026_12_29.py); D is never used. CITY LISTS (2026-12-29, big-city pass): Seoul's protected trees, data.seoul.go.kr OA-1323 (KOGL Type 1; coordinates a few metres off), Yongsan-gu data.go.kr 3077849, Incheon 15146536, Daejeon Seo-gu 15153613 and Yuseong-gu 15163584 (all without restriction). Gwangju's own list is KOGL Type 4, non-commercial: not used. The nationwide list on file.localdata.go.kr refuses us (403): leave it. BEFORE THAT: SCOUTED 2026-08-20 (Seoul #33), licence resolved 2026-08-23 (night run), now blocked on a different thing. The candidate source, 국가유산청_문화재 공간 정보 (Cultural Heritage Administration's heritage spatial information API), data.go.kr/data/3070426/openapi.do, ~15,000 designated heritage items nationwide with coordinates and heritage-type classification (would let a scout filter to Natural Monument / 천연기념물 type, then to tree entries, the same way the MASAF/regional split works in Italy). LICENCE NOW PROVEN: fetched the dataset page directly with curl (HTTP 200, no JS needed, the earlier WebFetch-summary limitation was a tooling problem, not a missing licence) and it states '이용허락범위 제한 없음' ('scope of use: no restriction'). Cross-checked against the official badge legend at kogl.or.kr/info/license.do (also fetched directly): that exact phrase is KOGL 제0유형 (Type 0), 'free use without conditions, including no attribution requirement', the most permissive of Korea's four public-data licence tiers and more open than CC BY. NEW BLOCKER: this dataset has no downloadable file version, only a live OpenAPI endpoint, and data.go.kr requires a registered account plus an issued service key to call any OpenAPI endpoint. A run cannot create that account under hard rule 5 (no new third-party accounts without Hidde). FOR HIDDE, if he wants this one: register a free data.go.kr account and request a service key for dataset 3070426, or say no and it waits. Nothing else is in the way; the data and its licence are both confirmed good."
+   "note": "NOT BLOCKED ANY MORE (2026-12-29): the Korea Heritage Service's own search service needs no account. List: https://www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaKdcd=16&pageUnit=700&pageIndex=1 (615 Natural Monuments with coordinates and a cancellation flag); detail (girth, height, age, address): SearchKindOpenapiDt.do?ccbaKdcd=16&ccbaAsno=<13 digits>&ccbaCtcd=<2>; photographs with their licence code: SearchImageOpenapi.do. 31 trees taken from it that day after a verify pass each. Two more runs took 23 and 26 that day. About 190 tree entries are left; some 105 are single trees or small groups, the rest woods and wild stands, and our guess is that 60 to 80 would suit. The service refuses fast parallel calls: one at a time, a second apart; full-size photographs are slow. Its photographs marked A are KOGL Type 1 and used since 2026-12-29 (scripts/korea_photos_2026_12_29.py); D is never used. CITY LISTS (2026-12-29, big-city pass): Seoul's protected trees, data.seoul.go.kr OA-1323 (KOGL Type 1; coordinates a few metres off), Yongsan-gu data.go.kr 3077849, Incheon 15146536, Daejeon Seo-gu 15153613 and Yuseong-gu 15163584 (all without restriction). Gwangju's own list is KOGL Type 4, non-commercial: not used. The nationwide list on file.localdata.go.kr refuses us (403): leave it. BEFORE THAT: SCOUTED 2026-08-20 (Seoul #33), licence resolved 2026-08-23 (night run), now blocked on a different thing. The candidate source, 국가유산청_문화재 공간 정보 (Cultural Heritage Administration's heritage spatial information API), data.go.kr/data/3070426/openapi.do, ~15,000 designated heritage items nationwide with coordinates and heritage-type classification (would let a scout filter to Natural Monument / 천연기념물 type, then to tree entries, the same way the MASAF/regional split works in Italy). LICENCE NOW PROVEN: fetched the dataset page directly with curl (HTTP 200, no JS needed, the earlier WebFetch-summary limitation was a tooling problem, not a missing licence) and it states '이용허락범위 제한 없음' ('scope of use: no restriction'). Cross-checked against the official badge legend at kogl.or.kr/info/license.do (also fetched directly): that exact phrase is KOGL 제0유형 (Type 0), 'free use without conditions, including no attribution requirement', the most permissive of Korea's four public-data licence tiers and more open than CC BY. NEW BLOCKER: this dataset has no downloadable file version, only a live OpenAPI endpoint, and data.go.kr requires a registered account plus an issued service key to call any OpenAPI endpoint. A run cannot create that account under hard rule 5 (no new third-party accounts without Hidde). FOR HIDDE, if he wants this one: register a free data.go.kr account and request a service key for dataset 3070426, or say no and it waits. Nothing else is in the way; the data and its licence are both confirmed good."
   },
   {
    "place": "Houston",
@@ -1277,7 +1277,7 @@
    "place": "Latvia",
    "country": "Latvia",
    "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". data.gov.lv aizsargajamie-koki, CC0 1.0, 26,323 trees with girth and exact points; 684 of 6 m or more. No life or owner field. Not imported."
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". data.gov.lv aizsargajamie-koki, CC0 1.0, 26,323 trees with girth and exact points; 684 of 6 m or more. USED 2026-12-29: 80 trees picked and written, not imported as a file. Correction: the live register (ozols.gov.lv map service) does carry a category for dead, fallen and cancelled trees; there is no owner field. Left lying, with reasons: data/leads/_latvia-register.json."
   },
   {
    "place": "Bulgaria",
@@ -1288,20 +1288,20 @@
   {
    "place": "Wallonia",
    "country": "Belgium",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". AHREM, CC BY 4.0, 20,245 trees. DOMAINE decoded from Namur remarks: P public (6,985), V private. 182 public trees of 5 m or more. Some points random inside the address."
+   "status": "imported",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". AHREM, CC BY 4.0, 20,245 trees. DOMAINE decoded from Namur remarks: P public (6,985), V private. 182 public trees of 5 m or more. Some points random inside the address. RUN 2026-12-29: 42 trees in 39 places live (app first), wallonia-ahrem.json holds the 662 public ones of 4 m or more, 42 leads with the reason in data/leads/_wallonia-register.json. The spring 2026 aerial shows long shadows that look like crowns: compare with summer 2023. Of the public trees of 5 m or more most were not looked at one by one."
   },
   {
    "place": "Provence-Alpes-Cote d'Azur",
    "country": "France",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". DREAL list on data.gouv.fr 673788602681d108c1c2538a, Licence Ouverte 2.0, 2,058 trees with girth, condition, owner, story; 277 of 5 m or more. Never copy the observers."
+   "status": "imported",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". DREAL list on data.gouv.fr 673788602681d108c1c2538a, Licence Ouverte 2.0, 2,058 trees with girth, condition, owner, story; 277 of 5 m or more. Never copy the observers. IMPORTED 2026-12-29 as provence-dreal-arbres-remarquables.json (no dots, no observers, no owners). 66 trees picked and published app first in 20 places. In practice it covers only the departments 04, 05 and 84 plus Antibes; the Var and the Bouches-du-Rhône have next to nothing. Left over with reasons: data/leads/_provence-register.json."
   },
   {
    "place": "Hauts-de-Seine",
    "country": "France",
    "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Licence Ouverte, 1,127 trees with girth, height, year, photographs; private gardens left out. 103 of 5 m or more."
+   "note": "WORKED 2026-12-29: 37 trees published in 20 towns, app only; the register is in data/registers/hauts-de-seine-arbres-remarquables.json. 1,127 trees, Licence Ouverte v1.0, which covers its 639 photographs too, but rules/photos.md does not list it: they wait for Hidde's yes. Left over in data/leads/_hauts-de-seine-register.json."
   },
   {
    "place": "Ille-et-Vilaine",
@@ -1349,49 +1349,49 @@
    "place": "Turkey",
    "country": "Turkey",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". anitagaclar.gov.tr, about 900 trees with age, girth and point, no reuse terms found. Ask the Ministry of Environment."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: anitagaclar.gov.tr says all rights reserved. About 900 trees with age, girth and point. Permission mail sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Peru",
    "country": "Peru",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". serfor.gob.pe/arbolespatrimoniales, 228 trees, no terms found. Ask SERFOR."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: SERFOR's geoportal says all rights reserved. 253 rows on its map layer. Permission mail sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Murcia",
    "country": "Spain",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 162 trees with girth and condition on ArcGIS, no licence. Ask the region."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free: the catalogue is printed in the law (Ley 14/2016 annex I, BOE-A-2016-11095) with species, point, girth and height, updated in BORM 141 of 2020-06-20; laws and official acts carry no copyright (LPI art. 13). Not the ArcGIS layer. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Haut-Rhin",
    "country": "France",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 137 trees with fact sheets, no licence. Ask the Collectivite europeenne d'Alsace."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Istria",
    "country": "Croatia",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Survey with girth and points in a CC BY article (10.3389/fenvs.2023.1154101); open Supplementary Table S1 first."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free: CC BY article 10.3389/fenvs.2023.1154101, 64 trees with point, girth and age in Supplementary Table S1 (not opened yet). Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Exmoor and Dartmoor",
    "country": "United Kingdom",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Veteran tree surveys with girth; licence unclear or view-only. Ask the park authorities."
+   "note": "CHECKED TWICE 2026-12-29. Exmoor: permission needed, its terms name the OGL and then forbid commercial use. Dartmoor: probably free (CC BY on data.gov.uk, own agreement allows commercial use), but the set's metadata names an INSPIRE end user licence. A mail to each sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Recife",
    "country": "Brazil",
-   "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". List of protected trees, ODbL by a search summary; portal timed out, licence not read."
+   "status": "found",
+   "note": "CHECKED TWICE 2026-12-29. Free: ODbL, read on the portal page archived 2026-02-10. 54 trees with points. The portal itself times out, files not opened. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Quito",
    "country": "Ecuador",
    "status": "stalled",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 304 to 464 heritage trees, 2013 catalogue with girth and coordinates, no open file. Ask the city."
+   "note": "CHECKED TWICE 2026-12-29. Permission needed: city sites refuse us, terms unread; the one copy found (2013 catalogue) is CC BY-NC-SA, non-commercial. Permission mail sent 2026-12-29. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "La Rioja",
