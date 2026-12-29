@@ -1,0 +1,97 @@
+{
+  "city": "Fontaine-de-Vaucluse",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The river Sorgue comes out of the rock at Fontaine-de-Vaucluse, from one of the largest springs in Europe, and the village lives along its first few hundred metres. Plane trees have done well on that water. One shades the village square, and five more lean together over the river in the garden of the museum of Petrarch, the Italian poet who lived here in the fourteenth century.",
+  "meta_description": "Giant planes on the Sorgue at Fontaine-de-Vaucluse: five in a ring by the Petrarch museum, the largest over nine metres round, and the plane of the square.",
+  "question_meta": "Nobody has dated the planes of Fontaine-de-Vaucluse. The largest, by the Petrarch museum, is 9.16 metres round.",
+  "question_answer": "Nobody has published a planting date for the planes of Fontaine-de-Vaucluse. The largest stands beside the Petrarch museum and is 9.16 metres round. With their roots near a river that never dries up, they may be younger than they look.",
+  "question_context": "It is tempting to connect the five trees with Petrarch himself, and that cannot be right. He lived here between about 1337 and 1353, while the plane that is common in France, a cross between an American and an eastern species, only appeared in Europe some three centuries later. A plane beside constant water can grow very thick in two hundred years, so the size alone tells little. The figure of 9.16 metres is from the regional survey of remarkable trees, and the largest tree divides quite low, which adds to it. The best view is from across the river, where you see the ring as a whole with the trunks leaning outward over the water. The other plane is on the square that people here call the Place de la Colonne, on the way to the spring. We saw it in leaf on a street photograph of August 2025. The spring itself is about ten minutes' walk further on, along the river. In summer the village is crowded by eleven, so come early if you want the trees to yourself.",
+  "faq": [
+    {
+      "q": "Where are the largest plane trees of Fontaine-de-Vaucluse?",
+      "a": "In the garden beside the Petrarch museum, on the river. Five of them stand in a ring, and you can see them from the opposite bank."
+    },
+    {
+      "q": "Did Petrarch plant them?",
+      "a": "No. This kind of plane only appeared in Europe some three centuries after he lived here."
+    },
+    {
+      "q": "Are the trees on the way to the spring?",
+      "a": "Yes. One plane is on the village square, and the path to the spring follows the Sorgue from there."
+    }
+  ],
+  "hero_tree_id": "fdv_001",
+  "trees": [
+    {
+      "id": "fdv_001",
+      "name": "The Petrarch Museum Planes",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "Five plane trees lean over the Sorgue in a ring about 40 metres across, beside the museum of the poet Petrarch. The largest is 9.16 metres round and about 35 metres high, with limbs that part less than two metres above the ground.",
+      "how_to_recognise": "You can recognise them as the five leaning planes in a ring, in the garden on the river. The largest is more than nine metres round.",
+      "access": "Free to see from the river bank. The garden belongs to the Petrarch museum and has its own hours.",
+      "location": {
+        "address": "Fontaine-de-Vaucluse, France",
+        "latitude": 43.922364,
+        "longitude": 5.128727,
+        "neighbourhood": "Fontaine-de-Vaucluse"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 916,
+      "height_m": 35.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-139-04",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "fdv_002",
+      "name": "The Village Plane of Fontaine-de-Vaucluse",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "This is the great plane of the village square, 5.5 metres round and about 32 metres high. It grows beside the Sorgue, a few hundred metres below the spring the village is named after.",
+      "how_to_recognise": "You can recognise it as the thickest of the planes on the square, close to the river.",
+      "access": "Free, on the village square.",
+      "location": {
+        "address": "Fontaine-de-Vaucluse, France",
+        "latitude": 43.92213,
+        "longitude": 5.127586,
+        "neighbourhood": "Fontaine-de-Vaucluse"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 550,
+      "height_m": 32.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 84-139-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+ "country": "France",
+ "note": "The DREAL Provence-Alpes-Côte d'Azur survey (data/registers/provence-dreal-arbres-remarquables.json), what the pick of 2026-12-29 left lying and why. Names, observers and owners are never copied from the source.",
+ "leads": [
+  {
+   "name": "Magnolia of the Château de Brantes, Sorgues",
+   "lat": 44.000055,
+   "lng": 4.877473,
+   "reason": "84-129-01, 590 cm. Said to be planted in 1780. The garden opens only by appointment in spring and one weekend in June, so hard rule 10 holds it. Publish if it gets normal opening hours. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cedar of the Château de l'Environnement, Buoux",
+   "lat": 43.835667,
+   "lng": 5.371572,
+   "reason": "84-023-03, 415 cm. 114 rings cored about 2004. In the courtyard of a centre for school groups, one has to ask to walk in. Goes live if it proves visible from the road or open. Looked at 2026-12-29."
+  },
+  {
+   "name": "Old plane of Saint-Lazare, Avignon",
+   "lat": 43.951354,
+   "lng": 4.819436,
+   "reason": "84-007-24, 730 cm. Gone on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cypresses of the Château Salé, Antibes (register rows 2046 to 2048)",
+   "lat": 43.584491,
+   "lng": 7.110737,
+   "reason": "06-004-02, 360 cm. Gone, a building site on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Larch of Freissinières",
+   "lat": 44.72762,
+   "lng": 6.5057,
+   "reason": "05-058-07, 621 cm. Crown red-brown on the aerial photograph, not sure it lives. A second larch in the same valley the same. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chestnut of La Broue, Saint-Firmin",
+   "lat": 44.782317,
+   "lng": 6.000025,
+   "reason": "05-142-05, 471 cm. Looks dead on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "The shepherd's fir, Saint-Léger-du-Ventoux",
+   "lat": 44.18278,
+   "lng": 5.283731,
+   "reason": "84-110-03, 382 cm. The register already calls it dying. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sequoias in Gap",
+   "lat": 44.560605,
+   "lng": 6.065538,
+   "reason": "05-061-41, 680 cm. Not to be found on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Aleppo pine of Lourmarin",
+   "lat": 43.786917,
+   "lng": 5.379538,
+   "reason": "84-068-04, 435 cm. Nothing stands at the register point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Aleppo pine of Mérindol",
+   "lat": 43.750133,
+   "lng": 5.181955,
+   "reason": "84-074-01, 450 cm. Crown not found on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "The Sully mulberry, Villes-sur-Auzon",
+   "lat": 44.058847,
+   "lng": 5.234857,
+   "reason": "84-148-01, 646 cm. Nothing visible at the point; look on the spot or for a recent photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Black mulberry of Crillon-le-Brave",
+   "lat": 44.119196,
+   "lng": 5.142709,
+   "reason": "84-041-01, 400 cm. Crown not found on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Field elm of Brantes",
+   "lat": 44.192671,
+   "lng": 5.332585,
+   "reason": "84-021-15, 360 cm. Crown not found on the aerial photograph; elms die of disease. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chaste tree of Apt",
+   "lat": 43.874516,
+   "lng": 5.394755,
+   "reason": "84-003-02, 287 cm. Not found on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Ginkgo of Apt",
+   "lat": 43.874516,
+   "lng": 5.398872,
+   "reason": "84-003-06, 256 cm. Not found on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Ginkgo of Cavaillon",
+   "lat": 43.834499,
+   "lng": 5.034505,
+   "reason": "84-035-01, 355 cm. Not found on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Downy oak of Ansouis",
+   "lat": 43.742434,
+   "lng": 5.459288,
+   "reason": "04-068-02, 600 cm. Now in a private garden. Looked at 2026-12-29."
+  },
+  {
+   "name": "Hackberry of Pertuis",
+   "lat": 43.699984,
+   "lng": 5.498439,
+   "reason": "84-089-02, 470 cm. Now in a private garden. Looked at 2026-12-29."
+  },
+  {
+   "name": "Atlas cedar at Digne-les-Bains",
+   "lat": 44.094634,
+   "lng": 6.232997,
+   "reason": "04-070-16, 555 cm. On school grounds, no evidence that they are open. Looked at 2026-12-29."
+  },
+  {
+   "name": "Olive at Antibes, 6.4 m",
+   "lat": 43.581136,
+   "lng": 7.0883,
+   "reason": "06-004-03, 640 cm. On school grounds, no evidence that they are open. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cypress of Sorgues",
+   "lat": 44.020029,
+   "lng": 4.833031,
+   "reason": "84-129-09, 440 cm. Private estate, public view not established. Looked at 2026-12-29."
+  },
+  {
+   "name": "Horse chestnut of Saint-Eusèbe-en-Champsaur",
+   "lat": 44.726735,
+   "lng": 6.026488,
+   "reason": "05-141-04, 391 cm. Private estate, public view not established. Looked at 2026-12-29."
+  },
+  {
+   "name": "The pear with the letterboxes, Embrun",
+   "lat": 44.582053,
+   "lng": 6.501801,
+   "reason": "05-046-10, 364 cm. Not sure which crown it is, or that it still stands. A good story if a photograph turns up. Looked at 2026-12-29."
+  },
+  {
+   "name": "Camphor tree of Six-Fours-les-Plages",
+   "lat": 43.10692,
+   "lng": 5.817435,
+   "reason": "83-162-02, 377 cm. In the courtyard of a residence. Looked at 2026-12-29."
+  },
+  {
+   "name": "Oak of Fréjus",
+   "lat": 43.443078,
+   "lng": 6.748802,
+   "reason": "83-061-01, 370 cm. Private ground, public view not established. Looked at 2026-12-29."
+  },
+  {
+   "name": "Planes along the river, Fontaine-de-Vaucluse",
+   "lat": 43.920515,
+   "lng": 5.131339,
+   "reason": "84-139-01, 525 cm. Alive, but two better ones of the same village are live. Looked at 2026-12-29."
+  },
+  {
+   "name": "Two of the three oaks of Murs",
+   "reason": "Rows 1250 and 1252, 680 and 600 cm. The register gives them a default point near Saint-Étienne-les-Orgues, which is wrong; one of them may be mur_001. Looked at 2026-12-29."
+  },
+  {
+   "name": "The Poussin larch, Isola 2000",
+   "reason": "Not in the register. Commons has a CC BY-SA 4.0 photograph by Gmaradan but no point, and sources may mix up two trees. Looked at 2026-12-29."
+  },
+  {
+   "name": "Plane of Barjols",
+   "reason": "Not in the register. About 12 m by travel sites; no recent sign that it stands. Looked at 2026-12-29."
+  },
+  {
+   "name": "Oaks Héraclès and Merlin, Plan-d'Aups",
+   "reason": "Not in the register. Héraclès is reported ailing; no point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Oak of Saint-Jeannet, 7 m",
+   "reason": "Not in the register. On private ground. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cork oak of the Pas du Cerf, La Londe-les-Maures",
+   "reason": "Not in the register. No confirmed point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Cypresses of Notre-Dame de Caderot, Berre-l'Étang",
+   "reason": "Not in the register. Which of the crowns they are is unclear. Looked at 2026-12-29."
+  }
+ ]
+}

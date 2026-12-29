@@ -1,0 +1,54 @@
+{
+  "city": "Hakusan",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In Yoshino, in the valley of the Tedori river in Hakusan, one cedar stands alone in a park, round like a bowl of rice. Its branches come down almost to the grass, and that shape gave it its name, the cedar of the rice offering. It has a wide lawn to itself, so you can see all of it at once and walk around it for free.",
+  "meta_description": "In Yoshino, in the valley of the Tedori river in Hakusan, one cedar stands alone in a park, round like a bowl of rice.",
+  "question_meta": "In Hakusan it is the Rice Offering Cedar of Yoshino, 7.2 metres round. The age given for it is roughly 700 years, by legend.",
+  "question_answer": "In Hakusan it is the Rice Offering Cedar of Yoshino, 7.2 metres round. The age given for it is roughly 700 years, by legend.",
+  "question_context": "The story begins with the monk Daichi, who left this valley in 1330. He stuck his walking stick of cedar in the ground and said that if it took root, the faith would grow with it. That would make the tree about 700 years old. It is 24 metres high and 7.2 metres round. The Japanese cedar, sugi, grows only in Japan by nature and is the tree that people planted at shrines and temples. It keeps its needles all year, so you can visit in any season. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2022 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Rice Offering Cedar of Yoshino?",
+      "a": "You can recognise it by its shape, a low round dome with branches almost down to the grass. It stands alone in the open lawn of the park at Yoshino. Free, in an open public park."
+    }
+  ],
+  "oldest_tree_id": "hks_001",
+  "hero_tree_id": "hks_001",
+  "trees": [
+    {
+      "id": "hks_001",
+      "name": "The Rice Offering Cedar of Yoshino",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "Roughly 700 years, by legend",
+      "age_basis": "source",
+      "girth_cm": 720,
+      "height_m": 24.0,
+      "location": {
+        "address": "Shimoyoshino, Yoshino, Hakusan, Ishikawa, Japan",
+        "latitude": 36.36245,
+        "longitude": 136.6205,
+        "neighbourhood": "Yoshino"
+      },
+      "story": "From a distance it is one round heap of green, like the bowl of rice people set before the Buddha, and that is what its name means. The story is that the monk Daichi stuck his cedar walking stick in the ground when he left in 1330. If it took root, he said, the faith would grow with it.",
+      "how_to_recognise": "You can recognise it by its shape, a low round dome with branches almost down to the grass. It stands alone in the open lawn of the park at Yoshino.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/obokesugi.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, in an open public park.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 4 m onto the crown seen on Esri World Imagery, image of 2022-11-09.",
+      "verify_notes": "Alive: the survey author saw it again in 2020. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

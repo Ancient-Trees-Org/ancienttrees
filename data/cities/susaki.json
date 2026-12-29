@@ -1,0 +1,54 @@
+{
+  "city": "Susaki",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Susaki is a harbour town on the coast of Kochi. Near the small port of Nomi, beside a shrine, stands a camphor 17 metres round. The main trunk was lost long ago. From a distance the rest looks like several trees, and close up it is one, covered with ferns and other plants. The shrine grounds are open and free.",
+  "meta_description": "Susaki is a harbour town on the coast of Kochi. The Camphor of Otani, 17.1 metres round.",
+  "question_meta": "In Susaki it is the Camphor of Otani, 17.1 metres round. The age given for it is roughly 2000 years, by tradition.",
+  "question_answer": "In Susaki it is the Camphor of Otani, 17.1 metres round. The age given for it is roughly 2000 years, by tradition.",
+  "question_context": "The shrine is called Suga and it stands at the foot of the hill, about 300 metres north of the harbour. People say that the tree is about 2000 years old. That is a tradition, and with the middle of the trunk gone nobody can count its rings. Up close the old wood looks more like rock. Camphor trees like the warm south and west of Japan and keep their leaves in winter. The old leaves fall in spring, when the new ones come out. The leaves smell of camphor when you crush one that has fallen. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2024 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Camphor of Otani?",
+      "a": "You can recognise it by the trunk, 17 metres round and covered in other plants. It stands in the grounds of Suga Shrine, at the foot of the hill about 300 metres north of the harbour. Free, open shrine grounds."
+    }
+  ],
+  "oldest_tree_id": "sus_001",
+  "hero_tree_id": "sus_001",
+  "trees": [
+    {
+      "id": "sus_001",
+      "name": "The Camphor of Otani",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "Roughly 2000 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 1710,
+      "height_m": 25.0,
+      "location": {
+        "address": "Suga Shrine, Otani, Susaki, Kochi, Japan",
+        "latitude": 33.38597,
+        "longitude": 133.31842,
+        "neighbourhood": "Otani"
+      },
+      "story": "Its main trunk was lost long ago, so from a distance it looks like several trees. Close up it is one camphor 17 metres round, more like rock than wood, with ferns and other plants growing all over it. It stands beside a small shrine near the fishing harbour of Nomi.",
+      "how_to_recognise": "You can recognise it by the trunk, 17 metres round and covered in other plants. It stands in the grounds of Suga Shrine, at the foot of the hill about 300 metres north of the harbour.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/susaki-ootani-kusu.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open shrine grounds.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2024-11-18.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2024-11-18. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

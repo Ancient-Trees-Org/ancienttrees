@@ -1,0 +1,54 @@
+{
+  "city": "Katsuragi",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Katsuragi lies on the Kino river in Wakayama. Next to a primary school in Kaseda stands a camphor 14 metres round, the last thing left of a large temple. Its single round crown covers the whole plot. The pupils of the school sing about the tree in their school song. You can visit for free, but the lanes around it are narrow, so leave a car further away.",
+  "meta_description": "Katsuragi lies on the Kino river in Wakayama. The Camphor of Jugosha, 14 metres round.",
+  "question_meta": "In Katsuragi it is the Camphor of Jugosha, 14 metres round. The age given for it is over 600 years.",
+  "question_answer": "In Katsuragi it is the Camphor of Jugosha, 14 metres round. The age given for it is over 600 years.",
+  "question_context": "The words of the school song are by the poet Sato Haruo. Of the temple that the tree once belonged to, only one small hall is left beside it. It is said to be more than 600 years old. The crown was full and round in the aerial photograph from 2024. Keep to the side of the small hall, because the ground to the south belongs to the school. The camphor is an evergreen of the warm coast. In spring the fresh leaves are light green, sometimes reddish, while the old ones drop. The wood was once used to make camphor. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2024 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Camphor of Jugosha?",
+      "a": "You can recognise it by the single round crown that fills the plot. It stands directly north of Kaseda Primary School, beside a small temple hall. Free. The lanes around it are narrow."
+    }
+  ],
+  "oldest_tree_id": "zyg_001",
+  "hero_tree_id": "zyg_001",
+  "trees": [
+    {
+      "id": "zyg_001",
+      "name": "The Camphor of Jugosha",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "Over 600 years",
+      "age_basis": "source",
+      "girth_cm": 1400,
+      "height_m": 20.0,
+      "location": {
+        "address": "Myoraku-ji, Kaseda-higashi, Katsuragi, Ito, Wakayama, Japan",
+        "latitude": 34.28897,
+        "longitude": 135.47506,
+        "neighbourhood": "Kaseda"
+      },
+      "story": "The primary school next door sings about this camphor in its school song, with words by the poet Sato Haruo. The tree is 14 metres round and its crown covers the whole plot. Of the temple it belonged to, only one small hall is left.",
+      "how_to_recognise": "You can recognise it by the single round crown that fills the plot. It stands directly north of Kaseda Primary School, beside a small temple hall.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/jigose-kusu.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free. The lanes around it are narrow.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2024-07-29.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2024-07-29. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

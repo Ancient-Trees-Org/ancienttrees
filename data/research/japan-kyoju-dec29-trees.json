@@ -1,0 +1,1156 @@
+[
+ {
+  "slug": "fukaura",
+  "id": "fky_001",
+  "name": "The Great Ginkgo of Kitakanegasawa",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Over 1000 years, by the usual account",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 2200,
+  "height_m": 31.0,
+  "location": {
+   "address": "Kitakanegasawa, Fukaura, Aomori, Japan",
+   "latitude": 40.74897,
+   "longitude": 140.0895,
+   "neighbourhood": "Kitakanegasawa"
+  },
+  "story": "A national survey in 2001 ranked this as the thickest ginkgo in Japan, 22 metres round. Hanging growths the shape of breasts or stalactites cover it, and mothers short of milk used to come and touch them. It stands about 200 metres in from the Sea of Japan. In November the town lights it up in the evening.",
+  "how_to_recognise": "You can recognise it by its many trunks rising from one base, with thick growths hanging down between them. It stands alone on the slope between the railway and the national road.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/kitakanegasawa-ichou.htm",
+   "https://ja.wikipedia.org/wiki/北金ヶ沢のイチョウ",
+   "https://koyo.walkerplus.com/detail/ar0202e570136/",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. About 10 minutes on foot from Kitakanegasawa Station on the JR Gono Line.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-04-09.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "mid to late November, when it turns gold and is lit in the evening"
+  },
+  "verify_notes": "Alive: evening lighting announced for 12 to 30 November 2025. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "towada",
+  "id": "twa_001",
+  "name": "The Ginkgo of Horyo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Roughly 1000 years, by the prefecture's estimate",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1450,
+  "height_m": 30.0,
+  "location": {
+   "address": "Horyo, Towada, Aomori, Japan",
+   "latitude": 40.58669,
+   "longitude": 141.01845,
+   "neighbourhood": "Horyo"
+  },
+  "story": "Snow comes so early here that this ginkgo often drops its leaves while they are still green. It is a male tree about 14 metres round, and six stems leave the trunk two to three metres above the ground. A typhoon damaged it badly in 2016 and it has recovered. It stands where a temple called Zensho-ji is said to have been.",
+  "how_to_recognise": "You can recognise it by the six stems that leave the trunk two to three metres up. It stands on the slope on the north side of National Route 102, with a small shrine at its foot.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/houryou-ichou.htm",
+   "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kinen_tennen_1_03.html",
+   "https://ja.wikipedia.org/wiki/法量のイチョウ",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. Beside National Route 102 between Towada and Lake Towada.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 10 m onto the crown seen on Esri World Imagery, image of 2025-08-15.",
+  "verify_notes": "Alive: the prefecture writes that it recovered after the 2016 typhoon. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "noshiro",
+  "id": "nsr_001",
+  "name": "The Milk Ginkgo of Ichosan Shrine",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Over 300 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 840,
+  "height_m": 28.0,
+  "location": {
+   "address": "Ichosan Shrine, Nibuna, Futatsui, Noshiro, Akita, Japan",
+   "latitude": 40.2004,
+   "longitude": 140.24151,
+   "neighbourhood": "Futatsui"
+  },
+  "story": "Mothers who had too little milk tied a written wish to this ginkgo and hung a small white cloth bag on it. The wife of the lord of Akita is said to have done the same, and when it worked the shrine was allowed to use the family crest. Two more protected ginkgos stand a few steps on, joined to each other by a single branch near the ground.",
+  "how_to_recognise": "You can recognise it by the post that names it the milk ginkgo. It is the largest ginkgo of the shrine, on the small path that goes down to the left just before the worship hall.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/ichousanjinja-ichou.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open shrine grounds.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 8 m onto the crown seen on Esri World Imagery, image of 2022-04-11.",
+  "verify_notes": "Alive: the survey author saw it again on 16 May 2024. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "sendai",
+  "id": "sdi_001",
+  "name": "The Milk Ginkgo of Nigatake",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Roughly 1000 years, by the prefecture's estimate",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 780,
+  "height_m": 32.0,
+  "location": {
+   "address": "Ichocho 7, Miyagino-ku, Sendai, Miyagi, Japan",
+   "latitude": 38.26298,
+   "longitude": 140.9073,
+   "neighbourhood": "Ichocho, Miyagino"
+  },
+  "story": "This ginkgo gave the neighbourhood its name: Ichocho means ginkgo town. It is a female tree about eight metres round, with heavy growths hanging from the branches. People prayed for milk at the small shrine under it, to a figure called the old woman of the ginkgo. The trunk stands on private ground in the middle of the city, looked after by Sendai.",
+  "how_to_recognise": "You can recognise it by the thick growths that hang from its branches. It stands inside a stone fence, right behind Miyagino Hachiman Shrine.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/nigatake-ichou.html",
+   "https://www.pref.miyagi.jp/soshiki/bunkazai/08nigatake-ityou.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free. Look from the side of Miyagino Hachiman Shrine: the tree is privately owned. About 5 minutes on foot from Miyaginohara Station on the JR Senseki Line.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 10 m onto the crown seen on Esri World Imagery, image of 2025-11-05.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-11-05. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "nasushiobara",
+  "id": "nso_001",
+  "name": "The Upside-down Cedars of Shiobara",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "Over 900 years, by legend",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1070,
+  "height_m": 40.0,
+  "location": {
+   "address": "Shiobara Hachimangu, Nakashiobara, Nasushiobara, Tochigi, Japan",
+   "latitude": 36.97694,
+   "longitude": 139.8075,
+   "neighbourhood": "Shiobara Onsen"
+  },
+  "story": "Their lower branches point down, and so they are called the upside-down cedars. They are two trees joined at the root, the larger 10.7 metres round and the other 7.5. Legend says the warrior Minamoto no Yoshiie planted them here in 1062 when he stopped to pray for victory on his way north.",
+  "how_to_recognise": "You can recognise them by the lower branches, which slope down towards the ground, and by the two trunks that touch at the root. They stand near the clear pond with the red bridge in front of the shrine.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/shiobara-sakasasugi.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open shrine grounds in the hot spring village of Shiobara.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-03-26.",
+  "verify_notes": "Alive: the survey author saw it again in 2023; Commons photographs of September 2022. Pin stays approximate: other crowns close by on the image of 2025-03-26. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "utsunomiya",
+  "id": "uts_001",
+  "name": "The Great Ginkgo of Asahimachi",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Roughly 400 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 620,
+  "height_m": 33.0,
+  "location": {
+   "address": "Chuo 1-chome, Utsunomiya, Tochigi, Japan",
+   "latitude": 36.55756,
+   "longitude": 139.88298,
+   "neighbourhood": "Chuo"
+  },
+  "story": "This ginkgo was burned black in the air raid of 12 July 1945, which destroyed about half of central Utsunomiya. The next spring it put out green leaves, and it became the city's sign of recovery. It stands on what is left of the castle's earth wall, about 33 metres high, above a busy crossing.",
+  "how_to_recognise": "You can recognise it by the raised bank it stands on, the last piece of the castle's earth wall here. It is at the northwest corner of the crossing on Icho-dori.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/asahimachi-ichou.html",
+   "https://ja.wikipedia.org/wiki/旭町の大いちょう",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open, on a street corner in the city centre.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 13 m onto the crown seen on Esri World Imagery, image of 2023-11-25.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "early to mid November, when it turns yellow"
+  },
+  "verify_notes": "Alive: Commons photographs near the pin up to February 2025; yellow crown on imagery of 25 November 2023. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "ashikaga",
+  "id": "akg_001",
+  "name": "The Great Ginkgo of Banna-ji",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Roughly 550 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 850,
+  "height_m": 30.0,
+  "location": {
+   "address": "Banna-ji, Ietomicho, Ashikaga, Tochigi, Japan",
+   "latitude": 36.33737,
+   "longitude": 139.45197,
+   "neighbourhood": "Ietomicho"
+  },
+  "story": "Banna-ji began as the private chapel in the house of the Ashikaga, the family that later gave Japan its shoguns. This ginkgo stands in front of the temple's pagoda. It is two trunks that grew together, 8.5 metres round, with one crown between them.",
+  "how_to_recognise": "You can recognise it by the double trunk under a single round crown. It stands in front of the small two-storey pagoda in the temple grounds.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/bannaji-ichou.html",
+   "https://weathernews.jp/koyo/spot/24886/",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open temple grounds in the centre of Ashikaga.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 5 m onto the crown seen on Esri World Imagery, image of 2025-06-07.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "the last ten days of November, when it is at its most golden"
+  },
+  "verify_notes": "Alive: Commons photographs up to May 2025. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "hanno",
+  "id": "hnn_001",
+  "name": "The Great Ginkgo of Takayama Fudo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Roughly 800 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1000,
+  "location": {
+   "address": "Takayama Fudoson, Takayama, Hanno, Saitama, Japan",
+   "latitude": 35.93964,
+   "longitude": 139.21903,
+   "neighbourhood": "Takayama"
+  },
+  "story": "You meet this ginkgo from below, on the way up to a mountain temple. It stands on a steep slope, about ten metres round, with thick growths hanging from its branches. The temple's old hall burned down in the sixteenth century and was rebuilt here, further down the mountain.",
+  "how_to_recognise": "You can recognise it by the growths hanging from its branches and by the steep slope it stands on, beside the path from the main temple building up to the Fudo hall.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/takayamafudou-ichou.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free. A mountain temple on the hiking route from Nishi-Agano Station on the Seibu Line.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-06-29.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "late November, when it turns gold"
+  },
+  "verify_notes": "Alive: a report of its autumn colour in November 2023 came up in a search, the page itself could not be opened. Pin stays approximate: other crowns close by on the image of 2025-06-29. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "thin"
+ },
+ {
+  "slug": "kamogawa",
+  "id": "kgw_001",
+  "name": "The Thousand Year Cedar of Seicho-ji",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "Between 400 and 800 years",
+  "age_min": 400,
+  "age_max": 800,
+  "age_basis": "source",
+  "girth_cm": 1510,
+  "height_m": 47.0,
+  "location": {
+   "address": "Seicho-ji, Kiyosumi 322-1, Kamogawa, Chiba, Japan",
+   "latitude": 35.16006,
+   "longitude": 140.1515,
+   "neighbourhood": "Kiyosumi"
+  },
+  "story": "People here call it the thousand year cedar, though the estimates run from 400 years to 800. When it was protected in 1924 its trunk was measured at about 12 metres round, and in 2000 at about 15, a little lower down. It stands at the temple where the monk Nichiren entered as a boy of twelve in 1233.",
+  "how_to_recognise": "You can recognise it by the trunk, about 15 metres round, which widens sharply near the ground. It stands behind a fence in the temple grounds.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/kiyosumi-oosugi.htm",
+   "https://ja.wikipedia.org/wiki/清澄の大スギ",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open temple grounds on Mount Kiyosumi.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-01-30.",
+  "verify_notes": "Alive: listed as open to visitors by the Chiba tourist board; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2025-01-30. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "thin"
+ },
+ {
+  "slug": "katori",
+  "id": "ktr_001",
+  "name": "The Great Bay Tree of Fuma",
+  "species": "Japanese Bay Tree (Machilus thunbergii)",
+  "age_estimate": "1300 to 1500 years, by one estimate",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 850,
+  "height_m": 16.0,
+  "location": {
+   "address": "Uga Shrine, Fuma 2395, Katori, Chiba, Japan",
+   "latitude": 35.80406,
+   "longitude": 140.60831,
+   "neighbourhood": "Fuma"
+  },
+  "story": "It is a national monument under the wrong name. Everybody called it the great camphor, and only in 1969 did a survey show that it is another tree, a Japanese bay. It is about 8.5 metres round. One main limb runs level with the ground and rests on stone and wooden props. A smaller bay tree beside it is called the child.",
+  "how_to_recognise": "You can recognise it by the long limb that runs level with the ground on props, and by the knotted roots. It stands to the front right of the shrine building.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/fuma-kusu.htm",
+   "https://maruchiba.jp/spot/detail_10180.html",
+   "https://ja.wikipedia.org/wiki/府馬の大クス",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open shrine grounds.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2024-08-03.",
+  "verify_notes": "Alive: listed as open to visitors by the Chiba tourist board; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2024-08-03. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "thin"
+ },
+ {
+  "slug": "chiba",
+  "id": "chb_001",
+  "name": "The Ginkgo of Chiba-dera",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Over 1000 years, by temple tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 800,
+  "height_m": 30.0,
+  "location": {
+   "address": "Chiba-dera, Chibaderacho, Chuo-ku, Chiba, Japan",
+   "latitude": 35.59486,
+   "longitude": 140.13178,
+   "neighbourhood": "Chiba-dera"
+  },
+  "story": "The temple says the priest Gyoki brought this ginkgo here in 709. That is tradition, but the tree is about eight metres round and still growing strongly. Chiba-dera is stop 29 of the 33 Kannon temples that pilgrims walk around the old east of Japan.",
+  "how_to_recognise": "You can recognise it by its size: eight metres round and the biggest ginkgo in the grounds. It stands in the open area between the gate and the main hall.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/sen-youji-ichou.htm",
+   "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p431-018.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open temple grounds. About 500 metres from Chibadera Station on the Keisei Line.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2026-01-18.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2026-01-18. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "minamiuonuma",
+  "id": "muo_001",
+  "name": "The Great Katsura of Yakusho-ji",
+  "species": "Katsura (Cercidiphyllum japonicum)",
+  "age_estimate": "Roughly 250 years by one account, 2000 by another",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1350,
+  "height_m": 30.0,
+  "location": {
+   "address": "Yakusho-ji, Kimisawa, Minamiuonuma, Niigata, Japan",
+   "latitude": 37.00947,
+   "longitude": 138.81231,
+   "neighbourhood": "Kimisawa"
+  },
+  "story": "In 1780 a bird is said to have picked up a pilgrim's burning candle and dropped it on the thatched roof. The temple burned down and so did this katsura. What was left of the trunk was cut and used under the floor of the new hall. The tree of today is said to have grown from the old root. It is 13.5 metres round.",
+  "how_to_recognise": "You can recognise it by the crowd of stems from one base, 13.5 metres round together. It stands on the slope to the right, just before the top of the stone steps to the temple.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/yakushouji.html",
+   "https://www.excite.co.jp/news/article/Tabizine_415903/",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open temple grounds with a car park.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2022-06-02.",
+  "verify_notes": "Alive: magazine report of August 2021 with the crown in full leaf. Pin stays approximate: other crowns close by on the image of 2022-06-02. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "thin"
+ },
+ {
+  "slug": "hakusan",
+  "id": "hks_001",
+  "name": "The Rice Offering Cedar of Yoshino",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "Roughly 700 years, by legend",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 720,
+  "height_m": 24.0,
+  "location": {
+   "address": "Shimoyoshino, Yoshino, Hakusan, Ishikawa, Japan",
+   "latitude": 36.36245,
+   "longitude": 136.6205,
+   "neighbourhood": "Yoshino"
+  },
+  "story": "From a distance it is one round heap of green, like the bowl of rice people set before the Buddha, and that is what its name means. The story is that the monk Daichi stuck his cedar walking stick in the ground when he left in 1330. If it took root, he said, the faith would grow with it.",
+  "how_to_recognise": "You can recognise it by its shape, a low round dome with branches almost down to the grass. It stands alone in the open lawn of the park at Yoshino.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/obokesugi.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, in an open public park.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 4 m onto the crown seen on Esri World Imagery, image of 2022-11-09.",
+  "verify_notes": "Alive: the survey author saw it again in 2020. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "ono-fukui",
+  "id": "onf_001",
+  "name": "The Great Zelkova of Senpuku-ji",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "age_estimate": "Over 300 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1120,
+  "height_m": 8.0,
+  "location": {
+   "address": "Senpuku-ji, Tomokane, Ono, Fukui, Japan",
+   "latitude": 35.96072,
+   "longitude": 136.53161,
+   "neighbourhood": "Tomokane"
+  },
+  "story": "The temple's white wall stops where this zelkova stands and goes on behind it. The tree is 11 metres round but only about eight metres high, because the main trunk broke off at six to seven metres and now has a small roof over it. Since 2023 the city has been working to bring back its strength, starting with the hard soil around the roots.",
+  "how_to_recognise": "You can recognise it by the small roof on top of its broken trunk. It stands in a gap in the white temple wall, at the edge of the rice fields.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/senpukuji-keyaki.html",
+   "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hogo/bunkazaishingikai.files/0019_20240425.pdf",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free. It stands in the line of the temple wall and can be seen from outside.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-07-07.",
+  "verify_notes": "Alive: city council papers of 2024 and 2025 on its treatment. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "nachikatsuura",
+  "id": "nck_001",
+  "name": "The Camphor of Nachi",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "Roughly 850 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 830,
+  "height_m": 25.0,
+  "location": {
+   "address": "Kumano Nachi Taisha, Nachisan, Nachikatsuura, Wakayama, Japan",
+   "latitude": 33.66889,
+   "longitude": 135.89028,
+   "neighbourhood": "Nachisan"
+  },
+  "story": "You can walk through this camphor. The trunk is hollow, and people go in at the foot with a prayer stick and come out again as if reborn. It stands in front of the prayer hall of Kumano Nachi Taisha, one of the three great Kumano shrines, and is said to have been planted by Taira no Shigemori in the twelfth century.",
+  "how_to_recognise": "You can recognise it by the little shrine gate at the foot of the trunk, where people go inside. It stands at the edge of the courtyard in front of the prayer hall.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/nachitaisha-kusu.htm",
+   "https://www.mlit.go.jp/tagengo-db/R2-00212.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "The shrine grounds are free to enter. Going through the trunk takes a small offering for a prayer stick.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2024-01-08.",
+  "verify_notes": "Alive: Commons photographs up to March 2024. Pin stays approximate: other crowns close by on the image of 2024-01-08. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "tanabe",
+  "id": "tnb_001",
+  "name": "The One-sided Cedars of Nonaka",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "Roughly 800 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 750,
+  "height_m": 32.0,
+  "location": {
+   "address": "Tsugizakura-oji, Nonaka, Nakahechi, Tanabe, Wakayama, Japan",
+   "latitude": 33.82833,
+   "longitude": 135.63417,
+   "neighbourhood": "Nonaka, Nakahechi"
+  },
+  "story": "All the branches of these cedars point the same way, southeast, towards Nachi, where the pilgrims on this road were going. Light and the shape of the hill explain it. They still stand because the naturalist Minakata Kumagusu fought the felling of shrine woods in Kumano early in the twentieth century.",
+  "how_to_recognise": "You can recognise them by the branches, which all grow to one side. They stand around Tsugizakura-oji, a small shrine on the Kumano Kodo.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/nonaka-ippousugi.htm",
+   "https://ja.wikipedia.org/wiki/継桜王子",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. On the Nakahechi route of the Kumano Kodo.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2023-03-14.",
+  "verify_notes": "Alive: Commons photographs up to August 2023. Pin stays approximate: other crowns close by on the image of 2023-03-14. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "katsuragi-wakayama",
+  "id": "zyg_001",
+  "name": "The Camphor of Jugosha",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "Over 600 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1400,
+  "height_m": 20.0,
+  "location": {
+   "address": "Myoraku-ji, Kaseda-higashi, Katsuragi, Ito, Wakayama, Japan",
+   "latitude": 34.28897,
+   "longitude": 135.47506,
+   "neighbourhood": "Kaseda"
+  },
+  "story": "The primary school next door sings about this camphor in its school song, with words by the poet Sato Haruo. The tree is 14 metres round and its crown covers the whole plot. Of the temple it belonged to, only one small hall is left.",
+  "how_to_recognise": "You can recognise it by the single round crown that fills the plot. It stands directly north of Kaseda Primary School, beside a small temple hall.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/jigose-kusu.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free. The lanes around it are narrow.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2024-07-29.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2024-07-29. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "kotoura",
+  "id": "kto_001",
+  "name": "The Great Chinquapin of Hoki",
+  "species": "Japanese Chinquapin (Castanopsis sieboldii)",
+  "age_estimate": "Roughly 1000 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1140,
+  "height_m": 15.0,
+  "location": {
+   "address": "Miyaba, Kotoura, Tohaku, Tottori, Japan",
+   "latitude": 35.43372,
+   "longitude": 133.68386,
+   "neighbourhood": "Miyaba"
+  },
+  "story": "It leans out over the slope with heavy limbs reaching far to the side, much wider than it is high. The trunk is 11.4 metres round. For a long time this chinquapin and one near Matsue were counted as the biggest in Japan, until wild ones turned up on the islands south of Tokyo.",
+  "how_to_recognise": "You can recognise it by the way it leans downhill with long level limbs. It stands at the top of the stone steps, and a second flight of steps runs right beside it.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/houki-shii.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. A signposted car park lies below the steps, on prefectural road 238.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2024-04-13.",
+  "verify_notes": "Alive: the survey author saw it again in 2020. Pin stays approximate: other crowns close by on the image of 2024-04-13. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "matsue",
+  "id": "mts_001",
+  "name": "The Chinquapin of Shitabi Shrine",
+  "species": "Japanese Chinquapin (Castanopsis sieboldii)",
+  "age_estimate": "Not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1140,
+  "height_m": 20.0,
+  "location": {
+   "address": "Shitabi Shrine, Nishi-Iwasaka, Yakumo, Matsue, Shimane, Japan",
+   "latitude": 35.39011,
+   "longitude": 133.10208,
+   "neighbourhood": "Yakumo"
+  },
+  "story": "The shrine is already named in a description of the province from 733. When its grounds were cleared, this chinquapin was probably left standing because it was so big. It is 11.4 metres round. A second large chinquapin beside the entrance path is often taken for it.",
+  "how_to_recognise": "You can recognise it by the trunk, 11.4 metres round. Facing the shrine building, it stands a little apart on the right. The chinquapin along the entrance path is a different tree.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/shitabijinja-shii.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open shrine grounds with a large car park on the road.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-03-14.",
+  "verify_notes": "Alive: seen by the survey author in 2011; the city list of protected trees could not be opened again; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2025-03-14. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "thin"
+ },
+ {
+  "slug": "izumo",
+  "id": "izm_001",
+  "name": "The Muku Tree of Inochinushi Shrine",
+  "species": "Muku Tree (Aphananthe aspera)",
+  "age_estimate": "Roughly 1000 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 560,
+  "height_m": 23.0,
+  "location": {
+   "address": "Inochinushi Shrine, Kizuki-higashi, Taisha, Izumo, Shimane, Japan",
+   "latitude": 35.40092,
+   "longitude": 132.68864,
+   "neighbourhood": "Taisha"
+  },
+  "story": "It looks far bigger than its measured 5.6 metres, because the roots spread out like walls around the trunk. The tiny shrine behind it belongs to the great shrine of Izumo, 200 metres away. Its god is the one who brought Okuninushi, the god of Izumo, back to life when his brothers had nearly killed him.",
+  "how_to_recognise": "You can recognise it by the wide, high roots around the trunk. It stands in front of the small Inochinushi Shrine, about 200 metres east of Izumo Taisha.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/inochi-nushi-muku.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2023-04-23.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2023-04-23. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "maniwa",
+  "id": "mnj_001",
+  "name": "The Daigo Cherry",
+  "species": "Edo-higan Cherry (Prunus itosakura)",
+  "age_estimate": "Between 700 and 1000 years, by tradition",
+  "age_min": 700,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 710,
+  "height_m": 18.0,
+  "location": {
+   "address": "Bessho 2277, Maniwa, Okayama, Japan",
+   "latitude": 35.024,
+   "longitude": 133.64722,
+   "neighbourhood": "Bessho"
+  },
+  "story": "It is named after an emperor on his way into exile. The story is that Go-Daigo stopped here in 1332, on the road to the Oki islands, and admired this cherry. People in the village just call it the big cherry. It stands alone on top of a hill, 18 metres high and seven metres round, and is lit in the evening while it blooms.",
+  "how_to_recognise": "You can recognise it by its place, alone on top of a small round hill with a path around it. A younger cherry, planted as its successor, stands nearby.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/daigozakura.htm",
+   "https://ja.wikipedia.org/wiki/醍醐桜",
+   "https://www.okayama-kanko.jp/event/detail_12878.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free. A mountain village; expect traffic when it blooms.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2023-03-05.",
+  "best_time": {
+   "months": [
+    4
+   ],
+   "kind": "flowers",
+   "label": "early April, when it blooms and is lit in the evening"
+  },
+  "verify_notes": "Alive: the 2026 cherry festival is announced by the prefecture tourist board for the time it blooms. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "tsuyama",
+  "id": "tsy_001",
+  "name": "The Muku Tree of Unade Wood",
+  "species": "Muku Tree (Aphananthe aspera)",
+  "age_estimate": "Roughly 700 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1200,
+  "height_m": 13.0,
+  "location": {
+   "address": "Takano Shrine, Ninomiya 601, Tsuyama, Okayama, Japan",
+   "latitude": 35.05945,
+   "longitude": 133.96791,
+   "neighbourhood": "Ninomiya"
+  },
+  "story": "A whole wood stood here once, known well enough to be named in the Manyoshu, Japan's oldest collection of poems. In the wars of the sixteenth century the Ukita clan cut it down for timber to build a fort. The story is that they left one tree, and this is it.",
+  "how_to_recognise": "You can recognise it by the several trunks that rise from one base. It stands near the start of the long approach to Takano Shrine, beside the road.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/unadegamori-muku.htm",
+   "https://www.okayama-kanko.jp/spot/detail_10491.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. The shrine is about 10 minutes on foot from Innosho Station.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 7 m onto the crown seen on Esri World Imagery, image of 2025-03-31.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-03-31. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "yamaguchi",
+  "id": "ygc_001",
+  "name": "The Great Ginkgo of Ryuzo-ji",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Roughly 900 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 670,
+  "height_m": 45.0,
+  "location": {
+   "address": "Ryuzo-ji, Yoshiki, Yamaguchi, Japan",
+   "latitude": 34.16753,
+   "longitude": 131.41206,
+   "neighbourhood": "Yoshiki"
+  },
+  "story": "Temple legend says the mountain hermit En no Gyoja planted it, which would make it 1300 years old, but there were probably no ginkgos in Japan yet. It is more often put at about 900. What you notice is the height: about 45 metres. In autumn the ground under it is yellow from edge to edge.",
+  "how_to_recognise": "You can recognise it by its height, about 45 metres, for a trunk under seven metres round. It stands in the grounds of Ryuzo-ji.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/ryuuzouji-ichou.htm",
+   "https://yamaguchi-tourism.jp/spot/detail_17671.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Open temple grounds. Ask the temple whether there is an entry fee.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-04-16.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "mid to late November, when the ground under it turns yellow"
+  },
+  "verify_notes": "Alive: autumn colour page kept up for 2026. Pin stays approximate: other crowns close by on the image of 2025-04-16. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "kamiita",
+  "id": "kmi_001",
+  "name": "The Ginkgo of Nyuho Shrine",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Between 800 and 1000 years",
+  "age_min": 800,
+  "age_max": 1000,
+  "age_basis": "source",
+  "girth_cm": 1720,
+  "height_m": 22.0,
+  "location": {
+   "address": "Nyuho Shrine, Sebe, Kamiita, Itano, Tokushima, Japan",
+   "latitude": 34.09976,
+   "longitude": 134.39856,
+   "neighbourhood": "Sebe"
+  },
+  "story": "Lightning hollowed it twice, fires in 1807 and 1872 reached it from the houses around, and a typhoon broke off part of a trunk in 2004. It is still about 17 metres round. The growths hanging from it look like breasts, and the shrine took its name from them: Nyuho means milk and protection.",
+  "how_to_recognise": "You can recognise it by the wide cluster of trunks and the growths hanging from them. It is the large tree at the back, north side of the shrine.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/nyuubo-ichou.htm",
+   "https://ja.wikipedia.org/wiki/乳保神社のイチョウ",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open shrine grounds.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), moved 10 m onto the crown seen on Esri World Imagery, image of 2025-09-02.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-09-02. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "shodoshima",
+  "id": "shz_001",
+  "name": "The Juniper of Hosho-in",
+  "species": "Chinese Juniper (Juniperus chinensis)",
+  "age_estimate": "Over 1500 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1690,
+  "height_m": 20.9,
+  "location": {
+   "address": "Hosho-in, Kamisho, Tonosho, Shozu, Kagawa, Japan",
+   "latitude": 34.49319,
+   "longitude": 134.19747,
+   "neighbourhood": "Kamisho, Tonosho"
+  },
+  "story": "Three huge limbs leave the trunk close to the ground and go their own way, so that one juniper looks like a small wood. The base is 16.9 metres round. Legend says the emperor Ojin planted it. In August 2025 the island celebrated 70 years of its rank as a special natural monument, and every December people hang a new straw rope.",
+  "how_to_recognise": "You can recognise it by the three great limbs that split near the ground, and by the thick straw rope. It stands in the grounds of Hosho-in, beside the temple buildings.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/houshouin-shinpaku.htm",
+   "https://www.pref.kagawa.lg.jp/kocho/chijipage/chijicolumn/202511.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Open temple grounds on the island of Shodoshima.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-10-17.",
+  "verify_notes": "Alive: the governor attended its anniversary on 22 August 2025. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "shodoshima",
+  "id": "shz_002",
+  "name": "The Cycad of Seigan-ji",
+  "species": "Sago Palm (Cycas revoluta)",
+  "age_estimate": "Over 1000 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 600,
+  "height_m": 5.0,
+  "location": {
+   "address": "Seigan-ji, Futaomote, Shodoshima, Shozu, Kagawa, Japan",
+   "latitude": 34.46156,
+   "longitude": 134.24356,
+   "neighbourhood": "Futaomote"
+  },
+  "story": "It looks like a planted group, but at the root it is one cycad, about six metres round. It is a female plant with many trunks, five metres high, and has been a national monument since 1924. Seigan-ji is stop 31 of the 88 on the pilgrimage around Shodoshima.",
+  "how_to_recognise": "You can recognise it by the many trunks that all come out of one base. It fills the middle of the small temple yard, in front of the hall.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/seiganji-sotetsu.htm",
+   "https://www.pref.kagawa.lg.jp/kenkyoui/shogaigakushu/bunkazai/culturalassets/culturalassets_14.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open temple grounds about 200 metres from the harbour of Futaomote.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2021-05-23.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2021-05-23. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "zentsuji",
+  "id": "znt_001",
+  "name": "The Great Camphor at the South Gate of Zentsu-ji",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "Over 1000 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1240,
+  "height_m": 29.0,
+  "location": {
+   "address": "Zentsu-ji, Zentsujicho 3-chome, Zentsuji, Kagawa, Japan",
+   "latitude": 34.22567,
+   "longitude": 133.77644,
+   "neighbourhood": "Zentsujicho"
+  },
+  "story": "Kobo Daishi, the monk who founded Shingon Buddhism, was born here in 774, and the two great camphors of the temple are said to have been growing then. This is the one by the south gate, 12.4 metres round. The other stands behind the small Gosha Myojin shrine in the same grounds.",
+  "how_to_recognise": "You can recognise it by the trunk, 12.4 metres round, close to the south gate. The second great camphor stands further on, behind the Gosha Myojin shrine.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/zentsuji-kusu-A.htm",
+   "https://www.mlit.go.jp/tagengo-db/R1-02551.html",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open temple grounds. Zentsu-ji is temple 75 of the Shikoku pilgrimage.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-05-14.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-05-14. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "shishijima",
+  "id": "ssk_001",
+  "name": "The Great Camphor of Shishijima",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "Roughly 1200 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1200,
+  "height_m": 22.5,
+  "location": {
+   "address": "Shishijima, Takuma, Mitoyo, Kagawa, Japan",
+   "latitude": 34.27258,
+   "longitude": 133.67919,
+   "neighbourhood": "Shishijima, Mitoyo"
+  },
+  "story": "Fewer than twenty people live on this island, and most visitors come for the tree. The camphor stands halfway up the hill, 12 metres round, with limbs that run out low over the slope. It has been a natural monument of Kagawa since 1970.",
+  "how_to_recognise": "You can recognise it by the huge limbs that run out low over the slope. It stands halfway up the island, along the signposted path.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/shishijima-kusu.htm",
+   "https://www.nippon.com/ja/views/b08404/",
+   "https://ja.wikipedia.org/wiki/志々島",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free. About 20 minutes by ferry from Miyanoshita harbour in Takuma, then 20 minutes uphill. There are few ferries, so check the last one back.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-05-05.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-05-05. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "susaki",
+  "id": "sus_001",
+  "name": "The Camphor of Otani",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "Roughly 2000 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1710,
+  "height_m": 25.0,
+  "location": {
+   "address": "Suga Shrine, Otani, Susaki, Kochi, Japan",
+   "latitude": 33.38597,
+   "longitude": 133.31842,
+   "neighbourhood": "Otani"
+  },
+  "story": "Its main trunk was lost long ago, so from a distance it looks like several trees. Close up it is one camphor 17 metres round, more like rock than wood, with ferns and other plants growing all over it. It stands beside a small shrine near the fishing harbour of Nomi.",
+  "how_to_recognise": "You can recognise it by the trunk, 17 metres round and covered in other plants. It stands in the grounds of Suga Shrine, at the foot of the hill about 300 metres north of the harbour.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/susaki-ootani-kusu.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open shrine grounds.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2024-11-18.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2024-11-18. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "niyodogawa",
+  "id": "nyd_001",
+  "name": "The Great Ginkgo of Choja",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "Roughly 1200 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1100,
+  "height_m": 15.0,
+  "location": {
+   "address": "Choja-otsu 2541, Niyodogawa, Agawa, Kochi, Japan",
+   "latitude": 33.5005,
+   "longitude": 133.1335,
+   "neighbourhood": "Choja"
+  },
+  "story": "It once had three trunks and stood 40 metres high. In 1816 the village head cut one to rebuild the temple hall next to it. Fire took the top in 1913, a storm broke the second trunk in 1915, and a typhoon damaged the crown again in 1970. What is left is 15 metres high and still turns gold every autumn above the rice terraces.",
+  "how_to_recognise": "You can recognise it by the short, thick trunks that all end broken off. It stands beside a small wooden hall, the Juo-do, on the bend of the road above the village.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/chouja-ichou.htm",
+   "https://travel.yam.com/article/141785",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. There is a car park right below the tree.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2022-10-23.",
+  "best_time": {
+   "months": [
+    11,
+    12
+   ],
+   "kind": "autumn colour",
+   "label": "late November to early December, when it turns gold above the terraces"
+  },
+  "verify_notes": "Alive: a traveller photographed it golden in an early December, article undated. Pin stays approximate: other crowns close by on the image of 2022-10-23. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "nagasaki",
+  "id": "ngs_002",
+  "name": "The Great Camphor of Daitoku-ji",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "Roughly 800 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1350,
+  "height_m": 14.0,
+  "location": {
+   "address": "Kusunoki Inari Shrine, Nishikojima 1-chome, Nagasaki, Japan",
+   "latitude": 32.74094,
+   "longitude": 129.87847,
+   "neighbourhood": "Nishikojima"
+  },
+  "story": "The temple it is named after is gone. Daitoku-ji closed in the nineteenth century, and its grounds became a small park above the city. The camphor stayed, 13.5 metres round, with a little Inari shrine in front of it. At around 800 years it is older than the port of Nagasaki.",
+  "how_to_recognise": "You can recognise it by the trunk, 13.5 metres round, behind the small Kusunoki Inari Shrine. The shrine is beside Daitokuji Park.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/nagasaki-daitokuji-kusu.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. On the hill about 300 metres southwest of the Shianbashi tram stop.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2026-02-03.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2026-02-03. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "isahaya",
+  "id": "iss_001",
+  "name": "The Great Cedar of Meotogi",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "Roughly 500 to 600 years",
+  "age_min": 500,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 1000,
+  "height_m": 31.0,
+  "location": {
+   "address": "Ogawamachi, Isahaya, Nagasaki, Japan",
+   "latitude": 32.81647,
+   "longitude": 130.06697,
+   "neighbourhood": "Meotogi"
+  },
+  "story": "The hamlet is called Meotogi, the husband and wife trees, but only one of the two cedars is left. Nobody knows when the other one died. This one is ten metres round and 31 metres high, and has a bus stop named after it.",
+  "how_to_recognise": "You can recognise it by its height, 31 metres, above the houses. It stands beside the road, next to the last stop of the bus line, Meotogi.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/meotogi-sugi.htm",
+   "https://online.bunka.go.jp/heritages/region/42/42204",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open, beside the road at the end of the bus line.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2026-02-23.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2026-02-23. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "isahaya",
+  "id": "iss_002",
+  "name": "The Ogatama of Konagai",
+  "species": "Ogatama Magnolia (Magnolia compressa)",
+  "age_estimate": "Over 1000 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 910,
+  "height_m": 20.0,
+  "location": {
+   "address": "Kawachi, Konagai, Isahaya, Nagasaki, Japan",
+   "latitude": 32.93239,
+   "longitude": 130.15244,
+   "neighbourhood": "Konagai"
+  },
+  "story": "Ogatama is a kind of magnolia that people plant at shrines, because its branches were once offered to the gods. This one seeded itself, and it is nine metres round. The sign beside it says the trunk was cut twice, and that one felling gave nearly all the timber for a house.",
+  "how_to_recognise": "You can recognise it by the gap in the middle of the trunk, where the main stem was cut. It stands on a slope beside the road.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/konagai-ogatama.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open, beside the road.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-08-02.",
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-08-02. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "oita",
+  "id": "oit_001",
+  "name": "The Camphor of Yusuhara Hachimangu",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "3000 years, by legend",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1850,
+  "height_m": 30.0,
+  "location": {
+   "address": "Yusuhara Hachimangu, Yahata, Oita, Japan",
+   "latitude": 33.23711,
+   "longitude": 131.551,
+   "neighbourhood": "Yahata"
+  },
+  "story": "The shrine was built beside this tree, not the other way round. The legend is that in 830 a white banner flew here from the great shrine at Usa and came down in the camphor. In January 1811 the map maker Ino Tadataka passed by and wrote its size in his diary. The prefecture gives 18.5 metres round.",
+  "how_to_recognise": "You can recognise it by its trunk, about 18.5 metres round. Climbing the stone steps, it stands on the left just before the carved south gate.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/yusuhara-kusu.htm",
+   "https://www.walkerplus.com/spot/ar1044s30715/",
+   "https://ja.wikipedia.org/wiki/柞原八幡宮",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, open shrine grounds, up a flight of stone steps.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-02-27.",
+  "verify_notes": "Alive: described as standing by a current visitor guide; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2025-02-27. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "thin"
+ },
+ {
+  "slug": "yufuin",
+  "id": "yfu_001",
+  "name": "The Great Cedar of Ogosha",
+  "species": "Japanese Cedar (Cryptomeria japonica)",
+  "age_estimate": "Over 1000 years, by tradition",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1090,
+  "height_m": 38.0,
+  "location": {
+   "address": "Ogosha Shrine, Kawaminami, Yufuincho, Yufu, Oita, Japan",
+   "latitude": 33.25222,
+   "longitude": 131.35806,
+   "neighbourhood": "Yufuin"
+  },
+  "story": "There is a room inside this cedar, as big as three tatami mats, with a figure of a god behind a wooden grille. The tree is about 11 metres round and stands beside a small shrine in the woods above the hot spring town of Yufuin.",
+  "how_to_recognise": "You can recognise it by the grille over the opening at the back of the trunk. It stands beside the main building of Ogosha Shrine, on the left as you face it.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/oogosha-sugi.htm",
+   "https://www.inaturalist.org/observations/279919492",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. About 25 to 30 minutes on foot from Yufuin Station. Please stay off the roots.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2018-04-02.",
+  "verify_notes": "Alive: iNaturalist observation of 10 May 2025 (found through scripts/lifecheck.py). Pin stays approximate: other crowns close by on the image of 2018-04-02. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "hiji",
+  "id": "hji_001",
+  "name": "The Cycad of Shooku-ji",
+  "species": "Sago Palm (Cycas revoluta)",
+  "age_estimate": "Over 600 years",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 1150,
+  "height_m": 4.5,
+  "location": {
+   "address": "Shooku-ji, Hiji, Hayami, Oita, Japan",
+   "latitude": 33.37258,
+   "longitude": 131.52744,
+   "neighbourhood": "Hiji"
+  },
+  "story": "A lord is said to have smuggled this cycad home as a dead horse. In the 1650s Kinoshita Toshiharu had been minding the empty castle of Funai for a year. When he left with 1400 men he had its great cycad wrapped in straw matting, and planted it at his family's temple. It is still there, 4.5 metres high.",
+  "how_to_recognise": "You can recognise it by the mass of trunks on props, 11.5 metres round at the base. It fills the garden in front of the main hall.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/shouokuji-sotetsu.htm",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Paid entry to the temple grounds.",
+  "location_precision": "confirmed",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-02-27.",
+  "paid_entry": true,
+  "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-02-27. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "good"
+ },
+ {
+  "slug": "ikata",
+  "id": "ikt_001",
+  "name": "The Akou Trees of Misaki",
+  "species": "Akou (Ficus superba var. japonica)",
+  "age_estimate": "300 to 600 years, depending on the source",
+  "age_min": 300,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 700,
+  "height_m": 14.0,
+  "location": {
+   "address": "Misaki, Ikata, Nishiuwa, Ehime, Japan",
+   "latitude": 33.39175,
+   "longitude": 132.11756,
+   "neighbourhood": "Misaki"
+  },
+  "story": "Akou are figs of the warm south, and this is close to the northern edge of where they grow. There were six when they were protected in 1921. Those that are left stand in a row along the road by the ferry harbour. The largest is seven metres round.",
+  "how_to_recognise": "You can recognise them by the row they stand in, evergreen crowns side by side along prefectural road 256, just northwest of the ferry terminal.",
+  "verified_sources": [
+   "http://www.hitozato-kyoboku.com/misaki-akou.htm",
+   "https://rurubu.jp/andmore/spot/80037026",
+   "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+  ],
+  "access": "Free, always open. Beside the harbour where the ferry leaves for Kyushu.",
+  "location_precision": "approximate",
+  "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2023-11-22.",
+  "verify_notes": "Alive: crowns on imagery of November 2023; no dated photograph found. Pin stays approximate: other crowns close by on the image of 2023-11-22. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+  "alive_sure": "thin"
+ }
+]
