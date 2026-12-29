@@ -20,6 +20,13 @@
       "by": "session-7d5ae7ca",
       "claimed_at": "2026-12-29T13:44:54+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "Noumea",
+      "kind": "verify",
+      "by": "session-a9f2a351",
+      "claimed_at": "2026-12-29T14:46:05+00:00",
+      "trees_at_claim": null
     }
   ]
 }
