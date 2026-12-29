@@ -1,0 +1,54 @@
+{
+  "city": "Izumo",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Almost everyone in Izumo comes for the great shrine. Two hundred metres east of it, beside a tiny shrine, stands a muku tree with roots like walls. The trunk is 5.6 metres round, but the roots spread out so high and wide that it looks far bigger. It is free, it is always open, and from the great shrine it takes only a few minutes to walk here.",
+  "meta_description": "Almost everyone in Izumo comes for the great shrine. The Muku Tree of Inochinushi Shrine, 5.6 metres round.",
+  "question_meta": "In Izumo it is the Muku Tree of Inochinushi Shrine, 5.6 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_answer": "In Izumo it is the Muku Tree of Inochinushi Shrine, 5.6 metres round. The age given for it is roughly 1000 years, by tradition.",
+  "question_context": "The small shrine is called Inochinushi, and the name has to do with life. In the old stories its god brought Okuninushi, the god of Izumo, back to life after his brothers had nearly killed him. The tree stands right in front of it. It is said to be a thousand years old. Come here after the great shrine, because the two belong together. The muku tree is related to the elms and the hackberries. It loses its leaves in winter, and its small dark fruits are sweet and loved by birds. The rough leaves were once used for polishing wood. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2023 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Muku Tree of Inochinushi Shrine?",
+      "a": "You can recognise it by the wide, high roots around the trunk. It stands in front of the small Inochinushi Shrine, about 200 metres east of Izumo Taisha. Free, always open."
+    }
+  ],
+  "oldest_tree_id": "izm_001",
+  "hero_tree_id": "izm_001",
+  "trees": [
+    {
+      "id": "izm_001",
+      "name": "The Muku Tree of Inochinushi Shrine",
+      "species": "Muku Tree (Aphananthe aspera)",
+      "age_estimate": "Roughly 1000 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 560,
+      "height_m": 23.0,
+      "location": {
+        "address": "Inochinushi Shrine, Kizuki-higashi, Taisha, Izumo, Shimane, Japan",
+        "latitude": 35.40092,
+        "longitude": 132.68864,
+        "neighbourhood": "Taisha"
+      },
+      "story": "It looks far bigger than its measured 5.6 metres, because the roots spread out like walls around the trunk. The tiny shrine behind it belongs to the great shrine of Izumo, 200 metres away. Its god is the one who brought Okuninushi, the god of Izumo, back to life when his brothers had nearly killed him.",
+      "how_to_recognise": "You can recognise it by the wide, high roots around the trunk. It stands in front of the small Inochinushi Shrine, about 200 metres east of Izumo Taisha.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/inochi-nushi-muku.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2023-04-23.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2023-04-23. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -57,6 +57,40 @@
       "age_min": 400,
       "age_max": 600,
       "age_basis": "source"
+    },
+    {
+      "id": "ngs_002",
+      "name": "The Great Camphor of Daitoku-ji",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "Roughly 800 years",
+      "age_basis": "source",
+      "girth_cm": 1350,
+      "height_m": 14.0,
+      "location": {
+        "address": "Kusunoki Inari Shrine, Nishikojima 1-chome, Nagasaki, Japan",
+        "latitude": 32.74094,
+        "longitude": 129.87847,
+        "neighbourhood": "Nishikojima"
+      },
+      "story": "The temple it is named after is gone. Daitoku-ji closed in the nineteenth century, and its grounds became a small park above the city. The camphor stayed, 13.5 metres round, with a little Inari shrine in front of it. At around 800 years it is older than the port of Nagasaki.",
+      "how_to_recognise": "You can recognise it by the trunk, 13.5 metres round, behind the small Kusunoki Inari Shrine. The shrine is beside Daitokuji Park.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/nagasaki-daitokuji-kusu.htm",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open. On the hill about 300 metres southwest of the Shianbashi tram stop.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2026-02-03.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2026-02-03. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ],
   "question_meta": "The A-bombed camphor trees of Sannō Shrine in Nagasaki: what happened in 1945, how old they are, and how to find them.",
