@@ -1,0 +1,58 @@
+{
+  "city": "Nisramont",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Nisramont lies on the plateau above the two arms of the Ourthe, which meet at the dam below the village. On the road outside it stands a single beech with a cross. Its trunk was hollow, and somebody filled it with masonry. In 1994 it was 5.33 metres round. It has open fields on both sides, so it is easy to find.",
+  "meta_description": "The Beech of Nisramont in Wallonia, Belgium: 5.33 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Beech of Nisramont in Wallonia, Belgium: 5.33 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Nisramont is the Beech of Nisramont, a trunk 5.33 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The place is called Croix Saint-Martin. From here it is a short way to the lake and the viewpoints over the Ourthe, where most walkers go. The aerial photographs of the summer of 2025 show the beech in full leaf at the side of the road. A beech rarely grows as old as an oak or a lime, so a trunk of five metres round is a rare thing. The bark stays smooth and grey all its life. The new leaves open in the last days of April, and in late October they turn copper and stay on the lower branches. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Beech of Nisramont?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Beech of Nisramont?",
+      "a": "It was 5.33 metres round when Wallonia's register last measured it, in 1994."
+    }
+  ],
+  "hero_tree_id": "nsr_001",
+  "oldest_tree_id": "nsr_001",
+  "trees": [
+    {
+      "id": "nsr_001",
+      "name": "The Beech of Nisramont",
+      "species": "European Beech (Fagus sylvatica)",
+      "girth_cm": 533,
+      "height_m": 25,
+      "location": {
+        "address": "Croix Saint-Martin, Nisramont",
+        "latitude": 50.129221,
+        "longitude": 5.634315,
+        "neighbourhood": "Nisramont"
+      },
+      "story": "This beech stands with a cross at the Croix Saint-Martin, and its trunk has been filled with masonry. It was 5.33 metres round in 1994. It is the only tree along this piece of road, above the valley of the Ourthe.",
+      "how_to_recognise": "You can recognise it by the masonry in the trunk and the cross beside it. It stands right on the edge of the road, with open fields on both sides.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19186&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19186&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 24, tree 1, last measured 1994. DOMAINE I. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

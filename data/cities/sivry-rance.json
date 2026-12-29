@@ -1,0 +1,60 @@
+{
+  "city": "Sivry-Rance",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Sivry-Rance lies in the far south of Hainaut, against the French border. In one of its woods stands an oak with four equal trunks, the Arbre des Quatre Frères. When the wood was cleared for grain around 1860, this was the tree that people kept, and ten years later it stood alone in the fields. It has been protected since 1944.",
+  "meta_description": "L'Arbre des Quatre Frères, near Sivry-Rance in Wallonia, Belgium: 6.01 metres round, with its place on the map and how to see it.",
+  "question_meta": "L'Arbre des Quatre Frères, near Sivry-Rance in Wallonia, Belgium: 6.01 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Sivry-Rance is L'Arbre des Quatre Frères, a trunk 6.01 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The wood is about 200 hectares and was left to the commune by its last owner. The head forester chose the tree for its shape. Another oak of the commune, in Sautin, is said to have been planted on the spot where a lost child was found. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit L'Arbre des Quatre Frères?",
+      "a": "Free. In the communal wood of Bois Massart, on foot. A memorial stone marks the entrance."
+    },
+    {
+      "q": "How thick is L'Arbre des Quatre Frères?",
+      "a": "It was 6.01 metres round when Wallonia's register last measured it, in 1993."
+    }
+  ],
+  "hero_tree_id": "svr_001",
+  "oldest_tree_id": "svr_001",
+  "trees": [
+    {
+      "id": "svr_001",
+      "name": "L'Arbre des Quatre Frères",
+      "species": "Sessile Oak (Quercus petraea)",
+      "girth_cm": 601,
+      "height_m": 27,
+      "location": {
+        "address": "Bois Massart, Rue de la Fagne, Sivry-Rance",
+        "latitude": 50.123315,
+        "longitude": 4.255278,
+        "neighbourhood": "Sivry-Rance"
+      },
+      "story": "Around 1860 almost the whole wood was cleared to grow grain, and the head forester asked to spare one oak. Its trunk splits into four, all alike, so people called it the Four Brothers. In 1870 it stood alone in the middle of the fields. The wood has since closed around it again. It has been protected since 1944 and was six metres round in 1993.",
+      "how_to_recognise": "You can recognise it by the four equal trunks that rise from one base, six metres round. It stands in the Bois Massart, the wood along Rue de la Fagne.",
+      "access": "Free. In the communal wood of Bois Massart, on foot. A memorial stone marks the entrance.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12176&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer",
+        "https://www.parismatch.be/lifestyle/voyages/2022/10/08/plongee-sur-les-arbres-classes-et-remarquables-de-wallonie-BP2ROKQN6RAW3LCKELB4ACH7VM/",
+        "http://lampspw.wallonie.be/dgo4/site_thema/index.php/dossier/view/BC_PAT/56016-CLT-0003-01"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12176&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap node 5282754331, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+      "verify_notes": "AHREM site 2, tree 1, last measured 1993. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

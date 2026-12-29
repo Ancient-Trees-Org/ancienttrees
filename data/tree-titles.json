@@ -2089,6 +2089,17 @@
 "ja": "ジャヤ・スリー・マハー菩提樹",
 "ko": "자야 스리 마하 보리수"
 },
+"anx_001": {
+"en": "The Lime of Les Floxhes",
+"nl": "De linde van Les Floxhes",
+"de": "Die Linde von Les Floxhes",
+"fr": "Le tilleul des Floxhes",
+"es": "El tilo de Les Floxhes",
+"it": "Il tiglio di Les Floxhes",
+"pt": "A tília de Les Floxhes",
+"ja": "レ・フロックスのボダイジュ",
+"ko": "레플록스의 피나무"
+},
 "aos_001": {
 "en": "The Linden of Sant'Orso",
 "nl": "De linde van Sant'Orso",
@@ -11965,6 +11976,17 @@
 "ja": "フドビーンの松",
 "ko": "후도빈 소나무"
 },
+"chf_001": {
+"en": "The Copper Beech of Avenue des Thermes",
+"nl": "De bruine beuk van Avenue des Thermes",
+"de": "Die Blutbuche an der Avenue des Thermes",
+"fr": "Le hêtre pourpre de l'avenue des Thermes",
+"es": "El haya púrpura de la avenue des Thermes",
+"it": "Il faggio rosso di avenue des Thermes",
+"pt": "A faia-púrpura da avenue des Thermes",
+"ja": "テルム大通りのムラサキブナ",
+"ko": "테름 대로의 자주잎너도밤나무"
+},
 "chg_001": {
 "en": "The Unmunsa Weeping Pine",
 "nl": "De treurden van Unmunsa",
@@ -12999,6 +13021,17 @@
 "ja": "カルヴォスのオーク",
 "ko": "칼부스 참나무"
 },
+"clx_001": {
+"en": "The Two Limes of Pair",
+"nl": "De twee linden van Pair",
+"de": "Die zwei Linden von Pair",
+"fr": "Les deux tilleuls de Pair",
+"es": "Los dos tilos de Pair",
+"it": "I due tigli di Pair",
+"pt": "As duas tílias de Pair",
+"ja": "ペールの二本のボダイジュ",
+"ko": "페르의 두 피나무"
+},
 "cly_001": {
 "en": "Diane de Poitiers' Tree",
 "nl": "De boom van Diane de Poitiers",
@@ -13130,6 +13163,17 @@
 "pt": "O ginkgo da biblioteca de Carmarthen",
 "ja": "カーマーゼン図書館のイチョウ",
 "ko": "카마던 도서관 은행나무"
+},
+"cmy_001": {
+"en": "The Lime of the Moulin à Vent",
+"nl": "De linde van de Moulin à Vent",
+"de": "Die Linde an der Moulin à Vent",
+"fr": "Le tilleul du Moulin à Vent",
+"es": "El tilo del Moulin à Vent",
+"it": "Il tiglio del Moulin à Vent",
+"pt": "A tília do Moulin à Vent",
+"ja": "ムーラン・ア・ヴァンのボダイジュ",
+"ko": "물랭아방의 피나무"
 },
 "cnc_001": {
 "en": "September Elm (national champion)",
@@ -14769,6 +14813,17 @@
 "pt": "O castanheiro Maria Bona",
 "ja": "マリア・ボナのクリ",
 "ko": "마리아 보나 밤나무"
+},
+"crp_001": {
+"en": "The Lime of Jassogne",
+"nl": "De linde van Jassogne",
+"de": "Die Linde von Jassogne",
+"fr": "Le tilleul de Jassogne",
+"es": "El tilo de Jassogne",
+"it": "Il tiglio di Jassogne",
+"pt": "A tília de Jassogne",
+"ja": "ジャソーニュのボダイジュ",
+"ko": "자소뉴의 피나무"
 },
 "crt_001": {
 "en": "The Olive Tree of Vouves",
@@ -17839,6 +17894,28 @@
 "ja": "エッフェルトリヒの踊りのボダイジュ",
 "ko": "에펠트리히 춤의 피나무"
 },
+"egh_001": {
+"en": "The Great Oak of Enghien Park",
+"nl": "De grote eik van het park van Edingen",
+"de": "Die große Eiche im Park von Enghien",
+"fr": "Le grand chêne du parc d'Enghien",
+"es": "El gran roble del parque de Enghien",
+"it": "La grande quercia del parco di Enghien",
+"pt": "O grande carvalho do parque de Enghien",
+"ja": "アンギャン公園の大オーク",
+"ko": "앙기앵 공원의 큰 참나무"
+},
+"egh_002": {
+"en": "Le Vieux Cèdre of Enghien",
+"nl": "De oude ceder van Edingen",
+"de": "Die alte Zeder von Enghien",
+"fr": "Le Vieux Cèdre d'Enghien",
+"es": "El viejo cedro de Enghien",
+"it": "Il vecchio cedro di Enghien",
+"pt": "O velho cedro de Enghien",
+"ja": "アンギャンの老レバノンスギ",
+"ko": "앙기앵의 오래된 레바논시다"
+},
 "ehi_001": {
 "en": "The Sabina of El Hierro",
 "nl": "De sabina van El Hierro",
@@ -19390,6 +19467,28 @@
 "ja": "フルトフタの太いオーク",
 "ko": "풀토프타의 굵은 참나무"
 },
+"flu_001": {
+"en": "The Hollow Lime of Feluy",
+"nl": "De holle linde van Feluy",
+"de": "Die hohle Linde von Feluy",
+"fr": "Le tilleul creux de Feluy",
+"es": "El tilo hueco de Feluy",
+"it": "Il tiglio cavo di Feluy",
+"pt": "A tília oca de Feluy",
+"ja": "フェリュイの空洞のボダイジュ",
+"ko": "펠뤼의 속 빈 피나무"
+},
+"flu_002": {
+"en": "The 1830 Beech of Feluy",
+"nl": "De beuk van 1830 in Feluy",
+"de": "Die Buche von 1830 in Feluy",
+"fr": "Le hêtre de 1830 de Feluy",
+"es": "El haya de 1830 de Feluy",
+"it": "Il faggio del 1830 di Feluy",
+"pt": "A faia de 1830 de Feluy",
+"ja": "フェリュイの1830年のブナ",
+"ko": "펠뤼의 1830년 너도밤나무"
+},
 "flw_001": {
 "en": "The Assessor's Trail Basswood",
 "nl": "De Amerikaanse linde van de Assessor's Trail",
@@ -19422,6 +19521,28 @@
 "pt": "Savina de Ses Salines",
 "ja": "セス・サリネスのサビナ",
 "ko": "세스 살리네스 사비나"
+},
+"fnf_001": {
+"en": "The Justice Oak of Fenffe",
+"nl": "De gerechtseik van Fenffe",
+"de": "Die Gerichtseiche von Fenffe",
+"fr": "Le Chêne de la Justice de Fenffe",
+"es": "El roble de la justicia de Fenffe",
+"it": "La quercia della giustizia di Fenffe",
+"pt": "O carvalho da justiça de Fenffe",
+"ja": "ファンフの裁きのオーク",
+"ko": "팡프의 정의의 참나무"
+},
+"fnx_001": {
+"en": "The Tchabotte de Saint-Nicolas",
+"nl": "De klomp van Sint-Nicolaas",
+"de": "Der Holzschuh des heiligen Nikolaus",
+"fr": "Le Sabot de Saint-Nicolas",
+"es": "El zueco de San Nicolás",
+"it": "Lo zoccolo di San Nicola",
+"pt": "O tamanco de São Nicolau",
+"ja": "聖ニコラの木靴",
+"ko": "성 니콜라스의 나막신"
 },
 "fod_001": {
 "en": "The Monkey Puzzles of the Cyril Hart Arboretum",
@@ -19907,6 +20028,17 @@
 "ja": "河床のモンキーソーン",
 "ko": "강바닥 멍키손"
 },
+"frx_001": {
+"en": "The Chapel Lime of Franchimont",
+"nl": "De kapellinde van Franchimont",
+"de": "Die Kapellenlinde von Franchimont",
+"fr": "Le tilleul de la chapelle de Franchimont",
+"es": "El tilo de la capilla de Franchimont",
+"it": "Il tiglio della cappella di Franchimont",
+"pt": "A tília da capela de Franchimont",
+"ja": "フランシモンの礼拝堂のボダイジュ",
+"ko": "프랑시몽 예배당의 피나무"
+},
 "fry_001": {
 "en": "Buk u vodojemu",
 "nl": "De beuk bij het waterreservoir",
@@ -19928,6 +20060,17 @@
 "pt": "Pando",
 "ja": "パンド",
 "ko": "판도"
+},
+"fss_001": {
+"en": "The Oak of Saint-Jacques",
+"nl": "De eik van Saint-Jacques",
+"de": "Die Eiche von Saint-Jacques",
+"fr": "Le Chêne de Saint-Jacques",
+"es": "El roble de Saint-Jacques",
+"it": "La quercia di Saint-Jacques",
+"pt": "O carvalho de Saint-Jacques",
+"ja": "サン・ジャックのオーク",
+"ko": "생자크의 참나무"
 },
 "fte_001": {
 "en": "The Turenne Lime",
@@ -22667,6 +22810,17 @@
 "pt": "A sófora do Jardim Botânico",
 "ja": "植物園のエンジュ",
 "ko": "식물원 회화나무"
+},
+"grh_001": {
+"en": "The Hollow Oak of Rue du Vieux Chêne",
+"nl": "De holle eik van Rue du Vieux Chêne",
+"de": "Die hohle Eiche der Rue du Vieux Chêne",
+"fr": "Le chêne creux de la rue du Vieux Chêne",
+"es": "El roble hueco de la rue du Vieux Chêne",
+"it": "La quercia cava di rue du Vieux Chêne",
+"pt": "O carvalho oco da rue du Vieux Chêne",
+"ja": "ヴュー・シェーヌ通りの空洞のオーク",
+"ko": "비외셴 거리의 속 빈 참나무"
 },
 "gri_001": {
 "en": "The Dømmesmoen Oak",
@@ -26133,6 +26287,17 @@
 "ja": "セント・ケヴィン教会のイチイ",
 "ko": "세인트 케빈 교회 주목"
 },
+"hlx_001": {
+"en": "The Lime of Place des Français",
+"nl": "De linde van Place des Français",
+"de": "Die Linde am Place des Français",
+"fr": "Le tilleul de la place des Français",
+"es": "El tilo de la plaza des Français",
+"it": "Il tiglio di place des Français",
+"pt": "A tília da praça des Français",
+"ja": "フランセ広場のボダイジュ",
+"ko": "프랑세 광장의 피나무"
+},
 "hmb_001": {
 "en": "Tanzlinde (Himmelsberg)",
 "nl": "Tanzlinde (Himmelsberg)",
@@ -26165,6 +26330,17 @@
 "pt": "O pinheiro do Imperador",
 "ja": "皇帝のマツ",
 "ko": "황제의 소나무"
+},
+"hmo_001": {
+"en": "The Revolution Lime of Hamois",
+"nl": "De revolutielinde van Hamois",
+"de": "Die Revolutionslinde von Hamois",
+"fr": "Le tilleul de la Révolution de Hamois",
+"es": "El tilo de la Revolución de Hamois",
+"it": "Il tiglio della Rivoluzione di Hamois",
+"pt": "A tília da Revolução de Hamois",
+"ja": "アモワの革命のボダイジュ",
+"ko": "아무아의 혁명 피나무"
 },
 "hmp_001": {
 "en": "The Emancipation Oak",
@@ -27442,6 +27618,17 @@
 "ja": "ヘイズ自然保護区のウォーターテュペロ、州チャンピオン",
 "ko": "헤이스 자연보호구역의 주 챔피언 물니사나무"
 },
+"hsx_001": {
+"en": "The Red Cedar of Hastière",
+"nl": "De reuzenlevensboom van Hastière",
+"de": "Der Riesenlebensbaum von Hastière",
+"fr": "Le thuya géant de Hastière",
+"es": "La tuya gigante de Hastière",
+"it": "La tuia gigante di Hastière",
+"pt": "A tuia-gigante de Hastière",
+"ja": "アスティエールのベイスギ",
+"ko": "아스티에르의 투야나무"
+},
 "hth_001": {
 "en": "Kett's Oak",
 "nl": "De eik van Kett",
@@ -28497,6 +28684,17 @@
 "pt": "O carvalho de Cummer",
 "ja": "カマーのオーク",
 "ko": "커머 참나무"
+},
+"jdg_001": {
+"en": "The Crossroads Lime of Sart-Mélin",
+"nl": "De kruispuntlinde van Sart-Mélin",
+"de": "Die Linde am Kreuzweg von Sart-Mélin",
+"fr": "Le tilleul du carrefour de Sart-Mélin",
+"es": "El tilo del cruce de Sart-Mélin",
+"it": "Il tiglio dell'incrocio di Sart-Mélin",
+"pt": "A tília do cruzamento de Sart-Mélin",
+"ja": "サール・メランの十字路のボダイジュ",
+"ko": "사르멜랭 갈림길의 피나무"
 },
 "jej_001": {
 "en": "The Sancheondan Pines",
@@ -32271,6 +32469,17 @@
 "ja": "二十世紀のオーク",
 "ko": "20세기 참나무"
 },
+"lgb_001": {
+"en": "The Plane of the Botanical Garden",
+"nl": "De plataan van de Plantentuin van Luik",
+"de": "Die Platane im Botanischen Garten von Lüttich",
+"fr": "Le platane du Jardin botanique de Liège",
+"es": "El plátano del Jardín Botánico de Lieja",
+"it": "Il platano del Giardino botanico di Liegi",
+"pt": "O plátano do Jardim Botânico de Liège",
+"ja": "リエージュ植物園のプラタナス",
+"ko": "리에주 식물원의 플라타너스"
+},
 "lgc_001": {
 "en": "Jardine Juniper",
 "nl": "De Jardine-jeneverbes",
@@ -33063,6 +33272,17 @@
 "ja": "モンファッレットのレバノンスギ",
 "ko": "몬팔레토 레바논시다"
 },
+"lmx_001": {
+"en": "The Hollow Lime of Place Saint-Georges",
+"nl": "De holle linde van Place Saint-Georges",
+"de": "Die hohle Linde am Place Saint-Georges",
+"fr": "Le tilleul creux de la place Saint-Georges",
+"es": "El tilo hueco de la plaza Saint-Georges",
+"it": "Il tiglio cavo di place Saint-Georges",
+"pt": "A tília oca da praça Saint-Georges",
+"ja": "サン・ジョルジュ広場の空洞のボダイジュ",
+"ko": "생조르주 광장의 속 빈 피나무"
+},
 "lnc_001": {
 "en": "Lanercost Priory Yews",
 "nl": "De taxussen van Lanercost Priory",
@@ -33095,6 +33315,17 @@
 "pt": "O tronco alto do Wilderness Park",
 "ja": "ウィルダネス公園の背の高い幹",
 "ko": "윌더니스 공원의 키 큰 줄기"
+},
+"lnf_001": {
+"en": "The Two Limes of La Salette",
+"nl": "De twee linden van La Salette",
+"de": "Die zwei Linden von La Salette",
+"fr": "Les deux tilleuls de la Salette",
+"es": "Los dos tilos de La Salette",
+"it": "I due tigli di La Salette",
+"pt": "As duas tílias de La Salette",
+"ja": "ラ・サレットの二本のボダイジュ",
+"ko": "라살레트의 두 피나무"
 },
 "lnm_001": {
 "en": "Llanfihangel-nant-Melan Yews",
@@ -34646,6 +34877,17 @@
 "pt": "O pinheiro junto ao portão dos Jephson Gardens",
 "ja": "ジェフソン・ガーデンズの門のそばの松",
 "ko": "제프슨 가든스 문 옆의 소나무"
+},
+"lsx_001": {
+"en": "The Lime of the Chapelle Robert",
+"nl": "De linde van de Chapelle Robert",
+"de": "Die Linde der Chapelle Robert",
+"fr": "Le tilleul de la Chapelle Robert",
+"es": "El tilo de la Chapelle Robert",
+"it": "Il tiglio della Chapelle Robert",
+"pt": "A tília da Chapelle Robert",
+"ja": "シャペル・ロベールのボダイジュ",
+"ko": "샤펠 로베르의 피나무"
 },
 "ltn_001": {
 "en": "The Lorton Yew (Pride of Lorton Vale)",
@@ -37627,6 +37869,17 @@
 "ja": "三春滝桜",
 "ko": "미하루 다키자쿠라"
 },
+"mhv_001": {
+"en": "The Church Lime of Mohiville",
+"nl": "De kerklinde van Mohiville",
+"de": "Die Kirchenlinde von Mohiville",
+"fr": "Le tilleul de l'église de Mohiville",
+"es": "El tilo de la iglesia de Mohiville",
+"it": "Il tiglio della chiesa di Mohiville",
+"pt": "A tília da igreja de Mohiville",
+"ja": "モイヴィルの教会のボダイジュ",
+"ko": "모이빌 교회의 피나무"
+},
 "mia_001": {
 "en": "The Champion Paradise Tree of Simpson Park",
 "nl": "De grootste paradijsboom van Simpson Park",
@@ -39243,6 +39496,17 @@
 "pt": "Uma tuia-gigante do Big Tree Trail da ilha Meares",
 "ja": "ミアーズ島ビッグ・ツリー・トレイルのベイスギ",
 "ko": "미어스섬 빅 트리 트레일 서양붉은삼나무"
+},
+"mrw_001": {
+"en": "The Cork Tree of Mariemont",
+"nl": "De kurkboom van Mariemont",
+"de": "Der Korkbaum von Mariemont",
+"fr": "Le phellodendron de Mariemont",
+"es": "El árbol del corcho del Amur de Mariemont",
+"it": "L'albero del sughero dell'Amur di Mariemont",
+"pt": "A árvore-da-cortiça-de-amur de Mariemont",
+"ja": "マリモンのキハダ",
+"ko": "마리몽의 황벽나무"
 },
 "mry_001": {
 "en": "The Oak of Avenida Múnich",
@@ -42466,6 +42730,17 @@
 "ja": "イェルムセリュードのボダイジュ",
 "ko": "옐름세뤼드 피나무"
 },
+"nsr_001": {
+"en": "The Beech of Nisramont",
+"nl": "De beuk van Nisramont",
+"de": "Die Buche von Nisramont",
+"fr": "Le Hêtre de Nisramont",
+"es": "El haya de Nisramont",
+"it": "Il faggio di Nisramont",
+"pt": "A faia de Nisramont",
+"ja": "ニスラモンのブナ",
+"ko": "니스라몽의 너도밤나무"
+},
 "ntm_001": {
 "en": "The Arbour Oak of Wollaton Park",
 "nl": "De prieeleik van Wollaton Park",
@@ -44038,6 +44313,28 @@
 "pt": "Shimojo no Oichou (o grande ginkgo de Shimojo)",
 "ja": "下城の大イチョウ",
 "ko": "시모조의 큰 은행나무"
+},
+"ohy_001": {
+"en": "The Chapel Lime of Ohey",
+"nl": "De kapellinde van Ohey",
+"de": "Die Kapellenlinde von Ohey",
+"fr": "Le tilleul de la chapelle d'Ohey",
+"es": "El tilo de la capilla de Ohey",
+"it": "Il tiglio della cappella di Ohey",
+"pt": "A tília da capela de Ohey",
+"ja": "オエの礼拝堂のボダイジュ",
+"ko": "오에 예배당의 피나무"
+},
+"oiz_001": {
+"en": "The Chapel Limes of Oizy",
+"nl": "De kapellinden van Oizy",
+"de": "Die Kapellenlinden von Oizy",
+"fr": "Les tilleuls de la chapelle d'Oizy",
+"es": "Los tilos de la capilla de Oizy",
+"it": "I tigli della cappella di Oizy",
+"pt": "As tílias da capela de Oizy",
+"ja": "オワジーの礼拝堂のボダイジュ",
+"ko": "우아지 예배당의 피나무들"
 },
 "okb_001": {
 "en": "Old Knobbley",
@@ -47240,6 +47537,17 @@
 "ja": "ペルージュのボダイジュ（自由の木）",
 "ko": "페루주 피나무 (자유의 나무)"
 },
+"pgx_001": {
+"en": "The Oak of Notre-Dame de Messine",
+"nl": "De eik van Notre-Dame de Messine",
+"de": "Die Eiche von Notre-Dame de Messine",
+"fr": "Le chêne de Notre-Dame de Messine",
+"es": "El roble de Notre-Dame de Messine",
+"it": "La quercia di Notre-Dame de Messine",
+"pt": "O carvalho de Notre-Dame de Messine",
+"ja": "ノートルダム・ド・メッシーヌのオーク",
+"ko": "노트르담드메신의 참나무"
+},
 "phi_001": {
 "en": "The Great Fig of Pahi",
 "nl": "De grote vijgenboom van Pahi",
@@ -50221,6 +50529,17 @@
 "ja": "ボヴィオ広場のクリスマスのシーダー",
 "ko": "보비오 광장 크리스마스 시다"
 },
+"rdx_001": {
+"en": "The Old Beech of the Bois des Fanges",
+"nl": "De oude beuk van het Bois des Fanges",
+"de": "Die alte Buche im Bois des Fanges",
+"fr": "Le Vieux Hêtre du bois des Fanges",
+"es": "La vieja haya del Bois des Fanges",
+"it": "Il vecchio faggio del Bois des Fanges",
+"pt": "A velha faia do Bois des Fanges",
+"ja": "ボワ・デ・ファンジュのブナの古木",
+"ko": "부아데팡주의 너도밤나무 고목"
+},
 "rea_001": {
 "en": "The Hollow Lime of Réaumont (Tilleul de Réaumont)",
 "nl": "De holle linde van Réaumont (Tilleul de Réaumont)",
@@ -50440,6 +50759,17 @@
 "pt": "A tília de Achterberg",
 "ja": "アハテルベルフのボダイジュ",
 "ko": "아흐테르베르흐 피나무"
+},
+"rhr_001": {
+"en": "The Church Oak of Rahier",
+"nl": "De kerkeik van Rahier",
+"de": "Die Kircheneiche von Rahier",
+"fr": "Le chêne de l'église de Rahier",
+"es": "El roble de la iglesia de Rahier",
+"it": "La quercia della chiesa di Rahier",
+"pt": "O carvalho da igreja de Rahier",
+"ja": "ライエの教会のオーク",
+"ko": "라이에 교회의 참나무"
 },
 "rig_001": {
 "en": "The Lucavsala Linden",
@@ -52365,6 +52695,17 @@
 "pt": "O eucalipto do mercado de Bergzicht",
 "ja": "ベルグジヒト市場のユーカリ",
 "ko": "베르흐지흐트 시장의 유칼립투스"
+},
+"sbx_001": {
+"en": "The Nail Oak of Stambruges",
+"nl": "De spijkereik van Stambruges",
+"de": "Die Nageleiche von Stambruges",
+"fr": "Le chêne à clous de Stambruges",
+"es": "El roble de los clavos de Stambruges",
+"it": "La quercia dei chiodi di Stambruges",
+"pt": "O carvalho dos pregos de Stambruges",
+"ja": "スタンブリュージュの釘のオーク",
+"ko": "스탕브뤼주의 못 박힌 참나무"
 },
 "sca_001": {
 "en": "The Raincliffe Woods Beech",
@@ -55379,6 +55720,17 @@
 "ja": "プワヴィアンカのポプラ",
 "ko": "프와비안카 포플러"
 },
+"sly_001": {
+"en": "The Lime of Sarolay",
+"nl": "De linde van Sarolay",
+"de": "Die Linde von Sarolay",
+"fr": "Le tilleul de Sarolay",
+"es": "El tilo de Sarolay",
+"it": "Il tiglio di Sarolay",
+"pt": "A tília de Sarolay",
+"ja": "サロレのボダイジュ",
+"ko": "사롤레의 피나무"
+},
 "sma_001": {
 "en": "The Harmony Grove Cucumber Magnolia",
 "nl": "De komkommermagnolia van Harmony Grove",
@@ -55422,6 +55774,28 @@
 "pt": "A tília de Sambeek",
 "ja": "サンベークのボダイジュ",
 "ko": "삼베이크 피나무"
+},
+"smg_001": {
+"en": "The Churchyard Lime of Évegnée",
+"nl": "De kerkhoflinde van Évegnée",
+"de": "Die Friedhofslinde von Évegnée",
+"fr": "Le tilleul du cimetière d'Évegnée",
+"es": "El tilo del cementerio de Évegnée",
+"it": "Il tiglio del cimitero di Évegnée",
+"pt": "A tília do cemitério de Évegnée",
+"ja": "エヴニェの墓地のボダイジュ",
+"ko": "에베녜 묘지의 피나무"
+},
+"smg_002": {
+"en": "The Justice Lime of Tignée",
+"nl": "De gerechtslinde van Tignée",
+"de": "Die Gerichtslinde von Tignée",
+"fr": "L'Arbre de la Justice de Tignée",
+"es": "El tilo de la justicia de Tignée",
+"it": "Il tiglio della giustizia di Tignée",
+"pt": "A tília da justiça de Tignée",
+"ja": "ティニェの裁きのボダイジュ",
+"ko": "티녜의 정의의 피나무"
 },
 "smk_001": {
 "en": "The Dogye-ri Long-leaved Zelkova",
@@ -56094,6 +56468,17 @@
 "pt": "O carvalho-americano do Jardim Botânico",
 "ko": "홋카이도대학 식물원 루브라참나무"
 },
+"spx_001": {
+"en": "The Border Oak of Beusdael",
+"nl": "De grenseik van Beusdael",
+"de": "Die Grenzeiche von Beusdael",
+"fr": "Le chêne frontière de Beusdael",
+"es": "El roble fronterizo de Beusdael",
+"it": "La quercia di confine di Beusdael",
+"pt": "O carvalho da fronteira de Beusdael",
+"ja": "ビュスダールの国境のオーク",
+"ko": "뵈스달의 국경 참나무"
+},
 "sqj_001": {
 "en": "Enchanted Balete Tree of Lazi",
 "nl": "De betoverde balete-boom van Lazi",
@@ -56170,6 +56555,17 @@
 "pt": "A faia avó de Serenbe",
 "ja": "セレンビーのおばあさんブナ",
 "ko": "세런비의 할머니 너도밤나무"
+},
+"srg_001": {
+"en": "The Plane of Val Saint-Lambert",
+"nl": "De plataan van Val Saint-Lambert",
+"de": "Die Platane von Val Saint-Lambert",
+"fr": "Le platane du Val Saint-Lambert",
+"es": "El plátano de Val Saint-Lambert",
+"it": "Il platano di Val Saint-Lambert",
+"pt": "O plátano de Val Saint-Lambert",
+"ja": "ヴァル・サン・ランベールのプラタナス",
+"ko": "발생랑베르의 플라타너스"
 },
 "srk_001": {
 "en": "The Plane of the Lower Church",
@@ -57435,6 +57831,17 @@
 "pt": "O carvalho de Brudenell",
 "ja": "ブルデネルのオーク",
 "ko": "브루드넬 참나무"
+},
+"svr_001": {
+"en": "L'Arbre des Quatre Frères",
+"nl": "De boom van de vier broers",
+"de": "Der Baum der vier Brüder",
+"fr": "L'Arbre des Quatre Frères",
+"es": "El árbol de los cuatro hermanos",
+"it": "L'albero dei quattro fratelli",
+"pt": "A árvore dos quatro irmãos",
+"ja": "四兄弟の木",
+"ko": "네 형제 나무"
 },
 "swd_001": {
 "en": "The Buttressed Giant of Radhanagar Beach",
@@ -59558,6 +59965,17 @@
 "pt": "O carvalho de Tomnafinnoge",
 "ja": "トムナフィノーグのオーク",
 "ko": "톰나피노그 참나무"
+},
+"tnx_001": {
+"en": "The Wingnut of Square Marie-Louise",
+"nl": "De vleugelnoot van Square Marie-Louise",
+"de": "Die Flügelnuss am Square Marie-Louise",
+"fr": "Le ptérocaryer du square Marie-Louise",
+"es": "El nogal alado de la square Marie-Louise",
+"it": "Il noce alato di square Marie-Louise",
+"pt": "A nogueira-alada da square Marie-Louise",
+"ja": "マリー・ルイーズ広場のコーカサスサワグルミ",
+"ko": "마리루이즈 광장의 코카서스날개호두나무"
 },
 "tny_001": {
 "en": "The Giant Sequoia of the Château de Tannay",
@@ -64420,6 +64838,17 @@
 "ja": "ラーメ通りのオーク並木",
 "ko": "라메 거리 참나무 가로수"
 },
+"vrl_001": {
+"en": "The Tilleul del Motte",
+"nl": "De Tilleul del Motte",
+"de": "Der Tilleul del Motte",
+"fr": "Le Tilleul del Motte",
+"es": "El Tilleul del Motte",
+"it": "Il Tilleul del Motte",
+"pt": "O Tilleul del Motte",
+"ja": "デル・モットのボダイジュ",
+"ko": "델 모트의 피나무"
+},
 "vrn_001": {
 "en": "Lizza dei Briganti",
 "nl": "Lizza dei Briganti",
@@ -64430,6 +64859,17 @@
 "pt": "Lizza dei Briganti",
 "ja": "山賊たちのセイヨウヒイラギガシ",
 "ko": "산적들의 털가시나무"
+},
+"vrv_001": {
+"en": "The Lightning Lime of Le Mesnil",
+"nl": "De bliksemlinde van Le Mesnil",
+"de": "Die Blitzlinde von Le Mesnil",
+"fr": "Le tilleul de la foudre du Mesnil",
+"es": "El tilo del rayo de Le Mesnil",
+"it": "Il tiglio del fulmine di Le Mesnil",
+"pt": "A tília do raio de Le Mesnil",
+"ja": "ル・メニルの落雷のボダイジュ",
+"ko": "르메닐의 벼락 피나무"
 },
 "vry_001": {
 "en": "The Millennium Oak of Veryn",
@@ -65806,6 +66246,17 @@
 "ja": "ウィルミントンのイチイ",
 "ko": "윌밍턴 주목"
 },
+"wms_001": {
+"en": "The Lime of Walk",
+"nl": "De linde van Walk",
+"de": "Die Linde von Walk",
+"fr": "Le tilleul de Walk",
+"es": "El tilo de Walk",
+"it": "Il tiglio di Walk",
+"pt": "A tília de Walk",
+"ja": "ヴァルクのボダイジュ",
+"ko": "발크의 피나무"
+},
 "wnj_001": {
 "en": "The Bangye-ri Ginkgo",
 "nl": "De ginkgo van Bangye-ri",
@@ -66289,6 +66740,17 @@
 "pt": "A Wellingtonia de Wellington",
 "ja": "ウェリントンのジャイアントセコイア",
 "ko": "웰링턴의 거삼나무"
+},
+"wsx_001": {
+"en": "The Appelboom",
+"nl": "De Appelboom",
+"de": "Der Appelboom",
+"fr": "L'Appelboom",
+"es": "El Appelboom",
+"it": "L'Appelboom",
+"pt": "O Appelboom",
+"ja": "アッペルボーム",
+"ko": "아펠봄"
 },
 "wtf_001": {
 "en": "The People's Park Fennessii Oak",

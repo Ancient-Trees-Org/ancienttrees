@@ -1,0 +1,58 @@
+{
+  "city": "Grâce-Hollogne",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Grâce-Hollogne is best known for the airport of Liège, which lies in it. At the edge of the fields, in a street called Rue du Vieux Chêne, stands the oak that the name is about. The trunk is quite hollow, but in 2022 the tree was still growing strongly. It is 5.61 metres round, half a metre more than in 2002.",
+  "meta_description": "The Hollow Oak of Rue du Vieux Chêne, near Grâce-Hollogne in Wallonia, Belgium: 5.61 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Hollow Oak of Rue du Vieux Chêne, near Grâce-Hollogne in Wallonia, Belgium: 5.61 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Grâce-Hollogne is the Hollow Oak of Rue du Vieux Chêne, a trunk 5.61 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The oak was 5.10 metres round in 2002 and 5.61 metres in 2022. It is only fifteen metres high, with a small crown on a very thick trunk. It stands between a house and the fields, and the street is a quiet one. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Hollow Oak of Rue du Vieux Chêne?",
+      "a": "Free, from Rue du Vieux Chêne. It stands next to a house, so stay on the road."
+    },
+    {
+      "q": "How thick is the Hollow Oak of Rue du Vieux Chêne?",
+      "a": "It was 5.61 metres round when Wallonia's register last measured it, in 2022."
+    }
+  ],
+  "hero_tree_id": "grh_001",
+  "oldest_tree_id": "grh_001",
+  "trees": [
+    {
+      "id": "grh_001",
+      "name": "The Hollow Oak of Rue du Vieux Chêne",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 561,
+      "height_m": 15,
+      "location": {
+        "address": "Rue du Vieux Chêne, Grâce-Hollogne",
+        "latitude": 50.645735,
+        "longitude": 5.428888,
+        "neighbourhood": "Grâce-Hollogne"
+      },
+      "story": "The street is called Rue du Vieux Chêne, and this is the old oak. The trunk is completely hollow, yet the tree was still growing strongly in 2022. It put on 51 centimetres in twenty years and is now 5.61 metres round.",
+      "how_to_recognise": "You can recognise it by the hollow trunk under a small, low crown. It stands beside no. 10.",
+      "access": "Free, from Rue du Vieux Chêne. It stands next to a house, so stay on the road.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4291&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D4291&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 23, tree 1, last measured 2022. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

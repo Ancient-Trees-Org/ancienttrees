@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: Wallonia, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in 39 places in the Walloon part of Belgium, new on the map, from the region's own register of remarkable trees (CC BY 4.0). Among them the oak of almost eight metres round in the park of Enghien, the Arbre des Quatre Frères in Sivry-Rance, the Tchabotte de Saint-Nicolas in Furnaux and the oak that took over as nail tree in Stambruges.
+- **Sign of life:** each site was looked at on the region's aerial photographs of summer 2023 and spring 2026. Nobody has been there for us, and no tree has a photograph yet.
+- **Weak spots:** nine pins are approximate (Le Mesnil, Tournai, Warsage, Walk, Oizy, Haut-le-Wastia, Fenffe, Hastière, Stambruges). Many girths are from the 1990s; the text gives the year.
+- **Held back at the last look:** the lime of Durbuy, because the only crown at its point is purple. The Oak of the Youth in Sautin has the best story of all but no pin.
+- The register's letter P means public ownership, not open to the public: schools and prisons are among them. Its field dictionary could not be fetched.
+- Left lying, with the reason: data/leads/_wallonia-register.json (42). Register: data/registers/wallonia-ahrem.json.
+
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
