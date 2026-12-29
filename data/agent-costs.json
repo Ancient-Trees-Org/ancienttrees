@@ -17863,6 +17863,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write+photo",
+      "target": "norway-cities",
+      "tokens": 210000,
+      "trees": 17,
+      "note": "An estimate by the session, against 250k asked for. No photograph: no open one found at any pin, and Wikimedia refused most searches."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
       "target": "sweden-cities",
       "tokens": 270000,
       "trees": 14,

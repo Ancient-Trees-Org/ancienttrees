@@ -12,6 +12,15 @@
 - **Two sources for later** (OPEN_DATA_SURVEY.md): the national list of protected trees can be downloaded after all, and Malmö publishes every tree it manages, both free to use.
 - Sweden is closed again in findable.py. No press work, no mails. About 270k tokens by estimate, under the 300k.
 
+## 2026-12-29 session: Bergen, Trondheim and Stavanger, 17 new trees in the app
+
+- **New in the app**: Bergen from 1 to 8 trees, Trondheim (6) and Stavanger (4) are new places. Titles in eight languages. App first, so no web page. Bergen's own text is rewritten round the new trees.
+- **The three best**: Fosswinckel's limes in Bergen (from 1753, older than the institute built at their end), the cedar of Laksevåg in Bergen (said to be a present from English sailors), the Grilstad oak in Trondheim (4.40 metres round).
+- **No photographs at all.** No open one was found at any of the seventeen pins; the only two of Muséhagen's trees that turned up have an old licence we do not use. Wikimedia refused most of our searches that day, so a later hunt may still find some.
+- **Pins**: 13 confirmed on the environment agency's surveyed points. Approximate: the limes, the cedar in Nygårdsparken, the ginkgo of Muséhagen and the Jutul pine.
+- **Not certain**: most trees were last seen by a surveyor between 2010 and 2016. The Jutul pine rests on one source from 2009 and stands far from a road. Whether you may walk up to the Grilstad oak is not written anywhere. The Våland school oak is seen from the street. The Japanese and Korean titles were not read by native speakers.
+- **Left out**, with reasons in data/leads/_famous-norway.json: Bergen's thickest oak (5.25 metres, private garden), the protected limes of Rieber-Mohns vei (private), a big ash, the elms of Møllevegen and the hollow oaks on the island Fogn, which deserve a run of their own.
+- **New source for all of Norway**: the agency's descriptions of large old trees can be read per tree, open licence (OPEN_DATA_SURVEY.md). Norway is closed again in findable.py. No press work, no mails. About 210k tokens by estimate.
 ## 2026-12-29 session: four thin Canadian cities, 18 new trees in the app
 
 - **New in the app**: Calgary from 1 to 6 trees, Edmonton from 1 to 5, Halifax from 1 to 5, and Winnipeg is new with 5. App first, no web page. Titles in eight languages.

@@ -1,0 +1,182 @@
+{
+  "city": "Stavanger",
+  "country": "Norway",
+  "status": "needs_curation",
+  "intro": "Stavanger protected two pines on Holbergs gate in 1950 and a cedar near the cathedral in 1960, and all three stand beside the street. The big oaks are at Våland school and in the park at Mosvatnet. One of them, the school oak, is probably the largest in the city, at 3.62 metres around. The four places lie within about two kilometres of each other.",
+  "meta_description": "Old trees in Stavanger: a cedar and two pines protected by name, the big oak of Våland school and the oak at Mosvatnet.",
+  "hero_tree_id": "svg_001",
+  "oldest_tree_id": "svg_003",
+  "question_meta": "Stavanger's best known old trees are the cedar of Olavskleivå, protected since 1960, and the oak of Våland school, 3.62 metres around.",
+  "question_answer": "The largest old tree we know in Stavanger is the oak in the yard of Våland school, 3.62 metres around. The cedar at Olavskleivå near the cathedral has been protected by name since 1960.",
+  "question_context": "The two pines on Holbergs gate came first, in 1950. In 1959 the city got four protected boulders, and in 1960 the cedar at Olavskleivå followed. The register says little more about the trees than what they are, and nobody has published their age. Both the pines and the cedar still carried their sign when the county photographed them in 1999.\n\nThe oaks were measured in 2014, when the county went looking for large and hollow oaks in the city. The surveyors thought the one at Våland school was probably the largest in Stavanger. The one at Mosvatnet is a little thinner, and a hollow is starting high in its trunk.\n\nSince 2020 the municipality also takes in the islands to the north, and there oaks are anything but rare. By its own count it has 2,460 hollow oaks. Many of them grow at Hovda on the island of Fogn, a ferry ride from the city.",
+  "faq": [
+    {
+      "q": "Can you walk past all four?",
+      "a": "Yes. They lie within about two kilometres of each other, all visible from a street or a park path."
+    },
+    {
+      "q": "How old are they?",
+      "a": "Nobody has published an age for any of the four."
+    }
+  ],
+  "trees": [
+    {
+      "id": "svg_001",
+      "name": "The Protected Cedar of Olavskleivå",
+      "species": "Cedar (Cedrus sp.)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Olavskleivå 22, Stavanger",
+        "latitude": 58.968017,
+        "longitude": 5.729217,
+        "neighbourhood": "Sentrum"
+      },
+      "story": "This cedar has been protected by name since 1960, one of the first pieces of nature in Stavanger to be. It stands beside the street a few hundred metres from the cathedral, with a small sign on the trunk that says it is protected.",
+      "how_to_recognise": "You can recognise it by the evergreen crown reaching low over the wall by the road. It stands just south of Olavskleivå 22.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002018",
+        "https://faktaark.naturbase.no/?id=BN00061770"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002018)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002018"
+      },
+      "access": "Free, from the street.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002018, centre of the protected point; OpenStreetMap maps the cedar 9 m west of it",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 5 August 1960. The register says only 'et sedertre'; the county's photographs of 14 July 1999 show a cedar with a sign. Also mapped as a protected cedar in OpenStreetMap. Age and girth not published.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "svg_002",
+      "name": "The Two Pines of Holbergs gate",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Holbergs gate 84, Stavanger",
+        "latitude": 58.966757,
+        "longitude": 5.711429,
+        "neighbourhood": "Eiganes"
+      },
+      "story": "Two pines on a street corner have been protected since 1950, ten years before the cedar near the cathedral. They stand among the houses where Holbergs gate meets Steingata.",
+      "how_to_recognise": "You can recognise it by the bare trunks with the crowns high above the hedge, two pines close together. A metal sign on one trunk says Naturminne.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=VV00002036",
+        "https://faktaark.naturbase.no/?id=BN00061823"
+      ],
+      "official_register": {
+        "name": "Norwegian nature monument, Naturbase (VV00002036)",
+        "url": "https://faktaark.naturbase.no/?id=VV00002036"
+      },
+      "access": "Free, from the pavement.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "VV00002036, centre of the protected point",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Protected 27 September 1950. The register says 'to furuer'. The county's photographs of 14 July 1999 show both, with a sign. The survey note of 2005 still lists them. Age and girth not published.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "svg_003",
+      "name": "The Våland School Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 362,
+      "location": {
+        "address": "Våland skole, corner of Schives gate and Sigurds gate, Stavanger",
+        "latitude": 58.961613,
+        "longitude": 5.733582,
+        "neighbourhood": "Våland"
+      },
+      "story": "The oak in the yard of Våland school is probably the largest in the city, the county's surveyors wrote in 2014. It is tall, with a single trunk 3.62 metres around.",
+      "how_to_recognise": "You can recognise it by the tall single trunk in the schoolyard. It stands about eight metres from Schives gate, near the corner with Sigurds gate.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00105517"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00105517)",
+        "url": "https://faktaark.naturbase.no/?id=BN00105517"
+      },
+      "access": "In the yard of a primary school. Look from Schives gate; the map position is on the street.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00105517 at 58.961585, 5.73346; the pin is moved 8 m to the street",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2014: 362 cm, never pollarded, 'truleg den største eika i Stavanger'. That was before Finnøy, with its many old oaks, joined the municipality in 2020.",
+      "location_site": "Våland skole",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "svg_004",
+      "name": "The Mostun Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 324,
+      "location": {
+        "address": "Mostun, Mosvatnet, Stavanger",
+        "latitude": 58.955713,
+        "longitude": 5.702374,
+        "neighbourhood": "Mosvatnet"
+      },
+      "story": "By the lake Mosvatnet, just south of the nature centre Mostun, stands an oak 3.24 metres around. A hollow is starting five metres up the trunk. The surveyors of 2014 knew of no other big oak within half a kilometre.",
+      "how_to_recognise": "You can recognise it by the size, 3.24 metres around, and by the hollow starting five metres up on the south-west side. It stands in the park just south of Mostun.",
+      "verified_sources": [
+        "https://faktaark.naturbase.no/?id=BN00105428"
+      ],
+      "official_register": {
+        "name": "Norwegian nature survey, large old trees, Naturbase (BN00105428)",
+        "url": "https://faktaark.naturbase.no/?id=BN00105428"
+      },
+      "access": "Free, in the park around Mosvatnet.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register coordinate",
+        "ref": "BN00105428, surveyed point",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Surveyed 2014 by Erik Thoring: 324 cm.",
+      "location_site": "Mosvatnet",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

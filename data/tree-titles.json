@@ -5838,6 +5838,83 @@
 "ja": "トヴェイテロースのオーク",
 "ko": "트베이테로스 참나무"
 },
+"bgo_002": {
+"en": "Fosswinckel's Limes",
+"nl": "De linden van Fosswinckel",
+"de": "Die Linden von Fosswinckel",
+"fr": "Les tilleuls de Fosswinckel",
+"es": "Los tilos de Fosswinckel",
+"it": "I tigli di Fosswinckel",
+"pt": "As tílias de Fosswinckel",
+"ja": "フォスヴィンケルのシナノキ",
+"ko": "포스빙켈의 피나무"
+},
+"bgo_003": {
+"en": "The Sailors' Cedar of Laksevåg",
+"nl": "De zeemansceder van Laksevåg",
+"de": "Die Seemannszeder von Laksevåg",
+"fr": "Le cèdre des marins de Laksevåg",
+"es": "El cedro de los marineros de Laksevåg",
+"it": "Il cedro dei marinai di Laksevåg",
+"pt": "O cedro dos marinheiros de Laksevåg",
+"ja": "ラクセヴォーグの船乗りのスギ",
+"ko": "락세보그의 선원 삼나무"
+},
+"bgo_004": {
+"en": "The Japanese Cedar of Nygårdsparken",
+"nl": "De Japanse ceder van Nygårdsparken",
+"de": "Die Sicheltanne im Nygårdsparken",
+"fr": "Le cèdre du Japon de Nygårdsparken",
+"es": "El cedro japonés de Nygårdsparken",
+"it": "Il cedro giapponese di Nygårdsparken",
+"pt": "O cedro-japonês de Nygårdsparken",
+"ja": "ニゴール公園のスギ",
+"ko": "뉘고르 공원의 삼나무"
+},
+"bgo_005": {
+"en": "The Oak of Gamle Bergen",
+"nl": "De eik van Gamle Bergen",
+"de": "Die Eiche von Gamle Bergen",
+"fr": "Le chêne de Gamle Bergen",
+"es": "El roble de Gamle Bergen",
+"it": "La quercia di Gamle Bergen",
+"pt": "O carvalho de Gamle Bergen",
+"ja": "ガムレ・ベルゲンのオーク",
+"ko": "감레 베르겐의 참나무"
+},
+"bgo_006": {
+"en": "The Alrekstad Oak",
+"nl": "De eik van Alrekstad",
+"de": "Die Eiche von Alrekstad",
+"fr": "Le chêne d'Alrekstad",
+"es": "El roble de Alrekstad",
+"it": "La quercia di Alrekstad",
+"pt": "O carvalho de Alrekstad",
+"ja": "アルレクスタのオーク",
+"ko": "알렉스타의 참나무"
+},
+"bgo_007": {
+"en": "The Ginkgo of Muséhagen",
+"nl": "De ginkgo van Muséhagen",
+"de": "Der Ginkgo von Muséhagen",
+"fr": "Le ginkgo de Muséhagen",
+"es": "El ginkgo de Muséhagen",
+"it": "Il ginkgo di Muséhagen",
+"pt": "O ginkgo de Muséhagen",
+"ja": "ミュゼハーゲンのイチョウ",
+"ko": "뮈세하겐의 은행나무"
+},
+"bgo_008": {
+"en": "The Stend Oak",
+"nl": "De eik van Stend",
+"de": "Die Eiche von Stend",
+"fr": "Le chêne de Stend",
+"es": "El roble de Stend",
+"it": "La quercia di Stend",
+"pt": "O carvalho de Stend",
+"ja": "ステンのオーク",
+"ko": "스텐의 참나무"
+},
 "bgy_001": {
 "en": "The Old Beech of St Ives Estate",
 "nl": "De oude beuk van St Ives Estate",
@@ -56171,6 +56248,50 @@
 "ja": "ツバメのブナ",
 "ko": "제비 너도밤나무"
 },
+"svg_001": {
+"en": "The Protected Cedar of Olavskleivå",
+"nl": "De beschermde ceder van Olavskleivå",
+"de": "Die geschützte Zeder von Olavskleivå",
+"fr": "Le cèdre protégé d'Olavskleivå",
+"es": "El cedro protegido de Olavskleivå",
+"it": "Il cedro protetto di Olavskleivå",
+"pt": "O cedro protegido de Olavskleivå",
+"ja": "オラヴスクレイヴォの保護されたシダー",
+"ko": "올라브스클레이보의 보호받는 시더"
+},
+"svg_002": {
+"en": "The Two Pines of Holbergs gate",
+"nl": "De twee dennen van Holbergs gate",
+"de": "Die zwei Kiefern der Holbergs gate",
+"fr": "Les deux pins de Holbergs gate",
+"es": "Los dos pinos de Holbergs gate",
+"it": "I due pini di Holbergs gate",
+"pt": "Os dois pinheiros de Holbergs gate",
+"ja": "ホルベルグス通りの二本のマツ",
+"ko": "홀베르그스 거리의 두 소나무"
+},
+"svg_003": {
+"en": "The Våland School Oak",
+"nl": "De eik van de Våland-school",
+"de": "Die Eiche der Våland-Schule",
+"fr": "Le chêne de l'école de Våland",
+"es": "El roble de la escuela de Våland",
+"it": "La quercia della scuola di Våland",
+"pt": "O carvalho da escola de Våland",
+"ja": "ヴォーラン小学校のオーク",
+"ko": "볼란 학교의 참나무"
+},
+"svg_004": {
+"en": "The Mostun Oak",
+"nl": "De eik van Mostun",
+"de": "Die Eiche von Mostun",
+"fr": "Le chêne de Mostun",
+"es": "El roble de Mostun",
+"it": "La quercia di Mostun",
+"pt": "O carvalho de Mostun",
+"ja": "モストゥンのオーク",
+"ko": "모스툰의 참나무"
+},
 "svk_001": {
 "en": "The Big Belly Oak",
 "nl": "De eik met de dikke buik",
@@ -58963,6 +59084,72 @@
 "pt": "Quercia Vallonea di Tricase",
 "ja": "トリカーゼのバロニアガシ",
 "ko": "트리카세 발로니아참나무"
+},
+"trd_001": {
+"en": "The Grilstad Oak",
+"nl": "De eik van Grilstad",
+"de": "Die Eiche von Grilstad",
+"fr": "Le chêne de Grilstad",
+"es": "El roble de Grilstad",
+"it": "La quercia di Grilstad",
+"pt": "O carvalho de Grilstad",
+"ja": "グリルスタのオーク",
+"ko": "그릴스타의 참나무"
+},
+"trd_002": {
+"en": "The Oak at Bishop Gunnerus's Grave",
+"nl": "De eik bij het graf van bisschop Gunnerus",
+"de": "Die Eiche am Grab von Bischof Gunnerus",
+"fr": "Le chêne de la tombe de l'évêque Gunnerus",
+"es": "El roble de la tumba del obispo Gunnerus",
+"it": "La quercia della tomba del vescovo Gunnerus",
+"pt": "O carvalho do túmulo do bispo Gunnerus",
+"ja": "グンネルス司教の墓のオーク",
+"ko": "군네루스 주교 무덤의 참나무"
+},
+"trd_003": {
+"en": "The Cathedral Oak of Trondheim",
+"nl": "De kathedraaleik van Trondheim",
+"de": "Die Domeiche von Trondheim",
+"fr": "Le chêne de la cathédrale de Trondheim",
+"es": "El roble de la catedral de Trondheim",
+"it": "La quercia della cattedrale di Trondheim",
+"pt": "O carvalho da catedral de Trondheim",
+"ja": "トロンハイム大聖堂のオーク",
+"ko": "트론헤임 대성당의 참나무"
+},
+"trd_004": {
+"en": "The Oak of Elvegata",
+"nl": "De eik van Elvegata",
+"de": "Die Eiche der Elvegata",
+"fr": "Le chêne d'Elvegata",
+"es": "El roble de Elvegata",
+"it": "La quercia di Elvegata",
+"pt": "O carvalho de Elvegata",
+"ja": "エルヴェガータのオーク",
+"ko": "엘베가타의 참나무"
+},
+"trd_005": {
+"en": "The Falkenborg Avenue",
+"nl": "De laan van Falkenborg",
+"de": "Die Allee von Falkenborg",
+"fr": "L'allée de Falkenborg",
+"es": "La avenida de Falkenborg",
+"it": "Il viale di Falkenborg",
+"pt": "A alameda de Falkenborg",
+"ja": "ファルケンボルグの並木道",
+"ko": "팔켄보르그의 가로수길"
+},
+"trd_006": {
+"en": "The Jutul Pine",
+"nl": "De Jutul-den",
+"de": "Die Jutul-Kiefer",
+"fr": "Le pin Jutul",
+"es": "El pino Jutul",
+"it": "Il pino Jutul",
+"pt": "O pinheiro Jutul",
+"ja": "ユートゥルのマツ",
+"ko": "유툴 소나무"
 },
 "tre_001": {
 "en": "The Plane Tree of Via Santa Croce",
