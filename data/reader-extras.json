@@ -2560,6 +2560,23 @@
    },
    "tree": "brisbane/bne_024"
   },
+  "60542ea3-c5d1-4da5-9f5b-e8ddc57533ee": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "a second cloth-wrapped fig with a low horizontal limb and no hanging roots, benches on a paved lane; the lead's trunk is a curtain of aerial roots"
+    },
+    "2": {
+     "date": "2026-12-29",
+     "reason": "other_tree",
+     "verdict": "left_out",
+     "what": "the same second fig as further photo 1, seen along the paved lane with a crowd; not the lead's root-curtained trunk"
+    }
+   },
+   "tree": "bangkok/bkk_007"
+  },
   "612dba2e-2227-4ca5-87fd-41f581f70f79": {
    "extras": {
     "1": {
@@ -5798,6 +5815,17 @@
     }
    },
    "tree": "baarn/brn_002"
+  },
+  "cd0b9102-2b68-4dc6-8acc-83a24031a381": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "reason": "screenshot",
+     "verdict": "left_out",
+     "what": "a map screenshot of Pigney's Wood, no tree in it"
+    }
+   },
+   "tree": "north-walsham/nwa_001"
   },
   "cea1b296-72cf-4548-98ba-aa070cbfc572": {
    "extras": {

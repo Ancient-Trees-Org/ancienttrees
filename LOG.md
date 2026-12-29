@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
+
+- **Live**: bangkok/bkk_007, The Cloth-Wrapped Fig of Talat Noi, a big fig whose trunk is bound in coloured cloth, beside the So Heng Tai mansion on a public lane. The reader's photograph leads and the pin is the photograph's own GPS fix. Species given as the genus. The reader's text with it was one line of their own followed by a bulleted explainer that reads as copied from a chatbot, so it stays off as a note (`left` in data/reader-text-notes.json).
+- The reader's two further photographs show a second cloth-wrapped fig on the same lane: it has a low horizontal limb and no curtain of roots. Neither my look nor the blind look matched it to the lead's trunk, so both are left off as `other_tree`. The second fig is kept as a lead in data/leads/bangkok.json, since further photographs carry no position of their own.
+- **Live, new place**: castelo-branco/ccb_001, The Field Oak of Castelo Branco, a lone oak at a field edge on the city's eastern edge, about 2.5 m round as the visitor measured it. The pin is the phone's GPS fix. The page says oak (genus): the reader said pedunculate, but Pyrenean oak is the likelier one there. Access is unknown (a farm track passes close), so it went live with an honest access line.
+- North Walsham's lead photograph was viewed at full size after the blur check flagged it: it is soft but plainly readable, so `--allow blurry`. Its further photograph, a map screenshot, is left off.
+- Titles for both trees are in eight languages. No reports, note checks, reader edits or new notes were waiting. The unjudged backlog was empty at the start and is empty at the end. preflight shows 0 problems, and i18ncheck and qa --source-only are clean.
+
 ## 2026-12-29 session: the digest page takes in main before it is built
 
 - **Hidde got the page with rows on it that were wrong, and a list of them instead of a repair.** The page was built from a checkout seven commits behind, and `--check` called it up to date: the North Walsham oak stood under "Trees to inspect" while it was live. A build now takes in main first (`digest_state.sync()`, fast-forward only, his answers kept), and `--check` refuses a page when main has newer files it is made from.

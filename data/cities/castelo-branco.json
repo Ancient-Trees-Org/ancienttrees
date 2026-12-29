@@ -1,0 +1,79 @@
+{
+  "city": "Castelo Branco",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Castelo Branco is an inland city in Central Portugal and the seat of the district of the same name, with about 34,000 people in its urban area. Its municipality is the third largest in Portugal by land area, farmland and hills running out on every side. On the city's eastern edge, at the side of a tilled field, stands a lone oak about two and a half metres round, as a visitor measured it, which a visitor sent us this winter.",
+  "meta_description": "A lone oak on the eastern edge of Castelo Branco, Portugal: about two and a half metres round, where it stands and what we know so far.",
+  "hero_tree_id": "ccb_001",
+  "oldest_tree_id": "ccb_001",
+  "trees": [
+    {
+      "id": "ccb_001",
+      "name": "The Field Oak of Castelo Branco",
+      "species": "Oak (Quercus sp.)",
+      "location": {
+        "address": "Fields south of Rua de Sant'Ana, eastern edge of Castelo Branco",
+        "latitude": 39.8165896,
+        "longitude": -7.4653737,
+        "neighbourhood": "Castelo Branco"
+      },
+      "how_to_recognise": "A lone oak at the edge of a tilled field, one grey trunk forking at head height into wide, crooked limbs, young olive trees planted around it.",
+      "access": "At the edge of a field on the eastern edge of Castelo Branco, about 300 metres south of Rua de Sant'Ana; a farm track passes close by, and we do not know whether the field itself is open.",
+      "verified_sources": [
+        "A reader's photograph and the phone's GPS fix, sent through the Ancient Trees app on 2026-12-29",
+        "https://www.openstreetmap.org/#map=17/39.81659/-7.46537 (OpenStreetMap: fields on the eastern edge of Castelo Branco, Rua de Sant'Ana about 300 m north, a gravel farm track within about 80 m)",
+        "https://en.wikipedia.org/wiki/Castelo_Branco,_Portugal (Castelo Branco: inland city in Central Portugal, seat of its district, 34,455 inhabitants in its urban area in 2021)"
+      ],
+      "story": "This oak stands alone at the edge of a field on the eastern edge of Castelo Branco, its trunk about two and a half metres round, as a visitor measured it. In winter it keeps its brown leaves on wide, crooked limbs.",
+      "found_by_reader": {
+        "sighting_id": "7a17a89b-e521-4330-bae3-e02112f6c2c2",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7a17a89b-e521-4330-bae3-e02112f6c2c2",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The pin marks where a reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (7a17a89b-e521-4330-bae3-e02112f6c2c2), location_kind device. Photograph viewed: the whole oak alone at the edge of a tilled field in low winter sun, a single trunk forking into wide crooked limbs still holding brown leaves against a blue sky, young olive trees and a wooden pallet in the grass, daylight, colour. Live under the closed list for a reader's tree. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. The reader's own figures: name 'Pedunculate Oak', species 'Pedunculate Oak', age 'None', girth 250 cm. Every figure on the page that is not in verified_sources is stated as theirs. The reader gave Pedunculate Oak; at Castelo Branco Pyrenean oak (Quercus pyrenaica), which keeps its dead leaves in winter, is more likely, and the photograph cannot settle it, so the page gives the genus. Access unknown: OpenStreetMap shows a gravel agricultural track within about 80 m and no fence or gate is visible in the photograph; unsure means live (Hidde, 2026-12-07).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ccb_001-field-oak-of-castelo-branco.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_d9734d6d647fc84c841996f6",
+        "sighting_id": "7a17a89b-e521-4330-bae3-e02112f6c2c2",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "turning",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-29); viewed and approved on 2026-12-29: the whole oak alone at the edge of a tilled field in low winter sun, a single trunk forking into wide crooked limbs still holding brown leaves against a blue sky, young olive trees and a wooden pallet in the grass, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A remarkable tree in Castelo Branco, Portugal: the lone field oak on the city's eastern edge, how big it is and where it stands.",
+  "question_answer": "The tree we map in Castelo Branco is a lone oak at the edge of a field on the city's eastern edge, about 300 metres south of Rua de Sant'Ana. Its trunk is about two and a half metres round, as a visitor measured it.",
+  "question_context": "Castelo Branco, officially the City of Castelo Branco, is an inland city and municipality in Central Portugal. It had 34,455 inhabitants in its urban area in 2021 and is the seat of the district of the same name. The municipality, with 52,272 inhabitants, is made up of 19 parishes spread over 1,438 square kilometres, which makes it the third largest municipality in Portugal by land area. Beyond the last streets the city gives way quickly to farmland, and on its eastern edge, south of Rua de Sant'Ana, a gravel farm track runs between fields. At the side of one of them stands the oak we map, alone, its single grey trunk forking at about head height into wide, crooked limbs. Oaks in this part of Iberia often hold on to their dead brown leaves through the winter, and this one does. A visitor who sent it to us measured its trunk at about two and a half metres round. We do not yet know which oak it is, or how old, and readers who know the tree can tell us on its page. Whether the field around it is open to walkers is not known to us either.",
+  "faq": [
+    {
+      "q": "Where is the oak in Castelo Branco?",
+      "a": "At the edge of a field on the eastern edge of Castelo Branco, about 300 metres south of Rua de Sant'Ana, with a gravel farm track close by."
+    },
+    {
+      "q": "How big is it?",
+      "a": "Its trunk is about two and a half metres round, as a visitor measured it. No age is known to us yet."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "A farm track passes close by, but we do not know whether the field itself is open, so look from the track and respect any fences or crops."
+    }
+  ]
+}
