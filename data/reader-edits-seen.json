@@ -7486,6 +7486,22 @@
     "species": "European Beech"
    }
   },
+  "cd0b9102-2b68-4dc6-8acc-83a24031a381": {
+   "seen_at": "2026-12-29T06:12:50",
+   "tree": "north-walsham/nwa_001",
+   "values": {
+    "age": "450",
+    "girth_cm": null,
+    "lat": 52.837897,
+    "lng": 1.405137,
+    "months": [
+     12
+    ],
+    "name": "Pedunculate Oak in North Walsham",
+    "note": "8f6fdb543459c5bf",
+    "species": "Pedunculate Oak"
+   }
+  },
   "cd31e37b-76a7-4830-ac62-9f80098d96b6": {
    "seen_at": "2026-12-07T07:47:22",
    "tree": "istanbul/ist_017",
