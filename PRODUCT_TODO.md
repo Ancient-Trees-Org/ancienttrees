@@ -45,7 +45,7 @@ Weekly analysis retries Tue/Wed; Canada map (phone slide-north awaiting deploy);
 
 ### DON'T, with the reason
 - Season and month collections: themed lists do not pull (see the finding above), and the 2026-08-26 decision put the season story in Plus.
-- Satellite view on the maps: telling which trunk is what a photo and a recognition line do better. The old second reason, a paid provider, no longer holds (looked up 2026-12-29, CONVENTIONS.md "Satellite view while placing a pin"); satellite only while placing a pin is Hidde's call.
+- Satellite view on the maps: telling which trunk is what a photo and a recognition line do better. The old second reason, a paid provider, no longer holds (looked up 2026-12-29, CONVENTIONS.md "Satellite view while placing a pin"); satellite only while placing a pin is parked too (2026-12-29): one reader asked, the pin fault behind it is fixed, and readers can already add extra photographs.
 - Translating every species page: they earn few impressions in English (rung 0b).
 - More collections for their own sake: improve the ones that climb instead.
 - Homepage redesign: PARKED by Hidde 2026-09-24, "wacht daar sws maar mee". Nobody knows yet what it should be.
