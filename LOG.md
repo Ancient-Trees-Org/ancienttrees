@@ -8,6 +8,14 @@
 - 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
 - The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
 
+## 2026-12-29 session: which tree registers really need permission
+
+- **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
+- **Four are free after all**, so nobody is asked: Murcia (about 330 trees, printed in the law itself), Haut-Rhin (137, French law lets anyone use what a public body publishes; facts only, never its photographs), Recife (54) and Istria (64).
+- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **No mail has gone out.** One short mail each, signed Ancient Trees, is written and checked; the app's own safety check did not let the session mark them as approved by Hidde, so they wait for his yes.
+- Not read: Quito's own sites and Peru's open data portal, which refuse us.
+- Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
+
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
