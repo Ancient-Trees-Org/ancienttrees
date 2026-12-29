@@ -101,6 +101,9 @@ private class MapHolder(private val context: Context) {
     var padBottom = 0.0
     /** The last deliberate move and when, so a sheet that rises after it does not undo it. */
     var lastMove: Pair<(MapLibreMap) -> Unit, Long>? = null
+    /** A searched place is being flown to, and which flight it is: the stops on the way are not reported. */
+    var flying = false
+    var flight = 0
     /** The tree the camera last went to. */
     var centred: String? = null
     /** The tree a finger chose on this map, until the camera has answered it. */
@@ -298,7 +301,7 @@ fun TreeMapView(
                 applyStyle(map, dark)
                 // NOT while a tree is selected: the sheet rising would report a
                 // region every frame and rebuild the list under a card (2026-10-20).
-                map.addOnCameraIdleListener { if (latestSelected == null) latestView(viewBox(map)) }
+                map.addOnCameraIdleListener { if (latestSelected == null && !holder.flying) latestView(viewBox(map)) }
                 map.addOnCameraMoveStartedListener { reason ->
                     if (reason == MapLibreMap.OnCameraMoveStartedListener.REASON_API_GESTURE) {
                         holder.userMoved = true
@@ -307,6 +310,8 @@ fun TreeMapView(
                         // map back to where it opened (Réno-Valdieu reader, 2026-12-11).
                         holder.lastMove = null
                         holder.together = null
+                        // And the flight itself: from here the list follows the finger.
+                        holder.flying = false
                         latestUserMove()
                         // A spread stands a fixed number of points from its spot,
                         // so a pinch or a drag folds it back.
@@ -486,7 +491,7 @@ fun TreeMapView(
         if (sel == null) {
             // A tree was just let go: say once what is in view now.
             if (holder.centred != null) {
-                latestView(viewBox(map))
+                if (!holder.flying) latestView(viewBox(map))
                 holder.releasedAt = System.currentTimeMillis()
             }
             holder.centred = null
@@ -607,7 +612,27 @@ fun TreeMapView(
         // A DELIBERATE MOVE OWNS THE CAMERA, as a finger does.
         holder.userMoved = true
         holder.together = null
-        val redo: (MapLibreMap) -> Unit = { fit(it, m.box, holder, animate = true) }
+        // THE LIST STAYS ON THE PLACE ASKED FOR UNTIL THE MAP IS THERE (TreeMap.swift travel):
+        // the rising sheet cuts the flight short and starts it again, and the stop in between
+        // was reported as where the map stood, "No trees mapped here yet" on the way (Hidde,
+        // 2026-12-29). Only the last flight may land; the clock is for a flight MapLibre
+        // answers with nothing, which it does when the camera already stands there.
+        val redo: (MapLibreMap) -> Unit = { on ->
+            val mine = ++holder.flight
+            holder.flying = true
+            val land = {
+                if (holder.flight == mine && holder.flying) {
+                    holder.flying = false
+                    if (latestSelected == null) latestView(viewBox(on))
+                }
+            }
+            val millis = fit(on, m.box, holder, object : MapLibreMap.CancelableCallback {
+                override fun onFinish() { land() }
+                // Next turn: a flight that starts again has said so by then.
+                override fun onCancel() { mapView.post { land() } }
+            })
+            mapView.postDelayed({ land() }, millis + 300L)
+        }
         holder.lastMove = redo to System.currentTimeMillis()
         redo(map)
     }
@@ -668,13 +693,12 @@ fun TreeMapView(
     AndroidView(factory = { mapView }, modifier = modifier)
 }
 
-/** The box into the strip between the field and the sheet. */
-private fun fit(map: MapLibreMap, box: ViewBox, h: MapHolder, animate: Boolean) {
+/** The box into the strip between the field and the sheet; answers how long the camera takes. */
+private fun fit(map: MapLibreMap, box: ViewBox, h: MapHolder, done: MapLibreMap.CancelableCallback): Int {
     val b = safeBox(box)
     val bounds = LatLngBounds.from(b.north, b.east, b.south, b.west)
-    val pos = map.getCameraForLatLngBounds(bounds, intArrayOf(0, h.padTop.toInt(), 0, h.padBottom.toInt())) ?: return
+    val pos = map.getCameraForLatLngBounds(bounds, intArrayOf(0, h.padTop.toInt(), 0, h.padBottom.toInt())) ?: return 0
     val update = CameraUpdateFactory.newCameraPosition(pos)
-    if (!animate) { map.moveCamera(update); return }
     // NEAR EASES, FAR FLIES (TreeMap.go on the iPhone; Hidde, 2026-12-09, city to city
     // "niet heel soepel"). MapLibre's animateCamera is already a fly (out, across, in),
     // but at 0.6 s for every move a continent rushed past and a hop next door zoomed
@@ -682,14 +706,17 @@ private fun fit(map: MapLibreMap, box: ViewBox, h: MapHolder, animate: Boolean) 
     // 2 s by distance. The list waits for the camera to come to rest (idle) as before.
     val here = map.cameraPosition.target
     val there = pos.target
-    if (here == null || there == null) { map.animateCamera(update, 600); return }
+    if (here == null || there == null) { map.animateCamera(update, 600, done); return 600 }
     val metres = here.distanceTo(there)
     val seen = map.projection.visibleRegion.let { it.farLeft?.distanceTo(it.nearRight ?: it.farLeft!!) } ?: 0.0
     if (metres < maxOf(seen, 1.0) * 1.5) {
-        map.easeCamera(update, 500)
+        map.easeCamera(update, 500, done)
+        return 500
     } else {
         val secs = (0.8 + kotlin.math.log10(maxOf(metres / 1000.0, 1.0)) * 0.4).coerceIn(1.1, 2.0)
-        map.animateCamera(update, (secs * 1000).toInt())
+        val millis = (secs * 1000).toInt()
+        map.animateCamera(update, millis, done)
+        return millis
     }
 }
 

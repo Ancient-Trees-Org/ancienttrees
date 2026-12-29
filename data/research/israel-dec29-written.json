@@ -1,0 +1,556 @@
+{
+ "ashkelon": [
+  {
+   "id": "akq_001",
+   "name": "The Lady of the Sycamore",
+   "species": "Sycamore Fig (Ficus sycomorus)",
+   "age_estimate": "700 to 1,200 years or more, by estimate",
+   "age_min": 700,
+   "age_max": 1200,
+   "age_basis": "source",
+   "girth_cm": 1100,
+   "location": {
+    "address": "Sycamore grove at Margalit and Tzvi Segal streets, by the Yekutiel Adam promenade, Ashkelon",
+    "latitude": 31.68957,
+    "longitude": 34.5677,
+    "neighbourhood": "Margalit"
+   },
+   "story": "No survey of Israel's old trees had this sycamore in it until December 2022, when a resident pointed it out. The trunk is about 11 metres round. It parts into four limbs, each 3 metres round by itself, and the crown covers some 500 square metres. Israel Galon, who has spent years recording the country's old trees, put it at 700 to 1,200 years or more. It stands among houses, close to the mosaic floor of a Byzantine church.",
+   "how_to_recognise": "You can recognise it by the huge low trunk that parts into four limbs, each as thick as a large tree. It stands in a grove of sycamores between houses, behind a low stone edge.",
+   "verified_sources": [
+    "https://www.kkl.org.il/files/forest_and_environment/yaar29/yaar29_article10.pdf",
+    "https://he.wikipedia.org/wiki/עצי_שקמה_באשקלון",
+    "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Ashkelon,_19_January_2026_41.jpg"
+   ],
+   "access": "Free, in a public grove among houses. The city has announced seats and a sign. Ashkelon lies near Gaza, so read the latest travel advice before you go.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "GPS position in the photograph of 19 January 2026 on Wikimedia Commons, matching Hebrew Wikipedia's coordinate",
+   "verify_notes": "KKL journal Yaar 29 (December 2025), pages 66 to 68: girth, limbs, crown, Galon's 2022 estimate. The plot is zoned for housing in that article. Alive in leaf 19 January 2026. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ficus_sycomorus_in_Ashkelon%2C_19_January_2026_41.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "מקף־עברי, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Ashkelon,_19_January_2026_41.jpg",
+    "status": "approved",
+    "width": 6240,
+    "height": 4160,
+    "taken_month": 1,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "netanya": [
+  {
+   "id": "nty_001",
+   "name": "The Umm Khalid Sycamore",
+   "species": "Sycamore Fig (Ficus sycomorus)",
+   "age_estimate": "600 to 1,200 years, by estimate",
+   "age_min": 600,
+   "age_max": 1200,
+   "age_basis": "source",
+   "girth_cm": 1200,
+   "location": {
+    "address": "Garden near Eli Cohen and Binyamin Mintz streets, Netanya",
+    "latitude": 32.327654,
+    "longitude": 34.864007,
+    "neighbourhood": "Umm Khalid"
+   },
+   "story": "Travellers from Jaffa to the north rested under this sycamore when an inn still stood beside it. British surveyors recorded it in the 1870s, and an engraving of it was printed in Picturesque Palestine in 1881. The village around it was Umm Khalid, and its people said the tree marked the grave of the holy woman of that name. The village is gone and Netanya has grown round the tree. The hollowed trunk is more than 12 metres round.",
+   "how_to_recognise": "You can recognise it by the trunk, which is more than 12 metres round and full of hollows, with heavy limbs that lean out to all sides. It stands by itself on a paved round in a small garden between flats.",
+   "verified_sources": [
+    "https://www.ynet.co.il/articles/0,7340,L-2881876,00.html",
+    "https://archive.israel21c.org/?p=123914",
+    "https://he.wikipedia.org/wiki/אום_ח'אלד"
+   ],
+   "access": "Free, in a public garden in the middle of the city.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "OpenStreetMap tree node, matching Hebrew Wikipedia's coordinate",
+   "verify_notes": "Girth from Yaacov Shkolnik in israel21c (more than 12 m); ynet counts 25 paces round it. Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF) has it as well. Age 600 to 1,200 as Hebrew Wikipedia gives it. Photographed 2018, listed in the 2020 survey. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/The_old_Sycamore_tree_in_Netanya.jpg",
+    "license": "Public domain",
+    "attribution": "Avishai Teicher, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:The_old_Sycamore_tree_in_Netanya.jpg",
+    "status": "approved",
+    "width": 2048,
+    "height": 1536
+   }
+  }
+ ],
+ "tel-aviv": [
+  {
+   "id": "tva_001",
+   "name": "The Sycamores of Gan Yaakov",
+   "species": "Sycamore Fig (Ficus sycomorus)",
+   "location": {
+    "address": "Gan Yaakov, between Habima Theatre and the Charles Bronfman Auditorium, Tel Aviv",
+    "latitude": 32.0734349,
+    "longitude": 34.77939,
+    "neighbourhood": "Habima"
+   },
+   "story": "When Tel Aviv laid out a garden between its theatre and its concert hall in 1963, the architects drew it around three old sycamores that nobody was allowed to touch. The sign in the garden says so. Ramps, stairs and planted slopes climb round the trees, which still stand on what is left of the original hill. The thickest has a trunk that spreads over the ground like poured wax before it rises.",
+   "how_to_recognise": "You can recognise them by the thick pale trunks that spread wide at the foot, on raised slopes behind white railings. They stand in the garden beside Habima Theatre.",
+   "verified_sources": [
+    "https://he.wikipedia.org/wiki/גן_יעקב",
+    "https://commons.wikimedia.org/wiki/File:Gan_Yaakov.jpg",
+    "https://www.kkl.org.il/files/soil_development/shikma_matzeget2.pdf"
+   ],
+   "access": "Free, in a public garden. The entrances are on Habima Square and on Dizengoff Street, and the garden has two levels with stairs and ramps.",
+   "best_time": "year-round",
+   "location_precision": "approximate",
+   "pin_source": "OpenStreetMap, the garden itself; the three trees stand within it",
+   "verify_notes": "The garden's own sign, photographed 2017, speaks of three ancient and untouchable sycamore trees. In leaf on the photograph of 17 June 2023. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ficus_sycomorus_in_Gan_Yaakov.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Yair Haklai, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Gan_Yaakov.jpg",
+    "status": "approved",
+    "width": 1653,
+    "height": 1467,
+    "taken_month": 6,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "jerusalem": [
+  {
+   "id": "jrs_001",
+   "name": "The Cypresses of the Monastery of the Cross",
+   "species": "Mediterranean Cypress (Cupressus sempervirens)",
+   "age_estimate": "about 165 years, from the year they are said to have been brought",
+   "age_min": 150,
+   "age_max": 170,
+   "age_basis": "derived",
+   "location": {
+    "address": "Monastery of the Cross, Rehavia Valley, Jerusalem",
+    "latitude": 31.7720641,
+    "longitude": 35.2082447,
+    "neighbourhood": "Rehavia Valley"
+   },
+   "story": "Christian legend says the wood of the cross came from a tree that grew on this spot, three staffs planted by Lot that joined into one tree of cypress, pine and cedar. Some take the old cypresses in the monastery courtyard for what is left of it. The other account is that a pilgrim brought the two trees from Mount Athos in Greece in the middle of the 19th century. They rise above the walls beside the dome.",
+   "how_to_recognise": "You can recognise them by two tall dark cypresses that rise above the walls near the dome. They stand in the inner courtyard, where the bare trunks go up past the stairs and balconies.",
+   "verified_sources": [
+    "https://www.jpost.com/local-israel/in-jerusalem/mammoth-oaks-centuries-old-carobs-and-biblical-legends-167129",
+    "https://he.wikipedia.org/wiki/מנזר_המצלבה",
+    "https://commons.wikimedia.org/wiki/File:2019_Monastery_of_the_Cross_Jerusalem_(9b).jpg"
+   ],
+   "access": "The courtyard is open to visitors during the day for a small fee, and closed on Sundays. The hours change, so check them before you go. The tops can be seen from the road outside.",
+   "best_time": "year-round",
+   "location_precision": "approximate",
+   "pin_source": "OpenStreetMap, the monastery; the trees stand in its courtyard",
+   "verify_notes": "Jerusalem Post, January 2010: twin cypresses brought by a pilgrim from Mount Athos some 150 years earlier. Trunk and crowns seen on photographs of 25 October 2019. West Jerusalem. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against."
+  }
+ ],
+ "tzuba": [
+  {
+   "id": "tzb_001",
+   "name": "The Holy Oak of Tzuba",
+   "species": "Palestine Oak (Quercus calliprinos)",
+   "age_estimate": "hundreds of years, with estimates from 500 to 1,200",
+   "age_min": 500,
+   "age_max": 1200,
+   "age_basis": "source",
+   "location": {
+    "address": "Foot of Mount Tzuba, beside Kibbutz Tzuba, Jerusalem Hills",
+    "latitude": 31.7831423,
+    "longitude": 35.1264937,
+    "neighbourhood": "Mount Tzuba"
+   },
+   "story": "Foresters set the heaviest limbs of this oak on old electricity poles to keep them from breaking off. It grew in the Muslim cemetery of the village of Suba, and because it was holy nobody cut it. That is how one of the largest oaks of the Judean Hills came through, while most of its kind are cut and grazed down to shrubs. The French traveller Victor Guérin already wrote about it as a huge and very old tree.",
+   "how_to_recognise": "You can recognise it by the poles that hold up its heavy limbs, and by the wooden sign in Hebrew beside it. It stands in woodland at the foot of the hill with the castle ruin.",
+   "verified_sources": [
+    "https://he.wikipedia.org/wiki/הר_צובה",
+    "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל",
+    "https://commons.wikimedia.org/wiki/File:Mapeak_העצים_העתיקים_3.jpeg"
+   ],
+   "access": "Free, on foot by the green-marked path from Kibbutz Tzuba. The ground is rough. The castle ruin on the hill above has open pits and loose walls, so take care there.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "OpenStreetMap point for the old trees, with photographs taken there on 15 February 2026",
+   "verify_notes": "The KKL sign at the tree, photographed 15 February 2026: hundreds of years old, among the largest of the Judean Hills, survived because it was holy, remains of a Muslim cemetery around it. Hebrew Wikipedia: 500 to 1,200 years. Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF) lists it. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against."
+  },
+  {
+   "id": "tzb_002",
+   "name": "The Hollow Olive of Tzuba",
+   "species": "Olive (Olea europaea)",
+   "age_estimate": "500 to 800 years, by estimate",
+   "age_min": 500,
+   "age_max": 800,
+   "age_basis": "source",
+   "location": {
+    "address": "Foot of Mount Tzuba, beside Kibbutz Tzuba, Jerusalem Hills",
+    "latitude": 31.7831423,
+    "longitude": 35.1264937,
+    "neighbourhood": "Mount Tzuba"
+   },
+   "story": "The heart of this olive rotted away long ago. What stands is a shell of knotted wood with holes right through it, and leafy branches still grow from its rim. It is thought to be 500 to 800 years old. The holy oak of Tzuba is a few steps away, so you see two of the best-known old trees in the country in one stop.",
+   "how_to_recognise": "You can recognise it by the hollow trunk, a shell of twisted wood with gaps you can see daylight through. It stands close to the oak with the poles under its limbs.",
+   "verified_sources": [
+    "https://he.wikipedia.org/wiki/הר_צובה",
+    "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל",
+    "https://commons.wikimedia.org/wiki/File:Mapeak_העצים_העתיקים_2.jpeg"
+   ],
+   "access": "Free, on foot by the green-marked path from Kibbutz Tzuba. The ground is rough.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "OpenStreetMap point for the old trees, with photographs taken there on 15 February 2026",
+   "verify_notes": "Alive and in leaf on photographs of 1 September 2024 and 15 February 2026. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Mapeak_%D7%94%D7%A2%D7%A6%D7%99%D7%9D_%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_2.jpeg",
+    "license": "Public domain",
+    "attribution": "zstadler, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Mapeak_%D7%94%D7%A2%D7%A6%D7%99%D7%9D_%D7%94%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_2.jpeg",
+    "status": "approved",
+    "width": 729,
+    "height": 1600,
+    "taken_month": 2,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "beit-shemesh": [
+  {
+   "id": "bjm_001",
+   "name": "The Olive of Rabban Gamliel",
+   "species": "Olive (Olea europaea)",
+   "age_estimate": "about 400 years, by the Ministry of Agriculture's estimate",
+   "age_min": 400,
+   "age_max": 400,
+   "age_basis": "source",
+   "girth_cm": 800,
+   "location": {
+    "address": "Olive groves of Beit Jimal monastery, south of Beit Shemesh",
+    "latitude": 31.72575674,
+    "longitude": 34.97442868,
+    "neighbourhood": "Beit Jimal"
+   },
+   "story": "The monks of Beit Jimal say this olive is 2,000 years old and stood on the land of Rabban Gamliel, the teacher of the apostle Paul. Israel's Ministry of Agriculture puts it at about 400. The trunk is close to 8 metres round, a maze of ridges and folds, and one of the widest of any olive in the country.",
+   "how_to_recognise": "You can recognise it by the enormous fluted trunk, close to 8 metres round, that spreads into the ground in long folds. It stands in the olive groves below the monastery.",
+   "verified_sources": [
+    "https://jpost.com/blogs/rooting-for-a-green-israel/special-trees-in-israel-to-hug-489618",
+    "https://he.wikipedia.org/wiki/בית_ג'מאל",
+    "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל"
+   ],
+   "access": "Free, on foot. Park at the monastery of Beit Jimal, walk back along the drive for about 700 metres and take the first dirt track to the left, then about 600 metres through the olives. These are the monastery's groves, so stay on the track.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "GPS position of the photograph of 13 January 2023 on Wikimedia Commons",
+   "verify_notes": "KKL-JNF in the Jerusalem Post: close to 8 m, with the way there. Hebrew Wikipedia gives the ministry's estimate of about 400 years beside the monks' 2,000. Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF): the widest trunk of any olive in the country. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/IHM_%D7%A2%D7%A5_%D7%96%D7%99%D7%AA_%D7%A2%D7%AA%D7%99%D7%A7_%D7%99%D7%95%D7%9E%D7%99%D7%9F.jpeg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "יהושעא, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%A2%D7%A5_%D7%96%D7%99%D7%AA_%D7%A2%D7%AA%D7%99%D7%A7_%D7%99%D7%95%D7%9E%D7%99%D7%9F.jpeg",
+    "status": "approved",
+    "width": 1200,
+    "height": 1600,
+    "taken_month": 1,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "ben-shemen": [
+  {
+   "id": "bsm_001",
+   "name": "The Old Jujube of Ben Shemen Forest",
+   "species": "Christ's Thorn Jujube (Ziziphus spina-christi)",
+   "age_estimate": "about 400 years, by estimate",
+   "age_min": 400,
+   "age_max": 400,
+   "age_basis": "source",
+   "location": {
+    "address": "Jujube picnic area, Ben Shemen Forest, near Hadid",
+    "latitude": 31.9589683,
+    "longitude": 34.9440809,
+    "neighbourhood": "Hadid"
+   },
+   "story": "This jujube was close to falling over when the foresters of the Jewish National Fund took it in hand. It now shades a picnic place in Ben Shemen Forest, with the tables set in a ring round it. It is thought to be about 400 years old.",
+   "how_to_recognise": "You can recognise it by the short dark trunk that divides low into long spreading branches. It stands in the middle of a ring of picnic tables.",
+   "verified_sources": [
+    "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל",
+    "https://commons.wikimedia.org/wiki/File:IHM_חניון_שיזפים_עתיקים_1.jpeg"
+   ],
+   "access": "Free, at a picnic place in the forest near Hadid.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "GPS position of the photograph of 22 September 2022 on Wikimedia Commons, the same point as the OpenStreetMap tree",
+   "verify_notes": "Hebrew Wikipedia's survey of old trees: near the water pool of Hadid, about 400 years, nearly collapsed and treated by KKL. The hikers' map calls it one of the finest jujubes in Israel. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/IHM_%D7%97%D7%A0%D7%99%D7%95%D7%9F_%D7%A9%D7%99%D7%96%D7%A4%D7%99%D7%9D_%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_1.jpeg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Yitzchak M, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%97%D7%A0%D7%99%D7%95%D7%9F_%D7%A9%D7%99%D7%96%D7%A4%D7%99%D7%9D_%D7%A2%D7%AA%D7%99%D7%A7%D7%99%D7%9D_1.jpeg",
+    "status": "approved",
+    "width": 1600,
+    "height": 788,
+    "taken_month": 9,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "hatzeva": [
+  {
+   "id": "hzv_001",
+   "name": "The Ein Hatzeva Jujube",
+   "species": "Christ's Thorn Jujube (Ziziphus spina-christi)",
+   "age_estimate": "unknown, with guesses from 500 to 2,000 years",
+   "girth_cm": 600,
+   "height_m": 14,
+   "location": {
+    "address": "Hatzeva Fortress (Biblical Tamar), off Route 227, Ein Hatzeva, Arava",
+    "latitude": 30.80891,
+    "longitude": 35.24494,
+    "neighbourhood": "Ein Hatzeva"
+   },
+   "story": "The Czech explorer Alois Musil photographed this jujube in 1902 on his way to Petra. The Bedouin said a demon lived in it, and so it was left alone. The spring that fed it has dried up, and today a watering system keeps it going in one of the driest valleys in the country. The trunk is six to seven metres round and the tree stands about 14 metres high. Guesses at its age run from 500 to 2,000 years.",
+   "how_to_recognise": "You can recognise it by its size, about 14 metres high, in open desert. It stands beside the ruins of the fortress, with a raised walkway round the foot.",
+   "verified_sources": [
+    "https://kkl-jnf.org/hiking_and_walking_tracks/nahal-gidron-arava-tihona",
+    "https://biblewalks.com/biblicaltamar",
+    "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל"
+   ],
+   "access": "From Ein Hatzeva Junction on Route 90, follow Route 227 for 400 metres, turn left towards Ir Ovot and after half a kilometre left into the fortress car park. The site is looked after by volunteers, so check that it is open.",
+   "best_time": "year-round",
+   "location_precision": "approximate",
+   "pin_source": "Hebrew Wikipedia's coordinate for the tree, in line with the way KKL-JNF describes",
+   "verify_notes": "Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF), pages 25 to 27: demon story, height about 15 m, trunk about 3 m across, walkway built around 2011. Ages differ widely between sources (500 to 2,000; Hebrew Wikipedia's species page has 800), so none is entered as a number. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against."
+  }
+ ],
+ "sde-boker": [
+  {
+   "id": "sdb_001",
+   "name": "The Acacia of Nahal Etz",
+   "species": "Negev Acacia (Vachellia pachyceras)",
+   "location": {
+    "address": "Nahal Noked, near Sde Boker, Negev",
+    "latitude": 30.89606,
+    "longitude": 34.80069,
+    "neighbourhood": "Halukim Ridge"
+   },
+   "story": "On the map this valley is Nahal Noked, but people call it Nahal Etz, the Tree Valley, after this one acacia. Travellers to Sde Boker plan their picnic in its shade. Yaacov Shkolnik, who has recorded some 200 of Israel's old trees, never saw it bear fruit and does not know why.",
+   "how_to_recognise": "You can recognise it by the broad flat crown, the only large tree in a bare stony valley. It stands about a kilometre from where Route 40 meets Route 204.",
+   "verified_sources": [
+    "https://archive.israel21c.org/?p=123914",
+    "https://he.wikipedia.org/wiki/נחל_נוקד",
+    "https://commons.wikimedia.org/wiki/File:IHM_שיטה_11.jpeg"
+   ],
+   "access": "Free, on foot or by high car, about a kilometre from the junction of Routes 40 and 204. There is no water. Do not go into the valley when rain is forecast, because it can flood.",
+   "best_time": "autumn to spring, when it is cooler",
+   "location_precision": "confirmed",
+   "pin_source": "OpenStreetMap tree, with the GPS position of photographs of 2018 and 2023 at the same point",
+   "verify_notes": "Alive and in leaf on the photograph of 17 January 2023. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/IHM_%D7%A9%D7%99%D7%98%D7%94_11.jpeg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "חיליק אגמון, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%A9%D7%99%D7%98%D7%94_11.jpeg",
+    "status": "approved",
+    "width": 1280,
+    "height": 765,
+    "taken_month": 1,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "eilat": [
+  {
+   "id": "elt_001",
+   "name": "The Doum Palms of Evrona",
+   "species": "Doum Palm (Hyphaene thebaica)",
+   "location": {
+    "address": "Evrona Nature Reserve, east of Route 90, north of Eilat",
+    "latitude": 29.64698,
+    "longitude": 35.00465,
+    "neighbourhood": "Evrona"
+   },
+   "story": "Israel's parks authority calls these the northernmost wild doum palms in the world. The species belongs to Africa and the shores of the Red Sea, and this small group holds on at the edge of a salt flat, where the groundwater lies close under the surface. Most palms go up as a single stem. These fork, sometimes more than once, and can reach 15 metres.",
+   "how_to_recognise": "You can recognise them by trunks that fork, which other palms here do not do, with fans of stiff leaves at each end. They stand together inside a low fence, with the mountains of Edom behind.",
+   "verified_sources": [
+    "https://jpost.com/blogs/rooting-for-a-green-israel/special-trees-in-israel-to-hug-489618",
+    "https://archive.israel21c.org/?p=123914",
+    "https://he.wikipedia.org/wiki/דום_מצרי"
+   ],
+   "access": "Turn east off Route 90 north of Eilat, between kilometre markers 22 and 23, on to the dirt road marked in black. It is a nature reserve, so stay on the marked roads and paths and outside the fence.",
+   "best_time": "autumn to spring, when it is cooler",
+   "location_precision": "confirmed",
+   "pin_source": "OpenStreetMap, with the GPS position of the photograph of 25 December 2018 at the same point",
+   "verify_notes": "A group, not one tree. Hebrew Wikipedia cites the parks authority for northernmost in the world and reports signs of stress from falling groundwater. The authority's own page refused our request. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Israel_Hiking_Map_%D7%93%D7%A7%D7%9C_%D7%94%D7%93%D7%95%D7%9D.jpeg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "zstadler, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Israel_Hiking_Map_%D7%93%D7%A7%D7%9C_%D7%94%D7%93%D7%95%D7%9D.jpeg",
+    "status": "approved",
+    "width": 1600,
+    "height": 1200,
+    "taken_month": 12,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "ginosar": [
+  {
+   "id": "gnr_001",
+   "name": "The Abu Shusha Sycamore",
+   "species": "Sycamore Fig (Ficus sycomorus)",
+   "location": {
+    "address": "Nahal Tzalmon, about 3 km west of Route 90, opposite Kibbutz Ginosar",
+    "latitude": 32.8555079,
+    "longitude": 35.4991806,
+    "neighbourhood": "Nahal Tzalmon"
+   },
+   "story": "Abu Shusha, the father of the tuft of hair, was a Muslim holy man who gave his name to the village by this stream. His spirit was said to rest at this sycamore, and with some goodwill its enormous crown does look like a shock of hair. The trunk is split and the great limbs bow down to the stream bed. When the stream runs, a pool forms right at the roots.",
+   "how_to_recognise": "You can recognise it by the long bare roots that run down into the stream bed, often with a pool below them. It stands on the blue-marked path along Nahal Tzalmon.",
+   "verified_sources": [
+    "https://www.ynet.co.il/articles/0,7340,L-2948921,00.html",
+    "https://www.ynet.co.il/articles/0,7340,L-3375979,00.html",
+    "https://commons.wikimedia.org/wiki/File:IHM_עץ_שקמה_גדול.jpeg"
+   ],
+   "access": "Free, on foot along the blue-marked path up Nahal Tzalmon from the Ginosar side, about 3 kilometres from Route 90. Stay out of the stream bed when rain is forecast.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "GPS positions of two photographs of November 2025 on Wikimedia Commons, matching the way ynet describes",
+   "verify_notes": "Alive and in leaf on photographs of 8 and 30 November 2025. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/IHM_%D7%A2%D7%A5_%D7%A9%D7%A7%D7%9E%D7%94_%D7%92%D7%93%D7%95%D7%9C_1.jpeg",
+    "license": "Public domain",
+    "attribution": "מיכל שור דוד, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%A2%D7%A5_%D7%A9%D7%A7%D7%9E%D7%94_%D7%92%D7%93%D7%95%D7%9C_1.jpeg",
+    "status": "approved",
+    "width": 902,
+    "height": 1600,
+    "taken_month": 11,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "pardes-hanna-karkur": [
+  {
+   "id": "krk_001",
+   "name": "The Wishing Oak of Karkur",
+   "species": "Mount Tabor Oak (Quercus ithaburensis)",
+   "age_estimate": "more than 400 years, by estimate",
+   "age_min": 400,
+   "age_max": 450,
+   "age_basis": "source",
+   "location": {
+    "address": "Hilltop on the east side of Karkur",
+    "latitude": 32.4735193,
+    "longitude": 35.0049703,
+    "neighbourhood": "Karkur"
+   },
+   "story": "People leave notes with their wishes in the hollow of this oak, and so it is called the Wishing Tree. It is also called the Lone Oak. Until the end of the 19th century a forest of Mount Tabor oaks covered the land around Karkur, and only scattered trees are left of it. This one, on a hilltop among the fields, is thought to be more than 400 years old.",
+   "how_to_recognise": "You can recognise it by the large hollow in the side of the thick grey trunk. It stands alone on a low hill among fields, with stones around its foot.",
+   "verified_sources": [
+    "https://he.wikipedia.org/wiki/אלון_התבור",
+    "https://www.internationaloaksociety.org/content/israel-oak-registry",
+    "https://commons.wikimedia.org/wiki/File:IHM_עץ_המשאלות_האלון_הבודד.jpeg"
+   ],
+   "access": "Free, by the dirt road and cycle path round Pardes Hanna-Karkur.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "OpenStreetMap tree, with the GPS position of photographs of 2023 at the same point",
+   "verify_notes": "Hebrew Wikipedia: more than 450 years; the hikers' map: about 400. Alive and in leaf on photographs of 2023, not used because people fill the frame. The International Oak Society page describes the lost forest, not this tree. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against."
+  }
+ ],
+ "ramot-menashe": [
+  {
+   "id": "rmn_001",
+   "name": "The Big Cypress of Ramot Menashe",
+   "species": "Mediterranean Cypress (Cupressus sempervirens)",
+   "location": {
+    "address": "Beside a dirt road in the hills between Ramot Menashe and Alona",
+    "latitude": 32.5857817,
+    "longitude": 35.0363398,
+    "neighbourhood": "Ramot Menashe"
+   },
+   "story": "Think of a cypress and you see a narrow column. This one has dozens of stems that fan out from just above the ground into a crown almost as wide as it is high. It stands by itself beside a dirt road in the hills of Ramot Menashe, where cyclists stop for its shade. Walkers' maps simply call it the Big Cypress.",
+   "how_to_recognise": "You can recognise it by the dozens of stems that fan out from one short trunk, under a broad dark crown. It stands alone beside a dirt road, among open fields.",
+   "verified_sources": [
+    "https://commons.wikimedia.org/wiki/File:IHM_tree_2.jpeg",
+    "https://commons.wikimedia.org/wiki/File:IHM_הברוש_הגדול.jpeg",
+    "https://commons.wikimedia.org/wiki/File:IHM_tree.jpeg",
+    "https://www.openstreetmap.org/?mlat=32.5857817&mlon=35.0363398#map=18/32.5857817/35.0363398"
+   ],
+   "access": "Free, on foot or by bicycle along the dirt roads between Ramot Menashe and Alona. The tracks turn to mud after rain.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "GPS positions of photographs by three different people, 2020 and 2021, at the OpenStreetMap tree",
+   "verify_notes": "No written source found. Published on three independent photographers at one point; the story says only what the photographs and the map show. No age or measurement claimed. Alive and in full leaf 2021. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IHM_tree_2.jpeg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "eugene5n, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_tree_2.jpeg",
+    "status": "approved",
+    "width": 1599,
+    "height": 1200,
+    "taken_month": 9,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ],
+ "amiad": [
+  {
+   "id": "amd_001",
+   "name": "The Oak of Sheikh Abdallah",
+   "species": "Mount Tabor Oak (Quercus ithaburensis)",
+   "girth_cm": 314,
+   "location": {
+    "address": "100 metres west of the ruins of Jubb Yusuf, south of Kibbutz Amiad",
+    "latitude": 32.9192,
+    "longitude": 35.53468,
+    "neighbourhood": "Jubb Yusuf"
+   },
+   "story": "A British map of the 1940s already marks this oak beside the tomb of Sheikh Abdallah, and the holy grave is why nobody cut it. No storm or axe has harmed it either. The trunk is a metre across and the crown, all of one piece, measures 25 metres. The ruined inn of Jubb Yusuf is 100 metres away, a stop for caravans at a place Ibn Battuta wrote of in the 14th century.",
+   "how_to_recognise": "You can recognise it by the full round crown, 25 metres across, on a single trunk that divides at about shoulder height. It stands beside a sheikh's tomb, west of the ruined inn.",
+   "verified_sources": [
+    "https://www.kkl.org.il/files/forest_and_environment/yaar28/Issue28Accessible.pdf"
+   ],
+   "access": "Free, on foot from the ruins of Jubb Yusuf by Route 90, south of Amiad. The north of Israel can close at short notice, so read the latest travel advice before you go.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "Surveyed grid position printed in KKL's journal Yaar 28 (ITM 250413/758343), converted",
+   "verify_notes": "KKL journal Yaar 28, June 2025, pages 64 to 66, by Idan Kopler and Ezra Barnea of the Israeli Oak Association: tree MTO 02 in their register, trunk diameter 100 cm, divides at 180 cm, crown 25 m. One official source, by the people who keep the register. South of Route 89, the line of the UK travel advice. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against."
+  }
+ ],
+ "deir-hanna": [
+  {
+   "id": "dhn_001",
+   "name": "The Ancient Olives of Deir Hanna",
+   "species": "Olive (Olea europaea)",
+   "location": {
+    "address": "Olive groves outside Deir Hanna, Lower Galilee",
+    "latitude": 32.85748,
+    "longitude": 35.37598,
+    "neighbourhood": "Deir Hanna"
+   },
+   "story": "As an olive ages its trunk splits, until one tree stands as a ring of trees. In the groves of Deir Hanna the olive researcher Igal Sela measured one that had parted like that at 10.5 metres round, the most he knew of in Israel. Another, still in one piece, came to 7.9 metres. The centre of such a trunk is gone, and with it the wood that could tell its age.",
+   "how_to_recognise": "You can recognise them by their massive folded trunks, some split into two or more that lean away from each other. They stand among younger olives on reddish earth outside the town.",
+   "verified_sources": [
+    "https://www.tau.ac.il/~rakefet/igalsela/Ibrit/MSS/IgalSela-2010--AceZayit.pdf",
+    "https://ynet.co.il/articles/0,7340,L-5912596,00.html",
+    "https://commons.wikimedia.org/wiki/File:Israel_Hiking_Map_עצי_זית_מהגדולים_בארץ.jpeg"
+   ],
+   "access": "Free, on foot along the tracks through the groves. They belong to families in the town, so stay on the track and leave the olives alone.",
+   "best_time": "year-round",
+   "location_precision": "confirmed",
+   "pin_source": "GPS position of the photograph of 19 April 2019 on Wikimedia Commons, at the OpenStreetMap point",
+   "verify_notes": "Sela 2010 (Tel Aviv University site) for both girths; which of the trees at this point he measured is not known, so no girth is entered. KKL's Yaar 29 (December 2025) names Deir Hanna among the places with many ancient olives. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+   "photo": {
+    "url": "https://ancienttrees.app/photos/dhn_001-the-ancient-olives-of-deir-hanna.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "bentzy, via Wikimedia Commons, cropped",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Israel_Hiking_Map_עצי_זית_מהגדולים_בארץ.jpeg",
+    "status": "approved",
+    "width": 1600,
+    "height": 985,
+    "taken_month": 4,
+    "taken_month_basis": "date on the Commons file page"
+   }
+  }
+ ]
+}

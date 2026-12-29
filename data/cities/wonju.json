@@ -1,0 +1,99 @@
+{
+  "city": "Wonju",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Wonju is a city in Gangwon, in the north of South Korea. Its great tree stands out among the fields at Bangye-ri, a ginkgo 24.6 metres tall with a trunk 15.7 metres round. The heritage register estimated its age at 800 to 1,000 years. A newer survey says 1,318. In 2025 a public plaza opened around the tree, with an access road and parking, and in autumn a great many people come to see it turn gold.",
+  "meta_description": "The Bangye-ri ginkgo in Wonju, South Korea, 15.7 metres round and between 800 and 1,318 years old, depending on who you ask.",
+  "hero_tree_id": "wnj_001",
+  "oldest_tree_id": "wnj_001",
+  "question_meta": "The oldest known tree in Wonju is the Bangye-ri ginkgo, put at 800 to 1,000 years by the heritage register and at 1,318 by a newer survey.",
+  "question_answer": "The great old tree of Wonju is the Bangye-ri ginkgo in Munmak-eup, estimated at 800 to 1,000 years in the heritage register and at 1,318 years in a later survey by the National Institute of Forest Science. It is free to visit.",
+  "question_context": "The two ages come from two different moments. The register's figure is the estimate made when the ginkgo became Natural Monument No. 167 in 1964. The higher figure comes from the National Institute of Forest Science and was reported in September 2025, when the plaza around the tree was opened. The same report calls it the oldest ginkgo in Korea. Whichever number you take, it is a very large tree. The trunk is 15.7 metres round at chest height, and some of the limbs rest on props because they could break. The village treated it as sacred. People said a white snake lived inside, and that a year in which all the leaves turned at once would bring a good harvest. One legend has it planted by a man of the Seongju Yi family, another has it growing from the staff of a travelling monk. The plaza has given the tree more room, with an access road and a car park, and a stage was moved away from it. Autumn is when it is at its best and also when it is busiest. There is no ticket.",
+  "faq": [
+    {
+      "q": "How old is the Bangye-ri ginkgo?",
+      "a": "The heritage register says 800 to 1,000 years, an estimate from 1964. A survey by the National Institute of Forest Science, reported in 2025, says 1,318 years."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 24.6 metres tall, and the trunk is 15.7 metres round at chest height."
+    },
+    {
+      "q": "When is the best time to go?",
+      "a": "Autumn, when the crown turns gold. It is very busy then."
+    },
+    {
+      "q": "Is there an entrance fee?",
+      "a": "No. The tree stands on an open public plaza with parking."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wnj_001",
+      "name": "The Bangye-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "800 to 1,000 years",
+      "age_min": 800,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 1570,
+      "height_m": 24.6,
+      "location": {
+        "address": "1495-1 Bangye-ri, Munmak-eup, Wonju, Gangwon",
+        "latitude": 37.294207,
+        "longitude": 127.788424,
+        "neighbourhood": "Bangye-ri"
+      },
+      "story": "The village believed that if this ginkgo turned yellow all at once, the harvest would be good. It stands among the fields of Bangye-ri, 24.6 metres tall and 15.7 metres round, with props under some of its limbs.\n\nIts age is open. The heritage register estimated 800 to 1,000 years when the tree was protected in 1964. A later survey by the National Institute of Forest Science, reported in 2025, put it at 1,318 years and called it the oldest ginkgo in Korea.\n\nThere are two legends about how it got here. In one, a member of the Seongju Yi family planted it and looked after it until he left the village. In the other, a great monk stopped for a drink of water, left his staff in the ground, and the staff grew. A white snake was said to live inside the tree, so nobody dared touch it. In 2025 a public plaza opened around it.",
+      "how_to_recognise": "You can recognise it by the trunk, 15.7 metres round at chest height, and by the props under some of its limbs. It stands on the open plaza among the fields of Bangye-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201670000",
+        "https://news.mtn.co.kr/news-detail/2025092916221312255",
+        "https://ko.wikipedia.org/wiki/원주_반계리_은행나무",
+        "https://www.openstreetmap.org/node/5265741598"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 167 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201670000"
+      },
+      "access": "Free. Open public plaza around the tree (completed and opened 29 September 2025) with access road and parking; very busy in autumn.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "autumn, when the whole crown turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: MTN news 2025-09-29, opening of the ginkgo plaza (about 4,900 pyeong, KRW 8.5 billion, access road and parking), stage moved away from the tree. The same report says a National Institute of Forest Science survey found it the oldest ginkgo in Korea, estimated at 1,318 years (conflicts with the register's 800 to 1,000 at designation). Register: 24.6 m, chest-height girth 15.7 m, stands among fields, some limbs propped. Legend: planted by a member of the Seongju Yi family before he left the village; or a great monk stuck his staff in the ground after drinking water here and it grew; legend: a white snake lives inside so nobody touches it; belief: if all leaves turn yellow at once the harvest will be good. Pin: OSM tree node 1 m from register coordinate, ko.wikipedia 4 m.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ginkgo_Tree_of_Bangye-ri%2C_Summer.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Trainholic / Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ginkgo_Tree_of_Bangye-ri,_Summer.jpg",
+        "status": "approved",
+        "width": 5055,
+        "height": 3370,
+        "taken_month": 8,
+        "season_seen": "green",
+        "people_shown": false
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ginkgo_Tree_of_Bangye-ri%2C_Winter.jpg",
+          "license": "CC BY 4.0",
+          "attribution": "Trainholic / Wikimedia Commons",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:Ginkgo_Tree_of_Bangye-ri,_Winter.jpg",
+          "status": "approved",
+          "width": 4029,
+          "height": 2686,
+          "taken_month": 12,
+          "season_seen": "bare",
+          "people_shown": false
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

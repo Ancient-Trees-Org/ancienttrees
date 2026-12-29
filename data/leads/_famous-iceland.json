@@ -1,0 +1,137 @@
+{
+  "country": "Iceland",
+  "note": "Met by the Iceland pass of 2026-12-29 and not published. The coordinates of the Tree of the Year rows come from the Icelandic Forestry Association's map links and are the middle of a map view unless the note says marker.",
+  "leads": [
+    {
+      "name": "The Willow of Ytri-Skógar",
+      "species": "Salix smithiana",
+      "place": "Ytri-Skógar",
+      "lat": 63.529532,
+      "lng": -19.500941,
+      "source": "https://www.skog.is/2018-silky-leaved-osier/",
+      "status": "lead",
+      "note": "Striking, 11.1 m, crown over 200 m2, CC BY-SA photo TA2018.jpg. No pin: the published point is an empty field on aerial imagery. It stands on a private summer-house plot; access not known."
+    },
+    {
+      "name": "The Whitebeam of Skógar in Þorskafjörður",
+      "species": "Sorbus hybrida",
+      "place": "Þorskafjörður",
+      "lat": 65.599871,
+      "lng": -22.087347,
+      "source": "https://www.skog.is/2020-oak-leaved-mountain-ash/",
+      "status": "lead",
+      "note": "Lone wind-bent tree, CC BY-SA photo TA2020.jpg. Needs whether anyone may walk in."
+    },
+    {
+      "name": "The Maple of Laufásvegur 49-51",
+      "species": "Acer pseudoplatanus",
+      "place": "Reykjavik",
+      "lat": null,
+      "lng": null,
+      "source": "https://heidmork.is/borgartre-og-tre-arsins-i-reykjavik/",
+      "status": "lead",
+      "note": "Planted 1922, one of the widest maples in the country, 12.8 m in 2024, but dead branches and bark damage. Worth adding with a pin."
+    },
+    {
+      "name": "The Elm of Túngata 6",
+      "species": "Ulmus glabra",
+      "place": "Reykjavik",
+      "lat": 64.147494,
+      "lng": -21.943844,
+      "source": "https://www.skog.is/1999-wych-elm/",
+      "status": "lead",
+      "note": "2.45 m round. Hemmed in by new buildings and hard to see from the street (2024)."
+    },
+    {
+      "name": "The Bird Cherry of Rauðavatn",
+      "species": "Prunus padus",
+      "place": "Reykjavik",
+      "lat": 64.103299,
+      "lng": -21.758062,
+      "source": "https://www.skog.is/2021-bird-cherry/",
+      "status": "lead",
+      "note": "8 m, thickest stem 7.5 cm; marker pin. Modest to look at, in the oldest tree nursery ground."
+    },
+    {
+      "name": "The Scots Pine of Varmahlíð",
+      "species": "Pinus sylvestris",
+      "place": "Varmahlíð",
+      "lat": 65.551566,
+      "lng": -19.445302,
+      "source": "https://www.skog.is/2024-scots-pine/",
+      "status": "lead",
+      "note": "13.9 m, marker pin, about 80 years, one of several alike in the wood."
+    },
+    {
+      "name": "The Birch of Sniðgata",
+      "species": "Betula pubescens",
+      "place": "Akureyri",
+      "lat": 65.684255,
+      "lng": -18.095744,
+      "source": "https://www.kjarnaskogur.is/post/snidgotubirki",
+      "status": "lead",
+      "note": "Weeping downy birch of about 1920 whose crown reaches over the street. Good addition to Akureyri."
+    },
+    {
+      "name": "The Poplar of Oddeyrargata",
+      "species": "Populus trichocarpa",
+      "place": "Akureyri",
+      "lat": null,
+      "lng": null,
+      "source": "https://www.kjarnaskogur.is/post/oddeyrargotuospin",
+      "status": "lead",
+      "note": "23.2 m, tallest broadleaf in town. Needs the house number and what can be seen from the street."
+    },
+    {
+      "name": "The Purple Sycamore of Borgarbraut 27",
+      "species": "Acer pseudoplatanus f. purpureum",
+      "place": "Borgarnes",
+      "lat": 64.540436,
+      "lng": -21.918389,
+      "source": "https://www.skog.is/2008-sycamore/",
+      "status": "lead",
+      "note": "8.83 m, private garden, no word on it since 2008."
+    },
+    {
+      "name": "The Larch of Arnarholt",
+      "species": "Larix decidua",
+      "place": "Stafholtstungur",
+      "lat": 64.675209,
+      "lng": -21.630468,
+      "source": "https://www.skog.is/2014-european-larch-larix-decidua-at-arnarholt-in-borgarfjordur-w-iceland/",
+      "status": "lead",
+      "note": "15.2 m, planted 1909, marker pin, photo TA2014.jpg. Private estate with summer houses; access not known."
+    },
+    {
+      "name": "The Rowans of Skriða",
+      "species": "Sorbus aucuparia",
+      "place": "Skriða, Hörgárdalur",
+      "lat": null,
+      "lng": null,
+      "source": "https://www.bbl.is/lif-og-starf/lif-og-starf/islenskir-gardar-skipta-mali",
+      "status": "lead",
+      "note": "Planted about 1820 to 1830 and among the oldest planted trees in Iceland. A farm garden; needs access and which trunks survive. Contradicts \"oldest planted tree in Iceland\" on rey_001."
+    },
+    {
+      "name": "The Rowan of Nauthúsagil",
+      "species": "Sorbus aucuparia",
+      "place": "Nauthúsagil, Eyjafjöll",
+      "lat": null,
+      "lng": null,
+      "source": "https://guidetoiceland.is/connect-with-locals/regina/the-mystical-nauthusagil-ravine-in-south-iceland",
+      "status": "lead",
+      "note": "Famous old rowan; the main trunk broke in 1937. Needs a source that something of it still lives."
+    },
+    {
+      "name": "The Birch of Vaglaskógur",
+      "species": "Betula pubescens",
+      "place": "Vaglaskógur",
+      "lat": null,
+      "lng": null,
+      "source": "https://www.skog.is/1989-birch/",
+      "status": "lead",
+      "note": "First Tree of the Year, 1989. No position published and no word on it since."
+    }
+  ],
+  "blocked": []
+}

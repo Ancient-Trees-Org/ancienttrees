@@ -1,0 +1,85 @@
+{
+  "city": "Samcheok",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Samcheok is a city on the east coast of South Korea, in Gangwon. Its old tree is inland, in the town of Dogye, where a zelkova of about 1,000 years stands in a small park across from the schools. People still pray to it before school entrance exams. It has come through a fire in 1986 and a typhoon in 1987, and the village holds a rite for it in the second lunar month.",
+  "meta_description": "The Dogye-ri zelkova in Samcheok, South Korea, about 1,000 years old, where people still pray before school entrance exams.",
+  "hero_tree_id": "smk_001",
+  "oldest_tree_id": "smk_001",
+  "question_meta": "The oldest known tree in Samcheok is the zelkova of Dogye-ri, estimated at about 1,000 years. It stands in a small public park and is free to see.",
+  "question_answer": "The oldest tree we have mapped in Samcheok is the zelkova of Dogye-ri, estimated at about 1,000 years in the heritage register. It stands in a small public park in the town of Dogye, across from the schools.",
+  "question_context": "The zelkova is Natural Monument No. 95, and in Korean it is listed as a long-leaved zelkova. It serves as the guardian tree of the village, the place where people ask for peace and good fortune. Scholars are said to have found refuge here in the past, and that is why parents and pupils come before exams. Sources do not agree on how thick it is. The heritage register says 10.7 metres round, the city says 9.3 metres and an encyclopedia says about 7.5 metres. The height is given as anything from 20 to 24.5 metres. It has been through a lot. A fire damaged it in 1986, and in 1987 a typhoon tore off a big limb. The best story is about the time when it stood in a school yard and people wanted to move the title of guardian to another tree. According to legend it answered with thunder and lightning, and it kept the title. The Yeongdeung festival is held in the small square beside it, in 2026 on 2 April. The tree itself is behind a fence, and the park is free.",
+  "faq": [
+    {
+      "q": "How old is the Dogye-ri zelkova?",
+      "a": "The heritage register estimates it at about 1,000 years."
+    },
+    {
+      "q": "Where is it?",
+      "a": "At 287-2 Dogye-ri, in a small public park in the town of Dogye, across from the schools."
+    },
+    {
+      "q": "Can you walk up to the trunk?",
+      "a": "No, the tree is fenced. You can see it from the park around it, which is free."
+    }
+  ],
+  "trees": [
+    {
+      "id": "smk_001",
+      "name": "The Dogye-ri Long-leaved Zelkova",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 1,000 years",
+      "age_min": 800,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 1070,
+      "height_m": 22.7,
+      "location": {
+        "address": "287-2 Dogye-ri, Dogye-eup, Samcheok, Gangwon",
+        "latitude": 37.231665,
+        "longitude": 129.049603,
+        "neighbourhood": "Dogye, small park in front of the middle school"
+      },
+      "story": "People in Dogye still come to this zelkova to pray before school entrance exams. Many scholars are said to have taken refuge here long ago, and the tree has been asked for good results ever since.\n\nIt is also the guardian tree of the village, with a rite on the fifteenth day of the second lunar month. It once stood in a school yard, and by tradition people tried to choose another guardian for that reason. The tree answered with thunder and lightning.\n\nThe heritage register estimates its age at about 1,000 years and gives the trunk as 10.7 metres round. Other sources measure it at between 7.5 and 9.3 metres. A fire damaged it in 1986, and a typhoon took a large limb the year after.",
+      "how_to_recognise": "You can recognise it by its very thick trunk, 10.7 metres round in the heritage register, and the fence around it. It stands in a small public park in Dogye, across from the schools.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000",
+        "https://news.nate.com/view/20260402n29481",
+        "https://blog.naver.com/samcheokcityhall/224463617312",
+        "https://encykorea.aks.ac.kr/Article/E0026851"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 95 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000"
+      },
+      "access": "Free, in a small public park (zelkova plaza) across from schools; the tree itself is fenced.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: Dogye Yeongdeung festival held in the plaza by the tree on 2 April 2026 (Newspim); Samcheok city blog 2026-11-03 visit, autumn colour, fence, park with a schoolbag-shaped shelter, schools opposite. Girth conflicts: register 10.7 m, city 9.3 m (height 24.5 m), encyclopedia about 7.5 m (height 20 m), ko.wikipedia 9.1 m. Damaged by fire 1986 and typhoon 1987 (lost a big limb). Village guardian (seonang) tree, rite on 15th day of 2nd lunar month; scholars are said to have taken refuge here; people still pray before school entrance exams. Legend: when people tried to replace it as guardian tree because it stood in a school yard, it answered with thunder and lightning. Pin: register only; ko.wikipedia point is about 380 m away and looks rounded/wrong.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/smk_001-the-dogye-ri-long-leaved-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021012609164802.JPG",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "turning"
+      },
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/smk_001-the-dogye-ri-long-leaved-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200950000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021012609164901.JPG",
+          "status": "approved",
+          "width": 1600,
+          "height": 1068,
+          "season_seen": "turning"
+        }
+      ]
+    }
+  ]
+}

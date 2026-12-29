@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "wgl_001",
+  "oldest_tree_id": "wgl_001",
+  "city": "Węglówka",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Węglówka is a village in the hills north of Krosno, known for its old oil wells. Beside its church stands Poganin, the Pagan, an oak of about 650 years. The church came much later, in 1898. The trunk is hollow like a chimney and still carries a green crown. It is the second thickest oak in the Podkarpackie region, 8.92 metres around, and free to visit.",
+  "meta_description": "The Pagan Oak in Węglówka: about 650 years old, hollow like a chimney, right beside the village church.",
+  "question_meta": "Węglówka's famous tree is the Pagan Oak, about 650 years old, beside the church.",
+  "question_answer": "The remarkable tree of Węglówka is the Pagan Oak, Dąb Poganin, a pedunculate oak of about 650 years and 8.92 metres around. It stands on a low slope right beside the church.",
+  "question_context": "The Pagan is the second thickest oak in the Podkarpackie region. Only the Christian Oak in Januszkowice is thicker. Both were studied by Cezary Pacyniak, who gave them about 640 years. The Pagan has the better shape. Its trunk is straight and even, 8.92 metres around in 2014 and 11.20 metres just above the ground, and the tree is about 28 metres tall. The crown is narrow for such a trunk, some twenty metres across, and the wood inside has rotted away completely. You can see the marks where limbs have broken off. The church beside it was built in 1898 for the Eastern rite and is a Roman Catholic church today. In the same place lies the grave of Admiral Nelson Keith, who led the search for oil in this area. The oak has been protected since 1953, which is early even for Poland, where most of the big trees followed later. The spot is open and free to visit. If you want to make a day of it, the Christian Oak is about 25 kilometres to the west.",
+  "faq": [
+    {
+      "q": "How old is the Pagan Oak?",
+      "a": "About 650 years, far older than the church beside it, which is from 1898."
+    },
+    {
+      "q": "Is the tree hollow?",
+      "a": "Yes, completely, like a chimney. It still carries a green crown."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands right beside the church in Węglówka."
+    }
+  ],
+  "trees": [
+    {
+      "id": "wgl_001",
+      "name": "The Pagan Oak (Dąb Poganin)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 650 years",
+      "age_min": 600,
+      "age_max": 680,
+      "age_basis": "source",
+      "girth_cm": 892,
+      "height_m": 28,
+      "location": {
+        "address": "beside the church, Węglówka, Korczyna",
+        "latitude": 49.774867,
+        "longitude": 21.777921,
+        "neighbourhood": "Węglówka"
+      },
+      "story": "The Pagan stands right beside the church. The oak is about 650 years old, so it was already very old when the Eastern rite church was built next to it in 1898. The trunk is 8.92 metres around and completely hollow, open like a chimney. Admiral Nelson Keith, who led the search for oil here, is buried close by.",
+      "how_to_recognise": "You can recognise it by the straight, thick trunk, 8.92 metres around, on the low slope right beside the church.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Poganin",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=42",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1807052.466"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1807052.466"
+      },
+      "access": "Free, beside the church.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point, the same trunk as the OpenStreetMap node Dąb Poganin. Wikipedia's point is about 240 m off.",
+      "curation_status": "flagged",
+      "verify_notes": "Age from Pacyniak. Girth 892 cm (2014). OpenStreetMap entry updated 3 December 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

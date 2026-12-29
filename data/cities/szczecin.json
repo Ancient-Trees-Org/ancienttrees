@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "szc_001",
+  "oldest_tree_id": "szc_001",
+  "city": "Szczecin",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "In Płonia, a village that became part of Szczecin in 1972, an old lime leans on the churchyard wall. The legend says Saint Otto of Bamberg planted it when he came to baptise Pomerania in 1124. It is probably 300 to 400 years old, and the trunk is 8.58 metres around. You can see it from the street, across from the church.",
+  "meta_description": "Saint Otto's Lime in Szczecin: 8.58 metres around, leaning on the churchyard wall in Płonia.",
+  "question_meta": "Szczecin's remarkable tree is Saint Otto's Lime, beside the church in Płonia.",
+  "question_answer": "The remarkable tree of Szczecin is Saint Otto's Lime, a large-leaved lime beside the church of the Holy Family in the district of Płonia. It is 8.58 metres around and probably 300 to 400 years old.",
+  "question_context": "Germans already wrote about this tree when Szczecin was Stettin. They called it die Ottonlinde, Otto's lime, or die heilige Linde, the holy lime. One legend says Bishop Otto of Bamberg planted it in 1124, on his journey to baptise the people of Pomerania. Another says it was planted when the church was built, in 1274. The people who measured it think 300 to 400 years is more likely. In 2013 the trunk was 8.58 metres around at its narrowest point. That number is not easy to get, because the trunk is short, full of knobs and leans towards the wall. It is the second thickest large-leaved lime in Poland, after the one in Czarny Potok. The lime was first protected in 1954 and the city renewed that in 2002. There is another Saint Otto's lime about an hour away in Szadzko, but that one is a small-leaved lime. The tree stands on ul. Klonowa in the south-east of the city, across from the church, against the wall of what used to be the graveyard. You can see it from the street at any time.",
+  "faq": [
+    {
+      "q": "Did Saint Otto really plant this lime?",
+      "a": "That is the legend. The tree is probably 300 to 400 years old, and Otto came in 1124."
+    },
+    {
+      "q": "Where is it?",
+      "a": "Beside the church of the Holy Family on ul. Klonowa, in the district of Płonia."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands on the street, against the churchyard wall."
+    }
+  ],
+  "trees": [
+    {
+      "id": "szc_001",
+      "name": "Saint Otto's Lime",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "300 to 400 years",
+      "age_min": 300,
+      "age_max": 400,
+      "age_basis": "source",
+      "girth_cm": 858,
+      "height_m": 25.5,
+      "location": {
+        "address": "church of the Holy Family, ul. Klonowa, Płonia, Szczecin",
+        "latitude": 53.351121,
+        "longitude": 14.733035,
+        "neighbourhood": "Płonia"
+      },
+      "story": "Bishop Otto of Bamberg came to Pomerania in 1124 to baptise the people, and the legend says he planted this lime. That would make it 900 years old. It is more likely 300 to 400. The trunk is short, knobbly and 8.58 metres around, and it leans on the wall of the old churchyard.",
+      "how_to_recognise": "You can recognise it by the short, knobbly trunk that leans on the churchyard wall.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Lipa_szerokolistna_%C5%9Bw._Ottona",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=547",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3262011.1938"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3262011.1938"
+      },
+      "access": "Free, on the street beside the church.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 858 cm (2013). Volunteer register updated December 2020. No newer dated photograph found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

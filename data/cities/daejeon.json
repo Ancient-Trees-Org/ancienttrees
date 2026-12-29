@@ -1,0 +1,72 @@
+{
+  "city": "Daejeon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Daejeon is a large city in the middle of South Korea. In the village of Goegok-dong, in Seo-gu, stands a zelkova of about 700 years, the only tree in the city that is a Natural Monument. Every summer, on the seventh day of the seventh lunar month, the people of the village gather in front of it for a rite. It stands in the open and is free to visit.",
+  "meta_description": "The Goegok-dong zelkova in Daejeon, South Korea, about 700 years old, where the village still gathers for a rite every summer.",
+  "hero_tree_id": "dje_001",
+  "oldest_tree_id": "dje_001",
+  "question_meta": "The oldest known tree in Daejeon is the Goegok-dong zelkova, thought to be about 700 years old and the only tree in the city that is a Natural Monument.",
+  "question_answer": "The great old tree of Daejeon is the Goegok-dong zelkova in Seo-gu, thought to be about 700 years old. It is the only tree in the city with the status of Natural Monument, and it is free to visit.",
+  "question_context": "In Korea a big zelkova is often the centre of a village. People sit in its shade, or hold it to be the tree that watches over the place. Goegok-dong has long seen this one as its guardian. The rite is called Chilseokje, after Chilseok, the seventh day of the seventh lunar month. In 2026 that day fell on 19 August, and about 200 residents came, together with the head of the district. The tree is Natural Monument No. 545. Its height is given as 17.8 metres in the heritage register. The register also says that the trunk is 11.3 metres round, but the Encyclopedia of Korean Culture has 9.2 metres and a height of 16 metres. The age of about 700 years is an estimate. If you go, expect some building work. A project of five years to improve the surroundings of the tree, with a pavilion and parking, was under way in 2026, along with work on the road, so there may be fences or a detour. There is no gate and no ticket.",
+  "faq": [
+    {
+      "q": "How old is the Goegok-dong zelkova?",
+      "a": "It is thought to be about 700 years old."
+    },
+    {
+      "q": "When is the village rite?",
+      "a": "On Chilseok, the seventh day of the seventh lunar month, which falls in summer. In 2026 it was 19 August."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes, it stands in the open at 985 Goegok-dong in Seo-gu and is free. Work around the tree was under way in 2026, so there may be a detour."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dje_001",
+      "name": "The Goegok-dong Zelkova",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 700 years",
+      "age_min": 600,
+      "age_max": 800,
+      "age_basis": "source",
+      "girth_cm": 1130,
+      "height_m": 17.8,
+      "location": {
+        "address": "985 Goegok-dong, Seo-gu, Daejeon",
+        "latitude": 36.286097,
+        "longitude": 127.354429,
+        "neighbourhood": "Goegok-dong village"
+      },
+      "story": "On the seventh day of the seventh lunar month the people of Goegok-dong gather in front of this zelkova for a rite, as the village has long done. In August 2026 about 200 residents came.\n\nIt has been the guardian of the village for generations, and it is the only tree in Daejeon that is a Natural Monument. It is thought to be about 700 years old. The heritage register gives a height of 17.8 metres and a trunk 11.3 metres round. The Encyclopedia of Korean Culture measures the trunk at 9.2 metres.",
+      "how_to_recognise": "You can recognise it by the trunk, 11.3 metres round in the heritage register, on a tree less than 18 metres tall. It stands in the open in the village of Goegok-dong.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362505450000",
+        "https://news.nate.com/view/20260819n22850",
+        "https://blog.naver.com/gjdudwo06721/224526298050",
+        "https://encykorea.aks.ac.kr/Article/E0075197"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 545 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362505450000"
+      },
+      "access": "Free, outdoors in the village. Works on the road and around the tree were under way in 2026, so expect fencing or a detour.",
+      "location_precision": "approximate",
+      "verify_notes": "Alive: Yonhap photo caption 2026-08-19, Chilseok tree rite with about 200 residents and the district head. Only Natural Monument tree in Daejeon. Girth conflicts: register 11.3 m, encyclopedia 9.2 m (height 16 m). Village guardian tree, rite every 7th day of 7th lunar month. Road works planned 4 August to 1 November 2026 (blog). Pin: register only; ko.wikipedia point is about 220 m away. Check which is right.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dje_001-the-goegok-dong-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362505450000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711214700.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

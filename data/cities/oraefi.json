@@ -1,0 +1,67 @@
+{
+  "city": "Öræfi",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Öræfi is the district below the glaciers in the south-east of Iceland, along the ring road. At Sandfell, a farm abandoned in 1947, one rowan is left standing in the grass. It was planted in 1923. The tree has seven trunks and can be seen from the road. Around it, low walls in the grass show where the farm buildings and the garden used to be.",
+  "meta_description": "At the abandoned farm of Sandfell in Öræfi one rowan is left, planted in 1923. It was Iceland's Tree of the Year in 2015.",
+  "hero_tree_id": "orf_001",
+  "oldest_tree_id": "orf_001",
+  "question_meta": "The most remarkable tree in Öræfi is the lone rowan of Sandfell, planted in 1923 at a farm that was abandoned in 1947.",
+  "question_answer": "The most remarkable tree in Öræfi is the rowan of Sandfell, planted in 1923. It stands alone at an abandoned farm just off the ring road, and it is free to visit.",
+  "question_context": "Sandfell was a farm from the age of settlement, and later a church and a vicarage. The last priest to live there, Eiríkur Helgason, came in 1918 and left in 1931. The rowan was planted in his time, in 1923, by his wife's sister Þorbjörg Oddbergsdóttir. It was put in a small garden above the farmhouse, inside a turf wall. The earliest known photograph of it, from 1929 or 1930, shows the priest's daughter Ingibjörg beside it.\n\nNobody has lived at Sandfell since 1947, and the farmhouse was pulled down in 1974. Low walls in the grass still show where the buildings were. The family has fenced a small memorial grove in the old vegetable garden.\n\nIn September 2015 the rowan was measured at 11.98 metres, with seven trunks between 90 and 150 centimetres round. Rowan is one of the few trees native to Iceland, but where this one came from is not known. Sandfell lies inside the area of Vatnajökull National Park, and a long, hard route to Hvannadalshnúkur begins here. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "Can you see the Sandfell rowan from the road?",
+      "a": "Yes. It stands alone in the grass and can be seen from the ring road."
+    },
+    {
+      "q": "How old is the Sandfell rowan?",
+      "a": "It was planted in 1923."
+    }
+  ],
+  "trees": [
+    {
+      "id": "orf_001",
+      "name": "The Rowan of Sandfell",
+      "species": "Rowan (Sorbus aucuparia)",
+      "age_estimate": "about 103 years",
+      "age_min": 102,
+      "age_max": 106,
+      "height_m": 11.98,
+      "location": {
+        "address": "Sandfell, off the ring road, Öræfi",
+        "latitude": 63.943775,
+        "longitude": -16.791435,
+        "neighbourhood": "Öræfi"
+      },
+      "story": "The farm has gone and its tree is still here. Þorbjörg Oddbergsdóttir, sister-in-law of the priest at Sandfell, planted this rowan in 1923, the year his younger son was born. A friend had sent it to her from Egilsstaðir. Sandfell was abandoned in 1947 and the farmhouse was pulled down in 1974. The rowan now stands alone in the grass below the mountain, on seven trunks, and can be seen from the ring road. It was almost twelve metres high when it became Iceland's Tree of the Year in 2015.",
+      "how_to_recognise": "You can recognise it by standing alone, the only tree in the grass at the old farm of Sandfell, with seven trunks rising from one base.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2019/02/ta2015.pdf",
+        "https://www.skog.is/2015-rowan/",
+        "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell/destination-sandfell"
+      ],
+      "access": "Free. A short gravel road leads from the ring road to Sandfell, where a hiking route to Hvannadalshnúkur begins.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "aerial imagery",
+        "ref": "Esri World Imagery, the only crown at the Sandfell farm site; Icelandic Forestry Association marker within 5 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "11.98 m, seven trunks of 90 to 150 cm round, measured 26 September 2015. State-owned land. PIN: the association's marker (63.9437433,-16.7915014) lands within about 5 m of the only crown in the field on Esri World Imagery (read 2026-12-29); pin set on that crown.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/SandfellTreArsins2015.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Rfreysteins, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:SandfellTreArsins2015.jpg",
+        "status": "approved",
+        "width": 2592,
+        "height": 3888,
+        "taken_month": 6,
+        "taken_month_basis": "the file page date, 2013-06-15",
+        "season_seen": "green"
+      }
+    }
+  ]
+}

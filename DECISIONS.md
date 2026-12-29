@@ -1,5 +1,25 @@
 # Decisions
 
+## 2026-12-29: the register is looked up before a country opens
+
+Hidde, after eight runs had started and he asked whether registers existed ("kijk je ook of er neit gewoon registers zijn?"): "lijkt me een goede check voor je aan een land begint". Each run had looked for itself, and Norway's turned out readable per tree only while its run was going, after the cities had been chosen. So the lookup now comes before the opening and decides how the run is set up.
+
+## 2026-12-29: Slovenia, and the empty big cities of six countries
+
+Hidde, on a table of thin cities and one of new countries: "ik zou slovenie doen en dan de lege steden die je net noemt". Slovenia had 5 trees. The cities: Birmingham, Leeds, Liverpool, Manchester; Calgary, Edmonton, Halifax, Winnipeg; Bern, Lugano, Lucerne; Malmo, Uppsala, Lund, Gothenburg; Bergen, Trondheim, Stavanger; Wellington, Auckland. The countries open for those cities only and close when their run is done. App first. South Africa followed a few minutes later ("en doe ook maar zuid afrika joh"): 3 trees and 9 app users without any press, for reach more than for Plus.
+
+## 2026-12-29: a country is measured by its big cities, not by its total
+
+Hidde: "hoe kijk je naar bomen per land wanneer is het een acceptabele hoeveelheid", "je wil mss een boom per grote stad ofzo". The session's rule of thumb, not a measured limit: 15 to 20 trees in the largest city, at least 4 and rather 8 to 10 in the other big ones with a few within walking distance, the 10 to 20 most famous trees elsewhere, and a photograph on half. Measured that way Seoul (9), Taipei (5), Jerusalem and Tel Aviv (1 each) and Mexico's cities after the capital were thin, and Singapore (5 of 34), Hong Kong (7 of 22) and Poland (about a third) lacked photographs. On his "start ze allemaal apart" each got a run of its own: trees for the cities, photographs for the other three. South Korea, Taiwan and Mexico open again for it and close when their run is done.
+
+## 2026-12-29: three countries filled before their press mails, as an exception
+
+The rule of the day before was no new trees of our own without a press appointment. Asked which countries on the January press list were too thin, Hidde chose to fill South Korea (13 trees, 33 mails), Finland (14, 9 mails) and Mexico (18, 6 mails) before the mails go: "korea is al bezig dus doe finland", "do a mexico run in a separate chat". The rule itself stands; each country closes again after its run.
+
+## 2026-12-29: own research opens in Taiwan, Israel, Iceland and Poland
+
+Hidde, choosing new countries with money to spend: "Lets start 3 saperate searches on taiwan isreal iceland", then on Poland "interesting to do another run on poland since we have a good register", and "i mean that you will look for trees in these countries not press", except Hong Kong and Singapore, "where we already have trees". The map was thin: Taiwan 9 trees, Iceland 4, Israel none; Poland had 142, of which Wroclaw 5, and 25 approved press mails for 1 to 5 February. So the four join `RESEARCH_OPEN_COUNTRIES` (findable.py), app first: no web page until a reader adds something. Taiwan, Israel and Iceland have no press date yet; they are open on his word, and come out when their run is done.
+
 ## 2026-12-28: the apps print a place under the name its reader uses
 
 Hidde walked through the Dutch Android app, saw every city label in English while the map under it said the Dutch name, and asked whether the others translate them. Airbnb and AllTrails do. "Ja, bouwen", for the two apps. This lifts the rule of 2026-12-14 that city and place names are never translated. Only what is printed changes: the English name stays the key that is stored, sent and grouped by, and the website stays as it is. The country beside a city went along, or a Dutch phone would read "Kopenhagen, Denmark". What a phone already stored for a tree of your own ("A tree in Copenhagen") keeps its words.

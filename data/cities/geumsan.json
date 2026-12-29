@@ -1,0 +1,92 @@
+{
+  "city": "Geumsan",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Geumsan is a county in South Chungcheong, in the middle of South Korea. At the temple of Boseoksa, on the mountain of Jinaksan, stands a ginkgo estimated at more than 1,000 years. It is said to have cried out loud at the liberation in 1945, at the war in 1950 and in the drought of 1992. The temple grounds are free and always open, and the leaves turn gold in early November.",
+  "meta_description": "The Boseoksa ginkgo in Geumsan, South Korea, over 1,000 years old and said to cry out before big events.",
+  "hero_tree_id": "gms_001",
+  "oldest_tree_id": "gms_001",
+  "question_meta": "The oldest known tree in Geumsan is the ginkgo of Boseoksa temple, estimated at more than 1,000 years. The temple grounds are free and always open.",
+  "question_answer": "The oldest tree we have mapped in Geumsan is the ginkgo of Boseoksa temple, estimated at more than 1,000 years when it was protected in 1990. The temple grounds are free and open at all times.",
+  "question_context": "The story of the ginkgo starts with the temple. Boseoksa is said to go back to 885, and by tradition the monk Jogu and his disciples planted the tree around that time. The heritage register keeps to a rounder figure, more than 1,000 years, estimated when it became Natural Monument No. 365. What the village tells about it is that it speaks. When something big is coming the tree makes a sound, and people name three occasions, the end of Japanese rule in 1945, the war in 1950 and the terrible drought of 1992. They consider it sacred and believe it protects them. It is 25.9 metres tall, and the trunk is 10.5 metres round. At its foot there is something the register finds remarkable as well, a mass of young shoots two to three metres high, too many to count. The temple has no closing day, and there is parking for 20 cars and 10 coaches. Do not leave it too late in the year if you want the colour. In 2026 the leaves had already fallen by 15 November.",
+  "faq": [
+    {
+      "q": "How old is the Boseoksa ginkgo?",
+      "a": "It was estimated at more than 1,000 years when it became a Natural Monument in 1990."
+    },
+    {
+      "q": "When does it turn gold?",
+      "a": "In early November. In 2026 the leaves were already on the ground by 15 November."
+    },
+    {
+      "q": "Is Boseoksa free to visit?",
+      "a": "Yes. The temple grounds are free and always open, and there is parking."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gms_001",
+      "name": "The Boseoksa Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "over 1,000 years",
+      "age_min": 1000,
+      "age_max": 1100,
+      "age_basis": "source",
+      "girth_cm": 1050,
+      "height_m": 25.9,
+      "location": {
+        "address": "709 Seokdong-ri, Nami-myeon, Geumsan, South Chungcheong",
+        "latitude": 36.054251,
+        "longitude": 127.474882,
+        "neighbourhood": "Boseoksa temple, Jinaksan"
+      },
+      "story": "This ginkgo is said to have cried out loud three times in the last century, at the liberation in 1945, at the war in 1950 and in the great drought of 1992. The village believes that it gives a warning when something big is about to happen.\n\nBy tradition the monk Jogu planted it with his disciples around 885, when Boseoksa temple was founded. The heritage register estimated it at more than 1,000 years when it was protected in 1990.\n\nIt is 25.9 metres tall and 10.5 metres round. Around the base grow countless young shoots, two to three metres high.",
+      "how_to_recognise": "You can recognise it by the trunk, 10.5 metres round, with a thicket of young shoots two to three metres high at its base. It stands in the grounds of Boseoksa temple.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000",
+        "https://blog.naver.com/ssardine1117/224511456586",
+        "https://www.ktriptips.com/kor/tourspot/125888",
+        "https://ko.wikipedia.org/wiki/금산_보석사_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 365 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000"
+      },
+      "access": "Temple grounds, free, open at all times, with parking.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when it turns gold; by mid-November the leaves can be down"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: blog visit dated 2026-11-15 (posted 2026-12-10), leaves already fallen. Designated 1990. Age about 1,000+ at designation. Numerous 2 to 3 m suckers at the base. Legend: planted by the monk Jogu and disciples around the founding of Boseoksa (885). Legend: it cried aloud at liberation in 1945, in the 1950 war and in the 1992 drought, and warns the village of big events. No storm or fire damage found. Pin: register and Korean Wikipedia coordinate about 25 m apart (independence of the Wikipedia point not certain).",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630583.jpg",
+        "status": "approved",
+        "width": 600,
+        "height": 800,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630587.jpg",
+          "status": "approved",
+          "width": 604,
+          "height": 784,
+          "season_seen": "green"
+        }
+      ]
+    }
+  ]
+}

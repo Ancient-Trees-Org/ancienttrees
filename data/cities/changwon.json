@@ -1,0 +1,73 @@
+{
+  "city": "Changwon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Changwon is a city in the south-east of South Korea, and one of its village trees became famous on television. The hackberry of Bukbu-ri appeared in the 2022 series Extraordinary Attorney Woo and was made a Natural Monument in October of the same year. It stands on a small hill behind Dongbu village, above the plain of the Nakdong river, and is thought to be about 500 years old. You can walk up at any time, but people live below it, so go quietly.",
+  "meta_description": "The hackberry from Extraordinary Attorney Woo stands on a hill in Changwon, South Korea. It is about 500 years old and free to visit.",
+  "hero_tree_id": "cgw_001",
+  "oldest_tree_id": "cgw_001",
+  "question_meta": "The oldest mapped tree in Changwon, South Korea, is the Bukbu-ri hackberry, the tree from Extraordinary Attorney Woo, about 500 years old.",
+  "question_answer": "The oldest tree we have mapped in Changwon is the Bukbu-ri hackberry, estimated at about 500 years. It is the tree from the 2022 series Extraordinary Attorney Woo, and it stands on a small hill behind Dongbu village in Daesan-myeon.",
+  "question_context": "Hackberries are the classic village tree of southern Korea, planted for shade, as a windbreak or to bring a place good fortune. This one is 16 metres high and 6.8 metres round, with a crown about 27 metres across. From its hill you look over the wide farmland on both sides of the Nakdong river. For the people of Dongbu it has long been the centre of the village. They regard it as sacred and hold a rite for it every year. In 1934, when the river flooded, the newspaper Dong-A Ilbo printed a photograph of villagers together with the tree. In 2022 Extraordinary Attorney Woo made the tree famous. South Korea declared the hackberry a Natural Monument on 7 October 2022. The heritage service gave the long tie between the tree and the village as a reason, along with its size, its wide crown and its place above the plain. Park at the village entrance and walk up from there. There is no ticket and no closing time. It is still an ordinary village with people at home, so keep your voice down.",
+  "faq": [
+    {
+      "q": "Where is the tree from Extraordinary Attorney Woo?",
+      "a": "In Changwon, on a small hill behind Dongbu village in Bukbu-ri, Daesan-myeon."
+    },
+    {
+      "q": "How old is the hackberry?",
+      "a": "About 500 years, according to the estimate in the national heritage register."
+    },
+    {
+      "q": "Can I visit the tree?",
+      "a": "Yes, it is free and open at all times. Park at the village entrance and walk up the hill. People live here, so walk quietly."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cgw_001",
+      "name": "The Bukbu-ri Hackberry",
+      "species": "Chinese Hackberry (Celtis sinensis)",
+      "age_estimate": "about 500 years",
+      "age_min": 400,
+      "age_max": 500,
+      "age_basis": "source",
+      "girth_cm": 680,
+      "height_m": 16,
+      "location": {
+        "address": "102-1 Bukbu-ri, Daesan-myeon, Uichang-gu, Changwon",
+        "latitude": 35.364722,
+        "longitude": 128.729444,
+        "neighbourhood": "Dongbu village, Bukbu-ri, Daesan-myeon"
+      },
+      "story": "This is the hackberry from Extraordinary Attorney Woo, the 2022 television series. The show made it famous, and in October of that year South Korea declared it a Natural Monument. The village had known it far longer. In November 1934 the newspaper Dong-A Ilbo printed a photograph of villagers with the tree during a flood, and a rite is still held for it every year. It stands on a low hill behind Dongbu village, above the wide plain of the Nakdong river, with a crown about 27 metres across. Its age is estimated at about 500 years. People live at the foot of the hill, so walk up quietly.",
+      "how_to_recognise": "You can recognise it by its broad crown, about 27 metres across on a tree only 16 metres high. It stands on the small hill behind Dongbu village, looking out over the river plain.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363805730000",
+        "https://ko.wikipedia.org/wiki/%EC%B0%BD%EC%9B%90_%EB%B6%81%EB%B6%80%EB%A6%AC_%ED%8C%BD%EB%82%98%EB%AC%B4",
+        "https://kbmaeil.com/article/20251125500502",
+        "https://v.daum.net/v/yb5l7LGkxJ",
+        "https://slownews.kr/143183"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 573 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363805730000"
+      },
+      "access": "Free, open at all times; park at the village entrance and walk up the small hill behind Dongbu village.",
+      "location_precision": "approximate",
+      "verify_notes": "The 'Extraordinary Attorney Woo' tree: made famous by the 2022 drama, designated a Natural Monument 7 October 2022. Stands on a hill over the Nakdong river plain, crown about 27 m. A 1934 Dong-A Ilbo photo shows villagers with the tree during a flood. Village still holds a yearly rite in the tenth month. Alive: November 2025 visit column. Register coordinate is 0,0; pin is Korean Wikipedia's (35 21 53 N, 128 43 46 E), one source only, so approximate. It is a village: walk quietly.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/cgw_001-the-bukbu-ri-hackberry.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363805730000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023041413111400.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

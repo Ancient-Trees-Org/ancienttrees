@@ -76,7 +76,7 @@ struct PlaceAnswer: Equatable {
         if a.ours.isEmpty, let top = found.first, top.kind == "t", top.how != "close", top.how != "part" {
             a.from = top
             // A town with one of our trees inside 5 km is not empty.
-            if (nearestKm ?? .infinity) >= 5 { a.card = top }
+            if (nearestKm ?? .infinity) >= EmptyPlace.emptyKm { a.card = top }
         }
         a.rest = Array(a.rest.prefix(max(2, 5 - a.ours.count)))
         return a
@@ -117,6 +117,17 @@ struct PlaceLink<Label: View>: View {
 enum EmptyPlace {
     /// Zoom 11 or so: a town and the country lanes around it.
     static let spanMetres: Double = 20_000
+    /// With one of our trees closer than this a place is not empty, in the
+    /// search and under the map alike.
+    static let emptyKm: Double = 5
+
+    /// Whether the map asks for a first tree: only where there is plainly
+    /// nothing (Hidde, 2026-12-29), never for a searched place, which has trees,
+    /// and never before the catalogue is there to say so.
+    static func asks(nearestKm: Double?, searching: Bool) -> Bool {
+        guard let km = nearestKm, !searching else { return false }
+        return km >= emptyKm
+    }
 
     /// Places matching the query, best first. Empty on any failure (offline),
     /// which the caller reads as "nothing matches", the honest thing to say

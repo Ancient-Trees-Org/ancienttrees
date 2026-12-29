@@ -1,0 +1,977 @@
+{
+ "source": "City of Espoo, GIS:Luonnonmuistomerkit (natural monuments)",
+ "endpoint": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx",
+ "licence": "CC BY 4.0, per the avoindata.fi listing \"Espoon luontoaineistot\"",
+ "fetched": "2026-12-29",
+ "note": "Finding list for verify passes. Not imported as map dots.",
+ "rows": [
+  {
+   "name": "Laaksolahden tammet",
+   "text": [
+    "15 suurta, satoja vuosia vanhaa tammea. Hyväkuntoisia.",
+    "24.11.1986",
+    "5778/86"
+   ],
+   "points": [
+    [
+     60.2450132,
+     24.7450876
+    ],
+    [
+     60.2444045,
+     24.7450843
+    ],
+    [
+     60.244722,
+     24.7456407
+    ],
+    [
+     60.2449617,
+     24.7451638
+    ],
+    [
+     60.2442788,
+     24.7444755
+    ],
+    [
+     60.2447628,
+     24.7455846
+    ],
+    [
+     60.2447978,
+     24.745539
+    ],
+    [
+     60.2448956,
+     24.7453917
+    ],
+    [
+     60.2448601,
+     24.7454374
+    ],
+    [
+     60.2443585,
+     24.7451237
+    ],
+    [
+     60.2449257,
+     24.7453449
+    ],
+    [
+     60.2442819,
+     24.7445535
+    ],
+    [
+     60.2442962,
+     24.7447389
+    ],
+    [
+     60.2443281,
+     24.7448369
+    ],
+    [
+     60.2449849,
+     24.7451259
+    ]
+   ]
+  },
+  {
+   "name": "Matinkylän rantamännyt",
+   "text": [
+    "Mäntyjä on viisi ja niiden ympärysmitta on 210-170 cm välillä. Itäisen rantatien mäntyryhmä.",
+    "18.03.1982",
+    "1280/82"
+   ],
+   "points": [
+    [
+     60.1443518,
+     24.7483423
+    ],
+    [
+     60.144256,
+     24.7488731
+    ],
+    [
+     60.1442652,
+     24.7486872
+    ],
+    [
+     60.1442923,
+     24.7484682
+    ],
+    [
+     60.1443633,
+     24.7481152
+    ]
+   ]
+  },
+  {
+   "name": "Kunnarlantien puukuja",
+   "text": [
+    "Lehmus, halkaisija 70 cm. Yhteensä 30 puuta. Korkeimmat puut ovat noin 28 m mittaisia, ympärysmitta vaihtelee 70 ja 280 cm välillä. Puut sijaitsevat Kunnarlantien molemmin puolin.",
+    "24.11.1986",
+    "5781/86"
+   ],
+   "points": [
+    [
+     60.2707026,
+     24.654306
+    ],
+    [
+     60.2703186,
+     24.6545906
+    ],
+    [
+     60.2696318,
+     24.6539886
+    ],
+    [
+     60.2703373,
+     24.6546623
+    ],
+    [
+     60.2711164,
+     24.6540241
+    ],
+    [
+     60.2701187,
+     24.6542903
+    ],
+    [
+     60.2709761,
+     24.6543868
+    ],
+    [
+     60.2712107,
+     24.654116
+    ],
+    [
+     60.2713039,
+     24.6540109
+    ],
+    [
+     60.2709884,
+     24.6542056
+    ],
+    [
+     60.2695356,
+     24.6539483
+    ],
+    [
+     60.2697045,
+     24.6540213
+    ],
+    [
+     60.2707775,
+     24.6542729
+    ],
+    [
+     60.2698976,
+     24.654132
+    ],
+    [
+     60.2699595,
+     24.6541785
+    ],
+    [
+     60.2703182,
+     24.6543719
+    ],
+    [
+     60.270238,
+     24.6543377
+    ],
+    [
+     60.2703122,
+     24.6547252
+    ],
+    [
+     60.2703975,
+     24.6545439
+    ],
+    [
+     60.2703611,
+     24.6545358
+    ],
+    [
+     60.2704703,
+     24.6545318
+    ],
+    [
+     60.2715505,
+     24.6538451
+    ],
+    [
+     60.271235,
+     24.6540609
+    ],
+    [
+     60.2712436,
+     24.6540499
+    ],
+    [
+     60.2711157,
+     24.6542268
+    ],
+    [
+     60.2709245,
+     24.6542384
+    ],
+    [
+     60.2708529,
+     24.6542587
+    ],
+    [
+     60.2707001,
+     24.6542899
+    ],
+    [
+     60.2707424,
+     24.6543181
+    ],
+    [
+     60.2705963,
+     24.6542191
+    ]
+   ]
+  },
+  {
+   "name": "Laaksolahden lehtikuuset",
+   "text": [
+    "Viisi 18-20 m korkeaa puuta, ympärysmitaltaan noin 2 m. Viisi lehtikuusta",
+    "24.11.1986",
+    "5786/86"
+   ],
+   "points": [
+    [
+     60.2433193,
+     24.7476915
+    ],
+    [
+     60.2433815,
+     24.7479174
+    ],
+    [
+     60.2433692,
+     24.7478668
+    ],
+    [
+     60.2432822,
+     24.7475914
+    ],
+    [
+     60.2432228,
+     24.7474442
+    ]
+   ]
+  },
+  {
+   "name": "Martin mänty",
+   "text": [
+    "Mänty on pystyyn kuollut ja kelottumassa. Kalliolla kasvava kilpikaarnainen mänty, ympärysmitta noin 200 cm. Kaupunkilosuhteissa ja alueellaan poikkeuksellisen kookas ja iäkäs yksilö",
+    "17.09.2003",
+    "YL § 21"
+   ],
+   "points": [
+    [
+     60.1456498,
+     24.6561358
+    ]
+   ]
+  },
+  {
+   "name": "Erik Bassen tien tammet",
+   "text": [
+    "Kuusi tammea tien eteläpuolella kerrostalojen lähiympäristössä.",
+    "21.03.1984",
+    "1518/84"
+   ],
+   "points": [
+    [
+     60.1927242,
+     24.6058543
+    ],
+    [
+     60.192885,
+     24.6082981
+    ],
+    [
+     60.1926897,
+     24.6066518
+    ],
+    [
+     60.1928599,
+     24.6081712
+    ],
+    [
+     60.1927229,
+     24.6059424
+    ],
+    [
+     60.192656,
+     24.606177
+    ]
+   ]
+  },
+  {
+   "name": "Luukin niinipuut",
+   "text": [
+    "5 lehmusta. Myös Lahnuksen viisi metsälehmusta. Lehmukset ovat 20-30 m korkeita, ympärysmitta 250-300 cm välillä. Puut yli 200 vuotta vanhoja.",
+    "23.04.1949",
+    "1586/49"
+   ],
+   "points": [
+    [
+     60.317569,
+     24.710362
+    ],
+    [
+     60.317541,
+     24.710232
+    ]
+   ]
+  },
+  {
+   "name": "Santaharjun männyt",
+   "text": [
+    "Seitsemän yli 150 vuotiasta kilpikaarnaista lakkapäätä. Suurimpien puiden ympärysmitta on yli 200 cm. Myös nimi Vanhankartanon mäntyryhmä.",
+    "29.07.1976",
+    "6760/76"
+   ],
+   "points": [
+    [
+     60.2952102,
+     24.7363726
+    ],
+    [
+     60.2952355,
+     24.7365602
+    ],
+    [
+     60.2952465,
+     24.736513
+    ],
+    [
+     60.2952642,
+     24.7364911
+    ],
+    [
+     60.29525,
+     24.736369
+    ],
+    [
+     60.295217,
+     24.7361561
+    ]
+   ]
+  },
+  {
+   "name": "Kilon tammet",
+   "text": [
+    "8 kpl 150-250 vuotta vanhaa puuta. Korkeus vaihtelee välillä 16-25 m ja ympärysmitta 180-360 m.",
+    "09.08.1956",
+    "7134/56"
+   ],
+   "points": [
+    [
+     60.225899,
+     24.7637182
+    ],
+    [
+     60.2259789,
+     24.7635081
+    ],
+    [
+     60.2258536,
+     24.7642977
+    ],
+    [
+     60.2260609,
+     24.7634985
+    ],
+    [
+     60.2259018,
+     24.7627818
+    ],
+    [
+     60.2258144,
+     24.7641681
+    ],
+    [
+     60.2258624,
+     24.7634499
+    ],
+    [
+     60.225817,
+     24.7632622
+    ]
+   ]
+  },
+  {
+   "name": "Kurttilantien kaksi katajaa",
+   "text": [
+    "Katajia on kaksi, ne ovat pylväsmäisiä ja niiden korkeudet ovat 7 m ja 8,5 m. Myös Muulon katajat.",
+    "02.10.1969",
+    "7967/69"
+   ],
+   "points": [
+    [
+     60.1707517,
+     24.6083812
+    ],
+    [
+     60.1708019,
+     24.6084849
+    ]
+   ]
+  },
+  {
+   "name": "Hanabäckin tammet",
+   "text": [
+    "Puita on kolme, joista yksi kasvaa Paciuksen tien varrella ja kaksi vajaan 100 m etäisyydellä Bodominjärven rannasta.",
+    "20.04.1988",
+    "552/88"
+   ],
+   "points": [
+    [
+     60.2441103,
+     24.6817891
+    ],
+    [
+     60.2443471,
+     24.6820596
+    ],
+    [
+     60.2435488,
+     24.6876493
+    ]
+   ]
+  },
+  {
+   "name": "Smedsin tammet",
+   "text": [
+    "Kolme tammea, joista vanhin on yli 400 vuotias",
+    "16.09.1980",
+    "Rak.hall.päät.12822/80"
+   ],
+   "points": [
+    [
+     60.2672881,
+     24.6920408
+    ],
+    [
+     60.2672769,
+     24.6919932
+    ],
+    [
+     60.2672013,
+     24.6908912
+    ]
+   ]
+  },
+  {
+   "name": "Ståhlentien kataja",
+   "text": [
+    "Noin 6 m korkea, kapea kataja. Myös nimi Vanhankartanon (Kalajärven) kataja.",
+    "07.04.1987",
+    "1718/87"
+   ],
+   "points": [
+    [
+     60.2984421,
+     24.7425739
+    ]
+   ]
+  },
+  {
+   "name": "Vanhankartanontien tammi",
+   "text": [
+    "Tammen ympärysmitta on yli 400 cm. Myös nimi Vanhankartanontien tammi.",
+    "01.06.1983",
+    "2366/83"
+   ],
+   "points": [
+    [
+     60.2534689,
+     24.7291873
+    ]
+   ]
+  },
+  {
+   "name": "Niipperin tammi",
+   "text": [
+    "Tammi on noin 400 vuotias, ympärysmitta on 480 cm ja korkeus 25 m. Luonnonmuistomerkille myönnetty osittainen lakkautus (Asianumero 943/11.01.02/2026). Rauhoitus puretaan osittain siten, että vaaralliseksi muuttuneita revenneitä oksahaaroja saa typistää niin, että jäljelle jäävä osa oksasta ei ole vaarassa revetä lisää. Muutoin tammen rauhoitus jää edelleen voimaan, eikä tammen runkoa ja muita oksia saa vahingoittaa.",
+    "18.03.1949",
+    "1194/49"
+   ],
+   "points": [
+    [
+     60.2702836,
+     24.7480316
+    ]
+   ]
+  },
+  {
+   "name": "Lintuvaarantien tammi",
+   "text": [
+    "Puu on elinvoimainen, noin 20 m korkea ja ympärysmitaltaan noin 180 cm",
+    "13.11.1986",
+    "5516/86"
+   ],
+   "points": [
+    [
+     60.2331021,
+     24.8133772
+    ]
+   ]
+  },
+  {
+   "name": "Ekbackan tammi",
+   "text": [
+    "Kolmen tammen ryhmä, jotka kasvaneet yhteen tyvestä. Tyven ymp.mitta on 700 cm ja ylempänä runkojen ymp.mitta on n. 300 cm. Korkeus 25 m ja ikä n. 300 v. Tämä on Espoon paksuin ja Suomen toiseksi paksuin tammi.Turuntie 96 (Kilon) tammi",
+    "16.11.1956",
+    "11403/56"
+   ],
+   "points": [
+    [
+     60.225043,
+     24.7632582
+    ]
+   ]
+  },
+  {
+   "name": "Edelfeltin huvilan tammi",
+   "text": [
+    "Tammi on 200-350 vuotias ja n. 20 m korkea.",
+    "24.11.1986",
+    "5782/86"
+   ],
+   "points": [
+    [
+     60.2154519,
+     24.7726496
+    ]
+   ]
+  },
+  {
+   "name": "Suvelan tammi",
+   "text": [
+    "Puu on noin 150 vuotias, se kasvaa kerrostalon edessä jalkakäytävän ja tien välissä.",
+    "19.05.1999",
+    "Ymp.laut.päätös § 15"
+   ],
+   "points": [
+    [
+     60.2024383,
+     24.6648236
+    ]
+   ]
+  },
+  {
+   "name": "Seitsenhaarainen kuusi",
+   "text": [
+    "Ympäristö- ja rakennuslautakunta päätti lakkauttaa Espoon Tapiolassa sijaitsevan kuusen rauhoituksen luonnonmuistomerkkinä. Lupa- ja valvontavirasto on 21.1.2026 antamassaan lausunnossaan puoltanut rauhoituksen lakkauttamista: ”Kun luonnonmuistomerkkinä rauhoitettu puu on kaatunut ja alkanut lahota, sen rauhoittamisen jatkamiselle ei ole enää perusteita, jolloin rauhoitus voidaan lakkauttaa.” . Puu oli rauhoitettu sen erikoisuuden vuoksi. Tunnettiin myös nimillä Seitsenhaarainen kuusi ja Itämetsän monihaarainen kuusi.",
+    "26.08.1982",
+    "3676/82"
+   ],
+   "points": [
+    [
+     60.171147,
+     24.8223133
+    ]
+   ]
+  },
+  {
+   "name": "Nelihaarainen koivu",
+   "text": [
+    "Puu on rauduskoivu, ja se on syntynyt siten, että neljä tainta on lähtenyt kasvamaan yhtä aikaa kiinni toisissaan. Puun korkeus on 25 m ja ympärysmitta tyvessä 260 cm. Myös nimi Koukkuniemen nelihaarainen koivu.",
+    "29.07.1976",
+    "6751/76"
+   ],
+   "points": [
+    [
+     60.1517693,
+     24.758278
+    ]
+   ]
+  },
+  {
+   "name": "Suvisaariston kataja",
+   "text": [
+    "Suora ja komea 5-6 m korkea pylväskataja.",
+    "07.04.1987",
+    "1715/87"
+   ],
+   "points": [
+    [
+     60.1251136,
+     24.7137969
+    ]
+   ]
+  },
+  {
+   "name": "Soukan mänty",
+   "text": [
+    "Mänty on noin 20 m korkea ja sen ympärysmitta on noin 300 cm. Se on noin 400 vuotias ja kelottumassa.",
+    "06.03.1969",
+    "2035/69"
+   ],
+   "points": [
+    [
+     60.1416752,
+     24.6611942
+    ]
+   ]
+  },
+  {
+   "name": "Hanikan mänty",
+   "text": [
+    "Puu on ympäristössään huomiota herättävä, kilpikaarnainen, noin 25 m korkea ja ympärysmitaltaan noin",
+    "24.11.1986",
+    "5788/86"
+   ],
+   "points": [
+    [
+     60.1289876,
+     24.6948677
+    ]
+   ]
+  },
+  {
+   "name": "Soukansalmen kuusi",
+   "text": [
+    "Kuusi on ulkomuodoltaan harmonisen näköinen ja oksisto kapenee tasaisesti latvaa kohti. Puun korkeus on noin 28 m ja ympärysmitta 210 cm.",
+    "31.10.1990",
+    "1206/90"
+   ],
+   "points": [
+    [
+     60.1240251,
+     24.6754539
+    ]
+   ]
+  },
+  {
+   "name": "Soukansalmentien mänty",
+   "text": [
+    "Puu on noin 150 vuotias ja erottuu selvästi ympäristön puista kookkaampana ja jykevämpänä. Myös nimi Kasavuorentien mänty.",
+    "15.07.1980",
+    "5568/80"
+   ],
+   "points": [
+    [
+     60.133745,
+     24.6706185
+    ]
+   ]
+  },
+  {
+   "name": "Soukan tammi",
+   "text": [
+    "Tammi on istutettu 1870-luvulla. Sen korkeus on noin 19 m ja ympärysmitta 230 cm.",
+    "05.08.1975",
+    "6493/75"
+   ],
+   "points": [
+    [
+     60.1397776,
+     24.659205
+    ]
+   ]
+  },
+  {
+   "name": "Markuksen mänty",
+   "text": [
+    "Komea kilpikaarnainen mänty, ympärysmitta yli 250 cm. Kaupunkiolosuhteissa ja alueellaan poikkeuksellisen kookas ja iäkäs yksilö.",
+    "17.09.2003",
+    "YL § 20"
+   ],
+   "points": [
+    [
+     60.1398563,
+     24.6472202
+    ]
+   ]
+  },
+  {
+   "name": "Kavallinmäen tammi",
+   "text": [
+    "Tammen ympärysmitta on 3,60 m, mitattuna n. 0,5 m:n korkeudelta.",
+    "12.11.2015",
+    "4095/2015"
+   ],
+   "points": [
+    [
+     60.2237655,
+     24.7441913
+    ]
+   ]
+  },
+  {
+   "name": "Nummitien tammi",
+   "text": [
+    "Puu on korkeimpia Espoo tammista, noin 30 m, ympärysmitta on 270 cm ja ikä noin 150 v. Myös nimi Jupperinmäen tammi.",
+    "20.03.1965",
+    "30509/65"
+   ],
+   "points": [
+    [
+     60.2528186,
+     24.7598236
+    ]
+   ]
+  },
+  {
+   "name": "Vallikadun tammi",
+   "text": [
+    "Jykevä, ympärysmitaltaan yli 300 cm ja iältään n. 350 vuotias tammi on yksi Espoon komeimmista tammista. Myös nimi Mäkkylän tammi.",
+    "07.12.1978",
+    "5615/78"
+   ],
+   "points": [
+    [
+     60.2276701,
+     24.8224859
+    ]
+   ]
+  },
+  {
+   "name": "Bembölen tammi",
+   "text": [
+    "Yli 300 vuotias kaksihaarainen tammi. Runkojen ympärysmitat ovat 190 ja 185 cm ja korkeus noin 21 m. Myös nimi Kunnarlantien tammi.",
+    "18.12.1978",
+    "10440/78"
+   ],
+   "points": [
+    [
+     60.2252439,
+     24.6697034
+    ]
+   ]
+  },
+  {
+   "name": "Viherlaakson lehmus",
+   "text": [
+    "Metsälehmus on noin 16 m korkea, sen ympärysmitta on noin 225 cm ja latvus on 15 m levyinen. Myös nimi As.oy Kaunismäen lehmus.",
+    "02.12.1986",
+    "5927/86"
+   ],
+   "points": [
+    [
+     60.2263252,
+     24.7445109
+    ]
+   ]
+  },
+  {
+   "name": "Tuomarilan tammi",
+   "text": [
+    "Puu on yli 20 m korkea, hyväkuntoinen ja erittäin kauniin muotoinen. Myös nimi Palotien tammi.",
+    "07.04.1987",
+    "1717/87"
+   ],
+   "points": [
+    [
+     60.2023989,
+     24.6888532
+    ]
+   ]
+  },
+  {
+   "name": "Sakkolantien tammi",
+   "text": [
+    "Tammen ympärysmitta on noin 350 cm ja pituus noin 18 m.",
+    "27.03.1958",
+    "Hels.kaup.hall.päätös § 1045"
+   ],
+   "points": [
+    [
+     60.1939532,
+     24.8081326
+    ]
+   ]
+  },
+  {
+   "name": "Muuralantien tammi",
+   "text": [
+    "Tammi on hyväkuntoinen ja kauniin muotoinen. Sen korkeus on noin 31 m ja ympärysmitta noin 300 cm. Pappilanmäen tammi.",
+    "07.04.1987",
+    "1716/87"
+   ],
+   "points": [
+    [
+     60.2089225,
+     24.6429726
+    ]
+   ]
+  },
+  {
+   "name": "Dahlin metsälehmus",
+   "text": [
+    "Puu on hyväkuntoinen ja kaunismuotoinen ja useita satoja vuosia vanha.",
+    "24.11.1986",
+    "5783/86"
+   ],
+   "points": [
+    [
+     60.209282,
+     24.6693136
+    ]
+   ]
+  },
+  {
+   "name": "Kontiontien lapinkuusi",
+   "text": [
+    "Kerrostalon pihalla kasvava kuusi muistuttaa kapeaa lapinkuusta. Puun korkeus on noin 20 m.",
+    "30.06.1980",
+    "5171/80"
+   ],
+   "points": [
+    [
+     60.1771503,
+     24.8165813
+    ]
+   ]
+  },
+  {
+   "name": "Veteraanikuusi",
+   "text": [
+    "Douglaskuusi, joka on istutettu 12.10.1980 veteraanijärjestölle vuokratulle tontille.",
+    "17.11.1981",
+    "Kaup.hall.päätös § 22"
+   ],
+   "points": [
+    [
+     60.2942807,
+     24.5157569
+    ]
+   ]
+  },
+  {
+   "name": "Punatorpan metsälehmus",
+   "text": [
+    "Rungon ympärysmitta on noin 330 cm ja oksiston suurin halkaisija noin 18 m. Rungon tyvi on kierteinen.",
+    "01.12.1989",
+    "YMT 51/1989"
+   ],
+   "points": [
+    [
+     60.3218897,
+     24.7155371
+    ]
+   ]
+  },
+  {
+   "name": "Koivurannan tammi",
+   "text": [
+    "Tammen ikä on 400 - 450 vuotta ja ympärysmitta noin 490 cm. 1,5 metrin korkeudessa puu jakautuu kolmeen tasapaksuun haaraan.",
+    "20.04.1988",
+    "553/88"
+   ],
+   "points": [
+    [
+     60.2461537,
+     24.6832882
+    ]
+   ]
+  },
+  {
+   "name": "Uddenin tammi",
+   "text": [
+    "Tammi on komea, 400 - 450 vuoden ikäinen. Ympärysmitta on noin 400 cm.",
+    "20.04.1988",
+    "554/88"
+   ],
+   "points": [
+    [
+     60.2446931,
+     24.684823
+    ]
+   ]
+  },
+  {
+   "name": "Leinon tammi",
+   "text": [
+    "Tammi on 20 m korkea, ympärysmitta on 430 cm. Puu on noin 400 vuotias.",
+    "12.11.1952",
+    "6781/52"
+   ],
+   "points": [
+    [
+     60.2455571,
+     24.6860946
+    ]
+   ]
+  },
+  {
+   "name": "Heinmäenkujan tammi",
+   "text": [
+    "näkyvällä paikalla. Myös nimellä Heininiemenkujan tai Heinmäenkujan tammi.",
+    "08.06.1987",
+    "4067/87"
+   ],
+   "points": [
+    [
+     60.2353474,
+     24.7210576
+    ]
+   ]
+  },
+  {
+   "name": "Vilniementien mänty",
+   "text": [
+    "Mänty sijaitsee pienen mäen päällä jalkakäytävän vieressä.",
+    "19.02.1987",
+    "864/87"
+   ],
+   "points": [
+    [
+     60.2349846,
+     24.7243246
+    ]
+   ]
+  },
+  {
+   "name": "Heinniemen lehmus",
+   "text": [
+    "Lehmus on noin 15 m korkuinen ja ympärysmitaltaan noin 150 cm.",
+    "24.11.1986",
+    "5785/87"
+   ],
+   "points": [
+    [
+     60.2354069,
+     24.7182354
+    ]
+   ]
+  },
+  {
+   "name": "Myllykylän tammi",
+   "text": [
+    "Tammi on yli 300 vuotias, sen ympärysmitta on yli 200 cm. Puu on huonokuntoinen. Jahtitien tammi.",
+    "02.07.1979",
+    "5662/79"
+   ],
+   "points": [
+    [
+     60.2310884,
+     24.7092898
+    ]
+   ]
+  },
+  {
+   "name": "Latokasken mänty",
+   "text": [
+    "Mänty on rauhoitettu erikoisen muotonsa ja hallitsevan sijaintinsa perusteella.",
+    "21.03.1984",
+    "1519/84"
+   ],
+   "points": [
+    [
+     60.1771792,
+     24.6696113
+    ]
+   ]
+  }
+ ]
+}

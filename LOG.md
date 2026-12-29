@@ -1,11 +1,328 @@
 # LOG
 
+## 2026-12-29 session: the iPhone no longer downloads the whole catalogue at every start
+
+- **Every cold launch fetched all trees, walks, species and browse files again (3.6 MB over the line, 16 MB unpacked), even when nothing had changed.** Measured on the simulator: 3.6 MB received per launch before, 10 KB after. iOS calls a launch "active" too, so the check meant for coming back to the app ran before the saved copy had been read, had no version to compare, and took everything. Seen in the simulator: two launches in a row on the live version, both files rewritten both times.
+- **Fixed in CatalogueStore:** a refresh waits for the saved copy first. Both checks stay, at launch and on coming back (Hidde, 2026-10-21). In the simulator an unchanged version leaves the files alone and an outdated copy is replaced within seconds.
+- It also closes a second fault from the same order: the saved copy could finish reading after the new one had arrived and put the old trees back on screen until the next check.
+- CatalogueRefreshTests: three tests, red before the fix, green after. All unit tests green on iOS 18.6 and 26.5.
+- Android read, not changed: it reads the saved copy before it asks, and skips the first return.
+- Goes out with iPhone 1.1.1 (Hidde: "Ja, erbij"); nothing was archived or uploaded.
+
+## 2026-12-29 reader judge: one app tree held, nothing else waiting
+
+- **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.
+- Empty lists: copyright notices, the photo queue, reports, note checks, readers' edits, new notes, feedback. reader_backlog `--unjudged` showed 0 at the start and the end.
+
+## 2026-12-29 session: the Petaluma pepper tree is live, and the second question to its reader is gone
+
+- **New: The Pepper Tree of Eighth Street, Petaluma** (pmc_001), a reader's tree with a huge burled trunk. It was held as private ground.
+- **The pin is an estimate**: the middle of Eighth Street, up to about 400 metres off. The page says so. The street was looked at on Street View and from the air, and the tree was not found. That it shows from the sidewalk is assumed.
+- **The mail planned for 30 December is withdrawn** (submission 3238). Hidde: "i just dont want you to repeat questions", and about whether it can be seen from the sidewalk: "obviously a yes than dont ask". Both are in BRIEF_READER_JUDGE.md now.
+- The reader calls it a Heritage Tree of the town. The city's register, last updated in 2006, does not list it, so the page does not say it.
+## 2026-12-29 session: Slovenia, 23 new trees in the app
+
+- **In the app after the next deploy, no web pages**: Slovenia goes from 5 to 28 trees. Maribor 5 (the Old Vine, over 400 years old; the Betnava plane, 7.85 m round; the Radvanje plane; the oak by the Judgement Tower; the ginkgo on Slomškov trg), Ljubljana from 4 to 7, Ptuj 2, and one each in Bled, Vrba, Portorož, Strane, Predjama, Črna na Koroškem, Radeče, Kočevska Reka, Kostanjevica, Brežice, Orlek, Trdkova and Gorenja Trebuša.
+- **Photographs**: 8 of the 23, from Wikimedia, all looked at. Below the half that was asked: Commons has almost nothing usable of the city trees.
+- **Two wrong pins put right**: the two planes on Streliška in Ljubljana stood about 250 m from where they are. The official register and OpenStreetMap agree within 3 m.
+- **Not reached**: Ljubljana has 7 of about 8. Bohinj, Celje and Piran town have none (Bohinj's great spruces are deep in the forest, Celje's two giant planes stand among farm buildings).
+- **Thin**: the planes of Fužine, Ajdovščina, Ptuj and Bled rest on the official register alone, without a size or an age, and no recent proof of life. Napoleon's Oak has its story from a hikers' page only.
+- 16 leads with their reason in data/leads/_famous-slovenia.json, and the 391 trees of national importance with coordinates in data/research/slovenia-register-trees.json. Slovenia is closed again in findable.py. No press work, no mails. About 330k tokens, over the 300k planned.
+
+## 2026-12-29 session: photographs for the Singapore trees, from 5 to 13
+
+- **What changed in the product:** eight more trees in Singapore have a photograph, 13 of 34 instead of 5. The asked 17 was not reached: the open sources ran dry. New: the Terap Nasi and the Earpod Tree in Fort Canning, the Mangrove Apples of Chek Jawa, and in the Botanic Gardens the Sausage Tree, the Saga Tree, the West Indian Locust Tree, the Penaga Laut and the Marsh Pulai.
+- **How they were matched:** each beside the NParks register's own picture of that tree (looked at, never copied). Most of it came from one visitor's walk of August 2012 on Wikimedia, where every tree has its name in the title and a time; earlier sweeps missed it because those files carry no position. Least certain is the terap: matched on its side stem and on being taken three minutes before the Madras Thorn 55 metres away.
+- **Left out:** a tall tree by Corner House (33 m from the Kempas, 32 m from the Chengal Pasir, sign unreadable) and a wall of leaves that is probably the African Butter Tree. Both held in data/photo-queue.json. The Burmese Banyan has only a picture of hanging roots.
+- **For Hidde, one possible request:** the National Parks Board has a good picture of all 21 trees still without one, and its terms ask for written consent. One yes would cover them all. Nobody was written to.
+- **Still without a photograph, best known first:** the Kapok of Seah Im Road, the Banyan of Tiong Bahru Park, the Burmese Banyan, the Baobab, the Cannon Ball Tree, the Bodhi Tree of Pearl's Hill, the Tamalan of Fort Canning, the Mandela Tree, and 13 more in the Gardens.
+- Searched: Wikimedia by position, by category and by species name, and iNaturalist around every pin. Openverse (Flickr) refused us for the day and Wikimedia's text search was too busy, so those two are not exhausted.
+
+## 2026-12-29 session: four British cities, 13 new trees in the app
+
+- **New in the app:** Birmingham from 1 to 6 trees, Leeds from 2 to 4, Liverpool from 4 to 8, Manchester from 5 to 7. Titles are in eight languages. They are app first, so no web page.
+- **The three best:** the sweet chestnut of Elmdon Park next to Birmingham (dated to 1518 from its growth rings), the hollow oak by the moat of Dunham Massey outside Manchester (over 500 years by the National Trust's sign, propped since 2023), the Great Oak of Eastham across the water from Liverpool (over 500 years, about 5.35 metres round, 2 km from the yew we already had).
+- **Photographs:** only the Dunham Massey oak has one. The Eastham Yew, which we already had, got its first. Of the other twelve there is no photograph we may use.
+- **Pins:** eight confirmed. Five are approximate: the cedar in Harborne, the copper beech in the Botanical Gardens, the plane in Prince's Park and the two trees in Birkenhead Park.
+- **Short of the aim** of about 8 each, on purpose: Leeds has 4, because the old oaks of Harewood, Roundhay and Temple Newsam have no spot anybody wrote down. Birmingham has 6 and Manchester 7.
+- **Not certain:** the last proof that the Elmdon chestnut lives is a photograph of November 2020. That the oak photographed in Moseley Bog is the 300-year-old one the Wildlife Trust names is likely, not stated. Titles were written by AI and not read by native speakers.
+- What was left out waits with its reason in data/leads/ (birmingham-uk, leeds, liverpool, manchester). The United Kingdom is closed again in findable.py. No press work, no mails. About 420k tokens by estimate, over the 350k asked for.
+
+## 2026-12-29 session with Hidde: the other notifications say who it was too
+
+- **Live with this commit, iPhone and Android, no new build needed.** Hidde: "heb je de les naar vergelijkbare berichten en andere talen doorgepakt". Every notification about people was checked, in all nine languages:
+  - several photos liked by one person: "Anna liked 2 of your photos" (it said "liked your photo", whatever the number);
+  - two people: "Anna and Ben liked your photos", "Anna and Ben now follow you" (it said "2 people"); too long for a line, or a private profile, and the number comes back;
+  - several notes by one person: "Anna left you 2 notes", with the first note under it (it said "2 new notes on your trees");
+  - a heart and a note by the same person: the note, with its words (it said "New likes and notes for you");
+  - one photo: "Anna shared a new photo" (it said "shared a tree", also for a photo of a tree already on the map).
+- German: "Ein Besucher gefällt dein Foto" was wrong grammar, now "mag".
+- Left alone: photos of saved trees keep no name in the title (Hidde, 2026-12-27).
+
+## 2026-12-29 session: Bern, Lucerne and Lugano, 15 new trees in the app
+
+- **New in the app**: Bern is new with 5 trees, Lugano new with 4, Lucerne from 1 to 7. Titles are in nine languages. They are app first, so no web page.
+- **The three best**: the elm of the Vögeligärtli in Lucerne (33 metres tall and 5 round, near the station, after eight large elms died there in 2022), the weeping beech of Dreilindenpark in Lucerne (wider than it is tall), the four planes of Parco Ciani in Lugano that hang out over the lake.
+- **Why December found nothing**: it concluded Bern and Lucerne had no public tree list. Both cities publish theirs as open data, and tree surveyors measured the big trees of Lugano in 2012 with GPS points. 13 of the 15 pins are confirmed on the aerial photograph of 2024.
+- **No photographs.** One plane in Parco Ciani has a usable picture, but its GPS is 26 metres from ours, so it may be the tree beside it. All 15 wait for readers.
+- **Thin**: the California bay at Villa Saroli was last recorded in 2012, and its story says so. Lucerne's measurements are from June 2021, because the city's download did not answer.
+- **Left out**: the thickest tree in Switzerland (14.48 metres, in Lucerne), because nobody says where it stands; a poplar of 8.25 metres and four sequoias in Lucerne, between private gardens; several oaks in Bern whose exact trunk we cannot point out; the big sequoia on Lugano's lakefront, no exact spot. All are in data/leads. Bern stopped at 5, not 8, and Winterthur was not started.
+- Switzerland is closed again for own research. About 560k tokens, over the 300k asked for.
+
+## 2026-12-29 session: South Africa, 24 new trees in the app
+
+- **New in the app**: 3 to 27 trees. Cape Town from 1 to 8, Stellenbosch, Somerset West, Pretoria and Knysna 2 each, and one each in Durban, Johannesburg, Houwhoek, Albertinia, Mossel Bay, Hoekwil, Hogsback, Kruger and Leydsdorp. Titles in eight languages. App first, no web page.
+- **The three best**: the Wonderboom in Pretoria (one fig with 13 trunks, about 1,000 years), the Treaty Tree in Cape Town (the milkwood where the Dutch gave up the Cape in 1806), the blue gum of the Houw Hoek Hotel (planted on 28 August 1850 for a birth).
+- **Walk**: four trees in Arderne Gardens, two in the Company's Garden.
+- **Two wrong pins put right**: the Sagole Baobab moved 1.3 km and the Big Tree of Tsitsikamma about 400 metres, both onto several GPS fixes that agree.
+- **The reader's tip** (Wedding Tree, tip 937) was already live since 20 November as cpt_001; its stale lead is gone.
+- **Photographs**: 19 of 24, from iNaturalist and one from Wikimedia, all looked at. None for the pear, the Treaty Tree, the Kweekskoolboom, Van der Stel's Oak and the Johannesburg poplar.
+- **Not certain**: the pin of the rubber fig is approximate, and which of Durban's two banyans is the listed one rests on two of three observers. Van der Stel's Oak was last seen in 2021. The Leydsdorp fee and caretaker come from older visitor reports. The Japanese and Korean titles were not read by native speakers.
+- **Johannesburg and Pretoria stayed under four each**: the other listed trees stand in a residential complex, a school or behind the university's gates, or have no recent sign of life. The great Buffelsdrift baobab has photographs and an exact pin but stands on a farm that nobody says receives visitors. Seventeen leads and five blocked in data/leads/_famous-south-africa.json.
+- South Africa is closed again in findable.py. No press work, no mails. About 340k tokens, an estimate.
+
+## 2026-12-29 session: four Swedish cities, 14 new trees in the app
+
+- **New in the app**: Malmö from 1 to 7, Uppsala is new with 4, Gothenburg from 5 to 7, Lund is new with 2. Titles are in eight languages. App first, so no web page.
+- **The three best**: the plane in Raoul Wallenbergs park in Malmö (about 6.25 m round, called Sweden's largest in a 2003 book), the laurels of Linnaeus in Uppsala (about 250 years in tubs, their leaves still go to the honorary doctors), Vretatallen near Uppsala (a pine people hammered nails into against toothache).
+- **Photographs**: 1 of 14, the great spruce of Uppsala (CC0, looked at). The other current pictures we found do not allow commercial use, and Wikimedia refused many of our searches today, so a photo pass can still find more.
+- **Short of the aim**: Gothenburg 7 and not 10, Lund 2 and not 4. Gothenburg's county list dates from 2011 and gives no sign that a tree still stands; around Lund the protected trees have no size or recent sighting.
+- **Repaired**: Gothenburg's page said the Torslanda lime was for eighty years the city's only protected tree. The national register has another one at Kviberg since 1991, so that is gone.
+- **Not certain**: the savings bank oak rests on Wikipedia ("is said to") and the map, with no recent sighting. Size of the Uppsala spruce comes from walkers. Pins in Lund's garden, of the laurels and of the savings bank oak are approximate. Malmö's girths are worked out from the city's trunk diameters.
+- **Left out on purpose**: the hollow oak of Nåntuna lund, over 7 m round, because the county says visitors' feet can harm it. Twelve leads with their reason in data/leads/_famous-sweden.json.
+- **Two sources for later** (OPEN_DATA_SURVEY.md): the national list of protected trees can be downloaded after all, and Malmö publishes every tree it manages, both free to use.
+- Sweden is closed again in findable.py. No press work, no mails. About 270k tokens by estimate, under the 300k.
+
+## 2026-12-29 session: Auckland and Wellington, 14 new trees in the app
+
+- **New in the app**: Auckland from 7 to 14 trees, Wellington from 1 to 8. All seven new Auckland trees stand in the centre, from Myers Park through Albert Park and the university to the Domain, so they make one walk. Six of the seven in Wellington stand between Parliament, the Botanic Garden and Plimmer Steps. App first, so no web page.
+- **The three best**: the ombu of Albert Park (cut down in the early 1970s, it grew back with ten trunks from a hollow base), the pōhutukawa of The Terrace (an office building was given a curved front to spare its branches), the Royal Pōhutukawa of Parliament (planted by the Prince of Wales in 1920, burned on one side in the occupation of 2022, recovered).
+- **Photographs**: 4 of the 14 have one (cork oak, bald cypress, Domain fig, Soundshell pōhutukawa). For the ombu and the Parliament pōhutukawa there were open pictures, but not certainly of this trunk.
+- **Not certain**: Plimmer's Oak is in poor health and its newest news is from 2023. The Selwyn Oak has no dated sign of life after 2010 beyond the cemetery's trail leaflet. The Waterloo Quadrant oak's age is the register's guess.
+- **Left out, in data/leads/_famous-new-zealand.json**: a 57 metre mountain ash in Central Park, Wellington (one source, from 2016), a sparse Sitka spruce, the Windsor and Boscobel oaks (no exact spot), the Glendowie fig and a small kauri of 1901. Dunedin and Hamilton were not reached.
+- New Zealand is closed again in findable.py. No press work, no mails. About 230k tokens by estimate.
+
+## 2026-12-29 session: Bergen, Trondheim and Stavanger, 17 new trees in the app
+
+- **New in the app**: Bergen from 1 to 8 trees, Trondheim (6) and Stavanger (4) are new places. Titles in eight languages. App first, so no web page. Bergen's own text is rewritten round the new trees.
+- **The three best**: Fosswinckel's limes in Bergen (from 1753, older than the institute built at their end), the cedar of Laksevåg in Bergen (said to be a present from English sailors), the Grilstad oak in Trondheim (4.40 metres round).
+- **No photographs at all.** No open one was found at any of the seventeen pins; the only two of Muséhagen's trees that turned up have an old licence we do not use. Wikimedia refused most of our searches that day, so a later hunt may still find some.
+- **Pins**: 13 confirmed on the environment agency's surveyed points. Approximate: the limes, the cedar in Nygårdsparken, the ginkgo of Muséhagen and the Jutul pine.
+- **Not certain**: most trees were last seen by a surveyor between 2010 and 2016. The Jutul pine rests on one source from 2009 and stands far from a road. Whether you may walk up to the Grilstad oak is not written anywhere. The Våland school oak is seen from the street. The Japanese and Korean titles were not read by native speakers.
+- **Left out**, with reasons in data/leads/_famous-norway.json: Bergen's thickest oak (5.25 metres, private garden), the protected limes of Rieber-Mohns vei (private), a big ash, the elms of Møllevegen and the hollow oaks on the island Fogn, which deserve a run of their own.
+- **New source for all of Norway**: the agency's descriptions of large old trees can be read per tree, open licence (OPEN_DATA_SURVEY.md). Norway is closed again in findable.py. No press work, no mails. About 210k tokens by estimate.
+
+## 2026-12-29 session: four thin Canadian cities, 18 new trees in the app
+
+- **New in the app**: Calgary from 1 to 6 trees, Edmonton from 1 to 5, Halifax from 1 to 5, and Winnipeg is new with 5. App first, no web page. Titles in eight languages.
+- **The three best**: Bessie Goodman's Cottonwood in Winnipeg (dug up on the riverbank by a nine-year-old in 1891), the weeping ash in the Halifax Public Gardens that the arborist refused to cut, and the Fish Creek Giant in Calgary (5.28 m round, the largest balsam poplar recorded in Alberta by the tree register).
+- **Walks**: three of the Winnipeg trees stand in Point Douglas, three of the Halifax trees stand near the beech in the Public Gardens.
+- **Photographs**: none of the 18 has one we may use. Vancouver got its first two, the Lees Trail Douglas-fir and the Lovers Walk redcedar. Quebec City got none.
+- **Not certain**: six trees rest on the city's own tree inventory alone (cgy_006, edt_004, edt_005, wnp_003, wnp_004, and wnp_005 for its size). The school cottonwood was last photographed in 2018, a crown stands there from the air. The Horsefield Oak has no settled species or age. The Horticultural Hall elms have an approximate pin.
+- Six leads and five dead or unusable trees in data/leads/_famous-canada.json. Canada is closed again in findable.py. No press work, no mails. About 330k tokens, an estimate.
+- Found on the way: the open tree inventories of Calgary (with a heritage flag), Edmonton, Winnipeg and Halifax give position and trunk size per tree. `vendor_photos.py` stops at the first photograph that is not live yet (a 404 on our own domain); it was run around that.
+## 2026-12-29 reader judge: a three-stemmed oak in Stockholm
+
+- **What changed in the product:** a reader's oak in Vinsta, Hässelby, is live as stockholm/sto_020, "The Three-Stemmed Oak of Vinsta", pin from the phone's own fix. The county's inventory of valuable trees has an oak of 546 cm 7 m from that spot (LstAB.60009412, healthy, 2010), so the girth is on the page. Both photographs are up; the reader's whole-tree view leads, their trunk view is in the gallery. Titles in eight languages. The congratulation mail goes by itself after the deploy.
+- Nothing else waited: no copyright notices, no reports, no note checks, no edits by readers, no new notes, and `reader_backlog.py --unjudged` was empty at the start and the end.
+
+## 2026-12-29 session: photographs for the Polish trees, 36 new ones
+
+- **What changed in the product:** 35 Polish trees got their first photograph, and the held one of the oak of Palac Szustra was settled and is up. Warsaw 13 to 21 of 38, Krakow 12 to 20 of 41, Poznan 0 to 3 of 10, Wroclaw 2 to 5 of 12, Gdansk still 6 of 11. Outside the cities 14, among them Lech and Rus at Rogalin, the Bolko oak at Hniszow, the lime of Czarny Potok, the Maryna poplar, the Stubborn Mazur and the Zarzecze plane.
+- **The three best:** the Bolko oak at Hniszow in low sun, the lime of Czarny Potok, Krzysztof the oak in Poznan.
+- **What worked:** Polish Wikipedia's lists of natural monuments, which tie one photograph to one register number, and one Commons search per city that returns only allowed licences.
+- **Wrong on the map, fixed:** Ciechomski's pear in Warsaw stood 286 m from the register's point. The photograph's own geotag is 5 m from the register, so the pin is there now and confirmed.
+- **The Perkun oak is most likely dead.** In June 2016 it stood bare in a green forest. It stays as a standing dead tree and its story says so. Its state today is not confirmed.
+- **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
+- **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
+- **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
+
+
+## 2026-12-29 session: no address in what the workflows print
+
+- **Nothing changed in the product.** On GitHub every address a script prints now becomes a code (`scripts/log_safe.py`), error texts included; on the Mac you still read the address. `python3 scripts/log_safe.py --code <address>` says which code is whose.
+- A new workflow that runs a script needs the same PYTHONPATH line, and qa `check_no_address_in_a_public_log()` stops the push when it is missing. No mail was sent.
+## 2026-12-29 session with Hidde: a notification about several photos says whose they are
+
+- **Live with this commit, iPhone and Android, no new build needed**: when one person you follow shares more than one photo, the notification reads "Shady Sequoia 7424 shared 2 new photos" with the place under it. It said "2 new photos from people you follow" with two long tree names, while it was one person (Hidde: "waarom niet username shared 2 new photos"). Photos by several people keep the old sentence.
+- Two photos of one tree now open that tree. Two different trees still open the photo page.
+- In all nine languages; French and Spanish leave out "new" to fit one line on Android.
+
+## 2026-12-29 session: the big cities of South Korea, 23 new trees in the app
+
+- **New in the app**: Seoul from 9 to 18 trees, Busan from 3 to 6, Incheon from 1 to 6, Gwangju from 1 to 4, and Daegu is new with 3. Titles are in eight languages. They are app first, so no web page.
+- **The three best**: the Jukseong-ri pines in Busan (six pines under one crown, on a hill above a harbour), the Seocho juniper in Seoul (about 890 years by the district's count, on an island in the road before the Supreme Court), the Chamseongdan hornbeam in Incheon (alone on a stone altar on a mountain top).
+- **Photographs**: 10 of the 23 have one, all from the Korea Heritage Service (KOGL Type 1). Three trees we already had got their first: the palace juniper in Seoul, the crape myrtles and the Suyeong pine in Busan.
+- **Repaired**: the pin of the Suyeong pine stood about 130 m off.
+- **Short of the aim**: Daejeon got nothing new and Daegu has 3, not 4, because the other good trees there have no sure spot. Seven of the nine new Seoul trees have no photograph we may use.
+- **Not certain**: the Beomeosa ginkgo rests on one visitor's page and the map. The pins of the Beomeo ginkgo (up to 80 m), the Dodong Seowon ginkgo and the Simwonjeong zelkova are approximate. The drum willow in Gwangju looks hard pruned from the air. For about ten trees the register is the newest sign of life.
+- 17 leads with their reason in data/leads/_famous-south-korea.json. South Korea is closed again in findable.py. No press work, no mails. It cost about 340k tokens, over the 250k planned.
+## 2026-12-29 Israel, the big cities: thirteen new trees in the app (a session Hidde had started)
+
+- **New in the app:** Tel Aviv from 1 to 6, Jerusalem from 1 to 5, Haifa from 0 to 3, Beersheba from 0 to 1. No web pages, as with every new tree of our own. Four have a photograph.
+- **The best three:** the banyan of Mikveh Israel, planted in 1888 and now a wood of its own; the cypresses beside which the Shrine of the Báb in Haifa was built; the palm Einstein planted at the old Technion in 1923.
+- **Under the aim** of about ten, eight and four: eleven good candidates were held because nobody has shown them alive in recent years, the exact spot is not settled, or their age has no source. The sycamore of Gan HaShikma in Jaffa is the first one to come back for. All in data/leads/_famous-israel.json.
+- **Border and safety:** nothing from East Jerusalem, the West Bank or the Golan Heights, the choice made earlier today, which Hidde has not commented on. None of the four cities is in an area the British travel advice warns against.
+- **Not read:** Tel Aviv city's own tree files refuse our requests.
+- Israel is closed again for research of our own (scripts/findable.py). About 450,000 tokens by estimate, over the 300,000 asked for.
+
+## 2026-12-29 session: Taiwan's big cities, 25 more trees, app first
+
+- **What changed in the product:** 25 trees in both apps, titles in eight languages, no web pages. Taipei goes from 5 to 13, Taichung from 4 to 9, Tainan from 2 to 5. New Taipei (5) and Kaohsiung (4) are new places.
+- **The three best:** the banyans of the old Customs Wharf in Tamsui (15.4 metres round), the Bishop Wood King of Houlongzai in Taichung (14.71 metres, on its county sign), the banyans that grew through the Anping warehouse in Tainan (paid entry).
+- **Photographs:** 15 of 25, each looked at. Ten have none: tpe_008 to tpe_013, ntp_005, tnn_004, khh_003 and khh_004.
+- **Pins:** 21 confirmed, on the government's surveyed points, a photograph's own fix or the crown on the 2024 aerial photographs. Four are approximate: Fu Garden, Muzha Park, the Botanical Garden and Xizi Bay.
+- **Not certain:** the married banyans of Taichung Port, the green banyan of Zhenping, Xizi Bay and the kamani of Luodi Hill rest on one source each. Titles were written by AI and not read by native speakers.
+- **Fewer than asked in Taipei and Tainan** (13 of about 15, 5 of about 6), on purpose: what was left had no photograph, no sure trunk or no sure access. All of it waits with its reason in data/leads/_famous-taiwan.json.
+- **New source:** New Taipei's register of 1,275 protected trees with surveyed points, open licence, in OPEN_DATA_SURVEY.md. Taiwan is closed again in findable.py.
+
+## 2026-12-29 reader judge: Bredevoort's first tree, a lime by the tea pavilion in the Tuinen van St. Bernardus
+
+- **What changed in the product:** Bredevoort, the book town in the Achterhoek, is a new place on the map. Its one tree is a reader's: bredevoort/bdv_001, "The Lime by the Tea Pavilion". It is a big burred trunk on the water's edge beside the little white tea pavilion in the Tuinen van St. Bernardus, off the Landstraat. The pin is confirmed from the phone's own fix, and the reader's photograph leads. The story says only where it stands and that the beeches and oaks around it are in the national register. It has no age, because none is known. Titles are in eight languages.
+- **A near miss, caught by preflight:** a register entry 7 m from the fix is a Norway maple planted 1900-1910, "along the water by the music pavilion". My first version made the tree that maple. Preflight refused it: the live register marks that maple Dood/geveld since its March 2025 inspection. So the living tree in this December photograph is another tree. The bark (burrs with sprout tufts) reads as a lime, given as the genus only. The pavilion fits the register's "theekoepeltje" beside the living beech group (no. 1692673), which stands on the right of the photo. Nothing of the maple stayed on the page. The register's facts did not fit the photograph, and only the check stopped them.
+- **Demo upload again:** sighting f3c6f5f6 was one more "Demo" photograph for the Totteridge Yew (lon_001) from our own UI-test account, sent from the test phone's Amsterdam point. It shows the same Japanese shrine camphor. Rejected as `wrong_subject`, no mail. For Hidde: an app test still uploads to the live database. data/code-audit.json has no BUG row for it yet.
+- Nothing else waited: no reports, note checks, reader edits, new notes, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
+## 2026-12-29 session: 15 old trees in the big cities of Mexico, app first
+
+- **What changed in the product:** Mexico goes from 42 to 57 trees. New places: Puebla (4), Monterrey (2) and Mérida (2). Added to: Guadalajara (1 to 4), Oaxaca (3 to 5) and Mexico City (12 to 14). Titles in eight languages, no web pages.
+- **The three best:** the oak of Avenida Múnich in Monterrey (a plate beside it shows its growth rings, the innermost marked 1639), the ash of Xonaca in Puebla (in the middle of the street, the cars drive round it) and the ceiba of Itzimná in Mérida (neighbours leave sweets for the goblin in its trunk).
+- **Short of the aim:** Mexico City 14 of about 16, Monterrey and Mérida 2 of 4, Querétaro stays at 2. Nothing was padded.
+- **Photographs: 2 of 15** (the Monterrey oak and the chewing gum tree of Coyoacán). The good ones of the others carry a licence that forbids commercial use.
+- **Weakest:** two pins are a street corner, not the trunk (the laurel of the explosions in Guadalajara, the rain tree in Mérida). The tree that walked is matched to its spot by its shape. The burnt ash in Puebla is about 30 percent alive. Puebla's four are a council proposal, not yet heritage.
+- **Caught by looking:** the plate at the Monterrey oak gives 1610 and 1639, so "older than Monterrey" (founded 1596) did not go in.
+- Left out, with reasons: data/leads/_mexico-cities.json, 12 leads and 4 blocked. Among them El Tlatoani in Chapultepec (no source says where it stands) and Mérida's first heritage ceibas (park not found on the map). Mexico is closed again in findable.py.
+
+## 2026-12-29 session: Hong Kong gets four more photographs and eight exact pins
+
+- **What changed in the product:** 11 of our 22 Hong Kong trees now have a photograph, it was 7. New: the Rubber Fig of Lugard Road, the Pink Shower Tree of The Murray in flower (two), the Camphor of Kowloon Park Drive and the Banyan of Signal Hill Garden.
+- **All 22 pins are exact, it was 14.** No pin moved. The register point was already right, and each of the eight now has a second witness: a GPS photograph at the tree, or its crown on the Hong Kong government's aerial picture (the Tai Chi Garden fig and Kwai Chung). All eight read Alive in the register, inspected in 2026.
+- **The held camphor is settled:** the register's order of trees along Haiphong Road leaves only one directly west of the flyover, and that is ours.
+- **Left out:** a photograph of the right kapok in Hong Kong Park, too grey for our rule on stock photographs.
+- **Still without a photograph, a reader's job:** King Banyan of Kowloon Park, the camphors of She Shan, Sha Lo Wan, Lai Chi Wo and the Botanical Gardens, King George V Park, the two figs and the kapok of Hong Kong Park, Garden Road, Kwai Chung.
+- **Possible requests, nobody written to:** iNaturalist 108084736 (She Shan) and 254799485 (Lai Chi Wo) are the two that would lead a page. Their licence forbids commercial use.
+- **Worth knowing:** opening whole Commons categories found what the search and the map sweep had missed since October. Note in data/photo-queue.json.
+
+## 2026-12-29 session with Hidde: adding a tree says that we look into the rest, and that it is saved
+
+- **Both apps, in their next build** (a reader's questions through Hidde): while adding a tree it says "Fill in what you know. We'll look into the rest after you save." After Save the sheet says "Your tree is saved", with Done in green and Share grey. The tree's own page shows a green tick, "Saved in your trees. We're looking into it for the map.", and its Share button is grey too. All nine languages.
+- **Website:** the add-a-tree page and its thank-you say the same.
+- **Why a reader's Dubai tree waited twelve days:** on 17 December only its coordinate reached us, not the photograph. The judge took it for deleted by its sender and filed it. The photograph arrived today and the tree went live the same morning. Ten more app trees since 21 November are filed the same way, without a photograph.
+
+## 2026-12-29 reader judge: Oman's first tree, a giant baobab in the hills behind Mirbat
+
+- **What changed in the product:** Mirbat, in Dhofar, is a new place on the map, and its one tree is a reader's (mirbat/mrb_001, "The Great Baobab of Mirbat"). It is a vast grey baobab among limestone boulders about 9 km north-west of the town, off the road to Tawi Atayr. The pin is confirmed from the photograph's own GPS. The story gives only what sources say about Dhofar's baobabs: about 200 of them, protected, some put at over 300 years (Gulf News). The pin sits where guides place the Wadi Hinna grove, but no source puts this tree there, so the page does not say it. Titles are in eight languages, and Oman has its names in other languages for search. The sender is the one who sent the Dubai tree this morning.
+- **Photographs:** their whole view of the tree, with nobody in it, leads. A second shot, from behind somebody with their arms round the trunk, is in the gallery: it matches the lead on the rotted hollow at the foot of the trunk and is marked as posed, so it stays out of the Feed. A third shot, somebody posing face-on, is left out (`person`).
+- **A near miss, caught:** the first id I gave the tree, mir_001, is Mirano's. Preflight refused it, and the title step had already overwritten the Mirano magnolia's titles in tree-titles.json. I restored that file and renamed the baobab to mrb_001 before anything was committed.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, feedback or copyright notices. One new note (on the Dubai tree, by its sender) was read, needed nothing and is marked seen. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
+## 2026-12-29 reader judge: Dubai's first tree, an old weeping tree left standing in an Umm Suqeim building site
+
+- **What changed in the product:** Dubai is a place on the map with one tree, a reader's (dubai/dxb_001, "The Weeping Tree of Umm Suqeim"). It is a big old tree with a short, twisted, deeply furrowed trunk and long hanging branches, standing alone in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah. The photograph's own GPS gives a confirmed pin, and theirs is the lead photograph. Titles are in eight languages, and the United Arab Emirates now has its names in other languages for search.
+- **Where it got lost:** the same sighting first came in on 2026-12-17 as tip-2687 without its photograph. It was filed as a lead in data/leads/dubai.json because the photograph seemed deleted. Today the photograph is here, so that lead is closed as published too.
+- **Species left open:** the weeping crown and the trunk fit a ghaf, but they fit a pepper tree just as well. It is marked "to be confirmed" and the page asks readers. Access says honestly that we do not know how close you can get while the work goes on.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
+## 2026-12-29 reader judge: a third signed tree at Stelle, and a twin-trunked red gum in Perth
+
+- **What changed in the product:** two readers' trees are live. Stelle now has three trees: a Douglas fir (sle_003) on the Waldlehrpfad Buchwedel, from the same reader as the beech and the cedar. Its trail sign reads "Douglasie 1897", the same year as the cedar's, and that sign gives its age (about 129 years). Perth has a river red gum in Brown's Lake Reserve, Bedford (per_015), which splits just above the ground into two great trunks. The reader measured it at about six metres round, and the page gives that figure as theirs. The park's name comes from OpenStreetMap.
+- Both have the phone's own GPS fix, so both pins are confirmed. Theirs are the lead photographs, and the fir's second photograph (looking up its trunk) is in the gallery. Stelle's intro, meta, question texts and FAQ now say three trees. Titles are in eight languages.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The open leads under our own account (Nara, Kyushu, Amersfoort) are `mine` and stay leads. The congratulation mails go by themselves after the deploy.
+
+## 2026-12-29 session with Hidde: a second full read of the tree titles
+
+- **What changed in the apps:** about 1,020 tree titles corrected across the eight languages, after a second reader went through all 5,886 trees, this time place by place. Titles still in Czech, Finnish, Dutch or French are translated, a fruit or nut is a tree again (vijg, Kirsche), accents are back on Polish, Catalan and Czech names, and a park has one name within its place. Dutch still had a "kankereik".
+- **Wrong names in English too:** the great zelkova in Tamba stands in Kaibara, not Kashiwara, and the kneeling maple of Krasnystaw is Klęczące Drzewo. Both were looked up. Neither tree has a web page, so no address changed.
+- **Nine place names** in the apps were misspelt in Japanese or Korean, or named another village (Polchow, not Pölchow).
+- **Left standing:** the camphor of Oimatsu Tenjin (fuk_016): the shrine is read Ikimatsu today, but its page address hangs on the name and addresses do not change before the end of March 2027.
+- **Not certain:** read by AI, not by native speakers. Japanese and Korean spellings of foreign names are the weakest part.
+
+## 2026-12-29 session with Hidde: "No trees mapped here yet" no longer comes up on the way to a searched place
+
+- **Both apps, in their next build**: the list under the map stays on the place you searched until the map is there. The rising sheet cut the move short, and where the map stood at that moment was taken for where it was. Reproduced on the iPhone simulator (a tree near London closed, then Oxford searched) and gone with the fix over eight searches; on Android built and unit-tested, the flight itself not watched on a phone. It goes into iPhone 1.1.1, which was checked before this change.
+- **Website and both apps**: the grey card with Add a tree stands only where there is plainly nothing, no tree of ours in view and none within 5 km. Closer by you see just the nearest tree.
+- Tests: MapOnTheWayTests (iPhone), PlaceAnswerTests on both phones, the empty card's walk in pagecheck.py.
+
+## 2026-12-29 reader judge: two signed trees on the forest trail at Stelle, south of Hamburg
+
+- **What changed in the product:** a new place, Stelle (Landkreis Harburg, Germany), with two trees one reader sent from the Waldlehrpfad Buchwedel. The trees are a mossy European beech (sle_001) and a western red cedar (sle_002). Each has a wooden trail sign at its foot, "Rotbuche 1860" and "Riesen-Lebensbaum 1897". The signs give the ages as plain fact, and the reader's own ages agree. Both further photographs went up as the same trunks, and titles are in eight languages.
+- **Pins:** the cedar has the photo's own fix, 5 m from the trail, so it is confirmed. The beech's pin was placed by hand about 780 m off the trail the reader named. It now stands on the trail, approximate, with the sign as its recognition line. If the reader's spot was right after all, a report moves it.
+- **Caught before the push:** the prefix `stl` belongs to St. Louis. Applying titles under it had overwritten St. Louis's stl_001 and stl_002 titles in data/tree-titles.json. Restored from git, and Stelle's trees are now `sle_`.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged is empty at start and end. The congratulation mail goes by itself after the deploy (tell-readers.yml).
+
+## 2026-12-29 session: the first 16 trees in Israel, app first
+
+- **What changed in the product:** Israel is on the map in both apps, with 16 trees in 15 places, titles in eight languages and no web pages. Ashkelon, Netanya, Tel Aviv, Jerusalem, Tzuba (2), Beit Shemesh, Ben Shemen, Hatzeva, Sde Boker, Eilat, Ginosar, Karkur, Ramot Menashe, Amiad and Deir Hanna. Eleven have a photograph.
+- **The three best:** the Lady of the Sycamore in Ashkelon (11 metres round, in no survey until December 2022), the Umm Khalid sycamore in Netanya (over 12 metres, drawn in 1881), the olives of Deir Hanna (one of them 10.5 metres round).
+- **Left out on purpose:** the West Bank, East Jerusalem (so also the olives of Gethsemane) and the Golan. That was the choice of the session that started this run, not Hidde's. Nothing north of Route 89, where the British government advises against travel.
+- **Caught by looking:** the giant oak of Kiryat Tiv'on is a bare trunk on photographs of November 2025. The oak at Rabbi Halafta's grave is held, because a photograph of July 2025 does not show it.
+- **Weakest of the 16:** the Big Cypress of Ramot Menashe has no written source, only three photographers and the map. The oak of Sheikh Abdallah rests on one source, the forestry journal.
+- 30 leads with reasons in data/leads/_famous-israel.json, sources in data/research/israel-dec29-notes.md. Israel still stands open in findable.py.
+
+## 2026-12-29 session: 25 old trees in Poland are live in the app
+
+- **New in the app**: seven more in Wroclaw (it had five), a second one in Łódź, and 17 famous single trees in 17 new places. Among them Bartek near Zagnańsk, the Giant of Chojna (Poland's thickest plane), the Crooked Forest near Gryfino, the pine on Sokolica, the European Tree of the Year 2025 in Dalków and Poland's own winner of 2026 in Przeworsk. They are app first, so none has a web page.
+- **How each was checked**: its own row in the national register, fetched one at a time and laid on the tree's point in OpenStreetMap, plus a second source for its size and health. The full register was not imported.
+- **Photographs**: 8 of 25, all CC BY-SA 4.0 and looked at. The Guide Oak and the Sokolica pine have weak light. Seventeen trees have none, because most Polish photographs on Wikimedia carry a licence we do not use (CC BY-SA 3.0).
+- **Not certain**: the last sign of life is older for six trees: Bąkowo and Januszkowice (2023), Szczecin, Młock, the Kosynier oak in Łódź and Czarny Potok (2018). It is written in their notes, and their pages say so where the health was poor.
+- **Left out**: Wiąz Wiedźmin, Dąb Chrobry in Nogat, Buk Sobieskiego and two more are dead or cut down. Five others wait in data/leads/_famous-poland.json for a sign of life, a sure pin or a public view. Poznań got nothing new: it already had ten, and nothing better was found.
+- Titles are in eight languages. Japanese and Korean names were transliterated from knowledge, not looked up. No press work was done and no mail was sent.
+## 2026-12-29 session: Taiwan from 9 to 28 trees (Hidde: "i mean that you will look for trees in these countries")
+
+- **What changed in the product:** 19 new trees in the app, 18 with a photograph, in 12 new places and Taipei. Taichung 4, Tainan 2, Gukeng 2, Taoyuan 2, and one each in Changhua, Gongguan, Jiji, Caotun, Nantou, Fenglin, Ligang, Baisha (Penghu) and Taipei. App first, no web pages. Titles in eight languages.
+- **The three best:** the Zemin Camphor in Houli, 17.87 metres round over a temple that lends money; the Great Banyan of Tongliang, one tree over a whole temple square; the banyan of Shierdian, one sapling that became a forest.
+- **Pins:** 18 confirmed, matched to GPS photographs or to OpenStreetMap. Giant No. 5 of Lalashan is approximate and has no photograph.
+- **Thin spots:** the Sun and Moon Trees and the Changhua bishop wood rest on one written source. Most ages are press or local estimates and the texts say so. Titles were written by AI, no native speaker has read them.
+- **Corrected on the way:** the Taiwan country text said a shampoo advert of 2001 made the Chishang tree famous; our own tree page has the airline commercial of 2013.
+- **Left out, in data/leads/_famous-taiwan.json:** the school tree of Kaohsiung (no proof visitors may enter), the mango of Yufeng (two thirds rotten in 2023), the great camphor of Shenmu (cut off by debris flows), Smangus (no single trunk pinned). Xitou's giant fell in 2016 and is blocked. The registers of Taipei and Taoyuan are open for reuse: OPEN_DATA_SURVEY.md.
+- Cost: about 300,000 tokens, estimated, one session without agents.
+
+## 2026-12-29 session: Iceland from 4 to 17 trees, app first
+
+- **13 new trees**, on the maps and in the app, no web pages. Three in Akureyri, two in Seyðisfjörður, two more in Reykjavik, and one each in Selfoss, Kirkjubæjarklaustur, Öræfi, Hafnarfjörður, Dýrafjörður and Hallormsstaður. Six have a photograph. A seventh, of the poplar of Brekkugata in Akureyri, came off the same day: it scored POOR on colour, which rules out a stock photograph.
+- **The best three:** the spruce on a rock in the river at Selfoss, which nobody knows who planted; the lone rowan of the abandoned farm Sandfell, with a photograph; and the spruce in Seyðisfjörður that was left standing when a landslide destroyed the houses around it in 2020.
+- **Source:** the Icelandic Forestry Association's Tree of the Year, read article by article, with Akureyri's own forestry society for later measurements. Text and photographs there are theirs; the photographs we use are from Wikimedia Commons under CC BY-SA 4.0.
+- **One published position was wrong.** The association's map link for the Selfoss spruce lies on another islet, about 350 metres off. The aerial photograph shows the tree; our pin is on the bank where you look at it.
+- **13 left out, kept in data/leads/_famous-iceland.json with the reason:** mostly no exact spot (the great willow of Skógar), a private garden nobody can see into, or a modest tree.
+- **Found wrong, not changed:** the Reykjavik whitebeam is called the oldest planted tree in Iceland. The rowans of Skriða were planted about 1825. It is probably the oldest imported tree.
+- Iceland was opened for this in findable.py and is closed again.
+- **Fixed on the way:** three deploys in a row stopped on two photographs, of the kneeling tree in Krasnystaw and Kinone-bashi in Tamba. Their names were corrected this morning and the picture files still carried the old ones. They are renamed.
+
+## 2026-12-29 session: 31 old trees in South Korea, before its press mails (Hidde: "Ja, doe de run")
+
+- **What changed in the product:** South Korea goes from 13 trees in 4 places to 44 in 27, from Sokcho to Jeju. All 31 new ones are national Natural Monuments. App and map first, no web pages of their own (Google recovery mode).
+- **The ones to see:** the Wonju ginkgo (15.7 m round), the pine with a minister's rank and its wife, the Andong ginkgo raised 15 metres out of a reservoir, the hackberry from Extraordinary Attorney Woo, the eight pines of Sancheondan on Jeju.
+- **Two fell off:** the Ballyong pine in Icheon (pine wilt disease, city closed the access, retry when it reopens) and the Daechi-ri zelkova in Damyang (in a school yard, no word that anybody may enter). Both in data/leads.
+- **Source:** the Korea Heritage Service's search service is open without an account, so the old block is lifted in data/register-scouting.json, with the addresses. It holds more trees for a later run.
+- **Photographs:** 30 of the 31 have one; only Seonamsa's plums do not. 42 come from the Korea Heritage Service itself, under KOGL Type 1 (free, also commercially, source named), the licence three Seoul-area photographs already had. I asked Hidde for it; he answered "waarom is dit een vraag?". Only photographs the service marks A are used, never D.
+- **Repaired with it:** the site and the apps showed no source under a KOGL photograph, though that licence asks for one. They do now, those three included.
+- **Not certain:** no dated 2025 or 2026 report on health for Andong's Sasin-ri zelkova, the Nine Pine and the three on Jeju; the register lists them as standing. The Daejeon zelkova's pin is approximate. Titles in eight languages were read by no native speaker.
+- Own research in South Korea is closed again in scripts/findable.py.
+
+## 2026-12-29 session: Mexico run, 24 new trees (Hidde: "do a mexico run")
+
+- **What changed in the product:** Mexico went from 18 to 42 trees on the map and in the apps, in 23 places instead of 7. 21 have a photograph (11 of the 24 new ones, all openly licensed and looked at). No web pages: app first. All 24 have their title in eight languages.
+- **Where:** Oaxaca state 8 (three in the city, Cuilápam, San Sebastián Tutla, the Son of the Tule, Tlacolula, Santa Ana del Río), Aguascalientes 3, Mexico City 2, Querétaro 2 and Concá, and one each in Cuernavaca, General Terán, La Antigua, Guadalajara, Tzintzuntzan, San Javier (Baja California Sur), Chalma and Pachuca.
+- **Best source:** the state of Oaxaca's own register of notable trees (Nuestras Raíces, 2020). Its printed coordinates for Güilá, Lachigoló and Libres are wrong, so those trees were left out.
+- **Left out, kept as leads:** Teitipac and San Miguel del Río (two giants, access not confirmed), El Guapo and the Huentitán fig (no recent proof they stand), the second fig at Oaxaca's old station, the Kikil ceiba (drying out in 2024). Yucatán, Campeche and Quintana Roo gave nothing new.
+- **Weak spots:** 13 new trees have no photograph, and Tlacolula and Santa Ana del Río rest on the 2020 register plus satellite pictures from 2025 and 2026. Which of two ahuehuetes in the Tule churchyard is "the son" is not settled; the text names no side.
+- Mexico is out of the open set again (scripts/findable.py). Mexico City's thickest tree no longer says "twelve declared so far": the city added trees in May 2026.
+
+## 2026-12-29 session with Hidde: Finland from 14 to 34 trees, app first, before its nine press mails of 25 January
+
+- **20 new trees**, on the maps and in the app, no web pages. Ten in Espoo, among them two oaks of about 400 years less than 200 metres apart near lake Bodom, and one each in Hämeenlinna, Hämeenkyrö, Heinola, Tampere, Pargas, Kitee, Uurainen, Jyväskylä, Pello and Salo. Three have a photograph (Timi's Pine, the Tsar's Poplar, the Cygnaeus Oak).
+- **Two dead trees caught by looking.** Plattertallen on Åland was verified as standing, but has no needles left in its own 2011 photographs: not published. Timi's Pine is dead too, by the municipality's 2024 photograph; it stands and is striking, so it is on with "the pine has died since" in the story.
+- **Nine of the Espoo trees come from the city's own list** (a point per tree, girth, health, decisions up to 2026), kept in data/research/espoo-natural-monuments.json. Only trees within sight of a street or path were taken. No dated visit was found for them, and the pages carry `flagged`.
+- Still open: the Wijk manor oak in Kemiönsaari (676 cm) needs a pin and an answer about access. Tampere's and Oulu's lists did not answer that day.
+- Finland was opened for this in findable.py and is closed again. South Korea and Mexico run in their own sessions.
+
 ## 2026-12-29 session: every tree title proofread in eight languages (Hidde: "Ja, doe maar")
 
 - **What changed in the product:** about 13,000 of the 45,900 translated tree titles are corrected: Dutch 803, German 444, French 432, Spanish 425, Italian 645, Portuguese 775, Japanese 4,728, Korean 4,737. Both apps read them from the feed, so no new build is needed.
 - **What was wrong:** another tree than the Latin says (a sweet chestnut for a horse chestnut, a common fig for a Moreton Bay fig, cedar for Cryptomeria and Thuja), literal lines ("De kampioens-Mexicaanse plataan", "(nummer twee)"), English place names left in, lost accents (Güell, Náměstí), and Japanese and Korean titles with names in Latin letters. The same place is now spelled one way per language.
 - **Species names the apps print:** about 50 corrected through data/species-names-hand.json, which now wins over our pages and Wikipedia: Kokosnoot for a coconut palm, Appel for an apple tree, German plurals, "Olijfwilg, waarschijnlijk smalbladige olijfwilg".
 - **App strings, with the next build:** the last "Bewaar" is "Opslaan", Portuguese "você" is "tu", Spanish "viejo" is "antiguo".
+- **Measured afterwards:** a fresh sample of 520 live titles held about eight real mistakes (1.5 percent), none of them embarrassing, all mild; those are corrected too. A second full pass is not worth its tokens.
 - **Not certain:** proofread by AI, no native speaker has read them. Small Dutch, Polish, Baltic and Scandinavian names in Japanese and Korean are transliterated from knowledge, not looked up. Shrine characters that a search did not confirm (hir_022, hir_033) went back to katakana. War_001's notification line waits because its story changed; that was so before.
 
 ## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1
@@ -28,14 +345,11 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
-## 2026-12-29 session: the iPhone no longer downloads the whole catalogue at every start
+## 2026-12-29 session: seven Portuguese trees live from a tip by mail
 
-- **Every cold launch fetched all trees, walks, species and browse files again (3.6 MB over the line, 16 MB unpacked), even when nothing had changed.** Measured on the simulator: 3.6 MB received per launch before, 10 KB after. iOS calls a launch "active" too, so the check meant for coming back to the app ran before the saved copy had been read, had no version to compare, and took everything. Seen in the simulator: two launches in a row on the live version, both files rewritten both times.
-- **Fixed in CatalogueStore:** a refresh waits for the saved copy first. Both checks stay, at launch and on coming back (Hidde, 2026-10-21). In the simulator an unchanged version leaves the files alone and an outdated copy is replaced within seconds.
-- It also closes a second fault from the same order: the saved copy could finish reading after the new one had arrived and put the old trees back on screen until the next check.
-- CatalogueRefreshTests: three tests, red before the fix, green after. All unit tests green on iOS 18.6 and 26.5.
-- Android read, not changed: it reads the saved copy before it asks, and skips the first return.
-- Reaches phones with the next iPhone version; nothing was archived or uploaded.
+- **New on the map**: the King's Cork Oak in Mafra (maf_001), the Silver Lime of Trancoso (tco_001), the Giant Cedar of Casa de Mateus (vlr_001, with a CC0 photograph), the Carvalho do Padre Zé near Batalha (rdf_001), the Ancient Olive of Monsaraz (msz_001), the Pine of Penedo João Pires in Mesquitela (mqt_001) and the Tulip Tree of Casa de Lamas in Vieira do Minho (vdm_001).
+- A reader sent the ten candidates for Portuguese Tree of the Year 2027; three were already ours. The contest's own pages give a GPS position per tree, by its owner or municipality, and recent photographs. Six still need a photograph of their own: the contest's are not free to use.
+- The Batalha oak was held up by a slip in the article ("half a century"); the parish says 467 years. The olive's 3,000 years is the municipality's figure and is written that way.
 
 ## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
 
@@ -979,7 +1293,6 @@ The Makers tab on the local press map went from 155 to 349 people, 194 of them n
 - **Android**: Android itself sometimes never opened or closed a screen and the test waited for ever. Every walk now opens the app through Launches.kt (`openApp`, `walkRule`), and CI runs scripts/android_walk.py, ButtonWalk screen by screen, signed out and signed in beside each other. Only a hang inside Android's own opening or closing is walked once more, with a note; a second failure is red. All 32 ButtonWalk screens passed on CI without a second try (run 51936309304).
 - That run's one failure came from the new test clock: the share walk slept while the app was drawing the card. Repaired, passed twice on the emulator; the run on main has to confirm it.
 - My trees, where CI hung on 25 December, was walked on the emulator signed in and signed out: no fault in the app found.
-
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 

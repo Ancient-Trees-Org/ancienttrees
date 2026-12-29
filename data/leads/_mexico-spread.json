@@ -1,0 +1,97 @@
+{
+  "leads": [
+    {
+      "name": "Ceiba of Kikil (Tizimín, Yucatán)",
+      "reason": "Only source (yucatan.com.mx 2024-03-13) says it was drying out and shedding branches; current state unknown, no exact pin",
+      "url": "https://www.yucatan.com.mx/yucatan/2024/03/13/arbol-de-ceiba-centenario-cobra-nueva-vida-con-la-leyenda-de-la-xtabay-en-yucatan.html"
+    },
+    {
+      "city": "San Juan Teitipac",
+      "name": "The Great Ahuehuete of San Juan Teitipac",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "over 1,000 years",
+      "age_min": 1000,
+      "age_max": null,
+      "girth_cm": 2388,
+      "height_m": 38,
+      "location": {
+        "address": "Farmland at the edge of San Juan Teitipac",
+        "latitude": 16.9261,
+        "longitude": -96.61265,
+        "neighbourhood": "Fields"
+      },
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "Appears to stand by a paved court and dirt track among fields; public access not confirmed.",
+      "location_precision": "approximate",
+      "verify_notes": "Register p.61; girth computed from the register's diameter of 7.6 m. Register: second thickest trunk after the Árbol del Tule and third tallest of the state's notable trees; grows among farmland and needs its water table restored; said to witness that the town was founded by people who came from San Jacinto. Alive: Esri imagery 2026-01-16 shows a very large green crown about 30 m from the register point. No ground photo or news found; access unverified.",
+      "reason": "Public access not confirmed, no ground photo or news; second thickest trunk in the state after El Tule, so worth a visitor report"
+    },
+    {
+      "city": "San Miguel del Río",
+      "name": "The Sabinos of San Miguel del Río",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "over 1,000 years",
+      "age_min": 1000,
+      "age_max": null,
+      "girth_cm": 1784,
+      "height_m": 36.8,
+      "location": {
+        "address": "Parque de los Sabinos, San Miguel del Río, Sierra Norte",
+        "latitude": 17.32311,
+        "longitude": -96.57028,
+        "neighbourhood": "Sierra Norte"
+      },
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "Community grove at the village; visiting terms not found.",
+      "location_precision": "approximate",
+      "verify_notes": "Register p.119; girth computed from the register's diameter of 5.68 m. Register p.119: biggest of the group, crown 42 m, widest of the registered ahuehuetes. Legend: people from San Miguel (Santa Catarina Ixtepeji), led by a cacique Coquelai, found a river with seven great ahuehuetes and settled; a 'Lord of the Spring' belongs to the tradition. Another of the grove (p.133) is 38.8 m, second tallest of the state's notable trees. Alive: Esri imagery 2026-01-16 shows the grove's crowns at the point (bronze winter foliage). No ground photo; access not verified. Not within 30 minutes of Oaxaca city.",
+      "reason": "Visiting terms of the community grove not found, no ground photo"
+    },
+    {
+      "city": "Mexico City",
+      "name": "El Guapo",
+      "species": "Peruvian Pepper Tree (Schinus molle)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Parque San Lorenzo (next to the chapel of San Lorenzo Xochimanca)",
+        "latitude": 19.376037,
+        "longitude": -99.177387,
+        "neighbourhood": "Del Valle, Benito Juárez"
+      },
+      "verified_sources": [
+        "https://grupoanimal.mx/estilo-de-vida/guia-arboles-cdmx-recorridos",
+        "https://www.chilango.com/agenda/otros/parque-san-lorenzo-un-rincon-en-la-del-valle-con-400-anos-de-historia/",
+        "https://www.inaturalist.org/observations/169324"
+      ],
+      "access": "Free public park",
+      "location_precision": "confirmed",
+      "verify_notes": "Fell (accident, perhaps lightning; 'some 20 years ago' as of 2022), roots not fully torn out, resprouted and limbs became new trunks; neighbours fenced it, named it El Guapo, there is a plaque. Grupo Animal (Oct 2022) and Chilango (2022) describe it alive and flowering. Latest dated evidence on the tree itself is 2022: needs a current look. 450 years appears only in a 2012 iNaturalist user note: NOT used, and doubtful for a pepper tree introduced in the 16th century. 2009 fall date not found. Pin from that 2012 observation geotag.",
+      "photo_lead": "",
+      "reason": "Latest dated evidence that it stands is from 2022"
+    }
+  ],
+  "blocked": [
+    {
+      "name": "Ceiba of Solferino (Árbol de los Deseos, Quintana Roo)",
+      "reason": "Reported dead/collapsed (ruptura360.mx)"
+    },
+    {
+      "name": "Ceiba of Xocén (Yucatán)",
+      "reason": "Fell into a sinkhole in 2024"
+    }
+  ]
+}

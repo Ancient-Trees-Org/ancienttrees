@@ -2,25 +2,25 @@
   "city": "Birmingham",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "intro": "Handsworth Park in Birmingham was laid out in the 1880s as Victoria Park. At the edge of its pond, beside the 1903 bandstand, grows a black poplar that the park's own arts trail map labels Oldest Tree and puts at about 300 years, a round figure with no basis given. The Woodland Trust's Ancient Tree Inventory measured it at 5.28 metres round in 2009. Whether it is a native black poplar or a hybrid, the sources disagree.",
-  "meta_description": "Handsworth Park's black poplar, about 300 years old by the park's own map and 5.28 metres round, beside the pond and the 1903 bandstand.",
+  "intro": "A sweet chestnut dated to 1518 stands on a hill in Elmdon Park, just outside the city in Solihull. In Acocks Green an oak grows in the middle of a suburban street, and in Moseley Bog a twisted one stands in the wood that Tolkien played near as a boy. Harborne has a cedar from the late 1700s, the Botanical Gardens a copper beech older than the Gardens, and Handsworth Park a black poplar 5.28 metres round beside its pond.",
+  "meta_description": "A sweet chestnut dated to 1518 in Elmdon Park, an oak in the middle of a street in Acocks Green, and Tolkien's Moseley Bog: old trees around Birmingham.",
   "hero_tree_id": "hwp_001",
-  "oldest_tree_id": "hwp_001",
-  "question_meta": "The black poplar in Handsworth Park, about 300 years old by the park's own map: where it stands and what we know.",
-  "question_answer": "On this map, the black poplar in Handsworth Park, which the park's arts trail map labels Oldest Tree and puts at about 300 years. It stands at the edge of the pond beside the 1903 bandstand, in a free public park.",
-  "question_context": "The age comes from the Handsworth Park Arts Trail map, drawn by Hunt Emerson for local arts groups, the Friends of Handsworth Park and the city council. It labels the tree beside the pond Oldest Tree and calls it a hybrid black poplar of about 300 years, without saying where the figure comes from, so somewhere between 200 and 300 years is the honest range. Nobody has dated it from the wood. The Woodland Trust's Ancient Tree Inventory recorded it in March 2009 as a wild black poplar, 5.28 metres round at chest height, a big girth for the species but not one that settles an age on its own. The two sources also disagree on what it is, a hybrid on the park's map and the native wild black poplar in the inventory, and that question is open too. A J Paxton photographed it coming into leaf in April 2023 and thinks it was probably planted rather than self-sown. The park was laid out in the 1880s as Victoria Park and is run by Birmingham City Council; the bandstand beside the tree dates from 1903 and is listed Grade II. If you know more about the tree, tell us.",
+  "oldest_tree_id": "bhx_001",
+  "question_meta": "The sweet chestnut in Elmdon Park, Solihull, dated to 1518, is the oldest tree on our Birmingham map. Where it stands and what we know.",
+  "question_answer": "On this map it is the sweet chestnut in Elmdon Park, Solihull, which was dated to 1518 from its growth rings. Within the city itself, the black poplar in Handsworth Park and the old oak of Moseley Bog are both put at about 300 years.",
+  "question_context": "The Elmdon chestnut's date comes from increment dating, which reads the growth rings, and it is given by Visit Solihull and by the local history site Solihull Life. Neither says who did the work. A local legend that Thomas Becket planted the tree would make it more than three centuries older than that. The figure for the Handsworth Park poplar comes from the park's own arts trail map, without a basis, and the one for the Moseley Bog oak from the Wildlife Trusts. The Woodland Trust's Ancient Tree Inventory measured the poplar at 5.28 metres round in 2009. The two sources on it disagree about whether it is a hybrid or the native wild black poplar. A J Paxton photographed it coming into leaf in April 2023 and thinks it was probably planted. In Harborne, the council thinks the cedar of Grove Park was planted in the late 1700s, and a local historian puts it around 1785. The copper beech in the Botanical Gardens has a different kind of evidence: it is on maps from before the Gardens opened in 1832.",
   "faq": [
     {
+      "q": "What is the oldest tree near Birmingham?",
+      "a": "On this map, the sweet chestnut in Elmdon Park in Solihull, dated to 1518 from its growth rings."
+    },
+    {
       "q": "Where is the Handsworth Park black poplar?",
-      "a": "At the edge of the pond beside the bandstand in Handsworth Park, Handsworth, Birmingham."
+      "a": "At the edge of the pond beside the bandstand in Handsworth Park, Handsworth, Birmingham. The park's arts trail map says it is about 300 years old, a round figure with no basis given."
     },
     {
-      "q": "How old is it?",
-      "a": "The park's arts trail map says about 300 years, a round figure with no basis given. Nobody has dated it from the wood."
-    },
-    {
-      "q": "Can I visit it?",
-      "a": "Yes. Handsworth Park is a free public park run by Birmingham City Council."
+      "q": "Are these trees free to visit?",
+      "a": "All but one. The copper beech stands in the Birmingham Botanical Gardens, which charge for entry. The others are in public parks, a nature reserve and a street."
     }
   ],
   "trees": [
@@ -68,6 +68,173 @@
         "name": "Ancient Tree Inventory (Woodland Trust)",
         "url": "https://ati.woodlandtrust.org.uk/tree-search/tree/?treeId=48371"
       }
+    },
+    {
+      "id": "bhx_001",
+      "name": "The Elmdon Park Chestnut",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 500 years",
+      "age_min": 400,
+      "age_max": 510,
+      "age_basis": "source",
+      "girth_cm": 690,
+      "location": {
+        "address": "Elmdon Park, Tanhouse Farm Road, Solihull B92, England",
+        "latitude": 52.441816,
+        "longitude": -1.763882,
+        "neighbourhood": "Elmdon Park, Solihull"
+      },
+      "story": "Local legend says Thomas Becket planted this chestnut, which would make it more than 850 years old. A dating from its growth rings gives 1518, still the reign of Henry VIII. It stands on the hill of the vanished Elmdon Hall, 6.90 metres round when a visitor's blog described it in 2014. Most of the crown is now bare, silver wood, and in the autumn of 2020 new leafy shoots were growing from the old trunk.",
+      "how_to_recognise": "You can recognise it by the huge bare limbs that spread from one short trunk like an open hand. It stands in the open grass, just below the beacon on the hill.",
+      "verified_sources": [
+        "https://visitsolihull.co.uk/urbs-in-rure-elmdon/",
+        "https://solihulllife.org/2024/08/03/elmdon-estate/",
+        "https://raggedrobinsnaturenotes.blogspot.com/2014/10/following-in-footsteps-of-edwardian.html",
+        "https://en.wikipedia.org/wiki/Elmdon,_West_Midlands"
+      ],
+      "access": "Free. Open public park, run by Solihull Council. In Solihull, next to Birmingham.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 2911350248, which lands on the bare limbs of this one tree in aerial imagery (Esri World Imagery, looked at 2026-12-29).",
+      "verify_notes": "1518 by increment dating: Visit Solihull and Solihull Life, neither names who did it. Girth 6.90 m: one blog, 2014. Alive: iNaturalist observation 64811132 (13 November 2020) shows chestnut leaves on shoots from the trunk under dead limbs; no later proof of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bhx_002",
+      "name": "The Oak in Arden Road",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "height_m": 12,
+      "location": {
+        "address": "Arden Road, Acocks Green, Birmingham B27, England",
+        "latitude": 52.450988,
+        "longitude": -1.827772,
+        "neighbourhood": "Acocks Green"
+      },
+      "story": "Cars slow down for this oak, because it stands in the road itself. It is a remnant of the landscape that was here before the suburb. The street is named after the Forest of Arden, and the tree writer Paul Wood wonders whether that forest once reached this far. The city's street tree records class it as a veteran.",
+      "how_to_recognise": "You can recognise it by its place, in the carriageway of Arden Road instead of on the pavement like the street trees around it.",
+      "verified_sources": [
+        "https://thestreettree.substack.com/p/34-acocks-green-oak",
+        "https://www.openstreetmap.org/#map=19/52.450988/-1.827772"
+      ],
+      "access": "Free. It stands in a public street with traffic, so look at it from the pavement.",
+      "location_precision": "confirmed",
+      "pin_source": "Birmingham City Council's street tree inventory as mapped in OpenStreetMap: Quercus robur, age class veteran, site Arden Road, height 12 m. The only oak recorded in the street.",
+      "verify_notes": "Paul Wood, The Street Tree no. 34, 21 May 2023 (opening paragraph is free to read): an oak in the middle of a suburban street, a remnant from a former landscape. No girth or age in either source.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bhx_003",
+      "name": "The Cedar of Grove Park",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "about 240 years",
+      "age_min": 225,
+      "age_max": 245,
+      "age_basis": "source",
+      "location": {
+        "address": "Grove Park, Harborne Park Road, Harborne, Birmingham B17 0BJ, England",
+        "latitude": 52.451108,
+        "longitude": -1.95329,
+        "neighbourhood": "Harborne"
+      },
+      "story": "The house this cedar was planted for is gone, and the cedar is still here. The Grove was a Georgian mansion, later the home of Thomas Attwood, one of Birmingham's first members of parliament. The council thinks the tree dates from the late 1700s. A local historian puts it around 1785, the year Thomas Green bought the manor of Harborne.",
+      "how_to_recognise": "You can recognise it by the wide, flat layers of dark needles. It stands beside the level ground where the house used to be.",
+      "verified_sources": [
+        "https://www.birmingham.gov.uk/directory_record/518216/grove_park_harborne",
+        "http://normanfield.com/index.php/grove/",
+        "https://thestreettree.substack.com/p/127-attwoods-cedar"
+      ],
+      "access": "Free. Open public park with a car park and a playground.",
+      "location_precision": "approximate",
+      "pin_source": "The park, not the tree: no source gives the spot of the cedar.",
+      "verify_notes": "Birmingham City Council: ancient cedar, thought planted in the late 1700s, a centrepiece of the park. normanfield.com: thought planted around 1785 by Thomas Green. Paul Wood, November 2024: the best looking of Birmingham's cedars, alive. No girth.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bhx_004",
+      "name": "The Old Oak of Moseley Bog",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "age_basis": "source",
+      "location": {
+        "address": "Moseley Bog and Joy's Wood, Yardley Wood Road, Moseley, Birmingham B13, England",
+        "latitude": 52.43726,
+        "longitude": -1.8661,
+        "neighbourhood": "Moseley"
+      },
+      "story": "Tolkien lived nearby as a boy, and named this wood as an inspiration for the ancient forests in The Hobbit and The Lord of the Rings. This oak looks the part. Its short trunk splits into thick limbs that twist in every direction. The Wildlife Trust, which looks after the reserve, speaks of a 300-year-old oak here.",
+      "how_to_recognise": "You can recognise it by the low, knobbly trunk and the dark limbs that bend back and forth like snakes. It stands alone on bare, trodden ground in a clearing.",
+      "verified_sources": [
+        "https://www.wildlifetrusts.org/where-see-ancient-and-unusual-trees",
+        "https://www.inaturalist.org/observations/210250416",
+        "https://www.inaturalist.org/observations/157669767",
+        "https://en.wikipedia.org/wiki/Moseley_Bog"
+      ],
+      "access": "Free. Open nature reserve with paths and boardwalks.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of two photographs of this same trunk on iNaturalist, 2023 and 2024, accurate to 9 and 4 metres and 14 metres apart.",
+      "verify_notes": "The Wildlife Trusts name a 300 year old oak in the reserve without saying which. A visitor's photograph of this oak gives 350 years (iNaturalist 157517962). That the two are the same tree is likely, not stated. Alive, coming into leaf 27 April 2024.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bhx_005",
+      "name": "The Copper Beech of the Botanical Gardens",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "age_estimate": "about 200 years",
+      "age_min": 195,
+      "age_max": 250,
+      "age_basis": "source",
+      "location": {
+        "address": "Birmingham Botanical Gardens, Westbourne Road, Edgbaston, Birmingham B15 3TR, England",
+        "latitude": 52.466923,
+        "longitude": -1.929351,
+        "neighbourhood": "Edgbaston"
+      },
+      "story": "This beech is older than the botanical garden around it. It already stood on old maps when the land was still Holly Bank Farm, before the Gardens opened in 1832. The gardeners put it at 200 years, and in 2025 they mulched it and eased the packed soil over its roots.",
+      "how_to_recognise": "You can recognise it by the deep purple leaves and its size. It stands near the main lawn.",
+      "verified_sources": [
+        "https://birminghambotanicalgardens.org.uk/birmingham-botanical-gardens-turns-193-years-old/",
+        "https://birminghambotanicalgardens.org.uk/tree-mendous-supporters-06-25/"
+      ],
+      "access": "Paid entry with a day ticket. Check the opening times before you go.",
+      "paid_entry": true,
+      "location_precision": "approximate",
+      "pin_source": "A visitor's photograph of copper beech leaves by the main lawn, April 2026 (iNaturalist 352804994), without a stated accuracy.",
+      "verify_notes": "All facts from the Gardens themselves, 2025. The iNaturalist photograph shows leaves only, so that it is this beech is likely, not proven.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

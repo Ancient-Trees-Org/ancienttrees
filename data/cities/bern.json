@@ -1,0 +1,208 @@
+{
+  "city": "Bern",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Bern keeps a register of more than 24,000 city trees, and the earliest planting year in it, 1820, belongs to an oak on a lane between the fields of Murifeld. In the Monbijou quarter a plane tree spreads about 25 metres over a playground, a short walk from seven oaks in Florapark. A giant sequoia stands in the cemetery where Paul Klee is buried, and a lime from about 1850 grows at the corner of Bümpliz Castle.",
+  "meta_description": "Bern's remarkable trees: the oldest oak in the city register, the great plane of Monbijoupark and a sequoia near Paul Klee's grave.",
+  "question_meta": "The oldest tree in Bern's own register is an oak on the Melchenbühlweg, planted around 1820.",
+  "question_answer": "The earliest planting year in Bern's tree register is 1820, for an oak on the Melchenbühlweg in Murifeld. The most impressive crown is that of the plane tree in Monbijoupark, about 25 metres wide. Both are free to visit.",
+  "question_context": "The register covers the trees the city itself looks after. Nearly 600 of them carry the planting year 1890, which looks like the city's way of saying old, so the plane of Monbijoupark may be older than its entry says. The oak of 1820, the lime of 1850 at Bümpliz and the oaks of 1880 in Florapark have a year of their own.\n\nMonbijoupark and Florapark are about 200 metres apart and make one short walk south of the railway station. The seven oaks of Florapark stand close enough together for their crowns to meet over the path.\n\nThe other three are further out. The oak of 1820 is on the east side of the city, on a lane between fields. The giant sequoia is about a kilometre north of it, in the Schosshaldenfriedhof, a cemetery that opened in 1877 and where Paul Klee is buried. Bümpliz is on the west side. It was a municipality of its own until 1919, and its lime grows beside the New Castle, next to the old kitchen garden that is now a rose garden.",
+  "faq": [
+    {
+      "q": "What is the oldest tree in Bern?",
+      "a": "In the city's own register it is the oak on the Melchenbühlweg, with 1820 as its planting year. Trees in private gardens and in the forest are not in that register."
+    },
+    {
+      "q": "Where are the big trees close to the centre?",
+      "a": "In Monbijoupark and Florapark, about 200 metres apart, just south of the railway station."
+    }
+  ],
+  "oldest_tree_id": "bnn_001",
+  "hero_tree_id": "bnn_002",
+  "trees": [
+    {
+      "id": "bnn_001",
+      "name": "The Oak on the Melchenbühlweg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted around 1820",
+      "age_min": 200,
+      "age_max": 215,
+      "age_basis": "source",
+      "location": {
+        "address": "Melchenbühlweg, 3006 Bern, Switzerland",
+        "latitude": 46.943562,
+        "longitude": 7.481291,
+        "neighbourhood": "Murifeld"
+      },
+      "story": "Of the more than 24,000 trees in the city of Bern's own register, none has an earlier planting year than this oak. It says 1820. It stands on the verge of the Melchenbühlweg, a lane between open fields on the east side of the city, and its crown reaches out over the road.",
+      "how_to_recognise": "You can recognise it by its place: it stands on the verge of the lane between open fields, with its crown reaching over the road. Another large tree stands about 25 metres further along to the southeast.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baumkataster1",
+        "https://map.bern.ch/arcgis/rest/services/Geoportal/Baumkataster/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Bern",
+        "url": "https://opendata.swiss/en/dataset/baumkataster1"
+      },
+      "access": "Free. On the verge of a public lane with a footpath beside it.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point for tree 27854 falls on one wide, free-standing crown on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Bern register nr 27854, Stieleiche, Pflanzjahr 1820, the earliest year in the whole register (24,135 trees, queried 2026-12-29). Early years are the city's estimate. No girth.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bnn_002",
+      "name": "The Plane Tree of Monbijoupark",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "over 130 years",
+      "age_min": 130,
+      "age_basis": "source",
+      "height_m": 18,
+      "location": {
+        "address": "Monbijoupark, Mühlemattstrasse, 3007 Bern, Switzerland",
+        "latitude": 46.94233,
+        "longitude": 7.434308,
+        "neighbourhood": "Monbijou"
+      },
+      "story": "Children in Monbijoupark play under a plane tree whose crown is about 25 metres wide. A volunteer mapper put the trunk at about six metres round. The city's tree register gives its planting year as 1890, the year it uses for hundreds of its oldest trees, so the plane may well be older than that.",
+      "how_to_recognise": "You can recognise it by its size: it is the widest crown in the park and stands right beside the playground, with flaking pale bark.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baumkataster1",
+        "https://www.openstreetmap.org/#map=19/46.94236/7.43429"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Bern",
+        "url": "https://opendata.swiss/en/dataset/baumkataster1"
+      },
+      "access": "Free. Public city park, open at all hours.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point for tree 10903 falls on the middle of one very wide crown beside the playground on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Bern register nr 10903, Platane, 1890; 591 trees carry 1890, so it reads as a catch-all. OpenStreetMap tree node at the same spot: circumference 6 m, height 18 m, crown 25 m; the girth is a mapper's figure, not kept as girth_cm.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bnn_003",
+      "name": "The Oaks of Florapark",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted around 1880",
+      "age_min": 140,
+      "age_max": 155,
+      "age_basis": "source",
+      "location": {
+        "address": "Florapark, 3007 Bern, Switzerland",
+        "latitude": 46.943252,
+        "longitude": 7.436908,
+        "neighbourhood": "Monbijou"
+      },
+      "story": "Seven oaks planted around 1880 still stand together in Florapark, close enough for their crowns to meet over the path. The park is a small one, about 200 metres from the great plane of Monbijoupark, so the two make one short walk.",
+      "how_to_recognise": "You can recognise them by the path: the seven oaks stand on both sides of it within about fifty metres, and there are benches beneath them.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baumkataster1",
+        "https://map.bern.ch/arcgis/rest/services/Geoportal/Baumkataster/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Bern",
+        "url": "https://opendata.swiss/en/dataset/baumkataster1"
+      },
+      "access": "Free. Small public city park, open at all hours.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register gives a point for each of the seven oaks; the pin is the one in the middle, under a closed group of crowns on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Bern register nrs 10189, 10190, 10193, 10196, 10221, 10223, 10224, all Stieleiche, 1880. One entry: one place to stand.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bnn_004",
+      "name": "The Giant Sequoia of the Schosshalde Cemetery",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "planted around 1905",
+      "age_min": 115,
+      "age_max": 130,
+      "age_basis": "source",
+      "location": {
+        "address": "Schosshaldenfriedhof, 3006 Bern, Switzerland",
+        "latitude": 46.952894,
+        "longitude": 7.471293,
+        "neighbourhood": "Schosshalde"
+      },
+      "story": "Paul Klee is buried in the same cemetery as this giant sequoia. The Schosshaldenfriedhof opened in 1877, and the city's tree register dates the sequoia to 1905, the earliest year it gives for any giant sequoia in Bern. It is evergreen, so it stands out most in winter, when the trees around it are bare.",
+      "how_to_recognise": "You can recognise it by its dark, dense evergreen crown and soft red-brown bark. It stands in the northwestern corner of the cemetery, close to the road.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baumkataster1",
+        "https://en.wikipedia.org/wiki/Schosshaldenfriedhof",
+        "https://de.wikipedia.org/wiki/Schosshaldenfriedhof"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Bern",
+        "url": "https://opendata.swiss/en/dataset/baumkataster1"
+      },
+      "access": "Free. The cemetery is open to visitors by day; it is a working cemetery, so keep to the paths during a funeral.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point for tree 9371 falls on one large dark conifer on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Bern register nr 9371, Mammutbaum, 1905. Cemetery: 1877 and Klee's grave from Wikipedia. No girth or height.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bnn_005",
+      "name": "The Lime of Bümpliz Castle",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "planted around 1850",
+      "age_min": 170,
+      "age_max": 185,
+      "age_basis": "source",
+      "location": {
+        "address": "Neues Schloss Bümpliz, Peterweg, 3018 Bern, Switzerland",
+        "latitude": 46.943033,
+        "longitude": 7.392051,
+        "neighbourhood": "Bümpliz"
+      },
+      "story": "Bümpliz has two castles, an old one and a new one, and this lime grows at the corner of the new one. The city puts its planting at about 1850. Bümpliz was a village of its own then, outside Bern. The park around the castle is public, and the old kitchen garden beside the tree is now a rose garden.",
+      "how_to_recognise": "You can recognise it by where it stands, close to the southeast corner of the New Castle, between the building and the rose garden.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baumkataster1",
+        "https://bauinventar.bern.ch/gruppen/schloss-buempliz.pdf",
+        "https://www.bern.ch/politik-und-verwaltung/stadtverwaltung/tvs/stadtgrun-bern/projektierung-und-realisierung/realisierte-projekte-1/downloads/stadtgruen-baudoku-potager-kv-20200114.pdf",
+        "https://en.wikipedia.org/wiki/B%C3%BCmpliz-Oberbottigen"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Bern",
+        "url": "https://opendata.swiss/en/dataset/baumkataster1"
+      },
+      "access": "Free. Public park around the castle, open at all hours.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point for tree 18621 falls on one round crown at the corner of the castle on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Bern register nr 18621, Sommerlinde, 1850. Also in the park: oak 18657 and small-leaved lime 18631, both 1850 (leads).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

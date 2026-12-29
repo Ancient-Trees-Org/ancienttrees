@@ -68,6 +68,15 @@ class PlaceAnswerTest {
         assertEquals(EmptyPlace.SPAN_METRES * 4, place("Wiltshire", "c", zoom = 9).span, 0.1)
     }
 
+    // The map's empty card (Hidde, 2026-12-29: "alleen als het obviciously niks heeft").
+    @Test fun theMapAsksOnlyWhereThereIsPlainlyNothing() {
+        assertTrue(EmptyPlace.asks(27.0, searching = false))
+        assertTrue(EmptyPlace.asks(5.0, searching = false))
+        assertEquals(false, EmptyPlace.asks(1.2, searching = false))
+        assertEquals(false, EmptyPlace.asks(300.0, searching = true))
+        assertEquals(false, EmptyPlace.asks(null, searching = false))
+    }
+
     @Test fun theServersRowReads() {
         val got = EmptyPlace.read("""[{"kind":"t","name":"Akron","region":"Ohio","country":"United States","lat":41.08,"lng":-81.51,"zoom":11,"how":"area"}]""")
         assertEquals("Ohio, United States", got.single().place)

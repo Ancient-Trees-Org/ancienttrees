@@ -1,0 +1,62 @@
+{
+  "city": "Reguengo do Fetal",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Reguengo do Fetal is a parish in the municipality of Batalha, in the limestone hills of central Portugal, and it was founded in 1512. In the woods nearby grows a Portuguese oak that the parish believes to be almost as old, 467 years. A priest bought it in the 1940s to save it from being felled for charcoal, and people have called it Father Zé's oak, the Carvalho do Padre Zé, ever since.",
+  "meta_description": "The Carvalho do Padre Zé near Batalha, Portugal: a Portuguese oak about 6 metres round that a priest bought to save it from the axe.",
+  "question_meta": "The Carvalho do Padre Zé near Batalha, Portugal: a Portuguese oak about 6 metres round that a priest bought to save it from the axe.",
+  "question_answer": "The Carvalho do Padre Zé is a Portuguese oak (Quercus faginea) in the woods near Reguengo do Fetal, in the municipality of Batalha. The parish puts its age at 467 years.",
+  "question_context": "The oak is a Quercus faginea, known in Portugal as the carvalho-português, the Portuguese oak. It measures 5.87 metres round and 20.9 metres tall, and the parish calls it one of the largest of its kind in the world. In the 1940s there was an even bigger oak close by, until it was cut down to make charcoal. The local priest, José do Espírito Santo, feared the same end for this one and bought it. The parish puts its age at 467 years, which would mean it sprouted about half a century after the parish was founded in 1512. The community still looks after it. The oak was a candidate for Portugal's Tree of the Year in 2025 and is one again for 2027, put forward by the parish of Reguengo do Fetal. The contest has ten candidates, chosen by a jury. Online voting runs from 21 December 2026 to 21 January 2027, and the winner, announced on 12 February, represents Portugal in the European Tree of the Year.",
+  "hero_tree_id": "rdf_001",
+  "oldest_tree_id": "rdf_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "In woodland near Reguengo do Fetal, in the municipality of Batalha, Leiria district."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In woodland near Reguengo do Fetal, on routes that hikers and mountain bikers use. We know of no gate or fee."
+    }
+  ],
+  "trees": [
+    {
+      "id": "rdf_001",
+      "name": "The Carvalho do Padre Zé",
+      "species": "Portuguese Oak (Quercus faginea)",
+      "location": {
+        "address": "Woodland near Reguengo do Fetal, Batalha, Leiria",
+        "latitude": 39.639,
+        "longitude": -8.780028,
+        "neighbourhood": "Reguengo do Fetal, Batalha"
+      },
+      "story": "A priest bought this oak to keep it from the axe. In the 1940s an even bigger oak close by was felled for charcoal, and Father José do Espírito Santo was afraid this one would be next. People have called it the Carvalho do Padre Zé, Father Zé's oak, ever since. The parish puts its age at 467 years, about as old as the parish itself, founded in 1512. It is about 6 metres round and 21 metres tall, and a candidate for Portugal's Tree of the Year 2027.",
+      "how_to_recognise": "You can recognise it by the trunk, about 6 metres round. It stands in the woods near Reguengo do Fetal.",
+      "verified_sources": [
+        "https://arvoredoanoportugal.pt/detalhe-da-arvore?year=2027&treeId=83&showRestricted=false",
+        "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
+        "https://www.komoot.com/highlight/5037314"
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-28"
+      },
+      "verify_notes": "2026-12-29 session: tipped by mail (2026-12-28, a link to the ten candidates for Portuguese Tree of the Year 2027). Read: the contest's own page for this tree, with its GPS position and 2026 photographs (looked at, alive, not used: all rights with their makers), and florestas.pt of 2026-12-23. Age 467: the parish (Junta de Freguesia de Reguengo do Fetal), the nominator; florestas.pt's 'cerca de meio seculo' is a slip for half a millennium. Girth 5.87 m and height 20.9 m: Komoot; florestas.pt rounds both to 6 and 21. ICNF KNJ1/360 (Demo, 2.84 m) is another tree, 6 km away. Founding year 1512 is the parish's.",
+      "access": "In woodland near Reguengo do Fetal, on routes that hikers and mountain bikers use. We know of no gate or fee.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "GPS published by the nominator on arvoredoanoportugal.pt; OpenStreetMap's node 9123146728 and a Komoot highlight lie within 15 m",
+      "age_estimate": "467 years, by the parish's account",
+      "age_min": 400,
+      "age_max": 500,
+      "age_basis": "source",
+      "girth_cm": 587,
+      "height_m": 20.9
+    }
+  ]
+}

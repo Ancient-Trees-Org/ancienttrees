@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "pzw_001",
+  "oldest_tree_id": "pzw_001",
+  "city": "Przeworsk",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Przeworsk is a town between Rzeszów and Przemyśl with a palace of the Lubomirski family. Beside the palace stands a lime of about 320 years, Poland's Tree of the Year 2026. King Jan III Sobieski is said to have planted it, and he really was here in 1687. The trunk is 6.92 metres around, and more old limes and hornbeams grow in the same park.",
+  "meta_description": "King Sobieski's Lime in Przeworsk: Poland's Tree of the Year 2026, about 320 years old, beside the palace.",
+  "question_meta": "Przeworsk's famous tree is King Sobieski's Lime, Poland's Tree of the Year 2026.",
+  "question_answer": "The remarkable tree of Przeworsk is King Sobieski's Lime, a large-leaved lime of about 320 years beside the Lubomirski palace. It is 6.92 metres around and was Poland's Tree of the Year in 2026.",
+  "question_context": "Sixteen trees reached the final of Poland's Tree of the Year in 2026, chosen from 49 entries. The lime of Przeworsk won with 3,929 votes, ahead of an oak in Poznań with 2,749 and an oak in Bartoszyce with 2,441. It will stand for Poland in the European contest. The museum in the palace entered it. The museum tells the legend that King Jan III Sobieski planted the tree with his own hand, and adds that the king was in Przeworsk in 1687, so it may be true. A bust of him stands close by. The lime is 19 metres tall and 6.92 metres around, which is a lot of trunk for not much height. It is the tree people photograph most in the park. The park has more old trees that are protected, among them hornbeams and other limes, some of them only a few steps away, so there is more to see than one trunk. The palace and its park are in the town, and the museum has its own opening hours, so look those up if you also want to go inside.",
+  "faq": [
+    {
+      "q": "Did King Sobieski plant this lime?",
+      "a": "That is the legend. He was in Przeworsk in 1687, so it is possible, but nobody can prove it."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 320 years."
+    },
+    {
+      "q": "Where does it stand?",
+      "a": "Right beside the Lubomirski palace, which is the town museum."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pzw_001",
+      "name": "King Sobieski's Lime",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "about 320 years",
+      "age_min": 300,
+      "age_max": 340,
+      "age_basis": "source",
+      "girth_cm": 692,
+      "height_m": 19,
+      "location": {
+        "address": "palace park, Lubomirski Palace, Przeworsk",
+        "latitude": 50.060658,
+        "longitude": 22.486242,
+        "neighbourhood": "Przeworsk"
+      },
+      "story": "Poland's Tree of the Year 2026. The legend says King Jan III Sobieski planted this lime himself. He was in Przeworsk in 1687, so it is possible, though nobody can prove it. The tree is about 320 years old and 6.92 metres around. It stands beside the Lubomirski palace, now a museum, with a bust of the king close by.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.92 metres around, right beside the palace and close to the bust of King Sobieski.",
+      "verified_sources": [
+        "https://klubgaja.pl/lipa-sobieskiego-z-przeworska-drzewem-roku-2026/",
+        "https://www.drzeworoku.pl/",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1814011.1246"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1814011.1246"
+      },
+      "access": "In the park of the palace museum.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node with this name, the same point as the state register row.",
+      "curation_status": "flagged",
+      "verify_notes": "Klub Gaja, July 2026: Tilia platyphyllos, 320 years, 19 m, 692 cm.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -785,6 +785,20 @@
    }
   },
   {
+   "common": "Athel Tamarisk",
+   "latin": "Tamarix aphylla",
+   "names": {
+    "en": [
+     "Athel pine",
+     "Athel tree",
+     "tamarisk"
+    ],
+    "pt": [
+     "Tamarisco"
+    ]
+   }
+  },
+  {
    "common": "Atlantic White Cedar",
    "latin": "Chamaecyparis thyoides",
    "names": {
@@ -4213,6 +4227,32 @@
    }
   },
   {
+   "common": "Christ's Thorn Jujube",
+   "latin": "Ziziphus spina-christi",
+   "names": {
+    "en": [
+     "Christ's thorn"
+    ],
+    "de": [
+     "Syrischer Christusdorn"
+    ],
+    "es": [
+     "Azufaifo de la espina de Cristo",
+     "Espina santa"
+    ],
+    "fr": [
+     "jujubier de Palestine",
+     "épine du Christ"
+    ],
+    "ko": [
+     "가시갯대추나무"
+    ]
+   },
+   "shown": {
+    "de": "Syrischer Christusdorn"
+   }
+  },
+  {
    "common": "Cluster Fig",
    "latin": "Ficus racemosa",
    "names": {
@@ -6069,6 +6109,37 @@
    }
   },
   {
+   "common": "Doum Palm",
+   "latin": "Hyphaene thebaica",
+   "names": {
+    "en": [
+     "Dom palm",
+     "Egyptian doum palm",
+     "Gingerbread palm"
+    ],
+    "es": [
+     "Chamaeriphes crinita"
+    ],
+    "it": [
+     "Palma Dum"
+    ],
+    "fr": [
+     "Palmier doum d'Egypte",
+     "Vrai doum"
+    ],
+    "ja": [
+     "テベスドームヤシ"
+    ],
+    "ko": [
+     "둠야자"
+    ]
+   },
+   "shown": {
+    "fr": "Palmier doum d'Égypte",
+    "ko": "둠야자"
+   }
+  },
+  {
    "common": "Downy Birch",
    "latin": "Betula pubescens",
    "names": {
@@ -7655,6 +7726,24 @@
   {
    "common": "Giant Cola",
    "latin": "Cola gigantea"
+  },
+  {
+   "common": "Giant Pussy Willow",
+   "latin": "Salix chaenomeloides",
+   "names": {
+    "ja": [
+     "アカメヤナギ",
+     "ケアカメヤナギ",
+     "マルバヤナギ"
+    ],
+    "ko": [
+     "왕버들"
+    ]
+   },
+   "shown": {
+    "ja": "マルバヤナギ",
+    "ko": "왕버들"
+   }
   },
   {
    "common": "Giant Sequoia",
@@ -12446,6 +12535,40 @@
    }
   },
   {
+   "common": "Mimosa",
+   "latin": "Mimosa sp.",
+   "names": {
+    "en": [
+     "mimosas",
+     "sensitive plant"
+    ],
+    "de": [
+     "Mimosen",
+     "Sinnpflanzen"
+    ],
+    "es": [
+     "Acanthopteron",
+     "Haitimimosa",
+     "Leptoglottis",
+     "Lomoplis"
+    ],
+    "fr": [
+     "Mimosas"
+    ],
+    "ja": [
+     "オジギソウ属",
+     "ミモサ"
+    ],
+    "ko": [
+     "미모사속"
+    ]
+   },
+   "shown": {
+    "de": "Mimosen",
+    "ko": "미모사속"
+   }
+  },
+  {
    "common": "Miquel's Linden",
    "latin": "Tilia miqueliana",
    "names": {
@@ -12842,6 +12965,22 @@
    }
   },
   {
+   "common": "Mount Tabor Oak",
+   "latin": "Quercus ithaburensis",
+   "names": {
+    "it": [
+     "Quercia vallonea"
+    ],
+    "fr": [
+     "chêne du mont Thabor",
+     "chêne velani"
+    ],
+    "ja": [
+     "タルボガシ"
+    ]
+   }
+  },
+  {
    "common": "Mountain Ash",
    "latin": "Eucalyptus regnans",
    "names": {
@@ -13067,6 +13206,10 @@
     "de": "Schmalblättrige Esche",
     "es": "Fresno de hoja estrecha"
    }
+  },
+  {
+   "common": "Negev Acacia",
+   "latin": "Vachellia pachyceras"
   },
   {
    "common": "Nemesu",
@@ -14230,6 +14373,25 @@
   {
    "common": "Paineira",
    "latin": "Ceiba crispiflora"
+  },
+  {
+   "common": "Palestine Oak",
+   "latin": "Quercus calliprinos",
+   "names": {
+    "nl": [
+     "Hulsteik"
+    ],
+    "de": [
+     "Kermeseiche"
+    ],
+    "ja": [
+     "セイチガシ"
+    ]
+   },
+   "shown": {
+    "nl": "Hulsteik",
+    "de": "Kermeseiche"
+   }
   },
   {
    "common": "Paper Birch",
@@ -16355,6 +16517,31 @@
    }
   },
   {
+   "common": "Sacred Garlic Pear",
+   "latin": "Crateva religiosa",
+   "names": {
+    "en": [
+     "Balai Lamok",
+     "abiyuch",
+     "barna",
+     "bidasi"
+    ],
+    "es": [
+     "Crateva"
+    ],
+    "pt": [
+     "Crateva"
+    ],
+    "ja": [
+     "ギョボク",
+     "ギョボク属"
+    ]
+   },
+   "shown": {
+    "ja": "ギョボク"
+   }
+  },
+  {
    "common": "Saga",
    "latin": "Adenanthera pavonina",
    "names": {
@@ -17259,6 +17446,63 @@
    }
   },
   {
+   "common": "Siberian Larch",
+   "latin": "Larix sibirica",
+   "names": {
+    "nl": [
+     "Siberische lariks"
+    ],
+    "de": [
+     "Abies ledebourii",
+     "Pinus intermedia",
+     "Pinus larix",
+     "Pinus larix var. russica"
+    ],
+    "es": [
+     "Alerce de Siberia",
+     "Alerce siberiano"
+    ],
+    "fr": [
+     "Mélèze de Sibérie"
+    ],
+    "ja": [
+     "シベリアカラマツ",
+     "西伯利亜落葉松"
+    ]
+   },
+   "shown": {
+    "nl": "Siberische lariks",
+    "de": "Sibirische Lärche",
+    "fr": "Mélèze de Sibérie",
+    "ja": "シベリアカラマツ"
+   }
+  },
+  {
+   "common": "Siberian Pine",
+   "latin": "Pinus sibirica",
+   "names": {
+    "nl": [
+     "Siberische den"
+    ],
+    "de": [
+     "Sibirische Zirbelkiefer"
+    ],
+    "fr": [
+     "Pin de Sibérie"
+    ],
+    "ja": [
+     "シベリアマツ",
+     "ベニマツ"
+    ]
+   },
+   "shown": {
+    "nl": "Siberische den",
+    "de": "Sibirische Zirbelkiefer",
+    "fr": "Pin de Sibérie",
+    "ja": "シベリアマツ"
+   }
+  },
+  {
    "common": "Silk Floss Tree",
    "latin": "Ceiba speciosa",
    "names": {
@@ -17821,6 +18065,15 @@
     "fr": "Tilleul à petites feuilles",
     "ja": "フユボダイジュ",
     "ko": "작은잎피나무"
+   }
+  },
+  {
+   "common": "Smooth Mesquite",
+   "latin": "Prosopis laevigata",
+   "names": {
+    "es": [
+     "mezquite blanco"
+    ]
    }
   },
   {
@@ -19542,6 +19795,10 @@
    }
   },
   {
+   "common": "Tsar's Poplar",
+   "latin": "Populus × petrowskiana"
+  },
+  {
    "common": "Tsukubane Oak",
    "latin": "Quercus sessilifolia",
    "names": {
@@ -19860,6 +20117,10 @@
      "산돌배나무"
     ]
    }
+  },
+  {
+   "common": "Valley Fig",
+   "latin": "Ficus crocata"
   },
   {
    "common": "Valley Oak",
@@ -20601,6 +20862,39 @@
     "ja": [
      "ヨーロッパニレ"
     ]
+   }
+  },
+  {
+   "common": "White Acacia",
+   "latin": "Faidherbia albida",
+   "names": {
+    "en": [
+     "Ana tree",
+     "applering acacia"
+    ],
+    "nl": [
+     "Faidherbia"
+    ],
+    "de": [
+     "Anabaum",
+     "Weiße Akazie"
+    ],
+    "es": [
+     "Espina de invierno"
+    ],
+    "fr": [
+     "Balanzan"
+    ],
+    "pt": [
+     "Faidherbia"
+    ],
+    "ja": [
+     "シロアカシア"
+    ]
+   },
+   "shown": {
+    "nl": "Faidherbia",
+    "pt": "Faidherbia"
    }
   },
   {
@@ -23920,6 +24214,16 @@
    "mapped": false
   },
   {
+   "common": "Syrian Ash",
+   "latin": "Fraxinus syriaca",
+   "mapped": false,
+   "names": {
+    "fr": [
+     "Frêne de Syrie"
+    ]
+   }
+  },
+  {
    "common": "Common Garcinia",
    "latin": "Garcinia subelliptica",
    "mapped": false,
@@ -24215,6 +24519,33 @@
    "shown": {
     "de": "Zedern-Wacholder",
     "pt": "Cedro-da-madeira"
+   }
+  },
+  {
+   "common": "Greek Juniper",
+   "latin": "Juniperus excelsa",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Crimean Juniper",
+     "Grecian Juniper"
+    ],
+    "nl": [
+     "Griekse jeneverbes"
+    ],
+    "de": [
+     "Griechischer Wacholder"
+    ],
+    "fr": [
+     "Genévrier grec"
+    ],
+    "ja": [
+     "ギリシャビャクシン"
+    ]
+   },
+   "shown": {
+    "nl": "Griekse jeneverbes",
+    "de": "Griechischer Wacholder"
    }
   },
   {
@@ -26494,6 +26825,31 @@
    "shown": {
     "de": "Amerikanische Schwarz-Weide",
     "fr": "Saule noir"
+   }
+  },
+  {
+   "common": "Toothbrush Tree",
+   "latin": "Salvadora persica",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Peelo fruit",
+     "kikul oil plant",
+     "mustard tree",
+     "tooth brush tree"
+    ],
+    "nl": [
+     "tandenborstelboom"
+    ],
+    "de": [
+     "Zahnbürstenbaum"
+    ],
+    "ja": [
+     "サルバドラ・ペルシカ"
+    ]
+   },
+   "shown": {
+    "de": "Zahnbürstenbaum"
    }
   },
   {
@@ -29562,6 +29918,11 @@
    }
   },
   {
+   "common": "Acacia",
+   "latin": "Faidherbia",
+   "genus": true
+  },
+  {
    "common": "Fig",
    "latin": "Ficus",
    "genus": true,
@@ -30660,6 +31021,37 @@
     "ja": [
      "コルクヤシ"
     ]
+   }
+  },
+  {
+   "common": "Mimosas",
+   "latin": "Mimosa",
+   "genus": true,
+   "names": {
+    "en": [
+     "sensitive plant"
+    ],
+    "de": [
+     "Mimosen",
+     "Sinnpflanzen"
+    ],
+    "es": [
+     "Acanthopteron",
+     "Haitimimosa",
+     "Leptoglottis",
+     "Lomoplis"
+    ],
+    "ja": [
+     "オジギソウ属",
+     "ミモサ"
+    ],
+    "ko": [
+     "미모사속"
+    ]
+   },
+   "shown": {
+    "de": "Mimosen",
+    "ko": "미모사속"
    }
   },
   {

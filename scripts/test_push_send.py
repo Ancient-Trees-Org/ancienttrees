@@ -124,8 +124,8 @@ class Push(unittest.TestCase):
 
     def test_one_person_liking_three_photos_is_one_person(self):
         got = plan(settings(), likes=[ev(), ev(), ev()])
-        self.assertEqual(got[0][1], "like")
-        self.assertEqual(plan(settings(), likes=[ev(), ev(who_id="u2")])[0][2], {"n": 2})
+        self.assertEqual(P.message(got[0], "en", {})["title"], "Ann B. liked 3 of your photos")
+        self.assertEqual(plan(settings(), likes=[ev(), ev(who=None, who_id="u2")])[0][2], {"n": 2})
         many = plan(settings(), likes=[ev(), ev(who_id="u2"), ev(who_id="u3")])[0]
         self.assertEqual(P.message(many, "nl", {})["title"], "Likes van Ann B. en 2 anderen")
 
@@ -180,6 +180,42 @@ class Push(unittest.TestCase):
         self.assertEqual([g[0] for g in plan(settings(), posts=[ev()], saved=[pal])], ["following"])
         self.assertEqual([g[0] for g in plan(settings(following=False), posts=[ev()], saved=[pal])], ["saved"])
 
+    def test_several_photos_by_one_person_carry_the_name(self):
+        """Hidde, 2026-12-29: "2 new photos from people you follow" was one person with two trees in
+        one wood. "waarom niet username shared 2 new photos"."""
+        a = ev("Shady Sequoia 7424") | {"tree_id": "sle_001", "tree_name": "The Beech of 1860", "url": "/stelle/a"}
+        b = a | {"tree_id": "sle_002", "tree_name": "The Western Red Cedar", "url": "/stelle/b"}
+        m = P.message(plan(settings(), posts=[a, b])[0], "en", {})
+        self.assertEqual((m["title"], m["body"], m["link"]),
+                         ("Shady Sequoia 7424 shared 2 new photos", "Stelle", "/visitors"))
+        m = P.message(plan(settings(), posts=[a, a])[0], "en", {})  # one tree twice opens that tree
+        self.assertEqual((m["body"], m["link"]), ("The Beech of 1860, Stelle", "/stelle/a"))
+        far = b | {"tree_id": "dub_005", "tree_name": "The Provost's Plane"}
+        self.assertEqual(P.message(plan(settings(), posts=[a, far])[0], "en", {})["body"],
+                         "The Beech of 1860, The Provost's Plane")
+        two = plan(settings(), posts=[a, b | {"who": "Ann B.", "who_id": "u2"}])[0]
+        self.assertEqual(P.message(two, "en", {})["title"], "2 new photos from people you follow")
+
+    def test_the_rest_carries_the_name_too(self):
+        """The same lesson for hearts, notes and followers (Hidde, 2026-12-29: "heb je de les naar
+        vergelijkbare berichten en andere talen doorgepakt")."""
+        ben = ev("Ben", who_id="u2")
+        note = ev() | {"said": "Lovely"}
+        for rows, title, body in (
+                ({"likes": [ev(), ben]}, "Ann B. and Ben liked your photos", ""),
+                ({"followers": [ev(), ben]}, "Ann B. and Ben now follow you", ""),
+                ({"notes": [note, note]}, "Ann B. left you 2 notes", "Lovely"),
+                ({"notes": [note], "likes": [ev()]}, "Ann B. left a note on your tree", "Lovely"),
+                ({"notes": [note], "likes": [ben]}, "New likes and notes for you", ""),
+                ({"notes": [note, ben | {"said": "Big"}]}, "2 new notes on your trees", ""),
+                ({"posts": [ev()]}, "Ann B. shared a new photo", "The Weeping Cedar")):
+            m = P.message(plan(settings(), **rows)[0], "en", {})
+            self.assertEqual((m["title"], m["body"]), (title, body))
+        for lang in P.TEXT:  # a private profile is a visitor, never "None" and no bare field
+            for rows in ({"likes": [ev(None)] * 2}, {"notes": [ev(None)] * 2}, {"posts": [ev(None)]}):
+                t = P.message(plan(settings(), **rows)[0], lang, {})["title"]
+                self.assertIn(P.TEXT[lang]["visitor"].lower(), t.lower())
+
     def test_a_saved_tree_far_away_never_reads_as_near_by(self):
         """Hidde, 2026-12-27, in Baarn: "Tall Fig 9178 photographed a tree you saved" was cut before
         "saved" on his iPhone, and nothing said Dublin."""
@@ -200,14 +236,15 @@ class Push(unittest.TestCase):
             for key, text in P.TEXT[lang].items():
                 # Without a name it fits whole; with a long one at most its last letters go. The
                 # two with "and 3 others" fall back to the count, below.
-                said = P.words(lang, key, who="N" * 18, n=12).rstrip(".。")
+                said = P.words(lang, key, who="N" * 18, who2="M" * 18, n=12).rstrip(".。")
                 if key not in P.COUNTED:
                     self.assertLessEqual(P.width(said, lang), top + 5 * ("{who}" in text), (lang, key, said))
         self.assertEqual(P.words("es", "like", who=None), "A un visitante le gusta tu foto.")
         for key, short in P.COUNTED.items():
-            said = lambda who: P.message(("reactions", key, {"who": who, "n": 3}, None, None, {}), "en", {})["title"]
-            self.assertTrue(said("Anna").startswith("Anna and 3 others"))
-            self.assertEqual(said("N" * 29), P.TEXT["en"][short].format(n=4).rstrip("."))
+            n, other = (1, "Ben") if key.endswith("_two") else (3, "3 others")
+            said = lambda who: P.message(("reactions", key, {"who": who, "who2": "Ben", "n": n}, None, None, {}), "en", {})["title"]
+            self.assertTrue(said("Anna").startswith("Anna and " + other))
+            self.assertEqual(said("N" * 40), P.TEXT["en"][short].format(n=n + 1).rstrip("."))
 
     def test_a_photo_from_before_the_save_is_no_news(self):
         def fake(path, column, ids, step=80):

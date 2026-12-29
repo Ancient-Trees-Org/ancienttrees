@@ -50,7 +50,7 @@
         "https://commons.wikimedia.org/wiki/File:Kuninkaan_m%C3%A4nty,_Ilmiinj%C3%A4rvi,_K%C3%B6yli%C3%B6_2.jpg",
         "https://commons.wikimedia.org/wiki/File:Kuninkaanm%C3%A4nty,_K%C3%B6yli%C3%B6_(01).jpg"
       ],
-      "status": "lead"
+      "status": "blocked: dead since 1940, cut to about 5 m in 2005 (Säkylä information board)."
     },
     {
       "name": "Lasipalatsin salava",
@@ -72,7 +72,7 @@
         "https://commons.wikimedia.org/wiki/File:Miekkainpet%C3%A4j%C3%A4n_muistokivi_ja_aitaus.jpg",
         "https://commons.wikimedia.org/wiki/File:Miekkainpet%C3%A4j%C3%A4n_muistokivi_ja_muistolaatta.jpg"
       ],
-      "status": "lead"
+      "status": "blocked: dead standing pine held by wires, a fenced memorial (fi.wikipedia, 2026-12-29)."
     },
     {
       "name": "Paavolan tammi",
@@ -96,7 +96,7 @@
         "https://commons.wikimedia.org/wiki/File:Rotom%C3%A4nty_2.JPG",
         "https://commons.wikimedia.org/wiki/File:Rotom%C3%A4nty_3.JPG"
       ],
-      "status": "lead"
+      "status": "published: slp_001, data/cities/salo.json 2026-12-29"
     },
     {
       "name": "Runebergs gran",
@@ -107,7 +107,7 @@
         "https://commons.wikimedia.org/wiki/File:Runebergs_gran_med_skylt_f%C3%B6rsommar_2012.JPG",
         "https://commons.wikimedia.org/wiki/File:Runebergs_gran_stammen_f%C3%B6rsommar_2012.JPG"
       ],
-      "status": "lead",
+      "status": "published: prh_001, data/cities/pargas.json 2026-12-29",
       "species": "Spruce (Picea sp.)",
       "species_basis": "genus read from the tree's own name; ask the reader which species"
     },
@@ -120,7 +120,119 @@
         "https://commons.wikimedia.org/wiki/File:Bomarsund_2011-06-26_image05.jpg",
         "https://commons.wikimedia.org/wiki/File:Bomarsund_2011-06-26_image06.jpg"
       ],
-      "status": "lead"
+      "status": "blocked: dead. In the Commons photographs of 26 June 2011 the pine has no needles left; newest sighting May 2015. Looked at 2026-12-29."
+    },
+    {
+      "name": "Ruissalo golf course oak (501 cm), Turku",
+      "status": "lead",
+      "why": "One hobby source only (turunpuut.fi 'suurimmat puut', 3.4.2021, 20 m), no coordinate, on Aura Golf's course; access and pin not settled.",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Ruissalo kansanpuisto oaks (443 cm, 426 cm), Turku",
+      "status": "lead",
+      "why": "One hobby source only (turunpuut.fi), no coordinate, no name. Lead: public park, would need an on-site GPS or photo.",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Wijk manor giant oak (676 cm), Kemiönsaari",
+      "status": "lead",
+      "why": "Lead, very worth chasing: Metsämiesten Säätiö 25.1.2016 and fi.wikipedia 'Tammi' give c. 650-676 cm, 28 m, probably Finland's largest tree by volume; 1982 photo finna.fi/Record/lusto.knp-119293. No coordinate, private farm/manor, public access and alive-since-2016 not shown.",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Linnankatu wych elms, Turku",
+      "status": "lead",
+      "why": "Lead: planted 1832, 434-437 cm, 24-25 m, pin 60.45194,22.27411, public riverside, but only turunpuut.fi (hobby site); the city tree-policy PDF it cites could not be fetched. A row, not one tree.",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Qwensel House courtyard wych elm, Turku",
+      "status": "lead",
+      "why": "Lead: three-stemmed, 401 cm at base, 25 m (turunpuut.fi 17.4.2021 only); no second source.",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Lyydikkälä oak, Piikkiö",
+      "status": "blocked",
+      "why": "Gone: only a stump remains (fi.wikipedia 'Tammi').",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Gäddrag oak (Gäddragin tammi), Porvoo",
+      "status": "lead",
+      "why": "Listed as a natural monument (Itäväylä) but no pin, access or alive evidence found; lead",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Raasepori / Ekenäs / Fiskars / Fagervik / Hanko oak or lime",
+      "status": "lead",
+      "why": "No individual tree with a source found; Syke natural monument service returned 503",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Ekbackan tammi, Espoo (OSM node 4952441528, 60.2250528 24.76329)",
+      "status": "lead",
+      "why": "Espoo says it stands on private ground and was fire damaged; second choice only, view from Vanha-Karabacka unconfirmed",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Edelfelt villa oak, Espoo",
+      "status": "lead",
+      "why": "In the yard of Villa Eka, Lansantie 8, a home; street view not confirmed",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Vantaa oaks (Isontammentie, Vapaalantie, Laurintie)",
+      "status": "lead",
+      "why": "City lists names only; no pin, size or access",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Further Åland tree (Kastelholm, Jomala, Ramsholmen) or Vaasa",
+      "status": "lead",
+      "why": "No individual tree found",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Rahamänty, Pudasjärvi (Q20249825)",
+      "status": "blocked",
+      "why": "Dead: fell or was cut; sources give 1988, 1996 or 1998 (fi.wikipedia Rahamänty).",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
+    },
+    {
+      "name": "Seminaarinkuusi, Jyväskylä",
+      "status": "blocked",
+      "why": "Spruce planted 1937; neither old nor striking enough.",
+      "lat": null,
+      "lng": null,
+      "found": "2026-12-29"
     }
   ]
 }

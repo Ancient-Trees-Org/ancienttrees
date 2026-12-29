@@ -1,0 +1,74 @@
+{
+  "hero_tree_id": "czp_001",
+  "oldest_tree_id": "czp_001",
+  "city": "Czarny Potok",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Czarny Potok is a village near Łącko, in the hills of the south. Its lime is about 510 years old and works as a chapel. Mary with the child stands in the opening of the trunk, and a small shingled roof covers the part that has rotted away. The wooden church next to it is from the 18th century. You can walk up to it for free.",
+  "meta_description": "The Lime of Czarny Potok: about 510 years old, 8.81 metres around, with a shrine to Mary in the trunk.",
+  "question_meta": "Czarny Potok's famous tree is an old lime with a shrine in its trunk, beside the wooden church.",
+  "question_answer": "The remarkable tree of Czarny Potok is a large-leaved lime of about 510 years and 8.81 metres around. It stands beside the 18th-century wooden church and has a shrine to Mary in its trunk.",
+  "question_context": "Polish books call this the oldest and thickest large-leaved lime in the country. It was 8.81 metres around and 21 metres tall in 2011. The crown is not wide. It is made of a few limbs that grow sideways from the trunk, and most of them are healthy. Part of the main trunk rotted away, and the village gave that part a wooden roof in two tiers, covered with shingles, like the roof of a small chapel. There is a hollow in the trunk of 120 by 50 centimetres. People once burned the wood there and used the charcoal against gum disease. In the long opening on the outside stands a cabinet with a figure of Mary and the child, which is lit at night. In the 1990s the parish priest, Józef Słowik, had the tree treated to keep it standing. It has been a natural monument since 1994. The green walking trail between Łącko and Podegrodzie passes close to it, so you can also reach the tree on foot over the hills. The lime stands at the edge of the village, beside the church, and it is free to visit.",
+  "faq": [
+    {
+      "q": "How old is the lime of Czarny Potok?",
+      "a": "About 510 years, by the estimate used in Polish books."
+    },
+    {
+      "q": "What is inside the trunk?",
+      "a": "A small cabinet with a figure of Mary and the child."
+    },
+    {
+      "q": "How do I get there on foot?",
+      "a": "The green trail between Łącko and Podegrodzie passes close to the tree."
+    }
+  ],
+  "trees": [
+    {
+      "id": "czp_001",
+      "name": "The Lime of Czarny Potok",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "about 510 years",
+      "age_min": 450,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 881,
+      "height_m": 21,
+      "location": {
+        "address": "beside the church, Czarny Potok, Łącko",
+        "latitude": 49.5798,
+        "longitude": 20.481709,
+        "neighbourhood": "Czarny Potok"
+      },
+      "story": "People used to burn the wood inside this lime and rub the charcoal on their gums as medicine. Now a statue of Mary with the child stands in the opening of the trunk, in a small lit cabinet. Part of the trunk has rotted away and wears its own little shingled roof in two tiers. The lime is about 510 years old and 8.81 metres around, next to the 18th-century wooden church.",
+      "how_to_recognise": "You can recognise it by the shrine with Mary in the trunk and the small shingled roof on top of it, right beside the wooden church.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Lipa_w_Czarnym_Potoku",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=205",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1210092.1523"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1210092.1523"
+      },
+      "access": "Free, beside the church. The green walking trail passes it.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), read 2026-12-29.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 881 cm (2011), 874 cm in the volunteer register. Alive in a photograph of 10 August 2018. Protected 1994.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Czarny_Potok._600-letnia_lipa_%285%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gorofil, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1188,
+        "height": 1578,
+        "taken_month": 7,
+        "season_seen": "green",
+        "note": "The great split trunk under the crown, beside the church, geotag 12 m."
+      }
+    }
+  ]
+}

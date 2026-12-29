@@ -1,0 +1,51 @@
+"""Merge the 2026-12-29 Taiwan research run into data/cities/.
+
+    python3 scripts/build_taiwan_2026_12_29.py [--check]
+
+Hidde, 2026-12-29: a tree search in Taiwan, because nine trees is too thin a
+map. Found through Wikidata, Commons and the open protected-tree registers of
+Taipei and Taoyuan; every photograph looked at by the session.
+
+Reads data/research/taiwan-dec29-trees.json and taiwan-dec29-places.json.
+Re-runnable: a tree already in its place is left alone. APP FIRST
+(findable.RESEARCH_OPEN_COUNTRIES): the app gets these at once, the web not.
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_nz_2026_12_15 import CITIES, MISSING, R, TREE_FIELDS, check, save
+
+
+def main():
+    trees = json.load(open(os.path.join(R, "taiwan-dec29-trees.json"), encoding="utf-8"))
+    places = json.load(open(os.path.join(R, "taiwan-dec29-places.json"), encoding="utf-8"))
+    bad, by = False, {}
+    for raw in trees:
+        t = {k: raw[k] for k in TREE_FIELDS if raw.get(k) not in (None, "", [])}
+        t["age_min"], t["age_max"] = raw.get("age_min"), raw.get("age_max")
+        t.setdefault("photo", dict(MISSING))
+        t["curation_status"] = "flagged"
+        n, errs = check(t)
+        errs = [e for e in errs if not (e.startswith("story") and 8 <= n <= 150)]
+        print(t["id"], raw["slug"], n, "words", t["photo"]["status"], errs or "ok")
+        bad = bad or bool(errs)
+        by.setdefault(raw["slug"], []).append(t)
+    if bad or "--check" in sys.argv:
+        sys.exit(1 if bad else 0)
+    for slug, ts in sorted(by.items()):
+        path = os.path.join(CITIES, slug + ".json")
+        if os.path.exists(path):
+            d = json.load(open(path, encoding="utf-8"))
+            assert d["country"] == "Taiwan", path
+        else:
+            d = dict(places[slug], hero_tree_id=ts[0]["id"], trees=[])
+        have = {x["id"] for x in d["trees"]}
+        d["trees"] += [t for t in ts if t["id"] not in have]
+        save(path, d)
+        print(slug, len(d["trees"]))
+
+
+if __name__ == "__main__":
+    main()

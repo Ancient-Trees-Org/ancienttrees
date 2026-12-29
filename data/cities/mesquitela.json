@@ -1,0 +1,61 @@
+{
+  "city": "Mesquitela",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Mesquitela is a village in the municipality of Celorico da Beira, in the district of Guarda, where granite comes to the surface everywhere. On top of one of its boulders, the Penedo João Pires, grows a thin maritime pine that is more than 150 years old and only 5.4 metres tall. The village calls it its guardian, and in December 2026 it became one of the ten candidates for Portugal's Tree of the Year 2027.",
+  "meta_description": "The Pine of Penedo João Pires in Mesquitela, Portugal: more than 150 years old and only 5.4 metres tall, on top of a granite boulder.",
+  "question_meta": "The Pine of Penedo João Pires in Mesquitela, Portugal: more than 150 years old and only 5.4 metres tall, on top of a granite boulder.",
+  "question_answer": "The Pine of Penedo João Pires is a maritime pine (Pinus pinaster) on top of a granite boulder in the village of Mesquitela, Celorico da Beira. It is more than 150 years old and 5.4 metres tall.",
+  "question_context": "The pine is 5.4 metres tall and its trunk is 9.6 centimetres thick, which is what a young plantation pine reaches in a few years. This one has needed more than 150, because it is rooted in a granite boulder with almost no soil. The boulder is called Penedo João Pires, and the tree takes its name from it. Maritime pines usually live no longer than 80 to 100 years, so it is also unusually old for its kind. Centro PINUS, the association that looks after Portugal's pine forests, put it forward for the national Tree of the Year 2027. It describes the tree as a witness to games, meetings and stories of several generations in the village, where people know it as the guardian. Ten trees were chosen by a jury for the contest, and it is the only pine among them. Online voting runs from 21 December 2026 to 21 January 2027, the winner is announced on 12 February, and that tree goes on to represent Portugal in the European Tree of the Year.",
+  "hero_tree_id": "mqt_001",
+  "oldest_tree_id": "mqt_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "In the village of Mesquitela, in the municipality of Celorico da Beira, Guarda district."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the village of Mesquitela, on a granite boulder. We know of no gate or fee."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mqt_001",
+      "name": "The Pine of Penedo João Pires",
+      "species": "Maritime Pine (Pinus pinaster)",
+      "location": {
+        "address": "Mesquitela, Celorico da Beira, Guarda",
+        "latitude": 40.588278,
+        "longitude": -7.491778,
+        "neighbourhood": "Mesquitela, Celorico da Beira"
+      },
+      "story": "This pine is more than 150 years old and its trunk is under 10 centimetres thick. It grows on top of a granite boulder in the village of Mesquitela, with almost no soil, and has reached 5.4 metres. Maritime pines rarely live past 80 to 100 years. The village calls it its guardian, and it is a candidate for Portugal's Tree of the Year 2027.",
+      "how_to_recognise": "You can recognise it at once: a single thin pine, 5.4 metres tall, on top of a big granite boulder in the village.",
+      "verified_sources": [
+        "https://arvoredoanoportugal.pt/detalhe-da-arvore?year=2027&treeId=88&showRestricted=false",
+        "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
+        "https://www.agroportal.pt/pinheiro-centenario-da-aldeia-da-mesquitela-e-candidato-a-arvore-do-ano-2027/"
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-28"
+      },
+      "verify_notes": "2026-12-29 session: tipped by mail (2026-12-28, a link to the ten candidates for Portuguese Tree of the Year 2027). Read: the contest's own page for this tree, with its GPS position and 2026 photographs (looked at, alive, not used: all rights with their makers), and florestas.pt of 2026-12-23. Height 5.4 m, trunk 9.6 cm across, more than 150 years, the species' usual 80 to 100 years, 'guardian of the village': Centro PINUS via Agroportal, 2026-12-22. No girth stored: 30 cm would only follow from the diameter.",
+      "access": "In the village of Mesquitela, on a granite boulder. We know of no gate or fee.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "GPS published by Centro PINUS on arvoredoanoportugal.pt",
+      "age_estimate": "more than 150 years",
+      "age_min": 150,
+      "age_max": 170,
+      "age_basis": "source",
+      "height_m": 5.4
+    }
+  ]
+}

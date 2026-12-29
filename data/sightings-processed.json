@@ -14882,8 +14882,12 @@
    "reason": "wrong_subject: our own UI-test account's demo send again (named Demo, GPS in Amsterdam, 358 km off): a huge camphor on a grassy mound at a Japanese shrine with a wooden fence and stone lantern, not the hollow propped yew in Totteridge churchyard. Test data, no lead, no mail."
   },
   "tip-3238": {
-   "outcome": "held",
-   "date": "2026-12-28"
+   "outcome": "published",
+   "date": "2026-12-29",
+   "tree_id": "pmc_001",
+   "city_slug": "petaluma",
+   "file": "pmc_001-pepper-tree-of-eighth-street.jpg",
+   "reason": "new reader tree, live as petaluma/pmc_001"
   },
   "c4e0577f-4b80-4153-acdf-25c0732307c1": {
    "outcome": "published",
@@ -15077,6 +15081,53 @@
   },
   "7a17a89b-e521-4330-bae3-e02112f6c2c2": {
    "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "9ca76254-70bb-4092-9776-99b7b798c502": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "23df3bbb-6e28-49fe-8edd-220e983915dd": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "0d935701-96b4-4abd-a4ae-62445dfb4ac2": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "2c73c843-7505-4de3-8781-c5cb4f552216": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "0941ca76-14bb-43d8-ac20-889dccb1e087": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "c0379208-7e47-4f36-b7f5-3ce24bb368fa": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "7ecc7b6e-3561-409e-b5d8-d7de4ace712b": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "f3c6f5f6-1b44-40ec-a729-d69165a56655": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "lon_001",
+   "reason": "wrong_subject: another 'Demo' upload from our own UI-test account, sent from the test phone's Amsterdam point 358 km from the tree. It shows the same Japanese shrine camphor picture as the earlier Demo sends, not the Totteridge Yew. Not a reader's photograph; no mail."
+  },
+  "b6abde74-c2b1-43a5-be88-04235ca3ba3a": {
+   "outcome": "published",
+   "date": "2026-12-29"
+  },
+  "dfe89b8c-6825-4903-8097-4a578f90650e": {
+   "outcome": "held",
+   "date": "2026-12-29"
+  },
+  "f0f0f0f0-0000-4000-8000-000000003238": {
+   "outcome": "form_tip",
+   "tip": 3238,
    "date": "2026-12-29"
   }
  },

@@ -1,0 +1,65 @@
+{
+  "city": "Pachuca",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Pachuca has one ombu, and it stands on a neighbourhood green in the Colonia ISSSTE. The species usually grows in South America. People here call it Pata de Elefante, elephant's foot, because several trunks rise from one broad swollen base. In August 2021 the city council approved declaring it a monumental tree. You will find it behind the Parroquia de la Resurrección, on open ground with benches, and you can visit it for free.",
+  "meta_description": "Pata de Elefante is the only ombu in Pachuca, a tree with a swollen base like an elephant's foot, on a green in the Colonia ISSSTE.",
+  "question_meta": "Pata de Elefante is the only ombu in Pachuca. No age is recorded for it, so nobody can call it the city's oldest tree.",
+  "question_answer": "We cannot name the oldest tree in Pachuca. The remarkable one on this page is Pata de Elefante, the only ombu in the city, and no age is recorded for it. The city council approved declaring it a monumental tree in August 2021.",
+  "question_context": "The ombu, Phytolacca dioica, usually grows in Brazil, Uruguay, Peru and parts of Argentina. We have not found how this one came to Pachuca, when it was planted or by whom. If you know, tell us, because somebody in the neighbourhood may remember. The tree has two nicknames. One is árbol de bella sombra, the tree of beautiful shade, and the other is pata de elefante, elephant's foot. You understand the second when you see the base, which is broad and swollen, with several trunks rising from it. The newspaper Milenio reported in August 2021 that the city council had approved declaring it a monumental tree, and that the formal declaration was still to follow. The green lies between Calle Río Bravo and Calle Río Usumacinta, behind the Parroquia de la Resurrección. Our pin marks the middle of those two streets, so if you do not see the tree at once, walk along them. There are benches, and there is nothing to pay.",
+  "faq": [
+    {
+      "q": "Where is the ombu of Pachuca?",
+      "a": "On the green between Calle Río Bravo and Calle Río Usumacinta in the Colonia ISSSTE, behind the Parroquia de la Resurrección."
+    },
+    {
+      "q": "Why is it called Pata de Elefante?",
+      "a": "The name means elephant's foot. Several trunks rise from one broad, swollen base."
+    },
+    {
+      "q": "How old is it?",
+      "a": "We have found no age for it."
+    }
+  ],
+  "hero_tree_id": "pch_001",
+  "oldest_tree_id": null,
+  "trees": [
+    {
+      "id": "pch_001",
+      "name": "Pata de Elefante",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Green area of the Colonia ISSSTE, behind the Parroquia de la Resurrección, between Calle Río Bravo and Calle Río Usumacinta, Pachuca, Hidalgo",
+        "latitude": 20.0742,
+        "longitude": -98.7746,
+        "neighbourhood": "Colonia ISSSTE"
+      },
+      "location_site": {
+        "name": "Green area between Calle Río Bravo and Calle Río Usumacinta",
+        "radius_m": 130
+      },
+      "story": "This is the only ombu in Pachuca, a long way from home. The species usually grows in Brazil, Uruguay, Peru and parts of Argentina. People call it Pata de Elefante, elephant's foot, after the swollen base from which its trunks rise. In August 2021 the city council approved declaring it a monumental tree. It stands on a neighbourhood green in the Colonia ISSSTE, behind the Parroquia de la Resurrección.",
+      "how_to_recognise": "You can recognise it by the broad swollen base, like an elephant's foot, with several trunks rising from it. It stands on the green behind the Parroquia de la Resurrección.",
+      "verified_sources": [
+        "https://www.milenio.com/ciencia-y-salud/medioambiente/pachuca-declara-arbol-monumental-ombu-colonia-issste",
+        "https://commons.wikimedia.org/wiki/Category:Árbol_Pata_de_Elefante,_Pachuca"
+      ],
+      "access": "Free. It stands on an open neighbourhood green with benches.",
+      "location_precision": "approximate",
+      "verify_notes": "Milenio 2021-08-03: the city council approved declaring it a monumental tree (formal declaration then still in process); the only ombu in the city; usually grows in Brazil, Uruguay, Peru and parts of Argentina; also called arbol de bella sombra or pata de elefante (elephant's foot); multiple trunk with a thickened base; behind the Parroquia de la Resurreccion between Rio Bravo and Rio Usumacinta streets. No age, height, girth or planter given. Alive: twelve Commons photographs of May 2022 show a full green crown over a broad swollen foot, on a small green with blue benches beside the pavement. Pin: midpoint of the strip between the two streets (OSM ways 279585652/3, 280522298), about 35 m wide and 220 m long.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%C3%81rbol_%22Pata_de_Elefante%22_en_Pachuca._08.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "RubeHM, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3264,
+        "height": 2448,
+        "taken_month": 5
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

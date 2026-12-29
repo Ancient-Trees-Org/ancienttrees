@@ -1,0 +1,61 @@
+{
+  "city": "Kitee",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Kitee lies in North Karelia, close to the Russian border. In the village of Hummovaara, near Kesälahti, stands the pine where Elias Lönnrot wrote down the songs of a bear hunter in 1828. They became part of the Kalevala, the national epic of Finland. The pine still stands in the yard of what was once the hunter's farm, with a log house beside it. There is a sign on road 71.",
+  "meta_description": "Under Lönnrot's Pine in Kitee, songs that became part of the Kalevala were written down in June 1828.",
+  "hero_tree_id": "kte_001",
+  "oldest_tree_id": "kte_001",
+  "question_meta": "Kitee's most remarkable old tree is Lönnrot's Pine, where songs that went into the Kalevala were written down in 1828.",
+  "question_answer": "The most remarkable old tree in Kitee is Lönnrot's Pine at Hummovaara, near Kesälahti. It is signposted from road 71 and free to see.",
+  "question_context": "Lönnrot wrote down 59 separate poems from Juhana Kainulainen, most of them spells. The Finnish Heritage Agency keeps the place in its register of ancient monuments. Half a kilometre to the east lies a stone with cup marks, where the family is said to have made offerings too.\n\nPart of Finland's national epic was written down under this pine. In June 1828 Elias Lönnrot, a young man on his first journey to collect folk poetry, sat here with the hunter Juhana Kainulainen. In two days he noted 2,551 lines of verse, among them songs that went into his first version of the Kalevala.\n\nThe pine stood in the yard of Kainulainen's farm and was the family's offering tree. When he had killed a bear he brought its skull here and recited spells. The tree must be more than 200 years old. A log house beside it, Juhanantupa, now tells the story.",
+  "faq": [
+    {
+      "q": "Can you visit Lönnrot's Pine?",
+      "a": "Yes. It stands in the yard of Juhanantupa and you can park almost beside it. Looking at the tree is free."
+    },
+    {
+      "q": "What is the Kalevala?",
+      "a": "The national epic of Finland, which Elias Lönnrot put together from songs he collected on his journeys."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kte_001",
+      "name": "Lönnrot's Pine",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "over two centuries",
+      "age_min": 200,
+      "location": {
+        "address": "Kyläntie, Hummovaara, 82460 Kitee (Kesälahti)",
+        "latitude": 62.0716637,
+        "longitude": 29.6620891,
+        "neighbourhood": "Hummovaara"
+      },
+      "story": "Part of Finland's national epic was written down under this pine. In June 1828 Elias Lönnrot, a young man on his first journey to collect folk poetry, sat here with the hunter Juhana Kainulainen. In two days he noted 2,551 lines of verse, among them songs that went into his first version of the Kalevala.\n\nThe pine stood in the yard of Kainulainen's farm and was the family's offering tree. When he had killed a bear he brought its skull here and recited spells. The tree must be more than 200 years old. A log house beside it, Juhanantupa, now tells the story.",
+      "how_to_recognise": "You can recognise it by the thick grey plates of bark on a trunk that stands alone in the grass. It is in the yard of Juhanantupa, the log house at Hummovaara.",
+      "verified_sources": [
+        "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000045916",
+        "https://fi.wikipedia.org/wiki/L%C3%B6nnrotin_pet%C3%A4j%C3%A4",
+        "https://kerranelamassa.fi/kotimaan-matkailu/pohjois-karjala/lonnrotin-petaja/",
+        "https://auliskoivistoinen.blogspot.com/2024/05/lonnrotin-petaja.html",
+        "https://www.juhanantupa.net/aukioloajat"
+      ],
+      "official_register": {
+        "name": "Finnish Heritage Agency, register of ancient monuments (Muinaisjäännösrekisteri)",
+        "url": "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000045916"
+      },
+      "access": "Free. It stands outdoors in the yard of Juhanantupa in Hummovaara, signposted from road 71, with parking almost beside the tree.",
+      "location_precision": "confirmed",
+      "curation_status": "flagged",
+      "verify_notes": "Pin: OSM natural=tree node 5377825136 named for this tree (Wikidata Q18660686 agrees). Elias Lönnrot took down Juhana Kainulainen's poems and charms at its foot, June 1828 (fi.wikipedia; kyppi says 1823, which conflicts; 1828 is what wikipedia, the blog and juhanantupa.net give). Sacrificial tree of the Kainulainen family; Kainulainen brought the skulls of bears he killed to the pine (kyppi, wikipedia). Kyppi tradition: a young man of the family planted it on getting engaged, the bride planted a birch elsewhere and died. Age: derived only from it being a sacrificial tree under which Lönnrot sat in 1828, so 200+ is a floor, not a measurement. Gnarled branches (kerranelamassa). Alive: blog May 2024 (author hugged it; post date, not stated visit date), juhanantupa.net current (mentions 8.11.2026 event, pine named as part of the site); no explicit health report found. Log house Juhanantupa (1989) beside it, a cup-marked stone 500 m east. No girth or height found.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

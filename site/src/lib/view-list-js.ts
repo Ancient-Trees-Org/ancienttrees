@@ -153,28 +153,34 @@ function _km(a, b) {
   return 12742 * Math.asin(Math.sqrt(h));
 }
 function _esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
-// No tree in view: the ask, named after the town while the map is still on
-// it, then the tree nearest the middle of the map.
+// No tree in view: the tree nearest the middle of the map, and above it the
+// ask, named after the town while the map is still on it, only where there is
+// plainly nothing (Hidde, 2026-12-29): none of our trees on the map, a filtered
+// one included, and none within 5 km, the search's own line (search-form.ts).
 function emptyHere() {
   var c = map.getCenter(), here = [c.lng, c.lat];
   var named = PLACE && PLACE.name && _km(here, [PLACE.lng, PLACE.lat]) < 15;
   var title = named ? EMPTY.title.replace('{place}', PLACE.name) : EMPTY.here;
-  var html = '<div class="td-notes-empty exc-ask">' +
+  var ask = '<div class="td-notes-empty exc-ask">' +
     '<span class="td-notes-empty-ic" aria-hidden="true">' + EMPTY.ic + '</span>' +
     '<p class="td-notes-empty-t">' + _esc(title) + '</p>' +
     '<p class="td-notes-empty-s">' + _esc(EMPTY.ask) + '</p>' +
     '<div class="td-notes-empty-act"><a class="addphoto-btn quiet td-note-ask" href="/contribute?kind=tree' +
     (named ? '&city=' + encodeURIComponent(PLACE.name) : '') +
     '" data-ev="empty-place-add">' + EMPTY.plus + '<span>' + _esc(EMPTY.add) + '</span></a></div></div>';
-  var best = null, bd = Infinity;
+  var best = null, bd = Infinity, close = Infinity, hidden = false, view = map.getBounds();
   DATA.features.forEach(function(f) {
     var g = f.geometry.coordinates;
+    if (g[0] === null || g[1] === null) { return; }
+    var d = _km(here, g);
+    if (d < close) { close = d; }
+    if (view.contains(g)) { hidden = true; }
     // An app-only tree has a pin but no page (APP_ONLY_PINS), so it is never
     // the "nearest tree" link here.
-    if (g[0] === null || !f.properties.url) { return; }
-    var d = _km(here, g);
+    if (!f.properties.url) { return; }
     if (d < bd) { bd = d; best = f; }
   });
+  var html = !hidden && close >= 5 ? ask : '';
   if (best) {
     html += '<div class="exc-cityhead"><h2>' + _esc(EMPTY.nearest) + '</h2></div>' +
       // The one place card (lib/browse-card.ts). No photograph, as the app's

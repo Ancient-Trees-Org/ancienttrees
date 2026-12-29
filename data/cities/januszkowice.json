@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "jnz_001",
+  "oldest_tree_id": "jnz_001",
+  "city": "Januszkowice",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Januszkowice is a village near Brzostek in the south-east of Poland. Its oak is called Chrześcijanin, the Christian. It is ten metres around, about 650 years old and hollow from top to bottom. Its counterpart, the Pagan, stands in Węglówka, about 25 kilometres away. The trunk used to be even thicker, 10.42 metres in 2002, but the gaps in the bark get bigger every year.",
+  "meta_description": "The Christian Oak in Januszkowice: a hollow giant, ten metres around and about 650 years old.",
+  "question_meta": "Januszkowice's famous tree is the Christian Oak, ten metres around and about 650 years old.",
+  "question_answer": "The remarkable tree of Januszkowice is the Christian Oak, a pedunculate oak of about 650 years. It is 10.03 metres around, the biggest oak in the Podkarpackie region, and it is completely hollow.",
+  "question_context": "Two old oaks in this part of Poland carry names that belong together. The Christian stands here in Januszkowice, and the Pagan stands beside the church in Węglówka. Cezary Pacyniak, who studied the oldest trees of Poland, gave them the same age, about 640 years. The Christian is the thicker of the two. In 2002 its trunk was 10.42 metres around and it may have been the thickest oak in the country, ahead of the oak called Napoleon. In 2005 it was 10.05 metres and in 2012 it was 10.03. The tree is not growing any more, because the gaps in the bark get bigger every year. It is 18 metres tall, and the crown is getting narrower and consists of only a few healthy limbs. It has been a protected natural monument since 1987. Our last information is from 2023, and it says that the oak was in very poor health. If you go, please take a photograph and add it, so that the next visitor knows how the tree is doing. You can see it from the road through the village.",
+  "faq": [
+    {
+      "q": "How thick is the Christian Oak?",
+      "a": "10.03 metres around, measured in 2012. Ten years earlier it was 10.42 metres."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 650 years."
+    },
+    {
+      "q": "What is the Pagan Oak?",
+      "a": "Another oak of about the same age, beside the church in Węglówka, about 25 kilometres to the east."
+    }
+  ],
+  "trees": [
+    {
+      "id": "jnz_001",
+      "name": "The Christian Oak (Dąb Chrześcijanin)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 650 years",
+      "age_min": 600,
+      "age_max": 680,
+      "age_basis": "source",
+      "girth_cm": 1003,
+      "height_m": 18,
+      "location": {
+        "address": "Januszkowice, Brzostek",
+        "latitude": 49.859781,
+        "longitude": 21.44412,
+        "neighbourhood": "Januszkowice"
+      },
+      "story": "This oak is so hollow that it is getting thinner. In 2002 the trunk was 10.42 metres around, probably the thickest oak in Poland at the time. Ten years later it was 10.03, because the bark keeps falling away from the gaps. It is about 650 years old and lives on a few healthy limbs. Its rival, the Pagan Oak in Węglówka, stands about 25 kilometres to the east.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, ten metres around, with only a few living limbs above it.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Chrze%C5%9Bcijanin",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=41",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1803023.127"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1803023.127"
+      },
+      "access": "Free to see from the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Age from Pacyniak. Volunteer register, updated August 2023, calls its condition very poor. No newer dated photograph found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -663,6 +663,12 @@
    "what": "WA State heritage database: HTTP 500 or timeout on every page (2026-12-11, Perth pass).",
    "workaround": "Wikipedia's article on the place, or the National Trust WA listing.",
    "date": "2026-12-11"
+  },
+  "file.localdata.go.kr": {
+   "host": "file.localdata.go.kr",
+   "what": "South Korea's nationwide protected-tree list: 403 to a script and to a browser (2026-12-29).",
+   "workaround": "The city and district lists on data.go.kr and data.seoul.go.kr, named in data/register-scouting.json.",
+   "date": "2026-12-29"
   }
  }
 }

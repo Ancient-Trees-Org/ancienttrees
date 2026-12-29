@@ -64,6 +64,10 @@ concurrency:
   # latest commit deploys.
   cancel-in-progress: false
 
+env:
+  # Nobody's address in this public log (scripts/log_safe.py).
+  PYTHONPATH: "scripts/ci:../scripts/ci"
+
 jobs:
   build:
     # THE NIGHT RUN'S OWN PUSHES DO NOT BUILD (2026-10-09). A run commits and

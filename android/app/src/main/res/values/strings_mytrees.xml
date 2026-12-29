@@ -31,6 +31,7 @@
     <string name="ot_prompt_girth">How far round is the trunk?</string>
     <string name="ot_prompt_story">What makes this tree special?</string>
     <string name="ot_girth_hint">In metres, at chest height. One hug is about 1.5 m.</string>
+    <string name="ot_we_look">Fill in what you know. We\'ll look into the rest after you save.</string>
     <string name="ot_story_hint">Shows on the tree\'s page with your profile name.</string>
     <string name="ot_save">Save</string>
     <string name="ot_more">More</string>
@@ -47,7 +48,7 @@
     <string name="ot_approved_body">You put this tree on the map, so everybody can find it.</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">Pending</string>
-    <string name="ot_added_next">If it\'s worth a detour, we\'ll put it on the map for everyone. It stays in your trees either way.</string>
+    <string name="ot_added_next">We\'ll look into its species, age and story. If it\'s worth a detour, we\'ll put it on the map for everyone. It stays in your trees either way.</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">Only in your trees</string>
     <string name="ot_only_body">It stays here for you. If others add it too, it can still go on the map.</string>
@@ -69,5 +70,5 @@
     <string name="mt_your_photos">Your photos</string>
     <string name="mt_want_title">Save the trees you want to visit</string>
     <string name="mt_want_body">Tap the bookmark on a tree and you find it back here.</string>
-    <string name="ot_looking">In your trees. We\'re taking a look for the map.</string>
+    <string name="ot_looking">Saved in your trees. We\'re looking into it for the map.</string>
 </resources>

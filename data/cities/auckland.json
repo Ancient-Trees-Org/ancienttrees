@@ -349,6 +349,323 @@
         "taken_month_basis": "the observation's date, 2022-02-06"
       },
       "height_m": 14
+    },
+    {
+      "id": "akl_008",
+      "name": "The Ombu of Albert Park",
+      "species": "Ombu (Phytolacca dioica)",
+      "age_estimate": "planted about 1878, by the register",
+      "age_min": 145,
+      "age_max": 150,
+      "location": {
+        "address": "Albert Park, east of the flagpole and the old guns, Auckland",
+        "latitude": -36.849892,
+        "longitude": 174.767968,
+        "neighbourhood": "Auckland CBD"
+      },
+      "story": "Auckland cut this tree down in the early 1970s, and it grew back. The hollow trunk had split and the city feared it would collapse. New trunks came up from the old base, and ten of them now stand on it.\n\nThe ombu comes from the grasslands of Argentina, where it stores water in its swollen trunk. The hollow base is almost four metres across. NZ Gardener magazine wrote in 2015 that generations of students, lovers and homeless people have slept inside. Sir George Grey, twice governor of New Zealand, gave it to the park. The tree register puts the planting between 1877 and 1879; the magazine says about 1840.",
+      "how_to_recognise": "You can recognise it by its swollen, hollow base with some ten trunks rising from it. It stands east of the flagpole and the two old guns; smaller ombus grow nearby.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1259",
+        "https://www.stuff.co.nz/life-style/home-property/nz-gardener/74347140/the-albert-park-tree-that-auckland-students-adore",
+        "https://bts.nzpcn.org.nz/site/assets/files/20409/auck_1999_54_1_34-35.pdf",
+        "https://www.inaturalist.org/observations/410903967"
+      ],
+      "access": "Free, in a public park in the city centre.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "AR/1259; iNaturalist 410903967 (2026-10-26, accuracy 4 m) at 10 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 1243 cm is over all ten stems above the buttress (2014). Register says a 1971 storm damaged it; NZ Gardener says the council felled it because the hollow trunk had split. Planting: register c1877-1879, NZ Gardener 'thought' c1840; the park was laid out around 1880. Open iNaturalist photographs (418385793, 343225301) were left out: 52 to 56 m from the pin and smaller ombus stand nearby.",
+      "age_basis": "source",
+      "girth_cm": 1243,
+      "height_m": 11.0
+    },
+    {
+      "id": "akl_009",
+      "name": "The Cork Oak of Albert Park",
+      "species": "Cork Oak (Quercus suber)",
+      "age_estimate": "probably planted in the 1870s",
+      "age_min": 146,
+      "age_max": 156,
+      "location": {
+        "address": "Albert Park, on the slope below the path near Bowen Lane, Auckland",
+        "latitude": -36.849043,
+        "longitude": 174.768556,
+        "neighbourhood": "Auckland CBD"
+      },
+      "story": "Two great cork oaks stood on this slope until about 2020, when the other one fell. This one is probably from the 1870s, when Albert Park was made on the site of an army barracks. According to the tree register, the pair were the offspring of the first cork oaks planted in Auckland, by the explorer and botanist Dr Sinclair. The trunk is just over four metres round and the crown is 24 metres wide.",
+      "how_to_recognise": "You can recognise it by the thick, deeply furrowed bark and the long low limbs spreading from just above the ground. It stands on the slope below the path, near Bowen Lane.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1545",
+        "https://bts.nzpcn.org.nz/site/assets/files/20409/auck_1999_54_1_34-35.pdf",
+        "https://www.inaturalist.org/observations/141221636"
+      ],
+      "access": "Free, in a public park in the city centre.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241881514/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Stephen Thorpe, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/141221636",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 11,
+        "taken_month_basis": "the observation's date, 2022-11-06"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "AR/1545; iNaturalist 141221636 (2022-11-06, accuracy 7 m) at 3 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 406 cm at 0.2 m, the narrowest point below the branching (2019). Its twin AR/1546 is marked fallen c2020. Alive on iNaturalist 2026-01-01 at 11 m.",
+      "age_basis": "source",
+      "girth_cm": 406,
+      "height_m": 16.8,
+      "photos": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241881247/large.jpeg",
+          "license": "CC BY 4.0",
+          "attribution": "Stephen Thorpe, via iNaturalist",
+          "attribution_url": "https://www.inaturalist.org/observations/141221636",
+          "status": "approved",
+          "width": 768,
+          "height": 1024,
+          "taken_month": 11,
+          "taken_month_basis": "the observation's date, 2022-11-06"
+        }
+      ]
+    },
+    {
+      "id": "akl_010",
+      "name": "The Coral Tree of Old Government House",
+      "species": "Coast Coral Tree (Erythrina caffra)",
+      "age_estimate": "by tradition from the 1860s",
+      "age_min": 159,
+      "age_max": 175,
+      "location": {
+        "address": "Old Government House, Princes Street and Waterloo Quadrant, Auckland",
+        "latitude": -36.849595,
+        "longitude": 174.770583,
+        "neighbourhood": "Auckland CBD"
+      },
+      "story": "The brass plaque at the foot of this tree names the wrong species. It says Erythrina indica, but this is a coast coral tree from South Africa. The University of Auckland says it is thought to have been planted by Sir George Grey during his second term as governor, from 1861 to 1867. He had come back from governing the Cape Colony, in the part of the world where the tree grows wild. The trunk is eight metres round, and cables hold up the crown since it lost a large limb.",
+      "how_to_recognise": "You can recognise it by its huge low trunk, eight metres round, and the cables in the crown. It stands on the lawn in front of Old Government House.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/581",
+        "https://www.auckland.ac.nz/en/about-us/community-services/old-government-house/history-of-old-government-house.html",
+        "https://data-aucklandcouncil.opendata.arcgis.com/",
+        "https://www.inaturalist.org/observations/18294947"
+      ],
+      "access": "Free. The lawn belongs to the city campus of the University of Auckland, where people walk through.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "AR/0581; council Schedule 10 (schedule_id 15) verified position at 6 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 803 cm at 0.6 m, the narrowest point below 1.4 m (2010). Planting 'said to have been' by Grey (university); register 1861-1864; an Auckland Botanical Society article says early 1850s. Newest iNaturalist record 2026-03-24 (344802283).",
+      "age_basis": "source",
+      "girth_cm": 803,
+      "height_m": 17.2
+    },
+    {
+      "id": "akl_011",
+      "name": "The Duke's Norfolk Pine",
+      "species": "Norfolk Island Pine (Araucaria heterophylla)",
+      "age_estimate": "planted in 1869",
+      "age_min": 157,
+      "age_max": 157,
+      "location": {
+        "address": "Old Government House, Princes Street, Auckland (southeast corner of the house)",
+        "latitude": -36.849948,
+        "longitude": 174.770935,
+        "neighbourhood": "Auckland CBD"
+      },
+      "story": "Prince Alfred, Queen Victoria's second son, planted two Norfolk pines and a giant sequoia on this lawn on 18 May 1869, during the first royal visit to New Zealand. The New Zealand Herald hoped the next day that whoever came to own the property would leave the trees where they were. The university owns it now, and this pine is 45 metres tall. The university's own history gives the planting to Governor Grey instead.",
+      "how_to_recognise": "You can recognise it by its height, 45 metres, with branches in regular tiers. It stands at the southeast corner of Old Government House, a short walk from the coral tree.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1544",
+        "https://www.auckland.ac.nz/en/about-us/community-services/old-government-house/history-of-old-government-house.html",
+        "https://data-aucklandcouncil.opendata.arcgis.com/",
+        "https://www.inaturalist.org/observations/264909316"
+      ],
+      "access": "Free, in the grounds of Old Government House on the university's city campus.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "AR/1544; iNaturalist 264909316 (2025-03-11, accuracy 4 m, 'Planted on 18th May 1869 by Prince Alfred') at 6 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Height 45 m by laser, 2019. The register quotes the New Zealand Herald of 19 May 1869, p. 3. The university says 'said to have been planted by Sir George Grey'. Alive 2026-10-19 (iNaturalist 409376532, 3 m).",
+      "age_basis": "source",
+      "girth_cm": 437,
+      "height_m": 45.0
+    },
+    {
+      "id": "akl_012",
+      "name": "The Waterloo Quadrant Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "perhaps 160 to 180 years",
+      "age_min": 160,
+      "age_max": 180,
+      "location": {
+        "address": "University of Auckland, Waterloo Quadrant, Auckland (in front of building 120)",
+        "latitude": -36.850138,
+        "longitude": 174.771722,
+        "neighbourhood": "Auckland CBD"
+      },
+      "story": "The crown of this oak is 32 metres across, wider than the tree is tall. It stands on the Waterloo Quadrant side of the university, beside Old Government House. The trunk is 3.7 metres round. The New Zealand Tree Register guesses it was planted around 1845, a few years after Auckland was founded, and the city council protects it as a notable tree.",
+      "how_to_recognise": "You can recognise it by the crown, 32 metres across and wider than the tree is tall. It stands in front of building 120 of the university, on the Waterloo Quadrant side.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1708",
+        "https://data-aucklandcouncil.opendata.arcgis.com/",
+        "https://www.inaturalist.org/observations/234636453"
+      ],
+      "access": "Free, on the university's city campus, close to the public street.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "AR/1708; council Schedule 10 (schedule_id 15) verified position at 7 m; iNaturalist 234636453 (2024-08-09, accuracy 7 m) at 6 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "The c1845 date is the register's, with no basis given, so the band is wide. The university writes of two oaks from Windsor and Boscobel acorns at the northwestern corner of the Old Government House lawn: this is another tree, on the other side.",
+      "age_basis": "source",
+      "girth_cm": 370,
+      "height_m": 19.5
+    },
+    {
+      "id": "akl_013",
+      "name": "The Bald Cypress of Myers Park",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "age_estimate": "about 110 years",
+      "age_min": 105,
+      "age_max": 115,
+      "location": {
+        "address": "Myers Park, near the Greys Avenue entrance, Auckland",
+        "latitude": -36.854918,
+        "longitude": 174.761083,
+        "neighbourhood": "Auckland CBD"
+      },
+      "story": "The New Zealand Tree Register calls this by far the largest bald cypress recorded in the country. It is 32 metres tall and five metres round. The species comes from the swamps of the southern United States and drops its needles in winter. This one was planted around 1915, in a narrow gully that had been a slum until the city made a park of it.",
+      "how_to_recognise": "You can recognise it by its feathery green crown, taller than the palms around it. It stands on the west side of the park, a short way in from the Greys Avenue entrance.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1095",
+        "https://en.wikipedia.org/wiki/Myers_Park,_Auckland",
+        "https://data-aucklandcouncil.opendata.arcgis.com/",
+        "https://www.inaturalist.org/observations/38938062"
+      ],
+      "access": "Free, in a public park between Queen Street and Greys Avenue.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61861779/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Stephen Thorpe, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/38938062",
+        "status": "approved",
+        "width": 768,
+        "height": 1024,
+        "taken_month": 2,
+        "taken_month_basis": "the observation's date, 2020-02-21"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "AR/1095; council Schedule 10 (schedule_id 20, Swamp Cypress) verified position at 1 m; iNaturalist 38938062 (2020-02-21, accuracy 5 m) at 4 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 2013: 32.4 m, girth 502 cm. Newest open record 2020; on the council's operative schedule.",
+      "age_basis": "source",
+      "girth_cm": 502,
+      "height_m": 32.4
+    },
+    {
+      "id": "akl_014",
+      "name": "The Moreton Bay Fig of Auckland Domain",
+      "species": "Moreton Bay Fig (Ficus macrophylla)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Auckland Domain, where Domain Drive meets Lower Domain Drive, Auckland",
+        "latitude": -36.858418,
+        "longitude": 174.776471,
+        "neighbourhood": "Grafton"
+      },
+      "story": "The trunk of this fig is more than nine metres round, measured above the buttresses. The crown is nearly 39 metres across, and the roots run over the ground like low walls. The tree stands beside the statue of the poet Robert Burns in Auckland's oldest park. Nobody has written down when it was planted.",
+      "how_to_recognise": "You can recognise it by the roots spreading like low walls and a crown nearly 39 metres wide. It stands beside the statue of Robert Burns, where Domain Drive meets Lower Domain Drive.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1252",
+        "https://www.openstreetmap.org/node/8302145429",
+        "https://www.inaturalist.org/observations/235451901"
+      ],
+      "access": "Free, in a public park.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418741527/large.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Frank Ashwood, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/235451901",
+        "status": "approved",
+        "width": 1024,
+        "height": 768,
+        "taken_month": 8,
+        "taken_month_basis": "the observation's date, 2024-08-13"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "AR/1252; OpenStreetMap tree node 8302145429 at 3 m; iNaturalist 220117676 (2024-06-03, accuracy 6 m) at 1 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 940 cm at 1.4 m, the narrowest point above the buttressing (2014). No planting date in any source. Alive 2025-12-14 (iNaturalist 330826592, 12 m).",
+      "girth_cm": 940,
+      "height_m": 17.6,
+      "photos": [
+        {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418741572/large.jpeg",
+          "license": "CC BY 4.0",
+          "attribution": "Frank Ashwood, via iNaturalist",
+          "attribution_url": "https://www.inaturalist.org/observations/235451901",
+          "status": "approved",
+          "width": 1024,
+          "height": 576,
+          "taken_month": 8,
+          "taken_month_basis": "the observation's date, 2024-08-13"
+        }
+      ]
     }
   ]
 }

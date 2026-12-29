@@ -1,0 +1,60 @@
+{
+  "city": "Chalma",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Pilgrims on their way to the sanctuary of Chalma stop first at an ahuehuete beside a spring. They bathe in the water, which is believed to heal, and tie ribbons, photographs and crosses to the railing around the tree. The custom of dancing at Chalma is said to start at the chapel beside it. The tree stands by the road in Ocuilan, about six kilometres before the sanctuary, and it is free to visit.",
+  "meta_description": "El Ahuehuete de Chalma is the tree where pilgrims stop, bathe in the spring and tie their petitions before they reach the sanctuary.",
+  "question_meta": "The old tree of Chalma is the ahuehuete where pilgrims stop about six kilometres before the sanctuary. It is over a century old.",
+  "question_answer": "The best-known old tree near Chalma is El Ahuehuete, where pilgrims stop before the sanctuary. All that can be said with a source behind it is that it is over a century old. You will find much higher figures online, but we have not found where they come from.",
+  "question_context": "The place around the tree is called El Ahuehuete too. It lies in the municipality of Ocuilan in the Estado de México, on the road from Santiago Tianguistenco, about six kilometres before the sanctuary of Chalma. A spring rises at the tree. Pilgrims bathe in the water because they believe it cures, and they leave their petitions on the railing in the form of ribbons, photographs and crosses. Beside the tree is a chapel, and there, it is said, begins the custom of dancing on the way to Chalma. The main pilgrim days are 6 January, 2 February, 2 May, Holy Week, and 12 and 24 December. If you come for the ceremony, choose one of those days, and if you come for the tree, choose any other. The stop is on the roadside and there is no entry fee. This is a sacred place to the people who come here, so give them room. Ahuehuete is the Mexican name for the Montezuma cypress.",
+  "faq": [
+    {
+      "q": "Why do pilgrims stop at the ahuehuete of Chalma?",
+      "a": "To bathe in the spring at the tree, which is believed to heal, and to leave their petitions on the railing around it before going on to the sanctuary."
+    },
+    {
+      "q": "When do most pilgrims come?",
+      "a": "The main dates of the pilgrimage are 6 January, 2 February, 2 May, Holy Week, and 12 and 24 December."
+    },
+    {
+      "q": "How far is it from the sanctuary?",
+      "a": "About six kilometres. The tree comes first, on the road from Santiago Tianguistenco."
+    }
+  ],
+  "hero_tree_id": "cha_001",
+  "oldest_tree_id": "cha_001",
+  "trees": [
+    {
+      "id": "cha_001",
+      "name": "El Ahuehuete de Chalma",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "over a century",
+      "age_min": 100,
+      "height_m": 40,
+      "location": {
+        "address": "El Ahuehuete, Carretera Santiago Tianguistenco, Ocuilan, Estado de México",
+        "latitude": 18.971555,
+        "longitude": -99.430229,
+        "neighbourhood": "El Ahuehuete"
+      },
+      "story": "Pilgrims stop at this ahuehuete about six kilometres before they reach the sanctuary of Chalma. A spring rises at the tree, and they bathe in its water, which is believed to heal. The railing around the trunk is hung with ribbons, photographs and crosses that carry their petitions. In Mexico people speak of going to dance at Chalma, and that custom is said to start at the chapel beside the tree. It is over a century old.",
+      "how_to_recognise": "You can recognise it by the railing hung with ribbons, photographs and crosses. It stands beside a spring and a chapel on the road to Chalma, about six kilometres before the sanctuary.",
+      "verified_sources": [
+        "https://www.mexicodesconocido.com.mx/has-ido-a-bailar-a-chalma.html",
+        "https://www.eluniversal.com.mx/edomex/santuario-del-senor-de-chalma-fe-y-devocion-en-el-estado-de-mexico/",
+        "https://www.openstreetmap.org/search?query=Ahuehuete%20sagrado%20de%20Ocuilan",
+        "https://www.inaturalist.org/observations/19097097"
+      ],
+      "access": "Free. This is a roadside stop for pilgrims, about 6 km before the sanctuary of Chalma.",
+      "location_precision": "confirmed",
+      "verify_notes": "Pilgrims stop here before Chalma, bathe in the spring water at the tree (believed curative), tie ribbons with petitions, photos and crosses to the railing around it; the 'going to dance at Chalma' custom is said to start at the chapel beside it. Source says only 'centenario'; other unverified web claims run 200 to 700 years, do not use. height_m 40 is the OSM tag only (node 'Ahuehuete sagrado de Ocuilan'), treat as weak. Alive: El Universal 2024-03-28 describes the visit; no dated photo after 2019 found. Species ID from iNaturalist 2018/2019 (CC BY-NC, not usable). Main pilgrim dates: 6 Jan, 2 Feb, 2 May, Holy Week, 12 and 24 Dec.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

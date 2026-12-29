@@ -1,0 +1,61 @@
+{
+  "city": "Kostanjevica na Krki",
+  "country": "Slovenia",
+  "status": "needs_curation",
+  "intro": "Kostanjevica is a small town on an island in the river Krka. In the hamlet of Malence, close by, stands one of the thickest oaks in Slovenia. It is called the Cvelbar Oak, and it is seven metres round and 27 metres tall. Slovenia protects it as a tree of national importance. An even thicker oak stands at Cundrovec, near Brežice.",
+  "meta_description": "The Cvelbar Oak at Malence near Kostanjevica na Krki, Slovenia: seven metres round and 27 metres tall.",
+  "question_meta": "The Cvelbar Oak at Malence near Kostanjevica na Krki, Slovenia: seven metres round and 27 metres tall.",
+  "question_answer": "The tree to see near Kostanjevica na Krki is the Cvelbar Oak in Malence, seven metres round and 27 metres tall.",
+  "question_context": "The oak is protected as a natural value of national importance. The forester Robert Brus mentions the oak in an article of 2018, beside the slightly thicker Kastelič Oak at Cundrovec. No age is given in the sources we read. It is a pedunculate oak, the kind whose acorns hang on long stalks. Maps show it under the name Cvelbarjev dob, dob being the Slovenian word for this kind of oak. We found no recent photograph we may use, and one from a visitor would be welcome. The two oaks can be seen in one trip by car. Slovenia keeps a national register of natural values, and single trees are part of it. A tree is chosen mostly for its size, and the trunk is measured 1.3 metres above the ground. More than 1,800 entries are trees, groups of trees or avenues, and about 390 of them count as nationally important.",
+  "faq": [
+    {
+      "q": "How big is the Cvelbar Oak?",
+      "a": "700 centimetres round and 27 metres tall."
+    }
+  ],
+  "hero_tree_id": "kko_001",
+  "trees": [
+    {
+      "id": "kko_001",
+      "name": "The Cvelbar Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 700,
+      "height_m": 27,
+      "location": {
+        "address": "Malence, Kostanjevica na Krki",
+        "latitude": 45.860203,
+        "longitude": 15.400032,
+        "neighbourhood": "Malence"
+      },
+      "story": "This oak in the hamlet of Malence is seven metres round and 27 metres tall. The forester Robert Brus names it among the thickest oaks in Slovenia, and it is protected as a tree of national importance.",
+      "how_to_recognise": "You can recognise it by the trunk, seven metres round. It stands in the hamlet of Malence and is marked on maps as Cvelbarjev dob.",
+      "verified_sources": [
+        "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf (register of natural values, no. 175)",
+        "https://www.dlib.si/details/URN:NBN:SI:DOC-LVNVJNM2"
+      ],
+      "access": "See it from the road through the hamlet.",
+      "location_precision": "confirmed",
+      "official_register": {
+        "name": "Register naravnih vrednot (Slovenia's register of natural values), no. 175: Cvelbarjev hrast, national importance",
+        "url": "https://www.gov.si/assets/ministrstva/MNVP/Dokumenti/Narava/Naravne-vrednote/NaravneVrednote_cistopis.pdf"
+      },
+      "pin_source": {
+        "kind": "OpenStreetMap tree node",
+        "source": "OSM node 'Cvelbarjev dob'",
+        "date": "2026-12-29",
+        "note": "The register of natural values puts the tree within 15 metres of the same point."
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured before 2018. OSM gives a start date of 1670 without a source, not used."
+    }
+  ]
+}

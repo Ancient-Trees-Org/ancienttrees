@@ -1,0 +1,390 @@
+{
+ "wonju": {
+  "city": "Wonju",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Wonju is a city in Gangwon, in the north of South Korea. Its great tree stands out among the fields at Bangye-ri, a ginkgo 24.6 metres tall with a trunk 15.7 metres round. The heritage register estimated its age at 800 to 1,000 years. A newer survey says 1,318. In 2025 a public plaza opened around the tree, with an access road and parking, and in autumn a great many people come to see it turn gold.",
+  "meta_description": "The Bangye-ri ginkgo in Wonju, South Korea, 15.7 metres round and between 800 and 1,318 years old, depending on who you ask.",
+  "hero_tree_id": "wnj_001",
+  "oldest_tree_id": "wnj_001",
+  "question_meta": "The oldest known tree in Wonju is the Bangye-ri ginkgo, put at 800 to 1,000 years by the heritage register and at 1,318 by a newer survey.",
+  "question_answer": "The great old tree of Wonju is the Bangye-ri ginkgo in Munmak-eup, estimated at 800 to 1,000 years in the heritage register and at 1,318 years in a later survey by the National Institute of Forest Science. It is free to visit.",
+  "question_context": "The two ages come from two different moments. The register's figure is the estimate made when the ginkgo became Natural Monument No. 167 in 1964. The higher figure comes from the National Institute of Forest Science and was reported in September 2025, when the plaza around the tree was opened. The same report calls it the oldest ginkgo in Korea. Whichever number you take, it is a very large tree. The trunk is 15.7 metres round at chest height, and some of the limbs rest on props because they could break. The village treated it as sacred. People said a white snake lived inside, and that a year in which all the leaves turned at once would bring a good harvest. One legend has it planted by a man of the Seongju Yi family, another has it growing from the staff of a travelling monk. The plaza has given the tree more room, with an access road and a car park, and a stage was moved away from it. Autumn is when it is at its best and also when it is busiest. There is no ticket.",
+  "faq": [
+   {
+    "q": "How old is the Bangye-ri ginkgo?",
+    "a": "The heritage register says 800 to 1,000 years, an estimate from 1964. A survey by the National Institute of Forest Science, reported in 2025, says 1,318 years."
+   },
+   {
+    "q": "How big is it?",
+    "a": "It is 24.6 metres tall, and the trunk is 15.7 metres round at chest height."
+   },
+   {
+    "q": "When is the best time to go?",
+    "a": "Autumn, when the crown turns gold. It is very busy then."
+   },
+   {
+    "q": "Is there an entrance fee?",
+    "a": "No. The tree stands on an open public plaza with parking."
+   }
+  ]
+ },
+ "incheon": {
+  "city": "Incheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Incheon is a port city on the west coast of South Korea, next to Seoul. Its old village tree is a ginkgo at Manuigol in Jangsu-dong, by the east gate of Incheon Grand Park. The trunk splits into five from the ground and the branches hang like a weeping willow's. For about 200 years the village has held a rite under it on the first day of the seventh lunar month. It is free to visit.",
+  "meta_description": "The Jangsu-dong ginkgo in Incheon, South Korea, a five-stemmed village guardian with weeping branches beside Incheon Grand Park.",
+  "hero_tree_id": "inc_001",
+  "oldest_tree_id": "inc_001",
+  "question_meta": "The remarkable old tree of Incheon is the Jangsu-dong ginkgo, a village guardian with five stems beside Incheon Grand Park. Its age is not recorded.",
+  "question_answer": "The best-known old tree we have mapped in Incheon is the Jangsu-dong ginkgo at Manuigol, by the east gate of Incheon Grand Park. It is a Natural Monument, and the heritage register gives no age for it.",
+  "question_context": "The ginkgo became Natural Monument No. 562 in 2021. The register says that nothing is known about where it came from, only that it has been held sacred for a very long time. Villagers brought offerings when a family had bad luck or when an illness went round. Out of that grew a yearly rite for a good harvest and a quiet year, held for about 200 years now, with a meal that the neighbours share. There was a strict rule as well. Nobody was to take a leaf or a branch into the house. And there is a story that explains why the village had many old people and few famous ones, because the spirit of the tree kept that energy for itself. The shape is what sets it apart from other ginkgos. Five stems of about equal size rise from one base, and the branches droop. The register calls it very healthy. Paid public car parks are close by, and the busiest weeks are late October to early November, when the leaves turn yellow. On 5 November 2026 nearly all of them had.",
+  "faq": [
+   {
+    "q": "How old is the Jangsu-dong ginkgo?",
+    "a": "The heritage register gives no age. It does say that the village has held a yearly rite here for about 200 years."
+   },
+   {
+    "q": "Where is it?",
+    "a": "At Manuigol, 63-6 Jangsu-dong in Namdong-gu, by the east gate of Incheon Grand Park."
+   },
+   {
+    "q": "When does it turn yellow?",
+    "a": "Late October to early November. In 2026 it was almost completely yellow on 5 November."
+   }
+  ]
+ },
+ "yeongwol": {
+  "city": "Yeongwol",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Yeongwol is a county in the mountains of Gangwon, in the north-east of South Korea. A short ferry ride takes you to Cheongnyeongpo, where the deposed boy king Danjong was sent into exile in the 15th century. The pine he is said to have sat in is still there. It is called Gwaneum, 30 metres tall and thought to be about 600 years old. The site is closed on Mondays.",
+  "meta_description": "The Gwaneum Pine of Cheongnyeongpo in Yeongwol, South Korea, where the exiled boy king Danjong is said to have sat in the fork.",
+  "hero_tree_id": "ygw_001",
+  "oldest_tree_id": "ygw_001",
+  "question_meta": "The oldest known tree in Yeongwol is the Gwaneum Pine at Cheongnyeongpo, thought to be about 600 years old and tied to the exiled King Danjong.",
+  "question_answer": "The famous old tree of Yeongwol is the Gwaneum Pine, a red pine of about 600 years inside the Cheongnyeongpo historic site. You reach it by a ferry that takes about a minute.",
+  "question_context": "Danjong was still a boy when he lost his throne, and Cheongnyeongpo is where he was held. The river did the work of a wall, and you still need a boat to get in. The pine is Natural Monument No. 349. Its trunk is 5.5 metres round and divides in two at a height of 1.6 metres, and that fork is the place where the young king is said to have passed his days. The name is made of two characters, one for watching and one for sound, because the tree saw him and heard him. In the village they say that the bark goes black when something bad is about to happen to the country. A film about Danjong came out in 2026, and it brought crowds to the site. The gate is open from 9:00 to 18:00, with last entry at 17:00. It is closed on Mondays, or on the next weekday when Monday is a holiday. A ticket costs 3,000 won for adults, 2,500 for young people, 2,000 for children and 1,000 for seniors.",
+  "faq": [
+   {
+    "q": "How old is the Gwaneum Pine?",
+    "a": "It is thought to be about 600 years old."
+   },
+   {
+    "q": "How do you get there?",
+    "a": "By a ferry across the river to Cheongnyeongpo. The crossing takes about a minute."
+   },
+   {
+    "q": "When is it open?",
+    "a": "From 9:00 to 18:00, with last entry at 17:00. It is closed on Mondays, or on the next weekday if Monday is a holiday."
+   },
+   {
+    "q": "What does it cost?",
+    "a": "3,000 won for adults, 2,500 for young people, 2,000 for children and 1,000 for seniors."
+   }
+  ]
+ },
+ "samcheok": {
+  "city": "Samcheok",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Samcheok is a city on the east coast of South Korea, in Gangwon. Its old tree is inland, in the town of Dogye, where a zelkova of about 1,000 years stands in a small park across from the schools. People still pray to it before school entrance exams. It has come through a fire in 1986 and a typhoon in 1987, and the village holds a rite for it in the second lunar month.",
+  "meta_description": "The Dogye-ri zelkova in Samcheok, South Korea, about 1,000 years old, where people still pray before school entrance exams.",
+  "hero_tree_id": "smk_001",
+  "oldest_tree_id": "smk_001",
+  "question_meta": "The oldest known tree in Samcheok is the zelkova of Dogye-ri, estimated at about 1,000 years. It stands in a small public park and is free to see.",
+  "question_answer": "The oldest tree we have mapped in Samcheok is the zelkova of Dogye-ri, estimated at about 1,000 years in the heritage register. It stands in a small public park in the town of Dogye, across from the schools.",
+  "question_context": "The zelkova is Natural Monument No. 95, and in Korean it is listed as a long-leaved zelkova. It serves as the guardian tree of the village, the place where people ask for peace and good fortune. Scholars are said to have found refuge here in the past, and that is why parents and pupils come before exams. Sources do not agree on how thick it is. The heritage register says 10.7 metres round, the city says 9.3 metres and an encyclopedia says about 7.5 metres. The height is given as anything from 20 to 24.5 metres. It has been through a lot. A fire damaged it in 1986, and in 1987 a typhoon tore off a big limb. The best story is about the time when it stood in a school yard and people wanted to move the title of guardian to another tree. According to legend it answered with thunder and lightning, and it kept the title. The Yeongdeung festival is held in the small square beside it, in 2026 on 2 April. The tree itself is behind a fence, and the park is free.",
+  "faq": [
+   {
+    "q": "How old is the Dogye-ri zelkova?",
+    "a": "The heritage register estimates it at about 1,000 years."
+   },
+   {
+    "q": "Where is it?",
+    "a": "At 287-2 Dogye-ri, in a small public park in the town of Dogye, across from the schools."
+   },
+   {
+    "q": "Can you walk up to the trunk?",
+    "a": "No, the tree is fenced. You can see it from the park around it, which is free."
+   }
+  ]
+ },
+ "pocheon": {
+  "city": "Pocheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Pocheon is a city in Gyeonggi, north of Seoul. Its remarkable trees are a couple, two weeping pines that stand so close together on a low rise in Jikdu-ri that they look like one from far away. The heritage register puts them at about 300 years. They stand at the foot of Suwonsan beside a small village, with a viewing deck, and they are free to visit.",
+  "meta_description": "The Couple Pines of Jikdu-ri in Pocheon, South Korea, two weeping pines that look like one tree from a distance.",
+  "hero_tree_id": "pcn_001",
+  "oldest_tree_id": "pcn_001",
+  "question_meta": "The remarkable old trees of Pocheon are the Couple Pines of Jikdu-ri, two weeping pines estimated at about 300 years.",
+  "question_answer": "The best-known old trees we have mapped in Pocheon are the Couple Pines of Jikdu-ri, two weeping red pines at the foot of Suwonsan. The heritage register estimates them at about 300 years, though a recent newspaper column gives one of them only half that.",
+  "question_context": "They nearly had a duller name. The plan was to list them as the weeping pines of Jikdu-ri, but when they became Natural Monument No. 460 the city of Pocheon held a public contest, and people chose to call them husband and wife. It suits them. The two trees stand so close that they seem to hold each other, and seen from the north or the south the whole mass of branches seems to flow down the slope. The age is less clear. The register says about 300 years for the pair, while a column published in March 2026 gives about 300 years for one and about 150 for the other. The register records no girth or height. It does record a legend, that the Japanese cut ten branches from the pines during the occupation, to break the spirit of the land. The trees are still a place of prayer for shamans, so you may find somebody there. You look at them from a deck on the low rise beside the village. The visit is free.",
+  "faq": [
+   {
+    "q": "How old are the Couple Pines?",
+    "a": "The heritage register says about 300 years. A newspaper column from 2026 says about 300 for one and about 150 for the other."
+   },
+   {
+    "q": "Why are they called the Couple Pines?",
+    "a": "Because they stand side by side as if holding each other. The name was chosen in a public contest."
+   },
+   {
+    "q": "Can I visit them?",
+    "a": "Yes, for free. They stand beside a small village in Jikdu-ri, and there is a viewing deck."
+   }
+  ]
+ },
+ "sokcho": {
+  "city": "Sokcho",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Sokcho is a city on the north-east coast of South Korea, at the foot of the Seorak mountains. On the way from the city into Seorak-dong a pine stands at the road junction with stones heaped around its foot. A legend promises a long life to whoever piles them. It was estimated at about 500 years when it was protected in 1988, and it is free to see from the pavement.",
+  "meta_description": "The Seorak-dong pine in Sokcho, South Korea, about 500 years old, with stones piled at its foot for a long life.",
+  "hero_tree_id": "skh_001",
+  "oldest_tree_id": "skh_001",
+  "question_meta": "The oldest known tree in Sokcho is the Seorak-dong pine, estimated at about 500 years in 1988. It stands at the junction on the way to Seorak-dong.",
+  "question_answer": "The great old tree of Sokcho is the Seorak-dong pine, a red pine estimated at about 500 years when it became a Natural Monument in 1988. It stands at the road junction on the way into Seorak-dong and is free to see.",
+  "question_context": "The pine is Natural Monument No. 351. For the village it was a guardian, the tree that kept people safe, and the stones around its foot belong to an old belief that they bring a long life. It is still 16.8 metres tall and 4.24 metres round, but it is a survivor. According to the heritage register two large limbs that forked off at two metres have died, and the living part divides into two at eight metres. The Encyclopedia of Korean Culture describes it a little differently, with three stems of which only the middle one lives. Both describe a tree that is much smaller than it was. Roads now run around it. That makes it easy to find, because everybody who drives from Sokcho into Seorak-dong passes it, but there is traffic on all sides and it is better to look from the pavement. You can also see it from the new skywalk trail nearby. People were photographing it in November 2026. There is no ticket and no gate.",
+  "faq": [
+   {
+    "q": "How old is the Seorak-dong pine?",
+    "a": "It was estimated at about 500 years when it became a Natural Monument in 1988."
+   },
+   {
+    "q": "Why are there stones around it?",
+    "a": "A legend says that piling stones at its foot brings a long life."
+   },
+   {
+    "q": "Where can I see it?",
+    "a": "At the road junction on the way from Sokcho into Seorak-dong. Look from the pavement or from the skywalk trail nearby."
+   }
+  ]
+ },
+ "boeun": {
+  "city": "Boeun",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Boeun is a county in North Chungcheong, in the middle of South Korea, and two of its pines are known as husband and wife. The Jeongipum Pine, on the road to Beopjusa temple, was made a minister by a king, as the legend has it. The Seowon-ri pine, about seven kilometres away, is its Lady. Both are thought to be about 600 years old, and both are free to see from the road.",
+  "meta_description": "The Jeongipum Pine, given a minister's rank by a king in legend, and its wife, the Seowon-ri Pine, in Boeun, South Korea.",
+  "hero_tree_id": "bun_001",
+  "oldest_tree_id": "bun_001",
+  "question_meta": "Boeun's oldest known trees are the Jeongipum Pine and its wife, the Seowon-ri Pine, both thought to be about 600 years old.",
+  "question_answer": "The most famous old tree in Boeun is the Jeongipum Pine on the road to Beopjusa temple, thought to be about 600 years old. The Seowon-ri pine, called its wife, is put at the same age and stands about seven kilometres away.",
+  "question_context": "The rank goes back to a story about King Sejo in 1464. His palanquin was about to get stuck under the pine, the pine raised its branch, and the king gave it the senior second rank, which the heritage register compares to a minister today. The two trees are a pair because of their shapes. The Jeongipum Pine has one straight trunk, which people saw as a man. The Seowon-ri pine forks low and spreads wide, which they saw as a woman. In 2002 and 2003 pollen from the husband was used on the wife to raise successors. Life has been harder on him. Gall midges attacked him in the early 1980s, and a huge insect net was put up over him. In 1993 a storm broke off a large western limb. The wife was damaged by heavy snow and recovered, and her crown is more than 23 metres wide. Both are Natural Monuments, No. 103 and No. 352. You can see the two of them on one trip. The Jeongipum Pine stands inside an enclosure beside the road, and the Seowon-ri pine is beside the road along the Samgacheon stream.",
+  "faq": [
+   {
+    "q": "How old is the Jeongipum Pine?",
+    "a": "It is thought to be about 600 years old."
+   },
+   {
+    "q": "What does the name Jeongipum mean?",
+    "a": "It is a court rank, the senior second grade, roughly that of a minister. King Sejo is said to have given it to the tree in 1464."
+   },
+   {
+    "q": "Where is its wife?",
+    "a": "The Seowon-ri pine stands at 49-4 Seowon-ri in Jangan-myeon, about seven kilometres away."
+   },
+   {
+    "q": "Is there an entrance fee?",
+    "a": "No, both pines stand beside a road and are free to see."
+   }
+  ]
+ },
+ "daejeon": {
+  "city": "Daejeon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Daejeon is a large city in the middle of South Korea. In the village of Goegok-dong, in Seo-gu, stands a zelkova of about 700 years, the only tree in the city that is a Natural Monument. Every summer, on the seventh day of the seventh lunar month, the people of the village gather in front of it for a rite. It stands in the open and is free to visit.",
+  "meta_description": "The Goegok-dong zelkova in Daejeon, South Korea, about 700 years old, where the village still gathers for a rite every summer.",
+  "hero_tree_id": "dje_001",
+  "oldest_tree_id": "dje_001",
+  "question_meta": "The oldest known tree in Daejeon is the Goegok-dong zelkova, thought to be about 700 years old and the only tree in the city that is a Natural Monument.",
+  "question_answer": "The great old tree of Daejeon is the Goegok-dong zelkova in Seo-gu, thought to be about 700 years old. It is the only tree in the city with the status of Natural Monument, and it is free to visit.",
+  "question_context": "In Korea a big zelkova is often the centre of a village. People sit in its shade, or hold it to be the tree that watches over the place. Goegok-dong has long seen this one as its guardian. The rite is called Chilseokje, after Chilseok, the seventh day of the seventh lunar month. In 2026 that day fell on 19 August, and about 200 residents came, together with the head of the district. The tree is Natural Monument No. 545. Its height is given as 17.8 metres in the heritage register. The register also says that the trunk is 11.3 metres round, but the Encyclopedia of Korean Culture has 9.2 metres and a height of 16 metres. The age of about 700 years is an estimate. If you go, expect some building work. A project of five years to improve the surroundings of the tree, with a pavilion and parking, was under way in 2026, along with work on the road, so there may be fences or a detour. There is no gate and no ticket.",
+  "faq": [
+   {
+    "q": "How old is the Goegok-dong zelkova?",
+    "a": "It is thought to be about 700 years old."
+   },
+   {
+    "q": "When is the village rite?",
+    "a": "On Chilseok, the seventh day of the seventh lunar month, which falls in summer. In 2026 it was 19 August."
+   },
+   {
+    "q": "Can I visit it?",
+    "a": "Yes, it stands in the open at 985 Goegok-dong in Seo-gu and is free. Work around the tree was under way in 2026, so there may be a detour."
+   }
+  ]
+ },
+ "geumsan": {
+  "city": "Geumsan",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Geumsan is a county in South Chungcheong, in the middle of South Korea. At the temple of Boseoksa, on the mountain of Jinaksan, stands a ginkgo estimated at more than 1,000 years. It is said to have cried out loud at the liberation in 1945, at the war in 1950 and in the drought of 1992. The temple grounds are free and always open, and the leaves turn gold in early November.",
+  "meta_description": "The Boseoksa ginkgo in Geumsan, South Korea, over 1,000 years old and said to cry out before big events.",
+  "hero_tree_id": "gms_001",
+  "oldest_tree_id": "gms_001",
+  "question_meta": "The oldest known tree in Geumsan is the ginkgo of Boseoksa temple, estimated at more than 1,000 years. The temple grounds are free and always open.",
+  "question_answer": "The oldest tree we have mapped in Geumsan is the ginkgo of Boseoksa temple, estimated at more than 1,000 years when it was protected in 1990. The temple grounds are free and open at all times.",
+  "question_context": "The story of the ginkgo starts with the temple. Boseoksa is said to go back to 885, and by tradition the monk Jogu and his disciples planted the tree around that time. The heritage register keeps to a rounder figure, more than 1,000 years, estimated when it became Natural Monument No. 365. What the village tells about it is that it speaks. When something big is coming the tree makes a sound, and people name three occasions, the end of Japanese rule in 1945, the war in 1950 and the terrible drought of 1992. They consider it sacred and believe it protects them. It is 25.9 metres tall, and the trunk is 10.5 metres round. At its foot there is something the register finds remarkable as well, a mass of young shoots two to three metres high, too many to count. The temple has no closing day, and there is parking for 20 cars and 10 coaches. Do not leave it too late in the year if you want the colour. In 2026 the leaves had already fallen by 15 November.",
+  "faq": [
+   {
+    "q": "How old is the Boseoksa ginkgo?",
+    "a": "It was estimated at more than 1,000 years when it became a Natural Monument in 1990."
+   },
+   {
+    "q": "When does it turn gold?",
+    "a": "In early November. In 2026 the leaves were already on the ground by 15 November."
+   },
+   {
+    "q": "Is Boseoksa free to visit?",
+    "a": "Yes. The temple grounds are free and always open, and there is parking."
+   }
+  ]
+ },
+ "yeongdong": {
+  "city": "Yeongdong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Yeongdong is a county in North Chungcheong, in the middle of South Korea. On the slope of Cheontaesan, by the temple of Yeongguksa, stands a ginkgo of about 1,000 years. One of its branches came down to the ground, took root and now grows like a second tree. Around the second week of November the crown is yellow and poems about the tree hang along the mountain trail. Entry and parking are free.",
+  "meta_description": "The Yeongguksa ginkgo in Yeongdong, South Korea, about 1,000 years old, with a branch that rooted and became a second tree.",
+  "hero_tree_id": "ydn_001",
+  "oldest_tree_id": "ydn_001",
+  "question_meta": "The oldest known tree in Yeongdong is the ginkgo of Yeongguksa temple, about 1,000 years old, 30 metres tall and 11.4 metres round.",
+  "question_answer": "The oldest tree we have mapped in Yeongdong is the ginkgo of Yeongguksa temple on Cheontaesan, estimated at about 1,000 years. It is 30 metres tall, and entry to the temple is free.",
+  "question_context": "The heritage register says about 1,000 years, and the press agency Newsis gives 900 to 1,000 and adds that the tree is said to be as old as the temple. It is Natural Monument No. 223. The branches spread out on all sides, and one of those on the west side has done something unusual. It reached the soil, made roots and now stands there like an independent tree. As with several old ginkgos in Korea, people say that this one cries when the country is in danger. It also has its own writers. A group of them hangs poems about the ginkgo along the trail on Cheontaesan every autumn. That is also the time to go. On 11 November 2026 Newsis reported that it had turned yellow again and that it was crowded on weekdays too. The temple is on the slope of the mountain, and visitors in the autumn of 2026 found it open at all times, with no charge for entry or parking.",
+  "faq": [
+   {
+    "q": "How old is the Yeongguksa ginkgo?",
+    "a": "About 1,000 years according to the heritage register. Others say 900 to 1,000."
+   },
+   {
+    "q": "When is the best time to see it?",
+    "a": "Around the second week of November, when it is yellow. It is crowded then, on weekdays too."
+   },
+   {
+    "q": "What is special about its branches?",
+    "a": "One branch on the west side touches the ground, has taken root there and grows like a separate tree."
+   },
+   {
+    "q": "Is there an entrance fee?",
+    "a": "No, entry and parking were both free in the autumn of 2026."
+   }
+  ]
+ },
+ "suncheon": {
+  "city": "Suncheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Suncheon is a city in the south of South Korea, with two old temples on the mountain of Jogyesan. At Cheonjaam, a hermitage of Songgwangsa, two twisted junipers of about 800 years stand side by side, one of them as if it bows to the other. At Seonamsa two veteran plum trees, a white one and a red one, flower in late March. Both places are free to visit.",
+  "meta_description": "Two twisted junipers of about 800 years at Cheonjaam hermitage and the old plum trees of Seonamsa temple in Suncheon, South Korea.",
+  "hero_tree_id": "snc_001",
+  "oldest_tree_id": "snc_001",
+  "question_meta": "The oldest known trees in Suncheon are the twin junipers of Cheonjaam hermitage, thought to be about 800 years old.",
+  "question_answer": "The oldest trees we have mapped in Suncheon are the twin junipers of Cheonjaam, a mountain hermitage of Songgwangsa temple, thought to be about 800 years old. The old plum trees of Seonamsa are the other reason to come, in late March.",
+  "question_context": "The junipers have the better legend. Two monks of the Goryeo period, Bojo and Damdang, are said to have come back from China and put their staffs in the ground, and the staffs grew. Damdang was a prince who became a pupil of Bojo, and one tree looks as if it is making his bow to the other. The trunks are 4.1 and 3.3 metres round and heavily twisted. In March 2025 a fire burned down the house of the monks at the hermitage, and the junipers next to the Nahanjeon hall were spared. You have to climb to see them. The walk from the Ieup-ri side takes about 30 minutes, and there is also a steep forest road of 1.5 kilometres to a car park. The plums of Seonamsa grow between the halls of the temple, where about twenty plum trees stand together and two are protected as Natural Monument No. 488. A record from the Goryeo period, written on a roof beam, already mentions plum here. The age of the two is not recorded.",
+  "faq": [
+   {
+    "q": "How old are the Cheonjaam junipers?",
+    "a": "They are thought to be about 800 years old."
+   },
+   {
+    "q": "How do you reach them?",
+    "a": "On foot in about 30 minutes from the Ieup-ri side, or by a steep forest road of 1.5 kilometres to the car park of the hermitage."
+   },
+   {
+    "q": "When do the plums of Seonamsa flower?",
+    "a": "The blossom is at its best in late March."
+   },
+   {
+    "q": "Is there an entrance fee?",
+    "a": "No, both Cheonjaam and Seonamsa are free to visit."
+   }
+  ]
+ },
+ "gwangju": {
+  "city": "Gwangju",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gwangju is a large city in the south-west of South Korea. On its edge, in the village of Chunghyo, three great willows stand together on the green, opposite the Gwangju Lake eco park. There were once five of them, with a pine and a plum. They are said to be about 400 years old, and legend ties them to the birth of General Kim Deok-ryeong. The green is free and always open.",
+  "meta_description": "The three great willows of Chunghyo-dong in Gwangju, South Korea, about 400 years old and named after General Kim Deok-ryeong.",
+  "hero_tree_id": "gwj_001",
+  "oldest_tree_id": "gwj_001",
+  "question_meta": "The remarkable old trees of Gwangju are the three willows of Chunghyo-dong, said to be about 400 years old and up to 8.5 metres round.",
+  "question_answer": "The best-known old trees we have mapped in Gwangju are the three willows of Chunghyo-dong in Buk-gu, said to be about 400 years old. They stand together on a village green that is free and always open.",
+  "question_context": "The village planted them as a grove to protect itself, and it remembers what was in it, one pine, one plum and five willows. That was in the late 1500s, according to the village's own history. The pine, the plum and two of the willows are gone. The three that are left are Natural Monument No. 539, and the heritage register says that they compare well in age and size with the other protected willows of their kind. They are between 10 and 17 metres tall and 7.7 to 8.5 metres round, and the one furthest in is the biggest. They are also called the Kim Deok-ryeong trees. According to legend they were planted when the general was born. The register gives no age, and the figure of 400 years comes from other sources. The species is a willow with broad leaves, and the young ones are red when they open, with shoots like pink candles. The trees still have a place in village life. In November 2026 a ceremony was held under them. There is parking beside the green.",
+  "faq": [
+   {
+    "q": "How old are the Chunghyo-dong willows?",
+    "a": "They are said to be about 400 years old. The village's own history says they were planted in the late 1500s."
+   },
+   {
+    "q": "Why are they called the Kim Deok-ryeong trees?",
+    "a": "Because legend says they were planted when General Kim Deok-ryeong was born."
+   },
+   {
+    "q": "Where are they?",
+    "a": "On the green by the road in Chunghyo village, Buk-gu, opposite the Gwangju Lake eco park. It is free and always open."
+   }
+  ]
+ },
+ "jangseong": {
+  "city": "Jangseong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Jangseong is a county in the south-west of South Korea, north of Gwangju. At the entrance to the village of Danjeon a zelkova stands alone in open ground, 22.8 metres tall and 10.1 metres round. The village calls it the General Tree. By tradition it was planted for a brother who died in the Imjin War, and it is said to be more than 400 years old. You can visit it for free.",
+  "meta_description": "The General Tree of Danjeon-ri in Jangseong, South Korea, a zelkova over 400 years old, planted by tradition for a brother lost in war.",
+  "hero_tree_id": "jgs_001",
+  "oldest_tree_id": "jgs_001",
+  "question_meta": "The oldest known tree in Jangseong is the Danjeon-ri zelkova, called the General Tree. It is over 400 years old and 10.1 metres round.",
+  "question_answer": "The great old tree of Jangseong is the Danjeon-ri zelkova in Bukha-myeon, known as the General Tree and said to be more than 400 years old. It stands at the entrance to the village and is free to visit.",
+  "question_context": "It is a memorial. The Imjin War was the Japanese invasion of Korea in the 1590s, and Kim Chung-ro was killed in it. His younger brother Kim Chung-nam was the first of the family to live in Danjeon, and he is said to have planted the zelkova for him. The villagers gave it the name General Tree, saw it as a sacred tree and held a rite in the first days of the lunar year. It lasted into the 1990s. The local paper spoke in 2021 with a villager of 84, who said that the village no longer had enough men to do it. The tree is Natural Monument No. 478. The register praises its half-round crown and calls it one of the largest zelkovas known, with a height of 22.8 metres. The county gives 28 metres and a crown that is 31 by 33 metres wide. It is easy to find, alone in open ground right beside the road. A visitor who came in the summer of 2026 found it standing and very large. There is no ticket.",
+  "faq": [
+   {
+    "q": "How old is the Danjeon-ri zelkova?",
+    "a": "The local paper puts it at more than 400 years."
+   },
+   {
+    "q": "Why is it called the General Tree?",
+    "a": "That is the name the villagers gave it. By tradition it was planted in memory of Kim Chung-ro, who died in the Imjin War."
+   },
+   {
+    "q": "Where is it?",
+    "a": "In open ground beside the road at the entrance to Danjeon village, Bukha-myeon. It is free to visit."
+   }
+  ]
+ },
+ "gochang": {
+  "city": "Gochang",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gochang is a county in North Jeolla, in the south-west of South Korea. In Seonunsan Provincial Park, on the path from the temple of Seonunsa up to the hermitage of Dosoram, a pine opens like a fan in front of a cave. It is called the Jangsa Pine, after the old name of the area, and was estimated at about 600 years in 1988. The walk is about two kilometres from the temple, and entry is free.",
+  "meta_description": "The Jangsa Pine near Seonunsa temple in Gochang, South Korea, about 600 years old, on the path to Dosoram beside Jinheung cave.",
+  "hero_tree_id": "gcg_001",
+  "oldest_tree_id": "gcg_001",
+  "question_meta": "The oldest known tree in Gochang is the Jangsa Pine, estimated at about 600 years in 1988. It stands on the path from Seonunsa to Dosoram.",
+  "question_answer": "The great old tree of Gochang is the Jangsa Pine in Seonunsan Provincial Park, estimated at about 600 years when it was protected in 1988. It stands beside the path from Seonunsa temple to Dosoram hermitage, about two kilometres from the temple.",
+  "question_context": "Jangsa was the old name of this district, and the people of Gochang gave it to the pine. They also call it the Jinheung pine, because it grows right in front of Jinheung cave. King Jinheung ruled Silla, one of the old kingdoms of Korea, and is said to have lived in the cave in retreat. The pine is Natural Monument No. 354. It is 23.6 metres tall and 3.4 metres round, so it is not a very thick tree. The shape is what sets it apart. The trunk splits into three big stems at about three metres, and those split again and again, until the whole crown stands open like a fan. The heritage register says that it is in good condition and that red pines of this age are rare. You pass it on the walk from the temple of Seonunsa up to the hermitage of Dosoram. The tree is about two kilometres along, beside the path. Entry to the park and parking are both free. A pine keeps its needles, so you can go in any season.",
+  "faq": [
+   {
+    "q": "How old is the Jangsa Pine?",
+    "a": "It was estimated at about 600 years when it became a Natural Monument in 1988."
+   },
+   {
+    "q": "How far is the walk?",
+    "a": "About two kilometres from Seonunsa temple, on the path up to Dosoram."
+   },
+   {
+    "q": "Is there an entrance fee?",
+    "a": "No, entry and parking are free."
+   },
+   {
+    "q": "What does the name mean?",
+    "a": "Jangsa is the old name of the area. The pine is also called the Jinheung pine, after the cave in front of it."
+   }
+  ]
+ }
+}

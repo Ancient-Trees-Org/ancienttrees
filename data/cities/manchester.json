@@ -2,16 +2,16 @@
   "city": "Manchester",
   "country": "United Kingdom",
   "status": "needs_curation",
-  "oldest_tree_id": "mcr_004",
-  "intro": "Manchester's soot killed its old trees. What came through the nineteenth century did it out in the villages the city later swallowed, so this list is short on veterans and long on rarities: a laburnum in Didsbury whose branches flower yellow, purple and pink because it is two plants grown into one, limes in a suburban park that the city's own tree survey calls nationally important, an Amur cork tree doing far better than it should this far north. The survivor among them is a black poplar in Gorton, the tree that took the city's name.",
+  "oldest_tree_id": "mcr_007",
+  "intro": "Manchester's soot killed its old trees. What came through the nineteenth century did it in the villages the city later swallowed, so this list is long on rarities: a laburnum in Didsbury whose branches flower yellow, purple and pink because it is two plants grown into one, and limes the city's own tree survey calls nationally important. The survivor in the city is a black poplar in Gorton, the tree that took its name. For a really old tree, go out to Dunham Massey, where a hollow oak six metres round stands beside the moat.",
   "meta_description": "Manchester's old trees died in the soot. What is left is rarities: a laburnum flowering three colours at once, and the black poplar named after the city.",
-  "question_answer": "Nobody has dated Manchester's remarkable trees, and the only one here with even a planting period is the Variegated Green Ash in Alexandra Park, which the council's tree survey places at the turn of the 20th century, so roughly 110 to 135 years old. The black poplar in Gorton is very likely older and nobody knows by how much: both sources that describe it say outright that its age is unknown, one calling it a complete enigma, and that is where this page leaves it. Industrial Manchester is the reason there is so little to date. Soot and acid rain killed most of the trees near the centre through the 1800s, so the city's old wood largely did not survive to be measured. If you know of a ring count, a girth or an estate record for any of these five, tell us.",
-  "question_meta": "Nobody has dated Manchester's trees. The variegated ash in Alexandra Park, planted around 1900, is the only one with a date, and the poplar is older.",
-  "question_context": "Manchester's list comes from one unusual document: a survey of the city's trees commissioned by the council with Royal Horticultural Society funding and carried out by Owen Johnson, who wrote the Collins Tree Guide. It reads like a specialist's notebook rather than a heritage register. It names a graft chimaera, a group of Crimean limes of national importance, aspens said to be among the tallest in England and a potential champion ash, and it dates almost none of them. Three of the five trees here are described by that survey and by nothing else we could find, which is worth knowing before walking out to one. The single figure on this page comes from the survey's own words about the Alexandra Park ash, planted at the turn of the 20th century, kept here as the wide band it actually is. The black poplar in Gorton is the exception in every direction: two sources, a measured girth of 4.07 metres, and both of them saying plainly that nobody knows its age.",
+  "question_answer": "The oldest on this map is the hollow oak beside the moat at Dunham Massey, outside Altrincham, over 500 years old by the National Trust's sign. Within the city nobody has dated the trees, and the only one with a planting period is the Variegated Green Ash in Alexandra Park, which the council's tree survey places at the turn of the 20th century. The black poplar in Gorton is very likely older, but both sources that describe it say its age is unknown. Soot and acid rain killed most of the trees near the centre through the 1800s.",
+  "question_meta": "The hollow oak by the moat at Dunham Massey is over 500 years old, says its sign. In the city itself, soot killed most of the old trees.",
+  "question_context": "Most of Manchester's list comes from one unusual document: a survey of the city's trees commissioned by the council with Royal Horticultural Society funding and carried out by Owen Johnson, who wrote the Collins Tree Guide. It reads like a specialist's notebook rather than a heritage register. It names a graft chimaera, a group of Crimean limes of national importance, aspens said to be among the tallest in England and a potential champion ash, and it dates almost none of them. Three of the trees here are described by that survey and by nothing else we could find. The Alexandra Park ash is the only one it gives a planting period, the turn of the 20th century. The black poplar in Gorton has a measured girth of 4.07 metres and no known age. The Dunham Massey oak is about six metres round. The National Trust's sign beside it says over 500 years, while an earlier photographer's note has it as a sapling in Elizabethan times.",
   "faq": [
     {
       "q": "What is the oldest tree in Manchester?",
-      "a": "Nobody knows. The only tree on this page with a stated planting period is the variegated green ash in Alexandra Park, put in around the turn of the 20th century, so roughly 110 to 135 years. The black poplar in Gorton is very likely older, and both sources that describe it say its age is a mystery."
+      "a": "In the city itself nobody knows. The black poplar in Gorton is very likely older than the ash in Alexandra Park, planted around 1900, but its age is a mystery. Outside the city, the hollow oak at Dunham Massey is over 500 years old, says the National Trust's sign beside it."
     },
     {
       "q": "Why does Manchester have so few ancient trees?",
@@ -19,11 +19,11 @@
     },
     {
       "q": "Are Manchester's remarkable trees free to visit?",
-      "a": "All five are. They stand in public parks and a public botanical garden, open in daylight, with no ticket."
+      "a": "The ones in the city and in Longford Park are, in public parks and a public botanical garden, open in daylight, with no ticket. For the oak at Dunham Massey, check the National Trust's page first."
     },
     {
       "q": "Can I see several of them in one trip?",
-      "a": "Two are in the same place: Adam's laburnum and the Amur cork tree both grow at Fletcher Moss in Didsbury. Fog Lane Park and its limes are about 2 km away in the same suburb. Alexandra Park in Whalley Range and the poplar in Gorton are separate journeys across the city."
+      "a": "Two are in the same place: Adam's laburnum and the Amur cork tree both grow at Fletcher Moss in Didsbury. Fog Lane Park and its limes are about 2 km away in the same suburb. The other trees are separate journeys."
     }
   ],
   "trees": [
@@ -196,6 +196,84 @@
       },
       "story": "Owen Johnson, who wrote the Collins Tree Guide, called these huge limes \"of national importance\". They stand together as a group. How old they are is not recorded.\n\nCrimean lime is a hybrid, and cities across northern Europe plant it along streets because it drips much less sticky honeydew on parked cars than common lime does. It rarely gets as big as these.",
       "how_to_recognise": "Several large limes standing together, well beyond street-tree size, in a park where nothing else comes close to them."
+    },
+    {
+      "id": "mcr_006",
+      "name": "The Red Oak of Longford Park",
+      "species": "Northern Red Oak (Quercus rubra)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Longford Park, Stretford, Manchester M32, England",
+        "latitude": 53.445873,
+        "longitude": -2.292844,
+        "neighbourhood": "Stretford"
+      },
+      "story": "This red oak has a signboard of its own in Longford Park. The local tree charity City of Trees put it up in 2019. The tree stands wide and alone in the middle of the field, and the species comes from eastern North America.",
+      "how_to_recognise": "You can recognise it by the information board beside it and the large leaves with pointed lobes. It stands alone in the field next to the tennis courts.",
+      "verified_sources": [
+        "https://friendsoflongfordpark.org.uk/brand-new-red-oak-panel-2/",
+        "https://friendsoflongfordpark.org.uk/park-facilities/tree-trail/"
+      ],
+      "access": "Free. Open public park.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October, when the leaves turn red and brown"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 10951448354 (Quercus rubra) with the board 'Longford Park Red Oak' mapped 10 metres away; one wide, solitary crown in aerial imagery.",
+      "verify_notes": "Stop 5 of the Friends' tree trail. An age of 162 to 214 years was seen only in a search summary of a 2017 news item and is not used.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "mcr_007",
+      "name": "The Old Oak of Dunham Massey",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "over 500 years",
+      "age_min": 450,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 600,
+      "location": {
+        "address": "Beside the moat, Dunham Massey, Altrincham WA14 4SJ, England",
+        "latitude": 53.38251,
+        "longitude": -2.401168,
+        "neighbourhood": "Dunham Massey, Altrincham"
+      },
+      "story": "This oak is over 500 years old, older than the great house across the moat, says the National Trust's sign beside it. It has started to lean towards the water. In the autumn of 2022 the rangers took weight out of its crown, and in February 2023 they gave it a prop. The trunk is about six metres round, bare and hollow on one side, and above the old wood it still carries a full green crown.",
+      "how_to_recognise": "You can recognise it by the hollow, grey, deeply grooved trunk with two bare stumps of limbs pointing up. It stands behind a low fence at the edge of the moat.",
+      "verified_sources": [
+        "https://commons.wikimedia.org/wiki/File:At_Dunham_Massey_2024_067.jpg",
+        "https://commons.wikimedia.org/wiki/File:At_Dunham_Massey_2024_059.jpg",
+        "https://www.geograph.org.uk/photo/2494381",
+        "https://www.geograph.org.uk/photo/6601913",
+        "https://www.inaturalist.org/observations/275064895"
+      ],
+      "access": "National Trust deer park. Check the Trust's page for opening times and parking. Outside Altrincham, about 13 km from the centre of Manchester.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/At_Dunham_Massey_2024_101.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Mike Peel (www.mikepeel.net), via Wikimedia Commons",
+        "status": "approved",
+        "width": 4640,
+        "height": 6960,
+        "taken_month": 8
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node 5381769993, within 10 metres of the GPS of a photograph of the trunk (April 2025, accurate to 4 metres) and of two geotagged Geograph photographs.",
+      "verify_notes": "National Trust sign at the tree, read from a photograph of 24 August 2024: over 500 years old, the oldest oak in the Dunham Massey deer park, predates the historic buildings, leaning towards the moat, crown thinned from autumn 2022, prop installed February 2023. Geograph 2494381 (2011) says a sapling in Elizabethan times, which is younger; the sign is the owner's word and leads. Geograph 6601913 (2020): the only tree on the estate the Woodland Trust classes as ancient, girth 6 metres. Alive and in leaf 27 April 2025. Photograph geotagged 11 metres from the pin.",
+      "curation_status": "flagged"
     }
   ]
 }

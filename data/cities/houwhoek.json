@@ -1,0 +1,72 @@
+{
+  "city": "Houwhoek",
+  "country": "South Africa",
+  "status": "needs_curation",
+  "intro": "The blue gum at the Houw Hoek Hotel was planted on 28 August 1850, when the innkeeper's fifth child was born. A plaque tells the story and gives the trunk as 11 metres round and still growing. The hotel stands just off the N2, about 80 kilometres from Cape Town. It dates from 1779 and calls itself the oldest licensed hotel in South Africa.",
+  "meta_description": "The blue gum of the Houw Hoek Hotel, planted in 1850 for the birth of a child and now 11 metres round.",
+  "question_meta": "Houwhoek's tree to see is the hotel's blue gum, planted in 1850 and about 11 metres round.",
+  "question_answer": "The tree to see in Houwhoek is the blue gum at the entrance of the Houw Hoek Hotel, planted on 28 August 1850 and about 11 metres round.",
+  "question_context": "The innkeeper was Johann Paul Beyers, a German and former missionary who was running the inn by 1848. The child was a girl, Maria Gertrude. By the plaque she is said to have been born in the room opposite the tree, which makes this one of the few old trees with an exact birthday.\n\nThe plaque says the tree may not be the tallest blue gum in the country but is certainly one of the oldest. The champion tree register measured it at 27 metres, with a crown 26.8 metres across, and dates it to the middle of the nineteenth century.\n\nThe Tasmanian blue gum comes from the far south of Australia and grows fast, which is how a tree of 176 years reaches 11 metres round. South Africa protects its champion trees under the National Forests Act, and nobody may cut or damage one without a licence. This one stands right at the entrance of the hotel, beside the building, where travellers over the Houw Hoek pass have been stopping since before it was planted.",
+  "faq": [
+    {
+      "q": "How old is the blue gum?",
+      "a": "It was planted on 28 August 1850, by the plaque at the hotel."
+    },
+    {
+      "q": "Where is it?",
+      "a": "At the entrance of the Houw Hoek Hotel, just off the N2 about 80 kilometres from Cape Town."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "About 11 metres round."
+    }
+  ],
+  "hero_tree_id": "hwk_001",
+  "oldest_tree_id": "hwk_001",
+  "trees": [
+    {
+      "id": "hwk_001",
+      "name": "The Blue Gum of the Houw Hoek Hotel",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "age_estimate": "planted on 28 August 1850",
+      "age_min": 176,
+      "age_max": 177,
+      "age_basis": "source",
+      "girth_cm": 1100,
+      "height_m": 27,
+      "location": {
+        "address": "Houw Hoek Hotel, off the N2, Houwhoek, Western Cape",
+        "latitude": -34.205224,
+        "longitude": 19.150924,
+        "neighbourhood": "Houwhoek"
+      },
+      "story": "Johann Paul Beyers, the German former missionary who ran this inn, planted the blue gum on 28 August 1850 for the birth of his fifth child, Maria Gertrude. She is said to have been born in the room opposite. The hotel's sign gives a trunk 11 metres round and still growing. The hotel dates from 1779 and calls itself the oldest licensed hotel in South Africa.",
+      "how_to_recognise": "You can recognise it by the trunk, about 11 metres round, and the plaque that tells its story. It stands at the entrance of the Houw Hoek Hotel.",
+      "verified_sources": [
+        "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa",
+        "https://www.houwhoekinn.co.za/",
+        "https://www.inaturalist.org/observations/256507045"
+      ],
+      "official_register": {
+        "name": "South African Champion Trees (National Forests Act): no. 80, Houwhoek Inn Tree",
+        "url": "https://en.wikipedia.org/wiki/Champion_Trees_of_South_Africa"
+      },
+      "access": "At the entrance of a working hotel, just off the N2 about 80 km from Cape Town.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459920943/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Shaun Swanepoel, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/256507045",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 12,
+        "taken_month_basis": "the observation's date, 2024-12-28"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 2024-12-28 (iNaturalist 256507045, 1 m accuracy).",
+      "verify_notes": "2026-12-29 South Africa run. Register no. 80, 27 m. Story read from the plaque in the observation's photographs. Alive December 2024.",
+      "curation_status": "flagged"
+    }
+  ]
+}

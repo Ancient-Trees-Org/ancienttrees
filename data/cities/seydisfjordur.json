@@ -1,0 +1,97 @@
+{
+  "city": "Seyðisfjörður",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Seyðisfjörður lies at the end of a fjord in the east of Iceland. Two trees along Hafnargata are worth the walk. One is a spruce that was left standing when a landslide destroyed the houses around it in 2020. The other, a short way further on, is an old larch with a trunk so twisted that the tree is wider than it is tall.",
+  "meta_description": "Two trees on one street in Seyðisfjörður: a spruce that survived the landslide of 2020 and an old, twisted larch wider than it is tall.",
+  "hero_tree_id": "sys_002",
+  "oldest_tree_id": "sys_002",
+  "question_meta": "The most remarkable trees in Seyðisfjörður are an old twisted larch and the spruce that survived the landslide of December 2020.",
+  "question_answer": "The most remarkable old tree in Seyðisfjörður is the twisted larch at Hafnargata 48, about 110 years old. Near it stands the spruce that survived the landslide of 2020. Both can be seen from the street.",
+  "question_context": "The landslide of 18 December 2020 was one of several that month. Two spruces were left standing between its two arms, above the harbour. The upper one was removed when protective walls were built afterwards. The lower one had stood beside the house Sandfell, which was destroyed except for a small shed. The naturalist Helgi Hallgrímsson wrote to the Icelandic Forestry Association about it twice, calling it the wonder tree, and in 2023 the association chose it. It was 10.9 metres high and 90.5 centimetres round.\n\nThe larch along the same street is much older. A core taken for its naming in 2004 put it at about ninety years. Nobody has settled where it came from. One account has the owner of the house bringing plants from Norway or Denmark, another has it raised at Hallormsstaður from larch seed sown in 1903. Its trunk divides about a metre up, both halves twist, and one of them divides again.\n\nThe two trees stand about two hundred metres apart. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "Which tree survived the Seyðisfjörður landslide?",
+      "a": "A Sitka spruce planted in 1975 beside the house Sandfell on Hafnargata. The house was destroyed and the tree was left standing."
+    },
+    {
+      "q": "How old is the larch in Seyðisfjörður?",
+      "a": "About 110 years. A core taken by 2004 put it at about ninety years then."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sys_001",
+      "name": "The Spruce That Survived the Landslide",
+      "species": "Sitka Spruce (Picea sitchensis)",
+      "age_estimate": "about 51 years",
+      "age_min": 50,
+      "age_max": 55,
+      "girth_cm": 91,
+      "height_m": 10.9,
+      "location": {
+        "address": "Hafnargata, near the site of the house Sandfell, Seyðisfjörður",
+        "latitude": 65.264686,
+        "longitude": -13.992435,
+        "neighbourhood": "Seyðisfjörður"
+      },
+      "story": "On 18 December 2020 a landslide came down on Seyðisfjörður and destroyed ten or eleven houses. One of them was Sandfell, a stone house on Hafnargata. The mud passed on both sides of the spruce beside it and left the tree standing. People here have gathered around it since. On the first anniversary they hung it with lights and with the pictures and names of the houses that were lost. The people who lived at Sandfell had planted it in 1975. It was Iceland's Tree of the Year in 2023.",
+      "how_to_recognise": "You can recognise it by standing by itself on the open slope above Hafnargata where the landslide came down, a single spruce about eleven metres high.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2023/12/TA2023.pdf",
+        "https://www.skog.is/2023-sitka-spruce-picea-sitchensis-in-seydisfjordur-e-iceland/"
+      ],
+      "access": "Free, seen from Hafnargata.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "published coordinate",
+        "ref": "https://maps.app.goo.gl/cDmGz3Q1oDr91qFZ8 (Icelandic Forestry Association), checked on Esri World Imagery",
+        "date": "2026-12-29"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "10.9 m, 90.5 cm round, September 2023. The Icelandic article says 10 to 11 houses were destroyed. The house is given as Hafnargata 32 (article) and 34 (English page). PIN: the association's marker, 65.264686,-13.992435, falls on a single conifer and its shadow in the slide area on Esri World Imagery (read 2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "sys_002",
+      "name": "The Twisted Larch of Seyðisfjörður",
+      "species": "European Larch (Larix decidua)",
+      "age_estimate": "about 110 years",
+      "age_min": 100,
+      "age_max": 125,
+      "location": {
+        "address": "Hafnargata 48, Seyðisfjörður",
+        "latitude": 65.266496,
+        "longitude": -13.990676,
+        "neighbourhood": "Seyðisfjörður"
+      },
+      "story": "This larch is wider than it is tall. The trunk splits in two a metre above the ground, both halves twist, and one long branch reaches far out to the side. The Icelandic Forestry Association, which named it Tree of the Year in 2004, says no other larch in the country has a wider trunk. A core put its age at about ninety years then. Where it came from is still argued over. It may have arrived from Norway or Denmark, or from larch sown at Hallormsstaður in 1903.",
+      "how_to_recognise": "You can recognise it by the trunk, which splits in two about a metre up, with both halves twisting and one long branch reaching sideways. It stands at Hafnargata 48.",
+      "verified_sources": [
+        "https://www.skog.is/2004-european-larch/",
+        "https://commons.wikimedia.org/wiki/File:Tr%C3%A9_%C3%A1rsins_2004.jpg"
+      ],
+      "access": "In a garden at Hafnargata 48. Look at it from the street.",
+      "location_precision": "approximate",
+      "curation_status": "ai_generated",
+      "verify_notes": "Core sample in 2004: about 90 years. Alive in the April 2022 photograph (bare, a deciduous conifer, fine twigs whole). Pin approximate, at the address (OpenStreetMap address node 6326066094 within 12 m).",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tr%C3%A9_%C3%A1rsins_2004.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Svarði2, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tr%C3%A9_%C3%A1rsins_2004.jpg",
+        "status": "approved",
+        "width": 3024,
+        "height": 4032,
+        "taken_month": 4,
+        "taken_month_basis": "the file page date, 2022-04-16",
+        "season_seen": "bare"
+      }
+    }
+  ]
+}

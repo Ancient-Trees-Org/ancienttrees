@@ -1,0 +1,74 @@
+{
+  "orf_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/SandfellTreArsins2015.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Rfreysteins, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:SandfellTreArsins2015.jpg",
+    "status": "approved",
+    "width": 2592,
+    "height": 3888,
+    "taken_month": 6,
+    "taken_month_basis": "the file page date, 2013-06-15",
+    "season_seen": "green"
+  },
+  "sys_002": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tr%C3%A9_%C3%A1rsins_2004.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Svarði2, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Tr%C3%A9_%C3%A1rsins_2004.jpg",
+    "status": "approved",
+    "width": 3024,
+    "height": 4032,
+    "taken_month": 4,
+    "taken_month_basis": "the file page date, 2022-04-16",
+    "season_seen": "bare"
+  },
+  "hfj_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/HellisgerdiTreArsins2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Rfreysteins, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:HellisgerdiTreArsins2017.jpg",
+    "status": "approved",
+    "width": 4000,
+    "height": 2664,
+    "taken_month": 7,
+    "taken_month_basis": "the file page date, 2017-07-29",
+    "season_seen": "green"
+  },
+  "dyr_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Evropulerki.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Berserkur, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Evropulerki.jpg",
+    "status": "approved",
+    "width": 3024,
+    "height": 4032,
+    "taken_month": 7,
+    "taken_month_basis": "the file page date, 2020-07-01",
+    "season_seen": "green"
+  },
+  "hal_001": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/TA2007.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Rfreysteins, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:TA2007.jpg",
+    "status": "approved",
+    "width": 1880,
+    "height": 2816,
+    "taken_month": 8,
+    "taken_month_basis": "the file page date, 2007-08-18",
+    "season_seen": "green"
+  },
+  "rey_005": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vera de Kok, via Wikimedia Commons",
+    "attribution_url": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_-_tree_of_the_year_2016.jpeg",
+    "status": "approved",
+    "width": 3480,
+    "height": 4640,
+    "taken_month": 8,
+    "taken_month_basis": "Exif date, 2017-08-07",
+    "season_seen": "green"
+  }
+}

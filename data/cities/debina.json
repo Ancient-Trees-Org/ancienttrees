@@ -77,7 +77,20 @@
         "name": "Centralny Rejestr Form Ochrony Przyrody (CRFOP), pomnik przyrody, no. PL.ZIPOP.1393.PP.0215033.435",
         "url": null
       },
-      "height_m": 22
+      "height_m": 22,
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/2015_Oak_Slav_PL.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tomek Pikuła, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 4256,
+        "height": 2832,
+        "taken_month": 5,
+        "season_seen": "green",
+        "note": "The whole oak in evening light, name in the title, geotag on the pin."
+      }
     }
   ]
 }

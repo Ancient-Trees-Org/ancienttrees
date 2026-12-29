@@ -1,0 +1,84 @@
+{
+  "city": "Yeongdong",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Yeongdong is a county in North Chungcheong, in the middle of South Korea. On the slope of Cheontaesan, by the temple of Yeongguksa, stands a ginkgo of about 1,000 years. One of its branches came down to the ground, took root and now grows like a second tree. Around the second week of November the crown is yellow and poems about the tree hang along the mountain trail. Entry and parking are free.",
+  "meta_description": "The Yeongguksa ginkgo in Yeongdong, South Korea, about 1,000 years old, with a branch that rooted and became a second tree.",
+  "hero_tree_id": "ydn_001",
+  "oldest_tree_id": "ydn_001",
+  "question_meta": "The oldest known tree in Yeongdong is the ginkgo of Yeongguksa temple, about 1,000 years old, 30 metres tall and 11.4 metres round.",
+  "question_answer": "The oldest tree we have mapped in Yeongdong is the ginkgo of Yeongguksa temple on Cheontaesan, estimated at about 1,000 years. It is 30 metres tall, and entry to the temple is free.",
+  "question_context": "The heritage register says about 1,000 years, and the press agency Newsis gives 900 to 1,000 and adds that the tree is said to be as old as the temple. It is Natural Monument No. 223. The branches spread out on all sides, and one of those on the west side has done something unusual. It reached the soil, made roots and now stands there like an independent tree. As with several old ginkgos in Korea, people say that this one cries when the country is in danger. It also has its own writers. A group of them hangs poems about the ginkgo along the trail on Cheontaesan every autumn. That is also the time to go. On 11 November 2026 Newsis reported that it had turned yellow again and that it was crowded on weekdays too. The temple is on the slope of the mountain, and visitors in the autumn of 2026 found it open at all times, with no charge for entry or parking.",
+  "faq": [
+    {
+      "q": "How old is the Yeongguksa ginkgo?",
+      "a": "About 1,000 years according to the heritage register. Others say 900 to 1,000."
+    },
+    {
+      "q": "When is the best time to see it?",
+      "a": "Around the second week of November, when it is yellow. It is crowded then, on weekdays too."
+    },
+    {
+      "q": "What is special about its branches?",
+      "a": "One branch on the west side touches the ground, has taken root there and grows like a separate tree."
+    },
+    {
+      "q": "Is there an entrance fee?",
+      "a": "No, entry and parking were both free in the autumn of 2026."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ydn_001",
+      "name": "The Yeongguksa Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 1,000 years",
+      "age_min": 900,
+      "age_max": 1000,
+      "age_basis": "source",
+      "girth_cm": 1140,
+      "height_m": 30.0,
+      "location": {
+        "address": "1395-14 Nugyo-ri, Yangsan-myeon, Yeongdong, North Chungcheong",
+        "latitude": 36.158041,
+        "longitude": 127.610652,
+        "neighbourhood": "Yeongguksa temple, Cheontaesan"
+      },
+      "story": "One branch of this ginkgo reached the ground on the west side, took root, and now grows like a tree of its own.\n\nThe ginkgo stands at Yeongguksa temple on the slope of Cheontaesan. It is 30 metres tall and 11.4 metres round. The heritage register puts it at about 1,000 years, and others say 900 to 1,000. It is said to have been planted when the temple was founded, and to cry loudly when the country is in crisis.\n\nEvery autumn a group of writers hangs poems about it along the trail up the mountain.",
+      "how_to_recognise": "You can recognise it by the branch on its west side, which touches the ground, has rooted there and grows like a separate tree. It stands by Yeongguksa temple, on the slope of Cheontaesan.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363302230000",
+        "https://www.newsis.com/view/NISX20261111_0003863375",
+        "https://blog.naver.com/baram_rany/224455595214",
+        "https://blog.naver.com/b1106b/224474199255",
+        "https://www.openstreetmap.org/node/14454495724"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 223 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363302230000"
+      },
+      "access": "Free entry and free parking, open at all times. The temple is on the slope of Cheontaesan.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "around the second week of November, when the crown is yellow and poems hang along the trail"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "Alive: Newsis 2026-11-11, turned yellow again, crowds on weekdays too. One westward branch touches the ground, has rooted and grows like a separate tree. Newsis: ages given as 900 to 1,000, said to have been planted when the temple was founded. Legend: it cries loudly when the country is in crisis. A writers' group hangs poems about it along the Cheontaesan trail each autumn. Pin: OSM tree node (named Yeongguksa ginkgo) used, Korean Wikipedia point about 35 m from it; the register coordinate (36.158659,127.611396) is about 96 m away, so approximate.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/ydn_001-the-yeongguksa-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363302230000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630339.jpg",
+        "status": "approved",
+        "width": 541,
+        "height": 800,
+        "season_seen": "bare"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

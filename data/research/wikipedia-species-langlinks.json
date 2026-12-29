@@ -2344,6 +2344,17 @@
  "Crataegus × lavallei": {
   "de": "Lederblättriger Weißdorn"
  },
+ "Crateva": {
+  "de": "Crateva",
+  "es": "Crateva",
+  "pt": "Crateva"
+ },
+ "Crateva religiosa": {
+  "de": "Crateva religiosa",
+  "es": "Crateva religiosa",
+  "fr": "Crateva religiosa",
+  "ja": "ギョボク"
+ },
  "Crescentia": {
   "nl": "Crescentia",
   "es": "Crescentia",
@@ -3205,6 +3216,11 @@
   "ko": "유럽너도밤나무"
  },
  "Fagus sylvatica,": {},
+ "Faidherbia": {},
+ "Faidherbia albida": {
+  "nl": "Faidherbia",
+  "pt": "Faidherbia"
+ },
  "Ficus": {
   "nl": "Ficus",
   "de": "Feigen",
@@ -3256,6 +3272,7 @@
   "ko": "무화과나무"
  },
  "Ficus concinna": {},
+ "Ficus crocata": {},
  "Ficus elastica": {
   "nl": "Indische rubberboom",
   "de": "Gummibaum",
@@ -3453,6 +3470,7 @@
   "de": "Blau-Esche",
   "es": "Fraxinus quadrangulata"
  },
+ "Fraxinus syriaca": {},
  "Fraxinus texensis": {},
  "Fraxinus uhdei": {
   "es": "Fraxinus uhdei"
@@ -3745,6 +3763,20 @@
   "fr": "Courbaril",
   "pt": "Jatobá"
  },
+ "Hyphaene": {
+  "nl": "Hyphaene",
+  "de": "Doumpalmen",
+  "es": "Hyphaene",
+  "it": "Hyphaene",
+  "fr": "Hyphaene",
+  "pt": "Hyphaene"
+ },
+ "Hyphaene thebaica": {
+  "es": "Hyphaene thebaica",
+  "it": "Hyphaene thebaica",
+  "fr": "Palmier doum d'Égypte",
+  "ko": "둠야자"
+ },
  "Ilex": {
   "nl": "Ilex",
   "de": "Stechpalmen",
@@ -3869,6 +3901,11 @@
   "pt": "Juniperus chinensis",
   "ja": "イブキ",
   "ko": "향나무"
+ },
+ "Juniperus excelsa": {
+  "nl": "Griekse jeneverbes",
+  "de": "Griechischer Wacholder",
+  "fr": "Juniperus excelsa"
  },
  "Juniperus grandis": {
   "de": "Juniperus grandis"
@@ -4056,6 +4093,14 @@
   "es": "Larix occidentalis",
   "it": "Larix occidentalis",
   "fr": "Larix occidentalis"
+ },
+ "Larix sibirica": {
+  "nl": "Siberische lariks",
+  "de": "Sibirische Lärche",
+  "es": "Larix sibirica",
+  "it": "Larix sibirica",
+  "fr": "Mélèze de Sibérie",
+  "ja": "シベリアカラマツ"
  },
  "Laureliopsis": {},
  "Laureliopsis philippiana": {
@@ -4556,6 +4601,15 @@
   "pt": "Millettia"
  },
  "Millettia or": {},
+ "Mimosa": {
+  "nl": "Mimosa",
+  "de": "Mimosen",
+  "es": "Mimosa",
+  "it": "Mimosa",
+  "fr": "Mimosa",
+  "pt": "Mimosa",
+  "ko": "미모사속"
+ },
  "Morella": {
   "de": "Morella",
   "fr": "Morella"
@@ -5442,6 +5496,15 @@
   "fr": "Pinus sabiniana",
   "pt": "Pinus sabineana"
  },
+ "Pinus sibirica": {
+  "nl": "Siberische den",
+  "de": "Sibirische Zirbelkiefer",
+  "es": "Pinus sibirica",
+  "it": "Pinus sibirica",
+  "fr": "Pin de Sibérie",
+  "pt": "Pinus sibirica",
+  "ja": "シベリアマツ"
+ },
  "Pinus strobiformis": {
   "de": "Pinus strobiformis",
   "es": "Pinus strobiformis",
@@ -5812,6 +5875,7 @@
   "fr": "Populus ×canadensis"
  },
  "Populus × canescens": {},
+ "Populus × petrowskiana": {},
  "Pouteria": {
   "nl": "Pouteria",
   "es": "Pouteria",
@@ -5855,6 +5919,7 @@
   "fr": "Prosopis glandulosa",
   "pt": "Prosopis glandulosa"
  },
+ "Prosopis laevigata": {},
  "Prosopis pallida": {
   "es": "Prosopis pallida",
   "it": "Neltuma pallida",
@@ -6312,6 +6377,14 @@
   "es": "Quercus buckleyi",
   "it": "Quercus buckleyi",
   "fr": "Quercus buckleyi"
+ },
+ "Quercus calliprinos": {
+  "nl": "Hulsteik",
+  "de": "Kermeseiche",
+  "es": "Quercus coccifera",
+  "it": "Quercus coccifera",
+  "fr": "Quercus coccifera",
+  "pt": "Quercus coccifera"
  },
  "Quercus canariensis": {
   "es": "Quercus canariensis",
@@ -6798,6 +6871,13 @@
   "es": "Salix caroliniana",
   "fr": "Salix caroliniana"
  },
+ "Salix chaenomeloides": {
+  "de": "Salix chaenomeloides",
+  "es": "Salix chaenomeloides",
+  "fr": "Salix chaenomeloides",
+  "ja": "マルバヤナギ",
+  "ko": "왕버들"
+ },
  "Salix fragilis": {
   "nl": "Basterdkraakwilg",
   "de": "Bruch-Weide",
@@ -6827,6 +6907,17 @@
   "ko": "수양버들"
  },
  "Salix × sepulcralis": {},
+ "Salvadora": {
+  "nl": "Salvadora",
+  "fr": "Salvadora"
+ },
+ "Salvadora persica": {
+  "nl": "Salvadora persica",
+  "de": "Zahnbürstenbaum",
+  "es": "Salvadora persica",
+  "it": "Salvadora persica",
+  "fr": "Salvadora persica"
+ },
  "Samanea": {
   "nl": "Samanea",
   "es": "Samanea",
@@ -7308,6 +7399,12 @@
   "fr": "Tamarix",
   "pt": "Tamarix",
   "ko": "위성류속"
+ },
+ "Tamarix aphylla": {
+  "nl": "Tamarix aphylla",
+  "es": "Tamarix aphylla",
+  "it": "Tamarix aphylla",
+  "fr": "Tamarix aphylla"
  },
  "Tamarix canariensis": {
   "es": "Tamarix canariensis",
@@ -7805,6 +7902,7 @@
   "fr": "Vachellia erioloba",
   "pt": "Vachellia erioloba"
  },
+ "Vachellia pachyceras": {},
  "Veitchia": {
   "nl": "Veitchia",
   "es": "Veitchia",
@@ -8066,6 +8164,12 @@
   "es": "Ziziphus mauritiana",
   "fr": "Ziziphus mauritiana",
   "pt": "Ziziphus mauritiana"
+ },
+ "Ziziphus spina-christi": {
+  "nl": "Ziziphus spina-christi",
+  "de": "Syrischer Christusdorn",
+  "es": "Ziziphus spina-christi",
+  "fr": "Ziziphus spina-christi"
  },
  "broadleaf,": {},
  "broadleaf, to": {},

@@ -1,0 +1,69 @@
+{
+  "hero_tree_id": "ktw_001",
+  "oldest_tree_id": "ktw_001",
+  "city": "Kotwasice",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Kotwasice is a village near Turek, in the middle of Poland. Its oak is 8.7 metres around, 400 to 600 years old, and stands in the coat of arms of the municipality. It is called Bartek, like the famous one near Kielce, but it is a different tree. It is the biggest oak in the east of Greater Poland, and you can walk up to it from the road.",
+  "meta_description": "The Bartek Oak of Kotwasice: 8.7 metres around, 400 to 600 years old, and in the local coat of arms.",
+  "question_meta": "Kotwasice's famous tree is an oak called Bartek, 8.7 metres around, beside the road.",
+  "question_answer": "The remarkable tree of Kotwasice is an oak called Bartek, 8.7 metres around and 400 to 600 years old. It stands beside the road through the village, in the municipality of Malanów.",
+  "question_context": "Poland has several oaks called Bartek. The most famous stands near Zagnańsk, and this one is the pride of the municipality of Malanów, which put it in its coat of arms. It is the biggest oak in the east of Greater Poland. Its age is an estimate, somewhere between 400 and 600 years. Two rulers are said to have been here. In one legend Napoleon rested in the shade of the tree. In the other, Mieszko I, the first ruler of Poland, planted it himself when he came to hunt with his wife Dobrawa. That would make the oak more than a thousand years old, which it is not. The trunk has scars from lightning. In 2014 the soil around it was given fungi that help the roots, to make the tree stronger, and its health was described as good. In the autumn of 2020 it had a full crown, with a prop under one of the low limbs. It has been a natural monument since 1957. A cycling route passes the tree and there is a small chapel for Pope John Paul II close by. You can walk up to it from the road.",
+  "faq": [
+    {
+      "q": "Is this the famous Bartek Oak?",
+      "a": "No, that one stands near Zagnańsk. This is another oak with the same name."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Between 400 and 600 years, by estimate."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands beside the road in Kotwasice."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ktw_001",
+      "name": "The Bartek Oak of Kotwasice",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "400 to 600 years",
+      "age_min": 400,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 870,
+      "location": {
+        "address": "Kotwasice, Malanów",
+        "latitude": 51.976375,
+        "longitude": 18.341355,
+        "neighbourhood": "Kotwasice"
+      },
+      "story": "The municipality of Malanów put this oak in its coat of arms. It is 8.7 metres around and 400 to 600 years old, the biggest oak in the east of Greater Poland. It carries the scars of lightning. One legend says Napoleon rested in its shade, another that Mieszko I, the first ruler of Poland, planted it while he was hunting here with his wife Dobrawa.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.7 metres around, beside the road next to a house, with a prop under one low limb.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Bartek_w_Kotwasicach",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3027052.3178"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3027052.3178"
+      },
+      "access": "Free, beside the road. A cycling route passes it.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point, matching geotagged photographs of the tree.",
+      "curation_status": "flagged",
+      "verify_notes": "Photographed in leaf 10 October 2020. The register calls it a sessile oak, Wikipedia a pedunculate one. A different tree from the Bartek near Zagnańsk.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Quercus_Bartek_in_Kotwasice_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "MOs810, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Quercus_Bartek_in_Kotwasice_%281%29.jpg",
+        "status": "approved",
+        "width": 3456,
+        "height": 4608,
+        "taken_month": 10
+      }
+    }
+  ]
+}

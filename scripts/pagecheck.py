@@ -645,6 +645,40 @@ def walk_country_arrival(browser, base):
             pass
 
 
+# THE EMPTY CARD, ONLY WHERE THERE IS PLAINLY NOTHING (Hidde, 2026-12-29): a
+# street with a tree of ours round the corner keeps "No trees mapped here yet"
+# away and names the nearest tree; the middle of the ocean shows the card.
+# Beyond the edge of the screen from the Totteridge Yew (PAGES), within 5 km.
+NEAR_A_TREE = (-0.1802, 51.6323)
+
+
+def walk_empty_card(browser, base):
+    ctx = browser.new_context(viewport={"width": 375, "height": 812}, is_mobile=True, has_touch=True)
+    page = ctx.new_page()
+    bad = []
+    try:
+        page.goto(base + "/explore#map=11/52.37/4.9", wait_until="domcontentloaded", timeout=LOAD_MS)
+        page.wait_for_function("() => window.atMainMap && document.querySelector('#ex-panel .tree-rows')", timeout=LOAD_MS)
+        page.evaluate("() => atMainMap.jumpTo({center: [%s, %s], zoom: 17})" % NEAR_A_TREE)
+        page.wait_for_timeout(500)
+        if page.evaluate("() => !!document.querySelector('#ex-panel .exc-ask')"):
+            bad.append("the empty card stands over a street with a tree of ours within 5 km")
+        if not page.evaluate("() => !!document.querySelector('#ex-panel .exc-cityhead')"):
+            bad.append("a street without a tree in view does not name the nearest one")
+        page.evaluate("() => atMainMap.jumpTo({center: [-35, 35], zoom: 9})")
+        page.wait_for_timeout(500)
+        if not page.evaluate("() => !!document.querySelector('#ex-panel .exc-ask')"):
+            bad.append("the middle of the Atlantic does not ask for a first tree")
+        return bad
+    except Exception as e:
+        return bad + ["the walk stopped: %s" % str(e).splitlines()[0][:160]]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
+
+
 # A LINK TO A TREE WITHOUT A PAGE, ON ITS CITY'S MAP (Hidde, 2026-12-28, "Ja,
 # los dat op"): /krakow#tree=kra_002 showed Krakow and no tree, in every city,
 # from the Google cut of 12-24 on. The app's share link and the notifications
@@ -1370,6 +1404,13 @@ def run_walk(browser, pw, base, failures):
             print("  FAIL  country arrival %s" % one)
     else:
         print("  ok    country arrival, on Australia from the start")
+    what = walk_empty_card(browser, base)
+    if what:
+        for one in what:
+            failures.append(("/explore", "the empty card", "phone", one))
+            print("  FAIL  the empty card: %s" % one)
+    else:
+        print("  ok    the empty card, only over a place with plainly nothing")
     for size in ((1280, 800), (375, 812)):
         name = "phone" if size[0] < 800 else "desktop"
         what = walk_tree_on_city_map(browser, base, size)

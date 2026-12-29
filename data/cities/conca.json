@@ -1,0 +1,67 @@
+{
+  "city": "Concá",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Twenty-five children holding hands make the circle around the Árbol Milenario of Concá. It is an ahuehuete with a trunk reported at 22 metres round, and the local press gives it 1,000 to 1,200 years. Springs rise beside it and there are natural pools a few metres away. It stands at a public sports ground in the Sierra Gorda, in the municipality of Arroyo Seco, and there is no entry fee.",
+  "meta_description": "The Árbol Milenario of Concá, an ahuehuete in the Sierra Gorda reported at 22 metres round, stands beside springs and is free to visit.",
+  "question_meta": "The oldest known tree in Concá is the Árbol Milenario, an ahuehuete said to be 1,000 to 1,200 years old.",
+  "question_answer": "The oldest known tree in Concá is the Árbol Milenario, an ahuehuete that the regional press gives 1,000 to 1,200 years. No source we know explains how that was worked out. The trunk is reported at 22 metres round, and it takes 25 children holding hands to circle it.",
+  "question_context": "The figures for this tree have become tangled. Some articles give the 22 metres as the diameter of the trunk. That cannot be right, so we read it as the distance around. That fits better with the 25 children who circled it hand in hand. The place is called Árbol Milenario y Nacimientos, after the thousand-year tree and the springs. The springs rise beside the tree and supply the communities around it. A few metres further on there are natural pools. Swimming is not allowed right at the tree. You enter through a public sports ground and it costs nothing. Concá is in the municipality of Arroyo Seco, in the state of Querétaro, about 120 kilometres from Querétaro city in a straight line and further by road. The area belongs to the Sierra Gorda biosphere reserve. Ahuehuete is the Mexican name for the Montezuma cypress, and the press also calls the tree the sabino of Concá.",
+  "faq": [
+    {
+      "q": "How big is the Árbol Milenario?",
+      "a": "The trunk is reported at 22 metres round, and 25 children holding hands can circle it."
+    },
+    {
+      "q": "Can I swim at the tree?",
+      "a": "Not right at the tree. There are natural pools a few metres further on."
+    },
+    {
+      "q": "Does it cost anything?",
+      "a": "No. The tree stands in a public sports ground and is free to visit."
+    }
+  ],
+  "hero_tree_id": "con_001",
+  "oldest_tree_id": "con_001",
+  "trees": [
+    {
+      "id": "con_001",
+      "name": "Árbol Milenario de Concá",
+      "species": "Montezuma Cypress (Taxodium mucronatum)",
+      "age_estimate": "roughly 1000 years or more",
+      "age_min": 1000,
+      "age_max": 1200,
+      "girth_cm": 2200,
+      "location": {
+        "address": "Árbol Milenario y Nacimientos, sports ground at Concá, Arroyo Seco, Querétaro",
+        "latitude": 21.447795,
+        "longitude": -99.633928,
+        "neighbourhood": "Concá"
+      },
+      "story": "It takes 25 children holding hands to circle this ahuehuete. The trunk is reported at 22 metres round, and the local press gives it 1,000 to 1,200 years. Springs rise beside the tree and supply the communities around it, and there are natural pools a few metres further on. It stands by the sports ground of Concá, in the Sierra Gorda.",
+      "how_to_recognise": "You can recognise it by the trunk, reported at 22 metres round. It stands beside the springs at the sports ground of Concá.",
+      "verified_sources": [
+        "https://www.eluniversalqueretaro.mx/vida-q/dia-de-la-tierra-el-arbol-milenario-de-conca-guardian-de-la-sierra-gorda/",
+        "https://lavozdequeretaro.com/queretaro/el-sabino-de-conca-un-testigo-milenario-en-la-sierra-gorda/",
+        "https://queretanizate.com/sabino-milenario-el-arbol-mas-antiguo-de-la-sierra-gorda/",
+        "https://www.openstreetmap.org/node/7256985485",
+        "https://www.inaturalist.org/observations/182186122"
+      ],
+      "access": "Free, in a public sports ground beside the springs. Swimming is not allowed right at the tree.",
+      "location_precision": "confirmed",
+      "verify_notes": "22 m: Queretanízate says circumference; El Universal Querétaro and La Voz (April 2025) say diameter 22 m, which is not physically plausible, so recorded as girth. Another page claims over 10 m diameter and over 40 m tall. 25 children holding hands to circle it. Springs rise beside it and supply nearby communities; natural pools a few metres on. Often called Mexico's second-thickest tree after El Tule (press claim). Age 1000-1200 per press. Sierra Gorda biosphere reserve area. iNat research-grade April 2023; observations nearby May 2026.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317606703/medium.jpeg",
+        "license": "CC BY",
+        "attribution": "Erick Vélez Sánchez, via iNaturalist",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 500,
+        "height": 375,
+        "taken_month": 4
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

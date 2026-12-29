@@ -1,0 +1,356 @@
+{
+  "city": "Taichung",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "In Taichung a tower of 310 sold flats was cancelled in 2013 to save a tree. The Bishop Wood King stands near the city centre, 14.71 metres round, and people still bring their children to be adopted by it. On the coast a banyan hides a temple whose spirits refused to move, and the port road bends around a married couple. In Houli, to the north, a camphor 17.87 metres round grows over a temple that lends out money. All of them are free to visit.",
+  "meta_description": "Taichung's remarkable trees: the Bishop Wood King that stopped a tower block, a camphor 17.87 metres round in Houli and a banyan planted upside down.",
+  "question_meta": "The great trees of Taichung are the Zemin Camphor in Houli, 17.87 metres round, and the Bishop Wood King near the city centre, 14.71 metres.",
+  "question_answer": "The tree to see in the centre of Taichung is the Bishop Wood King, 14.71 metres round. The thickest is the Zemin Camphor in Houli, 17.87 metres round and at least 500 years old. In Shigang, the mango of Meizi measures 12.17 metres and stands a few minutes from the Dongfeng bicycle path. All the trees here are free to visit.",
+  "question_context": "Camphor was an export industry under Japanese rule, and most big camphors in these hills were cut for it. The ones that remain usually had a shrine under them or neighbours who argued for them. Shigang's Five Blessings Tree was kept as seed tree number 36.\n\nThe temple under this camphor lends out money. People came with an identity card, threw divination blocks for permission and took home 200 dollars from the earth god to start a business with. The tree measures 17.87 metres round on the city's own sign and is counted as the second-largest camphor in Taiwan. It once stood on a mound in a pool. Silt filled the pool and buried the lower trunk, so one tree now rises as if it were two. Nobody knows its age, though a diseased stem that had to be cut off showed at least 500 rings. A businessman said the tree came to him in a dream four times, as an old man with a stick, to say it was dying. Tree doctors from Taiwan and Japan then nursed it back.",
+  "oldest_tree_id": "tcg_001",
+  "faq": [
+    {
+      "q": "Which great tree is closest to the city centre?",
+      "a": "The Bishop Wood King of Houlongzai, in a small park near Taiwan Boulevard, about half an hour on foot from Taichung station."
+    },
+    {
+      "q": "Which big trees can I reach by bicycle?",
+      "a": "The Meizi mango. It stands two or three minutes on foot from the Dongfeng Bicycle Green Way, at about the 5.7 km mark in the direction of Dongshi. The married banyans of Taichung Port stand beside the port's cycle path."
+    },
+    {
+      "q": "How old is the Zemin Camphor?",
+      "a": "Nobody knows exactly. A diseased stem that was cut off showed at least 500 rings, and local people say 1,000 years."
+    }
+  ],
+  "hero_tree_id": "tcg_001",
+  "trees": [
+    {
+      "id": "tcg_001",
+      "name": "The Zemin Camphor of Houli",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "at least 500 years",
+      "age_min": 500,
+      "age_max": 1000,
+      "girth_cm": 1787,
+      "height_m": 17.4,
+      "location": {
+        "address": "Yuntou Road, Yuemei, Houli District, Taichung, Taiwan",
+        "latitude": 24.318245,
+        "longitude": 120.69846,
+        "neighbourhood": "Houli"
+      },
+      "story": "The temple under this camphor lends out money. People came with an identity card, threw divination blocks for permission and took home 200 dollars from the earth god to start a business with. The tree measures 17.87 metres round on the city's own sign and is counted as the second-largest camphor in Taiwan. It once stood on a mound in a pool. Silt filled the pool and buried the lower trunk, so one tree now rises as if it were two. Nobody knows its age, though a diseased stem that had to be cut off showed at least 500 rings. A businessman said the tree came to him in a dream four times, as an old man with a stick, to say it was dying. Tree doctors from Taiwan and Japan then nursed it back.",
+      "how_to_recognise": "You can recognise it by two huge camphor stems that seem to grow from the ground side by side, behind the Yuemei earth god temple. The city's green sign on the trunk reads number 1505002.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/澤民樹",
+        "https://news.ltn.com.tw/news/other/paper/55320",
+        "https://news.ltn.com.tw/news/local/paper/818946"
+      ],
+      "access": "Free. Beside the Yuemei earth god temple on Yuntou Road, about ten minutes on foot from the Yuemei sugar factory.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Girth and height from the Taichung City Protected Tree sign (1505002, July 2016), read from a photograph. 500 rings: Wikipedia, citing the disease specialists. Local claim of 1,000 years. Temple loans reported by Liberty Times.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_002",
+      "name": "The Sun and Moon Trees of Houli",
+      "species": "Camphor Tree (Cinnamomum camphora) and Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "over 1,000 years by local tradition",
+      "girth_cm": 597,
+      "height_m": 30,
+      "location": {
+        "address": "Lane 158, Chenggong Road, Houli District, Taichung, Taiwan",
+        "latitude": 24.313478,
+        "longitude": 120.721224,
+        "neighbourhood": "Houli"
+      },
+      "story": "A camphor and a banyan have grown into each other here, and the village treats them as a married couple. The camphor is the Tree Grandfather, 5.97 metres round, and the banyan is the Tree Grandmother, about 4 metres. A county record from 2003 gives him more than 1,000 years, a figure nobody has tested, and her about 200. Five thick aerial roots hold the banyan up, helped by two iron props. Residents say the pair works as a matchmaker.",
+      "how_to_recognise": "You can recognise it by two kinds of leaf in one crown, camphor and banyan, spreading over the roof of the small Houli earth god temple.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/日月神木"
+      ],
+      "access": "Free. Beside the Houli earth god temple on Lane 158 of Chenggong Road.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E6%97%A5%E6%9C%88%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%88%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "One written source, which cites a 2003 county document for the measurements and ages. Photograph December 2018.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_003",
+      "name": "The Five Blessings Tree of Shigang",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "roughly 350 to 800 years",
+      "age_min": 350,
+      "age_max": 800,
+      "height_m": 20,
+      "location": {
+        "address": "Wanxian Street, Longxing, Shigang District, Taichung, Taiwan",
+        "latitude": 24.263858,
+        "longitude": 120.786468,
+        "neighbourhood": "Shigang"
+      },
+      "story": "Five kinds of tree used to grow here as one, with a great camphor in the middle and a banyan, an acacia, a nanmu and a hackberry wrapped around it. That earned it the name Wufu Linmen, five blessings at the door. Typhoons have since killed the hackberry and the first nanmu, and a new nanmu was planted in its place. The camphor survived the Japanese camphor trade because local people pleaded for it, and it was kept as seed tree number 36. Later a rescue team broke up 12 tonnes of concrete that had been poured over its roots. Its age is given as anything from 350 to 800 years.",
+      "how_to_recognise": "You can recognise it by the wide, low camphor crown on metal props, with other trees growing through it, in the middle of a paved square ringed by a hedge.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/五福臨門神木",
+        "https://news.ltn.com.tw/news/life/breakingnews/1538645",
+        "https://www.chinatimes.com/realtimenews/20170724004085-260405"
+      ],
+      "access": "Free. An open square on Wanxian Street in Longxing, in the hills of Shigang.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E7%9F%B3%E5%B2%A1%E4%BA%94%E7%A6%8F%E8%87%A8%E9%96%80%E7%A5%9E%E6%9C%A8.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%B2%A1%E4%BA%94%E7%A6%8F%E8%87%A8%E9%96%80%E7%A5%9E%E6%9C%A8.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 10
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Height and 350 years: a 2016 report cited by Wikipedia. 800 years: Liberty Times. Photograph October 2026, crown green. The 5.88 m sign on site (2010002) belongs to the banyan, not the camphor, so no girth is given.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_004",
+      "name": "The Mango of Meizi",
+      "species": "Mango (Mangifera indica)",
+      "age_estimate": "over a century, 400 years by local account",
+      "age_min": 100,
+      "age_max": 400,
+      "girth_cm": 1217,
+      "height_m": 16.2,
+      "location": {
+        "address": "Beside Chengfu Temple, Meizi, Shigang District, Taichung, Taiwan",
+        "latitude": 24.275423,
+        "longitude": 120.80453,
+        "neighbourhood": "Shigang"
+      },
+      "story": "This mango tree is 12.17 metres round, measured by the city, and from a distance it looks like three trees standing together. Children have always climbed it, and older residents say hardly anyone who fell out was hurt, because the earth god in the temple below looks after them. The village planned to sell the fruit to rebuild that temple after the 1999 earthquake and told the children to stay off. Accidents followed, people took it as a message, and the mangoes went back to the children. It is said to crop twice a year, first on the north side and then on the south.",
+      "how_to_recognise": "You can recognise it by its size: one mango that looks like three, 12.17 metres round, beside the red-roofed Chengfu Temple. The city's sign on the trunk reads number 2006002.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/梅子社區百年芒果樹",
+        "https://www.taiwancnews.com/archives/515939"
+      ],
+      "access": "Free. Two or three minutes on foot from the Dongfeng Bicycle Green Way, signposted at about the 5.7 km mark in the direction of Dongshi.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%A2%85%E5%AD%90%E7%A4%BE%E5%8D%80%E7%99%BE%E5%B9%B4%E8%8A%92%E6%9E%9C%E6%A8%B9.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E5%AD%90%E7%A4%BE%E5%8D%80%E7%99%BE%E5%B9%B4%E8%8A%92%E6%9E%9C%E6%A8%B9.jpg",
+        "status": "approved",
+        "width": 5712,
+        "height": 4284,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Girth and height from the Taichung City Protected Tree sign (2006002, July 2016), read from a photograph. 400 years: a local newspaper. Photograph December 2024.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_005",
+      "name": "The Bishop Wood King of Houlongzai",
+      "species": "Bishop Wood (Bischofia javanica)",
+      "age_estimate": "1,000 years by a disputed estimate",
+      "girth_cm": 1471,
+      "height_m": 30,
+      "location": {
+        "address": "Qiedong Park, 121 Section 1, Meichuan West Road, West District, Taichung, Taiwan",
+        "latitude": 24.14866,
+        "longitude": 120.67147,
+        "neighbourhood": "West District"
+      },
+      "story": "In 2013 a developer had sold all 310 flats in a tower planned beside this tree when a heart doctor and his neighbours started a campaign. The builder cancelled the project and gave every buyer their money back. The city's sign puts the bishop wood at 14.71 metres round and 30 metres high. Its first three metres are underground, buried when the ditch it grew beside was filled in. Its age is given as a thousand years, an estimate from 1978 that foresters have since doubted. Parents still bring children here to be adopted by the tree.",
+      "how_to_recognise": "You can recognise it by the enormous low branches resting on props behind a rope fence, next to the small Bishop Wood King temple. The city's green sign reads number 0422007.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/後壠仔茄苳公",
+        "https://news.tvbs.com.tw/life/754528",
+        "https://travel.yam.com/article/78868"
+      ],
+      "access": "Free. Open park near Taiwan Boulevard, about half an hour on foot from Taichung station.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/%E5%BE%8C%E5%A3%A0%E4%BB%94%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%BE%8C%E5%A3%A0%E4%BB%94%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF2.jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 2448,
+        "taken_month": 7
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Centre of the crown on the 2024 aerial photograph (NLSC), among the GPS positions of photographs taken at the tree.",
+      "verify_notes": "Girth and height from the city sign 0422007 of July 2016, read from a photograph. Another source gives 11 m and 21 m (2013). Close on 1,000 years: professors of Chung Hsing University, 1978, called unreasonable by forest experts in the early 1990s.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_006",
+      "name": "The Xinyi Gong Banyan of Qingshui",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "about 300 years",
+      "age_min": 200,
+      "age_max": 350,
+      "girth_cm": 1180,
+      "height_m": 20,
+      "location": {
+        "address": "Haibin Village, Qingshui District, Taichung, Taiwan",
+        "latitude": 24.28928,
+        "longitude": 120.5456,
+        "neighbourhood": "Qingshui"
+      },
+      "story": "The spirits in the little temple under this banyan would not move house. When the temple was rebuilt in 1987 the villagers wanted to shift it forward, asked permission with divination blocks, and got no for an answer. So it still stands against the trunk. Sea wind has pushed the tree flat, and dozens of its aerial roots have become new trunks, until the crown covered some 1,300 to 1,400 square metres. The county's sign from 2003 gives 11.8 metres round and about 300 years.",
+      "how_to_recognise": "You can recognise it by the broad, low crown that hides a red-pillared temple, at the edge of a paved square with a round pattern in the middle, among fields.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/信義公老榕樹",
+        "https://commons.wikimedia.org/wiki/File:信義公老榕樹珍貴老樹解說牌.jpg"
+      ],
+      "access": "Free. A small community park near the coast at Qingshui.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E4%BF%A1%E7%BE%A9%E5%85%AC%E8%80%81%E6%A6%95%E6%A8%B9%E4%B8%80%E6%99%AF.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E4%BF%A1%E7%BE%A9%E5%85%AC%E8%80%81%E6%A6%95%E6%A8%B9%E4%B8%80%E6%99%AF.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 10
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Centre of the crown on the 2024 aerial photograph (NLSC), beside the GPS positions of photographs taken in October 2024.",
+      "verify_notes": "Sign by Taichung County, May 2003, read from a photograph: 20 m high, about 300 years, girth 11.8 m, crown about 400 ping, the refusal of 1987.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_007",
+      "name": "The Married Banyans of Taichung Port",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "over 100 years",
+      "age_min": 100,
+      "location": {
+        "address": "Banyan Park, Lingang Road, Wuqi District, Taichung, Taiwan",
+        "latitude": 24.2716,
+        "longitude": 120.53178,
+        "neighbourhood": "Wuqi"
+      },
+      "story": "The port road swerves for these two banyans. They stood here as a married couple among fish ponds before the harbour was built, and Chiang Ching-kuo, premier at the time, said that trees that were not in the way should stay. When a new road came later, the port bent it around them. In 2010 their leaves shrank and yellowed, and the cause was brown root rot. The port paid 1.8 million Taiwan dollars for treatment, and by 2017 they were reported to be growing well again.",
+      "how_to_recognise": "You can recognise them by the green temple roof built in under their crowns, on the oval island where the road curves around the trees.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/臺中港大樹公"
+      ],
+      "access": "Free. In a small park along Lingang Road, beside the port's cycle path.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E8%87%BA%E4%B8%AD%E6%B8%AF%E5%A4%A7%E6%A8%B9%E5%85%AC%E4%B8%80%E6%99%AF.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E4%B8%AD%E6%B8%AF%E5%A4%A7%E6%A8%B9%E5%85%AC%E4%B8%80%E6%99%AF.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, on the oval island with the crowns on the 2024 aerial photograph (NLSC).",
+      "verify_notes": "One written source with press references. Two trunks grown into each other, one place to stand.",
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_008",
+      "name": "The Green Banyan of Zhenping",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Xinzhenhe Road, Zhenping, Nantun District, Taichung, Taiwan",
+        "latitude": 24.13309,
+        "longitude": 120.6216,
+        "neighbourhood": "Nantun"
+      },
+      "story": "Farmers sent for machines to clear this banyan from the rice fields more than once, and each time, the village elders say, the machine broke down as it came close. After that nobody dared. When the land around the high-speed rail station was replanned, tree campaigners asked for it to be saved, and in 2017 the city said about 0.1 hectare around the tree would stay open.",
+      "how_to_recognise": "You can recognise it by its position, alone among small fields beside the raised expressway, with a little shrine at the foot of the trunk.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/青榕公"
+      ],
+      "access": "Free. On a farm track beside Xinzhenhe Road, near Taichung's high-speed rail station.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E9%9D%92%E6%A6%95%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E6%A6%95%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 11
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, on the single free-standing crown on the aerial photograph (NLSC).",
+      "verify_notes": "One written source with press references. Photographs from November 2018; the crown is still there on the current aerial photograph.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_009",
+      "name": "The Upside-Down Banyan of Dali",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "120 to 150 years by tradition",
+      "age_min": 118,
+      "age_max": 151,
+      "girth_cm": 581,
+      "height_m": 9.5,
+      "location": {
+        "address": "Dali Old Street, Dali District, Taichung, Taiwan",
+        "latitude": 24.09643,
+        "longitude": 120.67716,
+        "neighbourhood": "Dali"
+      },
+      "story": "This banyan was planted upside down, or so the story goes. Dali's river port was dying at the end of the nineteenth century, and a geomancer advised turning the luck of the place around by planting a tree head first. The rich families paid a bachelor to do it. He died soon after, and people said he had gone against heaven. The port never came back, but the tree is 5.81 metres round now, at the end of the old street where the wharf once was. A reversing concrete lorry broke off one of its four trunks in 2021.",
+      "how_to_recognise": "You can recognise it by its place at the bend at the end of Dali Old Street, filling the gap between low houses. The city's green sign reads number 2802004.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/大里倒栽榕",
+        "https://commons.wikimedia.org/wiki/File:大里倒栽榕珍貴樹木牌.jpg"
+      ],
+      "access": "Free. On the street at the end of Dali Old Street.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%E5%A4%A7%E9%87%8C%E5%80%92%E6%A0%BD%E6%A6%95%28%E5%BE%80%E5%A4%A7%E9%87%8C%E6%9D%99%E7%A6%8F%E8%88%88%E5%AE%AE%E6%96%B9%E5%90%91%29.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%87%8C%E5%80%92%E6%A0%BD%E6%A6%95(%E5%BE%80%E5%A4%A7%E9%87%8C%E6%9D%99%E7%A6%8F%E8%88%88%E5%AE%AE%E6%96%B9%E5%90%91).jpg",
+        "status": "approved",
+        "width": 5712,
+        "height": 4284,
+        "taken_month": 9
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of photographs taken at the tree on 1 September 2024.",
+      "verify_notes": "City sign 2802004, July 2016, read from a photograph: 9.5 m high, 5.81 m round. Planted in the Guangxu reign (1875 to 1908) by tradition.",
+      "curation_status": "flagged"
+    }
+  ]
+}

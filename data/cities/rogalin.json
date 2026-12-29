@@ -51,10 +51,17 @@
       "access": "Free; stands in the open parkland by Rogalin Palace (a National Museum in Poznan branch), publicly walkable grounds",
       "transport": "No public-transport stop in Rogalin itself; roughly 20km / 30-40 minutes by car south of Poznan, reachable by seasonal tourist bus or bike path along the Warta",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/D%C4%85browa_rogali%C5%84ska_-_%22Lech%22.jpg",
+        "license": "CC0",
+        "attribution": "Julo, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 2736,
+        "height": 3648,
+        "taken_month": 9,
+        "season_seen": "green",
+        "note": "The whole oak on its props, named in the caption."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",
@@ -97,10 +104,17 @@
       "access": "Free; stands in the open parkland by Rogalin Palace (a National Museum in Poznan branch), publicly walkable grounds",
       "transport": "No public-transport stop in Rogalin itself; roughly 20km / 30-40 minutes by car south of Poznan, reachable by seasonal tourist bus or bike path along the Warta",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rogalin%2C_D%C4%85b_Rus_-_fotopolska.eu_%28244115%29.jpg",
+        "license": "Public domain",
+        "attribution": "Julo, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 999,
+        "height": 1200,
+        "taken_month": 9,
+        "season_seen": "green",
+        "note": "The whole oak behind its rail, named in the caption."
       },
       "curation_status": "flagged",
       "location_precision": "confirmed",

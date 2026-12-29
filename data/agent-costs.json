@@ -15178,6 +15178,32 @@
         "photos_approved": 2,
         "note": "73 verdicts: 2 approved (ber_059 oak, leaves zoomed at full size; wdc_015 Smithsonian elm), 1 held (nyc_022), 70 rejected (cupcakes, kestrels, buildings, other trees); sweep is near exhausted for the roster"
       }
+    ],
+    "2026-12-29": [
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "poland",
+        "tokens": 370000,
+        "trees": 25,
+        "note": "One session, no agents: 7 in Wroclaw, 1 in Łódź, 17 single trees in 17 new places, 8 photographs. The session's own estimate, about 15k a tree."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "taiwan big cities",
+        "tokens": 400000,
+        "trees": 25,
+        "note": "One session, no agents: 8 in Taipei, 5 in New Taipei, 5 in Taichung, 3 in Tainan, 4 in Kaohsiung, 15 photographs. A rough estimate, no meter; probably over the 300k that was planned."
+      },
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "south korea big cities (seoul+busan+daegu+incheon+gwangju, daejeon none)",
+        "tokens": 340000,
+        "trees": 23,
+        "note": "One session, no agents. Over the 250k it was given: finding pins and licences took most. 13 trees got KHS photographs, 3 of them older trees of ours. The session's own estimate, about 15k a tree."
+      }
     ]
   },
   "passes": [
@@ -17673,6 +17699,230 @@
       "tokens": 81000,
       "trees": 1,
       "note": "One verify pass on 14 gaps. phl_007 got the cemetery's own Notable Trees page as register record; a list page for phl_020 was refused. 26 gaps recorded as dead ends, about half never researched."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "finland-sw",
+      "tokens": 164282,
+      "trees": 1,
+      "note": "Rotomanty; Ruissalo and Turku have no named tree with a pin beyond a hobby site"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "finland-c",
+      "tokens": 133004,
+      "trees": 4,
+      "note": "four verified; Timi pine turned out dead when looked at"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "finland-ne",
+      "tokens": 120680,
+      "trees": 4,
+      "note": "four verified"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "finland-coast",
+      "tokens": 150666,
+      "trees": 2,
+      "note": "three delivered, Plattertallen dead on its own photograph"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "espoo-register",
+      "tokens": 0,
+      "trees": 9,
+      "note": "no agent: city register with a point per tree joined to OSM paths by the session"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-oaxaca",
+      "tokens": 187766,
+      "trees": 11,
+      "note": "Oaxaca state register, 11 verified, 8 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-coasts",
+      "tokens": 186811,
+      "trees": 9,
+      "note": "Veracruz, Jalisco, Aguascalientes, Mexico City: 9 verified, 7 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-centre",
+      "tokens": 166804,
+      "trees": 4,
+      "note": "Cuernavaca, Nuevo Leon, Queretaro: 4 verified, 4 published."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "mexico-spread",
+      "tokens": 125611,
+      "trees": 5,
+      "note": "Michoacan, Baja California Sur, Chalma, Queretaro, Pachuca (last one by the session itself)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "write",
+      "target": "mexico",
+      "tokens": 174118,
+      "trees": 24,
+      "note": "24 stories, 16 new places, 2 patches, titles in eight languages."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "south-korea",
+      "tokens": 567194,
+      "trees": 31,
+      "note": "Three passes on 33 Natural Monuments; coordinates, age and girth came free from the Korea Heritage Service's open search service (www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaKdcd=16, no account), so only alive, access and pin were left. Two rejected."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "write",
+      "target": "south-korea",
+      "tokens": 278574,
+      "trees": 31,
+      "note": "Two passes: 31 stories, 23 place texts, titles in eight languages."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "Iceland",
+      "tokens": 230000,
+      "trees": 13,
+      "note": "one session did the finding, verifying and writing; no agents. Estimate, not metered."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "taiwan",
+      "tokens": 300000,
+      "trees": 19,
+      "note": "One session, no agents; tokens estimated by the session. Wikidata trees with a point, geotagged Commons photographs, and the open Taipei and Taoyuan registers did most of the work. 18 of 19 with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "israel",
+      "tokens": 480000,
+      "trees": 16,
+      "note": "whole run in one session, all steps; an estimate, over the 300k asked for because many Hebrew sources had to be read in full; one page-reading agent (71k) is in it"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify",
+      "target": "israel-cities",
+      "tokens": 450000,
+      "trees": 13,
+      "note": "Tel Aviv, Jerusalem, Haifa and Beersheba in one session, all steps; an estimate, over the 300k asked for: Hebrew survey booklets read in full and Wikimedia throttled by six sessions on one address"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "photo",
+      "target": "hong-kong",
+      "tokens": 200000,
+      "trees": 12,
+      "note": "One session, no agents, estimate: 4 trees photographed (5 photographs), 8 pins confirmed. Much of it went on reading long Commons listings."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "mexico-cities",
+      "tokens": 420000,
+      "trees": 15,
+      "note": "An estimate by the session, over the 300k asked for: two page-reading agents (144k) are in it, and many Mexican sites refuse automated reading. 2 of 15 with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "new-zealand-cities",
+      "tokens": 230000,
+      "trees": 14,
+      "note": "An estimate by the session, no agents. Auckland 7, Wellington 7; 4 with a photograph. The New Zealand Tree Register, read one tree at a time, gave most facts; Commons gave almost nothing."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "photo",
+      "target": "poland",
+      "tokens": 300000,
+      "trees": 36,
+      "note": "One session, no agents; an estimate, not metered. Register-matched photographs from Polish Wikipedia's monument lists did most of the work."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "canada-cities",
+      "tokens": 330000,
+      "trees": 18,
+      "note": "One session, no agents, an estimate. The four cities own tree inventories (exact position and trunk size) did most of the finding; long page dumps cost the most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "norway-cities",
+      "tokens": 210000,
+      "trees": 17,
+      "note": "An estimate by the session, against 250k asked for. No photograph: no open one found at any pin, and Wikimedia refused most searches."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "sweden-cities",
+      "tokens": 270000,
+      "trees": 14,
+      "note": "An estimate by the session, no agents. 1 of 14 with a photograph. Malmo's own tree inventory (CC0) gave six trees in one download."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "south-africa",
+      "tokens": 330000,
+      "trees": 24,
+      "note": "One session, no agents, an estimate. The national champion tree list plus the iNaturalist project of the same name gave pins, dates and licences in one call."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "uk-cities",
+      "tokens": 420000,
+      "trees": 13,
+      "note": "Birmingham, Leeds, Liverpool and Manchester in one session, all steps; an estimate, over the 350k asked for: most trees had to be pinned one by one from maps and aerial photographs, and Wikimedia throttled. 1 of 13 with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "switzerland-cities",
+      "tokens": 560000,
+      "trees": 15,
+      "note": "An estimate, over the 300k asked for: Bern 5, Lucerne 6, Lugano 4 in one session. 323k of it went to two page-reading agents that could not read the PDFs; the city registers and local text extraction did the work."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "photo",
+      "target": "singapore",
+      "tokens": 250000,
+      "trees": 8,
+      "note": "One session, no agents, estimate. 8 of 29 missing photographs found. Commons species categories and one uploader's timed walk did it; position searches gave one."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "slovenia",
+      "tokens": 330000,
+      "trees": 23,
+      "note": "An estimate by the session, no agents, a little over the 300k asked for. Eight of 23 with a photograph. Long search answers and the 15 place texts cost most."
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "hero_tree_id": "mlk_001",
+  "oldest_tree_id": "mlk_001",
+  "city": "Młock",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Młock is a farming village near Ciechanów, north of Warsaw. At the edge of the fields stands an oak nine metres around that still has a full and healthy crown. They call it Uparty Mazur, the Stubborn Mazovian. It is around 500 years old. The crown measured 32 metres across in 2014, and open fields behind the tree let you see its whole shape.",
+  "meta_description": "The Stubborn Mazur in Młock: an oak nine metres around with a crown 32 metres across, around 500 years old.",
+  "question_meta": "Młock's famous tree is Uparty Mazur, an oak nine metres around at the edge of the fields.",
+  "question_answer": "The remarkable tree of Młock is Uparty Mazur, a pedunculate oak nine metres around and around 500 years old. It stands at the edge of the fields near Ciechanów, inside a low fence.",
+  "question_context": "Many of the thickest oaks in Poland are ruins. They are hollow, they have lost their tops, and they live on a few branches. Uparty Mazur is different. When it was measured in 2014 the trunk was nine metres around, the tree was 28 metres tall and the crown was healthy, 32 metres one way and 27 metres the other. That puts it at number seven or eight among the thickest oaks in the country. The word Mazur is an old name for somebody from Mazovia, the region around Warsaw, and uparty means stubborn. Its age is an estimate, and no study of its rings has been published that we know of. It has been a natural monument since 1967. There is a small fence around the tree and a board beside it. The oak stands next to the road at the edge of the village, with open fields behind it, so the whole shape of the tree is easy to see. Ciechanów is the nearest town. We have no recent photograph of the tree, so if you go there, please add one and show the next visitor what it looks like now.",
+  "faq": [
+    {
+      "q": "How thick is Uparty Mazur?",
+      "a": "Nine metres around, measured in 2014."
+    },
+    {
+      "q": "What does the name mean?",
+      "a": "The Stubborn Mazovian. Mazur is an old word for somebody from the region around Warsaw."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands beside the road, inside a low fence."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mlk_001",
+      "name": "The Stubborn Mazur (Dąb Uparty Mazur)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "around 500 years",
+      "age_min": 400,
+      "age_max": 600,
+      "age_basis": "source",
+      "girth_cm": 900,
+      "height_m": 28,
+      "location": {
+        "address": "Młock, near Ciechanów",
+        "latitude": 52.787607,
+        "longitude": 20.473265,
+        "neighbourhood": "Młock"
+      },
+      "story": "Most oaks this thick are hollow wrecks. This one still has a full crown, 32 metres across, on a trunk nine metres around. Uparty Mazur means the stubborn Mazovian, after the people of this region. It is around 500 years old and stands at the edge of the fields in Młock, inside a low fence.",
+      "how_to_recognise": "You can recognise it by the wide, full crown on a trunk nine metres around, inside a low fence at the edge of the fields.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Uparty_Mazur",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1402062.86"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1402062.86"
+      },
+      "access": "Free, beside the road.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 900 cm and crown 32 x 27 m (2014). No dated photograph of the last years found.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dab_uparty_mazur.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Dwarfy, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 2816,
+        "height": 2112,
+        "season_seen": "green",
+        "note": "The whole spreading oak inside its little fence, name in the title."
+      }
+    }
+  ]
+}

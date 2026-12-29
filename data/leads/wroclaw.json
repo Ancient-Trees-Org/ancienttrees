@@ -2,7 +2,7 @@
   "city": "Wroclaw",
   "country": "Poland",
   "city_slug": "wroclaw",
-  "note": "Wroclaw shipped wro_001 to wro_004 on 2026-08-15: the four named oaks of Wielka Wyspa (Jan Dzierzon, Dziadek, Piotr Wlast, Jan Stanko). None of the leads below were delivered. They are what the 2026-08-15 verification pass (Poland GDOS register, trees within 5km of the centre) left behind, kept as stock for when Wroclaw grows past 4. Never rendered.",
+  "note": "Wroclaw shipped wro_001 to wro_004 on 2026-08-15: the four named oaks of Wielka Wyspa (Jan Dzierzon, Dziadek, Piotr Wlast, Jan Stanko). None of the leads below were delivered. They are what the 2026-08-15 verification pass (Poland GDOS register, trees within 5km of the centre) left behind, kept as stock for when Wroclaw grows past 4. Never rendered. On 2026-12-29 seven more shipped, wro_006 to wro_012.",
   "leads": [
     {
       "name": "The Witness Plane (SWIADEK)",
@@ -35,6 +35,15 @@
       "lng": 17.072,
       "status": "lead",
       "why": "A dense run of individually-designated exotic and native trees (designated 1999-2011, various dates) clustered tightly around the Wroclaw Zoo / Park Szczytnicki area, roughly 2.0-3.0km from the centre. A general web search places this concentration 'on an embankment at the section of the Zoological Garden', meaning likely paid zoo entry rather than free park; not verified tree by tree this pass. A future pass must confirm, per tree, whether it stands on the free park side or inside the paid zoo and say so honestly in access; paid entry is publishable as long as access states it plainly. See poland-gdos-pomniki-przyrody.json filtered to lat 51.108-51.118 / lon 17.067-17.076, near_city Wroclaw, for the full list of gids."
+    },
+    {
+      "name": "Leśnica castle plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "lat": 51.14672,
+      "lng": 16.870774,
+      "photos": [],
+      "status": "lead",
+      "why": "2026-12-29: In the castle park of Leśnica with several old oaks; smaller than the seven that shipped. Next in line for Wroclaw."
     }
   ],
   "blocked": []

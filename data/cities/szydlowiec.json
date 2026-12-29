@@ -1,0 +1,62 @@
+{
+  "hero_tree_id": "szy_001",
+  "oldest_tree_id": "szy_001",
+  "city": "Szydłowiec",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Szydłowiec has a castle on an island, and on the bank of that island an elm lies down over the water. The trunk is almost flat, and for years it was the favourite bench of the town's teenagers. In 2026 the Crooked Tree came third in the European Tree of the Year. You can walk around the moat for free and see it from both sides.",
+  "meta_description": "The Crooked Tree of Szydłowiec: an elm that lies flat over the castle moat, third in Europe in 2026.",
+  "question_meta": "Szydłowiec's famous tree is the Crooked Tree, an elm that leans flat over the castle moat.",
+  "question_answer": "The remarkable tree of Szydłowiec is the Crooked Tree, a European white elm of about 110 years on the castle island. Its trunk runs almost flat above the moat.",
+  "question_context": "Most trees on our map are here because they are old or big. This one is here for its shape and for what happened on it. The elm stands on the island with the castle of the Szydłowiecki and Radziwiłł families. It had little room and grew out towards the light above the water, until the trunk lay almost level with the surface. In the 1990s and the 2000s it was the meeting place of the town. Children climbed on it, teenagers sat on it, and people fell in love there. Today it is mostly left to the ducks. The town's cultural centre entered it for Poland's Tree of the Year in 2025, and it won with 7,999 votes. In the European final a year later it had 4,720 points and came third, behind an oak in Lithuania and an old wild apple tree in Slovakia. The elm is 14 metres tall and 2.27 metres around. The castle stands in a park near the middle of the town, and you can walk around the moat for free and look at the tree from both sides.",
+  "faq": [
+    {
+      "q": "Why is the tree crooked?",
+      "a": "It grew on the narrow bank of the castle island and leaned out over the moat."
+    },
+    {
+      "q": "Which prize did it win?",
+      "a": "Poland's Tree of the Year 2025, and third place in the European Tree of the Year 2026."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands in the park around the castle."
+    }
+  ],
+  "trees": [
+    {
+      "id": "szy_001",
+      "name": "The Crooked Tree (Krzywe Drzewo)",
+      "species": "European White Elm (Ulmus laevis)",
+      "age_estimate": "about 110 years",
+      "age_min": 100,
+      "age_max": 120,
+      "age_basis": "source",
+      "girth_cm": 227,
+      "height_m": 14,
+      "location": {
+        "address": "castle island, Szydłowiec",
+        "latitude": 51.226876,
+        "longitude": 20.85366,
+        "neighbourhood": "Szydłowiec"
+      },
+      "story": "This elm lies down over the castle moat. The trunk runs almost flat above the water, and in the 1990s it was the bench where the teenagers of Szydłowiec met. Now mostly ducks sit on it. It won Poland's Tree of the Year in 2025 and came third in Europe in 2026. It is only about 110 years old and 2.27 metres around, so come for the shape.",
+      "how_to_recognise": "You can recognise it by the trunk that lies almost flat over the moat, on the castle island.",
+      "verified_sources": [
+        "https://www.treeoftheyear.org/previous-years/2026/crooked-tree",
+        "https://tvn24.pl/tvnmeteo/polska/oto-drzewo-roku-2025-ma-niecodzienny-ksztalt-st8536362"
+      ],
+      "access": "Free, in the park around the castle.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node with this name, 22 m from the position the European contest publishes.",
+      "curation_status": "flagged",
+      "verify_notes": "Figures from the 2025 contest.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

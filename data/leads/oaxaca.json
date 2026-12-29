@@ -1,0 +1,34 @@
+{
+ "leads": [
+  {
+   "name": "Cacalosúchil of San Sebastián Tutla (register p.49)",
+   "reason": "no recent proof of life and cannot be told from the other atrium trees"
+  },
+  {
+   "name": "Ahuehuete of San Isidro Zautla (p.107)",
+   "reason": "crown visible in 2025-01 imagery near 17.19373,-96.82785 but public access not settled"
+  },
+  {
+   "name": "Higo cuache of Santa Cruz Xoxocotlán (p.115)",
+   "reason": "register coordinate lands on houses; no photo or pin"
+  },
+  {
+   "name": "Laurels of Monte Albán, incl. the Lázaro Cárdenas laurel (p.195, p.197)",
+   "reason": "no recent proof of life, no coordinate in the file"
+  },
+  {
+   "name": "Ceiba of San Bartolo Coyotepec (p.81)",
+   "reason": "mostly collapsed March 2015 (Quadratín); state of the remainder unknown"
+  }
+ ],
+ "blocked": [
+  {
+   "name": "Higo de Guadalupe Victoria, Calzada de la República (p.99)",
+   "reason": "fallen (Quadratín column, April 2022: fell some months earlier)"
+  },
+  {
+   "name": "Laurel de los conciertos, Zócalo (p.193)",
+   "reason": "fallen in a storm, June 2022 (TV Azteca)"
+  }
+ ]
+}

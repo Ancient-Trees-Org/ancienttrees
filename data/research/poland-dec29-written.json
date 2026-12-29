@@ -1,0 +1,990 @@
+[
+ {
+  "place": "wroclaw",
+  "id": "wro_006",
+  "name": "The Paweł Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "girth_cm": 770,
+  "height_m": 35,
+  "location": {
+   "address": "Pałac Pawłowice park, ul. Pawłowicka 87/89, Wrocław",
+   "latitude": 51.170948,
+   "longitude": 17.118944,
+   "neighbourhood": "Pawłowice"
+  },
+  "story": "This is the thickest oak in Wrocław, about 7.7 metres around and 35 metres tall. It has been protected since 1976, but it only got its name later, when the university that owns the park held a public competition and Paweł won the most votes. It stands in the south-west of the palace park in Pawłowice, about fifteen metres from the pond.",
+  "how_to_recognise": "You can recognise it by the trunk, about 7.7 metres around, far thicker than any other oak in the park. It stands about fifteen metres from the pond.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+   "https://www.wroclaw.pl/dla-mieszkanca/odwiedz-z-nami-dawny-majatek-kornow-na-osiedlu-pawlowice-pomysl-na-weekend",
+   "https://www.wroclaw.pl/dla-mieszkanca/konkurs-dab-park-pawlowice",
+   "https://wroclaw.gosc.pl/doc/6358460.Z-najgrubszym-drzewem-we-Wroclawiu",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2290"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2290"
+  },
+  "access": "Free, in the palace park. Bus 151 from plac Grunwaldzki to its last stop, about 200 metres from the palace.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth: 728 cm (2016 list), 770 cm (city), 777 cm (press, 2020). Alive: city articles of 2024 and September 2025 name it among the standing monuments.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "wroclaw",
+  "id": "wro_007",
+  "name": "The Sołtys Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "girth_cm": 625,
+  "location": {
+   "address": "ul. Torfowa, Sołtysowice, Wrocław",
+   "latitude": 51.154216,
+   "longitude": 17.074423,
+   "neighbourhood": "Sołtysowice"
+  },
+  "story": "Sołtys means village headman, and the oak stands in the district of Sołtysowice. The trunk is 6.25 metres around, almost the same as Dziadek, the famous old oak on Wielka Wyspa. Wrocław made it a natural monument in 2017.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.25 metres around. It stands off ul. Torfowa, beside a path.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+   "https://www.wroclaw.pl/zielony-wroclaw/najcenniejsze-z-cennych-drzewa-pomniki-przyrody",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2220108"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2220108"
+  },
+  "access": "Free, from the path that passes the tree. The farm track beside it is private.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Named by the city in September 2025 among its monument trees. Access from OpenStreetMap: a public path within 35 m, track access=private.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "wroclaw",
+  "id": "wro_008",
+  "name": "The Bastion Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "girth_cm": 672,
+  "location": {
+   "address": "Bastion Sakwowy (Wzgórze Partyzantów), Wrocław",
+   "latitude": 51.10522,
+   "longitude": 17.040223,
+   "neighbourhood": "Stare Miasto"
+  },
+  "story": "The thickest plane tree on Wrocław's list of natural monuments grows on a fortress. The hill is the old Bastion Sakwowy, part of the city's defences, and most people still call it Wzgórze Partyzantów. The plane is 6.72 metres around. The bastion was closed for years and reopened to the public in June 2024 after a restoration.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.72 metres around, on the slope of the bastion.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+   "https://www.wroclaw.pl/dla-mieszkanca/bastion-sakwowy-wroclaw-atrakcje",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2339"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2339"
+  },
+  "access": "Free. The bastion is a public park beside the city moat.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 672 cm (list), 701 cm (OpenStreetMap). On the list as it stood in June 2026.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "wroclaw",
+  "id": "wro_009",
+  "name": "The Garden Wall Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "girth_cm": 553,
+  "location": {
+   "address": "University Botanical Garden, ul. Sienkiewicza 23, Wrocław",
+   "latitude": 51.115341,
+   "longitude": 17.046578,
+   "neighbourhood": "Ostrów Tumski"
+  },
+  "story": "Of all the protected trees in Wrocław's botanical garden, this plane has the thickest trunk, 5.53 metres around. It stands between the path and the south wall, by the gate on the cathedral side.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.53 metres around. It stands between the path and the south wall, by the gate on the cathedral side.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+   "https://www.wroclaw.pl/zielony-wroclaw/pomniki-przyrody",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2300"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2300"
+  },
+  "access": "Paid entry to the University Botanical Garden. Check the garden's own opening times, which change with the season.",
+  "paid_entry": true,
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 519 cm (2016 list), 553 cm (city, 2025). Protected 1974.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "wroclaw",
+  "id": "wro_010",
+  "name": "The Podwale Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "girth_cm": 544,
+  "location": {
+   "address": "ul. Podwale 51-56, Wrocław",
+   "latitude": 51.103621,
+   "longitude": 17.035433,
+   "neighbourhood": "Przedmieście Świdnickie"
+  },
+  "story": "This plane stands beside the traffic on Podwale, the street that follows the old city moat. It is 5.44 metres around, a little thicker than the one behind the cathedral, and has been a natural monument since 2004.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.44 metres around, beside the footpath along Podwale.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+   "https://www.wroclaw.pl/zielony-wroclaw/pomniki-przyrody",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2371"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2371"
+  },
+  "access": "Free, beside the footpath.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 527 cm (2016 list), 544 cm (city, 2025).",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "wroclaw",
+  "id": "wro_011",
+  "name": "The Cathedral Plane",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "not documented",
+  "girth_cm": 538,
+  "location": {
+   "address": "plac Katedralny, Ostrów Tumski, Wrocław",
+   "latitude": 51.114198,
+   "longitude": 17.047865,
+   "neighbourhood": "Ostrów Tumski"
+  },
+  "story": "Behind Wrocław's cathedral, on the island where the city began, stands a plane 5.38 metres around. It has been protected since 1980. The Garden Wall Plane is only about 150 metres away, on the other side of the botanical garden's wall.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.38 metres around, on the green behind the cathedral.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+   "https://www.wroclaw.pl/zielony-wroclaw/pomniki-przyrody",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2293"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2293"
+  },
+  "access": "Free, on the green behind the cathedral.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 495 cm (2016 list), 538 cm (city, 2025). The list says in front of the cathedral, the city says behind; the register point is behind.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "wroclaw",
+  "id": "wro_012",
+  "name": "The Guide Oak (Dąb Przewodnik)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "around 300 years",
+  "age_min": 250,
+  "age_max": 350,
+  "age_basis": "source",
+  "girth_cm": 461,
+  "location": {
+   "address": "corner of ul. Sucha and ul. Borowska, Wrocław",
+   "latitude": 51.097547,
+   "longitude": 17.03318,
+   "neighbourhood": "Huby"
+  },
+  "story": "Wrocław's city guides named this oak after themselves. Przewodnik means guide, and it stands where many visitors arrive, between the main railway station and the coach station, opposite the entrance of the Wroclavia shopping centre. The city accepted the name in 2006. It is around 300 years old and 4.61 metres around, on a corner between office blocks.",
+  "how_to_recognise": "You can recognise it by its wide crown on the paved corner opposite the main entrance of Wroclavia. No other big oak stands there.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Przewodnik",
+   "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+   "https://baw.um.wroc.pl/UrzadMiastaWroclawia/document/55195/Uchwala-LVI_3323_06",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2346"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2346"
+  },
+  "access": "Free, on a street corner beside the coach station, a few minutes on foot from Wrocław Główny railway station.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Alive: photographed in full leaf on 15 August 2024.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/D%C4%85b_Przewodnik_%282024%29_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Grzegorz Browarski, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:D%C4%85b_Przewodnik_%282024%29_01.jpg",
+   "status": "approved",
+   "width": 6120,
+   "height": 8160,
+   "taken_month": 8
+  }
+ },
+ {
+  "place": "lodz",
+  "id": "lod_002",
+  "name": "The Scythe Bearer's Oak (Dąb Kosynier)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "around 300 years",
+  "age_min": 250,
+  "age_max": 350,
+  "age_basis": "source",
+  "girth_cm": 480,
+  "height_m": 29,
+  "location": {
+   "address": "Park im. Adama Mickiewicza (Julianów), Łódź",
+   "latitude": 51.804766,
+   "longitude": 19.449069,
+   "neighbourhood": "Bałuty"
+  },
+  "story": "Workers from the Łódź mills were handed scythes and hunting guns under this oak on 31 January 1863, at the start of the January Uprising against Russia. That is how a newspaper told it in 1960, when the tree was already called Kosynier, the scythe bearer. The women of Łódź brought them a banner. The oak is around 300 years old, 4.8 metres around and 29 metres tall.",
+  "how_to_recognise": "You can recognise it by the trunk, 4.8 metres around, with two hollows at the foot closed off with bars. It stands among ash trees in the eastern part of the park.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Kosynier",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1061011.106"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1061011.106"
+  },
+  "access": "Free, in a public city park.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Register name Kosynier, protected 1990. The uprising story comes from Głos Robotniczy, 9 March 1960. No dated photograph of the last years found.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "zagnansk",
+  "id": "zgn_001",
+  "name": "The Bartek Oak (Dąb Bartek)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 690 years",
+  "age_min": 650,
+  "age_max": 720,
+  "age_basis": "source",
+  "girth_cm": 985,
+  "height_m": 28.5,
+  "location": {
+   "address": "road 750 between Zagnańsk and Samsonów, Bartków",
+   "latitude": 50.987633,
+   "longitude": 20.6501,
+   "neighbourhood": "Bartków"
+  },
+  "story": "Bartek is the most famous oak in Poland. In the 1930s people thought it was 1,200 years old. A study published in 1992 made it 654 then, so it is about 690 now. In 1934 a jury led by Professor Władysław Szafer called it the grandest tree in the country.\n\nThe trunk is 9.85 metres around, but the healthy wood in it is in many places only five centimetres thick. Lightning struck in 1991, a storm broke off a limb in June 2025, and steel props hold up the rest. Foresters have now fitted a watering system to help it through dry summers. Legend says King Jan III Sobieski hid a Turkish sabre from the battle of Vienna in the hollow.",
+  "how_to_recognise": "You can recognise it by the green steel props under its limbs and the fence around it. It stands beside road 750.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Bartek",
+   "https://www.lasy.gov.pl/pl/informacje/aktualnosci/dab-bartek-z-nowym-systemem-nawadniania",
+   "https://kielce.eska.pl/zagnansk-zmienia-oblicze-sprawdz-co-powstalo-tuz-obok-najslynniejszego-debu-w-polsce-29-07-aa-eh5d-NKsC-1wVL.html",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=48",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2604192.1"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2604192.1"
+  },
+  "access": "Free, beside road 750, with parking. The tree is fenced.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point, matching geotagged photographs of the tree.",
+  "curation_status": "flagged",
+  "verify_notes": "Age: Pacyniak 1992, 654 years. State forests report the watering system finished (October 2026). Photograph 1 May 2025, before the oak was in leaf.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2025_D%C4%85b_Bartek_16.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Zala, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:2025_D%C4%85b_Bartek_16.jpg",
+   "status": "approved",
+   "width": 3072,
+   "height": 4096,
+   "taken_month": 5
+  }
+ },
+ {
+  "place": "chojna",
+  "id": "chj_001",
+  "name": "The Giant of Chojna (Platan Olbrzym)",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "about 310 years",
+  "age_min": 290,
+  "age_max": 330,
+  "age_basis": "source",
+  "girth_cm": 1066,
+  "height_m": 35,
+  "location": {
+   "address": "town park, ul. Wojska Polskiego, Chojna",
+   "latitude": 52.966321,
+   "longitude": 14.429872,
+   "neighbourhood": "Chojna"
+  },
+  "story": "No plane tree in Poland is thicker than this one. Olbrzym means giant, and the trunk is 10.66 metres around at its narrowest point, less than half a metre above the ground. Its rings were studied in 1984 and gave 268 years, so it is about 310 now.\n\nIt was already a sight in the early 20th century, when the town was German and called Königsberg. Someone set fire to it several times. In 2011 the tree was treated, its hollows were closed and it got a fence.",
+  "how_to_recognise": "You can recognise it by the enormous trunk behind a round fence, near the little river Rurzyca in the town park.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Platan_Olbrzym",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=143",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3206033.545"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3206033.545"
+  },
+  "access": "Free, in the town park by the Rurzyca. The tree is fenced.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 1066 cm at 0.45 m (2014); the volunteer register has 11.06 m. Photographed in leaf 30 July 2023.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Chojna_platan_Olbrzym_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Kapitel, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Chojna_platan_Olbrzym_%281%29.jpg",
+   "status": "approved",
+   "width": 4000,
+   "height": 6000,
+   "taken_month": 7
+  }
+ },
+ {
+  "place": "kadyny",
+  "id": "kdn_001",
+  "name": "The Bażyński Oak (Dąb Bażyńskiego)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 720 years",
+  "age_min": 650,
+  "age_max": 750,
+  "age_basis": "source",
+  "girth_cm": 1003,
+  "height_m": 21,
+  "location": {
+   "address": "road 503, Kadyny, Tolkmicko",
+   "latitude": 54.295826,
+   "longitude": 19.487414,
+   "neighbourhood": "Kadyny"
+  },
+  "story": "A century ago eleven soldiers stood inside this oak at once. The hollow is still there, at the foot of a trunk ten metres around. The last German emperor, Wilhelm II, owned the estate in Kadyny and had a lodge built for a guard in uniform to watch over the tree.\n\nThe Germans called it the thousand-year oak. It is really about 720. Since the war it carries the name of Jan Bażyński, a knight who once owned Kadyny and helped to bring this part of Prussia under the Polish king.",
+  "how_to_recognise": "You can recognise it by the trunk, ten metres around with a doorway of a hollow at the foot, inside a low wooden fence at the edge of the village.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Ba%C5%BCy%C5%84skiego",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=200",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2804093.1941"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2804093.1941"
+  },
+  "access": "Free, beside road 503 at the edge of the village. The tree is fenced.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node with this name, 5 m from the state register point.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 1003 cm (2015). Photographed in leaf 16 August 2019; the volunteer register entry was updated in August 2023.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Baysen-Eiche_03.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Schorle, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Baysen-Eiche_03.jpg",
+   "status": "approved",
+   "width": 5184,
+   "height": 3456,
+   "taken_month": 8
+  }
+ },
+ {
+  "place": "bakowo",
+  "id": "bkw_001",
+  "name": "The Jan Kazimierz Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 730 years",
+  "age_min": 650,
+  "age_max": 750,
+  "age_basis": "source",
+  "girth_cm": 959,
+  "height_m": 15,
+  "location": {
+   "address": "road from Warlubie to Rulewo, Bąkowo",
+   "latitude": 53.570458,
+   "longitude": 18.61622,
+   "neighbourhood": "Bąkowo"
+  },
+  "story": "This oak lost its top long ago. The trunk breaks off about eight metres up, covered in knobs, with a hollow several metres high, and still it carries a wide crown. It is about 730 years old, which makes it one of the oldest oaks in Poland. It stands in a field ten metres from the road, across from the park of the old manor in Bąkowo.",
+  "how_to_recognise": "You can recognise it by the short, knobbly trunk that ends about eight metres up, with a hollow several metres high. It stands alone in the field, ten metres from the road.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Jan_Kazimierz",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=201",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0414112.2146"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0414112.2146"
+  },
+  "access": "Seen from the road, ten metres away. It stands on farmland, so keep off the crops.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Age from Pacyniak. Girth 959 cm at 0.5 m, close to 1050 cm at 1.3 m (2015). Volunteer register entry updated August 2023; no newer dated photograph found.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "januszkowice",
+  "id": "jnz_001",
+  "name": "The Christian Oak (Dąb Chrześcijanin)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 650 years",
+  "age_min": 600,
+  "age_max": 680,
+  "age_basis": "source",
+  "girth_cm": 1003,
+  "height_m": 18,
+  "location": {
+   "address": "Januszkowice, Brzostek",
+   "latitude": 49.859781,
+   "longitude": 21.44412,
+   "neighbourhood": "Januszkowice"
+  },
+  "story": "This oak is so hollow that it is getting thinner. In 2002 the trunk was 10.42 metres around, probably the thickest oak in Poland at the time. Ten years later it was 10.03, because the bark keeps falling away from the gaps. It is about 650 years old and lives on a few healthy limbs. Its rival, the Pagan Oak in Węglówka, stands about 25 kilometres to the east.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, ten metres around, with only a few living limbs above it.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Chrze%C5%9Bcijanin",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=41",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1803023.127"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1803023.127"
+  },
+  "access": "Free to see from the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Age from Pacyniak. Volunteer register, updated August 2023, calls its condition very poor. No newer dated photograph found.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "weglowka",
+  "id": "wgl_001",
+  "name": "The Pagan Oak (Dąb Poganin)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 650 years",
+  "age_min": 600,
+  "age_max": 680,
+  "age_basis": "source",
+  "girth_cm": 892,
+  "height_m": 28,
+  "location": {
+   "address": "beside the church, Węglówka, Korczyna",
+   "latitude": 49.774867,
+   "longitude": 21.777921,
+   "neighbourhood": "Węglówka"
+  },
+  "story": "The Pagan stands right beside the church. The oak is about 650 years old, so it was already very old when the Eastern rite church was built next to it in 1898. The trunk is 8.92 metres around and completely hollow, open like a chimney. Admiral Nelson Keith, who led the search for oil here, is buried close by.",
+  "how_to_recognise": "You can recognise it by the straight, thick trunk, 8.92 metres around, on the low slope right beside the church.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Poganin",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=42",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1807052.466"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1807052.466"
+  },
+  "access": "Free, beside the church.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point, the same trunk as the OpenStreetMap node Dąb Poganin. Wikipedia's point is about 240 m off.",
+  "curation_status": "flagged",
+  "verify_notes": "Age from Pacyniak. Girth 892 cm (2014). OpenStreetMap entry updated 3 December 2026.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "czarny-potok",
+  "id": "czp_001",
+  "name": "The Lime of Czarny Potok",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "about 510 years",
+  "age_min": 450,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 881,
+  "height_m": 21,
+  "location": {
+   "address": "beside the church, Czarny Potok, Łącko",
+   "latitude": 49.5798,
+   "longitude": 20.481709,
+   "neighbourhood": "Czarny Potok"
+  },
+  "story": "People used to burn the wood inside this lime and rub the charcoal on their gums as medicine. Now a statue of Mary with the child stands in the opening of the trunk, in a small lit cabinet. Part of the trunk has rotted away and wears its own little shingled roof in two tiers. The lime is about 510 years old and 8.81 metres around, next to the 18th-century wooden church.",
+  "how_to_recognise": "You can recognise it by the shrine with Mary in the trunk and the small shingled roof on top of it, right beside the wooden church.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Lipa_w_Czarnym_Potoku",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=205",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1210092.1523"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1210092.1523"
+  },
+  "access": "Free, beside the church. The green walking trail passes it.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), read 2026-12-29.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 881 cm (2011), 874 cm in the volunteer register. Alive in a photograph of 10 August 2018. Protected 1994.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "karczew",
+  "id": "krz_001",
+  "name": "The Maryna Poplar (Topola Maryna)",
+  "species": "White Poplar (Populus alba)",
+  "age_estimate": "over 160 years",
+  "age_min": 160,
+  "age_max": 190,
+  "age_basis": "source",
+  "girth_cm": 878,
+  "height_m": 38,
+  "location": {
+   "address": "by the railway embankment, Glinki, Karczew",
+   "latitude": 51.999201,
+   "longitude": 21.232079,
+   "neighbourhood": "Glinki"
+  },
+  "story": "One straight trunk, 8.78 metres around, carries this white poplar to 38 metres. It is the second thickest known in Poland and you can see the crown from far across the flat land by the Vistula. In 2021 arborists tied its limbs together with eight steel cables. The tree is over 160 years old.",
+  "how_to_recognise": "You can recognise it by the single, very thick trunk beside the railway embankment. The crown rises far above everything around it.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Topola_Maryna",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=11",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1417043.1498"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1417043.1498"
+  },
+  "access": "Free, along a path by the railway embankment.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Measured and treated in 2021. Volunteer register updated August 2023, health satisfactory.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "szczecin",
+  "id": "szc_001",
+  "name": "Saint Otto's Lime",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "300 to 400 years",
+  "age_min": 300,
+  "age_max": 400,
+  "age_basis": "source",
+  "girth_cm": 858,
+  "height_m": 25.5,
+  "location": {
+   "address": "church of the Holy Family, ul. Klonowa, Płonia, Szczecin",
+   "latitude": 53.351121,
+   "longitude": 14.733035,
+   "neighbourhood": "Płonia"
+  },
+  "story": "Bishop Otto of Bamberg came to Pomerania in 1124 to baptise the people, and the legend says he planted this lime. That would make it 900 years old. It is more likely 300 to 400. The trunk is short, knobbly and 8.58 metres around, and it leans on the wall of the old churchyard.",
+  "how_to_recognise": "You can recognise it by the short, knobbly trunk that leans on the churchyard wall.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Lipa_szerokolistna_%C5%9Bw._Ottona",
+   "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=547",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3262011.1938"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3262011.1938"
+  },
+  "access": "Free, on the street beside the church.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 858 cm (2013). Volunteer register updated December 2020. No newer dated photograph found.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "mlock",
+  "id": "mlk_001",
+  "name": "The Stubborn Mazur (Dąb Uparty Mazur)",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "around 500 years",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 900,
+  "height_m": 28,
+  "location": {
+   "address": "Młock, near Ciechanów",
+   "latitude": 52.787607,
+   "longitude": 20.473265,
+   "neighbourhood": "Młock"
+  },
+  "story": "Most oaks this thick are hollow wrecks. This one still has a full crown, 32 metres across, on a trunk nine metres around. Uparty Mazur means the stubborn Mazovian, after the people of this region. It is around 500 years old and stands at the edge of the fields in Młock, inside a low fence.",
+  "how_to_recognise": "You can recognise it by the wide, full crown on a trunk nine metres around, inside a low fence at the edge of the fields.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Uparty_Mazur",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1402062.86"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1402062.86"
+  },
+  "access": "Free, beside the road.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Girth 900 cm and crown 32 x 27 m (2014). No dated photograph of the last years found.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "stalowa-wola",
+  "id": "slw_001",
+  "name": "The Pławianka Poplar",
+  "species": "White Poplar (Populus alba)",
+  "age_estimate": "about 185 years",
+  "age_min": 160,
+  "age_max": 200,
+  "age_basis": "source",
+  "girth_cm": 748,
+  "height_m": 41.5,
+  "location": {
+   "address": "Błonia meadows by the San, Stalowa Wola",
+   "latitude": 50.589102,
+   "longitude": 22.067042,
+   "neighbourhood": "Błonia"
+  },
+  "story": "At 41.5 metres, this is the tallest poplar known in Poland. It stands on its own in the meadows along the river San, narrow and straight, with a trunk 7.48 metres around. It is named after Pławo, the village that was here before Stalowa Wola was built. The city protected it in 2020, together with three other poplars on the same meadows.",
+  "how_to_recognise": "You can recognise it by its height. It stands alone in the meadow and rises far above the other poplars by the river.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Topola_P%C5%82awianka",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1818011.2163"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1818011.2163"
+  },
+  "access": "Free, on the public meadows by the river.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+  "curation_status": "flagged",
+  "verify_notes": "Age and height as given for 2026. Photographed 3 June 2020.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Topola_P%C5%82awianka_Stalowa_Wola.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Piotr Bednarek, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Topola_P%C5%82awianka_Stalowa_Wola.jpg",
+   "status": "approved",
+   "width": 2949,
+   "height": 2949,
+   "taken_month": 6
+  }
+ },
+ {
+  "place": "dalkow",
+  "id": "dlw_001",
+  "name": "The Heart of the Dalków Hills",
+  "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+  "age_estimate": "around 300 years",
+  "age_min": 250,
+  "age_max": 350,
+  "age_basis": "source",
+  "girth_cm": 450,
+  "height_m": 30,
+  "location": {
+   "address": "palace park, Dalków, Gaworzyce",
+   "latitude": 51.662565,
+   "longitude": 15.88631,
+   "neighbourhood": "Dalków"
+  },
+  "story": "Europe voted this copper beech its Tree of the Year in 2025, with 147,553 votes. Visitors write a wish on a beech husk and drop it into the hollow in the trunk. The tree is called the Heart because it stands in the middle of the Dalków Hills, because its leaves are red, and because the village meets under it for concerts, reading clubs and Mass. It is around 300 years old and 4.5 metres around, in the park of a 16th-century palace.",
+  "how_to_recognise": "You can recognise it by the dark red leaves from spring to autumn and the hollow in the trunk.",
+  "verified_sources": [
+   "https://www.treeoftheyear.org/previous-years/2025/heart-of-the-dalkowski-hills",
+   "https://klubgaja.pl/serce-wzgorz-dalkowskich-zostalo-drzewem-roku-2024/"
+  ],
+  "access": "In the palace park. The palace itself was being restored in 2024, so check before a long trip.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node with this name, 10 m from the position the European contest publishes.",
+  "curation_status": "flagged",
+  "verify_notes": "Klub Gaja, 2024: girth 450 cm, about 30 m, a natural monument.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "szydlowiec",
+  "id": "szy_001",
+  "name": "The Crooked Tree (Krzywe Drzewo)",
+  "species": "European White Elm (Ulmus laevis)",
+  "age_estimate": "about 110 years",
+  "age_min": 100,
+  "age_max": 120,
+  "age_basis": "source",
+  "girth_cm": 227,
+  "height_m": 14,
+  "location": {
+   "address": "castle island, Szydłowiec",
+   "latitude": 51.226876,
+   "longitude": 20.85366,
+   "neighbourhood": "Szydłowiec"
+  },
+  "story": "This elm lies down over the castle moat. The trunk runs almost flat above the water, and in the 1990s it was the bench where the teenagers of Szydłowiec met. Now mostly ducks sit on it. It won Poland's Tree of the Year in 2025 and came third in Europe in 2026. It is only about 110 years old and 2.27 metres around, so come for the shape.",
+  "how_to_recognise": "You can recognise it by the trunk that lies almost flat over the moat, on the castle island.",
+  "verified_sources": [
+   "https://www.treeoftheyear.org/previous-years/2026/crooked-tree",
+   "https://tvn24.pl/tvnmeteo/polska/oto-drzewo-roku-2025-ma-niecodzienny-ksztalt-st8536362"
+  ],
+  "access": "Free, in the park around the castle.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node with this name, 22 m from the position the European contest publishes.",
+  "curation_status": "flagged",
+  "verify_notes": "Figures from the 2025 contest.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "przeworsk",
+  "id": "pzw_001",
+  "name": "King Sobieski's Lime",
+  "species": "Large-leaved Lime (Tilia platyphyllos)",
+  "age_estimate": "about 320 years",
+  "age_min": 300,
+  "age_max": 340,
+  "age_basis": "source",
+  "girth_cm": 692,
+  "height_m": 19,
+  "location": {
+   "address": "palace park, Lubomirski Palace, Przeworsk",
+   "latitude": 50.060658,
+   "longitude": 22.486242,
+   "neighbourhood": "Przeworsk"
+  },
+  "story": "Poland's Tree of the Year 2026. The legend says King Jan III Sobieski planted this lime himself. He was in Przeworsk in 1687, so it is possible, though nobody can prove it. The tree is about 320 years old and 6.92 metres around. It stands beside the Lubomirski palace, now a museum, with a bust of the king close by.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.92 metres around, right beside the palace and close to the bust of King Sobieski.",
+  "verified_sources": [
+   "https://klubgaja.pl/lipa-sobieskiego-z-przeworska-drzewem-roku-2026/",
+   "https://www.drzeworoku.pl/",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1814011.1246"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1814011.1246"
+  },
+  "access": "In the park of the palace museum.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node with this name, the same point as the state register row.",
+  "curation_status": "flagged",
+  "verify_notes": "Klub Gaja, July 2026: Tilia platyphyllos, 320 years, 19 m, 692 cm.",
+  "photo": {
+   "url": null,
+   "license": null,
+   "attribution": null,
+   "status": "missing"
+  }
+ },
+ {
+  "place": "pieniny-national-park",
+  "id": "pnn_001",
+  "name": "The Pine on Sokolica",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "over 500 years",
+  "age_min": 500,
+  "age_max": 600,
+  "age_basis": "source",
+  "height_m": 3,
+  "location": {
+   "address": "summit of Sokolica, Pieniny National Park",
+   "latitude": 49.417634,
+   "longitude": 20.440426,
+   "neighbourhood": "Krościenko nad Dunajcem"
+  },
+  "story": "Half of this pine is gone, and people still climb the mountain for it. It is over 500 years old and only about three metres tall, rooted in bare rock above the gorge of the Dunajec. In September 2018 the wind from a rescue helicopter broke off its main branch. Snow and storms have taken more since. One bent limb with green needles is left, and the national park has decided to leave the rest to nature.",
+  "how_to_recognise": "You can recognise it by the single bent limb reaching out over the gorge, at the very top of Sokolica, just past the railing.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Sosna_na_Sokolicy",
+   "https://www.radiokrakow.pl/aktualnosci/nowy-sacz/pieninski-park-narodowy-usunal-zabezpieczenie-z-konara-reliktowej-sosny-na-sokolicy",
+   "https://www.rmf24.pl/regiony/zakopane/news-to-najstarszy-park-narodowy-w-polsce-ukrywa-skarby-ktorych-n,nId,8088070"
+  ],
+  "access": "On the marked trail to the summit of Sokolica in Pieniny National Park. Stay behind the railing.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node, matching a geotagged photograph of the tree.",
+  "curation_status": "flagged",
+  "verify_notes": "The age is an estimate, never measured. RMF24, 31 May 2026: about a quarter is left. Living green branch in a photograph of 14 October 2023.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Widok_z_Sokolicy_w_Pieninach%2C_20231014_1134_2417.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Jakub Hałun, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Widok_z_Sokolicy_w_Pieninach%2C_20231014_1134_2417.jpg",
+   "status": "approved",
+   "width": 3978,
+   "height": 5960,
+   "taken_month": 10
+  }
+ },
+ {
+  "place": "gryfino",
+  "id": "gfn_001",
+  "name": "The Crooked Forest (Krzywy Las)",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "about 90 years",
+  "age_min": 85,
+  "age_max": 95,
+  "age_basis": "source",
+  "height_m": 12,
+  "location": {
+   "address": "Nowe Czarnowo, Gryfino",
+   "latitude": 53.213911,
+   "longitude": 14.475322,
+   "neighbourhood": "Nowe Czarnowo"
+  },
+  "story": "More than fifty pines in this wood leave the ground sideways, bend like a hook and only then grow up. They were probably planted in 1934. The usual explanation is that people shaped them on purpose, for furniture, boats or sledges. Another is that somebody cut the young trees for Christmas and left the lowest branch, which then grew into the new trunk. Foresters planted a thousand young pines close by in 2021 to keep the crooked wood going.",
+  "how_to_recognise": "You can recognise it by the trunks, which bend almost flat just above the ground before they turn up. The pines around them grow straight.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/Krzywy_Las_%28pomnik_przyrody%29",
+   "https://krzywylas.pl/"
+  ],
+  "access": "Free. The red walking trail from Szczecin Klucz to Mieszkowice passes through.",
+  "location_precision": "confirmed",
+  "pin_source": "The middle of the small wood, a third of a hectare, matching the marked path.",
+  "curation_status": "flagged",
+  "verify_notes": "Photographed 16 August 2026, standing and green. One small ensemble that is itself the destination.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/20260816_Krzywy_Las_Nowe_Czarnowo_anagoria_09.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Anagoria, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:20260816_Krzywy_Las_Nowe_Czarnowo_anagoria_09.jpg",
+   "status": "approved",
+   "width": 9000,
+   "height": 12000,
+   "taken_month": 8
+  }
+ },
+ {
+  "place": "kotwasice",
+  "id": "ktw_001",
+  "name": "The Bartek Oak of Kotwasice",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "400 to 600 years",
+  "age_min": 400,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 870,
+  "location": {
+   "address": "Kotwasice, Malanów",
+   "latitude": 51.976375,
+   "longitude": 18.341355,
+   "neighbourhood": "Kotwasice"
+  },
+  "story": "The municipality of Malanów put this oak in its coat of arms. It is 8.7 metres around and 400 to 600 years old, the biggest oak in the east of Greater Poland. It carries the scars of lightning. One legend says Napoleon rested in its shade, another that Mieszko I, the first ruler of Poland, planted it while he was hunting here with his wife Dobrawa.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.7 metres around, beside the road next to a house, with a prop under one low limb.",
+  "verified_sources": [
+   "https://pl.wikipedia.org/wiki/D%C4%85b_Bartek_w_Kotwasicach",
+   "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3027052.3178"
+  ],
+  "official_register": {
+   "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+   "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3027052.3178"
+  },
+  "access": "Free, beside the road. A cycling route passes it.",
+  "location_precision": "confirmed",
+  "pin_source": "State register point, matching geotagged photographs of the tree.",
+  "curation_status": "flagged",
+  "verify_notes": "Photographed in leaf 10 October 2020. The register calls it a sessile oak, Wikipedia a pedunculate one. A different tree from the Bartek near Zagnańsk.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Quercus_Bartek_in_Kotwasice_%281%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "MOs810, via Wikimedia Commons",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Quercus_Bartek_in_Kotwasice_%281%29.jpg",
+   "status": "approved",
+   "width": 3456,
+   "height": 4608,
+   "taken_month": 10
+  }
+ }
+]

@@ -61,6 +61,292 @@
         "taken_month": 5,
         "taken_month_basis": "the observation's date, 2020-05-13"
       }
+    },
+    {
+      "id": "wlg_002",
+      "name": "The Pōhutukawa of The Terrace",
+      "species": "Pohutukawa (Metrosideros excelsa)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "In front of the Wellington Club, 88 The Terrace, Wellington",
+        "latitude": -41.281898,
+        "longitude": 174.774925,
+        "neighbourhood": "Wellington Central"
+      },
+      "story": "The office building behind this tree has a dent in it. When the Wellington Club had a new home designed here in the late 1980s, the council required the front to curve inwards so the branches could stay. Then thousands of sparrows and starlings came to roost above the entrance. The club tried nets, recorded alarm calls, hoses and stuffed rats. The tree has ten stems, together almost ten metres round.",
+      "how_to_recognise": "You can recognise it by the building behind it, whose front curves inwards to make room. It has ten stems and spreads over the pavement of The Terrace.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/77",
+        "https://en.wikipedia.org/wiki/The_Terrace,_Wellington",
+        "https://gis.wcc.govt.nz/arcgis/rest/services/2024DistrictPlan/2024DistrictPlan/MapServer/78",
+        "https://www.inaturalist.org/observations/101314644"
+      ],
+      "access": "Free to see from the pavement of The Terrace.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "WTR/0077; Wellington City Council 2024 District Plan, notable tree 186, at 4 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 974 cm over ten stems at 1.4 m (2010). Curve required by the council: register; architects Warren & Mahoney and the birds: Wikipedia, citing Duthie in NZ Gardener, April 1993. On the council's 2024 schedule.",
+      "girth_cm": 974,
+      "height_m": 14.2
+    },
+    {
+      "id": "wlg_003",
+      "name": "The Royal Pōhutukawa of Parliament",
+      "species": "Pohutukawa (Metrosideros excelsa)",
+      "age_estimate": "planted in 1920",
+      "age_min": 106,
+      "age_max": 106,
+      "location": {
+        "address": "Parliament grounds, Molesworth Street side, Wellington (below the Seddon statue)",
+        "latitude": -41.278043,
+        "longitude": 174.777417,
+        "neighbourhood": "Pipitea"
+      },
+      "story": "This tree was burned on one side on 2 March 2022, the day the occupation of Parliament's grounds ended. The playground slide beside it had been set on fire. The slide was destroyed and later rebuilt, and the tree lost some large branches and recovered. The Prince of Wales, later King Edward VIII, had planted it on 7 May 1920. Newspapers of the time counted 15,000 children at his welcome in front of Parliament House.",
+      "how_to_recognise": "You can recognise it by its five stems and its place just below the statue of Richard Seddon, close to the playground slide in front of Parliament House.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/2000",
+        "https://www.openstreetmap.org/node/2640313666",
+        "https://commons.wikimedia.org/wiki/File:NZ_Parliament_Grounds_Mar_2022_07.jpg"
+      ],
+      "access": "Free, in the grounds of Parliament, which are open to walk through.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "WTR/2000 (observed September 2024); OpenStreetMap node 2640313666 'Prince of Wales Royal Pohutakawa' at about 7 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Register entry by M. Lloyd, 2024, citing the New Zealand Times of 8 May 1920. The Commons photograph of 12 March 2022 shows the burned slide and scorched crowns of two pohutukawa; which one is the royal tree cannot be told, so it is a source and not the page's photograph.",
+      "age_basis": "source",
+      "height_m": 12.0
+    },
+    {
+      "id": "wlg_004",
+      "name": "The Duke's Pine at Parliament",
+      "species": "Norfolk Island Pine (Araucaria heterophylla)",
+      "age_estimate": "planted in 1869",
+      "age_min": 157,
+      "age_max": 157,
+      "location": {
+        "address": "Parliament grounds, by the main walkway to the Beehive, Molesworth Street, Wellington",
+        "latitude": -41.278478,
+        "longitude": 174.777639,
+        "neighbourhood": "Pipitea"
+      },
+      "story": "Prince Alfred, the Duke of Edinburgh, planted this Norfolk pine on 15 April 1869, four years after Parliament moved to Wellington. The buildings around it have changed many times since. At 25 metres it is short for its age. A second Norfolk pine close by went in some thirty years later, without a prince.",
+      "how_to_recognise": "You can recognise it as the older of two Norfolk pines, 3.8 metres round. It stands by the main walkway up to the Beehive, near the corner of Molesworth Street.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1986",
+        "https://www.openstreetmap.org/node/2660569492"
+      ],
+      "access": "Free, in the grounds of Parliament, which are open to walk through.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "WTR/1986 (observed August 2024); OpenStreetMap node 2660569492 'Duke of Edinburgh's Norfolk Island Pine' at 14 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "The register cites the Evening Post of 16 April 1869, p. 2. A Wellington heritage page dates the Norfolk pines here to the early 1900s, which fits the second pine, not this one. Girth 377 cm.",
+      "age_basis": "source",
+      "girth_cm": 377,
+      "height_m": 25.0
+    },
+    {
+      "id": "wlg_005",
+      "name": "The Selwyn Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "between 155 and 184 years",
+      "age_min": 155,
+      "age_max": 184,
+      "location": {
+        "address": "Bolton Street Cemetery, about 25 metres in from the Bolton Street entrance, Wellington",
+        "latitude": -41.279492,
+        "longitude": 174.773973,
+        "neighbourhood": "Thorndon"
+      },
+      "story": "This oak is believed to have been planted by George Selwyn, New Zealand's first Anglican bishop. The memorial trail of Bolton Street Cemetery says it may have been as early as 1842. The tree register thinks about 1870. When the cemetery was made into a park, the oak was carefully protected. The trunk is 3.8 metres round.",
+      "how_to_recognise": "You can recognise it as the large oak about 25 metres in from the Bolton Street entrance, with a pōhutukawa close beside it. The grave of Archdeacon Fancourt lies just north of it.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/301",
+        "https://wellingtongardens.nz/assets/Documents/memorial-trail-bolton-street-cemetery.pdf",
+        "https://en.wikipedia.org/wiki/Bolton_Street_Memorial_Park"
+      ],
+      "access": "Free, in a public cemetery and park.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "WTR/0301, tree coordinate and description '25 metres in from the Bolton Street entrance'",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured 2010: 17.1 m, girth 377 cm. Stop 43 on the council's memorial trail. No dated sign of life after 2010 was found beyond the trail leaflet.",
+      "age_basis": "source",
+      "girth_cm": 377,
+      "height_m": 17.1
+    },
+    {
+      "id": "wlg_006",
+      "name": "The Pōhutukawa by the Soundshell",
+      "species": "Pohutukawa (Metrosideros excelsa)",
+      "age_estimate": "planted around 1906",
+      "age_min": 118,
+      "age_max": 122,
+      "location": {
+        "address": "Wellington Botanic Garden, just west of the Soundshell, Glenmore Street, Wellington",
+        "latitude": -41.281148,
+        "longitude": 174.76639,
+        "neighbourhood": "Kelburn"
+      },
+      "story": "George Glen, who ran Wellington's parks from 1901 to 1918, planted this pōhutukawa around 1906 at his own home in the garden. He used the tree in many of the city's plantings, and this was one of the first. Twelve stems fan out from the ground, together 13 metres round, and old postcards of the garden show it.",
+      "how_to_recognise": "You can recognise it by its twelve stems fanning out from the ground into one round crown. It stands by the flower beds just west of the Soundshell.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/405",
+        "https://commons.wikimedia.org/wiki/File:Wellington_Botanic_Garden_P%C5%8Dhutukawa.jpg",
+        "https://www.inaturalist.org/observations/338817439"
+      ],
+      "access": "Free, in the public botanic garden.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wellington_Botanic_Garden_P%C5%8Dhutukawa.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Panamitsu, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Wellington_Botanic_Garden_P%C5%8Dhutukawa.jpg",
+        "status": "approved",
+        "width": 4608,
+        "height": 3456,
+        "taken_month": 1,
+        "taken_month_basis": "the camera's date, 2022-01-08"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "WTR/0405; iNaturalist 338817439 (2026-02-11, accuracy 4 m) at 9 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Girth 1300 cm over all twelve stems (1992); the largest stem is 1.5 m. The Commons photograph has no geotag; it shows the same fan of stems, flower beds and palm as iNaturalist 338817439 and 101315049 at this spot.",
+      "age_basis": "source",
+      "girth_cm": 1300,
+      "height_m": 19.0,
+      "best_time": {
+        "months": [
+          12,
+          1
+        ],
+        "kind": "flowers",
+        "label": "December and early January, when the crown turns red"
+      }
+    },
+    {
+      "id": "wlg_007",
+      "name": "Plimmer's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "between 165 and 176 years",
+      "age_min": 165,
+      "age_max": 176,
+      "location": {
+        "address": "Plimmer Steps, off Lambton Quay, Wellington",
+        "latitude": -41.28606,
+        "longitude": 174.77509,
+        "neighbourhood": "Wellington Central"
+      },
+      "story": "This oak has a crack in its trunk, a hollow core and few branches left, and in 2023 it was still a finalist for New Zealand's Tree of the Year. John Plimmer, a settler who called himself the father of Wellington, planted it in what was then his garden. One account says at least 172 years before that contest. Another says Sir George Grey sent him the acorn from South Africa, which would make it about ten years younger. The council has said it may stay as long as it is no danger to anybody.",
+      "how_to_recognise": "You can recognise it by its cut-back crown and cracked trunk, halfway down Plimmer Steps, with a plaque. The healthier oak at the top of the steps was planted in 1991.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/5",
+        "https://www.rnz.co.nz/news/environment/489961/far-from-mighty-oak-on-death-s-door-still-a-tree-of-the-year-contender",
+        "https://wellingtonsteps.com/2018/08/06/plimmers-steps/",
+        "https://gis.wcc.govt.nz/arcgis/rest/services/2024DistrictPlan/2024DistrictPlan/MapServer/78",
+        "https://www.openstreetmap.org/node/6065420946"
+      ],
+      "access": "Free, beside a public stairway in the city centre.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "WTR/0005; Wellington City Council 2024 District Plan, notable tree 252, at 1 m; OpenStreetMap node 6065420946",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "In poor health: reduced after a crack in 2017, reprieve confirmed May 2023, on the council's 2024 schedule. No news found from 2025 or 2026, so its state today is not certain. Grey governed the Cape Colony; the register dates the acorn to 1859-1861.",
+      "age_basis": "source",
+      "girth_cm": 258,
+      "height_m": 12.6
+    },
+    {
+      "id": "wlg_008",
+      "name": "The Norfolk Pine of Inverlochy House",
+      "species": "Norfolk Island Pine (Araucaria heterophylla)",
+      "age_estimate": "planted around 1870",
+      "age_min": 150,
+      "age_max": 160,
+      "location": {
+        "address": "Beside Inverlochy House, 3 Inverlochy Place, Te Aro, Wellington",
+        "latitude": -41.294319,
+        "longitude": 174.770116,
+        "neighbourhood": "Te Aro"
+      },
+      "story": "This Norfolk pine stands six metres from the corner of the house whose owner planted it. T.K. McDonald put it in around 1870. It is now 32 metres tall, beside a restored wooden house that is now an art school. The trunk is 4.4 metres round.",
+      "how_to_recognise": "You can recognise it by its height, 32 metres. It stands immediately to the left of Inverlochy House as you face the front steps.",
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/294",
+        "https://gis.wcc.govt.nz/arcgis/rest/services/2024DistrictPlan/2024DistrictPlan/MapServer/78",
+        "https://commons.wikimedia.org/wiki/File:Inverlochy_House_1.jpg"
+      ],
+      "access": "Free to see from Inverlochy Place. The house is an art school run by a trust.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register tree coordinate",
+        "ref": "WTR/0294; Wellington City Council 2024 District Plan, notable tree 34, at 1 m",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "Measured April 2017. On the council's 2024 schedule. Commons photographs of the house show only a few branches.",
+      "age_basis": "source",
+      "girth_cm": 437,
+      "height_m": 32.4
     }
   ]
 }

@@ -1,0 +1,339 @@
+{
+  "city": "Incheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Incheon is a port city on the west coast of South Korea, next to Seoul, and its old trees stand far apart. In the city there is a five-stemmed ginkgo at Manuigol in Jangsu-dong and a great pagoda tree among the flats of Sinhyeon-dong. Two zelkovas stand at a temple on the airport island. On Ganghwa a thorny orange is left from the island's defences, and a small hornbeam grows on a stone altar at the top of a mountain.",
+  "meta_description": "Old trees in Incheon, South Korea: the Jangsu-dong ginkgo, the pagoda tree of Sinhyeon-dong and a hornbeam on a mountain altar on Ganghwa.",
+  "hero_tree_id": "inc_001",
+  "oldest_tree_id": "inc_005",
+  "question_meta": "By tradition the oldest trees we have mapped in Incheon are the Yonggungsa zelkovas, about 1,300 years. The best-known is the Jangsu-dong ginkgo.",
+  "question_answer": "By tradition the oldest trees we have mapped in Incheon are the two zelkovas of Yonggungsa temple on Yeongjong island, put at about 1,300 years. Nobody has proved that age. The best-known is the Jangsu-dong ginkgo by the east gate of Incheon Grand Park, for which the heritage register gives no age.",
+  "question_context": "The Jangsu-dong ginkgo became Natural Monument No. 562 in 2021. The register says that nothing is known about where it came from, only that it has been held sacred for a very long time. Villagers brought offerings when a family had bad luck or when an illness went round. Out of that grew a yearly rite for a good harvest and a quiet year, held for about 200 years now, with a meal that the neighbours share. There was a strict rule as well. Nobody was to take a leaf or a branch into the house. And there is a story that explains why the village had many old people and few famous ones, because the spirit of the tree kept that energy for itself. The shape is what sets it apart from other ginkgos. Five stems of about equal size rise from one base, and the branches droop. The register calls it very healthy. Paid public car parks are close by, and the busiest weeks are late October to early November, when the leaves turn yellow. On 5 November 2026 nearly all of them had.",
+  "faq": [
+    {
+      "q": "How old is the Jangsu-dong ginkgo?",
+      "a": "The heritage register gives no age. It does say that the village has held a yearly rite here for about 200 years."
+    },
+    {
+      "q": "Where is it?",
+      "a": "At Manuigol, 63-6 Jangsu-dong in Namdong-gu, by the east gate of Incheon Grand Park."
+    },
+    {
+      "q": "When does it turn yellow?",
+      "a": "Late October to early November. In 2026 it was almost completely yellow on 5 November."
+    }
+  ],
+  "trees": [
+    {
+      "id": "inc_001",
+      "name": "The Jangsu-dong Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "63-6 Jangsu-dong, Namdong-gu, Incheon",
+        "latitude": 37.460283,
+        "longitude": 126.769671,
+        "neighbourhood": "Manuigol, by the east gate of Incheon Grand Park"
+      },
+      "story": "No leaf or branch of this ginkgo may be carried into a house. That is the old rule in Manuigol, the village beside what is now Incheon Grand Park. People here also said that the spirit of the tree takes the energy that great men are made of, so the villagers live long but rarely produce a famous son.\n\nWhen a family had bad luck or sickness went round, they laid out offerings under it. For about 200 years the village has held a rite here on the first day of the seventh lunar month, and shared the food afterwards.\n\nThe trunk splits into five at the ground, and the branches hang down like those of a weeping willow, which is unusual for a ginkgo. It became a Natural Monument in 2021.",
+      "how_to_recognise": "You can recognise it by the trunk, which splits evenly into five from the ground, and by branches that hang like a weeping willow's. It stands at Manuigol, by the east gate of Incheon Grand Park.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305620000",
+        "https://mom-mom.net/travel/places/6a90e249e6073a31375a2eae",
+        "https://ko.wikipedia.org/wiki/인천_장수동_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 562 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305620000"
+      },
+      "access": "Free, outdoors at Manuigol next to Incheon Grand Park; paid public car parks nearby. Busy late October to early November.",
+      "best_time": {
+        "months": [
+          10,
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "late October to early November, when the hanging branches turn yellow"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: place page quotes a visitor blog of 5 November 2026 (leaves about 98% yellow). Register (designated 2021): trunk splits evenly into five from the root collar, branches hang like a weeping willow, very healthy; village guardian tree, offerings at times of illness; for about 200 years a rite on the first day of the 7th lunar month with shared food. Legend/taboo: no leaf or branch may be taken into a house; the tree takes the energy that would produce great men, so villagers live long but rarely produce talents. No girth or height in register. 800 years appears in popular pages only (not verified, not used). Pin: ko.wikipedia 15 m from register.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ginkgo_biloba_in_Incheon%2C_Korea.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "ZbnKhl / Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_in_Incheon,_Korea.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12,
+        "season_seen": "bare",
+        "people_shown": false
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/%EC%9E%A5%EC%88%98%EB%8F%99_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4_2025%EB%85%84_11%EC%9B%94.jpg",
+          "license": "CC BY 4.0",
+          "attribution": "Narubaru7 / Wikimedia Commons",
+          "attribution_url": "https://commons.wikimedia.org/wiki/File:%EC%9E%A5%EC%88%98%EB%8F%99_%EC%9D%80%ED%96%89%EB%82%98%EB%AC%B4_2025%EB%85%84_11%EC%9B%94.jpg",
+          "status": "approved",
+          "width": 1351,
+          "height": 1284,
+          "taken_month": 11,
+          "season_seen": "turning",
+          "people_shown": true
+        }
+      ],
+      "curation_status": "flagged"
+    },
+    {
+      "id": "inc_002",
+      "name": "The Sinhyeon-dong Pagoda Tree",
+      "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 584,
+      "height_m": 22,
+      "location": {
+        "address": "Sinhyeon-dong, Incheon",
+        "latitude": 37.516564,
+        "longitude": 126.667441,
+        "neighbourhood": "Sinhyeon-dong"
+      },
+      "story": "Farmers in Sinhyeon-dong used to read the harvest from this tree. If the flowers opened at the top first, it would be a good year. If they opened from below, a bad one.\n\nThere are flats around it now, and no fields. The pagoda tree is about 500 years old, 22 metres tall and up to 5.8 metres round, and its branches reach out far to all sides. It is a natural monument.",
+      "how_to_recognise": "You can recognise it by its several thick stems rising together from the base and its wide round crown, 22 metres tall. It stands behind a railing among the apartment blocks of Sinhyeon-dong.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362303150000"
+      ],
+      "access": "Free, always open. In a small fenced green among the flats.",
+      "location_precision": "confirmed",
+      "verify_notes": "OpenStreetMap and the heritage register are 2 m apart. Register gives girth 1.76 to 5.84 m. No dated visit beyond the register.",
+      "official_register": {
+        "name": "Natural Monument No. 315 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362303150000"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/inc_002-the-sinhyeon-dong-pagoda-tree.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362303150000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629629.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/inc_002-the-sinhyeon-dong-pagoda-tree-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362303150000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629628.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 744,
+          "season_seen": "bare"
+        }
+      ]
+    },
+    {
+      "id": "inc_003",
+      "name": "The Gapgot Trifoliate Orange",
+      "species": "Trifoliate Orange (Citrus trifoliata)",
+      "age_estimate": "about 400 years",
+      "age_min": 350,
+      "age_max": 450,
+      "age_basis": "source",
+      "girth_cm": 212,
+      "height_m": 5.4,
+      "location": {
+        "address": "1015 Gapgot-ri, Ganghwa-eup, Ganghwa-gun, Incheon",
+        "latitude": 37.734367,
+        "longitude": 126.516543,
+        "neighbourhood": "Ganghwa island, by the war museum"
+      },
+      "story": "This thorny little tree was a weapon. Kings fled to Ganghwa island from the Mongols and later from the Manchus. Walls went up, and outside the walls trifoliate oranges were planted, because nobody gets through their thorns easily.\n\nThis one is thought to be a survivor, about 400 years old and 5.4 metres tall. It is as far north as the species will grow. When the first ones were planted, the court wanted detailed reports on how they were doing.",
+      "how_to_recognise": "You can recognise it by its long green thorns and low spreading crown, only 5.4 metres tall, inside a wooden fence. It stands on the slope beside the Ganghwa War Museum at Gapgot.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362300780000"
+      ],
+      "access": "At the Gapgotdondae fort, beside the Ganghwa War Museum. Expect a small entry fee.",
+      "location_precision": "confirmed",
+      "verify_notes": "Pin is the heritage register's; the museum is beside it. Photographs of the register are from 2015 and older; no newer dated sign of life checked.",
+      "official_register": {
+        "name": "Natural Monument No. 78 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362300780000"
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/inc_003-the-gapgot-trifoliate-orange.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362300780000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021042310350502.JPG",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "inc_004",
+      "name": "The Chamseongdan Hornbeam",
+      "species": "Korean Hornbeam (Carpinus turczaninovii)",
+      "age_estimate": "not documented",
+      "height_m": 4,
+      "location": {
+        "address": "Chamseongdan altar, Manisan, Hwado-myeon, Ganghwa-gun, Incheon",
+        "latitude": 37.615665,
+        "longitude": 126.429559,
+        "neighbourhood": "The summit of Manisan, Ganghwa island"
+      },
+      "story": "This hornbeam grows on top of a stone altar, on top of a mountain. The altar is Chamseongdan, where Dangun, the legendary founder of Korea, is said to have made offerings to heaven.\n\nThe tree is only 4 metres tall, with eight stems from one foot. Koreans like the species for bonsai. More than 900 steps lead up Manisan, on the island of Ganghwa.",
+      "how_to_recognise": "You can recognise it by its place, the only tree on the stone altar, 4 metres tall with eight stems from one base. It stands on the summit of Manisan.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305020000",
+        "https://www.openstreetmap.org/#map=19/37.615665/126.429559"
+      ],
+      "access": "Paid entry to the mountain (around KRW 2,000), open 09:00 to 18:00. A climb of more than 900 steps. The altar itself can be fenced off; the tree is seen from beside it.",
+      "location_precision": "approximate",
+      "verify_notes": "OpenStreetMap and the heritage register differ by 77 m; the pin is OpenStreetMap's. No age in the register.",
+      "official_register": {
+        "name": "Natural Monument No. 502 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305020000"
+      },
+      "location_site": {
+        "name": "Chamseongdan altar",
+        "radius_m": 40
+      },
+      "paid_entry": true,
+      "photo": {
+        "url": "https://ancienttrees.app/photos/inc_004-the-chamseongdan-hornbeam.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305020000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629688.jpg",
+        "status": "approved",
+        "width": 787,
+        "height": 591
+      },
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/inc_004-the-chamseongdan-hornbeam-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305020000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629689.jpg",
+          "status": "approved",
+          "width": 787,
+          "height": 591
+        }
+      ]
+    },
+    {
+      "id": "inc_005",
+      "name": "The Yonggungsa Zelkovas",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 1,300 years by tradition",
+      "age_min": 1300,
+      "age_max": 1300,
+      "age_basis": "source",
+      "girth_cm": 563,
+      "height_m": 20,
+      "location": {
+        "address": "199-1 Unnam-ro, Yeongjong island, Incheon",
+        "latitude": 37.497202,
+        "longitude": 126.528135,
+        "neighbourhood": "Yonggungsa temple, Yeongjong island"
+      },
+      "story": "Grandfather's branches all reach towards Grandmother. That is what people say of the two zelkovas at Yonggungsa, a small temple on the island where Incheon airport is.\n\nWomen who wanted a child came to drink from the temple spring and then prayed to the Grandfather tree. The trees are 20 metres tall and the trunk is 5.6 metres round. Their age is given as about 1,300 years, and nobody has proved it.",
+      "how_to_recognise": "You can recognise them by the pair in front of the temple, Grandfather with a hollow, knotted trunk 5.6 metres round and long props under its limbs. They stand at Yonggungsa on Yeongjong island.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300090000",
+        "https://encykorea.aks.ac.kr/Article/E0039409"
+      ],
+      "access": "Free, on the temple grounds.",
+      "location_precision": "approximate",
+      "verify_notes": "Encyclopedia of Korean Culture (updated October 2026): 20 m, 5.63 m, about 1,300 years estimated. Two trees; the pin is the register's point among other crowns.",
+      "official_register": {
+        "name": "Incheon Metropolitan City monument (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300090000"
+      },
+      "location_site": {
+        "name": "Yonggungsa temple yard",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/inc_005-the-yonggungsa-zelkovas.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300090000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/monument/201708031129400f.jpg",
+        "status": "approved",
+        "width": 801,
+        "height": 1200,
+        "season_seen": "green"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "inc_006",
+      "name": "The Bomunsa Juniper",
+      "species": "Chinese Juniper (Juniperus chinensis)",
+      "age_estimate": "about 700 years",
+      "age_min": 650,
+      "age_max": 750,
+      "age_basis": "source",
+      "girth_cm": 320,
+      "location": {
+        "address": "629-1 Maeeum-ri, Samsan-myeon, Ganghwa-gun, Incheon",
+        "latitude": 37.688928,
+        "longitude": 126.32136,
+        "neighbourhood": "Bomunsa temple, Seongmo island"
+      },
+      "story": "During the Korean War this juniper looked dead. Three years later it was green again, they say at the temple of Bomunsa.\n\nIt grows from a crack between big rocks, in front of a temple hall that is cut into a cave. The age is put at about 700 years. The trunk is 3.2 metres round and splits in two, and it is so twisted that people see a dragon in it.",
+      "how_to_recognise": "You can recognise it by its two twisted stems, which part 1.7 metres up, and the bare white rock behind it. It stands in front of the stone cave hall of Bomunsa temple.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300170000"
+      ],
+      "access": "On the temple grounds, open to visitors by day. Expect a small entry fee.",
+      "location_precision": "approximate",
+      "verify_notes": "One source, the heritage register. It gives a height of 20 m, which its own photographs of 2015 do not bear out, so no height is stated. Pin is the register's, not checked on the aerial.",
+      "official_register": {
+        "name": "Incheon Metropolitan City monument (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300170000"
+      },
+      "location_site": {
+        "name": "The yard before the cave hall of Bomunsa",
+        "radius_m": 40
+      },
+      "photo": {
+        "url": "https://ancienttrees.app/photos/inc_006-the-bomunsa-juniper.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300170000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/monument/2021102616515503.JPG",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068
+      },
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/inc_006-the-bomunsa-juniper-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300170000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/monument/2021102616515501.JPG",
+          "status": "approved",
+          "width": 1600,
+          "height": 1068
+        }
+      ]
+    }
+  ]
+}

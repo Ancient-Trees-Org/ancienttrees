@@ -1,0 +1,786 @@
+[
+ {
+  "place": "seoul",
+  "id": "seo_011",
+  "name": "The Seocho Millennium Juniper",
+  "species": "Chinese Juniper (Juniperus chinensis)",
+  "age_estimate": "about 890 years, by the district's count",
+  "age_min": 830,
+  "age_max": 900,
+  "age_basis": "source",
+  "girth_cm": 390,
+  "height_m": 18,
+  "location": {
+   "address": "Seocho Station crossing, Banpo-daero, Seocho-gu, Seoul",
+   "latitude": 37.49216,
+   "longitude": 127.00742,
+   "neighbourhood": "Seocho, in front of the Supreme Court"
+  },
+  "story": "The traffic of Banpo-daero splits around this juniper, on the island in the middle of the road before the Supreme Court. The district puts it at about 890 years and calls it the biggest and oldest juniper in Seoul. The city's own list says 830. Residents chose its name in a contest in 2009, Cheonnyeonhyang, the thousand-year juniper.\n\nIn November 2024 heavy snow broke off a big limb. The limb was treated and laid in front of the tree. Since October 2025 a path leads to it from the crossing. Young trees grafted from it grow behind it, at the Supreme Court and in Montmartre Park.",
+  "how_to_recognise": "You can recognise it by its place, alone on the central island of a wide road, 18 metres tall, with a broken limb displayed in front. It stands at the Seocho Station crossing, facing the Supreme Court.",
+  "verified_sources": [
+   "https://heraldk.com/article/2026021714300021374",
+   "https://www.lawtimes.co.kr/news/212050",
+   "https://m.go.seoul.co.kr/news/publicnews/seoul_local/place_seoul/2025/10/13/20251013023001",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  ],
+  "access": "Free, always open. On the central island of the road; a path from the pedestrian crossing leads to it since October 2025.",
+  "location_precision": "approximate",
+  "verify_notes": "Alive: made Seocho-gu's first local heritage in February 2026 (Herald). Age 890 to 900 per district, 830 in the city register. Girth 3.9 m Herald, 3.6 m register. Pin is the register's point; on the aerial the island lies about 8 m to the right.",
+  "official_register": {
+   "name": "Seoul protected tree (Seoul Metropolitan Government)",
+   "url": "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  },
+  "location_site": {
+   "name": "The central island at Seocho Station crossing",
+   "radius_m": 25
+  }
+ },
+ {
+  "place": "seoul",
+  "id": "seo_012",
+  "name": "The Canadian Embassy Pagoda Tree",
+  "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+  "age_estimate": "about 520 years",
+  "age_min": 500,
+  "age_max": 540,
+  "age_basis": "source",
+  "girth_cm": 516,
+  "height_m": 17,
+  "location": {
+   "address": "21 Jeongdong-gil, Jung-gu, Seoul",
+   "latitude": 37.566773,
+   "longitude": 126.970669,
+   "neighbourhood": "Jeong-dong"
+  },
+  "story": "The Canadian embassy was drawn around this tree. The building steps back to leave it room, and the foundations were dug in winter, while the tree was dormant.\n\nIt is a pagoda tree of about 520 years, 17 metres tall and more than 5 metres round, and the trunk splits in three. The Sontag Hotel once stood here. The city has protected the tree since 1976.",
+  "how_to_recognise": "You can recognise it by its trunk, more than 5 metres round and split in three, and by the building behind it that steps back to make room. It stands on Jeongdong-gil, in front of the Canadian embassy.",
+  "verified_sources": [
+   "https://mediahub.seoul.go.kr/archives/2004202",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do",
+   "https://www.openstreetmap.org/node/7257063210"
+  ],
+  "access": "Free, seen from the pavement of Jeongdong-gil at any hour.",
+  "location_precision": "confirmed",
+  "verify_notes": "Two independent points 6 m apart (city register and OpenStreetMap). Sources differ on the year of the embassy building, so the story gives none. No dated visit found after the city article.",
+  "official_register": {
+   "name": "Seoul protected tree (Seoul Metropolitan Government)",
+   "url": "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  }
+ },
+ {
+  "place": "seoul",
+  "id": "seo_013",
+  "name": "The Baejae Juniper",
+  "species": "Chinese Juniper (Juniperus chinensis)",
+  "age_estimate": "about 525 years",
+  "age_min": 500,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 225,
+  "height_m": 17,
+  "location": {
+   "address": "Baejae Hakdang site, Jeong-dong, Jung-gu, Seoul",
+   "latitude": 37.563773,
+   "longitude": 126.972319,
+   "neighbourhood": "Jeong-dong"
+  },
+  "story": "Former pupils of the Baejae school tell that there is a nail in this juniper. The Japanese commander Kato Kiyomasa is said to have driven it in to tie up his horse, in the war of 1592.\n\nThe tree is about 525 years old and 17 metres tall. In the 1960s an American, David McCann, later a professor at Harvard, saw it when it was close to dying. It has been protected since 1972, and it recovered.",
+  "how_to_recognise": "You can recognise it by its height, a single juniper of about 17 metres with a trunk just over 2 metres round. It stands on the old Baejae school grounds, near the brick Baejae Hakdang museum.",
+  "verified_sources": [
+   "https://mediahub.seoul.go.kr/archives/178359",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  ],
+  "access": "Free. On the open grounds beside the Baejae Hakdang History Museum.",
+  "location_precision": "approximate",
+  "verify_notes": "City register row 34-5 and one city article. The nail is a tale of the graduates, told as such. Pin is the register's; the museum is about 40 m away. No dated sign of life after the article found.",
+  "official_register": {
+   "name": "Seoul protected tree (Seoul Metropolitan Government)",
+   "url": "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  },
+  "location_site": {
+   "name": "The former Baejae school grounds",
+   "radius_m": 40
+  }
+ },
+ {
+  "place": "seoul",
+  "id": "seo_014",
+  "name": "The Hoehyeon-dong Ginkgos",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "about 475 to 530 years",
+  "age_min": 475,
+  "age_max": 530,
+  "age_basis": "source",
+  "girth_cm": 819,
+  "height_m": 24,
+  "location": {
+   "address": "Beside the Woori Bank head office, Hoehyeon-dong 1-ga, Jung-gu, Seoul",
+   "latitude": 37.558925,
+   "longitude": 126.981468,
+   "neighbourhood": "Hoehyeon-dong, at the foot of Namsan"
+  },
+  "story": "In 2013 the people of Hoehyeon-dong hung twelve belts on this ginkgo. The belts stood for twelve ministers. According to legend they all came from the house that stood here, the home of Jeong Gwang-pil, a chief minister of the Joseon kings.\n\nThere are two ginkgos, about 50 metres apart, beside the head office of Woori Bank. The larger is 8.2 metres round and the other 7.3. The city list makes them about 475 years old, and a newspaper counted 516 in 2013.",
+  "how_to_recognise": "You can recognise them by their girth, 8.2 and 7.3 metres round, two ginkgos about 50 metres apart. They stand beside the Woori Bank head office in Hoehyeon-dong.",
+  "verified_sources": [
+   "https://m.go.seoul.co.kr/news/2013/10/11/20131011012011",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  ],
+  "access": "Free, always open, by the pavement.",
+  "location_precision": "approximate",
+  "verify_notes": "City register rows 2-4 and 2-5 (37.558925,126.981468 and 37.559315,126.981122); the pin is the larger one. The register's points can be some metres off. Last dated account found: 2013, and the register.",
+  "official_register": {
+   "name": "Seoul protected tree (Seoul Metropolitan Government)",
+   "url": "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  },
+  "location_site": {
+   "name": "The two ginkgos beside the Woori Bank head office",
+   "radius_m": 50
+  },
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "November, when the leaves turn yellow"
+  }
+ },
+ {
+  "place": "seoul",
+  "id": "seo_015",
+  "name": "The Yejang-dong Zelkova",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "age_estimate": "about 450 to 475 years",
+  "age_min": 450,
+  "age_max": 475,
+  "age_basis": "source",
+  "girth_cm": 637,
+  "height_m": 23,
+  "location": {
+   "address": "Memory Place of the comfort women, Yejang-dong, Jung-gu, Seoul",
+   "latitude": 37.559196,
+   "longitude": 126.990309,
+   "neighbourhood": "The north slope of Namsan"
+  },
+  "story": "The Japanese Resident-General of Korea lived beside this zelkova. The house is gone, and since 2016 the ground has been a memorial to the women who were forced into sexual slavery by the Japanese army.\n\nThe zelkova is 23 metres tall and 6.4 metres round. A ginkgo of about 400 years stands 11 metres away. Before either had such neighbours, scholars held their rites here.",
+  "how_to_recognise": "You can recognise it by its trunk, 6.4 metres round, with a big ginkgo only 11 metres away. It stands at the Memory Place for the comfort women on the north slope of Namsan.",
+  "verified_sources": [
+   "https://mediahub.seoul.go.kr/archives/2000720",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  ],
+  "access": "Free, always open. In the park on the slope, a short climb from Myeongdong.",
+  "location_precision": "approximate",
+  "verify_notes": "City register rows for the zelkova (450 years) and the ginkgo (400 years, 21.5 m, 5.94 m round). The press gives 475 for the zelkova.",
+  "official_register": {
+   "name": "Seoul protected tree (Seoul Metropolitan Government)",
+   "url": "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  },
+  "location_site": {
+   "name": "The Memory Place on Namsan",
+   "radius_m": 40
+  }
+ },
+ {
+  "place": "seoul",
+  "id": "seo_016",
+  "name": "The Seonnongdan Juniper",
+  "species": "Chinese Juniper (Juniperus chinensis)",
+  "age_estimate": "about 500 years",
+  "age_min": 450,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 300,
+  "height_m": 12.2,
+  "location": {
+   "address": "Seonnongdan altar, 274-1 Jegi-dong, Dongdaemun-gu, Seoul",
+   "latitude": 37.580754,
+   "longitude": 127.032033,
+   "neighbourhood": "Jegi-dong"
+  },
+  "story": "The kings of Joseon came to this altar to pray for a good harvest, and when the rite was over the rice wine that was left was poured on the juniper. An ox was cooked in a big pot, and the soup went to the farmers and to old people who had come to watch. The name of Seoul's beef soup, seolleongtang, is said to come from the altar, Seonnongdan.\n\nThe tree is about 500 years old, 12 metres tall and 3 metres round. It is a natural monument.",
+  "how_to_recognise": "You can recognise it by its straight trunk and one long low limb held up on metal props. It stands by the edge of the stone altar at Seonnongdan, behind a low fence.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1361102400000",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  ],
+  "access": "Free. In the small park around the altar.",
+  "location_precision": "confirmed",
+  "verify_notes": "Heritage register point falls on the dark crown at the edge of the altar on the aerial. No dated visit checked; it is on the current register.",
+  "official_register": {
+   "name": "Natural Monument No. 240 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1361102400000"
+  }
+ },
+ {
+  "place": "seoul",
+  "id": "seo_017",
+  "name": "The Pagoda Trees of Donhwamun",
+  "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+  "age_estimate": "300 to 400 years",
+  "age_min": 300,
+  "age_max": 400,
+  "age_basis": "source",
+  "girth_cm": 350,
+  "height_m": 20,
+  "location": {
+   "address": "99 Yulgok-ro, Jongno-gu, Seoul (inside Changdeokgung Palace)",
+   "latitude": 37.578187,
+   "longitude": 126.98997,
+   "neighbourhood": "Changdeokgung Palace"
+  },
+  "story": "In the old Chinese book of court rites, the pagoda tree marks the seat of the three highest ministers. So these trees were planted just inside the main gate of Changdeokgung, where the officials worked.\n\nEight are left, on both sides of the path. The smallest is 5 metres tall and the largest 20. They already look old on the great painting of the palace from the 1820s, and they are thought to be 300 to 400 years old.",
+  "how_to_recognise": "You can recognise them by their number, eight pagoda trees in two loose rows on either side of the visitors' path. They stand directly inside Donhwamun, the main gate of Changdeokgung.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1361104720000",
+   "https://mediahub.seoul.go.kr/archives/2018482"
+  ],
+  "access": "Paid entry with the general Changdeokgung ticket (around KRW 3,000). The trees are the first thing inside the gate.",
+  "location_precision": "confirmed",
+  "verify_notes": "Ensemble of eight; girth 2.3 to 3.5 m, height 5 to 20 m. A city article of June 2026 still counts eight. Pin is the register's point just inside the gate.",
+  "official_register": {
+   "name": "Natural Monument No. 472 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1361104720000"
+  },
+  "location_site": {
+   "name": "The path inside Donhwamun",
+   "radius_m": 35
+  },
+  "paid_entry": true
+ },
+ {
+  "place": "seoul",
+  "id": "seo_018",
+  "name": "The Grandmother and Grandfather Zelkovas of Munjeong-dong",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "age_estimate": "530 to 600 years",
+  "age_min": 530,
+  "age_max": 600,
+  "age_basis": "source",
+  "girth_cm": 580,
+  "height_m": 16,
+  "location": {
+   "address": "Munjeong-dong, Songpa-gu, Seoul",
+   "latitude": 37.490004,
+   "longitude": 127.1243,
+   "neighbourhood": "Munjeong-dong"
+  },
+  "story": "These two zelkovas were lovers who could not marry, according to the village. They are called Grandmother and Grandfather. Munjeong-dong holds a rite for them every year, and since 2019 a festival as well.\n\nGrandmother is 16 metres tall and 4.9 metres round, Grandfather 14 metres and 5.8. The city list makes them 530 years old, and people say 600. In 2025 the Korea Forest Service chose them as a Tree of the Year.",
+  "how_to_recognise": "You can recognise them by the pair, two big zelkovas 25 metres apart, the shorter one with the thicker trunk, 5.8 metres round. They stand in Munjeong-dong, in Songpa-gu.",
+  "verified_sources": [
+   "https://www.asiae.co.kr/en/article/2025050106565163664",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  ],
+  "access": "Free, always open, in the street.",
+  "location_precision": "confirmed",
+  "verify_notes": "Pin is Grandmother (37.490004,127.1243); Grandfather is at 37.48978,127.124299. Both points fall on their crowns on the aerial. Alive: Tree of the Year 2025, article of May 2025.",
+  "official_register": {
+   "name": "Seoul protected tree (Seoul Metropolitan Government)",
+   "url": "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  }
+ },
+ {
+  "place": "seoul",
+  "id": "seo_019",
+  "name": "The Simwonjeong Zelkova",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "age_estimate": "about 680 years",
+  "age_min": 650,
+  "age_max": 700,
+  "age_basis": "source",
+  "girth_cm": 660,
+  "height_m": 19,
+  "location": {
+   "address": "Simwonjeong site, Wonhyo-ro 4-ga, Yongsan-gu, Seoul",
+   "latitude": 37.53387,
+   "longitude": 126.95182,
+   "neighbourhood": "Wonhyo-ro, above the Han river"
+  },
+  "story": "Chinese and Japanese envoys came to this hill above the Han river during the Imjin War, in the 1590s, to talk about a truce. A stone monument marks the spot. The zelkova beside it was already old then, if the district's figure of about 680 years is right.\n\nIt is 19 metres tall and 6.6 metres round, the largest of several old zelkovas here.",
+  "how_to_recognise": "You can recognise it by its trunk, 6.6 metres round, the thickest of the old zelkovas on this small hill. It stands at the Simwonjeong site in Wonhyo-ro 4-ga, near the stone truce monument.",
+  "verified_sources": [
+   "https://www.data.go.kr/data/3077849/fileData.do",
+   "https://m.go.seoul.co.kr/news/2018/04/09/20180409011005",
+   "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  ],
+  "access": "Free. In the small park on the hill.",
+  "location_precision": "approximate",
+  "verify_notes": "Yongsan-gu's list of June 2026 has it, 680 years, protected 1972. Several old zelkovas stand close together, so the pin may be off by a tree.",
+  "official_register": {
+   "name": "Seoul protected tree (Seoul Metropolitan Government)",
+   "url": "https://data.seoul.go.kr/dataList/OA-1323/S/1/datasetView.do"
+  },
+  "location_site": {
+   "name": "The Simwonjeong site",
+   "radius_m": 45
+  }
+ },
+ {
+  "place": "busan",
+  "id": "bsn_004",
+  "name": "The Jukseong-ri Pines",
+  "species": "Japanese Black Pine (Pinus thunbergii)",
+  "age_estimate": "250 to 430 years",
+  "age_min": 250,
+  "age_max": 430,
+  "age_basis": "source",
+  "location": {
+   "address": "Duho 2-gil 20, Jukseong-ri, Gijang-eup, Gijang-gun, Busan",
+   "latitude": 35.240918,
+   "longitude": 129.245303,
+   "neighbourhood": "Jukseong harbour, Gijang"
+  },
+  "story": "You see one tree on the hill above Jukseong harbour, and it is six. Six black pines grew so close together that their branches make a single crown.\n\nA village shrine stands among the trunks. At the first full moon of the year the people of the harbour prayed here for a good catch. The heritage register puts the pines at 250 to 300 years and the city at more than 400. In 2025 the Korea Forest Service chose them as a Tree of the Year, out of 46 candidates.",
+  "how_to_recognise": "You can recognise them by the shape, six trunks from one spot under a single wide crown, alone on an open hilltop with a fence around it. They stand above Jukseong harbour in Gijang.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332100500000",
+   "https://www.kpinews.kr/newsView/1065567696955523",
+   "https://www.asiae.co.kr/en/article/2025041116403577279"
+  ],
+  "access": "Free, always open. On the hill behind the harbour.",
+  "location_precision": "confirmed",
+  "verify_notes": "Register point and OpenStreetMap 14 m apart, both on the crown on the aerial. Age 428 per city, 250 to 300 in the register text. Alive: Tree of the Year 2025.",
+  "official_register": {
+   "name": "Busan Metropolitan City monument (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332100500000"
+  }
+ },
+ {
+  "place": "busan",
+  "id": "bsn_005",
+  "name": "The Dongbu-ri Pagoda Tree",
+  "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+  "age_estimate": "not documented",
+  "height_m": 20,
+  "location": {
+   "address": "216 Dongbu-ri, Gijang-eup, Gijang-gun, Busan",
+   "latitude": 35.244067,
+   "longitude": 129.212033,
+   "neighbourhood": "Gijang town, inside the old fortress"
+  },
+  "story": "This pagoda tree grew up in the yard of the officers' hall in the walled town of Gijang. One story says it was planted when the magistrate's office moved here. Others think that it belongs to the building of the hall.\n\nThe village used to hold its rite at the tree, and there is still a small shrine under it. It is 20 metres tall and its crown is 18 metres across. Its age is not recorded.",
+  "how_to_recognise": "You can recognise it by the small shrine under it and its crown, 18 metres across on a tree of 20 metres. It stands south of the old officers' hall, Janggwancheong, in Gijang town.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332100580000"
+  ],
+  "access": "Free, by the old officers' hall in the town.",
+  "location_precision": "confirmed",
+  "verify_notes": "Register point and OpenStreetMap 15 m apart, on the crown on the aerial. One source beside the map: the heritage register. No age known. No dated sign of life beyond the register.",
+  "official_register": {
+   "name": "Busan Metropolitan City monument (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332100580000"
+  }
+ },
+ {
+  "place": "busan",
+  "id": "bsn_006",
+  "name": "The Beomeosa Ginkgo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "about 580 years",
+  "age_min": 500,
+  "age_max": 600,
+  "age_basis": "source",
+  "height_m": 25,
+  "location": {
+   "address": "250 Beomeosa-ro, Geumjeong-gu, Busan",
+   "latitude": 35.284792,
+   "longitude": 129.069362,
+   "neighbourhood": "Beomeosa temple"
+  },
+  "story": "For a long time this ginkgo at Beomeosa temple bore no fruit. About 300 years ago the monks are said to have planted a male tree opposite, and after that it did.\n\nThe tree is said to be about 580 years old. A monk called Myojeon is said to have moved it here after the Imjin War of the 1590s. In 1990 somebody lit a fire against a nest of wasps, and the burn marks are still there.",
+  "how_to_recognise": "You can recognise it by the old burn marks on the trunk and the round bed it stands in, a ginkgo of about 25 metres. It stands near the car park of Beomeosa temple.",
+  "verified_sources": [
+   "https://www.komoot.com/highlight/7857023",
+   "https://www.openstreetmap.org/#map=19/35.284792/129.069362"
+  ],
+  "access": "Free. On the temple grounds, near the car park.",
+  "location_precision": "confirmed",
+  "verify_notes": "Weakest of this run: the story rests on one visitor page (2025) and the point on OpenStreetMap, which falls on a round bed with a bare crown's shadow on the aerial. Not found in a register.",
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "November, when the leaves turn yellow"
+  }
+ },
+ {
+  "place": "daegu",
+  "id": "dgu_001",
+  "name": "The Dodong Seowon Ginkgo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "about 400 years",
+  "age_min": 400,
+  "age_max": 425,
+  "age_basis": "source",
+  "girth_cm": 880,
+  "height_m": 25,
+  "location": {
+   "address": "1 Dodongseowon-ro, Guji-myeon, Dalseong-gun, Daegu",
+   "latitude": 35.7012,
+   "longitude": 128.3717,
+   "neighbourhood": "Dodong Seowon, by the Nakdong river"
+  },
+  "story": "The scholar Jeong Gu is said to have planted this ginkgo when he rebuilt the academy behind it, in the first years of the 1600s. It carries the name of the man the academy honours, Kim Goeng-pil.\n\nThe trunk is 8.8 metres round and the tree about 25 metres tall. Dodong Seowon, a Confucian academy by the Nakdong river, is a World Heritage site.",
+  "how_to_recognise": "You can recognise it by its size, a single ginkgo 8.8 metres round and about 25 metres tall. It stands on the open ground in front of the gate of Dodong Seowon.",
+  "verified_sources": [
+   "https://www.segye.com/newsView/20210718503753",
+   "https://dalseong.daegu.kr/tong2022/061819.html",
+   "https://www.imaeil.com/page/view/2024121208593106758"
+  ],
+  "access": "Free. In front of the academy gate, outside the walls.",
+  "location_precision": "approximate",
+  "verify_notes": "Pin read from the aerial, on the large crown in front of the gate; not from a register. Sources of 2021, 2022 and December 2024.",
+  "location_site": {
+   "name": "The forecourt of Dodong Seowon",
+   "radius_m": 40
+  },
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "November, when the leaves turn yellow"
+  }
+ },
+ {
+  "place": "daegu",
+  "id": "dgu_002",
+  "name": "The Beomeo Ginkgo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "over 500 years, planted in 1468 by tradition",
+  "age_min": 500,
+  "age_max": 558,
+  "age_basis": "source",
+  "location": {
+   "address": "Beomeo crossing, by the Grand Hotel, Suseong-gu, Daegu",
+   "latitude": 35.8583,
+   "longitude": 128.6255,
+   "neighbourhood": "Beomeo crossing"
+  },
+  "story": "This ginkgo has moved house twice. It stood in the village of Sang-dong, where it was planted in 1468 by tradition. In 1981 a road was coming, and villagers protested and children put their arms around the trunk. It went to the yard of a girls' school.\n\nThen the school left. On 1 April 2001 a crane lifted the tree again and brought it here, to one of the busiest crossings in Daegu. Many thought it would not live. The next spring it had leaves.",
+  "how_to_recognise": "You can recognise it by its age among young street trees, one thick old ginkgo beside a wide road. It stands at Beomeo crossing, by the Grand Hotel.",
+  "verified_sources": [
+   "https://www.kbmaeil.com/article/20250817500168",
+   "https://www.imaeil.com/page/view/2002070100034394086"
+  ],
+  "access": "Free, always open, beside the road.",
+  "location_precision": "approximate",
+  "verify_notes": "Pin set between the hotel and the crossing, up to about 80 m off; the aerial did not single it out. Alive: article of August 2025.",
+  "location_site": {
+   "name": "Beomeo crossing, by the Grand Hotel",
+   "radius_m": 50
+  },
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "November, when the leaves turn yellow"
+  }
+ },
+ {
+  "place": "daegu",
+  "id": "dgu_003",
+  "name": "The Dodong Arborvitae Cliff",
+  "species": "Chinese Arborvitae (Platycladus orientalis)",
+  "age_estimate": "not documented",
+  "height_m": 7,
+  "location": {
+   "address": "San 180, Dodong, Dong-gu, Daegu",
+   "latitude": 35.918222,
+   "longitude": 128.663619,
+   "neighbourhood": "Dodong, on the north-east side of the city"
+  },
+  "story": "The woods around this cliff were cut down long ago, and the 700 trees on it were left, because nobody could reach them. They are arborvitae of 5 to 7 metres, rooted in cracks in the rock.\n\nBotanists used to think that the species grew wild only in China. In 1962 this cliff became number 1 on South Korea's list of natural monuments. Nobody may go in without a permit, and you see it whole from the other side of the stream.",
+  "how_to_recognise": "You can recognise it by the steep rock face covered in small dark evergreens from bottom to top, about 700 of them. It rises straight from the stream at Dodong, opposite the road.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362200010000"
+  ],
+  "access": "Free to look at from the road across the stream. The cliff itself is closed; entry needs a permit from the heritage service.",
+  "location_precision": "approximate",
+  "verify_notes": "A stand of about 700 trees, not one tree. The pin is the heritage register's point for the site. No age in the register.",
+  "official_register": {
+   "name": "Natural Monument No. 1 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362200010000"
+  },
+  "location_site": {
+   "name": "The arborvitae cliff of Dodong",
+   "radius_m": 50
+  }
+ },
+ {
+  "place": "incheon",
+  "id": "inc_002",
+  "name": "The Sinhyeon-dong Pagoda Tree",
+  "species": "Japanese Pagoda Tree (Styphnolobium japonicum)",
+  "age_estimate": "about 500 years",
+  "age_min": 500,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 584,
+  "height_m": 22,
+  "location": {
+   "address": "Sinhyeon-dong, Incheon",
+   "latitude": 37.516564,
+   "longitude": 126.667441,
+   "neighbourhood": "Sinhyeon-dong"
+  },
+  "story": "Farmers in Sinhyeon-dong used to read the harvest from this tree. If the flowers opened at the top first, it would be a good year. If they opened from below, a bad one.\n\nThere are flats around it now, and no fields. The pagoda tree is about 500 years old, 22 metres tall and up to 5.8 metres round, and its branches reach out far to all sides. It is a natural monument.",
+  "how_to_recognise": "You can recognise it by its several thick stems rising together from the base and its wide round crown, 22 metres tall. It stands behind a railing among the apartment blocks of Sinhyeon-dong.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362303150000"
+  ],
+  "access": "Free, always open. In a small fenced green among the flats.",
+  "location_precision": "confirmed",
+  "verify_notes": "OpenStreetMap and the heritage register are 2 m apart. Register gives girth 1.76 to 5.84 m. No dated visit beyond the register.",
+  "official_register": {
+   "name": "Natural Monument No. 315 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362303150000"
+  }
+ },
+ {
+  "place": "incheon",
+  "id": "inc_003",
+  "name": "The Gapgot Trifoliate Orange",
+  "species": "Trifoliate Orange (Citrus trifoliata)",
+  "age_estimate": "about 400 years",
+  "age_min": 350,
+  "age_max": 450,
+  "age_basis": "source",
+  "girth_cm": 212,
+  "height_m": 5.4,
+  "location": {
+   "address": "1015 Gapgot-ri, Ganghwa-eup, Ganghwa-gun, Incheon",
+   "latitude": 37.734367,
+   "longitude": 126.516543,
+   "neighbourhood": "Ganghwa island, by the war museum"
+  },
+  "story": "This thorny little tree was a weapon. Kings fled to Ganghwa island from the Mongols and later from the Manchus. Walls went up, and outside the walls trifoliate oranges were planted, because nobody gets through their thorns easily.\n\nThis one is thought to be a survivor, about 400 years old and 5.4 metres tall. It is as far north as the species will grow. When the first ones were planted, the court wanted detailed reports on how they were doing.",
+  "how_to_recognise": "You can recognise it by its long green thorns and low spreading crown, only 5.4 metres tall, inside a wooden fence. It stands on the slope beside the Ganghwa War Museum at Gapgot.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362300780000"
+  ],
+  "access": "At the Gapgotdondae fort, beside the Ganghwa War Museum. Expect a small entry fee.",
+  "location_precision": "confirmed",
+  "verify_notes": "Pin is the heritage register's; the museum is beside it. Photographs of the register are from 2015 and older; no newer dated sign of life checked.",
+  "official_register": {
+   "name": "Natural Monument No. 78 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362300780000"
+  }
+ },
+ {
+  "place": "incheon",
+  "id": "inc_004",
+  "name": "The Chamseongdan Hornbeam",
+  "species": "Korean Hornbeam (Carpinus turczaninovii)",
+  "age_estimate": "not documented",
+  "height_m": 4,
+  "location": {
+   "address": "Chamseongdan altar, Manisan, Hwado-myeon, Ganghwa-gun, Incheon",
+   "latitude": 37.615665,
+   "longitude": 126.429559,
+   "neighbourhood": "The summit of Manisan, Ganghwa island"
+  },
+  "story": "This hornbeam grows on top of a stone altar, on top of a mountain. The altar is Chamseongdan, where Dangun, the legendary founder of Korea, is said to have made offerings to heaven.\n\nThe tree is only 4 metres tall, with eight stems from one foot. Koreans like the species for bonsai. More than 900 steps lead up Manisan, on the island of Ganghwa.",
+  "how_to_recognise": "You can recognise it by its place, the only tree on the stone altar, 4 metres tall with eight stems from one base. It stands on the summit of Manisan.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305020000",
+   "https://www.openstreetmap.org/#map=19/37.615665/126.429559"
+  ],
+  "access": "Paid entry to the mountain (around KRW 2,000), open 09:00 to 18:00. A climb of more than 900 steps. The altar itself can be fenced off; the tree is seen from beside it.",
+  "location_precision": "approximate",
+  "verify_notes": "OpenStreetMap and the heritage register differ by 77 m; the pin is OpenStreetMap's. No age in the register.",
+  "official_register": {
+   "name": "Natural Monument No. 502 (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362305020000"
+  },
+  "location_site": {
+   "name": "Chamseongdan altar",
+   "radius_m": 40
+  },
+  "paid_entry": true
+ },
+ {
+  "place": "incheon",
+  "id": "inc_005",
+  "name": "The Yonggungsa Zelkovas",
+  "species": "Saw-leaf Zelkova (Zelkova serrata)",
+  "age_estimate": "about 1,300 years by tradition",
+  "age_min": 1300,
+  "age_max": 1300,
+  "age_basis": "source",
+  "girth_cm": 563,
+  "height_m": 20,
+  "location": {
+   "address": "199-1 Unnam-ro, Yeongjong island, Incheon",
+   "latitude": 37.497202,
+   "longitude": 126.528135,
+   "neighbourhood": "Yonggungsa temple, Yeongjong island"
+  },
+  "story": "Grandfather's branches all reach towards Grandmother. That is what people say of the two zelkovas at Yonggungsa, a small temple on the island where Incheon airport is.\n\nWomen who wanted a child came to drink from the temple spring and then prayed to the Grandfather tree. The trees are 20 metres tall and the trunk is 5.6 metres round. Their age is given as about 1,300 years, and nobody has proved it.",
+  "how_to_recognise": "You can recognise them by the pair in front of the temple, Grandfather with a hollow, knotted trunk 5.6 metres round and long props under its limbs. They stand at Yonggungsa on Yeongjong island.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300090000",
+   "https://encykorea.aks.ac.kr/Article/E0039409"
+  ],
+  "access": "Free, on the temple grounds.",
+  "location_precision": "approximate",
+  "verify_notes": "Encyclopedia of Korean Culture (updated October 2026): 20 m, 5.63 m, about 1,300 years estimated. Two trees; the pin is the register's point among other crowns.",
+  "official_register": {
+   "name": "Incheon Metropolitan City monument (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300090000"
+  },
+  "location_site": {
+   "name": "Yonggungsa temple yard",
+   "radius_m": 40
+  }
+ },
+ {
+  "place": "incheon",
+  "id": "inc_006",
+  "name": "The Bomunsa Juniper",
+  "species": "Chinese Juniper (Juniperus chinensis)",
+  "age_estimate": "about 700 years",
+  "age_min": 650,
+  "age_max": 750,
+  "age_basis": "source",
+  "girth_cm": 320,
+  "location": {
+   "address": "629-1 Maeeum-ri, Samsan-myeon, Ganghwa-gun, Incheon",
+   "latitude": 37.688928,
+   "longitude": 126.32136,
+   "neighbourhood": "Bomunsa temple, Seongmo island"
+  },
+  "story": "During the Korean War this juniper looked dead. Three years later it was green again, they say at the temple of Bomunsa.\n\nIt grows from a crack between big rocks, in front of a temple hall that is cut into a cave. The age is put at about 700 years. The trunk is 3.2 metres round and splits in two, and it is so twisted that people see a dragon in it.",
+  "how_to_recognise": "You can recognise it by its two twisted stems, which part 1.7 metres up, and the bare white rock behind it. It stands in front of the stone cave hall of Bomunsa temple.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300170000"
+  ],
+  "access": "On the temple grounds, open to visitors by day. Expect a small entry fee.",
+  "location_precision": "approximate",
+  "verify_notes": "One source, the heritage register. It gives a height of 20 m, which its own photographs of 2015 do not bear out, so no height is stated. Pin is the register's, not checked on the aerial.",
+  "official_register": {
+   "name": "Incheon Metropolitan City monument (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332300170000"
+  },
+  "location_site": {
+   "name": "The yard before the cave hall of Bomunsa",
+   "radius_m": 40
+  }
+ },
+ {
+  "place": "gwangju",
+  "id": "gwj_002",
+  "name": "The Chilseok-dong Ginkgo",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "about 650 years",
+  "age_min": 600,
+  "age_max": 700,
+  "age_basis": "source",
+  "girth_cm": 1300,
+  "height_m": 25,
+  "location": {
+   "address": "120 Chilseok-dong, Nam-gu, Gwangju",
+   "latitude": 35.068869,
+   "longitude": 126.837345,
+   "neighbourhood": "Chilseok-dong, Otdol village"
+  },
+  "story": "The village of Chilseok-dong lies in the shape of a resting ox, they say here, and this ginkgo was planted to tie the ox to.\n\nIt is the Grandmother of the village. The Grandfather is a pine on the hill behind. On the eve of the first full moon of the year the village holds a rite for both, and then its two halves fight Gossaum, a battle with giant loops of straw rope. The ginkgo is about 650 years old, 25 metres tall and 13 metres round in all.",
+  "how_to_recognise": "You can recognise it by its girth, 13 metres round in all, and the low stone wall around it at the edge of the rice fields. It stands in front of Otdol village in Chilseok-dong.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400100000"
+  ],
+  "access": "Free, always open, at the edge of the village.",
+  "location_precision": "confirmed",
+  "verify_notes": "Heritage register point falls on the crown on the aerial. 13 m is the whole circumference of the tree's base as the register words it. One source; no dated visit checked.",
+  "official_register": {
+   "name": "Gwangju Metropolitan City monument (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400100000"
+  },
+  "best_time": {
+   "months": [
+    11
+   ],
+   "kind": "autumn colour",
+   "label": "November, when the leaves turn yellow"
+  }
+ },
+ {
+  "place": "gwangju",
+  "id": "gwj_003",
+  "name": "The Yangnim Holly",
+  "species": "Horned Holly (Ilex cornuta)",
+  "age_estimate": "about 400 years",
+  "age_min": 350,
+  "age_max": 450,
+  "age_basis": "source",
+  "girth_cm": 120,
+  "height_m": 6,
+  "location": {
+   "address": "20 Jejung-ro 47beon-gil, Nam-gu, Gwangju",
+   "latitude": 35.138236,
+   "longitude": 126.91157,
+   "neighbourhood": "Yangnim-dong"
+  },
+  "story": "Hollies of this kind are usually bushes. This one is a tree, 6 metres tall and about 400 years old, and very large for its species.\n\nThe leaves are thick and shiny with a spine on every corner. In autumn the berries turn red, and they are still bright in the middle of winter. In Korea the species grows only in the warm south.",
+  "how_to_recognise": "You can recognise it by its stiff, shiny leaves, almost square, with a spine on each corner, on a tree 6 metres tall. It stands on Jejung-ro 47beon-gil in Yangnim-dong.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400170000",
+   "https://encykorea.aks.ac.kr/Article/E0035503"
+  ],
+  "access": "Free, from the street in Yangnim-dong.",
+  "location_precision": "approximate",
+  "verify_notes": "OpenStreetMap and the heritage register are 48 m apart; the pin is OpenStreetMap's. 1.2 m is the girth at the base. The Encyclopedia of Korean Culture lists it as a current city natural heritage.",
+  "official_register": {
+   "name": "Gwangju Metropolitan City monument (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400170000"
+  },
+  "location_site": {
+   "name": "Jejung-ro 47beon-gil, Yangnim-dong",
+   "radius_m": 50
+  },
+  "best_time": {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "kind": "fruit",
+   "label": "from late autumn into winter, when the berries are red"
+  }
+ },
+ {
+  "place": "gwangju",
+  "id": "gwj_004",
+  "name": "The Drum Willow of Wonsan-dong",
+  "species": "Giant Pussy Willow (Salix chaenomeloides)",
+  "age_estimate": "about 600 years",
+  "age_min": 570,
+  "age_max": 630,
+  "age_basis": "source",
+  "height_m": 15,
+  "location": {
+   "address": "579-1 Wonsan-dong, Nam-gu, Gwangju",
+   "latitude": 35.092243,
+   "longitude": 126.848226,
+   "neighbourhood": "Wonsan-dong"
+  },
+  "story": "Whenever a son of the Yi family passed the state exam, a drum was hung in this willow and there was a feast. The scholar Yi Seon-je planted it about 600 years ago, and he said that if the tree died, the family would fall.\n\nIn 1589 his descendant Yi Bal was killed in a purge, together with many of his relatives. The legend says that the willow withered too. When Yi Bal's name was cleared, it put out new leaves. There is a festival at the tree every year since 2019.",
+  "how_to_recognise": "You can recognise it by the round fenced bed it stands in, a single old willow about 15 metres tall. It stands by the village of Wonsan-dong, in the south of Gwangju.",
+  "verified_sources": [
+   "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400240000",
+   "https://dh.aks.ac.kr/~heritage/wiki/index.php/괘고정수"
+  ],
+  "access": "Free, always open.",
+  "location_precision": "approximate",
+  "verify_notes": "Register: 15 m, planted by Yi Seon-je (1389 to 1454). On the aerial the tree in the round bed looks hard pruned or bare, so its condition needs a visitor's eye. Pin is the register's.",
+  "official_register": {
+   "name": "Gwangju Metropolitan City monument (Korea Heritage Service)",
+   "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2332400240000"
+  },
+  "location_site": {
+   "name": "The round bed at Wonsan-dong",
+   "radius_m": 25
+  }
+ }
+]

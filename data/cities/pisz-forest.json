@@ -50,12 +50,18 @@
       "transport": "No public transport reaches the tree directly. Nearest access point is Pranie (the Galczynski museum), a few kilometres from Ruciane-Nida; reached on foot along the lakeshore trail or by car to the Orlik ranger's lodge.",
       "location_precision": "confirmed",
       "curation_status": "flagged",
-      "story": "This oak is named after Perkun, the thunder god of the Baltic peoples who once lived in these forests. A local legend says that the Prussians and Galindians held the tree sacred and left offerings at its foot.\n\nThe trunk is hollow, and there is said to be room inside for several people. One source gives its age as 600 to 800 years, without saying what that is based on. It is a protected nature monument, like the oak Dąb Dobko nearby, about 300 years old. The trail beside it follows places the poet Konstanty Ildefons Gałczyński knew. He used to write at the forester's lodge in Pranie.",
+      "story": "This oak is named after Perkun, the thunder god of the Baltic peoples who once lived in these forests. A local legend says that the Prussians and Galindians held the tree sacred and left offerings at its foot.\n\nThe trunk is hollow, and there is said to be room inside for several people. In June 2016 its branches were bare while the forest around it was in full leaf, so it is most likely dead, though still standing. One source gives its age as 600 to 800 years, without saying what that is based on. It is a protected nature monument, like the oak Dąb Dobko nearby, about 300 years old. The trail beside it follows places the poet Konstanty Ildefons Gałczyński knew. He used to write at the forester's lodge in Pranie.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/D%C4%85b_perkun_3.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Panek, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 3200,
+        "height": 4480,
+        "taken_month": 6,
+        "note": "The oak from foot to top in June, bare among trees in leaf, named in the caption, same photographer and day as the geotagged frame our pin comes from."
       },
       "how_to_recognise": "You can recognise it by its hollow trunk, reported wide enough for several people to stand inside. It stands beside the Sladami Galczynskiego trail near Lake Szelag Wielki in the Pisz Forest.",
       "best_time": {
@@ -71,7 +77,8 @@
         "url": null
       },
       "girth_cm": 530,
-      "height_m": 25
+      "height_m": 25,
+      "verify_notes": "Most likely a standing dead tree: three Commons photographs of 18 June 2016 show no leaves of its own, and a visitor quoted by odtur.pl calls it withered. Kept under the standing-dead exception in rules/research.md. Current state not confirmed."
     }
   ]
 }

@@ -4,13 +4,13 @@
   "status": "needs_curation",
   "intro": "Krasnystaw's most photographed tree is barely older than the people who vote for it. A boxelder maple in the town's market square grows almost flat to the ground before curving back up, a shape distinctive enough to have earned it a name, a plaque and, in 2018, Poland's national tree of the year title over trees many times its age.",
   "meta_description": "Krasnystaw's kneeling maple, bent almost flat to the ground, won Poland's Tree of the Year 2018 and reached Europe's shortlist in 2019.",
-  "question_meta": "Krasnystaw's notable tree is Klekace Drzewo, the kneeling maple on its market square, Poland's Tree of the Year 2018.",
-  "question_answer": "Klekace Drzewo, the kneeling tree, stands on Krasnystaw's market square (Rynek) in front of the town hall. It is a boxelder maple around 65 years old, 182 centimetres round and 9 metres tall, named for a trunk that leans almost to the ground before curving back up. It won Poland's national Drzewo Roku contest in 2018.",
-  "question_context": "Klekace Drzewo is not old by this site's usual standard, a boxelder maple planted around the 1950s or 1960s, and it ships here on fame rather than age. An on-site plaque, whose wording gave the tree its name, describes the shape that makes it recognisable: a trunk grown near-horizontal before curving back upright, coined from a poet's words. Nominated by the local Krasnystaw Ecological Movement Viridis, it won the 2018 Drzewo Roku contest with 4,131 public votes, beating Krakow's Dab Henryka, the Ustrobniak Oak of Podkarpackie and a rival Dab Bartek from Wielkopolskie. It went on to the European Tree of the Year 2019 shortlist, competing against twelve other national champions; one search summary reported it placed sixth in that contest, a figure this site has not independently confirmed. The town has adopted it as a civic symbol, printing it on a small run of postal stamps. It grows on the Rynek, Krasnystaw's central market square, beside the town hall and a fountain, fully open and free to see at any time.",
+  "question_meta": "Krasnystaw's notable tree is Klęczące Drzewo, the kneeling maple on its market square, Poland's Tree of the Year 2018.",
+  "question_answer": "Klęczące Drzewo, the kneeling tree, stands on Krasnystaw's market square (Rynek) in front of the town hall. It is a boxelder maple around 65 years old, 182 centimetres round and 9 metres tall, named for a trunk that leans almost to the ground before curving back up. It won Poland's national Drzewo Roku contest in 2018.",
+  "question_context": "Klęczące Drzewo is not old by this site's usual standard, a boxelder maple planted around the 1950s or 1960s, and it ships here on fame rather than age. An on-site plaque, whose wording gave the tree its name, describes the shape that makes it recognisable: a trunk grown near-horizontal before curving back upright, coined from a poet's words. Nominated by the local Krasnystaw Ecological Movement Viridis, it won the 2018 Drzewo Roku contest with 4,131 public votes, beating Krakow's Dab Henryka, the Ustrobniak Oak of Podkarpackie and a rival Dab Bartek from Wielkopolskie. It went on to the European Tree of the Year 2019 shortlist, competing against twelve other national champions; one search summary reported it placed sixth in that contest, a figure this site has not independently confirmed. The town has adopted it as a civic symbol, printing it on a small run of postal stamps. It grows on the Rynek, Krasnystaw's central market square, beside the town hall and a fountain, fully open and free to see at any time.",
   "faq": [
     {
       "q": "What is the Kneeling Tree in Krasnystaw?",
-      "a": "Klekace Drzewo is a boxelder maple on the town's market square whose trunk bends almost to the ground before curving back up. It won Poland's Tree of the Year in 2018."
+      "a": "Klęczące Drzewo is a boxelder maple on the town's market square whose trunk bends almost to the ground before curving back up. It won Poland's Tree of the Year in 2018."
     },
     {
       "q": "How old is it?",
@@ -25,7 +25,7 @@
   "trees": [
     {
       "id": "krs_001",
-      "name": "The Kneeling Tree (Klekace Drzewo)",
+      "name": "The Kneeling Tree (Klęczące Drzewo)",
       "species": "Box Elder (Acer negundo)",
       "age_estimate": "roughly 65 years",
       "age_min": 55,
@@ -51,7 +51,7 @@
         "type": "own_place",
         "place": "Krasnystaw, Lubelskie Voivodeship"
       },
-      "story": "The trunk of this maple bends down almost to the ground and then curves back up. The town named it Klekace Drzewo, the kneeling tree, after the words of a poet, and locals just call it the bent tree.\n\nIt is a box elder, around 65 years old and 9 metres tall. In 2018 it won Poland's Tree of the Year with 4,131 votes, ahead of several famous oaks, and the next year it was in the European final. It has also been on a postage stamp.",
+      "story": "The trunk of this maple bends down almost to the ground and then curves back up. The town named it Klęczące Drzewo, the kneeling tree, after the words of a poet, and locals just call it the bent tree.\n\nIt is a box elder, around 65 years old and 9 metres tall. In 2018 it won Poland's Tree of the Year with 4,131 votes, ahead of several famous oaks, and the next year it was in the European final. It has also been on a postage stamp.",
       "photo": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/2019_Kneeling_tree_PL.jpg",
         "license": "CC BY-SA 4.0",
