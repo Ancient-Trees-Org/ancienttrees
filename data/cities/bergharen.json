@@ -1,0 +1,61 @@
+{
+  "city": "Bergharen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This lime blew over in 1964 and simply grew back from its own stump. It is known as the holy lime, or Heilig Bumke, and stands beside the chapel of Mary on the Kapelberg, where people have tied ribbons to the trees. The national register dates the original tree to the seventeenth century. What stands here today is 22 metres high and in good health.",
+  "meta_description": "The Holy Lime of Bergharen in Bergharen: a small-leaved lime, roughly 325 to 425 years old.",
+  "question_meta": "The Holy Lime of Bergharen in Bergharen: a small-leaved lime, roughly 325 to 425 years old.",
+  "question_answer": "The oldest tree on our map in Bergharen is the Holy Lime of Bergharen. It is a small-leaved lime, roughly 325 to 425 years old.",
+  "question_context": "The Holy Lime of Bergharen stands at this address: Kapelberg, by the chapel of Mary, Bergharen. Free, on the wooded hill beside the chapel. A track leads up to it. The small-leaved lime has small heart-shaped leaves with tufts of rust-coloured hair underneath. It flowers in early July. A lime sprouts easily from its base, so a trunk that falls does not have to be the end of the tree. An inspector last visited the Holy Lime of Bergharen in May 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "bgh_001",
+  "faq": [
+    {
+      "q": "Can you visit the Holy Lime of Bergharen?",
+      "a": "Free, on the wooded hill beside the chapel. A track leads up to it."
+    },
+    {
+      "q": "How do you recognise the Holy Lime of Bergharen?",
+      "a": "You can recognise it by its base, where the new tree has grown up out of the old stump. It stands on the Kapelberg, on the wooded side of the chapel of Mary."
+    }
+  ],
+  "hero_tree_id": "bgh_001",
+  "trees": [
+    {
+      "id": "bgh_001",
+      "name": "The Holy Lime of Bergharen",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "age_estimate": "roughly 325 to 425 years",
+      "age_min": 326,
+      "age_max": 426,
+      "age_basis": "source",
+      "girth_cm": 523,
+      "height_m": 22,
+      "location": {
+        "address": "Kapelberg, by the chapel of Mary, Bergharen",
+        "latitude": 51.855648,
+        "longitude": 5.675403,
+        "neighbourhood": "Wijchen, Gelderland"
+      },
+      "story": "This lime blew over in 1964 and simply grew back from its own stump. It is known as the holy lime, or Heilig Bumke, and stands beside the chapel of Mary on the Kapelberg, where people have tied ribbons to the trees.\n\nThe national register dates the original tree to the seventeenth century. What stands here today is 22 metres high and in good health.",
+      "how_to_recognise": "You can recognise it by its base, where the new tree has grown up out of the old stump. It stands on the Kapelberg, on the wooded side of the chapel of Mary.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1677841&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1677841&outFields=*&f=json"
+      },
+      "access": "Free, on the wooded hill beside the chapel. A track leads up to it.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1677841, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1677841, status 3 (monumental, not dead). Last inspected 2026-05-19, condition: Goed. Planted band 1600-1700. Visitable: ja, owner category religieuze instantie.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

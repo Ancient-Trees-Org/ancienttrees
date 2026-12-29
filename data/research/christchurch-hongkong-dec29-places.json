@@ -1,0 +1,24 @@
+{
+ "lyttelton": {
+  "city": "Lyttelton",
+  "country": "New Zealand",
+  "status": "needs_curation",
+  "intro": "Lyttelton is the port of Christchurch, on the other side of the hills, and its old trees stand around the harbour. Children climb a cypress above the town. In Governors Bay grow the blue gums that are said to have been sold as vegetable seed. Across the water, in Orton Bradley Park, a mountain ash stands 52 metres high, near a brown barrel that is the champion of its kind in New Zealand.",
+  "meta_description": "Old trees around Lyttelton Harbour: a mountain ash 52 metres tall in Orton Bradley Park, the blue gums of Governors Bay and two great cypresses.",
+  "question_meta": "The cypress beside the road in Cass Bay, planted in 1899, is the oldest tree around Lyttelton Harbour with a known planting year on our map.",
+  "question_answer": "The oldest tree with a known planting year on our map of Lyttelton is the cypress on Park Terrace in Cass Bay. E. Sinclair planted it in 1899. The blue gum on Jetty Road in Governors Bay may be older.",
+  "question_context": "John Dyer settled in Governors Bay in 1851, and a local historian says he raised the first blue gums there from seed off a ship from Hobart. Nobody knows for certain which of today's trees are his. In Orton Bradley Park most of the great trees go back to Orton Bradley, who took over the farm in 1892 and planted 150 species. He left the park in trust in 1943, and its entrance fee still pays for the tracks and buildings. The mountain ash stands beside the drive, and the brown barrel is further up the valley by the creek. The two cypresses, in Cass Bay and above Lyttelton, are close to the town. The one above the port is a favourite climbing tree of local children, and the one in Cass Bay has stood beside the road since 1899. Governors Bay is further along the harbour, with the gum on Jetty Road and the oak of St Cuthbert's about a kilometre apart, and Orton Bradley Park is about 40 minutes by car from Christchurch.",
+  "faq": [
+   {
+    "q": "What is the biggest tree around Lyttelton Harbour?",
+    "a": "The mountain ash in Orton Bradley Park, of the trees on our map. It is 52.6 metres tall and 12.6 metres round."
+   },
+   {
+    "q": "Do I have to pay to see the trees?",
+    "a": "Only in Orton Bradley Park, about 5 dollars for an adult and 10 for a full car. The others are free to see."
+   }
+  ],
+  "oldest_tree_id": "lth_002",
+  "hero_tree_id": "lth_005"
+ }
+}

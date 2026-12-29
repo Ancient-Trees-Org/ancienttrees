@@ -1,0 +1,60 @@
+{
+  "city": "Libeek",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "People once nailed the clothes of the sick to this lime in the hope that they would get better, so the story goes. It stands alone at a crossing of dirt roads, right on the border between the Netherlands and Belgium. It was planted as a boundary tree, in the eighteenth century according to the Dutch register, where the land of Dalhem met the land of Valkenburg.",
+  "meta_description": "The Huuskesboom in Libeek: a common lime, roughly 225 to 275 years old.",
+  "question_meta": "The Huuskesboom in Libeek: a common lime, roughly 225 to 275 years old.",
+  "question_answer": "The oldest tree on our map in Libeek is the Huuskesboom. It is a common lime, roughly 225 to 275 years old.",
+  "question_context": "The Huuskesboom stands at this address: Groeneweg, at the crossing of dirt roads on the Belgian border, Libeek. Free, at a crossing of public dirt roads. The common lime is a natural cross between the large-leaved and the small-leaved lime. Its flowers smell strongly in early summer and draw bees. A lime sprouts easily from its base and from old wood, so it can recover from damage that would finish other trees. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Huuskesboom in May 2023. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "lib_001",
+  "faq": [
+    {
+      "q": "Can you visit the Huuskesboom?",
+      "a": "Free, at a crossing of public dirt roads."
+    },
+    {
+      "q": "How do you recognise the Huuskesboom?",
+      "a": "You can recognise it by its place: a single large lime where dirt roads meet in the open fields, exactly on the border."
+    }
+  ],
+  "hero_tree_id": "lib_001",
+  "trees": [
+    {
+      "id": "lib_001",
+      "name": "The Huuskesboom",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "roughly 225 to 275 years",
+      "age_min": 226,
+      "age_max": 276,
+      "age_basis": "source",
+      "location": {
+        "address": "Groeneweg, at the crossing of dirt roads on the Belgian border, Libeek",
+        "latitude": 50.782841,
+        "longitude": 5.769242,
+        "neighbourhood": "Eijsden-Margraten, Limburg"
+      },
+      "story": "People once nailed the clothes of the sick to this lime in the hope that they would get better, so the story goes. It stands alone at a crossing of dirt roads, right on the border between the Netherlands and Belgium.\n\nIt was planted as a boundary tree, in the eighteenth century according to the Dutch register, where the land of Dalhem met the land of Valkenburg. The name comes from a little house, a huuske, that used to stand here. The heritage inventory on the Belgian side lists it too.",
+      "how_to_recognise": "You can recognise it by its place: a single large lime where dirt roads meet in the open fields, exactly on the border.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684374&outFields=*&f=json",
+        "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/132382"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684374&outFields=*&f=json"
+      },
+      "access": "Free, at a crossing of public dirt roads.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1684374, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1684374, status 3 (monumental, not dead). Last inspected 2023-05-13, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

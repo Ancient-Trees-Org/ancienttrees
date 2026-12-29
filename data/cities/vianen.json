@@ -1,0 +1,61 @@
+{
+  "city": "Vianen",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A sea captain lies under this beech. J. Carpentier died on 11 October 1829 and was buried here with his wife, and the tree planted on their grave is slowly growing over it. People call it the Capitein ter Zee. It is 7.45 metres round, one of the thickest beeches in the Netherlands, and its crown is 32 metres across.",
+  "meta_description": "The Sea Captain's Beech in Vianen: a copper beech, just under 200 years old.",
+  "question_meta": "The Sea Captain's Beech in Vianen: a copper beech, just under 200 years old.",
+  "question_answer": "The oldest tree on our map in Vianen is the Sea Captain's Beech. It is a copper beech, just under 200 years old.",
+  "question_context": "The Sea Captain's Beech stands at this address: General cemetery, Sparrendreef, Vianen. Free, in the general cemetery. The copper beech is an ordinary beech with dark red leaves, and it was a favourite in Dutch parks and gardens in the nineteenth century. The colour is strongest in May, when the leaves are new. A beech has thin, smooth bark and shallow roots, so it suffers quickly when the ground around it is packed down. An inspector last visited the Sea Captain's Beech in May 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "vnn_001",
+  "faq": [
+    {
+      "q": "Can you visit the Sea Captain's Beech?",
+      "a": "Free, in the general cemetery."
+    },
+    {
+      "q": "How do you recognise the Sea Captain's Beech?",
+      "a": "You can recognise it by the dark red crown, 32 metres across, over the old graves. The trunk is 7.45 metres round and has the captain's grave at its foot."
+    }
+  ],
+  "hero_tree_id": "vnn_001",
+  "trees": [
+    {
+      "id": "vnn_001",
+      "name": "The Sea Captain's Beech",
+      "species": "Copper Beech (Fagus sylvatica 'Atropunicea')",
+      "age_estimate": "just under 200 years",
+      "age_min": 190,
+      "age_max": 200,
+      "age_basis": "source",
+      "girth_cm": 745,
+      "height_m": 22,
+      "location": {
+        "address": "General cemetery, Sparrendreef, Vianen",
+        "latitude": 51.986776,
+        "longitude": 5.086962,
+        "neighbourhood": "Vijfheerenlanden, Utrecht"
+      },
+      "story": "A sea captain lies under this beech. J. Carpentier died on 11 October 1829 and was buried here with his wife, and the tree planted on their grave is slowly growing over it. People call it the Capitein ter Zee.\n\nIt is 7.45 metres round, one of the thickest beeches in the Netherlands, and its crown is 32 metres across.",
+      "how_to_recognise": "You can recognise it by the dark red crown, 32 metres across, over the old graves. The trunk is 7.45 metres round and has the captain's grave at its foot.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678090&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1678090&outFields=*&f=json"
+      },
+      "access": "Free, in the general cemetery.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1678090, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1678090, status 3 (monumental, not dead). Last inspected 2025-05-07, condition: Goed. Planted band 1820-1830. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

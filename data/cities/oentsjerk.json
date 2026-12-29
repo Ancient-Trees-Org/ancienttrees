@@ -1,0 +1,98 @@
+{
+  "city": "Oentsjerk",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Two oaks stand about five hundred metres apart in the estate parks of Oentsjerk: one beside the grave of a horse that saved its rider at the Berezina, the other perhaps the oldest oak in Friesland. Next to this oak lies a horse. It carried Colonel Willem Hendrik Heemstra across the Berezina when Napoleon's army fled Russia, and he gave it a grave in his park in Friesland to thank it for his life.",
+  "meta_description": "The Oak at the Horse Grave in Oentsjerk: a pedunculate oak, roughly 200 years old.",
+  "question_meta": "The Oak at the Horse Grave in Oentsjerk: a pedunculate oak, roughly 200 years old.",
+  "question_answer": "The oldest tree on our map in Oentsjerk is the Oak of Stania State. It is a pedunculate oak, roughly 275 to 325 years old.",
+  "question_context": "The Oak at the Horse Grave stands at this address: Heemstrapark, north side, Rengersweg 64, Oentsjerk. Free, beside a path in the park. You can recognise it by the heavy trunk, 4.43 metres round. It stands to the right of the country house as you face it, beside the pond and the footpath. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Oak at the Horse Grave in April 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "ojk_002",
+  "faq": [
+    {
+      "q": "Can you visit the Oak at the Horse Grave?",
+      "a": "Free, beside a path in the park."
+    },
+    {
+      "q": "How do you recognise the Oak at the Horse Grave?",
+      "a": "You can recognise it by the horse's grave beside it and by its crown, which has grown to one side. It stands on the north side of the Heemstrapark."
+    }
+  ],
+  "hero_tree_id": "ojk_001",
+  "trees": [
+    {
+      "id": "ojk_001",
+      "name": "The Oak at the Horse Grave",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 200 years",
+      "age_min": 196,
+      "age_max": 206,
+      "age_basis": "source",
+      "girth_cm": 372,
+      "height_m": 22,
+      "location": {
+        "address": "Heemstrapark, north side, Rengersweg 64, Oentsjerk",
+        "latitude": 53.253084,
+        "longitude": 5.896759,
+        "neighbourhood": "Tytsjerksteradiel, Friesland"
+      },
+      "story": "Next to this oak lies a horse. It carried Colonel Willem Hendrik Heemstra across the Berezina when Napoleon's army fled Russia, and he gave it a grave in his park in Friesland to thank it for his life.\n\nThe oak dates from about the same time and may have been planted with the grave. It is 3.72 metres round, with a crown that has grown to one side.",
+      "how_to_recognise": "You can recognise it by the horse's grave beside it and by its crown, which has grown to one side. It stands on the north side of the Heemstrapark.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695182&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1695182&outFields=*&f=json"
+      },
+      "access": "Free, beside a path in the park.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1695182, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1695182, status 3 (monumental, not dead). Last inspected 2025-04-16, condition: Redelijk. Planted band 1820-1830. Visitable: ja, owner category publiekrechtelijke organisatie.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "ojk_002",
+      "name": "The Oak of Stania State",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 275 to 325 years",
+      "age_min": 276,
+      "age_max": 326,
+      "age_basis": "source",
+      "girth_cm": 443,
+      "height_m": 20,
+      "location": {
+        "address": "Stania State estate, Rengersweg 98b, Oentsjerk",
+        "latitude": 53.257143,
+        "longitude": 5.898843,
+        "neighbourhood": "Tytsjerksteradiel, Friesland"
+      },
+      "story": "This may be the oldest oak in Friesland, planted between 1700 and 1750 by the national register's estimate. It was already well grown when Lucas Pieters Roodbaard redrew the park around it in the nineteenth century, with its curved ponds and winding paths.\n\nThe trunk is 4.43 metres round. The oak at the horse grave is about five hundred metres to the south.",
+      "how_to_recognise": "You can recognise it by the heavy trunk, 4.43 metres round. It stands to the right of the country house as you face it, beside the pond and the footpath.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682959&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682959&outFields=*&f=json"
+      },
+      "access": "Free, beside a footpath on the estate.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1682959, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1682959, status 3 (monumental, not dead). Last inspected 2025-04-16, condition: Redelijk. Planted band 1700-1750. Visitable: ja, owner category staatsbosbeheer.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

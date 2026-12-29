@@ -1,0 +1,61 @@
+{
+  "city": "Beltrum",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "In 2008 this sweet chestnut won a contest for the tree with the X factor, and the mayor came to hand over the prize, with music. It was planted in 1853, when the parish garden was laid out shortly after the church was built. It is now 7.09 metres round, which is a great deal for a tree of that age.",
+  "meta_description": "The Chestnut of Beltrum in Beltrum: a sweet chestnut, about 173 years old.",
+  "question_meta": "The Chestnut of Beltrum in Beltrum: a sweet chestnut, about 173 years old.",
+  "question_answer": "The oldest tree on our map in Beltrum is the Chestnut of Beltrum. It is a sweet chestnut, about 173 years old.",
+  "question_context": "The Chestnut of Beltrum stands at this address: By the Catholic church, corner of Dorpsstraat and Meester Nelissenstraat, Beltrum. Free, on the church square. The sweet chestnut comes from southern Europe and has long been planted in the Netherlands. It flowers in early summer, and the nuts fall in October in very prickly husks. The bark of an old one often twists around the trunk in long ridges. An inspector last visited the Chestnut of Beltrum in January 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "blr_001",
+  "faq": [
+    {
+      "q": "Can you visit the Chestnut of Beltrum?",
+      "a": "Free, on the church square."
+    },
+    {
+      "q": "How do you recognise the Chestnut of Beltrum?",
+      "a": "You can recognise it by the bench built all the way round its trunk, which is 7.09 metres round. It stands on the square in front of the Catholic church."
+    }
+  ],
+  "hero_tree_id": "blr_001",
+  "trees": [
+    {
+      "id": "blr_001",
+      "name": "The Chestnut of Beltrum",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "about 173 years",
+      "age_min": 173,
+      "age_max": 173,
+      "age_basis": "source",
+      "girth_cm": 709,
+      "height_m": 17,
+      "location": {
+        "address": "By the Catholic church, corner of Dorpsstraat and Meester Nelissenstraat, Beltrum",
+        "latitude": 52.067099,
+        "longitude": 6.563097,
+        "neighbourhood": "Berkelland, Gelderland"
+      },
+      "story": "In 2008 this sweet chestnut won a contest for the tree with the X factor, and the mayor came to hand over the prize, with music. It was planted in 1853, when the parish garden was laid out shortly after the church was built.\n\nIt is now 7.09 metres round, which is a great deal for a tree of that age. The square was closed to cars around 2007 and a bench was built round the trunk. Its neighbour, a copper beech just as old, was felled in 2018.",
+      "how_to_recognise": "You can recognise it by the bench built all the way round its trunk, which is 7.09 metres round. It stands on the square in front of the Catholic church.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684328&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1684328&outFields=*&f=json"
+      },
+      "access": "Free, on the church square.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1684328, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1684328, status 3 (monumental, not dead). Last inspected 2025-01-08, condition: Goed. Planted band 1850-1860. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

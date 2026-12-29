@@ -1,0 +1,60 @@
+{
+  "city": "'s-Graveland",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "A poem from 1783 already describes this lime, with its seven trunks reaching for the clouds in front of the farmhouse. People named it after the seven provinces that made up the Dutch Republic. It goes back to 1724, on an estate where the farmhouse dates from 1636. Either somebody planted seven limes together, or one tree broke off and seven stems came up from the stump.",
+  "meta_description": "The Seven Provinces Lime in 's-Graveland: a common lime, about 302 years old.",
+  "question_meta": "The Seven Provinces Lime in 's-Graveland: a common lime, about 302 years old.",
+  "question_answer": "The oldest tree on our map in 's-Graveland is the Seven Provinces Lime. It is a common lime, about 302 years old.",
+  "question_context": "The Seven Provinces Lime stands at this address: In front of the Stofbergen farm, Hilverbeek estate, 's-Graveland. Free, beside a public path on the Hilverbeek estate. The farmhouse behind it is private. The common lime is a natural cross between the large-leaved and the small-leaved lime. Its flowers smell strongly in early summer and draw bees. A lime sprouts easily from its base and from old wood, so it can recover from damage that would finish other trees. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Seven Provinces Lime in September 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "sgv_001",
+  "faq": [
+    {
+      "q": "Can you visit the Seven Provinces Lime?",
+      "a": "Free, beside a public path on the Hilverbeek estate. The farmhouse behind it is private."
+    },
+    {
+      "q": "How do you recognise the Seven Provinces Lime?",
+      "a": "You can recognise it by its seven trunks, which split just above the ground. It stands in front of the Stofbergen farmhouse."
+    }
+  ],
+  "hero_tree_id": "sgv_001",
+  "trees": [
+    {
+      "id": "sgv_001",
+      "name": "The Seven Provinces Lime",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "about 302 years",
+      "age_min": 302,
+      "age_max": 302,
+      "age_basis": "source",
+      "girth_cm": 614,
+      "location": {
+        "address": "In front of the Stofbergen farm, Hilverbeek estate, 's-Graveland",
+        "latitude": 52.241634,
+        "longitude": 5.137181,
+        "neighbourhood": "Wijdemeren, North Holland"
+      },
+      "story": "A poem from 1783 already describes this lime, with its seven trunks reaching for the clouds in front of the farmhouse. People named it after the seven provinces that made up the Dutch Republic.\n\nIt goes back to 1724, on an estate where the farmhouse dates from 1636. Either somebody planted seven limes together, or one tree broke off and seven stems came up from the stump. Nobody knows which.",
+      "how_to_recognise": "You can recognise it by its seven trunks, which split just above the ground. It stands in front of the Stofbergen farmhouse.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681714&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1681714&outFields=*&f=json"
+      },
+      "access": "Free, beside a public path on the Hilverbeek estate. The farmhouse behind it is private.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1681714, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1681714, status 3 (monumental, not dead). Last inspected 2026-09-09, condition: None. Planted band 1700-1750. Visitable: ja, owner category natuurbeschermingsorganisatie.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "city": "Breklenkamp",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This oak grows straight through the roof of a pigsty. Around 1900 a farmer called Scholten asked the baroness of Twickel if he could extend his bakehouse, which dates from 1738. She refused, because an oak would have to be cut down for it. He was allowed to build around the tree. So the roof tiles were laid round the trunk, and there was room for three or four pigs.",
+  "meta_description": "The Oak Through the Roof in Breklenkamp: a pedunculate oak, roughly 210 years old.",
+  "question_meta": "The Oak Through the Roof in Breklenkamp: a pedunculate oak, roughly 210 years old.",
+  "question_answer": "The oldest tree on our map in Breklenkamp is the Oak Through the Roof. It is a pedunculate oak, roughly 210 years old.",
+  "question_context": "The Oak Through the Roof stands at this address: By the bakhoes of Erve Scholten, Jonkershoesweg 4, Breklenkamp. Free. The oak is on a farmyard of the Twickel estate where visitors are welcome. People live there, so keep to the tree. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Oak Through the Roof in October 2025. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "bkx_001",
+  "faq": [
+    {
+      "q": "Can you visit the Oak Through the Roof?",
+      "a": "Free. The oak is on a farmyard of the Twickel estate where visitors are welcome. People live there, so keep to the tree."
+    },
+    {
+      "q": "How do you recognise the Oak Through the Roof?",
+      "a": "You can recognise it at once: the trunk comes up through the tiled roof of the old bakehouse, the bakhoes."
+    }
+  ],
+  "hero_tree_id": "bkx_001",
+  "trees": [
+    {
+      "id": "bkx_001",
+      "name": "The Oak Through the Roof",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 210 years",
+      "age_min": 206,
+      "age_max": 216,
+      "age_basis": "source",
+      "girth_cm": 455,
+      "height_m": 25,
+      "location": {
+        "address": "By the bakhoes of Erve Scholten, Jonkershoesweg 4, Breklenkamp",
+        "latitude": 52.438847,
+        "longitude": 6.967702,
+        "neighbourhood": "Dinkelland, Overijssel"
+      },
+      "story": "This oak grows straight through the roof of a pigsty. Around 1900 a farmer called Scholten asked the baroness of Twickel if he could extend his bakehouse, which dates from 1738. She refused, because an oak would have to be cut down for it. He was allowed to build around the tree.\n\nSo the roof tiles were laid round the trunk, and there was room for three or four pigs. The oak has since survived lightning as well. In October 2025 a heavy limb broke out high in the crown.",
+      "how_to_recognise": "You can recognise it at once: the trunk comes up through the tiled roof of the old bakehouse, the bakhoes.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688367&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688367&outFields=*&f=json"
+      },
+      "access": "Free. The oak is on a farmyard of the Twickel estate where visitors are welcome. People live there, so keep to the tree.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1688367, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1688367, status 3 (monumental, not dead). Last inspected 2025-10-30, condition: Matig. Planted band 1810-1820. Visitable: ja, owner category stichting.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
