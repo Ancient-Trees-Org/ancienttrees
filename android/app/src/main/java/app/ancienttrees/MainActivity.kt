@@ -678,7 +678,10 @@ private fun App(link: Uri?, onLinkRead: () -> Unit, launch: LaunchArgs = LaunchA
             }
             app.ancienttrees.account.Push.To.Add -> openCollect()
             app.ancienttrees.account.Push.To.Visitors -> nav.push(app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Visitors))
-            else -> nav.push(app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Activity))
+            else -> app.ancienttrees.ui.Page.Discover(app.ancienttrees.ui.DiscoverPage.Activity).let {
+                // Already open: the same page with its news, never a second one (ContentView.swift).
+                if (nav.top == it) app.ancienttrees.ui.ActivityStore.show { account.fresh()?.accessToken } else nav.push(it)
+            }
         }
         app.ancienttrees.account.Push.tapped = null
     }

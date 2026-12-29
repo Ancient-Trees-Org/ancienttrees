@@ -877,6 +877,13 @@ struct ContentView: View {
                 tab = 2
                 return
             }
+            // A NOTIFICATION TAPPED WITH ACTIVITY ALREADY OPEN: the same page with its
+            // news, never a second one over it.
+            if new == .activity, path(tab).wrappedValue.last == .activity {
+                navigator.push = nil
+                Task { await ActivityStore.shared.show(account) }
+                return
+            }
             path(tab).wrappedValue.append(new)
             navigator.push = nil
         }

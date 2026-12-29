@@ -5,27 +5,28 @@
     <string name="activity_new_label">Activité, nouveau</string>
     <string name="activity_day_new">Nouveau</string>
     <string name="activity_day_earlier">Plus tôt</string>
-    <string name="activity_empty">Rien pour l\'instant. Quand quelqu\'un met un cœur à l\'une de tes photos ou s\'abonne à toi, ça s\'affiche ici.</string>
+    <string name="activity_empty">Rien pour l\'instant. Les j\'aime, les nouveaux abonnés et les arbres que tu as ajoutés s\'affichent ici.</string>
     <string name="activity_followed">**%1$s** s\'est abonné à toi.</string>
+    <string name="activity_tree_live">Ton arbre **%1$s** est sur la carte.</string>
     <string name="activity_a_tree">un arbre</string>
-    <string name="activity_heart_one">**%1$s** a mis un cœur à ta photo de **%2$s**.</string>
-    <string name="activity_heart_two">**%1$s** et **%2$s** ont mis un cœur à ta photo de **%3$s**.</string>
+    <string name="activity_heart_one">**%1$s** aime ta photo de **%2$s**.</string>
+    <string name="activity_heart_two">**%1$s** et **%2$s** aiment ta photo de **%3$s**.</string>
     <plurals name="activity_heart_many">
-        <item quantity="one">**%1$s** et **%2$d autre** ont mis un cœur à ta photo de **%3$s**.</item>
-        <item quantity="other">**%1$s** et **%2$d autres** ont mis un cœur à ta photo de **%3$s**.</item>
+        <item quantity="one">**%1$s** et **%2$d autre** aiment ta photo de **%3$s**.</item>
+        <item quantity="other">**%1$s** et **%2$d autres** aiment ta photo de **%3$s**.</item>
     </plurals>
-    <string name="likes_you_liked">Tu as aimé cette photo</string>
+    <string name="likes_you_liked">Tu aimes cette photo</string>
     <string name="likes_note_like">Aimer cette note</string>
-    <string name="likes_note_you_liked">Tu as aimé cette note</string>
+    <string name="likes_note_you_liked">Tu aimes cette note</string>
     <string name="likes_like">Aimer cette photo</string>
     <string name="likes_you">Toi</string>
     <plurals name="likes_hearts">
-        <item quantity="one">%1$d cœur</item>
-        <item quantity="other">%1$d cœurs</item>
+        <item quantity="one">%1$d j\'aime</item>
+        <item quantity="other">%1$d j\'aime</item>
     </plurals>
     <plurals name="likes_see_who">
-        <item quantity="one">%1$d cœur. Voir qui a mis un cœur</item>
-        <item quantity="other">%1$d cœurs. Voir qui a mis un cœur</item>
+        <item quantity="one">%1$d j\'aime. Voir qui aime</item>
+        <item quantity="other">%1$d j\'aime. Voir qui aime</item>
     </plurals>
     <string name="search_lane_top">Meilleurs résultats</string>
     <string name="search_lane_places">Lieux</string>
