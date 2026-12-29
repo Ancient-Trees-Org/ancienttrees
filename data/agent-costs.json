@@ -17990,6 +17990,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "ballarat, learmonth",
+      "tokens": 330000,
+      "trees": 21,
+      "note": "An estimate by the session, no agents. About 16,000 a tree. One of 21 with a photograph. Reading the whole register and the heritage records cost most."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "christchurch, lyttelton, akaroa, hong kong",
       "tokens": 230000,
@@ -18043,6 +18051,14 @@
       "tokens": 520000,
       "trees": 53,
       "note": "Staged, then published on Hidde's yes. Estimate by the session, no agents, about 8 to 9k a tree. The national register sorted by species, then Czech Wikipedia in one batch and the state aerial photographs for all 130 on the shortlist."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "bulgaria register",
+      "tokens": 450000,
+      "trees": 94,
+      "note": "An estimate by the session, no agents. About 4,800 a tree. The place texts and titles come from a script; the stories were written by hand. Over the 400k asked for."
     },
     {
       "date": "2026-12-29",

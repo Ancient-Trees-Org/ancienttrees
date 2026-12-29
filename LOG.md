@@ -136,6 +136,14 @@
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
 - About 300k tokens, some 9k per tree.
 
+## 2026-12-29 session: Ballarat and Learmonth in Australia, 21 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Two new places: Ballarat with 17 trees (Buninyong and Mount Helen included) and Learmonth with 4. Out of the city's register of 150 rows. The best: the Corroboree Tree that a street in Buninyong goes around, the elm W. G. Grace is said to have planted in 1874, and the oak in Buninyong that was saved with bark grafts after somebody cut it all the way around.
+- **Sign of life**: an aerial photograph of December 2024 for nearly all. The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
+- **One has a photograph** (the blue gum of Scott Parade, public domain, looked at).
+- **Weak spots**: two pins are approximate (the royal firs, the split carob). Nine trees rest on the register alone. The firs have no sign of life after the 2021 storm except dark crowns from the air.
+- **Held back** with the reason: 16 leads in data/leads/ballarat.json, first the Exeter elm, which looks grey from the air.
+
 ## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
 
 - **In the app after the next deploy, no web pages**: Christchurch 12 to 22 trees, Lyttelton new with 6, Akaroa 2 to 7, Hong Kong 23 to 29. Hidde saw the list first and said all 27. Among them the oak from Gallipoli, the 52 metre mountain ash of Orton Bradley Park, the rātā that came in a matchbox and the hollow tree of Lai Chi Wo.
