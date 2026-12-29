@@ -19,8 +19,9 @@ class State(unittest.TestCase):
         d = self.dir.name
         self.patches = [mock.patch.object(ds, "STATE", os.path.join(d, "state.json")),
                         mock.patch.object(ds, "CHANGED", os.path.join(d, "changed.json")),
+                        mock.patch.object(ds, "behind", lambda: list(self.late)),
                         mock.patch.object(ds, "prints", lambda: dict(self.files))]
-        self.files = {"a": "1"}
+        self.files, self.late = {"a": "1"}, []
         for p in self.patches:
             p.start()
         self.yesterday = (datetime.datetime.now(datetime.timezone.utc).date()
@@ -49,6 +50,18 @@ class State(unittest.TestCase):
             json.dump({"at": time.time()}, fh)
         self.assertFalse(ds.done(t, "1", self.yesterday))
         self.assertTrue(ds.problems())
+
+    def test_a_checkout_behind_main_is_not_up_to_date(self):
+        ds.done(ds.begin(), "1", self.yesterday)
+        self.late = ["data/cities/x.json"]
+        self.assertEqual(ds.problems(), ["main has newer data/cities/x.json"])
+
+    def test_taking_in_main_keeps_his_answer(self):
+        main = {"judgements": [{"id": "a", "hidde": None, "verdict": "publish"}, {"id": "b", "hidde": "ja"}]}
+        here = {"judgements": [{"id": "a", "hidde": "eens", "agreed": True, "verdict": None}, {"id": "c"}]}
+        got = {r["id"]: r for r in ds.merge_judgements(main, here)["judgements"]}
+        self.assertEqual((got["a"]["hidde"], got["a"]["verdict"]), ("eens", "publish"))
+        self.assertEqual(set(got), {"a", "b", "c"})
 
     def test_a_file_changed_later_is_found(self):
         ds.done(ds.begin(), "1", self.yesterday)

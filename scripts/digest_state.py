@@ -58,6 +58,68 @@ def _read(path):
         return {}
 
 
+def _git(*args, timeout=60):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+
+
+def merge_judgements(main, here):
+    """Main's rows, plus what only this Mac holds: a row main has not got, and
+    his answer or a `shown` day main's row lacks."""
+    rows = {r.get("id"): r for r in main.get("judgements", [])}
+    extra = []
+    for r in here.get("judgements", []):
+        m = rows.get(r.get("id"))
+        if m is None:
+            extra.append(r)
+            continue
+        if r.get("hidde") and not m.get("hidde"):
+            m["hidde"], m["agreed"] = r["hidde"], r.get("agreed")
+        if r.get("shown"):
+            m["shown"] = sorted(set((m.get("shown") or []) + r["shown"]))
+    return dict(main, judgements=extra + main.get("judgements", []))
+
+
+def behind():
+    """The page's own files that main has newer than this checkout."""
+    out = _git("diff", "--name-only", "HEAD...origin/main", "--", "LOG.md", "data/cities", *INPUTS)
+    return out.stdout.split() if out.returncode == 0 else []
+
+
+def sync():
+    """Bring this checkout up to main before a build. On 2026-12-29 the page
+    was built seven commits behind: a tree already live stood under "Trees to
+    inspect", and --check called it up to date. Only a fast-forward: git itself
+    refuses when that would touch a file somebody is editing, and --check then
+    says the page is behind."""
+    try:
+        _git("fetch", "-q", "origin", "main")
+        if _git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != "main" or not behind():
+            return
+        rel = "data/judgements.json"
+        path, mine = os.path.join(ROOT, rel), None
+        if _git("diff", "--quiet", "--", rel).returncode and rel in behind():
+            with open(path, encoding="utf-8") as fh:
+                mine = fh.read()
+            json.loads(mine)
+            _git("checkout", "--", rel)
+        try:
+            got = _git("merge", "--ff-only", "-q", "origin/main")
+            if got.returncode:
+                print("digest: could not take in main (%s)" % got.stderr.strip()[:200])
+        finally:
+            if mine is not None:
+                if behind():
+                    text = mine
+                else:
+                    with open(path, encoding="utf-8") as fh:
+                        text = json.dumps(merge_judgements(json.load(fh), json.loads(mine)),
+                                          ensure_ascii=False, indent=1)
+                with open(path, "w", encoding="utf-8") as fh:
+                    fh.write(text)
+    except (OSError, ValueError, subprocess.SubprocessError) as e:
+        print("digest: could not take in main (%s)" % str(e)[:120])
+
+
 def prints():
     """A fingerprint per file the page is made from."""
     paths = list(INPUTS)
@@ -127,6 +189,9 @@ def problems():
         out.append("it is about %s, not %s" % (s.get("day"), yesterday))
     if s.get("built") != datetime.date.today().isoformat():
         out.append("it was built on %s" % s.get("built"))
+    late = behind()
+    if late:
+        out.append("main has newer %s" % ", ".join(late[:4]))
     now = prints()
     out += ["%s changed since" % p for p in now if now[p] != (s.get("prints") or {}).get(p)]
     return out
@@ -157,6 +222,7 @@ def main():
     if "--refresh" in sys.argv:
         return refresh()
     if "--check" in sys.argv:
+        _git("fetch", "-q", "origin", "main")
         bad = problems()
         print("digest page: up to date" if not bad else "digest page NOT up to date: " + "; ".join(bad))
         return 1 if bad else 0

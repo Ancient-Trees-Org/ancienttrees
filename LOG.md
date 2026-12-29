@@ -13,6 +13,13 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session: the digest page takes in main before it is built
+
+- **Hidde got the page with rows on it that were wrong, and a list of them instead of a repair.** The page was built from a checkout seven commits behind, and `--check` called it up to date: the North Walsham oak stood under "Trees to inspect" while it was live. A build now takes in main first (`digest_state.sync()`, fast-forward only, his answers kept), and `--check` refuses a page when main has newer files it is made from.
+- The list behind "Trees to inspect" is built with the page, so the count and the list agree.
+- "Waiting for you" drops our own tests' uploads, and a line marked done with its date. The red photograph light came from a run before yesterday's rule change; run again, green.
+- Tests in test_digest_state.py and test_digest_seen.py. Feedback 3249 (the pin in a reader's own collection, aerial photographs) has a session of its own.
+
 ## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood
 
 - **The North Walsham oak's page now says where it really stands.** The reader who added it edited their text to say it grows in Pigney's Wood. OpenStreetMap confirms that: the pin is at the edge of the Pigney's Wood nature reserve (North Norfolk Community Woodland Trust, permissive access, free car park), next to the Paston Way. The address, access line, story, recognition line, intro, question texts and two FAQ answers now say so. The access line no longer says "we do not know whether a path passes". Their new text follows into their note (reader_text_notes --follow). The edit is taken in (reader_edits --done). The name and pin are unchanged.
@@ -160,7 +167,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 ## 2026-12-28 session: New from visitors in the apps shows the tree, never its sign
 
 - **Discover on iPhone and Android, also in the versions people already have:** the tile shows the same photograph the Feed shows for what somebody sent. A sign or people posing never stand for a tree there. It comes with the app's data, so no new version is needed. Checked on all 1,331 sendings (site/src/lib/send-frame.ts; qa `check_a_visitors_tile_shows_the_tree()`).
-- **For Hidde: paste supabase/visitors-skip-signs.sql.** The list then also skips what the Feed hides, so somebody's better photograph of the same visit keeps its place in front.
+- **For Hidde: paste supabase/visitors-skip-signs.sql.** The list then also skips what the Feed hides, so somebody's better photograph of the same visit keeps its place in front. (done 2026-12-28)
 - The first tree that opens by itself was meant to skip trees led by a sign or a small tree, but the build dropped those marks; it reads them now.
 
 ## 2026-12-28 session: the Google and mail rules cleaned up
@@ -294,7 +301,7 @@ Rung 1: one reader photograph waiting (lon_001), left to the reader judge (nothi
 
 - **iPhone, Android and the website now ask the server whether the account still exists** before saying anything (a reader got the error while the account was gone). Three answers: it is deleted; nothing was deleted, only when the server still has it; or "we got no clear answer", with try again and our address. Eight app languages.
 - What caused that reader's error is not proven: deleting works on the server in all three clients' own request forms. Tests: FailureTests.swift, AccountTest.kt, pagecheck.py `walk_delete_account()` (before every deploy). The new message was looked at on the iPhone, not on Android.
-- The website gets it with the next deploy. For Hidde: the phones get it with the next builds; Android build 17 was made before this fix.
+- The website gets it with the next deploy. For Hidde: the phones get it with the next builds; Android build 17 was made before this fix. (done 2026-12-28)
 
 ## 2026-12-28 reader judge: giant sequoias behind a ring of standing stones near Dunsfold are live
 

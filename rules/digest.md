@@ -4,6 +4,7 @@ What holds today. The text this replaces, with Hidde's words and dates: archive/
 
 ## Showing it to him
 
+- **Read the built page whole and repair every wrong row before giving the link.** A settled "For Hidde:" line gets `(done <date>)` behind it in LOG.md.
 - **Up to date, or not shown.** Run `python3 scripts/digest_state.py --check` right before giving him the link. On "NOT up to date" run `--refresh`, and give no link until the check is clean. A script that records something the page shows calls `digest_state.changed()`.
 - **As a page, never retyped in chat**: `python3 scripts/show_digest.py`, then `/digest.html` on the inspect server (`preview_start {name: "inspect"}`). Chat gets only what needs him. Trees to inspect, with photographs and words: `python3 scripts/inspect_readers.py`. Readers' words and photographs stay on these local pages, never in the public DATA.md.
 - **Nothing sent disappears before he saw it, and nothing he saw comes back.** The page counts from when he last looked (data/digest-seen.json). When he says he has seen it: `show_digest.py --seen` (photographs included; `reader_photos.py --seen` for photos.html alone). A new page marks the previous one seen only when it was really on his screen, and a photograph only once it was in view (scripts/looked.py). Open a page only to check it with `?check`; rebuild while he is reading with `--keep`.

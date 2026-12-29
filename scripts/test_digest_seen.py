@@ -89,10 +89,14 @@ def main():
 
     # The filter for Waiting for you.
     for line in ("none.", "a Mac session should reproduce those two walks",
-                 "both need a dispatch from a session with workflow rights"):
+                 "both need a dispatch from a session with workflow rights",
+                 "this is the third Demo upload today, so one of our app tests still uploads for real",
+                 "An Android test sends photographs, trees and notes to production.",
+                 "paste supabase/visitors-skip-signs.sql.** (done 2026-12-28)"):
         assert daily_digest.NOT_FOR_HIDDE.search(line), line
     for line in ("Kenny will propose a day and time for the call.",
-                 "once this run is green, build 49 can be archived."):
+                 "once this run is green, build 49 can be archived.",
+                 "archiving and uploading 1.1.1. Nothing was uploaded."):
         assert not daily_digest.NOT_FOR_HIDDE.search(line), line
     print("test_digest_seen ok")
     return 0

@@ -2817,7 +2817,12 @@ def day_by_day_section(today):
 
 
 NOT_FOR_HIDDE = re.compile(r"^none\b|\b(a|any|the next|another) (mac )?session\b|\bneeds? a (mac|session)\b"
-                           r"|\bfrom a session\b|\bworkflow rights\b", re.I)
+                           r"|\bfrom a session\b|\bworkflow rights\b"
+                           # Our own tests are a session's work (2026-12-29).
+                           r"|\b(app|ui|android|iphone|our) tests?\b.*\b(upload|sends?)"
+                           # What he did, or what asks him nothing any more: the
+                           # session that hears it writes (done 2026-12-29) behind it.
+                           r"|\(done \d{4}-\d{2}-\d{2}\)", re.I)
 # A "For Hidde:" line about a mail: a draft, a reply, a batch to send.
 MAIL_LINE = re.compile(r"drafts/[\w./-]+\.(?:md|json)|\b(e-?mails?|mails?|repl(y|ies)|draft(ed|s)?|batch(es)?)\b",
                        re.I)

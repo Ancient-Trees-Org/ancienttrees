@@ -1285,7 +1285,13 @@ def main():
         return mark_seen()
     os.makedirs(OUT, exist_ok=True)
     import digest_state
+    import subprocess
     os.environ["DIGEST_BUILDING"] = "1"
+    digest_state.sync()
+    # The list behind "Trees to inspect", built with the page and never apart:
+    # the page once said 1 while the list it opens was empty (2026-12-29).
+    subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "inspect_readers.py")],
+                   capture_output=True, timeout=300)
     token = digest_state.begin()
     # A page he opened counts as seen once a new one is built, so what he
     # already read or discussed never comes back (Hidde, 2026-11-19); a page
@@ -1306,7 +1312,6 @@ def main():
     import daily_digest
     import inbox
     import quality
-    import subprocess
     if inbox.load_key():
         os.environ.setdefault("SUPABASE_SERVICE_KEY", inbox.load_key())
     # Which drafts have gone, from the send log, before "Mails ready for you".
