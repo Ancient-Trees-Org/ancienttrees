@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session with Hidde: the old trees around Plovdiv ("Check and add them")
+
+- **Two new trees in the app after the next deploy, no web pages:** the Old Plane of Belashtitsa (bhs_002, 13.8 metres round) and the Oak of St George's Chapel at Izvor (izv_001, 5.5 metres). The Plane of the Holy Spring at Bachkovo (bck_001) has a better line for finding it, from the sign in a photograph of 2015. That photograph is too dark for our own rule, so the page still has none.
+- **The Belashtitsa plane was left out this afternoon because the state struck it off and we knew no reason.** A local article of 8 October has the story: drying since 2024, most of the crown bare in 2026, leaves still on the trunk and one low branch. It is in with that said plainly. It comes off when somebody reports it dead or felled.
+- Not in: the 500-year oak of Izvor at Sveti Iliya, protected in July 2026. No source gives its place (data/leads/_bulgaria-register.json).
+- In Plovdiv itself no protected ancient tree was found: the regional inspectorate's list has none in the city.
+
 ## 2026-12-29 reader judge: a test photograph refused, one edit kept back
 
 - **Nothing changed in the product.** One photograph waited, sent for the Valley Oak of O'Hair Park in Novato (nvt_001). It is a drawn placeholder house, not a photograph, sent from the iPhone simulator's default spot in Mountain View. It looks like an app test. Rejected as `wrong_subject`, and no mail went out.

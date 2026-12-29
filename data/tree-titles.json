@@ -7224,6 +7224,17 @@
 "ja": "ベラシュティツァのプラタナス",
 "ko": "벨라슈티차의 플라타너스"
 },
+"bhs_002": {
+"en": "The Old Plane of Belashtitsa",
+"nl": "De oude plataan van Belashtitsa",
+"de": "Die alte Platane von Belashtitsa",
+"fr": "Le vieux platane de Belashtitsa",
+"es": "El viejo plátano de Belashtitsa",
+"it": "Il vecchio platano di Belashtitsa",
+"pt": "O velho plátano de Belashtitsa",
+"ja": "ベラシュティツァの古いプラタナス",
+"ko": "벨라슈티차의 오래된 플라타너스"
+},
 "bht_001": {
 "en": "The Retrenching Oak of Brahetrolleborg",
 "nl": "De krimpende eik van Brahetrolleborg",
@@ -32842,6 +32853,17 @@
 "pt": "O muku do santuário Inochinushi",
 "ko": "이노치누시 신사의 푸조나무",
 "ja": "命主社のムクノキ"
+},
+"izv_001": {
+"en": "The Oak of St George's Chapel",
+"nl": "De eik bij de Sint-Joriskapel",
+"de": "Die Eiche an der Georgskapelle",
+"fr": "Le chêne de la chapelle Saint-Georges",
+"es": "El roble de la capilla de San Jorge",
+"it": "La quercia della cappella di San Giorgio",
+"pt": "O carvalho da capela de São Jorge",
+"ja": "聖ゲオルギ礼拝堂のオーク",
+"ko": "성 게오르기 예배당의 참나무"
 },
 "jac_001": {
 "en": "The Popov Ash",

@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "izv_001",
+  "oldest_tree_id": "izv_001",
+  "city": "Izvor",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Izvor is a small village in the Rhodope mountains, about 17 kilometres south of Plovdiv, with chapels spread through the woods around it. The tree to walk to is the Oak of St George's Chapel, a sessile oak 5.5 metres round. It has been protected since 1978 and is number 984 on Bulgaria's state register of ancient trees. A walk from the village passes the chapels and the oak.",
+  "meta_description": "The Oak of St George's Chapel is a sessile oak 5.5 metres round, on a walk past the forest chapels of Izvor, near Plovdiv in Bulgaria.",
+  "question_meta": "The old tree of Izvor is the Oak of St George's Chapel, 5.5 metres round, on the walk past the village's chapels.",
+  "question_answer": "The old tree of Izvor is the Oak of St George's Chapel, a sessile oak 5.5 metres round and 19 metres tall. Free, on the walk from the village to the Tri Chuchura springs.",
+  "question_context": "The Oak of St George's Chapel is number 984 on the state register of ancient trees and has been protected since July 1978. Its size on that register is 5.5 metres round and 19 metres tall. The register gives no age for it. The municipality names it as a sight on the second of the two walks from Izvor, which goes past the chapels of St Barbara, St Petka, St Spas, St Nedelya, St Basil and St George. On the aerial photograph of June 2025 the woods around the chapel are closed and green, so the pin may be a few metres off. A second sessile oak near Izvor, at a place called Sveti Iliya, was protected in July 2026. It is 4.2 metres round and put at about 500 years. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. ",
+  "faq": [
+    {
+      "q": "How big is the Oak of St George's Chapel?",
+      "a": "It is 5.5 metres round and 19 metres tall, by the state register."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The state register gives no age for it."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Yes, free. It is on the walk past the chapels that starts at the church in the middle of Izvor."
+    }
+  ],
+  "trees": [
+    {
+      "id": "izv_001",
+      "name": "The Oak of St George's Chapel",
+      "species": "Sessile Oak (Quercus petraea)",
+      "girth_cm": 550,
+      "height_m": 19,
+      "location": {
+        "address": "St George's Chapel, Izvor, Bulgaria",
+        "latitude": 42.032962,
+        "longitude": 24.676187,
+        "neighbourhood": "Izvor"
+      },
+      "story": "Six small chapels stand along the walk through the woods from Izvor to the Tri Chuchura springs, and this oak grows beside St George's. It is 5.5 metres round and 19 metres tall, and has been protected since 1978.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.5 metres round, beside the small chapel of St George.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=984"
+      },
+      "access": "Free, in the woods beside the chapel, on the walk that starts at the church in the middle of Izvor.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 984, point through Wikidata (CC0), 11 metres from St George's Chapel in OpenStreetMap; which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "Closed green woodland at the point on Esri World Imagery of June 2025, crown not told apart. Not struck off the state register when read on 2026-12-29. Rodopi municipality names a protected sessile oak at Sv. Georgi on the Tri Chuchura walk. The register gives no age.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=984",
+        "https://rodopi.bg/sport-i-turizam/eko-turizam/",
+        "https://www.wikidata.org/wiki/Q106523691"
+      ]
+    }
+  ]
+}

@@ -3,18 +3,6 @@
  "note": "What the run of 2026-12-29 looked at and left out, from the state register of ancient trees (eea.government.bg/v-trees, verify only; values and points from Wikidata, CC0). A second run starts here.",
  "leads": [
   {
-   "name": "Чинар в с. Белащица",
-   "register_no": "206",
-   "species": "Platanus",
-   "girth_m": 13.76,
-   "height_m": 15.0,
-   "age": null,
-   "lat": 42.062912,
-   "lng": 24.746096,
-   "status": "lead",
-   "reason": "The famous plane of Belashtitsa, 13.7 m, struck off by order 727 of 30-09-2026. The press still calls it alive; reason not found. If it stands, it is the best tree of the country."
-  },
-  {
    "name": "Зимен дъб в с. Насалевци",
    "register_no": "1078",
    "species": "Quercus petraea",
@@ -721,18 +709,6 @@
    "age": "545",
    "lat": 43.561367,
    "lng": 23.213004,
-   "status": "lead",
-   "reason": "Shortlisted and read on the register, not chosen: another of a species or region already well covered"
-  },
-  {
-   "name": "с. Извор",
-   "register_no": "984",
-   "species": "Quercus petraea",
-   "girth_m": 5.5,
-   "height_m": 18.5,
-   "age": null,
-   "lat": 42.032962,
-   "lng": 24.676187,
    "status": "lead",
    "reason": "Shortlisted and read on the register, not chosen: another of a species or region already well covered"
   },
@@ -1479,6 +1455,18 @@
    "lng": 26.129368,
    "status": "lead",
    "reason": "Shortlisted and read on the register, not chosen: another of a species or region already well covered"
+  },
+  {
+   "name": "Зимен дъб, м. Свети Илия, с. Извор",
+   "species": "Quercus petraea",
+   "girth_m": 4.2,
+   "height_m": 30.0,
+   "age": "500",
+   "lat": null,
+   "lng": null,
+   "status": "lead",
+   "reason": "Protected in July 2026, about 500 years. No point published. OpenStreetMap has a chapel of St Iliya at 42.03482, 24.66794, but no source says the oak stands there.",
+   "source": "https://plovdivnews.bg/obshtestvo/item/205354-500-godishen-zimen-dab-kray-plovdiv-stana-zashtiteno-vekovno-darvo/"
   }
  ]
 }

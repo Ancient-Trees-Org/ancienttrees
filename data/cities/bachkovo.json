@@ -41,7 +41,7 @@
         "neighbourhood": "Bachkovo"
       },
       "story": "Pilgrims walk uphill from Bachkovo Monastery to a holy spring in the woods, and this plane stands beside the chapel there. It is 6.13 metres round, and a second plane of the same size grows twenty-five metres further on. The state register puts it at about 340 years.",
-      "how_to_recognise": "You can recognise it by the trunk, 6.13 metres round, right beside the chapel at the holy spring.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.13 metres round, above stone steps in the walled yard of the chapel at the holy spring. A sign stands beside it.",
       "official_register": {
         "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
         "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1393"
@@ -50,10 +50,11 @@
       "location_precision": "approximate",
       "pin_source": "Bulgarian state register of ancient trees, no. 1393, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
       "curation_status": "flagged",
-      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 1393: put at 300 years when protected, 344 now.",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 1393: put at 300 years when protected, 344 now. Photograph of July 2015 read at full size: the sign beside the trunk gives this tree, 21 metres tall and 6.13 metres round, over 300 years old, in the yard of the holy spring at Kluviyata. The photograph itself is not used: photo_light.py scores it POOR (too dark).",
       "verified_sources": [
         "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1393",
-        "https://www.wikidata.org/wiki/Q106523417"
+        "https://www.wikidata.org/wiki/Q106523417",
+        "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D0%BA%D0%BE%D0%B2%D0%B5%D0%BD_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_%2C_%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82_%D0%9A%D0%BB%D1%83%D0%B2%D0%B8%D1%8F%D1%82%D0%B0_%2C_%D0%B2_%D0%B4%D0%B2%D0%BE%D1%80%D0%B0_%D0%BD%D0%B0_%D0%90%D1%8F%D0%B7%D0%BC%D0%BE%D1%82%D0%BE_%2C_%D0%B7%D0%B5%D0%BC%D0%BB%D0%B8%D1%89%D0%B5_%D1%81._%D0%91%D0%B0%D1%87%D0%BA%D0%BE%D0%B2%D0%BE_01.JPG"
       ]
     },
     {
