@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 reader judge: Le Haut-Bréda's first tree, a Sapin Henri IV above Pinsot
+
+- **What changed in the product:** Le Haut-Bréda (Isère, Belledonne) is a new place, and its one tree is a reader's, le-haut-breda/lhb_001 "The Sapin Henri IV of Pinsot". It is a huge, lichen-hung silver fir photographed in the snow. The reader gave a girth of 549 cm and an age of 400 years. Both match the two Sapins Henri IV beside the Chalet du Bout at about 1,400 m. The Département de l'Isère's listing of the Forêt du Bout natural area says they are more than 400 years old, and OpenStreetMap names both trees. A hiking blog's 1997 girth for the larger one is 5.49 m, as quoted in a search summary; the blog timed out here, so it is not used yet. The story says only that: one of the pair, over 400 years by the sources, about 5.5 m round as a visitor measured it. The reader's pin was placed by hand about half a kilometre down the track. The pin now sits on the named site and stays approximate.
+- All four photographs are on the page. The reader's whole view leads, with a hiker small at the foot (`people_shown`). Their view without anyone in it is in the gallery. It should lead, but the blind look could not match a trunk feature in both pictures (the lead's trunk is hidden behind branches), so the swap was not made. A later photograph of the trunk settles it.
+- Nothing else waited: no reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy. Titles are in eight languages.
+
 ## 2026-12-29 session with Hidde: the old trees around Plovdiv ("Check and add them")
 
 - **Two new trees in the app after the next deploy, no web pages:** the Old Plane of Belashtitsa (bhs_002, 13.8 metres round) and the Oak of St George's Chapel at Izvor (izv_001, 5.5 metres). The Plane of the Holy Spring at Bachkovo (bck_001) has a better line for finding it, from the sign in a photograph of 2015. That photograph is too dark for our own rule, so the page still has none.

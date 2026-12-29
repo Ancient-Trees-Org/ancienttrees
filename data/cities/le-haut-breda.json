@@ -1,0 +1,129 @@
+{
+  "city": "Le Haut-Bréda",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Le Haut-Bréda is a mountain commune in the Belledonne range of Isère, formed from the villages of Pinsot and La Ferrière in the valley of the Bréda above Allevard. Above the hamlet of Le Gleyzin, a footpath climbs through the Forêt du Bout, a protected natural area, to the Chalet du Bout at about 1,400 metres. Beside it stand two old silver firs called the Sapins Henri IV, said to be more than 400 years old.",
+  "meta_description": "The Sapins Henri IV above Pinsot, Le Haut-Bréda: two silver firs said to be over 400 years old by the Chalet du Bout, and how to walk there.",
+  "hero_tree_id": "lhb_001",
+  "oldest_tree_id": "lhb_001",
+  "trees": [
+    {
+      "id": "lhb_001",
+      "name": "The Sapin Henri IV of Pinsot",
+      "species": "Silver Fir (Abies alba)",
+      "species_basis": "the reader's own word, the sources (Abies alba) and the photographs: flat sprays of dark needles, grey plated bark",
+      "age_estimate": "more than 400 years; about 400 by a reader's estimate",
+      "age_min": 400,
+      "age_basis": "source",
+      "location": {
+        "address": "By the Chalet du Bout, Forêt du Bout, above Le Gleyzin, Pinsot, Le Haut-Bréda, Isère",
+        "latitude": 45.3323378,
+        "longitude": 6.108566,
+        "neighbourhood": "Pinsot"
+      },
+      "how_to_recognise": "Near the Chalet du Bout at about 1,400 metres: two huge silver firs a few dozen metres apart at the edge of the forest, their branches hung with pale beard lichen, each with a broad foot over bare earth.",
+      "access": "Free. In the Forêt du Bout natural area, open all year in good weather. A footpath climbs from the car park at Le Gleyzin, past Pinsot, to the Chalet du Bout; the last stretch is steep, and there is snow in winter.",
+      "verified_sources": [
+        "A reader's photographs and their own measurement, sent through the Ancient Trees app (sighting 52c65597-666d-40e0-b5e1-eaf68edd8a23)",
+        "https://www.destination-belledonne.com/offres/espace-naturel-sensible-de-la-foret-du-bout-et-combe-grasse-haut-breda-fr-2777818/ (Espace Naturel Sensible de la forêt du Bout et Combe Grasse, Haut-Bréda, listing kept by the Département de l'Isère: at 1,400 m, the majestic Sapins Henri IV, more than 400 years old; free access, open every day of the year in good weather)",
+        "https://www.openstreetmap.org/node/569265372 (OpenStreetMap: Sapins Henri IV, locality at 1,428 m, about 80 m from the Chalet du Bout; nodes 569265367 and 569265371 are the two trees, Abies alba, about 5 m round, estimated at more than 400 years)",
+        "https://www.geocaching.com/geocache/GC2E482_le-sapin-droit-dhenry-iv (geocache description: the two Sapins de Henri IV, about 400 years old; park at Gleyzin past Pinsot, follow the path to the Chalet du Bout, steep after the river)"
+      ],
+      "story": "This silver fir is one of the two Sapins Henri IV, old firs on the mountain above Pinsot that are said to be more than 400 years old. They stand at about 1,400 metres beside the Chalet du Bout, at the edge of the Forêt du Bout, a protected natural area of the Département de l'Isère in the Belledonne range. Its trunk is about 5.5 metres round, as a visitor measured it.",
+      "found_by_reader": {
+        "sighting_id": "52c65597-666d-40e0-b5e1-eaf68edd8a23",
+        "date": "2026-12-29"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "named site",
+        "sighting_id": "52c65597-666d-40e0-b5e1-eaf68edd8a23",
+        "date": "2026-12-29",
+        "note": "The reader placed their pin on the map by hand, not at the named site. The pin is on OpenStreetMap's Sapins Henri IV beside the Chalet du Bout, which fits the 1,400 m the Département gives; the two firs stand a few dozen metres apart, so the pin is approximate."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (52c65597-666d-40e0-b5e1-eaf68edd8a23), location_kind placed, taken in December, named 'Silver Fir in Le Haut-Bréda', species Silver Fir, age 400 and girth 549 cm by the reader. Photograph viewed: a huge silver fir on a snowy mountain slope at the forest edge, its broad conical crown hung with pale beard lichen, a flared foot over a circle of bare earth, a hiker in red standing at the trunk for scale, slender birches to the right and a snowy valley beyond, overcast daylight, colour. Further photographs of the same send: the whole tree from below the slope with no one in it, its lower trunk dividing; a view straight up the plated grey trunk into lichen-hung limbs; and two big firs side by side at the forest edge with the valley beyond. No register entry within 100 m (corroborate.py). OpenStreetMap names two Abies alba 'Sapin Henri IV' (about 5 m round, more than 400 years) beside the Chalet du Bout, and the Département de l'Isère's listing of the Espace Naturel Sensible de la forêt du Bout et Combe Grasse names the Sapins Henri IV at 1,400 m, more than 400 years old. A search summary cites a hiking blog (le-blog-de-pierre-fassbind.over-blog.com, Sapins Henri IV, arbres remarquables du Pays d'Allevard; it timed out here, not read directly) for a 1997 measurement of about 30 m height and girths of 5.12 m and 5.49 m; the reader's 549 cm matches the larger, so this is most likely that one. Height and source girth left out of the fields until the blog is read. Why the firs carry Henri IV's name we have no source for. Live under the closed list for a reader's tree.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/lhb_001-sapin-henri-iv-of-pinsot.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_81c58c51dd7f98c91361dc6c",
+        "sighting_id": "52c65597-666d-40e0-b5e1-eaf68edd8a23",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "snow",
+        "people_shown": true,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-29: a huge silver fir on a snowy mountain slope at the forest edge, its broad conical crown hung with pale beard lichen, a flared foot over a circle of bare earth, a hiker in red standing at the trunk for scale, slender birches to the right and a snowy valley beyond, overcast daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_81c58c51dd7f98c91361dc6c",
+          "sighting_id": "52c65597-666d-40e0-b5e1-eaf68edd8a23-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "snow"
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_81c58c51dd7f98c91361dc6c",
+          "sighting_id": "52c65597-666d-40e0-b5e1-eaf68edd8a23-extra-2",
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/lhb_001-the-sapin-henri-iv-of-pinsot-52c65597-x3.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1600,
+          "height": 1200,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_81c58c51dd7f98c91361dc6c",
+          "sighting_id": "52c65597-666d-40e0-b5e1-eaf68edd8a23-extra-3",
+          "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "season_seen": "snow"
+        }
+      ]
+    }
+  ],
+  "question_meta": "The Sapins Henri IV, two silver firs by the Chalet du Bout above Pinsot, said to be more than 400 years old.",
+  "question_answer": "The oldest trees we know in Le Haut-Bréda are the Sapins Henri IV, two silver firs beside the Chalet du Bout at about 1,400 metres above Pinsot. They are said to be more than 400 years old. A footpath from Le Gleyzin reaches them, free and open all year in good weather.",
+  "question_context": "Le Haut-Bréda lies in the valley of the Bréda, a mountain river that runs down from the Belledonne range to Allevard and the Grésivaudan. The commune was formed in 2019 from Pinsot and La Ferrière, two villages that once lived from mining and forestry. Above Pinsot a small road leads to the hamlet of Le Gleyzin, where a car park marks the start of a footpath into the Forêt du Bout. The forest, with its meadows, wetland and the small pond called the lac rouge, is an Espace Naturel Sensible, a natural area protected and opened to walkers by the Département de l'Isère. After crossing the stream the path climbs steeply to the Chalet du Bout, a hut at about 1,400 metres. Beside it, at the forest edge, stand two silver firs called the Sapins Henri IV. They are said to be more than 400 years old, a great age for a silver fir, and one of them is about five and a half metres round, as a visitor measured it. Why they carry the king's name we have not found. In winter the path lies under snow.",
+  "faq": [
+    {
+      "q": "Where are the Sapins Henri IV?",
+      "a": "Beside the Chalet du Bout at about 1,400 metres, in the Forêt du Bout above the hamlet of Le Gleyzin, Pinsot, in the commune of Le Haut-Bréda, Isère."
+    },
+    {
+      "q": "How do I get there?",
+      "a": "Park at Le Gleyzin, past Pinsot, and follow the footpath signed for the Chalet du Bout. After the stream it climbs steeply. In winter there is snow."
+    },
+    {
+      "q": "How old are they?",
+      "a": "The Département de l'Isère and local guides say more than 400 years. We have seen no ring count or planting record."
+    }
+  ]
+}

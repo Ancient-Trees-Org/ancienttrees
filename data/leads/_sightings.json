@@ -27095,9 +27095,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: a huge silver fir on a snowy mountain slope at the forest edge, its broad conical crown hung with pale beard lichen, a flared foot over a circle of bare earth, a hiker in red standing at the trunk for scale, slender birches to the right and a snowy valley beyond, overcast daylight, colour. The reader's 549 cm and 400 years match the Sapins Henri IV by the Chalet du Bout (Département de l'Isère, OpenStreetMap). Live as le-haut-breda/lhb_001 under the closed list; pin approximate on the named site (the reader's was placed by hand).",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "le-haut-breda/lhb_001"
   }
  ]
 }

@@ -1005,6 +1005,35 @@
    "agreed": null
   },
   {
+   "id": "lead:52c65597-666d-40e0-b5e1-eaf68edd8a23",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "Silver Fir in Le Haut-Bréda",
+   "city": null,
+   "species": "Silver Fir",
+   "photo": "p_81c58c51dd7f98c91361dc6c/52C65597-666D-40E0-B5E1-EAF68EDD8A23.jpg",
+   "reader_note": "",
+   "reader_girth_cm": 549,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": 1.066,
+    "via": "girth",
+    "note": "107% of the genus reference (515 cm, n=1, max 515)  THIN: fewer than ten records, treat as a hint"
+   },
+   "verdict": "publish",
+   "reason": "A huge lichen-hung silver fir at the forest edge on a snowy slope, a hiker at its foot for scale; the reader's 549 cm and 400 years match the Sapins Henri IV by the Chalet du Bout above Pinsot (Departement de l'Isere ENS listing, OpenStreetMap). Live as le-haut-breda/lhb_001, pin approximate on the named site since the reader's pin was placed by hand about half a kilometre off; all four photographs on the page.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
