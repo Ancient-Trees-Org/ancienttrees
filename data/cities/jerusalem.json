@@ -89,7 +89,7 @@
       "pin_source": "OpenStreetMap, the building; the trees stand along the street in front of it",
       "verify_notes": "Survey of 2005: 12 m high, 1.9 m round. Jerusalem Post, 2021: 14 m. In full leaf on the photograph of 6 May 2023. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg",
         "license": "CC BY-SA 4.0",
         "attribution": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר, via Wikimedia Commons",
         "attribution_url": "https://commons.wikimedia.org/wiki/File:TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg",
@@ -113,8 +113,8 @@
       "girth_cm": 190,
       "location": {
         "address": "Notre Dame de Sion, Ein Karem, Jerusalem",
-        "latitude": 31.768611,
-        "longitude": 35.158803,
+        "latitude": 31.768722,
+        "longitude": 35.159391,
         "neighbourhood": "Ein Karem"
       },
       "story": "The sisters of this convent say the carob was planted when their house was founded, in 1859. Their founder, Alphonse Ratisbonne, was born to a Jewish family and is buried in the garden. The house began as an orphanage. Carobs, oaks and cedars still grow behind its walls, and there is a second carob at the other end of the church.",
@@ -130,8 +130,8 @@
         "name": "Courtyard of Notre Dame de Sion",
         "radius_m": 50
       },
-      "pin_source": "GPS of a photograph of an old carob in the courtyard, 27 May 2011",
-      "verify_notes": "Survey of 2005: 10 m high, 1.9 m round, planted 1859 according to the nuns, in front of the dining room, with a second carob at the other end of the church. The guest house names its carob trees on its own page today. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
+      "pin_source": "OpenStreetMap, the convent; the tree stands in its courtyard",
+      "verify_notes": "Survey of 2005: 10 m high, 1.9 m round, planted 1859 according to the nuns, in front of the dining room, with a second carob at the other end of the church. The guest house names its carob trees on its own page today. An old carob is on courtyard photographs of 27 May 2011 (Commons, ekeidar), not proven to be this one of the two. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
       "photo": {
         "url": null,
         "license": null,
@@ -161,7 +161,7 @@
       "pin_source": "OpenStreetMap tree, with the GPS of the photograph taken there on 8 May 2021 within ten metres",
       "verify_notes": "Mapped and photographed by two walkers as the giant carob of the Carob Trail. In leaf on 8 May 2021. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office): not in an area advised against.",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/IHM_%D7%97%D7%A8%D7%95%D7%91_%D7%A2%D7%A0%D7%A7.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/IHM_%D7%97%D7%A8%D7%95%D7%91_%D7%A2%D7%A0%D7%A7.jpeg",
         "license": "CC BY-SA 4.0",
         "attribution": "Yoram Yekutieli, via Wikimedia Commons",
         "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_חרוב_ענק.jpeg",
