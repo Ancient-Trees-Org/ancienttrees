@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "dmc_001",
+  "oldest_tree_id": "dmc_001",
+  "city": "Damice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Damice is a hamlet on the slope of the Doupov hills, north-east of Karlovy Vary, where volcanoes burned millions of years ago. Behind the last gardens stands a sweet chestnut 25 metres tall. You would expect one in Italy or France and not on a cold hillside in Bohemia. It has the open slope to itself, so you can see it from far away.",
+  "meta_description": "The Chestnut of Damice: a sweet chestnut almost five metres round on a hillside in the north-west of Bohemia.",
+  "question_meta": "The remarkable tree of Damice is the Chestnut of Damice, 4.89 metres round and 25 metres tall.",
+  "question_answer": "The remarkable tree of Damice is the Chestnut of Damice, a sweet chestnut, 4.89 metres round and 25 metres tall. On the open slope behind the village gardens, visible from far off.",
+  "question_context": "The chestnut was measured in 2003, at 4.89 metres round, and it came sixth in the vote for Czech Tree of the Year in 2004. One of its three limbs has broken off since. We found no age for it. Photographs of April 2018 show it standing, still bare. The spot is a close estimate, a few metres either way. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and can be a few metres off. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Chestnut of Damice?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.89 metres round and 25 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "On the open slope behind the village gardens, visible from far off."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dmc_001",
+      "name": "The Chestnut of Damice",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "age_estimate": "not documented",
+      "girth_cm": 489,
+      "height_m": 25,
+      "location": {
+        "address": "Above the gardens, Damice, Krásný Les",
+        "latitude": 50.3293,
+        "longitude": 13.011978,
+        "neighbourhood": "Damice"
+      },
+      "story": "Sweet chestnuts belong to warmer countries, and this one grows at the foot of the old volcanoes of the Doupov hills. It is 4.89 metres round and 25 metres tall, and you can see it from far away. The trunk splits into three heavy limbs at two metres, and one of those has since broken off. In 2004 it came sixth in the Czech Tree of the Year.",
+      "how_to_recognise": "You can recognise it by the long toothed leaves and the heavy limbs that fork at two metres. It stands alone on the slope behind the gardens of Damice.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102495&outFields=*&f=html"
+      },
+      "access": "On the open slope behind the village gardens, visible from far off.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 102495), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Measured 2003. Photographs of April 2018.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Damick%C3%BD_ka%C5%A1tanovn%C3%ADk_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lubor Ferenc",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Damick%C3%BD_ka%C5%A1tanovn%C3%ADk_(1).jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 4896,
+        "taken_month": 4
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Damick%C3%BD_ka%C5%A1tanovn%C3%ADk",
+        "https://commons.wikimedia.org/wiki/File:Damick%C3%BD_ka%C5%A1tanovn%C3%ADk_(1).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102495&outFields=*&f=html"
+      ]
+    }
+  ]
+}

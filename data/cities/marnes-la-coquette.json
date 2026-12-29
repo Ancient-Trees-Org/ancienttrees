@@ -1,0 +1,66 @@
+{
+  "city": "Marnes-la-Coquette",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The widest plane tree we map beside Paris stands in Marnes-la-Coquette, in the quiet northern end of the Domaine de Saint-Cloud. Its crown is 45 metres across. It grows on several stems that measure 14.20 metres round together, and it was planted around 1805, on an estate that Louis-Napoléon later owned before he became Napoleon III. A second plane from the same year stands a few steps away, 6.95 metres round. The park is free on foot and open every day.",
+  "meta_description": "The great plane of Villeneuve-l'Étang near Paris, planted around 1805, with a crown 45 metres wide and a trunk 14.20 metres round.",
+  "question_meta": "The great plane of Villeneuve-l'Étang near Paris, planted around 1805, with a crown 45 metres wide and a trunk 14.20 metres round.",
+  "question_answer": "The tree to see in Marnes-la-Coquette is the Great Plane of Villeneuve-l'Étang, planted around 1805. Its stems measure 14.20 metres round together and its crown is 45 metres wide.",
+  "question_context": "The register lists 95 entries in Marnes-la-Coquette, with oaks and beeches in front. The great plane has the largest girth in the whole register, because it grows on several stems from one foot. The estate of Villeneuve-l'Étang passed to Louis-Napoléon in 1852.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How wide is the great plane?",
+      "a": "Its crown is 45 metres wide in the department's survey of 2013."
+    },
+    {
+      "q": "Is it one tree?",
+      "a": "The register counts it as one tree with several stems. The 14.20 metres is the girth of all of them together."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, on foot."
+    }
+  ],
+  "hero_tree_id": "mrn_001",
+  "oldest_tree_id": "mrn_001",
+  "trees": [
+    {
+      "id": "mrn_001",
+      "name": "The Great Plane of Villeneuve-l'Étang",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "planted around 1805, about 221 years old",
+      "age_min": 216,
+      "age_max": 226,
+      "age_basis": "source",
+      "girth_cm": 1420,
+      "height_m": 33,
+      "location": {
+        "address": "Parc de Villeneuve-l'Étang, Domaine national de Saint-Cloud, 92430 Marnes-la-Coquette, France",
+        "latitude": 48.83614,
+        "longitude": 2.17421,
+        "neighbourhood": "Parc de Villeneuve-l'Étang"
+      },
+      "story": "The crown of this plane is 45 metres wide, nearly the length of an Olympic pool. It grows on several stems that measure 14.20 metres round together, the largest figure in the department's register. It was planted around 1805. The estate later belonged to Louis-Napoléon, who became Napoleon III. A second plane from the same year, 6.95 metres round, stands close by.",
+      "how_to_recognise": "You can recognise it by the several huge stems rising from one foot, under a crown 45 metres wide. It stands at the edge of the lawn in the Parc de Villeneuve-l'Étang.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Villeneuve-l%27%C3%89tang"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 591",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free on foot, in the public Domaine national de Saint-Cloud. On foot from 7:30 every day; the gates close at 19:50 from November to February, 20:50 in March, April, September and October, and 21:50 from May to August.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on the edge of one very wide crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Multi-stemmed: the girth is of the whole stool. Neighbour is register no. 592, a London plane.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

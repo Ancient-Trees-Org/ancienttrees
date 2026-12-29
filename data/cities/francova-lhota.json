@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "flh_001",
+  "oldest_tree_id": "flh_001",
+  "city": "Francova Lhota",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Francova Lhota is a village in the Wallachian hills of eastern Moravia, close to Slovakia. A little outside it, among the few houses of Pošle, stands Kobza's Lime. In 1663, when Turkish and Tatar raiders came through the valley, some of the villagers climbed into its crown to hide. The raiders lit fires to get them out. The tree is still there, about eight metres round.",
+  "meta_description": "Kobza's Lime in Francova Lhota: villagers hid in its crown from Turkish and Tatar raiders in 1663.",
+  "question_meta": "The remarkable tree of Francova Lhota is Kobza's Lime, 8.05 metres round and 24 metres tall.",
+  "question_answer": "The remarkable tree of Francova Lhota is Kobza's Lime, a large-leaved lime, 8.05 metres round and 24 metres tall. Free to see from the track that passes it, among a few houses.",
+  "question_context": "The village chronicle says the lime was planted in 1530, together with three others, which would make it almost 500 years old. Other estimates start at 350. The measurements disagree too. The national list has 8.05 metres, and tapes of 1999 and 2002 gave about 7.4. A photograph of September 2014 shows a wide green crown over the track. The crown shows on the state's aerial photograph of April 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Kobza's Lime?",
+      "a": "350 to 500 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.05 metres round and 24 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see from the track that passes it, among a few houses."
+    }
+  ],
+  "trees": [
+    {
+      "id": "flh_001",
+      "name": "Kobza's Lime",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "350 to 500 years",
+      "age_min": 350,
+      "age_max": 500,
+      "girth_cm": 805,
+      "height_m": 24,
+      "location": {
+        "address": "Pošle, by house 77, Francova Lhota",
+        "latitude": 49.207273,
+        "longitude": 18.123599,
+        "neighbourhood": "Pošle"
+      },
+      "story": "In 1663 a Turkish and Tatar raiding party reached this valley, and a handful of villagers hid in the crown of the lime. The raiders tried to drive them out with fire. The chronicle says the tree was planted in 1530, one of four, when a new lord named the village after himself. The other three were still there in 1890.",
+      "how_to_recognise": "You can recognise it by the open split in the trunk and the bench and sign beneath it. It stands on the slope beside the track.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100059&outFields=*&f=html"
+      },
+      "access": "Free to see from the track that passes it, among a few houses.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100059), checked on the state aerial photograph of 2024-04-30 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-04-30. Register 805 cm; other measurements 732 (1999) and 740 (2002). Photographs of September 2014.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kobzova_l%C3%ADpa_celkov%C3%BD_pohled.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Taita",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Kobzova_l%C3%ADpa_celkov%C3%BD_pohled.JPG",
+        "status": "approved",
+        "width": 1953,
+        "height": 2930,
+        "taken_month": 9
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Kobzova_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Kobzova_l%C3%ADpa_celkov%C3%BD_pohled.JPG",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100059&outFields=*&f=html"
+      ]
+    }
+  ]
+}

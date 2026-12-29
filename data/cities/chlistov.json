@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "cho_001",
+  "oldest_tree_id": "cho_001",
+  "city": "Chlístov",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Chlístov is a hamlet in the foothills of the Šumava, a few kilometres from Husinec, where Jan Hus was born. In a meadow here stands a lime nine and a half metres round. Hus is said to have preached under it in 1414, a year before he was burned at the stake in Konstanz. The tree lost its whole crown in 1995 and has grown another one.",
+  "meta_description": "Hus's Lime in Chlístov: nine and a half metres round, where Jan Hus is said to have preached in 1414.",
+  "question_meta": "The remarkable tree of Chlístov is Hus's Lime in Chlístov, 9.57 metres round.",
+  "question_answer": "The remarkable tree of Chlístov is Hus's Lime in Chlístov, a large-leaved lime, 9.57 metres round. Free, by a short footpath with an information board.",
+  "question_context": "The farmer Fiedler saved this lime by buying the meadow when a cottager wanted its timber. In 1898 the hiking club was given part of the ground. The trunk was measured at 9.57 metres in 1995, the same year the wind took the crown. A short footpath and a board lead you to it. The crown shows on the state's aerial photograph of June 2025. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Hus's Lime in Chlístov?",
+      "a": "700 to 750 years by estimate. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 9.57 metres round. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, by a short footpath with an information board."
+    }
+  ],
+  "trees": [
+    {
+      "id": "cho_001",
+      "name": "Hus's Lime in Chlístov",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "700 to 750 years by estimate",
+      "age_min": 700,
+      "age_max": 750,
+      "girth_cm": 957,
+      "location": {
+        "address": "Chlístov, Kratušín",
+        "latitude": 49.017578,
+        "longitude": 13.913554,
+        "neighbourhood": "Chlístov"
+      },
+      "story": "Jan Hus was born nearby, in Husinec, and is said to have preached under this lime in 1414 with people sitting up in its branches. A cottager later wanted to fell it for the timber. A farmer named Fiedler bought the meadow to stop him. In 1995 a gust of wind took the whole crown, and the lime has since grown a new one.",
+      "how_to_recognise": "You can recognise it by the round young crown sitting to one side on a trunk almost ten metres round. A footpath leads to it from the road.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102799&outFields=*&f=html"
+      },
+      "access": "Free, by a short footpath with an information board.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102799), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 957 cm (1995). The hiking club was given part of the ground in 1898.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Husova_l%C3%ADpa_(Chl%C3%ADstov)",
+        "https://www.jiznicechy.cz/en/targets/793-sudslavicka-lipa",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102799&outFields=*&f=html"
+      ]
+    }
+  ]
+}

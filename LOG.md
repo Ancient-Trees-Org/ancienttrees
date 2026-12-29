@@ -9,6 +9,29 @@
 - **Also changed**: the hackberry of Medulin and the olive of Brijuni now carry their girths, and Pula's text no longer says there is no tree in Pula itself.
 - **Not looked at fully**: free photographs. Wikimedia refused most of the lookups, so that search still has to be done.
 - Left lying, with the reason: data/leads/_istria-register.json (35). Dedek, the oak of Maksimir in Zagreb, is on hold: it is reported fallen in May 2026.
+## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
+
+- **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
+- **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
+- **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
+- Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+
+## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
+
+- **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
+- **The best**: Joséphine's Cedar of Marengo at Malmaison, the plane of Villeneuve-l'Étang with a crown 45 metres wide, and the Chêne des Missions in its ring of fake standing stones.
+- **Sign of life**: a crown at the point on the government's aerial photograph of August 2024. The register itself was measured in 2013 and 2014. Trees with no crown there were left out.
+- **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
+- **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
+- Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+## 2026-12-29 session: the Reykjavik whitebeam is the city's oldest tree, not the country's
+
+- **Corrected on the page and in the app:** we called the whitebeam of 1884 (rey_001) the oldest planted tree in Iceland, in nine places. The rowans in the farm garden of Skriða in Hörgárdalur were planted around 1825 and still stand (Bændablaðið, on Iceland's old gardens). The whitebeam keeps "the oldest tree in Reykjavik". Found by the Iceland run this morning.
+
+## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
+
+- Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
+- The automatic cleanup now does this itself, every night and every two hours when less than 40 GB is free. A worktree used in the last half hour waits for the next round. Test: `scripts/test_share_photos.py`.
 
 ## 2026-12-29 reader judge: nothing waiting, one thank-you for Hidde
 
@@ -24,6 +47,17 @@
 - **Weak spots**: nobody has been on the spot. The register has no owner field, so access was read from roads, paths and tourist sites. 23 say in `access` that you see them from the road. Many have little story beyond their size.
 - **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
 - Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
+
+## 2026-12-29 session: 53 trees from the Czech national register go to the app
+
+- **New in the app: 53 trees in 47 Czech places**, 45 of the places new, Czechia from 71 to 124 trees. Hidde was told of the list and said "en publiceer ze". Names in eight languages. App first: no web page until a reader adds something.
+- **Chosen from** the 4,279 usable rows of the register: the thickest of each species, 130 looked at. 10 oaks, 18 limes and 25 others, among them the thickest oak, maple, plane, spruce, alder and giant sequoia of the country.
+- **The three best:** Žižka's Oak in Náměšť, 10.3 metres round under a shingled roof; the lime of Praskolesy with a bell inside; the Snake Queen of Dolní Moravice.
+- **Alive:** every one shows a crown at its point on the state aerial photographs of 2024 or 2025. Weakest: the Třebovice ash, the Pacov hornbeam, the second oak of Nové Hrady, the sycamore of Babí, the beech of Děčín and the Kroměříž tulip tree. Their pages say so.
+- **Not checked:** opening hours at Děčín Castle, Kroměříž, Teplá abbey and Mendel's abbey; each says so under access. 16 pins are approximate. The titles were not read by native speakers.
+- **Photographs:** 34 of the 53, from Wikimedia, all looked at.
+- **Fell off:** 77 of the 130, of which 28 have their reason in data/leads/_famous-czech-republic.json. The famous yew of Vilémovice is one: private land.
+- The Jáchymov and Brno texts changed, because trees joined there. About 520k tokens by estimate, inside the 600k.
 
 ## 2026-12-29 reader judge: one more Demo test upload turned away, nothing from readers
 
@@ -142,6 +176,15 @@
 - **15 of the 33 pins are approximate.** Weakest: Horn and Den Ham were last inspected in 2021, and the opening hours of the courtyard in The Hague come from the register alone. All of it in data/research/netherlands-dec29-notes.md.
 - **No mail to the Bomenstichting.** 512 of our 580 Dutch trees already rest on this register, which asks for its name to be mentioned.
 - **The register marks its dead trees** in a status number our file never explained. It does now.
+## 2026-12-29 session: Wallonia, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in 39 places in the Walloon part of Belgium, new on the map, from the region's own register of remarkable trees (CC BY 4.0). Among them the oak of almost eight metres round in the park of Enghien, the Arbre des Quatre Frères in Sivry-Rance, the Tchabotte de Saint-Nicolas in Furnaux and the oak that took over as nail tree in Stambruges.
+- **Sign of life:** each site was looked at on the region's aerial photographs of summer 2023 and spring 2026. Nobody has been there for us, and no tree has a photograph yet.
+- **Weak spots:** nine pins are approximate (Le Mesnil, Tournai, Warsage, Walk, Oizy, Haut-le-Wastia, Fenffe, Hastière, Stambruges). Many girths are from the 1990s; the text gives the year.
+- **Held back at the last look:** the lime of Durbuy, because the only crown at its point is purple. The Oak of the Youth in Sautin has the best story of all but no pin.
+- The register's letter P means public ownership, not open to the public: schools and prisons are among them. Its field dictionary could not be fetched.
+- Left lying, with the reason: data/leads/_wallonia-register.json (42). Register: data/registers/wallonia-ahrem.json.
+
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
@@ -326,7 +369,6 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
-
 
 ## 2026-12-29 session: no address in what the workflows print
 

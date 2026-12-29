@@ -1,0 +1,496 @@
+{
+ "sceaux": {
+  "city": "Sceaux",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Sceaux has one of the great parks beside Paris, and in April it turns pink. The northern grove of the Domaine de Sceaux holds 144 Kanzan cherries, and people come from all over the city to sit under them. The rest of the year the park has a black walnut alone on a lawn, a Greek fir 30 metres tall by the château and a cork oak that has put up with northern winters. In the town itself, two plane trees 39 metres high stand by a pond off the main street.",
+  "meta_description": "The cherry grove of Sceaux near Paris, with 144 Kanzan cherries, and a black walnut, a Greek fir, a cork oak and two very tall planes.",
+  "question_meta": "The cherry grove of Sceaux near Paris, with 144 Kanzan cherries, and a black walnut, a Greek fir, a cork oak and two very tall planes.",
+  "question_answer": "The trees to see in Sceaux are the 144 Kanzan cherries in the northern grove of the Domaine de Sceaux, in flower in April. The oldest with a known date is the black walnut, planted around 1900.",
+  "question_context": "The register lists 67 entries in Sceaux, most of them in the park. The cherry grove counts as one entry of 144 trees. In 2026 a visit to the northern lawn in blossom time needed a free booking. The two planes by the pond stand outside the park, in the Jardin de la Ménagerie on the Rue Houdan.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "When do the cherries of Sceaux flower?",
+    "a": "In April. The exact days change every year."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes. In blossom time in 2026 the northern lawn needed a free booking."
+   },
+   {
+    "q": "Where are the two tall planes?",
+    "a": "In the Jardin de la Ménagerie, a small public garden on the Rue Houdan in the town."
+   }
+  ],
+  "hero_tree_id": "sce_001",
+  "oldest_tree_id": "sce_003"
+ },
+ "meudon": {
+  "city": "Meudon",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "In the forest of Meudon, just south-west of Paris, an old oak stands in a ring of standing stones. The stones are fake: missionaries put them up in 1895, in the style of Brittany. The oak is called the Chêne des Missions, was planted around 1750 and is 4.96 metres round, which makes it one of the oldest trees of the forest. A wooden walkway leads around it. It stands beside the Route des Treize Ponts, and the forest is always open.",
+  "meta_description": "The Chêne des Missions in the forest of Meudon near Paris, an oak from around 1750 in a ring of fake standing stones.",
+  "question_meta": "The Chêne des Missions in the forest of Meudon near Paris, an oak from around 1750 in a ring of fake standing stones.",
+  "question_answer": "The oldest tree we map in Meudon is the Chêne des Missions, an oak planted around 1750 in the forest of Meudon. It is 4.96 metres round.",
+  "question_context": "The register lists 87 entries in Meudon, many of them oaks and beeches in the state forest. The Chêne des Missions is there for its history. The stones around it date from 1895 and were set up by missionaries, which is how the oak got its name. The Route des Treize Ponts passes it.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How old is the Chêne des Missions?",
+    "a": "The department's register gives 1750 as the planting year, which makes it about 276 years old."
+   },
+   {
+    "q": "Are the standing stones real?",
+    "a": "No. Missionaries set them up in 1895."
+   },
+   {
+    "q": "Is the forest free?",
+    "a": "Yes, it is a public forest and always open."
+   }
+  ],
+  "hero_tree_id": "mxd_001",
+  "oldest_tree_id": "mxd_001"
+ },
+ "clamart": {
+  "city": "Clamart",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The thickest oak we map in the forest of Meudon stands on the Clamart side. It is a sessile oak 6.30 metres round, 33 metres tall and 34 metres wide, and the department put it on its register for its age, though it does not say how old it is. The tree stands by the bridle path of the Fond de Bel-Ébat, close to the Route de Crouy. The forest is public and always open, and Paris is only a few kilometres away.",
+  "meta_description": "A sessile oak 6.30 metres round in the forest of Meudon at Clamart, a few kilometres from Paris. Free and always open.",
+  "question_meta": "A sessile oak 6.30 metres round in the forest of Meudon at Clamart, a few kilometres from Paris. Free and always open.",
+  "question_answer": "The tree to see in Clamart is the Sessile Oak of Bel-Ébat, 6.30 metres round, in the forest of Meudon. The register lists it for its age but gives no year.",
+  "question_context": "The register lists 89 entries in Clamart. Sessile oak is the most common species among them, followed by beech. The oak of Bel-Ébat is one of the few listed for its age. It stands in closed woodland by the bridle path, so look for the trunk and not for the crown.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How big is the oak?",
+    "a": "6.30 metres round and 33 metres tall in the department's survey of 2014."
+   },
+   {
+    "q": "How old is it?",
+    "a": "The register lists it for its age, without giving a year."
+   },
+   {
+    "q": "Is the forest free?",
+    "a": "Yes, it is a public forest and always open."
+   }
+  ],
+  "hero_tree_id": "cmf_001",
+  "oldest_tree_id": "cmf_001"
+ },
+ "rueil-malmaison": {
+  "city": "Rueil-Malmaison",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Joséphine planted a cedar at Malmaison in 1800 to celebrate Napoleon's victory at Marengo. The tree is still there, on the lawn beside her château, with a crown 27 metres wide. The park belongs to the museum and has its own cheap ticket. A little further south the town has a public forest, where an oak 5.70 metres round goes up in one straight trunk to 34 metres. The two trees make a good pair: one planted for a victory, one that belongs to the wood.",
+  "meta_description": "The Cedar of Marengo, planted by Joséphine in 1800 at the Château de Malmaison, and a straight oak 34 metres tall in the forest.",
+  "question_meta": "The Cedar of Marengo, planted by Joséphine in 1800 at the Château de Malmaison, and a straight oak 34 metres tall in the forest.",
+  "question_answer": "The tree to see in Rueil-Malmaison is the Cedar of Marengo, a cedar of Lebanon that Joséphine planted at Malmaison in 1800. It is 4.55 metres round.",
+  "question_context": "The register lists 61 entries in Rueil-Malmaison, and about a third are oaks. The Cedar of Marengo is listed for its history. The battle was fought on 14 June 1800. The park is closed on Tuesdays, and it is free on the first Sunday of the month.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "What does it cost to see the Cedar of Marengo?",
+    "a": "A ticket for the park alone costs 1.50 euros."
+   },
+   {
+    "q": "When is the park open?",
+    "a": "From 10:00, every day except Tuesdays, 25 December and 1 January."
+   },
+   {
+    "q": "Is the forest free?",
+    "a": "Yes, the forest of Malmaison is public and always open."
+   }
+  ],
+  "hero_tree_id": "rml_001",
+  "oldest_tree_id": "rml_001"
+ },
+ "marnes-la-coquette": {
+  "city": "Marnes-la-Coquette",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The widest plane tree we map beside Paris stands in Marnes-la-Coquette, in the quiet northern end of the Domaine de Saint-Cloud. Its crown is 45 metres across. It grows on several stems that measure 14.20 metres round together, and it was planted around 1805, on an estate that Louis-Napoléon later owned before he became Napoleon III. A second plane from the same year stands a few steps away, 6.95 metres round. The park is free on foot and open every day.",
+  "meta_description": "The great plane of Villeneuve-l'Étang near Paris, planted around 1805, with a crown 45 metres wide and a trunk 14.20 metres round.",
+  "question_meta": "The great plane of Villeneuve-l'Étang near Paris, planted around 1805, with a crown 45 metres wide and a trunk 14.20 metres round.",
+  "question_answer": "The tree to see in Marnes-la-Coquette is the Great Plane of Villeneuve-l'Étang, planted around 1805. Its stems measure 14.20 metres round together and its crown is 45 metres wide.",
+  "question_context": "The register lists 95 entries in Marnes-la-Coquette, with oaks and beeches in front. The great plane has the largest girth in the whole register, because it grows on several stems from one foot. The estate of Villeneuve-l'Étang passed to Louis-Napoléon in 1852.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How wide is the great plane?",
+    "a": "Its crown is 45 metres wide in the department's survey of 2013."
+   },
+   {
+    "q": "Is it one tree?",
+    "a": "The register counts it as one tree with several stems. The 14.20 metres is the girth of all of them together."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes, on foot."
+   }
+  ],
+  "hero_tree_id": "mrn_001",
+  "oldest_tree_id": "mrn_001"
+ },
+ "saint-cloud": {
+  "city": "Saint-Cloud",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The park of Saint-Cloud looks out over Paris, and two of its trees are worth crossing it for. In the Jardin du Trocadéro stands a cedar planted around 1850 that is wider than it is tall. Further in, beside the meadow of the Jardin du Piqueur, stands an oak with a crown 27 metres across on a trunk 4.90 metres round. The park is free on foot and opens at 7:30 every day of the year, with later closing times in summer.",
+  "meta_description": "A cedar from around 1850 and a broad meadow oak in the Domaine national de Saint-Cloud, the park above Paris. Free on foot.",
+  "question_meta": "A cedar from around 1850 and a broad meadow oak in the Domaine national de Saint-Cloud, the park above Paris. Free on foot.",
+  "question_answer": "The oldest tree we map in Saint-Cloud is the Cedar of the Trocadéro Garden, planted around 1850. It is 4.90 metres round and 24 metres wide.",
+  "question_context": "Both trees stand in the Domaine national de Saint-Cloud. The cedar is in the Jardin du Trocadéro and the oak is beside the Allée de Marnes, near the meadow of the Jardin du Piqueur. The gates open at 7:30 all year. They close at 19:50 in winter and at 21:50 from May to August.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "Is the park free?",
+    "a": "Yes, on foot."
+   },
+   {
+    "q": "When does it open?",
+    "a": "At 7:30 every day."
+   },
+   {
+    "q": "How old is the cedar?",
+    "a": "It was planted around 1850, so it is about 176 years old."
+   }
+  ],
+  "hero_tree_id": "scl_001",
+  "oldest_tree_id": "scl_001"
+ },
+ "sevres": {
+  "city": "Sèvres",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Sèvres is known for its porcelain, and its tree to see stands in a square named after the woman who brought the porcelain works here. In the Square Madame de Pompadour, along the Grande Rue, grows an empress tree with a trunk 5.05 metres round. That is a great deal for a species that grows fast and rarely gets old. In spring it carries violet flowers, and in summer some of the largest leaves of any tree in town. The square is always free to enter.",
+  "meta_description": "An empress tree 5.05 metres round in the Square Madame de Pompadour in Sèvres, between Paris and Versailles.",
+  "question_meta": "An empress tree 5.05 metres round in the Square Madame de Pompadour in Sèvres, between Paris and Versailles.",
+  "question_answer": "The tree to see in Sèvres is the empress tree in the Square Madame de Pompadour, 5.05 metres round. Its age is not known.",
+  "question_context": "Empress trees come from China and are planted for their violet flowers, which open in spring before the leaves. The one in Sèvres was measured in December 2013, at 5.05 metres round, 14.5 metres tall and 19 metres wide. The square lies along the Grande Rue, the main street of the town.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "When does the empress tree flower?",
+    "a": "In spring, before the leaves come out."
+   },
+   {
+    "q": "Where is the square?",
+    "a": "Along the Grande Rue in Sèvres."
+   },
+   {
+    "q": "How old is the tree?",
+    "a": "The register gives no planting year."
+   }
+  ],
+  "hero_tree_id": "svr_001",
+  "oldest_tree_id": "svr_001"
+ },
+ "suresnes": {
+  "city": "Suresnes",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Suresnes lies on the hill across the Seine from the Bois de Boulogne, and it has the tallest tree in the department's register: a plane of 41 metres in the Parc du Château. Higher up, two oriental planes shade the graves of the American cemetery that President Wilson opened in 1919. One of them has a crown 41 metres wide, so Suresnes has 41 metres up and 41 metres across. Both places are free, and the cemetery looks out over Paris.",
+  "meta_description": "A plane 41 metres tall, the tallest in the department's register, and two wide planes in the American cemetery of Suresnes.",
+  "question_meta": "A plane 41 metres tall, the tallest in the department's register, and two wide planes in the American cemetery of Suresnes.",
+  "question_answer": "The oldest tree we map in Suresnes is the plane of the Parc du Château, planted around 1860. At 41 metres it is also the tallest tree in the department's register.",
+  "question_context": "The register lists 44 entries in Suresnes. The Parc du Château is what remains of the grounds of a château that was pulled down in 1986, and it opened as a town park in 1988. The American cemetery is on the slope of Mont Valérien and opens every day at 9:00, except 25 December and 1 January.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How tall is the plane in the Parc du Château?",
+    "a": "41 metres in the department's survey of 2014."
+   },
+   {
+    "q": "Can you visit the American cemetery?",
+    "a": "Yes, every day from 9:00 to 17:00, except 25 December and 1 January. It is free."
+   },
+   {
+    "q": "Is the Parc du Château free?",
+    "a": "Yes, it is a town park."
+   }
+  ],
+  "hero_tree_id": "sns_002",
+  "oldest_tree_id": "sns_002"
+ },
+ "boulogne-billancourt": {
+  "city": "Boulogne-Billancourt",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The Rothschild family left Boulogne-Billancourt a park full of trees that they planted around 1865. A lime stands alone on the great lawn with a crown 34 metres wide, much wider than the tree is tall. Near it, right beside the path, is a catalpa that the department listed for its age, and in the wooded part an oriental plane reaches 35 metres. All three stand in the Parc Edmond de Rothschild, which is a public town park now and free to enter.",
+  "meta_description": "A lime 34 metres wide, an old catalpa and a plane 35 metres tall in the Parc Edmond de Rothschild in Boulogne-Billancourt.",
+  "question_meta": "A lime 34 metres wide, an old catalpa and a plane 35 metres tall in the Parc Edmond de Rothschild in Boulogne-Billancourt.",
+  "question_answer": "The trees to see in Boulogne-Billancourt stand in the Parc Edmond de Rothschild. The lime on the great lawn, the catalpa and the oriental plane all date from around 1865.",
+  "question_context": "The register lists 35 entries in Boulogne-Billancourt. The three trees here share the same planting year, 1865, when the park belonged to the Rothschild family. The plane is the tallest tree the register has in this town. The lime is listed for its shape, the catalpa for its age.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How wide is the lime?",
+    "a": "34 metres in the department's survey of 2013."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes, it is a town park."
+   },
+   {
+    "q": "How old are the trees?",
+    "a": "All three were planted around 1865, so they are about 161 years old."
+   }
+  ],
+  "hero_tree_id": "blb_001",
+  "oldest_tree_id": "blb_001"
+ },
+ "garches": {
+  "city": "Garches",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "A tree from the swamps of Louisiana stands beside the town hall of Garches. It is a bald cypress, planted around 1840, 25 metres tall and 4.75 metres round. Unlike most conifers it loses its needles in autumn and stands bare all winter, and in spring it comes back in a soft light green. The tree grows in the Parc Jacques Chirac, the small public park around the town hall, a short way west of the Domaine de Saint-Cloud.",
+  "meta_description": "A bald cypress from around 1840 in the park by the town hall of Garches, west of Paris, 4.75 metres round.",
+  "question_meta": "A bald cypress from around 1840 in the park by the town hall of Garches, west of Paris, 4.75 metres round.",
+  "question_answer": "The tree to see in Garches is the bald cypress in the Parc Jacques Chirac, planted around 1840. It is 25 metres tall and 4.75 metres round.",
+  "question_context": "The register lists 10 entries in Garches, almost all of different species. The bald cypress is listed for its size, and has the earliest planting year of the ten. In its own country the species grows along rivers and in swamps, from Texas to Delaware. The department measured this one in November 2013.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How old is the bald cypress?",
+    "a": "It was planted around 1840, so it is about 186 years old."
+   },
+   {
+    "q": "Is it dead in winter?",
+    "a": "No. This conifer drops its needles in autumn and grows new ones in spring."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes, it is a town park."
+   }
+  ],
+  "hero_tree_id": "gch_001",
+  "oldest_tree_id": "gch_001"
+ },
+ "issy-les-moulineaux": {
+  "city": "Issy-les-Moulineaux",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The Île Saint-Germain is an island in the Seine just below Paris, and most of it is a park. Near the river bank stand two plane trees of nearly the same size, 5.10 and 5.00 metres round and up to 30 metres tall. Nobody has written down when they were planted. The park belongs to the department and is free, and you reach it over the bridges from Issy-les-Moulineaux, a short walk from the edge of the city.",
+  "meta_description": "Two plane trees about five metres round on the Île Saint-Germain, a park on an island in the Seine beside Paris.",
+  "question_meta": "Two plane trees about five metres round on the Île Saint-Germain, a park on an island in the Seine beside Paris.",
+  "question_answer": "The trees to see in Issy-les-Moulineaux are the two planes near the river on the Île Saint-Germain, 5.10 and 5.00 metres round. Their age is not known.",
+  "question_context": "The register lists 19 entries in Issy-les-Moulineaux. The taller of the two planes is the tallest tree on that list, at 30 metres. They were measured in October 2013. Several plane crowns join here, so look for the two thickest trunks standing close together.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How big are the planes?",
+    "a": "5.10 and 5.00 metres round in the department's survey of 2013."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes, it is a public departmental park."
+   },
+   {
+    "q": "How old are they?",
+    "a": "The register gives no planting year."
+   }
+  ],
+  "hero_tree_id": "ism_001",
+  "oldest_tree_id": "ism_001"
+ },
+ "asnieres-sur-seine": {
+  "city": "Asnières-sur-Seine",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Six plane trees stand together in the Square Voyer d'Argenson, close to the Seine in Asnières. The thickest is 5.35 metres round and was planted around 1850, and the highest reaches 38 metres. Together their crowns make one roof over the square. The square is named after the Voyer d'Argenson family, who had their château in the town. It is public and free, and the river is on the other side of the road.",
+  "meta_description": "Six plane trees up to 38 metres tall in the Square Voyer d'Argenson in Asnières-sur-Seine, planted around 1850.",
+  "question_meta": "Six plane trees up to 38 metres tall in the Square Voyer d'Argenson in Asnières-sur-Seine, planted around 1850.",
+  "question_answer": "The trees to see in Asnières-sur-Seine are the six planes in the Square Voyer d'Argenson. The thickest is 5.35 metres round and was planted around 1850.",
+  "question_context": "The six planes have their own entries in the register. The two thickest are 5.35 and 5.30 metres round, the other four between 4.05 and 4.40 metres. They are 34 to 38 metres tall. The department measured them in April 2014. The crowns have grown into each other, so count the trunks.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How tall are the planes?",
+    "a": "Between 34 and 38 metres in the department's survey of 2014."
+   },
+   {
+    "q": "How old are they?",
+    "a": "The thickest was planted around 1850, so it is about 176 years old."
+   },
+   {
+    "q": "Is the square free?",
+    "a": "Yes, it is public."
+   }
+  ],
+  "hero_tree_id": "asn_001",
+  "oldest_tree_id": "asn_001"
+ },
+ "puteaux": {
+  "city": "Puteaux",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Across the water from the towers of La Défense, on an island in the Seine, stands a black poplar 28 metres tall. Black poplars once belonged along every river here and have become rare, and that is why the department put this one on its register. The trunk is 4.50 metres round. The tree stands between the open grass and the path on the Île de Puteaux, which is public and free, and mostly given over to sport and gardens.",
+  "meta_description": "A black poplar 28 metres tall on the Île de Puteaux in the Seine, across the water from La Défense.",
+  "question_meta": "A black poplar 28 metres tall on the Île de Puteaux in the Seine, across the water from La Défense.",
+  "question_answer": "The tree to see in Puteaux is the black poplar on the Île de Puteaux, 28 metres tall and 4.50 metres round. Its age is not known.",
+  "question_context": "The register lists 11 entries in Puteaux, and more than half of them are oriental planes. The poplar is the thickest tree among them and the only one of its species. The department listed it for its rarity and measured it in December 2013. You reach the island by the Pont de Puteaux.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "Why is a black poplar special?",
+    "a": "The species has become rare along the Seine, and the department listed this one for its rarity."
+   },
+   {
+    "q": "How big is it?",
+    "a": "28 metres tall and 4.50 metres round in the department's survey of 2013."
+   },
+   {
+    "q": "Is the island free?",
+    "a": "Yes, it is public."
+   }
+  ],
+  "hero_tree_id": "pux_001",
+  "oldest_tree_id": "pux_001"
+ },
+ "nanterre": {
+  "city": "Nanterre",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Nanterre has a tree that grows wild only in California. It is called the California nutmeg, though it has nothing to do with the spice: it is a relative of the yew, and only its seeds look like nutmegs. The one in the Parc des Anciennes Mairies grows on several stems, 3.55 metres round together. It is 9 metres tall and wider than that. The park lies in the old centre and is free.",
+  "meta_description": "A California nutmeg, a rare relative of the yew, in the Parc des Anciennes Mairies in the old centre of Nanterre.",
+  "question_meta": "A California nutmeg, a rare relative of the yew, in the Parc des Anciennes Mairies in the old centre of Nanterre.",
+  "question_answer": "The tree to see in Nanterre is the California nutmeg in the Parc des Anciennes Mairies, 9 metres tall and 14 metres wide. Its age is not known.",
+  "question_context": "The register lists 33 entries in Nanterre. The California nutmeg is there for its rarity. It was measured in May 2014, when the stems came to 3.55 metres round together. In winter the park closes at 19:00, and at 18:00 on Sundays. From mid-March to mid-October it stays open until 20:00.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "Is it a real nutmeg?",
+    "a": "No. It is a relative of the yew. The seeds look like nutmegs."
+   },
+   {
+    "q": "When is the park open?",
+    "a": "From 7:00 to 20:00 from mid-March to mid-October. In winter until 19:00, and from 8:00 to 18:00 on Sundays."
+   },
+   {
+    "q": "Is it free?",
+    "a": "Yes."
+   }
+  ],
+  "hero_tree_id": "nnt_001",
+  "oldest_tree_id": "nnt_001"
+ },
+ "fontenay-aux-roses": {
+  "city": "Fontenay-aux-Roses",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The tree to see in Fontenay-aux-Roses stands between parking spaces. It is a phillyrea, an evergreen cousin of the olive that belongs around the Mediterranean and mostly stays a shrub. Here it has become a real tree, 13.5 metres tall and 2.63 metres round, planted around 1900. The department listed it for its rarity. You find it on the green off the Rue Charles Péguy, and you can see it from the street at any hour.",
+  "meta_description": "A phillyrea grown into a tree 13.5 metres tall, a cousin of the olive, off the Rue Charles Péguy in Fontenay-aux-Roses.",
+  "question_meta": "A phillyrea grown into a tree 13.5 metres tall, a cousin of the olive, off the Rue Charles Péguy in Fontenay-aux-Roses.",
+  "question_answer": "The tree to see in Fontenay-aux-Roses is the phillyrea off the Rue Charles Péguy, planted around 1900. It is 13.5 metres tall, for a species that is mostly a shrub.",
+  "question_context": "The register lists 22 entries in Fontenay-aux-Roses, with three black mulberries among them. The phillyrea has the earliest planting year of those that have one. It was measured in October 2013. The department does not say which of the phillyrea species it is.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "What is a phillyrea?",
+    "a": "An evergreen from the Mediterranean, related to the olive."
+   },
+   {
+    "q": "How old is it?",
+    "a": "It was planted around 1900, so it is about 126 years old."
+   },
+   {
+    "q": "Can you get to it?",
+    "a": "Yes, it stands on a green by the street and the parking area."
+   }
+  ],
+  "hero_tree_id": "fxr_001",
+  "oldest_tree_id": "fxr_001"
+ },
+ "chatillon": {
+  "city": "Châtillon",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Three cedars of Lebanon stand together in the Parc Henri Matisse in Châtillon. The department dates them to around 1790, the first years of the French Revolution. They have grown to 26 metres, with a crown 28 metres wide, and the thickest trunk is 3.41 metres round. From above, their crowns make one dark green roof at the corner of the park. The park is public and free, and Paris is two kilometres away.",
+  "meta_description": "Three cedars of Lebanon from around 1790 in the Parc Henri Matisse in Châtillon, just south of Paris.",
+  "question_meta": "Three cedars of Lebanon from around 1790 in the Parc Henri Matisse in Châtillon, just south of Paris.",
+  "question_answer": "The oldest trees we map in Châtillon are the three cedars of Lebanon in the Parc Henri Matisse, planted around 1790. The thickest is 3.41 metres round.",
+  "question_context": "The three cedars are one entry in the register, listed for their age. It gives one trunk size, 3.41 metres, one height, 26 metres, and a crown 28 metres wide. They were measured in October 2013. They stand by the street corner, so the crowns can be seen from outside the park as well.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How old are the cedars?",
+    "a": "They were planted around 1790, so they are about 236 years old."
+   },
+   {
+    "q": "How many are there?",
+    "a": "Three, standing close together."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes, it is a town park."
+   }
+  ],
+  "hero_tree_id": "chl_001",
+  "oldest_tree_id": "chl_001"
+ },
+ "le-plessis-robinson": {
+  "city": "Le Plessis-Robinson",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "In Le Plessis-Robinson a road runs under the branches of a cedar that was planted around 1800. It stands on the Place Henri Barbusse, 26 metres tall and 4.38 metres round. A walk away, in the Parc Henri Sellier, grows a giant sequoia from around 1860, one of the first years that the species could be planted in Europe at all. It is almost 5 metres round. Both are free to visit, the cedar at any hour.",
+  "meta_description": "A cedar of Lebanon from around 1800 on the Place Henri Barbusse and a giant sequoia from around 1860 in Le Plessis-Robinson.",
+  "question_meta": "A cedar of Lebanon from around 1800 on the Place Henri Barbusse and a giant sequoia from around 1860 in Le Plessis-Robinson.",
+  "question_answer": "The oldest tree we map in Le Plessis-Robinson is the cedar of Lebanon on the Place Henri Barbusse, planted around 1800. It is 4.38 metres round.",
+  "question_context": "The register lists 43 entries in Le Plessis-Robinson, with ten sessile oaks and four giant sequoias among them. The cedar has the earliest planting year of all. The Parc Henri Sellier covers 27 hectares and has a terrace with a view over the valley.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How old is the cedar?",
+    "a": "It was planted around 1800, so it is about 226 years old."
+   },
+   {
+    "q": "Where is the giant sequoia?",
+    "a": "On the grass in the Parc Henri Sellier."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes, it is a public departmental park."
+   }
+  ],
+  "hero_tree_id": "plr_001",
+  "oldest_tree_id": "plr_001"
+ },
+ "vanves": {
+  "city": "Vanves",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Vanves is a small, crowded town against the southern edge of Paris, and its big tree stands in the Parc Frédéric Pic. It is a cedar of Lebanon, 25 metres tall and 4.46 metres round, with a crown 22 metres across. The department measured it but did not find out when it was planted. It stands beside the paved path, so you can walk right up to it. The park is public and free.",
+  "meta_description": "A cedar of Lebanon 4.46 metres round in the Parc Frédéric Pic in Vanves, a short walk from Paris.",
+  "question_meta": "A cedar of Lebanon 4.46 metres round in the Parc Frédéric Pic in Vanves, a short walk from Paris.",
+  "question_answer": "The tree to see in Vanves is the cedar of Lebanon in the Parc Frédéric Pic, 25 metres tall and 4.46 metres round. Its age is not known.",
+  "question_context": "The register lists 15 entries in Vanves, nearly every one a different species. The cedar was measured in December 2013. Its crown stands clear of the other trees, with the path on one side and grass on the other, so you see its whole shape.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How big is the cedar?",
+    "a": "25 metres tall and 4.46 metres round in the department's survey of 2013."
+   },
+   {
+    "q": "How old is it?",
+    "a": "The register gives no planting year."
+   },
+   {
+    "q": "Is the park free?",
+    "a": "Yes, it is a town park."
+   }
+  ],
+  "hero_tree_id": "vvs_001",
+  "oldest_tree_id": "vvs_001"
+ },
+ "antony": {
+  "city": "Antony",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Antony's big cedar comes from the Himalayas and stands in the park where the surgeon Velpeau spent the last seven years of his life. He is the man of the elastic bandage. The tree was already there when he came: it was planted around 1850. It is now 27 metres tall and 4.08 metres round, with the drooping branch tips that set this cedar apart from the others. The Parc Raymond Sibille is small, public and free.",
+  "meta_description": "A Himalayan cedar from around 1850 in the Parc Raymond Sibille in Antony, where the surgeon Velpeau spent his last years.",
+  "question_meta": "A Himalayan cedar from around 1850 in the Parc Raymond Sibille in Antony, where the surgeon Velpeau spent his last years.",
+  "question_answer": "The oldest tree we map in Antony is the Himalayan cedar in the Parc Raymond Sibille, planted around 1850. It is 4.08 metres round.",
+  "question_context": "The register lists 38 entries in Antony, of many different species. The Himalayan cedar is listed for its size. The Parc Raymond Sibille covers a hectare and a half and is open from 7:45 to 19:45. The department measured the tree in March 2014.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+   {
+    "q": "How old is the cedar?",
+    "a": "It was planted around 1850, so it is about 176 years old."
+   },
+   {
+    "q": "When is the park open?",
+    "a": "From 7:45 to 19:45."
+   },
+   {
+    "q": "Who was Velpeau?",
+    "a": "A French surgeon of the 19th century. The elastic bandage is named after him."
+   }
+  ],
+  "hero_tree_id": "aty_001",
+  "oldest_tree_id": "aty_001"
+ }
+}

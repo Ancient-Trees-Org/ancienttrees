@@ -87,6 +87,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "geneva-sitg-arbres-remarquables": { name: "Inventaire cantonal des arbres isolés, remarkable trees", attribution: "SITG / Ville de Genève", licence: "SITG open data terms (libre accès)" },
   "graz-naturdenkmale": { name: "Naturdenkmale in Graz", licence: "CC BY 4.0" },
   "hamburg-naturdenkmale": { name: "Naturdenkmale in Hamburg", attribution: "Freie und Hansestadt Hamburg, Behörde für Umwelt und Energie", licence: "Datenlizenz Deutschland Namensnennung 2.0" },
+  "hauts-de-seine-arbres-remarquables": { name: "Arbres remarquables, Hauts-de-Seine", attribution: "Département des Hauts-de-Seine, updated 28 September 2026", licence: "Licence Ouverte (Etalab)" },
   "hawaii-exceptional-trees": { name: "Exceptional Trees of Hawaii", attribution: "City and County of Honolulu, Department of Parks and Recreation", licence: "CC0 1.0" },
   "hobart-significant-trees": { name: "Significant Tree Register, Hobart", attribution: "City of Hobart", licence: "CC BY 4.0" },
   "hongkong-ovt": { name: "Register of Old and Valuable Trees and Stonewall Trees", licence: "DATA.GOV.HK Terms and Conditions of Use" },
@@ -140,6 +141,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "wien-naturdenkmale": { name: "Naturdenkmale in Wien", attribution: "Stadt Wien, data.wien.gv.at", licence: "CC BY 3.0 AT" },
   "wisconsin-dnr-champion-trees": { name: "Wisconsin Champion Tree Program", licence: "Wisconsin public record, no reuse restriction stated" },
   "zurich-geschuetzte-einzelbaeume": { name: "Geschützte Einzelbäume, protected trees of Zürich", attribution: "Stadt Zürich", licence: "CC0" },
+  "wallonia-ahrem": { name: "Arbres et haies remarquables de Wallonie (AHREM)", attribution: "Service public de Wallonie (SPW)", licence: "CC BY 4.0" },
 };
 
 type Raw = Record<string, unknown>;
