@@ -1,0 +1,70 @@
+{
+  "hero_tree_id": "mlj_001",
+  "oldest_tree_id": "mlj_001",
+  "city": "Mladějovice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Mladějovice is a village near Šternberk, north of Olomouc. Its lime stands beside the church, and two trunks lean away from each other over a base full of knots. In 1922 the teacher took thirteen children to the tree, and all of them fitted inside. People see faces and animals in the roots, so bring a child if you have one to see how many they find.",
+  "meta_description": "The Lime of Mladějovice, near Olomouc: a teacher and thirteen children once stood inside it.",
+  "question_meta": "The remarkable tree of Mladějovice is the Lime of Mladějovice, 8.88 metres round and 20 metres tall.",
+  "question_answer": "The remarkable tree of Mladějovice is the Lime of Mladějovice, a large-leaved lime, 8.88 metres round and 20 metres tall. Free, beside the church.",
+  "question_context": "People in the village call the lime a thousand years old. Estimates run from 350 to 700. The Hussite commander Prokop Holý, who is said to have rested under it in 1430, led the army after the death of Žižka. The trunk was 8.88 metres round in 2002. In 2009 the lime came second in the vote for Czech Tree of the Year. The crown shows on the state's aerial photograph of June 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is the Lime of Mladějovice?",
+      "a": "350 to 700 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.88 metres round and 20 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside the church."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mlj_001",
+      "name": "The Lime of Mladějovice",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "350 to 700 years",
+      "age_min": 350,
+      "age_max": 700,
+      "girth_cm": 888,
+      "height_m": 20,
+      "location": {
+        "address": "By the church, Mladějovice, near Šternberk",
+        "latitude": 49.752809,
+        "longitude": 17.230913,
+        "neighbourhood": "Mladějovice"
+      },
+      "story": "In 1922 a teacher and thirteen children of the village school all stood inside this lime at once. Two trunks lean away from each other like an open pair of tongs, over a base full of knots and roots in which people see fairy-tale creatures. The Hussite commander Prokop Holý is said to have rested here in 1430. In 2009 it came second in the Czech Tree of the Year.",
+      "how_to_recognise": "You can recognise it by the two trunks leaning apart like open tongs. It stands between the church and the farm next door.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100272&outFields=*&f=html"
+      },
+      "access": "Free, beside the church.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100272), checked on the state aerial photograph of 2024-06-15 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-06-15. Girth 888 cm (2002), 905 in the register. The schoolchildren are in the local chronicle of 1922. Locally called a thousand years old.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Adambajer",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa.jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 1836,
+        "taken_month": 5
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Mlad%C4%9Bjovick%C3%A1_l%C3%ADpa.jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100272&outFields=*&f=html"
+      ]
+    }
+  ]
+}

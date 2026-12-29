@@ -1,0 +1,58 @@
+{
+  "city": "Verlaine",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Verlaine is a farming commune in the Hesbaye, west of Liège. Beside a lane near Bodegnée stands the Tilleul del Motte, a lime that has given its name to the road. The trunk is hollow and has split into two halves. Together they measured 7.80 metres round in 2001. The tree is only 14 metres high, and still makes new leaves.",
+  "meta_description": "The Tilleul del Motte, near Verlaine in Wallonia, Belgium: 7.80 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Tilleul del Motte, near Verlaine in Wallonia, Belgium: 7.80 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Verlaine is the Tilleul del Motte, a trunk 7.80 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "In 1910 the lime was about three metres round and in 1969 about four. The large number of 2001 comes from the split, because the tape now goes around both halves. The land here is wide and flat, so the tree stands out from far away. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Tilleul del Motte?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Tilleul del Motte?",
+      "a": "It was 7.80 metres round when Wallonia's register last measured it, in 2001."
+    }
+  ],
+  "hero_tree_id": "vrl_001",
+  "oldest_tree_id": "vrl_001",
+  "trees": [
+    {
+      "id": "vrl_001",
+      "name": "The Tilleul del Motte",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "girth_cm": 780,
+      "height_m": 14,
+      "location": {
+        "address": "Rue Tilleul del Motte, Bodegnée, Verlaine",
+        "latitude": 50.58093,
+        "longitude": 5.31166,
+        "neighbourhood": "Verlaine"
+      },
+      "story": "The trunk of this lime has split in two and is hollow through and through. It was already on the maps of Belgium's National Geographic Institute, and the street is named after it. In 1910 it was three metres round; in 2001 the two halves together measured 7.80.",
+      "how_to_recognise": "You can recognise it by the hollow trunk, split into two halves. It stands alone between the lane and the field on Rue Tilleul del Motte.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15000&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D15000&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 1, tree 1, last measured 2001. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

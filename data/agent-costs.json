@@ -17958,6 +17958,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "wallonia",
+      "tokens": 420000,
+      "trees": 42,
+      "note": "The session's own estimate, no agents. About 10k a tree. Reading 20,000 remarks and judging the aerial photographs cost most; a second look at the pins in summer 2023 moved six and dropped one."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "piedmont+geneva",
       "tokens": 300000,
@@ -18011,6 +18019,14 @@
       "tokens": 500000,
       "trees": 80,
       "note": "Estimate, over the budget of 400k; the session was summarised halfway, so there is no exact count. No agents. About 6,300 a tree. 80 trees in 32 places, eight with a photograph."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "czech-republic",
+      "tokens": 520000,
+      "trees": 53,
+      "note": "Staged, then published on Hidde's yes. Estimate by the session, no agents, about 8 to 9k a tree. The national register sorted by species, then Czech Wikipedia in one batch and the state aerial photographs for all 130 on the shortlist."
     }
   ]
 }

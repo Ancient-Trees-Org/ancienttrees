@@ -1,0 +1,114 @@
+{
+  "hero_tree_id": "tpl_001",
+  "oldest_tree_id": "tpl_001",
+  "city": "Teplá",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Teplá is a small town near Mariánské Lázně, and most people come for its abbey, founded in 1193. In the garden beside the convent stands a lime 41 metres tall, named after the nobleman Hroznata who founded the place. South of the village of Beranovka, by a stream, grows the thickest alder in the country, six trunks on one round base. From far off you would take it for an oak.",
+  "meta_description": "Teplá's giants: the 41-metre lime of Hroznata in the abbey garden, and the thickest alder in the Czech Republic.",
+  "question_meta": "The remarkable trees of Teplá: Hroznata's Lime and the Alder of Beranovka.",
+  "question_answer": "The remarkable trees of Teplá are Hroznata's Lime and the Alder of Beranovka. Hroznata's Lime is 9.1 metres round. The Alder of Beranovka is 6.35 metres round.",
+  "question_context": "Hroznata was beatified in 1897, and the abbey he founded still belongs to the same order. The lime was measured in 2004, and photographs of November 2024 show it standing. Alders seldom live beyond 150 years, and most never get thicker than a metre across. We found no age for this one. No path is mapped right up to it, so wear boots, because it grows in wet meadows. Both crowns show on the state's aerial photographs of 2024 and 2025. The spots on our map come from the national list. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. The lime is the national tree of the Czechs. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Hroznata's Lime?",
+      "a": "Over 250 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "Can I visit Hroznata's Lime?",
+      "a": "In the abbey garden, beside the convent building. We have not checked when the garden is open, so ask at the abbey."
+    },
+    {
+      "q": "How old is the Alder of Beranovka?",
+      "a": "Nobody has published an age. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "Can I visit the Alder of Beranovka?",
+      "a": "Open countryside, at the edge of a wood along the stream. No path is mapped right up to it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tpl_001",
+      "name": "Hroznata's Lime",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "over 250 years",
+      "age_min": 250,
+      "age_max": 300,
+      "girth_cm": 910,
+      "height_m": 41,
+      "location": {
+        "address": "Garden of Teplá Abbey, Teplá",
+        "latitude": 49.966572,
+        "longitude": 12.879655,
+        "neighbourhood": "Teplá Abbey"
+      },
+      "story": "At 41 metres this is one of the three tallest limes on the Czech list. It is named after Hroznata, the nobleman who founded Teplá Abbey in 1193. Robber knights later held him for ransom. He forbade the abbot to pay and starved to death in their cell in 1217. The lime stands in the abbey garden, its trunk 9.1 metres round.",
+      "how_to_recognise": "You can recognise it by its height, about 41 metres, and the hollow stump of a second trunk at its side. It stands beside the convent building.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102497&outFields=*&f=html"
+      },
+      "access": "In the abbey garden, beside the convent building. We have not checked when the garden is open, so ask at the abbey.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 102497), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth and height 2004. Photographs of November 2024.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kl%C3%A1%C5%A1ter_Tepl%C3%A1_Hroznatova_l%C3%ADpa_%C4%8Derven_2020_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lubor Ferenc",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Kl%C3%A1%C5%A1ter_Tepl%C3%A1_Hroznatova_l%C3%ADpa_%C4%8Derven_2020_(1).jpg",
+        "status": "approved",
+        "width": 2928,
+        "height": 4391,
+        "taken_month": 6
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Hroznatova_l%C3%ADpa",
+        "https://commons.wikimedia.org/wiki/File:Kl%C3%A1%C5%A1ter_Tepl%C3%A1_Hroznatova_l%C3%ADpa_%C4%8Derven_2020_(1).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102497&outFields=*&f=html"
+      ]
+    },
+    {
+      "id": "tpl_002",
+      "name": "The Alder of Beranovka",
+      "species": "Black Alder (Alnus glutinosa)",
+      "age_estimate": "not documented",
+      "girth_cm": 635,
+      "height_m": 18,
+      "location": {
+        "address": "Wet meadows south of Beranovka, Teplá",
+        "latitude": 49.935678,
+        "longitude": 12.838528,
+        "neighbourhood": "Beranovka"
+      },
+      "story": "From a distance it looks like an old oak. It is an alder, six trunks grown together from one round base, and the thickest of its kind in the Czech Republic at 6.35 metres. It has been left to live out its life with no pruning at all. It stands by a stream south of the village of Beranovka.",
+      "how_to_recognise": "You can recognise it by the six trunks rising from one swollen base. It stands among thin, straight young alders by the stream.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102490&outFields=*&f=html"
+      },
+      "access": "Open countryside, at the edge of a wood along the stream. No path is mapped right up to it.",
+      "location_precision": "approximate",
+      "pin_source": "State register point (AOPK ČR, code 102490), checked on the state aerial photograph of 2025-06-13 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2025-06-13. Girth 635 cm. Photographs of April 2017.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Beranovsk%C3%A1_ol%C5%A1e_%283%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Lubor Ferenc",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Beranovsk%C3%A1_ol%C5%A1e_(3).jpg",
+        "status": "approved",
+        "width": 3264,
+        "height": 4896,
+        "taken_month": 4
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Beranovsk%C3%A1_ol%C5%A1e",
+        "https://commons.wikimedia.org/wiki/File:Beranovsk%C3%A1_ol%C5%A1e_(3).jpg",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D102490&outFields=*&f=html"
+      ]
+    }
+  ]
+}
