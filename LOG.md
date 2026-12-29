@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-29 session: why some trees from the app never reached us
+
+- **What went wrong, twice, both on the iPhone.** (1) Somebody who writes more than 60 characters at "How old is it?" had the whole tree refused by our database, photographs and all, on every try, and the app said nothing. Reproduced on our test account. (2) The app stopped sending when it was put away right after Save, and went on only when it was next opened.
+- **How often:** of 672 trees sent from the app, 41 have no row with us; most of those were deleted by their sender or sent again. Two (submissions 2200 and 2946) are almost certainly refused ones: the phone sent the photographs again this week and the tree still did not land. For the ones whose photograph never came either, the data does not say whether it was the second fault or a deletion.
+- **Repaired:** a refused tree goes again with the words cut to size, on iPhone and Android, and the iPhone asks for time to finish sending. Reaches people with the next app release.
+- **For Hidde, one paste:** supabase/sighting-longer-words.sql in the Supabase SQL editor. It raises the limits, so the phones already out there deliver what they still hold when the app is opened, without an update and with every word kept.
+- For the judge: "no sighting for this submission" does not mean the sender deleted it.
+
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
 - **Nothing changed on the product.** The only item waiting was a "Pedunculate Oak" sent from the app in northern India (dfe89b8c). Both photographs show the inside of a room: a loudspeaker, a bed and a metal trunk, and no tree. Held `wrong_subject`. No mail goes for that reason.

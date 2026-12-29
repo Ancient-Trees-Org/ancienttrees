@@ -2550,6 +2550,16 @@
    "found_by": "hidde",
    "test": "AncientTreesTests/MapOnTheWayTests",
    "fixed_in": "4211e480e"
+  },
+  {
+   "id": "ESC-2026-12-29-a-tree-saved-in-the-app-never-reached-us",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "A tree saved in the app never reached us with its photograph: an age longer than 60 characters made the database refuse the whole tree on every retry, and leaving the app while it was sending stopped it",
+   "first_seen": "2026-12-29",
+   "status": "open",
+   "found_by": "reader"
   }
  ]
 }

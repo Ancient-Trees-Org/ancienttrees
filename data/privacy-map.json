@@ -178,6 +178,9 @@
     "sighting-photo-dates.sql": {
       "phrase": "the month each further photograph was taken"
     },
+    "sighting-longer-words.sql": {
+      "phrase": "sighting is stored with your account"
+    },
     "sighting-location-basis.sql": {
       "phrase": "the place you took it"
     },
