@@ -17967,6 +17967,14 @@
     {
       "date": "2026-12-29",
       "kind": "verify+write",
+      "target": "murcia register",
+      "tokens": 380000,
+      "trees": 51,
+      "note": "Estimate; the session was summarised halfway, so there is no exact count. No agents. About 7,500 a tree. No photographs. Looking at about 105 aerial images and the 13 new place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
       "target": "wallonia",
       "tokens": 420000,
       "trees": 42,
@@ -17990,6 +17998,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "ballarat, learmonth",
+      "tokens": 330000,
+      "trees": 21,
+      "note": "An estimate by the session, no agents. About 16,000 a tree. One of 21 with a photograph. Reading the whole register and the heritage records cost most."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "christchurch, lyttelton, akaroa, hong kong",
       "tokens": 230000,
@@ -18003,6 +18019,14 @@
       "tokens": 300000,
       "trees": 33,
       "note": "Trial, one session, no agents, tokens read from the session's own counter. Published 2026-12-29; the last nine and the merge are an estimate on top of 231k. 73 candidates looked at. The join of natural monuments and county girths did the choosing; web searches (12, about 3k each) and place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "Ille-et-Vilaine (Mce register)",
+      "tokens": 400000,
+      "trees": 28,
+      "note": "session: 207 rows, 28 trees in 6 places, aerial photograph of May 2026 for every one, 16 leads. Token figure is an estimate."
     },
     {
       "date": "2026-12-29",
@@ -18038,11 +18062,11 @@
     },
     {
       "date": "2026-12-29",
-      "kind": "verify+write",
-      "target": "murcia register",
-      "tokens": 380000,
-      "trees": 51,
-      "note": "Estimate; the session was summarised halfway, so there is no exact count. No agents. About 7,500 a tree. No photographs. Looking at about 105 aerial images and the 13 new place texts cost most."
+      "kind": "verify+write+photo",
+      "target": "bulgaria register",
+      "tokens": 450000,
+      "trees": 94,
+      "note": "An estimate by the session, no agents. About 4,800 a tree. The place texts and titles come from a script; the stories were written by hand. Over the 400k asked for."
     }
   ]
 }

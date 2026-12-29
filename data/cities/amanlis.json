@@ -1,0 +1,64 @@
+{
+  "city": "Amanlis",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "South-east of Rennes, above the river Seiche, a pedunculate oak 7.4 metres round stands at the very edge of a small country road. When the fields around Amanlis were redrawn into larger plots in 1970, the oak was due to be felled, and it was saved. It is one of the thickest oaks in the survey of remarkable trees around Rennes, and you can stop right beside it.",
+  "meta_description": "The oak of Rocmignon near Amanlis, south-east of Rennes: 7.4 metres round, right beside the road and saved from felling in 1970.",
+  "question_meta": "The oak of Rocmignon near Amanlis is put at about 300 years. That is an estimate, and no planting date is known.",
+  "question_answer": "The oak of Rocmignon is put at about 300 years. The figure is an estimate from the regional survey of remarkable trees, and nobody has counted rings. The trunk is 7.4 metres round.",
+  "question_context": "In the 1960s and 1970s the small fields of Brittany were joined into larger ones, and many of the banks and hedges between them were cleared away with their oaks. That is what this tree escaped in 1970. The survey says it was saved from felling, without saying by whom. It gives the oak 7.4 metres of girth, 32 metres of height and a crown 31 metres wide. On the aerial photograph of May 2026 the crown is green and full, at the edge of a wood above the river Seiche. The hamlet appears on maps as Rocmignon, and La Franceule is close by. The road is narrow and has no pavement, so park where you do not block it and watch for cars when you walk around the trunk. There is no sign that we know of. If you come from Rennes it is a trip of about half an hour by car, and it goes well with a stop in the village of Amanlis.",
+  "faq": [
+    {
+      "q": "Where is the oak of Amanlis?",
+      "a": "At the hamlet of Rocmignon, beside a small country road above the river Seiche."
+    },
+    {
+      "q": "How big is it?",
+      "a": "The survey of remarkable trees gives 7.4 metres round, 32 metres high and a crown 31 metres wide."
+    },
+    {
+      "q": "Why was it nearly felled?",
+      "a": "In 1970 the fields here were joined into larger plots, and trees that stood in the way were cleared. This oak was saved."
+    }
+  ],
+  "hero_tree_id": "amj_001",
+  "trees": [
+    {
+      "id": "amj_001",
+      "name": "The Oak of Rocmignon",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "In 1970 the fields around Amanlis were redrawn into larger plots and this oak was meant to go. It was saved. It is 7.4 metres round and 32 metres high, right beside the road above the river Seiche.",
+      "how_to_recognise": "You can recognise it by its enormous trunk, 7.4 metres round, at the very edge of the road at Rocmignon.",
+      "access": "Free, beside a small country road. Watch for cars.",
+      "location": {
+        "address": "Amanlis, France",
+        "latitude": 47.9879,
+        "longitude": -1.45623,
+        "neighbourhood": "Amanlis"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": 330,
+      "age_estimate": "about 300 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 740,
+      "height_m": 32.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 562",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    }
+  ]
+}

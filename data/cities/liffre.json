@@ -1,0 +1,176 @@
+{
+  "city": "Liffré",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The country between Liffré and Saint-Germain-sur-Ille keeps its big trees in the villages. Liffré has a plane 38 metres high in the middle of a roundabout. At Ercé-près-Liffré a lime grows on a mound beside a stone calvary, near the wash-house and the river. In Saint-Aubin-d'Aubigné a redwood rises above a garden hedge, and beside the church of Saint-Germain stands a cypress from the coast of California.",
+  "meta_description": "Old trees around Liffré, north-east of Rennes: a plane on a roundabout, a lime beside a calvary, a village redwood and a cypress by a church.",
+  "question_meta": "No tree around Liffré has a dated age. The plane on the roundabout is put at about 170 years and the lime of Ercé at about 160.",
+  "question_answer": "The plane on the roundabout in Liffré is put at about 170 years, and the lime beside the calvary at Ercé-près-Liffré at about 160. Both figures are estimates from the regional survey of remarkable trees. No planting date is known.",
+  "question_context": "All four trees come from the survey of remarkable trees kept by the environment centre in Rennes, which gives the girth, the height and an estimated age. We looked for each of them on the aerial photograph of May 2026 and found a green crown. The survey had the lime of Ercé on the wrong spot, in the middle of the village. We moved the pin to the crown beside the calvary at the bridge, and because we did that from a photograph, the pin says approximate. You can see all four without a real walk. The plane stands on a busy roundabout, so look at it from the pavement. The redwood in Saint-Aubin-d'Aubigné is in a private garden, and our pin marks the place on the street from where you see it best. At Ercé the path GR 39 passes the lime, which makes it a good place to stop on a longer walk along the river Illet. A very large sequoia near Ercé is missing here, because its owner does not allow visits.",
+  "faq": [
+    {
+      "q": "Where is the big plane of Liffré?",
+      "a": "In the middle of the roundabout where the Avenue du Général de Gaulle meets the Rue des Écoles. It is 38 metres high."
+    },
+    {
+      "q": "Can I visit the redwood in Saint-Aubin-d'Aubigné?",
+      "a": "You can see it from the pavement on the Rue d'Antrain. The garden it stands in is private."
+    },
+    {
+      "q": "Which tree near Liffré goes well with a walk?",
+      "a": "The lime of Ercé-près-Liffré. The long-distance path GR 39 passes it, and the river Illet is right there."
+    }
+  ],
+  "hero_tree_id": "lff_002",
+  "trees": [
+    {
+      "id": "lff_001",
+      "name": "The Roundabout Plane of Liffré",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "Liffré built a roundabout around this plane. It is 38 metres high and 4.6 metres round, and the town's walking booklet stops here to ask how old and how big you think it is.",
+      "how_to_recognise": "You can recognise it by its place in the middle of a roundabout, where the Avenue du Général de Gaulle meets the Rue des Écoles.",
+      "access": "Free, on a roundabout in the town. Look at it from the pavement.",
+      "location": {
+        "address": "Liffré, France",
+        "latitude": 48.21267,
+        "longitude": -1.5087,
+        "neighbourhood": "Liffré"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://www.ville-liffre.fr/wp-content/uploads/sites/2/2026/02/livret.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 170,
+      "age_max": 200,
+      "age_estimate": "about 170 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 460,
+      "height_m": 38.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 180",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "lff_002",
+      "name": "The Calvary Lime of Ercé-près-Liffré",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "A lime 26 metres high on a small mound beside a stone calvary, with a much smaller yew that is said to be just as old. The old wash-house and the river Illet are close by, and the long-distance path GR 39 comes past.",
+      "how_to_recognise": "You can recognise it by the calvary and the small yew beside it on the same mound. It stands by the bridge over the Illet at Ercé-près-Liffré.",
+      "access": "Free, beside the road.",
+      "location": {
+        "address": "Ercé-près-Liffré, France",
+        "latitude": 48.2606,
+        "longitude": -1.515,
+        "neighbourhood": "Ercé-près-Liffré"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed from the register and the IGN aerial photograph of May 2026, which does not show for certain which crown it is.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 160,
+      "age_max": 190,
+      "age_estimate": "about 160 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 430,
+      "height_m": 26.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 185",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "lff_003",
+      "name": "The Redwood of Saint-Aubin-d'Aubigné",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "story": "This redwood was planted in a private park of the 19th century, and it rises far above the hedge along the street. It is 6.5 metres round and 27 metres high.",
+      "how_to_recognise": "You can recognise it by its flat crown with several tops, high above the hedge at 52 Rue d'Antrain in Saint-Aubin-d'Aubigné.",
+      "access": "Free to see from the pavement. The garden is private.",
+      "location": {
+        "address": "Saint-Aubin-d'Aubigné, France",
+        "latitude": 48.264752,
+        "longitude": -1.605607,
+        "neighbourhood": "Saint-Aubin-d'Aubigné"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The place on the public road or path from which the tree is seen. It stands 12 to 21 metres away, on private ground.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 140,
+      "age_max": 170,
+      "age_estimate": "about 140 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 650,
+      "height_m": 27.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 522",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "lff_004",
+      "name": "The Cypress of Saint-Germain-sur-Ille",
+      "species": "Monterey Cypress (Cupressus macrocarpa)",
+      "story": "A cypress from the coast of California beside the church of Saint-Germain-sur-Ille, 5.5 metres round and 21 metres high.",
+      "how_to_recognise": "You can recognise it by its dense evergreen crown and thick trunk. It stands on the Place de l'Église, beside the church.",
+      "access": "Free, on the village square.",
+      "location": {
+        "address": "Saint-Germain-sur-Ille, France",
+        "latitude": 48.249062,
+        "longitude": -1.6604,
+        "neighbourhood": "Saint-Germain-sur-Ille"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 100,
+      "age_max": 130,
+      "age_estimate": "about 100 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 550,
+      "height_m": 21.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 529",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    }
+  ]
+}
