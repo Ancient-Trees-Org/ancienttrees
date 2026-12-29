@@ -413,6 +413,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/adn_001-the-yonggye-ri-ginkgo.jpg": {
+   "base": "adn_001-the-yonggye-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/adn_001-the-yonggye-ri-ginkgo-second.jpg": {
+   "base": "adn_001-the-yonggye-ri-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/adn_002-the-sasin-ri-zelkova.jpg": {
+   "base": "adn_002-the-sasin-ri-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/adn_002-the-sasin-ri-zelkova-second.jpg": {
+   "base": "adn_002-the-sasin-ri-zelkova-second",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/36/Ocotea_foetens.JPG": {
    "base": "agh_002-til-of-terra-ch",
    "widths": [
@@ -2764,6 +2788,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bsn_003-the-grandmother-muku-tree-of-suyeong.jpg": {
+   "base": "bsn_003-the-grandmother-muku-tree-of-suyeong",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/bsn_003-the-grandmother-muku-tree-of-suyeong-second.jpg": {
+   "base": "bsn_003-the-grandmother-muku-tree-of-suyeong-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bxt_001-buxted-churchyard-yew.jpg": {
    "base": "bxt_001-buxted-churchyard-yew",
    "widths": [
@@ -3420,6 +3456,12 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%BD%B0%E5%8C%96%E5%B8%82%E8%8C%84%E8%8B%B3%E7%8E%8B%E5%85%AC.jpg": {
    "base": "chx_001-the-bishop-wood-king-of-changhua",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cgw_001-the-bukbu-ri-hackberry.jpg": {
+   "base": "cgw_001-the-bukbu-ri-hackberry",
    "widths": [
     500
    ]
@@ -4497,6 +4539,12 @@
   },
   "https://ancienttrees.app/photos/cus_001-churchyard-yew-of-cusop.jpg": {
    "base": "cus_001-churchyard-yew-of-cusop",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/dje_001-the-goegok-dong-zelkova.jpg": {
+   "base": "dje_001-the-goegok-dong-zelkova",
    "widths": [
     500
    ]
@@ -6263,6 +6311,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gjn_001-the-sadang-ri-muku-tree.jpg": {
+   "base": "gjn_001-the-sadang-ri-muku-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gjn_001-the-sadang-ri-muku-tree-second.jpg": {
+   "base": "gjn_001-the-sadang-ri-muku-tree-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/gav_001-copper-curtain-of-soseto.jpg": {
    "base": "gav_001-copper-curtain-of-soseto",
    "widths": [
@@ -6439,6 +6499,18 @@
   },
   "https://ancienttrees.app/photos/gnv_014-great-yucca-of-albaro.jpg": {
    "base": "gnv_014-great-yucca-of-albaro",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo.jpg": {
+   "base": "gms_001-the-boseoksa-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo-second.jpg": {
+   "base": "gms_001-the-boseoksa-ginkgo-second",
    "widths": [
     500
    ]
@@ -6903,6 +6975,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gwj_001-the-chunghyo-dong-willows.jpg": {
+   "base": "gwj_001-the-chunghyo-dong-willows",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/gwy_001-gwytherin-yews.jpg": {
    "base": "gwy_001-gwytherin-yews",
    "widths": [
@@ -6923,6 +7001,18 @@
   },
   "https://ancienttrees.app/photos/gwy_001-the-gwytherin-yews-b92312a8-x3.jpg": {
    "base": "gwy_001-the-gwytherin-yews-b92312a8-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hdg_001-the-munam-pine.jpg": {
+   "base": "hdg_001-the-munam-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hdg_001-the-munam-pine-second.jpg": {
+   "base": "hdg_001-the-munam-pine-second",
    "widths": [
     500
    ]
@@ -7081,6 +7171,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5d/Emancipation_Oak.jpg": {
    "base": "hmp_001-the-emancipation-oak",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hyn_001-the-mokhyeon-ri-nine-pine.jpg": {
+   "base": "hyn_001-the-mokhyeon-ri-nine-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hyn_001-the-mokhyeon-ri-nine-pine-second.jpg": {
+   "base": "hyn_001-the-mokhyeon-ri-nine-pine-second",
    "widths": [
     500
    ]
@@ -7955,6 +8057,48 @@
   },
   "https://ancienttrees.app/photos/jae_002-snoegen.jpg": {
    "base": "jae_002-snoegen",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jgs_001-the-danjeon-ri-zelkova.jpg": {
+   "base": "jgs_001-the-danjeon-ri-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jgs_001-the-danjeon-ri-zelkova-second.jpg": {
+   "base": "jgs_001-the-danjeon-ri-zelkova-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jej_001-the-sancheondan-pines.jpg": {
+   "base": "jej_001-the-sancheondan-pines",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jej_002-the-seongeup-zelkova.jpg": {
+   "base": "jej_002-the-seongeup-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jej_002-the-seongeup-zelkova-second.jpg": {
+   "base": "jej_002-the-seongeup-zelkova-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jej_003-the-susan-ri-black-pine.jpg": {
+   "base": "jej_003-the-susan-ri-black-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/jej_003-the-susan-ri-black-pine-second.jpg": {
+   "base": "jej_003-the-susan-ri-black-pine-second",
    "widths": [
     500
    ]
@@ -11900,6 +12044,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nmw_001-the-jingi-ri-zelkova.jpg": {
+   "base": "nmw_001-the-jingi-ri-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nmw_001-the-jingi-ri-zelkova-second.jpg": {
+   "base": "nmw_001-the-jingi-ri-zelkova-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nmw_002-the-jirisan-thousand-year-pine.jpg": {
+   "base": "nmw_002-the-jirisan-thousand-year-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nmw_002-the-jirisan-thousand-year-pine-second.jpg": {
+   "base": "nmw_002-the-jirisan-thousand-year-pine-second",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/83/Chataignier_de_l_Eraudi%C3%A8re_-_Nantes_-_04.jpg": {
    "base": "erd_001-the-ch-taignier-de-l-raudi-re",
    "widths": [
@@ -13805,6 +13973,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/pcn_001-the-couple-pines-of-jikdu-ri.jpg": {
+   "base": "pcn_001-the-couple-pines-of-jikdu-ri",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pcn_001-the-couple-pines-of-jikdu-ri-second.jpg": {
+   "base": "pcn_001-the-couple-pines-of-jikdu-ri-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pgr_001-the-oak-of-molinazzo-c42df403.jpg": {
    "base": "pgr_001-the-oak-of-molinazzo-c42df403",
    "widths": [
@@ -14726,6 +14906,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/68/RuudSteg_Veteraanboom_NL_Sambeek_Linde.jpg": {
    "base": "smb_001-the-linde-van-sambeek",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/smk_001-the-dogye-ri-long-leaved-zelkova.jpg": {
+   "base": "smk_001-the-dogye-ri-long-leaved-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/smk_001-the-dogye-ri-long-leaved-zelkova-second.jpg": {
+   "base": "smk_001-the-dogye-ri-long-leaved-zelkova-second",
    "widths": [
     500
    ]
@@ -15702,6 +15894,30 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/b0/Star%C3%BD_Smokovec_16_Slovakia1.jpg": {
    "base": "sms_001-the-smokovec-beech-tree-of-lovers",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sle_001-beech-of-1860-in-the-buchwedel.jpg": {
+   "base": "sle_001-beech-of-1860-in-the-buchwedel",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sle_001-the-beech-of-1860-in-the-buchwedel-9ca76254-x1.jpg": {
+   "base": "sle_001-the-beech-of-1860-in-the-buchwedel-9ca76254-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sle_002-western-red-cedar-of-1897-in-the-buchwedel.jpg": {
+   "base": "sle_002-western-red-cedar-of-1897-in-the-buchwedel",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sle_002-the-western-red-cedar-of-1897-in-the-buchwedel-23df3bbb-x1.jpg": {
+   "base": "sle_002-the-western-red-cedar-of-1897-in-the-buchwedel-23df3bbb-x1",
    "widths": [
     500
    ]
@@ -17337,6 +17553,18 @@
   },
   "https://ancienttrees.app/photos/udr_001-the-lime-of-udrycze-koniec-3095288c.jpg": {
    "base": "udr_001-the-lime-of-udrycze-koniec-3095288c",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/uls_001-the-guryang-ri-ginkgo.jpg": {
+   "base": "uls_001-the-guryang-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/uls_001-the-guryang-ri-ginkgo-second.jpg": {
+   "base": "uls_001-the-guryang-ri-ginkgo-second",
    "widths": [
     500
    ]

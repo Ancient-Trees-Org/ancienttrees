@@ -53,12 +53,28 @@
       "location_precision": "approximate",
       "verify_notes": "Pine sitting astride a big flat rock, looking over the Agyang plain; Munamjeong pavilion at the entrance. Poets held poetry meetings there; a local society (Munamsong-gye) protects it. Age: register gives none; visitkorea says about 600 years. Alive: November 2026, county inspected browning of some leaves and branches; test found no pine wilt nematode, drought and heat stress suspected. 2025 wildfire: reports name Okjong-myeon, not Agyang. Pin: register coordinate only.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/hdg_001-the-munam-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804910000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021032408204300.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1067
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hdg_001-the-munam-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804910000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021032408204303.jpg",
+          "status": "approved",
+          "width": 1600,
+          "height": 1067
+        }
+      ]
     }
   ]
 }

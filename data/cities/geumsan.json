@@ -63,12 +63,30 @@
       "location_precision": "confirmed",
       "verify_notes": "Alive: blog visit dated 2026-11-15 (posted 2026-12-10), leaves already fallen. Designated 1990. Age about 1,000+ at designation. Numerous 2 to 3 m suckers at the base. Legend: planted by the monk Jogu and disciples around the founding of Boseoksa (885). Legend: it cried aloud at liberation in 1945, in the 1950 war and in the 1992 drought, and warns the village of big events. No storm or fire damage found. Pin: register and Korean Wikipedia coordinate about 25 m apart (independence of the Wikipedia point not certain).",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630583.jpg",
+        "status": "approved",
+        "width": 600,
+        "height": 800,
+        "season_seen": "green"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403650000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630587.jpg",
+          "status": "approved",
+          "width": 604,
+          "height": 784,
+          "season_seen": "green"
+        }
+      ]
     }
   ]
 }

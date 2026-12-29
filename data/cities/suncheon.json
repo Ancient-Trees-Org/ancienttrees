@@ -61,12 +61,28 @@
       "location_precision": "confirmed",
       "verify_notes": "Two trunks standing side by side, one collectible point; girths 410 and 330 cm (girth_cm is the larger). Korean name calls it gophyangnamu (a juniper variety); species label is the general juniper, check before publishing. Legend: two Goryeo monks, Bojo and Damdang, stuck their walking staffs here on return from China and they took root; the shape looks like a disciple bowing to his teacher. Legend: it moves the same whether one person or many push it, and touching it leads to paradise. Alive: 2026 reports; 2025-03-16 fire destroyed a monks' dwelling at the hermitage, the tree next to Nahanjeon hall escaped (Pressian). Pin: register and Korean Wikipedia about 10 m apart. Walking time and road figures come from blog/news, not the temple.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/snc_001-the-cheonjaam-twin-junipers.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600880000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630929.jpg",
+        "status": "approved",
+        "width": 563,
+        "height": 800
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/snc_001-the-cheonjaam-twin-junipers-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600880000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630930.jpg",
+          "status": "approved",
+          "width": 554,
+          "height": 800
+        }
+      ]
     },
     {
       "id": "snc_002",

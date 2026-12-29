@@ -61,10 +61,14 @@
       "location_precision": "approximate",
       "verify_notes": "Eight pines (girth and height are averages). The altar where Jeju held its rite to Mount Halla when the climb to the summit was too hard (moved down in 1470 by governor Yi Yak-dong); the 2026 Hallasan rite was announced for 1 November there. Belief: gods descending to earth rest in these trees. The largest, 'pine no. 1', is hollow and stands on props (2021 report). Alive: no 2025 or 2026 report on the trees themselves; tourism listing updated December 2026 calls them generally healthy. One place to stand. Pin: register and Korean Wikipedia about 45 m apart.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/jej_001-the-sancheondan-pines.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363901600000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632343.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 531
       },
       "curation_status": "flagged"
     },
@@ -99,12 +103,30 @@
       "location_precision": "confirmed",
       "verify_notes": "Group of one zelkova (girth and age given) and six hackberries (girth 0.8 to 3.6 m, 12 to 15.5 m high) round the old magistrate's hall Ilgwanheon; there were seven hackberries until Typhoon Muifa killed one in 2011. Records say trees grew here under King Chungnyeol of Goryeo (1274-1308). Other sources give height 30 m and girth 5 m: conflict. Alive: heritage service announced a wider protection zone for the group, comment period October to November 2026; no dated report on the trees' health found.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/jej_002-the-seongeup-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363901610000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632349.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 531,
+        "season_seen": "green"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/jej_002-the-seongeup-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363901610000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632352.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 531,
+          "season_seen": "green"
+        }
+      ]
     },
     {
       "id": "jej_003",
@@ -138,12 +160,28 @@
       "location_precision": "approximate",
       "verify_notes": "Its branches reach over the reservoir; with snow on top it looks like a white bear drinking (register). Village guardian tree. The reservoir (built 1959-1960) drowned part of the village. Alive: no dated report from 2025 or 2026 on the tree; reservoir tourism listing of May 2026 mentions the guardian tree. Pin: register and Korean Wikipedia about 96 m apart.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/jej_003-the-susan-ri-black-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363904410000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632649.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/jej_003-the-susan-ri-black-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363904410000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632653.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 532
+        }
+      ]
     }
   ]
 }

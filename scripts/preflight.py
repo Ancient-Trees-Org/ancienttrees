@@ -3924,7 +3924,9 @@ def check_photo_fields_reach_the_site():
     # of the tree without people, stays in the Feed (Hidde, 2026-12-24).
     # tree_small: something else fills the frame; last choice for the Feed
     # among one visit's photographs (Hidde, 2026-12-28).
-    bookkeeping = {"sighting_id", "held_reason", "caption", "commons_file",
+    # source_url: the original file at a register that serves its own photographs
+    # (Korea Heritage Service, 2026-12-29); the credit links attribution_url.
+    bookkeeping = {"sighting_id", "held_reason", "source_url", "caption", "commons_file",
                    "approved_by", "approved_on", "live_first_on", "permission", "taken_month_basis",
                    "lead_since", "people_subject", "sign_subject", "people_shown", "tree_small"}
     seen = {}

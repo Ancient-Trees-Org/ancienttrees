@@ -56,7 +56,8 @@
 - **The ones to see:** the Wonju ginkgo (15.7 m round), the pine with a minister's rank and its wife, the Andong ginkgo raised 15 metres out of a reservoir, the hackberry from Extraordinary Attorney Woo, the eight pines of Sancheondan on Jeju.
 - **Two fell off:** the Ballyong pine in Icheon (pine wilt disease, city closed the access, retry when it reopens) and the Daechi-ri zelkova in Damyang (in a school yard, no word that anybody may enter). Both in data/leads.
 - **Source:** the Korea Heritage Service's search service is open without an account, so the old block is lifted in data/register-scouting.json, with the addresses. It holds more trees for a later run.
-- **Photographs:** 6 of the 31 have one. The heritage service has its own of nearly every tree under KOGL Type 1, a licence not on our list: Hidde's call.
+- **Photographs:** 30 of the 31 have one; only Seonamsa's plums do not. 42 come from the Korea Heritage Service itself, under KOGL Type 1 (free, also commercially, source named), the licence three Seoul-area photographs already had. I asked Hidde for it; he answered "waarom is dit een vraag?". Only photographs the service marks A are used, never D.
+- **Repaired with it:** the site and the apps showed no source under a KOGL photograph, though that licence asks for one. They do now, those three included.
 - **Not certain:** no dated 2025 or 2026 report on health for Andong's Sasin-ri zelkova, the Nine Pine and the three on Jeju; the register lists them as standing. The Daejeon zelkova's pin is approximate. Titles in eight languages were read by no native speaker.
 - Own research in South Korea is closed again in scripts/findable.py.
 
