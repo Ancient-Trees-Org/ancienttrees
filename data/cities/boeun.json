@@ -1,0 +1,118 @@
+{
+  "city": "Boeun",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Boeun is a county in North Chungcheong, in the middle of South Korea, and two of its pines are known as husband and wife. The Jeongipum Pine, on the road to Beopjusa temple, was made a minister by a king, as the legend has it. The Seowon-ri pine, about seven kilometres away, is its Lady. Both are thought to be about 600 years old, and both are free to see from the road.",
+  "meta_description": "The Jeongipum Pine, given a minister's rank by a king in legend, and its wife, the Seowon-ri Pine, in Boeun, South Korea.",
+  "hero_tree_id": "bun_001",
+  "oldest_tree_id": "bun_001",
+  "question_meta": "Boeun's oldest known trees are the Jeongipum Pine and its wife, the Seowon-ri Pine, both thought to be about 600 years old.",
+  "question_answer": "The most famous old tree in Boeun is the Jeongipum Pine on the road to Beopjusa temple, thought to be about 600 years old. The Seowon-ri pine, called its wife, is put at the same age and stands about seven kilometres away.",
+  "question_context": "The rank goes back to a story about King Sejo in 1464. His palanquin was about to get stuck under the pine, the pine raised its branch, and the king gave it the senior second rank, which the heritage register compares to a minister today. The two trees are a pair because of their shapes. The Jeongipum Pine has one straight trunk, which people saw as a man. The Seowon-ri pine forks low and spreads wide, which they saw as a woman. In 2002 and 2003 pollen from the husband was used on the wife to raise successors. Life has been harder on him. Gall midges attacked him in the early 1980s, and a huge insect net was put up over him. In 1993 a storm broke off a large western limb. The wife was damaged by heavy snow and recovered, and her crown is more than 23 metres wide. Both are Natural Monuments, No. 103 and No. 352. You can see the two of them on one trip. The Jeongipum Pine stands inside an enclosure beside the road, and the Seowon-ri pine is beside the road along the Samgacheon stream.",
+  "faq": [
+    {
+      "q": "How old is the Jeongipum Pine?",
+      "a": "It is thought to be about 600 years old."
+    },
+    {
+      "q": "What does the name Jeongipum mean?",
+      "a": "It is a court rank, the senior second grade, roughly that of a minister. King Sejo is said to have given it to the tree in 1464."
+    },
+    {
+      "q": "Where is its wife?",
+      "a": "The Seowon-ri pine stands at 49-4 Seowon-ri in Jangan-myeon, about seven kilometres away."
+    },
+    {
+      "q": "Is there an entrance fee?",
+      "a": "No, both pines stand beside a road and are free to see."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bun_001",
+      "name": "The Jeongipum Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 600 years",
+      "age_min": 500,
+      "age_max": 650,
+      "age_basis": "source",
+      "girth_cm": 490,
+      "height_m": 17,
+      "location": {
+        "address": "17-3 Sangpan-ri, Songnisan-myeon, Boeun, North Chungcheong",
+        "latitude": 36.517431,
+        "longitude": 127.815593,
+        "neighbourhood": "On the road to Beopjusa temple, Songnisan"
+      },
+      "story": "This pine holds the rank of a government minister. As the legend has it, King Sejo was on his way to Beopjusa temple in 1464 when his palanquin was about to catch on a low branch. The tree lifted the branch and let him through. Another version says it kept him dry in the rain. The king thanked it with the senior second rank, jeongipum, and that is still its name.\n\nIt is about 600 years old by estimate, 17 metres tall and 4.9 metres round. It used to have the neat shape of an open umbrella. In the early 1980s gall midges attacked it and a giant insect net was put up over the whole tree. A storm in 1993 broke off a large limb on the west side, and the crown has been lopsided since.\n\nPeople say it has a wife, the Seowon-ri pine, about seven kilometres away.",
+      "how_to_recognise": "You can recognise it by its single straight trunk and lopsided crown, with the large western limb missing since 1993. It stands inside a protective enclosure beside the road to Beopjusa temple.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363301030000",
+        "https://kbmaeil.com/article/20251106500049",
+        "https://www.openstreetmap.org/node/1445375342"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 103 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363301030000"
+      },
+      "access": "Free, outdoors beside the road to Beopjusa; view from around the protective enclosure.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Gyeongbuk Maeil column, November 2025 visit (gives 16.5 m, girth 5.3 m). Legend: in 1464 King Sejo's palanquin was about to catch on a low branch; the tree lifted it, and he gave it the rank of Jeong-i-pum (senior second rank, minister level); also sheltered him from rain. Gall midge in early 1980s, giant insect net put over it; 1993 storm broke a large western limb. Once a neat umbrella shape, now lopsided. Paired with the Seowon-ri pine (its 'wife'). Pin: OSM node about 10 m from register.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Songni_Jeongipumsong_Pine_Tree_%282%29.jpg",
+        "license": "CC0",
+        "attribution": "Ashy Minivet / Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Songni_Jeongipumsong_Pine_Tree_(2).jpg",
+        "status": "approved",
+        "width": 1927,
+        "height": 2603,
+        "taken_month": 8,
+        "people_shown": false
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bun_002",
+      "name": "The Seowon-ri Pine (Lady Pine)",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 600 years",
+      "age_min": 500,
+      "age_max": 650,
+      "age_basis": "source",
+      "girth_cm": 470,
+      "height_m": 17,
+      "location": {
+        "address": "49-4 Seowon-ri, Jangan-myeon, Boeun, North Chungcheong",
+        "latitude": 36.480011,
+        "longitude": 127.816588,
+        "neighbourhood": "Roadside by the Samgacheon stream"
+      },
+      "story": "This is the wife of the Jeongipum Pine, or so people in Boeun say. The minister stands about seven kilometres away on the road to Beopjusa, with one straight trunk. She forks close to the ground and spreads like an umbrella, and that was enough to make them a couple.\n\nIn 2002 and 2003 the marriage was taken literally. This pine was pollinated with pollen from the other one, to raise young trees that could succeed them.\n\nIt is about 600 years old by estimate. The register gives a height of 17 metres, and a visit in 2025 found 15.2 metres and a crown more than 23 metres across. Heavy snow once damaged it, and it recovered. The village holds a rite for it every year.",
+      "how_to_recognise": "You can recognise it by the trunk, which forks in two less than a metre above the ground, and the wide umbrella of the crown. It stands beside the road along the Samgacheon stream in Seowon-ri.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303520000",
+        "https://kbmaeil.com/article/20251106500049",
+        "https://www.openstreetmap.org/node/9137940797"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 352 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303520000"
+      },
+      "access": "Free, outdoors beside the road.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: Gyeongbuk Maeil column, November 2025 visit: 15.2 m, girth 4.7 m, forks at 70 cm into stems of 3.3 and 2.9 m, crown 23.8 by 23.1 m; damaged by an earlier heavy snow and recovered. Register: forks at 84 cm, stems 2.8 m and 3.8 m, 17 m (girth_cm here is the column's whole-trunk 4.7 m). Called Jeongbuin-song (the wife of the Jeongipum Pine, about 7 km away): umbrella shape read as feminine against its straight single-trunk 'husband'. Village rite every year. In 2002 and 2003 pollinated with Jeongipum pollen to raise successor trees. Pin: OSM node about 3 m from register.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mistress_Pine_tree_in_Korea.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Trainholic / Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mistress_Pine_tree_in_Korea.jpg",
+        "status": "approved",
+        "width": 5184,
+        "height": 3456,
+        "taken_month": 8,
+        "people_shown": false
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

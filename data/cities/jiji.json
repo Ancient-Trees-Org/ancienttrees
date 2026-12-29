@@ -1,0 +1,61 @@
+{
+  "city": "Jiji",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "Jiji's great camphor stands on a lawn beside the temple of the unnamed dead. It is about 30 metres high and 5.5 metres round, and older people say the fallen of an 1863 battle lie beneath it. Some years ago the plants growing on it had almost finished it off. A tree doctor brought it back, and the town held a party for it under the branches.",
+  "meta_description": "The Camphor of Jiji, about 30 metres high and 5.5 metres round, stands where the dead of an 1863 battle are said to lie.",
+  "question_meta": "The remarkable tree of Jiji is a camphor about 30 metres high, beside Dazhongye Temple.",
+  "question_answer": "The tree to see in Jiji is the great camphor beside Dazhongye Temple, about 30 metres high, 5.5 metres round and put at around 700 years. It stands on an open lawn and is free to visit.",
+  "question_context": "Jiji was a camphor town. From the late 1870s workers set up stoves here to boil camphor out of the trees around them, and later the trade had its own office in the town. It stands on an open lawn beside the temple, where a tiled post props up one heavy limb.\n\nOlder people in Jiji say the dead of a battle lie under this camphor. Rebels led by Tai Chao-chuen attacked the town again in 1863, many were killed, and the tree's feast day is still kept on the date of the fight, the 23rd of the eighth lunar month. It is about 30 metres high and 5.5 metres round, on the lawn beside the temple of the unnamed dead. Plants growing on it once nearly finished it off. Three years later, with a tree doctor's help, the town threw it a party, with incense from the elders and fertiliser from the schoolchildren.",
+  "oldest_tree_id": "jij_001",
+  "faq": [
+    {
+      "q": "Where is the tree?",
+      "a": "On the lawn beside Dazhongye Temple in Heping, Jiji."
+    },
+    {
+      "q": "Is the age certain?",
+      "a": "No. About 700 years is the figure used locally, and it has not been tested."
+    }
+  ],
+  "hero_tree_id": "jij_001",
+  "trees": [
+    {
+      "id": "jij_001",
+      "name": "The Camphor of Jiji",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "roughly 700 years",
+      "age_min": 600,
+      "age_max": 800,
+      "girth_cm": 550,
+      "height_m": 30,
+      "location": {
+        "address": "Beside Dazhongye Temple, Heping, Jiji Township, Nantou County, Taiwan",
+        "latitude": 23.828775,
+        "longitude": 120.780079,
+        "neighbourhood": "Jiji"
+      },
+      "story": "Older people in Jiji say the dead of a battle lie under this camphor. Rebels led by Tai Chao-chuen attacked the town again in 1863, many were killed, and the tree's feast day is still kept on the date of the fight, the 23rd of the eighth lunar month. It is about 30 metres high and 5.5 metres round, on the lawn beside the temple of the unnamed dead. Plants growing on it once nearly finished it off. Three years later, with a tree doctor's help, the town threw it a party, with incense from the elders and fertiliser from the schoolchildren.",
+      "how_to_recognise": "You can recognise it by one very wide camphor on the lawn beside the red arched roof of Dazhongye Temple, with a tiled post propping a heavy low limb.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/集集大樟樹",
+        "https://news.ltn.com.tw/news/local/paper/1155471"
+      ],
+      "access": "Free. On the open lawn beside Dazhongye Temple in Jiji.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E9%9B%86%E9%9B%86%E5%A4%A7%E6%A8%9F%E6%A8%B9.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%86%E9%9B%86%E5%A4%A7%E6%A8%9F%E6%A8%B9.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 6
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Girth about 5.5 m, height about 30 m and 'over 700 years' from Liberty Times; Wikipedia has 5.3 m. The age has not been tested. Photograph June 2020.",
+      "curation_status": "flagged"
+    }
+  ]
+}

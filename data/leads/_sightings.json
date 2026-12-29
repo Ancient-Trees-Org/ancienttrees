@@ -26418,6 +26418,76 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "castelo-branco/ccb_001"
+  },
+  {
+   "sighting_id": "9ca76254-70bb-4092-9776-99b7b798c502",
+   "user_id": "p_9f7b25dda38d08dabcad19bf",
+   "mine": false,
+   "name": "European beech at “Waldlehrpfad” near Kieselhöh",
+   "unsure_among": null,
+   "species": "European Beech",
+   "age": "166",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 53.3487579079293,
+   "longitude": 10.082689506847,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_9f7b25dda38d08dabcad19bf/9CA76254-70BB-4092-9776-99B7B798C502.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/9ca76254-70bb-4092-9776-99b7b798c502-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
+  },
+  {
+   "sighting_id": "23df3bbb-6e28-49fe-8edd-220e983915dd",
+   "user_id": "p_9f7b25dda38d08dabcad19bf",
+   "mine": false,
+   "name": "Western red cedar near Kieselhöh",
+   "unsure_among": null,
+   "species": "Western Red Cedar",
+   "age": "129",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 53.356105,
+   "longitude": 10.0842583333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_9f7b25dda38d08dabcad19bf/23DF3BBB-6E28-49FE-8EDD-220E983915DD.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/23df3bbb-6e28-49fe-8edd-220e983915dd-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }

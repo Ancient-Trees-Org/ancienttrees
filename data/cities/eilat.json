@@ -1,0 +1,63 @@
+{
+  "city": "Eilat",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "North of Eilat, between the mountains of Edom and the road through the Arava, lies the salt flat of Evrona. A small group of doum palms grows at its edge, the northernmost in the wild anywhere in the world according to Israel's parks authority. Doum palms belong to Africa. They live here on groundwater that lies close under the surface, and unlike other palms their trunks fork. The flat is a nature reserve, where gazelles walk between the acacias.",
+  "meta_description": "The doum palms of Evrona north of Eilat, Israel, the northernmost wild doum palms in the world.",
+  "question_meta": "The doum palms of Evrona north of Eilat, Israel, the northernmost wild doum palms in the world.",
+  "question_answer": "The remarkable trees near Eilat are the doum palms of Evrona, the northernmost wild ones in the world according to Israel's parks authority. They stand in a nature reserve off Route 90.",
+  "question_context": "The palms depend on water they cannot do without. The groundwater under the flat has been falling, and the group now gets extra water. In December 2014 a pipeline broke and crude oil ran into the reserve, and researchers have followed the recovery since. An airport was once planned here as well and was moved after protest. The palms stand inside a low fence. The remains of an old desert farm are close by. What you see at the lookout are mostly female palms. The male trees stand some way to the north, which makes it harder for the pollen to reach them. The fruit is as big as a small apple, brown and hard, and in Africa people eat the sweet dry layer around the stone. An older group of doum palms once stood by the kibbutz of Eilot, where the English naturalist Henry Baker Tristram described it in 1864. Its full-grown trees were later moved to the yard of the underwater observatory in Eilat. So the group in Evrona is the one to see where nature put it. Flamingos stop at the salt ponds close by when they are on their way.",
+  "faq": [
+    {
+      "q": "Where are the doum palms?",
+      "a": "In the Evrona Nature Reserve north of Eilat, on a dirt road east of Route 90 between kilometre markers 22 and 23."
+    },
+    {
+      "q": "What is special about them?",
+      "a": "They are the northernmost wild doum palms in the world, and their trunks fork."
+    },
+    {
+      "q": "When is the best time to go?",
+      "a": "From autumn to spring, early in the day."
+    }
+  ],
+  "hero_tree_id": "elt_001",
+  "oldest_tree_id": "elt_001",
+  "trees": [
+    {
+      "id": "elt_001",
+      "name": "The Doum Palms of Evrona",
+      "species": "Doum Palm (Hyphaene thebaica)",
+      "location": {
+        "address": "Evrona Nature Reserve, east of Route 90, north of Eilat",
+        "latitude": 29.64698,
+        "longitude": 35.00465,
+        "neighbourhood": "Evrona"
+      },
+      "story": "Israel's parks authority calls these the northernmost wild doum palms in the world. The species belongs to Africa and the shores of the Red Sea, and this small group holds on at the edge of a salt flat, where the groundwater lies close under the surface. Most palms go up as a single stem. These fork, sometimes more than once, and can reach 15 metres.",
+      "how_to_recognise": "You can recognise them by trunks that fork, which other palms here do not do, with fans of stiff leaves at each end. They stand together inside a low fence, with the mountains of Edom behind.",
+      "verified_sources": [
+        "https://jpost.com/blogs/rooting-for-a-green-israel/special-trees-in-israel-to-hug-489618",
+        "https://archive.israel21c.org/?p=123914",
+        "https://he.wikipedia.org/wiki/דום_מצרי"
+      ],
+      "access": "Turn east off Route 90 north of Eilat, between kilometre markers 22 and 23, on to the dirt road marked in black. It is a nature reserve, so stay on the marked roads and paths and outside the fence.",
+      "best_time": "autumn to spring, when it is cooler",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap, with the GPS position of the photograph of 25 December 2018 at the same point",
+      "verify_notes": "A group, not one tree. Hebrew Wikipedia cites the parks authority for northernmost in the world and reports signs of stress from falling groundwater. The authority's own page refused our request. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Israel_Hiking_Map_%D7%93%D7%A7%D7%9C_%D7%94%D7%93%D7%95%D7%9D.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "zstadler, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Israel_Hiking_Map_%D7%93%D7%A7%D7%9C_%D7%94%D7%93%D7%95%D7%9D.jpeg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1200,
+        "taken_month": 12,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

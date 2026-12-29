@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "pnn_001",
+  "oldest_tree_id": "pnn_001",
+  "city": "Pieniny National Park",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "On the top of Sokolica, high above the river Dunajec, a small pine holds on to bare rock. It is over 500 years old and it is the symbol of the Pieniny mountains. Half of it is gone since a rescue helicopter flew too close in 2018. The part that is left is still green. A marked trail leads up to it.",
+  "meta_description": "The Pine on Sokolica: over 500 years old, three metres tall, on a cliff above the Dunajec in the Pieniny.",
+  "question_meta": "The Pieniny's famous tree is the pine on the summit of Sokolica, over 500 years old.",
+  "question_answer": "The remarkable tree of Pieniny National Park is the Scots pine on the summit of Sokolica. It is over 500 years old and only about three metres tall, and it stands on the rock above the Dunajec gorge.",
+  "question_context": "Nobody has ever measured the age of this pine, because drilling into it could harm it. Over 500 years is the estimate. The branch that broke off in 2018 alone was put at about 160 years. Until that day the tree was one of the most photographed in Poland. On 6 September 2018 a helicopter came to rescue somebody on the mountain, and the wind of the rotor broke the crown and split the trunk. The hanging branch had to be cut off. In January 2021 the pine was damaged again. The park put wooden slats around the last limb, but took them off that summer, because most experts thought it better to leave the tree alone. This part of the park is strictly protected, and people do not interfere there. In May 2026 a Polish radio station wrote that about a quarter of the old tree is left. Several smaller pines of the same kind grow on the cliff below. A marked trail leads to the summit, where a railing keeps visitors away from the edge and from the roots. Once there were two such pines at the top, but people destroyed the other one between the wars.",
+  "faq": [
+    {
+      "q": "What happened to the pine on Sokolica?",
+      "a": "In September 2018 the wind from a rescue helicopter broke its main branch. Snow and storms did more damage later."
+    },
+    {
+      "q": "Is it still alive?",
+      "a": "Yes. One bent limb with green needles is left."
+    },
+    {
+      "q": "How do I get there?",
+      "a": "On the marked trail to the summit of Sokolica in Pieniny National Park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "pnn_001",
+      "name": "The Pine on Sokolica",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "over 500 years",
+      "age_min": 500,
+      "age_max": 600,
+      "age_basis": "source",
+      "height_m": 3,
+      "location": {
+        "address": "summit of Sokolica, Pieniny National Park",
+        "latitude": 49.417634,
+        "longitude": 20.440426,
+        "neighbourhood": "Krościenko nad Dunajcem"
+      },
+      "story": "Half of this pine is gone, and people still climb the mountain for it. It is over 500 years old and only about three metres tall, rooted in bare rock above the gorge of the Dunajec. In September 2018 the wind from a rescue helicopter broke off its main branch. Snow and storms have taken more since. One bent limb with green needles is left, and the national park has decided to leave the rest to nature.",
+      "how_to_recognise": "You can recognise it by the single bent limb reaching out over the gorge, at the very top of Sokolica, just past the railing.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Sosna_na_Sokolicy",
+        "https://www.radiokrakow.pl/aktualnosci/nowy-sacz/pieninski-park-narodowy-usunal-zabezpieczenie-z-konara-reliktowej-sosny-na-sokolicy",
+        "https://www.rmf24.pl/regiony/zakopane/news-to-najstarszy-park-narodowy-w-polsce-ukrywa-skarby-ktorych-n,nId,8088070"
+      ],
+      "access": "On the marked trail to the summit of Sokolica in Pieniny National Park. Stay behind the railing.",
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node, matching a geotagged photograph of the tree.",
+      "curation_status": "flagged",
+      "verify_notes": "The age is an estimate, never measured. RMF24, 31 May 2026: about a quarter is left. Living green branch in a photograph of 14 October 2023.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Widok_z_Sokolicy_w_Pieninach%2C_20231014_1134_2417.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jakub Hałun, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Widok_z_Sokolicy_w_Pieninach%2C_20231014_1134_2417.jpg",
+        "status": "approved",
+        "width": 3978,
+        "height": 5960,
+        "taken_month": 10
+      }
+    }
+  ]
+}

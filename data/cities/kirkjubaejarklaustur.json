@@ -1,0 +1,62 @@
+{
+  "city": "Kirkjubæjarklaustur",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Kirkjubæjarklaustur is a village on the ring road in the south of Iceland. In the wood beside its waterfall, Systrafoss, stands a Sitka spruce that was measured at 30.15 metres in 2022, the first tree in Iceland known to pass thirty metres in modern times. A marked path with steps leads through the wood, and a sign beside the tree gives its height.",
+  "meta_description": "The first tree in Iceland to pass thirty metres in modern times is a spruce beside Systrafoss waterfall in Kirkjubæjarklaustur.",
+  "hero_tree_id": "kbk_001",
+  "oldest_tree_id": "kbk_001",
+  "question_meta": "The most remarkable tree in Kirkjubæjarklaustur is a Sitka spruce of 30.15 metres, measured in 2022, beside the Systrafoss waterfall.",
+  "question_answer": "The most remarkable tree in Kirkjubæjarklaustur is a Sitka spruce beside the Systrafoss waterfall, measured at 30.15 metres in 2022. The forest path to it is free.",
+  "question_context": "The wood at Kirkjubæjarklaustur was planted by the families of the farm, with help from people nearby. They began in 1945 with 60,000 downy birch seedlings. Sitka spruce, larch and pine followed. The spruces had been meant for Skaftafell, further east, but the rivers in between could not be crossed.\n\nThe tall spruce went into the ground in 1949. It grew slowly at first, as the species does, and then fast. For three years foresters expected it to break the thirty-metre mark, and in September 2022 they invited the prime minister to help measure it. The result was 30.15 metres, with a trunk just under half a metre thick. In 1995 another prime minister, Davíð Oddsson, had helped measure a larch at Hallormsstaður, the first tree in the country to reach twenty metres.\n\nThe tree stands on the slope beside Systrafoss, where the river Fossá drops over the cliff from the lake Systravatn. The boulder below the falls, Fossasteinn, came down in a great storm in 1830. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "How tall is the tallest tree in Iceland?",
+      "a": "The spruce at Kirkjubæjarklaustur was 30.15 metres when it was measured in September 2022."
+    },
+    {
+      "q": "When was it planted?",
+      "a": "In 1949."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kbk_001",
+      "name": "The Tallest Tree in Iceland",
+      "species": "Sitka Spruce (Picea sitchensis)",
+      "age_estimate": "about 80 years",
+      "age_min": 77,
+      "age_max": 82,
+      "girth_cm": 155,
+      "height_m": 30.15,
+      "location": {
+        "address": "The wood beside Systrafoss waterfall, Kirkjubæjarklaustur",
+        "latitude": 63.786842,
+        "longitude": -18.060311,
+        "neighbourhood": "Kirkjubæjarklaustur"
+      },
+      "story": "In September 2022 Iceland's prime minister, Katrín Jakobsdóttir, helped measure this spruce, and it came out at 30.15 metres. It was the first tree in Iceland known to pass thirty metres in modern times. It was not meant to grow here. The spruces were on their way to Skaftafell, further east, but the rivers in between could not be crossed and they stayed at Kirkjubæjarklaustur. This one was planted in 1949, on the steep slope beside the Systrafoss waterfall. It was the country's Tree of the Year in 2022.",
+      "how_to_recognise": "You can recognise it by the information sign beside it, which gives its height, and by the straight trunk about half a metre thick. It stands along the forest path beside the Systrafoss waterfall.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2023/01/TA2022.pdf",
+        "https://www.skog.is/2022-sitka-spruce/",
+        "https://south.is/en/place/systrastapi-and-systra-waterfall"
+      ],
+      "access": "Free. A marked forest path with steps runs through the wood beside the waterfall.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "published coordinate",
+        "ref": "https://goo.gl/maps/EAv7mQB7qGqDAkMy8 (Icelandic Forestry Association)",
+        "date": "2022-09-12"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "30.15 m and 49.3 cm diameter at breast height, 12 September 2022. Planted 1949. Position is the association's published coordinate, 63.786842,-18.060311, kept approximate because many spruces stand together on the slope. No later measurement found, so the superlative is as of 2022.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

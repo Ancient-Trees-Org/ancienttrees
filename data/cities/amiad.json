@@ -1,0 +1,57 @@
+{
+  "city": "Amiad",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "South of Kibbutz Amiad, where the road climbs from the Sea of Galilee to the hills, lie the ruins of Jubb Yusuf, an inn where caravans used to stop. A hundred metres to the west a Mount Tabor oak spreads over the tomb of Sheikh Abdallah. People who keep a register of Israel's oaks count it among the largest and most beautiful wild trees in the country. The crown is 25 metres across and has never been broken.",
+  "meta_description": "The Oak of Sheikh Abdallah near Amiad in Galilee, Israel, a Mount Tabor oak with an unbroken crown 25 metres across.",
+  "question_meta": "The Oak of Sheikh Abdallah near Amiad in Galilee, Israel, a Mount Tabor oak with an unbroken crown 25 metres across.",
+  "question_answer": "The remarkable tree of Amiad is the Oak of Sheikh Abdallah, a Mount Tabor oak beside a holy tomb. It stands 100 metres west of the ruins of Jubb Yusuf.",
+  "question_context": "Jubb Yusuf means the well of Joseph. Local tradition says it is the pit into which the brothers of Joseph threw him, a story without any ground in history. The inn beside it served travellers for centuries. The village that grew here was destroyed in 1948, and the tomb of Sheikh Abdallah is one of the few buildings that still stand. A tree beside a holy grave was not cut, and so the oak could grow to its full size. The two people who described the oak for the forestry journal of the Jewish National Fund in 2025 noted that it shows no scars at all. Neither storm nor saw has taken a limb. They think the orchards nearby help, because water from the irrigation reaches the deep ground, on top of the 550 to 600 millimetres of rain that fall here in a year. More big oaks of the same kind grow on the ridge of Mount Kahal, just beside it. The Mount Tabor oak drops its leaves in winter and is bare for some weeks, so come between spring and late autumn to see the crown full. The Sea of Galilee is a short drive away.",
+  "faq": [
+    {
+      "q": "Where is the Oak of Sheikh Abdallah?",
+      "a": "100 metres west of the ruins of Jubb Yusuf, south of Kibbutz Amiad."
+    },
+    {
+      "q": "How big is it?",
+      "a": "The trunk is a metre across and the crown 25 metres."
+    },
+    {
+      "q": "Who was Sheikh Abdallah?",
+      "a": "A Muslim holy man whose tomb stands beside the tree."
+    }
+  ],
+  "hero_tree_id": "amd_001",
+  "oldest_tree_id": "amd_001",
+  "trees": [
+    {
+      "id": "amd_001",
+      "name": "The Oak of Sheikh Abdallah",
+      "species": "Mount Tabor Oak (Quercus ithaburensis)",
+      "girth_cm": 314,
+      "location": {
+        "address": "100 metres west of the ruins of Jubb Yusuf, south of Kibbutz Amiad",
+        "latitude": 32.9192,
+        "longitude": 35.53468,
+        "neighbourhood": "Jubb Yusuf"
+      },
+      "story": "A British map of the 1940s already marks this oak beside the tomb of Sheikh Abdallah, and the holy grave is why nobody cut it. No storm or axe has harmed it either. The trunk is a metre across and the crown, all of one piece, measures 25 metres. The ruined inn of Jubb Yusuf is 100 metres away, a stop for caravans at a place Ibn Battuta wrote of in the 14th century.",
+      "how_to_recognise": "You can recognise it by the full round crown, 25 metres across, on a single trunk that divides at about shoulder height. It stands beside a sheikh's tomb, west of the ruined inn.",
+      "verified_sources": [
+        "https://www.kkl.org.il/files/forest_and_environment/yaar28/Issue28Accessible.pdf"
+      ],
+      "access": "Free, on foot from the ruins of Jubb Yusuf by Route 90, south of Amiad. The north of Israel can close at short notice, so read the latest travel advice before you go.",
+      "best_time": "year-round",
+      "location_precision": "confirmed",
+      "pin_source": "Surveyed grid position printed in KKL's journal Yaar 28 (ITM 250413/758343), converted",
+      "verify_notes": "KKL journal Yaar 28, June 2025, pages 64 to 66, by Idan Kopler and Ezra Barnea of the Israeli Oak Association: tree MTO 02 in their register, trunk diameter 100 cm, divides at 180 cm, crown 25 m. One official source, by the people who keep the register. South of Route 89, the line of the UK travel advice. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

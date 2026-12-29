@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "bkw_001",
+  "oldest_tree_id": "bkw_001",
+  "city": "Bąkowo",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Bąkowo is a village near Warlubie, on the west side of the Vistula. In a field beside the road to Rulewo stands an oak of about 730 years that has lost its top and most of its heart. It is named after King Jan Kazimierz, and older oaks than this are very hard to find in Poland. Several other old oaks stand around the manor park across the road.",
+  "meta_description": "The Jan Kazimierz Oak in Bąkowo: about 730 years old, with a broken trunk and a hollow several metres high.",
+  "question_meta": "Bąkowo's famous tree is the Jan Kazimierz Oak, about 730 years old, in a field by the road.",
+  "question_answer": "The remarkable tree of Bąkowo is the Jan Kazimierz Oak, a pedunculate oak of about 730 years beside the road from Warlubie to Rulewo. It is 9.59 metres around at the narrowest point.",
+  "question_context": "Measuring this oak is an argument in itself. At half a metre above the ground the trunk is 9.59 metres around, and at chest height it is almost ten and a half, because of the knobs and the huge hollow at the foot. Books about Polish trees use the smaller number. The age comes from Cezary Pacyniak, who studied the country's oldest trees. By his count only one oak in Poland was older, and that one, Chrobry, has died since. The trunk is broken off about eight metres up and the whole tree is some fifteen metres tall. The crown is still wide, which suggests that it always had space and light around it. Its health is poor, with marks of beetles and fungi and with cracks in the wood. It is one of the group known as the Bąkowo oaks, and several others stand close by, around the park of the 19th-century manor across the road. Our last information about the tree is from 2023, so if you pass by, a photograph of how it looks now would help the next visitor.",
+  "faq": [
+    {
+      "q": "How old is the Jan Kazimierz Oak?",
+      "a": "About 730 years, one of the oldest oaks in Poland."
+    },
+    {
+      "q": "Where does it stand?",
+      "a": "In a field ten metres from the road between Warlubie and Rulewo, across from the manor park in Bąkowo."
+    },
+    {
+      "q": "Can I walk up to it?",
+      "a": "It stands on farmland. You can see it well from the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bkw_001",
+      "name": "The Jan Kazimierz Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 730 years",
+      "age_min": 650,
+      "age_max": 750,
+      "age_basis": "source",
+      "girth_cm": 959,
+      "height_m": 15,
+      "location": {
+        "address": "road from Warlubie to Rulewo, Bąkowo",
+        "latitude": 53.570458,
+        "longitude": 18.61622,
+        "neighbourhood": "Bąkowo"
+      },
+      "story": "This oak lost its top long ago. The trunk breaks off about eight metres up, covered in knobs, with a hollow several metres high, and still it carries a wide crown. It is about 730 years old, which makes it one of the oldest oaks in Poland. It stands in a field ten metres from the road, across from the park of the old manor in Bąkowo.",
+      "how_to_recognise": "You can recognise it by the short, knobbly trunk that ends about eight metres up, with a hollow several metres high. It stands alone in the field, ten metres from the road.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Jan_Kazimierz",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=201",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0414112.2146"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0414112.2146"
+      },
+      "access": "Seen from the road, ten metres away. It stands on farmland, so keep off the crops.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Age from Pacyniak. Girth 959 cm at 0.5 m, close to 1050 cm at 1.3 m (2015). Volunteer register entry updated August 2023; no newer dated photograph found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "city": "Taichung",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "Taichung's great trees stand in the villages north and east of the centre. Houli has a camphor 17.87 metres round over a temple that lends out money, and a camphor and banyan the village regards as married. In Shigang a mango 12.17 metres round grows a few minutes from the Dongfeng bicycle path. The oldest camphors here are at least centuries old, and all four trees are free to visit.",
+  "meta_description": "Taichung's remarkable trees: a camphor 17.87 metres round in Houli, a married camphor and banyan, and a giant mango beside the Dongfeng bicycle path.",
+  "question_meta": "The great trees of Taichung are the Zemin Camphor in Houli, 17.87 metres round, and the giant mango of Meizi in Shigang.",
+  "question_answer": "The tree to see in Taichung is the Zemin Camphor in Houli, 17.87 metres round and at least 500 years old. In Shigang, the mango of Meizi measures 12.17 metres round and stands a few minutes from the Dongfeng bicycle path. All four trees here are free to visit.",
+  "question_context": "Camphor was an export industry under Japanese rule, and most big camphors in these hills were cut for it. The ones that remain usually had a shrine under them or neighbours who argued for them. Shigang's Five Blessings Tree was kept as seed tree number 36.\n\nThe temple under this camphor lends out money. People came with an identity card, threw divination blocks for permission and took home 200 dollars from the earth god to start a business with. The tree measures 17.87 metres round on the city's own sign and is counted as the second-largest camphor in Taiwan. It once stood on a mound in a pool. Silt filled the pool and buried the lower trunk, so one tree now rises as if it were two. Nobody knows its age, though a diseased stem that had to be cut off showed at least 500 rings. A businessman said the tree came to him in a dream four times, as an old man with a stick, to say it was dying. Tree doctors from Taiwan and Japan then nursed it back.",
+  "oldest_tree_id": "tcg_001",
+  "faq": [
+    {
+      "q": "Which big trees can I reach by bicycle?",
+      "a": "The Meizi mango. It stands two or three minutes on foot from the Dongfeng Bicycle Green Way, at about the 5.7 km mark in the direction of Dongshi."
+    },
+    {
+      "q": "How old is the Zemin Camphor?",
+      "a": "Nobody knows exactly. A diseased stem that was cut off showed at least 500 rings, and local people say 1,000 years."
+    }
+  ],
+  "hero_tree_id": "tcg_001",
+  "trees": [
+    {
+      "id": "tcg_001",
+      "name": "The Zemin Camphor of Houli",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "at least 500 years",
+      "age_min": 500,
+      "age_max": 1000,
+      "girth_cm": 1787,
+      "height_m": 17.4,
+      "location": {
+        "address": "Yuntou Road, Yuemei, Houli District, Taichung, Taiwan",
+        "latitude": 24.318245,
+        "longitude": 120.69846,
+        "neighbourhood": "Houli"
+      },
+      "story": "The temple under this camphor lends out money. People came with an identity card, threw divination blocks for permission and took home 200 dollars from the earth god to start a business with. The tree measures 17.87 metres round on the city's own sign and is counted as the second-largest camphor in Taiwan. It once stood on a mound in a pool. Silt filled the pool and buried the lower trunk, so one tree now rises as if it were two. Nobody knows its age, though a diseased stem that had to be cut off showed at least 500 rings. A businessman said the tree came to him in a dream four times, as an old man with a stick, to say it was dying. Tree doctors from Taiwan and Japan then nursed it back.",
+      "how_to_recognise": "You can recognise it by two huge camphor stems that seem to grow from the ground side by side, behind the Yuemei earth god temple. The city's green sign on the trunk reads number 1505002.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/澤民樹",
+        "https://news.ltn.com.tw/news/other/paper/55320",
+        "https://news.ltn.com.tw/news/local/paper/818946"
+      ],
+      "access": "Free. Beside the Yuemei earth god temple on Yuntou Road, about ten minutes on foot from the Yuemei sugar factory.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Girth and height from the Taichung City Protected Tree sign (1505002, July 2016), read from a photograph. 500 rings: Wikipedia, citing the disease specialists. Local claim of 1,000 years. Temple loans reported by Liberty Times.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_002",
+      "name": "The Sun and Moon Trees of Houli",
+      "species": "Camphor Tree (Cinnamomum camphora) and Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "over 1,000 years by local tradition",
+      "girth_cm": 597,
+      "height_m": 30,
+      "location": {
+        "address": "Lane 158, Chenggong Road, Houli District, Taichung, Taiwan",
+        "latitude": 24.313478,
+        "longitude": 120.721224,
+        "neighbourhood": "Houli"
+      },
+      "story": "A camphor and a banyan have grown into each other here, and the village treats them as a married couple. The camphor is the Tree Grandfather, 5.97 metres round, and the banyan is the Tree Grandmother, about 4 metres. A county record from 2003 gives him more than 1,000 years, a figure nobody has tested, and her about 200. Five thick aerial roots hold the banyan up, helped by two iron props. Residents say the pair works as a matchmaker.",
+      "how_to_recognise": "You can recognise it by two kinds of leaf in one crown, camphor and banyan, spreading over the roof of the small Houli earth god temple.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/日月神木"
+      ],
+      "access": "Free. Beside the Houli earth god temple on Lane 158 of Chenggong Road.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E6%97%A5%E6%9C%88%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%88%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "One written source, which cites a 2003 county document for the measurements and ages. Photograph December 2018.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_003",
+      "name": "The Five Blessings Tree of Shigang",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "roughly 350 to 800 years",
+      "age_min": 350,
+      "age_max": 800,
+      "height_m": 20,
+      "location": {
+        "address": "Wanxian Street, Longxing, Shigang District, Taichung, Taiwan",
+        "latitude": 24.263858,
+        "longitude": 120.786468,
+        "neighbourhood": "Shigang"
+      },
+      "story": "Five kinds of tree used to grow here as one, with a great camphor in the middle and a banyan, an acacia, a nanmu and a hackberry wrapped around it. That earned it the name Wufu Linmen, five blessings at the door. Typhoons have since killed the hackberry and the first nanmu, and a new nanmu was planted in its place. The camphor survived the Japanese camphor trade because local people pleaded for it, and it was kept as seed tree number 36. Later a rescue team broke up 12 tonnes of concrete that had been poured over its roots. Its age is given as anything from 350 to 800 years.",
+      "how_to_recognise": "You can recognise it by the wide, low camphor crown on metal props, with other trees growing through it, in the middle of a paved square ringed by a hedge.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/五福臨門神木",
+        "https://news.ltn.com.tw/news/life/breakingnews/1538645",
+        "https://www.chinatimes.com/realtimenews/20170724004085-260405"
+      ],
+      "access": "Free. An open square on Wanxian Street in Longxing, in the hills of Shigang.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E7%9F%B3%E5%B2%A1%E4%BA%94%E7%A6%8F%E8%87%A8%E9%96%80%E7%A5%9E%E6%9C%A8.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%B2%A1%E4%BA%94%E7%A6%8F%E8%87%A8%E9%96%80%E7%A5%9E%E6%9C%A8.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 10
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Height and 350 years: a 2016 report cited by Wikipedia. 800 years: Liberty Times. Photograph October 2026, crown green. The 5.88 m sign on site (2010002) belongs to the banyan, not the camphor, so no girth is given.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "tcg_004",
+      "name": "The Mango of Meizi",
+      "species": "Mango (Mangifera indica)",
+      "age_estimate": "over a century, 400 years by local account",
+      "age_min": 100,
+      "age_max": 400,
+      "girth_cm": 1217,
+      "height_m": 16.2,
+      "location": {
+        "address": "Beside Chengfu Temple, Meizi, Shigang District, Taichung, Taiwan",
+        "latitude": 24.275423,
+        "longitude": 120.80453,
+        "neighbourhood": "Shigang"
+      },
+      "story": "This mango tree is 12.17 metres round, measured by the city, and from a distance it looks like three trees standing together. Children have always climbed it, and older residents say hardly anyone who fell out was hurt, because the earth god in the temple below looks after them. The village planned to sell the fruit to rebuild that temple after the 1999 earthquake and told the children to stay off. Accidents followed, people took it as a message, and the mangoes went back to the children. It is said to crop twice a year, first on the north side and then on the south.",
+      "how_to_recognise": "You can recognise it by its size: one mango that looks like three, 12.17 metres round, beside the red-roofed Chengfu Temple. The city's sign on the trunk reads number 2006002.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/梅子社區百年芒果樹",
+        "https://www.taiwancnews.com/archives/515939"
+      ],
+      "access": "Free. Two or three minutes on foot from the Dongfeng Bicycle Green Way, signposted at about the 5.7 km mark in the direction of Dongshi.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%A2%85%E5%AD%90%E7%A4%BE%E5%8D%80%E7%99%BE%E5%B9%B4%E8%8A%92%E6%9E%9C%E6%A8%B9.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E5%AD%90%E7%A4%BE%E5%8D%80%E7%99%BE%E5%B9%B4%E8%8A%92%E6%9E%9C%E6%A8%B9.jpg",
+        "status": "approved",
+        "width": 5712,
+        "height": 4284,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Girth and height from the Taichung City Protected Tree sign (2006002, July 2016), read from a photograph. 400 years: a local newspaper. Photograph December 2024.",
+      "curation_status": "flagged"
+    }
+  ]
+}

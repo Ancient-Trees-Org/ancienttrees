@@ -1,0 +1,68 @@
+{
+  "city": "Beit Shemesh",
+  "country": "Israel",
+  "status": "needs_curation",
+  "intro": "South of Beit Shemesh the monastery of Beit Jimal lies among vineyards and olive groves in the low hills. One of its olives has a trunk close to 8 metres round, among the widest in Israel. The monks tie it to Rabban Gamliel, the rabbi who taught the apostle Paul and who, tradition says, had his land here. From the monastery it is a walk of a little over a kilometre along the drive and a dirt track, past other old olives.",
+  "meta_description": "The Olive of Rabban Gamliel at Beit Jimal near Beit Shemesh, Israel, with a trunk close to 8 metres round.",
+  "question_meta": "The Olive of Rabban Gamliel at Beit Jimal near Beit Shemesh, Israel, with a trunk close to 8 metres round.",
+  "question_answer": "The remarkable tree near Beit Shemesh is the Olive of Rabban Gamliel, in the groves of the monastery of Beit Jimal. Its trunk is close to 8 metres round.",
+  "question_context": "How old is an olive? The heart of an old trunk rots away and the rest keeps growing, so there are no rings left to count from the beginning. That is why the monks can say 2,000 years and the Ministry of Agriculture about 400 for the same tree. The monastery is open to visitors, and sells its own oil and wine. A Byzantine church was found under it, and tradition holds that Saint Stephen was buried there. The walk itself goes past old olives, and then past younger ones planted in rows. You will know the big one when you see it, because the foot of the trunk spreads out over the ground in long folds, like the hem of a heavy skirt. A small weather station in the monastery yard has been measuring rain and heat since 1919, longer than any other in the country. The nuns of a second convent on the same hill sell painted pottery. There are concerts of classical music in the church on Saturdays. The groves are still picked every autumn, so please leave the olives on the trees.",
+  "faq": [
+    {
+      "q": "Where is the olive of Beit Jimal?",
+      "a": "In the groves of the monastery of Beit Jimal, south of Beit Shemesh, a little over a kilometre on foot from the car park."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The Ministry of Agriculture puts it at about 400 years. The monks say 2,000."
+    },
+    {
+      "q": "How big is the trunk?",
+      "a": "Close to 8 metres round."
+    }
+  ],
+  "hero_tree_id": "bjm_001",
+  "oldest_tree_id": "bjm_001",
+  "trees": [
+    {
+      "id": "bjm_001",
+      "name": "The Olive of Rabban Gamliel",
+      "species": "Olive (Olea europaea)",
+      "age_estimate": "about 400 years, by the Ministry of Agriculture's estimate",
+      "age_min": 400,
+      "age_max": 400,
+      "age_basis": "source",
+      "girth_cm": 800,
+      "location": {
+        "address": "Olive groves of Beit Jimal monastery, south of Beit Shemesh",
+        "latitude": 31.72575674,
+        "longitude": 34.97442868,
+        "neighbourhood": "Beit Jimal"
+      },
+      "story": "The monks of Beit Jimal say this olive is 2,000 years old and stood on the land of Rabban Gamliel, the teacher of the apostle Paul. Israel's Ministry of Agriculture puts it at about 400. The trunk is close to 8 metres round, a maze of ridges and folds, and one of the widest of any olive in the country.",
+      "how_to_recognise": "You can recognise it by the enormous fluted trunk, close to 8 metres round, that spreads into the ground in long folds. It stands in the olive groves below the monastery.",
+      "verified_sources": [
+        "https://jpost.com/blogs/rooting-for-a-green-israel/special-trees-in-israel-to-hug-489618",
+        "https://he.wikipedia.org/wiki/בית_ג'מאל",
+        "https://he.wikipedia.org/wiki/עצים_עתיקים_בארץ_ישראל"
+      ],
+      "access": "Free, on foot. Park at the monastery of Beit Jimal, walk back along the drive for about 700 metres and take the first dirt track to the left, then about 600 metres through the olives. These are the monastery's groves, so stay on the track.",
+      "best_time": "year-round",
+      "location_precision": "confirmed",
+      "pin_source": "GPS position of the photograph of 13 January 2023 on Wikimedia Commons",
+      "verify_notes": "KKL-JNF in the Jerusalem Post: close to 8 m, with the way there. Hebrew Wikipedia gives the ministry's estimate of about 400 years beside the monks' 2,000. Ministry of Agriculture, heritage trees survey, 2020 (Hebrew, PDF): the widest trunk of any olive in the country. Border check: inside Israel, west of the 1949 line. Travel advice read 2026-12-29 (UK Foreign Office, updated 2026-12-01): not in an area advised against.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/IHM_%D7%A2%D7%A5_%D7%96%D7%99%D7%AA_%D7%A2%D7%AA%D7%99%D7%A7_%D7%99%D7%95%D7%9E%D7%99%D7%9F.jpeg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "יהושעא, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:IHM_%D7%A2%D7%A5_%D7%96%D7%99%D7%AA_%D7%A2%D7%AA%D7%99%D7%A7_%D7%99%D7%95%D7%9E%D7%99%D7%9F.jpeg",
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "taken_month_basis": "date on the Commons file page"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "city": "Gochang",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Gochang is a county in North Jeolla, in the south-west of South Korea. In Seonunsan Provincial Park, on the path from the temple of Seonunsa up to the hermitage of Dosoram, a pine opens like a fan in front of a cave. It is called the Jangsa Pine, after the old name of the area, and was estimated at about 600 years in 1988. The walk is about two kilometres from the temple, and entry is free.",
+  "meta_description": "The Jangsa Pine near Seonunsa temple in Gochang, South Korea, about 600 years old, on the path to Dosoram beside Jinheung cave.",
+  "hero_tree_id": "gcg_001",
+  "oldest_tree_id": "gcg_001",
+  "question_meta": "The oldest known tree in Gochang is the Jangsa Pine, estimated at about 600 years in 1988. It stands on the path from Seonunsa to Dosoram.",
+  "question_answer": "The great old tree of Gochang is the Jangsa Pine in Seonunsan Provincial Park, estimated at about 600 years when it was protected in 1988. It stands beside the path from Seonunsa temple to Dosoram hermitage, about two kilometres from the temple.",
+  "question_context": "Jangsa was the old name of this district, and the people of Gochang gave it to the pine. They also call it the Jinheung pine, because it grows right in front of Jinheung cave. King Jinheung ruled Silla, one of the old kingdoms of Korea, and is said to have lived in the cave in retreat. The pine is Natural Monument No. 354. It is 23.6 metres tall and 3.4 metres round, so it is not a very thick tree. The shape is what sets it apart. The trunk splits into three big stems at about three metres, and those split again and again, until the whole crown stands open like a fan. The heritage register says that it is in good condition and that red pines of this age are rare. You pass it on the walk from the temple of Seonunsa up to the hermitage of Dosoram. The tree is about two kilometres along, beside the path. Entry to the park and parking are both free. A pine keeps its needles, so you can go in any season.",
+  "faq": [
+    {
+      "q": "How old is the Jangsa Pine?",
+      "a": "It was estimated at about 600 years when it became a Natural Monument in 1988."
+    },
+    {
+      "q": "How far is the walk?",
+      "a": "About two kilometres from Seonunsa temple, on the path up to Dosoram."
+    },
+    {
+      "q": "Is there an entrance fee?",
+      "a": "No, entry and parking are free."
+    },
+    {
+      "q": "What does the name mean?",
+      "a": "Jangsa is the old name of the area. The pine is also called the Jinheung pine, after the cave in front of it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gcg_001",
+      "name": "The Jangsa Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 600 years",
+      "age_min": 600,
+      "age_max": 700,
+      "age_basis": "source",
+      "girth_cm": 340,
+      "height_m": 23.6,
+      "location": {
+        "address": "294 Dosol-gil (Samin-ri), Asan-myeon, Gochang, North Jeolla",
+        "latitude": 35.481158,
+        "longitude": 126.565099,
+        "neighbourhood": "Trail from Seonunsa to Dosoram, at Jinheung cave"
+      },
+      "story": "This pine has two names, and both come from the place. Jangsa is what this area used to be called. Its other name, the Jinheung pine, comes from the cave right in front of it, where King Jinheung of Silla is said to have lived in retreat.\n\nIt grows beside the path from Seonunsa temple up to the hermitage of Dosoram. At about three metres the trunk splits into three, and above that it divides again and again and opens like a fan. It is 23.6 metres tall and 3.4 metres round. When it was protected in 1988, its age was estimated at about 600 years.",
+      "how_to_recognise": "You can recognise it by the trunk, which splits into three at about three metres and then opens like a fan. It stands beside the path from Seonunsa to Dosoram, right in front of Jinheung cave.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363503540000",
+        "https://thetravelnews.co.kr/2026/08/gochang-seonunsan-jinheunggul-jangsasong/",
+        "https://blog.naver.com/owkkra/224401961363",
+        "https://blog.naver.com/endorphi_nn/224485397411",
+        "https://www.openstreetmap.org/node/3790469765"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 354 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363503540000"
+      },
+      "access": "Free; beside the walking trail about 2 km from Seonunsa temple, inside Seonunsan Provincial Park; free admission and parking.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: visitor blogs September and November 2026. Splits at about 3 m into three, then fans out. Name from Jangsa, the old name of the area; also called Jinheung pine after the cave in front of it, where Silla King Jinheung is said (legend) to have lived in retreat. Multi-stemmed form, encyclopaedia calls it a bansong. OSM tree node 7 m from register point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

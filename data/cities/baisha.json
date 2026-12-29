@@ -1,0 +1,60 @@
+{
+  "city": "Baisha",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "On the windy island of Baisha in Penghu, one fig tree roofs the whole square in front of a temple. By tradition it washed ashore as a sapling from a shipwreck in 1673. It now covers more than 2,000 square metres. The first trunk has died and still stands in the square, tied with red cloth, while the rest of the tree goes on growing.",
+  "meta_description": "The Great Banyan of Tongliang in Baisha, Penghu: one tree from a 1673 shipwreck that shades an entire temple square.",
+  "question_meta": "The remarkable tree of Baisha is the Great Banyan of Tongliang, which covers more than 2,000 square metres.",
+  "question_answer": "The tree to see in Baisha is the Great Banyan of Tongliang, about 350 years old by tradition. It covers more than 2,000 square metres in front of Bao'an Temple and is free to visit.",
+  "question_context": "Penghu's winter monsoon keeps most trees low. This one grew outwards over a frame of beams, and its aerial roots became new trunks. The first trunk has died and the rest lives on. The square has stone tables and benches, and people from the village come to sit and talk in the shade.\n\nThe story goes that a merchant ship from Xiamen went down off this village in 1673 and one fig sapling washed ashore. A villager named Lin planted it. On an island where the winter wind keeps most trees small, it grew sideways, sending down close to a hundred aerial roots that became trunks of their own. Today it roofs the whole square in front of Bao'an Temple, more than 2,000 square metres of shade held up on concrete beams. The first trunk has died. It still stands, wrapped in red cloth beside a stone that tells the story, and the rest of the tree carries on without it.",
+  "oldest_tree_id": "phu_001",
+  "faq": [
+    {
+      "q": "How do I get there?",
+      "a": "Penghu buses run from Magong and stop at Tongliang Banyan, close to the Penghu Great Bridge."
+    },
+    {
+      "q": "Is the original trunk still there?",
+      "a": "Yes. It has died, but it still stands, tied with red cloth, to the right as you face the temple."
+    }
+  ],
+  "hero_tree_id": "phu_001",
+  "trees": [
+    {
+      "id": "phu_001",
+      "name": "The Great Banyan of Tongliang",
+      "species": "Weeping Fig (Ficus benjamina)",
+      "age_estimate": "roughly 350 years",
+      "age_min": 350,
+      "age_max": 353,
+      "location": {
+        "address": "In front of Bao'an Temple, Tongliang, Baisha Township, Penghu County, Taiwan",
+        "latitude": 23.6566647,
+        "longitude": 119.5571338,
+        "neighbourhood": "Tongliang"
+      },
+      "story": "The story goes that a merchant ship from Xiamen went down off this village in 1673 and one fig sapling washed ashore. A villager named Lin planted it. On an island where the winter wind keeps most trees small, it grew sideways, sending down close to a hundred aerial roots that became trunks of their own. Today it roofs the whole square in front of Bao'an Temple, more than 2,000 square metres of shade held up on concrete beams. The first trunk has died. It still stands, wrapped in red cloth beside a stone that tells the story, and the rest of the tree carries on without it.",
+      "how_to_recognise": "You can recognise it by the roof of branches over the entire temple square. The original trunk is on the right as you face the temple, tied with red cloth.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/通梁古榕",
+        "https://www.taiwan.net.tw/m1.aspx?sNo=0001125&id=11470",
+        "https://supertaste.tvbs.com.tw/special/329192"
+      ],
+      "access": "Free. The square in front of Bao'an Temple, with tables and benches in the shade. Penghu buses from Magong stop at Tongliang Banyan.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tongliang_Great_Banyan_20260923.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "S8321414, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tongliang_Great_Banyan_20260923.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 3000,
+        "taken_month": 9
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata for the tree, in front of Bao'an Temple.",
+      "verify_notes": "1673 planting by tradition: Wikipedia, tourism bureau (over 300 years) and TVBS, which also reports the first trunk dead. Photograph September 2026.",
+      "curation_status": "flagged"
+    }
+  ]
+}

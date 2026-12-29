@@ -1,0 +1,133 @@
+{
+  "city": "Akureyri",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Akureyri, in the north of Iceland, has been planting trees for longer than most of the country. In the old part of town, at Aðalstræti 52, stand two larches that may be the oldest in Iceland. A few steps away is the garden where the town's first tree nursery began in 1899, with a weeping birch at the gate. Nearer the centre a grey poplar stands beside the pavement of Brekkugata.",
+  "meta_description": "Old trees in Akureyri, Iceland: two larches that may be the country's oldest, a weeping birch from about 1900 and a rare grey poplar.",
+  "hero_tree_id": "aku_002",
+  "oldest_tree_id": "aku_002",
+  "question_meta": "The most remarkable old trees in Akureyri are the two larches of Aðalstræti 52, which may be the oldest larches in Iceland.",
+  "question_answer": "The most remarkable old trees in Akureyri are the two larches at Aðalstræti 52, probably sown before 1900. They stand in a private garden and can be seen from the street.",
+  "question_context": "People in Akureyri planted trees early. A rowan stood in front of the house Laxdalshús from 1797 until 1920, and visitors wrote about it. In 1899 the town's first tree nursery was started on Aðalstræti, on land that is now the garden beside Akureyri Museum. Jón Chr. Stephánsson was asked to run it. He lived next door at number 52 and already had trees of his own.\n\nThe two larches in his garden were Tree of the Year in 1997. The local forestry society measured the broad one at 13.8 metres in 2005 and at 15.3 metres later. The weeping birch at the garden gate was 12 metres high in the winter of 2024. Taller trees stand further in, at the foot of the slope, among them a birch of 15.1 metres, measured in 2012.\n\nThe grey poplar stands nearer the centre, in front of Brekkugata 8, a little under two kilometres to the north. It was Tree of the Year in 2012. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "What are the oldest larches in Iceland?",
+      "a": "The two at Aðalstræti 52 in Akureyri may be. They were probably sown some years before 1900."
+    },
+    {
+      "q": "Where did Akureyri's first tree nursery stand?",
+      "a": "In what is now the garden beside Akureyri Museum. Work began there in 1899."
+    }
+  ],
+  "trees": [
+    {
+      "id": "aku_001",
+      "name": "The Weeping Birch of the Museum Garden",
+      "species": "Downy Birch (Betula pubescens)",
+      "age_estimate": "up to 120 years",
+      "age_min": 100,
+      "age_max": 126,
+      "height_m": 12,
+      "location": {
+        "address": "The main gate of the museum garden, Aðalstræti, Akureyri",
+        "latitude": 65.66684,
+        "longitude": -18.08561,
+        "neighbourhood": "Innbærinn"
+      },
+      "story": "Downy birch does not normally weep, and this one does. Its branches hang like a silver birch's, but the hairs on its twigs show what it is. It stands at the main gate of the garden beside Akureyri Museum, where the town's first tree nursery was started in 1899. It was probably planted around 1900. The local forestry society measured it at twelve metres in the winter of 2024. The trunk goes up straight for about three and a half metres, then forks, and thrushes nest in the fork almost every spring.",
+      "how_to_recognise": "You can recognise it by the hanging branches and by the single straight trunk that forks about three and a half metres up. It stands at the main gate of the museum garden.",
+      "verified_sources": [
+        "https://www.kjarnaskogur.is/post/slutbirki-i-minjasafnsgardi",
+        "https://www.kjarnaskogur.is/post/minjasafnsbirki-afhjupa%C3%B0",
+        "https://www.skog.is/wp-content/uploads/2019/02/ta1997.pdf"
+      ],
+      "access": "In the garden beside Akureyri Museum. The tree stands right at the main gate.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "site",
+        "ref": "garden entrance, OpenStreetMap way 608752117",
+        "date": "2026-12-29"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "12 m, winter 2024 (Skograektarfelag Eyfirdinga). 'Allt ad 120 ara'. Taller trees stand further in: a birch of 15.1 m (2012) and a rowan of 14.3 m (2000). Article updated March 2026, a second one November 2026. Pin approximate, on the paved path into the garden (OpenStreetMap way 608752117).",
+      "location_site": {
+        "name": "the main gate of the museum garden",
+        "radius_m": 50
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "aku_002",
+      "name": "The Larches of Aðalstræti 52",
+      "species": "Siberian Larch (Larix sibirica)",
+      "age_estimate": "about 130 years",
+      "age_min": 120,
+      "age_max": 140,
+      "location": {
+        "address": "Aðalstræti 52, Akureyri",
+        "latitude": 65.667422,
+        "longitude": -18.085616,
+        "neighbourhood": "Innbærinn"
+      },
+      "story": "These two may be the oldest larches in Iceland. They grow beside the house of Jón Chr. Stephánsson, a carpenter, photographer and town councillor who planted trees in his own garden, and who was put in charge of Akureyri's first tree nursery in 1899 because he knew how. A photograph of 1912 shows larches about two metres high here. They were probably sown some years before 1900. One is tall and the other is broad, with a wide, heavy crown that frost has cut back again and again. The broad one was last measured at 15.3 metres. Together they were Iceland's Tree of the Year in 1997.",
+      "how_to_recognise": "You can recognise them as the two big larches beside the old house at Aðalstræti 52, one tall and one broad with a much thicker trunk. They stand a few steps from the museum garden.",
+      "verified_sources": [
+        "https://www.kjarnaskogur.is/post/lerki-adalstraeti-52",
+        "https://www.skog.is/wp-content/uploads/2019/02/ta1997.pdf",
+        "https://www.skog.is/1997-larch/"
+      ],
+      "access": "In a private garden. Look from the street, Aðalstræti, and do not go in.",
+      "location_precision": "approximate",
+      "curation_status": "ai_generated",
+      "verify_notes": "Older text calls them Russian larch (Larix sukaczewii), now folded into L. sibirica, as the forestry society says. The '190 cm' given as the diameter at breast height is physically a circumference and is left out of the text. 13.8 m in 2005, 15.3 m at the society's latest measurement. Pin approximate, at the house.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "aku_003",
+      "name": "The Grey Poplar of Brekkugata",
+      "species": "Grey Poplar (Populus x canescens)",
+      "age_estimate": "about 91 years",
+      "age_min": 88,
+      "age_max": 95,
+      "girth_cm": 230,
+      "height_m": 13.55,
+      "location": {
+        "address": "Brekkugata 8, Akureyri",
+        "latitude": 65.683376,
+        "longitude": -18.092925,
+        "neighbourhood": "Miðbær"
+      },
+      "story": "Axel Kristjánsson went to the 1912 Olympics in Stockholm to show the world Icelandic wrestling. Later he became a merchant and bought this house in Akureyri, which turned out to be so badly built that putting it right cost about as much as buying it. His daughter thinks the poplar was planted when that work was finished, in 1934 or 1935. Only a handful of full-grown grey poplars stand in Iceland. This one was 13.55 metres high and 2.3 metres round when it became Tree of the Year in 2012.",
+      "how_to_recognise": "You can recognise it by the rough, deeply grooved bark and the thick trunk, 2.3 metres round. It stands in front of Brekkugata 8, close to the pavement.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2019/02/ta2012.pdf",
+        "https://www.skog.is/2012-grey-poplar/",
+        "https://www.kjarnaskogur.is/post/graospin-vid-brekkugotu-8"
+      ],
+      "access": "In a front garden, close to the pavement. Look from the street.",
+      "location_precision": "approximate",
+      "curation_status": "ai_generated",
+      "verify_notes": "13.55 m, 2.3 m round, 2012. The forestry society's page was updated March 2026. Pin approximate, at the address (OpenStreetMap node 13411491663).",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/GR%C3%81OSP.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Berserkur, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:GR%C3%81OSP.jpg",
+        "status": "approved",
+        "width": 576,
+        "height": 960,
+        "season_seen": "green"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "city": "Nantou",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "On the ridge road west of Nantou stands a camphor 7.1 metres round with a much smaller tree pressed against it. People called them mother and daughter until tree doctors found in 2019 that the two are different species. The camphor is about 25 metres high and between 250 and 300 years old, one of the last left on a hill that was once full of them.",
+  "meta_description": "The Mother and Daughter Trees of Nantou: a camphor 7.1 metres round and the small tree people took for her child.",
+  "question_meta": "The remarkable tree of Nantou is the mother of the Mother and Daughter Trees, a camphor 7.1 metres round on County Road 139.",
+  "question_answer": "The tree to see in Nantou is the camphor of the Mother and Daughter Trees, 7.1 metres round and 250 to 300 years old, beside County Road 139 in Fengshan. You can see it from the roadside for free.",
+  "question_context": "The hill was once called the camphor huts, after the trees that grew here. Nearly all of them were cut for camphor oil under Japanese rule. The camphor is number 6 on the county's list of protected trees. In 1996 the county built a wooden viewing deck around it, but the land is private and the deck came down again.\n\nFor generations people here saw a mother camphor with her daughter pressed against her side, and wondered why the daughter never grew up. In 2019 tree doctors came to treat the pair for rot and termites and found they are not related. The small one is an elaeocarpus, a different species altogether. The mother is 7.1 metres round and about 25 metres high, a survivor from the time this hill was called the camphor huts. Loggers cut the rest for camphor oil and are said to have left this one for fear of offending a god.",
+  "oldest_tree_id": "nto_001",
+  "faq": [
+    {
+      "q": "Are they really mother and daughter?",
+      "a": "No. The big tree is a camphor and the small one an elaeocarpus. Tree doctors confirmed it in 2019."
+    },
+    {
+      "q": "Can I walk up to the trees?",
+      "a": "You can see them well from the roadside. The ground belongs to a local family."
+    }
+  ],
+  "hero_tree_id": "nto_001",
+  "trees": [
+    {
+      "id": "nto_001",
+      "name": "The Mother and Daughter Trees",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "roughly 250 to 300 years",
+      "age_min": 250,
+      "age_max": 300,
+      "girth_cm": 710,
+      "height_m": 25,
+      "location": {
+        "address": "County Road 139, Fengshan, Nantou City, Nantou County, Taiwan",
+        "latitude": 23.946178,
+        "longitude": 120.635797,
+        "neighbourhood": "Fengshan"
+      },
+      "story": "For generations people here saw a mother camphor with her daughter pressed against her side, and wondered why the daughter never grew up. In 2019 tree doctors came to treat the pair for rot and termites and found they are not related. The small one is an elaeocarpus, a different species altogether. The mother is 7.1 metres round and about 25 metres high, a survivor from the time this hill was called the camphor huts. Loggers cut the rest for camphor oil and are said to have left this one for fear of offending a god.",
+      "how_to_recognise": "You can recognise it by one towering camphor with a much smaller tree of another kind held against its trunk, beside the road and a small shrine.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/老樟母女樹",
+        "https://news.ltn.com.tw/news/Nantou/breakingnews/2841354"
+      ],
+      "access": "Free to see from the roadside. The ground under the tree belongs to a local family.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E8%80%81%E6%A8%9F%E6%AF%8D%E5%A5%B3%E6%A8%B91.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E8%80%81%E6%A8%9F%E6%AF%8D%E5%A5%B3%E6%A8%B91.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 2
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "7.1 m round and 250 years from the sign quoted by Wikipedia; Liberty Times (July 2019) gives over 300 years. Protected tree number 6 of Nantou County. Photograph February 2020.",
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "city": "Cuilápam de Guerrero",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Vicente Guerrero was executed at the convent of Cuilápam in 1831, and a fig in the convent yard is presumed to have been there on the day. It is a broad tree, with a crown of 29 metres on a height of 16, and it stands on the east side of the yard by the road. Cuilápam lies about 11 kilometres from the centre of Oaxaca in a straight line.",
+  "meta_description": "The fig in the yard of the ex-convent of Cuilápam, near Oaxaca, presumed witness of the execution of Vicente Guerrero in 1831.",
+  "question_meta": "The notable tree of Cuilápam de Guerrero is the fig in the yard of the ex-convent, over 100 years old by the state register.",
+  "question_answer": "The notable old tree of Cuilápam de Guerrero is the fig of the ex-convent of Santiago Apóstol. The state register gives it over 100 years and calls it the presumed witness of the execution of Vicente Guerrero in 1831. For that it would have to be about two centuries old, and we have found no dating of it.",
+  "question_context": "The former convent of Santiago Apóstol is a national heritage site under the INAH. That means there are opening hours and an entry fee, and it is worth checking both before you leave Oaxaca. Once inside, look for the fig on the east side of the yard, close to the road. It is easy to pick out by its shape, because the crown is 29 metres across and the tree is only 16 metres tall. The trunk is about 5.7 metres round. The species is Ficus crocata, which Oaxaca's register of notable trees calls the fig of the valley. That register was published in 2020 and is also the source for the tree's link with Vicente Guerrero. His execution is commemorated in Cuilápam every year on 14 February. The same register lists another big fig of this species in Oaxaca itself, beside the park of El Llano, with a much thicker trunk of about 9.6 metres round.",
+  "faq": [
+    {
+      "q": "Did this fig see the execution of Vicente Guerrero?",
+      "a": "The state register calls it the presumed witness. He was executed here in 1831, and the register's own age for the tree is over 100 years, so it is possible and not proven."
+    },
+    {
+      "q": "Can I visit the tree freely?",
+      "a": "It stands in the grounds of the ex-convent, which has opening hours and an entry fee. Check both before you go."
+    }
+  ],
+  "hero_tree_id": "cui_001",
+  "oldest_tree_id": "cui_001",
+  "trees": [
+    {
+      "id": "cui_001",
+      "name": "The Fig of the Cuilápam Ex-Convent",
+      "species": "Valley Fig (Ficus crocata)",
+      "age_estimate": "over 100 years",
+      "age_min": 100,
+      "girth_cm": 572,
+      "height_m": 16.2,
+      "location": {
+        "address": "Ex-convent of Santiago Apóstol, Cuilápam de Guerrero",
+        "latitude": 16.99144,
+        "longitude": -96.77875,
+        "neighbourhood": "Ex-convent grounds"
+      },
+      "location_site": {
+        "name": "Cuilápam ex-convent yard",
+        "radius_m": 40
+      },
+      "story": "Vicente Guerrero was executed at this convent in 1831, and the fig in the yard is presumed to have been there. The town commemorates him here every 14 February. The state register of notable trees gives the fig over 100 years, so its part in the story is a presumption. The crown is 29 metres wide on a tree only 16 metres tall, and the trunk is about 5.7 metres round.",
+      "how_to_recognise": "You can recognise it by the crown, 29 metres wide and far broader than the tree is tall. It stands on the east side of the convent yard, by the road.",
+      "verified_sources": [
+        "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+        "https://www.inaturalist.org/observations/71766356",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      ],
+      "official_register": {
+        "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+        "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+      },
+      "access": "In the grounds of the ex-convent, a national heritage site with opening hours and an entry fee. Check both before you go.",
+      "location_precision": "confirmed",
+      "verify_notes": "Register p.111; girth computed from the register's diameter of 1.82 m. Register: presumed witness of the execution of Vicente Guerrero (1831), commemorated here every 14 February; crown 29 m. Pin: register coordinate lands on a single broad crown (Esri imagery dated 2024-12-09) of matching size, east side of the convent yard by the road. iNaturalist Ficus observation at the spot March 2021.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

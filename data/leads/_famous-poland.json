@@ -762,6 +762,68 @@
       "status": "RESOLVED 2026-09-18, delivered as hlp_001 (Helena the Poplar) in a new place 'hel', published under the single-famous-tree exception (national Tree of the Year 2017); the id prefix 'hel' was already taken by Helsinki so this place uses 'hlp'",
       "species": "Poplar (Populus sp.)",
       "species_basis": "genus read from the tree's own name; ask the reader which species"
+    },
+    {
+      "name": "Poplar of Melsztyn",
+      "species": "Poplar (Populus sp.)",
+      "lat": 49.868305,
+      "lng": 20.76217,
+      "photos": [],
+      "status": "lead",
+      "why": "2026-12-29: 788 cm around and in good health by the register of monument trees. Only a tiny photograph seen; a good one for the next run."
+    },
+    {
+      "name": "Dąb Piotrowy, Toporów",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 52.264667,
+      "lng": 15.259056,
+      "photos": [],
+      "status": "held",
+      "why": "2026-12-29: In poor health, no recent sign of life, and two sources put the pin about 170 m apart."
+    },
+    {
+      "name": "Dąb Pücklera",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 50.68124,
+      "lng": 17.6143,
+      "photos": [],
+      "status": "held",
+      "why": "2026-12-29: Lost two thirds of its crown in 2017 and nothing recent says it recovered."
+    },
+    {
+      "name": "Lipa Reymonta, Prażki",
+      "species": "Lime (Tilia sp.)",
+      "lat": 51.605461,
+      "lng": 19.719369,
+      "photos": [],
+      "status": "held",
+      "why": "2026-12-29: In poor health and last described between 2015 and 2017."
+    },
+    {
+      "name": "Topola Królewiecka",
+      "species": "White Poplar (Populus alba)",
+      "lat": 54.082667,
+      "lng": 19.220472,
+      "photos": [],
+      "status": "held",
+      "why": "2026-12-29: Stands on a private plot; needs evidence that it is clearly seen from the road."
+    },
+    {
+      "name": "Plantierensis poplar, Park Matejki, Łódź",
+      "species": "Poplar (Populus 'Plantierensis')",
+      "lat": 51.774667,
+      "lng": 19.485101,
+      "photos": [],
+      "status": "held",
+      "why": "2026-12-29: Fairly young; not special enough by itself."
+    },
+    {
+      "name": "Polish giants named by Wikipedia and Wikimedia Commons, not yet looked at",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "lead",
+      "why": "2026-12-29: Dąb Szafera (Potulice, 736 cm), Dąb Sobieskiego (Mołodycz), Dąb Bogusława X, Dąb Prastary (Wapnica), Dąb Mnich, the poplar of Kromnów, Dąb Bolesław and Dąb Warcisław, Platan Miłości (Targoszyn, second in Poland's Tree of the Year 2024). The Polish Wikipedia lists of monument trees of Toruń, Olsztyn, Elbląg and Bydgoszcz are unread too. Way in: one register row at a time from the open WFS sdi.gdos.gov.pl, matched to the OpenStreetMap node, with rpdp.hostingasp.pl as second source for size and health."
     }
   ],
   "blocked": [
@@ -841,6 +903,51 @@
       "status": "blocked",
       "species": "Black Poplar (Populus nigra)",
       "reason": "Not a baobab at all and confirmed GONE: this was a black poplar on Plac Litewski (Lithuanian Square) in central Lublin, over 100 years old, popularly nicknamed 'baobab' by residents for its bulbous trunk shape, never an Adansonia (Wikidata Q9360082 labels it plainly: 'Topola czarna zwana baobabem na placu Litewskim w Lublinie', i.e. 'Black poplar called baobab...'). It was felled by the city on 23 May 2017 on the provincial heritage conservator's recommendation; naszemiasto.pl's detailed retrospective (published 2024-05-23, exactly 7 years later) describes the 2.5-hour felling in front of residents and journalists, and that a UMCS Botanical Garden dendrologist took 100 cuttings beforehand in hope some might one day be replanted on the square. The photo filename in this lead, 'Ostatnia godzina baobabu' ('the baobab's last hour'), documents the felling itself. No living tree at this location to verify or publish; blocked on both grounds (dead since 2017, and never the species its nickname implies)."
+    },
+    {
+      "name": "Wiąz Wiedźmin, Komorów",
+      "species": "European White Elm (Ulmus laevis)",
+      "lat": 51.963697,
+      "lng": 14.764239,
+      "photos": [],
+      "status": "blocked",
+      "reason": "2026-12-29: Reported felled by the wind in 2020."
+    },
+    {
+      "name": "Dąb Chrobry, Nogat",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "lat": 53.587466,
+      "lng": 19.067452,
+      "photos": [],
+      "status": "blocked",
+      "reason": "2026-12-29: Cut down to a remnant; its health was recorded as fatal."
+    },
+    {
+      "name": "Buk Sobieskiego",
+      "species": "European Beech (Fagus sylvatica)",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "blocked",
+      "reason": "2026-12-29: Cut in 2021."
+    },
+    {
+      "name": "Jesion w Motarzynie",
+      "species": "Ash (Fraxinus excelsior)",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "blocked",
+      "reason": "2026-12-29: Fell in 2000."
+    },
+    {
+      "name": "Topola Lesznowska",
+      "species": "Poplar (Populus sp.)",
+      "lat": null,
+      "lng": null,
+      "photos": [],
+      "status": "blocked",
+      "reason": "2026-12-29: Gone."
     }
   ]
 }

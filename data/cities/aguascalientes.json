@@ -1,0 +1,130 @@
+{
+  "city": "Aguascalientes",
+  "country": "Mexico",
+  "status": "needs_curation",
+  "intro": "Aguascalientes has a mesquite wood inside the city. It is called La Pona, it covers about 30 hectares, and the municipality bought it in June 2026. One mesquite has a pepper tree growing out of its trunk. Another caught fire in October 2026 and was saved by a park ranger. A third stands right in the car park. La Pona lies beside Avenida Aguascalientes, and its entrances are open while the city renews the fence.",
+  "meta_description": "La Pona is a mesquite wood of about 30 hectares inside Aguascalientes. One tree has a pepper tree in its trunk, another survived a fire.",
+  "question_meta": "No age is recorded for the mesquites of La Pona, the wood of about 30 hectares inside the city of Aguascalientes.",
+  "question_answer": "We have found no published age for the mesquites of La Pona, so we cannot name the oldest tree in Aguascalientes. The ones on this page were photographed for a project on the city's heritage trees, and none of them has a published age or girth.",
+  "question_context": "La Pona is a mesquite wood of about 30 hectares inside the city. The municipality bought it in June 2026, and in December it began renewing the barbed-wire fence along the boundary. The city said then that the existing entrances stay open during the work. The mesquites here are Prosopis laevigata, the smooth mesquite. Start at the car park, where one of them stands. The mesquite with the pepper tree and the one that survived the fire are both on the east side, near Avenida Aguascalientes, about 120 metres from each other and some 700 metres from the car park in a straight line. The pepper tree is a pirul, Schinus molle, and it sprouted inside the trunk of the mesquite. The fire was on 29 October 2026, and the ranger who put it out told a photographer about it. You can recognise that tree by the burn marks at the base and by the old mesquite beside it, with its trunk almost on the ground. Entry is free. The opening hours are not published, so go during the day.",
+  "faq": [
+    {
+      "q": "What is La Pona?",
+      "a": "A mesquite wood of about 30 hectares inside the city of Aguascalientes. The municipality bought it in June 2026."
+    },
+    {
+      "q": "Is La Pona open while the fence is being renewed?",
+      "a": "Yes. The city said in December 2026 that the existing entrances stay open during the work."
+    },
+    {
+      "q": "How old are the mesquites?",
+      "a": "No age has been published for the mesquites on this page."
+    }
+  ],
+  "hero_tree_id": "ags_002",
+  "oldest_tree_id": null,
+  "trees": [
+    {
+      "id": "ags_001",
+      "name": "The Mesquite at the La Pona Car Park",
+      "species": "Smooth Mesquite (Prosopis laevigata)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "La Pona mesquite wood, Av. Aguascalientes side",
+        "latitude": 21.885425,
+        "longitude": -102.269334,
+        "neighbourhood": "La Pona / Ojocaliente"
+      },
+      "story": "This mesquite grows in the car park of La Pona, a mesquite wood of about 30 hectares inside the city, which the municipality bought in June 2026. The tree is one of those photographed for a project on the heritage trees of Aguascalientes, and its trunk was measured in November 2026.",
+      "how_to_recognise": "You can recognise it by where it grows. It stands in the car park of La Pona, the mesquite wood beside Avenida Aguascalientes.",
+      "verified_sources": [
+        "https://www.clgnoticias.com/2026/12/municipio-inicia-obra-de-renovacion-del.html",
+        "https://es.wikipedia.org/wiki/La_Pona",
+        "https://commons.wikimedia.org/wiki/Category:Mezquites_de_La_Pona"
+      ],
+      "access": "Free. The entrances to La Pona stay open while its boundary fence is being renewed. Check the opening hours before you go.",
+      "location_precision": "confirmed",
+      "verify_notes": "Mezquite (Prosopis laevigata) in La Pona, a mesquite wood of about 30 ha inside the city, bought by the municipality in June 2026. Photographed for a heritage-tree (Árboles patrimoniales) project; no girth, height or age for this tree in any source (a trunk measurement photo exists but states no figure read). Stands in the car park. Trunk measured on 12 Nov 2026.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mezquite_de_La_Pona_%28ejemplar_1%29_-_05.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Luisalvaz, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 5184,
+        "height": 3888,
+        "taken_month": 10
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ags_002",
+      "name": "The Mesquite with a Pepper Tree in Its Trunk",
+      "species": "Smooth Mesquite (Prosopis laevigata)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "La Pona mesquite wood, Av. Aguascalientes side",
+        "latitude": 21.888765,
+        "longitude": -102.263153,
+        "neighbourhood": "La Pona / Ojocaliente"
+      },
+      "story": "A pepper tree sprouted inside the trunk of this mesquite. The pepper tree is a pirul, Schinus molle. They stand on the east side of La Pona, a mesquite wood of about 30 hectares inside Aguascalientes that the city bought in June 2026.",
+      "how_to_recognise": "You can recognise it by the pepper tree growing from inside its trunk. It stands on the east side of La Pona, near Avenida Aguascalientes.",
+      "verified_sources": [
+        "https://www.clgnoticias.com/2026/12/municipio-inicia-obra-de-renovacion-del.html",
+        "https://es.wikipedia.org/wiki/La_Pona",
+        "https://commons.wikimedia.org/wiki/Category:Mezquites_de_La_Pona"
+      ],
+      "access": "Free. The entrances to La Pona stay open while its boundary fence is being renewed. Check the opening hours before you go.",
+      "location_precision": "confirmed",
+      "verify_notes": "Mezquite (Prosopis laevigata) in La Pona, a mesquite wood of about 30 ha inside the city, bought by the municipality in June 2026. Photographed for a heritage-tree (Árboles patrimoniales) project; no girth, height or age for this tree in any source (a trunk measurement photo exists but states no figure read). A pirul (Schinus molle) sprouted inside its trunk. East side of La Pona, near the Segundo Anillo (Av. Aguascalientes). Commons 'ejemplar 11' files carry the same description: probably the same tree. Second camera geotag cluster at 21.888553,-102.263178.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Mezquite_de_La_Pona_%28ejemplar_10%29_-_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Luisalvaz, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 5184,
+        "height": 3888,
+        "taken_month": 10
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "ags_003",
+      "name": "The Mesquite a Ranger Saved from Fire",
+      "species": "Smooth Mesquite (Prosopis laevigata)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "La Pona mesquite wood, Av. Aguascalientes side",
+        "latitude": 21.887847,
+        "longitude": -102.262583,
+        "neighbourhood": "La Pona / Ojocaliente"
+      },
+      "story": "This mesquite caught fire on 29 October 2026, and a park ranger put it out. The ranger told the story to a photographer who was recording the heritage trees of Aguascalientes, and there were still burn marks at the base. Beside it stands another old mesquite with its trunk almost on the ground. Both are in La Pona, a mesquite wood of about 30 hectares inside the city.",
+      "how_to_recognise": "You can recognise it by the burn marks at its base and by its neighbour, an old mesquite with its trunk almost on the ground. It stands on the east side of La Pona.",
+      "verified_sources": [
+        "https://www.clgnoticias.com/2026/12/municipio-inicia-obra-de-renovacion-del.html",
+        "https://es.wikipedia.org/wiki/La_Pona",
+        "https://commons.wikimedia.org/wiki/Category:Mezquites_de_La_Pona"
+      ],
+      "access": "Free. The entrances to La Pona stay open while its boundary fence is being renewed. Check the opening hours before you go.",
+      "location_precision": "confirmed",
+      "verify_notes": "Mezquite (Prosopis laevigata) in La Pona, a mesquite wood of about 30 ha inside the city, bought by the municipality in June 2026. Photographed for a heritage-tree (Árboles patrimoniales) project; no girth, height or age for this tree in any source (a trunk measurement photo exists but states no figure read). East side, near Alameda and Segundo Anillo. The photographer records that a park ranger said it caught fire on 29 Oct 2026 and he put it out; burn traces at the base. Beside it stands another old one with its trunk almost on the ground. Pin is the photographer's stated coordinate; the first shot's geotag is about 30 m north (21.888077,-102.262725).",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mezquite_de_La_Pona_%28ejemplar_12%29_-_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Luisalvaz, via Wikimedia Commons",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 5184,
+        "height": 3888,
+        "taken_month": 10
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

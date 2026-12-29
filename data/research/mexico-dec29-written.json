@@ -1,0 +1,771 @@
+[
+ {
+  "id": "oax_001",
+  "city": "Oaxaca",
+  "name": "The Ahuehuete of the Old Railway Station",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "about 1,500 years",
+  "age_min": 1500,
+  "age_max": null,
+  "girth_cm": 1451,
+  "height_m": 29.1,
+  "location": {
+   "address": "Museo Infantil de Oaxaca, former railway station, Calzada Francisco I. Madero",
+   "latitude": 17.070115,
+   "longitude": -96.737864,
+   "neighbourhood": "Ex Marquesado"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://oaxaca.quadratin.com.mx/el-ahuehuete-de-mas-de-mil-500-anos-en-oaxaca/",
+   "https://plazadearmas.com.mx/el-ahuehuete-que-se-niega-a-morir",
+   "https://www.openstreetmap.org/node/12772918436"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "In the grounds of the Museo Infantil de Oaxaca, so you visit during museum hours. Check the opening hours before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Register p.85; girth computed from the register's diameter of 4.62 m. Register: 1,564 years claimed, oldest recorded tree of Oaxaca city, second oldest in the state after the Árbol del Tule; recovered vigour through joint care; used for environmental teaching. 2022 news (Efe via Quadratín): 1,568 years, age said to come from counting rings on a limb lost to lightning (according to academic Rodolfo Hernández Rea), who calls its health good and proposed the name Abuelo Guardián. A 2017 report described decline from lack of water. Photo on OSM node (Panoramax) shows green crown, stone-filled hollow trunk, cut limbs, fence. The height of 29 m is the register's; OSM says 10 m, and the photo suggests it has lost height. Pin: OSM tree node 12772918436.",
+  "source_id": "oa_001",
+  "slug": "oaxaca",
+  "story": "This ahuehuete was in decline from lack of water when a report described it in 2017. It has recovered since, with help from many hands, and the state uses it to teach children about trees. Oaxaca's register of notable trees repeats a claim of 1,564 years and calls it the oldest recorded tree in the city. That age is said to come from counting the rings of a limb it lost to lightning. The hollow trunk is about 14.5 metres round and is partly filled with stone. It stands at the old railway station, now a children's museum, and an academic who calls its health good has proposed calling it El Abuelo Guardián, the guardian grandfather.",
+  "how_to_recognise": "You can recognise it by the huge hollow trunk, about 14.5 metres round and partly filled with stone. It stands inside a fence in the grounds of the children's museum, the former railway station."
+ },
+ {
+  "id": "oax_002",
+  "city": "Oaxaca",
+  "name": "The Fig of General Morelos",
+  "species": "Valley Fig (Ficus crocata)",
+  "age_estimate": "over 100 years",
+  "age_min": 100,
+  "age_max": null,
+  "girth_cm": 961,
+  "height_m": 20.7,
+  "location": {
+   "address": "Paseo Juárez El Llano, north-east corner by the Capilla de Belén, Calle Pino Suárez",
+   "latitude": 17.069495,
+   "longitude": -96.718855,
+   "neighbourhood": "Centro"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://www.inaturalist.org/observations/197354121",
+   "https://oaxaca.quadratin.com.mx/?p=899931",
+   "https://www.openstreetmap.org/node/4783310921"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "Free. It stands in a public park, in a raised planter at the street corner.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Register p.103; girth computed from the register's diameter of 3.06 m. City chronicler's account (register) says General José María Morelos planted it during his stay in Oaxaca (register prints 'February 1913', evidently 1813) and had a fountain built on El Llano. iNaturalist photo January 2024 shows it alive, large, with buttress roots, inside an iron fence with a stone bench. A 2022 column says it still stood after the Morelos ash and the Victoria fig had fallen. Pin: OSM tree node 4783310921.",
+  "source_id": "oa_002",
+  "slug": "oaxaca",
+  "story": "Oaxaca's city chronicler says that General José María Morelos planted this fig himself, during his stay in the city in 1813, and had a fountain built on El Llano as well. The state register of notable trees is more careful and gives it over 100 years. An ash linked to Morelos has since fallen, and the fig still stood in 2024. Its trunk is about 9.6 metres round, with buttress roots, in a raised planter beside the Capilla de Belén.",
+  "how_to_recognise": "You can recognise it by the buttress roots under a trunk about 9.6 metres round. It stands in a raised planter with an iron fence at the north-east corner of El Llano, by the Capilla de Belén."
+ },
+ {
+  "id": "oax_003",
+  "city": "Oaxaca",
+  "name": "The Coquitos of Jalatlaco",
+  "species": "Pink Bombax (Pseudobombax ellipticum)",
+  "age_estimate": "not documented",
+  "age_min": 50,
+  "age_max": null,
+  "girth_cm": 330,
+  "height_m": 17.3,
+  "location": {
+   "address": "Atrium of the Templo de San Matías Jalatlaco",
+   "latitude": 17.06762,
+   "longitude": -96.71604,
+   "neighbourhood": "Jalatlaco"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://www.inaturalist.org/observations/385441198",
+   "https://www.inaturalist.org/observations/359485993",
+   "https://www.openstreetmap.org/node/11063865506"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "Free. The trees stand in the church atrium, so go when the church is open.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Register p.93; girth computed from the register's diameter of 1.05 m. Two registered trees folded into one entry (register p.93 and p.97; second: 0.89 m diameter, 11.7 m tall). Register: over 50 years; neighbourhood tradition says the first was planted about 1660 by monks who founded a hermitage (so over 300), a city chronicler says about 250 years. These conflict. Pink brush flowers on bare branches in the dry season. OSM has the register plaques AHNE-IEEO-018 and 019; many iNaturalist observations in the atrium 2024-2026, latest July 2026.",
+  "location_site": {
+   "name": "Atrium of San Matías Jalatlaco",
+   "radius_m": 35
+  },
+  "source_id": "oa_005",
+  "slug": "oaxaca",
+  "story": "In the dry season these two trees lose their leaves and flower on the bare branches, with pink blooms like shaving brushes. People here call them coquitos. Neighbourhood tradition says monks planted the first around 1660, when they founded a hermitage. A city chronicler puts it at about 250 years, and the state register says only that it is over 50. They stand in the atrium of the church of San Matías Jalatlaco, the larger one 17 metres tall and the other nearly 12.",
+  "how_to_recognise": "You can recognise them in the dry season by pink brush flowers on bare branches. They stand in the atrium of San Matías Jalatlaco, and the larger one has a trunk about 3.3 metres round."
+ },
+ {
+  "id": "cui_001",
+  "city": "Cuilápam de Guerrero",
+  "name": "The Fig of the Cuilápam Ex-Convent",
+  "species": "Valley Fig (Ficus crocata)",
+  "age_estimate": "over 100 years",
+  "age_min": 100,
+  "age_max": null,
+  "girth_cm": 572,
+  "height_m": 16.2,
+  "location": {
+   "address": "Ex-convent of Santiago Apóstol, Cuilápam de Guerrero",
+   "latitude": 16.99144,
+   "longitude": -96.77875,
+   "neighbourhood": "Ex-convent grounds"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://www.inaturalist.org/observations/71766356",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "In the grounds of the ex-convent, a national heritage site with opening hours and an entry fee. Check both before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Register p.111; girth computed from the register's diameter of 1.82 m. Register: presumed witness of the execution of Vicente Guerrero (1831), commemorated here every 14 February; crown 29 m. Pin: register coordinate lands on a single broad crown (Esri imagery dated 2024-12-09) of matching size, east side of the convent yard by the road. iNaturalist Ficus observation at the spot March 2021.",
+  "location_site": {
+   "name": "Cuilápam ex-convent yard",
+   "radius_m": 40
+  },
+  "photo_lead": "https://www.inaturalist.org/observations/71766356",
+  "source_id": "oa_003",
+  "slug": "cuilapam-de-guerrero",
+  "story": "Vicente Guerrero was executed at this convent in 1831, and the fig in the yard is presumed to have been there. The town commemorates him here every 14 February. The state register of notable trees gives the fig over 100 years, so its part in the story is a presumption. The crown is 29 metres wide on a tree only 16 metres tall, and the trunk is about 5.7 metres round.",
+  "how_to_recognise": "You can recognise it by the crown, 29 metres wide and far broader than the tree is tall. It stands on the east side of the convent yard, by the road."
+ },
+ {
+  "id": "sst_001",
+  "city": "San Sebastián Tutla",
+  "name": "The Ahuehuete of San Sebastián Tutla",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "over 400 years",
+  "age_min": 400,
+  "age_max": null,
+  "girth_cm": 1100,
+  "height_m": 18,
+  "location": {
+   "address": "Explanada of the Palacio Municipal, San Sebastián Tutla",
+   "latitude": 17.058765,
+   "longitude": -96.672022,
+   "neighbourhood": "Town centre"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "https://www.openstreetmap.org/node/13836290950"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "Free. It stands on the town hall esplanade, which is also used for assemblies and fiestas.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Register p.45; girth computed from the register's diameter of 3.5 m. Register: shades the municipal esplanade where community assemblies, processions, calendas and dances take place and the Christmas nativity is set; called the longest-lived living witness of the community. Esri imagery dated 2025-02-28 shows a large dense crown on the esplanade at OSM tree node 13836290950. No ground photo found.",
+  "source_id": "oa_006",
+  "slug": "san-sebastian-tutla",
+  "story": "The village holds its assemblies under this ahuehuete. Processions and dances pass through its shade too, and at Christmas the nativity scene is set up here. Oaxaca's register of notable trees gives it over 400 years and calls it the longest-lived witness of the community. It is 18 metres tall, with a trunk about 11 metres round, on the esplanade in front of the town hall.",
+  "how_to_recognise": "You can recognise it by the trunk, about 11 metres round, and the dense crown over the square. It stands on the esplanade in front of the town hall."
+ },
+ {
+  "id": "tul_002",
+  "city": "Santa María del Tule",
+  "name": "El Hijo del Tule",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "over 1,000 years",
+  "age_min": 1000,
+  "age_max": null,
+  "girth_cm": 1759,
+  "height_m": 29,
+  "location": {
+   "address": "Atrium of the church of Santa María de la Asunción",
+   "latitude": 17.04622,
+   "longitude": -96.63596,
+   "neighbourhood": "Town centre"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "https://www.eluniversal.com.mx/destinos/atractivos-cerca-de-la-ciudad-de-oaxaca-ademas-de-hierve-el-agua/"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "In the church atrium beside the Árbol del Tule, open in the daytime. There is a small entry fee, which was 10 pesos in 2021.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "verify_notes": "Register p.41; girth computed from the register's diameter of 5.6 m. Register: popularly called 'the son of the Árbol del Tule' because it stands a few metres from it, inside the church atrium; crown 16 m. Which atrium ahuehuete it is could not be settled: OSM maps two besides the Tule (north-east of the church, 17.046417,-96.635911; south of the church, 17.046016,-96.635959); both crowns are present in Esri imagery of 2025-02-28. Tell-apart: a large ahuehuete that is not the Tule. Fee from a 2021 El Universal article (10 pesos, for the Tule).",
+  "location_site": {
+   "name": "Church atrium, Santa María del Tule",
+   "radius_m": 45
+  },
+  "source_id": "oa_007",
+  "slug": "santa-maria-del-tule",
+  "story": "The Árbol del Tule has a son, or so people here call this ahuehuete, because it grows in the same church atrium a few metres from the famous tree. It is a very big tree itself, 29 metres tall with a trunk about 17.6 metres round, and Oaxaca's register of notable trees gives it over 1,000 years.",
+  "how_to_recognise": "You can recognise it as a big ahuehuete that is not the Tule, with a trunk about 17.6 metres round. It stands in the same church atrium, a few metres from the famous tree."
+ },
+ {
+  "id": "tla_001",
+  "city": "Tlacolula de Matamoros",
+  "name": "The Cemetery Ahuehuetes of Tlacolula",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "over 500 years",
+  "age_min": 500,
+  "age_max": null,
+  "girth_cm": 2073,
+  "height_m": 35,
+  "location": {
+   "address": "Municipal cemetery, Tlacolula de Matamoros",
+   "latitude": 16.9464,
+   "longitude": -96.4782,
+   "neighbourhood": "Panteón"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "https://www.openstreetmap.org/way/629315136"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "Free. This is the municipal cemetery, open in the daytime.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Register p.65; girth computed from the register's diameter of 6.6 m. Three registered trees folded (p.65, p.69, p.71): 5.3, 5.7 and 6.6 m diameter; 35, 33, 30 m tall; the third has the third thickest trunk among the state's notable trees (girth and height here are maxima of the group). Legend (p.65): a young bread seller, Inés, was buried at the foot of one ahuehuete; her body was later found intact and she came to be venerated; a honeycomb in the tree was said to feed her. Alive: register only, plus Esri imagery 2026-01-16 showing dense large crowns across the cemetery at the point. No ground photo.",
+  "location_site": {
+   "name": "Tlacolula cemetery",
+   "radius_m": 50
+  },
+  "source_id": "oa_008",
+  "slug": "tlacolula-de-matamoros",
+  "story": "A young bread seller called Inés was buried at the foot of one of these ahuehuetes, the legend says. When her body was found intact, people began to venerate her, and a honeycomb in the tree was said to have fed her. Three giants stand among the graves of Tlacolula. Oaxaca's register of notable trees, published in 2020, gives them over 500 years. It measured them at 30 to 35 metres tall, with trunks between 5.3 and 6.6 metres through. The thickest works out at more than 20 metres round.",
+  "how_to_recognise": "You can recognise them by their size, 30 to 35 metres tall with trunks more than five metres through. They stand among the graves in the municipal cemetery of Tlacolula."
+ },
+ {
+  "id": "sdr_001",
+  "city": "Santa Ana del Río",
+  "name": "The Ceiba of Santa Ana del Río",
+  "species": "Kapok (Ceiba pentandra)",
+  "age_estimate": "over 100 years",
+  "age_min": 100,
+  "age_max": null,
+  "girth_cm": 1037,
+  "height_m": 29,
+  "location": {
+   "address": "By the church and cemetery, Santa Ana del Río, San Lorenzo Albarradas",
+   "latitude": 16.83156,
+   "longitude": -96.17611,
+   "neighbourhood": "Village"
+  },
+  "verified_sources": [
+   "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf",
+   "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+  ],
+  "official_register": {
+   "name": "Nuestras Raíces, Catálogo de árboles notables y emblemáticos del Estado de Oaxaca (SEMAEDESO, 2020)",
+   "url": "https://www.oaxaca.gob.mx/semaedeso/wp-content/uploads/sites/59/2020/11/libro-arboles-final.pdf"
+  },
+  "access": "Free. It stands on village ground beside the church and the cemetery.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Register p.77; girth computed from the register's diameter of 3.3 m. Register: 50 m crown, the widest of all the state's declared notable trees; only one standing by both a church and a cemetery; root collar taller than a person; shade used for weddings, funerals and the October fiestas. Alive: register plus Esri imagery 2025-03-30, where a wide thin crown is at the point (dry season); not certain it is in leaf. No ground photo or news.",
+  "location_site": {
+   "name": "Santa Ana del Río church and cemetery",
+   "radius_m": 50
+  },
+  "source_id": "oa_011",
+  "slug": "santa-ana-del-rio",
+  "story": "Weddings, funerals and the October fiestas of Santa Ana del Río take place in the shade of this ceiba. Oaxaca's register of notable trees gave its crown a width of 50 metres in 2020, the widest of any tree it lists. The tree is 29 metres tall, so it is far wider than it is high. Where the trunk meets the roots, the base is taller than a person. The register gives it over 100 years, and notes that no other tree in it stands beside both a church and a cemetery.",
+  "how_to_recognise": "You can recognise it by the crown, about 50 metres wide, and by the root base, taller than a person. It stands beside the church and the cemetery of Santa Ana del Río."
+ },
+ {
+  "id": "cva_001",
+  "city": "Cuernavaca",
+  "name": "El Gigante",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "roughly 500 years",
+  "girth_cm": 1460,
+  "height_m": 20,
+  "location": {
+   "address": "Parque Los Ahuehuetes, Calle Francisco Villa, Santa María Ahuacatitlán",
+   "latitude": 19.0125,
+   "longitude": -99.26389,
+   "neighbourhood": "Santa María Ahuacatitlán"
+  },
+  "verified_sources": [
+   "https://cuernavaca.gob.mx/dmer/wp-content/uploads/2024/05/342.-ACUERDO-SO-AC-342-17-V-2023.-ACUERDO-DECLARATORIA-ARBOLES-NOTABLES-Y-PATRIMONIALES-CUERNAVACA.docx",
+   "https://tamoanchanmexico.com/el-gigante/",
+   "https://www.diariodemorelos.com/noticias/santa-mar-y-sus-ahuehuetes-centenarios"
+  ],
+  "official_register": {
+   "name": "Cuernavaca, Acuerdo SO/AC-342/17-V-2023, Árboles Notables y/o Patrimoniales",
+   "url": "https://cuernavaca.gob.mx/dmer/wp-content/uploads/2024/05/342.-ACUERDO-SO-AC-342-17-V-2023.-ACUERDO-DECLARATORIA-ARBOLES-NOTABLES-Y-PATRIMONIALES-CUERNAVACA.docx"
+  },
+  "access": "Free. This is a public neighbourhood park. Check the opening hours before you go.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Official: trunk diameter 4.56 m, perimeter 14.60 m, height 20 m, attributed age 500, listed alive; coordinate 19°0'45\"N 99°15'50\"W (to the second). Nickname El Gigante since 2010 (Tamoanchan, 2026-07-25). Grows beside a spring that has supplied the village for centuries; spring is at the park entrance. Tamoanchan (July 2026) says park works (concrete kerbs, levelling, courts) did not respect the roots. Diario de Morelos calls it 'more than half a century' old, evidently an error. No free photo found. lifecheck: no dated observation nearby; alive rests on the 2023 register and the July 2026 article.",
+  "source_id": "ce_001",
+  "slug": "cuernavaca",
+  "story": "El Gigante grows beside a spring that has supplied the village of Santa María Ahuacatitlán for centuries. People have called this ahuehuete the giant since 2010. In 2023 Cuernavaca put it on its list of notable trees, with a trunk 14.6 metres round, a height of 20 metres and an attributed age of 500 years. In July 2026 the website Tamoanchan México wrote that works in the park, with concrete kerbs, levelling and sports courts, had not respected its roots.",
+  "how_to_recognise": "You can recognise it by the trunk, 14.6 metres round. It stands in the Parque Los Ahuehuetes in Santa María Ahuacatitlán, where the spring rises by the park entrance."
+ },
+ {
+  "id": "gte_001",
+  "city": "General Terán",
+  "name": "Sabino Gordo",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "several centuries, by local account a thousand years",
+  "age_min": 500,
+  "age_max": 1000,
+  "girth_cm": 1665,
+  "height_m": 18,
+  "location": {
+   "address": "Parque Recreativo Sabino Gordo, hacienda Espíritu Santo, General Terán, Nuevo León",
+   "latitude": 25.280115,
+   "longitude": -99.639829,
+   "neighbourhood": "El Carmen"
+  },
+  "verified_sources": [
+   "https://es.wikipedia.org/wiki/Taxodium_mucronatum",
+   "https://www.infobae.com/america/mexico/2022/06/07/donde-se-encuentran-los-arboles-mas-antiguos-de-mexico/",
+   "https://abcnoticias.mx/local/2024/4/27/rehabilitan-camino-al-parque-el-sabino-gordo-en-teran-212211.html",
+   "https://www.openstreetmap.org/node/7392961252"
+  ],
+  "access": "In a municipal recreation park with pools, about 5 km from the centre of General Terán. Check the opening hours and entry terms before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Girth derived from diameter 5.3 m (es.wikipedia, unreferenced line). Height 18 m (es.wikipedia, Infobae). Age conflict: 500 years (Infobae, citing the Compendio de Árboles Históricos y Notables de México) vs born about AD 900-1000 (ABC Noticias 2024) vs 1000 years. A 2019 Nuevo León congress release (search summary only, page did not load) gives 35 m perimeter and possibly three fused trunks; Posta (summary only, 403) 10 m round, free, Tue-Sun 11-20. Governor visited April 2024; 3.8 km access road rehabilitated. Stands by a spring. Pin is the OSM tree node; iNaturalist has a 2022 observation at the same spot. No free photo found.",
+  "source_id": "ce_002",
+  "slug": "general-teran",
+  "story": "Sabino Gordo means the fat ahuehuete, and the trunk is usually given as 5.3 metres through, which makes it nearly 17 metres round. How old it is depends on who you ask. A national compendium of historic trees is cited for 500 years, while local press says it sprouted around the year 900 or 1000. It is about 18 metres tall and stands beside a spring, in a park that carries its name. The road to the park was repaired in 2024.",
+  "how_to_recognise": "You can recognise it by the trunk, about 5.3 metres through. It stands beside a spring in the recreation park that is named after it."
+ },
+ {
+  "id": "qro_001",
+  "city": "Querétaro",
+  "name": "Árbol de la Amistad",
+  "species": "Araucaria (Araucaria sp.)",
+  "age_estimate": "about a century, photographed there since about 1923",
+  "height_m": 30,
+  "location": {
+   "address": "Jardín de la Corregidora, Centro Histórico, Santiago de Querétaro",
+   "latitude": 20.594026,
+   "longitude": -100.391918,
+   "neighbourhood": "Centro Histórico"
+  },
+  "verified_sources": [
+   "https://rotativo.com.mx/metropoli/queretaro/celebra-queretaro-la-amistad-con-viejo-arbol_111455_102.html",
+   "https://www.eluniversalqueretaro.mx/metropoli/salvan-de-plaga-al-arbol-de-la-amistad/",
+   "https://es.wikipedia.org/wiki/%C3%81rbol_de_la_Amistad",
+   "https://www.openstreetmap.org/node/12552956996"
+  ],
+  "access": "Free. It stands on a public square that is open at all hours.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "About 30 m. Stands in what was the orchard of the convent; earliest photographs about 1923 (Patronato de las Fiestas; es.wikipedia says planted by Franciscan friars). Rescued from neglect in 1977 and named the tree of friendship by the Patronato; plaque dated 2 December 1977 on its planter. Lit and decorated every December as the city's Christmas tree (lit in December 2025). Saved from mistletoe infestation, reported September 2024. Species conflict: OSM, Wikidata say heterophylla; iNaturalist 30943574 says columnaris; press says only araucaria. photo_lead file licence not re-checked (Commons rate limit).",
+  "photo_lead": "https://commons.wikimedia.org/wiki/File:%C3%81rbol_de_la_Amistad_en_Quer%C3%A9taro_1.jpg",
+  "source_id": "ce_003",
+  "slug": "queretaro",
+  "story": "Every December this araucaria is lit and decorated as Querétaro's Christmas tree. It grows in what used to be the orchard of a convent, and photographs show it there since about 1923. By 1977 it was neglected. The people who organise the city's fiestas rescued it and named it the tree of friendship, and the plaque on its planter is dated 2 December 1977. In 2024 it was saved again, this time from mistletoe. It is about 30 metres tall, and sources disagree on which kind of araucaria it is.",
+  "how_to_recognise": "You can recognise it by its height, about 30 metres, and by the plaque on its planter, dated 2 December 1977. It stands in the Jardín de la Corregidora."
+ },
+ {
+  "id": "qro_002",
+  "city": "Querétaro",
+  "name": "Árbol de las Cruces",
+  "species": "Mimosa (Mimosa sp.)",
+  "age_estimate": "not documented",
+  "location": {
+   "address": "Garden of the Templo y Convento de la Santa Cruz, Calle Independencia, Barrio de la Cruz, Querétaro",
+   "latitude": 20.592887,
+   "longitude": -100.38369,
+   "neighbourhood": "Barrio de la Cruz"
+  },
+  "verified_sources": [
+   "https://escapadas.mexicodesconocido.com.mx/conoce-el-arbol-con-espinas-en-forma-de-cruz-en-queretaro/",
+   "https://www.mexicodesconocido.com.mx/el-arbol-que-da-espinas-con-la-forma-de-la-cruz-de-cristo-en-queretaro.html",
+   "https://www.civitatis.com/blog/?p=165020"
+  ],
+  "access": "You see it on a guided group visit of the convent, in Spanish, usually Tuesday to Sunday. Hours vary with the religious calendar, so check before you go.",
+  "location_precision": "approximate",
+  "location_site": {
+   "name": "Convento de la Santa Cruz garden",
+   "radius_m": 50
+  },
+  "curation_status": "flagged",
+  "verify_notes": "Thorns grow in the shape of crosses, up to about 10 cm, with three smaller spines likened to the nails. Legend: Fray Antonio Margil de Jesús planted his staff in the convent patio and it took root. Species: mimosa genus 'according to UNAM studies', no species named. No age for this tree (source only says such plants can live long). Alive: Civitatis blog dated 2026-08-30 mentions the tree in the garden. Pin is the OSM convent node. Recognition: the cross-shaped thorns.",
+  "source_id": "sp_004",
+  "slug": "queretaro",
+  "story": "The thorns on this tree grow in the shape of a cross. They reach about ten centimetres, and each carries three smaller spines that people compare to the nails. The legend is that Fray Antonio Margil de Jesús planted his staff in the convent patio and that it took root. According to studies by Mexico's national university it belongs to the mimosas. It grows in the garden of the Convento de la Santa Cruz, where guides show it to visitors.",
+  "how_to_recognise": "You can recognise it by its thorns, which grow in the shape of crosses up to about ten centimetres long. It stands in the garden of the Convento de la Santa Cruz."
+ },
+ {
+  "id": "con_001",
+  "city": "Concá",
+  "name": "Árbol Milenario de Concá",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "roughly 1000 years or more",
+  "age_min": 1000,
+  "age_max": 1200,
+  "girth_cm": 2200,
+  "location": {
+   "address": "Árbol Milenario y Nacimientos, sports ground at Concá, Arroyo Seco, Querétaro",
+   "latitude": 21.447795,
+   "longitude": -99.633928,
+   "neighbourhood": "Concá"
+  },
+  "verified_sources": [
+   "https://www.eluniversalqueretaro.mx/vida-q/dia-de-la-tierra-el-arbol-milenario-de-conca-guardian-de-la-sierra-gorda/",
+   "https://lavozdequeretaro.com/queretaro/el-sabino-de-conca-un-testigo-milenario-en-la-sierra-gorda/",
+   "https://queretanizate.com/sabino-milenario-el-arbol-mas-antiguo-de-la-sierra-gorda/",
+   "https://www.openstreetmap.org/node/7256985485",
+   "https://www.inaturalist.org/observations/182186122"
+  ],
+  "access": "Free, in a public sports ground beside the springs. Swimming is not allowed right at the tree.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "22 m: Queretanízate says circumference; El Universal Querétaro and La Voz (April 2025) say diameter 22 m, which is not physically plausible, so recorded as girth. Another page claims over 10 m diameter and over 40 m tall. 25 children holding hands to circle it. Springs rise beside it and supply nearby communities; natural pools a few metres on. Often called Mexico's second-thickest tree after El Tule (press claim). Age 1000-1200 per press. Sierra Gorda biosphere reserve area. iNat research-grade April 2023; observations nearby May 2026.",
+  "photo_lead": "https://www.inaturalist.org/observations/182186122",
+  "source_id": "ce_004",
+  "slug": "conca",
+  "story": "It takes 25 children holding hands to circle this ahuehuete. The trunk is reported at 22 metres round, and the local press gives it 1,000 to 1,200 years. Springs rise beside the tree and supply the communities around it, and there are natural pools a few metres further on. It stands by the sports ground of Concá, in the Sierra Gorda.",
+  "how_to_recognise": "You can recognise it by the trunk, reported at 22 metres round. It stands beside the springs at the sports ground of Concá."
+ },
+ {
+  "id": "lat_001",
+  "city": "La Antigua",
+  "name": "Ceiba de Hernán Cortés",
+  "species": "Kapok (Ceiba pentandra)",
+  "age_estimate": "said to be over 500 years",
+  "location": {
+   "address": "Calle 3 Carabelas, La Antigua, Veracruz",
+   "latitude": 19.32051,
+   "longitude": -96.32201,
+   "neighbourhood": "La Antigua"
+  },
+  "verified_sources": [
+   "https://visitmexico.com/en/destino/17989/la-antigua",
+   "https://www.eluniversal.com.mx/cultura/patrimonio/la-antigua-se-mantiene-de-pie-gracias-raices-de-arboles-milenarios",
+   "https://www.inaturalist.org/observations/422161520"
+  ],
+  "access": "Free. It stands on a village street.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Tradition (not documented history) says Cortés moored his ships to it when the town was founded in 1519; El Universal says the historical evidence is limited. Limbs over 20 m long (El Universal). River Huitzilapan now over 30 m away; locals say hurricanes moved its course. Visit Mexico (tourism board) says well over 500 years: the only age figure, weak. No girth or height found. Alive: iNaturalist observation 27 Dec 2026, GPS accuracy 24 m, 4 CC0 photos (pixels not viewed by this pass). INAH's own listing did not load.",
+  "photo_lead": "https://www.inaturalist.org/observations/422161520",
+  "source_id": "co_001",
+  "slug": "la-antigua",
+  "story": "Hernán Cortés moored his ships to this ceiba in 1519, the people of La Antigua say. It is a tradition, and historians have little evidence for it. The river is now more than 30 metres away, and locals say hurricanes moved its course. The national tourism board gives the tree well over 500 years. Its limbs are more than 20 metres long.",
+  "how_to_recognise": "You can recognise it by its limbs, more than 20 metres long. It stands on Calle 3 Carabelas in La Antigua, a little over 30 metres from the river."
+ },
+ {
+  "id": "mex_012",
+  "city": "Mexico City",
+  "name": "Ahuehuete del Jardín Ramón López Velarde",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "not documented",
+  "location": {
+   "address": "Jardín Ramón López Velarde, Av. Cuauhtémoc, between Antonio M. Anza and Huatabampo, 06760",
+   "latitude": 19.40911,
+   "longitude": -99.15546,
+   "neighbourhood": "Roma Sur, Cuauhtémoc"
+  },
+  "verified_sources": [
+   "https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/gacetas/GOCDMX_26-05-29_GOBIERNO.pdf",
+   "https://proyectos.sedema.cdmx.gob.mx/arbolespatrimoniales/"
+  ],
+  "access": "Free. It stands in a public garden.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Declared Patrimonio Natural, category Árbol Notable, gazette 29 May 2026. Decree: height 25.60 m, diameter 144 cm (girth about 452 cm), crown 17.6 x 19.7 m, clear trunk 7.4 m. Earlier register export: girth 505.8 cm, height 27.5 m; decree figures used. Coordinate from the decree's UTM 14N 483677.85/2146103.42. Decree links the garden's name to poet López Velarde and his poem La Suave Patria. No age figure. Alive: Commons photo of the garden 26 Sep 2026.",
+  "girth_cm": 452,
+  "height_m": 25.6,
+  "official_register": {
+   "name": "Gaceta Oficial de la Ciudad de México, decree of 29 May 2026 (Patrimonio Natural)",
+   "url": "https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/gacetas/GOCDMX_26-05-29_GOBIERNO.pdf"
+  },
+  "photo_lead": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_L%C3%B3pez_Velarde_23.jpg",
+  "source_id": "co_002",
+  "slug": "mexico-city",
+  "story": "This ahuehuete stands in a garden named after Ramón López Velarde, the poet of La Suave Patria. The city declared it natural heritage in the gazette of 29 May 2026. The decree gives no age. It does give a height of 25.6 metres and a trunk about 4.5 metres round, with more than seven metres of clear trunk below the crown.",
+  "how_to_recognise": "You can recognise it by the clear trunk, more than seven metres of it below the crown and about 4.5 metres round. It stands in the Jardín Ramón López Velarde, on Avenida Cuauhtémoc."
+ },
+ {
+  "id": "mex_013",
+  "city": "Mexico City",
+  "name": "Juarista",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "planted in 1910",
+  "location": {
+   "address": "Plaza Luis Pasteur, Paseo de la Reforma between Calzada Manuel Villalongín and Calle París, 06030",
+   "latitude": 19.43174,
+   "longitude": -99.15822,
+   "neighbourhood": "Tabacalera, Cuauhtémoc"
+  },
+  "verified_sources": [
+   "https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/gacetas/GOCDMX_26-05-29_GOBIERNO.pdf"
+  ],
+  "access": "Free. It stands on a public square.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Decree (gazette 29 May 2026): planted by President Porfirio Díaz on 30 September 1910 in honour of Benito Juárez for the Centenary of Independence; a plaque calls it 'el primer árbol conmemorativo en México' (as quoted in the decree). Decree itself says it is neither the tallest nor the oldest. Height 24 m, diameter 111.4 cm (girth about 350 cm), crown 10.1 x 9.7 m. Register export says girth 502.66 cm: conflict, decree used. Coordinate from decree UTM 483391.12/2148607.38; differs about 70 m from the register export (19.43188,-99.15885). Age derived from planting date: 116 years since planting plus nursery age.",
+  "age_min": 116,
+  "age_max": 140,
+  "girth_cm": 350,
+  "height_m": 24,
+  "official_register": {
+   "name": "Gaceta Oficial de la Ciudad de México, decree of 29 May 2026 (Patrimonio Natural)",
+   "url": "https://proyectos.sedema.cdmx.gob.mx/datos/storage/app/media/gacetas/GOCDMX_26-05-29_GOBIERNO.pdf"
+  },
+  "source_id": "co_003",
+  "slug": "mexico-city",
+  "story": "President Porfirio Díaz planted this ahuehuete on 30 September 1910, for the centenary of Mexico's independence, in honour of Benito Juárez. A plaque calls it the first commemorative tree in Mexico. The city declared it natural heritage in May 2026, in a decree that says it is neither the tallest nor the oldest. It is 24 metres tall, with a trunk about 3.5 metres round.",
+  "how_to_recognise": "You can recognise it by the plaque that calls it 'el primer árbol conmemorativo en México'. It stands on Plaza Luis Pasteur, along the Paseo de la Reforma."
+ },
+ {
+  "id": "ags_001",
+  "city": "Aguascalientes",
+  "name": "The Mesquite at the La Pona Car Park",
+  "species": "Smooth Mesquite (Prosopis laevigata)",
+  "age_estimate": "not documented",
+  "location": {
+   "address": "La Pona mesquite wood, Av. Aguascalientes side",
+   "latitude": 21.885425,
+   "longitude": -102.269334,
+   "neighbourhood": "La Pona / Ojocaliente"
+  },
+  "verified_sources": [
+   "https://www.clgnoticias.com/2026/12/municipio-inicia-obra-de-renovacion-del.html",
+   "https://es.wikipedia.org/wiki/La_Pona",
+   "https://commons.wikimedia.org/wiki/Category:Mezquites_de_La_Pona"
+  ],
+  "access": "Free. The entrances to La Pona stay open while its boundary fence is being renewed. Check the opening hours before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Mezquite (Prosopis laevigata) in La Pona, a mesquite wood of about 30 ha inside the city, bought by the municipality in June 2026. Photographed for a heritage-tree (Árboles patrimoniales) project; no girth, height or age for this tree in any source (a trunk measurement photo exists but states no figure read). Stands in the car park. Trunk measured on 12 Nov 2026.",
+  "photo_lead": "https://commons.wikimedia.org/wiki/File:Mezquite_de_La_Pona_(ejemplar_1)_-_01.jpg",
+  "source_id": "co_005",
+  "slug": "aguascalientes",
+  "story": "This mesquite grows in the car park of La Pona, a mesquite wood of about 30 hectares inside the city, which the municipality bought in June 2026. The tree is one of those photographed for a project on the heritage trees of Aguascalientes, and its trunk was measured in November 2026.",
+  "how_to_recognise": "You can recognise it by where it grows. It stands in the car park of La Pona, the mesquite wood beside Avenida Aguascalientes."
+ },
+ {
+  "id": "ags_002",
+  "city": "Aguascalientes",
+  "name": "The Mesquite with a Pepper Tree in Its Trunk",
+  "species": "Smooth Mesquite (Prosopis laevigata)",
+  "age_estimate": "not documented",
+  "location": {
+   "address": "La Pona mesquite wood, Av. Aguascalientes side",
+   "latitude": 21.888765,
+   "longitude": -102.263153,
+   "neighbourhood": "La Pona / Ojocaliente"
+  },
+  "verified_sources": [
+   "https://www.clgnoticias.com/2026/12/municipio-inicia-obra-de-renovacion-del.html",
+   "https://es.wikipedia.org/wiki/La_Pona",
+   "https://commons.wikimedia.org/wiki/Category:Mezquites_de_La_Pona"
+  ],
+  "access": "Free. The entrances to La Pona stay open while its boundary fence is being renewed. Check the opening hours before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Mezquite (Prosopis laevigata) in La Pona, a mesquite wood of about 30 ha inside the city, bought by the municipality in June 2026. Photographed for a heritage-tree (Árboles patrimoniales) project; no girth, height or age for this tree in any source (a trunk measurement photo exists but states no figure read). A pirul (Schinus molle) sprouted inside its trunk. East side of La Pona, near the Segundo Anillo (Av. Aguascalientes). Commons 'ejemplar 11' files carry the same description: probably the same tree. Second camera geotag cluster at 21.888553,-102.263178.",
+  "photo_lead": "https://commons.wikimedia.org/wiki/File:Mezquite_de_La_Pona_(ejemplar_10)_-_01.jpg",
+  "source_id": "co_006",
+  "slug": "aguascalientes",
+  "story": "A pepper tree sprouted inside the trunk of this mesquite. The pepper tree is a pirul, Schinus molle. They stand on the east side of La Pona, a mesquite wood of about 30 hectares inside Aguascalientes that the city bought in June 2026.",
+  "how_to_recognise": "You can recognise it by the pepper tree growing from inside its trunk. It stands on the east side of La Pona, near Avenida Aguascalientes."
+ },
+ {
+  "id": "ags_003",
+  "city": "Aguascalientes",
+  "name": "The Mesquite a Ranger Saved from Fire",
+  "species": "Smooth Mesquite (Prosopis laevigata)",
+  "age_estimate": "not documented",
+  "location": {
+   "address": "La Pona mesquite wood, Av. Aguascalientes side",
+   "latitude": 21.887847,
+   "longitude": -102.262583,
+   "neighbourhood": "La Pona / Ojocaliente"
+  },
+  "verified_sources": [
+   "https://www.clgnoticias.com/2026/12/municipio-inicia-obra-de-renovacion-del.html",
+   "https://es.wikipedia.org/wiki/La_Pona",
+   "https://commons.wikimedia.org/wiki/Category:Mezquites_de_La_Pona"
+  ],
+  "access": "Free. The entrances to La Pona stay open while its boundary fence is being renewed. Check the opening hours before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "verify_notes": "Mezquite (Prosopis laevigata) in La Pona, a mesquite wood of about 30 ha inside the city, bought by the municipality in June 2026. Photographed for a heritage-tree (Árboles patrimoniales) project; no girth, height or age for this tree in any source (a trunk measurement photo exists but states no figure read). East side, near Alameda and Segundo Anillo. The photographer records that a park ranger said it caught fire on 29 Oct 2026 and he put it out; burn traces at the base. Beside it stands another old one with its trunk almost on the ground. Pin is the photographer's stated coordinate; the first shot's geotag is about 30 m north (21.888077,-102.262725).",
+  "photo_lead": "https://commons.wikimedia.org/wiki/File:Mezquite_de_La_Pona_(ejemplar_12)_-_01.jpg",
+  "source_id": "co_007",
+  "slug": "aguascalientes",
+  "story": "This mesquite caught fire on 29 October 2026, and a park ranger put it out. The ranger told the story to a photographer who was recording the heritage trees of Aguascalientes, and there were still burn marks at the base. Beside it stands another old mesquite with its trunk almost on the ground. Both are in La Pona, a mesquite wood of about 30 hectares inside the city.",
+  "how_to_recognise": "You can recognise it by the burn marks at its base and by its neighbour, an old mesquite with its trunk almost on the ground. It stands on the east side of La Pona."
+ },
+ {
+  "id": "gdl_001",
+  "city": "Guadalajara",
+  "name": "El Árbol del Vampiro",
+  "species": "Fig (Ficus sp.)",
+  "age_estimate": "more than 110 years",
+  "location": {
+   "address": "Panteón de Belén, Calle Belén 684",
+   "latitude": 20.68761,
+   "longitude": -103.3449,
+   "neighbourhood": "El Retiro"
+  },
+  "verified_sources": [
+   "https://traficozmg.com/2021/06/el-arbol-del-vampiro-se-une-al-patrimonio-forestal-de-guadalajara/",
+   "https://www.milenio.com/cultura/panteon-belen-arbol-viejo-detiene-vampiro",
+   "https://es.wikipedia.org/wiki/Pante%C3%B3n_de_Bel%C3%A9n"
+  ],
+  "access": "The Panteón de Belén is a museum cemetery with paid entry and guided visits by day and by night. Check the opening hours before you go.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "City recognised the camichín of the Panteón de Belén as patrimonial heritage in June 2021, more than 110 years old. Legend: a stake of green wood driven into the vampire Conde de Baldor took root on his tomb; the tree has cracked the slab, and his revenge comes if it breaks fully or the tree dies. Guide (Milenio, 2023): thickest and tallest tree in the cemetery, fenced after visitors hacked at it to see it bleed. No recent dated photo of the tree checked. Note: a 2021 list also names a zalate 'accompanying' it (17 m, 110 years), a different tree. Latin name is the usual one for camichín, not stated by these sources.",
+  "age_min": 110,
+  "age_max": 160,
+  "location_site": {
+   "name": "Panteón de Belén",
+   "radius_m": 50
+  },
+  "source_id": "co_009",
+  "slug": "guadalajara",
+  "story": "The legend says a vampire lies under this tree. A stake of green wood was driven into the Conde de Baldor, and it took root on his tomb. The tree has cracked the slab, and if the stone breaks fully or the tree dies, he comes back for his revenge. Visitors used to hack at the trunk to see it bleed, so now it has a fence. It is a fig, known here as a camichín. In 2021 the city made it part of its tree heritage, at more than 110 years old.",
+  "how_to_recognise": "You can recognise it by the fence around it. A guide calls it the tallest and thickest tree in the cemetery. It stands in the Panteón de Belén."
+ },
+ {
+  "id": "tzi_001",
+  "city": "Tzintzuntzan",
+  "name": "The Olive Trees of the Santa Ana Atrium",
+  "species": "Olive (Olea europaea)",
+  "age_estimate": "over 300 years",
+  "age_min": 300,
+  "age_max": 490,
+  "location": {
+   "address": "Atrium of the former Franciscan convent of Santa Ana, Calle Progreso, Tzintzuntzan, Michoacán",
+   "latitude": 19.626008,
+   "longitude": -101.577797,
+   "neighbourhood": "Centro"
+  },
+  "verified_sources": [
+   "https://www.mexicodesconocido.com.mx/el-bello-exconvento-de-santa-ana-en-tzintzuntzan.html",
+   "https://en.wikipedia.org/wiki/Tzintzuntzan,_Michoac%C3%A1n",
+   "https://www.inaturalist.org/observations/278905048"
+  ],
+  "access": "In the atrium of the former convent, in the centre of town. Check the opening hours before you go.",
+  "location_precision": "confirmed",
+  "curation_status": "flagged",
+  "photo_lead": "https://www.inaturalist.org/observations/20266183",
+  "verify_notes": "Group entry: several very old olives with thick, split, hollow trunks in a large grassy atrium called the atrium of the olive trees. Planting by Vasco de Quiroga is tradition (Wikipedia, citing a Patzcuaro tourism source). Mexico Desconocido: the historic olives have lasted more than 300 years. age_max from Quiroga-era planting (c. 1540). Wikipedia says they supposedly never bore fruit (unchecked). Pin = geotag (10 m accuracy) of a CC BY iNaturalist photo of one old olive, 2025-05-03. Alive: iNaturalist observations up to 2026. Photo leads CC BY: observations 278905048 (single tree, 2025) and 20266183 (group, 2018). Hours/fee not found.",
+  "source_id": "sp_001",
+  "slug": "tzintzuntzan",
+  "story": "These olives have given the old convent yard its name, the atrium of the olive trees. Tradition says Vasco de Quiroga planted them. Mexico Desconocido, a travel magazine, says they have lasted more than 300 years. Several of the trunks are thick, split and hollow. They stand in the large grassy atrium of the former Franciscan convent of Santa Ana.",
+  "how_to_recognise": "You can recognise them by their thick trunks, split and hollow. They stand in the large grassy atrium of the former convent of Santa Ana."
+ },
+ {
+  "id": "sjv_001",
+  "city": "San Javier",
+  "name": "The Old Olive of Mission San Javier",
+  "species": "Olive (Olea europaea)",
+  "age_estimate": "roughly 300 years",
+  "age_min": 280,
+  "age_max": 330,
+  "location": {
+   "address": "Behind the Misión de San Francisco Javier de Viggé-Biaundó, San Javier, Municipio de Loreto, Baja California Sur",
+   "latitude": 25.85937,
+   "longitude": -111.544931,
+   "neighbourhood": "San Javier"
+  },
+  "verified_sources": [
+   "https://www.tusbuenasnoticias.com/noticias/turismo/2025/05/12/45059-como-llegar-a-san-javier-baja-california-para-ver-el-arbol-de-olivo-de-300-anos-",
+   "https://programadestinosmexico.com/2/es/arquitectura-religiosa/mision-de-san-francisco-javier-biaundo-bcs",
+   "https://www.inaturalist.org/observations/152324559"
+  ],
+  "access": "In the old orchard behind the mission church, about 35 km by road from Loreto. The church and museum are open from roughly 9:00 to 17:00. Sources differ on the fee, about 20 pesos or free.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "photo_lead": "https://www.inaturalist.org/observations/152324559",
+  "verify_notes": "Huge twisted, gnarled trunk with low spreading limbs. News report (2025): planted 1700 per historical records, attributed to Jesuit Juan María de Salvatierra; another account credits Francisco María Piccolo, 1699. Part of the first mission orchard. Still bears olives (local press). Fee sources conflict. Pin = geotag of CC BY-SA iNaturalist photo of the trunk (2023-03-25); many observations cluster there, latest 2026-09. Other photo leads CC BY: observations 346383117 (2026), 195242437.",
+  "source_id": "sp_002",
+  "slug": "san-javier",
+  "story": "This olive still bears fruit after about 300 years. It grows in the old orchard behind the mission church of San Javier. One account says the Jesuit Juan María de Salvatierra planted it in 1700, another gives the credit to Francisco María Piccolo in 1699. The trunk is huge and twisted, with low, spreading limbs.",
+  "how_to_recognise": "You can recognise it by its huge, twisted trunk and low, spreading limbs. It stands in the old orchard behind the mission church."
+ },
+ {
+  "id": "cha_001",
+  "city": "Chalma",
+  "name": "El Ahuehuete de Chalma",
+  "species": "Montezuma Cypress (Taxodium mucronatum)",
+  "age_estimate": "over a century",
+  "age_min": 100,
+  "height_m": 40,
+  "location": {
+   "address": "El Ahuehuete, Carretera Santiago Tianguistenco, Ocuilan, Estado de México",
+   "latitude": 18.971555,
+   "longitude": -99.430229,
+   "neighbourhood": "El Ahuehuete"
+  },
+  "verified_sources": [
+   "https://www.mexicodesconocido.com.mx/has-ido-a-bailar-a-chalma.html",
+   "https://www.eluniversal.com.mx/edomex/santuario-del-senor-de-chalma-fe-y-devocion-en-el-estado-de-mexico/",
+   "https://www.openstreetmap.org/search?query=Ahuehuete%20sagrado%20de%20Ocuilan",
+   "https://www.inaturalist.org/observations/19097097"
+  ],
+  "access": "Free. This is a roadside stop for pilgrims, about 6 km before the sanctuary of Chalma.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "Pilgrims stop here before Chalma, bathe in the spring water at the tree (believed curative), tie ribbons with petitions, photos and crosses to the railing around it; the 'going to dance at Chalma' custom is said to start at the chapel beside it. Source says only 'centenario'; other unverified web claims run 200 to 700 years, do not use. height_m 40 is the OSM tag only (node 'Ahuehuete sagrado de Ocuilan'), treat as weak. Alive: El Universal 2024-03-28 describes the visit; no dated photo after 2019 found. Species ID from iNaturalist 2018/2019 (CC BY-NC, not usable). Main pilgrim dates: 6 Jan, 2 Feb, 2 May, Holy Week, 12 and 24 Dec.",
+  "source_id": "sp_003",
+  "slug": "chalma",
+  "story": "Pilgrims stop at this ahuehuete about six kilometres before they reach the sanctuary of Chalma. A spring rises at the tree, and they bathe in its water, which is believed to heal. The railing around the trunk is hung with ribbons, photographs and crosses that carry their petitions. In Mexico people speak of going to dance at Chalma, and that custom is said to start at the chapel beside the tree. It is over a century old.",
+  "how_to_recognise": "You can recognise it by the railing hung with ribbons, photographs and crosses. It stands beside a spring and a chapel on the road to Chalma, about six kilometres before the sanctuary."
+ },
+ {
+  "id": "pch_001",
+  "city": "Pachuca",
+  "name": "Pata de Elefante",
+  "species": "Ombu (Phytolacca dioica)",
+  "age_estimate": "not documented",
+  "location": {
+   "address": "Green area of the Colonia ISSSTE, behind the Parroquia de la Resurrección, between Calle Río Bravo and Calle Río Usumacinta, Pachuca, Hidalgo",
+   "latitude": 20.0742,
+   "longitude": -98.7746,
+   "neighbourhood": "Colonia ISSSTE"
+  },
+  "location_site": {
+   "name": "Green area between Calle Río Bravo and Calle Río Usumacinta",
+   "radius_m": 130
+  },
+  "verified_sources": [
+   "https://www.milenio.com/ciencia-y-salud/medioambiente/pachuca-declara-arbol-monumental-ombu-colonia-issste",
+   "https://commons.wikimedia.org/wiki/Category:Árbol_Pata_de_Elefante,_Pachuca"
+  ],
+  "access": "Free. It stands on an open neighbourhood green with benches.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Milenio 2021-08-03: the city council approved declaring it a monumental tree (formal declaration then still in process); the only ombu in the city; usually grows in Brazil, Uruguay, Peru and parts of Argentina; also called arbol de bella sombra or pata de elefante (elephant's foot); multiple trunk with a thickened base; behind the Parroquia de la Resurreccion between Rio Bravo and Rio Usumacinta streets. No age, height, girth or planter given. Alive: twelve Commons photographs of May 2022 show a full green crown over a broad swollen foot, on a small green with blue benches beside the pavement. Pin: midpoint of the strip between the two streets (OSM ways 279585652/3, 280522298), about 35 m wide and 220 m long.",
+  "source_id": "pa_001",
+  "slug": "pachuca",
+  "story": "This is the only ombu in Pachuca, a long way from home. The species usually grows in Brazil, Uruguay, Peru and parts of Argentina. People call it Pata de Elefante, elephant's foot, after the swollen base from which its trunks rise. In August 2021 the city council approved declaring it a monumental tree. It stands on a neighbourhood green in the Colonia ISSSTE, behind the Parroquia de la Resurrección.",
+  "how_to_recognise": "You can recognise it by the broad swollen base, like an elephant's foot, with several trunks rising from it. It stands on the green behind the Parroquia de la Resurrección."
+ }
+]

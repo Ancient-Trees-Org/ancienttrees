@@ -1,0 +1,71 @@
+{
+  "hero_tree_id": "chj_001",
+  "oldest_tree_id": "chj_001",
+  "city": "Chojna",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Chojna is a small town near the Oder and the German border. In its park, by the little river Rurzyca, stands the thickest plane tree in Poland. They call it Olbrzym, the Giant. The trunk is 10.66 metres around, and its rings make it about 310 years old. The park is open and free, and a board beside the tree tells its story.",
+  "meta_description": "The Giant of Chojna: Poland's thickest plane tree, 10.66 metres around and about 310 years old, in the town park.",
+  "question_meta": "Chojna's famous tree is Olbrzym, a plane 10.66 metres around in the town park.",
+  "question_answer": "The remarkable tree of Chojna is Olbrzym, the Giant, a London plane in the town park on ul. Wojska Polskiego. It is 10.66 metres around and about 310 years old.",
+  "question_context": "The Giant grew up in another country. When it was first photographed, early in the 20th century, the town was German, its name was Königsberg, and the park was called Viereckscher Garten. The tree was already a sight then. In 1984 Cezary Pacyniak studied its rings and counted 268 years. The book he published gives a trunk of 9.49 metres and a height of 33 metres. Measured again in 2013 it was 10.63 metres around, and a year later 10.66 metres, with a height of 35 metres. Those last figures are taken at the narrowest point of the trunk, which on this tree is only 45 centimetres above the ground. The plane has had a hard time too, because people set fire to it more than once. In 2011 it was treated, branches were cut back, the hollows were closed and a fence was put around it, with a board that tells the story. A year later the town entered it for Poland's Tree of the Year. The park is open and free, so you can walk up to the fence at any time of the day.",
+  "faq": [
+    {
+      "q": "How thick is the Giant of Chojna?",
+      "a": "10.66 metres around, measured in 2014 at the narrowest point of the trunk."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 310 years. A study of its rings gave 268 years in 1984."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. It stands in the open town park, behind a fence."
+    }
+  ],
+  "trees": [
+    {
+      "id": "chj_001",
+      "name": "The Giant of Chojna (Platan Olbrzym)",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 310 years",
+      "age_min": 290,
+      "age_max": 330,
+      "age_basis": "source",
+      "girth_cm": 1066,
+      "height_m": 35,
+      "location": {
+        "address": "town park, ul. Wojska Polskiego, Chojna",
+        "latitude": 52.966321,
+        "longitude": 14.429872,
+        "neighbourhood": "Chojna"
+      },
+      "story": "No plane tree in Poland is thicker than this one. Olbrzym means giant, and the trunk is 10.66 metres around at its narrowest point, less than half a metre above the ground. Its rings were studied in 1984 and gave 268 years, so it is about 310 now.\n\nIt was already a sight in the early 20th century, when the town was German and called Königsberg. Someone set fire to it several times. In 2011 the tree was treated, its hollows were closed and it got a fence.",
+      "how_to_recognise": "You can recognise it by the enormous trunk behind a round fence, near the little river Rurzyca in the town park.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Platan_Olbrzym",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=143",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3206033.545"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.3206033.545"
+      },
+      "access": "Free, in the town park by the Rurzyca. The tree is fenced.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 1066 cm at 0.45 m (2014); the volunteer register has 11.06 m. Photographed in leaf 30 July 2023.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Chojna_platan_Olbrzym_%281%29.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Kapitel, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chojna_platan_Olbrzym_%281%29.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 6000,
+        "taken_month": 7
+      }
+    }
+  ]
+}

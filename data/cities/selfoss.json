@@ -1,0 +1,61 @@
+{
+  "city": "Selfoss",
+  "country": "Iceland",
+  "status": "needs_curation",
+  "intro": "Everybody who drives into Selfoss crosses the bridge over the Ölfusá, and from it you can see a single spruce standing on a rock in the river. Nobody knows how it got there. In 2025 it was Iceland's Tree of the Year. It stands about two hundred metres above the bridge and can only be reached by boat, so the place to look at it is the bridge or the path along the north bank.",
+  "meta_description": "A single spruce stands on a rock in the river at Selfoss, and nobody knows who planted it. It was Iceland's Tree of the Year in 2025.",
+  "hero_tree_id": "sfs_001",
+  "oldest_tree_id": "sfs_001",
+  "question_meta": "The most remarkable tree in Selfoss is the spruce on Jóruklettur, a rock in the Ölfusá river, Iceland's Tree of the Year in 2025.",
+  "question_answer": "The most remarkable tree in Selfoss is the spruce on Jóruklettur, a rock in the middle of the Ölfusá. You can see it for free from the bridge.",
+  "question_context": "The rock is called Jóruklettur, and the river is the Ölfusá. The spruce stands on the tip of the rock, about two hundred metres above the bridge. Selfoss had been looking at it for years before it was named Tree of the Year on 21 September 2025. More than 130 people came to the north bank that day to see it measured.\n\nMeasuring it took a boat. The rescue team brought two foresters, Björn Traustason and Aðalsteinn Sigurgeirsson, across in survival suits. Their first reading was 9.4 metres. A closer look made it 9.7. The trunk was 37.5 centimetres thick at chest height. They also took two cores, one at chest height and one at the knee, and both missed the centre. Ólafur Eggertsson, who studies tree rings, reckoned from them that the tree dates from about 1969.\n\nHow it got there is still an open question. There are several stories in town about who planted it, and none has been confirmed. Iceland's Tree of the Year is chosen by the Icelandic Forestry Association. The first was named in 1989, and there has been one every year since 1993.",
+  "faq": [
+    {
+      "q": "Can you reach the tree in the river at Selfoss?",
+      "a": "No. It stands on a rock in a strong river. You see it from the bridge and from the path on the north bank."
+    },
+    {
+      "q": "How old is the tree on Jóruklettur?",
+      "a": "About 57 years, judged from two cores taken in 2025. Neither reached the centre of the trunk."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sfs_001",
+      "name": "The Spruce of Jóruklettur",
+      "species": "Sitka Spruce (Picea sitchensis)",
+      "age_estimate": "about 57 years",
+      "age_min": 50,
+      "age_max": 65,
+      "girth_cm": 118,
+      "height_m": 9.7,
+      "location": {
+        "address": "North bank of the Ölfusá, above the bridge, Selfoss",
+        "latitude": 63.9402,
+        "longitude": -21.0014,
+        "neighbourhood": "Selfoss"
+      },
+      "story": "Nobody knows how this spruce got onto its rock. It stands alone on Jóruklettur, a small holm in the middle of the Ölfusá, one of Iceland's great rivers, and nobody has ever said they planted it. When it became Iceland's Tree of the Year in 2025, two foresters had to be taken out to it in survival suits, in the rescue team's rubber boat. They measured 9.7 metres and took two cores. Neither reached the centre of the trunk, so the age is an estimate, from about 1969.",
+      "how_to_recognise": "You can recognise it by where it is, the only tree on the small rock in the middle of the river. Look from the path on the north bank or from the bridge, a couple of hundred metres downstream.",
+      "verified_sources": [
+        "https://www.skog.is/wp-content/uploads/2025/12/TA2025.pdf",
+        "https://www.skog.is/2025-sitka-spruce/"
+      ],
+      "access": "Free, at any time, from the bridge or the path along the north bank. The tree is on a rock in a strong river and cannot be reached.",
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "viewing place",
+        "ref": "path on the north bank; the tree itself is OpenStreetMap node 12961060626",
+        "date": "2026-12-29"
+      },
+      "curation_status": "ai_generated",
+      "verify_notes": "Height 9.7 m, diameter at breast height 37.5 cm (the English page says radius, the Icelandic article says thvermal: diameter), dated by Olafur Eggertsson to about 1969. PIN: the pin is the viewing place on the north-bank path, about 65 m from the tree. The association's own map link (63.940969,-20.993724) falls on the bare tip of another islet about 350 m upstream; aerial imagery (Esri World Imagery, read 2026-12-29) shows one tree on the south-west tip of the small rock at 63.93975,-21.00052, where OpenStreetMap has a tree node (12961060626). Alive September 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}
