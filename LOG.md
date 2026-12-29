@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
+
+- Hidde: "de reprompted hook aan het einde is volgens mij een dikke error". It was, twice over. The check (scripts/hooks/verdict_stop.py) took a search through a script for having shown him the trees, and took the summary of a long conversation for a message of his, so it asked about three trees again.
+- Now only a script that really ran counts, and only what he typed himself. Tests in scripts/hooks/test_verdict_stop.py; 2 of the last 25 sessions would have been held for nothing.
+
 ## 2026-12-29 session with Hidde: two more nets so nobody's details become public
 
 - **Nothing changed for a visitor.** Before every push `scripts/publiccheck.py` refuses a person's address or raw account id in any added line or commit message. Every Monday `scripts/outsider.py` (outsider.yml) asks what a stranger can read in the database, the storage, the photographs, the logs and the workflow files; health.py goes red when something is open.
