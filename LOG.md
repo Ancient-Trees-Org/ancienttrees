@@ -18,6 +18,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **Hidde got the page with rows on it that were wrong, and a list of them instead of a repair.** The page was built from a checkout seven commits behind, and `--check` called it up to date: the North Walsham oak stood under "Trees to inspect" while it was live. A build now takes in main first (`digest_state.sync()`, fast-forward only, his answers kept), and `--check` refuses a page when main has newer files it is made from.
 - The list behind "Trees to inspect" is built with the page, so the count and the list agree.
 - "Waiting for you" drops our own tests' uploads, and a line marked done with its date. The red photograph light came from a run before yesterday's rule change; run again, green.
+- "Open for you" still showed the Union Ridge trustee's mail (3212), answered on 28 December with The Queen's page live. The check that closes answered rows looked only at an address on the row, and this row names an account. It reads the account's address now, and it runs before every build, not only at night (test_feedback_replied.py).
 - Tests in test_digest_state.py and test_digest_seen.py. Feedback 3249 (the pin in a reader's own collection, aerial photographs) has a session of its own.
 
 ## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood

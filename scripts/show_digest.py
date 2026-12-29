@@ -1288,6 +1288,9 @@ def main():
     import subprocess
     os.environ["DIGEST_BUILDING"] = "1"
     digest_state.sync()
+    # What a mail has answered since the night is not "Open for you" any more.
+    subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "feedback.py"), "--replied"],
+                   capture_output=True, timeout=120)
     # The list behind "Trees to inspect", built with the page and never apart:
     # the page once said 1 while the list it opens was empty (2026-12-29).
     subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "inspect_readers.py")],

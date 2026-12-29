@@ -198,10 +198,18 @@ def replied():
     if not want or not key or not last:
         return []
     import inbox
-    rows = inbox.get("/rest/v1/submissions?select=id,email,created_at&id=in.(%s)" % ",".join(want), key) or []
+    rows = inbox.get("/rest/v1/submissions?select=id,email,user_id,created_at&id=in.(%s)" % ",".join(want), key) or []
     closed = []
     for r in rows:
         to = str(r.get("email") or "").strip().lower()
+        if not to and r.get("user_id"):
+            # A mail that came in from an account's address carries the account
+            # and no address (row 3212, answered and still open, 2026-12-29).
+            try:
+                to = str((inbox.get("/auth/v1/admin/users/%s" % r["user_id"], key) or {}).get("email")
+                         or "").strip().lower()
+            except Exception:  # noqa: BLE001  a deleted account: the row stays open
+                to = ""
         day = last.get(to)
         if day and day >= (r.get("created_at") or "")[:10]:
             rid = str(r["id"])
