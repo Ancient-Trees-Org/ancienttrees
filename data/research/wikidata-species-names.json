@@ -3529,6 +3529,36 @@
    "Anacardium"
   ]
  },
+ "Anacardium excelsum": {
+  "de": [
+   "Anacardium excelsum"
+  ],
+  "en": [
+   "Anacardium excelsum",
+   "Wild Cashew"
+  ],
+  "es": [
+   "Anacardium caracolii",
+   "Anacardium excelsum",
+   "Anacardium rhinocarpus",
+   "Espave",
+   "Espavé",
+   "Mijao",
+   "Rhinocarpus excelsa"
+  ],
+  "fr": [
+   "Anacardium excelsum"
+  ],
+  "it": [
+   "Anacardium excelsum"
+  ],
+  "nl": [
+   "Anacardium excelsum"
+  ],
+  "pt": [
+   "Anacardium excelsum"
+  ]
+ },
  "Anacardium occidentale": {
   "nl": [
    "Acajouboom",
@@ -3801,6 +3831,52 @@
   ],
   "pt": [
    "Antidesma platyphyllum"
+  ]
+ },
+ "Apeiba": {
+  "de": [
+   "Apeiba"
+  ],
+  "en": [
+   "Apeiba"
+  ],
+  "es": [
+   "Apeiba"
+  ],
+  "fr": [
+   "Apeiba"
+  ],
+  "it": [
+   "Apeiba"
+  ],
+  "nl": [
+   "Apeiba"
+  ],
+  "pt": [
+   "Apeiba"
+  ]
+ },
+ "Apeiba tibourbou": {
+  "de": [
+   "Apeiba tibourbou"
+  ],
+  "en": [
+   "Apeiba tibourbou"
+  ],
+  "es": [
+   "Apeiba tibourbou"
+  ],
+  "fr": [
+   "Apeiba tibourbou"
+  ],
+  "it": [
+   "Apeiba tibourbou"
+  ],
+  "nl": [
+   "Apeiba tibourbou"
+  ],
+  "pt": [
+   "Apeiba tibourbou"
   ]
  },
  "Aphananthe": {
@@ -7357,17 +7433,17 @@
  },
  "Carpinus laxiflora,": {},
  "Carpinus turczaninovii": {
-  "en": [
-   "Korean hornbeam",
-   "Turczaninow hornbeam",
-   "Turczaninow's Hornbeam",
-   "Turczaninow's hornbeam"
-  ],
   "de": [
    "Turczaninows Hainbuche"
   ],
   "ko": [
    "소사나무"
+  ],
+  "en": [
+   "Korean hornbeam",
+   "Turczaninow hornbeam",
+   "Turczaninow's Hornbeam",
+   "Turczaninow's hornbeam"
   ]
  },
  "Carya": {
@@ -8444,6 +8520,30 @@
   ],
   "pt": [
    "Cedrela"
+  ]
+ },
+ "Cedrela montana": {
+  "de": [
+   "Cedrela montana"
+  ],
+  "en": [
+   "Cedrela montana"
+  ],
+  "es": [
+   "Cedrela bogotensis",
+   "Cedrela montana"
+  ],
+  "fr": [
+   "Cedrela montana"
+  ],
+  "it": [
+   "Cedrela montana"
+  ],
+  "nl": [
+   "Cedrela montana"
+  ],
+  "pt": [
+   "Cedrela montana"
   ]
  },
  "Cedrela odorata": {
@@ -9600,6 +9700,69 @@
   ],
   "pt": [
    "Cercocarpus montanus"
+  ]
+ },
+ "Ceroxylon": {
+  "de": [
+   "Ceroxylon"
+  ],
+  "en": [
+   "Ceroxylon",
+   "ceroxylon palm"
+  ],
+  "es": [
+   "Beethovenia",
+   "Ceroxylon",
+   "Klopstockia"
+  ],
+  "fr": [
+   "Ceroxylon"
+  ],
+  "it": [
+   "Ceroxylon"
+  ],
+  "nl": [
+   "Ceroxylon"
+  ],
+  "pt": [
+   "Ceroxylon"
+  ]
+ },
+ "Ceroxylon quindiuense": {
+  "de": [
+   "Ceroxylon quindiuense",
+   "Quindio-Wachspalme",
+   "Quindiu-Wachspalme"
+  ],
+  "en": [
+   "Ceroxylon quindiuense",
+   "Quindio wax palm",
+   "Wax palm"
+  ],
+  "es": [
+   "Ceroxylon floccosum",
+   "Ceroxylon quindiuense",
+   "Klopstockia quindiuensis",
+   "Palma de cera",
+   "Palma de cera del Quindío",
+   "Palma de cera del quindio"
+  ],
+  "fr": [
+   "Ceroxylon quindiuense",
+   "Palmier à cire du Quindío"
+  ],
+  "it": [
+   "Ceroxylon quindiuense"
+  ],
+  "ja": [
+   "キンディオワックスヤシ",
+   "ケロクシロン・クインディウエンセ"
+  ],
+  "nl": [
+   "Ceroxylon quindiuense"
+  ],
+  "pt": [
+   "Ceroxylon quindiuense"
   ]
  },
  "Chamaecyparis": {
@@ -13330,16 +13493,6 @@
   ]
  },
  "Cussonia": {
-  "es": [
-   "Cussonia",
-   "Sphaerodendron"
-  ],
-  "de": [
-   "Cussonia"
-  ],
-  "en": [
-   "Cussonia"
-  ],
   "fr": [
    "Cussonia"
   ],
@@ -13351,18 +13504,28 @@
   ],
   "pt": [
    "Cussonia"
+  ],
+  "de": [
+   "Cussonia"
+  ],
+  "en": [
+   "Cussonia"
+  ],
+  "es": [
+   "Cussonia",
+   "Sphaerodendron"
   ]
  },
  "Cussonia spicata": {
+  "de": [
+   "Cussonia spicata"
+  ],
   "en": [
    "Cabbage tree",
    "Common cabbage tree",
    "Cussonia spicata",
    "Lowveld cabbage tree",
    "Spiked cabbage tree"
-  ],
-  "de": [
-   "Cussonia spicata"
   ],
   "es": [
    "Cussonia spicata"
@@ -15321,14 +15484,14 @@
   ]
  },
  "Encephalartos woodii": {
+  "de": [
+   "Encephalartos woodii"
+  ],
   "en": [
    "Encephalartos woodii",
    "Wood's Cycad",
    "Wood's cycad",
    "Woodis cycad"
-  ],
-  "de": [
-   "Encephalartos woodii"
   ],
   "es": [
    "Encephalartos woodii"
@@ -16203,12 +16366,12 @@
   ]
  },
  "Eucalyptus fastigata": {
+  "de": [
+   "Eucalyptus fastigata"
+  ],
   "en": [
    "Eucalyptus fastigata",
    "brown barrel"
-  ],
-  "de": [
-   "Eucalyptus fastigata"
   ],
   "es": [
    "Eucalyptus fastigata"
@@ -16747,6 +16910,37 @@
   ],
   "pt": [
    "Eucalyptus tereticornis"
+  ]
+ },
+ "Eucalyptus viminalis": {
+  "en": [
+   "Eucalyptus viminalis",
+   "manna gum",
+   "ribbon gum",
+   "white gum"
+  ],
+  "ja": [
+   "Eucalyptus viminalis",
+   "ビミナリスユーカリ",
+   "リボンガム"
+  ],
+  "de": [
+   "Rutenförmiger Eukalyptus"
+  ],
+  "es": [
+   "Eucalyptus viminalis"
+  ],
+  "fr": [
+   "Eucalyptus viminalis"
+  ],
+  "it": [
+   "Eucalyptus viminalis"
+  ],
+  "nl": [
+   "Suikereucalyptus"
+  ],
+  "pt": [
+   "Eucalyptus viminalis"
   ]
  },
  "Eucommia": {
@@ -17965,6 +18159,42 @@
    "Ficus kurzii"
   ]
  },
+ "Ficus luschnathiana": {
+  "es": [
+   "Ficus diabolica",
+   "Ficus diabolica f. laurina",
+   "Ficus diabolica f. maior",
+   "Ficus diabolica f. minor",
+   "Ficus erubescens",
+   "Ficus horquetensis",
+   "Ficus ibapophy",
+   "Ficus luschnathiana",
+   "Ficus monckii",
+   "Ficus monckii f. subcuneata",
+   "Ficus monckii var. san-martinianus",
+   "Ficus speciosa",
+   "Ibapoy",
+   "Urostigma luschnathianum"
+  ],
+  "de": [
+   "Ficus luschnathiana"
+  ],
+  "en": [
+   "Ficus luschnathiana"
+  ],
+  "fr": [
+   "Ficus luschnathiana"
+  ],
+  "it": [
+   "Ficus luschnathiana"
+  ],
+  "nl": [
+   "Ficus luschnathiana"
+  ],
+  "pt": [
+   "Ficus luschnathiana"
+  ]
+ },
  "Ficus lyrata": {
   "de": [
    "Ficus lyrata",
@@ -18302,26 +18532,49 @@
    "Ficus salicifolia",
    "Wonderboom fig"
   ],
-  "fr": [
-   "Ficus cordata salicifolia",
-   "Ficus salicifolia",
-   "Ficus teloukat"
-  ],
-  "nl": [
-   "Ficus salicifolia",
-   "Wilgenbladige vijgenboom"
-  ],
   "de": [
    "Ficus salicifolia"
   ],
   "es": [
    "Ficus salicifolia"
   ],
+  "fr": [
+   "Ficus cordata salicifolia",
+   "Ficus salicifolia",
+   "Ficus teloukat"
+  ],
   "it": [
    "Ficus salicifolia"
   ],
   "pt": [
    "Ficus salicifolia"
+  ],
+  "nl": [
+   "Ficus salicifolia",
+   "Wilgenbladige vijgenboom"
+  ]
+ },
+ "Ficus soatensis": {
+  "de": [
+   "Ficus soatensis"
+  ],
+  "en": [
+   "Ficus soatensis"
+  ],
+  "es": [
+   "Ficus soatensis"
+  ],
+  "fr": [
+   "Ficus soatensis"
+  ],
+  "it": [
+   "Ficus soatensis"
+  ],
+  "nl": [
+   "Ficus soatensis"
+  ],
+  "pt": [
+   "Ficus soatensis"
   ]
  },
  "Ficus superba": {
@@ -18403,6 +18656,29 @@
   "ko": [
    "돌무화과",
    "돌무화과나무"
+  ]
+ },
+ "Ficus tequendamae": {
+  "de": [
+   "Ficus tequendamae"
+  ],
+  "en": [
+   "Ficus tequendamae"
+  ],
+  "es": [
+   "Ficus tequendamae"
+  ],
+  "fr": [
+   "Ficus tequendamae"
+  ],
+  "it": [
+   "Ficus tequendamae"
+  ],
+  "nl": [
+   "Ficus tequendamae"
+  ],
+  "pt": [
+   "Ficus tequendamae"
   ]
  },
  "Ficus triangularis": {
@@ -18903,6 +19179,35 @@
   ],
   "de": [
    "Schmalblättrige Esche"
+  ]
+ },
+ "Fraxinus chinensis": {
+  "de": [
+   "Fraxinus chinensis"
+  ],
+  "en": [
+   "Chinese ash",
+   "Fraxinus chinensis"
+  ],
+  "es": [
+   "Fraxinus chinensis"
+  ],
+  "fr": [
+   "Fraxinus chinensis"
+  ],
+  "it": [
+   "Fraxinus chinensis"
+  ],
+  "ja": [
+   "コウリョウトネリコ"
+  ],
+  "nl": [
+   "Fraxinus chinensis"
+  ],
+  "pt": [
+   "Fraxinus chinensis",
+   "freixo-da-china",
+   "freixo-invernal"
   ]
  },
  "Fraxinus excelsior": {
@@ -21062,11 +21367,24 @@
   ]
  },
  "Ilex cornuta": {
+  "de": [
+   "Chinesische Stechpalme",
+   "Ilex cornuta"
+  ],
   "en": [
    "Chinese holly",
    "Horned Holly",
    "Ilex cornuta",
    "horned holly"
+  ],
+  "es": [
+   "Ilex cornuta"
+  ],
+  "fr": [
+   "Ilex cornuta"
+  ],
+  "it": [
+   "Ilex cornuta"
   ],
   "ja": [
    "シナヒイラギ",
@@ -21077,19 +21395,6 @@
   ],
   "ko": [
    "호랑가시나무"
-  ],
-  "de": [
-   "Chinesische Stechpalme",
-   "Ilex cornuta"
-  ],
-  "es": [
-   "Ilex cornuta"
-  ],
-  "fr": [
-   "Ilex cornuta"
-  ],
-  "it": [
-   "Ilex cornuta"
   ],
   "nl": [
    "Ilex cornuta"
@@ -21531,6 +21836,41 @@
   ],
   "pt": [
    "Juglans mandshurica"
+  ]
+ },
+ "Juglans neotropica": {
+  "de": [
+   "Juglans neotropica"
+  ],
+  "en": [
+   "Andean walnut",
+   "Juglans neotropica"
+  ],
+  "es": [
+   "Cedro Grande",
+   "Cedro Negro",
+   "Cedro negro",
+   "Cedro nogal",
+   "Juglans andina",
+   "Juglans colombiensis",
+   "Juglans equatoriensis",
+   "Juglans granatensis",
+   "Juglans honorei",
+   "Juglans neotropica",
+   "Nogal",
+   "Nogal bogotano"
+  ],
+  "fr": [
+   "Juglans neotropica"
+  ],
+  "it": [
+   "Juglans neotropica"
+  ],
+  "nl": [
+   "Juglans neotropica"
+  ],
+  "pt": [
+   "Juglans neotropica"
   ]
  },
  "Juglans nigra": {
@@ -24840,6 +25180,104 @@
    "망고"
   ]
  },
+ "Manilkara": {
+  "en": [
+   "Manilkara",
+   "manilkara"
+  ],
+  "pt": [
+   "Manilkara",
+   "Massaranduba"
+  ],
+  "es": [
+   "Achras",
+   "Manilkara",
+   "Sapota"
+  ],
+  "it": [
+   "Achras",
+   "Manilkara"
+  ],
+  "nl": [
+   "Achras",
+   "Manilkara"
+  ],
+  "ja": [
+   "サポジラ属",
+   "マニルカラ属"
+  ],
+  "de": [
+   "Manilkara"
+  ],
+  "fr": [
+   "Manilkara"
+  ]
+ },
+ "Manilkara zapota": {
+  "en": [
+   "Manilkara zapota",
+   "chicle",
+   "chico",
+   "chicozapote",
+   "naseberry",
+   "nispero",
+   "sapodilla",
+   "sapota",
+   "sapote"
+  ],
+  "fr": [
+   "Manilkara zapota",
+   "Sapotillier",
+   "sapotillier"
+  ],
+  "ja": [
+   "サポジラ"
+  ],
+  "de": [
+   "Breiapfel",
+   "Breiapfelbaum",
+   "Kaugummibaum",
+   "Manilkara zapota",
+   "Sapotillbaum",
+   "Sapotille",
+   "Sawo"
+  ],
+  "it": [
+   "Manilkara zapota",
+   "níspero",
+   "sapodilla",
+   "sapotiglia"
+  ],
+  "es": [
+   "Achras zapota",
+   "Chicle",
+   "Chicozapote",
+   "Chikoo",
+   "Manilkara zapota",
+   "Níspero",
+   "Sapota zapotilla",
+   "Ácana"
+  ],
+  "ko": [
+   "네이즈베리",
+   "니스페로",
+   "사포딜라",
+   "사포딜라나무",
+   "사포티야",
+   "작은사포테",
+   "치코사포테",
+   "치클레"
+  ],
+  "nl": [
+   "Kauwgomboom",
+   "Manilkara zapota",
+   "Sapodilla"
+  ],
+  "pt": [
+   "Manilkara zapota",
+   "Sapotizeiro"
+  ]
+ },
  "Markhamia": {
   "de": [
    "Markhamia"
@@ -24954,6 +25392,9 @@
   ]
  },
  "Melaleuca cajuputi": {
+  "de": [
+   "Melaleuca cajuputi"
+  ],
   "en": [
    "Melaleuca cajeputi",
    "Melaleuca cajuputi",
@@ -24963,9 +25404,6 @@
   ],
   "fr": [
    "Cajeput",
-   "Melaleuca cajuputi"
-  ],
-  "de": [
    "Melaleuca cajuputi"
   ],
   "es": [
@@ -26389,6 +26827,37 @@
    "Nageia nagi"
   ]
  },
+ "Neltuma": {
+  "de": [
+   "Neltuma"
+  ],
+  "en": [
+   "Neltuma"
+  ],
+  "es": [
+   "Neltuma"
+  ],
+  "fr": [
+   "Neltuma"
+  ],
+  "it": [
+   "Neltuma"
+  ],
+  "nl": [
+   "Neltuma"
+  ],
+  "pt": [
+   "Neltuma"
+  ]
+ },
+ "Neltuma alba": {
+  "en": [
+   "Neltuma alba",
+   "algarrobo blanco",
+   "ibopé",
+   "igopé"
+  ]
+ },
  "Nestegis": {
   "en": [
    "Nestegis",
@@ -26644,15 +27113,15 @@
   ]
  },
  "Nothofagus fusca": {
+  "de": [
+   "Nothofagus fusca"
+  ],
   "en": [
    "Nothofagus fusca",
    "red beech"
   ],
   "es": [
    "Haya roja de Nueva Zelanda",
-   "Nothofagus fusca"
-  ],
-  "de": [
    "Nothofagus fusca"
   ],
   "fr": [
@@ -27358,6 +27827,82 @@
    "スイバノキ"
   ]
  },
+ "Pachira": {
+  "ja": [
+   "パキラ"
+  ],
+  "en": [
+   "Pachira"
+  ],
+  "fr": [
+   "Pachira"
+  ],
+  "de": [
+   "Pachira"
+  ],
+  "es": [
+   "Pachira"
+  ],
+  "it": [
+   "Pachira"
+  ],
+  "ko": [
+   "파키라속"
+  ],
+  "nl": [
+   "Pachira"
+  ],
+  "pt": [
+   "Pachira"
+  ]
+ },
+ "Pachira aquatica": {
+  "en": [
+   "Guiana-chestnut",
+   "Money tree",
+   "Pachira aquatica"
+  ],
+  "ja": [
+   "カイエンナッツ",
+   "パキラ"
+  ],
+  "pt": [
+   "Castanha-do-maranhão",
+   "Castanheiro de guiana",
+   "Mamorana",
+   "Monguba",
+   "Munguba",
+   "Pachira aquatica"
+  ],
+  "de": [
+   "Glückskastanie",
+   "Pachira aquatica"
+  ],
+  "es": [
+   "Castaño de Guinea",
+   "Pachira aquatica"
+  ],
+  "fr": [
+   "Arbre à monnaie",
+   "Châtaignier de Guyane",
+   "Châtaignier de Malabar",
+   "Pachira aquatica"
+  ],
+  "nl": [
+   "Boscacao",
+   "Pachira aquatica",
+   "Sabanoot",
+   "Valse cacao",
+   "Wilde cacao",
+   "watercacao"
+  ],
+  "it": [
+   "Pachira aquatica"
+  ],
+  "ko": [
+   "파키라"
+  ]
+ },
  "Pachycereus": {
   "de": [
    "Anisocereus",
@@ -27707,6 +28252,66 @@
   ],
   "pt": [
    "Parrotia"
+  ]
+ },
+ "Paubrasilia": {
+  "de": [
+   "Paubrasilia"
+  ],
+  "en": [
+   "Paubrasilia"
+  ],
+  "es": [
+   "Paubrasilia"
+  ],
+  "fr": [
+   "Paubrasilia"
+  ],
+  "it": [
+   "Paubrasilia"
+  ],
+  "nl": [
+   "Paubrasilia"
+  ],
+  "pt": [
+   "Paubrasilia"
+  ],
+  "ja": [
+   "ブラジルボク属"
+  ]
+ },
+ "Paubrasilia echinata": {
+  "pt": [
+   "Pau-brasil",
+   "Paubrasilia echinata"
+  ],
+  "fr": [
+   "Bois de Pernambouc",
+   "Bois-brésil",
+   "Paubrasilia echinata"
+  ],
+  "ja": [
+   "Paubrasilia",
+   "Paubrasilia echinata",
+   "ブラジルボク"
+  ],
+  "de": [
+   "Paubrasilia echinata"
+  ],
+  "en": [
+   "Paubrasilia echinata"
+  ],
+  "es": [
+   "Paubrasilia echinata"
+  ],
+  "it": [
+   "Paubrasilia echinata"
+  ],
+  "ko": [
+   "브라질나무"
+  ],
+  "nl": [
+   "Paubrasilia echinata"
   ]
  },
  "Paulownia": {
@@ -28129,6 +28734,40 @@
   ],
   "ko": [
    "황벽나무"
+  ]
+ },
+ "Phillyrea": {
+  "de": [
+   "Phillyrea",
+   "Steinlinden"
+  ],
+  "es": [
+   "Phillyraea",
+   "Phillyrea",
+   "Philyrea",
+   "Phyllirea"
+  ],
+  "fr": [
+   "Filaria",
+   "Phillyrea"
+  ],
+  "it": [
+   "Fillirea",
+   "Filliree",
+   "Phillyrea",
+   "Phyllirea"
+  ],
+  "pt": [
+   "Phillyraea",
+   "Phillyrea",
+   "Philyrea",
+   "Phyllirea"
+  ],
+  "en": [
+   "Phillyrea"
+  ],
+  "nl": [
+   "Phillyrea"
   ]
  },
  "Phoenix": {
@@ -36134,6 +36773,30 @@
    "Quercus hartwissiana"
   ]
  },
+ "Quercus humboldtii": {
+  "de": [
+   "Quercus humboldtii"
+  ],
+  "en": [
+   "Quercus humboldtii"
+  ],
+  "es": [
+   "Erythrobalanus humboldtii",
+   "Quercus humboldtii"
+  ],
+  "fr": [
+   "Quercus humboldtii"
+  ],
+  "it": [
+   "Quercus humboldtii"
+  ],
+  "nl": [
+   "Quercus humboldtii"
+  ],
+  "pt": [
+   "Quercus humboldtii"
+  ]
+ },
  "Quercus ilex": {
   "es": [
    "Alsina",
@@ -36572,6 +37235,51 @@
   ],
   "pt": [
    "Quercus muehlenbergii"
+  ]
+ },
+ "Quercus myrsinifolia": {
+  "en": [
+   "Quercus myrsinifolia",
+   "bamboo-leaf oak"
+  ],
+  "ko": [
+   "가시나무"
+  ],
+  "ja": [
+   "シラカシ",
+   "白樫",
+   "白橿"
+  ],
+  "de": [
+   "Quercus myrsinaefolia",
+   "Quercus myrsinifolia"
+  ],
+  "es": [
+   "Cyclobalanopsis myrsinifolia",
+   "Cyclobalanopsis myrsinifolia var sacifolia",
+   "Cyclobalanopsis myrsinifolia var. sacifolia",
+   "Quercus myrsinaefolia",
+   "Quercus myrsinifolia",
+   "Quercus myrsinifolia var sacifolia",
+   "Quercus myrsinifolia var. sacifolia"
+  ],
+  "fr": [
+   "Chêne à feuilles de bambou",
+   "Chêne à feuilles de myrsine",
+   "Cyclobalanopsis myrsinifolia",
+   "Quercus myrsinaefolia",
+   "Quercus myrsinifolia"
+  ],
+  "it": [
+   "Quercus myrsinaefolia",
+   "Quercus myrsinifolia"
+  ],
+  "nl": [
+   "Quercus myrsinaefolia",
+   "Quercus myrsinifolia"
+  ],
+  "pt": [
+   "Quercus myrsinifolia"
   ]
  },
  "Quercus palustris": {
@@ -37461,6 +38169,60 @@
  "Quercus × turneri": {},
  "Quercus × viridis": {},
  "Quercus × warburgii": {},
+ "Retrophyllum": {
+  "de": [
+   "Retrophyllum"
+  ],
+  "en": [
+   "Retrophyllum"
+  ],
+  "es": [
+   "Retrophyllum"
+  ],
+  "fr": [
+   "Retrophyllum"
+  ],
+  "it": [
+   "Retrophyllum"
+  ],
+  "nl": [
+   "Retrophyllum"
+  ],
+  "pt": [
+   "Retrophyllum"
+  ]
+ },
+ "Retrophyllum rospigliosii": {
+  "de": [
+   "Retrophyllum rospigliosii"
+  ],
+  "en": [
+   "Retrophyllum rospigliosii"
+  ],
+  "es": [
+   "Diablo Fuerte",
+   "Pino Hayuelo",
+   "Pino Real",
+   "Pino Romero",
+   "Pino de Monte",
+   "Retrophyllum rospigliosii",
+   "Romerillo Fino",
+   "Romerillo Rojo",
+   "Saucecillo"
+  ],
+  "fr": [
+   "Retrophyllum rospigliosii"
+  ],
+  "it": [
+   "Retrophyllum rospigliosii"
+  ],
+  "nl": [
+   "Retrophyllum rospigliosii"
+  ],
+  "pt": [
+   "Retrophyllum rospigliosii"
+  ]
+ },
  "Rhamnus": {
   "de": [
    "Kreuzdorn",
@@ -40756,6 +41518,33 @@
    "Chichá-fedorento",
    "Sterculia foetida",
    "Xixá-fedorento"
+  ]
+ },
+ "Sterculia monosperma": {
+  "de": [
+   "Sterculia monosperma",
+   "Sterculia nobilis"
+  ],
+  "en": [
+   "Sterculia monosperma"
+  ],
+  "es": [
+   "Sterculia monosperma"
+  ],
+  "fr": [
+   "Sterculia monosperma"
+  ],
+  "it": [
+   "Sterculia monosperma"
+  ],
+  "ko": [
+   "스테르쿨리아 모노스페르마"
+  ],
+  "nl": [
+   "Sterculia monosperma"
+  ],
+  "pt": [
+   "Sterculia monosperma"
   ]
  },
  "Stereospermum": {

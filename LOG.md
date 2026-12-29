@@ -9,6 +9,15 @@
 - **Held back**: the two flamboyants on the bend at Nouville, because no crown shows at their point from the air. 13 other leads with the reason in the same file.
 - **Weak spots**: the register gives no girths and hardly any ages. The harbour banyan's story comes from a city booklet that names the street, not the register number; its photograph matches.
 
+## 2026-12-29 session: our first trees in Colombia, 28 of them
+
+- **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.
+- **The best three**: the ceiba of Palmar, which the town was built around and made natural heritage in November 2026; the Guacarí of San Marcos, a banyan 75 metres wide that a man planted for his wife; and El Nogal in Bogotá, a walnut of more than 200 years that gave a neighbourhood its name.
+- **Bogotá comes from the botanical garden's own register** (214 trees, CC BY 4.0, saved in data/registers/bogota-arbolado-patrimonial.json, no dots shown). It has heights and exact points, no girth and no age. More than half are palms, so we chose for height, story and place.
+- **One photograph**, the walking fig in Cali. Two more have an open licence and were too poor to use: the redwood of Sonsón (against the light) and the Guacarí (heavily filtered).
+- **Least certain**: the Tamarindo Histórico in Villa del Rosario (no recent sign of life beyond newspapers), the Caracolí (pin on the stream it stands by, not on the tree) and which cedar at the Quinta de Bolívar is the one Bolívar is said to have planted. All three are marked for checking.
+- **Left out, kept as leads**: the Palo del Ahorcado, the best story in Bogotá, burnt in February 2026 with no sign of life since April; trees inside ministries, clubs and housing blocks; the 420-year-old ceiba of San Fernando in Cali, whose exact place we could not find.
+
 ## 2026-12-29 session: Recife and its baobabs, 14 new trees in the north-east of Brazil
 
 - **In the app after the next deploy, no web pages**: ten trees in Recife, two in Ipojuca (near Porto de Galinhas), one in Olinda and one in Cabo de Santo Agostinho. Ten are baobabs.

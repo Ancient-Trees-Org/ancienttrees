@@ -71,6 +71,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "barcelona-ail": { name: "Arbres d'interès local", attribution: "Ajuntament de Barcelona", licence: "CC BY 4.0" },
   "bayern-naturdenkmale": { name: "Naturdenkmale in Bayern", attribution: "Datenquelle: Bayerisches Landesamt für Umwelt, www.lfu.bayern.de", licence: "CC BY 4.0" },
   "berlin-naturdenkmale": { name: "Naturdenkmale in Berlin", attribution: "Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt", licence: "Datenlizenz Deutschland Zero 2.0" },
+  "bogota-arbolado-patrimonial": { name: "Arbolado patrimonial de Bogotá, the heritage trees of Bogotá", attribution: "Jardín Botánico de Bogotá José Celestino Mutis", licence: "CC BY 4.0" },
   "bordeaux-metropole-remarquables": { name: "Patrimoine arboré de Bordeaux Métropole", attribution: "Bordeaux Métropole", licence: "Licence Ouverte (Etalab)" },
   "brisbane-significant-landscape-trees": { name: "Significant landscape trees, City Plan 2014", attribution: "Brisbane City Council", licence: "CC BY 4.0" },
   "brussels-arbres-remarquables": { name: "Remarkable trees of Brussels", attribution: "heritage.brussels", licence: "CC BY 4.0" },

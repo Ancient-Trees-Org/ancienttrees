@@ -681,6 +681,12 @@
    "seen": "2026-12-29",
    "cost": "1 minute",
    "workaround": "web.archive.org holds the PDFs; download in the background with a long timeout, they are 10 MB and more."
+  },
+  "catalogo.idpc.gov.co": {
+   "host": "catalogo.idpc.gov.co",
+   "what": "hangs; curl gets no PDF even at 540 s",
+   "workaround": "Bogotá's heritage-tree book. Use the botanical garden's register on geoportal.jbb.gov.co and its documents on jbb.gov.co.",
+   "date": "2026-12-29"
   }
  }
 }

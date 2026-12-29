@@ -531,6 +531,26 @@
    }
   },
   {
+   "common": "Andean Cedar",
+   "latin": "Cedrela montana"
+  },
+  {
+   "common": "Andean Oak",
+   "latin": "Quercus humboldtii"
+  },
+  {
+   "common": "Andean Walnut",
+   "latin": "Juglans neotropica",
+   "names": {
+    "es": [
+     "Cedro Grande",
+     "Cedro Negro",
+     "Cedro nogal",
+     "Nogal"
+    ]
+   }
+  },
+  {
    "common": "Apple",
    "latin": "Malus domestica",
    "names": {
@@ -1168,6 +1188,31 @@
    "shown": {
     "nl": "Balsempopulier",
     "de": "Balsam-Pappel"
+   }
+  },
+  {
+   "common": "Bamboo-leaved Oak",
+   "latin": "Quercus myrsinifolia",
+   "names": {
+    "en": [
+     "bamboo-leaf oak"
+    ],
+    "fr": [
+     "Chêne à feuilles de bambou",
+     "Chêne à feuilles de myrsine"
+    ],
+    "ja": [
+     "シラカシ",
+     "白樫",
+     "白橿"
+    ],
+    "ko": [
+     "가시나무"
+    ]
+   },
+   "shown": {
+    "ja": "シラカシ",
+    "ko": "가시나무"
    }
   },
   {
@@ -3162,6 +3207,15 @@
    }
   },
   {
+   "common": "Canary Tamarisk",
+   "latin": "Tamarix canariensis",
+   "names": {
+    "en": [
+     "Canary Island tamarisk"
+    ]
+   }
+  },
+  {
    "common": "Candlenut",
    "latin": "Aleurites moluccanus",
    "names": {
@@ -3599,6 +3653,10 @@
    }
   },
   {
+   "common": "Caucho Sabanero",
+   "latin": "Ficus soatensis"
+  },
+  {
    "common": "Cedar",
    "latin": "Cedrus sp.",
    "names": {
@@ -3970,6 +4028,26 @@
    "shown": {
     "nl": "Platycladus",
     "es": "Platycladus"
+   }
+  },
+  {
+   "common": "Chinese Ash",
+   "latin": "Fraxinus chinensis",
+   "names": {
+    "de": [
+     "Chinesische Esche"
+    ],
+    "pt": [
+     "freixo-da-china",
+     "freixo-invernal"
+    ],
+    "ja": [
+     "コウリョウトネリコ"
+    ]
+   },
+   "shown": {
+    "de": "Chinesische Esche",
+    "ja": "シナトネリコ"
    }
   },
   {
@@ -5401,21 +5479,13 @@
    "latin": "Erythrina corallodendron",
    "names": {
     "en": [
-     "coral erythrina",
-     "brazilian coral tree"
+     "coral erythrina"
     ],
     "de": [
      "Echter Korallenbaum"
     ],
     "es": [
-     "Árbol del coral",
-     "Corallodendron falcatum"
-    ],
-    "pt": [
-     "Bico-de-papagaio",
-     "Corticeira-da-Serra",
-     "Flor-de-coral",
-     "Mulungu"
+     "Árbol del coral"
     ]
    },
    "shown": {
@@ -7489,7 +7559,7 @@
   },
   {
    "common": "Fern-leaved Beech",
-   "latin": "Fagus sylvatica f. asplenifolia",
+   "latin": "Fagus sylvatica 'Laciniata'",
    "names": {
     "en": [
      "European Beech"
@@ -7536,9 +7606,7 @@
     ]
    },
    "shown": {
-    "de": "Farnblättrige Buche",
-    "it": "Faggio a foglie di felce",
-    "ko": "고사리잎너도밤나무"
+    "de": "Farnblättrige Buche"
    }
   },
   {
@@ -8538,6 +8606,45 @@
    }
   },
   {
+   "common": "Greek Fir",
+   "latin": "Abies cephalonica",
+   "names": {
+    "en": [
+     "Meyer's dwarf"
+    ],
+    "nl": [
+     "Griekse zilverspar"
+    ],
+    "de": [
+     "Griechische Tanne",
+     "Kefalonische Tanne"
+    ],
+    "es": [
+     "Abeto de Cefalonia",
+     "Abeto griego"
+    ],
+    "it": [
+     "abete greco",
+     "abeti greci"
+    ],
+    "fr": [
+     "Sapin de Cephalonie"
+    ],
+    "ja": [
+     "ギリシャモミ"
+    ],
+    "ko": [
+     "그리스전나무"
+    ]
+   },
+   "shown": {
+    "nl": "Griekse zilverspar",
+    "de": "Griechische Tanne",
+    "fr": "Sapin de Céphalonie",
+    "ko": "그리스전나무"
+   }
+  },
+  {
    "common": "Greek Strawberry Tree",
    "latin": "Arbutus andrachne",
    "names": {
@@ -9004,6 +9111,16 @@
     ],
     "ko": [
      "올벚나무"
+    ]
+   }
+  },
+  {
+   "common": "Higueron",
+   "latin": "Ficus luschnathiana",
+   "names": {
+    "es": [
+     "Ibapoy",
+     "Urostigma luschnathianum"
     ]
    }
   },
@@ -10285,6 +10402,54 @@
    }
   },
   {
+   "common": "Japanese Cherry",
+   "latin": "Prunus serrulata 'Kanzan'",
+   "names": {
+    "en": [
+     "East Asian cherry",
+     "Japanese flowering cherry",
+     "Oriental Cherry",
+     "hill cherry"
+    ],
+    "nl": [
+     "Japanse kers",
+     "Japanse kerselaar",
+     "Japanse sierkers"
+    ],
+    "de": [
+     "Blütenkirsche",
+     "Japanische Blütenkirsche",
+     "Japanische Zierkirsche",
+     "Orientalische Kirsche"
+    ],
+    "es": [
+     "Cerezo japonés"
+    ],
+    "it": [
+     "Sakura"
+    ],
+    "fr": [
+     "Cerisier des collines",
+     "Cerisier du Japon",
+     "Cerisier à fleurs du Japon",
+     "Cerisier à fleurs japonais"
+    ],
+    "pt": [
+     "cereja-japonesa",
+     "cerejeira do Japão",
+     "cerejeira-do-Japão",
+     "sakura"
+    ],
+    "ja": [
+     "サトザクラ",
+     "桜"
+    ],
+    "ko": [
+     "꽃벚나무"
+    ]
+   }
+  },
+  {
    "common": "Japanese Chestnut",
    "latin": "Castanea crenata",
    "names": {
@@ -11088,6 +11253,27 @@
     "fr": "Jujubier commun",
     "ja": "ナツメ",
     "ko": "대추나무"
+   }
+  },
+  {
+   "common": "Jujuy Coral Tree",
+   "latin": "Erythrina falcata",
+   "names": {
+    "en": [
+     "brazilian coral tree"
+    ],
+    "es": [
+     "Corallodendron falcatum"
+    ],
+    "pt": [
+     "Bico-de-papagaio",
+     "Corticeira-da-Serra",
+     "Flor-de-coral",
+     "Mulungu"
+    ]
+   },
+   "shown": {
+    "pt": "Corticeira-da-Serra"
    }
   },
   {
@@ -12214,6 +12400,41 @@
    }
   },
   {
+   "common": "Macedonian Pine",
+   "latin": "Pinus peuce",
+   "names": {
+    "nl": [
+     "Balkanden",
+     "Macedonische den"
+    ],
+    "de": [
+     "Mazedonien-Kiefer",
+     "Rumelische Kiefer",
+     "Rumelische Weymouthskiefer"
+    ],
+    "es": [
+     "Pino de Macedonia",
+     "Pino macedonio"
+    ],
+    "fr": [
+     "Pin de Macedoine"
+    ],
+    "pt": [
+     "Pinheiro-da-Macedónia",
+     "Pinheiro-dos-bálcãs"
+    ],
+    "ja": [
+     "マケドニアマツ"
+    ]
+   },
+   "shown": {
+    "nl": "Macedonische den",
+    "de": "Rumelische Kiefer",
+    "fr": "Pin de Macédoine",
+    "pt": "Pinheiro-da-macedónia"
+   }
+  },
+  {
    "common": "Madras Thorn",
    "latin": "Pithecellobium dulce",
    "names": {
@@ -12429,6 +12650,30 @@
    },
    "shown": {
     "ja": "ハマザクロ"
+   }
+  },
+  {
+   "common": "Manna Gum",
+   "latin": "Eucalyptus viminalis",
+   "names": {
+    "en": [
+     "ribbon gum",
+     "white gum"
+    ],
+    "nl": [
+     "Suikereucalyptus"
+    ],
+    "de": [
+     "Rutenförmiger Eukalyptus"
+    ],
+    "ja": [
+     "ビミナリスユーカリ",
+     "リボンガム"
+    ]
+   },
+   "shown": {
+    "nl": "Suikereucalyptus",
+    "de": "Rutenförmiger Eukalyptus"
    }
   },
   {
@@ -12687,6 +12932,15 @@
     ],
     "ja": [
      "プロソピス属"
+    ]
+   }
+  },
+  {
+   "common": "Messmate Stringybark",
+   "latin": "Eucalyptus obliqua",
+   "names": {
+    "en": [
+     "brown top"
     ]
    }
   },
@@ -14844,6 +15098,18 @@
    }
   },
   {
+   "common": "Pacara Earpod Tree",
+   "latin": "Enterolobium contortisiliquum",
+   "names": {
+    "es": [
+     "Feuillea contortisiliqua",
+     "Mimosa contortisiliqua",
+     "Oreja de negro",
+     "Timbo"
+    ]
+   }
+  },
+  {
    "common": "Pacific Banyan",
    "latin": "Ficus prolixa",
    "names": {
@@ -15071,43 +15337,41 @@
   },
   {
    "common": "Pear",
-   "latin": "Pyrus communis or Pyrus pyraster, sources disagree",
+   "latin": "Pyrus sp.",
    "names": {
     "en": [
-     "Common Pear",
-     "European Pear",
-     "wild pear"
+     "pear genus",
+     "pear tree",
+     "pear trees"
     ],
     "nl": [
      "Peer"
     ],
     "de": [
-     "Kulturbirne",
-     "Birnbaum",
-     "Birne",
-     "Gartenbirnbaum"
+     "Birnen"
     ],
-    "es": [
-     "Crataegus excelsa",
-     "Pera Europea",
-     "Peral",
-     "Peral comun"
+    "it": [
+     "pero"
     ],
     "fr": [
-     "Poirier commun",
-     "poirier",
-     "poirier cultivé"
+     "poiriers"
+    ],
+    "pt": [
+     "pera"
     ],
     "ja": [
-     "セイヨウナシ",
-     "洋なし",
-     "洋ナシ",
-     "洋梨"
+     "ナシ属"
     ],
     "ko": [
-     "서양배",
-     "서양배나무"
+     "배나무속"
     ]
+   },
+   "shown": {
+    "nl": "Peer",
+    "de": "Birnen",
+    "pt": "Pera",
+    "ja": "ナシ属",
+    "ko": "배나무속"
    }
   },
   {
@@ -15393,6 +15657,36 @@
    }
   },
   {
+   "common": "Phillyrea",
+   "latin": "Phillyrea sp.",
+   "names": {
+    "de": [
+     "Steinlinden"
+    ],
+    "es": [
+     "Phillyraea",
+     "Philyrea",
+     "Phyllirea"
+    ],
+    "it": [
+     "Fillirea",
+     "Filliree",
+     "Phyllirea"
+    ],
+    "fr": [
+     "Filaria"
+    ],
+    "pt": [
+     "Phillyraea",
+     "Philyrea",
+     "Phyllirea"
+    ]
+   },
+   "shown": {
+    "de": "Steinlinden"
+   }
+  },
+  {
    "common": "Phoenician Juniper",
    "latin": "Juniperus phoenicea",
    "names": {
@@ -15607,6 +15901,18 @@
    },
    "shown": {
     "ja": "キダチベニノウゼン"
+   }
+  },
+  {
+   "common": "Pino Romerón",
+   "latin": "Retrophyllum rospigliosii",
+   "names": {
+    "es": [
+     "Diablo Fuerte",
+     "Pino Hayuelo",
+     "Pino Real",
+     "Pino Romero"
+    ]
    }
   },
   {
@@ -16013,6 +16319,43 @@
    }
   },
   {
+   "common": "Prickly Juniper",
+   "latin": "Juniperus oxycedrus",
+   "names": {
+    "en": [
+     "cade juniper"
+    ],
+    "nl": [
+     "Stekelige jeneverbes"
+    ],
+    "de": [
+     "Stech-Wacholder"
+    ],
+    "es": [
+     "Enebro de Bajas Rochas",
+     "Kade"
+    ],
+    "fr": [
+     "Genévrier cade",
+     "Genévrier epineux",
+     "Oxycèdre"
+    ],
+    "pt": [
+     "Cedro-de-espanha",
+     "zimbro"
+    ],
+    "ja": [
+     "ケードネズ"
+    ]
+   },
+   "shown": {
+    "nl": "Stekelige jeneverbes",
+    "de": "Stech-Wacholder",
+    "pt": "Cedro-de-espanha",
+    "ja": "ケードネズ"
+   }
+  },
+  {
    "common": "Prickly Paperbark",
    "latin": "Melaleuca styphelioides",
    "names": {
@@ -16244,6 +16587,34 @@
    },
    "shown": {
     "ko": "퀸즐랜드카우리소나무"
+   }
+  },
+  {
+   "common": "Quindío Wax Palm",
+   "latin": "Ceroxylon quindiuense",
+   "names": {
+    "en": [
+     "Wax palm"
+    ],
+    "de": [
+     "Quindio-Wachspalme",
+     "Quindiu-Wachspalme"
+    ],
+    "es": [
+     "Klopstockia quindiuensis",
+     "Palma de cera",
+     "Palma de cera del Quindío"
+    ],
+    "fr": [
+     "Palmier à cire du Quindío"
+    ],
+    "ja": [
+     "キンディオワックスヤシ",
+     "ケロクシロン・クインディウエンセ"
+    ]
+   },
+   "shown": {
+    "de": "Quindio-Wachspalme"
    }
   },
   {
@@ -17403,18 +17774,6 @@
     "nl": "Scharlaken eik",
     "de": "Scharlach-Eiche",
     "fr": "Chêne écarlate"
-   }
-  },
-  {
-   "common": "Scarlet Sterculia",
-   "latin": "Sterculia coccinea",
-   "names": {
-    "es": [
-     "Esterculia escarlata"
-    ]
-   },
-   "shown": {
-    "es": "Esterculia escarlata"
    }
   },
   {
@@ -19110,6 +19469,18 @@
    }
   },
   {
+   "common": "Sterculia",
+   "latin": "Sterculia monosperma",
+   "names": {
+    "ko": [
+     "스테르쿨리아 모노스페르마"
+    ]
+   },
+   "shown": {
+    "ko": "스테르쿨리아 모노스페르마"
+   }
+  },
+  {
    "common": "Stewartia",
    "latin": "Stewartia sp.",
    "names": {
@@ -20012,6 +20383,10 @@
     "ja": "ネズ",
     "ko": "노간주나무"
    }
+  },
+  {
+   "common": "Tequendama Fig",
+   "latin": "Ficus tequendamae"
   },
   {
    "common": "Terap Nasi",
@@ -21538,6 +21913,17 @@
    }
   },
   {
+   "common": "White Algarrobo",
+   "latin": "Neltuma alba",
+   "names": {
+    "en": [
+     "algarrobo blanco",
+     "ibopé",
+     "igopé"
+    ]
+   }
+  },
+  {
    "common": "White Ash",
    "latin": "Fraxinus americana",
    "names": {
@@ -21932,6 +22318,17 @@
    }
   },
   {
+   "common": "Wild Cashew",
+   "latin": "Anacardium excelsum",
+   "names": {
+    "es": [
+     "Espave",
+     "Mijao",
+     "Rhinocarpus excelsa"
+    ]
+   }
+  },
+  {
    "common": "Wild Cherry",
    "latin": "Prunus avium",
    "names": {
@@ -22229,6 +22626,17 @@
     "pt": "Salgueiro",
     "ja": "ヤナギ",
     "ko": "버드나무"
+   }
+  },
+  {
+   "common": "Willow Myrtle",
+   "latin": "Agonis flexuosa",
+   "names": {
+    "es": [
+     "Leptospermum flexuosum",
+     "Leptospermum glomeratum",
+     "Leptospermum resiniferum"
+    ]
    }
   },
   {
@@ -22571,46 +22979,6 @@
      "Marmolado del bosque",
      "Martiusella imperialis"
     ]
-   }
-  },
-  {
-   "common": "Greek Fir",
-   "latin": "Abies cephalonica",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Meyer's dwarf"
-    ],
-    "nl": [
-     "Griekse zilverspar"
-    ],
-    "de": [
-     "Griechische Tanne",
-     "Kefalonische Tanne"
-    ],
-    "es": [
-     "Abeto de Cefalonia",
-     "Abeto griego"
-    ],
-    "it": [
-     "abete greco",
-     "abeti greci"
-    ],
-    "fr": [
-     "Sapin de Cephalonie"
-    ],
-    "ja": [
-     "ギリシャモミ"
-    ],
-    "ko": [
-     "그리스전나무"
-    ]
-   },
-   "shown": {
-    "nl": "Griekse zilverspar",
-    "de": "Griechische Tanne",
-    "fr": "Sapin de Céphalonie",
-    "ko": "그리스전나무"
    }
   },
   {
@@ -23055,18 +23423,6 @@
    }
   },
   {
-   "common": "Peppermint Tree",
-   "latin": "Agonis flexuosa",
-   "mapped": false,
-   "names": {
-    "es": [
-     "Leptospermum flexuosum",
-     "Leptospermum glomeratum",
-     "Leptospermum resiniferum"
-    ]
-   }
-  },
-  {
    "common": "Rain tree",
    "latin": "Albizia saman",
    "mapped": false,
@@ -23204,6 +23560,11 @@
     "nl": "Zwampzuurzak",
     "pt": "Araticum-do-brejo"
    }
+  },
+  {
+   "common": "Pau-de-jangada",
+   "latin": "Apeiba tibourbou",
+   "mapped": false
   },
   {
    "common": "Barbusano",
@@ -24616,22 +24977,6 @@
    }
   },
   {
-   "common": "Ear Pod Tree",
-   "latin": "Enterolobium contortisiliquum",
-   "mapped": false,
-   "names": {
-    "en": [
-     "pacara earpod tree"
-    ],
-    "es": [
-     "Feuillea contortisiliqua",
-     "Mimosa contortisiliqua",
-     "Oreja de negro",
-     "Timbo"
-    ]
-   }
-  },
-  {
    "common": "Bronze Loquat",
    "latin": "Eriobotrya deflexa",
    "mapped": false
@@ -24738,17 +25083,6 @@
    "common": "Nichol'S Willowleafed Peppermint",
    "latin": "Eucalyptus nicholii",
    "mapped": false
-  },
-  {
-   "common": "Eucalyptus collection",
-   "latin": "Eucalyptus obliqua",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Messmate Stringybark",
-     "brown top"
-    ]
-   }
   },
   {
    "common": "Sydney Blue Gum",
@@ -25293,44 +25627,6 @@
    }
   },
   {
-   "common": "Cade Juniper",
-   "latin": "Juniperus oxycedrus",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Prickly Juniper"
-    ],
-    "nl": [
-     "Stekelige jeneverbes"
-    ],
-    "de": [
-     "Stech-Wacholder"
-    ],
-    "es": [
-     "Enebro de Bajas Rochas",
-     "Kade"
-    ],
-    "fr": [
-     "Genévrier cade",
-     "Genévrier epineux",
-     "Oxycèdre"
-    ],
-    "pt": [
-     "Cedro-de-espanha",
-     "zimbro"
-    ],
-    "ja": [
-     "ケードネズ"
-    ]
-   },
-   "shown": {
-    "nl": "Stekelige jeneverbes",
-    "de": "Stech-Wacholder",
-    "pt": "Cedro-de-espanha",
-    "ja": "ケードネズ"
-   }
-  },
-  {
    "common": "Flamegold",
    "latin": "Koelreuteria elegans",
    "mapped": false,
@@ -25751,6 +26047,60 @@
    }
   },
   {
+   "common": "Sapodilla",
+   "latin": "Manilkara zapota",
+   "mapped": false,
+   "names": {
+    "en": [
+     "chicle",
+     "chico",
+     "chicozapote",
+     "naseberry"
+    ],
+    "nl": [
+     "Kauwgomboom"
+    ],
+    "de": [
+     "Breiapfel",
+     "Breiapfelbaum",
+     "Kaugummibaum",
+     "Sapotillbaum"
+    ],
+    "es": [
+     "Chicle",
+     "Chicozapote",
+     "Chikoo",
+     "Níspero"
+    ],
+    "it": [
+     "níspero",
+     "sapotiglia"
+    ],
+    "fr": [
+     "Sapotillier"
+    ],
+    "pt": [
+     "Sapotizeiro"
+    ],
+    "ja": [
+     "サポジラ"
+    ],
+    "ko": [
+     "네이즈베리",
+     "니스페로",
+     "사포딜라",
+     "사포딜라나무"
+    ]
+   },
+   "shown": {
+    "de": "Breiapfelbaum",
+    "fr": "Sapotillier",
+    "pt": "Sapotizeiro",
+    "ja": "サポジラ",
+    "ko": "사포딜라"
+   }
+  },
+  {
    "common": "Gold Markhamia",
    "latin": "Markhamia lutea",
    "mapped": false,
@@ -26076,6 +26426,51 @@
    }
   },
   {
+   "common": "Malabar Chestnut",
+   "latin": "Pachira aquatica",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Guiana-chestnut",
+     "Money tree"
+    ],
+    "nl": [
+     "Boscacao",
+     "Sabanoot",
+     "Valse cacao",
+     "Wilde cacao"
+    ],
+    "de": [
+     "Glückskastanie"
+    ],
+    "es": [
+     "Castaño de Guinea"
+    ],
+    "fr": [
+     "Arbre à monnaie",
+     "Châtaignier de Guyane",
+     "Châtaignier de Malabar"
+    ],
+    "pt": [
+     "Castanha-do-maranhão",
+     "Castanheiro de guiana",
+     "Mamorana",
+     "Monguba"
+    ],
+    "ja": [
+     "カイエンナッツ",
+     "パキラ"
+    ],
+    "ko": [
+     "파키라"
+    ]
+   },
+   "shown": {
+    "nl": "Watercacao",
+    "ko": "파키라"
+   }
+  },
+  {
    "common": "Palm, Madagascar / Club foot",
    "latin": "Pachypodium rutenbergianum",
    "mapped": false
@@ -26084,6 +26479,36 @@
    "common": "Mochocho / Msavia",
    "latin": "Pachystela msolo",
    "mapped": false
+  },
+  {
+   "common": "Brazilwood",
+   "latin": "Paubrasilia echinata",
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Brazielboom"
+    ],
+    "fr": [
+     "Bois de Pernambouc",
+     "Bois-brésil"
+    ],
+    "pt": [
+     "Pau-brasil"
+    ],
+    "ja": [
+     "Paubrasilia",
+     "ブラジルボク"
+    ],
+    "ko": [
+     "브라질나무"
+    ]
+   },
+   "shown": {
+    "nl": "Brazielboom",
+    "fr": "Pernambouc",
+    "ja": "ブラジルボク",
+    "ko": "브라질나무"
+   }
   },
   {
    "common": "Parrotia persica",
@@ -26335,45 +26760,6 @@
     "fr": "Pin des marais",
     "ja": "ダイオウマツ",
     "ko": "대왕소나무"
-   }
-  },
-  {
-   "common": "Balkan Pine",
-   "latin": "Pinus peuce",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Macedonian Pine"
-    ],
-    "nl": [
-     "Balkanden",
-     "Macedonische den"
-    ],
-    "de": [
-     "Mazedonien-Kiefer",
-     "Rumelische Kiefer",
-     "Rumelische Weymouthskiefer"
-    ],
-    "es": [
-     "Pino de Macedonia",
-     "Pino macedonio"
-    ],
-    "fr": [
-     "Pin de Macedoine"
-    ],
-    "pt": [
-     "Pinheiro-da-Macedónia",
-     "Pinheiro-dos-bálcãs"
-    ],
-    "ja": [
-     "マケドニアマツ"
-    ]
-   },
-   "shown": {
-    "nl": "Macedonische den",
-    "de": "Rumelische Kiefer",
-    "fr": "Pin de Macédoine",
-    "pt": "Pinheiro-da-macedónia"
    }
   },
   {
@@ -27010,60 +27396,6 @@
    "shown": {
     "ja": "オオヤマザクラ",
     "ko": "산벚나무"
-   }
-  },
-  {
-   "common": "Japanese Flowering Cherry",
-   "latin": "Prunus serrulata",
-   "mapped": false,
-   "names": {
-    "en": [
-     "East Asian cherry",
-     "Japanese cherry",
-     "Oriental Cherry",
-     "hill cherry"
-    ],
-    "nl": [
-     "Japanse kers",
-     "Japanse kerselaar",
-     "Japanse sierkers"
-    ],
-    "de": [
-     "Blütenkirsche",
-     "Japanische Blütenkirsche",
-     "Japanische Zierkirsche",
-     "Orientalische Kirsche"
-    ],
-    "es": [
-     "Cerezo japonés"
-    ],
-    "it": [
-     "Sakura"
-    ],
-    "fr": [
-     "Cerisier des collines",
-     "Cerisier du Japon",
-     "Cerisier à fleurs du Japon",
-     "Cerisier à fleurs japonais"
-    ],
-    "pt": [
-     "cereja-japonesa",
-     "cerejeira do Japão",
-     "cerejeira-do-Japão",
-     "sakura"
-    ],
-    "ja": [
-     "サトザクラ",
-     "桜"
-    ],
-    "ko": [
-     "꽃벚나무"
-    ]
-   },
-   "shown": {
-    "nl": "Japanse sierkers",
-    "de": "Japanische Blütenkirsche",
-    "ja": "サトザクラ"
    }
   },
   {
@@ -27998,11 +28330,10 @@
   },
   {
    "common": "Tamarisk",
-   "latin": "Tamarix canariensis",
+   "latin": "Tamarix chinensis",
    "mapped": false,
    "names": {
     "en": [
-     "Canary Island tamarisk",
      "five-stamen tamarisk"
     ],
     "ja": [
@@ -28011,6 +28342,10 @@
     "ko": [
      "위성류"
     ]
+   },
+   "shown": {
+    "ja": "ギョリュウ",
+    "ko": "위성류"
    }
   },
   {

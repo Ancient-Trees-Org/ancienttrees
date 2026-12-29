@@ -1,0 +1,128 @@
+{
+  "city": "Medellín",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Medellín grew from a small town to a big city around a few trees that were left standing. The ceiba on Avenida La Playa was planted in 1857 and is the one the city calls its oldest. Two ceibas planted by the Jesuits in 1875 stand on the Plazuela San Ignacio, a few streets away. In Robledo, on the other side of the valley, an earpod tree leans on two metal legs opposite an old bar.",
+  "meta_description": "Three old trees of Medellín: the ceiba planted in 1857 on Avenida La Playa, the ceiba of San Ignacio and the earpod tree on crutches.",
+  "question_meta": "Three old trees of Medellín: the ceiba planted in 1857 on Avenida La Playa, the ceiba of San Ignacio and the earpod tree on crutches.",
+  "question_answer": "The oldest tree in Medellín with a known planting date is the ceiba of Avenida La Playa, planted in 1857.",
+  "question_context": "Medellín protects 697 single trees as heritage. In 2025 the city put up a plaque at the ceiba of Avenida La Playa and held a birthday for it, its 168th. The merchant who is said to have planted it, Gabriel Echeverri, also planted much of the early greenery of the centre.\n\nThe ceibas of San Ignacio turned 150 in the same year. The Jesuits had come back to the square after a time in which General José María Córdova used the place as a trench. They planted a ceiba on each side, two royal palms in front of the church and an earpod tree.\n\nThe earpod tree of Robledo was adopted by the family of the shop across the road, and a tin sign beside it says so. Parrots and parakeets live in its crown. The city has propped up several old trees with metal arms so that they need not be felled, and this is one of them. The two ceibas are a short walk from each other in the centre.",
+  "faq": [
+    {
+      "q": "Where is the oldest tree in Medellín?",
+      "a": "On Avenida La Playa, Calle 51, in front of the Casa Barrientos."
+    },
+    {
+      "q": "Are the trees free to visit?",
+      "a": "Yes. All three stand in public streets and squares."
+    },
+    {
+      "q": "Why does the tree in Robledo have metal legs?",
+      "a": "The city's environment department put a ring around the trunk and anchored it to the ground, so the old tree would not have to be felled."
+    }
+  ],
+  "hero_tree_id": "med_001",
+  "oldest_tree_id": "med_001",
+  "trees": [
+    {
+      "id": "med_001",
+      "name": "The Ceiba of Avenida La Playa",
+      "species": "Kapok (Ceiba pentandra)",
+      "age_estimate": "planted in 1857",
+      "age_min": 168,
+      "age_max": 170,
+      "age_basis": "source",
+      "height_m": 25,
+      "location": {
+        "address": "Calle 51, in front of the Casa Barrientos, Medellín, Colombia",
+        "latitude": 6.2489,
+        "longitude": -75.5641,
+        "neighbourhood": "La Candelaria"
+      },
+      "story": "The city of Medellín calls this its oldest tree. The merchant Gabriel Echeverri brought plants up from the Cauca canyon, and he is said to have planted the ceiba in 1857, on the bank of the Santa Elena stream. Four busts stand around it. Three are of women who led the way in psychiatry, in women's rights and in the vote for women, and one is of the murdered journalist Guillermo Cano.",
+      "how_to_recognise": "You can recognise it by the thick grey trunk and the four busts around it. It stands on Avenida La Playa, in front of the Casa Barrientos.",
+      "verified_sources": [
+        "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-celebra-los-168-anos-de-su-arbol-mas-antiguo-una-ceiba-en-la-playa-que-es-huella-viva-de-la-historia-de-la-ciudad/",
+        "https://www.medellin.gov.co/es/sala-de-prensa/noticias/sabe-usted-donde-esta-ubicado-el-arbol-patrimonial-mas-antiguo-de-medellin/"
+      ],
+      "access": "Free. On the avenue.",
+      "location_precision": "approximate",
+      "pin_source": "The large crown in front of the Casa Barrientos on the aerial photograph.",
+      "verify_notes": "The city marked its 168th birthday in 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "med_002",
+      "name": "The Ceiba of San Ignacio",
+      "species": "Kapok (Ceiba pentandra)",
+      "age_estimate": "planted in 1875",
+      "age_min": 151,
+      "age_max": 151,
+      "age_basis": "source",
+      "location": {
+        "address": "Plazuela San Ignacio, Medellín, Colombia",
+        "latitude": 6.24589,
+        "longitude": -75.56468,
+        "neighbourhood": "La Candelaria"
+      },
+      "story": "The story goes that people were executed by firing squad against this ceiba. Foresters have proposed scanning the trunk to see whether there is lead inside. The tree is one of two ceibas the Jesuits planted on the square in 1875, together with two royal palms and an earpod tree.",
+      "how_to_recognise": "You can recognise it by the swollen grey trunk and wide crown. Of the two ceibas on the square, it is the one on the side of Calle Ayacucho.",
+      "verified_sources": [
+        "https://www.elcolombiano.com/medellin/arboles-de-san-ignacio-cumplen-150-esta-es-su-historia-FD27246928"
+      ],
+      "access": "Free. On a public square.",
+      "location_precision": "approximate",
+      "pin_source": "A large crown on the Ayacucho side of the square on the aerial photograph.",
+      "verify_notes": "El Colombiano, 2025, at the 150th birthday of the trees.",
+      "location_site": {
+        "name": "Plazuela San Ignacio",
+        "radius_m": 50
+      },
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "med_003",
+      "name": "The Earpod Tree of Robledo",
+      "species": "Earpod Tree (Enterolobium cyclocarpum)",
+      "age_estimate": "about 160 years",
+      "age_min": 150,
+      "age_max": 170,
+      "age_basis": "source",
+      "location": {
+        "address": "Carrera 84, opposite El Jordán, Robledo, Medellín, Colombia",
+        "latitude": 6.2749,
+        "longitude": -75.5955,
+        "neighbourhood": "Robledo"
+      },
+      "story": "This tree walks with two crutches. The city put an iron ring around its trunk and anchored it to the ground with two metal legs. It was already tall when the bar El Jordán opened across the road in 1891. Years ago a bus loaded with blackberries and strawberries lost its brakes and hit the trunk, and nobody could tell the juice from the blood.",
+      "how_to_recognise": "You can recognise it by the iron ring around the trunk and the two metal props. It stands by the road in Robledo, opposite the old bar El Jordán.",
+      "verified_sources": [
+        "https://www.elcolombiano.com/cultura/un-vecino-verde-cuenta-su-historia-centenaria-BJ1812434",
+        "https://www.medellin.gov.co/es/sala-de-prensa/noticias/en-medellin-unos-brazos-de-metal-les-dan-la-mano-a-los-arboles-que-no-se-rinden-ante-el-paso-del-tiempo/"
+      ],
+      "access": "Free. Beside the road.",
+      "location_precision": "approximate",
+      "pin_source": "Opposite the bar El Jordán on Carrera 84. The crown was not picked out.",
+      "verify_notes": "Named by the city in 2025 among its propped trees.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
