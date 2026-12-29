@@ -1,0 +1,143 @@
+{
+  "city": "Saldus",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "In Saldus the path through Kalnsētas park runs along the Oak of Love. Outside the town stand the Sacrifice Oak on the nature trail of Satiķi and a tall silver maple in the manor park of Lielauce. Each of the three has a path beside it, which is rare for great trees in Latvia. Most of them stand on farms.",
+  "meta_description": "The Oak of Love in Saldus, the Sacrifice Oak of Satiķi and a great silver maple.",
+  "question_meta": "The Oak of Love in Saldus, the Sacrifice Oak of Satiķi and a great silver maple.",
+  "question_answer": "The Oak of Love stands right on the path in Kalnsētas park.",
+  "question_context": "All three stand beside a path that anyone may walk. Satiķi lies north of Saldus and Lielauce to the south-east. In figures, the Oak of Love in Saldus measures 5.24 metres round and 24 metres tall. The Sacrifice Oak of Satiķi measures 6.72 metres round. The Silver Maple of Lielauce measures 4.70 metres round and 28.6 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for.",
+  "faq": [
+    {
+      "q": "Where is the Oak of Love in Saldus?",
+      "a": "In Kalnsētas park, right on the path."
+    }
+  ],
+  "hero_tree_id": "sld_001",
+  "trees": [
+    {
+      "id": "sld_001",
+      "name": "The Oak of Love in Saldus",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 524,
+      "height_m": 24,
+      "location": {
+        "address": "Kalnsētas park, Saldus, Latvia",
+        "latitude": 56.66346,
+        "longitude": 22.521318,
+        "neighbourhood": "Kalnsētas park"
+      },
+      "story": "Saldus has its own Oak of Love, Mīlestības ozols, in the park of the old manor of Kalnsētas. The path runs right along it. The tree is 24 metres tall and more than five metres round.",
+      "how_to_recognise": "You can recognise it by its broad trunk right on the path. It stands in Kalnsētas park.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 36180)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 36180",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on the path through Kalnsētas park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 36180, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-08-28. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sld_002",
+      "name": "The Sacrifice Oak of Satiķi",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 672,
+      "location": {
+        "address": "Satiķi nature trail, Gaiķi parish, Saldus, Latvia",
+        "latitude": 56.802419,
+        "longitude": 22.531997,
+        "neighbourhood": "Satiķi nature trail"
+      },
+      "story": "The nature trail of Satiķi passes an old oak known as the Sacrifice Oak, Upuru ozols. In Latvia that name belongs to trees where people once left offerings. The trunk is 6.7 metres round.",
+      "how_to_recognise": "You can recognise it by its trunk, by far the thickest on the trail. It stands along the nature trail at Satiķi.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1404576)",
+        "https://www.openstreetmap.org/ (named tree on the same spot)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1404576",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on the nature trail.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1404576, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-08-28. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sld_003",
+      "name": "The Silver Maple of Lielauce",
+      "species": "Silver Maple (Acer saccharinum)",
+      "age_estimate": "not documented",
+      "girth_cm": 470,
+      "height_m": 28.6,
+      "location": {
+        "address": "Lielauce manor park, Lielauce, Latvia",
+        "latitude": 56.521862,
+        "longitude": 22.898166,
+        "neighbourhood": "Lielauce manor park"
+      },
+      "story": "This silver maple came from North America as a park tree and is now 4.7 metres round and almost 29 metres tall. It stands in the park of Lielauce manor, right beside the path.",
+      "how_to_recognise": "You can recognise it by the silvery white underside of its deeply cut leaves. It stands beside the path in the manor park.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 36685)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 36685",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, on the path through the manor park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 36685, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-17. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
