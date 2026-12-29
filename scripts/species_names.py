@@ -156,14 +156,14 @@ def gather():
                 if name and latin:
                     c = exact.setdefault(fold(latin), {}).setdefault(lang, {})
                     c[name] = c.get(name, 0) + 1
-    # A language without translated pages has its everyday names by hand.
+    # By hand: the everyday names of a language without translated pages, and corrections. They win.
     for lang, names in json.load(open(HAND, encoding="utf-8")).get("names", {}).items():
         for latin, name in names.items():
             sp = latin.endswith(" sp.")
             b = latin[:-4] if sp else binomial(latin)
             if b and (sp or fold(b) == fold(latin)):  # a cultivar's name is not the species'
                 local.setdefault(fold(b), {}).setdefault(lang, set()).add(name)
-            exact.setdefault(fold(latin), {}).setdefault(lang, {})[name] = 1
+            exact.setdefault(fold(latin), {}).setdefault(lang, {})[name] = 10 ** 6
     return mapped, leads, local, exact
 
 

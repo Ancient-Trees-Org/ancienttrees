@@ -3,7 +3,7 @@
 <resources>
     <string name="push_title">Meldingen</string>
     <string name="push_yours">Je bomen en foto\'s</string>
-    <string name="push_saved">Bewaarde bomen</string>
+    <string name="push_saved">Opgeslagen bomen</string>
     <string name="push_following">Volgen</string>
     <string name="push_trees">Boomsuggesties</string>
     <string name="push_off">Meldingen staan uit</string>
@@ -22,7 +22,7 @@
     <string name="push_ask_also_trees">Je kunt ook horen over likes en bijzondere bomen in de buurt.</string>
     <string name="push_ask_also_likes">Je kunt ook horen wanneer iemand je foto leuk vindt.</string>
     <string name="push_notify_me">Ja, laat het me weten</string>
-    <string name="push_sample_saved_title">Nieuwe foto van je bewaarde boom</string>
+    <string name="push_sample_saved_title">Nieuwe foto van je opgeslagen boom</string>
     <string name="perm_push_title">Zet meldingen aan in Instellingen</string>
     <string name="perm_push_body">Open Instellingen en zet meldingen aan.</string>
     <string name="perm_push_path">Instellingen › Apps › Ancient Trees › Meldingen</string>
