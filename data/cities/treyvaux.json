@@ -1,0 +1,61 @@
+{
+  "city": "Treyvaux",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Treyvaux is a village south of Fribourg, on the way to the Lac de la Gruyère. Above it, against the farmhouse of Mont d'Amont, stands a wych elm about six metres round. Elms this size are rare since disease killed most of them in the 1980s. The tree is on a private farmyard, and you see it from the public lane just below, the Chemin du Mont.",
+  "meta_description": "Le Protecteur, a wych elm six metres round that outlived the elm disease, at a farm above Treyvaux.",
+  "question_meta": "Le Protecteur, a wych elm six metres round that outlived the elm disease, at a farm above Treyvaux.",
+  "question_answer": "The tree to see in Treyvaux is Le Protecteur, a wych elm about six metres round beside the farmhouse of Mont d'Amont. You see it from the Chemin du Mont.",
+  "question_context": "Dutch elm disease is a fungus carried by bark beetles. It blocks the sap on its way from the roots to the twigs and the leaves wilt. Most of the large elms in the canton were gone after the 1980s.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "Can you walk up to the elm?",
+      "a": "No, it stands in a private farmyard. The view is from the public lane below."
+    },
+    {
+      "q": "How big is it?",
+      "a": "About six metres round and 28 metres high."
+    }
+  ],
+  "hero_tree_id": "tvx_001",
+  "oldest_tree_id": "tvx_001",
+  "trees": [
+    {
+      "id": "tvx_001",
+      "name": "Le Protecteur, the Elm of Mont d'Amont",
+      "species": "Wych Elm (Ulmus glabra)",
+      "age_estimate": "not documented",
+      "girth_cm": 595,
+      "height_m": 28,
+      "location": {
+        "address": "Chemin du Mont, 1733 Treyvaux, Switzerland",
+        "latitude": 46.715425,
+        "longitude": 7.133453,
+        "neighbourhood": "Le Mont d'Amont"
+      },
+      "story": "Dutch elm disease took most of the big elms in the canton of Fribourg in the 1980s. This wych elm came through. It is about six metres round and 28 metres high, and it stands so close to the farmhouse of Mont d'Amont, above Treyvaux, that the canton named it Le Protecteur, the protector.",
+      "how_to_recognise": "You can recognise it from the road: the tallest crown beside the farmhouse of Mont d'Amont, on the side where the drive comes in, with a trunk that divides into several heavy, twisting limbs.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_protecteur_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_protecteur_FICHE_FR.pdf"
+      },
+      "access": "Seen from the Chemin du Mont, the public lane about 90 metres below the farm. The tree stands in a private farmyard, so please do not walk up the drive.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 5. Diameter 190 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Pin on the viewing place on the Chemin du Mont, not on the trunk. The trunk stands at 46.716252, 7.132982 against the farmhouse; full crown on the 2023 aerial.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

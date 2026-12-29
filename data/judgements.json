@@ -762,6 +762,28 @@
    "agreed": null
   },
   {
+   "id": "sight:787999bc-4e48-4287-b438-709b888cab1e",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The clipped yews of St Mary's, Painswick",
+   "city": "Painswick",
+   "species": "European Yew (Taxus baccata)",
+   "photo": "out/sightings/787999bc-4e48-4287-b438-709b888cab1e.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 0,
+   "current_photo": "none",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about European Yew (Taxus baccata)"
+   },
+   "verdict": "publish",
+   "reason": "Photograph viewed: the churchyard path between rows of clipped yews, the church's stonework at the left; the page had no photograph, now leads. Shallow depth of field, mid-ground sharp, allowed past the blurry check.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

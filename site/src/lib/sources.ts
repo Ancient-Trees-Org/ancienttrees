@@ -84,6 +84,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "estonia-eelis-yksikobjektid": { name: "Kaitstavad looduse üksikobjektid, protected natural features of Estonia", licence: "CC BY 4.0" },
   "finland-helsinki-luonnonmuistomerkit": { name: "Luontotietojärjestelmä, Helsinki's nature information system", attribution: "City of Helsinki, City Survey Services", licence: "CC BY 4.0" },
   "flanders-onroerend-erfgoed": { name: "Inventaris Onroerend Erfgoed, heritage trees of Flanders", attribution: "© agentschap Onroerend Erfgoed", licence: "Modellicentie voor gratis hergebruik, and CC BY-SA 4.0" },
+  "fribourg-arbres-spectaculaires": { name: "Arbres spectaculaires du canton de Fribourg", attribution: "Etat de Fribourg, Service des forêts et de la nature", licence: "opendata.swiss open use" },
   "geneva-sitg-arbres-remarquables": { name: "Inventaire cantonal des arbres isolés, remarkable trees", attribution: "SITG / Ville de Genève", licence: "SITG open data terms (libre accès)" },
   "graz-naturdenkmale": { name: "Naturdenkmale in Graz", licence: "CC BY 4.0" },
   "hamburg-naturdenkmale": { name: "Naturdenkmale in Hamburg", attribution: "Freie und Hansestadt Hamburg, Behörde für Umwelt und Energie", licence: "Datenlizenz Deutschland Namensnennung 2.0" },

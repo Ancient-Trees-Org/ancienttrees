@@ -21,11 +21,11 @@
       "a": "Go north from the centre of Merlo by car, or take the local bus marked Piedra Blanca."
     }
   ],
-  "hero_tree_id": "mlo_001",
-  "oldest_tree_id": "mlo_001",
+  "hero_tree_id": "vmr_001",
+  "oldest_tree_id": "vmr_001",
   "trees": [
     {
-      "id": "mlo_001",
+      "id": "vmr_001",
       "name": "The Algarrobo Abuelo",
       "species": "White Algarrobo (Neltuma alba)",
       "age_estimate": "800 to 1,200 years, by local estimates",
