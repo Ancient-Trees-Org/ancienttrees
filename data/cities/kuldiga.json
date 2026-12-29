@@ -1,0 +1,152 @@
+{
+  "city": "Kuldīga",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Kuldīga is known for its old town and its wide waterfall. In the country around it stand an oak of almost nine metres round, a wild apple of more than 300 years by one estimate, and a silver fir of 41 metres in the manor park of Īvande. The names of the oak and the apple come from the farms beside them, as with most great trees in Latvia.",
+  "meta_description": "An 8.7 metre oak, an ancient wild apple and a 41 metre silver fir near Kuldīga.",
+  "question_meta": "An 8.7 metre oak, an ancient wild apple and a 41 metre silver fir near Kuldīga.",
+  "question_answer": "The Upati Oak, in the parish of Pelči, is 8.7 metres round and still comes into leaf.",
+  "question_context": "All three stand outside the town. The silver fir is in a manor park with paths. The oak and the wild apple stand in open farmland and are seen from the lanes. In figures, the Upati Oak measures 8.70 metres round. The Wild Apple of Ciemgaļi measures 3.70 metres round and 12 metres tall. The Silver Fir of Īvande measures 4.77 metres round and 41 metres tall. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. No tree here is marked as fallen in the register, and photographs show each crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road.",
+  "faq": [
+    {
+      "q": "What is the tallest great tree near Kuldīga?",
+      "a": "The silver fir of Īvande, 41 metres tall, planted around 1840."
+    }
+  ],
+  "hero_tree_id": "kld_001",
+  "trees": [
+    {
+      "id": "kld_001",
+      "name": "The Upati Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 870,
+      "location": {
+        "address": "Near Rimzāti cemetery, Pelči parish, Kuldīga, Latvia",
+        "latitude": 56.916021,
+        "longitude": 22.040954,
+        "neighbourhood": "Near Rimzāti cemetery"
+      },
+      "story": "The crown of this oak has broken away, and still it comes into leaf every spring. The trunk is 8.7 metres round and rises out of a mound of earth in open grass. In May 2023 the branches that are left were full of green.",
+      "how_to_recognise": "You can recognise it by the dead top above a ring of living branches. It stands alone in a meadow near the Rimzāti cemetery.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1405561)",
+        "https://www.wondermondo.com/upatu-oak/"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1405561",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the lane to the Rimzāti cemetery, about 45 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 1405561, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-06-03; photographed in leaf in May 2023. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": "https://www.wondermondo.com/wp-content/uploads/2023/05/Upati-Oak-may23.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gatis Pāvils, Wondermondo",
+        "attribution_url": "https://www.wondermondo.com/upatu-oak/",
+        "status": "approved",
+        "width": 1200,
+        "height": 900,
+        "taken_month": 5,
+        "taken_month_basis": "caption on the source page: May 2023"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "kld_002",
+      "name": "The Wild Apple of Ciemgaļi",
+      "species": "Wild Apple Tree (Malus sylvestris)",
+      "age_estimate": "more than 300 years, by one estimate",
+      "age_basis": "Sources: https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/, https://lv.wikipedia.org/wiki/Ciemga%C4%BCu_me%C5%BE%C4%81bele",
+      "girth_cm": 370,
+      "height_m": 12,
+      "location": {
+        "address": "Ciemgaļi, Turlava parish, Kuldīga, Latvia",
+        "latitude": 56.82941,
+        "longitude": 21.807946,
+        "neighbourhood": "Ciemgaļi"
+      },
+      "story": "In 2022 this wild apple came third in the vote for Latvia's Tree of the Year. It is 3.7 metres round, a size apple trees almost never reach. One estimate puts it at more than 300 years old.",
+      "how_to_recognise": "You can recognise it by its thick, twisted trunk and low spreading crown. It stands in open land near the village of Turlava.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 104485)",
+        "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/",
+        "https://lv.wikipedia.org/wiki/Ciemga%C4%BCu_me%C5%BE%C4%81bele"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 104485",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Seen from the country road, about 60 metres away.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 104485, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-21. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "kld_003",
+      "name": "The Silver Fir of Īvande",
+      "species": "Silver Fir (Abies alba)",
+      "age_estimate": "about 185 years (planted around 1840)",
+      "age_min": 180,
+      "age_max": 190,
+      "age_basis": "Sources: https://lv.wikipedia.org/wiki/%C4%AAvandes_baltegle",
+      "girth_cm": 477,
+      "height_m": 41,
+      "location": {
+        "address": "Īvande manor park, Īvande, Latvia",
+        "latitude": 57.000325,
+        "longitude": 21.759078,
+        "neighbourhood": "Īvande manor park"
+      },
+      "story": "Planted around 1840, when the manor park of Īvande was laid out, this silver fir is now 41 metres tall. Fifteen metres up the trunk splits into two tops. It is recorded as the largest silver fir in Latvia.",
+      "how_to_recognise": "You can recognise it by its two tops high above the park. It stands about 35 metres from the manor house.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 953849)",
+        "https://lv.wikipedia.org/wiki/%C4%AAvandes_baltegle"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 953849",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, beside a path in the manor park.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 953849, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-21. Access read from the map and the sources; nobody has been on the spot.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
