@@ -2875,6 +2875,22 @@
     "species": "Ginkgo"
    }
   },
+  "5126ec15-4f8a-45ad-9fa1-996fe64483bc": {
+   "seen_at": "2026-12-29T18:51:05",
+   "tree": "karystos/kys_001",
+   "values": {
+    "age": "450 years old",
+    "girth_cm": 400,
+    "lat": 38.071353,
+    "lng": 24.471357,
+    "months": [
+     11
+    ],
+    "name": "Sweet Chestnut",
+    "note": "f561cdd362e062dd",
+    "species": "Sweet Chestnut"
+   }
+  },
   "5165818a-99c9-43d2-b0d8-b16d139bba71": {
    "seen_at": "2026-12-19T15:54:44",
    "tree": "pfungstadt/pfu_001",
