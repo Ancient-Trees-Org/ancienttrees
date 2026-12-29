@@ -1,0 +1,180 @@
+{
+  "city": "Winnipeg",
+  "country": "Canada",
+  "status": "needs_curation",
+  "intro": "In 1891 a nine-year-old girl in Winnipeg dug a small cottonwood out of the riverbank and took it to school. It still stands there, next to Argyle School. Point Douglas, the old neighbourhood in a bend of the Red River, has two more that are much thicker, within walking distance. The others stand in Kildonan Park and on the verge at Armstrong Point.",
+  "meta_description": "Old trees in Winnipeg: the cottonwood a schoolgirl planted in 1891 and four giants near the Red and Assiniboine rivers.",
+  "question_meta": "Winnipeg's Stephen Street Cottonwood, 5.3 metres round, was there before the houses and is over 140 years old by local accounts.",
+  "question_answer": "The oldest tree on our map of Winnipeg is the Stephen Street Cottonwood in Point Douglas, over 140 years old by the neighbourhood's own account. The best documented one is Bessie Goodman's Cottonwood at Argyle School, planted in May 1891.",
+  "question_context": "All five are eastern cottonwoods, a tree that grows wild along the rivers here. Three of them stand in Point Douglas, so you can see them in one walk. Start at Argyle School, where you look at the 1891 tree from the street. The Stephen Street Cottonwood is less than a kilometre to the east, in a small park above the Red River. From there it is about 400 metres to Point Douglas Park, where the city measured a trunk two metres thick. The city's parks department recognised the Stephen Street tree as a heritage tree in 1987, and the school tree became the first in the province's heritage tree programme in 2015. Kildonan Park lies further north along the river. Armstrong Point is on the Assiniboine, west of downtown. The cottonwood there is a street tree on West Gate, about six metres round. The sizes come from the city's own tree inventory and from the Manitoba Tree Register.",
+  "faq": [
+    {
+      "q": "Can I walk past several old trees in Winnipeg?",
+      "a": "Yes. Three big cottonwoods stand in Point Douglas, within about a kilometre and a half of each other."
+    },
+    {
+      "q": "Who planted the tree at Argyle School?",
+      "a": "Bessie Goodman, a nine-year-old pupil, in May 1891."
+    },
+    {
+      "q": "Which one is the thickest?",
+      "a": "The cottonwood in Point Douglas Park, about 6.3 metres round by the city's measurement."
+    }
+  ],
+  "hero_tree_id": "wnp_001",
+  "oldest_tree_id": "wnp_002",
+  "trees": [
+    {
+      "id": "wnp_001",
+      "name": "Bessie Goodman's Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "135 years",
+      "age_min": 135,
+      "age_max": 145,
+      "age_basis": "source",
+      "girth_cm": 355,
+      "height_m": 20.6,
+      "location": {
+        "address": "Argyle School, 30 Argyle Street, Winnipeg, Manitoba",
+        "latitude": 49.90217,
+        "longitude": -97.12926,
+        "neighbourhood": "Point Douglas"
+      },
+      "story": "Nine-year-old Bessie Goodman misunderstood her principal. Trees were to be planted at school for Arbor Day in May 1891, so she dug one up on the riverbank and brought it along. City officials were doing the planting. When they had left, her teachers let her put the little cottonwood by the water pump, and the spilled water kept it alive until it had outgrown everything else in the yard. In 2015 it was the first tree in Manitoba's heritage tree programme.",
+      "how_to_recognise": "You can recognise it by the trunk, about 3.5 metres round. It stands next to Argyle School, on the side of the road.",
+      "verified_sources": [
+        "https://www.manitobatreeregister.ca/tree/view/4",
+        "https://mhs.mb.ca/docs/sites/heritagetreeprogram.shtml",
+        "https://news.gov.mb.ca/news/index.html?item=36272"
+      ],
+      "access": "School grounds; look at it from Argyle Street, do not enter the yard",
+      "location_precision": "confirmed",
+      "verify_notes": "Manitoba Tree Register WPR/0004 (girth 354.8 cm, 20.6 m, planted 1891), Manitoba Historical Society (plaque, first of three trees, October 2015; plaque gone between 2018 and 2020), Government of Manitoba release 2015-10-01. Called Point Douglas School cottonwood there; the school is now Argyle. Alive: photographed 2018; a large crown stands on the coordinate in current aerial imagery (Esri), date not known. View from the street.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "wnp_002",
+      "name": "The Stephen Street Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "over 140 years",
+      "age_min": 140,
+      "age_max": 180,
+      "age_basis": "derived",
+      "girth_cm": 534,
+      "height_m": 27,
+      "location": {
+        "address": "Rover-Stephens Park, end of Stephen Street, Winnipeg, Manitoba",
+        "latitude": 49.90539,
+        "longitude": -97.11744,
+        "neighbourhood": "Point Douglas"
+      },
+      "story": "In 1985 the people of Point Douglas said that this cottonwood was already there when the parents of one of their neighbours built their house, more than a hundred years earlier. It stands at the end of the street, in a small park above the Red River, and it is a landmark for the neighbourhood. The trunk is 5.3 metres round and the tree was measured at 27 metres tall. In 1987 the city's parks department recognised it as a heritage tree.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.3 metres round, the thicker of two big poplars here. It stands in the small park at the end of Stephen Street.",
+      "verified_sources": [
+        "https://www.manitobatreeregister.ca/tree/view/3",
+        "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h"
+      ],
+      "access": "Free; public city park",
+      "location_precision": "confirmed",
+      "verify_notes": "Manitoba Tree Register WPR/0003 (girth 533.8 cm, 27 m, municipal park; Winnipeg Sun, February 1985, via the Point Douglas Historical Society; recognised 1987 by the city's parks department). City of Winnipeg tree inventory id 36893: 172 cm, Rover-Stephens Park, second one 120 cm 12 m away. Pin from the inventory. Age derived from the 1985 account.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "wnp_003",
+      "name": "The Point Douglas Park Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 628,
+      "location": {
+        "address": "Point Douglas Park, Higgins Avenue, Winnipeg, Manitoba",
+        "latitude": 49.90354,
+        "longitude": -97.11257,
+        "neighbourhood": "Point Douglas"
+      },
+      "story": "Two metres through the trunk, by the city's own measurement. That makes this cottonwood about 6.3 metres round, thicker than the famous one at the end of Stephen Street, which is a walk of some 400 metres. It stands in Point Douglas Park, inside a bend of the Red River, with several other big cottonwoods around it.",
+      "how_to_recognise": "You can recognise it by the trunk, about 6.3 metres round, much the thickest of the cottonwoods in Point Douglas Park.",
+      "verified_sources": [
+        "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h"
+      ],
+      "access": "Free; public city park",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Winnipeg tree inventory (ground's owner) id 547202: Cottonwood, dbh 200 cm, Point Douglas Park; neighbours 130, 120 and 110 cm within 45 m. One source, the owner's own inventory; some diameters in it are plainly typing errors, this one is plausible beside the register's 185 and 170 cm trees. Girth = dbh x pi.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "wnp_004",
+      "name": "The West Gate Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 597,
+      "location": {
+        "address": "West Gate, Armstrong Point, Winnipeg, Manitoba",
+        "latitude": 49.87441,
+        "longitude": -97.15432,
+        "neighbourhood": "Armstrong Point"
+      },
+      "story": "This cottonwood on the verge at Armstrong Point is almost two metres through, about six metres round. The city looks after it as a street tree. Armstrong Point lies in a loop of the Assiniboine River.",
+      "how_to_recognise": "You can recognise it by the trunk, about six metres round. It stands on the verge by West Gate, in Armstrong Point.",
+      "verified_sources": [
+        "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h"
+      ],
+      "access": "Free; on the public street",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Winnipeg tree inventory (ground's owner) id 574391: Cottonwood, dbh 190 cm, boulevard, West Gate. One source, the owner's own inventory. Girth = dbh x pi.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "wnp_005",
+      "name": "The Kildonan Park Cottonwood",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "age_estimate": "not documented",
+      "girth_cm": 531,
+      "location": {
+        "address": "Kildonan Park, 2015 Main Street, Winnipeg, Manitoba",
+        "latitude": 49.94328,
+        "longitude": -97.10108,
+        "neighbourhood": "Kildonan Park"
+      },
+      "story": "Kildonan Park is known for some of Manitoba's oldest and biggest trees, and this cottonwood is the thickest of its kind in the park by the city's records. The trunk is 1.69 metres through, about 5.3 metres round. It stands on the river side of the park.",
+      "how_to_recognise": "You can recognise it by the trunk, about 5.3 metres round. It stands among other trees on the river side of Kildonan Park.",
+      "verified_sources": [
+        "https://data.winnipeg.ca/Parks/Tree-Inventory/hfwk-jp4h",
+        "https://heritagewinnipeg.com/blogs/kildonan-park-strolling-through-history/"
+      ],
+      "access": "Free; public city park",
+      "location_precision": "confirmed",
+      "verify_notes": "City of Winnipeg tree inventory (ground's owner) id 354094: Cottonwood, dbh 169 cm, Kildonan Park. Thicker poplars stand on the golf course next door (register WPR/0006, 5.81 m), not walkable. Girth = dbh x pi.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
