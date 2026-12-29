@@ -9,6 +9,11 @@
 - **Not certain:** the married banyans of Taichung Port, the green banyan of Zhenping, Xizi Bay and the kamani of Luodi Hill rest on one source each. Titles were written by AI and not read by native speakers.
 - **Fewer than asked in Taipei and Tainan** (13 of about 15, 5 of about 6), on purpose: what was left had no photograph, no sure trunk or no sure access. All of it waits with its reason in data/leads/_famous-taiwan.json.
 - **New source:** New Taipei's register of 1,275 protected trees with surveyed points, open licence, in OPEN_DATA_SURVEY.md. Taiwan is closed again in findable.py.
+## 2026-12-29 session with Hidde: adding a tree says that we look into the rest, and that it is saved
+
+- **Both apps, in their next build** (a reader's questions through Hidde): while adding a tree it says "Fill in what you know. We'll look into the rest after you save." After Save the sheet says "Your tree is saved", with Done in green and Share grey. The tree's own page shows a green tick, "Saved in your trees. We're looking into it for the map.", and its Share button is grey too. All nine languages.
+- **Website:** the add-a-tree page and its thank-you say the same.
+- **Why a reader's Dubai tree waited twelve days:** on 17 December only its coordinate reached us, not the photograph. The judge took it for deleted by its sender and filed it. The photograph arrived today and the tree went live the same morning. Ten more app trees since 21 November are filed the same way, without a photograph.
 
 ## 2026-12-29 reader judge: Oman's first tree, a giant baobab in the hills behind Mirbat
 
