@@ -836,7 +836,7 @@ lead list at most (the public ATI website can corroborate facts per tree the
 way monumentaltrees.com does under hard rule 1; no bulk extraction ever).
 
 The path the EULA itself offers: "Amendments to the terms of this agreement
-can be requested", contact ancienttreeinventory@woodlandtrust.org.uk "if you
+can be requested", contact an address at woodlandtrust.org.uk "if you
 wish to publish The Data within the public domain". A draft permission email
 for Hidde sits in drafts/woodland-trust-permission.md; only he sends it (hard
 rule 4). Until written permission exists, no ATI data is downloaded or used.
