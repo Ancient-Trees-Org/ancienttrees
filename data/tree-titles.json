@@ -20292,6 +20292,17 @@
 "ja": "セス・サリネスのサビナ",
 "ko": "세스 살리네스 사비나"
 },
+"fno_001": {
+"en": "The Cathedral Banyan of Farino",
+"nl": "De kathedraalbanyan van Farino",
+"de": "Der Kathedralen-Banyan von Farino",
+"fr": "Le banian cathédrale de Farino",
+"es": "El baniano catedral de Farino",
+"it": "Il baniano cattedrale di Farino",
+"pt": "A figueira-catedral de Farino",
+"ja": "ファリノの大聖堂バニヤン",
+"ko": "파리노의 대성당 반얀나무"
+},
 "fod_001": {
 "en": "The Monkey Puzzles of the Cyril Hart Arboretum",
 "nl": "De apenbomen van het Cyril Hart Arboretum",
@@ -44138,6 +44149,248 @@
 "ja": "サンタ・ルチア・ディ・メンドラのセイヨウヒイラギガシ",
 "ko": "산타루치아 디 멘돌라 털가시나무"
 },
+"nou_001": {
+"en": "The Harbour Banyan, Rue Jules Ferry",
+"nl": "De havenbanyan, Rue Jules Ferry",
+"de": "Der Hafen-Banyan, Rue Jules Ferry",
+"fr": "Le banian du port, rue Jules-Ferry",
+"es": "El baniano del puerto, Rue Jules Ferry",
+"it": "Il baniano del porto, Rue Jules Ferry",
+"pt": "A figueira-de-bengala do porto, Rue Jules Ferry",
+"ja": "港のバニヤン（ジュール・フェリー通り）",
+"ko": "항구의 반얀나무, 쥘 페리 거리"
+},
+"nou_002": {
+"en": "The Baobab of the Quartier Latin",
+"nl": "De baobab van het Quartier Latin",
+"de": "Der Baobab im Quartier Latin",
+"fr": "Le baobab du Quartier latin",
+"es": "El baobab del Quartier Latin",
+"it": "Il baobab del Quartier Latin",
+"pt": "O embondeiro do Quartier Latin",
+"ja": "カルチエ・ラタンのバオバブ",
+"ko": "카르티에 라탱의 바오바브나무"
+},
+"nou_003": {
+"en": "The Roadside Baobab of Trianon",
+"nl": "De baobab langs de weg in Trianon",
+"de": "Der Baobab am Straßenrand in Trianon",
+"fr": "Le baobab du Trianon",
+"es": "El baobab de la carretera de Trianon",
+"it": "Il baobab sulla strada del Trianon",
+"pt": "O embondeiro da estrada de Trianon",
+"ja": "トリアノンの道端のバオバブ",
+"ko": "트리아농 길가의 바오바브나무"
+},
+"nou_004": {
+"en": "The Strangled Palm of Nouville",
+"nl": "De gewurgde palm van Nouville",
+"de": "Die umschlungene Palme von Nouville",
+"fr": "Le palmier étranglé de Nouville",
+"es": "La palmera estrangulada de Nouville",
+"it": "La palma strangolata di Nouville",
+"pt": "A palmeira estrangulada de Nouville",
+"ja": "ヌーヴィルの絞められたヤシ",
+"ko": "누빌의 휘감긴 야자나무"
+},
+"nou_005": {
+"en": "The Joined Banyans of Nouville",
+"nl": "De vergroeide banyans van Nouville",
+"de": "Die verwachsenen Banyans von Nouville",
+"fr": "Les banians réunis de Nouville",
+"es": "Los banianos unidos de Nouville",
+"it": "I baniani uniti di Nouville",
+"pt": "As figueiras-de-bengala unidas de Nouville",
+"ja": "ヌーヴィルのひとつになったバニヤン",
+"ko": "누빌의 하나가 된 반얀나무"
+},
+"nou_006": {
+"en": "The Great Banyan of Nouville",
+"nl": "De grote banyan van Nouville",
+"de": "Der große Banyan von Nouville",
+"fr": "Le grand banian de Nouville",
+"es": "El gran baniano de Nouville",
+"it": "Il grande baniano di Nouville",
+"pt": "A grande figueira-de-bengala de Nouville",
+"ja": "ヌーヴィルの大バニヤン",
+"ko": "누빌의 큰 반얀나무"
+},
+"nou_007": {
+"en": "The Rubber Fig of the Pacific Community",
+"nl": "De rubberboom van de Pacific Community",
+"de": "Der Gummibaum der Pazifischen Gemeinschaft",
+"fr": "Le caoutchouc de la Communauté du Pacifique",
+"es": "El ficus elástica de la Comunidad del Pacífico",
+"it": "Il ficus elastica della Comunità del Pacifico",
+"pt": "A falsa-seringueira da Comunidade do Pacífico",
+"ja": "太平洋共同体のインドゴムノキ",
+"ko": "태평양공동체의 인도고무나무"
+},
+"nou_008": {
+"en": "The Biarritz Banyan, Anse Vata",
+"nl": "De banyan van de Biarritz, Anse Vata",
+"de": "Der Biarritz-Banyan, Anse Vata",
+"fr": "Le banian du Biarritz, Anse-Vata",
+"es": "El baniano del Biarritz, Anse Vata",
+"it": "Il baniano del Biarritz, Anse Vata",
+"pt": "A figueira-de-bengala do Biarritz, Anse Vata",
+"ja": "アンスヴァタ、ビアリッツ跡のバニヤン",
+"ko": "앙스 바타, 비아리츠 터의 반얀나무"
+},
+"nou_009": {
+"en": "The Banyan of Ouen Toro",
+"nl": "De banyan van Ouen Toro",
+"de": "Der Banyan am Ouen Toro",
+"fr": "Le banian de l'Ouen Toro",
+"es": "El baniano de Ouen Toro",
+"it": "Il baniano di Ouen Toro",
+"pt": "A figueira-de-bengala de Ouen Toro",
+"ja": "ウエン・トロのバニヤン",
+"ko": "우엔 토로의 반얀나무"
+},
+"nou_010": {
+"en": "The Banyan of the Tjibaou Centre",
+"nl": "De banyan van het Tjibaou-centrum",
+"de": "Der Banyan des Tjibaou-Zentrums",
+"fr": "Le banian du centre Tjibaou",
+"es": "El baniano del Centro Tjibaou",
+"it": "Il baniano del Centro Tjibaou",
+"pt": "A figueira-de-bengala do Centro Tjibaou",
+"ja": "チバウ文化センターのバニヤン",
+"ko": "치바우 문화센터의 반얀나무"
+},
+"nou_011": {
+"en": "The Moved Pines of the Tjibaou Centre",
+"nl": "De verplante dennen van het Tjibaou-centrum",
+"de": "Die verpflanzten Araukarien des Tjibaou-Zentrums",
+"fr": "Les pins colonnaires transplantés du centre Tjibaou",
+"es": "Las araucarias trasplantadas del Centro Tjibaou",
+"it": "Le araucarie trapiantate del Centro Tjibaou",
+"pt": "As araucárias transplantadas do Centro Tjibaou",
+"ja": "チバウ文化センターの移植されたナンヨウスギ",
+"ko": "치바우 문화센터의 옮겨 심은 아라우카리아"
+},
+"nou_012": {
+"en": "The Twisted Niaouli of the Conservatoire",
+"nl": "De gedraaide niaouli van het conservatorium",
+"de": "Der gedrehte Niaouli am Konservatorium",
+"fr": "Le niaouli torsadé du conservatoire",
+"es": "El niaulí retorcido del conservatorio",
+"it": "Il niaouli contorto del conservatorio",
+"pt": "O niaouli torcido do conservatório",
+"ja": "音楽院のねじれたニアウリ",
+"ko": "음악원의 뒤틀린 니아울리"
+},
+"nou_013": {
+"en": "The Yellow Poinciana of Vallée du Tir",
+"nl": "De gele flamboyant van Vallée du Tir",
+"de": "Der gelbe Flammenbaum von Vallée du Tir",
+"fr": "Le flamboyant jaune de la Vallée-du-Tir",
+"es": "El flamboyán amarillo de Vallée du Tir",
+"it": "Il flamboyant giallo di Vallée du Tir",
+"pt": "O flamboyant amarelo de Vallée du Tir",
+"ja": "ヴァレ・デュ・ティールの黄色い鳳凰木",
+"ko": "발레 뒤 티르의 노란 봉황목"
+},
+"nou_014": {
+"en": "The Two Poincianas of Rue Édouard Unger",
+"nl": "De twee flamboyants van de Rue Édouard Unger",
+"de": "Die zwei Flammenbäume der Rue Édouard Unger",
+"fr": "Les deux flamboyants de la rue Édouard-Unger",
+"es": "Los dos flamboyanes de Rue Édouard Unger",
+"it": "I due flamboyant di Rue Édouard Unger",
+"pt": "Os dois flamboyants da Rue Édouard Unger",
+"ja": "エドゥアール・ウンガー通りの二本の鳳凰木",
+"ko": "에두아르 웅제 거리의 봉황목 두 그루"
+},
+"nou_015": {
+"en": "The Tree Without a Name, Vallée du Tir",
+"nl": "De boom zonder naam, Vallée du Tir",
+"de": "Der Baum ohne Namen, Vallée du Tir",
+"fr": "L'arbre sans nom, Vallée-du-Tir",
+"es": "El árbol sin nombre, Vallée du Tir",
+"it": "L'albero senza nome, Vallée du Tir",
+"pt": "A árvore sem nome, Vallée du Tir",
+"ja": "名のない木（ヴァレ・デュ・ティール）",
+"ko": "이름 없는 나무, 발레 뒤 티르"
+},
+"nou_016": {
+"en": "The Rubber Fig of Montagne Coupée",
+"nl": "De rubberboom van Montagne Coupée",
+"de": "Der Gummibaum von Montagne Coupée",
+"fr": "Le caoutchouc de la Montagne-Coupée",
+"es": "El ficus elástica de Montagne Coupée",
+"it": "Il ficus elastica di Montagne Coupée",
+"pt": "A falsa-seringueira de Montagne Coupée",
+"ja": "モンターニュ・クペのインドゴムノキ",
+"ko": "몽타뉴 쿠페의 인도고무나무"
+},
+"nou_017": {
+"en": "The Poinciana in the Fence, Vallée des Colons",
+"nl": "De flamboyant in het hek, Vallée des Colons",
+"de": "Der Flammenbaum im Zaun, Vallée des Colons",
+"fr": "Le flamboyant de la clôture, Vallée-des-Colons",
+"es": "El flamboyán de la valla, Vallée des Colons",
+"it": "Il flamboyant nella recinzione, Vallée des Colons",
+"pt": "O flamboyant na vedação, Vallée des Colons",
+"ja": "柵の中の鳳凰木（ヴァレ・デ・コロン）",
+"ko": "울타리 사이의 봉황목, 발레 데 콜롱"
+},
+"nou_018": {
+"en": "The Screwpine on the Point, Ouen Toro",
+"nl": "De schroefpalm op de punt, Ouen Toro",
+"de": "Der Schraubenbaum an der Spitze, Ouen Toro",
+"fr": "Le pandanus de la pointe, Ouen Toro",
+"es": "El pandano de la punta, Ouen Toro",
+"it": "Il pandano sulla punta, Ouen Toro",
+"pt": "O pandano da ponta, Ouen Toro",
+"ja": "岬のタコノキ（ウエン・トロ）",
+"ko": "곶의 판다누스, 우엔 토로"
+},
+"nou_019": {
+"en": "The Twin Royal Palms of Vallée des Colons",
+"nl": "De twee koningspalmen van Vallée des Colons",
+"de": "Die zwei Königspalmen von Vallée des Colons",
+"fr": "Les deux palmiers royaux de la Vallée-des-Colons",
+"es": "Las dos palmeras reales de Vallée des Colons",
+"it": "Le due palme reali di Vallée des Colons",
+"pt": "As duas palmeiras-reais de Vallée des Colons",
+"ja": "ヴァレ・デ・コロンの双子のダイオウヤシ",
+"ko": "발레 데 콜롱의 쌍둥이 대왕야자"
+},
+"nou_020": {
+"en": "The Sandalwood of Rue Marc Bourgade",
+"nl": "Het sandelhout van de Rue Marc Bourgade",
+"de": "Der Sandelholzbaum der Rue Marc Bourgade",
+"fr": "Le santal de la rue Marc-Bourgade",
+"es": "El sándalo de Rue Marc Bourgade",
+"it": "Il sandalo di Rue Marc Bourgade",
+"pt": "O sândalo da Rue Marc Bourgade",
+"ja": "マルク・ブルガード通りのビャクダン",
+"ko": "마르크 부르가드 거리의 백단향"
+},
+"nou_021": {
+"en": "The Flame Tree of the Buddhist Temple",
+"nl": "De gele vlamboom van de boeddhistische tempel",
+"de": "Der Gelbe Flammenbaum am buddhistischen Tempel",
+"fr": "Le faux flamboyant du temple bouddhiste",
+"es": "El flamboyán amarillo del templo budista",
+"it": "L'albero della fiamma gialla del tempio buddista",
+"pt": "A canafístula-amarela do templo budista",
+"ja": "仏教寺院のコウエンボク",
+"ko": "불교 사원의 노란불꽃나무"
+},
+"nou_022": {
+"en": "The Frangipani of the High Commission",
+"nl": "De frangipani van het Hoge Commissariaat",
+"de": "Der Frangipani am Hochkommissariat",
+"fr": "Le frangipanier du haut-commissariat",
+"es": "El frangipani del Alto Comisionado",
+"it": "Il frangipani dell'Alto Commissariato",
+"pt": "O frangipani do Alto Comissariado",
+"ja": "高等弁務官府のプルメリア",
+"ko": "고등판무관실의 플루메리아"
+},
 "npl_001": {
 "en": "The Ancient Pūriri of Brooklands",
 "nl": "De oeroude pūriri van Brooklands",
@@ -51364,6 +51617,17 @@
 "pt": "A pícea-de-sitka do San Juan River",
 "ja": "サン・フアンのシトカトウヒ",
 "ko": "샌 후안 시트카가문비나무"
+},
+"pry_001": {
+"en": "The Prison Banyan of Prony",
+"nl": "De gevangenisbanyan van Prony",
+"de": "Der Gefängnis-Banyan von Prony",
+"fr": "Le banian du bagne de Prony",
+"es": "El baniano del penal de Prony",
+"it": "Il baniano della prigione di Prony",
+"pt": "A figueira-de-bengala da prisão de Prony",
+"ja": "プロニーの監獄のバニヤン",
+"ko": "프로니 감옥의 반얀나무"
 },
 "prz_001": {
 "en": "Dąb Dunin",
@@ -69655,6 +69919,17 @@
 "pt": "A grande figueira de Yangshuo",
 "ja": "陽朔の大榕樹",
 "ko": "양숴의 큰 반얀나무"
+},
+"yat_001": {
+"en": "The Grand Kaori of Rivière Bleue",
+"nl": "De Grand Kaori van Rivière Bleue",
+"de": "Der Grand Kaori von Rivière Bleue",
+"fr": "Le Grand Kaori de la Rivière Bleue",
+"es": "El Grand Kaori de Rivière Bleue",
+"it": "Il Grand Kaori di Rivière Bleue",
+"pt": "O Grand Kaori de Rivière Bleue",
+"ja": "リヴィエール・ブルーのグラン・カオリ",
+"ko": "리비에르 블루의 그랑 카오리"
 },
 "ybr_001": {
 "en": "The Curtain Fig Tree",

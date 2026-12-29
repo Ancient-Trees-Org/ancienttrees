@@ -1,0 +1,1917 @@
+{
+ "source": "Ville de Nouméa, Plan d'Urbanisme Directeur, 'Arbres remarquables' (PUD_2020_ARBRE)",
+ "endpoint": "https://services6.arcgis.com/dIDU3ttIicDWLftk/arcgis/rest/services/PUD_2020_ARBRE/FeatureServer/2",
+ "metadata_url": "https://www.arcgis.com/home/item.html?id=bd092c4a648b4012a28b048affa8ec1c",
+ "licence": "Own terms: every use allowed when source and date are named, for information only",
+ "licence_proof": "The dataset's own terms: 'Tous usages des données du PUD de la Ville de Nouméa devront faire mention des sources et de la date d'entrée en vigueur : PUD - Ville de Nouméa - 01/10/2026'.",
+ "designation": "Arbre remarquable, protected by article 19 of the town plan",
+ "country": "New Caledonia",
+ "attribution": "PUD, Ville de Nouméa, 01/10/2026",
+ "fetched": "2026-12-29",
+ "publish_dots": false,
+ "scope": "144 trees in the city of Nouméa.",
+ "caveat": "No girths and almost no ages. Many stand in private gardens. The descriptions and the atlas photographs are left out here: the photographs carry the city's copyright. Several numbers are pairs of one group.",
+ "entries": [
+  {
+   "number": "A1",
+   "species_fr": "Banian caoutchouc",
+   "species": "Ficus elastica",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "esthetique"
+   ],
+   "latitude": -22.303399,
+   "longitude": 166.437199
+  },
+  {
+   "number": "A2",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.304648,
+   "longitude": 166.44737
+  },
+  {
+   "number": "A4",
+   "species_fr": "Pin colonnaire",
+   "species": "Araucaria columnaris",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.310002,
+   "longitude": 166.448773
+  },
+  {
+   "number": "A8",
+   "species_fr": "Pin colonnaire",
+   "species": "Araucaria columnaris",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.309965,
+   "longitude": 166.448653
+  },
+  {
+   "number": "A9",
+   "species_fr": "Pin colonnaire",
+   "species": "Araucaria columnaris",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.309958,
+   "longitude": 166.44864
+  },
+  {
+   "number": "A10",
+   "species_fr": "Pin colonnaire",
+   "species": "Araucaria columnaris",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.309957,
+   "longitude": 166.44861
+  },
+  {
+   "number": "A11",
+   "species_fr": "Pandanus",
+   "species": "Pandanus tectorius",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PROVINCE SUD",
+   "criteria": [
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.310551,
+   "longitude": 166.458357
+  },
+  {
+   "number": "A12",
+   "species_fr": "Pandanus",
+   "species": "Pandanus tectorius",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PROVINCE SUD",
+   "criteria": [
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.310368,
+   "longitude": 166.458527
+  },
+  {
+   "number": "A14",
+   "species_fr": "Bourao rouge",
+   "species": "Hibiscus tiliaceus, cultivar océanien",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.310079,
+   "longitude": 166.457667
+  },
+  {
+   "number": "A15",
+   "species_fr": "Bourao",
+   "species": "Hibiscus tiliaceus",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.309616,
+   "longitude": 166.458018
+  },
+  {
+   "number": "A16",
+   "species_fr": "Santal",
+   "species": "Santalum austrocaledonicum",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.298121,
+   "longitude": 166.456986
+  },
+  {
+   "number": "A17",
+   "species_fr": "Prunier de sébeste",
+   "species": "Cordia sebestena",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.29987,
+   "longitude": 166.455815
+  },
+  {
+   "number": "A18",
+   "species_fr": "Reine des fleurs",
+   "species": "Lagerstroemia flosreginae",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.300247,
+   "longitude": 166.454112
+  },
+  {
+   "number": "A20",
+   "species_fr": "Bourao",
+   "species": "Hibiscus tiliaceus",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "culturel"
+   ],
+   "latitude": -22.303012,
+   "longitude": 166.434426
+  },
+  {
+   "number": "A21",
+   "species_fr": "Pin luxurians",
+   "species": "Araucaria luxurians",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.304541,
+   "longitude": 166.44853
+  },
+  {
+   "number": "A22",
+   "species_fr": "Palmier dattier",
+   "species": "Phoenix sp",
+   "district": "RECEIVING",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.291854,
+   "longitude": 166.444842
+  },
+  {
+   "number": "A23",
+   "species_fr": "Mantaly",
+   "species": "Terminalia mantaly",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.30233,
+   "longitude": 166.451473
+  },
+  {
+   "number": "A24",
+   "species_fr": "Pommier étoile",
+   "species": "Chrysophyllum cainito",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "biologique"
+   ],
+   "latitude": -22.297948,
+   "longitude": 166.456327
+  },
+  {
+   "number": "A25",
+   "species_fr": "Badamier",
+   "species": "Terminalia catappa",
+   "district": "BAIE DES CITRONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.297649,
+   "longitude": 166.438608
+  },
+  {
+   "number": "A26",
+   "species_fr": "Badamier",
+   "species": "Terminalia catappa",
+   "district": "BAIE DES CITRONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.295207,
+   "longitude": 166.439069
+  },
+  {
+   "number": "A27",
+   "species_fr": "Figuier endémique",
+   "species": "Ficus aff. Dzumacense",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.300657,
+   "longitude": 166.446635
+  },
+  {
+   "number": "A28",
+   "species_fr": "Fougère arborescente",
+   "species": "Cyatea intermedia",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.300322,
+   "longitude": 166.447223
+  },
+  {
+   "number": "A29",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.30276,
+   "longitude": 166.442659
+  },
+  {
+   "number": "A30",
+   "species_fr": "Banian caoutchouc",
+   "species": "Ficus elastica",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.302446,
+   "longitude": 166.443229
+  },
+  {
+   "number": "A31",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager"
+   ],
+   "latitude": -22.301857,
+   "longitude": 166.445135
+  },
+  {
+   "number": "A32",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "ANSE VATA",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.301786,
+   "longitude": 166.445121
+  },
+  {
+   "number": "A33",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.30206,
+   "longitude": 166.447071
+  },
+  {
+   "number": "A34",
+   "species_fr": "Faux manguier",
+   "species": "Cerbera manghas",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "physique",
+    "biologique"
+   ],
+   "latitude": -22.302629,
+   "longitude": 166.441643
+  },
+  {
+   "number": "A35",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "esthetique"
+   ],
+   "latitude": -22.302905,
+   "longitude": 166.438671
+  },
+  {
+   "number": "A36",
+   "species_fr": "Banian blanc",
+   "species": "Ficus sp",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.303022,
+   "longitude": 166.444633
+  },
+  {
+   "number": "A37",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.301182,
+   "longitude": 166.44483
+  },
+  {
+   "number": "A38",
+   "species_fr": "Bois pétrole",
+   "species": "Fagraea berteroana",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.301568,
+   "longitude": 166.445609
+  },
+  {
+   "number": "A39",
+   "species_fr": "Pin luxurians",
+   "species": "Araucaria luxurians",
+   "district": "ARTILLERIE",
+   "owner_kind": "ETAT FRANCAIS",
+   "criteria": [
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.280483,
+   "longitude": 166.442138
+  },
+  {
+   "number": "A40",
+   "species_fr": "Folie de jeune fille",
+   "species": "Lagerstroemia indica",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "biologique"
+   ],
+   "latitude": -22.28057,
+   "longitude": 166.453931
+  },
+  {
+   "number": "A41",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.278399,
+   "longitude": 166.452525
+  },
+  {
+   "number": "A42",
+   "species_fr": "Baobab",
+   "species": "Adansonia digitata",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.278596,
+   "longitude": 166.44476
+  },
+  {
+   "number": "A43",
+   "species_fr": "Badamier",
+   "species": "Terminalia catappa",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "esthetique"
+   ],
+   "latitude": -22.275279,
+   "longitude": 166.448093
+  },
+  {
+   "number": "A44",
+   "species_fr": "Cycas",
+   "species": "Cycas seemanii",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.279069,
+   "longitude": 166.448903
+  },
+  {
+   "number": "A45",
+   "species_fr": "Cycas",
+   "species": "Cycas seemanii",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.279036,
+   "longitude": 166.448878
+  },
+  {
+   "number": "A46",
+   "species_fr": "Manguier",
+   "species": "Mangifera indica",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager"
+   ],
+   "latitude": -22.27715,
+   "longitude": 166.442904
+  },
+  {
+   "number": "A47",
+   "species_fr": "Mahogany",
+   "species": "Swietenia macrophylla",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager"
+   ],
+   "latitude": -22.28035,
+   "longitude": 166.443388
+  },
+  {
+   "number": "A48",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "ARTILLERIE",
+   "owner_kind": "ETAT FRANCAIS",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.281438,
+   "longitude": 166.439825
+  },
+  {
+   "number": "A49",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "ARTILLERIE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.281544,
+   "longitude": 166.440981
+  },
+  {
+   "number": "A50",
+   "species_fr": "Mahogany",
+   "species": "Swietenia macrophylla",
+   "district": "ARTILLERIE",
+   "owner_kind": "PROVINCE SUD",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.281613,
+   "longitude": 166.442063
+  },
+  {
+   "number": "A51",
+   "species_fr": "Kaori de la chaine",
+   "species": "Agathis moorei",
+   "district": "ARTILLERIE",
+   "owner_kind": "ETAT FRANCAIS",
+   "criteria": [
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.281477,
+   "longitude": 166.442306
+  },
+  {
+   "number": "A52",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "ARTILLERIE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.280777,
+   "longitude": 166.440097
+  },
+  {
+   "number": "A53",
+   "species_fr": "Pied d'éléphant",
+   "species": "Beaucarnea recurvata",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.304188,
+   "longitude": 166.450267
+  },
+  {
+   "number": "A54",
+   "species_fr": "Niaouli",
+   "species": "Melaleuca quinquenervia",
+   "district": "ARTILLERIE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.280107,
+   "longitude": 166.442729
+  },
+  {
+   "number": "A56",
+   "species_fr": "Palmier royal",
+   "species": "Roystonea oleracea",
+   "district": "ARTILLERIE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.280079,
+   "longitude": 166.442918
+  },
+  {
+   "number": "A57",
+   "species_fr": "Palmier royal",
+   "species": "Roystonea oleracea",
+   "district": "ORPHELINAT",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.283601,
+   "longitude": 166.443871
+  },
+  {
+   "number": "A58",
+   "species_fr": "Palmier royal",
+   "species": "Roystonea oleracea",
+   "district": "ORPHELINAT",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.283568,
+   "longitude": 166.443825
+  },
+  {
+   "number": "A59",
+   "species_fr": "Badamier",
+   "species": "Terminalia catappa",
+   "district": "ORPHELINAT",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.289384,
+   "longitude": 166.441145
+  },
+  {
+   "number": "A60",
+   "species_fr": "Palmier Royal",
+   "species": "Roystonea oleracea",
+   "district": "CENTRE VILLE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.270416,
+   "longitude": 166.441941
+  },
+  {
+   "number": "A62",
+   "species_fr": "Niaouli rouge pleureur d'Australie",
+   "species": "Calistemon salignus",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.285457,
+   "longitude": 166.455295
+  },
+  {
+   "number": "A63",
+   "species_fr": "Niaouli",
+   "species": "Melaleuca quinquenervia",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.278684,
+   "longitude": 166.448628
+  },
+  {
+   "number": "A64",
+   "species_fr": "Niaouli",
+   "species": "Melaleuca quinquenervia",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.278352,
+   "longitude": 166.448522
+  },
+  {
+   "number": "A65",
+   "species_fr": "Niaouli",
+   "species": "Melaleuca quinquenervia",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.278348,
+   "longitude": 166.448528
+  },
+  {
+   "number": "A66",
+   "species_fr": "Bambou",
+   "species": "Bambusa sp",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.276478,
+   "longitude": 166.448889
+  },
+  {
+   "number": "A67",
+   "species_fr": "Bambou",
+   "species": "Bambusa sp",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.276433,
+   "longitude": 166.44893
+  },
+  {
+   "number": "A68",
+   "species_fr": "Faux flamboyant jaune",
+   "species": "Peltophorum ferrugineum",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager"
+   ],
+   "latitude": -22.277394,
+   "longitude": 166.444993
+  },
+  {
+   "number": "A69",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.278354,
+   "longitude": 166.452644
+  },
+  {
+   "number": "A70",
+   "species_fr": "Banian caoutchouc",
+   "species": "Ficus elastica",
+   "district": "TRIANON",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.284198,
+   "longitude": 166.452142
+  },
+  {
+   "number": "A72",
+   "species_fr": "Palmier royal",
+   "species": "Roystonea oleracea",
+   "district": "CENTRE VILLE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.268674,
+   "longitude": 166.441149
+  },
+  {
+   "number": "A73",
+   "species_fr": "Frangipanier",
+   "species": "Plumeria rubra",
+   "district": "CENTRE VILLE",
+   "owner_kind": "ETAT FRANCAIS",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.267941,
+   "longitude": 166.442605
+  },
+  {
+   "number": "A74",
+   "species_fr": "Frangipanier",
+   "species": "Plumeria rubra",
+   "district": "CENTRE VILLE",
+   "owner_kind": "ETAT FRANCAIS",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.268401,
+   "longitude": 166.442521
+  },
+  {
+   "number": "A75",
+   "species_fr": "Baobab",
+   "species": "Adansonia digitata",
+   "district": "CENTRE VILLE",
+   "owner_kind": "ETAT FRANCAIS",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.268353,
+   "longitude": 166.443203
+  },
+  {
+   "number": "A76",
+   "species_fr": "Baobab",
+   "species": "Adansonia digitata",
+   "district": "CENTRE VILLE",
+   "owner_kind": "ETAT FRANCAIS",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.268442,
+   "longitude": 166.443204
+  },
+  {
+   "number": "A77",
+   "species_fr": "Manguier",
+   "species": "Mangifera indica",
+   "district": "CENTRE VILLE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.267289,
+   "longitude": 166.440771
+  },
+  {
+   "number": "A78",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "CENTRE VILLE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [],
+   "latitude": -22.267565,
+   "longitude": 166.438562
+  },
+  {
+   "number": "A79",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "CENTRE VILLE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.267979,
+   "longitude": 166.438602
+  },
+  {
+   "number": "A80",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "CENTRE VILLE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.269559,
+   "longitude": 166.438327
+  },
+  {
+   "number": "A81",
+   "species_fr": "Bancoulier",
+   "species": "Aleurites moluccana",
+   "district": "CENTRE VILLE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.270475,
+   "longitude": 166.444524
+  },
+  {
+   "number": "A82",
+   "species_fr": "Pin luxurians",
+   "species": "Araucaria luxurians",
+   "district": "CENTRE VILLE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.268309,
+   "longitude": 166.441326
+  },
+  {
+   "number": "A83",
+   "species_fr": "Pin luxurians",
+   "species": "Araucaria luxurians",
+   "district": "CENTRE VILLE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "paysager",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.268308,
+   "longitude": 166.441338
+  },
+  {
+   "number": "A84",
+   "species_fr": "Eugénia du Ouen-Toro",
+   "species": "Eugenia noumeensis",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.307459,
+   "longitude": 166.456358
+  },
+  {
+   "number": "A85",
+   "species_fr": "Eugénia de forêt sèche",
+   "species": "Eugenia gacognei",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.302004,
+   "longitude": 166.440415
+  },
+  {
+   "number": "A86",
+   "species_fr": "Chêne soyeux d'Australie",
+   "species": "Grevillea robusta",
+   "district": "CENTRE VILLE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.268742,
+   "longitude": 166.445861
+  },
+  {
+   "number": "A87",
+   "species_fr": "Flamboyant jaune",
+   "species": "Delonix regia",
+   "district": "VALLEE DU TIR",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager"
+   ],
+   "latitude": -22.263507,
+   "longitude": 166.447558
+  },
+  {
+   "number": "A88",
+   "species_fr": "Faux flamboyant jaune",
+   "species": "Peltophorum ferrugineum",
+   "district": "SIXIEME KILOMETRE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.248783,
+   "longitude": 166.472587
+  },
+  {
+   "number": "A89",
+   "species_fr": "Pin colonnaire",
+   "species": "Araucaria columnaris",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.254556,
+   "longitude": 166.483358
+  },
+  {
+   "number": "A90",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "SIXIEME KILOMETRE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.249193,
+   "longitude": 166.474343
+  },
+  {
+   "number": "A91",
+   "species_fr": "Cerisier bleu",
+   "species": "Elaeocarpus angustifolius",
+   "district": "AERODROME",
+   "owner_kind": "PROVINCE SUD",
+   "criteria": [
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.250391,
+   "longitude": 166.470837
+  },
+  {
+   "number": "A92",
+   "species_fr": "Palétuvier géant",
+   "species": "Rhizophora selala",
+   "district": "RIVIERE SALEE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.245416,
+   "longitude": 166.464068
+  },
+  {
+   "number": "A93",
+   "species_fr": "Niaouli",
+   "species": "Melaleuca quinquenervia",
+   "district": "QUATRIEME KILOMETRE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.248,
+   "longitude": 166.463593
+  },
+  {
+   "number": "A94",
+   "species_fr": "Niaouli",
+   "species": "Melaleuca quinquenervia",
+   "district": "QUATRIEME KILOMETRE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.247991,
+   "longitude": 166.46339
+  },
+  {
+   "number": "A95",
+   "species_fr": "Banian blanc à  grandes feuilles",
+   "species": "Ficus sp",
+   "district": "RIVIERE SALEE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.234733,
+   "longitude": 166.465578
+  },
+  {
+   "number": "A96",
+   "species_fr": "Palmier bouteille",
+   "species": "Hyophorbe lagenicaulis",
+   "district": "RIVIERE SALEE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "esthetique"
+   ],
+   "latitude": -22.237132,
+   "longitude": 166.464103
+  },
+  {
+   "number": "A97",
+   "species_fr": "Olivier",
+   "species": "Olea europaea",
+   "district": "MAGENTA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.269077,
+   "longitude": 166.47338
+  },
+  {
+   "number": "A98",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "MAGENTA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "paysager"
+   ],
+   "latitude": -22.268424,
+   "longitude": 166.463336
+  },
+  {
+   "number": "A99",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "VALLEE DU TIR",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.257772,
+   "longitude": 166.448582
+  },
+  {
+   "number": "A100",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "VALLEE DU TIR",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.257728,
+   "longitude": 166.448623
+  },
+  {
+   "number": "A101",
+   "species_fr": "Cailcédrat",
+   "species": "Khaya senegalensis",
+   "district": "RIVIERE SALEE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.233468,
+   "longitude": 166.467717
+  },
+  {
+   "number": "A102",
+   "species_fr": "Badamier non identifié",
+   "species": "Terminalia sp",
+   "district": "VALLEE DU TIR",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager",
+    "biologique"
+   ],
+   "latitude": -22.257102,
+   "longitude": 166.44847
+  },
+  {
+   "number": "A103",
+   "species_fr": "Banian à  petites feuilles",
+   "species": "Ficus sp",
+   "district": "MONTRAVEL",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.24999,
+   "longitude": 166.452893
+  },
+  {
+   "number": "A104",
+   "species_fr": "Arbre à  pain",
+   "species": "Artocarpus altilis",
+   "district": "MONTRAVEL",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.250862,
+   "longitude": 166.452111
+  },
+  {
+   "number": "A105",
+   "species_fr": "Arbre à  pain",
+   "species": "Artocarpus altilis",
+   "district": "MONTRAVEL",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "paysager",
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.251186,
+   "longitude": 166.451475
+  },
+  {
+   "number": "A106",
+   "species_fr": "Banian caoutchouc",
+   "species": "Ficus elastica",
+   "district": "MONTAGNE COUPEE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.256309,
+   "longitude": 166.449922
+  },
+  {
+   "number": "A107",
+   "species_fr": "Banian caoutchouc",
+   "species": "Ficus elastica",
+   "district": "VALLEE DU TIR",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.264074,
+   "longitude": 166.443402
+  },
+  {
+   "number": "A108",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "NOUVILLE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.266948,
+   "longitude": 166.41144
+  },
+  {
+   "number": "A109",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "NOUVILLE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.267008,
+   "longitude": 166.411474
+  },
+  {
+   "number": "A111",
+   "species_fr": "Palmier à  huile",
+   "species": "Elaeis guineensis",
+   "district": "NOUVILLE",
+   "owner_kind": "PROVINCE SUD",
+   "criteria": [
+    "physique",
+    "esthetique"
+   ],
+   "latitude": -22.260447,
+   "longitude": 166.390824
+  },
+  {
+   "number": "A112",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "NOUVILLE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.262052,
+   "longitude": 166.403791
+  },
+  {
+   "number": "A113",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "NOUVILLE",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "physique"
+   ],
+   "latitude": -22.262251,
+   "longitude": 166.404263
+  },
+  {
+   "number": "A114",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "NOUVILLE",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "physique",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.262113,
+   "longitude": 166.404835
+  },
+  {
+   "number": "A115",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "NOUVILLE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.261911,
+   "longitude": 166.404202
+  },
+  {
+   "number": "A116",
+   "species_fr": "Petit milnéa",
+   "species": "Aglaia elaeagnoidea",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.302325,
+   "longitude": 166.440232
+  },
+  {
+   "number": "A117",
+   "species_fr": "Tinadendron",
+   "species": "Tinadendron noumeanum",
+   "district": "TINA",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.235595,
+   "longitude": 166.490045
+  },
+  {
+   "number": "A118",
+   "species_fr": "Phyllanthus de Ducos",
+   "species": "Phyllanthus conjugatus ducosensis",
+   "district": "KAMERE",
+   "owner_kind": "PROVINCE SUD",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.223483,
+   "longitude": 166.42711
+  },
+  {
+   "number": "A119",
+   "species_fr": "Sapotillier",
+   "species": "Achras sapota",
+   "district": "CENTRE VILLE",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "biologique"
+   ],
+   "latitude": -22.267121,
+   "longitude": 166.441097
+  },
+  {
+   "number": "A120",
+   "species_fr": "Palmier Doum",
+   "species": "Chamaerops humilis",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.274828,
+   "longitude": 166.441348
+  },
+  {
+   "number": "A121",
+   "species_fr": "Palmier bouteille",
+   "species": "Hyophorbe lagencaulis",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.275701,
+   "longitude": 166.441184
+  },
+  {
+   "number": "A122",
+   "species_fr": "Arbre rubis",
+   "species": "Syzygium longifolium",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.276025,
+   "longitude": 166.443384
+  },
+  {
+   "number": "A123",
+   "species_fr": "Palmier à  locks",
+   "species": "Burretiokentia hapala",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.275986,
+   "longitude": 166.443527
+  },
+  {
+   "number": "A124",
+   "species_fr": "Arbre rubis",
+   "species": "Syzygium longifolium",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.27603,
+   "longitude": 166.443458
+  },
+  {
+   "number": "A125",
+   "species_fr": "Chambeyronia",
+   "species": "Chambeyronia macrocarpa",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "physique",
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.27599,
+   "longitude": 166.443478
+  },
+  {
+   "number": "A126",
+   "species_fr": "Chêne gomme",
+   "species": "Arillastrum gummiferum",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.275976,
+   "longitude": 166.443395
+  },
+  {
+   "number": "A127",
+   "species_fr": "Calebassier",
+   "species": "Crescentia cujete",
+   "district": "QUARTIER LATIN",
+   "owner_kind": "NOUVELLE-CALEDONIE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.275706,
+   "longitude": 166.443336
+  },
+  {
+   "number": "A128",
+   "species_fr": "Kaori de la chaine",
+   "species": "Agathis moorei",
+   "district": "SEPTIEME KILOMETRE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.235391,
+   "longitude": 166.477286
+  },
+  {
+   "number": "A129",
+   "species_fr": "Pommier kanak",
+   "species": "Syzygium malaccense",
+   "district": "MONTRAVEL",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.250721,
+   "longitude": 166.452037
+  },
+  {
+   "number": "A130",
+   "species_fr": "Surette",
+   "species": "Phyllanthus acidus",
+   "district": "MAGENTA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.26909,
+   "longitude": 166.473818
+  },
+  {
+   "number": "A131",
+   "species_fr": "Noni",
+   "species": "Morinda citrifolia",
+   "district": "ANSE VATA",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.302166,
+   "longitude": 166.434922
+  },
+  {
+   "number": "A132",
+   "species_fr": "Surette",
+   "species": "Phyllanthus acidus",
+   "district": "FAUBOURG BLANCHOT",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "biologique"
+   ],
+   "latitude": -22.28136,
+   "longitude": 166.452354
+  },
+  {
+   "number": "A133",
+   "species_fr": "Pin luxurians",
+   "species": "Araucaria luxurians",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.304994,
+   "longitude": 166.449588
+  },
+  {
+   "number": "A134",
+   "species_fr": "Pin luxurians",
+   "species": "Araucaria luxurians",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.304965,
+   "longitude": 166.449549
+  },
+  {
+   "number": "A135",
+   "species_fr": "Faux ashoka",
+   "species": "Polyathia longifolia",
+   "district": "MOTOR POOL",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.289664,
+   "longitude": 166.447444
+  },
+  {
+   "number": "A136",
+   "species_fr": "Arytera",
+   "species": "Arytera sp",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "NON RENSEIGNEE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.301498,
+   "longitude": 166.453889
+  },
+  {
+   "number": "A137",
+   "species_fr": "Lagerstroemia sp",
+   "species": "Lagerstroemia sp",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.299952,
+   "longitude": 166.455863
+  },
+  {
+   "number": "A138",
+   "species_fr": "Flamboyant",
+   "species": "Delonix regia",
+   "district": "VALLEE DES COLONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique"
+   ],
+   "latitude": -22.266641,
+   "longitude": 166.447887
+  },
+  {
+   "number": "A139",
+   "species_fr": "Faux flamboyant jaune",
+   "species": "Peltophorum ferrugineum",
+   "district": "VALLEE DES COLONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager"
+   ],
+   "latitude": -22.272277,
+   "longitude": 166.450742
+  },
+  {
+   "number": "A140",
+   "species_fr": "Tamarinier",
+   "species": "Tamarindus indicus",
+   "district": "VALLEE DES COLONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "culturel"
+   ],
+   "latitude": -22.272196,
+   "longitude": 166.450475
+  },
+  {
+   "number": "A141",
+   "species_fr": "Palmier de Bismarck argenté",
+   "species": "Bismarckia nobilis",
+   "district": "VALLEE DES COLONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager"
+   ],
+   "latitude": -22.27183,
+   "longitude": 166.451096
+  },
+  {
+   "number": "A142",
+   "species_fr": "Palmier Royal",
+   "species": "Roystonea oleracea",
+   "district": "VALLEE DES COLONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.268146,
+   "longitude": 166.4558
+  },
+  {
+   "number": "A143",
+   "species_fr": "Palmier royal",
+   "species": "Roystonea oleracea",
+   "district": "VALLEE DES COLONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.268096,
+   "longitude": 166.45582
+  },
+  {
+   "number": "A144",
+   "species_fr": "Reine des fleurs",
+   "species": "Lagerstroemia flosreginae",
+   "district": "VALLEE DES COLONS",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.277085,
+   "longitude": 166.46131
+  },
+  {
+   "number": "A145",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.255717,
+   "longitude": 166.482812
+  },
+  {
+   "number": "A146",
+   "species_fr": "Bancoulier",
+   "species": "Aleurites moluccana",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.255118,
+   "longitude": 166.482963
+  },
+  {
+   "number": "A147",
+   "species_fr": "Tiaré tahitien",
+   "species": "Gardenia tahitensis",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.255427,
+   "longitude": 166.482829
+  },
+  {
+   "number": "A148",
+   "species_fr": "Tiaré tahitien",
+   "species": "Gardenia tahitensis",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.255082,
+   "longitude": 166.483018
+  },
+  {
+   "number": "A149",
+   "species_fr": "Bois pétrole",
+   "species": "Fagraea berteroana",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique",
+    "culturel"
+   ],
+   "latitude": -22.255012,
+   "longitude": 166.483081
+  },
+  {
+   "number": "A150",
+   "species_fr": "Faux manguier rouge",
+   "species": "Cerbera manghas",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "esthetique",
+    "biologique"
+   ],
+   "latitude": -22.255223,
+   "longitude": 166.482868
+  },
+  {
+   "number": "A151",
+   "species_fr": "Tieghemopanax nothisii",
+   "species": "Tieghemopanax nothisii",
+   "district": "AERODROME",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.254771,
+   "longitude": 166.483336
+  },
+  {
+   "number": "A152",
+   "species_fr": "Kohu",
+   "species": "Intsia bijuga",
+   "district": "ANSE VATA",
+   "owner_kind": "PRIVE",
+   "criteria": [
+    "biologique"
+   ],
+   "latitude": -22.300351,
+   "longitude": 166.446514
+  },
+  {
+   "number": "A153",
+   "species_fr": "Baobab",
+   "species": "Adansonia digitata",
+   "district": "TRIANON",
+   "owner_kind": "MIXTE PRIVE PUBLIC",
+   "criteria": [
+    "physique",
+    "paysager",
+    "esthetique"
+   ],
+   "latitude": -22.283341,
+   "longitude": 166.448625
+  },
+  {
+   "number": "A154",
+   "species_fr": "Banian",
+   "species": "Ficus sp",
+   "district": "VAL PLAISANCE",
+   "owner_kind": "COMMUNE DE NOUMEA",
+   "criteria": [
+    "physique",
+    "esthetique",
+    "culturel"
+   ],
+   "latitude": -22.310455,
+   "longitude": 166.452225
+  }
+ ]
+}

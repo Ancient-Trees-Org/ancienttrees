@@ -509,6 +509,11 @@
   "pt": "Agathis australis",
   "ko": "카우리소나무"
  },
+ "Agathis lanceolata": {
+  "de": "Agathis lanceolata",
+  "es": "Agathis lanceolata",
+  "fr": "Agathis lanceolata"
+ },
  "Agathis robusta": {
   "de": "Agathis robusta",
   "es": "Agathis robusta",
@@ -1366,6 +1371,16 @@
   "ko": "동백나무"
  },
  "Camphora": {},
+ "Camphora officinarum": {
+  "nl": "Kamferboom",
+  "de": "Kampferbaum",
+  "es": "Cinnamomum camphora",
+  "it": "Cinnamomum camphora",
+  "fr": "Camphrier",
+  "pt": "Cinnamomum camphora",
+  "ja": "クスノキ",
+  "ko": "녹나무"
+ },
  "Canaga": {},
  "Canaga odorata": {},
  "Canary": {
@@ -1418,6 +1433,10 @@
   "pt": "Carpinus caroliniana"
  },
  "Carpinus laxiflora,": {},
+ "Carpinus turczaninovii": {
+  "de": "Turczaninows Hainbuche",
+  "ko": "소사나무"
+ },
  "Carya": {
   "nl": "Carya",
   "de": "Hickory",
@@ -2006,6 +2025,15 @@
   "fr": "Citrus tachibana",
   "ja": "タチバナ"
  },
+ "Citrus trifoliata": {
+  "de": "Dreiblättrige Orange",
+  "es": "Citrus trifoliata",
+  "it": "Citrus trifoliata",
+  "fr": "Poncirus trifoliata",
+  "pt": "Poncirus",
+  "ja": "カラタチ",
+  "ko": "탱자나무"
+ },
  "Citrus × paradisi": {
   "nl": "Grapefruit",
   "de": "Grapefruit",
@@ -2487,6 +2515,17 @@
   "es": "Cupressus torulosa",
   "fr": "Cyprès de l'Himalaya"
  },
+ "Cussonia": {
+  "nl": "Cussonia",
+  "de": "Cussonia",
+  "es": "Cussonia",
+  "fr": "Cussonia",
+  "pt": "Cussonia"
+ },
+ "Cussonia spicata": {
+  "de": "Cussonia spicata",
+  "es": "Cussonia spicata"
+ },
  "Cycas": {
   "nl": "Cycas",
   "de": "Sagopalmfarne",
@@ -2814,6 +2853,25 @@
   "pt": "Elaeagnus angustifolia",
   "ja": "ヤナギバグミ"
  },
+ "Elaeis": {
+  "nl": "Elaeis",
+  "de": "Ölpalmen",
+  "es": "Elaeis",
+  "it": "Elaeis",
+  "fr": "Elaeis",
+  "pt": "Elaeis",
+  "ja": "アブラヤシ"
+ },
+ "Elaeis guineensis": {
+  "nl": "Oliepalm",
+  "de": "Ölpalme",
+  "es": "Elaeis guineensis",
+  "it": "Elaeis guineensis",
+  "fr": "Palmier à huile",
+  "pt": "Dendezeiro",
+  "ja": "ギニアアブラヤシ",
+  "ko": "기름야자"
+ },
  "Eleagnus": {
   "de": "Ölweiden",
   "es": "Elaeagnus",
@@ -2843,6 +2901,15 @@
   "es": "Encephalartos altensteinii",
   "it": "Encephalartos altensteinii",
   "fr": "Encephalartos altensteinii"
+ },
+ "Encephalartos woodii": {
+  "nl": "Encephalartos woodii",
+  "de": "Encephalartos woodii",
+  "es": "Encephalartos woodii",
+  "it": "Encephalartos woodii",
+  "fr": "Encephalartos woodii",
+  "pt": "Encephalartos woodii",
+  "ko": "우디소철"
  },
  "Enterolobium": {
   "es": "Enterolobium",
@@ -2995,6 +3062,10 @@
   "es": "Eucalyptus diversicolor",
   "fr": "Eucalyptus diversicolor",
   "pt": "Eucalyptus diversicolor"
+ },
+ "Eucalyptus fastigata": {
+  "es": "Eucalyptus fastigata",
+  "fr": "Eucalyptus fastigata"
  },
  "Eucalyptus ficifolia": {
   "nl": "Corymbia ficifolia",
@@ -3236,6 +3307,7 @@
   "es": "Ficus altissima",
   "ja": "フィカス・アルティシマ"
  },
+ "Ficus annulata": {},
  "Ficus aurea": {
   "es": "Ficus aurea",
   "it": "Ficus aurea",
@@ -3261,6 +3333,11 @@
   "ja": "ベンジャミン",
   "ko": "벤자민고무나무"
  },
+ "Ficus burkei": {
+  "nl": "Ficus thonningii",
+  "es": "Ficus thonningii",
+  "pt": "Mulemba"
+ },
  "Ficus carica": {
   "nl": "Vijgenboom",
   "de": "Echte Feige",
@@ -3270,6 +3347,9 @@
   "pt": "Figueira-comum",
   "ja": "イチジク",
   "ko": "무화과나무"
+ },
+ "Ficus caulocarpa": {
+  "ja": "オオバアコウ"
  },
  "Ficus concinna": {},
  "Ficus crocata": {},
@@ -3310,9 +3390,17 @@
   "ko": "대만고무나무"
  },
  "Ficus nekbuda": {},
+ "Ficus nervosa": {
+  "es": "Ficus nervosa"
+ },
+ "Ficus pertusa": {
+  "es": "Ficus pertusa",
+  "pt": "Ficus pertusa"
+ },
  "Ficus petiolaris": {
   "es": "Ficus petiolaris"
  },
+ "Ficus prolixa": {},
  "Ficus racemosa": {
   "nl": "Ficus racemosa",
   "it": "Ficus racemosa",
@@ -3336,6 +3424,7 @@
   "fr": "Ficus rubiginosa",
   "pt": "Ficus rubiginosa"
  },
+ "Ficus salicifolia": {},
  "Ficus superba": {
   "ja": "アコウ"
  },
@@ -3796,6 +3885,12 @@
   "pt": "Ilex aquifolium",
   "ja": "セイヨウヒイラギ"
  },
+ "Ilex cornuta": {
+  "de": "Chinesische Stechpalme",
+  "es": "Ilex cornuta",
+  "ja": "ヤバネヒイラギモチ",
+  "ko": "호랑가시나무"
+ },
  "Ilex integra": {
   "fr": "Ilex integra",
   "ja": "モチノキ",
@@ -3872,6 +3967,7 @@
   "ja": "シナノグルミ",
   "ko": "호두나무"
  },
+ "Juglans × intermedia": {},
  "Juglians": {},
  "Juglians regia": {},
  "Juniperous": {},
@@ -3941,6 +4037,12 @@
   "es": "Juniperus scopulorum",
   "fr": "Genévrier des Rocheuses",
   "ja": "コロラドビャクシン"
+ },
+ "Juniperus thurifera": {
+  "de": "Spanischer Wacholder",
+  "es": "Juniperus thurifera",
+  "fr": "Juniperus thurifera",
+  "pt": "Juniperus thurifera"
  },
  "Juniperus turbinata": {
   "nl": "Juniperus turbinata",
@@ -4484,6 +4586,9 @@
   "es": "Melaleuca armillaris",
   "fr": "Melaleuca armillaris"
  },
+ "Melaleuca cajuputi": {
+  "fr": "Cajeput"
+ },
  "Melaleuca linariifolia": {
   "es": "Melaleuca linariifolia",
   "fr": "Melaleuca linariifolia"
@@ -4780,6 +4885,13 @@
   "es": "Nothofagus cunninghamii",
   "fr": "Nothofagus cunninghamii"
  },
+ "Nothofagus fusca": {
+  "nl": "Nothofagus fusca",
+  "de": "Nothofagus fusca",
+  "es": "Nothofagus fusca",
+  "fr": "Nothofagus fusca",
+  "pt": "Nothofagus fusca"
+ },
  "Nuytsia": {},
  "Nuytsia floribunda": {
   "fr": "Nuytsia",
@@ -4934,6 +5046,23 @@
   "pt": "Synsepalum"
  },
  "Pachystela msolo": {},
+ "Pandanus": {
+  "nl": "Pandanus",
+  "de": "Schraubenbäume",
+  "es": "Pandanus",
+  "it": "Pandanus",
+  "fr": "Pandanus",
+  "pt": "Pandanus",
+  "ja": "タコノキ属",
+  "ko": "판다누스속"
+ },
+ "Pandanus tectorius": {
+  "nl": "Geurende schroefpalm",
+  "de": "Pandanus tectorius",
+  "es": "Pandanus tectorius",
+  "it": "Pandanus tectorius",
+  "fr": "Pandanus tectorius"
+ },
  "Parasenegalia": {},
  "Parasenegalia visco": {
   "es": "Parasenegalia visco",
@@ -5720,6 +5849,24 @@
   "nl": "Platycladus",
   "es": "Platycladus"
  },
+ "Plumeria": {
+  "nl": "Plumeria",
+  "de": "Plumeria",
+  "es": "Plumeria",
+  "it": "Plumeria",
+  "fr": "Plumeria",
+  "pt": "Plumeria",
+  "ja": "プルメリア",
+  "ko": "플루메리아"
+ },
+ "Plumeria rubra": {
+  "de": "Rote Frangipani",
+  "es": "Plumeria rubra",
+  "it": "Plumeria rubra",
+  "fr": "Plumeria rubra",
+  "pt": "Jasmim-manga",
+  "ja": "インドソケイ"
+ },
  "Podocarpus": {
   "nl": "Podocarpus",
   "de": "Steineiben",
@@ -6107,6 +6254,11 @@
   "ja": "サトザクラ"
  },
  "Prunus sp.,": {},
+ "Prunus spachiana": {
+  "it": "Prunus itosakura",
+  "ja": "エドヒガン",
+  "ko": "올벚나무"
+ },
  "Prunus subhirtella": {
   "nl": "Prunus itosakura",
   "de": "Prunus subhirtella",
@@ -6140,6 +6292,15 @@
  "Pseudobombax ellipticum": {
   "nl": "Pseudobombax ellipticum",
   "es": "Pseudobombax ellipticum"
+ },
+ "Pseudocydonia": {},
+ "Pseudocydonia sinensis": {
+  "de": "Holzquitte",
+  "es": "Pseudocydonia sinensis",
+  "fr": "Cognassier de Chine",
+  "pt": "Pseudocydonia",
+  "ja": "カリン",
+  "ko": "모과나무"
  },
  "Pseudolarix": {
   "nl": "Pseudolarix",
@@ -6801,6 +6962,12 @@
   "fr": "Roystonea",
   "pt": "Roystonea"
  },
+ "Roystonea oleracea": {
+  "de": "Roystonea oleracea",
+  "es": "Roystonea oleracea",
+  "fr": "Roystonea oleracea",
+  "pt": "Palmeira-imperial"
+ },
  "Roystonea regia": {
   "nl": "Koningspalm",
   "de": "Königspalme",
@@ -6955,6 +7122,17 @@
   "pt": "Sambucus nigra",
   "ja": "セイヨウニワトコ",
   "ko": "서양접골목"
+ },
+ "Santalum": {
+  "nl": "Santalum",
+  "es": "Santalum",
+  "it": "Santalum",
+  "fr": "Santalum",
+  "pt": "Santalum"
+ },
+ "Santalum austrocaledonicum": {
+  "fr": "Santalum austrocaledonicum",
+  "pt": "Santalum austrocaledonicum"
  },
  "Sapindus": {
   "nl": "Zeepnotenboom",
@@ -7141,6 +7319,10 @@
  "Sideroxylon foetidissimum": {
   "fr": "Sideroxylon foetidissimum",
   "pt": "Sideroxylon foetidissimum"
+ },
+ "Sideroxylon inerme": {
+  "de": "Sideroxylon inerme",
+  "fr": "Sideroxylon inerme"
  },
  "Sideroxylon lanuginosum": {
   "fr": "Sideroxylon lanuginosum"

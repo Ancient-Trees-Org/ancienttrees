@@ -2519,6 +2519,10 @@
    }
   },
   {
+   "common": "Brown Barrel",
+   "latin": "Eucalyptus fastigata"
+  },
+  {
    "common": "Buddhist Pine",
    "latin": "Podocarpus macrophyllus",
    "names": {
@@ -2742,6 +2746,26 @@
    }
   },
   {
+   "common": "Cajuput Tree",
+   "latin": "Melaleuca cajuputi",
+   "names": {
+    "en": [
+     "cajeput",
+     "cajuput",
+     "white samet"
+    ],
+    "fr": [
+     "Cajeput"
+    ],
+    "ja": [
+     "カユプテ"
+    ]
+   },
+   "shown": {
+    "fr": "Cajeput"
+   }
+  },
+  {
    "common": "Calabash Tree",
    "latin": "Crescentia alata",
    "names": {
@@ -2894,6 +2918,10 @@
   {
    "common": "Cambridge Oak",
    "latin": "Quercus x warburgii"
+  },
+  {
+   "common": "Camichín",
+   "latin": "Ficus pertusa"
   },
   {
    "common": "Campbell's Magnolia",
@@ -3263,6 +3291,39 @@
     "ja": [
      "ブリンチュウ"
     ]
+   }
+  },
+  {
+   "common": "Caribbean Royal Palm",
+   "latin": "Roystonea oleracea",
+   "names": {
+    "en": [
+     "Cabbage palm",
+     "Chaguaramo",
+     "Imperial Palm",
+     "South American royal palm"
+    ],
+    "es": [
+     "Arbol emblematico del estado Yaracuy",
+     "Chaguaramo",
+     "Mapora",
+     "Palmera Imperial"
+    ],
+    "fr": [
+     "Palmier colonne",
+     "Palmier royal des Caraïbes"
+    ],
+    "pt": [
+     "Palma Mater",
+     "Palmeira imperial",
+     "Palmeira-imperial"
+    ],
+    "ja": [
+     "ダイオウヤシ"
+    ]
+   },
+   "shown": {
+    "pt": "Palmeira-imperial"
    }
   },
   {
@@ -4036,6 +4097,48 @@
      "クシノキ",
      "トネリバハゼ"
     ]
+   }
+  },
+  {
+   "common": "Chinese Quince",
+   "latin": "Pseudocydonia sinensis",
+   "names": {
+    "en": [
+     "Chinese-quince",
+     "Suanmugua"
+    ],
+    "de": [
+     "Chinesische Quitte"
+    ],
+    "es": [
+     "Chaenomeles chinensis",
+     "Cydonia chinensis",
+     "Malus communis var chinensis",
+     "Malus communis var. chinensis"
+    ],
+    "fr": [
+     "Cognassier de Chine"
+    ],
+    "pt": [
+     "Pseudocydonia"
+    ],
+    "ja": [
+     "カラナシ",
+     "カリン",
+     "カリン（花梨）",
+     "キボケ"
+    ],
+    "ko": [
+     "모과",
+     "모과나무"
+    ]
+   },
+   "shown": {
+    "de": "Holzquitte",
+    "fr": "Cognassier de Chine",
+    "pt": "Pseudocydonia",
+    "ja": "カリン",
+    "ko": "모과나무"
    }
   },
   {
@@ -5059,6 +5162,18 @@
     "pt": "Nogueira-comum",
     "ja": "シナノグルミ",
     "ko": "호두나무"
+   }
+  },
+  {
+   "common": "Common Wild Fig",
+   "latin": "Ficus burkei",
+   "names": {
+    "pt": [
+     "Mulemba"
+    ]
+   },
+   "shown": {
+    "pt": "Mulemba"
    }
   },
   {
@@ -7665,6 +7780,33 @@
    }
   },
   {
+   "common": "Frangipani",
+   "latin": "Plumeria rubra",
+   "names": {
+    "en": [
+     "templetree"
+    ],
+    "de": [
+     "Rote Frangipani"
+    ],
+    "it": [
+     "Frangipani rosso"
+    ],
+    "pt": [
+     "Jasmim-manga"
+    ],
+    "ja": [
+     "インドソケイ",
+     "インド素馨"
+    ]
+   },
+   "shown": {
+    "de": "Rote Frangipani",
+    "pt": "Jasmim-manga",
+    "ja": "インドソケイ"
+   }
+  },
+  {
    "common": "Franklin Tree",
    "latin": "Franklinia alatamaha",
    "names": {
@@ -7969,6 +8111,51 @@
     "nl": "Goudenregen",
     "de": "Gemeiner Goldregen",
     "ja": "キングサリ"
+   }
+  },
+  {
+   "common": "Golden Elm",
+   "latin": "Ulmus 'Louis van Houtte'",
+   "names": {
+    "en": [
+     "elm",
+     "elms"
+    ],
+    "nl": [
+     "Iep",
+     "iepen",
+     "olm"
+    ],
+    "de": [
+     "Ulme",
+     "Ulmen"
+    ],
+    "es": [
+     "Olmo",
+     "الدردار"
+    ],
+    "it": [
+     "Olmo",
+     "olmi"
+    ],
+    "fr": [
+     "Orme",
+     "ormes"
+    ],
+    "pt": [
+     "Negrilho",
+     "Ulmeiro"
+    ],
+    "ja": [
+     "にれ",
+     "ニレ",
+     "ニレ属",
+     "楡"
+    ],
+    "ko": [
+     "느릅나무",
+     "느릅나무속"
+    ]
    }
   },
   {
@@ -9188,6 +9375,32 @@
    }
   },
   {
+   "common": "Horned Holly",
+   "latin": "Ilex cornuta",
+   "names": {
+    "en": [
+     "Chinese holly"
+    ],
+    "de": [
+     "Chinesische Stechpalme"
+    ],
+    "ja": [
+     "シナヒイラギ",
+     "チャイニーズホーリー",
+     "ヒイラギモチ",
+     "ヒイラギモドキ"
+    ],
+    "ko": [
+     "호랑가시나무"
+    ]
+   },
+   "shown": {
+    "de": "Chinesische Stechpalme",
+    "ja": "ヤバネヒイラギモチ",
+    "ko": "호랑가시나무"
+   }
+  },
+  {
    "common": "Horse Chestnut",
    "latin": "Aesculus hippocastanum",
    "names": {
@@ -9361,6 +9574,10 @@
      "hybrid strawberry-tree"
     ]
    }
+  },
+  {
+   "common": "Hybrid Walnut",
+   "latin": "Juglans x intermedia"
   },
   {
    "common": "Incense Cedar",
@@ -9548,7 +9765,7 @@
   },
   {
    "common": "Italian Maple",
-   "latin": "Acer opalus subsp. obtusatum",
+   "latin": "Acer opalus",
    "names": {
     "de": [
      "Italienischer Ahorn",
@@ -9573,7 +9790,8 @@
     ]
    },
    "shown": {
-    "de": "Italienischer Ahorn"
+    "de": "Schneeball-Ahorn",
+    "fr": "Érable à feuilles d'obier"
    }
   },
   {
@@ -11150,6 +11368,26 @@
     "nl": "Bijenboom",
     "de": "Samthaarige Stinkesche",
     "ko": "쉬나무"
+   }
+  },
+  {
+   "common": "Korean Hornbeam",
+   "latin": "Carpinus turczaninovii",
+   "names": {
+    "en": [
+     "Turczaninow hornbeam",
+     "Turczaninow's Hornbeam"
+    ],
+    "de": [
+     "Turczaninows Hainbuche"
+    ],
+    "ko": [
+     "소사나무"
+    ]
+   },
+   "shown": {
+    "de": "Turczaninows Hainbuche",
+    "ko": "소사나무"
    }
   },
   {
@@ -13228,6 +13466,52 @@
    }
   },
   {
+   "common": "Nerved Fig",
+   "latin": "Ficus nervosa"
+  },
+  {
+   "common": "New Caledonian Kauri",
+   "latin": "Agathis lanceolata",
+   "names": {
+    "en": [
+     "Koghis Kauri"
+    ],
+    "es": [
+     "Dammara ovata"
+    ],
+    "fr": [
+     "Kaori",
+     "Kaori de forêt",
+     "Kaori du Sud"
+    ]
+   }
+  },
+  {
+   "common": "New Caledonian Sandalwood",
+   "latin": "Santalum austrocaledonicum"
+  },
+  {
+   "common": "Niaouli",
+   "latin": "Melaleuca quinquenervia",
+   "names": {
+    "en": [
+     "broad-leaved paperbark",
+     "paper bark tea tree",
+     "punk tree",
+     "punktree"
+    ],
+    "de": [
+     "Myrtenheide"
+    ],
+    "pt": [
+     "melaleuca"
+    ],
+    "ja": [
+     "ニアウリ"
+    ]
+   }
+  },
+  {
    "common": "Nikko Fir",
    "latin": "Abies homolepis",
    "names": {
@@ -13946,6 +14230,49 @@
    }
   },
   {
+   "common": "Oil Palm",
+   "latin": "Elaeis guineensis",
+   "names": {
+    "en": [
+     "African Oil Palm",
+     "macaw fat"
+    ],
+    "nl": [
+     "Afrikaanse oliepalm",
+     "Oliepalm"
+    ],
+    "de": [
+     "Ölpalme"
+    ],
+    "it": [
+     "Palma da olio"
+    ],
+    "fr": [
+     "palmier à huile"
+    ],
+    "pt": [
+     "dendezeiro"
+    ],
+    "ja": [
+     "アブラヤシ",
+     "アブラヤシ属",
+     "ギニアアブラヤシ",
+     "パームヤシ"
+    ],
+    "ko": [
+     "기름야자"
+    ]
+   },
+   "shown": {
+    "nl": "Oliepalm",
+    "de": "Ölpalme",
+    "fr": "Palmier à huile",
+    "pt": "Dendezeiro",
+    "ja": "ギニアアブラヤシ",
+    "ko": "기름야자"
+   }
+  },
+  {
    "common": "Okanzakura Cherry",
    "latin": "Prunus 'Okanzakura'",
    "names": {
@@ -14099,6 +14426,40 @@
     "de": "Zweihäusige Kermesbeere",
     "pt": "Bela-sombra",
     "ko": "옴부나무"
+   }
+  },
+  {
+   "common": "Oregon Myrtle, California Bay",
+   "latin": "Umbellularia californica",
+   "names": {
+    "en": [
+     "California laurel"
+    ],
+    "de": [
+     "Berglorbeer",
+     "Kalifornischer Berglorbeer",
+     "Kalifornischer Lorbeer"
+    ],
+    "es": [
+     "Laurel de California",
+     "Sciadiodaphne",
+     "Umbellularia"
+    ],
+    "fr": [
+     "Laurier De Californie",
+     "Myrte de l'Oregon",
+     "Myrte de l’Orégon"
+    ],
+    "pt": [
+     "Umbellularia"
+    ],
+    "ko": [
+     "움벨룰라리아"
+    ]
+   },
+   "shown": {
+    "es": "Umbellularia",
+    "pt": "Umbellularia"
    }
   },
   {
@@ -14346,6 +14707,21 @@
    },
    "shown": {
     "de": "Überbecher-Eiche"
+   }
+  },
+  {
+   "common": "Pacific Banyan",
+   "latin": "Ficus prolixa",
+   "names": {
+    "en": [
+     "fig"
+    ],
+    "fr": [
+     "Banian du Pacifique",
+     "Banyan du Pacifique",
+     "Mati",
+     "Ora'a"
+    ]
    }
   },
   {
@@ -15834,6 +16210,30 @@
    }
   },
   {
+   "common": "Red Beech",
+   "latin": "Nothofagus fusca",
+   "names": {
+    "es": [
+     "Haya roja de Nueva Zelanda"
+    ],
+    "ja": [
+     "アカナンキョクブナ"
+    ]
+   }
+  },
+  {
+   "common": "Red Fruit Fig",
+   "latin": "Ficus caulocarpa",
+   "names": {
+    "ja": [
+     "オオバアコウ"
+    ]
+   },
+   "shown": {
+    "ja": "オオバアコウ"
+   }
+  },
+  {
    "common": "Red Horse Chestnut",
    "latin": "Aesculus x carnea",
    "names": {
@@ -16934,6 +17334,28 @@
     "fr": "Pin sylvestre",
     "ja": "ヨーロッパアカマツ",
     "ko": "구주소나무"
+   }
+  },
+  {
+   "common": "Screwpine",
+   "latin": "Pandanus tectorius",
+   "names": {
+    "en": [
+     "Pu hala",
+     "Tahitian screwpine",
+     "Thatch Screwpine",
+     "hala fruit"
+    ],
+    "nl": [
+     "Geurende schroefpalm"
+    ],
+    "ja": [
+     "アダン",
+     "シマタコノキ"
+    ]
+   },
+   "shown": {
+    "nl": "Geurende schroefpalm"
    }
   },
   {
@@ -18471,6 +18893,37 @@
    }
   },
   {
+   "common": "Spanish Juniper",
+   "latin": "Juniperus thurifera",
+   "names": {
+    "en": [
+     "Incense Juniper"
+    ],
+    "de": [
+     "Spanischer Wacholder"
+    ],
+    "es": [
+     "Cedro de España",
+     "Enebro",
+     "Sabina Blanca",
+     "Sabina albar"
+    ],
+    "fr": [
+     "Genévrier thurifère",
+     "Sabina vera"
+    ],
+    "pt": [
+     "Junípero-espanhol"
+    ],
+    "ja": [
+     "スペインビャクシン"
+    ]
+   },
+   "shown": {
+    "de": "Spanischer Wacholder"
+   }
+  },
+  {
    "common": "Spotted Gum",
    "latin": "Corymbia maculata",
    "names": {
@@ -19482,6 +19935,27 @@
    }
   },
   {
+   "common": "Terminalia",
+   "latin": "Terminalia sp.",
+   "names": {
+    "en": [
+     "tropical almond"
+    ],
+    "de": [
+     "Myrobalanen"
+    ],
+    "es": [
+     "Catappa",
+     "Chicharronia",
+     "Chuncoa",
+     "Fatrea"
+    ],
+    "ja": [
+     "モモタマナ属"
+    ]
+   }
+  },
+  {
    "common": "Tetrameles",
    "latin": "Tetrameles nudiflora"
   },
@@ -19792,6 +20266,30 @@
     "pt": "Árvore-do-céu",
     "ja": "ニワウルシ",
     "ko": "가죽나무"
+   }
+  },
+  {
+   "common": "Trifoliate Orange",
+   "latin": "Citrus trifoliata",
+   "names": {
+    "de": [
+     "Dreiblättrige Orange"
+    ],
+    "pt": [
+     "Poncirus"
+    ],
+    "ja": [
+     "カラタチ"
+    ],
+    "ko": [
+     "탱자나무"
+    ]
+   },
+   "shown": {
+    "de": "Dreiblättrige Orange",
+    "pt": "Poncirus",
+    "ja": "カラタチ",
+    "ko": "탱자나무"
    }
   },
   {
@@ -20380,7 +20878,15 @@
   },
   {
    "common": "Weeping Cherry",
-   "latin": "Prunus itosakura, weeping form"
+   "latin": "Prunus itosakura, weeping form",
+   "names": {
+    "ja": [
+     "エドヒガン"
+    ],
+    "ko": [
+     "올벚나무"
+    ]
+   }
   },
   {
    "common": "Weeping Fig",
@@ -21007,6 +21513,10 @@
    }
   },
   {
+   "common": "White Milkwood",
+   "latin": "Sideroxylon inerme"
+  },
+  {
    "common": "White Mulberry",
    "latin": "Morus alba",
    "names": {
@@ -21626,6 +22136,15 @@
    "latin": "Ulmus alata"
   },
   {
+   "common": "Wonderboom Fig",
+   "latin": "Ficus salicifolia",
+   "names": {
+    "nl": [
+     "Wilgenbladige vijgenboom"
+    ]
+   }
+  },
+  {
    "common": "Wych Elm",
    "latin": "Ulmus glabra",
    "names": {
@@ -21812,6 +22331,28 @@
    },
    "shown": {
     "de": "Gelbe Rosskastanie"
+   }
+  },
+  {
+   "common": "Yellow Flame Tree",
+   "latin": "Peltophorum pterocarpum",
+   "names": {
+    "en": [
+     "peltophorum",
+     "yellow ponciana"
+    ],
+    "de": [
+     "Gelber Flammenbaum"
+    ],
+    "es": [
+     "Arbol llama amarilla",
+     "Baryxylum inerme",
+     "Caesalpinia arborea",
+     "Caesalpinia ferruginea"
+    ]
+   },
+   "shown": {
+    "de": "Gelber Flammenbaum"
    }
   },
   {
@@ -22871,6 +23412,47 @@
    "mapped": false
   },
   {
+   "common": "Camphor",
+   "latin": "Camphora officinarum",
+   "mapped": false,
+   "names": {
+    "nl": [
+     "Kamferboom"
+    ],
+    "de": [
+     "Kampferbaum"
+    ],
+    "es": [
+     "Cinnamomum camphora"
+    ],
+    "it": [
+     "Cinnamomum camphora"
+    ],
+    "fr": [
+     "Camphrier"
+    ],
+    "pt": [
+     "Cinnamomum camphora"
+    ],
+    "ja": [
+     "クスノキ"
+    ],
+    "ko": [
+     "녹나무"
+    ]
+   },
+   "shown": {
+    "nl": "Kamferboom",
+    "de": "Kampferbaum",
+    "es": "Cinnamomum camphora",
+    "it": "Cinnamomum camphora",
+    "fr": "Camphrier",
+    "pt": "Cinnamomum camphora",
+    "ja": "クスノキ",
+    "ko": "녹나무"
+   }
+  },
+  {
    "common": "Ylang-ylang",
    "latin": "Canaga odorata",
    "mapped": false
@@ -23669,6 +24251,18 @@
    }
   },
   {
+   "common": "Cabbage Tree",
+   "latin": "Cussonia spicata",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Common cabbage tree",
+     "Lowveld cabbage tree",
+     "Spiked cabbage tree"
+    ]
+   }
+  },
+  {
    "common": "Quince",
    "latin": "Cydonia oblonga",
    "mapped": false,
@@ -23869,6 +24463,22 @@
    "shown": {
     "de": "Schmalblättrige Ölweide",
     "ja": "ヤナギバグミ"
+   }
+  },
+  {
+   "common": "Wood's Cycad",
+   "latin": "Encephalartos woodii",
+   "mapped": false,
+   "names": {
+    "en": [
+     "Woodis cycad"
+    ],
+    "ko": [
+     "우디소철"
+    ]
+   },
+   "shown": {
+    "ko": "우디소철"
    }
   },
   {
@@ -25046,37 +25656,6 @@
    }
   },
   {
-   "common": "Paperbark Or Cajeput Tree",
-   "latin": "Melaleuca quinquenervia",
-   "mapped": false,
-   "names": {
-    "en": [
-     "broad-leaved paperbark",
-     "niaouli",
-     "paper bark tea tree",
-     "punk tree"
-    ],
-    "de": [
-     "Myrtenheide"
-    ],
-    "it": [
-     "Niaouli"
-    ],
-    "fr": [
-     "Niaouli"
-    ],
-    "pt": [
-     "melaleuca"
-    ],
-    "ja": [
-     "ニアウリ"
-    ]
-   },
-   "shown": {
-    "fr": "Niaouli"
-   }
-  },
-  {
    "common": "Alani",
    "latin": "Melicope knudsenii",
    "mapped": false,
@@ -25371,29 +25950,6 @@
    "common": "Mochocho / Msavia",
    "latin": "Pachystela msolo",
    "mapped": false
-  },
-  {
-   "common": "Peltophorum",
-   "latin": "Peltophorum pterocarpum",
-   "mapped": false,
-   "names": {
-    "en": [
-     "Yellow Flame Tree",
-     "yellow ponciana"
-    ],
-    "de": [
-     "Gelber Flammenbaum"
-    ],
-    "es": [
-     "Arbol llama amarilla",
-     "Baryxylum inerme",
-     "Caesalpinia arborea",
-     "Caesalpinia ferruginea"
-    ]
-   },
-   "shown": {
-    "de": "Gelber Flammenbaum"
-   }
   },
   {
    "common": "Parrotia persica",
@@ -27621,41 +28177,6 @@
    }
   },
   {
-   "common": "Oregon Myrtle, California Bay",
-   "latin": "Umbellularia californica",
-   "mapped": false,
-   "names": {
-    "en": [
-     "California laurel"
-    ],
-    "de": [
-     "Berglorbeer",
-     "Kalifornischer Berglorbeer",
-     "Kalifornischer Lorbeer"
-    ],
-    "es": [
-     "Laurel de California",
-     "Sciadiodaphne",
-     "Umbellularia"
-    ],
-    "fr": [
-     "Laurier De Californie",
-     "Myrte de l'Oregon",
-     "Myrte de l’Orégon"
-    ],
-    "pt": [
-     "Umbellularia"
-    ],
-    "ko": [
-     "움벨룰라리아"
-    ]
-   },
-   "shown": {
-    "es": "Umbellularia",
-    "pt": "Umbellularia"
-   }
-  },
-  {
    "common": "Camel Thorn",
    "latin": "Vachellia erioloba",
    "mapped": false,
@@ -29722,6 +30243,23 @@
    }
   },
   {
+   "common": "Oil palm",
+   "latin": "Elaeis",
+   "genus": true,
+   "names": {
+    "de": [
+     "Ölpalmen"
+    ],
+    "ja": [
+     "アブラヤシ"
+    ]
+   },
+   "shown": {
+    "de": "Ölpalmen",
+    "ja": "アブラヤシ"
+   }
+  },
+  {
    "common": "Bread palms",
    "latin": "Encephalartos",
    "genus": true,
@@ -31301,6 +31839,45 @@
    "genus": true
   },
   {
+   "common": "Pandan",
+   "latin": "Pandanus",
+   "genus": true,
+   "names": {
+    "en": [
+     "screwpalm",
+     "screwpine"
+    ],
+    "nl": [
+     "Schroefpalm",
+     "Schroefpalmen"
+    ],
+    "de": [
+     "Kewra",
+     "Pandang",
+     "Schraubenbaum",
+     "Schraubenbäume"
+    ],
+    "fr": [
+     "Baquois"
+    ],
+    "pt": [
+     "pandano"
+    ],
+    "ja": [
+     "タコノキ属",
+     "パンダナス"
+    ],
+    "ko": [
+     "판다누스속"
+    ]
+   },
+   "shown": {
+    "de": "Schraubenbäume",
+    "ja": "タコノキ属",
+    "ko": "판다누스속"
+   }
+  },
+  {
    "common": "Ironwood",
    "latin": "Parrotia",
    "genus": true,
@@ -31752,6 +32329,41 @@
    }
   },
   {
+   "common": "Frangipani",
+   "latin": "Plumeria",
+   "genus": true,
+   "names": {
+    "de": [
+     "Flor de Cebo",
+     "Frangipandi",
+     "Pagodenbaum",
+     "Tempelbaum"
+    ],
+    "es": [
+     "Atapaima"
+    ],
+    "fr": [
+     "Cambogie",
+     "Frangipanier",
+     "Kemboja"
+    ],
+    "pt": [
+     "Agoniada",
+     "Iteté"
+    ],
+    "ja": [
+     "プルメリア"
+    ],
+    "ko": [
+     "플루메리아"
+    ]
+   },
+   "shown": {
+    "ja": "プルメリア",
+    "ko": "플루메리아"
+   }
+  },
+  {
    "common": "Yellowwood",
    "latin": "Podocarpus",
    "genus": true,
@@ -31916,6 +32528,11 @@
     "ja": "サクラ属",
     "ko": "벚나무"
    }
+  },
+  {
+   "common": "Chinese-quince",
+   "latin": "Pseudocydonia",
+   "genus": true
   },
   {
    "common": "Golden larch",
@@ -32388,6 +33005,16 @@
     "fr": "Sureau",
     "ja": "ニワトコ属",
     "ko": "딱총나무속"
+   }
+  },
+  {
+   "common": "Sandalwood",
+   "latin": "Santalum",
+   "genus": true,
+   "names": {
+    "ja": [
+     "ビャクダン属"
+    ]
    }
   },
   {
