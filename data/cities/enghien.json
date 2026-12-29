@@ -1,0 +1,96 @@
+{
+  "city": "Enghien",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Enghien, called Edingen in Dutch, lies on the language border in Hainaut. Its castle park belonged to the lords of Arenberg and has some of the thickest oaks in Wallonia. The thickest is almost eight metres round. Just outside the old wall an ancient cedar gave its name to a street. The oak was measured in 2020, so its number is a recent one.",
+  "meta_description": "The Great Oak of Enghien Park in Wallonia, Belgium: 7.86 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Great Oak of Enghien Park in Wallonia, Belgium: 7.86 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Enghien is the Great Oak of Enghien Park, a trunk 7.86 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The oak and the cedar are within a walk of each other. More of the park's trees are on the register, among them other oaks of around seven metres, an atlas cedar and a giant sequoia. The cedar stands outside the park, among flats that were built around it. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Great Oak of Enghien Park?",
+      "a": "In the Park of Enghien, on Avenue Elisabeth. A path runs past the tree. The park's opening times change with the season, so look them up before you go."
+    },
+    {
+      "q": "How thick is the Great Oak of Enghien Park?",
+      "a": "It was 7.86 metres round when Wallonia's register last measured it, in 2020."
+    }
+  ],
+  "hero_tree_id": "egh_001",
+  "oldest_tree_id": "egh_002",
+  "trees": [
+    {
+      "id": "egh_001",
+      "name": "The Great Oak of Enghien Park",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 786,
+      "height_m": 33,
+      "location": {
+        "address": "Avenue Elisabeth, Enghien",
+        "latitude": 50.683058,
+        "longitude": 4.044726,
+        "neighbourhood": "Enghien"
+      },
+      "story": "In 2020 this oak measured 7.86 metres round, the thickest of the great oaks on the register in the park of Enghien. Its crown reaches about sixteen metres from the trunk on average, and there was a cavity at its foot. It is 33 metres tall.",
+      "how_to_recognise": "You can recognise it by the trunk, almost eight metres round, and a crown that has room on every side. It stands in the grass on the south side of a path, a few steps from a second oak almost as thick.",
+      "access": "In the Park of Enghien, on Avenue Elisabeth. A path runs past the tree. The park's opening times change with the season, so look them up before you go.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2447&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D2447&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 41, tree 2, last measured 2020. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "egh_002",
+      "name": "Le Vieux Cèdre of Enghien",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "girth_cm": 615,
+      "height_m": 18,
+      "location": {
+        "address": "Avenue du Vieux Cèdre, Enghien",
+        "latitude": 50.693687,
+        "longitude": 4.045167,
+        "neighbourhood": "Enghien"
+      },
+      "story": "The street was named after this cedar: Avenue du Vieux Cèdre. The register, which calls it Le Gros Cèdre, put it at 250 to 300 years old in 1993. It was 6.15 metres round then and only 18 metres high.",
+      "how_to_recognise": "You can recognise it by the wide, flat, dark green crown on a trunk more than six metres round. It stands beside the flats and the sports pitch on Avenue du Vieux Cèdre.",
+      "access": "It stands among the flats on Avenue du Vieux Cèdre, beside the park of Enghien. Look at it from the street.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19187&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D19187&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap node 14096486101, a tree mapped on its own, beside the register's point; the site looked at on the region's aerial photograph of spring 2026.",
+      "verify_notes": "AHREM site 2, tree 1, last measured 1993. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "age_estimate": "250 to 300 years in 1993, by the register",
+      "age_min": 280,
+      "age_max": 340,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

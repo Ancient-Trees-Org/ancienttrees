@@ -1,0 +1,62 @@
+{
+  "city": "Fosse-sur-Salm",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Saint-Jacques is a small village above the Salm, in the commune of Trois-Ponts. At the entrance of its churchyard stands a completely hollow oak, called after the same saint. It is low and wide rather than tall. People say it was planted in the seventeenth century, and nobody has measured it since 1994. It was 4.36 metres round then. It is only eight metres high.",
+  "meta_description": "The Oak of Saint-Jacques, near Fosse-sur-Salm in Wallonia, Belgium: 4.36 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Oak of Saint-Jacques, near Fosse-sur-Salm in Wallonia, Belgium: 4.36 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Fosse-sur-Salm is the Oak of Saint-Jacques, a trunk 4.36 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The oak stands at the corner of the churchyard wall, where the road bends around the church. In the summer of 2023 it had a full, green crown, as the region's aerial photograph shows. A new measurement of the trunk would be useful, because the last one is more than thirty years old. Oaks were often left standing when the land around them was cleared, to mark a boundary or a meeting place. A hollow trunk does not mean that an oak is dying. The living wood is a thin layer under the bark, and an oak can carry on like that for a very long time. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Oak of Saint-Jacques?",
+      "a": "Free. At the churchyard entrance in Saint-Jacques, by the road."
+    },
+    {
+      "q": "How thick is the Oak of Saint-Jacques?",
+      "a": "It was 4.36 metres round when Wallonia's register last measured it, in 1994."
+    }
+  ],
+  "hero_tree_id": "fss_001",
+  "oldest_tree_id": "fss_001",
+  "trees": [
+    {
+      "id": "fss_001",
+      "name": "The Oak of Saint-Jacques",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 436,
+      "height_m": 8,
+      "location": {
+        "address": "Saint-Jacques, Fosse-sur-Salm",
+        "latitude": 50.348332,
+        "longitude": 5.860624,
+        "neighbourhood": "Fosse-sur-Salm"
+      },
+      "story": "This oak is completely hollow and was only eight metres high when it was measured in 1994, on a trunk of 4.36 metres round. It is said to have been planted in the seventeenth century. It stands at the entrance of the churchyard of Saint-Jacques.",
+      "how_to_recognise": "You can recognise it by the hollow trunk. It stands at the corner of the churchyard wall, right by the entrance.",
+      "access": "Free. At the churchyard entrance in Saint-Jacques, by the road.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17391&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D17391&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 57, tree 1, last measured 1994. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "age_estimate": "said to be of the 17th century",
+      "age_min": 325,
+      "age_max": 425,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

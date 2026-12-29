@@ -1,0 +1,58 @@
+{
+  "city": "Rendeux",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Rendeux lies along the Ourthe between Hotton and La Roche. In the Bois des Fanges, above the hamlet of Gênes, one old beech stands in the middle of a spruce plantation. Its trunk has split into two hollow halves. In the spring of 2026 its fresh leaves were the only light green in the wood. It was five metres round in 1997.",
+  "meta_description": "The Old Beech of the Bois des Fanges, near Rendeux in Wallonia, Belgium: 5.00 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Old Beech of the Bois des Fanges, near Rendeux in Wallonia, Belgium: 5.00 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Rendeux is the Old Beech of the Bois des Fanges, a trunk 5.00 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The beech is known simply as Le Vieux Hêtre, the old beech. It is a boundary tree, which is probably why it was spared when the spruces were planted. The way there is a forest ride, so wear good shoes and mind the days when the wood is closed for hunting. A beech rarely grows as old as an oak or a lime, so a trunk of five metres round is a rare thing. The bark stays smooth and grey all its life. The new leaves open in the last days of April, and in late October they turn copper and stay on the lower branches. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Old Beech of the Bois des Fanges?",
+      "a": "On foot, along the forest ride in the Bois des Fanges, near Gênes. Keep to the tracks."
+    },
+    {
+      "q": "How thick is the Old Beech of the Bois des Fanges?",
+      "a": "It was 5.00 metres round when Wallonia's register last measured it, in 1997."
+    }
+  ],
+  "hero_tree_id": "rnx_001",
+  "oldest_tree_id": "rnx_001",
+  "trees": [
+    {
+      "id": "rnx_001",
+      "name": "The Old Beech of the Bois des Fanges",
+      "species": "European Beech (Fagus sylvatica)",
+      "girth_cm": 500,
+      "height_m": 24,
+      "location": {
+        "address": "Bois des Fanges, Gênes, Rendeux",
+        "latitude": 50.16703,
+        "longitude": 5.470234,
+        "neighbourhood": "Rendeux"
+      },
+      "story": "Its trunk is hollow and has come apart in two halves, but this beech was still in leaf in the spring of 2026. It stands on the boundary between two communes, all alone in a dark spruce wood. It was five metres round in 1997.",
+      "how_to_recognise": "You can recognise it easily: it is the only broad-leaved tree among the spruces. It stands beside the ride through the wood, with a trunk split in two.",
+      "access": "On foot, along the forest ride in the Bois des Fanges, near Gênes. Keep to the tracks.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D16860&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D16860&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 36, tree 1, last measured 1997. DOMAINE I. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "city": "Chimay",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Chimay is known for its castle and the beer of its abbey. In the village of Bailièvre, which belongs to it, a lime stands alone in a meadow at a place called the windmill. A fire in 1918 left it with two branches. It made a new crown out of those two. It was 5.45 metres round in 2008. It has been protected since 1986.",
+  "meta_description": "The Lime of the Moulin à Vent, near Chimay in Wallonia, Belgium: 5.45 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Lime of the Moulin à Vent, near Chimay in Wallonia, Belgium: 5.45 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Chimay is the Lime of the Moulin à Vent, a trunk 5.45 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "Bailièvre is a small village on the edge of the commune, close to the French border. In 1910 the tree was about 3.30 metres round and in 1969 about 4.30, so it kept growing after the fire. The meadow is private, but the lane passes very close. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Lime of the Moulin à Vent?",
+      "a": "It stands in a private meadow at Bailièvre. Look at it from the lane that passes beside it, off the Route de Salles."
+    },
+    {
+      "q": "How thick is the Lime of the Moulin à Vent?",
+      "a": "It was 5.45 metres round when Wallonia's register last measured it, in 2008."
+    }
+  ],
+  "hero_tree_id": "cmy_001",
+  "oldest_tree_id": "cmy_001",
+  "trees": [
+    {
+      "id": "cmy_001",
+      "name": "The Lime of the Moulin à Vent",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "girth_cm": 545,
+      "height_m": 18,
+      "location": {
+        "address": "Route de Salles, Bailièvre, Chimay",
+        "latitude": 50.06328,
+        "longitude": 4.240682,
+        "neighbourhood": "Chimay"
+      },
+      "story": "Fire took most of this lime in 1918. Two branches lived, and between them they grew a whole new crown. It has been protected since 1986, and in 2008 it was 5.45 metres round. The spot is called Moulin à Vent, the windmill.",
+      "how_to_recognise": "You can recognise it at once: it is the only tree in the meadow, a round crown on a trunk about five and a half metres round, a few steps from the lane.",
+      "access": "It stands in a private meadow at Bailièvre. Look at it from the lane that passes beside it, off the Route de Salles.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5812&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D5812&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 27, tree 1, last measured 2008. DOMAINE V. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

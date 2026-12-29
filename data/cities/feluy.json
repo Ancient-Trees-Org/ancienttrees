@@ -1,0 +1,96 @@
+{
+  "city": "Feluy",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Feluy is a village of stone houses in Hainaut, built on its own quarries. Two old trees share one small square there. One is a lime whose hollow trunk has almost closed again. The other is a beech with purple leaves, planted according to the register in 1830, the year of Belgium's independence. Both were last measured in 2012. The lime is hollow.",
+  "meta_description": "The Hollow Lime of Feluy in Wallonia, Belgium: 5.52 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Hollow Lime of Feluy in Wallonia, Belgium: 5.52 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Feluy is the Hollow Lime of Feluy, a trunk 5.52 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "The two trees are less than a minute apart, on Square du Centenaire. The name of the square means a hundred years, and the memorial beside the beech is for the dead of both world wars. A tree of 1830 was a common sight in Belgian villages, and not many are left. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Hollow Lime of Feluy?",
+      "a": "Free, at all times. It stands beside a public road or path."
+    },
+    {
+      "q": "How thick is the Hollow Lime of Feluy?",
+      "a": "It was 5.52 metres round when Wallonia's register last measured it, in 2012."
+    }
+  ],
+  "hero_tree_id": "flu_001",
+  "oldest_tree_id": "flu_002",
+  "trees": [
+    {
+      "id": "flu_001",
+      "name": "The Hollow Lime of Feluy",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "girth_cm": 552,
+      "height_m": 28,
+      "location": {
+        "address": "Square du Centenaire, Feluy",
+        "latitude": 50.564526,
+        "longitude": 4.251791,
+        "neighbourhood": "Feluy"
+      },
+      "story": "This lime was hollow once, and the opening has almost grown shut again. In twenty years it put on 32 centimetres, from 5.20 metres round in 1992 to 5.52 in 2012. It is 28 metres tall.",
+      "how_to_recognise": "You can recognise it by the seam on the trunk where the hollow has nearly closed. It stands beside no. 1 on Square du Centenaire; the dark purple tree up the road is the beech.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12836&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12836&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 9, tree 1, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "flu_002",
+      "name": "The 1830 Beech of Feluy",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "girth_cm": 440,
+      "height_m": 18,
+      "location": {
+        "address": "Square du Centenaire, Feluy",
+        "latitude": 50.565055,
+        "longitude": 4.252273,
+        "neighbourhood": "Feluy"
+      },
+      "story": "The register says this beech was planted in 1830, the year Belgium became independent. The memorial for both world wars has been put beside it since. It has a short trunk, and between 1992 and 2012 that trunk grew from 3.57 to 4.40 metres round.",
+      "how_to_recognise": "You can recognise it by the dark purple leaves and the short trunk, 4.40 metres round. It stands in the triangle between two streets, behind the war memorial.",
+      "access": "Free, at all times. It stands beside a public road or path.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6221&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D6221&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 9, tree 2, last measured 2012. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29). The purple leaves show on the 2023 aerial photograph.",
+      "age_estimate": "planted in 1830, by the register",
+      "age_min": 190,
+      "age_max": 200,
+      "age_basis": "source",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

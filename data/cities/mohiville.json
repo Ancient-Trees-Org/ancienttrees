@@ -1,0 +1,58 @@
+{
+  "city": "Mohiville",
+  "country": "Belgium",
+  "status": "needs_curation",
+  "intro": "Mohiville is a village in the Condroz, in the commune of Hamois. Beside its church, built in 1765, stands a lime that is hollow from the foot to the fork, like a chimney. A main branch broke off in 2005. The tree is still there, and its crown was green on the aerial photograph of 2023. It was 4.82 metres round in 2007, and sixteen metres high.",
+  "meta_description": "The Church Lime of Mohiville in Wallonia, Belgium: 4.82 metres round, with its place on the map and how to see it.",
+  "question_meta": "The Church Lime of Mohiville in Wallonia, Belgium: 4.82 metres round, with its place on the map and how to see it.",
+  "question_answer": "The tree to see in Mohiville is the Church Lime of Mohiville, a trunk 4.82 metres round on Wallonia's list of remarkable trees.",
+  "question_context": "A photograph of 1900 shows this lime when it was 4.20 metres round. The church stands beside a large farm, and the tree is between the two. Another old lime of the commune, planted for the French Revolution, is near the village of Hamois itself. Limes were the usual tree for a chapel, a church or a crossroads in this part of Belgium. They can lose the whole inside of the trunk and go on growing for centuries, because only the outer layers are alive. In June and July they flower, and on a warm day the smell carries a long way. The girth and height come from Wallonia's official list of remarkable trees and hedges, which has more than twenty thousand entries. Some of its trees were measured a few years ago and others in the 1990s, so the trunk may well be thicker today. We compared the place with the region's aerial photograph of spring 2026. A photograph taken on the spot is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Church Lime of Mohiville?",
+      "a": "Free. At the church of Mohiville."
+    },
+    {
+      "q": "How thick is the Church Lime of Mohiville?",
+      "a": "It was 4.82 metres round when Wallonia's register last measured it, in 2007."
+    }
+  ],
+  "hero_tree_id": "mhv_001",
+  "oldest_tree_id": "mhv_001",
+  "trees": [
+    {
+      "id": "mhv_001",
+      "name": "The Church Lime of Mohiville",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "girth_cm": 482,
+      "height_m": 16,
+      "location": {
+        "address": "Rue de Scy, Mohiville",
+        "latitude": 50.319582,
+        "longitude": 5.190653,
+        "neighbourhood": "Mohiville"
+      },
+      "story": "The trunk of this lime is hollow like a chimney and splits in two at two metres. One of its main branches broke in 2005. It stands beside the church of 1765 and was already in a photograph of 1900. In 2007 it was 4.82 metres round.",
+      "how_to_recognise": "You can recognise it by the hollow trunk that splits at two metres. It stands right beside the church.",
+      "access": "Free. At the church of Mohiville.",
+      "verified_sources": [
+        "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12310&outFields=*&outSR=4326&f=html",
+        "https://geoservices.wallonie.be/arcgis/rest/services/IMAGERIE/ORTHO_2026_PRINTEMPS/MapServer"
+      ],
+      "official_register": {
+        "name": "Arbres et haies remarquables de Wallonie (AHREM)",
+        "url": "https://geoservices.wallonie.be/arcgis/rest/services/FAUNE_FLORE/AHREM/MapServer/0/query?where=OBJECTID%3D12310&outFields=*&outSR=4326&f=html"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The crown stands alone and clear on the Walloon region's aerial photographs of 2023 and spring 2026; the register's point was laid on it.",
+      "verify_notes": "AHREM site 14, tree 1, last measured 2007. DOMAINE P. Alive: crown on the region's aerial photographs of 2023 and spring 2026; no visit and no recent photograph from the ground found (2026-12-29).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

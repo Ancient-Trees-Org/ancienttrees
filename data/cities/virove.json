@@ -1,6 +1,6 @@
 {
-  "hero_tree_id": "vrv_001",
-  "oldest_tree_id": "vrv_001",
+  "hero_tree_id": "vgq_001",
+  "oldest_tree_id": "vgq_001",
   "city": "Virove",
   "country": "Bulgaria",
   "status": "needs_curation",
@@ -25,7 +25,7 @@
   ],
   "trees": [
     {
-      "id": "vrv_001",
+      "id": "vgq_001",
       "name": "The Turkey Oak of Virove",
       "species": "Turkey Oak (Quercus cerris)",
       "age_estimate": "about 346 years, by the state register",

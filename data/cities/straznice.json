@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "stc_001",
+  "oldest_tree_id": "stc_001",
+  "city": "Strážnice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Strážnice is a wine town in the south-east of Moravia, near Slovakia. On Žerotín hill above it, among the vineyards, grow old service trees. The thickest of them was recorded in 2007 as the mightiest fruit tree in the country. It is only 11 metres tall, but more than 18 metres wide. The fruit looks like tiny pears, and people here make brandy from it.",
+  "meta_description": "Adam's Service Tree above Strážnice: once recorded as the mightiest fruit tree in the country, among the vineyards.",
+  "question_meta": "The remarkable tree of Strážnice is Adam's Service Tree, 4.71 metres round and 11 metres tall.",
+  "question_answer": "The remarkable tree of Strážnice is Adam's Service Tree, a service tree, 4.71 metres round and 11 metres tall. Among the vineyards on Žerotín hill. The Oskerušová nature trail runs through this area.",
+  "question_context": "Žerotín hill has more old service trees than anywhere else in this corner of Moravia, some twenty of them over a hundred years old. A nature trail named after them, the Oskerušová, leads past. The fruit is only good to eat when it has gone soft and brown in autumn. The biggest trees on the hill are estimated at 400 to 450 years. The crown shows on the state's aerial photograph of May 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Adam's Service Tree?",
+      "a": "400 to 450 years by estimate. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.71 metres round and 11 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Among the vineyards on Žerotín hill. The Oskerušová nature trail runs through this area."
+    }
+  ],
+  "trees": [
+    {
+      "id": "stc_001",
+      "name": "Adam's Service Tree",
+      "species": "Service Tree (Sorbus domestica)",
+      "age_estimate": "400 to 450 years by estimate",
+      "age_min": 400,
+      "age_max": 450,
+      "girth_cm": 471,
+      "height_m": 11,
+      "location": {
+        "address": "Vineyards on Žerotín hill, Strážnice",
+        "latitude": 48.866786,
+        "longitude": 17.326847,
+        "neighbourhood": "Žerotín"
+      },
+      "story": "In 2007 this was recorded as the mightiest fruit tree in the Czech Republic. Service trees bear small fruits like pears, and most are far thinner than this one, which measured 4.71 metres round in 2017. The crown is wider than it is high, over 18 metres across and 11 metres tall. It stands among the vineyards on a hill above Strážnice.",
+      "how_to_recognise": "You can recognise it by the dome of its crown, wider than it is tall, over a trunk 4.71 metres round. It stands among the vineyards near a small red-roofed hut.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100965&outFields=*&f=html"
+      },
+      "access": "Among the vineyards on Žerotín hill. The Oskerušová nature trail runs through this area.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100965), checked on the state aerial photograph of 2024-05-10 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-10. Živa 4/2018 for the size and the 2007 record; it estimates the biggest trees on the hill at 410 to 450 years. Register 466 cm.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Oskeru%C5%A1e_u_Str%C3%A1%C5%BEnice",
+        "https://www.ziva.avcr.cz/files/ziva/pdf/oskeruse-zapomenuty-ovocny-strom-evropy-ii.pdf",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100965&outFields=*&f=html"
+      ]
+    }
+  ]
+}

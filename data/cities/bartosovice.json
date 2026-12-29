@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "bts_001",
+  "oldest_tree_id": "bts_001",
+  "city": "Bartošovice",
+  "country": "Czech Republic",
+  "status": "needs_curation",
+  "intro": "Bartošovice lies in the flat country along the Odra in northern Moravia, with fishponds around it. In the park beside the castle stands the mightiest plane in the country, 8.42 metres round. Its crown is 42 metres wide. One limb has grown out level towards the castle and has been resting on a prop for about fifty years. The tree is said to have been planted in 1834.",
+  "meta_description": "Josefina's Plane in Bartošovice: the mightiest plane in the Czech Republic, with a crown 42 metres wide.",
+  "question_meta": "The remarkable tree of Bartošovice is Josefina's Plane, 8.42 metres round and 37 metres tall.",
+  "question_answer": "The remarkable tree of Bartošovice is Josefina's Plane, a London Plane, 8.42 metres round and 37 metres tall. Free, in the castle park, beside the castle.",
+  "question_context": "The plane was measured in 2016, at 8.42 metres round and 37 metres tall. The year before, it was found to be in very good health. The national list still has an older figure of 7 metres, which shows how fast a plane can grow. If 1834 is right, the tree is about 190 years old. The castle beside it was built long before that. The crown shows on the state's aerial photograph of May 2024. The spot on our map comes from the national list and matches a crown on that photograph. In the Czech Republic a tree like this can be declared a památný strom, a memorial tree. The law then protects it, together with a zone around the trunk. At the start of 2025 the national list held 5,453 entries and 24,818 trees, because an avenue or a group counts as one entry. More than six in ten of the single trees on it are oaks or limes. The list records how thick a tree is, but not how old, so any age comes from local people or an estimate. A small sign with the state emblem often stands beside a protected tree.",
+  "faq": [
+    {
+      "q": "How old is Josefina's Plane?",
+      "a": "About 190 years. The national list of memorial trees gives a size but no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8.42 metres round and 37 metres tall. Czech memorial trees are measured around the trunk 1.3 metres above the ground."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the castle park, beside the castle."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bts_001",
+      "name": "Josefina's Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "about 190 years",
+      "age_min": 190,
+      "age_max": 195,
+      "girth_cm": 842,
+      "height_m": 37,
+      "location": {
+        "address": "Castle park, Bartošovice",
+        "latitude": 49.671643,
+        "longitude": 18.050215,
+        "neighbourhood": "Castle park"
+      },
+      "story": "The mightiest plane in the Czech Republic is 8.42 metres round, with a crown 42 metres wide. One limb reaches out level towards the castle, and it was already resting on a prop before 1976. The tree is known as Josefina's Plane and is said to have been planted in 1834.",
+      "how_to_recognise": "You can recognise it by the long level limb on a prop, reaching towards the castle. It stands on the lawn just north of the castle.",
+      "official_register": {
+        "name": "Memorial trees register (AOPK ČR), Czech Republic",
+        "url": "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100331&outFields=*&f=html"
+      },
+      "access": "Free, in the castle park, beside the castle.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (AOPK ČR, code 100331), checked on the state aerial photograph of 2024-05-12 (ČÚZK).",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: a crown at this point on the state aerial photograph of 2024-05-12. Girth, height and crown measured 2016. In very good health when assessed in 2015. The register still says 700 cm.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "verified_sources": [
+        "https://cs.wikipedia.org/wiki/Barto%C5%A1ovick%C3%BD_platan",
+        "https://gis.nature.cz/arcgis/rest/services/PamatneStromy/PamatneStromy/MapServer/1/query?where=KOD%3D100331&outFields=*&f=html"
+      ]
+    }
+  ]
+}

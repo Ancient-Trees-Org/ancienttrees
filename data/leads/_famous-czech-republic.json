@@ -493,6 +493,286 @@
       "species": "Lime (Tilia sp.)",
       "species_basis": "genus read from the tree's own name; ask the reader which species",
       "reason": "Verified and published as luk_002, The Six-Trunked Lime of Zamrsk (joins Lukavice), 2026-09-08."
+    },
+    {
+      "name": "Ctiborův dub",
+      "lat": 49.130643,
+      "lng": 17.233826,
+      "status": "blocked",
+      "girth_cm": 900,
+      "species": "dub zimní",
+      "source": "AOPK CR register, kod 100859, CC BY 4.0",
+      "reason": "Dead: the oak fell in 2020. Looked at 2026-12-29."
+    },
+    {
+      "name": "Lomanský dub I.",
+      "lat": 49.930478,
+      "lng": 13.330293,
+      "status": "blocked",
+      "girth_cm": 776,
+      "species": "dub letní",
+      "source": "AOPK CR register, kod 102332, CC BY 4.0",
+      "reason": "Dead or a torso, with its neighbour Lomanský dub II. Looked at 2026-12-29."
+    },
+    {
+      "name": "Buk v Horní Sněžné",
+      "lat": 48.881396,
+      "lng": 13.938395,
+      "status": "blocked",
+      "girth_cm": 675,
+      "species": "buk lesní",
+      "source": "AOPK CR register, kod 102795, CC BY 4.0",
+      "reason": "Dead or a torso by its Wikipedia article (Buk v Horní Sněžné). Looked at 2026-12-29."
+    },
+    {
+      "name": "Pastýřova hruška",
+      "lat": 49.45409,
+      "lng": 13.126949,
+      "status": "blocked",
+      "girth_cm": 480,
+      "species": "hrušeň obecná",
+      "source": "AOPK CR register, kod 102600, CC BY 4.0",
+      "reason": "Dead: the pear is gone or a torso. Looked at 2026-12-29."
+    },
+    {
+      "name": "Vrba u Tachlovic",
+      "lat": 50.011299,
+      "lng": 14.238517,
+      "status": "blocked",
+      "girth_cm": 665,
+      "species": "vrba bílá",
+      "source": "AOPK CR register, kod 103527, CC BY 4.0",
+      "reason": "The willow is broken, nothing left worth the walk. Looked at 2026-12-29."
+    },
+    {
+      "name": "Žižkův dub (Újezd nade Mží)",
+      "lat": 49.786823,
+      "lng": 13.179526,
+      "status": "blocked",
+      "girth_cm": 750,
+      "species": "dub letní",
+      "source": "AOPK CR register, kod 102326, CC BY 4.0",
+      "reason": "Dying: Žižkův dub in Újezd nade Mží. Looked at 2026-12-29."
+    },
+    {
+      "name": "Dub Mitrovský",
+      "lat": 49.75104,
+      "lng": 16.905455,
+      "status": "blocked",
+      "girth_cm": 524,
+      "species": "dub uherský",
+      "source": "AOPK CR register, kod 105855, CC BY 4.0",
+      "reason": "Bare on the state aerial photographs of 2024/25, so it looks dead. Looked at 2026-12-29."
+    },
+    {
+      "name": "Dub Na Mrkvici 2",
+      "lat": 50.336024,
+      "lng": 14.472291,
+      "status": "blocked",
+      "girth_cm": 786,
+      "species": "dub letní",
+      "source": "AOPK CR register, kod 104915, CC BY 4.0",
+      "reason": "Half collapsed (Dub Na Mrkvici 2). Looked at 2026-12-29."
+    },
+    {
+      "name": "Dub Karel",
+      "lat": 50.06005,
+      "lng": 14.634262,
+      "status": "blocked",
+      "girth_cm": 734,
+      "species": "dub letní",
+      "source": "AOPK CR register, kod 104824, CC BY 4.0",
+      "reason": "Not public: stands in the closed chateau park of Koloděje. Looked at 2026-12-29."
+    },
+    {
+      "name": "Vilémovický tis",
+      "lat": 49.688441,
+      "lng": 15.322288,
+      "status": "blocked",
+      "girth_cm": 368,
+      "species": "tis červený",
+      "source": "AOPK CR register, kod 101738, CC BY 4.0",
+      "reason": "Not public: famous yew, up to 2,000 years claimed, but the tourist board says private land and a closed chateau. Worth asking the owner only if Hidde wants it. Looked at 2026-12-29."
+    },
+    {
+      "name": "Tisovec v Dolní Lukavici",
+      "lat": 49.599838,
+      "lng": 13.346592,
+      "status": "blocked",
+      "girth_cm": 399,
+      "species": "tisovec dvouřadý",
+      "source": "AOPK CR register, kod 105480, CC BY 4.0",
+      "reason": "Not public: the chateau of Dolní Lukavice is private. Looked at 2026-12-29."
+    },
+    {
+      "name": "Ujkovický dub",
+      "lat": 50.36513,
+      "lng": 15.096949,
+      "status": "blocked",
+      "girth_cm": 800,
+      "species": "dub letní",
+      "source": "AOPK CR register, kod 103826, CC BY 4.0",
+      "reason": "Not public: stands in a farmyard (Ujkovický dub). Looked at 2026-12-29."
+    },
+    {
+      "name": "Holubova lípa ve Vlásenici",
+      "lat": 49.466003,
+      "lng": 14.567884,
+      "status": "blocked",
+      "girth_cm": 910,
+      "species": "lípa velkolistá",
+      "source": "AOPK CR register, kod 102647, CC BY 4.0",
+      "reason": "Not public: stands in a yard. Looked at 2026-12-29."
+    },
+    {
+      "name": "Lípa velkolistá v Kuklíku",
+      "lat": 49.618042,
+      "lng": 16.108291,
+      "status": "blocked",
+      "girth_cm": 880,
+      "species": "lípa velkolistá",
+      "source": "AOPK CR register, kod 100635, CC BY 4.0",
+      "reason": "Not public: private ground. Looked at 2026-12-29."
+    },
+    {
+      "name": "Jestřebická lípa",
+      "lat": 49.622497,
+      "lng": 14.614788,
+      "status": "blocked",
+      "girth_cm": 901,
+      "species": "lípa velkolistá",
+      "source": "AOPK CR register, kod 105375, CC BY 4.0",
+      "reason": "Not public: private ground. Looked at 2026-12-29."
+    },
+    {
+      "name": "Lípa v Jablonečku",
+      "lat": 50.589161,
+      "lng": 14.84145,
+      "status": "blocked",
+      "girth_cm": 852,
+      "species": "lípa malolistá",
+      "source": "AOPK CR register, kod 102193, CC BY 4.0",
+      "reason": "Not public: inside the game reserve of Židlov. Looked at 2026-12-29."
+    },
+    {
+      "name": "Tis v České Kamenici",
+      "lat": 50.79864,
+      "lng": 14.417922,
+      "status": "blocked",
+      "girth_cm": 333,
+      "species": "tis červený",
+      "source": "AOPK CR register, kod 102121, CC BY 4.0",
+      "reason": "Not public: deanery garden. Looked at 2026-12-29."
+    },
+    {
+      "name": "Magnolia v Žacléři",
+      "lat": 50.664549,
+      "lng": 15.909864,
+      "status": "blocked",
+      "girth_cm": 315,
+      "species": "šácholan přišpičatělý",
+      "source": "AOPK CR register, kod 101245, CC BY 4.0",
+      "reason": "Not public: private garden. Looked at 2026-12-29."
+    },
+    {
+      "name": "Lípa na Jaselské",
+      "lat": 49.198536,
+      "lng": 16.600091,
+      "status": "blocked",
+      "girth_cm": 460,
+      "species": "lípa stříbrná",
+      "source": "AOPK CR register, kod 105704, CC BY 4.0",
+      "reason": "Not public: closed ground in Brno. Looked at 2026-12-29."
+    },
+    {
+      "name": "Skalický platan",
+      "lat": 48.966039,
+      "lng": 16.220692,
+      "status": "blocked",
+      "girth_cm": 665,
+      "species": "platan javorolistý",
+      "source": "AOPK CR register, kod 106094, CC BY 4.0",
+      "reason": "Not public: closed ground. Looked at 2026-12-29."
+    },
+    {
+      "name": "Buk v Boučí",
+      "lat": 49.689805,
+      "lng": 15.590072,
+      "status": "lead",
+      "girth_cm": 690,
+      "species": "buk lesní",
+      "source": "AOPK CR register, kod 101734, CC BY 4.0",
+      "reason": "No proof that it still lives. Looked at 2026-12-29."
+    },
+    {
+      "name": "Buk na Ždánově",
+      "lat": 49.151057,
+      "lng": 13.594123,
+      "status": "lead",
+      "girth_cm": 571,
+      "species": "buk lesní",
+      "source": "AOPK CR register, kod 102428, CC BY 4.0",
+      "reason": "No proof that it still lives. Looked at 2026-12-29."
+    },
+    {
+      "name": "Modřín Josefův Důl",
+      "lat": 48.734099,
+      "lng": 13.981155,
+      "status": "lead",
+      "girth_cm": 520,
+      "species": "modřín opadavý",
+      "source": "AOPK CR register, kod 103048, CC BY 4.0",
+      "reason": "No proof that it still lives. Looked at 2026-12-29."
+    },
+    {
+      "name": "Zerav obrovský",
+      "lat": 48.591448,
+      "lng": 14.679058,
+      "status": "lead",
+      "girth_cm": 559,
+      "species": "zerav obrovský",
+      "source": "AOPK CR register, kod 103037, CC BY 4.0",
+      "reason": "No proof that it still lives, spot unclear. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hrušeň v Peřimově",
+      "lat": 50.612915,
+      "lng": 15.431983,
+      "status": "lead",
+      "girth_cm": 480,
+      "species": "hrušeň obecná",
+      "source": "AOPK CR register, kod 101382, CC BY 4.0",
+      "reason": "No proof that it still lives. Looked at 2026-12-29."
+    },
+    {
+      "name": "Lomská borovice",
+      "lat": 49.824328,
+      "lng": 12.696897,
+      "status": "lead",
+      "girth_cm": 481,
+      "species": "borovice lesní",
+      "source": "AOPK CR register, kod 105430, CC BY 4.0",
+      "reason": "No proof that it still lives, spot unclear. Looked at 2026-12-29."
+    },
+    {
+      "name": "Linda v poli u Satalic",
+      "lat": 50.134228,
+      "lng": 14.572754,
+      "status": "blocked",
+      "girth_cm": 710,
+      "species": "topol bílý",
+      "source": "AOPK CR register, kod 105915, CC BY 4.0",
+      "reason": "A wreck on a photograph of spring 2026. Looked at 2026-12-29."
+    },
+    {
+      "name": "Petrovický jilm",
+      "lat": 49.737991,
+      "lng": 17.398346,
+      "status": "lead",
+      "girth_cm": 565,
+      "species": "jilm horský",
+      "source": "AOPK CR register, kod 106581, CC BY 4.0",
+      "reason": "No proof that it still lives. Looked at 2026-12-29."
     }
   ],
   "blocked": [
