@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "zbn_001",
+  "oldest_tree_id": "zbn_001",
+  "city": "Zabernovo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Zabernovo is a village about 47 kilometres south of Burgas. It lies in Strandzha, the largest nature park in the country. Its old tree is the Oak of Zabernovo, a pedunculate oak 5.3 metres round and 24 metres tall. It is about 978 years old, by the state register. It is number 25 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of March 2021.",
+  "meta_description": "The Oak of Zabernovo: 5.3 metres round and 24 metres tall, about 978 years old by the state register. In Zabernovo, Bulgaria.",
+  "question_meta": "The old tree of Zabernovo is the Oak of Zabernovo, 5.3 metres round and 24 metres tall.",
+  "question_answer": "The old tree of Zabernovo is the Oak of Zabernovo, a pedunculate oak 5.3 metres round and 24 metres tall. At the edge of a field, about a hundred metres from a track.",
+  "question_context": "The Oak of Zabernovo is number 25 on the state register of ancient trees. It was put at 900 years old when it was protected, and the register has added the years since, which makes about 978 now. Its size on that register is 5.3 metres round and 24 metres tall. On the aerial photograph of March 2021 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Zabernovo?",
+      "a": "About 978 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.3 metres round and 24 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "At the edge of a field, about a hundred metres from a track."
+    }
+  ],
+  "trees": [
+    {
+      "id": "zbn_001",
+      "name": "The Oak of Zabernovo",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 978 years, by the state register",
+      "age_min": 978,
+      "age_max": 978,
+      "age_basis": "source",
+      "girth_cm": 530,
+      "height_m": 24,
+      "location": {
+        "address": "Zabernovo, Bulgaria",
+        "latitude": 42.093378,
+        "longitude": 27.565272,
+        "neighbourhood": "Zabernovo"
+      },
+      "story": "This oak was put at 900 years old when it was protected. It is 5.3 metres round and 24 metres tall, and stands where a field runs into the forests of Strandzha, the mountains between Bulgaria and Turkey.",
+      "how_to_recognise": "You can recognise it by the wide, open branches at the edge of the field, clear of the forest behind it.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=25"
+      },
+      "access": "At the edge of a field, about a hundred metres from a track.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 25, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of March 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of March 2021. Not struck off the state register when read on 2026-12-29. Register no. 25: put at 900 years when protected, 978 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=25",
+        "https://www.wikidata.org/wiki/Q106523331"
+      ]
+    }
+  ]
+}

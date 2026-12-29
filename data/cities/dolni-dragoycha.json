@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "dld_001",
+  "oldest_tree_id": "dld_001",
+  "city": "Dolni Dragoycha",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Dolni Dragoycha is a village about 15 kilometres north-east of Gabrovo. It is a hamlet in the hills around Dryanovo. The old tree here is the Hungarian Oak of Dolni Dragoycha, a Hungarian oak 5.9 metres round and 17.5 metres tall. The state register puts it at about 645 years. Bulgaria protects it as an ancient tree, under number 1312. How to get to it, and what you find there, is written with the tree.",
+  "meta_description": "The Hungarian Oak of Dolni Dragoycha: 5.9 metres round and 17.5 metres tall, about 645 years old by the state register. In Dolni Dragoycha, Bulgaria.",
+  "question_meta": "The old tree of Dolni Dragoycha is the Hungarian Oak of Dolni Dragoycha, 5.9 metres round and 17.5 metres tall.",
+  "question_answer": "The old tree of Dolni Dragoycha is the Hungarian Oak of Dolni Dragoycha, a Hungarian oak 5.9 metres round and 17.5 metres tall. At the edge of the hamlet, about forty metres from the lane.",
+  "question_context": "The Hungarian Oak of Dolni Dragoycha is number 1312 on the state register of ancient trees. It was put at 600 years old when it was protected, and the register has added the years since, which makes about 645 now. Its size on that register is 5.9 metres round and 17.5 metres tall. We looked at an aerial photograph of September 2024, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Hungarian Oak of Dolni Dragoycha?",
+      "a": "About 645 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.9 metres round and 17.5 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "At the edge of the hamlet, about forty metres from the lane."
+    }
+  ],
+  "trees": [
+    {
+      "id": "dld_001",
+      "name": "The Hungarian Oak of Dolni Dragoycha",
+      "species": "Hungarian Oak (Quercus frainetto)",
+      "age_estimate": "about 645 years, by the state register",
+      "age_min": 645,
+      "age_max": 645,
+      "age_basis": "source",
+      "girth_cm": 590,
+      "height_m": 17.5,
+      "location": {
+        "address": "Dolni Dragoycha, Bulgaria",
+        "latitude": 42.949653,
+        "longitude": 25.473798,
+        "neighbourhood": "Dolni Dragoycha"
+      },
+      "story": "Of all the Hungarian oaks on Bulgaria's state list, this one is put among the oldest, at 600 years when it was protected. It is 5.9 metres round and stands in the woods beside the last houses of a hamlet near Dryanovo.",
+      "how_to_recognise": "You can recognise it by the large leaves with deep, narrow lobes and the trunk, 5.9 metres round. It stands a few steps from the last house.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1312"
+      },
+      "access": "At the edge of the hamlet, about forty metres from the lane.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1312, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of September 2024. Not struck off the state register when read on 2026-12-29. Register no. 1312: put at 600 years when protected, 645 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1312",
+        "https://www.wikidata.org/wiki/Q106524409"
+      ]
+    }
+  ]
+}

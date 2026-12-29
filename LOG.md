@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: Bulgaria, 94 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Bulgaria goes from 11 to 105 trees, in 78 new places and Sofia. They come from the state register of ancient trees: 28 kinds, among them planes, oaks, ashes, elms, poplars, pines, two walnuts, a date-plum in a monastery and the three sequoias of Yuchbunar.
+- **The best three:** the plane on the square of Dzhigurovo (14.5 metres round on the register), the Tsar's Oak of Tulovo (8.6 metres), and the plane of Zlatolist, with a limb that rests on the ground.
+- **Sign of life:** read on the register (trees struck off are left out) and looked up on aerial photographs. The register alone is no proof: two oaks at Nasalevtsi burnt in July 2025 and Wikidata still has them as standing.
+- **Weak spots:** where trees stand close together the pin is approximate, and says so. Ages are the register's estimates. 78 of the 94 have no photograph. Nobody of ours has stood at any of them.
+- **The famous plane of Belashtitsa (13.7 metres) is not in.** The state struck it off on 30 September 2026 and we found no reason. Its neighbour is in.
+- Left lying, with the reason: data/leads/_bulgaria-register.json (124, of which about 80 are ready to look at for a second run).
+
 ## 2026-12-29 session: which tree registers really need permission
 
 - **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.

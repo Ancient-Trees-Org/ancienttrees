@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "vlh_001",
+  "oldest_tree_id": "vlh_001",
+  "city": "Vlahi",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Vlahi is a village about 20 kilometres north of Sandanski. It is a small mountain village on the west side of the Pirin. Its old tree is the Plane of Vlahi, an oriental plane 8 metres round and 10 metres tall. It is about 315 years old, by the state register. It is number 2075 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Plane of Vlahi: 8 metres round and 10 metres tall, about 315 years old by the state register. In Vlahi, Bulgaria.",
+  "question_meta": "The old tree of Vlahi is the Plane of Vlahi, 8 metres round and 10 metres tall.",
+  "question_answer": "The old tree of Vlahi is the Plane of Vlahi, an oriental plane 8 metres round and 10 metres tall. Free, in the centre of the village.",
+  "question_context": "The Plane of Vlahi is number 2075 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 315 now. Its size on that register is 8 metres round and 10 metres tall. We looked at an aerial photograph of August 2019, where trees stand close together, so the pin may be a few metres off. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Vlahi?",
+      "a": "About 315 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8 metres round and 10 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the centre of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vlh_001",
+      "name": "The Plane of Vlahi",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 315 years, by the state register",
+      "age_min": 315,
+      "age_max": 315,
+      "age_basis": "source",
+      "girth_cm": 800,
+      "height_m": 10,
+      "location": {
+        "address": "Vlahi, Bulgaria",
+        "latitude": 41.740503,
+        "longitude": 23.229893,
+        "neighbourhood": "Vlahi"
+      },
+      "story": "The plane in the middle of Vlahi is eight metres round and only ten metres tall. The village says it is more than 500 years old, while the state register puts it at about 315. Yane Sandanski, who fought for the freedom of Macedonia, was born in this village in 1872.",
+      "how_to_recognise": "You can recognise it by the short, massive trunk, eight metres round on a tree only ten metres tall. It stands in the centre of the village.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2075"
+      },
+      "access": "Free, in the centre of the village.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2075, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of August 2019. Not struck off the state register when read on 2026-12-29. Register no. 2075: put at 300 years when protected, 315 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2075",
+        "https://www.wikidata.org/wiki/Q106523820",
+        "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%85%D0%B8"
+      ]
+    }
+  ]
+}

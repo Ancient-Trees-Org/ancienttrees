@@ -1,0 +1,3254 @@
+[
+ {
+  "place": "dzhigurovo",
+  "id": "dzg_001",
+  "name": "The Plane of Dzhigurovo",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 550 years, by the state register",
+  "age_min": 550,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 1450,
+  "height_m": 32,
+  "location": {
+   "address": "Dzhigurovo, Bulgaria",
+   "latitude": 41.558519,
+   "longitude": 23.311167,
+   "neighbourhood": "Dzhigurovo"
+  },
+  "story": "The state register gives this plane 14.5 metres around the trunk, more than any other living tree on the list. It stands on the square in the middle of the village, and the stem has a shape of its own. The register says it was already 500 years old when it was protected in 1976.",
+  "how_to_recognise": "You can recognise it by the enormous, oddly shaped trunk, 14.5 metres round on the state list. It stands on the village square, beside the road.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=820"
+  },
+  "access": "Free, on the open village square.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 820, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 820: put at 500 years when protected, 550 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=820",
+   "https://www.wikidata.org/wiki/Q106524900",
+   "https://bg.wikipedia.org/wiki/%D0%94%D0%B6%D0%B8%D0%B3%D1%83%D1%80%D0%BE%D0%B2%D0%BE"
+  ]
+ },
+ {
+  "place": "leshnitsa-sandanski",
+  "id": "lsz_001",
+  "name": "The Plane of Leshnitsa",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 322 years, by the state register",
+  "age_min": 322,
+  "age_max": 322,
+  "age_basis": "source",
+  "girth_cm": 1000,
+  "height_m": 15,
+  "location": {
+   "address": "Leshnitsa, Bulgaria",
+   "latitude": 41.533813,
+   "longitude": 23.288285,
+   "neighbourhood": "Leshnitsa"
+  },
+  "story": "Ten metres of trunk, and only fifteen metres of height. This plane is one of the four thickest on Bulgaria's state list of old trees, where it was entered in 2004 at about 300 years old.",
+  "how_to_recognise": "You can recognise it by the trunk, ten metres round and very thick for a tree of fifteen metres. It stands among the houses of the upper village.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2001"
+  },
+  "access": "Among village houses. Look at it from the lane and leave the yards alone.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2001, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2022. Not struck off the state register when read on 2026-12-29. Register no. 2001: put at 300 years when protected, 322 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2001",
+   "https://www.wikidata.org/wiki/Q106524745"
+  ]
+ },
+ {
+  "place": "stara-zagora",
+  "id": "szg_001",
+  "name": "The Old Plane of Stara Zagora",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "not recorded",
+  "girth_cm": 800,
+  "height_m": 25,
+  "location": {
+   "address": "Stara Zagora, Bulgaria",
+   "latitude": 42.438935,
+   "longitude": 25.637818,
+   "neighbourhood": "Stara Zagora"
+  },
+  "story": "People in Stara Zagora simply call it the old plane. It is eight metres round and about 25 metres tall, and it stands by a picnic place in the wooded park above the town.",
+  "how_to_recognise": "You can recognise it by the trunk, eight metres round, dividing low into heavy limbs. It stands beside the picnic place in the park.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=385"
+  },
+  "access": "Free, in an open park with a road and paths beside it.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 385, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 385: put at no age years when protected, no age now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Stariat_chinar_Stara_Zagora_2025.jpg",
+   "license": "CC0",
+   "attribution": "Ilko.Genchev",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Stariat_chinar_Stara_Zagora_2025.jpg",
+   "status": "approved",
+   "width": 1013,
+   "height": 1800,
+   "taken_month": 1
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=385",
+   "https://www.wikidata.org/wiki/Q106524094",
+   "https://commons.wikimedia.org/wiki/File:Stariat_chinar_Stara_Zagora_2025.jpg"
+  ]
+ },
+ {
+  "place": "stara-zagora",
+  "id": "szg_002",
+  "name": "The Cypress of Ayazmo Park",
+  "species": "Mediterranean Cypress (Cupressus sempervirens)",
+  "age_estimate": "about 113 years, by the state register",
+  "age_min": 113,
+  "age_max": 113,
+  "age_basis": "source",
+  "girth_cm": 360,
+  "height_m": 24,
+  "location": {
+   "address": "Stara Zagora, Bulgaria",
+   "latitude": 42.4363,
+   "longitude": 25.6179,
+   "neighbourhood": "Stara Zagora"
+  },
+  "story": "A cypress 3.6 metres round and 24 metres tall, in a country where frost keeps most cypresses small. The state register puts it at about 113 years. It stands near the fountain in Ayazmo Park, on the hill above Stara Zagora.",
+  "how_to_recognise": "You can recognise it as a dark, narrow evergreen of 24 metres. It stands near the fountain and the monument in Ayazmo Park.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2292"
+  },
+  "access": "Free, in an open city park.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2292, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 2292: put at 110 years when protected, 113 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2292",
+   "https://www.wikidata.org/wiki/Q139816665"
+  ]
+ },
+ {
+  "place": "stara-zagora",
+  "id": "szg_003",
+  "name": "The Aleppo Pine of Ayazmo Park",
+  "species": "Aleppo Pine (Pinus halepensis)",
+  "age_estimate": "about 113 years, by the state register",
+  "age_min": 113,
+  "age_max": 113,
+  "age_basis": "source",
+  "girth_cm": 300,
+  "height_m": 28,
+  "location": {
+   "address": "Stara Zagora, Bulgaria",
+   "latitude": 42.4382,
+   "longitude": 25.6169,
+   "neighbourhood": "Stara Zagora"
+  },
+  "story": "Aleppo pines belong on warm Mediterranean coasts. This one has grown 28 metres tall on a hill in the middle of Bulgaria, with a trunk three metres round, and the state register puts it at about 113 years. It stands beside the badminton courts in Ayazmo Park.",
+  "how_to_recognise": "You can recognise it as a tall pine with thin, light green needles, 28 metres high. It stands beside the badminton courts in Ayazmo Park.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2290"
+  },
+  "access": "Free, in an open city park.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2290, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 2290: put at 110 years when protected, 113 now. Wikidata has 4.7 m round and 16 m tall; the register page says 3.0 m and 28 m, used here.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2290",
+   "https://www.wikidata.org/wiki/Q139816663"
+  ]
+ },
+ {
+  "place": "stara-zagora",
+  "id": "szg_004",
+  "name": "Geo Milev's Oak",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 121 years, by the state register",
+  "age_min": 121,
+  "age_max": 121,
+  "age_basis": "source",
+  "girth_cm": 300,
+  "height_m": 22,
+  "location": {
+   "address": "Stara Zagora, Bulgaria",
+   "latitude": 42.423381,
+   "longitude": 25.634295,
+   "neighbourhood": "Stara Zagora"
+  },
+  "story": "The oak in the garden of the Geo Milev house is said to have been planted by the poet himself, as a boy. The state register dates it to about 1905, when he was ten. His family lived in this house. He was murdered by the police in 1925, after his poem September was banned. The oak is now 22 metres tall.",
+  "how_to_recognise": "You can recognise it as the one tall oak in the garden of the Geo Milev museum, with a straight trunk three metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=763"
+  },
+  "access": "In the garden of the Geo Milev house museum in the centre. Go during museum hours.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 763, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 763: put at 70 years when protected, 121 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/%D0%94%D1%8A%D0%B1%D1%8A%D1%82_%D0%BD%D0%B0_%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Илиев2010",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%94%D1%8A%D0%B1%D1%8A%D1%82_%D0%BD%D0%B0_%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2.jpg",
+   "status": "approved",
+   "width": 1365,
+   "height": 2048,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=763",
+   "https://www.wikidata.org/wiki/Q106524892",
+   "https://bg.wikipedia.org/wiki/%D0%9A%D1%8A%D1%89%D0%B0_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%E2%80%9E%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2%E2%80%9C",
+   "https://commons.wikimedia.org/wiki/File:%D0%94%D1%8A%D0%B1%D1%8A%D1%82_%D0%BD%D0%B0_%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2.jpg"
+  ]
+ },
+ {
+  "place": "banichan",
+  "id": "bnc_001",
+  "name": "The Oak of Banichan",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 311 years, by the state register",
+  "age_min": 311,
+  "age_max": 311,
+  "age_basis": "source",
+  "girth_cm": 800,
+  "height_m": 21,
+  "location": {
+   "address": "Banichan, Bulgaria",
+   "latitude": 41.641998,
+   "longitude": 23.721462,
+   "neighbourhood": "Banichan"
+  },
+  "story": "Eight metres round makes this one of the thickest oaks on Bulgaria's state list. It grows in open grassland below the Pirin mountains, 21 metres tall when it was protected in 2015, and was put at about 300 years old.",
+  "how_to_recognise": "You can recognise it by the trunk, eight metres round. It stands apart in open grassland outside the village, near the edge of a wood.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2148"
+  },
+  "access": "In open pasture outside the village, with no marked path.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2148, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of April 2022. Not struck off the state register when read on 2026-12-29. Register no. 2148: put at 300 years when protected, 311 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2148",
+   "https://www.wikidata.org/wiki/Q106523888"
+  ]
+ },
+ {
+  "place": "vlahi",
+  "id": "vlh_001",
+  "name": "The Plane of Vlahi",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 315 years, by the state register",
+  "age_min": 315,
+  "age_max": 315,
+  "age_basis": "source",
+  "girth_cm": 800,
+  "height_m": 10,
+  "location": {
+   "address": "Vlahi, Bulgaria",
+   "latitude": 41.740503,
+   "longitude": 23.229893,
+   "neighbourhood": "Vlahi"
+  },
+  "story": "The plane in the middle of Vlahi is eight metres round and only ten metres tall. The village says it is more than 500 years old, while the state register puts it at about 315. Yane Sandanski, who fought for the freedom of Macedonia, was born in this village in 1872.",
+  "how_to_recognise": "You can recognise it by the short, massive trunk, eight metres round on a tree only ten metres tall. It stands in the centre of the village.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2075"
+  },
+  "access": "Free, in the centre of the village.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2075, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of August 2019. Not struck off the state register when read on 2026-12-29. Register no. 2075: put at 300 years when protected, 315 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2075",
+   "https://www.wikidata.org/wiki/Q106523820",
+   "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%85%D0%B8"
+  ]
+ },
+ {
+  "place": "varna",
+  "id": "vrb_001",
+  "name": "The Old Plane of Varna",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 1,057 years, by the state register",
+  "age_min": 1057,
+  "age_max": 1057,
+  "age_basis": "source",
+  "girth_cm": 770,
+  "height_m": 15,
+  "location": {
+   "address": "Varna, Bulgaria",
+   "latitude": 43.17694,
+   "longitude": 27.904605,
+   "neighbourhood": "Varna"
+  },
+  "story": "Fire has damaged this trunk, and the crown still turns green every spring. It is 7.7 metres round and is held to be the oldest tree around Varna, from the time of the First Bulgarian Empire, more than a thousand years ago. The Škorpil brothers, who dug up much of the city's past, wrote about it. People come to touch it because it is said to heal.",
+  "how_to_recognise": "You can recognise it by the fire marks on the trunk, 7.7 metres round. It stands near the edge of a wood in the south of the city.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=83"
+  },
+  "access": "On open ground near a service road in the south of the city.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 83, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of February 2024. Not struck off the state register when read on 2026-12-29. Register no. 83: put at 1000 years when protected, 1057 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=83",
+   "https://www.wikidata.org/wiki/Q106523356",
+   "https://www.treeoftheyear.org/previous-years/2023/plane-tree"
+  ]
+ },
+ {
+  "place": "varna",
+  "id": "vrb_002",
+  "name": "The Crooked Lime of Golden Sands",
+  "species": "Lime (Tilia sp.)",
+  "age_estimate": "about 264 years, by the state register",
+  "age_min": 264,
+  "age_max": 264,
+  "age_basis": "source",
+  "girth_cm": 300,
+  "height_m": 8,
+  "location": {
+   "address": "Varna, Bulgaria",
+   "latitude": 43.280345,
+   "longitude": 28.042697,
+   "neighbourhood": "Varna"
+  },
+  "story": "Between the hotels of Golden Sands stands a lime of about 260 years that was here long before the beach resort. It is known as the Crooked Lime, three metres round and only eight metres tall. The resort was built from 1956.",
+  "how_to_recognise": "You can recognise it by the bent trunk and the low crown, only eight metres high. It stands between the hotels, a few steps from the road.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=55"
+  },
+  "access": "Free to see, on the ground between the hotels.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 55, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2023. Not struck off the state register when read on 2026-12-29. Register no. 55: put at 200 years when protected, 264 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=55",
+   "https://www.wikidata.org/wiki/Q106523343",
+   "https://bg.wikipedia.org/wiki/%D0%97%D0%BB%D0%B0%D1%82%D0%BD%D0%B8_%D0%BF%D1%8F%D1%81%D1%8A%D1%86%D0%B8"
+  ]
+ },
+ {
+  "place": "varna",
+  "id": "vrb_003",
+  "name": "The Elm of Saints Constantine and Helena",
+  "species": "Field Elm (Ulmus minor)",
+  "age_estimate": "about 341 years, by the state register",
+  "age_min": 341,
+  "age_max": 341,
+  "age_basis": "source",
+  "girth_cm": 490,
+  "height_m": 18,
+  "location": {
+   "address": "Varna, Bulgaria",
+   "latitude": 43.230888,
+   "longitude": 28.012265,
+   "neighbourhood": "Varna"
+  },
+  "story": "Elm disease has taken most of Europe's big elms, and this one is still here, 4.9 metres round and 18 metres tall. The state register puts it at about 340 years, long before there was a seaside resort here.",
+  "how_to_recognise": "You can recognise it by the trunk, 4.9 metres round. It stands beside the steps that lead down to the beach.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1692"
+  },
+  "access": "Free, beside the steps to the beach.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1692, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2023. Not struck off the state register when read on 2026-12-29. Register no. 1692: put at 300 years when protected, 341 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1692",
+   "https://www.wikidata.org/wiki/Q106523766"
+  ]
+ },
+ {
+  "place": "gotse-delchev",
+  "id": "gcd_001",
+  "name": "The Old Plane of Gotse Delchev",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 558 years, by the state register",
+  "age_min": 558,
+  "age_max": 558,
+  "age_basis": "source",
+  "girth_cm": 760,
+  "height_m": 24,
+  "location": {
+   "address": "Gotse Delchev, Bulgaria",
+   "latitude": 41.572222,
+   "longitude": 23.721111,
+   "neighbourhood": "Gotse Delchev"
+  },
+  "story": "This plane stands in the middle of a street, with a wooden fence around its feet and the traffic going round it. It is 7.6 metres round and 24 metres tall. The state register puts it at about 560 years, from the days when the town was called Nevrokop.",
+  "how_to_recognise": "You can recognise it by the wooden fence around the foot of the trunk. It stands in the street itself, between the old houses.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=14"
+  },
+  "access": "Free, in the street in the old part of the town.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 14, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of February 2023 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of February 2023. Not struck off the state register when read on 2026-12-29. Register no. 14: put at 500 years when protected, 558 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Old_Plane_Tree%2C_Gotse_Delchev_Iz2.jpg",
+   "license": "Public domain",
+   "attribution": "Izvora",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree%2C_Gotse_Delchev_Iz2.jpg",
+   "status": "approved",
+   "width": 2128,
+   "height": 2800
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=14",
+   "https://www.wikidata.org/wiki/Q45826851",
+   "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree%2C_Gotse_Delchev_Iz2.jpg"
+  ]
+ },
+ {
+  "place": "tavalichevo",
+  "id": "tvl_001",
+  "name": "The Oak of Tavalichevo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 350 years, by the state register",
+  "age_min": 350,
+  "age_max": 350,
+  "age_basis": "source",
+  "girth_cm": 730,
+  "height_m": 20.6,
+  "location": {
+   "address": "Tavalichevo, Bulgaria",
+   "latitude": 42.311199,
+   "longitude": 22.862211,
+   "neighbourhood": "Tavalichevo"
+  },
+  "story": "An oak 7.3 metres round, left standing where a field meets an orchard. It was protected in 1976 at about 300 years old, and few oaks in the country are thicker.",
+  "how_to_recognise": "You can recognise it by the wide, dark crown at the corner of the orchard, beside the farm track. The trunk is 7.3 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=834"
+  },
+  "access": "On farmland beside a dirt track. See it from the track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 834, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2022 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2022. Not struck off the state register when read on 2026-12-29. Register no. 834: put at 300 years when protected, 350 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=834",
+   "https://www.wikidata.org/wiki/Q106525032"
+  ]
+ },
+ {
+  "place": "dragovishtitsa",
+  "id": "dgv_001",
+  "name": "The Elm of Dragovishtitsa",
+  "species": "Elm (Ulmus sp.)",
+  "age_estimate": "about 204 years, by the state register",
+  "age_min": 204,
+  "age_max": 204,
+  "age_basis": "source",
+  "girth_cm": 720,
+  "height_m": 8,
+  "location": {
+   "address": "Dragovishtitsa, Bulgaria",
+   "latitude": 42.373994,
+   "longitude": 22.659791,
+   "neighbourhood": "Dragovishtitsa"
+  },
+  "story": "The trunk is 7.2 metres round and the whole tree only eight metres high. Elms of this size have become rare all over Europe since the elm disease. The state register puts this one at about 200 years.",
+  "how_to_recognise": "You can recognise it by the huge trunk under a very low crown, eight metres high in all. It stands beside a village street.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=496"
+  },
+  "access": "Free to see from the village street.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 496, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 496: put at 150 years when protected, 204 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=496",
+   "https://www.wikidata.org/wiki/Q106523943"
+  ]
+ },
+ {
+  "place": "gabrene",
+  "id": "gbn_001",
+  "name": "The Plane of Gabrene",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 511 years, by the state register",
+  "age_min": 511,
+  "age_max": 511,
+  "age_basis": "source",
+  "girth_cm": 710,
+  "height_m": 35.5,
+  "location": {
+   "address": "Gabrene, Bulgaria",
+   "latitude": 41.36698,
+   "longitude": 22.974881,
+   "neighbourhood": "Gabrene"
+  },
+  "story": "At 35.5 metres this is one of the tallest planes on Bulgaria's state list, with a trunk of 7.1 metres round to carry it. It was protected at about 450 years old and is now put at more than 500. It stands under the Belasitsa mountain, close to the Greek border.",
+  "how_to_recognise": "You can recognise it by its height, 35 metres, far above the village roofs. It stands on the corner near the main street.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=19"
+  },
+  "access": "Among the houses, a few steps from the main street. See it from the road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 19, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2024. Not struck off the state register when read on 2026-12-29. Register no. 19: put at 450 years when protected, 511 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=19",
+   "https://www.wikidata.org/wiki/Q106523329"
+  ]
+ },
+ {
+  "place": "galiche",
+  "id": "glc_001",
+  "name": "Danfor's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 625 years, by the state register",
+  "age_min": 625,
+  "age_max": 625,
+  "age_basis": "source",
+  "girth_cm": 710,
+  "height_m": 25,
+  "location": {
+   "address": "Galiche, Bulgaria",
+   "latitude": 43.559635,
+   "longitude": 23.842569,
+   "neighbourhood": "Galiche"
+  },
+  "story": "A crop field goes round this oak on all sides. It has a name of its own, Danforov gorun, is 7.1 metres round and 25 metres tall, and the state register puts it at more than 600 years.",
+  "how_to_recognise": "You can recognise it as the single great oak standing out in the field, 7.1 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1214"
+  },
+  "access": "In a working field outside the village. See it from the field edge and leave the crop alone.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1214, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2024. Not struck off the state register when read on 2026-12-29. Register no. 1214: put at 580 years when protected, 625 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1214",
+   "https://www.wikidata.org/wiki/Q106633661"
+  ]
+ },
+ {
+  "place": "sirishtnik",
+  "id": "srh_001",
+  "name": "Tanev's Oak",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 546 years, by the state register",
+  "age_min": 546,
+  "age_max": 546,
+  "age_basis": "source",
+  "girth_cm": 700,
+  "height_m": 20,
+  "location": {
+   "address": "Sirishtnik, Bulgaria",
+   "latitude": 42.577319,
+   "longitude": 22.825399,
+   "neighbourhood": "Sirishtnik"
+  },
+  "story": "Tanev's Oak has kept its name on the state list since 1980, when it was put at 500 years old. It is seven metres round and 20 metres tall, and it stands beside a small grove on open hill pasture.",
+  "how_to_recognise": "You can recognise it by the trunk, seven metres round, at the edge of a small grove on the bare hillside.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1198"
+  },
+  "access": "On open hill pasture outside the village, with no marked path.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1198, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2022 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2022. Not struck off the state register when read on 2026-12-29. Register no. 1198: put at 500 years when protected, 546 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1198",
+   "https://www.wikidata.org/wiki/Q106633652"
+  ]
+ },
+ {
+  "place": "rakilovtsi",
+  "id": "rkl_001",
+  "name": "The Oak of Rakilovtsi",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 846 years, by the state register",
+  "age_min": 846,
+  "age_max": 846,
+  "age_basis": "source",
+  "girth_cm": 800,
+  "height_m": 35,
+  "location": {
+   "address": "Rakilovtsi, Bulgaria",
+   "latitude": 42.542059,
+   "longitude": 22.785429,
+   "neighbourhood": "Rakilovtsi"
+  },
+  "story": "Eight metres round and 35 metres tall, this is the thickest sessile oak on Bulgaria's state list. It was put at 800 years old when it was protected in 1980.",
+  "how_to_recognise": "You can recognise it by the trunk, eight metres round and 35 metres high. It stands at the edge of the wood, just above the last lane of the village.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1196"
+  },
+  "access": "Free, at the edge of the wood beside a village lane.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1196, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2022. Not struck off the state register when read on 2026-12-29. Register no. 1196: put at 800 years when protected, 846 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1196",
+   "https://www.wikidata.org/wiki/Q106633650"
+  ]
+ },
+ {
+  "place": "voden-parvomay",
+  "id": "vdn_001",
+  "name": "The Plane of Voden",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 296 years, by the state register",
+  "age_min": 296,
+  "age_max": 296,
+  "age_basis": "source",
+  "girth_cm": 700,
+  "height_m": 22,
+  "location": {
+   "address": "Voden, Bulgaria",
+   "latitude": 42.020374,
+   "longitude": 24.839207,
+   "neighbourhood": "Voden"
+  },
+  "story": "A plane seven metres round and 22 metres tall, beside a road at the foot of the Rhodopes. It was protected at 250 years old and is close to 300 now.",
+  "how_to_recognise": "You can recognise it by the trunk, seven metres round, right beside the road where it bends past the big building with the red roof.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1169"
+  },
+  "access": "Free, beside a village road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1169, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2023 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2023. Not struck off the state register when read on 2026-12-29. Register no. 1169: put at 250 years when protected, 296 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1169",
+   "https://www.wikidata.org/wiki/Q106633630"
+  ]
+ },
+ {
+  "place": "voden-parvomay",
+  "id": "vdn_002",
+  "name": "The Elm of Voden",
+  "species": "Field Elm (Ulmus minor)",
+  "age_estimate": "about 185 years, by the state register",
+  "age_min": 185,
+  "age_max": 185,
+  "age_basis": "source",
+  "girth_cm": 445,
+  "height_m": 18,
+  "location": {
+   "address": "Voden, Bulgaria",
+   "latitude": 42.027657,
+   "longitude": 24.841738,
+   "neighbourhood": "Voden"
+  },
+  "story": "Elm disease passed this one by. It stands beside the road into Voden, 4.45 metres round and 18 metres tall, and the state register puts it at about 185 years.",
+  "how_to_recognise": "You can recognise it by the dense crown right at the roadside, where the houses end and the meadow begins.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=887"
+  },
+  "access": "Free, at the side of the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 887, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2023 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2023. Not struck off the state register when read on 2026-12-29. Register no. 887: put at 135 years when protected, 185 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=887",
+   "https://www.wikidata.org/wiki/Q106523641"
+  ]
+ },
+ {
+  "place": "dokyovtsi",
+  "id": "dky_001",
+  "name": "The Turkey Oak of Dokyovtsi",
+  "species": "Turkey Oak (Quercus cerris)",
+  "age_estimate": "about 1,043 years, by the state register",
+  "age_min": 1043,
+  "age_max": 1043,
+  "age_basis": "source",
+  "girth_cm": 660,
+  "height_m": 25,
+  "location": {
+   "address": "Dokyovtsi, Bulgaria",
+   "latitude": 42.647702,
+   "longitude": 22.594198,
+   "neighbourhood": "Dokyovtsi"
+  },
+  "story": "The state register says this Turkey oak was a thousand years old in 1983. A Turkey oak rarely gets anywhere near that age, so take the number with care. It is 6.6 metres round and 25 metres tall. It stands beside the small church of the Mother of God, in the hills near the Serbian border.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.6 metres round. It is the big oak beside the small church outside the village.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1496"
+  },
+  "access": "Free, beside the church, a short walk from the road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1496, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2020 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2020. Not struck off the state register when read on 2026-12-29. Register no. 1496: put at 1000 years when protected, 1043 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1496",
+   "https://www.wikidata.org/wiki/Q106523482"
+  ]
+ },
+ {
+  "place": "kovachitsa",
+  "id": "kvc_001",
+  "name": "The Oak of Kovachitsa",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 209 years, by the state register",
+  "age_min": 209,
+  "age_max": 209,
+  "age_basis": "source",
+  "girth_cm": 660,
+  "height_m": 20,
+  "location": {
+   "address": "Kovachitsa, Bulgaria",
+   "latitude": 43.801343,
+   "longitude": 23.319046,
+   "neighbourhood": "Kovachitsa"
+  },
+  "story": "An oak 6.6 metres round at the corner of a wood on the Danube plain, where most of the old forest was cleared for fields long ago. It was protected in 2017 at about 200 years old.",
+  "how_to_recognise": "You can recognise it by the crown that stands out at the corner of the wood. The trunk is 6.6 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2156"
+  },
+  "access": "At the edge of a wood, with fields around it and no marked path.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2156, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2021. Not struck off the state register when read on 2026-12-29. Register no. 2156: put at 200 years when protected, 209 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2156",
+   "https://www.wikidata.org/wiki/Q106524479"
+  ]
+ },
+ {
+  "place": "mezek",
+  "id": "mzk_001",
+  "name": "The Plane of Mezek",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 302 years, by the state register",
+  "age_min": 302,
+  "age_max": 302,
+  "age_basis": "source",
+  "girth_cm": 645,
+  "height_m": 35,
+  "location": {
+   "address": "Mezek, Bulgaria",
+   "latitude": 41.737857,
+   "longitude": 26.087899,
+   "neighbourhood": "Mezek"
+  },
+  "story": "This plane gives the square of Mezek its shade. It is 6.45 metres round and 35 metres tall, and was put at 300 years old when it was protected in 2024.",
+  "how_to_recognise": "You can recognise it as the giant on the village square, 35 metres tall, beside the playground.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2344"
+  },
+  "access": "Free, on the village square.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2344, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 2344: put at 300 years when protected, 302 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2344",
+   "https://www.wikidata.org/wiki/Q139816722"
+  ]
+ },
+ {
+  "place": "topolovgrad",
+  "id": "tpv_001",
+  "name": "The Ash of Topolovgrad",
+  "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+  "age_estimate": "about 352 years, by the state register",
+  "age_min": 352,
+  "age_max": 352,
+  "age_basis": "source",
+  "girth_cm": 630,
+  "height_m": 20,
+  "location": {
+   "address": "Topolovgrad, Bulgaria",
+   "latitude": 42.116299,
+   "longitude": 26.272799,
+   "neighbourhood": "Topolovgrad"
+  },
+  "story": "One ash alone in the fields, 6.3 metres round and 20 metres tall. It was protected in 2024 at about 350 years old, which makes it one of the oldest ash trees on Bulgaria's state list.",
+  "how_to_recognise": "You can recognise it because nothing else stands near it, a single round crown at the corner of two fields.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2348"
+  },
+  "access": "On farmland outside the town, with no path to it. See it from the field edge.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2348, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2019 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of April 2019. Not struck off the state register when read on 2026-12-29. Register no. 2348: put at 350 years when protected, 352 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2348",
+   "https://www.wikidata.org/wiki/Q139816726"
+  ]
+ },
+ {
+  "place": "golyama-zhelyazna",
+  "id": "gzz_001",
+  "name": "The Oak above Sopot Dam",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 285 years, by the state register",
+  "age_min": 285,
+  "age_max": 285,
+  "age_basis": "source",
+  "girth_cm": 620,
+  "height_m": 24,
+  "location": {
+   "address": "Golyama Zhelyazna, Bulgaria",
+   "latitude": 43.000088,
+   "longitude": 24.470273,
+   "neighbourhood": "Golyama Zhelyazna"
+  },
+  "story": "A handful of great oaks stands loose in the meadows beside the Sopot reservoir, spared when everything round them became pasture. The state register gives 6.2 metres round and 24 metres tall, and about 285 years. This one stands by the path with a round, full crown.",
+  "how_to_recognise": "You can recognise it by the full, round crown down to the bushes at its foot. It stands in the meadow beside the reservoir.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1843"
+  },
+  "access": "Free, in open meadows beside the reservoir.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1843, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of April 2025. Not struck off the state register when read on 2026-12-29. Register no. 1843: put at 250 years when protected, 285 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Oaks_next_to_Sopot_Dam_7.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Nikola Tulechki",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam_7.jpg",
+   "status": "approved",
+   "width": 3024,
+   "height": 4032,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1843",
+   "https://www.wikidata.org/wiki/Q106633882",
+   "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam_7.jpg"
+  ]
+ },
+ {
+  "place": "golyama-zhelyazna",
+  "id": "gzz_002",
+  "name": "The Twin Oaks of Sopot Dam",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 285 years, by the state register",
+  "age_min": 285,
+  "age_max": 285,
+  "age_basis": "source",
+  "girth_cm": 620,
+  "height_m": 24,
+  "location": {
+   "address": "Golyama Zhelyazna, Bulgaria",
+   "latitude": 43.001834,
+   "longitude": 24.47167,
+   "neighbourhood": "Golyama Zhelyazna"
+  },
+  "story": "From a distance this looks like one wide tree. Two old oaks have grown so close together that their crowns have become one. The state register gives them about 285 years. They stand in the meadows beside the Sopot reservoir.",
+  "how_to_recognise": "You can recognise them as two trunks a few steps apart under one shared crown. They stand in the open meadow, beside the farm track.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1839"
+  },
+  "access": "Free, in open meadows beside a farm track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1839, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of April 2025. Not struck off the state register when read on 2026-12-29. Register no. 1839: put at 250 years when protected, 285 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Oaks_next_to_Sopot_Dam.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Nikola Tulechki",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam.jpg",
+   "status": "approved",
+   "width": 4032,
+   "height": 3024,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1839",
+   "https://www.wikidata.org/wiki/Q106633878",
+   "https://commons.wikimedia.org/wiki/File:Oaks_next_to_Sopot_Dam.jpg"
+  ]
+ },
+ {
+  "place": "belene",
+  "id": "bln_001",
+  "name": "The White Poplar of Belene",
+  "species": "White Poplar (Populus alba)",
+  "age_estimate": "about 201 years, by the state register",
+  "age_min": 201,
+  "age_max": 201,
+  "age_basis": "source",
+  "girth_cm": 620,
+  "height_m": 26,
+  "location": {
+   "address": "Belene, Bulgaria",
+   "latitude": 43.669633,
+   "longitude": 25.155475,
+   "neighbourhood": "Belene"
+  },
+  "story": "White poplars grow fast and usually fall young. This one is about 200 years old by the state register, 6.2 metres round and 26 metres tall. It stands on the low ground beside the Danube, where the town looks out on the largest Bulgarian island in the river.",
+  "how_to_recognise": "You can recognise it by the pale, silvery crown beside the road through the river woods. The trunk is 6.2 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=741"
+  },
+  "access": "Free, about thirty metres from the road through the river woods.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 741, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2022 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2022. Not struck off the state register when read on 2026-12-29. Register no. 741: put at 150 years when protected, 201 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=741",
+   "https://www.wikidata.org/wiki/Q106524701"
+  ]
+ },
+ {
+  "place": "fotinovo-kirkovo",
+  "id": "ftv_001",
+  "name": "The Plane of Fotinovo Mosque",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 347 years, by the state register",
+  "age_min": 347,
+  "age_max": 347,
+  "age_basis": "source",
+  "girth_cm": 620,
+  "height_m": 15,
+  "location": {
+   "address": "Fotinovo, Bulgaria",
+   "latitude": 41.387081,
+   "longitude": 25.354638,
+   "neighbourhood": "Fotinovo"
+  },
+  "story": "The mosque of Fotinovo stands in the shade of this plane. It is 6.2 metres round and only 15 metres tall, with a crown wider than it is high, and the state register puts it at about 350 years.",
+  "how_to_recognise": "You can recognise it by the broad crown right behind the mosque, beside the main road through the village.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1077"
+  },
+  "access": "Free, beside the mosque and the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1077, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2021. Not struck off the state register when read on 2026-12-29. Register no. 1077: put at 300 years when protected, 347 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1077",
+   "https://www.wikidata.org/wiki/Q106632158"
+  ]
+ },
+ {
+  "place": "fotinovo-kirkovo",
+  "id": "ftv_002",
+  "name": "The Oak of Fotinovo",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 496 years, by the state register",
+  "age_min": 496,
+  "age_max": 496,
+  "age_basis": "source",
+  "girth_cm": 550,
+  "height_m": 22,
+  "location": {
+   "address": "Fotinovo, Bulgaria",
+   "latitude": 41.374955,
+   "longitude": 25.296144,
+   "neighbourhood": "Fotinovo"
+  },
+  "story": "This oak was put at 450 years old when it was protected, and it stands alone on a bare slope above the road. It is 5.5 metres round and 22 metres tall.",
+  "how_to_recognise": "You can recognise it as the only big tree on the open slope above the road, 5.5 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1192"
+  },
+  "access": "In open grassland, about forty metres from the road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1192, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2021. Not struck off the state register when read on 2026-12-29. Register no. 1192: put at 450 years when protected, 496 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1192",
+   "https://www.wikidata.org/wiki/Q106633649"
+  ]
+ },
+ {
+  "place": "bachkovo",
+  "id": "bck_001",
+  "name": "The Plane of the Holy Spring",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 344 years, by the state register",
+  "age_min": 344,
+  "age_max": 344,
+  "age_basis": "source",
+  "girth_cm": 613,
+  "height_m": 21,
+  "location": {
+   "address": "Bachkovo, Bulgaria",
+   "latitude": 41.930961,
+   "longitude": 24.867246,
+   "neighbourhood": "Bachkovo"
+  },
+  "story": "Pilgrims walk uphill from Bachkovo Monastery to a holy spring in the woods, and this plane stands beside the chapel there. It is 6.13 metres round, and a second plane of the same size grows twenty-five metres further on. The state register puts it at about 340 years.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.13 metres round, right beside the chapel at the holy spring.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1393"
+  },
+  "access": "Free, a walk uphill from the monastery along the Green Path.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1393, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 1393: put at 300 years when protected, 344 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1393",
+   "https://www.wikidata.org/wiki/Q106523417"
+  ]
+ },
+ {
+  "place": "bachkovo",
+  "id": "bck_002",
+  "name": "The Plane at Bachkovo Monastery",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 187 years, by the state register",
+  "age_min": 187,
+  "age_max": 187,
+  "age_basis": "source",
+  "girth_cm": 500,
+  "height_m": 27,
+  "location": {
+   "address": "Bachkovo, Bulgaria",
+   "latitude": 41.942322,
+   "longitude": 24.850029,
+   "neighbourhood": "Bachkovo"
+  },
+  "story": "Everyone who visits Bachkovo Monastery passes under this plane. It stands outside the long wall with the windows of the monks' cells, five metres round and 27 metres tall. The state register puts it at about 187 years, so it is young beside the monastery, which was founded in 1083.",
+  "how_to_recognise": "You can recognise it as the big plane in front of the monastery wall, beside the car park and the drinking fountain.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=196"
+  },
+  "access": "Free, outside the monastery gate.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 196, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of November 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 196: put at 110 years when protected, 187 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A7%D0%B8%D0%BD%D0%B0%D1%80_%D0%BF%D1%80%D0%B5%D0%B4_%D0%91%D0%B0%D1%87%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Янко Чолаков",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%BD%D0%B0%D1%80_%D0%BF%D1%80%D0%B5%D0%B4_%D0%91%D0%B0%D1%87%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80.jpg",
+   "status": "approved",
+   "width": 1920,
+   "height": 2560,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=196",
+   "https://www.wikidata.org/wiki/Q106523400",
+   "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%BD%D0%B0%D1%80_%D0%BF%D1%80%D0%B5%D0%B4_%D0%91%D0%B0%D1%87%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80.jpg"
+  ]
+ },
+ {
+  "place": "bachkovo",
+  "id": "bck_003",
+  "name": "The Date-Plum of Bachkovo Monastery",
+  "species": "Date-plum (Diospyros lotus)",
+  "age_estimate": "about 177 years, by the state register",
+  "age_min": 177,
+  "age_max": 177,
+  "age_basis": "source",
+  "girth_cm": 240,
+  "height_m": 18,
+  "location": {
+   "address": "Bachkovo, Bulgaria",
+   "latitude": 41.942165,
+   "longitude": 24.849166,
+   "neighbourhood": "Bachkovo"
+  },
+  "story": "The monks of Bachkovo have a tree that bears black fruit the size of a cherry, tasting of dates. It is a date-plum, a small relative of the persimmon from Asia, and visitors know it as the black date. The state register puts it at about 177 years. It is 18 metres tall and stands in the courtyard beside the main church.",
+  "how_to_recognise": "You can recognise it by the dark bark, broken into small square blocks. It stands in the courtyard beside the main church.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=197"
+  },
+  "access": "Free, in the monastery courtyard, open during the day.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 197, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of November 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 197: put at 100 years when protected, 177 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=197",
+   "https://www.wikidata.org/wiki/Q106523401"
+  ]
+ },
+ {
+  "place": "yarebichna",
+  "id": "yrb_001",
+  "name": "The Big Oak of Yarebichna",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 561 years, by the state register",
+  "age_min": 561,
+  "age_max": 561,
+  "age_basis": "source",
+  "girth_cm": 610,
+  "height_m": 18,
+  "location": {
+   "address": "Yarebichna, Bulgaria",
+   "latitude": 43.295937,
+   "longitude": 27.875548,
+   "neighbourhood": "Yarebichna"
+  },
+  "story": "The village calls it Golyamoto meshe, the big oak. It is 6.1 metres round and was put at 500 years old when it was protected. It stands where the last houses end and the fields begin.",
+  "how_to_recognise": "You can recognise it by the crown at the edge of the field, right behind the last houses. The trunk is 6.1 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=63"
+  },
+  "access": "At the edge of a field, about thirty metres from the last village street.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 63, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 63: put at 500 years when protected, 561 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=63",
+   "https://www.wikidata.org/wiki/Q106523345"
+  ]
+ },
+ {
+  "place": "kyustendil",
+  "id": "kyd_001",
+  "name": "The Plane of the Chifte Bath",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 118 years, by the state register",
+  "age_min": 118,
+  "age_max": 118,
+  "age_basis": "source",
+  "girth_cm": 600,
+  "height_m": 21,
+  "location": {
+   "address": "Kyustendil, Bulgaria",
+   "latitude": 42.282,
+   "longitude": 22.6924,
+   "neighbourhood": "Kyustendil"
+  },
+  "story": "Kyustendil has bathed in its hot springs since Roman times, and this plane stands beside the Chifte bath, one of the old bath houses in the centre. It is six metres round after only about 118 years. It was protected in 2023.",
+  "how_to_recognise": "You can recognise it by the trunk, six metres round, in the small park beside the Chifte bath.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2282"
+  },
+  "access": "Free, in a small park in the centre.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2282, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2282: put at 115 years when protected, 118 now. The register calls it Platanus occidentalis in one place and P. orientalis in another, or P. occidentalis only; kept at genus.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2282",
+   "https://www.wikidata.org/wiki/Q139816655"
+  ]
+ },
+ {
+  "place": "kyustendil",
+  "id": "kyd_002",
+  "name": "The Plane on the Square of Kyustendil",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 118 years, by the state register",
+  "age_min": 118,
+  "age_max": 118,
+  "age_basis": "source",
+  "girth_cm": 480,
+  "height_m": 22,
+  "location": {
+   "address": "Kyustendil, Bulgaria",
+   "latitude": 42.2804,
+   "longitude": 22.6882,
+   "neighbourhood": "Kyustendil"
+  },
+  "story": "One crown shades a whole corner of the main square in Kyustendil. The plane is 4.8 metres round and 22 metres tall, and the state register puts it at about 118 years. It was protected in 2023, together with the larger plane at the Chifte bath.",
+  "how_to_recognise": "You can recognise it by the wide crown over the corner of the square, next to the tourist information office.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2281"
+  },
+  "access": "Free, on the main square.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2281, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2281: put at 115 years when protected, 118 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2281",
+   "https://www.wikidata.org/wiki/Q139816654"
+  ]
+ },
+ {
+  "place": "muselievo",
+  "id": "msv_001",
+  "name": "The Oak of Muselievo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 776 years, by the state register",
+  "age_min": 776,
+  "age_max": 776,
+  "age_basis": "source",
+  "girth_cm": 600,
+  "height_m": 23,
+  "location": {
+   "address": "Muselievo, Bulgaria",
+   "latitude": 43.641728,
+   "longitude": 24.853622,
+   "neighbourhood": "Muselievo"
+  },
+  "story": "The state register put this oak at 700 years old in 1950, in the first years that Bulgaria protected old trees. It is six metres round and 23 metres tall, and it stands at the edge of Muselievo, a village on the river Osam near the Danube.",
+  "how_to_recognise": "You can recognise it by the wide crown on the grass near the main road. The trunk is six metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=189"
+  },
+  "access": "Free, about forty metres from the main road at the edge of the village.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 189, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2010 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2010. Not struck off the state register when read on 2026-12-29. Register no. 189: put at 700 years when protected, 776 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=189",
+   "https://www.wikidata.org/wiki/Q106523396"
+  ]
+ },
+ {
+  "place": "harmanli",
+  "id": "hrm_001",
+  "name": "The Ash of the White-Legged Maiden",
+  "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+  "age_estimate": "about 254 years, by the state register",
+  "age_min": 254,
+  "age_max": 254,
+  "age_basis": "source",
+  "girth_cm": 600,
+  "height_m": 30,
+  "location": {
+   "address": "Harmanli, Bulgaria",
+   "latitude": 41.913745,
+   "longitude": 25.936894,
+   "neighbourhood": "Harmanli"
+  },
+  "story": "This spring is famous for a poem. In Petko Slaveykov's poem of 1873 a vizier meets the village girl Gergana here and offers her a palace, and she tells him why she would rather stay home. He leaves, and builds her a fountain. The ash beside the monument to the spring is six metres round and 30 metres tall, and was put at 250 years old in 2022, so it stood here when the poem was written.",
+  "how_to_recognise": "You can recognise it by the trunk, six metres round and 30 metres high. It stands behind the monument to the Spring of the White-Legged Maiden.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2254"
+  },
+  "access": "Free, in the small park at the spring, beside the main road.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2254, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of February 2025. Not struck off the state register when read on 2026-12-29. Register no. 2254: put at 250 years when protected, 254 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2254",
+   "https://www.wikidata.org/wiki/Q139816626"
+  ]
+ },
+ {
+  "place": "koshov",
+  "id": "ksv_001",
+  "name": "The Oak of Koshov",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 246 years, by the state register",
+  "age_min": 246,
+  "age_max": 246,
+  "age_basis": "source",
+  "girth_cm": 597,
+  "height_m": 30,
+  "location": {
+   "address": "Koshov, Bulgaria",
+   "latitude": 43.658772,
+   "longitude": 25.955023,
+   "neighbourhood": "Koshov"
+  },
+  "story": "This oak stands on the line between two fields, with crops up to its feet on both sides. It is almost six metres round and 30 metres tall, and the state register puts it at about 246 years. The rock churches of Ivanovo are in the next village.",
+  "how_to_recognise": "You can recognise it because it stands alone on the boundary between two fields, 30 metres tall.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1171"
+  },
+  "access": "On farmland outside the village, with no path to it. See it from the field edge.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1171, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2019 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2019. Not struck off the state register when read on 2026-12-29. Register no. 1171: put at 200 years when protected, 246 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1171",
+   "https://www.wikidata.org/wiki/Q106633633"
+  ]
+ },
+ {
+  "place": "belashtitsa",
+  "id": "bhs_001",
+  "name": "The Plane of Belashtitsa",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 943 years, by the state register",
+  "age_min": 943,
+  "age_max": 943,
+  "age_basis": "source",
+  "girth_cm": 590,
+  "height_m": 18,
+  "location": {
+   "address": "Belashtitsa, Bulgaria",
+   "latitude": 42.063022,
+   "longitude": 24.746002,
+   "neighbourhood": "Belashtitsa"
+  },
+  "story": "Belashtitsa has a whole grove of old planes. People say soldiers of Tsar Samuil, blinded after the battle of 1014, brought them here as saplings from Belasitsa mountain. This one is 5.9 metres round and was put at 900 years old when it was protected. Its famous neighbour, 13.7 metres round, was taken off the state list in September 2026.",
+  "how_to_recognise": "You can recognise it by the round, full crown beside the path. The trunk is 5.9 metres round, less than half as thick as that of the famous plane next to it.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1531"
+  },
+  "access": "Free, in the protected grove called Chinarite.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1531, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2023 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2023. Not struck off the state register when read on 2026-12-29. Register no. 1531: put at 900 years when protected, 943 now. Neighbour no. 206, the famous plane, was struck off by order 727 of 30-09-2026, reason not found.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1531",
+   "https://www.wikidata.org/wiki/Q106633751",
+   "https://www.lostinplovdiv.com/en/articles/to-the-centuries-old-plane-trees-in-belashtitsa",
+   "https://podtepeto.com/aktualno/belashtitsa-car-samuil-legend/"
+  ]
+ },
+ {
+  "place": "balchik",
+  "id": "bac_001",
+  "name": "The White Poplar of Balchik",
+  "species": "White Poplar (Populus alba)",
+  "age_estimate": "about 309 years, by the state register",
+  "age_min": 309,
+  "age_max": 309,
+  "age_basis": "source",
+  "girth_cm": 580,
+  "height_m": 15,
+  "location": {
+   "address": "Balchik, Bulgaria",
+   "latitude": 43.404501,
+   "longitude": 28.147095,
+   "neighbourhood": "Balchik"
+  },
+  "story": "Queen Marie of Romania built her summer palace at Balchik in the 1920s, with gardens in terraces above the Black Sea. This white poplar was there before her. It is 5.8 metres round, and the state register puts it at about 309 years.",
+  "how_to_recognise": "You can recognise it by the pale trunk, 5.8 metres round. It stands beside the path between the rock garden and the terraces of the Garden of Allah.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=399"
+  },
+  "access": "Paid entry, in the Balchik botanical garden.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 399, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of May 2019. Not struck off the state register when read on 2026-12-29. Register no. 399: put at 250 years when protected, 309 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=399",
+   "https://www.wikidata.org/wiki/Q106524103"
+  ],
+  "paid_entry": true
+ },
+ {
+  "place": "dalbok-izvor",
+  "id": "dbz_001",
+  "name": "The Black Poplar of Dalbok Izvor",
+  "species": "Black Poplar (Populus nigra)",
+  "age_estimate": "about 107 years, by the state register",
+  "age_min": 107,
+  "age_max": 107,
+  "age_basis": "source",
+  "girth_cm": 570,
+  "height_m": 35,
+  "location": {
+   "address": "Dalbok Izvor, Bulgaria",
+   "latitude": 42.0233,
+   "longitude": 25.103723,
+   "neighbourhood": "Dalbok Izvor"
+  },
+  "story": "Thirty-five metres tall and 5.7 metres round, in little more than a century. A second black poplar of almost the same size stands in the same village, which takes its name, deep spring, from the water they grow on.",
+  "how_to_recognise": "You can recognise it by its height, 35 metres, on the green beside the farm building. The trunk is 5.7 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=239"
+  },
+  "access": "Free, on open grass in the village.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 239, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2024. Not struck off the state register when read on 2026-12-29. Register no. 239: put at 50 years when protected, 107 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=239",
+   "https://www.wikidata.org/wiki/Q106523409"
+  ]
+ },
+ {
+  "place": "begovo",
+  "id": "bgv_001",
+  "name": "The Oak of Begovo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 542 years, by the state register",
+  "age_min": 542,
+  "age_max": 542,
+  "age_basis": "source",
+  "girth_cm": 568,
+  "height_m": 19.5,
+  "location": {
+   "address": "Begovo, Bulgaria",
+   "latitude": 42.409783,
+   "longitude": 24.833767,
+   "neighbourhood": "Begovo"
+  },
+  "story": "There is nothing round this oak but ploughed land. It is 5.7 metres round, and it was put at 500 years old when it was protected. The plain north of Plovdiv has been farmed since prehistory, so an oak of that age in the open is rare here.",
+  "how_to_recognise": "You can recognise it as the only tree in a wide field, with a round, even crown.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1642"
+  },
+  "access": "In a working field outside the village. See it from the track and leave the crop alone.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1642, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 1642: put at 500 years when protected, 542 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1642",
+   "https://www.wikidata.org/wiki/Q106523728"
+  ]
+ },
+ {
+  "place": "balgarene-levski",
+  "id": "blr_001",
+  "name": "The White Poplar of Balgarene",
+  "species": "White Poplar (Populus alba)",
+  "age_estimate": "about 130 years, by the state register",
+  "age_min": 130,
+  "age_max": 130,
+  "age_basis": "source",
+  "girth_cm": 550,
+  "height_m": 20,
+  "location": {
+   "address": "Balgarene, Bulgaria",
+   "latitude": 43.449695,
+   "longitude": 25.082981,
+   "neighbourhood": "Balgarene"
+  },
+  "story": "Three roads meet under this white poplar outside Balgarene. It is 5.5 metres round and 20 metres tall, and the state register puts it at about 130 years.",
+  "how_to_recognise": "You can recognise it by the dark, narrow crown at the junction of the road and two farm tracks.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=859"
+  },
+  "access": "Free, beside the road at the edge of the village.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 859, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2022 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2022. Not struck off the state register when read on 2026-12-29. Register no. 859: put at 80 years when protected, 130 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=859",
+   "https://www.wikidata.org/wiki/Q106523618"
+  ]
+ },
+ {
+  "place": "polkovnik-dyakovo",
+  "id": "pdy_001",
+  "name": "The Oak of Polkovnik Dyakovo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 261 years, by the state register",
+  "age_min": 261,
+  "age_max": 261,
+  "age_basis": "source",
+  "girth_cm": 550,
+  "height_m": 15,
+  "location": {
+   "address": "Polkovnik Dyakovo, Bulgaria",
+   "latitude": 43.839011,
+   "longitude": 27.783591,
+   "neighbourhood": "Polkovnik Dyakovo"
+  },
+  "story": "The tractors plough a circle around this oak. It is 5.5 metres round, stands by itself in the grain land of Dobrudzha, and was protected in 2015 at about 250 years old.",
+  "how_to_recognise": "You can recognise it as the single round crown in the middle of a field, close to the road.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2147"
+  },
+  "access": "In a working field, about eighty metres from the road. See it from the roadside.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2147, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2147: put at 250 years when protected, 261 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2147",
+   "https://www.wikidata.org/wiki/Q106523887"
+  ]
+ },
+ {
+  "place": "staro-zhelezare",
+  "id": "szz_001",
+  "name": "The Oak of Staro Zhelezare",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 501 years, by the state register",
+  "age_min": 501,
+  "age_max": 501,
+  "age_basis": "source",
+  "girth_cm": 550,
+  "height_m": 30,
+  "location": {
+   "address": "Staro Zhelezare, Bulgaria",
+   "latitude": 42.446919,
+   "longitude": 24.641233,
+   "neighbourhood": "Staro Zhelezare"
+  },
+  "story": "The oak is older than the village. Staro Zhelezare was founded in the 17th century, and the ministry that protected the tree in 2025 puts it at about 500 years. It is 30 metres tall and 6.7 metres round at the base, in good health, and its crown reaches out over the road.",
+  "how_to_recognise": "You can recognise it by the great round crown hanging over the road outside the village.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2388"
+  },
+  "access": "Free, right beside the road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2388, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 2388: put at 500 years when protected, 501 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2388",
+   "https://www.wikidata.org/wiki/Q139816768",
+   "https://www.moew.government.bg/en/a-500-year-old-oak-tree-in-staro-zhelezare-now-has-the-status-of-a-protected-century-old-tree/"
+  ]
+ },
+ {
+  "place": "erul",
+  "id": "eru_001",
+  "name": "The Beech of Erul",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "about 314 years, by the state register",
+  "age_min": 314,
+  "age_max": 314,
+  "age_basis": "source",
+  "girth_cm": 550,
+  "height_m": 21,
+  "location": {
+   "address": "Erul, Bulgaria",
+   "latitude": 42.722259,
+   "longitude": 22.654859,
+   "neighbourhood": "Erul"
+  },
+  "story": "A beech 5.5 metres round, more than most beeches ever reach. It was protected in 2012 at about 300 years old, together with an ash of almost four metres round that stands at the same spot.",
+  "how_to_recognise": "You can recognise it by the smooth grey trunk, 5.5 metres round. It stands at the edge of the wood, just below a house with a red roof.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2088"
+  },
+  "access": "Free, at the edge of the wood, about fifty metres from the village lane.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2088, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of August 2020. Not struck off the state register when read on 2026-12-29. Register no. 2088: put at 300 years when protected, 314 now. Wikidata lists it as Fagus orientalis, the register says only beech.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2088",
+   "https://www.wikidata.org/wiki/Q106523832"
+  ]
+ },
+ {
+  "place": "petkovo-smolyan",
+  "id": "ptk_001",
+  "name": "The Plane of Petkovo",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 209 years, by the state register",
+  "age_min": 209,
+  "age_max": 209,
+  "age_basis": "source",
+  "girth_cm": 545,
+  "height_m": 14.5,
+  "location": {
+   "address": "Petkovo, Bulgaria",
+   "latitude": 41.625022,
+   "longitude": 24.892344,
+   "neighbourhood": "Petkovo"
+  },
+  "story": "The plane of Petkovo stands beside the church of Saint John the Baptist, in a village high in the Rhodopes. It is 5.45 metres round, and the state register puts it at about 209 years.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.45 metres round, beside the lane just below the church.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=292"
+  },
+  "access": "Free, beside the village lane.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 292, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2020 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2020. Not struck off the state register when read on 2026-12-29. Register no. 292: put at 150 years when protected, 209 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=292",
+   "https://www.wikidata.org/wiki/Q106523545"
+  ]
+ },
+ {
+  "place": "trilistnik",
+  "id": "trz_001",
+  "name": "The Oak of Trilistnik",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 318 years, by the state register",
+  "age_min": 318,
+  "age_max": 318,
+  "age_basis": "source",
+  "girth_cm": 540,
+  "height_m": 16,
+  "location": {
+   "address": "Trilistnik, Bulgaria",
+   "latitude": 42.21254,
+   "longitude": 24.873852,
+   "neighbourhood": "Trilistnik"
+  },
+  "story": "Seen from above, the crown is more than thirty metres wide, over a trunk of 5.4 metres round. The oak stands free in the fields north of Plovdiv and is put at about 318 years.",
+  "how_to_recognise": "You can recognise it by its spread, far wider than it is tall, in the middle of an open field.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2059"
+  },
+  "access": "In a working field, with no path to it. See it from the field edge.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2059, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 2059: put at 300 years when protected, 318 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2059",
+   "https://www.wikidata.org/wiki/Q106523806"
+  ]
+ },
+ {
+  "place": "drenovets",
+  "id": "dvs_001",
+  "name": "The Ash of Drenovets",
+  "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+  "age_estimate": "about 209 years, by the state register",
+  "age_min": 209,
+  "age_max": 209,
+  "age_basis": "source",
+  "girth_cm": 540,
+  "height_m": 18,
+  "location": {
+   "address": "Drenovets, Bulgaria",
+   "latitude": 43.689327,
+   "longitude": 22.958947,
+   "neighbourhood": "Drenovets"
+  },
+  "story": "An ash of 5.4 metres round next to an old public building in Drenovets. It was protected in 2017 at about 200 years old and is 18 metres tall.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.4 metres round, at the corner of the long building with the red roof.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2157"
+  },
+  "access": "Free to see from the village street, about thirty metres away.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2157, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2023 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2023. Not struck off the state register when read on 2026-12-29. Register no. 2157: put at 200 years when protected, 209 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2157",
+   "https://www.wikidata.org/wiki/Q106524480"
+  ]
+ },
+ {
+  "place": "velichka",
+  "id": "vlq_001",
+  "name": "The Mosque Oak of Velichka",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 596 years, by the state register",
+  "age_min": 596,
+  "age_max": 596,
+  "age_basis": "source",
+  "girth_cm": 530,
+  "height_m": 20,
+  "location": {
+   "address": "Velichka, Bulgaria",
+   "latitude": 43.014028,
+   "longitude": 26.614806,
+   "neighbourhood": "Velichka"
+  },
+  "story": "On feast days a swing used to hang from this oak, and all the children of Velichka took turns on it. The tree stands in front of the mosque of 1683 and is older than the mosque. The state register puts it at almost 600 years. It is 20 metres tall and 5.3 metres round, with two wells beside it.",
+  "how_to_recognise": "You can recognise it by the fence round the trunk and the two wells next to it. It stands in front of the mosque.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1180"
+  },
+  "access": "Free, in the middle of the village.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1180, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 1180: put at 550 years when protected, 596 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1180",
+   "https://www.wikidata.org/wiki/Q106633640",
+   "https://bnrnews.bg/en/post/115792/residents-of-velichka-village-are-proud-of-their-two-centenary-oaks"
+  ]
+ },
+ {
+  "place": "velichka",
+  "id": "vlq_002",
+  "name": "The Pond Oak of Velichka",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 546 years, by the state register",
+  "age_min": 546,
+  "age_max": 546,
+  "age_basis": "source",
+  "girth_cm": 495,
+  "height_m": 18,
+  "location": {
+   "address": "Velichka, Bulgaria",
+   "latitude": 43.014528,
+   "longitude": 26.6215,
+   "neighbourhood": "Velichka"
+  },
+  "story": "Velichka's second oak is the younger one, at about 500 years. It stands at the lower end of the village by the pond, on the road to Mengishevo, 4.95 metres round and 18 metres tall. Both oaks were fenced in and given a sign in 1990.",
+  "how_to_recognise": "You can recognise it by the fence and the sign. It stands near the village pond, on the road to Mengishevo.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1181"
+  },
+  "access": "Free, beside the road at the lower end of the village.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1181, point from the register page; which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "Not struck off the state register when read on 2026-12-29. Register no. 1181: put at 500 years when protected, 546 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1181",
+   "https://bnrnews.bg/en/post/115792/residents-of-velichka-village-are-proud-of-their-two-centenary-oaks"
+  ]
+ },
+ {
+  "place": "kamenna-riksa",
+  "id": "knr_001",
+  "name": "The Turkey Oak of Kamenna Riksa",
+  "species": "Turkey Oak (Quercus cerris)",
+  "age_estimate": "about 423 years, by the state register",
+  "age_min": 423,
+  "age_max": 423,
+  "age_basis": "source",
+  "girth_cm": 530,
+  "height_m": 15,
+  "location": {
+   "address": "Kamenna Riksa, Bulgaria",
+   "latitude": 43.442272,
+   "longitude": 23.033827,
+   "neighbourhood": "Kamenna Riksa"
+  },
+  "story": "A Turkey oak of 5.3 metres round that was put at 400 years old when it was protected in 2003. It stands beside a farm track, where the wood stops and the open fields begin.",
+  "how_to_recognise": "You can recognise it by the dark crown that leans out of the wood towards the track.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1941"
+  },
+  "access": "Free, beside a farm track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1941, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2023 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2023. Not struck off the state register when read on 2026-12-29. Register no. 1941: put at 400 years when protected, 423 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1941",
+   "https://www.wikidata.org/wiki/Q106524265"
+  ]
+ },
+ {
+  "place": "zabernovo",
+  "id": "zbn_001",
+  "name": "The Oak of Zabernovo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 978 years, by the state register",
+  "age_min": 978,
+  "age_max": 978,
+  "age_basis": "source",
+  "girth_cm": 530,
+  "height_m": 24,
+  "location": {
+   "address": "Zabernovo, Bulgaria",
+   "latitude": 42.093378,
+   "longitude": 27.565272,
+   "neighbourhood": "Zabernovo"
+  },
+  "story": "This oak was put at 900 years old when it was protected. It is 5.3 metres round and 24 metres tall, and stands where a field runs into the forests of Strandzha, the mountains between Bulgaria and Turkey.",
+  "how_to_recognise": "You can recognise it by the wide, open branches at the edge of the field, clear of the forest behind it.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=25"
+  },
+  "access": "At the edge of a field, about a hundred metres from a track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 25, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of March 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of March 2021. Not struck off the state register when read on 2026-12-29. Register no. 25: put at 900 years when protected, 978 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=25",
+   "https://www.wikidata.org/wiki/Q106523331"
+  ]
+ },
+ {
+  "place": "virove",
+  "id": "vrv_001",
+  "name": "The Turkey Oak of Virove",
+  "species": "Turkey Oak (Quercus cerris)",
+  "age_estimate": "about 346 years, by the state register",
+  "age_min": 346,
+  "age_max": 346,
+  "age_basis": "source",
+  "girth_cm": 520,
+  "height_m": 18,
+  "location": {
+   "address": "Virove, Bulgaria",
+   "latitude": 43.513426,
+   "longitude": 23.223978,
+   "neighbourhood": "Virove"
+  },
+  "story": "A single Turkey oak in the middle of a hay meadow, 5.2 metres round. The state register puts it at about 346 years.",
+  "how_to_recognise": "You can recognise it as the one large oak in the open meadow, 5.2 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1157"
+  },
+  "access": "In a meadow about seventy metres from a farm track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1157, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2023 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2023. Not struck off the state register when read on 2026-12-29. Register no. 1157: put at 300 years when protected, 346 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1157",
+   "https://www.wikidata.org/wiki/Q106633621"
+  ]
+ },
+ {
+  "place": "varbovchets",
+  "id": "vbc_001",
+  "name": "The Roadside Oak of Varbovchets",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 301 years, by the state register",
+  "age_min": 301,
+  "age_max": 301,
+  "age_basis": "source",
+  "girth_cm": 520,
+  "height_m": 17,
+  "location": {
+   "address": "Varbovchets, Bulgaria",
+   "latitude": 43.618828,
+   "longitude": 22.76588,
+   "neighbourhood": "Varbovchets"
+  },
+  "story": "The road through Varbovchets runs under the branches of this oak. It is 5.2 metres round and 17 metres tall, and the state register puts it at about 300 years.",
+  "how_to_recognise": "You can recognise it by the crown hanging over the road between two houses.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=698"
+  },
+  "access": "Free, right beside the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 698, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2024. Not struck off the state register when read on 2026-12-29. Register no. 698: put at 250 years when protected, 301 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=698",
+   "https://www.wikidata.org/wiki/Q106524593"
+  ]
+ },
+ {
+  "place": "sadovets",
+  "id": "sdv_001",
+  "name": "The Black Poplar of Sadovets",
+  "species": "Black Poplar (Populus nigra)",
+  "age_estimate": "about 147 years, by the state register",
+  "age_min": 147,
+  "age_max": 147,
+  "age_basis": "source",
+  "girth_cm": 520,
+  "height_m": 22,
+  "location": {
+   "address": "Sadovets, Bulgaria",
+   "latitude": 43.274381,
+   "longitude": 24.400512,
+   "neighbourhood": "Sadovets"
+  },
+  "story": "A black poplar 5.2 metres round in the pastures along the river Vit. The state register puts it at about 147 years, a great age for a poplar.",
+  "how_to_recognise": "You can recognise it by the ragged, open crown in the middle of the pasture. The trunk is 5.2 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1114"
+  },
+  "access": "In open pasture, about a hundred metres from a track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1114, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of April 2025. Not struck off the state register when read on 2026-12-29. Register no. 1114: put at 100 years when protected, 147 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1114",
+   "https://www.wikidata.org/wiki/Q106633594"
+  ]
+ },
+ {
+  "place": "asenovgrad",
+  "id": "ase_001",
+  "name": "The Fountain Plane of Asenovgrad",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 204 years, by the state register",
+  "age_min": 204,
+  "age_max": 204,
+  "age_basis": "source",
+  "girth_cm": 515,
+  "height_m": 19,
+  "location": {
+   "address": "Asenovgrad, Bulgaria",
+   "latitude": 42.003013,
+   "longitude": 24.876098,
+   "neighbourhood": "Asenovgrad"
+  },
+  "story": "A drinking fountain, a bench and a plane 5.15 metres round fill this small square between the houses. The town asked for the tree to be protected, and it was put at about 200 years old in 2022.",
+  "how_to_recognise": "You can recognise it by the trunk, 5.15 metres round. It stands beside the bench and the drinking fountain where Bogomilska street meets Tsar Ivan Shishman.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2267"
+  },
+  "access": "Free, on a small street square.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2267, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 2267: put at 200 years when protected, 204 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2267",
+   "https://www.wikidata.org/wiki/Q139816640",
+   "https://www.moew.government.bg/en/six-centuries-old-trees-were-declared-protected/"
+  ]
+ },
+ {
+  "place": "asenovgrad",
+  "id": "ase_002",
+  "name": "The Museum Plane of Asenovgrad",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 177 years, by the state register",
+  "age_min": 177,
+  "age_max": 177,
+  "age_basis": "source",
+  "girth_cm": 500,
+  "height_m": 25,
+  "location": {
+   "address": "Asenovgrad, Bulgaria",
+   "latitude": 42.006444,
+   "longitude": 24.874305,
+   "neighbourhood": "Asenovgrad"
+  },
+  "story": "The plane beside the history museum of Asenovgrad is five metres round and 25 metres tall. The state register puts it at about 177 years, so it was already standing when Bulgaria became a country again in 1878.",
+  "how_to_recognise": "You can recognise it by the trunk, five metres round, right in front of the history museum.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=195"
+  },
+  "access": "Free, on the pavement by the museum.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 195, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 195: put at 100 years when protected, 177 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=195",
+   "https://www.wikidata.org/wiki/Q106523399"
+  ]
+ },
+ {
+  "place": "dolnoslav",
+  "id": "dls_001",
+  "name": "The Old Plane of Dolnoslav",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 843 years, by the state register",
+  "age_min": 843,
+  "age_max": 843,
+  "age_basis": "source",
+  "girth_cm": 500,
+  "location": {
+   "address": "Dolnoslav, Bulgaria",
+   "latitude": 41.92927,
+   "longitude": 24.978362,
+   "neighbourhood": "Dolnoslav"
+  },
+  "story": "About twenty old planes stand around the chapel of Saint Panteleimon outside Dolnoslav. This is the oldest, put at 800 years when it was protected, and it is five metres round.",
+  "how_to_recognise": "You can recognise it as the great crown beside the track, at the edge of the plane grove.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1509"
+  },
+  "access": "Free, in an open grove with tracks and shelters.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1509, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2020 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2020. Not struck off the state register when read on 2026-12-29. Register no. 1509: put at 800 years when protected, 843 now. Register height 26 m, Wikidata 22 m; girth on the register page reads 54, a slip for 5.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1509",
+   "https://www.wikidata.org/wiki/Q139816259",
+   "https://bg.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D0%BD%D0%BE%D1%81%D0%BB%D0%B0%D0%B2"
+  ]
+ },
+ {
+  "place": "listets",
+  "id": "lst_001",
+  "name": "The Oak of Listets",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 408 years, by the state register",
+  "age_min": 408,
+  "age_max": 408,
+  "age_basis": "source",
+  "girth_cm": 510,
+  "height_m": 18,
+  "location": {
+   "address": "Listets, Bulgaria",
+   "latitude": 43.837207,
+   "longitude": 26.863373,
+   "neighbourhood": "Listets"
+  },
+  "story": "This oak has a pond beside it and a whole company of younger oaks around it, in an open pasture. It is 5.1 metres round and was protected in 2018 at about 400 years old.",
+  "how_to_recognise": "You can recognise it by the thickest trunk among the loose oaks, 5.1 metres round. It stands next to a small pond.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2170"
+  },
+  "access": "In open pasture outside the village, with no marked path.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2170, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2021. Not struck off the state register when read on 2026-12-29. Register no. 2170: put at 400 years when protected, 408 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2170",
+   "https://www.wikidata.org/wiki/Q106524494"
+  ]
+ },
+ {
+  "place": "osikovitsa",
+  "id": "osv_001",
+  "name": "The Oak of Osikovitsa",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "not recorded",
+  "girth_cm": 500,
+  "height_m": 25,
+  "location": {
+   "address": "Osikovitsa, Bulgaria",
+   "latitude": 42.937377,
+   "longitude": 23.990196,
+   "neighbourhood": "Osikovitsa"
+  },
+  "story": "An oak of five metres round in the open meadows above Osikovitsa, 25 metres tall. A smaller oak stands right beside it. The state register gives no age.",
+  "how_to_recognise": "You can recognise it as the taller of two oaks that stand together in a wide meadow, 25 metres tall.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=363"
+  },
+  "access": "In open meadows, about 150 metres from the main road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 363, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 363: put at no age years when protected, no age now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=363",
+   "https://www.wikidata.org/wiki/Q106523592"
+  ]
+ },
+ {
+  "place": "gorna-arda",
+  "id": "gad_001",
+  "name": "The Beech at the Spring of the Arda",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "about 252 years, by the state register",
+  "age_min": 252,
+  "age_max": 252,
+  "age_basis": "source",
+  "girth_cm": 500,
+  "height_m": 25,
+  "location": {
+   "address": "Gorna Arda, Bulgaria",
+   "latitude": 41.430853,
+   "longitude": 24.610399,
+   "neighbourhood": "Gorna Arda"
+  },
+  "story": "The river Arda starts here. It comes out of the ground a few steps from this beech and runs 290 kilometres, through Bulgaria and Greece, to the Maritsa. The beech is five metres round and 25 metres tall, and it was protected in 2024 at about 250 years old.",
+  "how_to_recognise": "You can recognise it by the smooth grey trunk, five metres round. It stands beside the path at the source of the Arda, near the picnic place.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2361"
+  },
+  "access": "Free, beside the path to the spring.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2361, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2021. Not struck off the state register when read on 2026-12-29. Register no. 2361: put at 250 years when protected, 252 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2361",
+   "https://www.wikidata.org/wiki/Q139816740"
+  ]
+ },
+ {
+  "place": "lom",
+  "id": "lmx_001",
+  "name": "The Park Plane of Lom",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "about 132 years, by the state register",
+  "age_min": 132,
+  "age_max": 132,
+  "age_basis": "source",
+  "girth_cm": 500,
+  "height_m": 30,
+  "location": {
+   "address": "Lom, Bulgaria",
+   "latitude": 43.825659,
+   "longitude": 23.238489,
+   "neighbourhood": "Lom"
+  },
+  "story": "The park of Lom, a port on the Danube, has a plane 30 metres tall and five metres round. It was protected in 2024 at about 130 years old.",
+  "how_to_recognise": "You can recognise it by its height, 30 metres, in the middle of the town park near the monument.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2331"
+  },
+  "access": "Free, in the town park.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2331, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2021. Not struck off the state register when read on 2026-12-29. Register no. 2331: put at 130 years when protected, 132 now. The register calls it Platanus occidentalis in one place and P. orientalis in another, or P. occidentalis only; kept at genus.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2331",
+   "https://www.wikidata.org/wiki/Q139816707"
+  ]
+ },
+ {
+  "place": "saedinenie",
+  "id": "sae_001",
+  "name": "Sabev's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 232 years, by the state register",
+  "age_min": 232,
+  "age_max": 232,
+  "age_basis": "source",
+  "girth_cm": 500,
+  "height_m": 21,
+  "location": {
+   "address": "Saedinenie, Bulgaria",
+   "latitude": 42.269244,
+   "longitude": 24.558796,
+   "neighbourhood": "Saedinenie"
+  },
+  "story": "Sabeviya dab, Sabev's oak, is the name on the state list, and it stands on the boundary between two fields outside Saedinenie. It is five metres round and 21 metres tall, and is put at about 230 years. The town's name means union. Its people marched on Plovdiv in September 1885, when the two halves of Bulgaria joined.",
+  "how_to_recognise": "You can recognise it as the lone oak on the line between two fields, beside the ditch.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1890"
+  },
+  "access": "On farmland outside the town, with no path to it. See it from the field edge.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1890, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 1890: put at 200 years when protected, 232 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1890",
+   "https://www.wikidata.org/wiki/Q106524214",
+   "https://bg.wikipedia.org/wiki/%D0%A1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%B3%D1%80%D0%B0%D0%B4%29"
+  ]
+ },
+ {
+  "place": "voneshta-voda",
+  "id": "vnv_001",
+  "name": "Filip Totyu's Oak",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 542 years, by the state register",
+  "age_min": 542,
+  "age_max": 542,
+  "age_basis": "source",
+  "girth_cm": 480,
+  "height_m": 10,
+  "location": {
+   "address": "Voneshta Voda, Bulgaria",
+   "latitude": 42.866839,
+   "longitude": 25.656524,
+   "neighbourhood": "Voneshta Voda"
+  },
+  "story": "This oak carries the name of Filip Totyu, who led armed bands against the Ottomans and was born in one of the hamlets around Voneshta Voda in 1830. The oak was already about 340 years old then, if the state register is right. It is 4.8 metres round and only ten metres tall.",
+  "how_to_recognise": "You can recognise it by the short, broad crown standing alone in a clearing. The trunk is 4.8 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1624"
+  },
+  "access": "On open grassland outside the village, with no marked path.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1624, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2017 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2017. Not struck off the state register when read on 2026-12-29. Register no. 1624: put at 500 years when protected, 542 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1624",
+   "https://www.wikidata.org/wiki/Q106523715",
+   "https://bg.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF_%D0%A2%D0%BE%D1%82%D1%8E"
+  ]
+ },
+ {
+  "place": "karshalevo",
+  "id": "krl_001",
+  "name": "The Turkey Oak of Karshalevo",
+  "species": "Turkey Oak (Quercus cerris)",
+  "age_estimate": "about 404 years, by the state register",
+  "age_min": 404,
+  "age_max": 404,
+  "age_basis": "source",
+  "girth_cm": 500,
+  "height_m": 22,
+  "location": {
+   "address": "Karshalevo, Bulgaria",
+   "latitude": 42.359333,
+   "longitude": 22.548305,
+   "neighbourhood": "Karshalevo"
+  },
+  "story": "A small chapel, a monument and a Turkey oak of five metres round stand together above the village road. The oak was protected in 2022 at about 400 years old and is 22 metres tall.",
+  "how_to_recognise": "You can recognise it by the trunk, five metres round. It stands a few steps from the small chapel.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2259"
+  },
+  "access": "Free, just below the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2259, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2020 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2020. Not struck off the state register when read on 2026-12-29. Register no. 2259: put at 400 years when protected, 404 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2259",
+   "https://www.wikidata.org/wiki/Q139816631"
+  ]
+ },
+ {
+  "place": "cherepovo",
+  "id": "crv_001",
+  "name": "The Downy Oak of Cherepovo",
+  "species": "Downy Oak (Quercus pubescens)",
+  "age_estimate": "about 358 years, by the state register",
+  "age_min": 358,
+  "age_max": 358,
+  "age_basis": "source",
+  "girth_cm": 480,
+  "height_m": 16,
+  "location": {
+   "address": "Cherepovo, Bulgaria",
+   "latitude": 42.002332,
+   "longitude": 26.149678,
+   "neighbourhood": "Cherepovo"
+  },
+  "story": "Photographers know this oak well. The ministry that protected it says so in its own announcement, and adds that many small animals live in its hollows. It is 4.8 metres round and 16 metres tall, and is about 350 years old. When it was listed it was the forty-fourth protected tree in the municipality of Harmanli.",
+  "how_to_recognise": "You can recognise it by the round crown standing alone where two tracks meet, at the edge of the village.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2175"
+  },
+  "access": "Free, beside a village track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2175, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2021. Not struck off the state register when read on 2026-12-29. Register no. 2175: put at 350 years when protected, 358 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2175",
+   "https://www.wikidata.org/wiki/Q106524500",
+   "https://www.moew.government.bg/bg/vekoven-dub-kraj-selo-cherepovo-e-obyaven-za-zastiteno-durvo/"
+  ]
+ },
+ {
+  "place": "razlog",
+  "id": "rzg_001",
+  "name": "Golyamata Mura",
+  "species": "Bosnian Pine (Pinus heldreichii)",
+  "age_estimate": "about 570 years, by the state register",
+  "age_min": 570,
+  "age_max": 570,
+  "age_basis": "source",
+  "girth_cm": 615,
+  "height_m": 29,
+  "location": {
+   "address": "Razlog, Bulgaria",
+   "latitude": 41.811949,
+   "longitude": 23.392033,
+   "neighbourhood": "Razlog"
+  },
+  "story": "Golyamata mura, the great pine, stands high in the Pirin, right beside a mountain path. It is a Bosnian pine of 6.15 metres round and 29 metres tall, about 570 years old by the state register. Only the famous Baikushev's Pine, further south in the same mountains, is thicker.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.15 metres round, on the edge of the mountain path. The bark is grey and breaks into plates.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=880"
+  },
+  "access": "Free, in the Pirin mountains, beside a path. A mountain walk, so go in summer.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 880, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 880: put at 520 years when protected, 570 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=880",
+   "https://www.wikidata.org/wiki/Q106523636"
+  ]
+ },
+ {
+  "place": "razlog",
+  "id": "rzg_002",
+  "name": "The Macedonian Pine of Razlog",
+  "species": "Macedonian Pine (Pinus peuce)",
+  "age_estimate": "about 490 years, by the state register",
+  "age_min": 490,
+  "age_max": 490,
+  "age_basis": "source",
+  "girth_cm": 460,
+  "height_m": 32,
+  "location": {
+   "address": "Razlog, Bulgaria",
+   "latitude": 41.819799,
+   "longitude": 23.352166,
+   "neighbourhood": "Razlog"
+  },
+  "story": "Macedonian pines grow only in the Balkans, and this is one of the oldest known in Bulgaria, at about 490 years by the state register. It is 4.6 metres round and 32 metres tall, high in the Pirin above Razlog.",
+  "how_to_recognise": "You can recognise it by the needles, in bunches of five, and the trunk, 4.6 metres round. It stands in mountain forest above Razlog.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=819"
+  },
+  "access": "In mountain forest in the Pirin, with no marked path to the tree.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 819, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of September 2018. Not struck off the state register when read on 2026-12-29. Register no. 819: put at 440 years when protected, 490 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=819",
+   "https://www.wikidata.org/wiki/Q106524899"
+  ]
+ },
+ {
+  "place": "sandanski",
+  "id": "sdk_001",
+  "name": "The Old Plane of Sandanski",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 550 years, by the state register",
+  "age_min": 550,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 460,
+  "height_m": 13,
+  "location": {
+   "address": "Sandanski, Bulgaria",
+   "latitude": 41.566752,
+   "longitude": 23.28077,
+   "neighbourhood": "Sandanski"
+  },
+  "story": "This plane was put at 550 years old when it was protected, about as old as anything in Sandanski. It stands in the main street beside the monument to Vasil Levski, 4.6 metres round and only 13 metres tall.",
+  "how_to_recognise": "You can recognise it by the short, thick trunk, 4.6 metres round, a few steps from the monument to Vasil Levski.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2"
+  },
+  "access": "Free, in the pedestrian centre.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2: put at 550 years when protected, no age now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2",
+   "https://www.wikidata.org/wiki/Q106523317"
+  ]
+ },
+ {
+  "place": "sandanski",
+  "id": "sdk_002",
+  "name": "The Plane of Saint Vrach Park",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 500 years, by the state register",
+  "age_min": 500,
+  "age_max": 500,
+  "age_basis": "source",
+  "girth_cm": 430,
+  "height_m": 26,
+  "location": {
+   "address": "Sandanski, Bulgaria",
+   "latitude": 41.56941,
+   "longitude": 23.282527,
+   "neighbourhood": "Sandanski"
+  },
+  "story": "The town park of Sandanski begins at this plane, 26 metres tall and 4.3 metres round. The state register puts it at about 550 years. The park behind it is a century old and full of southern trees that are rare elsewhere in Bulgaria.",
+  "how_to_recognise": "You can recognise it by the trunk, 4.3 metres round, beside the drinking fountain at the entrance of the park, near the swimming pool.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1"
+  },
+  "access": "Free, at the entrance of the town park.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 1: put at 500 years when protected, no age now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1",
+   "https://www.wikidata.org/wiki/Q106523316"
+  ]
+ },
+ {
+  "place": "krastava",
+  "id": "kvs_001",
+  "name": "The Spruce of Krastava",
+  "species": "Norway Spruce (Picea abies)",
+  "age_estimate": "about 110 years, by the state register",
+  "age_min": 110,
+  "age_max": 110,
+  "age_basis": "source",
+  "girth_cm": 450,
+  "height_m": 30,
+  "location": {
+   "address": "Krastava, Bulgaria",
+   "latitude": 41.961233,
+   "longitude": 23.805738,
+   "neighbourhood": "Krastava"
+  },
+  "story": "Spruces of this size normally stand deep in the forest. This one stands alone in the meadows of Krastava, 30 metres tall and 4.5 metres round, and it was protected in 2016 at only about 100 years old.",
+  "how_to_recognise": "You can recognise it by the tall, dark cone standing alone in the meadow beside the track.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2154"
+  },
+  "access": "Free, in the meadows beside a track.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2154, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2019 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of August 2019. Not struck off the state register when read on 2026-12-29. Register no. 2154: put at 100 years when protected, 110 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2154",
+   "https://www.wikidata.org/wiki/Q106524477"
+  ]
+ },
+ {
+  "place": "smolyan",
+  "id": "sml_001",
+  "name": "The Old Plane of Smolyan",
+  "species": "Plane (Platanus sp.)",
+  "age_estimate": "not recorded",
+  "girth_cm": 430,
+  "height_m": 22,
+  "location": {
+   "address": "Smolyan, Bulgaria",
+   "latitude": 41.581667,
+   "longitude": 24.684167,
+   "neighbourhood": "Smolyan"
+  },
+  "story": "The restaurant next door is called Chinara, the plane tree. This plane stands beside it, 4.3 metres round and 22 metres tall, with a low wall around the roots that people use as a bench.",
+  "how_to_recognise": "You can recognise it by the leaning trunk and the low wall around it. It stands beside the restaurant that is named after it.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=282"
+  },
+  "access": "Free, on an open square beside the street.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 282, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of November 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of November 2021. Not struck off the state register when read on 2026-12-29. Register no. 282: put at no age years when protected, no age now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Old_Platanus%2C_general_view.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Андрей Романенко",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Platanus%2C_general_view.jpg",
+   "status": "approved",
+   "width": 3072,
+   "height": 4080,
+   "taken_month": 8
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=282",
+   "https://www.wikidata.org/wiki/Q57694062",
+   "https://commons.wikimedia.org/wiki/File:Old_Platanus%2C_general_view.jpg"
+  ]
+ },
+ {
+  "place": "rositsa-pavlikeni",
+  "id": "rst_001",
+  "name": "The White Mulberry of Rositsa",
+  "species": "White Mulberry (Morus alba)",
+  "age_estimate": "about 153 years, by the state register",
+  "age_min": 153,
+  "age_max": 153,
+  "age_basis": "source",
+  "girth_cm": 430,
+  "height_m": 11,
+  "location": {
+   "address": "Rositsa, Bulgaria",
+   "latitude": 43.191,
+   "longitude": 25.2607,
+   "neighbourhood": "Rositsa"
+  },
+  "story": "White mulberries came to Europe for the silkworms, which eat nothing else. This one is 4.3 metres round and about 150 years old. It stands where the tracks meet by the river, and was protected in 2023.",
+  "how_to_recognise": "You can recognise it by the short, thick trunk, 4.3 metres round. It stands at the junction of the tracks near the river.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2276"
+  },
+  "access": "Free, beside a track near the river.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2276, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of July 2022. Not struck off the state register when read on 2026-12-29. Register no. 2276: put at 150 years when protected, 153 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2276",
+   "https://www.wikidata.org/wiki/Q139816649"
+  ]
+ },
+ {
+  "place": "tazha",
+  "id": "tzh_001",
+  "name": "The Walnut of Tazha",
+  "species": "Common Walnut (Juglans regia)",
+  "age_estimate": "about 104 years, by the state register",
+  "age_min": 104,
+  "age_max": 104,
+  "age_basis": "source",
+  "girth_cm": 420,
+  "height_m": 18,
+  "location": {
+   "address": "Tazha, Bulgaria",
+   "latitude": 42.657733,
+   "longitude": 25.091686,
+   "neighbourhood": "Tazha"
+  },
+  "story": "A walnut 4.2 metres round, in the valley where Bulgaria grows its roses. A private citizen asked for it to be protected, and in 2022 it was, at about 100 years old and 18 metres tall.",
+  "how_to_recognise": "You can recognise it by the dense crown at the end of the lane. The trunk is 4.2 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2244"
+  },
+  "access": "Free to see from the lane at the edge of the village.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2244, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2024. Not struck off the state register when read on 2026-12-29. Register no. 2244: put at 100 years when protected, 104 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2244",
+   "https://www.wikidata.org/wiki/Q139816615",
+   "https://www.moew.government.bg/en/six-centuries-old-trees-were-declared-protected/"
+  ]
+ },
+ {
+  "place": "bodrovo",
+  "id": "bdr_001",
+  "name": "The Dwarf Oak of Bodrovo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 745 years, by the state register",
+  "age_min": 745,
+  "age_max": 745,
+  "age_basis": "source",
+  "girth_cm": 400,
+  "height_m": 4.6,
+  "location": {
+   "address": "Bodrovo, Bulgaria",
+   "latitude": 42.029605,
+   "longitude": 25.311228,
+   "neighbourhood": "Bodrovo"
+  },
+  "story": "Seven hundred years old, the state register says, and less than five metres high. The oak of Bodrovo has a trunk four metres round and hardly any height left above it. It stands where two forest tracks meet.",
+  "how_to_recognise": "You can recognise it because it is so low, under five metres high with a trunk four metres round. It stands at the fork of two tracks.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1311"
+  },
+  "access": "Free, at a fork of forest tracks.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1311, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 1311: put at 700 years when protected, 745 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1311",
+   "https://www.wikidata.org/wiki/Q106524408"
+  ]
+ },
+ {
+  "place": "rusinovtsi",
+  "id": "rsv_001",
+  "name": "The Service Tree of Rusinovtsi",
+  "species": "Service Tree (Sorbus domestica)",
+  "age_estimate": "about 394 years, by the state register",
+  "age_min": 394,
+  "age_max": 394,
+  "age_basis": "source",
+  "girth_cm": 380,
+  "height_m": 17.5,
+  "location": {
+   "address": "Rusinovtsi, Bulgaria",
+   "latitude": 42.9307,
+   "longitude": 25.527215,
+   "neighbourhood": "Rusinovtsi"
+  },
+  "story": "Service trees are small orchard trees almost everywhere. This one is 3.8 metres round and 17 metres tall, and the state register puts it at about 390 years. The fruit looks like tiny pears and can only be eaten when it has gone soft and brown.",
+  "how_to_recognise": "You can recognise it by the tall, narrow crown in the meadow, with leaves like those of a rowan. The trunk is 3.8 metres round.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1417"
+  },
+  "access": "In a meadow, about thirty metres from the village lane.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1417, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2018 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2018. Not struck off the state register when read on 2026-12-29. Register no. 1417: put at 350 years when protected, 394 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1417",
+   "https://www.wikidata.org/wiki/Q106523441"
+  ]
+ },
+ {
+  "place": "batak",
+  "id": "btk_001",
+  "name": "The Walnut of Batak",
+  "species": "Common Walnut (Juglans regia)",
+  "age_estimate": "about 139 years, by the state register",
+  "age_min": 139,
+  "age_max": 139,
+  "age_basis": "source",
+  "girth_cm": 370,
+  "height_m": 17,
+  "location": {
+   "address": "Batak, Bulgaria",
+   "latitude": 41.94361,
+   "longitude": 24.218083,
+   "neighbourhood": "Batak"
+  },
+  "story": "This walnut stands beside the church of the Assumption, close to the old church of Saint Nedelya. In 1876 the people of Batak barricaded themselves in that old church during the April Uprising, and almost all of them were killed. The town was built again around it. The walnut is 3.7 metres round and 17 metres tall, and the state register puts it at about 140 years.",
+  "how_to_recognise": "You can recognise it by the grey, furrowed trunk, 3.7 metres round. It stands beside the church of the Assumption, on the main square.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1754"
+  },
+  "access": "Free, on the main square beside the church.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1754, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2019 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2019. Not struck off the state register when read on 2026-12-29. Register no. 1754: put at 100 years when protected, 139 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1754",
+   "https://www.wikidata.org/wiki/Q106633794"
+  ]
+ },
+ {
+  "place": "beglezh",
+  "id": "bgh_001",
+  "name": "The Tsar's Tree of Beglezh",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 254 years, by the state register",
+  "age_min": 254,
+  "age_max": 254,
+  "age_basis": "source",
+  "girth_cm": 304,
+  "height_m": 16,
+  "location": {
+   "address": "Beglezh, Bulgaria",
+   "latitude": 43.244962,
+   "longitude": 24.484951,
+   "neighbourhood": "Beglezh"
+  },
+  "story": "People in Beglezh call this oak Tsarskoto darvo, the Tsar's tree. It stands in the grass between the houses, wider than it is tall, and the state register puts it at about 250 years.",
+  "how_to_recognise": "You can recognise it by the low, very wide crown over the grass between the houses.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=526"
+  },
+  "access": "Free to see from the grass around it, about fifty metres from the street.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 526, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of April 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of April 2025. Not struck off the state register when read on 2026-12-29. Register no. 526: put at 200 years when protected, 254 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/-Quercus_robur_in_Begle%C5%BE_%28Q106523963%29_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Christo Tzontchev",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:-Quercus_robur_in_Begle%C5%BE_%28Q106523963%29_2.jpg",
+   "status": "approved",
+   "width": 3648,
+   "height": 2736
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=526",
+   "https://www.wikidata.org/wiki/Q106523963",
+   "https://commons.wikimedia.org/wiki/File:-Quercus_robur_in_Begle%C5%BE_%28Q106523963%29_2.jpg"
+  ]
+ },
+ {
+  "place": "dolna-vrabcha",
+  "id": "dvq_001",
+  "name": "Grandpa Tonev's Oak",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 667 years, by the state register",
+  "age_min": 667,
+  "age_max": 667,
+  "age_basis": "source",
+  "girth_cm": 300,
+  "height_m": 7,
+  "location": {
+   "address": "Dolna Vrabcha, Bulgaria",
+   "latitude": 42.567489,
+   "longitude": 22.725039,
+   "neighbourhood": "Dolna Vrabcha"
+  },
+  "story": "Dyado Toneviya dab, Grandpa Tonev's oak, is only seven metres tall. It is three metres round, and the state register puts it at more than 600 years. That is a great deal for a trunk of that size, though oaks on poor hill ground do grow slowly.",
+  "how_to_recognise": "You can recognise it by its low crown, seven metres high, at the edge of the wood just below the road.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=179"
+  },
+  "access": "Free, about thirty metres below the village road.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 179, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2015 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2015. Not struck off the state register when read on 2026-12-29. Register no. 179: put at 600 years when protected, 667 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=179",
+   "https://www.wikidata.org/wiki/Q106523387"
+  ]
+ },
+ {
+  "place": "varshets",
+  "id": "vst_001",
+  "name": "The Sequoia of Varshets",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "about 125 years, by the state register",
+  "age_min": 125,
+  "age_max": 125,
+  "age_basis": "source",
+  "girth_cm": 300,
+  "height_m": 23,
+  "location": {
+   "address": "Varshets, Bulgaria",
+   "latitude": 43.192896,
+   "longitude": 23.285284,
+   "neighbourhood": "Varshets"
+  },
+  "story": "Varshets is an old spa town, and its main street is lined with planes for almost two kilometres. The tree that rises above them is a giant sequoia from California, about 125 years old by the state register and three metres round.",
+  "how_to_recognise": "You can recognise it by the soft red bark and the pointed top above the street. It stands beside the pedestrian street in the centre.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=482"
+  },
+  "access": "Free to see from the pedestrian street.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 482, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2021 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2021. Not struck off the state register when read on 2026-12-29. Register no. 482: put at 70 years when protected, 125 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=482",
+   "https://www.wikidata.org/wiki/Q106523930",
+   "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D1%88%D0%B5%D1%86"
+  ]
+ },
+ {
+  "place": "dolna-sekirna",
+  "id": "dsk_001",
+  "name": "The Pear of Dolna Sekirna",
+  "species": "Pear (Pyrus sp.)",
+  "age_estimate": "about 157 years, by the state register",
+  "age_min": 157,
+  "age_max": 157,
+  "age_basis": "source",
+  "girth_cm": 275,
+  "height_m": 10,
+  "location": {
+   "address": "Dolna Sekirna, Bulgaria",
+   "latitude": 42.668199,
+   "longitude": 22.722029,
+   "neighbourhood": "Dolna Sekirna"
+  },
+  "story": "A pear tree 2.75 metres round, beside the lane of a village in the hills. Pear wood is slow and pear trees rarely reach this size. The state register puts it at about 157 years.",
+  "how_to_recognise": "You can recognise it by the dark bark, cracked into small squares, on a trunk 2.75 metres round. It stands right beside the lane.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=186"
+  },
+  "access": "Free, beside the village lane.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 186, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2020 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2020. Not struck off the state register when read on 2026-12-29. Register no. 186: put at 100 years when protected, 157 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=186",
+   "https://www.wikidata.org/wiki/Q106523393"
+  ]
+ },
+ {
+  "place": "tsarski-izvor",
+  "id": "tsz_001",
+  "name": "The Silver Lime of Tsarski Izvor",
+  "species": "Silver Lime (Tilia tomentosa)",
+  "age_estimate": "about 124 years, by the state register",
+  "age_min": 124,
+  "age_max": 124,
+  "age_basis": "source",
+  "girth_cm": 270,
+  "height_m": 18,
+  "location": {
+   "address": "Tsarski Izvor, Bulgaria",
+   "latitude": 43.236545,
+   "longitude": 25.904403,
+   "neighbourhood": "Tsarski Izvor"
+  },
+  "story": "The mayor of Tsarski Izvor asked for this silver lime to be protected, and in 2022 it was. It stands on the village green, 18 metres tall and 2.7 metres round, about 120 years old. In a wind the leaves turn over and the whole tree goes white.",
+  "how_to_recognise": "You can recognise it by the leaves, white underneath. It stands on the green beside the main street.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2262"
+  },
+  "access": "Free, on the village green.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 2262, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 2262: put at 120 years when protected, 124 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2262",
+   "https://www.wikidata.org/wiki/Q139816635",
+   "https://www.moew.government.bg/bg/devet-vekovni-durveta-sa-obyaveni-za-zastiteni/"
+  ]
+ },
+ {
+  "place": "isperih",
+  "id": "irh_001",
+  "name": "The Old Oak of Isperih",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 848 years, by the state register",
+  "age_min": 848,
+  "age_max": 848,
+  "age_basis": "source",
+  "girth_cm": 362,
+  "height_m": 17,
+  "location": {
+   "address": "Isperih, Bulgaria",
+   "latitude": 43.739206,
+   "longitude": 26.846808,
+   "neighbourhood": "Isperih"
+  },
+  "story": "Five sessile oaks near Isperih are put at more than 800 years, and this is one of them. It is 17 metres tall and only 3.6 metres round, so it either grew very slowly or is younger than the list says.",
+  "how_to_recognise": "You can recognise it by the trunk, 3.62 metres round, at the edge of the wood beside the field.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1063"
+  },
+  "access": "At the edge of a wood, about thirty metres from a track.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1063, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of May 2021. Not struck off the state register when read on 2026-12-29. Register no. 1063: put at 800 years when protected, 848 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1063",
+   "https://www.wikidata.org/wiki/Q106632146"
+  ]
+ },
+ {
+  "place": "tulovo",
+  "id": "tuv_001",
+  "name": "The Tsar's Oak of Tulovo",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not recorded",
+  "girth_cm": 860,
+  "height_m": 20,
+  "location": {
+   "address": "Tulovo, Bulgaria",
+   "latitude": 42.565205,
+   "longitude": 25.551948,
+   "neighbourhood": "Tulovo"
+  },
+  "story": "The Tsar's Oak was protected in 1948, two years after Bulgaria sent its last tsar away. It is 8.6 metres round, the thickest pedunculate oak on the state list. It stands in Tulovska koria, a piece of old oak forest that survived in the middle of the Rose Valley.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.6 metres round, far thicker than any other in the wood. It stands close to a forest track.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=382"
+  },
+  "access": "Free, in a protected wood, a few steps from a track.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 382, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of October 2018. Not struck off the state register when read on 2026-12-29. Register no. 382: put at no age years when protected, no age now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=382",
+   "https://www.wikidata.org/wiki/Q106523606",
+   "https://bg.wikipedia.org/wiki/%D0%A2%D1%83%D0%BB%D0%BE%D0%B2%D0%BE"
+  ]
+ },
+ {
+  "place": "pravets",
+  "id": "pvz_001",
+  "name": "The Oak of Draganska",
+  "species": "Sessile Oak (Quercus petraea)",
+  "age_estimate": "about 550 years, by the state register",
+  "age_min": 550,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 360,
+  "height_m": 15,
+  "location": {
+   "address": "Pravets, Bulgaria",
+   "latitude": 42.886333,
+   "longitude": 23.929361,
+   "neighbourhood": "Pravets"
+  },
+  "story": "Somebody gave this oak a roof. The broken stump of one stem wears a small wooden roof against the rain, while the rest of the tree goes on growing. The oak is 3.6 metres round and put at about 550 years. It stands in Draganska, a neighbourhood of Pravets.",
+  "how_to_recognise": "You can recognise it by the wooden roof on the broken stem.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=868"
+  },
+  "access": "Free, beside the lane in the Draganska neighbourhood.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 868, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 868: put at 500 years when protected, 550 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Quercus_petraea_in_Pravets.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "DragiMi",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Quercus_petraea_in_Pravets.jpg",
+   "status": "approved",
+   "width": 600,
+   "height": 800,
+   "taken_month": 6
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=868",
+   "https://www.wikidata.org/wiki/Q106523624",
+   "https://commons.wikimedia.org/wiki/File:Quercus_petraea_in_Pravets.jpg"
+  ]
+ },
+ {
+  "place": "burgas",
+  "id": "brx_001",
+  "name": "The Ash of Burgas",
+  "species": "Ash (Fraxinus sp.)",
+  "age_estimate": "not recorded",
+  "girth_cm": 500,
+  "height_m": 17,
+  "location": {
+   "address": "Burgas, Bulgaria",
+   "latitude": 42.430163,
+   "longitude": 27.539083,
+   "neighbourhood": "Burgas"
+  },
+  "story": "South of Burgas a road runs through the woods to the sea, and beside a picnic place stands this ash, five metres round. The trunk divides low into a whole bundle of limbs, so it looks like several trees grown together.",
+  "how_to_recognise": "You can recognise it by the short trunk, five metres round, splitting low into many limbs. It stands beside the picnic place.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=22"
+  },
+  "access": "Free, near the parking place and the picnic field.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 22, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of October 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of October 2024. Not struck off the state register when read on 2026-12-29. Register no. 22: put at no age years when protected, no age now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Fraxinus_in_Burgas_Q106523330_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Nikola Tulechki",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Fraxinus_in_Burgas_Q106523330_2.jpg",
+   "status": "approved",
+   "width": 3024,
+   "height": 4032,
+   "taken_month": 6
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=22",
+   "https://www.wikidata.org/wiki/Q106523330",
+   "https://commons.wikimedia.org/wiki/File:Fraxinus_in_Burgas_Q106523330_2.jpg"
+  ]
+ },
+ {
+  "place": "gortalovo",
+  "id": "gtv_001",
+  "name": "The Black Poplar of Chernelka Canyon",
+  "species": "Black Poplar (Populus nigra)",
+  "age_estimate": "about 201 years, by the state register",
+  "age_min": 201,
+  "age_max": 201,
+  "age_basis": "source",
+  "girth_cm": 270,
+  "height_m": 23,
+  "location": {
+   "address": "Gortalovo, Bulgaria",
+   "latitude": 43.324106,
+   "longitude": 24.550927,
+   "neighbourhood": "Gortalovo"
+  },
+  "story": "The walk through the Chernelka canyon starts at this poplar. The signpost of the path was nailed to its trunk. It is 23 metres tall, and the state register puts it at about 200 years, a great age for a poplar.",
+  "how_to_recognise": "You can recognise it as the great loose crown beside the parking place where the Chernelka path begins.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=728"
+  },
+  "access": "Free, at the start of the Chernelka eco path.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 728, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of July 2024. Not struck off the state register when read on 2026-12-29. Register no. 728: put at 150 years when protected, 201 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Populus_nigra_in_Gortalovo_%28Q106524694%29_4.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Christo Tzontchev",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Populus_nigra_in_Gortalovo_%28Q106524694%29_4.jpg",
+   "status": "approved",
+   "width": 2736,
+   "height": 3648
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=728",
+   "https://www.wikidata.org/wiki/Q106524694",
+   "https://commons.wikimedia.org/wiki/File:Populus_nigra_in_Gortalovo_%28Q106524694%29_4.jpg"
+  ]
+ },
+ {
+  "place": "lyaskovets",
+  "id": "lyk_001",
+  "name": "The Oak of Lyaskovets",
+  "species": "Oak (Quercus sp.)",
+  "age_estimate": "about 446 years, by the state register",
+  "age_min": 446,
+  "age_max": 446,
+  "age_basis": "source",
+  "girth_cm": 560,
+  "height_m": 17,
+  "location": {
+   "address": "Lyaskovets, Bulgaria",
+   "latitude": 43.10698,
+   "longitude": 25.69462,
+   "neighbourhood": "Lyaskovets"
+  },
+  "story": "This oak has a trunk 5.6 metres round and a crown of long, bent branches 17 metres up. It stands beside a track outside Lyaskovets, and the state register puts it at about 446 years.",
+  "how_to_recognise": "You can recognise it by the dark, rough trunk, 5.6 metres round, right beside the track.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1138"
+  },
+  "access": "Free, beside a track outside the town.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1138, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of February 2024 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of February 2024. Not struck off the state register when read on 2026-12-29. Register no. 1138: put at 400 years when protected, 446 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Oak_tree_in_Lyaskovec_3.jpg",
+   "license": "CC0",
+   "attribution": "Anton Donchev",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Oak_tree_in_Lyaskovec_3.jpg",
+   "status": "approved",
+   "width": 2340,
+   "height": 4160,
+   "taken_month": 4
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1138",
+   "https://www.wikidata.org/wiki/Q106625895",
+   "https://commons.wikimedia.org/wiki/File:Oak_tree_in_Lyaskovec_3.jpg"
+  ]
+ },
+ {
+  "place": "sofia",
+  "id": "sof_005",
+  "name": "The Oak of Borisova Garden",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 202 years, by the state register",
+  "age_min": 202,
+  "age_max": 202,
+  "age_basis": "source",
+  "girth_cm": 260,
+  "height_m": 18,
+  "location": {
+   "address": "Sofia, Bulgaria",
+   "latitude": 42.685249,
+   "longitude": 23.343555,
+   "neighbourhood": "Sofia"
+  },
+  "story": "This oak is about 200 years old by the state register, so it was here before the park. Borisova Garden was laid out from 1884, after Sofia became the capital. The oak stands on the grass near the sculpture of the Black Kerchiefs, 2.6 metres round and 18 metres tall.",
+  "how_to_recognise": "You can recognise it by the wide, twisted branches over the lawn, beside the path near the sculpture of the Black Kerchiefs.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=640"
+  },
+  "access": "Free, in an open city park.",
+  "location_precision": "confirmed",
+  "pin_source": "Bulgarian state register of ancient trees, no. 640, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2025 (Esri World Imagery).",
+  "curation_status": "flagged",
+  "verify_notes": "A crown stands at the point on Esri World Imagery of September 2025. Not struck off the state register when read on 2026-12-29. Register no. 640: put at 150 years when protected, 202 now.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Oak_in_borisova_gradina.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Nikola Tulechki",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Oak_in_borisova_gradina.jpg",
+   "status": "approved",
+   "width": 4032,
+   "height": 3024,
+   "taken_month": 5
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=640",
+   "https://www.wikidata.org/wiki/Q106633500",
+   "https://commons.wikimedia.org/wiki/File:Oak_in_borisova_gradina.jpg"
+  ]
+ },
+ {
+  "place": "dolni-dragoycha",
+  "id": "dld_001",
+  "name": "The Hungarian Oak of Dolni Dragoycha",
+  "species": "Hungarian Oak (Quercus frainetto)",
+  "age_estimate": "about 645 years, by the state register",
+  "age_min": 645,
+  "age_max": 645,
+  "age_basis": "source",
+  "girth_cm": 590,
+  "height_m": 17.5,
+  "location": {
+   "address": "Dolni Dragoycha, Bulgaria",
+   "latitude": 42.949653,
+   "longitude": 25.473798,
+   "neighbourhood": "Dolni Dragoycha"
+  },
+  "story": "Of all the Hungarian oaks on Bulgaria's state list, this one is put among the oldest, at 600 years when it was protected. It is 5.9 metres round and stands in the woods beside the last houses of a hamlet near Dryanovo.",
+  "how_to_recognise": "You can recognise it by the large leaves with deep, narrow lobes and the trunk, 5.9 metres round. It stands a few steps from the last house.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1312"
+  },
+  "access": "At the edge of the hamlet, about forty metres from the lane.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 1312, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of September 2024. Not struck off the state register when read on 2026-12-29. Register no. 1312: put at 600 years when protected, 645 now.",
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1312",
+   "https://www.wikidata.org/wiki/Q106524409"
+  ]
+ },
+ {
+  "place": "melnik",
+  "id": "mnk_001",
+  "name": "The Old Plane of Melnik",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 580 years (state register), about 800 (sign)",
+  "location": {
+   "address": "Melnik, Bulgaria",
+   "latitude": 41.522958,
+   "longitude": 23.39351,
+   "neighbourhood": "Melnik"
+  },
+  "story": "The sign on the trunk says about 800 years and 8.7 metres round, the state register about 580 years. Either way this plane has seen Melnik grow rich on wine and tobacco and empty again, until it was the smallest town in Bulgaria. It stands on the main street with a tavern under its branches.",
+  "how_to_recognise": "You can recognise it by the green sign on the trunk. It stands beside the tavern on the main street.",
+  "official_register": {
+   "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+   "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=891"
+  },
+  "access": "Free, on the main street.",
+  "location_precision": "approximate",
+  "pin_source": "Bulgarian state register of ancient trees, no. 891, point from the register page; which crown is the tree is not certain from the air.",
+  "curation_status": "flagged",
+  "verify_notes": "Not struck off the state register when read on 2026-12-29. Register no. 891: put at no age years when protected, 580 now. Register: 3.5 m round and 30 m tall. Sign on the trunk: 8.70 m and about 800 years.",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Old_Plane_Tree_Melnik_2024-03.jpg",
+   "license": "CC BY 4.0",
+   "attribution": "Мико",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree_Melnik_2024-03.jpg",
+   "status": "approved",
+   "width": 1536,
+   "height": 2048,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=891",
+   "https://commons.wikimedia.org/wiki/File:Old_Plane_Tree_Melnik_2024-03.jpg"
+  ]
+ },
+ {
+  "place": "zlatolist",
+  "id": "zlt_001",
+  "name": "The Plane of Zlatolist",
+  "species": "Oriental Plane (Platanus orientalis)",
+  "age_estimate": "about 1,300 years, says the sign beside it",
+  "location": {
+   "address": "Zlatolist, Bulgaria",
+   "latitude": 41.49915,
+   "longitude": 23.41592,
+   "neighbourhood": "Zlatolist"
+  },
+  "story": "A sign asks visitors not to scratch this plane, because the bark works no wonders. Pilgrims come to the church of Saint George for Prepodobna Stoyna, a blind healer who lived upstairs in it from 1913 until she died in 1933. They stop at the tree as well. The sign beside it gives it about 1,300 years.",
+  "how_to_recognise": "You can recognise it by the huge low limb that rests on the ground. It stands in the churchyard of Saint George.",
+  "access": "Free, in the churchyard of Saint George.",
+  "location_precision": "confirmed",
+  "pin_source": "OpenStreetMap tree node; a wide crown stands at the point on Esri World Imagery.",
+  "curation_status": "flagged",
+  "verify_notes": "",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D0%B8%D1%8F%D1%82_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_2024-10-19-03.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Мико",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D0%B8%D1%8F%D1%82_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_2024-10-19-03.jpg",
+   "status": "approved",
+   "width": 1536,
+   "height": 2048,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://vagabond.bg/index.php/mystic-power-zlatolist-3424",
+   "https://commons.wikimedia.org/wiki/File:%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D0%B8%D1%8F%D1%82_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_2024-10-19-03.jpg"
+  ]
+ },
+ {
+  "place": "bogoslov",
+  "id": "bgs_001",
+  "name": "The Sequoias of Yuchbunar",
+  "species": "Giant Sequoia (Sequoiadendron giganteum)",
+  "age_estimate": "planted at the end of the 19th century",
+  "location": {
+   "address": "Bogoslov, Bulgaria",
+   "latitude": 42.25165,
+   "longitude": 22.66375,
+   "neighbourhood": "Bogoslov"
+  },
+  "story": "The seeds came from California at the end of the 19th century, brought by the forester Yordan Mitrev. Three of his giant sequoias are now the oldest and tallest in Bulgaria, and they stand so close together that they look like one tree. Around them has grown a whole wood of younger sequoias. In 2018 they stood for Bulgaria in the European Tree of the Year.",
+  "how_to_recognise": "You can recognise them by the three red trunks standing foot to foot, at the centre of the sequoia wood.",
+  "access": "Free, in the woods above Bogoslov near Kyustendil.",
+  "location_precision": "approximate",
+  "pin_source": "Coordinates on the photograph of the group on Wikimedia Commons.",
+  "curation_status": "flagged",
+  "verify_notes": "",
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Yuchbunar_6.jpg",
+   "license": "CC0",
+   "attribution": "Angel Angel 2",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Yuchbunar_6.jpg",
+   "status": "approved",
+   "width": 3000,
+   "height": 4000,
+   "taken_month": 10
+  },
+  "verified_sources": [
+   "https://www.treeoftheyear.org/Previous-Years/2018/Sekvojovce-z-Juchbunaru",
+   "https://commons.wikimedia.org/wiki/File:Yuchbunar_6.jpg"
+  ]
+ }
+]

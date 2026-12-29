@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "tzh_001",
+  "oldest_tree_id": "tzh_001",
+  "city": "Tazha",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Tazha is a village about 30 kilometres south-west of Gabrovo. It lies in the Rose Valley, below the highest part of the Balkan range. The tree to walk to is the Walnut of Tazha, a common walnut 4.2 metres round and 18 metres tall. On the state register it is about 104 years old. Bulgaria protects it as an ancient tree, under number 2244.",
+  "meta_description": "The Walnut of Tazha: 4.2 metres round and 18 metres tall, about 104 years old by the state register. In Tazha, Bulgaria.",
+  "question_meta": "The old tree of Tazha is the Walnut of Tazha, 4.2 metres round and 18 metres tall.",
+  "question_answer": "The old tree of Tazha is the Walnut of Tazha, a common walnut 4.2 metres round and 18 metres tall. Free to see from the lane at the edge of the village.",
+  "question_context": "The Walnut of Tazha is number 2244 on the state register of ancient trees. It was put at 100 years old when it was protected, and the register has added the years since, which makes about 104 now. Its size on that register is 4.2 metres round and 18 metres tall. On the aerial photograph of September 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Walnut of Tazha?",
+      "a": "About 104 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.2 metres round and 18 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see from the lane at the edge of the village."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tzh_001",
+      "name": "The Walnut of Tazha",
+      "species": "Common Walnut (Juglans regia)",
+      "age_estimate": "about 104 years, by the state register",
+      "age_min": 104,
+      "age_max": 104,
+      "age_basis": "source",
+      "girth_cm": 420,
+      "height_m": 18,
+      "location": {
+        "address": "Tazha, Bulgaria",
+        "latitude": 42.657733,
+        "longitude": 25.091686,
+        "neighbourhood": "Tazha"
+      },
+      "story": "A walnut 4.2 metres round, in the valley where Bulgaria grows its roses. A private citizen asked for it to be protected, and in 2022 it was, at about 100 years old and 18 metres tall.",
+      "how_to_recognise": "You can recognise it by the dense crown at the end of the lane. The trunk is 4.2 metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2244"
+      },
+      "access": "Free to see from the lane at the edge of the village.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2244, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of September 2024. Not struck off the state register when read on 2026-12-29. Register no. 2244: put at 100 years when protected, 104 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2244",
+        "https://www.wikidata.org/wiki/Q139816615",
+        "https://www.moew.government.bg/en/six-centuries-old-trees-were-declared-protected/"
+      ]
+    }
+  ]
+}

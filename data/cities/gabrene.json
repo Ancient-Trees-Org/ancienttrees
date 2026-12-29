@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "gbn_001",
+  "oldest_tree_id": "gbn_001",
+  "city": "Gabrene",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Gabrene is a village about 34 kilometres south-west of Sandanski. It lies at the foot of the Belasitsa mountain, near Greece. The old tree here is the Plane of Gabrene, a plane 7.1 metres round and 35.5 metres tall. The state register puts it at about 511 years. Bulgaria protects it as an ancient tree, under number 19. Its crown shows clearly on an aerial photograph of August 2024.",
+  "meta_description": "The Plane of Gabrene: 7.1 metres round and 35.5 metres tall, about 511 years old by the state register. In Gabrene, Bulgaria.",
+  "question_meta": "The old tree of Gabrene is the Plane of Gabrene, 7.1 metres round and 35.5 metres tall.",
+  "question_answer": "The old tree of Gabrene is the Plane of Gabrene, a plane 7.1 metres round and 35.5 metres tall. Among the houses, a few steps from the main street. See it from the road.",
+  "question_context": "The Plane of Gabrene is number 19 on the state register of ancient trees. It was put at 450 years old when it was protected, and the register has added the years since, which makes about 511 now. Its size on that register is 7.1 metres round and 35.5 metres tall. On the aerial photograph of August 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Gabrene?",
+      "a": "About 511 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.1 metres round and 35.5 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Among the houses, a few steps from the main street. See it from the road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "gbn_001",
+      "name": "The Plane of Gabrene",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 511 years, by the state register",
+      "age_min": 511,
+      "age_max": 511,
+      "age_basis": "source",
+      "girth_cm": 710,
+      "height_m": 35.5,
+      "location": {
+        "address": "Gabrene, Bulgaria",
+        "latitude": 41.36698,
+        "longitude": 22.974881,
+        "neighbourhood": "Gabrene"
+      },
+      "story": "At 35.5 metres this is one of the tallest planes on Bulgaria's state list, with a trunk of 7.1 metres round to carry it. It was protected at about 450 years old and is now put at more than 500. It stands under the Belasitsa mountain, close to the Greek border.",
+      "how_to_recognise": "You can recognise it by its height, 35 metres, far above the village roofs. It stands on the corner near the main street.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=19"
+      },
+      "access": "Among the houses, a few steps from the main street. See it from the road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 19, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2024. Not struck off the state register when read on 2026-12-29. Register no. 19: put at 450 years when protected, 511 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=19",
+        "https://www.wikidata.org/wiki/Q106523329"
+      ]
+    }
+  ]
+}

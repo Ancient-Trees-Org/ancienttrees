@@ -1,0 +1,176 @@
+{
+  "hero_tree_id": "szg_001",
+  "oldest_tree_id": "szg_004",
+  "city": "Stara Zagora",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Stara Zagora is a city about 55 kilometres north of Haskovo. It spreads below a wooded hill that was planted as a park. The tree to walk to is the Old Plane of Stara Zagora, a plane 8 metres round and 25 metres tall. The register gives no age for it. You can also see the Cypress of Ayazmo Park, the Aleppo Pine of Ayazmo Park and Geo Milev's Oak.",
+  "meta_description": "The Old Plane of Stara Zagora: 8 metres round and 25 metres tall, old and worth the walk. In Stara Zagora, Bulgaria.",
+  "question_meta": "The old tree of Stara Zagora is the Old Plane of Stara Zagora, 8 metres round and 25 metres tall.",
+  "question_answer": "The old tree of Stara Zagora is the Old Plane of Stara Zagora, a plane 8 metres round and 25 metres tall. Free, in an open park with a road and paths beside it.",
+  "question_context": "The Old Plane of Stara Zagora is number 385 on the state register of ancient trees. The register gives its size but no age. Its size on that register is 8 metres round and 25 metres tall. On the aerial photograph of June 2024 a crown stands on the spot. The Cypress of Ayazmo Park is 3.6 metres round and 24 metres tall and about 113 years old. The Aleppo Pine of Ayazmo Park is 3 metres round and 28 metres tall and about 113 years old. Geo Milev's Oak is 3 metres round and 22 metres tall and about 121 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age.",
+  "faq": [
+    {
+      "q": "How old is the Old Plane of Stara Zagora?",
+      "a": "The state register gives no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 8 metres round and 25 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in an open park with a road and paths beside it."
+    }
+  ],
+  "trees": [
+    {
+      "id": "szg_001",
+      "name": "The Old Plane of Stara Zagora",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "not recorded",
+      "girth_cm": 800,
+      "height_m": 25,
+      "location": {
+        "address": "Stara Zagora, Bulgaria",
+        "latitude": 42.438935,
+        "longitude": 25.637818,
+        "neighbourhood": "Stara Zagora"
+      },
+      "story": "People in Stara Zagora simply call it the old plane. It is eight metres round and about 25 metres tall, and it stands by a picnic place in the wooded park above the town.",
+      "how_to_recognise": "You can recognise it by the trunk, eight metres round, dividing low into heavy limbs. It stands beside the picnic place in the park.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=385"
+      },
+      "access": "Free, in an open park with a road and paths beside it.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 385, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 385: put at no age years when protected, no age now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Stariat_chinar_Stara_Zagora_2025.jpg",
+        "license": "CC0",
+        "attribution": "Ilko.Genchev",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Stariat_chinar_Stara_Zagora_2025.jpg",
+        "status": "approved",
+        "width": 1013,
+        "height": 1800,
+        "taken_month": 1
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=385",
+        "https://www.wikidata.org/wiki/Q106524094",
+        "https://commons.wikimedia.org/wiki/File:Stariat_chinar_Stara_Zagora_2025.jpg"
+      ]
+    },
+    {
+      "id": "szg_002",
+      "name": "The Cypress of Ayazmo Park",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "age_estimate": "about 113 years, by the state register",
+      "age_min": 113,
+      "age_max": 113,
+      "age_basis": "source",
+      "girth_cm": 360,
+      "height_m": 24,
+      "location": {
+        "address": "Stara Zagora, Bulgaria",
+        "latitude": 42.4363,
+        "longitude": 25.6179,
+        "neighbourhood": "Stara Zagora"
+      },
+      "story": "A cypress 3.6 metres round and 24 metres tall, in a country where frost keeps most cypresses small. The state register puts it at about 113 years. It stands near the fountain in Ayazmo Park, on the hill above Stara Zagora.",
+      "how_to_recognise": "You can recognise it as a dark, narrow evergreen of 24 metres. It stands near the fountain and the monument in Ayazmo Park.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2292"
+      },
+      "access": "Free, in an open city park.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2292, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 2292: put at 110 years when protected, 113 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2292",
+        "https://www.wikidata.org/wiki/Q139816665"
+      ]
+    },
+    {
+      "id": "szg_003",
+      "name": "The Aleppo Pine of Ayazmo Park",
+      "species": "Aleppo Pine (Pinus halepensis)",
+      "age_estimate": "about 113 years, by the state register",
+      "age_min": 113,
+      "age_max": 113,
+      "age_basis": "source",
+      "girth_cm": 300,
+      "height_m": 28,
+      "location": {
+        "address": "Stara Zagora, Bulgaria",
+        "latitude": 42.4382,
+        "longitude": 25.6169,
+        "neighbourhood": "Stara Zagora"
+      },
+      "story": "Aleppo pines belong on warm Mediterranean coasts. This one has grown 28 metres tall on a hill in the middle of Bulgaria, with a trunk three metres round, and the state register puts it at about 113 years. It stands beside the badminton courts in Ayazmo Park.",
+      "how_to_recognise": "You can recognise it as a tall pine with thin, light green needles, 28 metres high. It stands beside the badminton courts in Ayazmo Park.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2290"
+      },
+      "access": "Free, in an open city park.",
+      "location_precision": "approximate",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2290, point through Wikidata (CC0); which crown is the tree is not certain from the air.",
+      "curation_status": "flagged",
+      "verify_notes": "The aerial photograph shows trees at the point, not clearly which crown on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 2290: put at 110 years when protected, 113 now. Wikidata has 4.7 m round and 16 m tall; the register page says 3.0 m and 28 m, used here.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2290",
+        "https://www.wikidata.org/wiki/Q139816663"
+      ]
+    },
+    {
+      "id": "szg_004",
+      "name": "Geo Milev's Oak",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 121 years, by the state register",
+      "age_min": 121,
+      "age_max": 121,
+      "age_basis": "source",
+      "girth_cm": 300,
+      "height_m": 22,
+      "location": {
+        "address": "Stara Zagora, Bulgaria",
+        "latitude": 42.423381,
+        "longitude": 25.634295,
+        "neighbourhood": "Stara Zagora"
+      },
+      "story": "The oak in the garden of the Geo Milev house is said to have been planted by the poet himself, as a boy. The state register dates it to about 1905, when he was ten. His family lived in this house. He was murdered by the police in 1925, after his poem September was banned. The oak is now 22 metres tall.",
+      "how_to_recognise": "You can recognise it as the one tall oak in the garden of the Geo Milev museum, with a straight trunk three metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=763"
+      },
+      "access": "In the garden of the Geo Milev house museum in the centre. Go during museum hours.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 763, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2024. Not struck off the state register when read on 2026-12-29. Register no. 763: put at 70 years when protected, 121 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/%D0%94%D1%8A%D0%B1%D1%8A%D1%82_%D0%BD%D0%B0_%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Илиев2010",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%D0%94%D1%8A%D0%B1%D1%8A%D1%82_%D0%BD%D0%B0_%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2.jpg",
+        "status": "approved",
+        "width": 1365,
+        "height": 2048,
+        "taken_month": 5
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=763",
+        "https://www.wikidata.org/wiki/Q106524892",
+        "https://bg.wikipedia.org/wiki/%D0%9A%D1%8A%D1%89%D0%B0_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%E2%80%9E%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2%E2%80%9C",
+        "https://commons.wikimedia.org/wiki/File:%D0%94%D1%8A%D0%B1%D1%8A%D1%82_%D0%BD%D0%B0_%D0%93%D0%B5%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B5%D0%B2.jpg"
+      ]
+    }
+  ]
+}

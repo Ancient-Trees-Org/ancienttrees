@@ -1,0 +1,92 @@
+{
+  "hero_tree_id": "kyd_001",
+  "oldest_tree_id": "kyd_001",
+  "city": "Kyustendil",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Kyustendil is a town about 44 kilometres north-west of Blagoevgrad. Hot springs have drawn people to the town since Roman times. The tree to walk to is the Plane of the Chifte Bath, a plane 6 metres round and 21 metres tall. On the state register it is about 118 years old. There is a second one to see as well, the Plane on the Square of Kyustendil.",
+  "meta_description": "The Plane of the Chifte Bath: 6 metres round and 21 metres tall, about 118 years old by the state register. In Kyustendil, Bulgaria.",
+  "question_meta": "The old tree of Kyustendil is the Plane of the Chifte Bath, 6 metres round and 21 metres tall.",
+  "question_answer": "The old tree of Kyustendil is the Plane of the Chifte Bath, a plane 6 metres round and 21 metres tall. Free, in a small park in the centre.",
+  "question_context": "The Plane of the Chifte Bath is number 2282 on the state register of ancient trees. It was put at 115 years old when it was protected, and the register has added the years since, which makes about 118 now. Its size on that register is 6 metres round and 21 metres tall. On the aerial photograph of June 2021 a crown stands on the spot. The Plane on the Square of Kyustendil is 4.8 metres round and 22 metres tall and about 118 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Plane of the Chifte Bath?",
+      "a": "About 118 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6 metres round and 21 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in a small park in the centre."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kyd_001",
+      "name": "The Plane of the Chifte Bath",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 118 years, by the state register",
+      "age_min": 118,
+      "age_max": 118,
+      "age_basis": "source",
+      "girth_cm": 600,
+      "height_m": 21,
+      "location": {
+        "address": "Kyustendil, Bulgaria",
+        "latitude": 42.282,
+        "longitude": 22.6924,
+        "neighbourhood": "Kyustendil"
+      },
+      "story": "Kyustendil has bathed in its hot springs since Roman times, and this plane stands beside the Chifte bath, one of the old bath houses in the centre. It is six metres round after only about 118 years. It was protected in 2023.",
+      "how_to_recognise": "You can recognise it by the trunk, six metres round, in the small park beside the Chifte bath.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2282"
+      },
+      "access": "Free, in a small park in the centre.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2282, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2282: put at 115 years when protected, 118 now. The register calls it Platanus occidentalis in one place and P. orientalis in another, or P. occidentalis only; kept at genus.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2282",
+        "https://www.wikidata.org/wiki/Q139816655"
+      ]
+    },
+    {
+      "id": "kyd_002",
+      "name": "The Plane on the Square of Kyustendil",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 118 years, by the state register",
+      "age_min": 118,
+      "age_max": 118,
+      "age_basis": "source",
+      "girth_cm": 480,
+      "height_m": 22,
+      "location": {
+        "address": "Kyustendil, Bulgaria",
+        "latitude": 42.2804,
+        "longitude": 22.6882,
+        "neighbourhood": "Kyustendil"
+      },
+      "story": "One crown shades a whole corner of the main square in Kyustendil. The plane is 4.8 metres round and 22 metres tall, and the state register puts it at about 118 years. It was protected in 2023, together with the larger plane at the Chifte bath.",
+      "how_to_recognise": "You can recognise it by the wide crown over the corner of the square, next to the tourist information office.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2281"
+      },
+      "access": "Free, on the main square.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2281, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2281: put at 115 years when protected, 118 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2281",
+        "https://www.wikidata.org/wiki/Q139816654"
+      ]
+    }
+  ]
+}
