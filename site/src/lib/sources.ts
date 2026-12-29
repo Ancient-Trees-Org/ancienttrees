@@ -91,6 +91,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "hawaii-exceptional-trees": { name: "Exceptional Trees of Hawaii", attribution: "City and County of Honolulu, Department of Parks and Recreation", licence: "CC0 1.0" },
   "hobart-significant-trees": { name: "Significant Tree Register, Hobart", attribution: "City of Hobart", licence: "CC BY 4.0" },
   "hongkong-ovt": { name: "Register of Old and Valuable Trees and Stonewall Trees", licence: "DATA.GOV.HK Terms and Conditions of Use" },
+  "ille-et-vilaine-mce-arbres-remarquables": { name: "Inventaire des arbres remarquables de Bretagne", attribution: "Mce and Ville de Rennes, with girths from the tree inventory of the Ville de Rennes", licence: "ODbL 1.0" },
   "ireland-heritage-trees": { name: "Heritage Trees of Ireland", attribution: "Aubrey Fennell / Tree Council of Ireland, via the National Biodiversity Data Centre", licence: "CC BY 4.0" },
   "italy-masaf": { name: "Elenco degli alberi monumentali d'Italia", attribution: "MASAF", licence: "CC BY 4.0" },
   "japan-bunkacho": { name: "Natural Monuments of Japan (天然記念物)", attribution: "文化庁 国指定文化財等データベース", licence: "Free reuse with attribution, Japanese government website terms" },

@@ -1,0 +1,144 @@
+{
+  "city": "Les Iffs",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Three old trees stand within a short ride of each other around the village of Les Iffs, north-west of Rennes. In the old churchyard of Saint-Brieuc-des-Iffs grows a hollow yew about 7 metres round. More yews surround the church of Les Iffs itself. To the east, at the farm of La Tréhonais, you can see from the road a pear tree with a crown 20 metres wide, which is very big for a pear.",
+  "meta_description": "Old trees around Les Iffs in Brittany: a hollow churchyard yew about 7 metres round, the yews of Saint-Ouen and a very large old pear tree.",
+  "question_meta": "The oldest is probably the hollow yew of Saint-Brieuc-des-Iffs. Local sources make it 300 or 500 years old, and nobody has dated it.",
+  "question_answer": "The oldest tree around Les Iffs is probably the hollow yew in the churchyard of Saint-Brieuc-des-Iffs, about 7 metres round. The village leaflet speaks of three centuries and a former mayor of five. Its real age is not known.",
+  "question_context": "Yews are hard to date, because old ones turn hollow and the inner rings are gone. That is what happened in Saint-Brieuc-des-Iffs. The girth depends on where you hold the tape: a visitor in 2018 measured 6.32 metres close to the ground and 7.60 metres higher up, and the village leaflet says nearly seven. We give all of this as it is and choose no single age. The yew is one of two in the old churchyard, and it is the thicker one. The yews of Les Iffs stand around the church of Saint-Ouen, just over a kilometre away. The survey of remarkable trees measured only the thickest of them. The pear tree is on a private farm. Our pin is on the road, about 20 metres from the tree, and it is most worth seeing in April when it blossoms. All three had a green crown on the aerial photograph of May 2026. Another tree the survey lists in Les Iffs looked dead or dying on that photograph, so it is not on the map.",
+  "faq": [
+    {
+      "q": "How old is the yew of Saint-Brieuc-des-Iffs?",
+      "a": "Nobody knows for certain. The village leaflet says about 300 years and a former mayor said 500. The trunk is hollow, so the rings cannot be counted."
+    },
+    {
+      "q": "Can I walk up to the pear tree of La Tréhonais?",
+      "a": "No, it stands on a private farm. You can see it well from the road, about 20 metres away."
+    },
+    {
+      "q": "Where are the yews of Les Iffs?",
+      "a": "Around the church of Saint-Ouen in the middle of the village. The thickest is 3.7 metres round."
+    }
+  ],
+  "hero_tree_id": "ifs_001",
+  "trees": [
+    {
+      "id": "ifs_001",
+      "name": "The Hollow Yew of Saint-Brieuc-des-Iffs",
+      "species": "European Yew (Taxus baccata)",
+      "story": "The trunk of this churchyard yew is hollow, with large open spaces inside, and about 7 metres round. The village leaflet makes it 300 years old. A former mayor said 500. Nobody has dated it.",
+      "how_to_recognise": "You can recognise it by its wide, hollow trunk. It is the thicker of the two yews in the old churchyard of Saint-Brieuc-des-Iffs.",
+      "access": "Free, in the churchyard in the village.",
+      "location": {
+        "address": "Saint-Brieuc-des-Iffs, France",
+        "latitude": 48.291625,
+        "longitude": -1.85074,
+        "neighbourhood": "Saint-Brieuc-des-Iffs"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://bretagneromantique.fr/wp-content/uploads/2022/05/SUD_F16_ST_BRIEUC_DES_IFFS.pdf",
+        "https://www.ancient-yew.org/yew_trees/saint-brieuc-des-iffs-5367"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": 500,
+      "age_estimate": "300 to 500 years, sources differ",
+      "age_basis": "source",
+      "girth_cm": 700,
+      "height_m": 16.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 250",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "ifs_002",
+      "name": "The Yew of Les Iffs",
+      "species": "European Yew (Taxus baccata)",
+      "story": "Yews stand around the church of Saint-Ouen in Les Iffs, and the thickest is 3.7 metres round and 16 metres high.",
+      "how_to_recognise": "You can recognise it as the thickest of the yews in the churchyard. Its trunk measured 3.7 metres round.",
+      "access": "Free, in the churchyard in the village.",
+      "location": {
+        "address": "Les Iffs, France",
+        "latitude": 48.2885,
+        "longitude": -1.86652,
+        "neighbourhood": "Les Iffs"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 370,
+      "height_m": 16.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 468",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "ifs_003",
+      "name": "The Pear Tree of La Tréhonais",
+      "species": "European Pear (Pyrus communis)",
+      "story": "Pear trees seldom get this big. This one, at the farm of La Tréhonais, is 3 metres round and 15 metres high, with a crown 20 metres wide.",
+      "how_to_recognise": "You can recognise it by its very broad crown, white with blossom in April. Look for it from the road at La Tréhonais, about 20 metres away.",
+      "access": "Free to see from the road. The farm is private.",
+      "location": {
+        "address": "Bazouges-sous-Hédé, France",
+        "latitude": 48.296695,
+        "longitude": -1.767726,
+        "neighbourhood": "Bazouges-sous-Hédé"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The place on the public road or path from which the tree is seen. It stands 12 to 21 metres away, on private ground.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 300,
+      "height_m": 15.0,
+      "best_time": {
+        "months": [
+          4
+        ],
+        "kind": "flowers",
+        "label": "April, when it blossoms white"
+      },
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 244",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    }
+  ],
+  "oldest_tree_id": "ifs_001"
+}
