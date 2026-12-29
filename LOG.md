@@ -13,6 +13,14 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 reader judge: a blue spruce in Taos is live, a new place
+
+- **New on the map: Taos, New Mexico.** The Blue Spruce on La Posta Road (taos/tos_001) is a reader's tree. It is a big lone Colorado blue spruce with a near-perfect conical crown, beside a car park in plain view of the street. The pin is the photograph's own GPS fix, so it is confirmed. The facts about the species come from Wikipedia's Blue spruce article. The reader calls it the largest blue spruce in town, and the page says that is their claim. The reader's girth of 100 cm is left off the page: the trunk looks wider than a metre round, so the figure may be a diameter. Titles are in all eight languages, and the state is in us-states.json. The congratulation mail goes once the deploy is out (tree_approved.py waits for the live feed).
+- city_names.py matched Taos to the Taos Pueblo article and stored the Pueblo's names as the town's search names. I set it to the article "Taos, New Mexico" by hand.
+- **A near miss, worth a check (for Hidde):** I first gave the tree the id tao_001, which Taormina already uses. tree_titles.py --apply then overwrote the Taormina stone pine's eight titles, and the dry-run congratulation linked to Taormina. I caught it before the commit: the titles are restored, the tree is now tos_001, and no tree id is used twice now. No check refuses a tree id that another city already uses. One in preflight would catch this.
+- Sighting 3a45f131 was one more "Demo" upload from our own UI-test account for the Totteridge Yew. It came from the Amsterdam point and showed the same shrine camphor, so I rejected it as `wrong_subject`. No mail went out. Our test still uploads to production.
+- No copyright notices, reports, note checks, reader edits or new notes. The backlog was empty at the start and at the end. qa source checks: nothing to fix. Preflight: 0 problems. i18ncheck clean. season_seen --check clean.
+
 ## 2026-12-29 night shift: one reader's refused mail held up two others, and the digest's push
 
 - **Readers' answers go out again.** The sender stopped at the first person the "not sent twice" guard refused, here a second question under the same subject. Two other readers' answers waited behind it since the evening of 28 December. Now that person waits and the rest go (contributor_reply.py). Test in test_sent_once.py, seen failing without the fix, and a line in qa. The guard itself is unchanged, so the Petaluma question goes once its 36 hours are over, on the morning of 30 December.

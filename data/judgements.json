@@ -55,6 +55,34 @@
    "agreed": null
   },
   {
+   "id": "lead:e2728e98-d6bb-40cf-b7d4-316a03a6a619",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "A Blue Spruce in Taos New Mexico",
+   "city": null,
+   "species": "Colorado Blue Spruce",
+   "photo": "p_da7486d66a737c7abfb73ca4/E2728E98-D6BB-40CF-B7D4-316A03A6A619.jpg",
+   "reader_note": "This is the largest and near perfectly shaped Blue Spruce in Taos town.",
+   "reader_girth_cm": 100,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Colorado Blue Spruce"
+   },
+   "verdict": "publish",
+   "reason": "The photograph shows a big, lone Colorado blue spruce shaped like a cone, beside a car park on La Posta Road in Taos, seen from public ground. It has the photo's own GPS fix and stands out where it grows. Live as taos/tos_001. The reader's girth of 100 cm is left off because the trunk looks wider than that.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
