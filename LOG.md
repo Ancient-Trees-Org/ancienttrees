@@ -10,6 +10,23 @@
 - **Fewer than asked in Taipei and Tainan** (13 of about 15, 5 of about 6), on purpose: what was left had no photograph, no sure trunk or no sure access. All of it waits with its reason in data/leads/_famous-taiwan.json.
 - **New source:** New Taipei's register of 1,275 protected trees with surveyed points, open licence, in OPEN_DATA_SURVEY.md. Taiwan is closed again in findable.py.
 
+## 2026-12-29 reader judge: Bredevoort's first tree, a lime by the tea pavilion in the Tuinen van St. Bernardus
+
+- **What changed in the product:** Bredevoort, the book town in the Achterhoek, is a new place on the map. Its one tree is a reader's: bredevoort/bdv_001, "The Lime by the Tea Pavilion". It is a big burred trunk on the water's edge beside the little white tea pavilion in the Tuinen van St. Bernardus, off the Landstraat. The pin is confirmed from the phone's own fix, and the reader's photograph leads. The story says only where it stands and that the beeches and oaks around it are in the national register. It has no age, because none is known. Titles are in eight languages.
+- **A near miss, caught by preflight:** a register entry 7 m from the fix is a Norway maple planted 1900-1910, "along the water by the music pavilion". My first version made the tree that maple. Preflight refused it: the live register marks that maple Dood/geveld since its March 2025 inspection. So the living tree in this December photograph is another tree. The bark (burrs with sprout tufts) reads as a lime, given as the genus only. The pavilion fits the register's "theekoepeltje" beside the living beech group (no. 1692673), which stands on the right of the photo. Nothing of the maple stayed on the page. The register's facts did not fit the photograph, and only the check stopped them.
+- **Demo upload again:** sighting f3c6f5f6 was one more "Demo" photograph for the Totteridge Yew (lon_001) from our own UI-test account, sent from the test phone's Amsterdam point. It shows the same Japanese shrine camphor. Rejected as `wrong_subject`, no mail. For Hidde: an app test still uploads to the live database. data/code-audit.json has no BUG row for it yet.
+- Nothing else waited: no reports, note checks, reader edits, new notes, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
+## 2026-12-29 session: 15 old trees in the big cities of Mexico, app first
+
+- **What changed in the product:** Mexico goes from 42 to 57 trees. New places: Puebla (4), Monterrey (2) and Mérida (2). Added to: Guadalajara (1 to 4), Oaxaca (3 to 5) and Mexico City (12 to 14). Titles in eight languages, no web pages.
+- **The three best:** the oak of Avenida Múnich in Monterrey (a plate beside it shows its growth rings, the innermost marked 1639), the ash of Xonaca in Puebla (in the middle of the street, the cars drive round it) and the ceiba of Itzimná in Mérida (neighbours leave sweets for the goblin in its trunk).
+- **Short of the aim:** Mexico City 14 of about 16, Monterrey and Mérida 2 of 4, Querétaro stays at 2. Nothing was padded.
+- **Photographs: 2 of 15** (the Monterrey oak and the chewing gum tree of Coyoacán). The good ones of the others carry a licence that forbids commercial use.
+- **Weakest:** two pins are a street corner, not the trunk (the laurel of the explosions in Guadalajara, the rain tree in Mérida). The tree that walked is matched to its spot by its shape. The burnt ash in Puebla is about 30 percent alive. Puebla's four are a council proposal, not yet heritage.
+- **Caught by looking:** the plate at the Monterrey oak gives 1610 and 1639, so "older than Monterrey" (founded 1596) did not go in.
+- Left out, with reasons: data/leads/_mexico-cities.json, 12 leads and 4 blocked. Among them El Tlatoani in Chapultepec (no source says where it stands) and Mérida's first heritage ceibas (park not found on the map). Mexico is closed again in findable.py.
+
 ## 2026-12-29 session: Hong Kong gets four more photographs and eight exact pins
 
 - **What changed in the product:** 11 of our 22 Hong Kong trees now have a photograph, it was 7. New: the Rubber Fig of Lugard Road, the Pink Shower Tree of The Murray in flower (two), the Camphor of Kowloon Park Drive and the Banyan of Signal Hill Garden.

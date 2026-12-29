@@ -1,0 +1,92 @@
+{
+  "leads": [
+    {
+      "city": "Mexico City",
+      "name": "El Tlatoani, ahuehuete of Chapultepec (about 700 years)",
+      "reason": "No source says where in the wood it stands; three searches gave no point",
+      "url": "https://www.chapultepec.org.mx/en/fauna/conoces-la-flora-y-la-fauna-del-bosque-de-chapultepec/"
+    },
+    {
+      "city": "Mexico City",
+      "name": "Mezquite of San Bartolo Tenayuca",
+      "reason": "One iNaturalist observation (193668052, 19.53093,-99.16903), no written source"
+    },
+    {
+      "city": "Mexico City",
+      "name": "Olives of Tulyehualco",
+      "reason": "Point only from iNaturalist 158627518 (19.25107,-99.00511); which tree and access not settled"
+    },
+    {
+      "city": "Guadalajara",
+      "name": "Zalate de la Garita",
+      "reason": "Inside primary school no. 86; not settled whether it is seen from the street. Regrown from a tree felled by a storm in 1992. OSM 12815589974"
+    },
+    {
+      "city": "Guadalajara",
+      "name": "Guamúchil of Parque Mirador Huentitán (22 m, 85 years)",
+      "reason": "City heritage tree 2021, no point and no sign of life since"
+    },
+    {
+      "city": "Guadalajara",
+      "name": "Parota of the Mercado de las Flores (16 m, 80 years)",
+      "reason": "City heritage tree 2021, no point and no sign of life since"
+    },
+    {
+      "city": "Mérida",
+      "name": "Two ceibas of the Parque de las Carmelitas",
+      "reason": "First green heritage trees (November 2024), but the park could not be placed: the unnamed park at 20.9695,-89.6660 on Calle 132 is only a guess",
+      "url": "https://reporteroshoy.mx/noticias/emiten-declaratoria-arbol-patrimonio-verde-de-merida/"
+    },
+    {
+      "city": "Mérida",
+      "name": "Pich of Xcumpich",
+      "reason": "Third green heritage tree (February 2025); no address or point published",
+      "url": "https://www.yucatan.com.mx/merida/2025/02/02/un-enorme-pich-ya-es-un-arbol-patrimonio-verde.html"
+    },
+    {
+      "city": "Mérida",
+      "name": "Two ceibas of the Parque Miraflores",
+      "reason": "Declared March 2025, only given as over 50 years; park at 20.95581,-89.59688"
+    },
+    {
+      "city": "Monterrey",
+      "name": "Sabino of Parque Río La Silla (about 400 years)",
+      "reason": "Only source is behind a paywall; many ahuehuetes along the river and no point",
+      "url": "https://www.elnorte.com/resisten-arboles-al-paso-del-tiempo/ar3275239"
+    },
+    {
+      "city": "Monterrey",
+      "name": "Mezquite de los peluqueros, Avenida Barragán",
+      "reason": "Same paywalled article; barbers hung their mirrors on it. No second source, no point",
+      "url": "https://www.elnorte.com/resisten-arboles-al-paso-del-tiempo/ar3275239"
+    },
+    {
+      "city": "Querétaro",
+      "name": "Tree at OSM node 12769050720 (20.6004,-100.3555)",
+      "reason": "Tagged with a circumference of 20 and nothing else; no written source"
+    }
+  ],
+  "blocked": [
+    {
+      "city": "Guadalajara",
+      "name": "Ceiba of Plaza Guatemala",
+      "reason": "Felled (NTR Guadalajara)",
+      "url": "https://ntrguadalajara.com/post.php?id_nota=200459"
+    },
+    {
+      "city": "Mexico City",
+      "name": "Glorieta de los Ahuehuetes",
+      "reason": "Young trees"
+    },
+    {
+      "city": "Mexico City",
+      "name": "El Guapo",
+      "reason": "Fallen"
+    },
+    {
+      "city": "Mexico City",
+      "name": "Eugenio",
+      "reason": "On private ground"
+    }
+  ]
+}

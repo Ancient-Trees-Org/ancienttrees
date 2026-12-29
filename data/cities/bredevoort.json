@@ -1,0 +1,79 @@
+{
+  "city": "Bredevoort",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "Bredevoort is a small fortified town in the municipality of Aalten, in the Achterhoek of Gelderland, known as a book town for its many second-hand bookshops. Its castle was wrecked in 1646 when lightning struck the powder tower. In the Tuinen van St. Bernardus, gardens off the Landstraat whose beeches and oaks are on the national register of monumental trees, a burred lime stands on the water's edge beside a little white tea pavilion.",
+  "meta_description": "A burred lime on the water's edge by the tea pavilion in the Tuinen van St. Bernardus, Bredevoort: what we know and where to find it.",
+  "hero_tree_id": "bdv_001",
+  "oldest_tree_id": "bdv_001",
+  "trees": [
+    {
+      "id": "bdv_001",
+      "name": "The Lime by the Tea Pavilion",
+      "species": "Lime (Tilia sp.)",
+      "species_basis": "genus read from the photograph (burred, sprouting trunk, fine fan-shaped twigs); ask the reader which species",
+      "location": {
+        "address": "Tuinen van St. Bernardus, entrance on the Landstraat, Bredevoort, Aalten",
+        "latitude": 51.9443077929,
+        "longitude": 6.61525560338786,
+        "neighbourhood": "Bredevoort"
+      },
+      "how_to_recognise": "On the bank of the water a few steps from the white eight-sided tea pavilion: a dark, furrowed trunk knobbed with burrs and tufts of sprouts, a small label post at its foot, and a tall smooth beech across the path.",
+      "access": "In the Tuinen van St. Bernardus, entered from the Landstraat. The national register lists the trees in these gardens as open to visitors; we do not know the opening hours.",
+      "verified_sources": [
+        "A reader's photograph and the phone's own location, sent through the Ancient Trees app (sighting 7ecc7b6e-3561-409e-b5d8-d7de4ace712b)",
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1692673&outFields=*&f=json (Landelijk Register Monumentale Bomen: the gardens' registered trees, among them three beeches by the 'theekoepeltje', no. 1692673, planted 1920-1930, and oaks and beeches planted 1900-1920; all visitable)"
+      ],
+      "story": "This lime stands on the water's edge beside the little white tea pavilion in the Tuinen van St. Bernardus, the gardens off the Landstraat in Bredevoort. Several of the beeches and oaks around it, planted between 1900 and 1930, are on the national register of monumental trees.",
+      "found_by_reader": {
+        "sighting_id": "7ecc7b6e-3561-409e-b5d8-d7de4ace712b",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "7ecc7b6e-3561-409e-b5d8-d7de4ace712b",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The phone's own fix where the reader stood to photograph this tree; the photograph was checked to show it."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (7ecc7b6e-3561-409e-b5d8-d7de4ace712b), location_kind device, taken in December. Photograph viewed: looking up from the gravel path at a bare tree with a dark, furrowed trunk knobbed with burrs and tufts of sprouts, on the bank of the water, a small label post at its foot (too small to read), a white eight-sided tea pavilion behind it, a smooth grey beech on the right, a yellow weeping willow across the water, overcast daylight, colour. One person far off by the pavilion, a speck at card size. The nearest register entry, a Norway maple 7 m from the fix (LRMB no. 1692674, planted 1900-1910, 'langs water bij muziektent'), carries status 5 Dood/geveld in the live register, last inspection March 2025, so the living tree in this December photograph is not it and takes none of its facts. The pavilion fits the register's 'theekoepeltje' by the beech group no. 1692673 (15 m), whose smooth grey trunk is on the right of the photo. Genus read from the bark (burrs with sprout tufts) and the crown; not in the register, so no age or size is known. The label at the foot is too small to read. Live under the closed list for a reader's tree: a big burred trunk on the water by a garden pavilion, and when in doubt it goes live. The reader's own figures: name 'A tree in Bredevoort', no species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/bdv_001-lime-by-the-tea-pavilion.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_c838434a1234a476b3f63e04",
+        "sighting_id": "7ecc7b6e-3561-409e-b5d8-d7de4ace712b",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "season_seen": "bare",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-29: looking up from the gravel path at a bare tree with a dark, furrowed trunk knobbed with burrs and tufts of sprouts, on the bank of the water, a small label post at its foot (too small to read), a white eight-sided tea pavilion behind it, a smooth grey beech on the right, a yellow weeping willow across the water, overcast daylight, colour. One person far off by the pavilion, a speck at card size. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A remarkable tree in Bredevoort: a lime by the tea pavilion in the Tuinen van St. Bernardus, what we know about it and where it stands.",
+  "question_answer": "The tree we map in Bredevoort is a lime on the water's edge beside the white tea pavilion in the Tuinen van St. Bernardus, the gardens entered from the Landstraat.",
+  "question_context": "Bredevoort is a small town in the municipality of Aalten, in the Achterhoek, the eastern corner of Gelderland. It grew up round a castle, and for centuries it was a fortress town; in 1646 lightning struck the castle's gunpowder tower and the explosion wrecked parts of the castle and the town, and the walls were later pulled down by the inhabitants. Today about 1,700 people live there, and Bredevoort calls itself a book town after Hay-on-Wye and Redu, with more than twenty second-hand bookshops. The tree on our map stands in the Tuinen van St. Bernardus, gardens entered from the Landstraat, on the water's edge beside a little white tea pavilion. The Landelijk Register Monumentale Bomen, the Dutch national register of monumental trees kept by the Bomenstichting, lists trees in these gardens, beeches, oaks and a horse chestnut planted between 1900 and 1930, and gives them all as open to visitors. The lime itself is not in the register, and we do not yet know its age, girth or exact species. If you know this tree, tell us on its page.",
+  "faq": [
+    {
+      "q": "Where is the lime in Bredevoort?",
+      "a": "On the water's edge beside the white tea pavilion in the Tuinen van St. Bernardus, the gardens entered from the Landstraat in Bredevoort."
+    },
+    {
+      "q": "Are there other old trees in these gardens?",
+      "a": "Yes. The national register of monumental trees lists beeches, oaks and a horse chestnut here, planted between 1900 and 1930."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "The register lists the trees in these gardens as open to visitors. We do not know the opening hours, so check before you go."
+    }
+  ]
+}
