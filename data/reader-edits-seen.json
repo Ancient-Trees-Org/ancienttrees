@@ -4829,6 +4829,24 @@
     "species": "Snow Gum (Eucalyptus pauciflora)"
    }
   },
+  "8908e08e-e5a9-4b95-a087-8b08dc9c207c": {
+   "seen_at": "2026-12-29T14:48:11",
+   "tree": "molvizar/mol_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 36.775856,
+    "lng": -3.592185,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Ceratonia siliqua",
+    "note": "938264f600767bb2",
+    "species": "Ceratonia siliqua"
+   }
+  },
   "892f8835-dd62-4bdf-8707-7a87cd59bfde": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "glasgow/gla_012",
