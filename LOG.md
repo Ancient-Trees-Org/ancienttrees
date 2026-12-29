@@ -12,6 +12,12 @@
 - My first push of the claim dropped Norway's claim from data/in-flight.json for a minute or so; put back in the next commit.
 - South Korea is closed again in findable.py. No press work, no mails. It cost about 350k tokens, over the 300k planned.
 
+## 2026-12-29 reader judge: a carob above Lobres, and first photographs for a Hong Kong banyan and a Rome cork oak
+
+- **New tree and place**: the Carob of Camino del Arco (molvizar/mol_001), a big old carob whose twisted trunk grows against a small whitewashed building above Lobres, Molvízar, on Granada's Costa Tropical. Pinned on the photograph's GPS fix, all three of the reader's photographs on the page, access "seen from the track". No register or article found for it.
+- **First photographs**: the Roadside Banyan of Garden Road (hkg_016, taken through a vehicle window, sharp enough) and the Cork Oak of the Orangery (rom_004). Both trees had none.
+- No copyright notices, reports, note checks, readers' edits, new notes or feedback were waiting. reader_backlog --unjudged empty at start and end.
+
 ## 2026-12-29 session: 33 Swedish trees in the app, out of the county registers
 
 - **33 new trees in Sweden, 51 to 84**, app first (Hidde, on the list: "Zet ze live"). None has a photograph yet, so none has a web page. Built with scripts/build_sweden_register_2026_12_29.py.
