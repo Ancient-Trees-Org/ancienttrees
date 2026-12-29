@@ -1,0 +1,61 @@
+{
+  "city": "Roden",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "One of the lowest branches of this oak is thicker than many tree trunks and reaches across the whole road. The forestry service calls it the thickest oak in Drenthe, at 5.27 metres round, and people here know it as the Wodan Oak or simply De Dikke Boom, the fat tree. Its wide crown shows that it grew up in the open and not in a wood.",
+  "meta_description": "The Wodan Oak of Mensinge in Roden: a pedunculate oak, roughly 230 to 300 years old.",
+  "question_meta": "The Wodan Oak of Mensinge in Roden: a pedunculate oak, roughly 230 to 300 years old.",
+  "question_answer": "The oldest tree on our map in Roden is the Wodan Oak of Mensinge. It is a pedunculate oak, roughly 230 to 300 years old.",
+  "question_context": "The Wodan Oak of Mensinge stands at this address: Mensingeweg, on the road towards Lieveren, edge of the Mensingebos, Roden. Free. The tree stands between the footpath and the road. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Wodan Oak of Mensinge in August 2026. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "rdx_001",
+  "faq": [
+    {
+      "q": "Can you visit the Wodan Oak of Mensinge?",
+      "a": "Free. The tree stands between the footpath and the road."
+    },
+    {
+      "q": "How do you recognise the Wodan Oak of Mensinge?",
+      "a": "You can recognise it by the low branch that spans the road and by the trunk, 5.27 metres round. It stands at the edge of the Mensingebos, between the footpath and the road to Lieveren."
+    }
+  ],
+  "hero_tree_id": "rdx_001",
+  "trees": [
+    {
+      "id": "rdx_001",
+      "name": "The Wodan Oak of Mensinge",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 230 to 300 years",
+      "age_min": 230,
+      "age_max": 300,
+      "age_basis": "source",
+      "girth_cm": 527,
+      "height_m": 19,
+      "location": {
+        "address": "Mensingeweg, on the road towards Lieveren, edge of the Mensingebos, Roden",
+        "latitude": 53.124732,
+        "longitude": 6.444266,
+        "neighbourhood": "Noordenveld, Drenthe"
+      },
+      "story": "One of the lowest branches of this oak is thicker than many tree trunks and reaches across the whole road. The forestry service calls it the thickest oak in Drenthe, at 5.27 metres round, and people here know it as the Wodan Oak or simply De Dikke Boom, the fat tree.\n\nIts wide crown shows that it grew up in the open and not in a wood. It once belonged to the manor of Mensinge and is thought to be close to 300 years old. In 2024 the crown was carefully made smaller to take weight off it, and in August 2026 the register's inspector found it responding well.",
+      "how_to_recognise": "You can recognise it by the low branch that spans the road and by the trunk, 5.27 metres round. It stands at the edge of the Mensingebos, between the footpath and the road to Lieveren.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688104&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1688104&outFields=*&f=json"
+      },
+      "access": "Free. The tree stands between the footpath and the road.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1688104, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1688104, status 3 (monumental, not dead). Last inspected 2026-08-05, condition: Redelijk. Planted band 1750-1800. Visitable: ja, owner category staatsbosbeheer.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

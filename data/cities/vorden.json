@@ -77,6 +77,43 @@
         "label": "June to July: scented pale yellow lime flowers, loud with bees",
         "kind": "flowers"
       }
+    },
+    {
+      "id": "vrd_002",
+      "name": "The Giant Oak of Vorden",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 250 to 260 years",
+      "age_min": 250,
+      "age_max": 260,
+      "age_basis": "source",
+      "girth_cm": 730,
+      "height_m": 24,
+      "location": {
+        "address": "In the meadow by Kasteel Vorden, Vorden",
+        "latitude": 52.101365,
+        "longitude": 6.327173,
+        "neighbourhood": "Bronckhorst, Gelderland"
+      },
+      "story": "When a huge branch broke off this oak in August 2008, somebody counted the rings: 211 of them, two metres out from the trunk. So that branch alone began in 1797, and the oak itself is thought to have sprouted around 1770.\n\nIt was 5.45 metres round in 1934 and is 7.30 metres now. When the estate was sold in 1975 the meadow went to the farmer, but the foundation Geldersch Landschap bought the small patch the oak stands on.",
+      "how_to_recognise": "You can recognise it by its place: a single huge oak, 24 metres high, alone in the middle of the meadow near Kasteel Vorden.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680575&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1680575&outFields=*&f=json"
+      },
+      "access": "The oak stands alone in a farmed meadow. See it from the edge of the field and stay out of the crop.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1680575, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1680575, status 3 (monumental, not dead). Last inspected 2025-12-04, condition: Goed. Planted band 1750-1800. Visitable: ja, owner category natuurbeschermingsorganisatie.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
     }
   ]
 }

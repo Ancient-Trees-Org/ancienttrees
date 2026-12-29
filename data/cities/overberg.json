@@ -1,0 +1,60 @@
+{
+  "city": "Overberg",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "For as long as anyone can remember, this lime was the village notice board of Overberg. The old trunk was full of rusty nails and pins from all the posters. It is probably from the seventeenth century. A lime expert found that it is the same old variety as the famous lime of Sambeek. Pieces of the old bark are still there, and new stems are now growing up around them.",
+  "meta_description": "The Notice Lime of Overberg in Overberg: a common lime, roughly 325 to 425 years old.",
+  "question_meta": "The Notice Lime of Overberg in Overberg: a common lime, roughly 325 to 425 years old.",
+  "question_answer": "The oldest tree on our map in Overberg is the Notice Lime of Overberg. It is a common lime, roughly 325 to 425 years old.",
+  "question_context": "The Notice Lime of Overberg stands at this address: Haarweg 16, Overberg. Free, beside the public road. The common lime is a natural cross between the large-leaved and the small-leaved lime. Its flowers smell strongly in early summer and draw bees. A lime sprouts easily from its base and from old wood, so it can recover from damage that would finish other trees. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Notice Lime of Overberg in August 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "obg_001",
+  "faq": [
+    {
+      "q": "Can you visit the Notice Lime of Overberg?",
+      "a": "Free, beside the public road."
+    },
+    {
+      "q": "How do you recognise the Notice Lime of Overberg?",
+      "a": "You can recognise it by the pieces of old trunk with young stems growing up around them, about eight metres high. It stands at the T-junction by Haarweg 16."
+    }
+  ],
+  "hero_tree_id": "obg_001",
+  "trees": [
+    {
+      "id": "obg_001",
+      "name": "The Notice Lime of Overberg",
+      "species": "Common Lime (Tilia x europaea)",
+      "age_estimate": "roughly 325 to 425 years",
+      "age_min": 326,
+      "age_max": 426,
+      "age_basis": "source",
+      "height_m": 8,
+      "location": {
+        "address": "Haarweg 16, Overberg",
+        "latitude": 52.040652,
+        "longitude": 5.489832,
+        "neighbourhood": "Utrechtse Heuvelrug, Utrecht"
+      },
+      "story": "For as long as anyone can remember, this lime was the village notice board of Overberg. The old trunk was full of rusty nails and pins from all the posters.\n\nIt is probably from the seventeenth century. A lime expert found that it is the same old variety as the famous lime of Sambeek. Pieces of the old bark are still there, and new stems are now growing up around them.",
+      "how_to_recognise": "You can recognise it by the pieces of old trunk with young stems growing up around them, about eight metres high. It stands at the T-junction by Haarweg 16.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682707&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1682707&outFields=*&f=json"
+      },
+      "access": "Free, beside the public road.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1682707, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1682707, status 3 (monumental, not dead). Last inspected 2024-08-08, condition: Redelijk. Planted band 1600-1700. Visitable: ja, owner category gemeente.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

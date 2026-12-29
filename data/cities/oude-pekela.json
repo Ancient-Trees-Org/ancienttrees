@@ -1,0 +1,65 @@
+{
+  "city": "Oude Pekela",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "This weeping beech is swallowing a grave. It was planted beside a row of tombs from the 1840s, and its trunk has grown round the headstone and the iron fence until most of both has disappeared into the wood. It stands on the oldest part of the churchyard of the Wedderwegkerk, a church from 1683, and is 3.22 metres round.",
+  "meta_description": "The Beech That Ate a Grave in Oude Pekela: a weeping beech, roughly 180 years old.",
+  "question_meta": "The Beech That Ate a Grave in Oude Pekela: a weeping beech, roughly 180 years old.",
+  "question_answer": "The oldest tree on our map in Oude Pekela is the Beech That Ate a Grave. It is a weeping beech, roughly 180 years old.",
+  "question_context": "The Beech That Ate a Grave stands at this address: Beside the Wedderwegkerk, Hendrik Westerstraat 114, Oude Pekela. Free, in the old churchyard beside the church. A weeping beech is an ordinary beech whose branches grow down instead of up. They are grown by grafting, and were often planted in churchyards. In summer the leaves can hide the trunk completely, and in winter you can see how the branches bend. An inspector last visited the Beech That Ate a Grave in July 2024. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years.",
+  "oldest_tree_id": "odp_001",
+  "faq": [
+    {
+      "q": "Can you visit the Beech That Ate a Grave?",
+      "a": "Free, in the old churchyard beside the church."
+    },
+    {
+      "q": "How do you recognise the Beech That Ate a Grave?",
+      "a": "You can recognise it by the iron fence and the gravestone that run straight into its trunk. It stands on the south side of the church."
+    }
+  ],
+  "hero_tree_id": "odp_001",
+  "trees": [
+    {
+      "id": "odp_001",
+      "name": "The Beech That Ate a Grave",
+      "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+      "age_estimate": "roughly 180 years",
+      "age_min": 176,
+      "age_max": 186,
+      "age_basis": "source",
+      "girth_cm": 322,
+      "height_m": 10,
+      "location": {
+        "address": "Beside the Wedderwegkerk, Hendrik Westerstraat 114, Oude Pekela",
+        "latitude": 53.102299,
+        "longitude": 7.011071,
+        "neighbourhood": "Pekela, Groningen"
+      },
+      "location_site": {
+        "name": "Churchyard of the Wedderwegkerk",
+        "radius_m": 30
+      },
+      "story": "This weeping beech is swallowing a grave. It was planted beside a row of tombs from the 1840s, and its trunk has grown round the headstone and the iron fence until most of both has disappeared into the wood.\n\nIt stands on the oldest part of the churchyard of the Wedderwegkerk, a church from 1683, and is 3.22 metres round.",
+      "how_to_recognise": "You can recognise it by the iron fence and the gravestone that run straight into its trunk. It stands on the south side of the church.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685184&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1685184&outFields=*&f=json"
+      },
+      "access": "Free, in the old churchyard beside the church.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, LRMB nr 1685184, checked on the PDOK national aerial photograph on 2026-12-29; it lands on this crown",
+      "verify_notes": "LRMB nr 1685184, status 3 (monumental, not dead). Last inspected 2024-07-23, condition: Goed. Planted band 1840-1850. Visitable: ja, owner category religieuze instantie.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "city": "Appelscha",
+  "country": "Netherlands",
+  "status": "needs_curation",
+  "intro": "The story in Appelscha was always that the oaks leaning away from each other on top of the Bosberg were one giant tree, buried by the sand. In 2015 the DNA was tested, and the two stems turned out to be identical. The Bosberg is a drift dune twenty metres high, and the stems meet somewhere deep inside it. A tree is already mentioned at this spot on maps from 1767.",
+  "meta_description": "The Buried Oak of the Bosberg in Appelscha: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_meta": "The Buried Oak of the Bosberg in Appelscha: a pedunculate oak, roughly 275 to 325 years old.",
+  "question_answer": "The oldest tree on our map in Appelscha is the Buried Oak of the Bosberg. It is a pedunculate oak, roughly 275 to 325 years old.",
+  "question_context": "The Buried Oak of the Bosberg stands at this address: Top of the Bosberg, Bosberg 2a, Appelscha. Free. Paths and steps climb the hill from the car park. The pedunculate oak is native to the Netherlands. Its acorns hang on long stalks, and the leaves have rounded lobes and almost no stalk of their own. An old tree lives mostly in the outer layers of its trunk, just under the bark, so it can be hollow and still grow for many years. An inspector last visited the Buried Oak of the Bosberg in September 2022. The Dutch national register of monumental trees is kept by the Bomenstichting. Inspectors go back to the trees in it and write down how each one is doing. The planting date in the register is given as a period, so the age here is a range too. The girth, where one is given, was measured at about chest height.",
+  "oldest_tree_id": "aps_001",
+  "faq": [
+    {
+      "q": "Can you visit the Buried Oak of the Bosberg?",
+      "a": "Free. Paths and steps climb the hill from the car park."
+    },
+    {
+      "q": "How do you recognise the Buried Oak of the Bosberg?",
+      "a": "You can recognise it by two oak stems that lean away from each other at the very top of the Bosberg, beside the lookout tower. They are thin for their age because the real trunk is under the sand."
+    }
+  ],
+  "hero_tree_id": "aps_001",
+  "trees": [
+    {
+      "id": "aps_001",
+      "name": "The Buried Oak of the Bosberg",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "roughly 275 to 325 years",
+      "age_min": 276,
+      "age_max": 326,
+      "age_basis": "source",
+      "height_m": 30,
+      "location": {
+        "address": "Top of the Bosberg, Bosberg 2a, Appelscha",
+        "latitude": 52.951207,
+        "longitude": 6.341513,
+        "neighbourhood": "Ooststellingwerf, Friesland"
+      },
+      "story": "The story in Appelscha was always that the oaks leaning away from each other on top of the Bosberg were one giant tree, buried by the sand. In 2015 the DNA was tested, and the two stems turned out to be identical.\n\nThe Bosberg is a drift dune twenty metres high, and the stems meet somewhere deep inside it. A tree is already mentioned at this spot on maps from 1767. Storm Eunice hit the oak hard in February 2022 and broke out the southern part, but two stems still stand.",
+      "how_to_recognise": "You can recognise it by two oak stems that lean away from each other at the very top of the Bosberg, beside the lookout tower. They are thin for their age because the real trunk is under the sand.",
+      "verified_sources": [
+        "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696447&outFields=*&f=json"
+      ],
+      "official_register": {
+        "name": "Landelijk Register Monumentale Bomen, Bomenstichting",
+        "url": "https://services-eu1.arcgis.com/qONmLUR87PipcM5W/arcgis/rest/services/LRMB_v2024_openbaar/FeatureServer/1/query?where=nr%3D1696447&outFields=*&f=json"
+      },
+      "access": "Free. Paths and steps climb the hill from the car park.",
+      "location_precision": "approximate",
+      "pin_source": "Register coordinate, LRMB nr 1696447, checked on the PDOK national aerial photograph on 2026-12-29; the crown could not be singled out with certainty",
+      "verify_notes": "LRMB nr 1696447, status 3 (monumental, not dead). Last inspected 2022-09-19, condition: Matig. Planted band 1700-1750. Visitable: ja, owner category staatsbosbeheer.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
