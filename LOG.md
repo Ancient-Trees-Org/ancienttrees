@@ -83,6 +83,14 @@
 - The reader of the Petaluma pepper tree wrote back to say thank you (feedback 3277). Filed `needs_hidde` for him to read; it asks nothing, so no reply was drafted.
 - The 12 leads in data/leads/_sightings.json still at `lead` are all our own account's photographs (`mine`), which are never auto-published, so no reader is waiting on them.
 
+## 2026-12-29 session: Buenos Aires from 5 to 41 trees, and four famous trees elsewhere in Argentina
+
+- **In the app after the next deploy, no web pages**: 36 new trees in Buenos Aires, plus the Algarrobo Abuelo in Merlo, the algarrobos of Ischilín and Purmamarca and the Alerce Abuelo in Los Alerces. Four have a photograph (the figs of San Martín de Tours and of the National Library, the ombú of Plaza Roma, the Algarrobo Abuelo).
+- The city's list names only the square. The exact place came from its count of park trees. Seven of the 40 are marked approximate, and each story says so.
+- **The Esterculia of Plaza Lavalle** had its pin 255 m off and an outdated species. Both are corrected.
+- Not published because they are gone: the Collectors' ombú (felled in 2018, still on the city's list), the second fig of Plaza Dante and the 400-year-old olive of Aimogasta.
+- Left out, with the reason per tree: data/leads/buenosaires.json and _famous-argentina.json. The large photograph copies still have to be made by photos.yml.
+
 ## 2026-12-29 session: Latvia, 80 new trees in the app
 
 - **In the app after the next deploy, no web pages.** Latvia goes from 9 trees to 89: 77 in 31 new places and 3 more in Riga. From the national register of protected trees (CC0). The best: the Senči Oak of Kaive (10.5 metres round, the thickest tree in the Baltic states), Rieteklis's Juniper near Valmiera and Glück's Oaks in Alūksne (1685 and 1689).
