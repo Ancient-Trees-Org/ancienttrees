@@ -6789,6 +6789,23 @@
     "species": "Pedunculate Oak"
    }
   },
+  "b4c6d931-84d3-4997-9c0a-965c82174385": {
+   "seen_at": "2026-12-29T19:24:12",
+   "tree": "cambridge/cam_014",
+   "values": {
+    "age": "Unknown",
+    "girth_cm": null,
+    "lat": 52.22724,
+    "lng": 0.219328,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Pedunculate Oak in Cambridge",
+    "note": "b8ca47421942d087",
+    "species": "Pedunculate Oak"
+   }
+  },
   "b572d473-0757-4aa2-b0bf-1a25c90453de": {
    "seen_at": "2026-12-19T17:48:54",
    "tree": "chadds-ford/cdf_004",
