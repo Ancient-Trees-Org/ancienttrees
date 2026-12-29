@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: 25 old trees in Poland are live in the app
+
+- **New in the app**: seven more in Wroclaw (it had five), a second one in Łódź, and 17 famous single trees in 17 new places. Among them Bartek near Zagnańsk, the Giant of Chojna (Poland's thickest plane), the Crooked Forest near Gryfino, the pine on Sokolica, the European Tree of the Year 2025 in Dalków and Poland's own winner of 2026 in Przeworsk. They are app first, so none has a web page.
+- **How each was checked**: its own row in the national register, fetched one at a time and laid on the tree's point in OpenStreetMap, plus a second source for its size and health. The full register was not imported.
+- **Photographs**: 8 of 25, all CC BY-SA 4.0 and looked at. The Guide Oak and the Sokolica pine have weak light. Seventeen trees have none, because most Polish photographs on Wikimedia carry a licence we do not use (CC BY-SA 3.0).
+- **Not certain**: the last sign of life is older for six trees: Bąkowo and Januszkowice (2023), Szczecin, Młock, the Kosynier oak in Łódź and Czarny Potok (2018). It is written in their notes, and their pages say so where the health was poor.
+- **Left out**: Wiąz Wiedźmin, Dąb Chrobry in Nogat, Buk Sobieskiego and two more are dead or cut down. Five others wait in data/leads/_famous-poland.json for a sign of life, a sure pin or a public view. Poznań got nothing new: it already had ten, and nothing better was found.
+- Titles are in eight languages. Japanese and Korean names were transliterated from knowledge, not looked up. No press work was done and no mail was sent.
+
 ## 2026-12-29 session: every tree title proofread in eight languages (Hidde: "Ja, doe maar")
 
 - **What changed in the product:** about 13,000 of the 45,900 translated tree titles are corrected: Dutch 803, German 444, French 432, Spanish 425, Italian 645, Portuguese 775, Japanese 4,728, Korean 4,737. Both apps read them from the feed, so no new build is needed.

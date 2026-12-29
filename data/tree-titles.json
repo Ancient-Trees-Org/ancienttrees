@@ -6289,6 +6289,17 @@
 "ja": "バイクシェフの松",
 "ko": "바이쿠셰프 소나무"
 },
+"bkw_001": {
+"en": "The Jan Kazimierz Oak",
+"nl": "De Jan Kazimierz-eik",
+"de": "Die Jan-Kazimierz-Eiche",
+"fr": "Le chêne Jan Kazimierz",
+"es": "El roble de Jan Kazimierz",
+"it": "La quercia Jan Kazimierz",
+"pt": "O carvalho de Jan Kazimierz",
+"ja": "ヤン・カジミェシュのオーク",
+"ko": "얀 카지미에시 참나무"
+},
 "blc_001": {
 "en": "The Oak of Balloch Castle Park",
 "nl": "De eik van Balloch Castle Park",
@@ -11965,6 +11976,17 @@
 "ja": "ユニオン・リッジの女王",
 "ko": "유니언 리지의 여왕"
 },
+"chj_001": {
+"en": "The Giant of Chojna (Platan Olbrzym)",
+"nl": "De reus van Chojna (Platan Olbrzym)",
+"de": "Der Riese von Chojna (Platan Olbrzym)",
+"fr": "Le géant de Chojna (Platan Olbrzym)",
+"es": "El gigante de Chojna (Platan Olbrzym)",
+"it": "Il gigante di Chojna (Platan Olbrzym)",
+"pt": "O gigante de Chojna (Platan Olbrzym)",
+"ja": "ホイナの巨人",
+"ko": "호이나의 거인"
+},
 "chk_001": {
 "en": "The Mochi Tree of Hogon-ji",
 "nl": "De mochiboom van de Hogon-ji",
@@ -14539,6 +14561,17 @@
 "ja": "サルト・デ・ロス・オルガノスのテレビンノキ",
 "ko": "살토 데 로스 오르가노스 테레빈나무"
 },
+"czp_001": {
+"en": "The Lime of Czarny Potok",
+"nl": "De linde van Czarny Potok",
+"de": "Die Linde von Czarny Potok",
+"fr": "Le tilleul de Czarny Potok",
+"es": "El tilo de Czarny Potok",
+"it": "Il tiglio di Czarny Potok",
+"pt": "A tília de Czarny Potok",
+"ja": "チャルニ・ポトクのボダイジュ",
+"ko": "차르니포토크 피나무"
+},
 "dal_001": {
 "en": "The Line-of-Sight Oak",
 "nl": "De zichtlijneik",
@@ -15297,6 +15330,17 @@
 "pt": "A tília do largo de Duleek",
 "ja": "デュリーク・グリーンのボダイジュ",
 "ko": "둘리크 그린 피나무"
+},
+"dlw_001": {
+"en": "The Heart of the Dalków Hills",
+"nl": "Het hart van de heuvels van Dalków",
+"de": "Das Herz der Dalkówer Hügel",
+"fr": "Le cœur des collines de Dalków",
+"es": "El corazón de las colinas de Dalków",
+"it": "Il cuore delle colline di Dalków",
+"pt": "O coração das colinas de Dalków",
+"ja": "ダルクフ丘陵の心臓",
+"ko": "달쿠프 언덕의 심장"
 },
 "dmo_001": {
 "en": "The Lime of De Moer",
@@ -20280,6 +20324,17 @@
 "pt": "O teixo de Gresford",
 "ja": "グレスフォードのイチイ",
 "ko": "그레스퍼드 주목"
+},
+"gfn_001": {
+"en": "The Crooked Forest (Krzywy Las)",
+"nl": "Het kromme bos (Krzywy Las)",
+"de": "Der Krumme Wald (Krzywy Las)",
+"fr": "La forêt tordue (Krzywy Las)",
+"es": "El bosque torcido (Krzywy Las)",
+"it": "La foresta storta (Krzywy Las)",
+"pt": "A floresta torta (Krzywy Las)",
+"ja": "曲がった森",
+"ko": "굽은 숲"
 },
 "ghn_001": {
 "en": "The Ash of Dwarsgracht",
@@ -26881,6 +26936,17 @@
 "ja": "ジョンコワのボダイジュ",
 "ko": "종쿠아 피나무"
 },
+"jnz_001": {
+"en": "The Christian Oak (Dąb Chrześcijanin)",
+"nl": "De christelijke eik (Dąb Chrześcijanin)",
+"de": "Die Christen-Eiche (Dąb Chrześcijanin)",
+"fr": "Le chêne chrétien (Dąb Chrześcijanin)",
+"es": "El roble cristiano (Dąb Chrześcijanin)",
+"it": "La quercia cristiana (Dąb Chrześcijanin)",
+"pt": "O carvalho cristão (Dąb Chrześcijanin)",
+"ja": "キリスト教徒のオーク",
+"ko": "그리스도인 참나무"
+},
 "jrc_001": {
 "en": "The Kaņepju Oak",
 "nl": "De Kaņepju-eik",
@@ -27419,6 +27485,17 @@
 "pt": "Hart Tree",
 "ja": "ハートの木",
 "ko": "하트 나무"
+},
+"kdn_001": {
+"en": "The Bażyński Oak (Dąb Bażyńskiego)",
+"nl": "De Bażyński-eik (Dąb Bażyńskiego)",
+"de": "Die Bażyński-Eiche (Dąb Bażyńskiego)",
+"fr": "Le chêne Bażyński (Dąb Bażyńskiego)",
+"es": "El roble de Bażyński (Dąb Bażyńskiego)",
+"it": "La quercia Bażyński (Dąb Bażyńskiego)",
+"pt": "O carvalho de Bażyński (Dąb Bażyńskiego)",
+"ja": "バジンスキのオーク",
+"ko": "바진스키 참나무"
 },
 "kdy_001": {
 "en": "Giant Java Fig of the Great Lawn",
@@ -28498,6 +28575,17 @@
 "ja": "ひざまずく木",
 "ko": "무릎 꿇은 나무"
 },
+"krz_001": {
+"en": "The Maryna Poplar (Topola Maryna)",
+"nl": "De Maryna-populier (Topola Maryna)",
+"de": "Die Maryna-Pappel (Topola Maryna)",
+"fr": "Le peuplier Maryna (Topola Maryna)",
+"es": "El álamo Maryna (Topola Maryna)",
+"it": "Il pioppo Maryna (Topola Maryna)",
+"pt": "O choupo Maryna (Topola Maryna)",
+"ja": "マリナのポプラ",
+"ko": "마리나 포플러"
+},
 "ksk_001": {
 "en": "Ushijima no Fuji (the Great Wisteria of Ushijima)",
 "nl": "Ushijima no Fuji (de grote blauweregen van Ushijima)",
@@ -28596,6 +28684,17 @@
 "pt": "O grande ginkgo do santuário de Shingu Kumano",
 "ja": "新宮熊野神社の大イチョウ",
 "ko": "신구쿠마노 신사의 큰 은행나무"
+},
+"ktw_001": {
+"en": "The Bartek Oak of Kotwasice",
+"nl": "De Bartek-eik van Kotwasice",
+"de": "Die Bartek-Eiche von Kotwasice",
+"fr": "Le chêne Bartek de Kotwasice",
+"es": "El roble Bartek de Kotwasice",
+"it": "La quercia Bartek di Kotwasice",
+"pt": "O carvalho Bartek de Kotwasice",
+"ja": "コトファシツェのバルテクのオーク",
+"ko": "코트바시체의 바르테크 참나무"
 },
 "kun_001": {
 "en": "Vytautas Park Linden",
@@ -31038,6 +31137,17 @@
 "pt": "Dąb Fabrykant (o carvalho do industrial, também chamado Jagosz)",
 "ja": "工場主のオーク（別名ヤゴシュ）",
 "ko": "공장주 참나무 (일명 야고시)"
+},
+"lod_002": {
+"en": "The Scythe Bearer's Oak (Dąb Kosynier)",
+"nl": "De eik van de zeisdrager (Dąb Kosynier)",
+"de": "Die Eiche des Sensenträgers (Dąb Kosynier)",
+"fr": "Le chêne du faucheur (Dąb Kosynier)",
+"es": "El roble del guadañero (Dąb Kosynier)",
+"it": "La quercia del falciatore (Dąb Kosynier)",
+"pt": "O carvalho do ceifeiro (Dąb Kosynier)",
+"ja": "大鎌兵のオーク",
+"ko": "낫을 든 의병 참나무"
 },
 "log_001": {
 "en": "The Great White Oak of Logan (Logan Oak)",
@@ -36042,6 +36152,17 @@
 "pt": "O ombu de Jotrón",
 "ja": "ホトロンのオンブー",
 "ko": "호트론 옴부나무"
+},
+"mlk_001": {
+"en": "The Stubborn Mazur (Dąb Uparty Mazur)",
+"nl": "De koppige Mazur (Dąb Uparty Mazur)",
+"de": "Der sture Masowier (Dąb Uparty Mazur)",
+"fr": "Le Mazovien têtu (Dąb Uparty Mazur)",
+"es": "El mazoviano terco (Dąb Uparty Mazur)",
+"it": "Il masoviano testardo (Dąb Uparty Mazur)",
+"pt": "O mazoviano teimoso (Dąb Uparty Mazur)",
+"ja": "頑固なマゾフシェ人のオーク",
+"ko": "고집 센 마조프셰 사람 참나무"
 },
 "mll_001": {
 "en": "Olmo centenario de Millena (Om centenari de Millena)",
@@ -45018,6 +45139,17 @@
 "ja": "ピアネッロのパンの木",
 "ko": "피아넬로의 빵 나무"
 },
+"pnn_001": {
+"en": "The Pine on Sokolica",
+"nl": "De den op de Sokolica",
+"de": "Die Kiefer auf der Sokolica",
+"fr": "Le pin de la Sokolica",
+"es": "El pino de Sokolica",
+"it": "Il pino della Sokolica",
+"pt": "O pinheiro de Sokolica",
+"ja": "ソコリツァ山のマツ",
+"ko": "소콜리차산의 소나무"
+},
 "pnp_001": {
 "en": "The Dominik Oak",
 "nl": "De Dominik-eik",
@@ -46953,6 +47085,17 @@
 "pt": "Azinheira da Villa Comunale",
 "ja": "市民公園のセイヨウヒイラギガシ",
 "ko": "시립 공원 털가시나무"
+},
+"pzw_001": {
+"en": "King Sobieski's Lime",
+"nl": "De linde van koning Sobieski",
+"de": "Die Linde von König Sobieski",
+"fr": "Le tilleul du roi Sobieski",
+"es": "El tilo del rey Sobieski",
+"it": "Il tiglio di re Sobieski",
+"pt": "A tília do rei Sobieski",
+"ja": "ソビェスキ王のボダイジュ",
+"ko": "소비에스키 왕의 피나무"
 },
 "qbc_001": {
 "en": "The Old Oak of Rue De Laune",
@@ -52079,6 +52222,17 @@
 "ja": "ニレの古木",
 "ko": "느릅나무 고목"
 },
+"slw_001": {
+"en": "The Pławianka Poplar",
+"nl": "De Pławianka-populier",
+"de": "Die Pławianka-Pappel",
+"fr": "Le peuplier Pławianka",
+"es": "El álamo Pławianka",
+"it": "Il pioppo Pławianka",
+"pt": "O choupo Pławianka",
+"ja": "プワヴィアンカのポプラ",
+"ko": "프와비안카 포플러"
+},
 "sma_001": {
 "en": "The Harmony Grove Cucumber Magnolia",
 "nl": "De komkommermagnolia van Harmony Grove",
@@ -54509,6 +54663,28 @@
 "pt": "A pereira do Walserfeld",
 "ja": "ヴァルザーフェルトの洋ナシの木",
 "ko": "발저펠트 배나무"
+},
+"szc_001": {
+"en": "Saint Otto's Lime",
+"nl": "De linde van Sint-Otto",
+"de": "Die Ottolinde",
+"fr": "Le tilleul de saint Otton",
+"es": "El tilo de san Otón",
+"it": "Il tiglio di sant'Ottone",
+"pt": "A tília de Santo Otão",
+"ja": "聖オットーのボダイジュ",
+"ko": "성 오토의 피나무"
+},
+"szy_001": {
+"en": "The Crooked Tree (Krzywe Drzewo)",
+"nl": "De kromme boom (Krzywe Drzewo)",
+"de": "Der krumme Baum (Krzywe Drzewo)",
+"fr": "L'arbre tordu (Krzywe Drzewo)",
+"es": "El árbol torcido (Krzywe Drzewo)",
+"it": "L'albero storto (Krzywe Drzewo)",
+"pt": "A árvore torta (Krzywe Drzewo)",
+"ja": "曲がった木",
+"ko": "굽은 나무"
 },
 "tac_001": {
 "en": "Teddy Roosevelt Oak",
@@ -61450,6 +61626,17 @@
 "ja": "チャンパーンヘイズ・レーンの赤い樹皮の針葉樹",
 "ko": "챔퍼네이스 레인의 붉은 껍질 침엽수"
 },
+"wgl_001": {
+"en": "The Pagan Oak (Dąb Poganin)",
+"nl": "De heidense eik (Dąb Poganin)",
+"de": "Die Heiden-Eiche (Dąb Poganin)",
+"fr": "Le chêne païen (Dąb Poganin)",
+"es": "El roble pagano (Dąb Poganin)",
+"it": "La quercia pagana (Dąb Poganin)",
+"pt": "O carvalho pagão (Dąb Poganin)",
+"ja": "異教徒のオーク",
+"ko": "이교도 참나무"
+},
 "wgn_001": {
 "en": "Ratanui",
 "nl": "Ratanui",
@@ -61790,6 +61977,83 @@
 "pt": "O plátano testemunha (Świadek)",
 "ja": "証人のプラタナス",
 "ko": "증인 플라타너스"
+},
+"wro_006": {
+"en": "The Paweł Oak",
+"nl": "De Paweł-eik",
+"de": "Die Paweł-Eiche",
+"fr": "Le chêne Paweł",
+"es": "El roble Paweł",
+"it": "La quercia Paweł",
+"pt": "O carvalho Paweł",
+"ja": "パヴェウのオーク",
+"ko": "파베우 참나무"
+},
+"wro_007": {
+"en": "The Sołtys Oak",
+"nl": "De Sołtys-eik",
+"de": "Die Sołtys-Eiche",
+"fr": "Le chêne Sołtys",
+"es": "El roble Sołtys",
+"it": "La quercia Sołtys",
+"pt": "O carvalho Sołtys",
+"ja": "ソウティスのオーク",
+"ko": "소우티스 참나무"
+},
+"wro_008": {
+"en": "The Bastion Plane",
+"nl": "De plataan op het bastion",
+"de": "Die Platane auf der Bastion",
+"fr": "Le platane du bastion",
+"es": "El plátano del bastión",
+"it": "Il platano del bastione",
+"pt": "O plátano do bastião",
+"ja": "稜堡のプラタナス",
+"ko": "보루의 플라타너스"
+},
+"wro_009": {
+"en": "The Garden Wall Plane",
+"nl": "De plataan bij de tuinmuur",
+"de": "Die Platane an der Gartenmauer",
+"fr": "Le platane du mur du jardin",
+"es": "El plátano del muro del jardín",
+"it": "Il platano del muro del giardino",
+"pt": "O plátano do muro do jardim",
+"ja": "庭園の塀のプラタナス",
+"ko": "정원 담장의 플라타너스"
+},
+"wro_010": {
+"en": "The Podwale Plane",
+"nl": "De plataan van Podwale",
+"de": "Die Platane an der Podwale",
+"fr": "Le platane de Podwale",
+"es": "El plátano de Podwale",
+"it": "Il platano di Podwale",
+"pt": "O plátano de Podwale",
+"ja": "ポドヴァレ通りのプラタナス",
+"ko": "포드발레 거리의 플라타너스"
+},
+"wro_011": {
+"en": "The Cathedral Plane",
+"nl": "De plataan achter de kathedraal",
+"de": "Die Platane am Dom",
+"fr": "Le platane de la cathédrale",
+"es": "El plátano de la catedral",
+"it": "Il platano della cattedrale",
+"pt": "O plátano da catedral",
+"ja": "大聖堂のプラタナス",
+"ko": "대성당 플라타너스"
+},
+"wro_012": {
+"en": "The Guide Oak (Dąb Przewodnik)",
+"nl": "De gidseik (Dąb Przewodnik)",
+"de": "Die Wegweiser-Eiche (Dąb Przewodnik)",
+"fr": "Le chêne guide (Dąb Przewodnik)",
+"es": "El roble guía (Dąb Przewodnik)",
+"it": "La quercia guida (Dąb Przewodnik)",
+"pt": "O carvalho guia (Dąb Przewodnik)",
+"ja": "案内人のオーク",
+"ko": "안내자 참나무"
 },
 "wrx_001": {
 "en": "The Acton Park Sweet Chestnut",
@@ -62824,6 +63088,17 @@
 "pt": "A Gerichtslinde de Zehdenick",
 "ja": "ツェーデニックの裁判のボダイジュ",
 "ko": "체데니크 재판 피나무"
+},
+"zgn_001": {
+"en": "The Bartek Oak (Dąb Bartek)",
+"nl": "De Bartek-eik (Dąb Bartek)",
+"de": "Die Bartek-Eiche (Dąb Bartek)",
+"fr": "Le chêne Bartek (Dąb Bartek)",
+"es": "El roble Bartek (Dąb Bartek)",
+"it": "La quercia Bartek (Dąb Bartek)",
+"pt": "O carvalho Bartek (Dąb Bartek)",
+"ja": "バルテクのオーク",
+"ko": "바르테크 참나무"
 },
 "zil_001": {
 "en": "The Plane Tree of Budatín Park",

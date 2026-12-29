@@ -2,11 +2,11 @@
   "city": "Wroclaw",
   "country": "Poland",
   "status": "needs_curation",
-  "intro": "Most of the trees on this page stand on Wielka Wyspa, the Great Island between the Oder and its canal, within about a kilometre and a half of each other. Three were protected on the same day in February 1953. The oldest, Dziadek, Grandpa, is held up by steel clamps; another survives because a mayor bought its riverbank in 1865; a third was hit by lightning; the fourth is in good shape. The fifth stands over a kilometre away in the city centre, a plane tree called Swiadek, the Witness, beside the Civil Registry Office.",
-  "meta_description": "Wroclaw's ancient trees: four oaks on Wielka Wyspa, led by Dziadek, plus a city-centre plane tree named Swiadek, the Witness.",
-  "question_meta": "Wroclaw's oldest tree is the Dziadek Oak, put at 440 to 460 years and held up by steel braces. Where it stands, plus four more trees.",
-  "question_answer": "Wroclaw's oldest tree is the Dziadek Oak, Grandpa, on ul. Kopernika at the edge of Park Szczytnicki, reported at somewhere between 440 and 460 years old and measured at 652.5 centimetres round in 2019. It is also the most fragile of the oaks here: the trunk carries serious damage and the branches are reinforced with elastic bindings and steel clamps. Poland's national register records the protection and nothing else, having no column for age or girth anywhere in it, so both the age and the measurements come from a dedicated survey of the monument trees of Wielka Wyspa rather than from the state.",
-  "question_context": "The oaks here are pomniki przyrody, Polish natural monuments; three were designated in one sitting on 16 February 1953, decisions 2/53, 3/53 and 5/53, the fourth in April 1976. That register is why this page is thin on ages: it records species, position and designation date, nothing on age or girth, so every measurement here comes from a dedicated survey of Wielka Wyspa's monument trees, recent enough to report condition as well as size. Two of the four have a reported age; two genuinely do not, and rather than guess, those two ship with girth and height and no number for their years. Worth reading before you go: one oak is hollow, one is braced with clamps, one was struck by lightning, one is healthy. All four oaks stand on public ground within about a kilometre and a half of each other on the island formed by the Oder and its canal, an easy single afternoon on foot. A fifth tree, a plane in the city centre named for standing witness beside the civil registry office, needs a separate stop.",
+  "intro": "Wroclaw has more than a hundred protected trees, and the best ones are spread over the whole city. Four old oaks stand on Wielka Wyspa, the Great Island between the Oder and its canal, with Dziadek, Grandpa, held up by steel clamps. The thickest oak of all, Paweł, grows in the palace park of Pawłowice. In the centre it is the planes: one on the old bastion, one behind the cathedral, one against the wall of the botanical garden, and Swiadek, the Witness, beside the registry office.",
+  "meta_description": "Wroclaw's ancient trees: old oaks on Wielka Wyspa, the giant Paweł in Pawłowice, and huge planes around the old city centre.",
+  "question_meta": "Wroclaw's oldest tree is the Dziadek Oak, put at 440 to 460 years and held up by steel braces. Where it stands, plus the city's other giants.",
+  "question_answer": "Wroclaw's oldest tree is the Dziadek Oak, Grandpa, on ul. Kopernika at the edge of Park Szczytnicki, reported at somewhere between 440 and 460 years old and measured at 652.5 centimetres round in 2019. It is also the most fragile of the oaks on the island: the trunk carries serious damage and the branches are reinforced with elastic bindings and steel clamps. Poland's national register records the protection and nothing else, having no column for age or girth anywhere in it, so both the age and the measurements come from a dedicated survey of the monument trees of Wielka Wyspa rather than from the state.",
+  "question_context": "The old oaks here are pomniki przyrody, Polish natural monuments, and Wroclaw began early. Three of the four oaks on Wielka Wyspa were protected in one sitting on 16 February 1953, and the fourth followed in 1976. The register records species, position and date, nothing on age or girth, so the measurements come from the city and from a separate survey of the island's trees. Worth reading before you go: one of those oaks is hollow, one is braced with clamps and one was struck by lightning. They sit within about a kilometre and a half of each other, an easy afternoon on foot. The thickest oak in the city, Paweł, is in the north-east, in the palace park of Pawłowice, at the last stop of bus 151. The planes make a second walk through the centre. Start at the Witness by the registry office, follow the moat past Podwale to the bastion, and end on Ostrów Tumski, where one plane stands behind the cathedral and another against the wall of the botanical garden. The Guide Oak is beside the coach station, so you may pass it when you arrive.",
   "faq": [
     {
       "q": "What is the oldest tree in Wroclaw?",
@@ -14,15 +14,15 @@
     },
     {
       "q": "Are Wroclaw's monument trees free to visit?",
-      "a": "Yes, all five. The four oaks stand on public streets, pavements or inside Park Szczytnicki; the fifth, a plane tree in the city centre, stands on an open public square. No gate, no ticket and no opening hours anywhere."
+      "a": "Almost all of them. They stand on streets, in public parks and on open squares. Only the plane in the University Botanical Garden is behind a ticket."
     },
     {
       "q": "Can I see them all in one walk?",
-      "a": "The four oaks, yes: they sit on Wielka Wyspa within about a kilometre and a half of each other, an easy afternoon on foot with Park Szczytnicki and the Hala Stulecia on the same route. The fifth tree, the plane by the Civil Registry Office, stands over a kilometre away in the city centre and needs a separate stop."
+      "a": "No, but two walks cover most of them. The four oaks on Wielka Wyspa are an easy afternoon with Park Szczytnicki and the Hala Stulecia. The planes of the centre make a second walk, from the registry office along the moat to Ostrów Tumski. Paweł in Pawłowice needs a bus ride."
     },
     {
-      "q": "How old are the other oaks?",
-      "a": "Two of them have no published age at all. Poland's register carries no age field, and no survey has put a number on the Piotr Wlast or Jan Stanko oaks, so those two are described here by girth, height and the year they were protected instead."
+      "q": "What is the thickest tree in Wroclaw?",
+      "a": "The Paweł Oak in the palace park of Pawłowice, about 7.7 metres around."
     }
   ],
   "hero_tree_id": "wro_002",
@@ -235,6 +235,263 @@
         "source_name": "Platan Świadek, Wrocław",
         "qid": "Q130883991",
         "views": 3
+      }
+    },
+    {
+      "id": "wro_006",
+      "name": "The Paweł Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 770,
+      "height_m": 35,
+      "location": {
+        "address": "Pałac Pawłowice park, ul. Pawłowicka 87/89, Wrocław",
+        "latitude": 51.170948,
+        "longitude": 17.118944,
+        "neighbourhood": "Pawłowice"
+      },
+      "story": "This is the thickest oak in Wrocław, about 7.7 metres around and 35 metres tall. It has been protected since 1976, but it only got its name later, when the university that owns the park held a public competition and Paweł won the most votes. It stands in the south-west of the palace park in Pawłowice, about fifteen metres from the pond.",
+      "how_to_recognise": "You can recognise it by the trunk, about 7.7 metres around, far thicker than any other oak in the park. It stands about fifteen metres from the pond.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+        "https://www.wroclaw.pl/dla-mieszkanca/odwiedz-z-nami-dawny-majatek-kornow-na-osiedlu-pawlowice-pomysl-na-weekend",
+        "https://www.wroclaw.pl/dla-mieszkanca/konkurs-dab-park-pawlowice",
+        "https://wroclaw.gosc.pl/doc/6358460.Z-najgrubszym-drzewem-we-Wroclawiu",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2290"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2290"
+      },
+      "access": "Free, in the palace park. Bus 151 from plac Grunwaldzki to its last stop, about 200 metres from the palace.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth: 728 cm (2016 list), 770 cm (city), 777 cm (press, 2020). Alive: city articles of 2024 and September 2025 name it among the standing monuments.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "wro_007",
+      "name": "The Sołtys Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 625,
+      "location": {
+        "address": "ul. Torfowa, Sołtysowice, Wrocław",
+        "latitude": 51.154216,
+        "longitude": 17.074423,
+        "neighbourhood": "Sołtysowice"
+      },
+      "story": "Sołtys means village headman, and the oak stands in the district of Sołtysowice. The trunk is 6.25 metres around, almost the same as Dziadek, the famous old oak on Wielka Wyspa. Wrocław made it a natural monument in 2017.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.25 metres around. It stands off ul. Torfowa, beside a path.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+        "https://www.wroclaw.pl/zielony-wroclaw/najcenniejsze-z-cennych-drzewa-pomniki-przyrody",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2220108"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2220108"
+      },
+      "access": "Free, from the path that passes the tree. The farm track beside it is private.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Named by the city in September 2025 among its monument trees. Access from OpenStreetMap: a public path within 35 m, track access=private.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "wro_008",
+      "name": "The Bastion Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 672,
+      "location": {
+        "address": "Bastion Sakwowy (Wzgórze Partyzantów), Wrocław",
+        "latitude": 51.10522,
+        "longitude": 17.040223,
+        "neighbourhood": "Stare Miasto"
+      },
+      "story": "The thickest plane tree on Wrocław's list of natural monuments grows on a fortress. The hill is the old Bastion Sakwowy, part of the city's defences, and most people still call it Wzgórze Partyzantów. The plane is 6.72 metres around. The bastion was closed for years and reopened to the public in June 2024 after a restoration.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.72 metres around, on the slope of the bastion.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+        "https://www.wroclaw.pl/dla-mieszkanca/bastion-sakwowy-wroclaw-atrakcje",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2339"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2339"
+      },
+      "access": "Free. The bastion is a public park beside the city moat.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 672 cm (list), 701 cm (OpenStreetMap). On the list as it stood in June 2026.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "wro_009",
+      "name": "The Garden Wall Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 553,
+      "location": {
+        "address": "University Botanical Garden, ul. Sienkiewicza 23, Wrocław",
+        "latitude": 51.115341,
+        "longitude": 17.046578,
+        "neighbourhood": "Ostrów Tumski"
+      },
+      "story": "Of all the protected trees in Wrocław's botanical garden, this plane has the thickest trunk, 5.53 metres around. It stands between the path and the south wall, by the gate on the cathedral side.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.53 metres around. It stands between the path and the south wall, by the gate on the cathedral side.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+        "https://www.wroclaw.pl/zielony-wroclaw/pomniki-przyrody",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2300"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2300"
+      },
+      "access": "Paid entry to the University Botanical Garden. Check the garden's own opening times, which change with the season.",
+      "paid_entry": true,
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 519 cm (2016 list), 553 cm (city, 2025). Protected 1974.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "wro_010",
+      "name": "The Podwale Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 544,
+      "location": {
+        "address": "ul. Podwale 51-56, Wrocław",
+        "latitude": 51.103621,
+        "longitude": 17.035433,
+        "neighbourhood": "Przedmieście Świdnickie"
+      },
+      "story": "This plane stands beside the traffic on Podwale, the street that follows the old city moat. It is 5.44 metres around, a little thicker than the one behind the cathedral, and has been a natural monument since 2004.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.44 metres around, beside the footpath along Podwale.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+        "https://www.wroclaw.pl/zielony-wroclaw/pomniki-przyrody",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2371"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2371"
+      },
+      "access": "Free, beside the footpath.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 527 cm (2016 list), 544 cm (city, 2025).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "wro_011",
+      "name": "The Cathedral Plane",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 538,
+      "location": {
+        "address": "plac Katedralny, Ostrów Tumski, Wrocław",
+        "latitude": 51.114198,
+        "longitude": 17.047865,
+        "neighbourhood": "Ostrów Tumski"
+      },
+      "story": "Behind Wrocław's cathedral, on the island where the city began, stands a plane 5.38 metres around. It has been protected since 1980. The Garden Wall Plane is only about 150 metres away, on the other side of the botanical garden's wall.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.38 metres around, on the green behind the cathedral.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+        "https://www.wroclaw.pl/zielony-wroclaw/pomniki-przyrody",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2293"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2293"
+      },
+      "access": "Free, on the green behind the cathedral.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Girth 495 cm (2016 list), 538 cm (city, 2025). The list says in front of the cathedral, the city says behind; the register point is behind.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    },
+    {
+      "id": "wro_012",
+      "name": "The Guide Oak (Dąb Przewodnik)",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "around 300 years",
+      "age_min": 250,
+      "age_max": 350,
+      "age_basis": "source",
+      "girth_cm": 461,
+      "location": {
+        "address": "corner of ul. Sucha and ul. Borowska, Wrocław",
+        "latitude": 51.097547,
+        "longitude": 17.03318,
+        "neighbourhood": "Huby"
+      },
+      "story": "Wrocław's city guides named this oak after themselves. Przewodnik means guide, and it stands where many visitors arrive, between the main railway station and the coach station, opposite the entrance of the Wroclavia shopping centre. The city accepted the name in 2006. It is around 300 years old and 4.61 metres around, on a corner between office blocks.",
+      "how_to_recognise": "You can recognise it by its wide crown on the paved corner opposite the main entrance of Wroclavia. No other big oak stands there.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/D%C4%85b_Przewodnik",
+        "https://pl.wikipedia.org/wiki/Pomniki_przyrody_we_Wroc%C5%82awiu",
+        "https://baw.um.wroc.pl/UrzadMiastaWroclawia/document/55195/Uchwala-LVI_3323_06",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2346"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.0264011.2346"
+      },
+      "access": "Free, on a street corner beside the coach station, a few minutes on foot from Wrocław Główny railway station.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Alive: photographed in full leaf on 15 August 2024.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/D%C4%85b_Przewodnik_%282024%29_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Grzegorz Browarski, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:D%C4%85b_Przewodnik_%282024%29_01.jpg",
+        "status": "approved",
+        "width": 6120,
+        "height": 8160,
+        "taken_month": 8
       }
     }
   ]

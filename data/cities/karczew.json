@@ -1,0 +1,67 @@
+{
+  "hero_tree_id": "krz_001",
+  "oldest_tree_id": "krz_001",
+  "city": "Karczew",
+  "country": "Poland",
+  "status": "needs_curation",
+  "intro": "Karczew lies on the Vistula, south-east of Warsaw. By the railway embankment near the hamlet of Glinki grows Maryna, a white poplar with one enormous trunk, 8.78 metres around. She is 38 metres tall, and you can see the crown from far away across the flat land by the river. She has been a natural monument since 1977, and a path leads right past her.",
+  "meta_description": "The Maryna Poplar near Karczew: a white poplar 8.78 metres around and 38 metres tall, by the Vistula.",
+  "question_meta": "Karczew's famous tree is Maryna, a white poplar 8.78 metres around, near Glinki.",
+  "question_answer": "The remarkable tree of Karczew is Maryna, a white poplar near the hamlet of Glinki. She is 8.78 metres around, 38 metres tall and over 160 years old.",
+  "question_context": "Poplars grow fast and often fall early, so a white poplar of this size with a single sound trunk is rare. Maryna's trunk is round and even, and the first limbs only leave it several metres above the ground. The crown is shaped like a dome, about 23 by 22 metres. Only one white poplar in Poland is known to be thicker, the one in Królewo in the north, and that tree once had three stems. The age of Maryna is given as over 160 years, and another source says 190. She has been a natural monument since 1977. In 2021 she had a full treatment. Arborists made the crown a little lighter, put eight steel cables between the limbs, cleaned the wounds and cleared the ground around the tree. She grows beside the railway embankment on the line between Mińsk Mazowiecki and Góra Kalwaria, close to the Vistula, and a path leads past her. It is a quiet place without a ticket or a gate, and Warsaw is close enough for an afternoon. Look for the crown first, because it stands well above everything else around.",
+  "faq": [
+    {
+      "q": "How big is the Maryna Poplar?",
+      "a": "8.78 metres around and 38 metres tall, measured in 2021."
+    },
+    {
+      "q": "How old is she?",
+      "a": "Over 160 years. Another source says about 190."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes. A path by the railway embankment leads past the tree."
+    }
+  ],
+  "trees": [
+    {
+      "id": "krz_001",
+      "name": "The Maryna Poplar (Topola Maryna)",
+      "species": "White Poplar (Populus alba)",
+      "age_estimate": "over 160 years",
+      "age_min": 160,
+      "age_max": 190,
+      "age_basis": "source",
+      "girth_cm": 878,
+      "height_m": 38,
+      "location": {
+        "address": "by the railway embankment, Glinki, Karczew",
+        "latitude": 51.999201,
+        "longitude": 21.232079,
+        "neighbourhood": "Glinki"
+      },
+      "story": "One straight trunk, 8.78 metres around, carries this white poplar to 38 metres. It is the second thickest known in Poland and you can see the crown from far across the flat land by the Vistula. In 2021 arborists tied its limbs together with eight steel cables. The tree is over 160 years old.",
+      "how_to_recognise": "You can recognise it by the single, very thick trunk beside the railway embankment. The crown rises far above everything around it.",
+      "verified_sources": [
+        "https://pl.wikipedia.org/wiki/Topola_Maryna",
+        "https://www.rpdp.hostingasp.pl/Trees/UI/TreeFormRO.aspx?tID=11",
+        "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1417043.1498"
+      ],
+      "official_register": {
+        "name": "Central Register of Nature Protection Forms (GDOŚ), Poland",
+        "url": "http://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.1417043.1498"
+      },
+      "access": "Free, along a path by the railway embankment.",
+      "location_precision": "confirmed",
+      "pin_source": "State register point (GDOŚ map service), the same trunk as the OpenStreetMap tree node.",
+      "curation_status": "flagged",
+      "verify_notes": "Measured and treated in 2021. Volunteer register updated August 2023, health satisfactory.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      }
+    }
+  ]
+}

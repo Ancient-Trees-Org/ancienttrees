@@ -15178,6 +15178,16 @@
         "photos_approved": 2,
         "note": "73 verdicts: 2 approved (ber_059 oak, leaves zoomed at full size; wdc_015 Smithsonian elm), 1 held (nyc_022), 70 rejected (cupcakes, kestrels, buildings, other trees); sweep is near exhausted for the roster"
       }
+    ],
+    "2026-12-29": [
+      {
+        "date": "2026-12-29",
+        "kind": "find+verify+write+photo",
+        "target": "poland",
+        "tokens": 370000,
+        "trees": 25,
+        "note": "One session, no agents: 7 in Wroclaw, 1 in Łódź, 17 single trees in 17 new places, 8 photographs. The session's own estimate, about 15k a tree."
+      }
     ]
   },
   "passes": [
