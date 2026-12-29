@@ -1,0 +1,71 @@
+{
+  "hero_tree_id": "lyk_001",
+  "oldest_tree_id": "lyk_001",
+  "city": "Lyaskovets",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Lyaskovets is a town about 7 kilometres north-east of Veliko Tarnovo. It is known for its wine. Its old tree is the Oak of Lyaskovets, an oak 5.6 metres round and 17 metres tall. It is about 446 years old, by the state register. Bulgaria protects it as an ancient tree, under number 1138. Its crown shows clearly on an aerial photograph of February 2024.",
+  "meta_description": "The Oak of Lyaskovets: 5.6 metres round and 17 metres tall, about 446 years old by the state register. In Lyaskovets, Bulgaria.",
+  "question_meta": "The old tree of Lyaskovets is the Oak of Lyaskovets, 5.6 metres round and 17 metres tall.",
+  "question_answer": "The old tree of Lyaskovets is the Oak of Lyaskovets, an oak 5.6 metres round and 17 metres tall. Free, beside a track outside the town.",
+  "question_context": "The Oak of Lyaskovets is number 1138 on the state register of ancient trees. It was put at 400 years old when it was protected, and the register has added the years since, which makes about 446 now. Its size on that register is 5.6 metres round and 17 metres tall. On the aerial photograph of February 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Lyaskovets?",
+      "a": "About 446 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5.6 metres round and 17 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside a track outside the town."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lyk_001",
+      "name": "The Oak of Lyaskovets",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "about 446 years, by the state register",
+      "age_min": 446,
+      "age_max": 446,
+      "age_basis": "source",
+      "girth_cm": 560,
+      "height_m": 17,
+      "location": {
+        "address": "Lyaskovets, Bulgaria",
+        "latitude": 43.10698,
+        "longitude": 25.69462,
+        "neighbourhood": "Lyaskovets"
+      },
+      "story": "This oak has a trunk 5.6 metres round and a crown of long, bent branches 17 metres up. It stands beside a track outside Lyaskovets, and the state register puts it at about 446 years.",
+      "how_to_recognise": "You can recognise it by the dark, rough trunk, 5.6 metres round, right beside the track.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1138"
+      },
+      "access": "Free, beside a track outside the town.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1138, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of February 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of February 2024. Not struck off the state register when read on 2026-12-29. Register no. 1138: put at 400 years when protected, 446 now.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Oak_tree_in_Lyaskovec_3.jpg",
+        "license": "CC0",
+        "attribution": "Anton Donchev",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Oak_tree_in_Lyaskovec_3.jpg",
+        "status": "approved",
+        "width": 2340,
+        "height": 4160,
+        "taken_month": 4
+      },
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1138",
+        "https://www.wikidata.org/wiki/Q106625895",
+        "https://commons.wikimedia.org/wiki/File:Oak_tree_in_Lyaskovec_3.jpg"
+      ]
+    }
+  ]
+}

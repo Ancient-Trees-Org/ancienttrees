@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "kvs_001",
+  "oldest_tree_id": "kvs_001",
+  "city": "Krastava",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Krastava is a village about 44 kilometres north of Gotse Delchev. It lies at more than a thousand metres in the western Rhodopes. The tree to walk to is the Spruce of Krastava, a Norway spruce 4.5 metres round and 30 metres tall. On the state register it is about 110 years old. It is number 2154 on Bulgaria's state register of ancient trees.",
+  "meta_description": "The Spruce of Krastava: 4.5 metres round and 30 metres tall, about 110 years old by the state register. In Krastava, Bulgaria.",
+  "question_meta": "The old tree of Krastava is the Spruce of Krastava, 4.5 metres round and 30 metres tall.",
+  "question_answer": "The old tree of Krastava is the Spruce of Krastava, a Norway spruce 4.5 metres round and 30 metres tall. Free, in the meadows beside a track.",
+  "question_context": "The Spruce of Krastava is number 2154 on the state register of ancient trees. It was put at 100 years old when it was protected, and the register has added the years since, which makes about 110 now. Its size on that register is 4.5 metres round and 30 metres tall. On the aerial photograph of August 2019 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Spruce of Krastava?",
+      "a": "About 110 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.5 metres round and 30 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the meadows beside a track."
+    }
+  ],
+  "trees": [
+    {
+      "id": "kvs_001",
+      "name": "The Spruce of Krastava",
+      "species": "Norway Spruce (Picea abies)",
+      "age_estimate": "about 110 years, by the state register",
+      "age_min": 110,
+      "age_max": 110,
+      "age_basis": "source",
+      "girth_cm": 450,
+      "height_m": 30,
+      "location": {
+        "address": "Krastava, Bulgaria",
+        "latitude": 41.961233,
+        "longitude": 23.805738,
+        "neighbourhood": "Krastava"
+      },
+      "story": "Spruces of this size normally stand deep in the forest. This one stands alone in the meadows of Krastava, 30 metres tall and 4.5 metres round, and it was protected in 2016 at only about 100 years old.",
+      "how_to_recognise": "You can recognise it by the tall, dark cone standing alone in the meadow beside the track.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2154"
+      },
+      "access": "Free, in the meadows beside a track.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2154, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2019 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2019. Not struck off the state register when read on 2026-12-29. Register no. 2154: put at 100 years when protected, 110 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2154",
+        "https://www.wikidata.org/wiki/Q106524477"
+      ]
+    }
+  ]
+}

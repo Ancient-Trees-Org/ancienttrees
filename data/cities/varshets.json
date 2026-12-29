@@ -1,0 +1,61 @@
+{
+  "hero_tree_id": "vst_001",
+  "oldest_tree_id": "vst_001",
+  "city": "Varshets",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Varshets is a town about 22 kilometres west of Vratsa. It grew around its mineral baths and has a street of planes almost two kilometres long. The tree to walk to is the Sequoia of Varshets, a giant sequoia 3 metres round and 23 metres tall. On the state register it is about 125 years old. Bulgaria protects it as an ancient tree, under number 482.",
+  "meta_description": "The Sequoia of Varshets: 3 metres round and 23 metres tall, about 125 years old by the state register. In Varshets, Bulgaria.",
+  "question_meta": "The old tree of Varshets is the Sequoia of Varshets, 3 metres round and 23 metres tall.",
+  "question_answer": "The old tree of Varshets is the Sequoia of Varshets, a giant sequoia 3 metres round and 23 metres tall. Free to see from the pedestrian street.",
+  "question_context": "The Sequoia of Varshets is number 482 on the state register of ancient trees. It was put at 70 years old when it was protected, and the register has added the years since, which makes about 125 now. Its size on that register is 3 metres round and 23 metres tall. On the aerial photograph of September 2021 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Sequoia of Varshets?",
+      "a": "About 125 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 3 metres round and 23 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free to see from the pedestrian street."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vst_001",
+      "name": "The Sequoia of Varshets",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "age_estimate": "about 125 years, by the state register",
+      "age_min": 125,
+      "age_max": 125,
+      "age_basis": "source",
+      "girth_cm": 300,
+      "height_m": 23,
+      "location": {
+        "address": "Varshets, Bulgaria",
+        "latitude": 43.192896,
+        "longitude": 23.285284,
+        "neighbourhood": "Varshets"
+      },
+      "story": "Varshets is an old spa town, and its main street is lined with planes for almost two kilometres. The tree that rises above them is a giant sequoia from California, about 125 years old by the state register and three metres round.",
+      "how_to_recognise": "You can recognise it by the soft red bark and the pointed top above the street. It stands beside the pedestrian street in the centre.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=482"
+      },
+      "access": "Free to see from the pedestrian street.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 482, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of September 2021. Not struck off the state register when read on 2026-12-29. Register no. 482: put at 70 years when protected, 125 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=482",
+        "https://www.wikidata.org/wiki/Q106523930",
+        "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D1%88%D0%B5%D1%86"
+      ]
+    }
+  ]
+}
