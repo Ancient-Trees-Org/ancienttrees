@@ -1,0 +1,68 @@
+{
+  "hero_tree_id": "lgm_001",
+  "oldest_tree_id": "lgm_001",
+  "city": "Länghem",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak carries the name of the royal family of Vasa, and it stands on the land of Torpa, the childhood home of Katarina Stenbock, who became the third wife of King Gustav Vasa. When it was protected in 1959 it was about 30 metres tall and 6.1 metres round. By 2005 it was 6.87 metres round. It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops.",
+  "meta_description": "Vasaeken, Torpa: This oak carries the name of the royal family of Vasa, and it stands on the land of Torpa, the childhood home of Katarina Stenbock, who.",
+  "question_meta": "The remarkable tree we map in Länghem: Vasaeken, Torpa.",
+  "question_answer": "In Länghem we map Vasaeken, Torpa. pasture south of Djurgården, Torpa, Länghem, 6.87 metres round.",
+  "question_context": "Vasaeken was 6.87 metres round when it was measured in 2005. It has been a protected natural monument since 1959, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. The nearest other trees on our map are The Oak of Näsboholm in Ulricehamn, about 13 km away in a straight line, and Trogareds ek in Ulricehamn, about 18 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit Vasaeken?",
+      "a": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops."
+    },
+    {
+      "q": "How do you recognise Vasaeken?",
+      "a": "You can recognise it by the straight trunk, 6.87 metres round, that divides in two at eight metres. It stands in the pasture about 100 metres south of Djurgården."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "Vasaeken was 6.87 metres round when it was measured in 2005."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lgm_001",
+      "name": "Vasaeken, Torpa",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 687,
+      "location": {
+        "address": "pasture south of Djurgården, Torpa, Länghem",
+        "latitude": 57.634426,
+        "longitude": 13.253431,
+        "neighbourhood": "Torpa"
+      },
+      "story": "This oak carries the name of the royal family of Vasa, and it stands on the land of Torpa, the childhood home of Katarina Stenbock, who became the third wife of King Gustav Vasa. When it was protected in 1959 it was about 30 metres tall and 6.1 metres round. By 2005 it was 6.87 metres round.",
+      "how_to_recognise": "You can recognise it by the straight trunk, 6.87 metres round, that divides in two at eight metres. It stands in the pasture about 100 metres south of Djurgården.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip",
+        "https://geodata.naturvardsverket.se/handlingar/rest/dokument/1040878",
+        "https://en.wikipedia.org/wiki/Torpa_Castle"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2040236",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstO.183, Länsstyrelsen Västra Götaland tree inventory",
+      "verify_notes": "Register LstO.183, 687 cm, last visit 2005-03-29. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A single wide crown with its shadow stands about 6 m east of the point. Protection decision of 25 April 1959 read. No source says why it has the name. No dated sign of life after 2005 found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

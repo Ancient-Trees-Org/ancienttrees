@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "ush_001",
+  "oldest_tree_id": "ush_001",
+  "city": "Urshult",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Three heavy stems grow out of the trunk of this oak, which is 6.9 metres round. It has been protected since 1959 and stands between the main road and the footpath, at the edge of the village. Free, beside the footpath along road 120. You can recognise it by its three heavy stems on one trunk, 6.9 metres round. It stands beside the footpath along road 120.",
+  "meta_description": "The Oak of Urshult: Three heavy stems grow out of the trunk of this oak, which is 6.9 metres.",
+  "question_meta": "The remarkable tree we map in Urshult: The Oak of Urshult.",
+  "question_answer": "In Urshult we map The Oak of Urshult. road 120, Urshult, 6.90 metres round.",
+  "question_context": "The Oak of Urshult was 6.90 metres round when it was measured in 2009. It has been a protected natural monument since 1959, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. Free, beside the footpath along road 120. The nearest other trees on our map are Vesslarpsboken in Vesslarp, about 38 km away in a straight line, and Elleholmseken (The Oak of Elleholm) in Elleholm, about 41 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it.",
+  "faq": [
+    {
+      "q": "Can you visit The Oak of Urshult?",
+      "a": "Free, beside the footpath along road 120."
+    },
+    {
+      "q": "How do you recognise The Oak of Urshult?",
+      "a": "You can recognise it by its three heavy stems on one trunk, 6.9 metres round. It stands beside the footpath along road 120."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Oak of Urshult was 6.90 metres round when it was measured in 2009."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "ush_001",
+      "name": "The Oak of Urshult",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 690,
+      "location": {
+        "address": "road 120, Urshult",
+        "latitude": 56.529173,
+        "longitude": 14.797822,
+        "neighbourhood": "road 120"
+      },
+      "story": "Three heavy stems grow out of the trunk of this oak, which is 6.9 metres round. It has been protected since 1959 and stands between the main road and the footpath, at the edge of the village.",
+      "how_to_recognise": "You can recognise it by its three heavy stems on one trunk, 6.9 metres round. It stands beside the footpath along road 120.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/e7b410db-ab55-442c-8b4f-fc3c5281b412",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2004932",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "Free, beside the footpath along road 120.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstG.12247, Länsstyrelsen Kronoberg tree inventory",
+      "verify_notes": "Register LstG.12247, 690 cm, last visit 2009-06-09. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Full green canopy at the point. Alive in 2009, no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
