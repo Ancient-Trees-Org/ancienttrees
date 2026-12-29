@@ -158,7 +158,7 @@ empty field is a correct answer.
 
 ## Titles in eight languages
 
-Each tree you write also gets its title in nl, de, fr, es, it, pt, ja and ko (Hidde, 2026-12-14; Korean 2026-12-24): our titles are descriptions, so "The Oak of Baarn" is "De eik van Baarn" on a Dutch phone. Place, park and person names and a tree's own established name stay as they are. Write them into a file as {"nl": {"<id>": "..."}, ...} and run `python3 scripts/tree_titles.py --apply <file>`; `--todo` lists what is missing.
+Each tree you write also gets its title in nl, de, fr, es, it, pt, ja and ko (Hidde, 2026-12-14; Korean 2026-12-24): our titles are descriptions, so "The Oak of Baarn" is "De eik van Baarn" on a Dutch phone. Streets, parks, people and a tree's own established name keep their local spelling with its accents, but a city takes the language's own name (Lissabon) and Japanese and Korean write every name in their own script (Hidde, 2026-12-29). The Latin decides the tree word, never the English name; no "kampioens-" compounds, no "(nummer twee)". Write them into a file as {"nl": {"<id>": "..."}, ...} and run `python3 scripts/tree_titles.py --apply <file>`; `--todo` lists what is missing.
 
 ## Species names
 
