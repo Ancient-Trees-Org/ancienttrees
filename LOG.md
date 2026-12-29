@@ -9,6 +9,15 @@
 - **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
 - Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
 
+## 2026-12-29 session: Latvia, 80 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Latvia goes from 9 trees to 89: 77 in 31 new places and 3 more in Riga. From the national register of protected trees (CC0). The best: the Senči Oak of Kaive (10.5 metres round, the thickest tree in the Baltic states), Rieteklis's Juniper near Valmiera and Glück's Oaks in Alūksne (1685 and 1689).
+- **Sign of life**: the live register marks dead, fallen and cancelled trees, and none of the 80 is one of those. For all 80 the crown was looked at on an aerial photograph. Seven of those are from 2017 to 2019, two carry no date here (the Staiši Oak and the Fairytale Oak of Blome), the rest are from 2020 to 2025.
+- **Eight have a photograph**, all CC BY-SA 4.0 and looked at. The rest have none.
+- **Weak spots**: nobody has been on the spot. The register has no owner field, so access was read from roads, paths and tourist sites. 23 say in `access` that you see them from the road. Many have little story beyond their size.
+- **Not used**: daba.dziedava.lv, the Latvian great-tree database, has its own terms. We took nothing from it, and only left out trees it records as fallen.
+- Left lying, with the reason: data/leads/_latvia-register.json. The register still holds some 540 other trees of six metres or more.
+
 ## 2026-12-29 reader judge: one more Demo test upload turned away, nothing from readers
 
 - **No product change.** The only queued photograph (22467d6a, sent for the Totteridge Yew lon_001) was one more "Demo" upload from our own UI-test account. It came from the test phone's Amsterdam point, 358 km from the tree, and showed the same Japanese shrine camphor picture as before. Rejected `wrong_subject` through sightings_publish.py. Nothing went up and no mail went out.
