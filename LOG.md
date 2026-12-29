@@ -10,6 +10,15 @@
 - **Not looked at fully**: free photographs. Wikimedia refused most of the lookups, so that search still has to be done.
 - Left lying, with the reason: data/leads/_istria-register.json (35). Dedek, the oak of Maksimir in Zagreb, is on hold: it is reported fallen in May 2026.
 
+## 2026-12-29 session: our first trees in Colombia, 28 of them
+
+- **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.
+- **The best three**: the ceiba of Palmar, which the town was built around and made natural heritage in November 2026; the Guacarí of San Marcos, a banyan 75 metres wide that a man planted for his wife; and El Nogal in Bogotá, a walnut of more than 200 years that gave a neighbourhood its name.
+- **Bogotá comes from the botanical garden's own register** (214 trees, CC BY 4.0, saved in data/registers/bogota-arbolado-patrimonial.json, no dots shown). It has heights and exact points, no girth and no age. More than half are palms, so we chose for height, story and place.
+- **One photograph**, the walking fig in Cali. Two more have an open licence and were too poor to use: the redwood of Sonsón (against the light) and the Guacarí (heavily filtered).
+- **Least certain**: the Tamarindo Histórico in Villa del Rosario (no recent sign of life beyond newspapers), the Caracolí (pin on the stream it stands by, not on the tree) and which cedar at the Quinta de Bolívar is the one Bolívar is said to have planted. All three are marked for checking.
+- **Left out, kept as leads**: the Palo del Ahorcado, the best story in Bogotá, burnt in February 2026 with no sign of life since April; trees inside ministries, clubs and housing blocks; the 420-year-old ceiba of San Fernando in Cali, whose exact place we could not find.
+
 ## 2026-12-29 session: Recife and its baobabs, 14 new trees in the north-east of Brazil
 
 - **In the app after the next deploy, no web pages**: ten trees in Recife, two in Ipojuca (near Porto de Galinhas), one in Olinda and one in Cabo de Santo Agostinho. Ten are baobabs.
@@ -33,6 +42,15 @@
 - **Live**: a reader's photograph of the path between the clipped yews of St Mary's, Painswick (pns_001), now the page's lead; the page had none. The photo check called it blurred (13 against 14), but at full size the yews, roof tiles and window are sharp and only the near yew is soft, on purpose, so it passed with `--allow blurry`. The reader was mailed yesterday about another photo, so this one waits in their weekly bundle. No pin moved: the coordinate was our own pin.
 - **Held**: one more "Demo" upload from our own UI-test account for the Totteridge Yew (a Japanese camphor, sent from Amsterdam), `wrong_tree`, no mail.
 - Nothing else waited: no copyright notices, reports, note checks, new notes, edits, feedback, tips or mailed photos. The 12 open leads in _sightings.json are all our own account's (`mine`) and stay leads. `reader_backlog.py --unjudged` empty at start and end.
+
+## 2026-12-29 session: the Haut-Rhin in Alsace, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in nine places, all new on the map: Colmar, Ribeauvillé, Kaysersberg, Munster, Guebwiller, Thann, Mulhouse, Altkirch and Ferrette. 40 come from the department's own survey of 137 remarkable trees, two (the tall sequoia of Ribeauvillé and the poplar of Thann) from other sources.
+- **The three best:** the lime of Bergheim, which the town says it planted in 1313; the sequoia in the forest of Ribeauvillé, planted for the birth of Napoleon III's son and 58.1 metres high in 2013; the Tafelbaum of Stetten, the oak the villagers came to fell and left standing.
+- **Sign of life**: about 100 register points were looked at on the French aerial photograph, which carries no date here. 21 pins say approximate, mostly in closed forest where one crown cannot be told from the next. For those the photograph shows forest, not the tree itself, and the survey is from 2006 to 2011.
+- **None has a photograph.** The two free ones we found carry an older licence we do not use.
+- **Weak spots**: nobody has been on the spot. The department's fact sheets are offline, so sizes are missing for a few trees. The age of 1313 at Bergheim is the town's word. The survey's 200 years for the sequoia of Orbey cannot be right and is left out.
+- Left lying, with the reason: data/leads/_haut-rhin-register.json.
 
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 

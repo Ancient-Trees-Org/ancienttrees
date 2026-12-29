@@ -1,17 +1,87 @@
 {
- "country": "Colombia",
- "note": "Famous trees Commons has a category for and we do not map. Found by scripts/famous_trees.py; each one already has photographs and usually coordinates, so the expensive half of a research pass is done. Not verified by us, not published.",
- "leads": [
-  {
-   "name": "Árboles notables de Cali",
-   "lat": null,
-   "lng": null,
-   "photos": [
-    "https://commons.wikimedia.org/wiki/File:Cali_m%C3%A1gica_38.jpg",
-    "https://commons.wikimedia.org/wiki/File:Cali_m%C3%A1gica_39.jpg",
-    "https://commons.wikimedia.org/wiki/File:Cali_m%C3%A1gica_40.jpg"
-   ],
-   "status": "lead"
-  }
- ]
+  "country": "Colombia",
+  "note": "Famous trees Commons has a category for and we do not map. Found by scripts/famous_trees.py; each one already has photographs and usually coordinates, so the expensive half of a research pass is done. Not verified by us, not published.",
+  "leads": [
+    {
+      "name": "Árboles notables de Cali",
+      "lat": null,
+      "lng": null,
+      "photos": [
+        "https://commons.wikimedia.org/wiki/File:Cali_m%C3%A1gica_38.jpg",
+        "https://commons.wikimedia.org/wiki/File:Cali_m%C3%A1gica_39.jpg",
+        "https://commons.wikimedia.org/wiki/File:Cali_m%C3%A1gica_40.jpg"
+      ],
+      "status": "lead"
+    },
+    {
+      "name": "Ceiba of San Fernando, Cali",
+      "lat": 3.43,
+      "lng": -76.543,
+      "status": "lead",
+      "reason": "About 420 years by the CVC, 240 by another source. In the garden of a restaurant in San Fernando Viejo, diagonal to the Carulla. Exact place not found."
+    },
+    {
+      "name": "Samán of Robles, Jamundí",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "reason": "2.19 m thick, about 120 years, one source (occidente.co), place unknown."
+    },
+    {
+      "name": "Ceiba of Bajo Aguacatal, Cali",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "reason": "Under treatment by the city, place not worked out."
+    },
+    {
+      "name": "Samán of San Pedro Alejandrino, Santa Marta",
+      "lat": 11.22768,
+      "lng": -74.17945,
+      "status": "lead",
+      "reason": "Same museum grounds as smr_001."
+    },
+    {
+      "name": "Ceiba of Calle 5B, Cali",
+      "lat": 3.42855,
+      "lng": -76.53937,
+      "status": "lead",
+      "reason": "Nothing written found about this one."
+    },
+    {
+      "name": "Romerones of Sonsón",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "reason": "Named beside the redwood, place not worked out."
+    },
+    {
+      "name": "Heritage trees of Antioquia towns (Heliconia, Salgar, Cocorná, Jericó)",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "reason": "El Colombiano, \"los árboles más valiosos de los municipios de Antioquia\"; read tree by tree."
+    },
+    {
+      "name": "Ceiba de la Libertad, Gigante",
+      "lat": null,
+      "lng": null,
+      "status": "dead",
+      "reason": "Fell in 2021."
+    },
+    {
+      "name": "Bonga de Corpamag, Santa Marta",
+      "lat": null,
+      "lng": null,
+      "status": "dead",
+      "reason": "Fell in May 2021."
+    },
+    {
+      "name": "Samán of Guacarí",
+      "lat": null,
+      "lng": null,
+      "status": "dead",
+      "reason": "Died in 1989."
+    }
+  ]
 }

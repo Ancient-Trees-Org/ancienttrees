@@ -1,0 +1,161 @@
+{
+  "city": "Cali",
+  "country": "Colombia",
+  "status": "needs_curation",
+  "intro": "Cali is a hot city at the foot of the Farallones mountains, and big trees give it its shade. The regional environment authority finished an inventory of 500 heritage trees here in 2026. The first tree on it is a ceiba of about 300 years in the middle strip of Calle 44. By the river stands a samán whose trunk is half buried, and behind the city hall grows a fig that is said to have walked.",
+  "meta_description": "Four old trees of Cali, from the half-buried samán of the museum La Tertulia to a ceiba of about 300 years in the middle of a road.",
+  "question_meta": "Four old trees of Cali, from the half-buried samán of the museum La Tertulia to a ceiba of about 300 years in the middle of a road.",
+  "question_answer": "The oldest tree in Cali on our map is the ceiba of La Flora, in the middle strip of Calle 44, put at about 300 years.",
+  "question_context": "The inventory of 500 heritage trees was made by the CVC, the environment authority of the Cauca valley, and handed to the city in June 2026. Ceibas and samanes are the big names on it. It lists 88 more ceibas, near the city hall, along Avenida Sexta, in the Parque de las Piedras and in the neighbourhood San Fernando, besides the one that opened the list.\n\nThe San Fernando ceiba is put at about 420 years and called the oldest in a Colombian city. It grows in the garden of a restaurant and we have not been able to place it exactly, so it is not on the map yet.\n\nAn earlier count by the city named 296 notable trees, among them 105 samanes, 95 ceibas, 10 earpod trees and 5 caracolíes. Samanes and ceibas are easy to tell apart. A samán has a wide, low crown of small leaflets that fold in the evening. A ceiba has a grey trunk with buttresses at its foot and stands bare for part of the year.",
+  "faq": [
+    {
+      "q": "What is a samán?",
+      "a": "The rain tree, Samanea saman, with a wide crown like an umbrella. It is the shade tree of the Cauca valley."
+    },
+    {
+      "q": "Can I visit the samán of La Tertulia without a museum ticket?",
+      "a": "Yes. It stands in the open garden by the river."
+    },
+    {
+      "q": "Where is the walking fig of Cali?",
+      "a": "Behind the city hall, the CAM, beside a path near the Cali river."
+    }
+  ],
+  "hero_tree_id": "cal_001",
+  "oldest_tree_id": "cal_003",
+  "trees": [
+    {
+      "id": "cal_001",
+      "name": "The Samán of La Tertulia",
+      "species": "Rain Tree (Samanea saman)",
+      "age_estimate": "more than 70 years",
+      "age_min": 70,
+      "age_max": null,
+      "age_basis": "source",
+      "location": {
+        "address": "Museo La Tertulia, Carrera 1, Cali, Colombia",
+        "latitude": 3.45039,
+        "longitude": -76.54548,
+        "neighbourhood": "El Peñón"
+      },
+      "story": "Half of this tree's trunk is underground. The ground of the museum La Tertulia was filled up with building rubble, and three metres of the samán disappeared below it. The tree is the only original thing left from the museum's beginnings. Workshops and exhibitions have been named after it.",
+      "how_to_recognise": "You can recognise it by the wide, spreading crown over the lawn. It stands in the garden of the museum La Tertulia.",
+      "verified_sources": [
+        "https://www.elpais.com.co/cultura/la-tertulia-67-anos-de-una-gran-aventura-l-de-cali-en-67-datos.html",
+        "https://www.elpais.com.co/cali-cop16/la-historia-fascinante-que-guardan-16-de-los-arboles-notables-que-adornan-a-santiago-de-cali-1529.html",
+        "https://www.elpais.com.co/cali/hay-296-gigantes-que-se-roban-las-miradas-en-le-mostramos-algunos.html"
+      ],
+      "access": "Free. In the open garden of the museum, by the Cali river.",
+      "location_precision": "confirmed",
+      "pin_source": "Visitors' GPS positions of 2024 and 2025 and the crown on the aerial photograph of April 2025.",
+      "verify_notes": "Photographed in leaf in 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "cal_002",
+      "name": "The Walking Fig of Cali",
+      "species": "Fig (Ficus sp.)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Behind the Centro Administrativo Municipal (CAM), Cali, Colombia",
+        "latitude": 3.45348,
+        "longitude": -76.53418,
+        "neighbourhood": "Centro"
+      },
+      "story": "They say in Cali that this fig got bored one day and started to walk. It left its own core behind, and each branch went its own way. What looks like a crowd of trunks is roots that came down from the branches and thickened.",
+      "how_to_recognise": "You can recognise it by the many root-trunks and the roots that spread over the bare ground. It stands beside the path, behind the city hall, the CAM.",
+      "verified_sources": [
+        "https://www.elpais.com.co/cali-cop16/la-historia-fascinante-que-guardan-16-de-los-arboles-notables-que-adornan-a-santiago-de-cali-1529.html"
+      ],
+      "access": "Free. In a public park.",
+      "location_precision": "confirmed",
+      "pin_source": "Two visitors' GPS positions of October 2024, 17 metres apart.",
+      "verify_notes": "El País calls it a caucho behind the CAM. One visitor named it Ficus microcarpa, not confirmed.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445744721/original.jpeg",
+        "license": "CC BY 4.0",
+        "attribution": "Tim Hirsch, via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/249363534",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 10,
+        "taken_month_basis": "the observation's date, 2024-10-26"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "cal_003",
+      "name": "The Ceiba of La Flora",
+      "species": "Kapok (Ceiba pentandra)",
+      "age_estimate": "about 300 years",
+      "age_min": 300,
+      "age_max": 350,
+      "age_basis": "source",
+      "location": {
+        "address": "Calle 44, La Flora, Cali, Colombia",
+        "latitude": 3.4831,
+        "longitude": -76.5233,
+        "neighbourhood": "La Flora"
+      },
+      "story": "This ceiba was here long before the street that now runs on both sides of it. When the valley's environment authority drew up its inventory of 500 heritage trees in Cali, it was the first tree to go on the list, at about 300 years old. After the explosion of 7 August 1956 people who had lost their homes were housed around it. The neighbourhood was founded in 1968.",
+      "how_to_recognise": "You can recognise it by the great spreading crown over both lanes. It stands in the middle strip of Calle 44, in the neighbourhood La Flora.",
+      "verified_sources": [
+        "https://www.elpais.com.co/cali/cvc-entrega-a-cali-inventario-de-500-arboles-patrimoniales-para-su-proteccion-rumbo-al-2036-0228.html",
+        "https://www.elpais.com.co/cali-cop16/la-historia-fascinante-que-guardan-16-de-los-arboles-notables-que-adornan-a-santiago-de-cali-1529.html"
+      ],
+      "access": "Free. In the middle strip of a busy road.",
+      "location_precision": "approximate",
+      "pin_source": "A large crown in the middle strip of Calle 44 on the aerial photograph.",
+      "verify_notes": "In the inventory of June 2026. El País gives 350 years.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    },
+    {
+      "id": "cal_004",
+      "name": "The Embracing Samán and Ceiba",
+      "species": "Rain Tree (Samanea saman)",
+      "age_estimate": "more than 80 years",
+      "age_min": 80,
+      "age_max": null,
+      "age_basis": "source",
+      "height_m": 20,
+      "location": {
+        "address": "Parque de la Hormiga, Calle 13C with Carrera 65B, Cali, Colombia",
+        "latitude": 3.39891,
+        "longitude": -76.53423,
+        "neighbourhood": "El Limonar"
+      },
+      "story": "A samán and a ceiba have grown into each other here for more than 80 years. The samán, over 20 metres tall, has wound its branches through the ceiba's. Every year the ceiba drops its leaves and the samán stays around it. Cali's environment department calls it a love story.",
+      "how_to_recognise": "You can recognise it by the two trunks close together with their branches grown through each other. They stand in the small wooded Parque de la Hormiga.",
+      "verified_sources": [
+        "https://www.elpais.com.co/cali/el-magico-abrazo-de-dos-arboles-centenarios-en-el-parque-de-la-hormiga-en-cali-2309.html",
+        "https://www.cali.gov.co/publicaciones/188964/historia-de-un-amor-centenario-en-el-corazon-de-la-comuna-17/"
+      ],
+      "access": "Free. In a public park.",
+      "location_precision": "approximate",
+      "pin_source": "The park, between Calles 13C and 13D and Carreras 65B and 65C.",
+      "verify_notes": "City and newspaper, September 2025.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

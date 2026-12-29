@@ -3498,6 +3498,36 @@
    "Anacardium"
   ]
  },
+ "Anacardium excelsum": {
+  "de": [
+   "Anacardium excelsum"
+  ],
+  "en": [
+   "Anacardium excelsum",
+   "Wild Cashew"
+  ],
+  "es": [
+   "Anacardium caracolii",
+   "Anacardium excelsum",
+   "Anacardium rhinocarpus",
+   "Espave",
+   "Espavé",
+   "Mijao",
+   "Rhinocarpus excelsa"
+  ],
+  "fr": [
+   "Anacardium excelsum"
+  ],
+  "it": [
+   "Anacardium excelsum"
+  ],
+  "nl": [
+   "Anacardium excelsum"
+  ],
+  "pt": [
+   "Anacardium excelsum"
+  ]
+ },
  "Anacardium occidentale": {
   "nl": [
    "Acajouboom",
@@ -7302,6 +7332,20 @@
   ]
  },
  "Carpinus laxiflora,": {},
+ "Carpinus turczaninovii": {
+  "de": [
+   "Turczaninows Hainbuche"
+  ],
+  "ko": [
+   "소사나무"
+  ],
+  "en": [
+   "Korean hornbeam",
+   "Turczaninow hornbeam",
+   "Turczaninow's Hornbeam",
+   "Turczaninow's hornbeam"
+  ]
+ },
  "Carya": {
   "en": [
    "Carya",
@@ -8376,6 +8420,30 @@
   ],
   "pt": [
    "Cedrela"
+  ]
+ },
+ "Cedrela montana": {
+  "de": [
+   "Cedrela montana"
+  ],
+  "en": [
+   "Cedrela montana"
+  ],
+  "es": [
+   "Cedrela bogotensis",
+   "Cedrela montana"
+  ],
+  "fr": [
+   "Cedrela montana"
+  ],
+  "it": [
+   "Cedrela montana"
+  ],
+  "nl": [
+   "Cedrela montana"
+  ],
+  "pt": [
+   "Cedrela montana"
   ]
  },
  "Cedrela odorata": {
@@ -9534,6 +9602,69 @@
    "Cercocarpus montanus"
   ]
  },
+ "Ceroxylon": {
+  "de": [
+   "Ceroxylon"
+  ],
+  "en": [
+   "Ceroxylon",
+   "ceroxylon palm"
+  ],
+  "es": [
+   "Beethovenia",
+   "Ceroxylon",
+   "Klopstockia"
+  ],
+  "fr": [
+   "Ceroxylon"
+  ],
+  "it": [
+   "Ceroxylon"
+  ],
+  "nl": [
+   "Ceroxylon"
+  ],
+  "pt": [
+   "Ceroxylon"
+  ]
+ },
+ "Ceroxylon quindiuense": {
+  "de": [
+   "Ceroxylon quindiuense",
+   "Quindio-Wachspalme",
+   "Quindiu-Wachspalme"
+  ],
+  "en": [
+   "Ceroxylon quindiuense",
+   "Quindio wax palm",
+   "Wax palm"
+  ],
+  "es": [
+   "Ceroxylon floccosum",
+   "Ceroxylon quindiuense",
+   "Klopstockia quindiuensis",
+   "Palma de cera",
+   "Palma de cera del Quindío",
+   "Palma de cera del quindio"
+  ],
+  "fr": [
+   "Ceroxylon quindiuense",
+   "Palmier à cire du Quindío"
+  ],
+  "it": [
+   "Ceroxylon quindiuense"
+  ],
+  "ja": [
+   "キンディオワックスヤシ",
+   "ケロクシロン・クインディウエンセ"
+  ],
+  "nl": [
+   "Ceroxylon quindiuense"
+  ],
+  "pt": [
+   "Ceroxylon quindiuense"
+  ]
+ },
  "Chamaecyparis": {
   "en": [
    "Chamaecyparis",
@@ -10643,6 +10774,35 @@
  },
  "Citrus sinensis": {},
  "Citrus tachibana": {},
+ "Citrus trifoliata": {
+  "ja": [
+   "カラタチ"
+  ],
+  "de": [
+   "Citrus trifoliata"
+  ],
+  "en": [
+   "Citrus trifoliata"
+  ],
+  "es": [
+   "Citrus trifoliata"
+  ],
+  "fr": [
+   "Citrus trifoliata"
+  ],
+  "it": [
+   "Citrus trifoliata"
+  ],
+  "ko": [
+   "탱자나무"
+  ],
+  "nl": [
+   "Citrus trifoliata"
+  ],
+  "pt": [
+   "Citrus trifoliata"
+  ]
+ },
  "Citrus × paradisi": {},
  "Citrus × sinensis": {
   "ko": [
@@ -13232,6 +13392,57 @@
    "Cupressus torulosa"
   ]
  },
+ "Cussonia": {
+  "fr": [
+   "Cussonia"
+  ],
+  "it": [
+   "Cussonia"
+  ],
+  "nl": [
+   "Cussonia"
+  ],
+  "pt": [
+   "Cussonia"
+  ],
+  "de": [
+   "Cussonia"
+  ],
+  "en": [
+   "Cussonia"
+  ],
+  "es": [
+   "Cussonia",
+   "Sphaerodendron"
+  ]
+ },
+ "Cussonia spicata": {
+  "de": [
+   "Cussonia spicata"
+  ],
+  "en": [
+   "Cabbage tree",
+   "Common cabbage tree",
+   "Cussonia spicata",
+   "Lowveld cabbage tree",
+   "Spiked cabbage tree"
+  ],
+  "es": [
+   "Cussonia spicata"
+  ],
+  "fr": [
+   "Cussonia spicata"
+  ],
+  "it": [
+   "Cussonia spicata"
+  ],
+  "nl": [
+   "Cussonia spicata"
+  ],
+  "pt": [
+   "Cussonia spicata"
+  ]
+ },
  "Cycas": {
   "pt": [
    "Cicadácea",
@@ -15103,6 +15314,35 @@
    "Encephalartos altensteinii"
   ]
  },
+ "Encephalartos woodii": {
+  "de": [
+   "Encephalartos woodii"
+  ],
+  "en": [
+   "Encephalartos woodii",
+   "Wood's Cycad",
+   "Wood's cycad",
+   "Woodis cycad"
+  ],
+  "es": [
+   "Encephalartos woodii"
+  ],
+  "fr": [
+   "Encephalartos woodii"
+  ],
+  "it": [
+   "Encephalartos woodii"
+  ],
+  "nl": [
+   "Encephalartos woodii"
+  ],
+  "pt": [
+   "Encephalartos woodii"
+  ],
+  "ko": [
+   "우디소철"
+  ]
+ },
  "Enterolobium": {
   "en": [
    "Enterolobium",
@@ -15954,6 +16194,30 @@
   ],
   "pt": [
    "Eucalyptus diversicolor"
+  ]
+ },
+ "Eucalyptus fastigata": {
+  "de": [
+   "Eucalyptus fastigata"
+  ],
+  "en": [
+   "Eucalyptus fastigata",
+   "brown barrel"
+  ],
+  "es": [
+   "Eucalyptus fastigata"
+  ],
+  "fr": [
+   "Eucalyptus fastigata"
+  ],
+  "it": [
+   "Eucalyptus fastigata"
+  ],
+  "nl": [
+   "Eucalyptus fastigata"
+  ],
+  "pt": [
+   "Eucalyptus fastigata"
   ]
  },
  "Eucalyptus ficifolia": {
@@ -17277,6 +17541,29 @@
    "Ficus altissima"
   ]
  },
+ "Ficus annulata": {
+  "de": [
+   "Ficus annulata"
+  ],
+  "en": [
+   "Ficus annulata"
+  ],
+  "es": [
+   "Ficus annulata"
+  ],
+  "fr": [
+   "Ficus annulata"
+  ],
+  "it": [
+   "Ficus annulata"
+  ],
+  "nl": [
+   "Ficus annulata"
+  ],
+  "pt": [
+   "Ficus annulata"
+  ]
+ },
  "Ficus aurea": {
   "en": [
    "Ficus aurea",
@@ -17408,6 +17695,29 @@
    "벤자민고무나무"
   ]
  },
+ "Ficus burkei": {
+  "de": [
+   "Ficus burkei"
+  ],
+  "en": [
+   "Ficus burkei"
+  ],
+  "es": [
+   "Ficus burkei"
+  ],
+  "fr": [
+   "Ficus burkei"
+  ],
+  "it": [
+   "Ficus burkei"
+  ],
+  "nl": [
+   "Ficus burkei"
+  ],
+  "pt": [
+   "Ficus burkei"
+  ]
+ },
  "Ficus carica": {
   "en": [
    "Ficus carica",
@@ -17464,6 +17774,32 @@
   "ko": [
    "무화과",
    "무화과나무"
+  ]
+ },
+ "Ficus caulocarpa": {
+  "de": [
+   "Ficus caulocarpa"
+  ],
+  "en": [
+   "Ficus caulocarpa"
+  ],
+  "es": [
+   "Ficus caulocarpa"
+  ],
+  "fr": [
+   "Ficus caulocarpa"
+  ],
+  "it": [
+   "Ficus caulocarpa"
+  ],
+  "ja": [
+   "オオバアコウ"
+  ],
+  "nl": [
+   "Ficus caulocarpa"
+  ],
+  "pt": [
+   "Ficus caulocarpa"
   ]
  },
  "Ficus concinna": {
@@ -17742,6 +18078,52 @@
   ]
  },
  "Ficus nekbuda": {},
+ "Ficus nervosa": {
+  "de": [
+   "Ficus nervosa"
+  ],
+  "en": [
+   "Ficus nervosa"
+  ],
+  "es": [
+   "Ficus nervosa"
+  ],
+  "fr": [
+   "Ficus nervosa"
+  ],
+  "it": [
+   "Ficus nervosa"
+  ],
+  "nl": [
+   "Ficus nervosa"
+  ],
+  "pt": [
+   "Ficus nervosa"
+  ]
+ },
+ "Ficus pertusa": {
+  "de": [
+   "Ficus pertusa"
+  ],
+  "en": [
+   "Ficus pertusa"
+  ],
+  "es": [
+   "Ficus pertusa"
+  ],
+  "fr": [
+   "Ficus pertusa"
+  ],
+  "it": [
+   "Ficus pertusa"
+  ],
+  "nl": [
+   "Ficus pertusa"
+  ],
+  "pt": [
+   "Ficus pertusa"
+  ]
+ },
  "Ficus petiolaris": {
   "de": [
    "Ficus petiolaris"
@@ -17877,6 +18259,57 @@
    "Ficus rubiginosa"
   ]
  },
+ "Ficus salicifolia": {
+  "en": [
+   "Ficus (cordata) salicifolia",
+   "Ficus salicifolia",
+   "Wonderboom fig"
+  ],
+  "de": [
+   "Ficus salicifolia"
+  ],
+  "es": [
+   "Ficus salicifolia"
+  ],
+  "fr": [
+   "Ficus cordata salicifolia",
+   "Ficus salicifolia",
+   "Ficus teloukat"
+  ],
+  "it": [
+   "Ficus salicifolia"
+  ],
+  "pt": [
+   "Ficus salicifolia"
+  ],
+  "nl": [
+   "Ficus salicifolia",
+   "Wilgenbladige vijgenboom"
+  ]
+ },
+ "Ficus soatensis": {
+  "de": [
+   "Ficus soatensis"
+  ],
+  "en": [
+   "Ficus soatensis"
+  ],
+  "es": [
+   "Ficus soatensis"
+  ],
+  "fr": [
+   "Ficus soatensis"
+  ],
+  "it": [
+   "Ficus soatensis"
+  ],
+  "nl": [
+   "Ficus soatensis"
+  ],
+  "pt": [
+   "Ficus soatensis"
+  ]
+ },
  "Ficus superba": {
   "de": [
    "Ficus superba"
@@ -17956,6 +18389,29 @@
   "ko": [
    "돌무화과",
    "돌무화과나무"
+  ]
+ },
+ "Ficus tequendamae": {
+  "de": [
+   "Ficus tequendamae"
+  ],
+  "en": [
+   "Ficus tequendamae"
+  ],
+  "es": [
+   "Ficus tequendamae"
+  ],
+  "fr": [
+   "Ficus tequendamae"
+  ],
+  "it": [
+   "Ficus tequendamae"
+  ],
+  "nl": [
+   "Ficus tequendamae"
+  ],
+  "pt": [
+   "Ficus tequendamae"
   ]
  },
  "Ficus triangularis": {
@@ -18456,6 +18912,35 @@
   ],
   "de": [
    "Schmalblättrige Esche"
+  ]
+ },
+ "Fraxinus chinensis": {
+  "de": [
+   "Fraxinus chinensis"
+  ],
+  "en": [
+   "Chinese ash",
+   "Fraxinus chinensis"
+  ],
+  "es": [
+   "Fraxinus chinensis"
+  ],
+  "fr": [
+   "Fraxinus chinensis"
+  ],
+  "it": [
+   "Fraxinus chinensis"
+  ],
+  "ja": [
+   "コウリョウトネリコ"
+  ],
+  "nl": [
+   "Fraxinus chinensis"
+  ],
+  "pt": [
+   "Fraxinus chinensis",
+   "freixo-da-china",
+   "freixo-invernal"
   ]
  },
  "Fraxinus excelsior": {
@@ -20614,6 +21099,43 @@
    "azevinho"
   ]
  },
+ "Ilex cornuta": {
+  "de": [
+   "Chinesische Stechpalme",
+   "Ilex cornuta"
+  ],
+  "en": [
+   "Chinese holly",
+   "Horned Holly",
+   "Ilex cornuta",
+   "horned holly"
+  ],
+  "es": [
+   "Ilex cornuta"
+  ],
+  "fr": [
+   "Ilex cornuta"
+  ],
+  "it": [
+   "Ilex cornuta"
+  ],
+  "ja": [
+   "シナヒイラギ",
+   "チャイニーズホーリー",
+   "ヒイラギモチ",
+   "ヒイラギモドキ",
+   "ヤバネヒイラギモチ"
+  ],
+  "ko": [
+   "호랑가시나무"
+  ],
+  "nl": [
+   "Ilex cornuta"
+  ],
+  "pt": [
+   "Ilex cornuta"
+  ]
+ },
  "Ilex integra": {
   "en": [
    "Ilex integra",
@@ -21015,6 +21537,41 @@
    "백호두나무"
   ]
  },
+ "Juglans neotropica": {
+  "de": [
+   "Juglans neotropica"
+  ],
+  "en": [
+   "Andean walnut",
+   "Juglans neotropica"
+  ],
+  "es": [
+   "Cedro Grande",
+   "Cedro Negro",
+   "Cedro negro",
+   "Cedro nogal",
+   "Juglans andina",
+   "Juglans colombiensis",
+   "Juglans equatoriensis",
+   "Juglans granatensis",
+   "Juglans honorei",
+   "Juglans neotropica",
+   "Nogal",
+   "Nogal bogotano"
+  ],
+  "fr": [
+   "Juglans neotropica"
+  ],
+  "it": [
+   "Juglans neotropica"
+  ],
+  "nl": [
+   "Juglans neotropica"
+  ],
+  "pt": [
+   "Juglans neotropica"
+  ]
+ },
  "Juglans nigra": {
   "en": [
    "American black walnut",
@@ -21117,6 +21674,7 @@
    "호두나무"
   ]
  },
+ "Juglans × intermedia": {},
  "Juglians": {},
  "Juglians regia": {},
  "Juniperous": {},
@@ -24317,6 +24875,37 @@
    "Melaleuca armillaris"
   ]
  },
+ "Melaleuca cajuputi": {
+  "de": [
+   "Melaleuca cajuputi"
+  ],
+  "en": [
+   "Melaleuca cajeputi",
+   "Melaleuca cajuputi",
+   "cajeput",
+   "cajuput",
+   "white samet"
+  ],
+  "fr": [
+   "Cajeput",
+   "Melaleuca cajuputi"
+  ],
+  "es": [
+   "Melaleuca cajuputi"
+  ],
+  "it": [
+   "Melaleuca cajuputi"
+  ],
+  "ja": [
+   "カユプテ"
+  ],
+  "nl": [
+   "Melaleuca cajuputi"
+  ],
+  "pt": [
+   "Melaleuca cajuputi"
+  ]
+ },
  "Melaleuca linariifolia": {
   "de": [
    "Melaleuca linariifolia"
@@ -25974,6 +26563,34 @@
   ],
   "pt": [
    "Nothofagus cunninghamii"
+  ]
+ },
+ "Nothofagus fusca": {
+  "de": [
+   "Nothofagus fusca"
+  ],
+  "en": [
+   "Nothofagus fusca",
+   "red beech"
+  ],
+  "es": [
+   "Haya roja de Nueva Zelanda",
+   "Nothofagus fusca"
+  ],
+  "fr": [
+   "Nothofagus fusca"
+  ],
+  "it": [
+   "Nothofagus fusca"
+  ],
+  "ja": [
+   "アカナンキョクブナ"
+  ],
+  "nl": [
+   "Nothofagus fusca"
+  ],
+  "pt": [
+   "Nothofagus fusca"
   ]
  },
  "Nuytsia": {
@@ -35168,6 +35785,30 @@
    "Quercus hartwissiana"
   ]
  },
+ "Quercus humboldtii": {
+  "de": [
+   "Quercus humboldtii"
+  ],
+  "en": [
+   "Quercus humboldtii"
+  ],
+  "es": [
+   "Erythrobalanus humboldtii",
+   "Quercus humboldtii"
+  ],
+  "fr": [
+   "Quercus humboldtii"
+  ],
+  "it": [
+   "Quercus humboldtii"
+  ],
+  "nl": [
+   "Quercus humboldtii"
+  ],
+  "pt": [
+   "Quercus humboldtii"
+  ]
+ },
  "Quercus ilex": {
   "es": [
    "Alsina",
@@ -36495,6 +37136,60 @@
  "Quercus × turneri": {},
  "Quercus × viridis": {},
  "Quercus × warburgii": {},
+ "Retrophyllum": {
+  "de": [
+   "Retrophyllum"
+  ],
+  "en": [
+   "Retrophyllum"
+  ],
+  "es": [
+   "Retrophyllum"
+  ],
+  "fr": [
+   "Retrophyllum"
+  ],
+  "it": [
+   "Retrophyllum"
+  ],
+  "nl": [
+   "Retrophyllum"
+  ],
+  "pt": [
+   "Retrophyllum"
+  ]
+ },
+ "Retrophyllum rospigliosii": {
+  "de": [
+   "Retrophyllum rospigliosii"
+  ],
+  "en": [
+   "Retrophyllum rospigliosii"
+  ],
+  "es": [
+   "Diablo Fuerte",
+   "Pino Hayuelo",
+   "Pino Real",
+   "Pino Romero",
+   "Pino de Monte",
+   "Retrophyllum rospigliosii",
+   "Romerillo Fino",
+   "Romerillo Rojo",
+   "Saucecillo"
+  ],
+  "fr": [
+   "Retrophyllum rospigliosii"
+  ],
+  "it": [
+   "Retrophyllum rospigliosii"
+  ],
+  "nl": [
+   "Retrophyllum rospigliosii"
+  ],
+  "pt": [
+   "Retrophyllum rospigliosii"
+  ]
+ },
  "Rhamnus": {
   "de": [
    "Kreuzdorn",
@@ -38847,6 +39542,30 @@
   ],
   "nl": [
    "Sideroxylon foetidissimum"
+  ]
+ },
+ "Sideroxylon inerme": {
+  "en": [
+   "Sideroxylon inerme",
+   "white milkwood"
+  ],
+  "de": [
+   "Sideroxylon inerme"
+  ],
+  "es": [
+   "Sideroxylon inerme"
+  ],
+  "fr": [
+   "Sideroxylon inerme"
+  ],
+  "it": [
+   "Sideroxylon inerme"
+  ],
+  "nl": [
+   "Sideroxylon inerme"
+  ],
+  "pt": [
+   "Sideroxylon inerme"
   ]
  },
  "Sideroxylon lanuginosum": {

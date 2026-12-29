@@ -1,0 +1,210 @@
+{
+  "city": "Kaysersberg",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "From the vineyards at Kientzheim the valley of the Weiss climbs into the Vosges, and its big trees climb with it. At the bottom stands a squat lime of more than 400 years, next to a tank from the liberation. Higher up, Lapoutroie has a giant sequoia more than ten metres round, and Orbey has another beside the road and an old lime at a hamlet called Creux d'Argent. In the woods above Ammerschwihr a beech grows with its trunk twisted like a screw.",
+  "meta_description": "Old trees near Kaysersberg, Alsace: a lime of over 400 years at Kientzheim, a sequoia ten metres round at Lapoutroie and a beech twisted like a screw.",
+  "question_meta": "The oldest is the lime of Kientzheim, more than 400 years old and 5.85 metres round.",
+  "question_answer": "The oldest tree near Kaysersberg is the small-leaved lime of Kientzheim, just down the road. The county survey gives it more than 400 years, and it is 5.85 metres round.",
+  "question_context": "The sizes and ages come from the survey of remarkable trees of the Haut-Rhin, the southern half of Alsace, made between 2006 and 2011. We left one age out. The survey calls the sequoia of Orbey about 200 years old, and that cannot be right, because the first seeds of giant sequoias reached Europe in 1853. The sequoia of Lapoutroie was measured a second time by people who keep a list of the sequoias of France, and the two figures are close, 10.35 and 10.2 metres. Four of the five trees stand beside a road or a lane and take only a short stop. The lime at Creux d'Argent has a private house next to it, so look at it from the lane. The twisted beech is a few steps into the forest from the road to Labaroche, and its pin is approximate. The way to find it is to count about 400 metres from the golf course.",
+  "faq": [
+    {
+      "q": "How thick is the sequoia of Lapoutroie?",
+      "a": "10.35 metres round in the county survey, and 10.2 metres in a second measurement at chest height."
+    },
+    {
+      "q": "How old is the lime of Kientzheim?",
+      "a": "More than 400 years, by the county survey."
+    },
+    {
+      "q": "Can you see these trees without a long walk?",
+      "a": "Yes. All five stand on or close to a road."
+    }
+  ],
+  "hero_tree_id": "kay_002",
+  "trees": [
+    {
+      "id": "kay_001",
+      "name": "The Lime of Kientzheim",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "story": "Next to a Sherman tank, kept here as a monument to the liberation, stands a lime that was centuries old when the tank rolled in. It is 5.85 metres round and only about ten metres high, and the county survey gives it more than 400 years.",
+      "how_to_recognise": "You can recognise it by the short, thick trunk. It stands on the green beside the tank called Renard, at the edge of the village on the road to Kaysersberg.",
+      "access": "Free, on a green beside the road.",
+      "location": {
+        "address": "Kientzheim, France",
+        "latitude": 48.136188,
+        "longitude": 7.28226,
+        "neighbourhood": "Kientzheim"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 400,
+      "age_max": 500,
+      "age_estimate": "over 400 years",
+      "age_basis": "source",
+      "girth_cm": 585,
+      "height_m": 10.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 15",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "kay_002",
+      "name": "The Sequoia of Lapoutroie",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "Ten metres round and still young by the standards of its kind. The giant sequoia of Lapoutroie is one of the thickest in France, 10.35 metres in the county survey and 10.2 metres when it was measured again at chest height. The survey put its age at 120 to 140 years around 2011.",
+      "how_to_recognise": "You can recognise it by its huge red trunk. It stands on its own beside a gravel path, between the river Weiss and the D415.",
+      "access": "Free, on a green with paths below the main road.",
+      "location": {
+        "address": "Lapoutroie, France",
+        "latitude": 48.157433,
+        "longitude": 7.167025,
+        "neighbourhood": "Lapoutroie"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://www.sequoias.eu/Pages/Locations/Alsace/lapoutroie.htm"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 135,
+      "age_max": 155,
+      "age_estimate": "roughly 135 to 155 years",
+      "age_basis": "source",
+      "girth_cm": 1035,
+      "height_m": 35.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 12",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "kay_003",
+      "name": "The Sequoia of Orbey",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "The giant sequoia of Orbey is 7.4 metres round and 30 metres high, and it stands right at the edge of the road that climbs through the village.",
+      "how_to_recognise": "You can recognise it by the thick red trunk beside the parking places. It stands on the Rue du Faudé, on the left as you go up.",
+      "access": "Free to see from the street.",
+      "location": {
+        "address": "Orbey, France",
+        "latitude": 48.127084,
+        "longitude": 7.159415,
+        "neighbourhood": "Orbey"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 740,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 18",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "kay_004",
+      "name": "The Lime of Creux d'Argent",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "story": "At Creux d'Argent, the silver hollow, a lime has grown for about 300 years on the slope above Orbey. It is 4.5 metres round and 28 metres high, on a corner where the lane passes a single farmhouse.",
+      "how_to_recognise": "You can recognise it as the largest crown on the slope. It stands where the lane bends at the hamlet of Creux d'Argent.",
+      "access": "Free to see from the lane. The house beside it is a private home.",
+      "location": {
+        "address": "Orbey, France",
+        "latitude": 48.129216,
+        "longitude": 7.133305,
+        "neighbourhood": "Orbey"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": 320,
+      "age_estimate": "about 300 years",
+      "age_basis": "source",
+      "girth_cm": 450,
+      "height_m": 28.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 19",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "kay_005",
+      "name": "The Twisted Beech of Ammerschwihr",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "The trunk of this beech is twisted like a screw. It stands 15 metres from the road from Ammerschwihr up to Labaroche, 35 metres high and 4.1 metres round.",
+      "how_to_recognise": "You can recognise it by the twist in its trunk. It stands on the left of the D11 as you go up, about 400 metres past the golf course, above a clearing.",
+      "access": "Free, in the forest a few steps from the road.",
+      "location": {
+        "address": "Ammerschwihr, France",
+        "latitude": 48.121713,
+        "longitude": 7.228594,
+        "neighbourhood": "Ammerschwihr"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 410,
+      "height_m": 35.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 16",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ],
+  "oldest_tree_id": "kay_001"
+}

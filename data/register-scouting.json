@@ -1312,8 +1312,8 @@
   {
    "place": "Bogota",
    "country": "Colombia",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Botanical garden layer, CC BY 4.0, 214 trees with height, exact points, alive flag. More than half palms."
+   "status": "imported",
+   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". Botanical garden layer, CC BY 4.0, 214 trees with height, exact points, alive flag. More than half palms. IMPORTED 2026-12-29 as data/registers/bogota-arbolado-patrimonial.json; 14 trees published, app first; what was left out is in data/leads/bogota.json."
   },
   {
    "place": "Buenos Aires",
@@ -1366,8 +1366,8 @@
   {
    "place": "Haut-Rhin",
    "country": "France",
-   "status": "found",
-   "note": "CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "status": "imported",
+   "note": "IMPORTED 2026-12-29: 40 of the 137 published (42 trees with two from other sources), the rest with reasons in data/leads/_haut-rhin-register.json. CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Istria",

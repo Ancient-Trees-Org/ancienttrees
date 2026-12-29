@@ -1,0 +1,109 @@
+{
+  "country": "Colombia",
+  "note": "Left out of the first Bogotá pick, 2026-12-29. Source: the botanical garden's heritage-tree register (data/registers/bogota-arbolado-patrimonial.json).",
+  "leads": [
+    {
+      "name": "Palo del Ahorcado (Tree of Life), Ciudad Bolívar",
+      "lat": 4.56733,
+      "lng": -74.1735,
+      "status": "lead",
+      "reason": "The best story in the city. Set on fire on 11 February 2026, wounds called irreversible, last sign of life March or April 2026. Publish when a new sign of life turns up.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1410"
+    },
+    {
+      "name": "Walnut of the Palacio de San Carlos",
+      "lat": 4.5965,
+      "lng": -74.07491,
+      "status": "lead",
+      "reason": "Said to be planted by Bolívar; inside the foreign ministry, no public access shown.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1347"
+    },
+    {
+      "name": "Wax palm of the Palacio de San Carlos",
+      "lat": 4.59657,
+      "lng": -74.07492,
+      "status": "lead",
+      "reason": "31 m; inside the foreign ministry.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1348"
+    },
+    {
+      "name": "Cypress of the Observatorio Astronómico",
+      "lat": 4.59607,
+      "lng": -74.07764,
+      "status": "lead",
+      "reason": "Inside the presidential compound, access unclear.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1352"
+    },
+    {
+      "name": "Cedar of Bosque de Medina",
+      "lat": 4.70922,
+      "lng": -74.02848,
+      "status": "lead",
+      "reason": "27.3 m, the tallest cedar on the list; inside a residential complex.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1388"
+    },
+    {
+      "name": "Caucho sabanero, Carrera 7 No. 75-66",
+      "lat": 4.65852,
+      "lng": -74.05289,
+      "status": "lead",
+      "reason": "26 m; private garden, view from the street not checked.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1272"
+    },
+    {
+      "name": "Bunya of the Club del Comercio",
+      "lat": 4.64718,
+      "lng": -74.05994,
+      "status": "lead",
+      "reason": "24.8 m; private club.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1419"
+    },
+    {
+      "name": "Gernika oak, Quinta de Bolívar",
+      "lat": 4.60234,
+      "lng": -74.06272,
+      "status": "lead",
+      "reason": "Pedunculate oak of 3.5 m, young.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1451"
+    },
+    {
+      "name": "Peppertree of the Hacienda Santa Bárbara",
+      "lat": 4.69305,
+      "lng": -74.03316,
+      "status": "lead",
+      "reason": "Good place (a shopping centre in an old hacienda), ordinary size. Second round.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1256"
+    },
+    {
+      "name": "Olive of the Parque Nacional",
+      "lat": 4.6235,
+      "lng": -74.06495,
+      "status": "lead",
+      "reason": "12.7 m, unusual for the city. Second round.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1360"
+    },
+    {
+      "name": "Radiata pine",
+      "lat": 4.66466,
+      "lng": -74.04697,
+      "status": "lead",
+      "reason": "29.7 m. Second round.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1277"
+    },
+    {
+      "name": "Washingtonia palm",
+      "lat": 4.64003,
+      "lng": -74.06656,
+      "status": "lead",
+      "reason": "29.3 m. Second round.",
+      "source": "https://geoportal.jbb.gov.co/agc/rest/services/IDECA/arbolpatrimonial/FeatureServer/0/1366"
+    },
+    {
+      "name": "Avenue of Canary palms, Calle 57",
+      "lat": null,
+      "lng": null,
+      "status": "lead",
+      "reason": "About 45 palms of the register: an avenue, not a tree."
+    }
+  ]
+}

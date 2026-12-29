@@ -1,0 +1,211 @@
+{
+  "city": "Mulhouse",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The old trees around Mulhouse stand in the towns and woods at its edge. Six planes fill the court of the Teutonic Knights' commandery at Rixheim, and another plane, once inside the brewery grounds of Lutterbach, now stands over a crossroads. The Nonnenbruch forest has the big oak of Pfastatt with its own information board. South and west of the city follow a chapel lime at Dietwiller and an oak named after Saint Louis, whose age is anybody's guess.",
+  "meta_description": "Old trees around Mulhouse, Alsace: six planes in the court of the commandery at Rixheim, the plane of Lutterbach and the oak of Saint Louis.",
+  "question_meta": "The plane of Lutterbach and the oak of Saint Louis at Heimsbrunn are both put at 250 years or more.",
+  "question_answer": "By the county survey the oldest are the plane of Lutterbach, more than 250 years, and the oak of Saint Louis at Heimsbrunn, 250 years. A popular list gives that oak 700 years, without saying why.",
+  "question_context": "The county survey was made between 2006 and 2011 and covers the Haut-Rhin, the southern half of Alsace. Its ages are estimates. For the oak of Saint Louis the sources are 450 years apart, and with a girth of 4.5 metres the lower figure looks more likely to us. The planes of Rixheim have the best papers. The town council put their age at more than 200 years when they received a national label in 2022. Those planes, the plane of Lutterbach and the lime of Dietwiller stand beside a street or in an open court, so you can visit them at any time. The two oaks are in public forest. The one at Pfastatt has a signposted track, and the one at Heimsbrunn stands about 300 metres into the wood across the road from a chapel. Both have approximate pins. The zoo of Mulhouse has a collection of old trees as well, behind its ticket office, and we have not added those yet.",
+  "faq": [
+    {
+      "q": "How old are the planes of Rixheim?",
+      "a": "More than 200 years, according to the town council. There are six of them."
+    },
+    {
+      "q": "Is the oak of Saint Louis really 700 years old?",
+      "a": "Probably not. The county survey gives it 250 years, and it is 4.5 metres round."
+    },
+    {
+      "q": "Which of these trees is easiest to reach from Mulhouse?",
+      "a": "The plane of Lutterbach, which stands on a crossroads in the middle of the town next door."
+    }
+  ],
+  "hero_tree_id": "mlh_001",
+  "trees": [
+    {
+      "id": "mlh_001",
+      "name": "The Planes of the Commandery at Rixheim",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "Six planes of more than 200 years fill the court of the old commandery of the Teutonic Knights in Rixheim. The building now holds the town hall and a museum of wallpaper, and in 2022 the six were awarded a national label for remarkable groups of trees.",
+      "how_to_recognise": "You can recognise them by the single closed crown they form together. They stand in the court, right behind the entrance gate.",
+      "access": "Free, in the court of the town hall.",
+      "location": {
+        "address": "Rixheim, France",
+        "latitude": 47.74426,
+        "longitude": 7.396951,
+        "neighbourhood": "Rixheim"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://rixheim.fr/wp-content/uploads/2022/07/Proces-Verbal-de-la-seance-du-31-mars-2022.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 250,
+      "age_estimate": "over 200 years",
+      "age_basis": "source",
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 89",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "mlh_002",
+      "name": "The Plane of Lutterbach",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "Surveyors used this plane as a fixed point for measuring the land. It once grew inside the grounds of the brewery of Lutterbach, and the crossroads around it came later. It is 5.3 metres round, and the county survey, which calls it the museum tree, gives it more than 250 years.",
+      "how_to_recognise": "You can recognise it by the great round crown over the crossroads. It stands on the corner of the Rue Aristide Briand.",
+      "access": "Free, beside the street.",
+      "location": {
+        "address": "Lutterbach, France",
+        "latitude": 47.759328,
+        "longitude": 7.27919,
+        "neighbourhood": "Lutterbach"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://fr.wikipedia.org/wiki/Lutterbach"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 250,
+      "age_max": 300,
+      "age_estimate": "over 250 years",
+      "age_basis": "source",
+      "girth_cm": 530,
+      "height_m": 20.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 83",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "mlh_003",
+      "name": "The Big Oak of Pfastatt",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "The big oak of Pfastatt has its own information board. It is more than 200 years old and stands in the Nonnenbruch, the forest north-west of Mulhouse.",
+      "how_to_recognise": "You can recognise it by the board that stands with it. It is about 500 metres down the last forest track on the left before Richwiller, coming from Lutterbach.",
+      "access": "Free, in a public forest, on a signposted track.",
+      "location": {
+        "address": "Pfastatt, France",
+        "latitude": 47.775784,
+        "longitude": 7.275689,
+        "neighbourhood": "Pfastatt"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://fr.wikipedia.org/wiki/Pfastatt"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 300,
+      "age_estimate": "over 200 years",
+      "age_basis": "source",
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 84",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "mlh_004",
+      "name": "The Oak of Saint Louis",
+      "species": "Sessile Oak (Quercus petraea)",
+      "story": "Nobody agrees on the age of the oak of Saint Louis. The county survey says 250 years, and a popular list says 700. It is 4.5 metres round and 35 metres high, in the wood opposite a small roadside chapel.",
+      "how_to_recognise": "You can recognise it by its height and its trunk, 4.5 metres round. It stands about 300 metres into the wood, across the D466 from the chapel.",
+      "access": "Free, in the forest beside the D466, about a kilometre before Heimsbrunn.",
+      "location": {
+        "address": "Heimsbrunn, France",
+        "latitude": 47.729416,
+        "longitude": 7.213952,
+        "neighbourhood": "Heimsbrunn"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://fr.wikipedia.org/wiki/Liste_des_arbres_remarquables_de_France"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 250,
+      "age_max": 700,
+      "age_estimate": "250 years or more",
+      "age_basis": "source",
+      "girth_cm": 450,
+      "height_m": 35.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 82",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "mlh_005",
+      "name": "The Chapel Lime of Dietwiller",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "story": "This lime of Dietwiller stands on a small mound of its own, against a fifteenth-century chapel. It is 27 metres high and 4.3 metres round, and it looks over the churchyard and the road to Schlierbach.",
+      "how_to_recognise": "You can recognise it by the mound it stands on. It is on the corner of the road, between the chapel and the Chemin de la Vieille Tour.",
+      "access": "Free, beside the road and the churchyard.",
+      "location": {
+        "address": "Dietwiller, France",
+        "latitude": 47.689863,
+        "longitude": 7.403579,
+        "neighbourhood": "Dietwiller"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 430,
+      "height_m": 27.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 91",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ]
+}
