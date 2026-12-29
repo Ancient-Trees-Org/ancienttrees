@@ -3930,6 +3930,7 @@ Own research opened in Canada on 2026-12-11 (Hidde: "ja open canada"). One verdi
 data.gov.tw/license, translated: agencies "license users to use the data without limit of purpose, time or territory", derivative products and services included, and the terms are "compatible with Creative Commons Attribution 4.0 International". Name the source.
 
 - **Taipei**, data.gov.tw/dataset/121274: 3,874 trees with species, girth, address and a point of four decimals (about 10 metres). Two girths are plainly broken (227 and 173 metres). Refreshed October 2026.
+- **New Taipei**, data.gov.tw/dataset/125615: 1,275 trees with species, girth, address and a surveyed point in TWD97 metres (convert it). Same licence. Some points match a single crown on the 2024 aerial photographs; in dense planting the trunk cannot be told apart, so check each one.
 - **Taoyuan**, data.gov.tw/dataset/26129: 595 trees with species, height, girth and a point. Refreshed December 2026.
 - Same licence, download did not answer on 2026-12-29: Hsinchu City (67542), Penghu (113048), Chiayi County (133889). Taichung and Kaohsiung have lists without points or taken offline.
 - Used for single trees on 2026-12-29 (tpe_005, tyn_001). Not imported: both are lists of protected trees, most of them ordinary street and park trees, so a girth cut comes first.

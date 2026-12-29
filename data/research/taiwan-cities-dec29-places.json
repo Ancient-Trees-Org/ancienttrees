@@ -1,0 +1,110 @@
+{
+  "taipei": {
+    "intro": "Taipei's oldest tree stands over a mass grave. The Great Camphor of Zhishan Rock, put at roughly 300 to 320 years, shelters six Japanese schoolteachers killed on the hill in 1895. The thickest are figs: 10.74 metres round in Muzha Park, 8.81 on the riverbank at Dadaocheng. Around National Taiwan University four trees make an easy walk, among them a council tree beside a president's grave and a garlic pear planted by mistake for a bodhi. A baobab bears fruit along the road in Guandu. All of them are free to see.",
+    "meta_description": "Taipei's remarkable trees: a 300-year camphor over an 1895 grave, giant figs on the riverbank and in Muzha, a fruiting baobab and a campus tree walk.",
+    "faq": [
+      {
+        "q": "What is the oldest tree in Taipei?",
+        "a": "The Great Camphor of Zhishan Rock, put at roughly 300 to 320 years. Sources disagree slightly and no girth has been published, so this page carries it as a range."
+      },
+      {
+        "q": "Where can I see several great trees on one walk?",
+        "a": "Around National Taiwan University. The Common Three Pines, the ginkgo of the Geology Building, the council tree of Fu Garden and the garlic pear of Wenzhou Park stand within about a kilometre of each other, near Gongguan metro station."
+      },
+      {
+        "q": "Did Chiang Kai-shek really plant a tree here?",
+        "a": "Yes. He and his vice president Chen Cheng planted a pair of junipers at the Confucius Temple by hand on Arbor Day, 12 March 1962, a recorded date rather than an estimate."
+      },
+      {
+        "q": "Are these trees free to visit?",
+        "a": "Yes. They stand in public parks, on streets, on a university campus and at temples, and no ticket is needed for any of them. The garlic pear is seen from the lane, over the power company's fence."
+      }
+    ]
+  },
+  "new-taipei": {
+    "city": "New Taipei",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "New Taipei wraps all the way around Taipei, from the hot springs of Wulai to the river mouth at Tamsui. On Tamsui's old customs wharf stands a banyan 15.4 metres round, the thickest tree in the city's register. In the hills of Xindian a fig with a shrine at its foot is said to be a thousand years old. In Wulai and Shenkeng the road simply goes around the tree.",
+    "meta_description": "New Taipei's remarkable trees: a banyan 15.4 metres round on Tamsui's customs wharf, a fig said to be 1,000 years old, and trees in the middle of the road.",
+    "question_meta": "New Taipei's great trees are the banyans of Tamsui's customs wharf, up to 15.4 metres round, and the temple keeper tree of Xindian.",
+    "question_answer": "The tree to see in New Taipei is the banyan of the Tamsui Customs Wharf, 15.4 metres round. In Xindian the temple keeper tree, a fig 7.95 metres round, is said to be 1,000 years old. In Wulai and Shenkeng a great tree stands in the middle of the road.",
+    "question_context": "The city keeps a register of more than a thousand precious trees, each with its measurements and an estimated age. Most of the thickest are banyans, and their girth needs a word of explanation. A banyan's aerial roots grow down and fuse into new trunks, so a tape goes around all of them together. That is how a tree of about 100 years on the Tamsui wharf reaches 15.4 metres.\n\nThe temple keeper tree is another kind of fig, and does it with far fewer roots. The register says 1,017 years, the post beside it a thousand, and nobody has explained either.",
+    "faq": [
+      {
+        "q": "What is the thickest tree in New Taipei?",
+        "a": "The banyan of the Tamsui Customs Wharf, 15.4 metres round in the city's register. The figure covers a mass of roots and trunks grown together."
+      },
+      {
+        "q": "Is there really a 1,000-year-old tree in Xindian?",
+        "a": "That is what the post at the temple keeper tree says, and the city's register gives 1,017 years. Neither says how the figure was found."
+      },
+      {
+        "q": "Which one is easiest to combine with an outing?",
+        "a": "The bishop wood of Shenkeng stands where the old street begins, and the fig of Wulai in the middle of the hot spring village."
+      }
+    ],
+    "oldest_tree_id": "ntp_002"
+  },
+  "taichung": {
+    "intro": "In Taichung a tower of 310 sold flats was cancelled in 2013 to save a tree. The Bishop Wood King stands near the city centre, 14.71 metres round, and people still bring their children to be adopted by it. On the coast a banyan hides a temple whose spirits refused to move, and the port road bends around a married couple. In Houli, to the north, a camphor 17.87 metres round grows over a temple that lends out money. All of them are free to visit.",
+    "meta_description": "Taichung's remarkable trees: the Bishop Wood King that stopped a tower block, a camphor 17.87 metres round in Houli and a banyan planted upside down.",
+    "question_meta": "The great trees of Taichung are the Zemin Camphor in Houli, 17.87 metres round, and the Bishop Wood King near the city centre, 14.71 metres.",
+    "question_answer": "The tree to see in the centre of Taichung is the Bishop Wood King, 14.71 metres round. The thickest is the Zemin Camphor in Houli, 17.87 metres round and at least 500 years old. In Shigang, the mango of Meizi measures 12.17 metres and stands a few minutes from the Dongfeng bicycle path. All the trees here are free to visit.",
+    "faq": [
+      {
+        "q": "Which great tree is closest to the city centre?",
+        "a": "The Bishop Wood King of Houlongzai, in a small park near Taiwan Boulevard, about half an hour on foot from Taichung station."
+      },
+      {
+        "q": "Which big trees can I reach by bicycle?",
+        "a": "The Meizi mango. It stands two or three minutes on foot from the Dongfeng Bicycle Green Way, at about the 5.7 km mark in the direction of Dongshi. The married banyans of Taichung Port stand beside the port's cycle path."
+      },
+      {
+        "q": "How old is the Zemin Camphor?",
+        "a": "Nobody knows exactly. A diseased stem that was cut off showed at least 500 rings, and local people say 1,000 years."
+      }
+    ]
+  },
+  "tainan": {
+    "intro": "In Tainan the trees took over. In Anping, banyans moved into an abandoned warehouse and became its roof. In Annan one sapling has spread into something close to a hectare of forest. Closer to the station, Tainan Park keeps a bodhi planted in 1901, held to be the oldest in Taiwan, and a Madras thorn covered in knots. On the university lawn stands a neat banyan dome planted by Crown Prince Hirohito of Japan in 1923.",
+    "meta_description": "Tainan's remarkable trees: the warehouse in Anping that banyans took over, one tree that became a forest, and the bodhi of 1901 in Tainan Park.",
+    "question_meta": "Tainan's great trees are the banyans of Anping Tree House, the one-tree forest of Shierdian and the bodhi of 1901 in Tainan Park.",
+    "question_answer": "Tainan's best known trees are the banyans of Anping Tree House, which grew through an abandoned warehouse. The banyan of Shierdian, in Annan District, was planted between 1821 and 1850 and now covers close to a hectare. In Tainan Park stands a bodhi planted in 1901. Only the tree house charges entry.",
+    "faq": [
+      {
+        "q": "Is the banyan forest really one tree?",
+        "a": "Yes. Villagers planted a single sapling between 1821 and 1850, and the trunks around it grew from its aerial roots."
+      },
+      {
+        "q": "Which trees can I walk to from Tainan station?",
+        "a": "The bodhi and the Madras thorn in Tainan Park, about ten minutes on foot, and the banyan on the lawn of National Cheng Kung University, on the other side of the railway."
+      },
+      {
+        "q": "Can visitors walk onto the campus?",
+        "a": "Yes. The Banyan Garden is an open lawn on the Kuang-Fu Campus, near Tainan railway station."
+      }
+    ]
+  },
+  "kaohsiung": {
+    "city": "Kaohsiung",
+    "country": "Taiwan",
+    "status": "needs_curation",
+    "intro": "In Kaohsiung people lie down in a tree. A retired tailor spent decades bending the aerial roots of a banyan in Central Park into chairs, and since a Korean actor ran past in 2025 it has carried his name. At Weiwuying the banyans of an old army camp gave the arts centre its shape. On the campus at Xizi Bay three more stand in front of a hall from 1935, and up the coast in Mituo a giant false kamani turns red in winter.",
+    "meta_description": "Kaohsiung's remarkable trees: the banyan a tailor turned into chairs, the banyans behind the arts centre at Weiwuying, and a giant false kamani.",
+    "question_meta": "Kaohsiung's best known tree is the Bo Gum Tree in Central Park, a banyan whose roots a retired tailor bent into chairs.",
+    "question_answer": "The tree to see in Kaohsiung is the Bo Gum Tree in Central Park, a banyan whose aerial roots a retired tailor trained into chairs. The banyans of Weiwuying inspired the arts centre beside them. All four are free to visit.",
+    "question_context": "An aerial root is soft and thin when it leaves the branch, and it only hardens once it reaches the ground. That is what Lin Ching-yi used in Central Park from the 1990s on, leading the roots into the soil through paper tubes. By 2013 some of them were more than ten centimetres thick, and in 2023, at 78, he said the first set of chairs was finished and the second under way.\n\nThe city keeps a list of more than 700 memorial trees. Typhoon Krathon damaged or felled 91 of them in October 2024.",
+    "faq": [
+      {
+        "q": "Why is it called the Bo Gum Tree?",
+        "a": "The Korean actor Park Bo-gum saw it on a morning run in August 2025 and showed his fans a photograph that afternoon. Before that people called it the recliner tree."
+      },
+      {
+        "q": "Which trees can I reach by metro?",
+        "a": "The Bo Gum Tree is at Central Park station and the banyans of Weiwuying at Weiwuying station."
+      }
+    ],
+    "oldest_tree_id": "khh_004"
+  }
+}

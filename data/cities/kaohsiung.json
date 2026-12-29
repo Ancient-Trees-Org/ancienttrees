@@ -1,0 +1,169 @@
+{
+  "city": "Kaohsiung",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "In Kaohsiung people lie down in a tree. A retired tailor spent decades bending the aerial roots of a banyan in Central Park into chairs, and since a Korean actor ran past in 2025 it has carried his name. At Weiwuying the banyans of an old army camp gave the arts centre its shape. On the campus at Xizi Bay three more stand in front of a hall from 1935, and up the coast in Mituo a giant false kamani turns red in winter.",
+  "meta_description": "Kaohsiung's remarkable trees: the banyan a tailor turned into chairs, the banyans behind the arts centre at Weiwuying, and a giant false kamani.",
+  "question_meta": "Kaohsiung's best known tree is the Bo Gum Tree in Central Park, a banyan whose roots a retired tailor bent into chairs.",
+  "question_answer": "The tree to see in Kaohsiung is the Bo Gum Tree in Central Park, a banyan whose aerial roots a retired tailor trained into chairs. The banyans of Weiwuying inspired the arts centre beside them. All four are free to visit.",
+  "question_context": "An aerial root is soft and thin when it leaves the branch, and it only hardens once it reaches the ground. That is what Lin Ching-yi used in Central Park from the 1990s on, leading the roots into the soil through paper tubes. By 2013 some of them were more than ten centimetres thick, and in 2023, at 78, he said the first set of chairs was finished and the second under way.\n\nThe city keeps a list of more than 700 memorial trees. Typhoon Krathon damaged or felled 91 of them in October 2024.",
+  "faq": [
+    {
+      "q": "Why is it called the Bo Gum Tree?",
+      "a": "The Korean actor Park Bo-gum saw it on a morning run in August 2025 and showed his fans a photograph that afternoon. Before that people called it the recliner tree."
+    },
+    {
+      "q": "Which trees can I reach by metro?",
+      "a": "The Bo Gum Tree is at Central Park station and the banyans of Weiwuying at Weiwuying station."
+    }
+  ],
+  "oldest_tree_id": "khh_004",
+  "hero_tree_id": "khh_001",
+  "trees": [
+    {
+      "id": "khh_001",
+      "name": "The Bo Gum Tree of Central Park",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Central Park, Zhongshan 1st Road, Qianjin District, Kaohsiung, Taiwan",
+        "latitude": 22.626185,
+        "longitude": 120.300145,
+        "neighbourhood": "Central Park, Qianjin"
+      },
+      "story": "A retired tailor made this tree into furniture. In the 1990s Lin Ching-yi began leading its aerial roots into the ground through paper tubes, bending them into V, U and L shapes, until people could lie back in them. His wife complained that he spent his days on that tree instead of working. The park's own foreman thought it had grown that way by itself. In August 2025 the Korean actor Park Bo-gum came past on a morning run and showed a photograph of it to his fans that afternoon, and it has carried his name since.",
+      "how_to_recognise": "You can recognise it by the ring of bent roots around the trunk, like a crowd of low chairs. It stands in the north-east of Central Park.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/朴寶劍樹",
+        "https://www.inaturalist.org/observations/197971604",
+        "https://commons.wikimedia.org/wiki/Category:Bogeom_Tree"
+      ],
+      "access": "Free. Open park at Central Park metro station.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348821410/original.jpeg",
+        "license": "CC0",
+        "attribution": "Via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/197971604",
+        "status": "approved",
+        "width": 2048,
+        "height": 1153,
+        "taken_month": 1
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Mapped by name in OpenStreetMap, matching the GPS positions of photographs taken at the tree in 2024 and 2026.",
+      "verify_notes": "Chinese Wikipedia with press references from 2013, 2023 and 2025. Photographs to May 2026.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "khh_002",
+      "name": "The Banyans of Weiwuying",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "not documented",
+      "location": {
+        "address": "Weiwuying Metropolitan Park, Fengshan District, Kaohsiung, Taiwan",
+        "latitude": 22.6187,
+        "longitude": 120.34136,
+        "neighbourhood": "Weiwuying, Fengshan"
+      },
+      "story": "The largest performing arts centre under one roof in the world was modelled on trees like these. The Dutch architect Francine Houben came to this former army camp and saw children and grown-ups playing and resting under its banyans. Her building next door has the same shape, one wide roof with open space beneath it, and the hall you walk through is called Banyan Plaza.",
+      "how_to_recognise": "You can recognise them by the broad dome of leaves over a paved path, several crowns grown into one, with roots hanging under it.",
+      "verified_sources": [
+        "https://www.taipeitimes.com/News/feat/archives/2018/10/18/2003702584",
+        "https://www.domusweb.it/en/architecture/2018/09/25/kaohsiung-mecanoos-huge-performing-arts-centre-is-inspired-by-banyan-trees.html",
+        "https://www.inaturalist.org/observations/149129650"
+      ],
+      "access": "Free. Open park beside the arts centre, at Weiwuying metro station.",
+      "photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256928129/original.jpeg",
+        "license": "CC0",
+        "attribution": "Via iNaturalist",
+        "attribution_url": "https://www.inaturalist.org/observations/149129650",
+        "status": "approved",
+        "width": 2048,
+        "height": 1536,
+        "taken_month": 2
+      },
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken on the path in February 2023, moved 27 metres to the crowns it shows on the aerial photograph (NLSC).",
+      "verify_notes": "The sources speak of the park's banyans, not of this group in particular.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    },
+    {
+      "id": "khh_003",
+      "name": "The Banyans of Xizi Bay",
+      "species": "Indian Laurel Fig (Ficus microcarpa)",
+      "age_estimate": "over 85 years",
+      "age_min": 85,
+      "location": {
+        "address": "Forecourt of the former Kaohsiung Tourism Hall, National Sun Yat-sen University, 70 Lianhai Road, Gushan District, Kaohsiung, Taiwan",
+        "latitude": 22.6275,
+        "longitude": 120.2648,
+        "neighbourhood": "Xizi Bay, Gushan"
+      },
+      "story": "Old photographs of a tourist hall gave these three banyans away. The hall was built in 1935 for the great Taiwan Exposition, and pictures taken between then and 1941 already show the trees in front of it. The bay became a closed military area and later a university campus, and buildings came and went around them. In November 2026 the city gave all three legal protection, which only 18 of its 734 listed trees have, and the paving around their roots was loosened.",
+      "how_to_recognise": "You can recognise them by the forecourt they share, in front of the low old hall called the Xizi Bay residence on the university campus, a few minutes from the beach.",
+      "verified_sources": [
+        "https://news.ltn.com.tw/news/life/breakingnews/5638652"
+      ],
+      "access": "Free. The campus is open to visitors.",
+      "location_precision": "approximate",
+      "pin_source": "Placed at the hall in OpenStreetMap; the three trunks were not told apart on the aerial photograph.",
+      "verify_notes": "Kaohsiung agriculture bureau, reported by Liberty Times: protected trees Gushan 002, 003 and 004.",
+      "location_site": {
+        "name": "Forecourt of the Xizi Bay residence",
+        "radius_m": 50
+      },
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "khh_004",
+      "name": "The False Kamani of Luodi Hill",
+      "species": "False Kamani (Terminalia catappa)",
+      "age_estimate": "over 100 years",
+      "age_min": 100,
+      "girth_cm": 471,
+      "location": {
+        "address": "Entrance of Luodishan Nature Park, Mituo District, Kaohsiung, Taiwan",
+        "latitude": 22.77133,
+        "longitude": 120.25338,
+        "neighbourhood": "Mituo"
+      },
+      "story": "One neighbour says he used to study under this tree with his schoolboy's shaved head, and the falling seeds kept him awake. It stands at the entrance of Luodi Hill, an army camp until 2006, and most visitors walk straight past it into the park. The trunk is more than 1.5 metres thick, and the village head thinks it may be the biggest of its kind in Taiwan. It is put at over 100 years, because the elders already called it old when he was a boy. In winter the whole crown turns red.",
+      "how_to_recognise": "You can recognise it by the wide umbrella crown right in front of the park entrance, and by the water pump that was built against the trunk and now touches it.",
+      "verified_sources": [
+        "https://n.yam.com/Article/20260726308186"
+      ],
+      "access": "Free. At the entrance of the nature park in Mituo, on the coast north of the city.",
+      "best_time": {
+        "months": [
+          12,
+          1
+        ],
+        "kind": "autumn colour",
+        "label": "midwinter, when the big leaves turn red"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "One broad crown, turning red, right at the park entrance on the 2024 aerial photograph (NLSC), with an observation of the species 12 metres away.",
+      "verify_notes": "One source, a local news report of July 2026: diameter over 1.5 m (girth about 4.7 m), about four storeys high, conservatively over 100 years by a botanist. Not on the city's list.",
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
