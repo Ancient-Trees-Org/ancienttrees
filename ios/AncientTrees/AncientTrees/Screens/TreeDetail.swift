@@ -2502,14 +2502,9 @@ struct TreeDetail: View {
                 Image(systemName: "checkmark.circle.fill").foregroundStyle(Brand.moss).accessibilityHidden(true)
                 Text("Saved in your trees. We're looking into it for the map.").foregroundStyle(Brand.ink)
                     .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity, alignment: .leading)
             }
                 .font(.subheadline)
-                // One element as wide as the page: .combine left the words' own box in the
-                // tree, and that ends where the line breaks (appfit TRAIL, 2026-12-29).
-                .accessibilityElement(children: .ignore)
-                .accessibilityLabel(Text("Saved in your trees. We're looking into it for the map."))
-                .accessibilityAddTraits(.isStaticText)
+                .accessibilityElement(children: .combine)
                 .accessibilityIdentifier("mine-awaits")
         }
         // After our look, when it did not go on the map: where it is and that

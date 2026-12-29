@@ -924,6 +924,14 @@ def ragged(el, els, W):
     """
     if el.type != "StaticText":
         return False
+    # WORDS BESIDE A SMALL ICON (2026-12-29): "Saved in your trees. We're looking
+    # into it for the map." behind its check mark. Nothing else starts where those
+    # words start, and they too end where the line breaks. The row itself, read as
+    # one element, begins with the icon.
+    for o in els:
+        if o.type == "Image" and o.w <= 24 and -4 <= o.y - el.y <= 12:
+            if 0 < el.x - o.right <= 12 or (o.parent is el and abs(o.x - el.x) <= SAME):
+                return True
     return any(o is not el and o.w > 0 and abs(o.x - el.x) <= SAME
                and o.type not in INVISIBLE for o in els)
 

@@ -44,6 +44,18 @@ def test_a_glyph_and_its_word_centred_together_are_not_a_drift():
     assert off, "a word off the middle of its button went unseen"
 
 
+def test_words_beside_an_icon_end_where_their_line_breaks():
+    # Your own tree's "Saved in your trees" behind its check mark (2026-12-29).
+    row = ("StaticText, 0x6, {{17.3, 470.0}, {333.7, 38.0}}, identifier: 'mine-awaits', label: 'Saved in your trees.'",
+           "  Image, 0x7, {{17.3, 471.7}, {15.0, 15.0}}, identifier: 'checkmark.circle.fill'",
+           "  StaticText, 0x8, {{40.7, 470.0}, {310.3, 38.0}}, label: 'Saved in your trees.'")
+    assert drift(*row) == []
+    # Without an icon the same box is a near miss, and a card beside one still is.
+    assert drift("StaticText, 0x8, {{40.7, 470.0}, {310.3, 38.0}}, label: 'Saved in your trees.'")
+    assert drift("Image, 0x7, {{17.3, 471.7}, {15.0, 15.0}}",
+                 "Button, 0x8, {{40.7, 470.0}, {310.3, 38.0}}, label: 'A card'")
+
+
 def test_a_wide_photo_cropped_by_its_card_is_not_a_drift():
     got = drift(
         "Button, 0x6, {{16.0, 470.0}, {343.0, 229.0}}, identifier: 'place-card'",
