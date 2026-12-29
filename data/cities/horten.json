@@ -115,7 +115,7 @@
       "location_precision": "approximate",
       "pin_source": {
         "kind": "official register coordinate",
-        "ref": "BN00122346, centre of the registered tree; crown seen on aerial imagery",
+        "ref": "BN00122346, centre of the registered tree; nearest crown on aerial imagery about 10 m north",
         "date": "2026-12-29"
       },
       "curation_status": "flagged",

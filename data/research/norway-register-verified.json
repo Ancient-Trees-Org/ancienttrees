@@ -151,7 +151,7 @@
   "location_precision": "approximate",
   "pin_source": {
    "kind": "official register coordinate",
-   "ref": "BN00122346, centre of the registered tree; crown seen on aerial imagery",
+   "ref": "BN00122346, centre of the registered tree; nearest crown on aerial imagery about 10 m north",
    "date": "2026-12-29"
   },
   "curation_status": "flagged",
@@ -242,7 +242,7 @@
   "location_precision": "approximate",
   "pin_source": {
    "kind": "official register coordinate",
-   "ref": "BN00104500, centre of the registered tree; crown seen on aerial imagery",
+   "ref": "BN00104500, centre of the registered tree; several crowns around it on aerial imagery",
    "date": "2026-12-29"
   },
   "curation_status": "flagged",
@@ -367,7 +367,7 @@
   "location_precision": "confirmed",
   "pin_source": {
    "kind": "official register coordinate",
-   "ref": "VV00002146, centre of the registered tree; crown seen on aerial imagery",
+   "ref": "VV00002146, centre of the registered tree; closed wood on aerial imagery",
    "date": "2026-12-29"
   },
   "curation_status": "flagged",
@@ -401,7 +401,7 @@
   "location_precision": "approximate",
   "pin_source": {
    "kind": "official register coordinate",
-   "ref": "BN00120030, centre of the registered tree; crown seen on aerial imagery",
+   "ref": "BN00120030, centre of the registered tree; crown on aerial imagery about 10 m north-east",
    "date": "2026-12-29"
   },
   "curation_status": "flagged",
@@ -527,7 +527,7 @@
   "location_precision": "confirmed",
   "pin_source": {
    "kind": "official register coordinate",
-   "ref": "BN00116524, centre of the registered tree; crown seen on aerial imagery",
+   "ref": "BN00116524, centre of the registered group; crowns seen on aerial imagery",
    "date": "2026-12-29"
   },
   "curation_status": "flagged",
@@ -588,7 +588,7 @@
   "location_precision": "confirmed",
   "pin_source": {
    "kind": "official register coordinate",
-   "ref": "VV00002111, centre of the registered tree; crown seen on aerial imagery",
+   "ref": "VV00002111, western of the register's three areas; two crowns there on aerial imagery",
    "date": "2026-12-29"
   },
   "curation_status": "flagged",
@@ -684,7 +684,7 @@
   "location_precision": "confirmed",
   "pin_source": {
    "kind": "official register coordinate",
-   "ref": "BN00080031, centre of the registered tree; crown seen on aerial imagery",
+   "ref": "BN00080031, centre of the registered tree; bare crown on aerial imagery, April 2025",
    "date": "2026-12-29"
   },
   "curation_status": "flagged",

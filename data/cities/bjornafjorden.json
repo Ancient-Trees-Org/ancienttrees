@@ -44,7 +44,7 @@
       "location_precision": "confirmed",
       "pin_source": {
         "kind": "official register coordinate",
-        "ref": "VV00002146, centre of the registered tree; crown seen on aerial imagery",
+        "ref": "VV00002146, centre of the registered tree; closed wood on aerial imagery",
         "date": "2026-12-29"
       },
       "curation_status": "flagged",
