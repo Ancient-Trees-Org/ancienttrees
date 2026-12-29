@@ -1,12 +1,10 @@
 # LOG
 
-## 2026-12-29 session: Ballarat and Learmonth in Australia, 21 new trees in the app
+## 2026-12-29 reader judge: the Painswick yews have their first photograph
 
-- **In the app after the next deploy, no web pages.** Two new places: Ballarat with 17 trees (Buninyong and Mount Helen included) and Learmonth with 4. Out of the city's register of 150 rows. The best: the Corroboree Tree that a street in Buninyong goes around, the elm W. G. Grace is said to have planted in 1874, and the oak in Buninyong that was saved with bark grafts after somebody cut it all the way around.
-- **Sign of life**: an aerial photograph of December 2024 for nearly all. The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
-- **One has a photograph** (the blue gum of Scott Parade, public domain, looked at).
-- **Weak spots**: two pins are approximate (the royal firs, the split carob). Nine trees rest on the register alone. The firs have no sign of life after the 2021 storm except dark crowns from the air.
-- **Held back** with the reason: 16 leads in data/leads/ballarat.json, first the Exeter elm, which looks grey from the air.
+- **Live**: a reader's photograph of the path between the clipped yews of St Mary's, Painswick (pns_001), now the page's lead; the page had none. The photo check called it blurred (13 against 14), but at full size the yews, roof tiles and window are sharp and only the near yew is soft, on purpose, so it passed with `--allow blurry`. The reader was mailed yesterday about another photo, so this one waits in their weekly bundle. No pin moved: the coordinate was our own pin.
+- **Held**: one more "Demo" upload from our own UI-test account for the Totteridge Yew (a Japanese camphor, sent from Amsterdam), `wrong_tree`, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, new notes, edits, feedback, tips or mailed photos. The 12 open leads in _sightings.json are all our own account's (`mine`) and stay leads. `reader_backlog.py --unjudged` empty at start and end.
 
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
@@ -90,6 +88,15 @@
 - **First photographs**: the Roadside Banyan of Garden Road (hkg_016, taken through a vehicle window, sharp enough) and the Cork Oak of the Orangery (rom_004). Both trees had none.
 - No copyright notices, reports, note checks, readers' edits, new notes or feedback were waiting. reader_backlog --unjudged empty at start and end.
 
+## 2026-12-29 session: 30 trees from the canton of Fribourg are in the app
+
+- **In the app after the next deploy, no web pages.** 30 trees in 18 places, all new places, out of the canton's list of 60 spectacular trees. Among them a silver fir 7.5 metres round that lost its tops to the storm Lothar, a lone yew with a bench under it, a tree that is half beech and half rowan, and an ash that once carried a goods lift.
+- **The canton's fact sheets are good**: every tree has a name, a size and usually a story, and all 60 were read. The texts and photographs are the canton's own and are not used.
+- **Five were left out because they look dead or doubtful** on the 2023 aerial photograph, the 44 metre oak of the Galm forest first of all.
+- **Pins**: 19 stand on the tree's own crown, 11 say approximate, mostly in dense wood. The elm at Treyvaux stands in a private farmyard, so its pin is on the public lane.
+- **Weak spots**: the newest sign of life is the aerial of 2023, and for the trees in dense wood that shows living forest, not the one tree. None has a photograph.
+- Left over, with reasons: 32 leads in data/leads/_fribourg-register.json.
+
 ## 2026-12-29 session: 33 Swedish trees in the app, out of the county registers
 
 - **33 new trees in Sweden, 51 to 84**, app first (Hidde, on the list: "Zet ze live"). None has a photograph yet, so none has a web page. Built with scripts/build_sweden_register_2026_12_29.py.
@@ -98,6 +105,14 @@
 - **Nine more after Hidde's question**: big trees in dense wood, first dropped because no aerial shows the trunk. A good location is enough is now a rule with a check (DECISIONS.md), so 33 went in and 40 stay leads.
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
 - About 300k tokens, some 9k per tree.
+
+## 2026-12-29 session: Ballarat and Learmonth in Australia, 21 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Two new places: Ballarat with 17 trees (Buninyong and Mount Helen included) and Learmonth with 4. Out of the city's register of 150 rows. The best: the Corroboree Tree that a street in Buninyong goes around, the elm W. G. Grace is said to have planted in 1874, and the oak in Buninyong that was saved with bark grafts after somebody cut it all the way around.
+- **Sign of life**: an aerial photograph of December 2024 for nearly all. The register still lists trees that a storm felled in October 2021; the great cottonwood by the fernery was one, and it is not in.
+- **One has a photograph** (the blue gum of Scott Parade, public domain, looked at).
+- **Weak spots**: two pins are approximate (the royal firs, the split carob). Nine trees rest on the register alone. The firs have no sign of life after the 2021 storm except dark crowns from the air.
+- **Held back** with the reason: 16 leads in data/leads/ballarat.json, first the Exeter elm, which looks grey from the air.
 
 ## 2026-12-29 session: Christchurch, Lyttelton, Akaroa and Hong Kong, 27 new trees in the app
 

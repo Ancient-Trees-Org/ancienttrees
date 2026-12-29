@@ -1,0 +1,135 @@
+{
+  "city": "Bas-Intyamon",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Bas-Intyamon is a municipality in the upper Sarine valley, south of Gruyères. Its old sycamores stand high in the summer pastures. Le Jardinier, about 6.9 metres round, is the thickest sycamore on the canton's list. La Corne Blanche stands a short walk away, with two limbs like the horns of a rhinoceros. The third, L'Ange Gardien, keeps watch over the lonely valley of the Motélon.",
+  "meta_description": "Three giant sycamores in the mountain pastures of Bas-Intyamon, one of them nearly seven metres round.",
+  "question_meta": "Three giant sycamores in the mountain pastures of Bas-Intyamon, one of them nearly seven metres round.",
+  "question_answer": "The trees to see in Bas-Intyamon are its sycamores. Le Jardinier at La Chia is about 6.9 metres round, La Corne Blanche close by about 5.5 and L'Ange Gardien in the Motélon valley about 4.9.",
+  "question_context": "Le Jardinier and La Corne Blanche are about 300 metres apart in a straight line with a stream between them, so they make one outing. L'Ange Gardien stands in another valley. All three grow in open summer pasture where cows graze.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "Which one is the biggest?",
+      "a": "Le Jardinier, about 6.9 metres round and 28 metres high."
+    },
+    {
+      "q": "When can you go?",
+      "a": "In the snow-free months. The trees stand between 1,250 and 1,360 metres."
+    }
+  ],
+  "hero_tree_id": "bif_001",
+  "oldest_tree_id": "bif_001",
+  "trees": [
+    {
+      "id": "bif_001",
+      "name": "Le Jardinier, the Sycamore of La Chia",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 690,
+      "height_m": 28,
+      "location": {
+        "address": "La Chia, Bas-Intyamon, Switzerland",
+        "latitude": 46.543117,
+        "longitude": 7.051736,
+        "neighbourhood": "La Chia"
+      },
+      "story": "On an aerial photograph from 1943 this sycamore already looks bigger than every tree around it. It is about 6.9 metres round now and 28 metres high, and stands alone in the pasture of La Chia. So many kinds of plants grow on its broad base that the canton of Fribourg named it Le Jardinier, the gardener.",
+      "how_to_recognise": "You can recognise it by the size, a trunk more than two metres across, and by the small plants growing all over its base. It stands alone between the road and the farm track.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_jardinier_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_jardinier_FICHE_FR.pdf"
+      },
+      "access": "Free. In open mountain pasture close to the Bois des Combes road. There may be cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 53. Diameter 220 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point lies 16 m north of the only crown there; the pin is on that crown.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bif_002",
+      "name": "La Corne Blanche, the White Horn",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 550,
+      "height_m": 24,
+      "location": {
+        "address": "La Moille, Bas-Intyamon, Switzerland",
+        "latitude": 46.540754,
+        "longitude": 7.049786,
+        "neighbourhood": "La Moille"
+      },
+      "story": "Two of its main limbs curve up like the horns of a rhinoceros, and when the sun is on the bark it looks almost white. That is how this sycamore came to be called La Corne Blanche. It is about 5.5 metres round and stands at 1,286 metres. In May small white spring flowers carpet the ground around its flared foot. Le Jardinier, the biggest sycamore on the canton's list, stands across the stream.",
+      "how_to_recognise": "You can recognise it by the two limbs that curve up like horns and by the pale bark between the moss. It stands alone in the pasture below the track.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_corne_blanche_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/la_corne_blanche_FICHE_FR.pdf"
+      },
+      "access": "Free. In open mountain pasture about 30 metres from the farm track, some 100 metres from a marked footpath. There may be cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 46. Diameter 175 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Perce-neige on the sheet; at that height in May the species is not certain, so the story says small white spring flowers. 'Biggest on the list' = largest diameter among the list's sycamores, 220 cm.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "bif_003",
+      "name": "L'Ange Gardien of Le Vaju",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 485,
+      "height_m": 12,
+      "location": {
+        "address": "Le Vaju, valley of the Motélon, Bas-Intyamon, Switzerland",
+        "latitude": 46.568594,
+        "longitude": 7.148297,
+        "neighbourhood": "Valley of the Motélon"
+      },
+      "story": "This sycamore is about 4.9 metres round and only 12 metres high, a huge trunk under a small, wild crown. It stands on the pasture of Le Vaju at 1,358 metres and looks as if it is keeping watch, so the canton of Fribourg called it L'Ange Gardien, the guardian angel. From its foot you see the head of the Motélon valley and the ridge between the Dent de Brenleire and the Vanil de la Monse.",
+      "how_to_recognise": "You can recognise it by the proportions, a very thick trunk under a low, ragged crown. It stands alone just above the hairpin in the track.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ange_gardien_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_ange_gardien_FICHE_FR.pdf"
+      },
+      "access": "Free. In open mountain pasture about 15 metres from the marked footpath up the valley side. A mountain walk, and there may be cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 23. Diameter 155 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The crown is thinner on the 2023 aerial than in 2017, but in leaf.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

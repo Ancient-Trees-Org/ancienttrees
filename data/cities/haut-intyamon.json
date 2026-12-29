@@ -1,0 +1,209 @@
+{
+  "city": "Haut-Intyamon",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Haut-Intyamon is the upper end of the Sarine valley in the canton of Fribourg, with the villages of Albeuve, Lessoc, Montbovon and Neirivue. Five remarkable trees stand in its mountain pastures. Three are close together above the railway halt of Allières: a spruce with arms like a kraken, a mossy sycamore, and an ash that the road bends around. Two huge sycamores stand further north, one with a spruce growing in its crown.",
+  "meta_description": "Five giants in the pastures of Haut-Intyamon: the Kraken spruce, the ash of Orgevau and three great sycamores.",
+  "question_meta": "Five giants in the pastures of Haut-Intyamon: the Kraken spruce, the ash of Orgevau and three great sycamores.",
+  "question_answer": "The trees to see in Haut-Intyamon are the Kraken of Allières, a spruce with enormous limbs, and the ash and sycamore above it. Heimdall, a sycamore about 6.1 metres round, stands at Plan Maro.",
+  "question_context": "The three at Allières lie within about 400 metres of each other in a straight line, along the lane that climbs through the Parc aux Boeufs to Orgevau. The lowest stands at 1,107 metres and the highest at 1,250. Trains on the line between Montbovon and Montreux stop at Allières.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "Can you see several in one walk?",
+      "a": "Yes. The Kraken, the sycamore and the ash stand along one mountain lane above Allières station."
+    },
+    {
+      "q": "Which is the biggest?",
+      "a": "Heimdall, about 6.1 metres round and 25 metres high."
+    }
+  ],
+  "hero_tree_id": "haf_003",
+  "oldest_tree_id": "haf_001",
+  "trees": [
+    {
+      "id": "haf_001",
+      "name": "Heimdall, the Sycamore of Plan Maro",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 615,
+      "height_m": 25,
+      "location": {
+        "address": "Plan Maro, Haut-Intyamon, Switzerland",
+        "latitude": 46.532957,
+        "longitude": 7.02767,
+        "neighbourhood": "Plan Maro"
+      },
+      "story": "A spruce is growing in the middle of this sycamore's crown. The tree is about 6.1 metres round, covered in moss, and stands alone in the pasture of Plan Maro at 1,150 metres. The canton of Fribourg named it after Heimdall, the watchman of Norse myth who guards the way between the gods and people.",
+      "how_to_recognise": "You can recognise it by the small spruce growing out of the middle of the crown and by the moss on its very wide trunk.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/heimdall_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/heimdall_FICHE_FR.pdf"
+      },
+      "access": "Free. In open mountain pasture, about 100 metres above the marked footpath, with no path to the tree itself. There may be cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 44. Diameter 195 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Spruce in the crown: sheet updated 2020.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "haf_002",
+      "name": "Le Garde-Génisse, the Heifer Keeper",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 535,
+      "height_m": 28,
+      "location": {
+        "address": "Route des Prés, Les Prés d'Albeuve, 1669 Haut-Intyamon, Switzerland",
+        "latitude": 46.498042,
+        "longitude": 7.024235,
+        "neighbourhood": "Les Prés d'Albeuve"
+      },
+      "story": "The fence wire runs straight through the trunk of this sycamore, which has swallowed it over the years. The tree stands beside a chalet at the corner of two cow pastures below the Dent de Lys, with one limb held out as if to push the cows back. The canton of Fribourg calls it the heifer keeper. It is about 5.3 metres round, and its roots have grown over the rock beside it.",
+      "how_to_recognise": "You can recognise it by the fence wire that goes into the trunk and comes out the other side. It stands right against the chalet, with its roots over a rock.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_garde_genisse_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_garde_genisse_FICHE_FR.pdf"
+      },
+      "access": "Free to see from the Route des Prés, about 30 metres away. It stands beside a chalet in fenced pasture.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 39. Diameter 170 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Register point 11 m off the crown centre; pin on the crown.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "haf_003",
+      "name": "The Kraken of Allières",
+      "species": "Norway Spruce (Picea abies)",
+      "age_estimate": "not documented",
+      "girth_cm": 470,
+      "height_m": 27,
+      "location": {
+        "address": "Parc aux Boeufs, Allières, Haut-Intyamon, Switzerland",
+        "latitude": 46.474184,
+        "longitude": 7.009406,
+        "neighbourhood": "Allières"
+      },
+      "story": "The limbs of this spruce are so thick and so many that they wrap the trunk from all sides, like the arms of a sea monster. The canton of Fribourg calls it the Kraken. It is about 4.7 metres round and stands alone on a steep pasture above the railway halt of Allières. A small hawthorn grows at its foot.",
+      "how_to_recognise": "You can recognise it by the huge limbs that leave the trunk low down and curl upwards around it, and by the small hawthorn at its foot.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_kraken_d_allieres_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_kraken_d_allieres_FICHE_FR.pdf"
+      },
+      "access": "Free. In open mountain pasture about 30 metres from the lane, which is also a marked footpath. Allières station is about 500 metres off in a straight line and lower down. There may be cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 40. Diameter 150 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. ",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "haf_004",
+      "name": "The Sycamore of the Parc aux Boeufs",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "age_estimate": "not documented",
+      "girth_cm": 565,
+      "height_m": 22,
+      "location": {
+        "address": "Parc aux Boeufs, Allières, Haut-Intyamon, Switzerland",
+        "latitude": 46.475159,
+        "longitude": 7.008031,
+        "neighbourhood": "Allières"
+      },
+      "story": "This mossy sycamore and an ash higher up the same road are listed by the canton of Fribourg as a pair of watchmen. Their roots are so heavy that the canton says they look frozen on guard for ever. The sycamore is about 5.7 metres round. It stands behind an old barn at 1,180 metres, on the slope of the Vanil des Artses, and the Kraken spruce is 150 metres below it.",
+      "how_to_recognise": "You can recognise it by the thick, exposed roots and the moss. It stands against the upper side of the barn at the Parc aux Boeufs.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_1_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_1_FICHE_FR.pdf"
+      },
+      "access": "Free. In open mountain pasture beside a barn, about 40 metres from the lane. There may be cattle.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 41. Diameter 180 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The barn roof was partly open on the 2023 aerial. The sheet's name says Motélon, the place is Allières.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "haf_005",
+      "name": "The Ash of Orgevau",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 535,
+      "height_m": 29,
+      "location": {
+        "address": "Orgevau, Allières, Haut-Intyamon, Switzerland",
+        "latitude": 46.474939,
+        "longitude": 7.004764,
+        "neighbourhood": "Allières"
+      },
+      "story": "The mountain road to Orgevau makes its hairpin around this ash. It is about 5.3 metres round and 29 metres high, thick with moss, and looks out over the Villars mountains from 1,250 metres. Ash dieback has hit the species hard, but this one was in full leaf on the aerial photograph of 2023.",
+      "how_to_recognise": "You can recognise it by standing inside the hairpin bend itself, with the road on three sides. The leaves are feathered, with nine to fifteen leaflets.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_2_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/les_gues_de_montelon_2_FICHE_FR.pdf"
+      },
+      "access": "Free. At the hairpin on the road to Orgevau, which is also a marked footpath. Allières station is about 650 metres off in a straight line and some 250 metres lower.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 42. Diameter 170 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Massif des Villards on the sheet. Dieback: the sheet's species note.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
