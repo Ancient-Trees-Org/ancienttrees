@@ -13,6 +13,15 @@
 
 So absence from this file is not evidence something was never tried: `grep -ri "<place>" archive/` before concluding a hunt is new. Re-running an exhausted hunt is this project's most repeated waste.
 <!-- archive-index -->
+## 2026-12-29 session: the iPhone no longer downloads the whole catalogue at every start
+
+- **Every cold launch fetched all trees, walks, species and browse files again (about 16 MB before compression), even when nothing had changed.** iOS calls a launch "active" too, so the check meant for coming back to the app ran before the saved copy had been read, had no version to compare, and took everything. Seen in the simulator: two launches in a row on the live version, both files rewritten both times.
+- **Fixed in CatalogueStore:** a refresh waits for the saved copy first. Both checks stay, at launch and on coming back (Hidde, 2026-10-21). In the simulator an unchanged version leaves the files alone and an outdated copy is replaced within seconds.
+- It also closes a second fault from the same order: the saved copy could finish reading after the new one had arrived and put the old trees back on screen until the next check.
+- CatalogueRefreshTests: three tests, red before the fix, green after. All unit tests green on iOS 18.6 and 26.5.
+- Android read, not changed: it reads the saved copy before it asks, and skips the first return.
+- Reaches phones with the next iPhone version; nothing was archived or uploaded.
+
 ## 2026-12-29 reader judge: a cloth-wrapped fig in Bangkok and a field oak in Castelo Branco are live
 
 - **Live**: bangkok/bkk_007, The Cloth-Wrapped Fig of Talat Noi, a big fig whose trunk is bound in coloured cloth, beside the So Heng Tai mansion on a public lane. The reader's photograph leads and the pin is the photograph's own GPS fix. Species given as the genus. The reader's text with it was one line of their own followed by a bulleted explainer that reads as copied from a chatbot, so it stays off as a note (`left` in data/reader-text-notes.json).

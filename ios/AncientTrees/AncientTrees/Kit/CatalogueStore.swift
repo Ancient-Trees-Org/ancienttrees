@@ -47,8 +47,19 @@ public final class CatalogueStore {
     /// that no longer fits and must not touch the simulator's real one.
     private let downloads: URL?
 
-    public init(downloads: URL? = nil) {
+    /// How a feed is fetched: the network, or a test's own server.
+    private let fetchFeed: @Sendable (URL) async throws -> Data
+
+    public init(downloads: URL? = nil,
+                fetch: @escaping @Sendable (URL) async throws -> Data = CatalogueStore.fromTheNetwork) {
         self.downloads = downloads ?? Self.defaultDownloadDirectory
+        self.fetchFeed = fetch
+    }
+
+    public nonisolated static func fromTheNetwork(_ url: URL) async throws -> Data {
+        var r = URLRequest(url: url)
+        r.timeoutInterval = 30      // a hang costs more than a refusal
+        return try await Net.data(for: r).0
     }
 
     // MARK: - loading
@@ -78,7 +89,18 @@ public final class CatalogueStore {
     /// Everything that TOUCHES this object still happens on the main actor. The
     /// worker is a pure function of two file locations: it reads, it decodes,
     /// it hands back an answer, and this method is the only thing that assigns.
+    ///
+    /// ONCE, whoever asks first: refresh() waits for this same read.
     public func loadBundled() async {
+        if let loading { return await loading.value }
+        let read = Task { await readSavedCopy() }
+        loading = read
+        await read.value
+    }
+
+    @ObservationIgnored private var loading: Task<Void, Never>?
+
+    private func readSavedCopy() async {
         let dir = downloads
         let bundle = Self.bundleURLs
         switch await Task.detached(priority: .userInitiated, operation: {
@@ -160,9 +182,12 @@ public final class CatalogueStore {
         isRefreshing = true
         defer { isRefreshing = false }
 
-        let outcome = await Sync.check(localVersion: catalogue?.version) { url in
-            try await Net.data(from: url).0
-        }
+        // THE SAVED COPY FIRST (2026-12-29). iOS calls a launch "active" too, so
+        // the check on coming back ran before anything was read: no version to
+        // compare, and all sixteen megabytes were fetched at every cold launch.
+        await loadBundled()
+
+        let outcome = await Sync.check(localVersion: catalogue?.version, fetch: fetchFeed)
         guard case .updated = outcome else { return }
 
         // Rule 2: everything decodes before anything is written.
@@ -193,9 +218,7 @@ public final class CatalogueStore {
     }
 
     private func fetch(_ url: URL) async -> Data? {
-        var r = URLRequest(url: url)
-        r.timeoutInterval = 30      // a hang costs more than a refusal
-        return try? await Net.data(for: r).0
+        try? await fetchFeed(url)
     }
 
     // MARK: - disk
