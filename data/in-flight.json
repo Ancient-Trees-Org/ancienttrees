@@ -27,6 +27,13 @@
       "by": "session-8bd202d3",
       "claimed_at": "2026-12-29T14:02:22+00:00",
       "trees_at_claim": null
+    },
+    {
+      "target": "Bogota",
+      "kind": "verify",
+      "by": "session-bc04f3ee",
+      "claimed_at": "2026-12-29T14:10:18+00:00",
+      "trees_at_claim": null
     }
   ]
 }
