@@ -3676,6 +3676,24 @@
     "species": "Blackbutt"
    }
   },
+  "659ba007-67e2-4eb5-bb92-b432ea73b1f9": {
+   "seen_at": "2026-12-29T20:48:21",
+   "tree": "bournemouth/bmh_001",
+   "values": {
+    "age": "Unknown",
+    "girth_cm": null,
+    "lat": 50.72216,
+    "lng": -1.899922,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "Irish Yew",
+    "note": "c1c626e67ff2d052",
+    "species": "Irish Yew"
+   }
+  },
   "65e2af45-3f00-48f9-9926-93dea3e166ab": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "mcminnville/mcm_001",
@@ -8161,6 +8179,22 @@
     "name": "Nothofagus cunninghamii",
     "note": "17a6873ef41aed96",
     "species": "Nothofagus cunninghamii"
+   }
+  },
+  "d99942ee-2eb6-472d-9daa-634d3ccea1a9": {
+   "seen_at": "2026-12-29T20:48:21",
+   "tree": "bournemouth/bmh_002",
+   "values": {
+    "age": "Unknown",
+    "girth_cm": null,
+    "lat": 50.72216,
+    "lng": -1.899975,
+    "months": [
+     12
+    ],
+    "name": "Monkey Puzzle tree",
+    "note": "caed61c90b10272c",
+    "species": "Monkey Puzzle"
    }
   },
   "d9c08351-03d1-4b51-a6ec-972f08d308e8": {
