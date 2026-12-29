@@ -2550,6 +2550,17 @@
    "found_by": "hidde",
    "test": "AncientTreesTests/MapOnTheWayTests",
    "fixed_in": "4211e480e"
+  },
+  {
+   "id": "ESC-2026-12-29-a-notification-about-two-new-trees-opene",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "ios/AncientTrees/AncientTrees/Screens/Activity.swift",
+   "summary": "A notification about two new trees opened Activity, which had no row for either tree; tapped with Activity open it looked like nothing happened",
+   "first_seen": "2026-12-29",
+   "status": "open",
+   "found_by": "reader",
+   "test": "ActivityWalk.testANewTreeHasItsRowAndOpens (iOS), PushWalk.several_new_trees_open_the_list_of_them (Android), test_push_send test_two_trees_open_the_list_of_them"
   }
  ]
 }

@@ -35,7 +35,7 @@ class PushService : FirebaseMessagingService() {
             val topic = Push.Topic.of(kind)
             context.getSystemService(NotificationManager::class.java).createNotificationChannel(
                 NotificationChannel(topic.id, context.getString(topic.title), NotificationManager.IMPORTANCE_DEFAULT))
-            val link = data["link"] ?: "/activity"
+            val link = Push.link(data)
             // Its own per link, so a second notification never takes the first one's way.
             val id = (kind.column + link).hashCode()
             val open = Intent(context, MainActivity::class.java)
