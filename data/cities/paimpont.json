@@ -1,0 +1,100 @@
+{
+  "city": "Paimpont",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The forest of Paimpont, which many people know as Brocéliande, has a famous oak that takes a short walk to reach. The Chêne des Hindrés is 5 metres round, and a wooden terrace keeps visitors off its roots. On the way back to Rennes, the village of Le Verger has a square named after its yew. The tree is still there in the middle of it, with a crown wider than it is high.",
+  "meta_description": "Old trees around Paimpont in the forest of Brocéliande: the Chêne des Hindrés, 800 metres from the car park, and the yew of Le Verger.",
+  "question_meta": "The oldest is the Chêne des Hindrés in the forest of Paimpont. Local guides make it 400 to 500 years old, and it has not been dated.",
+  "question_answer": "The Chêne des Hindrés is the oldest tree we know in the forest around Paimpont on this page. One local guide gives it about 400 years and the tourist office about 500. Both are estimates.",
+  "question_context": "The walk to the Chêne des Hindrés starts at the car park of Rocher Cadieu on the D71 and is about 800 metres long. The oak received the French label for remarkable trees in 2002, and many people come to see it. In 2017 the forest service placed a barrier and a wooden terrace to protect the roots, so you now look at the tree from a few metres away. Near the path you also pass a rebuilt mound of the charcoal burners who once worked in this forest. The path is free all year, but it can be closed on some days in the hunting season, so check with the tourist office in Paimpont in autumn and winter. Another famous oak of this forest, the Guillotin oak, is on our map under Concoret. The yew of Le Verger is about thirteen kilometres to the east and needs no walk at all. The survey of remarkable trees gives its trunk 3.1 metres and its crown 19 metres.",
+  "faq": [
+    {
+      "q": "How far is the walk to the Chêne des Hindrés?",
+      "a": "About 800 metres each way from the car park of Rocher Cadieu on the D71."
+    },
+    {
+      "q": "Can I touch the Chêne des Hindrés?",
+      "a": "No. A barrier and a wooden terrace have protected its roots since 2017, and you see it from there."
+    },
+    {
+      "q": "Is the Guillotin oak in Paimpont?",
+      "a": "It stands nearby, at Concoret, and is on our map under that name."
+    }
+  ],
+  "hero_tree_id": "ppt_001",
+  "trees": [
+    {
+      "id": "ppt_001",
+      "name": "The Hindrés Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "story": "An oak 5 metres round in the forest of Paimpont. So many people came to see it that the foresters put a barrier and a wooden terrace around it in 2017, to keep feet off its roots. A charcoal burners' mound has been rebuilt nearby.",
+      "how_to_recognise": "You can recognise it by the wooden terrace and barrier around it, and by its thick limbs, which spread low and wide.",
+      "access": "Free, about 800 metres on foot from the car park of Rocher Cadieu on the D71. The path can be closed on some hunting days.",
+      "location": {
+        "address": "Paimpont, France",
+        "latitude": 48.06565,
+        "longitude": -2.11232,
+        "neighbourhood": "Paimpont"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://broceliande.guide/Le-chene-des-Hindres",
+        "https://tourisme-broceliande.bzh/lieu/le-chene-des-hindres/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ch%C3%AAne_des_Hindr%C3%A9s.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Nessyduloch, Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%AAne_des_Hindr%C3%A9s.jpg",
+        "status": "approved",
+        "width": 1200,
+        "height": 900,
+        "taken_month": 5
+      },
+      "age_min": 400,
+      "age_max": 500,
+      "age_estimate": "400 to 500 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 500,
+      "verify_notes": "Not in the register's rows; from its own sources. Looked at on the IGN aerial photograph, 2026-12-29."
+    },
+    {
+      "id": "ppt_002",
+      "name": "The Yew of Le Verger",
+      "species": "European Yew (Taxus baccata)",
+      "story": "The square in Le Verger is named after this yew, the Place de l'If. The tree is 3.1 metres round, and its crown is wider than it is high.",
+      "how_to_recognise": "You can recognise it by its dark crown, 19 metres wide. It stands on the Place de l'If in the middle of Le Verger.",
+      "access": "Free, on the village square.",
+      "location": {
+        "address": "Le Verger, France",
+        "latitude": 48.069448,
+        "longitude": -1.933132,
+        "neighbourhood": "Le Verger"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 310,
+      "height_m": 15.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 603",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    }
+  ],
+  "oldest_tree_id": "ppt_001"
+}

@@ -1,0 +1,106 @@
+{
+  "city": "Pléchâtel",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "South of Rennes, near the river Vilaine, a lane carries the name of the tree beside it: Le Chêne de Breslon. The oak is more than 6 metres round and is said to go back to 1598, the year King Henri IV came through from Nantes. Further north, by the chapel of Notre-Dame du Désert at Laillé, a chestnut with four great limbs stands among the trees around a picnic place.",
+  "meta_description": "Old trees around Pléchâtel, south of Rennes: the Breslon oak, said to date from 1598, and the chestnut of the chapel Notre-Dame du Désert.",
+  "question_meta": "The oldest is the Breslon oak. It is put at about 400 years, and people say it was planted in 1598, when Henri IV passed.",
+  "question_answer": "The oldest tree around Pléchâtel is the Breslon oak, put at about 400 years. People say it was planted in 1598 when King Henri IV passed on his way back from Nantes. That is a tradition, and no document we have seen confirms it.",
+  "question_context": "The Breslon oak was one of the trees in an exhibition that the environment centre in Rennes made about the remarkable trees of Brittany in 2014. Its guide gives 6.2 metres round and 25 metres high, with a crown of 27 metres. A walker who left a note in 2023 gives 6.45 metres and adds that the oak has come through the big storms. The aerial photograph of May 2026 shows a full green crown beside the lane. The chapel of Notre-Dame du Désert is about twelve kilometres to the north, south of the village of Laillé. It has a picnic place and a marked walk that starts there. The survey of remarkable trees put its chestnut in the middle of the village, which was wrong. Our pin is at the chapel and says approximate, because several large trees stand close together there. Look for the one with four big limbs that part low on the trunk. The survey noted some dead branches in it, so do not picnic right underneath.",
+  "faq": [
+    {
+      "q": "Where is the Breslon oak?",
+      "a": "Beside a public lane near Pléchâtel, south of Rennes. The lane is called Le Chêne de Breslon."
+    },
+    {
+      "q": "Did Henri IV plant the Breslon oak?",
+      "a": "People say it was planted when he passed in 1598. We have not seen a document that confirms it."
+    },
+    {
+      "q": "Can I picnic near the chestnut of Laillé?",
+      "a": "Yes, there is a picnic place by the chapel. Choose a spot away from the chestnut, because the survey noted dead branches in it."
+    }
+  ],
+  "hero_tree_id": "plq_001",
+  "trees": [
+    {
+      "id": "plq_001",
+      "name": "The Breslon Oak",
+      "species": "Sessile Oak (Quercus petraea)",
+      "story": "People say this oak was planted in 1598, when King Henri IV passed on his way back from Nantes. The trunk is more than 6 metres round and the crown 27 metres wide. The lane beside it carries the oak's name.",
+      "how_to_recognise": "You can recognise it by its thick trunk and its crown 27 metres wide. It stands beside the lane called Le Chêne de Breslon.",
+      "access": "Free, beside a public lane.",
+      "location": {
+        "address": "Pléchâtel, France",
+        "latitude": 47.861023,
+        "longitude": -1.740301,
+        "neighbourhood": "Pléchâtel"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://web.archive.org/web/20231015211335/https://www.mce-info.org/wp-content/uploads/2023/01/guide_expo_arbres_remarquables.pdf",
+        "https://www.komoot.com/highlight/6272295"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 400,
+      "age_max": 430,
+      "age_estimate": "about 400 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 620,
+      "height_m": 25,
+      "verify_notes": "Not in the register's rows; from its own sources. Looked at on the IGN aerial photograph, 2026-12-29."
+    },
+    {
+      "id": "plq_002",
+      "name": "The Chestnut of Notre-Dame du Désert",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "story": "Four big limbs start from the waist of this chestnut, among the trees around the chapel of Notre-Dame du Désert. It is 32 metres high and its crown is 30 metres wide.",
+      "how_to_recognise": "You can recognise it by its four big limbs, which part low on the trunk. It stands among the trees around the chapel of Notre-Dame du Désert.",
+      "access": "Free, by the chapel south of Laillé. There is a picnic place and a marked walk.",
+      "location": {
+        "address": "Laillé, France",
+        "latitude": 47.964733,
+        "longitude": -1.705443,
+        "neighbourhood": "Laillé"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed from the register and the IGN aerial photograph of May 2026, which does not show for certain which crown it is.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 250,
+      "age_max": 280,
+      "age_estimate": "about 250 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 380,
+      "height_m": 32.0,
+      "best_time": {
+        "months": [
+          10
+        ],
+        "kind": "fruit",
+        "label": "October, when the chestnuts fall"
+      },
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 202",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    }
+  ],
+  "oldest_tree_id": "plq_001"
+}

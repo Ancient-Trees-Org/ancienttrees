@@ -1,0 +1,102 @@
+{
+  "country": "France",
+  "note": "The Mce inventory of remarkable trees in Ille-et-Vilaine (data/registers/ille-et-vilaine-mce-arbres-remarquables.json), what the pick of 2026-12-29 left lying and why. Names of reporters, owners and tenants are never copied from the source.",
+  "leads": [
+    {
+      "name": "Oak in Vern-sur-Seiche",
+      "lat": 48.05415,
+      "lng": -1.572837,
+      "reason": "No. 564. 5.5 m round. Dead on the aerial photograph of May 2026. Looked at 2026-12-29."
+    },
+    {
+      "name": "Oak in Bréal-sous-Montfort",
+      "lat": 48.037712,
+      "lng": -1.891307,
+      "reason": "No. 792. Dead or dying on the aerial photograph of May 2026. Looked at 2026-12-29."
+    },
+    {
+      "name": "Oak in Les Iffs",
+      "lat": 48.295057,
+      "lng": -1.861646,
+      "reason": "No. 461. Dead or dying on the aerial photograph of May 2026. Looked at 2026-12-29."
+    },
+    {
+      "name": "Oak in Montfort-sur-Meu",
+      "lat": 48.139466,
+      "lng": -1.956817,
+      "reason": "No. 137. Felled. Looked at 2026-12-29."
+    },
+    {
+      "name": "Wisteria of Combourg",
+      "lat": 48.114711,
+      "lng": -1.669512,
+      "reason": "No. 408. 2.2 m round and hollow, at a hotel by the castle. The register point is wrong and a street photograph of 2025 shows a creeper on the front, but not for certain the wisteria. Goes live with one recent photograph. Looked at 2026-12-29."
+    },
+    {
+      "name": "Chestnut of Corps-Nuds",
+      "lat": 47.989986,
+      "lng": -1.580948,
+      "reason": "No. 235. 11.5 m round, the thickest in the register. In a field with no road or path within 75 m. Goes live if it proves visible from a public way. Looked at 2026-12-29."
+    },
+    {
+      "name": "Oak in Mordelles",
+      "lat": 48.099505,
+      "lng": -1.845495,
+      "reason": "No. 84. 8.04 m round, in a private garden. Looked at 2026-12-29."
+    },
+    {
+      "name": "Chestnut in Saint-Médard-sur-Ille",
+      "lat": 48.265848,
+      "lng": -1.66136,
+      "reason": "No. 530. 6.75 m round. One has to tell the people who live there before a visit (hard rule 10). Looked at 2026-12-29."
+    },
+    {
+      "name": "Sequoia near Ercé-près-Liffré",
+      "lat": 48.270504,
+      "lng": -1.51621,
+      "reason": "No. 162. 8 m round. The owner does not allow visits. Looked at 2026-12-29."
+    },
+    {
+      "name": "Hornbeam of the Square de Villeneuve, Rennes",
+      "lat": 48.098088,
+      "lng": -1.682196,
+      "reason": "No. 1399. 5.5 m round in the 2014 guide, but not in the city inventory, and the row shares its text and point with no. 1400. Needs a look on the spot. Looked at 2026-12-29."
+    },
+    {
+      "name": "Plane of the lycée Bréquigny, Rennes",
+      "lat": 48.084073,
+      "lng": -1.692083,
+      "reason": "No. 1444. 4.8 m round, 250 years in the guide. In school grounds and the crown was not found. Looked at 2026-12-29."
+    },
+    {
+      "name": "Oldest oak of Rennes",
+      "lat": 48.08675,
+      "lng": -1.67161,
+      "reason": "No. 2024. The title is hearsay, and the city gave it a low score. Check whether it still stands. Looked at 2026-12-29."
+    },
+    {
+      "name": "Lime of the Parc Oberthür, Rennes",
+      "lat": 48.113171,
+      "lng": -1.659912,
+      "reason": "No. 413. The city inventory gives another species and another girth. Looked at 2026-12-29."
+    },
+    {
+      "name": "Sequoia of Nouvoitou",
+      "lat": 48.015117,
+      "lng": -1.53934,
+      "reason": "No. 1306. Visible from outside, but it has lost its top. Ordinary beside the ones we have. Looked at 2026-12-29."
+    },
+    {
+      "name": "Yew with an oak and a holly in its trunk, La Chapelle-Bouëxic",
+      "lat": 47.929655,
+      "lng": -1.939707,
+      "reason": "No. 1346. A sessile oak and a holly grow in the trunk of a yew near the church. Surveyed in 1993 and not measured since. The aerial photograph shows a small crown beside the town hall, 70 m from the address. Worth a visit: goes live with one photograph. Looked at 2026-12-29."
+    },
+    {
+      "name": "Oak of the chapel of Tertre Alix, La Bazouge-du-Désert",
+      "lat": 48.462926,
+      "lng": -1.134045,
+      "reason": "In the 2014 guide of the Mce, not in the rows. A hollow oak, 4.5 m round, grown against the wall of a small chapel where people came to be cured of fevers. The chapel stands on private land and no public path to it is on any map. Goes live when somebody confirms one may walk up to it. Looked at 2026-12-29."
+    }
+  ]
+}
