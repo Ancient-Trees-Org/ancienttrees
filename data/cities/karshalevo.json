@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "krl_001",
+  "oldest_tree_id": "krl_001",
+  "city": "Karshalevo",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Karshalevo is a village about 14 kilometres north-west of Kyustendil. It lies in the hills near the border with North Macedonia. Its old tree is the Turkey Oak of Karshalevo, a Turkey oak 5 metres round and 22 metres tall. It is about 404 years old, by the state register. It is number 2259 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of August 2020.",
+  "meta_description": "The Turkey Oak of Karshalevo: 5 metres round and 22 metres tall, about 404 years old by the state register. In Karshalevo, Bulgaria.",
+  "question_meta": "The old tree of Karshalevo is the Turkey Oak of Karshalevo, 5 metres round and 22 metres tall.",
+  "question_answer": "The old tree of Karshalevo is the Turkey Oak of Karshalevo, a Turkey oak 5 metres round and 22 metres tall. Free, just below the village road.",
+  "question_context": "The Turkey Oak of Karshalevo is number 2259 on the state register of ancient trees. It was put at 400 years old when it was protected, and the register has added the years since, which makes about 404 now. Its size on that register is 5 metres round and 22 metres tall. On the aerial photograph of August 2020 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Turkey Oak of Karshalevo?",
+      "a": "About 404 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5 metres round and 22 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, just below the village road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "krl_001",
+      "name": "The Turkey Oak of Karshalevo",
+      "species": "Turkey Oak (Quercus cerris)",
+      "age_estimate": "about 404 years, by the state register",
+      "age_min": 404,
+      "age_max": 404,
+      "age_basis": "source",
+      "girth_cm": 500,
+      "height_m": 22,
+      "location": {
+        "address": "Karshalevo, Bulgaria",
+        "latitude": 42.359333,
+        "longitude": 22.548305,
+        "neighbourhood": "Karshalevo"
+      },
+      "story": "A small chapel, a monument and a Turkey oak of five metres round stand together above the village road. The oak was protected in 2022 at about 400 years old and is 22 metres tall.",
+      "how_to_recognise": "You can recognise it by the trunk, five metres round. It stands a few steps from the small chapel.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2259"
+      },
+      "access": "Free, just below the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2259, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of August 2020 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of August 2020. Not struck off the state register when read on 2026-12-29. Register no. 2259: put at 400 years when protected, 404 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2259",
+        "https://www.wikidata.org/wiki/Q139816631"
+      ]
+    }
+  ]
+}

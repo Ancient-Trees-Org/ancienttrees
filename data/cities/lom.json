@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "lgq_001",
+  "oldest_tree_id": "lgq_001",
+  "city": "Lom",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Lom is a town about 34 kilometres south-east of Vidin. It is an old port on the Danube. Its old tree is the Park Plane of Lom, a plane 5 metres round and 30 metres tall. It is about 132 years old, by the state register. Bulgaria protects it as an ancient tree, under number 2331. Its crown shows clearly on an aerial photograph of September 2021.",
+  "meta_description": "The Park Plane of Lom: 5 metres round and 30 metres tall, about 132 years old by the state register. In Lom, Bulgaria.",
+  "question_meta": "The old tree of Lom is the Park Plane of Lom, 5 metres round and 30 metres tall.",
+  "question_answer": "The old tree of Lom is the Park Plane of Lom, a plane 5 metres round and 30 metres tall. Free, in the town park.",
+  "question_context": "The Park Plane of Lom is number 2331 on the state register of ancient trees. It was put at 130 years old when it was protected, and the register has added the years since, which makes about 132 now. Its size on that register is 5 metres round and 30 metres tall. On the aerial photograph of September 2021 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Park Plane of Lom?",
+      "a": "About 132 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5 metres round and 30 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the town park."
+    }
+  ],
+  "trees": [
+    {
+      "id": "lgq_001",
+      "name": "The Park Plane of Lom",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 132 years, by the state register",
+      "age_min": 132,
+      "age_max": 132,
+      "age_basis": "source",
+      "girth_cm": 500,
+      "height_m": 30,
+      "location": {
+        "address": "Lom, Bulgaria",
+        "latitude": 43.825659,
+        "longitude": 23.238489,
+        "neighbourhood": "Lom"
+      },
+      "story": "The park of Lom, a port on the Danube, has a plane 30 metres tall and five metres round. It was protected in 2024 at about 130 years old.",
+      "how_to_recognise": "You can recognise it by its height, 30 metres, in the middle of the town park near the monument.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2331"
+      },
+      "access": "Free, in the town park.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2331, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of September 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of September 2021. Not struck off the state register when read on 2026-12-29. Register no. 2331: put at 130 years when protected, 132 now. The register calls it Platanus occidentalis in one place and P. orientalis in another, or P. occidentalis only; kept at genus.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2331",
+        "https://www.wikidata.org/wiki/Q139816707"
+      ]
+    }
+  ]
+}

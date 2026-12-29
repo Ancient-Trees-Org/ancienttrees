@@ -5339,6 +5339,16 @@
         "The Dead Chestnut of Mount Ochi"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_df00ba826f2865861ce97d61",
+      "place_slug": "molvizar",
+      "place_name": "Molvízar",
+      "date": "2026-12-29",
+      "trees": [
+        "The Carob of Camino del Arco"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [

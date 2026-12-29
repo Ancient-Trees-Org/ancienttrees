@@ -1,0 +1,92 @@
+{
+  "hero_tree_id": "sdk_001",
+  "oldest_tree_id": "sdk_001",
+  "city": "Sandanski",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Sandanski is a town about 37 kilometres west of Gotse Delchev. It is named after Yane Sandanski and lives from its warm springs. Its old tree is the Old Plane of Sandanski, an oriental plane 4.6 metres round and 13 metres tall. It is about 550 years old, by the state register. There is a second one to see as well, the Plane of Saint Vrach Park.",
+  "meta_description": "The Old Plane of Sandanski: 4.6 metres round and 13 metres tall, about 550 years old by the state register. In Sandanski, Bulgaria.",
+  "question_meta": "The old tree of Sandanski is the Old Plane of Sandanski, 4.6 metres round and 13 metres tall.",
+  "question_answer": "The old tree of Sandanski is the Old Plane of Sandanski, an oriental plane 4.6 metres round and 13 metres tall. Free, in the pedestrian centre.",
+  "question_context": "The Old Plane of Sandanski is number 2 on the state register of ancient trees. The register puts it at about 550 years. Its size on that register is 4.6 metres round and 13 metres tall. On the aerial photograph of June 2021 a crown stands on the spot. The Plane of Saint Vrach Park is 4.3 metres round and 26 metres tall and about 500 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Old Plane of Sandanski?",
+      "a": "About 550 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 4.6 metres round and 13 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, in the pedestrian centre."
+    }
+  ],
+  "trees": [
+    {
+      "id": "sdk_001",
+      "name": "The Old Plane of Sandanski",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 550 years, by the state register",
+      "age_min": 550,
+      "age_max": 550,
+      "age_basis": "source",
+      "girth_cm": 460,
+      "height_m": 13,
+      "location": {
+        "address": "Sandanski, Bulgaria",
+        "latitude": 41.566752,
+        "longitude": 23.28077,
+        "neighbourhood": "Sandanski"
+      },
+      "story": "This plane was put at 550 years old when it was protected, about as old as anything in Sandanski. It stands in the main street beside the monument to Vasil Levski, 4.6 metres round and only 13 metres tall.",
+      "how_to_recognise": "You can recognise it by the short, thick trunk, 4.6 metres round, a few steps from the monument to Vasil Levski.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2"
+      },
+      "access": "Free, in the pedestrian centre.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 2: put at 550 years when protected, no age now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2",
+        "https://www.wikidata.org/wiki/Q106523317"
+      ]
+    },
+    {
+      "id": "sdk_002",
+      "name": "The Plane of Saint Vrach Park",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 500 years, by the state register",
+      "age_min": 500,
+      "age_max": 500,
+      "age_basis": "source",
+      "girth_cm": 430,
+      "height_m": 26,
+      "location": {
+        "address": "Sandanski, Bulgaria",
+        "latitude": 41.56941,
+        "longitude": 23.282527,
+        "neighbourhood": "Sandanski"
+      },
+      "story": "The town park of Sandanski begins at this plane, 26 metres tall and 4.3 metres round. The state register puts it at about 550 years. The park behind it is a century old and full of southern trees that are rare elsewhere in Bulgaria.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.3 metres round, beside the drinking fountain at the entrance of the park, near the swimming pool.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1"
+      },
+      "access": "Free, at the entrance of the town park.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2021 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2021. Not struck off the state register when read on 2026-12-29. Register no. 1: put at 500 years when protected, no age now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1",
+        "https://www.wikidata.org/wiki/Q106523316"
+      ]
+    }
+  ]
+}

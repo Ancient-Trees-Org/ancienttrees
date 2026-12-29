@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "mzk_001",
+  "oldest_tree_id": "mzk_001",
+  "city": "Mezek",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Mezek is a village about 49 kilometres south-east of Haskovo. It is known for its medieval fortress and its Thracian beehive tomb. Its old tree is the Plane of Mezek, an oriental plane 6.45 metres round and 35 metres tall. It is about 302 years old, by the state register. It is number 2344 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of June 2025.",
+  "meta_description": "The Plane of Mezek: 6.45 metres round and 35 metres tall, about 302 years old by the state register. In Mezek, Bulgaria.",
+  "question_meta": "The old tree of Mezek is the Plane of Mezek, 6.45 metres round and 35 metres tall.",
+  "question_answer": "The old tree of Mezek is the Plane of Mezek, an oriental plane 6.45 metres round and 35 metres tall. Free, on the village square.",
+  "question_context": "The Plane of Mezek is number 2344 on the state register of ancient trees. It was put at 300 years old when it was protected, and the register has added the years since, which makes about 302 now. Its size on that register is 6.45 metres round and 35 metres tall. On the aerial photograph of June 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Mezek?",
+      "a": "About 302 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 6.45 metres round and 35 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the village square."
+    }
+  ],
+  "trees": [
+    {
+      "id": "mzk_001",
+      "name": "The Plane of Mezek",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "about 302 years, by the state register",
+      "age_min": 302,
+      "age_max": 302,
+      "age_basis": "source",
+      "girth_cm": 645,
+      "height_m": 35,
+      "location": {
+        "address": "Mezek, Bulgaria",
+        "latitude": 41.737857,
+        "longitude": 26.087899,
+        "neighbourhood": "Mezek"
+      },
+      "story": "This plane gives the square of Mezek its shade. It is 6.45 metres round and 35 metres tall, and was put at 300 years old when it was protected in 2024.",
+      "how_to_recognise": "You can recognise it as the giant on the village square, 35 metres tall, beside the playground.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2344"
+      },
+      "access": "Free, on the village square.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 2344, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 2344: put at 300 years when protected, 302 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=2344",
+        "https://www.wikidata.org/wiki/Q139816722"
+      ]
+    }
+  ]
+}

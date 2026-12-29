@@ -1,0 +1,631 @@
+{
+  "city": "Rennes",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Four of the great trees of Rennes stand in one garden, the Thabor: a coast redwood with three trunks, a blue cedar, a cork oak and a Turkish hazel with the girth of an oak. A bald cypress pushes its root knees up in the Parc Oberthür, and in Saint-Grégoire a red cedar still carries the metal rungs of a wartime lookout. The old oaks are outside the city, along farm tracks near Gévezé and L'Hermitage.",
+  "meta_description": "Old trees in and around Rennes: the redwood and cork oak of the Thabor, a wartime lookout tree in Saint-Grégoire and an oak 7 metres round.",
+  "question_meta": "No tree around Rennes has a dated age. The oak of Le Bobéril and the low chestnut in Le Rheu are probably the oldest here.",
+  "question_answer": "Nobody has dated the old trees around Rennes. The chestnut of Les Hauts Ruisseaux in Le Rheu is put at about 300 years, and the oak of Le Bobéril in L'Hermitage, 7 metres round, may be older still.",
+  "question_context": "Most measurements on this page come from two open lists. One is the survey of remarkable trees kept by the environment centre in Rennes, which visited many of these trees in 1993 and again later. The other is the city's own inventory, where every tree in the public parks has its girth and its height. Where the two differ we use the figure of the city, except for the bald cypress, where they are too far apart to choose. The ages are estimates by the people who made the survey. If you have one afternoon, start in the Thabor, where four of the trees are a few minutes from each other, and walk on to the Parc Oberthür for the cedar and the bald cypress. La Prévalaye and Saint-Grégoire are easy by bicycle. For the two big farm oaks at Gévezé and L'Hermitage you need a car or a longer ride. We left out an oak in Vern-sur-Seiche that was dead on the aerial photograph of May 2026, and several large trees in private gardens.",
+  "faq": [
+    {
+      "q": "Which old trees can I see in the Thabor?",
+      "a": "A coast redwood with three trunks, an Atlas cedar, a cork oak and a Turkish hazel. They are a few minutes apart and the garden is free."
+    },
+    {
+      "q": "Where is the thickest oak near Rennes?",
+      "a": "The thickest one on this page is the oak of Le Bobéril in L'Hermitage, 7 metres round. It stands on the bank of a farm track."
+    },
+    {
+      "q": "Is there a tree with a war story near Rennes?",
+      "a": "Yes. The red cedar in the Parc de Kermaria in Saint-Grégoire has metal rungs in its trunk. The survey says German soldiers used it as a lookout in 1944."
+    }
+  ],
+  "hero_tree_id": "rnq_001",
+  "trees": [
+    {
+      "id": "rnq_001",
+      "name": "The Coast Redwood of the Thabor",
+      "species": "Coast Redwood (Sequoia sempervirens)",
+      "story": "Three trunks rise together here like one tall column. Rennes measured them at 8.6 metres round and 36 metres high. Parks of the 19th century planted giant sequoias far more often than coast redwoods like this one.",
+      "how_to_recognise": "You can recognise it by its three trunks, which stand close together and form a narrow column. It stands beside the path near the playground of the Thabor.",
+      "access": "Free, in the public garden of the Thabor, open in the daytime.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.114209,
+        "longitude": -1.668264,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 140,
+      "age_max": 170,
+      "age_estimate": "about 140 years, by estimate",
+      "age_basis": "source",
+      "height_m": 36,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 403",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_002",
+      "name": "The Atlas Cedar of the Thabor",
+      "species": "Atlas Cedar (Cedrus atlantica)",
+      "story": "A blue-green cedar in the middle of the Thabor, 5.6 metres round and about 26 metres high. The survey of remarkable trees measured its crown at 24 metres across.",
+      "how_to_recognise": "You can recognise it by its thick trunk, 5.6 metres round, and its short blue-green needles in tufts. It stands in the middle of the Thabor, west of the coast redwood.",
+      "access": "Free, in the public garden of the Thabor, open in the daytime.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.113853,
+        "longitude": -1.668672,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 560,
+      "height_m": 26,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 391",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_003",
+      "name": "The Cork Oak of the Thabor",
+      "species": "Cork Oak (Quercus suber)",
+      "story": "Cork oaks belong to Portugal, Spain and the Mediterranean, and Rennes is close to the northern limit of where one can grow. This one is 3.5 metres round. A second, thinner cork oak stands about fourteen metres away.",
+      "how_to_recognise": "You can recognise it by its thick, deeply furrowed bark, which feels soft when you press it. It is the larger of two cork oaks on the east side of the Thabor.",
+      "access": "Free, in the public garden of the Thabor, open in the daytime.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.113931,
+        "longitude": -1.666452,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 230,
+      "age_estimate": "about 200 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 350,
+      "height_m": 18,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 398",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_004",
+      "name": "The Turkish Hazel of the Thabor",
+      "species": "Turkish Hazel (Corylus colurna)",
+      "story": "A hazel with a trunk 3.5 metres round and a crown above 20 metres. It is a Turkish hazel, which grows as a real tree where the common hazel stays a bush. In 1993 this trunk measured 2.9 metres.",
+      "how_to_recognise": "You can recognise it by its single straight trunk with pale, corky, flaking bark, and in autumn by the nuts in their ragged, fringed husks. It stands on the west side of the Thabor.",
+      "access": "Free, in the public garden of the Thabor, open in the daytime.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.112827,
+        "longitude": -1.670503,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 130,
+      "age_max": 160,
+      "age_estimate": "about 130 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 350,
+      "height_m": 22,
+      "best_time": {
+        "months": [
+          9,
+          10
+        ],
+        "kind": "fruit",
+        "label": "September and October, when the nuts fall"
+      },
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 405",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_005",
+      "name": "The Lebanon Cedar of the Parc Oberthür",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "story": "This cedar lost its main limbs, and in 1993 the people who surveyed it wrote that this had spoiled its shape. On a later visit they found it growing strongly again. It is 5.6 metres round.",
+      "how_to_recognise": "You can recognise it by the wide, flat layers of its crown and by the places where big limbs are missing. It stands in the Parc Hamelin-Oberthür.",
+      "access": "Free, in the public Parc Hamelin-Oberthür, open in the daytime.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.113178,
+        "longitude": -1.660248,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 160,
+      "age_max": 190,
+      "age_estimate": "about 160 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 560,
+      "height_m": 34.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 412",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_006",
+      "name": "The Bald Cypress of the Parc Oberthür",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "story": "Woody knees come up out of the ground around this tree. They grow from the roots of the bald cypress, a tree of the swamps of the American south. The survey gives it 5 metres round, the city's own list 3.7 metres.",
+      "how_to_recognise": "You can recognise it by the knobbly root knees around its foot, and by the soft needles that turn rust-red in autumn and then fall. It stands in the Parc Hamelin-Oberthür.",
+      "access": "Free, in the public Parc Hamelin-Oberthür, open in the daytime.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.112427,
+        "longitude": -1.659514,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 160,
+      "age_max": 190,
+      "age_estimate": "about 160 years, by estimate",
+      "age_basis": "source",
+      "height_m": 28,
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "colour",
+        "label": "November, when the needles turn rust-red"
+      },
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 83",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_007",
+      "name": "The Sequoia of the Trois-Croix",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "story": "A giant sequoia on a small square in the north of Rennes, 6 metres round and about 25 metres high.",
+      "how_to_recognise": "You can recognise it by its thick, soft, red-brown bark and its trunk, which widens strongly at the foot. It stands on the Square des Trois-Croix.",
+      "access": "Free, on a public square.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.126585,
+        "longitude": -1.686604,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 600,
+      "height_m": 25,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 2166",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_008",
+      "name": "The Oak of La Prévalaye",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "Oaks in the hedges of Brittany often branched low, and this one still shows it. The trunk is short, 4.62 metres round, and one long limb hangs down towards the ground. The crown is wider than the tree is high.",
+      "how_to_recognise": "You can recognise it by its short trunk and one long, drooping limb. It stands beside the footpaths of La Prévalaye, near the leisure centre.",
+      "access": "Free, beside public footpaths in the green belt of Rennes.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.09355,
+        "longitude": -1.727728,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 462,
+      "height_m": 15.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 734",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_009",
+      "name": "The Holm Oak of the Parc des Tanneurs",
+      "species": "Holm Oak (Quercus ilex)",
+      "story": "This holm oak is probably older than the park it looks out on. Its evergreen crown is 25 metres high and just as wide, in a part of France where the species is near its northern limit.",
+      "how_to_recognise": "You can recognise it by its broad crown, dark green in winter too. Look for it from the footpath on the edge of the Parc des Tanneurs. It stands inside the residence grounds.",
+      "access": "Free to see from the public footpath, about 14 metres away. The tree itself stands on the grounds of a residence.",
+      "location": {
+        "address": "Rennes, France",
+        "latitude": 48.119516,
+        "longitude": -1.677339,
+        "neighbourhood": "Rennes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The place on the public road or path from which the tree is seen. It stands 12 to 21 metres away, on private ground.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/",
+        "https://data.rennesmetropole.fr/explore/dataset/arbre/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 160,
+      "age_max": 190,
+      "age_estimate": "about 160 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 350,
+      "height_m": 25.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 414",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_010",
+      "name": "The Lookout Cedar of Kermaria",
+      "species": "Western Red Cedar (Thuja plicata)",
+      "story": "Metal rungs stick out of this trunk like a ladder. According to the survey of remarkable trees they date from 1944, when the German army used the tree as a lookout post. It is 30 metres high.",
+      "how_to_recognise": "You can recognise it by the metal rungs in the trunk. It stands in the Parc de Kermaria in Saint-Grégoire, a short walk east of the copper beech.",
+      "access": "Free, in the Parc de Kermaria. Please do not climb the rungs.",
+      "location": {
+        "address": "Saint-Grégoire, France",
+        "latitude": 48.15538,
+        "longitude": -1.68242,
+        "neighbourhood": "Saint-Grégoire"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": 180,
+      "age_estimate": "about 150 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 350,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 2047",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_011",
+      "name": "The Copper Beech of Kermaria",
+      "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+      "story": "The tree experts who checked the Parc de Kermaria in 2019 called this copper beech one of the finest trees in it. It is 3.6 metres round and 30 metres high, with a crown 25 metres wide.",
+      "how_to_recognise": "You can recognise it by its dark purple leaves and smooth grey trunk. It stands in the Parc de Kermaria in Saint-Grégoire.",
+      "access": "Free, in the Parc de Kermaria.",
+      "location": {
+        "address": "Saint-Grégoire, France",
+        "latitude": 48.155286,
+        "longitude": -1.683295,
+        "neighbourhood": "Saint-Grégoire"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": 180,
+      "age_estimate": "about 150 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 360,
+      "height_m": 30.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 2048",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_012",
+      "name": "The Holly of Milon",
+      "species": "Common Holly (Ilex aquifolium)",
+      "story": "Hollies rarely grow thick, but the survey gives this one 7 metres round and 11 metres high. It does not say whether that is one trunk or several stems together. It stands in the park of the Château de Milon, which belongs to the town of Pacé.",
+      "how_to_recognise": "You can recognise it by its glossy, spiny leaves and its great width at the foot. It stands in the park of the Château de Milon, near the car park.",
+      "access": "Free, in the park of the Château de Milon, which belongs to the town.",
+      "location": {
+        "address": "Pacé, France",
+        "latitude": 48.14708,
+        "longitude": -1.783509,
+        "neighbourhood": "Pacé"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed from the register and the IGN aerial photograph of May 2026, which does not show for certain which crown it is.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": 180,
+      "age_estimate": "about 150 years, by estimate",
+      "age_basis": "source",
+      "height_m": 11.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 570",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_013",
+      "name": "The Monterey Pine of Bruz",
+      "species": "Monterey Pine (Pinus radiata)",
+      "story": "A pine from the coast of California in a small park in Bruz, 5.1 metres round and 28 metres high.",
+      "how_to_recognise": "You can recognise it by its deeply cracked dark bark and by its needles, which grow in threes. It stands a few steps from the path in the park on the Rue Gaudrine.",
+      "access": "Free, in a public park.",
+      "location": {
+        "address": "Bruz, France",
+        "latitude": 48.021364,
+        "longitude": -1.746754,
+        "neighbourhood": "Bruz"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed from the register and the IGN aerial photograph of May 2026, which does not show for certain which crown it is.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 140,
+      "age_max": 170,
+      "age_estimate": "about 140 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 510,
+      "height_m": 28.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 573",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_014",
+      "name": "The Lone Oak of Gévezé",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "This oak stands alone where the farm tracks meet, 5.6 metres round. It once belonged to a landscape of hedges, and the hedges have been cleared away. The trunk carries a large bulge and old scars.",
+      "how_to_recognise": "You can recognise it by the large bulge on its trunk. It stands by itself among open fields at the hamlet of Reims, where two farm tracks join the road.",
+      "access": "Free to see from the lane and the farm tracks. The fields around it are farmland.",
+      "location": {
+        "address": "Gévezé, France",
+        "latitude": 48.238773,
+        "longitude": -1.809762,
+        "neighbourhood": "Gévezé"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 260,
+      "age_max": 290,
+      "age_estimate": "about 260 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 560,
+      "height_m": 22.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 440",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_015",
+      "name": "The Oak of Le Bobéril",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "An oak 7 metres round on the bank of a farm track, close to the old manor of Le Bobéril. Ivy climbs the trunk. The figure of 500 years that goes with it came from a dowser, so we leave the age open.",
+      "how_to_recognise": "You can recognise it by its huge trunk with ivy on it. It stands on the bank right beside the track at Le Bobéril, south-west of L'Hermitage.",
+      "access": "Free to see from the track at the hamlet of Le Bobéril. The manor beside it is private.",
+      "location": {
+        "address": "L'Hermitage, France",
+        "latitude": 48.107399,
+        "longitude": -1.823972,
+        "neighbourhood": "L'Hermitage"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Point from the register, the city's tree inventory or the tree's own sources, checked on the IGN aerial photograph of May 2026: its crown stands there.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 700,
+      "height_m": 21.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 517",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    },
+    {
+      "id": "rnq_016",
+      "name": "The Chestnut of Les Hauts Ruisseaux",
+      "species": "Sweet Chestnut (Castanea sativa)",
+      "story": "A chestnut 6 metres round and only 9 metres high. People used to cut firewood underneath it.",
+      "how_to_recognise": "You can recognise it by its very thick, low trunk. It hides behind other trees on the left of the lane as you come from the main road.",
+      "access": "Free to see from the lane at Les Hauts Ruisseaux in Le Rheu.",
+      "location": {
+        "address": "Le Rheu, France",
+        "latitude": 48.092891,
+        "longitude": -1.753196,
+        "neighbourhood": "Le Rheu"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Placed from the register and the IGN aerial photograph of May 2026, which does not show for certain which crown it is.",
+      "verified_sources": [
+        "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 300,
+      "age_max": 330,
+      "age_estimate": "about 300 years, by estimate",
+      "age_basis": "source",
+      "girth_cm": 600,
+      "height_m": 9.0,
+      "official_register": {
+        "name": "Inventaire des arbres remarquables de Bretagne (Mce, Rennes), no. 514",
+        "url": "https://data.rennesmetropole.fr/explore/dataset/mce_arbre_remarquable/"
+      },
+      "verify_notes": "Alive: green crown on the IGN aerial photograph of May 2026, looked at 2026-12-29. The register's age is an estimate from an undated visit since 1993, so the upper age adds 30 years."
+    }
+  ]
+}
