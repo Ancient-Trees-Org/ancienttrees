@@ -1,5 +1,18 @@
 # LOG
 
+## 2026-12-29 reader judge: the Painswick yews have their first photograph
+
+- **Live**: a reader's photograph of the path between the clipped yews of St Mary's, Painswick (pns_001), now the page's lead; the page had none. The photo check called it blurred (13 against 14), but at full size the yews, roof tiles and window are sharp and only the near yew is soft, on purpose, so it passed with `--allow blurry`. The reader was mailed yesterday about another photo, so this one waits in their weekly bundle. No pin moved: the coordinate was our own pin.
+- **Held**: one more "Demo" upload from our own UI-test account for the Totteridge Yew (a Japanese camphor, sent from Amsterdam), `wrong_tree`, no mail.
+- Nothing else waited: no copyright notices, reports, note checks, new notes, edits, feedback, tips or mailed photos. The 12 open leads in _sightings.json are all our own account's (`mine`) and stay leads. `reader_backlog.py --unjudged` empty at start and end.
+
+## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
+
+- **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
+- **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
+- **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
+- Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
+
 ## 2026-12-29 session: Rennes and around, 28 new trees in the app
 
 - **In the app after the next deploy, no web pages.** 28 trees in 6 places in Ille-et-Vilaine, Brittany, all new on the map: Rennes and its ring (16), Liffré (4), Les Iffs (3), Paimpont (2), Pléchâtel (2) and Amanlis (1). Twenty species, from oaks and yews to a cork oak and a Turkish hazel.
@@ -11,13 +24,6 @@
 - **Left out:** 16 with reasons in data/leads/_ille-et-vilaine-register.json. Among them the oak grown against the chapel of Tertre Alix (no known public path) and the yew with an oak and a holly in its trunk at La Chapelle-Bouëxic (not checked since 1993).
 - **The register:** 207 trees, 26 used. Most of the rest are in private gardens or of ordinary size. It is ODbL, so we take facts only, show no dots and credit it on the sources page.
 - No press work, no mails. About 400k tokens, an estimate.
-
-## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
-
-- **Website**: Hidde's phone showed question marks for four Feed photographs at 15:58. All four files were there and loaded minutes later, so the load itself had failed; why is not known. The page never asked again. Now a feed photograph that fails is asked for again after 1, 4 and 12 seconds, and when the phone is back online or the page back in view, with no broken-image mark meanwhile. The home row does the same.
-- **Lighter**: the Feed's grid now uses the 400 pixel copy on a phone, which existed and was used on the home page only: 1.3 MB for the first 24 photographs, was 5.3 MB. One by one keeps 800, and only the first two load before you scroll.
-- **The 3,000 pixel copies (Hidde's question)** were not the cause: nothing on the website, iPhone or Android reads them. They are written after the normal photograph and deleted with it. What they do cost is the sender's upload. The apps send them over wifi only; the website cannot see mobile data in Safari on an iPhone, so there the large copy also goes over 4G.
-- Test: walk_feed_photos() in pagecheck.py refuses every feed picture once; it fails on the site as it was and passes with the fix.
 
 ## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
 
@@ -93,6 +99,15 @@
 - **New tree and place**: the Carob of Camino del Arco (molvizar/mol_001), a big old carob whose twisted trunk grows against a small whitewashed building above Lobres, Molvízar, on Granada's Costa Tropical. Pinned on the photograph's GPS fix, all three of the reader's photographs on the page, access "seen from the track". No register or article found for it.
 - **First photographs**: the Roadside Banyan of Garden Road (hkg_016, taken through a vehicle window, sharp enough) and the Cork Oak of the Orangery (rom_004). Both trees had none.
 - No copyright notices, reports, note checks, readers' edits, new notes or feedback were waiting. reader_backlog --unjudged empty at start and end.
+
+## 2026-12-29 session: 30 trees from the canton of Fribourg are in the app
+
+- **In the app after the next deploy, no web pages.** 30 trees in 18 places, all new places, out of the canton's list of 60 spectacular trees. Among them a silver fir 7.5 metres round that lost its tops to the storm Lothar, a lone yew with a bench under it, a tree that is half beech and half rowan, and an ash that once carried a goods lift.
+- **The canton's fact sheets are good**: every tree has a name, a size and usually a story, and all 60 were read. The texts and photographs are the canton's own and are not used.
+- **Five were left out because they look dead or doubtful** on the 2023 aerial photograph, the 44 metre oak of the Galm forest first of all.
+- **Pins**: 19 stand on the tree's own crown, 11 say approximate, mostly in dense wood. The elm at Treyvaux stands in a private farmyard, so its pin is on the public lane.
+- **Weak spots**: the newest sign of life is the aerial of 2023, and for the trees in dense wood that shows living forest, not the one tree. None has a photograph.
+- Left over, with reasons: 32 leads in data/leads/_fribourg-register.json.
 
 ## 2026-12-29 session: 33 Swedish trees in the app, out of the county registers
 

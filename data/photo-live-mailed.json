@@ -5939,7 +5939,17 @@
   },
   "p_5115be720cafafdb3001a27b": {
    "last": "2026-12-28",
-   "pending": [],
+   "pending": [
+    {
+     "sighting_id": "787999bc-4e48-4287-b438-709b888cab1e",
+     "tree_id": "pns_001",
+     "tree_name": "The clipped yews of St Mary's, Painswick",
+     "city": "Painswick",
+     "city_slug": "painswick",
+     "display_name": null,
+     "live": "2026-12-29"
+    }
+   ],
    "sent": [
     {
      "sighting_id": "5c38b8d6-cb19-4174-a2e5-3f9f2b3d699a",

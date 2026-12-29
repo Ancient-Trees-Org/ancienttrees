@@ -1,0 +1,61 @@
+{
+  "city": "Rue",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Rue is a tiny hilltop town with a castle in the south-west of the canton of Fribourg. On a rounded knoll in the fields to the east stands a single horse chestnut that people call the witch's tree. The story says a woman was burned there. The foresters named it L'Alchimiste, for the way its colours change with the seasons. It can be seen from all around, and that is the best way to look at it.",
+  "meta_description": "The witch's tree of Rue in Switzerland, a lone horse chestnut on a knoll with a dark story.",
+  "question_meta": "The witch's tree of Rue in Switzerland, a lone horse chestnut on a knoll with a dark story.",
+  "question_answer": "The tree to see in Rue is L'Alchimiste, a lone horse chestnut on a knoll east of the village. People call it the witch's tree.",
+  "question_context": "Horse chestnuts are usually planted in squares and beside churches, so one standing alone among fields draws the eye. The canton of Fribourg burned its last witch in 1731, Catherine Repond, but that was in the city of Fribourg and has nothing to do with this knoll.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "Was a witch really burned there?",
+      "a": "That is the local story. We found no record of it."
+    },
+    {
+      "q": "Can you walk up to it?",
+      "a": "There is no marked path. It stands between ploughed fields and is easy to see from the village side."
+    }
+  ],
+  "hero_tree_id": "ruz_001",
+  "oldest_tree_id": "ruz_001",
+  "trees": [
+    {
+      "id": "ruz_001",
+      "name": "L'Alchimiste, the Witch's Tree",
+      "species": "Horse Chestnut (Aesculus hippocastanum)",
+      "age_estimate": "not documented",
+      "girth_cm": 285,
+      "height_m": 17,
+      "location": {
+        "address": "Fin des Fourches, 1675 Rue, Switzerland",
+        "latitude": 46.625459,
+        "longitude": 6.829226,
+        "neighbourhood": "Above Rue"
+      },
+      "story": "People in Rue call this the witch's tree. The story goes that a woman was burned as a witch on this knoll, where the horse chestnut now stands on its own above the fields. The canton of Fribourg writes the tale down as a tale and named the tree L'Alchimiste, for the way it turns from one colour to the next through the year. It is 17 metres high.",
+      "how_to_recognise": "You can recognise it from far off, the only tree on the rounded knoll east of the village.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_alchimiste_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/l_alchimiste_FICHE_FR.pdf"
+      },
+      "access": "Seen from the village side, some 100 metres off. The knoll lies between ploughed fields and no path is marked to the tree, so keep off the crops.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 54. Diameter 90 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. No source beyond the sheet for the burning; told as a story only.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
