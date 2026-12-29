@@ -236,6 +236,34 @@ enum SightingSync {
         }
     }
 
+    /// What `sightings` takes at most, in characters as Postgres counts them
+    /// (the checks in supabase/sightings.sql before sighting-longer-words.sql).
+    /// Android: Collector.WORDS.
+    nonisolated static let words = ["name": 120, "species": 120, "age": 60, "note": 2000]
+
+    /// The row with what is too long cut to size, or nil when everything fits.
+    nonisolated static func fitted(_ row: [String: Any]) -> [String: Any]? {
+        var out = row, cut = false
+        for (key, most) in words {
+            guard let text = row[key] as? String, text.unicodeScalars.count > most else { continue }
+            out[key] = String(String.UnicodeScalarView(text.unicodeScalars.prefix(most)))
+            cut = true
+        }
+        return cut ? out : nil
+    }
+
+    /// Work that may finish after the app is put away (2026-12-29). iOS stops an
+    /// app within seconds of leaving it, so somebody who saved a tree and pocketed
+    /// the phone sent the short line about it and not the tree with its photographs,
+    /// which then waited until the app was next opened. iOS gives about half a minute.
+    static func finishing(_ work: () async -> Void) async {
+        let app = UIApplication.shared
+        var hold = UIBackgroundTaskIdentifier.invalid
+        hold = app.beginBackgroundTask { app.endBackgroundTask(hold); hold = .invalid }
+        await work()
+        if hold != .invalid { app.endBackgroundTask(hold) }
+    }
+
     /// One sighting changed. Fire and forget.
     static func push(account: Account, sightings: Sightings,
                             sighting: Sightings.Sighting) async {
@@ -247,9 +275,11 @@ enum SightingSync {
         sightings.sendStarted(sighting.id)
         // No session to send with (no signal to refresh one): it waits, and
         // the retry when the connection or the app comes back sends it.
-        let s = await account.freshSession()
-        if let s { await push(session: s, sightings: sightings, sighting: sighting) }
-        sightings.sendEnded(sighting.id, landed: s != nil && landed(sighting.id, in: sightings))
+        await finishing {
+            let s = await account.freshSession()
+            if let s { await push(session: s, sightings: sightings, sighting: sighting) }
+            sightings.sendEnded(sighting.id, landed: s != nil && landed(sighting.id, in: sightings))
+        }
     }
 
     private static func landed(_ id: UUID, in sightings: Sightings) -> Bool {
@@ -267,7 +297,7 @@ enum SightingSync {
         guard account.isSignedIn,
               sightings.all.contains(where: { Sightings.needsPush($0) && sightings.inFlight[$0.id] == nil }),
               let session = await account.freshSession() else { return }
-        await pushAll(session: session, sightings: sightings)
+        await finishing { await pushAll(session: session, sightings: sightings) }
     }
 
     static func push(session s: Session, sightings: Sightings,
@@ -391,6 +421,14 @@ enum SightingSync {
         // alone, so a database without them yet keeps every older field.
         // Until supabase/sighting-location-basis.sql is pasted: first without
         // that key alone, every other field kept.
+        // WORDS LONGER THAN THE TABLE TAKES (2026-12-29): an age of 61 characters
+        // made the database refuse the whole tree, on every retry, and nobody was
+        // told. The tree goes with the words cut to size; the phone keeps them all.
+        if !landed, let short = fitted(row) {
+            row = short
+            landed = await Supa.post("/rest/v1/sightings?on_conflict=user_id,id",
+                                     token: s.accessToken, body: [row])
+        }
         if !landed, row["location_basis"] != nil {
             row["location_basis"] = nil
             landed = await Supa.post("/rest/v1/sightings?on_conflict=user_id,id",

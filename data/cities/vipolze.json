@@ -1,0 +1,101 @@
+{
+  "city": "Vipolže",
+  "country": "Slovenia",
+  "intro": "Vipolže is a village among the vineyards of Goriška Brda, on Slovenia's border with Italy. Its Renaissance villa belongs to the municipality and is a cultural centre today. On the grass beside it stand two old cypresses, which the national register of natural values calls the thickest in Slovenia. The larger one has a base so broad that it divides into a cluster of upright stems.",
+  "status": "needs_curation",
+  "meta_description": "Slovenia's two thickest cypresses, beside the Renaissance villa of Vipolže in the vineyards of Goriška Brda: where they stand and what is known.",
+  "question_meta": "Slovenia's two thickest cypresses, beside the Renaissance villa of Vipolže in the vineyards of Goriška Brda: where they stand and what is known.",
+  "question_answer": "The trees to see in Vipolže are two very old cypresses beside the Renaissance villa. Slovenia's register of natural values calls them the thickest cypresses in the country.",
+  "question_context": "Vipolže lies in Goriška Brda, a region of low hills and vineyards on Slovenia's border with Italy. The two cypresses have an entry of their own in the national register of natural values, which describes them as the thickest in Slovenia. They stand on the grass beside the villa, where the ground drops away to the vineyards. The tourist board of Brda calls them the oldest cypresses in Slovenia, and the national broadcaster is a little more careful and says they are among the oldest. None of them gives a measured girth or a counted age, so a tape round the larger trunk would tell the next visitor a good deal. The villa is a cultural monument of national importance. The municipality owns it and it opens as a cultural centre from Wednesday to Sunday, with other hours in winter, so check them before you go. The trees stand outside the building.",
+  "faq": [
+    {
+      "q": "Where are the old cypresses of Vipolže?",
+      "a": "On the grass beside Vila Vipolže, the Renaissance villa in the village, in the Goriška Brda wine region of western Slovenia."
+    },
+    {
+      "q": "How old are the cypresses?",
+      "a": "Nobody has published a counted age. The tourist board calls them centuries old and the oldest in Slovenia."
+    },
+    {
+      "q": "How thick are they?",
+      "a": "Slovenia's register of natural values calls them the two thickest cypresses in the country. We found no published measurement."
+    }
+  ],
+  "hero_tree_id": "vpz_001",
+  "oldest_tree_id": "vpz_001",
+  "trees": [
+    {
+      "id": "vpz_001",
+      "name": "The Cypresses of Vipolže",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "location": {
+        "address": "In front of Vila Vipolže, Vipolže, Goriška Brda",
+        "latitude": 45.971894,
+        "longitude": 13.537369,
+        "neighbourhood": "Goriška Brda"
+      },
+      "location_precision": "approximate",
+      "pin_source": {
+        "kind": "register coordinate",
+        "date": "2026-12-29",
+        "note": "Slovenia's register of natural values, no. 347, 'Vipolže - cipresi pri gradu'; the reader's hand-placed pin (submission 2946) is about 50 m away."
+      },
+      "story": "Slovenia's register of natural values names these as the two thickest cypresses in the country. They stand by the Renaissance villa of Vipolže, among the vineyards of Goriška Brda. One of them has a base so broad that it divides into a cluster of upright stems, each with a crown of its own. The local tourist board calls them the oldest cypresses in Slovenia as well. We found no count of their years and no published girth.",
+      "how_to_recognise": "Look for the cypress whose wide, fluted base splits into many tall stems, on the grass beside the villa where the ground drops to the vineyards.",
+      "access": "On the grass beside Vila Vipolže, which the municipality runs as a cultural centre. The villa itself has opening hours and a small entrance fee.",
+      "official_register": {
+        "name": "Register of natural values (Slovenia), no. 347",
+        "url": "https://www.gov.si/teme/register-naravnih-vrednot/"
+      },
+      "verified_sources": [
+        "Slovenia's register of natural values, no. 347: 'Najdebelejši cipresi v Sloveniji pri gradu v Vipolžah' (the two thickest cypresses in Slovenia, by the castle in Vipolže)",
+        "https://www.brda.si/en/discover/top/2022101211190506/ (Brda tourist board: centuries-old cypresses in front of the villa, the oldest in Slovenia; opening hours)",
+        "https://www.rtvslo.si/news-in-english/slovenia-revealed/a-villa-among-the-vineyards/439516 (RTV Slovenia: among the oldest in Slovenia; the villa is municipal)"
+      ],
+      "found_by_reader": {
+        "sighting_id": "51d34c55-5c1e-40f5-9362-0389de32d10a",
+        "date": "2026-12-29"
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 session: sent by a reader through the app 2026-12-23 (submission 2946). Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there. Photograph viewed: a cypress with a huge fluted base dividing into many upright stems, green crowns, between slimmer cypresses on the grass before a railing, vineyards behind, daylight, colour. Published as the pair: the register has two trees under one entry and the reader writes of two. Siol (2015) repeats 'by some data from the 12th century', which is hearsay and not on the page.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 846,
+        "height": 1270,
+        "source": "contributor",
+        "contributor_user_id": "p_295caeff712bf82da1299717",
+        "sighting_id": "51d34c55-5c1e-40f5-9362-0389de32d10a-extra-1",
+        "note": "Sent through the app 2026-12-23; viewed and approved 2026-12-29: a cypress with a huge fluted base dividing into many upright stems, green crowns, between slimmer cypresses on the grass before a railing, vineyards behind, daylight, colour. Not an open licence: ask before reuse elsewhere."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 881,
+          "height": 1270,
+          "source": "contributor",
+          "contributor_user_id": "p_295caeff712bf82da1299717",
+          "sighting_id": "51d34c55-5c1e-40f5-9362-0389de32d10a",
+          "note": "The same reader's further photograph, viewed 2026-12-29. Not an open licence: ask before reuse elsewhere."
+        },
+        {
+          "url": "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 846,
+          "height": 1270,
+          "source": "contributor",
+          "contributor_user_id": "p_295caeff712bf82da1299717",
+          "sighting_id": "51d34c55-5c1e-40f5-9362-0389de32d10a-extra-2",
+          "note": "The same reader's further photograph, viewed 2026-12-29. Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ]
+}

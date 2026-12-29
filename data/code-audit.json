@@ -2552,6 +2552,18 @@
    "fixed_in": "4211e480e"
   },
   {
+   "id": "ESC-2026-12-29-a-tree-saved-in-the-app-never-reached-us",
+   "surface": "APP",
+   "kind": "BUG",
+   "file": "",
+   "summary": "A tree saved in the app never reached us with its photograph: an age longer than 60 characters made the database refuse the whole tree on every retry, and leaving the app while it was sending stopped it",
+   "first_seen": "2026-12-29",
+   "status": "fixed",
+   "found_by": "hidde",
+   "test": "AncientTreesTests/FailureTests aTreeWithALongAgeStillReachesTheAccount + android CollectorTest aLongAgeIsCutToWhatTheTableTakes",
+   "fixed_in": "8583a73fd"
+  },
+  {
    "id": "ESC-2026-12-29-a-notification-about-two-new-trees-opene",
    "surface": "APP",
    "kind": "BUG",

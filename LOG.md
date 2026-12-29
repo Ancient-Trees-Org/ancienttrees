@@ -2,14 +2,38 @@
 
 ## 2026-12-29 session: 25 trees picked from Norway's national register
 
-- **Ready, not live: 25 trees in 16 places**; Norway would go from 47 to 72. Oslo 3 (now 13), Horten 3, Moss 3, Drammen 3, Skien 2, and one each in Kvam, Leikanger, Stavern, Kristiansand, Risør, Sandefjord, Bjørnafjorden, Gran, Vardø, Ringerike and Holmsbu.
+- **New in the app: 25 trees in 16 places**, Norway from 47 to 72. Oslo 3 (now 13), Horten 3, Moss 3, Drammen 3, Skien 2, and one each in Kvam, Leikanger, Stavern, Kristiansand, Risør, Sandefjord, Bjørnafjorden, Gran, Vardø, Ringerike and Holmsbu.
 - **The best three**: the Berge Oak in Hardanger, 10.6 metres round with a rowan growing in it; the gallows pine near Hønefoss, which lost its iron collar in the winter of 2026; and the oak of Holmsbu that a colony of painters put on canvas and the village saved.
 - **Seven have a photograph** (Oslo 3, Drammen, Stavern, Vardø, Hønefoss). The register's own photographs state no licence. Nothing usable was found for this morning's 17; the search failed for four of them (the Jutul Pine and three in Stavanger).
 - **Life checks**: nearly all rest on aerial photographs of 2023 to 2025. Weakest: the Holdhus Alder (last seen 2015, closed wood from above) and the Huvik Oak (bare crown in April 2025). Nobody checked whether the Gannestad park is always open.
 - **Left out, 18 kept as leads**: on farms without a view shown (Nes on Jeløy 7.14 m, Rød 7.2 m), probably gone (Slagen church, Arenfeldts vei), or too ordinary. The Veholt oak is dead.
 - The register holds 20,571 old trees; about 190 more or less fit what we look for (four metres round, top grade, near a church, park, school or path). Kept in data/research/norway-register-shortlist.json.
-- **Waiting for Hidde**: the trees stand on the branch and go live only after his yes. The national list (20,808 records, no dots shown) is saved in data/registers/norway-naturbase-large-trees.json.
+- **Live on Hidde's yes** ("Zet ze live"), after he saw the list. The national list (20,808 records, no dots shown) is saved in data/registers/norway-naturbase-large-trees.json.
 - App first, no web page. Norway is closed again for our own research.
+
+## 2026-12-29 session: a search for tree registers we had overlooked, worldwide
+
+- **Nothing changed on the product.** Search only; no tree chosen, imported or published.
+- **Twelve usable lists we did not have.** The best: Latvia (26,323 trees, free of any condition, 684 of six metres round or more), Bulgaria (2,143 ancient trees, 131 of five metres or more alive with a point), Wallonia (blocked in July, now open: 182 public trees of five metres or more), Provence (2,058, with stories and who owns the ground) and Hauts-de-Seine beside Paris (1,127).
+- **One permission away**: Turkey (about 900 trees with age and girth), Peru (228), Murcia (162), Haut-Rhin (137) and others, each with whom to ask. Nobody was written to.
+- **Not complete**: 29 countries shared a search with their neighbours, and for about a hundred only the world catalogues were searched. They are named in data/register-scouting.json, row "World search 2026-12-29".
+- Detail: OPEN_DATA_SURVEY.md, "The overlooked registers".
+
+## 2026-12-29 session: why some trees from the app never reached us
+
+- **What went wrong, twice, both on the iPhone.** (1) Somebody who writes more than 60 characters at "How old is it?" had the whole tree refused by our database, photographs and all, on every try, and the app said nothing. Reproduced on our test account. (2) The app stopped sending when it was put away right after Save, and went on only when it was next opened.
+- **How often:** of 672 trees sent from the app, 41 have no row with us; most of those were deleted by their sender or sent again. Two (submissions 2200 and 2946) are almost certainly refused ones: the phone sent the photographs again this week and the tree still did not land. For the ones whose photograph never came either, the data does not say whether it was the second fault or a deletion.
+- **Repaired:** a refused tree goes again with the words cut to size, on iPhone and Android, and the iPhone asks for time to finish sending. Reaches people with the next app release.
+- **Pasted by Hidde the same day:** supabase/sighting-longer-words.sql (checked on the test account). It raises the limits, so the phones already out there deliver what they still hold when the app is opened, without an update and with every word kept.
+- For the judge: "no sighting for this submission" does not mean the sender deleted it.
+
+## 2026-12-29 session: three trees that had been stuck are live
+
+- **New on the map:** the Banyan of Pak Tai Temple in Hong Kong (hkg_023), the Cypresses of Vipolže in Slovenia (vpz_001, the two thickest of the country by the national register) and the Dead Chestnut of Mount Ochi in Greece (kys_001, a standing dead tree). Their photographs lay in our storage while the tree itself was refused.
+- **How it was searched:** every sighting (1,767), every submission (1,364) and every file (3,015) laid beside the verdicts. 101 sets of photographs had no tree; 27 had been judged and later deleted by their sender, and most of the others that came with a place are live from a second send.
+- **Not published, because their sender may have deleted them:** a giant gum in Tasmania (submission 885) and an old yew in Nichinan, Japan (1364). For Hidde to say.
+- The Makata cedar's photographs (1140, 1183) are the same picture from Google Maps, with another person's name on one, so that page stays without.
+- The pin of the Greek tree is the reader's own and lies 2 km from the chestnut forest they write about; the page says approximate.
 
 ## 2026-12-29 session: Activity shows your new trees, and "like" instead of "give a heart"
 
@@ -18,7 +42,7 @@
 - **For apps already installed**: a notification about several trees now opens the first of them instead of a list without trees.
 - **"Like" everywhere** (Hidde): "Sanne liked your photo of X", "2 likes", "See who liked it", in every language, on web, iPhone, Android and in the weekly mail. The heart stays as the icon.
 - One face in Activity now stands at the same left edge in every row.
-- **Waits for Hidde**: paste supabase/activity-trees.sql once. Until then Activity works as before, without the tree rows.
+- supabase/activity-trees.sql is pasted (Hidde, 2026-12-29: "Success"). Not yet seen with a real account: the tree rows on the website after the deploy.
 
 ## 2026-12-29 reader judge: first photographs for the Canterbury baobab plane and the Rome magnolia
 
