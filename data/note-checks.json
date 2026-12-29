@@ -1590,6 +1590,16 @@
    "outcome": "fixed",
    "what": "planting day from the monument at the tree (10 October 1920) put in the story in English and Dutch and in verify_notes; the pruning and fungus stay the visitor's own observation in their note",
    "closed": "2026-12-28"
+  },
+  "p_7000e289bb3522744b204b19|dck_001": {
+   "tree_id": "dck_001",
+   "city": "dickerson",
+   "kinds": [
+    "given"
+   ],
+   "updated_at": "2026-12-29T17:10:01.325422+00:00",
+   "flagged": "2026-12-29T17:12:07",
+   "status": "open"
   }
  }
 }

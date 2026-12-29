@@ -5907,6 +5907,24 @@
     "species": null
    }
   },
+  "a46be0d0-19b1-4990-b50d-50477dbcb706": {
+   "seen_at": "2026-12-29T17:12:09",
+   "tree": "dickerson/dck_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 39.194795,
+    "lng": -77.471717,
+    "months": [
+     12,
+     12,
+     12
+    ],
+    "name": "American Sycamore in Dickerson",
+    "note": "a9e4ed50a3d7fd7a",
+    "species": "American Sycamore"
+   }
+  },
   "a48cae8c-f582-4ca2-b055-05c4020fca0c": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "estavayer-le-lac/esl_001",
