@@ -7,6 +7,46 @@
 - **The mail planned for 30 December is withdrawn** (submission 3238). Hidde: "i just dont want you to repeat questions", and about whether it can be seen from the sidewalk: "obviously a yes than dont ask". Both are in BRIEF_READER_JUDGE.md now.
 - The reader calls it a Heritage Tree of the town. The city's register, last updated in 2006, does not list it, so the page does not say it.
 
+## 2026-12-29 session: photographs for the Singapore trees, from 5 to 13
+
+- **What changed in the product:** eight more trees in Singapore have a photograph, 13 of 34 instead of 5. The asked 17 was not reached: the open sources ran dry. New: the Terap Nasi and the Earpod Tree in Fort Canning, the Mangrove Apples of Chek Jawa, and in the Botanic Gardens the Sausage Tree, the Saga Tree, the West Indian Locust Tree, the Penaga Laut and the Marsh Pulai.
+- **How they were matched:** each beside the NParks register's own picture of that tree (looked at, never copied). Most of it came from one visitor's walk of August 2012 on Wikimedia, where every tree has its name in the title and a time; earlier sweeps missed it because those files carry no position. Least certain is the terap: matched on its side stem and on being taken three minutes before the Madras Thorn 55 metres away.
+- **Left out:** a tall tree by Corner House (33 m from the Kempas, 32 m from the Chengal Pasir, sign unreadable) and a wall of leaves that is probably the African Butter Tree. Both held in data/photo-queue.json. The Burmese Banyan has only a picture of hanging roots.
+- **For Hidde, one possible request:** the National Parks Board has a good picture of all 21 trees still without one, and its terms ask for written consent. One yes would cover them all. Nobody was written to.
+- **Still without a photograph, best known first:** the Kapok of Seah Im Road, the Banyan of Tiong Bahru Park, the Burmese Banyan, the Baobab, the Cannon Ball Tree, the Bodhi Tree of Pearl's Hill, the Tamalan of Fort Canning, the Mandela Tree, and 13 more in the Gardens.
+- Searched: Wikimedia by position, by category and by species name, and iNaturalist around every pin. Openverse (Flickr) refused us for the day and Wikimedia's text search was too busy, so those two are not exhausted.
+
+## 2026-12-29 session: four British cities, 13 new trees in the app
+
+- **New in the app:** Birmingham from 1 to 6 trees, Leeds from 2 to 4, Liverpool from 4 to 8, Manchester from 5 to 7. Titles are in eight languages. They are app first, so no web page.
+- **The three best:** the sweet chestnut of Elmdon Park next to Birmingham (dated to 1518 from its growth rings), the hollow oak by the moat of Dunham Massey outside Manchester (over 500 years by the National Trust's sign, propped since 2023), the Great Oak of Eastham across the water from Liverpool (over 500 years, about 5.35 metres round, 2 km from the yew we already had).
+- **Photographs:** only the Dunham Massey oak has one. The Eastham Yew, which we already had, got its first. Of the other twelve there is no photograph we may use.
+- **Pins:** eight confirmed. Five are approximate: the cedar in Harborne, the copper beech in the Botanical Gardens, the plane in Prince's Park and the two trees in Birkenhead Park.
+- **Short of the aim** of about 8 each, on purpose: Leeds has 4, because the old oaks of Harewood, Roundhay and Temple Newsam have no spot anybody wrote down. Birmingham has 6 and Manchester 7.
+- **Not certain:** the last proof that the Elmdon chestnut lives is a photograph of November 2020. That the oak photographed in Moseley Bog is the 300-year-old one the Wildlife Trust names is likely, not stated. Titles were written by AI and not read by native speakers.
+- What was left out waits with its reason in data/leads/ (birmingham-uk, leeds, liverpool, manchester). The United Kingdom is closed again in findable.py. No press work, no mails. About 420k tokens by estimate, over the 350k asked for.
+
+## 2026-12-29 session with Hidde: the other notifications say who it was too
+
+- **Live with this commit, iPhone and Android, no new build needed.** Hidde: "heb je de les naar vergelijkbare berichten en andere talen doorgepakt". Every notification about people was checked, in all nine languages:
+  - several photos liked by one person: "Anna liked 2 of your photos" (it said "liked your photo", whatever the number);
+  - two people: "Anna and Ben liked your photos", "Anna and Ben now follow you" (it said "2 people"); too long for a line, or a private profile, and the number comes back;
+  - several notes by one person: "Anna left you 2 notes", with the first note under it (it said "2 new notes on your trees");
+  - a heart and a note by the same person: the note, with its words (it said "New likes and notes for you");
+  - one photo: "Anna shared a new photo" (it said "shared a tree", also for a photo of a tree already on the map).
+- German: "Ein Besucher gefällt dein Foto" was wrong grammar, now "mag".
+- Left alone: photos of saved trees keep no name in the title (Hidde, 2026-12-27).
+
+## 2026-12-29 session: Bern, Lucerne and Lugano, 15 new trees in the app
+
+- **New in the app**: Bern is new with 5 trees, Lugano new with 4, Lucerne from 1 to 7. Titles are in nine languages. They are app first, so no web page.
+- **The three best**: the elm of the Vögeligärtli in Lucerne (33 metres tall and 5 round, near the station, after eight large elms died there in 2022), the weeping beech of Dreilindenpark in Lucerne (wider than it is tall), the four planes of Parco Ciani in Lugano that hang out over the lake.
+- **Why December found nothing**: it concluded Bern and Lucerne had no public tree list. Both cities publish theirs as open data, and tree surveyors measured the big trees of Lugano in 2012 with GPS points. 13 of the 15 pins are confirmed on the aerial photograph of 2024.
+- **No photographs.** One plane in Parco Ciani has a usable picture, but its GPS is 26 metres from ours, so it may be the tree beside it. All 15 wait for readers.
+- **Thin**: the California bay at Villa Saroli was last recorded in 2012, and its story says so. Lucerne's measurements are from June 2021, because the city's download did not answer.
+- **Left out**: the thickest tree in Switzerland (14.48 metres, in Lucerne), because nobody says where it stands; a poplar of 8.25 metres and four sequoias in Lucerne, between private gardens; several oaks in Bern whose exact trunk we cannot point out; the big sequoia on Lugano's lakefront, no exact spot. All are in data/leads. Bern stopped at 5, not 8, and Winterthur was not started.
+- Switzerland is closed again for own research. About 560k tokens, over the 300k asked for.
+
 ## 2026-12-29 session: South Africa, 24 new trees in the app
 
 - **New in the app**: 3 to 27 trees. Cape Town from 1 to 8, Stellenbosch, Somerset West, Pretoria and Knysna 2 each, and one each in Durban, Johannesburg, Houwhoek, Albertinia, Mossel Bay, Hoekwil, Hogsback, Kruger and Leydsdorp. Titles in eight languages. App first, no web page.

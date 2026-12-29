@@ -9851,6 +9851,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/97/Eastham_Old_Yew.jpg": {
+   "base": "lvp_004-the-eastham-yew",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/lio_001-cedar-of-villa-fabbricotti.jpg": {
    "base": "lio_001-cedar-of-villa-fabbricotti",
    "widths": [
@@ -11308,6 +11314,12 @@
    "widths": [
     500,
     1000
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/50/At_Dunham_Massey_2024_101.jpg": {
+   "base": "mcr_007-the-old-oak-of-dunham-massey",
+   "widths": [
+    500
    ]
   },
   "https://ancienttrees.app/photos/mdm_001-the-big-banyan-of-mandrem.jpg": {
@@ -16192,14 +16204,62 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1e/Artocarpus_elasticus_Reinw._ex_Blume_-_Bendo%2C_Terap.jpg": {
+   "base": "sgp_005-the-terap-nasi-of-the-14th-century-walk",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b0/Singapore_Pulau_Ubin_Chek_Jawa_08.jpg": {
+   "base": "sgp_007-the-mangrove-apples-of-chek-jawa",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e8/Enterolobium_cyclocarpum%2C_Singapore.jpg": {
+   "base": "sgp_010-the-earpod-tree-of-fort-canning",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/59776390/original.jpeg": {
+   "base": "sgp_011-the-sausage-tree-of-the-sundial-garden",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/41/Adenanthera_pavonina%2C_SBG.jpg": {
+   "base": "sgp_016-the-saga-tree-of-the-tanglin-entrance",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/bf/Heritiera_elata_type_specimen_-_2023-08-22_-_Andy_Mabbett_-_02.jpg": {
    "base": "sgp_022-the-mengkulang-of-the-gardens-jungle",
    "widths": [
     500
    ]
   },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/59888979/original.jpeg": {
+   "base": "sgp_025-the-west-indian-locust-tree-of-corner-house",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/43529870/medium.jpeg": {
    "base": "sgp_028-the-johor-fig-of-the-rainforest",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ae/Calophyllum_inophyllum%2C_SBG.jpg": {
+   "base": "sgp_029-the-penaga-laut-of-the-botany-centre",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/59779964/original.jpeg": {
+   "base": "sgp_033-the-marsh-pulai-of-lawn-h",
    "widths": [
     500
    ]

@@ -2,25 +2,25 @@
   "city": "Lucerne",
   "country": "Switzerland",
   "status": "needs_curation",
-  "intro": "The one old tree we map in Lucerne stands on the Schweizerhofquai, level with the ship restaurant Wilhelm Tell. It is a large-leaved lime of more than a hundred years and about 20 metres tall. In 2021 the city's gardeners said its end was foreseeable, and then set out to save it anyway. We have no record of how it has fared since. If you walk the quay, look up at it and tell us whether it still stands and how its crown looks.",
-  "meta_description": "An old large-leaved lime on Lucerne's Schweizerhofquai, more than a century old, that the city's gardeners set out to save in 2021.",
-  "hero_tree_id": "lzn_001",
+  "intro": "Lucerne's big trees make a good walk up the hill. In Dreilindenpark a weeping beech 25 metres wide stands on the lawn, near a giant sequoia of 39 metres and a lime more than five metres round, and a very wide magnolia grows ten minutes further on at Utenberg. Down in the city an elm of 33 metres fills a corner of the park by the station. On the Schweizerhofquai stands a lime the city set out to save in 2021, and on the shore at Tribschen an oak near Wagner's house.",
+  "meta_description": "Lucerne's remarkable trees: the weeping beech and giant sequoia of Dreilindenpark, a 33 metre elm by the station and an oak on the lake at Tribschen.",
+  "hero_tree_id": "lzn_003",
   "oldest_tree_id": "lzn_001",
-  "question_meta": "An old large-leaved lime on Lucerne's Schweizerhofquai, more than a century old, that the city's gardeners set out to save in 2021.",
-  "question_answer": "The old tree we map in Lucerne is a large-leaved lime on the Schweizerhofquai, more than 100 years old by the city's count and about 20 metres tall. In 2021 the city said its end was foreseeable and began a rescue; we have no later record.",
-  "question_context": "Lucerne's lakefront quays are lined with trees, and the one we map is a large-leaved lime on the Schweizerhofquai, level with the ship restaurant Wilhelm Tell. The city's gardening office counts it at more than 100 years old and about 20 metres tall, and lists it among the city's own protected trees. In March 2021 the gardeners announced that the end of the tree was foreseeable, because the tree was in poor condition, and then started a trial to save it, a rescue the city's own documents describe as running from 2021 into 2024. The ground around the trunk is fenced off to protect its roots, so the tree is seen from the promenade, and a large-leaved lime is told by its broad, heart-shaped leaves, softly hairy underneath. We have not found a record of how the tree has done since, so we cannot promise it still stands. The quay is a public promenade, free at every hour. If you pass it, a photograph and a word on how it looks would help us and the next visitor.",
+  "question_meta": "The trees to see in Lucerne are in Dreilindenpark: a weeping beech 25 metres wide and a giant sequoia 39 metres tall.",
+  "question_answer": "The trees to see in Lucerne are the weeping beech and the giant sequoia of Dreilindenpark, and the great elm of the Vögeligärtli near the station. All of them are free to visit.",
+  "question_context": "The city's tree register gives a girth and a height for most of its trees, and that is where our measurements come from, as they stood in June 2021. It gives no planting years for these six, so we do not give an age.\n\nElms have had a hard time in Lucerne. Eight large ones died in the summer of 2022, which makes the one in the Vögeligärtli worth a visit.\n\nThe lime on the Schweizerhofquai is more than 100 years old by the city's count. In 2021 the gardeners said its end was foreseeable and began a trial to save it. We have not found a later record of it.\n\nDreilindenpark is the largest public park in the city, and buses 7 and 14 stop nearby. Its giant sequoia stands by the gatehouse, the weeping beech on the lawn and the lime at the edge of the terrace below the villa.",
   "faq": [
     {
-      "q": "Where is the old linden on Lucerne's Schweizerhofquai?",
-      "a": "On the lakefront promenade of the Schweizerhofquai, level with the ship restaurant Wilhelm Tell; the ground around the trunk is fenced off to protect its roots."
+      "q": "Where can I see several big trees at once?",
+      "a": "In Dreilindenpark, where the weeping beech, the giant sequoia and the lime stand within about 150 metres of each other."
+    },
+    {
+      "q": "Is there an old tree near Lucerne station?",
+      "a": "Yes, the elm of the Vögeligärtli, a few minutes on foot. It is 33 metres tall and five metres round."
     },
     {
       "q": "Is the Schweizerhofquai linden still alive?",
       "a": "The last record we found is from 2021, when the city said its end was foreseeable and began a rescue. If you have seen it since, tell us."
-    },
-    {
-      "q": "How old is the linden?",
-      "a": "More than 100 years by the city's count. We have no exact planting date."
     }
   ],
   "trees": [
@@ -57,6 +57,230 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "lzn_002",
+      "name": "The Elm of the Vögeligärtli",
+      "species": "Wych Elm (Ulmus glabra)",
+      "girth_cm": 500,
+      "height_m": 33,
+      "location": {
+        "address": "Vögeligärtli, Sempacherstrasse, 6003 Lucerne, Switzerland",
+        "latitude": 47.048438,
+        "longitude": 8.308359,
+        "neighbourhood": "Neustadt"
+      },
+      "story": "Eight large elms in Lucerne did not survive the summer of 2022, and the city suspected a wilt fungus. This one was still in full leaf on the aerial photograph of 2024. Its trunk is five metres round and it is 33 metres tall, with a crown that covers a whole corner of the Vögeligärtli, the park near the station. The name means little bird garden, after the aviary that used to stand here.",
+      "how_to_recognise": "You can recognise it by its crown, the widest in the park at about 26 metres. It stands on the street side, near the library and the playground.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+        "https://www.stadtluzern.ch/_doc/4086409",
+        "https://www.luzern.com/en/poi/voegeligaertli",
+        "https://www.lucernefestival.ch/en/venue/235"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Luzern",
+        "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+      },
+      "access": "Free. Public city park a few minutes on foot from the railway station.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point falls on the middle of one very wide crown on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Register snapshot June 2021 (web.archive.org, the live file did not answer): Ulmus glabra, girth 500 cm, 33 m, crown 26 m. Eight big elms lost in 2022: city release 10 Nov 2022.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lzn_003",
+      "name": "The Weeping Beech of Dreilindenpark",
+      "species": "Weeping Beech (Fagus sylvatica 'Pendula')",
+      "girth_cm": 580,
+      "height_m": 21,
+      "location": {
+        "address": "Dreilindenpark, Dreilindenstrasse, 6006 Lucerne, Switzerland",
+        "latitude": 47.061569,
+        "longitude": 8.321674,
+        "neighbourhood": "Dreilinden"
+      },
+      "story": "This beech is wider than it is tall. The city measured a crown 25 metres across on a tree of 21, with a trunk 5.80 metres round. It stands alone on the lawn of Dreilindenpark, the largest public park in Lucerne, better known to people here as the Konsipark, after the conservatoire.",
+      "how_to_recognise": "You can recognise it by the branches hanging down on all sides, on a tree that stands by itself in the middle of the lawn.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+        "https://www.luzern.com/de/poi/dreilindenpark"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Luzern",
+        "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+      },
+      "access": "Free. Public city park; buses 7 and 14 stop nearby.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point falls on one free-standing crown in the lawn on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Register snapshot June 2021: Fagus sylvatica 'Pendula', girth 580 cm, 21 m, crown 25 m.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lzn_004",
+      "name": "The Giant Sequoia of Dreilindenpark",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "girth_cm": 715,
+      "height_m": 39,
+      "location": {
+        "address": "Dreilindenpark, Dreilindenstrasse 89, 6006 Lucerne, Switzerland",
+        "latitude": 47.061372,
+        "longitude": 8.321149,
+        "neighbourhood": "Dreilinden"
+      },
+      "story": "Just inside the gate of Dreilindenpark a giant sequoia rises 39 metres above the gatehouse. The city's register gives it a trunk 7.15 metres round. The park has a castle-like villa, a make-believe ruined gate and a grotto, and the city has owned it since 1929. Walk on past the sequoia and the weeping beech is about forty metres away.",
+      "how_to_recognise": "You can recognise it by its height, 39 metres, and its soft red-brown bark. It stands beside the drive, close to the gatehouse.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+        "https://www.luzern.com/de/poi/dreilindenpark"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Luzern",
+        "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+      },
+      "access": "Free. Public city park; buses 7 and 14 stop nearby.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point falls on one tall conifer crown beside the drive on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Register snapshot June 2021: Sequoiadendron giganteum, girth 715 cm, 39 m, crown 16 m. A second one, 770 cm and 19 m, 30 m southwest.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lzn_005",
+      "name": "The Lime of Dreilindenpark",
+      "species": "Small-leaved Lime (Tilia cordata)",
+      "girth_cm": 525,
+      "height_m": 26,
+      "location": {
+        "address": "Dreilindenpark, Dreilindensteig, 6006 Lucerne, Switzerland",
+        "latitude": 47.060397,
+        "longitude": 8.321896,
+        "neighbourhood": "Dreilinden"
+      },
+      "story": "Dreilinden means three limes, and the thickest lime in the park today is this small-leaved one, 5.25 metres round and 26 metres tall. It stands at the edge of the terrace below the villa, on the open side of the park.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.25 metres round. It stands at the open southern edge of the park, beside the round flower bed below the villa.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+        "https://www.luzern.com/de/poi/dreilindenpark"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Luzern",
+        "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+      },
+      "access": "Free. Public city park; buses 7 and 14 stop nearby.",
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point falls on one free-standing crown at the edge of the terrace on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Register snapshot June 2021: Tilia cordata, girth 525 cm, 26 m, crown 17 m. Thickest lime at Dreilinden in that file.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lzn_006",
+      "name": "The Lakeside Oak of Tribschen",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "girth_cm": 500,
+      "height_m": 25,
+      "location": {
+        "address": "Tribschenhorn, Richard-Wagner-Weg, 6005 Lucerne, Switzerland",
+        "latitude": 47.041669,
+        "longitude": 8.330591,
+        "neighbourhood": "Tribschen"
+      },
+      "story": "Richard Wagner lived on this headland from 1866 to 1872, in the house that is now his museum. Down on the shore, a few minutes' walk from the door, stands an oak five metres round and 25 metres tall. It grows in the row of trees right at the water's edge, looking out over Lake Lucerne.",
+      "how_to_recognise": "You can recognise it by the trunk, five metres round. It stands in the row of trees on the shore, south of the landing stage, with a bench nearby.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+        "https://en.wikipedia.org/wiki/Tribschen"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Luzern",
+        "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+      },
+      "access": "Free. Public lakeside park around the Richard Wagner Museum; only the museum charges.",
+      "location_precision": "approximate",
+      "pin_source": "The city register's point, in a closed row of lakeside crowns on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Register snapshot June 2021: Quercus robur, girth 500 cm, 25 m, crown 22 m. Not separable from its neighbours on the aerial photograph.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "lzn_007",
+      "name": "The Magnolia of Utenberg",
+      "species": "Saucer Magnolia (Magnolia x soulangeana)",
+      "height_m": 10,
+      "location": {
+        "address": "Schlössli Utenberg, Utenbergstrasse, 6006 Lucerne, Switzerland",
+        "latitude": 47.061254,
+        "longitude": 8.329473,
+        "neighbourhood": "Utenberg"
+      },
+      "story": "This magnolia is twice as wide as it is tall. The city measured a crown 20 metres across on a tree of 10. It stands beside the Schlössli Utenberg, a small country house on the hill above Lucerne, about ten minutes on foot from Dreilindenpark.",
+      "how_to_recognise": "You can recognise it by the low, very wide crown, about 20 metres across and only 10 high. It stands on the lawn below the terrace of the Schlössli.",
+      "verified_sources": [
+        "https://opendata.swiss/en/dataset/baume-standort-und-informationen",
+        "https://map.geo.admin.ch/?layers=ch.swisstopo.swissimage"
+      ],
+      "official_register": {
+        "name": "Baumkataster der Stadt Luzern",
+        "url": "https://opendata.swiss/en/dataset/baume-standort-und-informationen"
+      },
+      "access": "Free to see from the public path that passes the garden of the Schlössli.",
+      "best_time": {
+        "months": [
+          4
+        ],
+        "kind": "flowers",
+        "label": "early April, when the magnolia flowers"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The city register's point falls on one wide, pale green crown beside the house on the swisstopo aerial photograph of 2024.",
+      "verify_notes": "Register snapshot June 2021: Magnolia x soulangeana, 10 m, crown 20 m, girth 534 cm. The girth is surely several stems together, so it is not used.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

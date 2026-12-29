@@ -40,6 +40,57 @@
     "https://www.headingleyleeds.com/explore-2/2017/3/23/the-original-oak",
     "https://headingley.focusteam.org.uk/headingley-unoriginal-oak/"
    ]
+  },
+  {
+   "name": "Church Wood beech, Beckett Park",
+   "species": "European Beech (Fagus sylvatica)",
+   "city": "Leeds",
+   "reason": "OpenStreetMap only, girth 4.5 m, and the point falls beside a house. (2026-12-29)",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "lat": 53.8272456,
+   "lon": -1.589517
+  },
+  {
+   "name": "White willow of St George's Field",
+   "species": "White Willow (Salix alba)",
+   "city": "Leeds",
+   "reason": "The university calls it centuries old, and says it is damaged. Is it standing today? (2026-12-29)",
+   "sources": [
+    "https://leaf.leeds.ac.uk/campus-tree-trail/"
+   ],
+   "lat": 53.8083108,
+   "lon": -1.5556088
+  },
+  {
+   "name": "Coronation Tree, Scholes",
+   "species": "unknown",
+   "city": "Leeds",
+   "reason": "Planted 1911, no more found. (2026-12-29)",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "lat": 53.82264,
+   "lon": -1.41787
+  },
+  {
+   "name": "Pudding Tree, Otley",
+   "species": "unknown",
+   "city": "Leeds (Otley)",
+   "reason": "On the map by name, no source for its story or age. (2026-12-29)",
+   "sources": [
+    "https://www.openstreetmap.org"
+   ],
+   "lat": 53.91226,
+   "lon": -1.74193
+  },
+  {
+   "name": "Ancient oaks of Harewood and Roundhay",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "city": "Leeds",
+   "reason": "Named in passing, no spot for any of them. (2026-12-29)",
+   "sources": []
   }
  ],
  "blocked": [
