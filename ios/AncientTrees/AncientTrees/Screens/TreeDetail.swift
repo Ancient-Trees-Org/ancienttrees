@@ -636,9 +636,11 @@ struct TreeDetail: View {
                 // is "A tree in Amsterdam", and "You added A tree in
                 // Amsterdam" reads wrong. No "with your photograph": a tree
                 // can be saved without one.
-                title: String(localized: "Added to your trees"),
-                buttons: [.primary(String(localized: "Share your tree"), "square.and.arrow.up", id: "saved-share") { shareAfterSave = true; savedName = nil },
-                          .quiet(String(localized: "Done"), id: "saved-done") { savedName = nil }],
+                // "Saved", the word on the button just pressed, and Done in green:
+                // with Share there a reader thought sharing was the saving (Hidde, 2026-12-29).
+                title: String(localized: "Your tree is saved"),
+                buttons: [.primary(String(localized: "Done"), id: "saved-done") { savedName = nil },
+                          .secondary(String(localized: "Share your tree"), "square.and.arrow.up", id: "saved-share") { shareAfterSave = true; savedName = nil }],
                 // WHAT HAPPENS NEXT (Hidde, 2026-12-14, his words chosen from
                 // three: the Perth ambassador thought her tree had gone). Ink,
                 // not the name's grey, so it reads as the sentence it is.
@@ -646,12 +648,14 @@ struct TreeDetail: View {
                     if let m = mine {
                         Image(uiImage: ShareCard.render(photo: sightings.thumbnail(m, maxPixel: 1600), name: tree.name,
                                                         place: minePlaceLine, species: tree.species))
-                            .resizable().scaledToFit().frame(height: 330)
+                            .resizable().scaledToFit()
+                            // Smaller on a short screen, so Done stays in sight.
+                            .frame(height: pageSize.height < 700 ? 220 : 330)
                             .clipShape(.rect(cornerRadius: 18))
                             .shadow(color: .black.opacity(0.18), radius: 14, y: 6)
                             .padding(.top, 18)
                     }
-                    Text(String(localized: "If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way."))
+                    Text(String(localized: "We'll look into its species, age and story. If it's worth a detour, we'll put it on the map for everyone. It stays in your trees either way."))
                         .font(.system(size: 15))
                         .foregroundStyle(Brand.ink)
                         .multilineTextAlignment(.center)
@@ -2494,8 +2498,13 @@ struct TreeDetail: View {
     /// here.
     @ViewBuilder private var mineStatus: some View {
         if let m = mine, m.awaitsLook {
-            Label(String(localized: "In your trees. We're taking a look for the map."), systemImage: "clock")
-                .font(.footnote).foregroundStyle(Brand.inkSoft)
+            HStack(alignment: .firstTextBaseline, spacing: 7) {
+                Image(systemName: "checkmark.circle.fill").foregroundStyle(Brand.moss).accessibilityHidden(true)
+                Text("Saved in your trees. We're looking into it for the map.").foregroundStyle(Brand.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+                .font(.subheadline)
+                .accessibilityElement(children: .combine)
                 .accessibilityIdentifier("mine-awaits")
         }
         // After our look, when it did not go on the map: where it is and that
@@ -3814,12 +3823,14 @@ struct TreeDetail: View {
                 Button { shareMine()
                 } label: {
                     HStack(spacing: 8) {
-                        if preparing { ProgressView().tint(.white) }
+                        if preparing { ProgressView().tint(Brand.ink) }
                         Label("Share this tree", systemImage: "square.and.arrow.up")
                             .lineLimit(1)
                     }
                 }
-                .buttonStyle(BrandButtonStyle())
+                // Grey: green stood where Save tree had just been and read as
+                // a save still to do (Hidde, 2026-12-29).
+                .buttonStyle(BrandButtonStyle(prominent: false))
                 .accessibilityIdentifier("mine-share")
             }
         }

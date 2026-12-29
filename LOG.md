@@ -8,6 +8,11 @@
 - **Border and safety:** nothing from East Jerusalem, the West Bank or the Golan Heights, the choice made earlier today, which Hidde has not commented on. None of the four cities is in an area the British travel advice warns against.
 - **Not read:** Tel Aviv city's own tree files refuse our requests.
 - Israel is closed again for research of our own (scripts/findable.py). About 450,000 tokens by estimate, over the 300,000 asked for.
+## 2026-12-29 session with Hidde: adding a tree says that we look into the rest, and that it is saved
+
+- **Both apps, in their next build** (a reader's questions through Hidde): while adding a tree it says "Fill in what you know. We'll look into the rest after you save." After Save the sheet says "Your tree is saved", with Done in green and Share grey. The tree's own page shows a green tick, "Saved in your trees. We're looking into it for the map.", and its Share button is grey too. All nine languages.
+- **Website:** the add-a-tree page and its thank-you say the same.
+- **Why a reader's Dubai tree waited twelve days:** on 17 December only its coordinate reached us, not the photograph. The judge took it for deleted by its sender and filed it. The photograph arrived today and the tree went live the same morning. Ten more app trees since 21 November are filed the same way, without a photograph.
 
 ## 2026-12-29 reader judge: Oman's first tree, a giant baobab in the hills behind Mirbat
 
