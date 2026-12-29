@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session with Hidde: two more nets so nobody's details become public
+
+- **Nothing changed for a visitor.** Before every push `scripts/publiccheck.py` refuses a person's address or raw account id in any added line or commit message. Every Monday `scripts/outsider.py` (outsider.yml) asks what a stranger can read in the database, the storage, the photographs, the logs and the workflow files; health.py goes red when something is open.
+- **First look from outside: clean.** 38 tables, 7 buckets, 148 photographs, 62 logs, 12 workflow files.
+- An ambassador without a public profile now stands in data/ambassadors.json as a code. Three old mail scripts with addresses in them are gone; their batches are in the private store.
+- **Not certain**: `git pull` in the reader judge's step "Readers' words become their note" sometimes fails on a missing password. It did so before this work and was not looked into.
+
 ## 2026-12-29 reader judge: one reader's edit taken in, nothing else waiting
 
 - **The Oak Avenue of Via Lame (Volta Reno) follows its reader's edited text.** Their note on the page now shows the new words. The story now says the avenue is more than two kilometres long and that a provision of 27 January 1943 first described it as an avenue of centuries-old oaks. It also says today's oaks were planted more than fifty years ago. The heritage line they no longer give is gone, and the age reads "more than 50 years, by a reader's estimate". Their Pending clears after the deploy.

@@ -260,7 +260,7 @@ def _link_signed_in(doc):
                      [{"user_id": u["id"], "place_slug": e["place_slug"], "place_name": e["place_name"],
                        "public": True, "since": e.get("since") or datetime.date.today().isoformat()}],
                      prefer="resolution=merge-duplicates,return=minimal")
-                e["linked_user_id"] = u["id"]
+                e["linked_user_id"] = people.ref(u["id"])
                 changed = True
                 print(f"ambassador: {e['display_name']} signed in; their account now carries the {e['place_name']} badge")
         if len(users) < 1000:
@@ -316,9 +316,9 @@ def sync():
                 open_profiles.add(p["user_id"])
     with open(FILE, encoding="utf-8") as fh:
         doc0 = json.load(fh)
-    linked_names = {e["linked_user_id"]: e.get("display_name") for e in doc0.get("ambassadors", [])
+    linked_names = {people.uid(e["linked_user_id"]): e.get("display_name") for e in doc0.get("ambassadors", [])
                     if e.get("linked_user_id")}
-    linked_affiliations = {(e["linked_user_id"], e["place_slug"]): (e["affiliation"], e.get("affiliation_consent"))
+    linked_affiliations = {(people.uid(e["linked_user_id"]), e["place_slug"]): (e["affiliation"], e.get("affiliation_consent"))
                            for e in doc0.get("ambassadors", [])
                            if e.get("linked_user_id") and e.get("affiliation")}
     for uid, nm in linked_names.items():
@@ -345,6 +345,10 @@ def sync():
             # says nothing rather than inventing one.
             entry["public"] = False
             entry["note"] = "consented but has no display name yet"
+        if not entry.get("profile_public"):
+            # The website links a public profile by its id; nobody else's
+            # account stands in a public file (Hidde, 2026-12-29).
+            entry["user_id"] = people.ref(r["user_id"])
         out.append(entry)
     with open(FILE, encoding="utf-8") as fh:
         doc = json.load(fh)
@@ -355,6 +359,7 @@ def sync():
     for e in kept:
         if e.get("linked_user_id"):
             e["public"] = False
+            e["linked_user_id"] = people.ref(e["linked_user_id"])
     if out + kept == doc.get("ambassadors", []):
         # Nothing moved, so nothing is written: the knock commits any change
         # to this file as "a reader deleted their account", and on 2026-10-02
@@ -494,7 +499,7 @@ def _list_link(slug):
 
 def _address(user_id):
     try:
-        u = _req(f"/auth/v1/admin/users/{user_id}")
+        u = _req(f"/auth/v1/admin/users/{people.uid(user_id)}")
     except Exception:
         return None
     return (u or {}).get("email")
@@ -803,7 +808,7 @@ def welcome_missing(send, skip=()):
     n = 0
     done = set()
     for a in doc.get("ambassadors", []):
-        uid, slug = a.get("user_id"), a["place_slug"]
+        uid, slug = people.uid(a.get("user_id")), a["place_slug"]
         if not uid:
             print(f"welcome-missing {a.get('place_name')}: a mail ambassador with no account, by hand")
             continue
@@ -871,7 +876,7 @@ def keep_ask_seed(skip=()):
 def _uid_of(ref, doc):
     for a in doc.get("ambassadors", []):
         if a.get("user_id") and people.ref(a["user_id"]) == ref:
-            return a["user_id"]
+            return people.uid(a["user_id"])
     return None
 
 
@@ -1010,7 +1015,7 @@ def requests_scan(send):
     requested = doc.setdefault("requested", [])
     seen_rows = {r.get("row") for r in requested}
     asked = {(people.ref(r["user_id"]), r["place_slug"]) for r in requested if r.get("user_id")}
-    badged = {(e.get("user_id"), e["place_slug"]) for e in doc.get("ambassadors", [])}
+    badged = {(e.get("user_id") and people.ref(e["user_id"]), e["place_slug"]) for e in doc.get("ambassadors", [])}
     rows_ = _req("/rest/v1/submissions?select=id,user_id,city,created_at"
                  "&kind=eq.ambassador&order=created_at.asc") or []
     n = 0
@@ -1042,7 +1047,7 @@ def requests_scan(send):
         if not slug:
             print(f"request {rid}: no published place called {row.get('city')!r}")
             continue
-        if (people.ref(uid), slug) in asked or (uid, slug) in badged:
+        if (people.ref(uid), slug) in asked or (people.ref(uid), slug) in badged:
             requested.append({"row": rid, "user_id": people.ref(uid), "place_slug": slug, "date": None, "note": "repeat"})
             continue
         # One person, one mail (Hidde, 2026-10-28, Miguel asked for five
@@ -1350,7 +1355,7 @@ def asked_ledger():
     with open(FILE, encoding="utf-8") as fh:
         doc = json.load(fh)
     reqs = {r.get("row"): r for r in doc.get("requested", [])}
-    badged = {(e.get("user_id"), e["place_slug"]) for e in doc.get("ambassadors", [])}
+    badged = {(e.get("user_id") and people.ref(e["user_id"]), e["place_slug"]) for e in doc.get("ambassadors", [])}
     # With the key, the table itself: every row of kind 'ambassador', whether
     # or not a knock has recorded it yet, newest last, with where it was
     # pressed (the page path, or "app").
@@ -1378,7 +1383,7 @@ def asked_ledger():
         else:
             who = uid[:8]
         slug = rec.get("place_slug") or _slug_for(place)
-        state = ("badge granted" if (uid, slug) in badged
+        state = ("badge granted" if (uid and people.ref(uid), slug) in badged
                  else f"editor mail sent {rec['date']}" if rec.get("date")
                  else rec.get("note") or ("recorded, not mailed" if rec else "not yet seen by a knock"))
         print(f"{when:<17} {place:<22} {where:<28} {who:<26} {state}")
