@@ -16,15 +16,59 @@
    "source_url": "https://www.luzernerzeitung.ch/zentralschweiz/luzern/1412-hektaren-wald-32-baumarten-10-angestellte-zwoelf-fakten-zum-wald-in-der-stadt-luzern-ld.1163204"
   },
   {
-   "name": "Urweltmammutbaum Kreuzbuchstrasse",
-   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
-   "register_girth_cm": 540,
-   "reason": "Search summary only: about 80 years, girth 5.40 m (zentralplus, vandalism case). Not fetched; location Kreuzbuchstrasse unverified for public access. Lead.",
-   "source_url": "https://www.zentralplus.ch/gesellschaft/urweltmammutbaum-der-wiederholten-sachbeschaedigung-schuldig-677921/"
-  },
-  {
    "name": "Hofkirche, Dreilindenpark, Gütsch, Friedhof Friedental, Tribschen (parks searched)",
    "reason": "No tree-level source found for these in this pass (no city tree inventory is public; the Stadtgrün Baumkataster is not shown online, contact Michael Sigrist, Leiter Stadtbäume, Stadtgrün Luzern). Not researched further inside time box."
+  },
+  {
+   "name": "Four giant sequoias of the Brambergstrasse",
+   "species": "Giant Sequoia (Sequoiadendron giganteum)",
+   "latitude": 47.056097,
+   "longitude": 8.304253,
+   "register_girth_cm": 763,
+   "height_m": 38,
+   "reason": "Lucerne register: 763, 733 and 673 cm, up to 40 m, beside a thuja of 610 cm. All stand on 2024 imagery, between houses; needs proof they are seen from the street."
+  },
+  {
+   "name": "Hybrid poplar on the shore, Schönbühl",
+   "species": "Black Poplar hybrid (Populus x canadensis)",
+   "latitude": 47.036977,
+   "longitude": 8.331734,
+   "register_girth_cm": 825,
+   "height_m": 29,
+   "reason": "Lucerne register: 825 cm; standing in 2024 between private lakeside gardens. High value if public access is shown."
+  },
+  {
+   "name": "Giant hedge maple, Inseli",
+   "species": "Field Maple (Acer campestre)",
+   "latitude": 47.049334,
+   "longitude": 8.314776,
+   "register_girth_cm": 776,
+   "reason": "Register girth 776 cm cannot be one stem of a field maple; crown clear beside the Inseli playground. Needs a look at the trunk."
+  },
+  {
+   "name": "Lawson cypress group, Dreilindenpark",
+   "species": "Lawson Cypress (Chamaecyparis lawsoniana)",
+   "latitude": 47.061352,
+   "longitude": 8.321439,
+   "register_girth_cm": 1118,
+   "reason": "Register girth 1118 cm over many layered stems; fold with the Dreilinden trees unless a photograph shows it is a sight."
+  },
+  {
+   "name": "Dawn redwood, Kreuzbuchstrasse 89",
+   "species": "Dawn Redwood (Metasequoia glyptostroboides)",
+   "latitude": 47.051799,
+   "longitude": 8.343895,
+   "register_girth_cm": 540,
+   "reason": "In the 2021 register (540 cm, 30 m); no crown at the point on the 2024 aerial photograph, so probably gone after the damage."
+  },
+  {
+   "name": "Purple beech, Rotseeweg",
+   "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+   "latitude": 47.062631,
+   "longitude": 8.301089,
+   "register_girth_cm": 668,
+   "height_m": 24,
+   "reason": "Lucerne register; stands in 2024 beside houses, access not shown."
   }
  ],
  "blocked": [
@@ -32,5 +76,6 @@
    "name": "Mammutbaum Kapuzinerweg / Sonnenrain",
    "reason": "City release (via search summary): the second sequoia there has died and is being replaced. Dead, never ship."
   }
- ]
+ ],
+ "notes": "2026-12-29: Lucerne's tree register IS open data (opendata.swiss baume-standort-und-informationen; girth, height, crown). The live file on map.stadtluzern.ch did not answer; the snapshot of June 2021 on web.archive.org was used and every tree checked on 2024 imagery. Six published, lzn_002 to lzn_007. For lzn_001: the register's only large-leaved lime near there on the quay is at 47.054514, 8.312464 (315 cm, 18 m), about 75 m from our pin, and a crown stands there in 2024; not changed."
 }

@@ -6905,6 +6905,61 @@
 "ja": "オロノ湿原の木道のストローブマツ",
 "ko": "오로노 습지 나무 산책로 스트로브잣나무"
 },
+"bnn_001": {
+"en": "The Oak on the Melchenbühlweg",
+"nl": "De eik aan de Melchenbühlweg",
+"de": "Die Eiche am Melchenbühlweg",
+"fr": "Le chêne du Melchenbühlweg",
+"es": "El roble del Melchenbühlweg",
+"it": "La quercia del Melchenbühlweg",
+"pt": "O carvalho do Melchenbühlweg",
+"ja": "メルヒェンビュール通りのオーク",
+"ko": "멜헨뷜베크의 참나무"
+},
+"bnn_002": {
+"en": "The Plane Tree of Monbijoupark",
+"nl": "De plataan van het Monbijoupark",
+"de": "Die Platane im Monbijoupark",
+"fr": "Le platane du Monbijoupark",
+"es": "El plátano del Monbijoupark",
+"it": "Il platano del Monbijoupark",
+"pt": "O plátano do Monbijoupark",
+"ja": "モンビジュー公園のプラタナス",
+"ko": "몽비주 공원의 플라타너스"
+},
+"bnn_003": {
+"en": "The Oaks of Florapark",
+"nl": "De eiken van het Florapark",
+"de": "Die Eichen im Florapark",
+"fr": "Les chênes du Florapark",
+"es": "Los robles del Florapark",
+"it": "Le querce del Florapark",
+"pt": "Os carvalhos do Florapark",
+"ja": "フローラ公園のオーク",
+"ko": "플로라 공원의 참나무들"
+},
+"bnn_004": {
+"en": "The Giant Sequoia of the Schosshalde Cemetery",
+"nl": "De mammoetboom van de begraafplaats Schosshalde",
+"de": "Der Mammutbaum auf dem Schosshaldenfriedhof",
+"fr": "Le séquoia géant du cimetière de Schosshalde",
+"es": "La secuoya gigante del cementerio de Schosshalde",
+"it": "La sequoia gigante del cimitero di Schosshalde",
+"pt": "A sequoia-gigante do cemitério de Schosshalde",
+"ja": "ショスハルデ墓地のジャイアントセコイア",
+"ko": "쇼스할데 묘지의 자이언트 세쿼이아"
+},
+"bnn_005": {
+"en": "The Lime of Bümpliz Castle",
+"nl": "De linde van kasteel Bümpliz",
+"de": "Die Linde am Schloss Bümpliz",
+"fr": "Le tilleul du château de Bümpliz",
+"es": "El tilo del castillo de Bümpliz",
+"it": "Il tiglio del castello di Bümpliz",
+"pt": "A tília do castelo de Bümpliz",
+"ja": "ビュンプリッツ城のリンデン",
+"ko": "뷤플리츠 성의 피나무"
+},
 "bnr_001": {
 "en": "Li Béni Hesse",
 "nl": "Li Béni Hesse",
@@ -31446,6 +31501,50 @@
 "ja": "里港のアカギの王",
 "ko": "리강의 비숍우드 왕"
 },
+"lgn_001": {
+"en": "The Great Plane of Parco Ciani",
+"nl": "De grote plataan van Parco Ciani",
+"de": "Die große Platane im Parco Ciani",
+"fr": "Le grand platane du Parco Ciani",
+"es": "El gran plátano del Parco Ciani",
+"it": "Il grande platano del Parco Ciani",
+"pt": "O grande plátano do Parco Ciani",
+"ja": "チャーニ公園の大プラタナス",
+"ko": "치아니 공원의 큰 플라타너스"
+},
+"lgn_002": {
+"en": "The Lakeside Planes of Parco Ciani",
+"nl": "De platanen aan het meer in Parco Ciani",
+"de": "Die Platanen am See im Parco Ciani",
+"fr": "Les platanes au bord du lac du Parco Ciani",
+"es": "Los plátanos junto al lago del Parco Ciani",
+"it": "I platani sul lago del Parco Ciani",
+"pt": "Os plátanos à beira do lago do Parco Ciani",
+"ja": "チャーニ公園の湖畔のプラタナス",
+"ko": "치아니 공원 호숫가의 플라타너스"
+},
+"lgn_003": {
+"en": "The Black Pine of Parco Ciani",
+"nl": "De zwarte den van Parco Ciani",
+"de": "Die Schwarzkiefer im Parco Ciani",
+"fr": "Le pin noir du Parco Ciani",
+"es": "El pino negro del Parco Ciani",
+"it": "Il pino nero del Parco Ciani",
+"pt": "O pinheiro-negro do Parco Ciani",
+"ja": "チャーニ公園のヨーロッパクロマツ",
+"ko": "치아니 공원의 유럽흑송"
+},
+"lgn_004": {
+"en": "The California Bay of Villa Saroli",
+"nl": "De Californische laurier van Villa Saroli",
+"de": "Der Kalifornische Lorbeer der Villa Saroli",
+"fr": "Le laurier de Californie de la Villa Saroli",
+"es": "El laurel de California de Villa Saroli",
+"it": "L'alloro della California di Villa Saroli",
+"pt": "O louro-da-califórnia da Villa Saroli",
+"ja": "ヴィラ・サローリのカリフォルニアベイ",
+"ko": "빌라 사롤리의 캘리포니아월계수"
+},
 "lgr_001": {
 "en": "The Lough Gur Oak",
 "nl": "De eik van Lough Gur",
@@ -34866,6 +34965,72 @@
 "pt": "As tílias do Schweizerhofquai",
 "ja": "シュヴァイツァーホーフ河岸のボダイジュ",
 "ko": "슈바이처호프크바이 피나무"
+},
+"lzn_002": {
+"en": "The Elm of the Vögeligärtli",
+"nl": "De iep van het Vögeligärtli",
+"de": "Die Ulme im Vögeligärtli",
+"fr": "L'orme du Vögeligärtli",
+"es": "El olmo del Vögeligärtli",
+"it": "L'olmo del Vögeligärtli",
+"pt": "O ulmeiro do Vögeligärtli",
+"ja": "フェーゲリゲルトリのニレ",
+"ko": "푀겔리게르틀리의 느릅나무"
+},
+"lzn_003": {
+"en": "The Weeping Beech of Dreilindenpark",
+"nl": "De treurbeuk van het Dreilindenpark",
+"de": "Die Hängebuche im Dreilindenpark",
+"fr": "Le hêtre pleureur du Dreilindenpark",
+"es": "El haya llorona del Dreilindenpark",
+"it": "Il faggio piangente del Dreilindenpark",
+"pt": "A faia-chorona do Dreilindenpark",
+"ja": "ドライリンデン公園のシダレブナ",
+"ko": "드라이린덴 공원의 처진너도밤나무"
+},
+"lzn_004": {
+"en": "The Giant Sequoia of Dreilindenpark",
+"nl": "De mammoetboom van het Dreilindenpark",
+"de": "Der Mammutbaum im Dreilindenpark",
+"fr": "Le séquoia géant du Dreilindenpark",
+"es": "La secuoya gigante del Dreilindenpark",
+"it": "La sequoia gigante del Dreilindenpark",
+"pt": "A sequoia-gigante do Dreilindenpark",
+"ja": "ドライリンデン公園のジャイアントセコイア",
+"ko": "드라이린덴 공원의 자이언트 세쿼이아"
+},
+"lzn_005": {
+"en": "The Lime of Dreilindenpark",
+"nl": "De linde van het Dreilindenpark",
+"de": "Die Linde im Dreilindenpark",
+"fr": "Le tilleul du Dreilindenpark",
+"es": "El tilo del Dreilindenpark",
+"it": "Il tiglio del Dreilindenpark",
+"pt": "A tília do Dreilindenpark",
+"ja": "ドライリンデン公園のリンデン",
+"ko": "드라이린덴 공원의 피나무"
+},
+"lzn_006": {
+"en": "The Lakeside Oak of Tribschen",
+"nl": "De eik aan het meer bij Tribschen",
+"de": "Die Eiche am See in Tribschen",
+"fr": "Le chêne au bord du lac à Tribschen",
+"es": "El roble a orillas del lago en Tribschen",
+"it": "La quercia sul lago a Tribschen",
+"pt": "O carvalho à beira do lago em Tribschen",
+"ja": "トリプシェン湖畔のオーク",
+"ko": "트립셴 호숫가의 참나무"
+},
+"lzn_007": {
+"en": "The Magnolia of Utenberg",
+"nl": "De magnolia van Utenberg",
+"de": "Die Magnolie von Utenberg",
+"fr": "Le magnolia d'Utenberg",
+"es": "La magnolia de Utenberg",
+"it": "La magnolia di Utenberg",
+"pt": "A magnólia de Utenberg",
+"ja": "ウーテンベルクのマグノリア",
+"ko": "우텐베르크의 목련"
 },
 "maa_001": {
 "en": "The Sweet Chestnut of Molenweg",

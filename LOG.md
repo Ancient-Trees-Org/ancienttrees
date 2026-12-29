@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-29 session: Bern, Lucerne and Lugano, 15 new trees in the app
+
+- **New in the app**: Bern is new with 5 trees, Lugano new with 4, Lucerne from 1 to 7. Titles are in nine languages. They are app first, so no web page.
+- **The three best**: the elm of the Vögeligärtli in Lucerne (33 metres tall and 5 round, near the station, after eight large elms died there in 2022), the weeping beech of Dreilindenpark in Lucerne (wider than it is tall), the four planes of Parco Ciani in Lugano that hang out over the lake.
+- **Why December found nothing**: it concluded Bern and Lucerne had no public tree list. Both cities publish theirs as open data, and tree surveyors measured the big trees of Lugano in 2012 with GPS points. 13 of the 15 pins are confirmed on the aerial photograph of 2024.
+- **No photographs.** One plane in Parco Ciani has a usable picture, but its GPS is 26 metres from ours, so it may be the tree beside it. All 15 wait for readers.
+- **Thin**: the California bay at Villa Saroli was last recorded in 2012, and its story says so. Lucerne's measurements are from June 2021, because the city's download did not answer.
+- **Left out**: the thickest tree in Switzerland (14.48 metres, in Lucerne), because nobody says where it stands; a poplar of 8.25 metres and four sequoias in Lucerne, between private gardens; several oaks in Bern whose exact trunk we cannot point out; the big sequoia on Lugano's lakefront, no exact spot. All are in data/leads. Bern stopped at 5, not 8, and Winterthur was not started.
+- Switzerland is closed again for own research. About 560k tokens, over the 300k asked for.
+
 ## 2026-12-29 session: photographs for the Polish trees, 36 new ones
 
 - **What changed in the product:** 35 Polish trees got their first photograph, and the held one of the oak of Palac Szustra was settled and is up. Warsaw 13 to 21 of 38, Krakow 12 to 20 of 41, Poznan 0 to 3 of 10, Wroclaw 2 to 5 of 12, Gdansk still 6 of 11. Outside the cities 14, among them Lech and Rus at Rogalin, the Bolko oak at Hniszow, the lime of Czarny Potok, the Maryna poplar, the Stubborn Mazur and the Zarzecze plane.

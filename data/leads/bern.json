@@ -29,6 +29,53 @@
    "reason": "Named in an espazium caption (documentation of Baumriesen), no age or size.",
    "species": "Beech (Fagus sp.)",
    "species_basis": "genus read from the tree's own name; ask the reader which species"
+  },
+  {
+   "name": "Schloss Bümpliz oak (register 18657)",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "latitude": 46.943266,
+   "longitude": 7.3926,
+   "reason": "Bern register, planted about 1850, no girth; the point falls in a thicket of crowns, so it cannot be told apart yet. A small-leaved lime of 1850 (18631) stands 30 m away."
+  },
+  {
+   "name": "Viererfeld oak, Neubrückstrasse (register 21936)",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "latitude": 46.962006,
+   "longitude": 7.434014,
+   "reason": "Bern register, 1845; the point falls between crowns on the 2024 aerial photograph. No girth."
+  },
+  {
+   "name": "Elfenau oak, Mannenried (register 29815)",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "latitude": 46.931207,
+   "longitude": 7.471855,
+   "reason": "Bern register, 1840; at a wood edge, not separable on the aerial photograph. No girth."
+  },
+  {
+   "name": "Müngerstrasse oak (register 1498)",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "latitude": 46.94431,
+   "longitude": 7.478129,
+   "reason": "Bern register, 1850; 250 m from bnn_001, no girth, crown not clear."
+  },
+  {
+   "name": "Two limes of Sempachpark (register 29039, 3373)",
+   "species": "Large-leaved Lime (Tilia platyphyllos)",
+   "latitude": 46.961319,
+   "longitude": 7.461108,
+   "reason": "Bern register, 1870; clear crowns beside a playground, but nothing found that makes them worth a walk."
+  },
+  {
+   "name": "Holligen Castle lime (register 29690)",
+   "species": "Small-leaved Lime (Tilia cordata)",
+   "latitude": 46.943014,
+   "longitude": 7.418075,
+   "reason": "Bern register, 1880; public access to the spot not shown."
+  },
+  {
+   "name": "Monumental oak, Warmbächlibrache",
+   "species": "Pedunculate Oak (Quercus robur)",
+   "reason": "Named in the city's Praxishandbuch Biodiversität (caption only); no size, age or point."
   }
  ],
  "blocked": [
@@ -37,5 +84,5 @@
    "reason": "Fell to fungus per Der Bund snippet; planes at Laupenstrasse/Murtenstrasse felled 2020-21 (internally rotten, bern.ch 2020-11-24)."
   }
  ],
- "notes": "Verify pass 2026-12-10: no naming body found for Bern (no Naturdenkmal or champion list; Baumschutz is by trunk girth over 30 or 80 cm, no list; map.bern.ch Baumschutzzonen is a zone map). 0 trees verified. Hosts: monumentaltrees.com 403/Cloudflare; bauinventar.bern.ch Elfenau PDF has no tree text. Next angle: Stadtgruen Bern 'stadtbaum' tree cadastre or a request to Peter Kuhn; WSL/Pro Arbor lists; a photograph-led reader route."
+ "notes": "Verify pass 2026-12-10: no naming body found for Bern (no Naturdenkmal or champion list; Baumschutz is by trunk girth over 30 or 80 cm, no list; map.bern.ch Baumschutzzonen is a zone map). 0 trees verified. Hosts: monumentaltrees.com 403/Cloudflare; bauinventar.bern.ch Elfenau PDF has no tree text. Next angle: Stadtgruen Bern 'stadtbaum' tree cadastre or a request to Peter Kuhn; WSL/Pro Arbor lists; a photograph-led reader route. 2026-12-29: Bern's Baumkataster IS open data (opendata.swiss baumkataster1, 24,135 trees with points, species and planting year, no girth); the December pass missed it. 1890 is a catch-all year (591 trees). Five trees published, bnn_001 to bnn_005."
 }

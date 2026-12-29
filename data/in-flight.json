@@ -41,27 +41,6 @@
       "by": "session-8bdbd08c",
       "claimed_at": "2026-12-29T11:48:09+00:00",
       "trees_at_claim": null
-    },
-    {
-      "target": "bern",
-      "kind": "verify",
-      "by": "session-197106bc",
-      "claimed_at": "2026-12-29T11:45:06+00:00",
-      "trees_at_claim": null
-    },
-    {
-      "target": "lucerne",
-      "kind": "verify",
-      "by": "session-197106bc",
-      "claimed_at": "2026-12-29T11:45:06+00:00",
-      "trees_at_claim": 1
-    },
-    {
-      "target": "lugano",
-      "kind": "verify",
-      "by": "session-197106bc",
-      "claimed_at": "2026-12-29T11:45:12+00:00",
-      "trees_at_claim": null
     }
   ]
 }
