@@ -1,0 +1,57 @@
+{
+  "hero_tree_id": "osv_001",
+  "oldest_tree_id": "osv_001",
+  "city": "Osikovitsa",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Osikovitsa is a village about 46 kilometres south-east of Vratsa. It lies in the hills north of the Balkan range, on the old road from Sofia. The tree to walk to is the Oak of Osikovitsa, a sessile oak 5 metres round and 25 metres tall. The register gives no age for it. Bulgaria protects it as an ancient tree, under number 363.",
+  "meta_description": "The Oak of Osikovitsa: 5 metres round and 25 metres tall, old and worth the walk. In Osikovitsa, Bulgaria.",
+  "question_meta": "The old tree of Osikovitsa is the Oak of Osikovitsa, 5 metres round and 25 metres tall.",
+  "question_answer": "The old tree of Osikovitsa is the Oak of Osikovitsa, a sessile oak 5 metres round and 25 metres tall. In open meadows, about 150 metres from the main road.",
+  "question_context": "The Oak of Osikovitsa is number 363 on the state register of ancient trees. The register gives its size but no age. Its size on that register is 5 metres round and 25 metres tall. On the aerial photograph of June 2025 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order. Plane trees and oaks lead the list of the thickest.",
+  "faq": [
+    {
+      "q": "How old is the Oak of Osikovitsa?",
+      "a": "The state register gives no age."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 5 metres round and 25 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In open meadows, about 150 metres from the main road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "osv_001",
+      "name": "The Oak of Osikovitsa",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "not recorded",
+      "girth_cm": 500,
+      "height_m": 25,
+      "location": {
+        "address": "Osikovitsa, Bulgaria",
+        "latitude": 42.937377,
+        "longitude": 23.990196,
+        "neighbourhood": "Osikovitsa"
+      },
+      "story": "An oak of five metres round in the open meadows above Osikovitsa, 25 metres tall. A smaller oak stands right beside it. The state register gives no age.",
+      "how_to_recognise": "You can recognise it as the taller of two oaks that stand together in a wide meadow, 25 metres tall.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=363"
+      },
+      "access": "In open meadows, about 150 metres from the main road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 363, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of June 2025 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of June 2025. Not struck off the state register when read on 2026-12-29. Register no. 363: put at no age years when protected, no age now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=363",
+        "https://www.wikidata.org/wiki/Q106523592"
+      ]
+    }
+  ]
+}

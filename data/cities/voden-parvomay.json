@@ -1,0 +1,92 @@
+{
+  "hero_tree_id": "vdn_001",
+  "oldest_tree_id": "vdn_001",
+  "city": "Voden",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Voden is a village about 16 kilometres south-east of Plovdiv. It lies at the foot of the Rhodopes. Its old tree is the Plane of Voden, a plane 7 metres round and 22 metres tall. It is about 296 years old, by the state register. There is a second one to see as well, the Elm of Voden. Bulgaria protects it as an ancient tree, under number 1169.",
+  "meta_description": "The Plane of Voden: 7 metres round and 22 metres tall, about 296 years old by the state register. In Voden, Bulgaria.",
+  "question_meta": "The old tree of Voden is the Plane of Voden, 7 metres round and 22 metres tall.",
+  "question_answer": "The old tree of Voden is the Plane of Voden, a plane 7 metres round and 22 metres tall. Free, beside a village road.",
+  "question_context": "The Plane of Voden is number 1169 on the state register of ancient trees. It was put at 250 years old when it was protected, and the register has added the years since, which makes about 296 now. Its size on that register is 7 metres round and 22 metres tall. On the aerial photograph of July 2023 a crown stands on the spot. The Elm of Voden is 4.45 metres round and 18 metres tall and about 185 years old. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings.",
+  "faq": [
+    {
+      "q": "How old is the Plane of Voden?",
+      "a": "About 296 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7 metres round and 22 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, beside a village road."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vdn_001",
+      "name": "The Plane of Voden",
+      "species": "Plane (Platanus sp.)",
+      "age_estimate": "about 296 years, by the state register",
+      "age_min": 296,
+      "age_max": 296,
+      "age_basis": "source",
+      "girth_cm": 700,
+      "height_m": 22,
+      "location": {
+        "address": "Voden, Bulgaria",
+        "latitude": 42.020374,
+        "longitude": 24.839207,
+        "neighbourhood": "Voden"
+      },
+      "story": "A plane seven metres round and 22 metres tall, beside a road at the foot of the Rhodopes. It was protected at 250 years old and is close to 300 now.",
+      "how_to_recognise": "You can recognise it by the trunk, seven metres round, right beside the road where it bends past the big building with the red roof.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1169"
+      },
+      "access": "Free, beside a village road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1169, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2023 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2023. Not struck off the state register when read on 2026-12-29. Register no. 1169: put at 250 years when protected, 296 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1169",
+        "https://www.wikidata.org/wiki/Q106633630"
+      ]
+    },
+    {
+      "id": "vdn_002",
+      "name": "The Elm of Voden",
+      "species": "Field Elm (Ulmus minor)",
+      "age_estimate": "about 185 years, by the state register",
+      "age_min": 185,
+      "age_max": 185,
+      "age_basis": "source",
+      "girth_cm": 445,
+      "height_m": 18,
+      "location": {
+        "address": "Voden, Bulgaria",
+        "latitude": 42.027657,
+        "longitude": 24.841738,
+        "neighbourhood": "Voden"
+      },
+      "story": "Elm disease passed this one by. It stands beside the road into Voden, 4.45 metres round and 18 metres tall, and the state register puts it at about 185 years.",
+      "how_to_recognise": "You can recognise it by the dense crown right at the roadside, where the houses end and the meadow begins.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=887"
+      },
+      "access": "Free, at the side of the village road.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 887, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2023 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2023. Not struck off the state register when read on 2026-12-29. Register no. 887: put at 135 years when protected, 185 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=887",
+        "https://www.wikidata.org/wiki/Q106523641"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "hero_tree_id": "glc_001",
+  "oldest_tree_id": "glc_001",
+  "city": "Galiche",
+  "country": "Bulgaria",
+  "status": "needs_curation",
+  "intro": "Galiche is a village about 45 kilometres north-east of Vratsa. Wide grain fields surround the village. Its old tree is Danfor's Oak, a pedunculate oak 7.1 metres round and 25 metres tall. It is about 625 years old, by the state register. It is number 1214 on Bulgaria's state register of ancient trees. Its crown shows clearly on an aerial photograph of July 2024.",
+  "meta_description": "Danfor's Oak: 7.1 metres round and 25 metres tall, about 625 years old by the state register. In Galiche, Bulgaria.",
+  "question_meta": "The old tree of Galiche is Danfor's Oak, 7.1 metres round and 25 metres tall.",
+  "question_answer": "The old tree of Galiche is Danfor's Oak, a pedunculate oak 7.1 metres round and 25 metres tall. In a working field outside the village. See it from the field edge and leave the crop alone.",
+  "question_context": "Danfor's Oak is number 1214 on the state register of ancient trees. It was put at 580 years old when it was protected, and the register has added the years since, which makes about 625 now. Its size on that register is 7.1 metres round and 25 metres tall. On the aerial photograph of July 2024 a crown stands on the spot. Bulgaria keeps one national register of old trees, run by its environment agency. It has more than two thousand entries, from city parks to the high mountains. A tree is added by order of the environment minister, and the order is printed in the State Gazette. For each tree the register gives the species, the village, the size and an age. Most of those ages are estimates made on the day the tree was listed, so read them as a good guess and not as a count of rings. Trees that die or fall are taken off the register by a new order.",
+  "faq": [
+    {
+      "q": "How old is Danfor's Oak?",
+      "a": "About 625 years, by the state register. That is an estimate, not a count of rings."
+    },
+    {
+      "q": "How big is it?",
+      "a": "It is 7.1 metres round and 25 metres tall, by the state register."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In a working field outside the village. See it from the field edge and leave the crop alone."
+    }
+  ],
+  "trees": [
+    {
+      "id": "glc_001",
+      "name": "Danfor's Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "about 625 years, by the state register",
+      "age_min": 625,
+      "age_max": 625,
+      "age_basis": "source",
+      "girth_cm": 710,
+      "height_m": 25,
+      "location": {
+        "address": "Galiche, Bulgaria",
+        "latitude": 43.559635,
+        "longitude": 23.842569,
+        "neighbourhood": "Galiche"
+      },
+      "story": "A crop field goes round this oak on all sides. It has a name of its own, Danforov gorun, is 7.1 metres round and 25 metres tall, and the state register puts it at more than 600 years.",
+      "how_to_recognise": "You can recognise it as the single great oak standing out in the field, 7.1 metres round.",
+      "official_register": {
+        "name": "Bulgarian state register of ancient trees (Executive Environment Agency)",
+        "url": "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1214"
+      },
+      "access": "In a working field outside the village. See it from the field edge and leave the crop alone.",
+      "location_precision": "confirmed",
+      "pin_source": "Bulgarian state register of ancient trees, no. 1214, point through Wikidata (CC0); a crown stands at the point on the aerial photograph of July 2024 (Esri World Imagery).",
+      "curation_status": "flagged",
+      "verify_notes": "A crown stands at the point on Esri World Imagery of July 2024. Not struck off the state register when read on 2026-12-29. Register no. 1214: put at 580 years when protected, 625 now.",
+      "verified_sources": [
+        "https://eea.government.bg/v-trees/bg/area.jsp?vtGroupNum=1214",
+        "https://www.wikidata.org/wiki/Q106633661"
+      ]
+    }
+  ]
+}
