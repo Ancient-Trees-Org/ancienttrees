@@ -8,6 +8,17 @@
 - **Border and safety:** nothing from East Jerusalem, the West Bank or the Golan Heights, the choice made earlier today, which Hidde has not commented on. None of the four cities is in an area the British travel advice warns against.
 - **Not read:** Tel Aviv city's own tree files refuse our requests.
 - Israel is closed again for research of our own (scripts/findable.py). About 450,000 tokens by estimate, over the 300,000 asked for.
+
+## 2026-12-29 session: Hong Kong gets four more photographs and eight exact pins
+
+- **What changed in the product:** 11 of our 22 Hong Kong trees now have a photograph, it was 7. New: the Rubber Fig of Lugard Road, the Pink Shower Tree of The Murray in flower (two), the Camphor of Kowloon Park Drive and the Banyan of Signal Hill Garden.
+- **All 22 pins are exact, it was 14.** No pin moved. The register point was already right, and each of the eight now has a second witness: a GPS photograph at the tree, or its crown on the Hong Kong government's aerial picture (the Tai Chi Garden fig and Kwai Chung). All eight read Alive in the register, inspected in 2026.
+- **The held camphor is settled:** the register's order of trees along Haiphong Road leaves only one directly west of the flyover, and that is ours.
+- **Left out:** a photograph of the right kapok in Hong Kong Park, too grey for our rule on stock photographs.
+- **Still without a photograph, a reader's job:** King Banyan of Kowloon Park, the camphors of She Shan, Sha Lo Wan, Lai Chi Wo and the Botanical Gardens, King George V Park, the two figs and the kapok of Hong Kong Park, Garden Road, Kwai Chung.
+- **Possible requests, nobody written to:** iNaturalist 108084736 (She Shan) and 254799485 (Lai Chi Wo) are the two that would lead a page. Their licence forbids commercial use.
+- **Worth knowing:** opening whole Commons categories found what the search and the map sweep had missed since October. Note in data/photo-queue.json.
+
 ## 2026-12-29 session with Hidde: adding a tree says that we look into the rest, and that it is saved
 
 - **Both apps, in their next build** (a reader's questions through Hidde): while adding a tree it says "Fill in what you know. We'll look into the rest after you save." After Save the sheet says "Your tree is saved", with Done in green and Share grey. The tree's own page shows a green tick, "Saved in your trees. We're looking into it for the map.", and its Share button is grey too. All nine languages.
@@ -1097,7 +1108,6 @@ The Makers tab on the local press map went from 155 to 349 people, 194 of them n
 - **Android**: Android itself sometimes never opened or closed a screen and the test waited for ever. Every walk now opens the app through Launches.kt (`openApp`, `walkRule`), and CI runs scripts/android_walk.py, ButtonWalk screen by screen, signed out and signed in beside each other. Only a hang inside Android's own opening or closing is walked once more, with a note; a second failure is red. All 32 ButtonWalk screens passed on CI without a second try (run 51936309304).
 - That run's one failure came from the new test clock: the share walk slept while the app was drawing the card. Repaired, passed twice on the emulator; the run on main has to confirm it.
 - My trees, where CI hung on 25 December, was walked on the emulator signed in and signed out: no fault in the app found.
-
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 

@@ -30453,7 +30453,7 @@
   "hkg_009": {
    "city": "Hong Kong",
    "name": "The Camphor of Kowloon Park Drive",
-   "checked": "2026-09-01",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -30525,8 +30525,8 @@
      "lat": 22.298012,
      "lng": 114.169502,
      "cats": "Category:2021 in Haiphong Road Category:CC-BY-SA-4.0 Category:Camphor trees in Haiphong Road, Hong Kong Category:Files with coordinates missing SDC location of creation Category:Hong Kong photographs taken on 2021-03-23 Category:March 2021 in Tsim Sha Tsui Category:Self-published work Category:Trees in Haiphong Road",
-     "judged": "hold",
-     "verdict": "Big camphor well framed on a bank above the road, but the file names Haiphong Road rather than the playground and our own entry records a second camphor standing with ours"
+     "judged": "approve",
+     "verdict": "2026-12-29: held until now for a possible mix-up, settled on the register's order along Haiphong Road: YTM/11 (camphor), YTM/10 (banyan) and YTM/9 (camphor) sta"
     },
     {
      "title": "File:HK TST 尖沙咀 Tsim Sha Tsui 海防道 Haiphong Road 樟樹 Camphora trees March 2021 SS2 14.jpg",
@@ -142598,9 +142598,17 @@
   "hkg_011": {
    "city": "Hong Kong",
    "name": "The Rubber Fig of Lugard Road",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:HK_Tai_Ping_Shan_太平山_山頂_Peak_Victoria_盧吉道_Lugard_Road_trees_n_visitors_Sunday_morning_October_2026_N13P_19.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:HK_Tai_Ping_Shan_%E5%A4%AA%E5%B9%B3%E5%B1%B1_%E5%B1%B1%E9%A0%82_Peak_Victoria_%E7%9B%A7%E5%90%89%E9%81%93_Lugard_Road_trees_n_visitors_Sunday_morning_October_2026_N13P_19.jpg",
+     "licence": "CC0",
+     "judged": "approve",
+     "verdict": "2026-12-29: viewed. Same tree: the lamp post 16716, the yellow police sign and the information board in the full frame stand in geotagged iNaturalist photograph"
+    }
+   ]
   },
   "hkg_012": {
    "city": "Hong Kong",
@@ -142631,7 +142639,7 @@
   "hkg_014": {
    "city": "Hong Kong",
    "name": "The Kapok Tree of Hong Kong Park",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -142681,13 +142689,20 @@
      "cats": "Category:2020 in Chater Garden Category:CC-BY-SA-4.0 Category:Flora of Chater Garden Category:Hong Kong photographs taken on 2020-03-07 Category:March 2020 in Central, Hong Kong Category:Purple leaves in Hong Kong Category:Self-published work",
      "judged": "reject",
      "verdict": "wrong subject: Dracaena shrubs in Chater Garden, no kapok"
+    },
+    {
+     "title": "File:Hong_Kong_Park_10-05-2026(35).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Park_10-05-2026(35).jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "reject",
+     "verdict": "The right kapok (brace cable, concrete building), but flat grey light: photo_light POOR; a second kapok is in (41)"
     }
    ]
   },
   "hkg_015": {
    "city": "Hong Kong",
    "name": "The Pink Shower Tree of The Murray",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
    "candidates": [
     {
@@ -142737,6 +142752,13 @@
      "cats": "Category:CC-BY-SA-2.0 Category:Cassia javanica Category:Files with coordinates missing SDC location of creation Category:Flickr images missing SDC published in Category:Flickr images reviewed by FlickreviewR 2 Category:Hong Kong photographs taken on 2008-05-17 Category:Photographs by 阿橋 HQ",
      "judged": "reject",
      "verdict": "flower close-up of the right species; no trunk or crown"
+    },
+    {
+     "title": "File:香港美利酒店_The_Murray_節果決明_Cassia_Javanica,_2021.04.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E6%B8%AF%E7%BE%8E%E5%88%A9%E9%85%92%E5%BA%97_The_Murray_%E7%AF%80%E6%9E%9C%E6%B1%BA%E6%98%8E_Cassia_Javanica%2C_2021.04.jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "approve",
+     "verdict": "2026-12-29: viewed. In flower on 25 April 2021 before the hotel's white arches, named in the file; the only registered pink shower tree there."
     }
    ]
   },
@@ -142842,16 +142864,32 @@
   "hkg_019": {
    "city": "Hong Kong",
    "name": "The Rubber Fig of Castle Peak Road, Kwai Chung",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:Kwai_Chung_Castle_Peak_Road_Sitting-out_Area.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Kwai_Chung_Castle_Peak_Road_Sitting-out_Area.jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "reject",
+     "verdict": "The sitting-out area with other trees, the rubber fig is not the subject"
+    }
+   ]
   },
   "hkg_021": {
    "city": "Hong Kong",
    "name": "The Banyan of Signal Hill Garden",
-   "checked": "2026-10-20",
+   "checked": "2026-12-29",
    "sweep": 5,
-   "candidates": []
+   "candidates": [
+    {
+     "title": "File:HK_TST_尖沙咀_Tsim_Sha_Tsui_緬甸臺_Minden_Row_December_2022_Px3_09.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:HK_TST_%E5%B0%96%E6%B2%99%E5%92%80_Tsim_Sha_Tsui_%E7%B7%AC%E7%94%B8%E8%87%BA_Minden_Row_December_2022_Px3_09.jpg",
+     "licence": "CC BY-SA 4.0",
+     "judged": "approve",
+     "verdict": "2026-12-29: viewed. The banyan on the slope at the Minden Row entrance of Signal Hill Garden, whose sign is in the full frame, as the register describes it; the"
+    }
+   ]
   },
   "roo_022": {
    "city": "Roosendaal",
@@ -147386,6 +147424,10 @@
   {
    "date": "2026-10-23",
    "note": "Kept-set viewing pass found NO fetchable candidate: every unjudged candidate on a photo-less kept-set tree is last-resort, 505 with no geotag and 215 at 30 to 100 m (photo_fetch's 30 m gate). Seven of the most tree-like titles in the 30 to 48 m band were viewed anyway (Wertheimpark, Lucasbolwerk, Janskerkhof, Erzsebet ter x2, Hortus canal, Museumkwartier): all buildings, a statue, a gate or a distant fountain, 0 approvals, which adds 8 rejects to the 30 m measurement. The kept set needs a fresh name-led sweep, not another viewing pass on this queue."
+  },
+  {
+   "date": "2026-12-29",
+   "note": "Hong Kong: whole Commons categories were opened instead of a search (Lugard Road, The Murray, Hong Kong Park, Botanical Gardens, Haiphong Road, Minden Row, Kowloon Park, King George V Park, Lai Chi Wo, Old and Valuable Trees), plus Openverse. Four trees got a photograph (hkg_009, 011, 015, 021). No open photograph exists of hkg_001, 004, 005, 006, 008, 012, 013, 016, 018, 019; iNaturalist has good ones of 004, 006, 011, 016, 018 but only non-commercial. The Kowloon Park banyans on Commons are all CC BY-SA 3.0. Next source is a reader."
   }
  ]
 }
