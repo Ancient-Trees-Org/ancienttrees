@@ -1,0 +1,66 @@
+{
+  "city": "Trancoso",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Trancoso is a medieval town in the district of Guarda, in the north-east of Portugal, with its walls, gates and castle still standing. Inside the walls, beside the church of Santa Maria de Guimarães, a silver lime has been growing since 1910. It is about 28 metres tall, it has been a protected tree since 2004, and the town has held weddings and gatherings around it for generations. It is a candidate for Portugal's Tree of the Year 2027.",
+  "meta_description": "The silver lime of Trancoso, Portugal: about 28 metres tall, beside the church of Santa Maria de Guimarães since 1910.",
+  "question_meta": "The silver lime of Trancoso, Portugal: about 28 metres tall, beside the church of Santa Maria de Guimarães since 1910.",
+  "question_answer": "The Silver Lime of Santa Maria is a silver lime (Tilia tomentosa) about 28 metres tall, beside the church of Santa Maria de Guimarães in the walled old town of Trancoso. It has stood there since 1910.",
+  "question_context": "The church beside the tree is called Santa Maria de Guimarães, which is why the lime is sometimes placed in the city of Guimarães by mistake. It stands in the old town of Trancoso, on the square named after the church. The municipality says it has been there since 1910. The national register of protected trees, which lists it as a tree of public interest since 2004, measured it in 2015 at 3.78 metres round and 22 metres tall, with a crown of more than 22 metres across. The municipality now gives its height as about 28 metres. Silver limes come from south-eastern Europe and are named after the silvery undersides of their leaves. The town put the tree forward for Portugal's Tree of the Year 2027 and describes it as a witness to generations of meetings, weddings and memories. There are ten candidates, chosen by a jury. Online voting runs from 21 December 2026 to 21 January 2027, and the winner is announced on 12 February.",
+  "hero_tree_id": "tco_001",
+  "oldest_tree_id": "tco_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "On the square beside the church of Santa Maria de Guimarães, in the old town of Trancoso, Guarda district."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "Free, on the square beside the church of Santa Maria de Guimarães in the old town."
+    }
+  ],
+  "trees": [
+    {
+      "id": "tco_001",
+      "name": "The Silver Lime of Santa Maria",
+      "species": "Silver Lime (Tilia tomentosa)",
+      "location": {
+        "address": "Largo de Santa Maria de Guimarães, Trancoso, Guarda",
+        "latitude": 40.779383,
+        "longitude": -7.349181,
+        "neighbourhood": "Old town, Trancoso"
+      },
+      "story": "This silver lime has stood beside the church of Santa Maria de Guimarães since 1910, inside the medieval walls of Trancoso. It is about 28 metres tall and its crown was measured at 22 metres across in 2015. The town has held its weddings and gatherings around it for generations. The species gets its name from the silvery undersides of its leaves. It is a candidate for Portugal's Tree of the Year 2027.",
+      "how_to_recognise": "You can recognise it as the huge round crown beside the church of Santa Maria de Guimarães, about 28 metres tall.",
+      "verified_sources": [
+        "https://arvoredoanoportugal.pt/detalhe-da-arvore?year=2027&treeId=90&showRestricted=false",
+        "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
+        "data/registers/portugal-icnf.json (processo KNJ1/439)"
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-28"
+      },
+      "verify_notes": "2026-12-29 session: tipped by mail (2026-12-28, a link to the ten candidates for Portuguese Tree of the Year 2027). Read: the contest's own page for this tree, with its GPS position and 2026 photographs (looked at, alive, not used: all rights with their makers), and florestas.pt of 2026-12-23. Since 1910, about 28 m, weddings and gatherings: the municipality, the nominator. The register (KNJ1/439, classified 2004) has 3.78 m round and 22 m tall, measured 2015, and an age of 111 then, a few years older than 1910. florestas.pt's 'Guimaraes' is the name of the church, not the city. Both coordinates fall on one large crown in Esri imagery.",
+      "access": "Free, on the square beside the church of Santa Maria de Guimarães in the old town.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "GPS published by the municipality on arvoredoanoportugal.pt, on the ICNF register's point and one large crown in Esri World Imagery",
+      "age_estimate": "standing here since 1910",
+      "age_min": 111,
+      "age_max": 125,
+      "age_basis": "source",
+      "girth_cm": 378,
+      "height_m": 28,
+      "official_register": {
+        "name": "Arvoredo de Interesse Público (ICNF), KNJ1/439",
+        "url": "https://www.icnf.pt/"
+      }
+    }
+  ]
+}

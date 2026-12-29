@@ -994,6 +994,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/bkk_007-cloth-wrapped-fig-of-talat-noi.jpg": {
+   "base": "bkk_007-cloth-wrapped-fig-of-talat-noi",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/bnm_001-white-pine-at-the-orono-bog-boardwalk.jpg": {
    "base": "bnm_001-white-pine-at-the-orono-bog-boardwalk",
    "widths": [
@@ -3024,6 +3030,12 @@
   },
   "https://ancienttrees.app/photos/cdp_001-rubber-fig-of-the-ronda-sud.jpg": {
    "base": "cdp_001-rubber-fig-of-the-ronda-sud",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ccb_001-field-oak-of-castelo-branco.jpg": {
+   "base": "ccb_001-field-oak-of-castelo-branco",
    "widths": [
     500
    ]
@@ -12260,6 +12272,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nwa_001-old-oak-of-old-hall-street.jpg": {
+   "base": "nwa_001-old-oak-of-old-hall-street",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nwc_001-the-norwich-cathedral-cedar-1306c000.jpg": {
    "base": "nwc_001-the-norwich-cathedral-cedar-1306c000",
    "widths": [
@@ -13765,6 +13783,12 @@
   },
   "https://ancienttrees.app/photos/pwt_001-the-ada-tree-170a8310.jpg": {
    "base": "pwt_001-the-ada-tree-170a8310",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/pst_001-kludeegen-the-rag-oak.jpg": {
+   "base": "pst_001-kludeegen-the-rag-oak",
    "widths": [
     500
    ]
@@ -15981,6 +16005,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/tos_001-blue-spruce-on-la-posta-road.jpg": {
+   "base": "tos_001-blue-spruce-on-la-posta-road",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pl%C3%A0tan_de_la_Pla%C3%A7a_de_la_Riera_de_Gai%C3%A0_2.jpg": {
    "base": "tgn_001-the-plane-of-the-riera-de-gaia-square",
    "widths": [
@@ -16043,6 +16073,30 @@
   },
   "https://ancienttrees.app/photos/tgr_003-the-bernadene-macrocarpa-4ba5f6ff-x1.jpg": {
    "base": "tgr_003-the-bernadene-macrocarpa-4ba5f6ff-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_004-pitau-road-pohutukawa.jpg": {
+   "base": "tgr_004-pitau-road-pohutukawa",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_004-the-pitau-road-pohutukawa-fde36f4f-x1.jpg": {
+   "base": "tgr_004-the-pitau-road-pohutukawa-fde36f4f-x1",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_004-the-pitau-road-pohutukawa-fde36f4f-x2.jpg": {
+   "base": "tgr_004-the-pitau-road-pohutukawa-fde36f4f-x2",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/tgr_004-the-pitau-road-pohutukawa-fde36f4f-x3.jpg": {
+   "base": "tgr_004-the-pitau-road-pohutukawa-fde36f4f-x3",
    "widths": [
     500
    ]
@@ -17475,6 +17529,12 @@
   },
   "https://ancienttrees.app/photos/vie_063-two-stemmed-plane-near-ebner-eschenbach-park-f8ceac36.jpg": {
    "base": "vie_063-two-stemmed-plane-near-ebner-eschenbach-park-f8ceac36",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4c/2025-a-Palast_Mateus_-_29_%2854886246461%29.jpg": {
+   "base": "vlr_001-the-giant-cedar-of-casa-de-mateus",
    "widths": [
     500
    ]

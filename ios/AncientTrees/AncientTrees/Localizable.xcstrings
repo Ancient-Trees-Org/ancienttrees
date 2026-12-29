@@ -23430,7 +23430,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log in om deze te bewaren"
+            "value": "Log in om deze op te slaan"
           }
         },
         "pt": {
@@ -38772,7 +38772,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encuentra árboles viejos cerca y añade los tuyos."
+            "value": "Encuentra árboles antiguos cerca y añade los tuyos."
           }
         },
         "fr": {
@@ -39854,7 +39854,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bewaarde bomen"
+            "value": "Opgeslagen bomen"
           }
         },
         "pt": {
@@ -40032,7 +40032,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "El viejo roble junto a la iglesia"
+            "value": "El roble antiguo junto a la iglesia"
           }
         },
         "fr": {
@@ -40821,7 +40821,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol más viejo cerca de ti"
+            "value": "El árbol más antiguo cerca de ti"
           }
         },
         "fr": {
@@ -40857,7 +40857,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "A árvore mais antiga perto de você"
+            "value": "A árvore mais antiga perto de ti"
           }
         }
       }
@@ -41221,7 +41221,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não coletada. Esta é a mais próxima de você."
+            "value": "Ainda não colecionada. Esta é a mais próxima de ti."
           }
         }
       }
@@ -41273,7 +41273,7 @@
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não coletada"
+            "value": "Ainda não colecionada"
           }
         }
       }
@@ -41371,7 +41371,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bewaar de bomen die je wilt bezoeken"
+            "value": "Sla de bomen op die je wilt bezoeken"
           }
         },
         "pt": {
@@ -41735,7 +41735,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieuwe foto van je bewaarde boom"
+            "value": "Nieuwe foto van je opgeslagen boom"
           }
         },
         "pt": {

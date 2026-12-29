@@ -1,0 +1,67 @@
+{
+  "city": "Vila Real",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Vila Real is a city in the north of Portugal, on the edge of the Douro wine country. Just outside it lies Casa de Mateus, a baroque palace with formal gardens that visitors from all over the world come to see. Right beside the palace stands a Himalayan cedar, planted in 1870 by the third Count of Vila Real and now 44 metres tall. It is a candidate for Portugal's Tree of the Year 2027.",
+  "meta_description": "The giant cedar of Casa de Mateus in Vila Real, Portugal: a Himalayan cedar planted in 1870 and 44 metres tall, beside a baroque palace.",
+  "question_meta": "The giant cedar of Casa de Mateus in Vila Real, Portugal: a Himalayan cedar planted in 1870 and 44 metres tall, beside a baroque palace.",
+  "question_answer": "The Giant Cedar of Casa de Mateus is a Himalayan cedar (Cedrus deodara) in the grounds of the palace of Mateus, just outside Vila Real. It was planted in 1870 and is 44 metres tall.",
+  "question_context": "The third Count of Vila Real planted the cedar in 1870, when the grounds of the palace were being laid out in a romantic style. It has grown to 44 metres, which makes it the tallest of the ten candidates for Portugal's Tree of the Year 2027. Several thick trunks rise from one base, and one heavy limb reaches out towards the palace just above the ground. The pool in front of the palace, which mirrors both the building and the tree, is much younger: the landscape architect Gonçalo Ribeiro Telles designed it in the 20th century. The foundation that runs Casa de Mateus put the tree forward, as it has done in earlier years, and calls it the great icon of the park. It also connects the cedar with the local devotion to Our Lady of Pleasures, Nossa Senhora dos Prazeres. Online voting for the contest runs from 21 December 2026 to 21 January 2027, and the winner is announced on 12 February.",
+  "hero_tree_id": "vlr_001",
+  "oldest_tree_id": "vlr_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "In the grounds of Casa de Mateus, in Mateus, just outside Vila Real in northern Portugal."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "In the grounds of Casa de Mateus, a palace and gardens you visit with a ticket."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vlr_001",
+      "name": "The Giant Cedar of Casa de Mateus",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "location": {
+        "address": "Casa de Mateus, Largo dos Morgados de Mateus, Mateus, Vila Real",
+        "latitude": 41.296903,
+        "longitude": -7.713028,
+        "neighbourhood": "Mateus, Vila Real"
+      },
+      "story": "The third Count of Vila Real planted this cedar in 1870, beside the baroque palace of Casa de Mateus. It is 44 metres tall now, the tallest of the ten candidates for Portugal's Tree of the Year 2027. A pool laid out in front of the palace by the landscape architect Gonçalo Ribeiro Telles in the 20th century mirrors it. Himalayan cedars come from the mountains of Afghanistan, Pakistan and northern India.",
+      "how_to_recognise": "You can recognise it by its many trunks rising from one base. It stands right beside the palace of Casa de Mateus.",
+      "verified_sources": [
+        "https://arvoredoanoportugal.pt/detalhe-da-arvore?year=2027&treeId=84&showRestricted=false",
+        "https://florestas.pt/noticias-e-agenda/arvore-portuguesa-do-ano-2027-vote-ate-21-de-janeiro/",
+        "https://commons.wikimedia.org/wiki/File:2025-a-Palast_Mateus_-_29_(54886246461).jpg"
+      ],
+      "found_by_reader": {
+        "tip": "mail, 2026-12-28"
+      },
+      "verify_notes": "2026-12-29 session: tipped by mail (2026-12-28, a link to the ten candidates for Portuguese Tree of the Year 2027). Read: the contest's own page for this tree, with its GPS position and 2026 photographs (looked at, alive, not used: all rights with their makers), and florestas.pt of 2026-12-23. Planted 1870 by the 3rd Count of Vila Real: Casa de Mateus, the nominator. Height 44 m, the pool and its designer: florestas.pt. The contest's GPS is rounded to a second and falls on the gravel; the pin is the GPS in two Commons photographs taken under the tree on 2025-10-13 (Werner Bayer), on the large crown beside the palace in Esri imagery. Photo: Commons, CC0, looked at: the many-stemmed trunk and lower crown with the palace behind, daylight, colour; same many-stemmed cedar beside the palace as in the contest's own photograph.",
+      "access": "In the grounds of Casa de Mateus, a palace and gardens you visit with a ticket.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/2025-a-Palast_Mateus_-_29_%2854886246461%29.jpg",
+        "license": "CC0",
+        "attribution": "Werner Bayer, Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2025-a-Palast_Mateus_-_29_(54886246461).jpg",
+        "status": "approved",
+        "width": 1280,
+        "height": 721,
+        "taken_month": 10,
+        "taken_month_basis": "the photograph's own date (2025-10-13)",
+        "note": "Viewed 2026-12-29: many-stemmed cedar beside the palace, whole base and lower crown, daylight, colour. GPS in the file 41.296903, -7.713028."
+      },
+      "curation_status": "flagged",
+      "location_precision": "confirmed",
+      "pin_source": "GPS in two photographs taken at the tree (Wikimedia Commons, Werner Bayer, 2025-10-13)",
+      "age_estimate": "planted in 1870",
+      "age_min": 156,
+      "age_max": 156,
+      "age_basis": "source",
+      "height_m": 44
+    }
+  ]
+}

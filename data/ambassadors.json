@@ -5279,6 +5279,26 @@
         "The Old Oak of Old Hall Street"
       ],
       "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_2321c482caf037b1114cb7c2",
+      "place_slug": "bangkok",
+      "place_name": "Bangkok",
+      "date": "2026-12-29",
+      "trees": [
+        "The Cloth-Wrapped Fig of Talat Noi"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
+    },
+    {
+      "user_id": "p_d9734d6d647fc84c841996f6",
+      "place_slug": "castelo-branco",
+      "place_name": "Castelo Branco",
+      "date": "2026-12-29",
+      "trees": [
+        "The Field Oak of Castelo Branco"
+      ],
+      "note": "asked in a P.S. under the congratulation mail (tree_approved.py)"
     }
   ],
   "requested": [
