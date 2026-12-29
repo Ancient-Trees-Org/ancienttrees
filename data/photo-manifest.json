@@ -7581,8 +7581,32 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/hkg_009-the-camphor-of-kowloon-park-drive.jpg": {
+   "base": "hkg_009-the-camphor-of-kowloon-park-drive",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/568946004/medium.jpg": {
    "base": "hkg_010-the-banyan-of-nathan-road",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_011-the-rubber-fig-of-lugard-road.jpg": {
+   "base": "hkg_011-the-rubber-fig-of-lugard-road",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_015-the-pink-shower-tree-of-the-murray.jpg": {
+   "base": "hkg_015-the-pink-shower-tree-of-the-murray",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_015-the-pink-shower-tree-of-the-murray-second.jpg": {
+   "base": "hkg_015-the-pink-shower-tree-of-the-murray-second",
    "widths": [
     500
    ]
@@ -7595,6 +7619,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/245658803/original.jpg": {
    "base": "hkg_020-the-banyan-of-mui-wo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hkg_021-the-banyan-of-signal-hill-garden.jpg": {
+   "base": "hkg_021-the-banyan-of-signal-hill-garden",
    "widths": [
     500
    ]
@@ -11527,6 +11557,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/14/Arbol_de_chicles.jpg": {
+   "base": "mex_015-el-rbol-de-los-chicles",
+   "widths": [
+    500
+   ]
+  },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/428030290/original.jpeg": {
    "base": "mia_012-the-bayside-banyan",
    "widths": [
@@ -11728,6 +11764,12 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/75283268/large.jpg": {
    "base": "mty_003-the-moon-tree-of-friendly-plaza",
+   "widths": [
+    500
+   ]
+  },
+  "https://inaturalist-open-data.s3.amazonaws.com/photos/250206537/large.jpeg": {
+   "base": "mry_001-the-oak-of-avenida-m-nich",
    "widths": [
     500
    ]

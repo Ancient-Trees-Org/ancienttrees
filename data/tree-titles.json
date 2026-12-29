@@ -20600,6 +20600,39 @@
 "ja": "吸血鬼の木",
 "ko": "뱀파이어 나무"
 },
+"gdl_002": {
+"en": "Higuera Negra of Huentitán el Bajo",
+"nl": "De zwarte vijg van Huentitán el Bajo",
+"de": "Die Schwarze Feige von Huentitán el Bajo",
+"fr": "Le figuier noir de Huentitán el Bajo",
+"es": "Higuera negra de Huentitán el Bajo",
+"it": "Il fico nero di Huentitán el Bajo",
+"pt": "A figueira-negra de Huentitán el Bajo",
+"ja": "ウエンティタン・エル・バホの黒いイチジク",
+"ko": "우엔티탄 엘 바호의 검은 무화과나무"
+},
+"gdl_003": {
+"en": "El Árbol de las Explosiones",
+"nl": "De boom van de explosies",
+"de": "Der Baum der Explosionen",
+"fr": "L'arbre des explosions",
+"es": "El árbol de las explosiones",
+"it": "L'albero delle esplosioni",
+"pt": "A árvore das explosões",
+"ja": "爆発の木",
+"ko": "폭발의 나무"
+},
+"gdl_004": {
+"en": "El Árbol que Caminó",
+"nl": "De boom die liep",
+"de": "Der Baum, der ging",
+"fr": "L'arbre qui a marché",
+"es": "El árbol que caminó",
+"it": "L'albero che camminò",
+"pt": "A árvore que andou",
+"ja": "歩いた木",
+"ko": "걸어간 나무"
+},
 "gdm_001": {
 "en": "The Holm Oak of La Pietrara",
 "nl": "De steeneik van La Pietrara",
@@ -36175,6 +36208,28 @@
 "ja": "フアリスタ",
 "ko": "후아리스타"
 },
+"mex_014": {
+"en": "The Olives of Santa Cruz Atoyac",
+"nl": "De olijfbomen van Santa Cruz Atoyac",
+"de": "Die Olivenbäume von Santa Cruz Atoyac",
+"fr": "Les oliviers de Santa Cruz Atoyac",
+"es": "Los olivos de Santa Cruz Atoyac",
+"it": "Gli ulivi di Santa Cruz Atoyac",
+"pt": "As oliveiras de Santa Cruz Atoyac",
+"ja": "サンタ・クルス・アトヤックのオリーブ",
+"ko": "산타크루스 아토야크의 올리브나무들"
+},
+"mex_015": {
+"en": "El Árbol de los Chicles",
+"nl": "De kauwgomboom",
+"de": "Der Kaugummibaum",
+"fr": "L'arbre aux chewing-gums",
+"es": "El árbol de los chicles",
+"it": "L'albero delle gomme da masticare",
+"pt": "A árvore dos chicletes",
+"ja": "チューインガムの木",
+"ko": "껌 나무"
+},
 "mfr_001": {
 "en": "Albero del Capitano",
 "nl": "Albero del Capitano",
@@ -37704,6 +37759,28 @@
 "ja": "ミルバートの巨大バオバブ",
 "ko": "미르바트의 거대한 바오바브나무"
 },
+"mrd_001": {
+"en": "Ceibo de Itzimná",
+"nl": "De kapokboom van Itzimná",
+"de": "Der Kapokbaum von Itzimná",
+"fr": "Le kapokier d'Itzimná",
+"es": "Ceibo de Itzimná",
+"it": "Il kapok di Itzimná",
+"pt": "A sumaúma de Itzimná",
+"ja": "イツィムナのカポック",
+"ko": "이침나의 케이폭나무"
+},
+"mrd_002": {
+"en": "Mérida's Green Heritage Tree No. 200",
+"nl": "Mérida's groene erfgoedboom nr. 200",
+"de": "Méridas grüner Erbebaum Nr. 200",
+"fr": "L'arbre patrimoine vert n° 200 de Mérida",
+"es": "Árbol Patrimonio Verde número 200 de Mérida",
+"it": "L'albero patrimonio verde n. 200 di Mérida",
+"pt": "A árvore patrimônio verde n.º 200 de Mérida",
+"ja": "メリダの緑の遺産樹 第200号",
+"ko": "메리다 녹색유산 나무 제200호"
+},
 "mrg_001": {
 "en": "Árvore do Amor",
 "nl": "Árvore do Amor",
@@ -37769,6 +37846,28 @@
 "pt": "Uma tuia-gigante do Big Tree Trail da ilha Meares",
 "ja": "ミアーズ島ビッグ・ツリー・トレイルのベイスギ",
 "ko": "미어스섬 빅 트리 트레일 서양붉은삼나무"
+},
+"mry_001": {
+"en": "The Oak of Avenida Múnich",
+"nl": "De eik van Avenida Múnich",
+"de": "Die Eiche an der Avenida Múnich",
+"fr": "Le chêne de l'Avenida Múnich",
+"es": "El encino de la avenida Múnich",
+"it": "La quercia di Avenida Múnich",
+"pt": "O carvalho da Avenida Múnich",
+"ja": "ムニッチ通りのオーク",
+"ko": "무니치 대로의 참나무"
+},
+"mry_002": {
+"en": "The Oaks of Las Arboledas",
+"nl": "De eiken van Las Arboledas",
+"de": "Die Eichen von Las Arboledas",
+"fr": "Les chênes de Las Arboledas",
+"es": "Los encinos de Las Arboledas",
+"it": "Le querce di Las Arboledas",
+"pt": "Os carvalhos de Las Arboledas",
+"ja": "ラス・アルボレダスのオーク群",
+"ko": "라스 아르볼레다스의 참나무들"
 },
 "msa_001": {
 "en": "Isshingyo-no-Ozakura",
@@ -42388,6 +42487,28 @@
 "pt": "Os coquitos de Jalatlaco",
 "ja": "ハラトラコのコキート",
 "ko": "할라틀라코의 코키토"
+},
+"oax_004": {
+"en": "Higo de Libres",
+"nl": "De vijg van Libres",
+"de": "Die Feige von Libres",
+"fr": "Le figuier de Libres",
+"es": "Higo de Libres",
+"it": "Il fico di Libres",
+"pt": "A figueira de Libres",
+"ja": "リブレス通りのイチジク",
+"ko": "리브레스 거리의 무화과나무"
+},
+"oax_005": {
+"en": "The Fig of the Old Railway Station",
+"nl": "De vijg van het oude station",
+"de": "Die Feige am alten Bahnhof",
+"fr": "Le figuier de l'ancienne gare",
+"es": "Higo de la Antigua Estación del Ferrocarril",
+"it": "Il fico della vecchia stazione",
+"pt": "A figueira da antiga estação",
+"ja": "旧鉄道駅のイチジク",
+"ko": "옛 기차역의 무화과나무"
 },
 "obc_001": {
 "en": "The Fairchild Oak",
@@ -48086,6 +48207,50 @@
 "pt": "O plátano de Préty",
 "ja": "プレティのプラタナス",
 "ko": "프레티의 플라타너스"
+},
+"pue_001": {
+"en": "Fresno de Xonaca",
+"nl": "De es van Xonaca",
+"de": "Die Esche von Xonaca",
+"fr": "Le frêne de Xonaca",
+"es": "Fresno de Xonaca",
+"it": "Il frassino di Xonaca",
+"pt": "O freixo de Xonaca",
+"ja": "ショナカのトネリコ",
+"ko": "쇼나카의 물푸레나무"
+},
+"pue_002": {
+"en": "Ahuehuete of the Paseo Bravo",
+"nl": "De ahuehuete van de Paseo Bravo",
+"de": "Die Ahuehuete am Paseo Bravo",
+"fr": "L'ahuehuete du Paseo Bravo",
+"es": "Ahuehuete del Paseo Bravo",
+"it": "L'ahuehuete del Paseo Bravo",
+"pt": "O ahuehuete do Paseo Bravo",
+"ja": "パセオ・ブラボのアウェウェテ",
+"ko": "파세오 브라보의 아우에우에테"
+},
+"pue_003": {
+"en": "Pirul of San Baltazar",
+"nl": "De peperboom van San Baltazar",
+"de": "Der Pfefferbaum von San Baltazar",
+"fr": "Le faux-poivrier de San Baltazar",
+"es": "Pirul de San Baltazar",
+"it": "Il falso pepe di San Baltazar",
+"pt": "A aroeira-salsa de San Baltazar",
+"ja": "サン・バルタサルのコショウボク",
+"ko": "산 발타사르의 후추나무"
+},
+"pue_004": {
+"en": "Fresno de Estomatología",
+"nl": "De es van de faculteit tandheelkunde",
+"de": "Die Esche an der Zahnmedizinischen Fakultät",
+"fr": "Le frêne de la faculté dentaire",
+"es": "Fresno de Estomatología",
+"it": "Il frassino della facoltà di odontoiatria",
+"pt": "O freixo da Faculdade de Odontologia",
+"ja": "歯学部のトネリコ",
+"ko": "치과대학 앞 물푸레나무"
 },
 "pul_001": {
 "en": "The Old Olive of Brijuni (Brijunka)",

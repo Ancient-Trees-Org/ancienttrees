@@ -9,6 +9,25 @@
 - **Short of the aim**: Daejeon got nothing new and Daegu has 3, not 4, because the other good trees there have no sure spot. Seven of the nine new Seoul trees have no photograph we may use.
 - **Not certain**: the Beomeosa ginkgo rests on one visitor's page and the map. The pins of the Beomeo ginkgo (up to 80 m), the Dodong Seowon ginkgo and the Simwonjeong zelkova are approximate. The drum willow in Gwangju looks hard pruned from the air. For about ten trees the register is the newest sign of life.
 - 17 leads with their reason in data/leads/_famous-south-korea.json. South Korea is closed again in findable.py. No press work, no mails. It cost about 340k tokens, over the 250k planned.
+## 2026-12-29 session: 15 old trees in the big cities of Mexico, app first
+
+- **What changed in the product:** Mexico goes from 42 to 57 trees. New places: Puebla (4), Monterrey (2) and Mérida (2). Added to: Guadalajara (1 to 4), Oaxaca (3 to 5) and Mexico City (12 to 14). Titles in eight languages, no web pages.
+- **The three best:** the oak of Avenida Múnich in Monterrey (a plate beside it shows its growth rings, the innermost marked 1639), the ash of Xonaca in Puebla (in the middle of the street, the cars drive round it) and the ceiba of Itzimná in Mérida (neighbours leave sweets for the goblin in its trunk).
+- **Short of the aim:** Mexico City 14 of about 16, Monterrey and Mérida 2 of 4, Querétaro stays at 2. Nothing was padded.
+- **Photographs: 2 of 15** (the Monterrey oak and the chewing gum tree of Coyoacán). The good ones of the others carry a licence that forbids commercial use.
+- **Weakest:** two pins are a street corner, not the trunk (the laurel of the explosions in Guadalajara, the rain tree in Mérida). The tree that walked is matched to its spot by its shape. The burnt ash in Puebla is about 30 percent alive. Puebla's four are a council proposal, not yet heritage.
+- **Caught by looking:** the plate at the Monterrey oak gives 1610 and 1639, so "older than Monterrey" (founded 1596) did not go in.
+- Left out, with reasons: data/leads/_mexico-cities.json, 12 leads and 4 blocked. Among them El Tlatoani in Chapultepec (no source says where it stands) and Mérida's first heritage ceibas (park not found on the map). Mexico is closed again in findable.py.
+## 2026-12-29 session: Hong Kong gets four more photographs and eight exact pins
+
+- **What changed in the product:** 11 of our 22 Hong Kong trees now have a photograph, it was 7. New: the Rubber Fig of Lugard Road, the Pink Shower Tree of The Murray in flower (two), the Camphor of Kowloon Park Drive and the Banyan of Signal Hill Garden.
+- **All 22 pins are exact, it was 14.** No pin moved. The register point was already right, and each of the eight now has a second witness: a GPS photograph at the tree, or its crown on the Hong Kong government's aerial picture (the Tai Chi Garden fig and Kwai Chung). All eight read Alive in the register, inspected in 2026.
+- **The held camphor is settled:** the register's order of trees along Haiphong Road leaves only one directly west of the flyover, and that is ours.
+- **Left out:** a photograph of the right kapok in Hong Kong Park, too grey for our rule on stock photographs.
+- **Still without a photograph, a reader's job:** King Banyan of Kowloon Park, the camphors of She Shan, Sha Lo Wan, Lai Chi Wo and the Botanical Gardens, King George V Park, the two figs and the kapok of Hong Kong Park, Garden Road, Kwai Chung.
+- **Possible requests, nobody written to:** iNaturalist 108084736 (She Shan) and 254799485 (Lai Chi Wo) are the two that would lead a page. Their licence forbids commercial use.
+- **Worth knowing:** opening whole Commons categories found what the search and the map sweep had missed since October. Note in data/photo-queue.json.
+
 ## 2026-12-29 session with Hidde: adding a tree says that we look into the rest, and that it is saved
 
 - **Both apps, in their next build** (a reader's questions through Hidde): while adding a tree it says "Fill in what you know. We'll look into the rest after you save." After Save the sheet says "Your tree is saved", with Done in green and Share grey. The tree's own page shows a green tick, "Saved in your trees. We're looking into it for the map.", and its Share button is grey too. All nine languages.
@@ -1098,7 +1117,6 @@ The Makers tab on the local press map went from 155 to 349 people, 194 of them n
 - **Android**: Android itself sometimes never opened or closed a screen and the test waited for ever. Every walk now opens the app through Launches.kt (`openApp`, `walkRule`), and CI runs scripts/android_walk.py, ButtonWalk screen by screen, signed out and signed in beside each other. Only a hang inside Android's own opening or closing is walked once more, with a note; a second failure is red. All 32 ButtonWalk screens passed on CI without a second try (run 51936309304).
 - That run's one failure came from the new test clock: the share walk slept while the app was drawing the card. Repaired, passed twice on the emulator; the run on main has to confirm it.
 - My trees, where CI hung on 25 December, was walked on the emulator signed in and signed out: no fault in the app found.
-
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
 

@@ -181,7 +181,8 @@ OWN_RESEARCH_PAUSED = True
 # South Korea, Taiwan and Mexico open again on 2026-12-29 for their big cities
 # only (Hidde: "je wil mss een boom per grote stad", "start ze allemaal apart").
 # South Korea closed again the same day: 23 trees in five cities.
-RESEARCH_OPEN_COUNTRIES = {"Israel", "Poland", "Taiwan", "Mexico"}
+# Mexico's big cities done and closed the same day: 42 to 57 trees.
+RESEARCH_OPEN_COUNTRIES = {"Israel", "Poland", "Taiwan"}
 SUPPLY_PAUSE_BASELINE = "data/web-freeze-baseline.json"
 SUPPLY_PAUSE_UNTIL = "2026-12-03"
 
