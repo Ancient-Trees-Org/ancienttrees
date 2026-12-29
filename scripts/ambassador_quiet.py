@@ -230,8 +230,9 @@ def run(send, today=None):
         return 0
     who = {}
     for e in doc.get("ambassadors", []):
-        if e.get("user_id") and not ours.is_ours(e["user_id"]):
-            who.setdefault(e["user_id"], []).append(e)
+        uid = people.uid(e.get("user_id"))
+        if uid and not ours.is_ours(uid):
+            who.setdefault(uid, []).append(e)
     if not who:
         print("ambassador_quiet: no ambassadors with an account")
         return 0

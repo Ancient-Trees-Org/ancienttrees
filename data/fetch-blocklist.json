@@ -282,7 +282,7 @@
    "host": "www.up.pt",
    "noted": "2026-08-09",
    "symptom": "hangs: no response at all, burns the full 20s timeout on /jardimbotanico/ (other up.pt subdomains are fine)",
-   "workaround": "mhnc.up.pt serves the Jardim Botanico do Porto pages and its /pt/contactos/ page carries the addresses (jardimbotanico@mhnc.up.pt); jardimbotanico.up.pt itself fails fast with a TLS/DNS error, which is cheap rather than harmful"
+   "workaround": "mhnc.up.pt serves the Jardim Botanico do Porto pages and its /pt/contactos/ page carries the addresses (an address at mhnc.up.pt); jardimbotanico.up.pt itself fails fast with a TLS/DNS error, which is cheap rather than harmful"
   },
   "www.cagliaritoday.it": {
    "host": "www.cagliaritoday.it",
