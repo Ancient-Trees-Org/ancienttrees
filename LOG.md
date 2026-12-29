@@ -43,6 +43,12 @@
 - Not read: Quito's own sites and Peru's open data portal, which refuse us.
 - Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
 
+## 2026-12-29 session with Hidde: the rights of every photograph checked at its source
+
+- **Two photographs came off, both in Munich** (the Twin Elms, the Fern-leaved Beech's second one). We had written CC BY-SA 4.0 and "Peterf"; Wikimedia says CC BY-SA 3.0, which we do not use, by Rufus46. They had stood there since the first Munich batch in July. The elms have no photograph now, the beech keeps its reader's.
+- **What was compared:** every photograph on a tree from Wikimedia, iNaturalist and the Korea Heritage Service, not only the new ones, against the licence its source gives today. Everything added since 15 December agrees. One held photograph that is not shown (nol_001) could not be found again.
+- **How it slipped through:** qa reads the licence we wrote down, never the source's own.
+
 ## 2026-12-29 session: 33 trees from the Dutch national register are live, app first
 
 - **New: 33 Dutch trees**, 28 of the places new, chosen for a story to tell: the oak through the roof in Breklenkamp, the beech that swallowed a grave in Oude Pekela, the buried oak of Appelscha. No photographs yet. Hidde saw the list first: "ja zet de 33 bomen live".
