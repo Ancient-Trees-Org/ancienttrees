@@ -26950,6 +26950,41 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "campo-nell-elba/cne_001"
+  },
+  {
+   "sighting_id": "b4c6d931-84d3-4997-9c0a-965c82174385",
+   "user_id": "p_b88d0387be93737c1e25f04f",
+   "mine": false,
+   "name": "Pedunculate Oak in Cambridge",
+   "unsure_among": null,
+   "species": "Pedunculate Oak",
+   "age": "Unknown",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "Along a National Trust walk near Anglesey Abbey. Mix of living and dead wood.",
+   "latitude": 52.2272400332082,
+   "longitude": 0.219327724682628,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_b88d0387be93737c1e25f04f/B4C6D931-84D3-4997-9C0A-965C82174385.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/b4c6d931-84d3-4997-9c0a-965c82174385-extra-1.jpg"
+   ],
+   "extra_months": [
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
