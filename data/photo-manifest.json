@@ -4997,6 +4997,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/dxb_001-weeping-tree-of-umm-suqeim.jpg": {
+   "base": "dxb_001-weeping-tree-of-umm-suqeim",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/dub_001-the-hungry-tree.jpg": {
    "base": "dub_001-the-hungry-tree",
    "widths": [
@@ -8133,6 +8139,18 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3e/TheJewishNationalInstitutionsHouseJerusalemMay062023_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+   "base": "jrs_002-the-cedars-of-the-national-institutions",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/fb/IHM_%D7%97%D7%A8%D7%95%D7%91_%D7%A2%D7%A0%D7%A7.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+   "base": "jrs_004-the-giant-carob-of-the-jerusalem-forest",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/10/%E9%9B%86%E9%9B%86%E5%A4%A7%E6%A8%9F%E6%A8%B9.jpg": {
    "base": "jij_001-the-camphor-of-jiji",
    "widths": [
@@ -8620,7 +8638,7 @@
    ]
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0f/2019_Kneeling_tree_PL.jpg": {
-   "base": "krs_001-the-kneeling-tree-klekace-drzewo",
+   "base": "krs_001-the-kneeling-tree-kl-cz-ce-drzewo",
    "widths": [
     500
    ]
@@ -11557,6 +11575,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/mrb_001-great-baobab-of-mirbat.jpg": {
+   "base": "mrb_001-great-baobab-of-mirbat",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/mrb_001-the-great-baobab-of-mirbat-c0379208-x2.jpg": {
+   "base": "mrb_001-the-great-baobab-of-mirbat-c0379208-x2",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/okb_001-old-knobbley-a477d312.jpg": {
    "base": "okb_001-old-knobbley-a477d312",
    "widths": [
@@ -13841,6 +13871,12 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/per_015-twin-trunked-red-gum-of-brown-s-lake.jpg": {
+   "base": "per_015-twin-trunked-red-gum-of-brown-s-lake",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/pgi_006-the-holm-oaks-of-giardini-del-frontone.jpg": {
    "base": "pgi_006-the-holm-oaks-of-giardini-del-frontone",
    "widths": [
@@ -15922,6 +15958,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/sle_003-douglas-fir-of-1897-in-the-buchwedel.jpg": {
+   "base": "sle_003-douglas-fir-of-1897-in-the-buchwedel",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sle_003-the-douglas-fir-of-1897-in-the-buchwedel-2c73c843-x1.jpg": {
+   "base": "sle_003-the-douglas-fir-of-1897-in-the-buchwedel-2c73c843-x1",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/cf/2017_Stelmu%C5%BEe_oak_LT.jpg": {
    "base": "ste_001-the-stelmu-oak",
    "widths": [
@@ -16505,7 +16553,7 @@
    ]
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kinone-bashi_2020.jpg": {
-   "base": "tmb_001-kinone-bashi-the-kashiwara-great-zelkova",
+   "base": "tmb_001-kinone-bashi-the-kaibara-great-zelkova",
    "widths": [
     500
    ]
@@ -16675,6 +16723,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ficus_sycomorus_in_Gan_Yaakov.jpg": {
    "base": "tva_001-the-sycamores-of-gan-yaakov",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3f/AmericanGermanTree1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+   "base": "tva_004-the-banyan-of-beit-immanuel",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D7%99%D7%A2%D7%A8_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+   "base": "tva_006-the-banyan-of-mikveh-israel",
    "widths": [
     500
    ]
