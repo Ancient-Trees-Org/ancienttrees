@@ -480,6 +480,54 @@
    "agreed": null
   },
   {
+   "id": "lead:906aa288-77ba-41d3-8a2a-523401d251c1",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "The Banyan of Pak Tai Temple",
+   "city": null,
+   "species": "Indian Laurel Fig (Ficus microcarpa)",
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Indian Laurel Fig (Ficus microcarpa)"
+   },
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:51d34c55-5c1e-40f5-9362-0389de32d10a",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "The Cypresses of Vipolže",
+   "city": null,
+   "species": "Mediterranean Cypress (Cupressus sempervirens)",
+   "photo": null,
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "coords": [
+    null,
+    null
+   ],
+   "register": null,
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Mediterranean Cypress (Cupressus sempervirens)"
+   },
+   "verdict": null,
+   "reason": null,
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
@@ -41116,7 +41164,7 @@
     "note": "nothing measurable about Sweet Chestnut (Castanea sativa)"
    },
    "verdict": "publish",
-   "reason": "2026-12-29: the photographs were in storage all along (Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there.). Live as karystos/krs_001.",
+   "reason": "2026-12-29: the photographs were in storage all along (Its row never reached the database (the app's refused-row fault, ESC-2026-12-29); the photographs were in storage and were taken from there.). Live as karystos/kys_001.",
    "hidde": "Session 2026-11-22 on Hidde's ask ('handle the ones we didn't talk about'): verdict stands, not shown to him",
    "agreed": null,
    "shown": [
@@ -54158,6 +54206,102 @@
    "measure": null,
    "verdict": "hold",
    "reason": "Not a tree submission. A home office window scene: blinds, a clock, headphones on the sill, trees visible only distantly through the glass. Nothing to research.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:906aa288-77ba-41d3-8a2a-523401d251c1",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree sent by a reader",
+   "tree": "The Banyan of Pak Tai Temple",
+   "city": "Hong Kong",
+   "species": null,
+   "photo": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: the whole banyan above the temple forecourt; daylight, colour. The photograph lay in storage while its row was refused.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:906aa288-77ba-41d3-8a2a-523401d251c1-extra-1",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree sent by a reader",
+   "tree": "The Banyan of Pak Tai Temple",
+   "city": "Hong Kong",
+   "species": null,
+   "photo": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: its curtain of roots behind the temple gate; daylight, colour. The photograph lay in storage while its row was refused.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:906aa288-77ba-41d3-8a2a-523401d251c1-extra-3",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree sent by a reader",
+   "tree": "The Banyan of Pak Tai Temple",
+   "city": "Hong Kong",
+   "species": null,
+   "photo": "https://ancienttrees.app/photos/hkg_023-the-banyan-of-pak-tai-temple-906aa288-x2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: crown and root trunk above the pavilion; daylight, colour. The photograph lay in storage while its row was refused.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:51d34c55-5c1e-40f5-9362-0389de32d10a-extra-1",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree sent by a reader",
+   "tree": "The Cypresses of Vipolže",
+   "city": "Vipolže",
+   "species": null,
+   "photo": "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: the many-stemmed cypress, whole; daylight, colour. The photograph lay in storage while its row was refused.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:51d34c55-5c1e-40f5-9362-0389de32d10a",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree sent by a reader",
+   "tree": "The Cypresses of Vipolže",
+   "city": "Vipolže",
+   "species": null,
+   "photo": "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55-x1.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: the same cypress beside a tall one; daylight, colour. The photograph lay in storage while its row was refused.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "sight:51d34c55-5c1e-40f5-9362-0389de32d10a-extra-2",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree sent by a reader",
+   "tree": "The Cypresses of Vipolže",
+   "city": "Vipolže",
+   "species": null,
+   "photo": "https://ancienttrees.app/photos/vpz_001-the-cypresses-of-vipolze-51d34c55-x2.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "measure": null,
+   "verdict": "publish",
+   "reason": "Viewed 2026-12-29: looking up its fluted stems; daylight, colour. The photograph lay in storage while its row was refused.",
    "hidde": null,
    "agreed": null
   }
