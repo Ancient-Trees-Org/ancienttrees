@@ -12,6 +12,34 @@
 - **The empty card still flashed on a far search**: Santa Rosa from England read "No trees mapped in Santa Rosa yet" for two seconds and then landed on two trees, because the list counts inside the box asked for and the screen shows more. Until the map has landed nothing is called empty now, on both phones (`EmptyPlace.onTheWay`, tested on each). Found by watching three searches on the emulator. The "Nearest" row there printed an English tree name on Android; fixed.
 - **"Signed out after a restart" was our own test account**, not the app: every online check that starts gives it a new password, which ends its other sessions. A second session that only watched fell away at the same moment, and the app stayed in through nine restarts between checks.
 
+## 2026-12-29 reader judge: Oman's first tree, a giant baobab in the hills behind Mirbat
+
+- **What changed in the product:** Mirbat, in Dhofar, is a new place on the map, and its one tree is a reader's (mirbat/mrb_001, "The Great Baobab of Mirbat"). It is a vast grey baobab among limestone boulders about 9 km north-west of the town, off the road to Tawi Atayr. The pin is confirmed from the photograph's own GPS. The story gives only what sources say about Dhofar's baobabs: about 200 of them, protected, some put at over 300 years (Gulf News). The pin sits where guides place the Wadi Hinna grove, but no source puts this tree there, so the page does not say it. Titles are in eight languages, and Oman has its names in other languages for search. The sender is the one who sent the Dubai tree this morning.
+- **Photographs:** their whole view of the tree, with nobody in it, leads. A second shot, from behind somebody with their arms round the trunk, is in the gallery: it matches the lead on the rotted hollow at the foot of the trunk and is marked as posed, so it stays out of the Feed. A third shot, somebody posing face-on, is left out (`person`).
+- **A near miss, caught:** the first id I gave the tree, mir_001, is Mirano's. Preflight refused it, and the title step had already overwritten the Mirano magnolia's titles in tree-titles.json. I restored that file and renamed the baobab to mrb_001 before anything was committed.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, feedback or copyright notices. One new note (on the Dubai tree, by its sender) was read, needed nothing and is marked seen. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
+## 2026-12-29 reader judge: Dubai's first tree, an old weeping tree left standing in an Umm Suqeim building site
+
+- **What changed in the product:** Dubai is a place on the map with one tree, a reader's (dubai/dxb_001, "The Weeping Tree of Umm Suqeim"). It is a big old tree with a short, twisted, deeply furrowed trunk and long hanging branches, standing alone in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah. The photograph's own GPS gives a confirmed pin, and theirs is the lead photograph. Titles are in eight languages, and the United Arab Emirates now has its names in other languages for search.
+- **Where it got lost:** the same sighting first came in on 2026-12-17 as tip-2687 without its photograph. It was filed as a lead in data/leads/dubai.json because the photograph seemed deleted. Today the photograph is here, so that lead is closed as published too.
+- **Species left open:** the weeping crown and the trunk fit a ghaf, but they fit a pepper tree just as well. It is marked "to be confirmed" and the page asks readers. Access says honestly that we do not know how close you can get while the work goes on.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The congratulation mail goes by itself after the deploy.
+
+## 2026-12-29 reader judge: a third signed tree at Stelle, and a twin-trunked red gum in Perth
+
+- **What changed in the product:** two readers' trees are live. Stelle now has three trees: a Douglas fir (sle_003) on the Waldlehrpfad Buchwedel, from the same reader as the beech and the cedar. Its trail sign reads "Douglasie 1897", the same year as the cedar's, and that sign gives its age (about 129 years). Perth has a river red gum in Brown's Lake Reserve, Bedford (per_015), which splits just above the ground into two great trunks. The reader measured it at about six metres round, and the page gives that figure as theirs. The park's name comes from OpenStreetMap.
+- Both have the phone's own GPS fix, so both pins are confirmed. Theirs are the lead photographs, and the fir's second photograph (looking up its trunk) is in the gallery. Stelle's intro, meta, question texts and FAQ now say three trees. Titles are in eight languages.
+- Nothing else waited: no queue photographs, reports, note checks, reader edits, new notes, feedback or copyright notices. reader_backlog.py --unjudged was empty at the start and the end. The open leads under our own account (Nara, Kyushu, Amersfoort) are `mine` and stay leads. The congratulation mails go by themselves after the deploy.
+
+## 2026-12-29 session with Hidde: a second full read of the tree titles
+
+- **What changed in the apps:** about 1,020 tree titles corrected across the eight languages, after a second reader went through all 5,886 trees, this time place by place. Titles still in Czech, Finnish, Dutch or French are translated, a fruit or nut is a tree again (vijg, Kirsche), accents are back on Polish, Catalan and Czech names, and a park has one name within its place. Dutch still had a "kankereik".
+- **Wrong names in English too:** the great zelkova in Tamba stands in Kaibara, not Kashiwara, and the kneeling maple of Krasnystaw is Klęczące Drzewo. Both were looked up. Neither tree has a web page, so no address changed.
+- **Nine place names** in the apps were misspelt in Japanese or Korean, or named another village (Polchow, not Pölchow).
+- **Left standing:** the camphor of Oimatsu Tenjin (fuk_016): the shrine is read Ikimatsu today, but its page address hangs on the name and addresses do not change before the end of March 2027.
+- **Not certain:** read by AI, not by native speakers. Japanese and Korean spellings of foreign names are the weakest part.
+
 ## 2026-12-29 session with Hidde: "No trees mapped here yet" no longer comes up on the way to a searched place
 
 - **Both apps, in their next build**: the list under the map stays on the place you searched until the map is there. The rising sheet cut the move short, and where the map stood at that moment was taken for where it was. Reproduced on the iPhone simulator (a tree near London closed, then Oxford searched) and gone with the fix over eight searches; on Android built and unit-tested, the flight itself not watched on a phone. It goes into iPhone 1.1.1, which was checked before this change.
@@ -68,7 +96,8 @@
 - **The ones to see:** the Wonju ginkgo (15.7 m round), the pine with a minister's rank and its wife, the Andong ginkgo raised 15 metres out of a reservoir, the hackberry from Extraordinary Attorney Woo, the eight pines of Sancheondan on Jeju.
 - **Two fell off:** the Ballyong pine in Icheon (pine wilt disease, city closed the access, retry when it reopens) and the Daechi-ri zelkova in Damyang (in a school yard, no word that anybody may enter). Both in data/leads.
 - **Source:** the Korea Heritage Service's search service is open without an account, so the old block is lifted in data/register-scouting.json, with the addresses. It holds more trees for a later run.
-- **Photographs:** 6 of the 31 have one. The heritage service has its own of nearly every tree under KOGL Type 1, a licence not on our list: Hidde's call.
+- **Photographs:** 30 of the 31 have one; only Seonamsa's plums do not. 42 come from the Korea Heritage Service itself, under KOGL Type 1 (free, also commercially, source named), the licence three Seoul-area photographs already had. I asked Hidde for it; he answered "waarom is dit een vraag?". Only photographs the service marks A are used, never D.
+- **Repaired with it:** the site and the apps showed no source under a KOGL photograph, though that licence asks for one. They do now, those three included.
 - **Not certain:** no dated 2025 or 2026 report on health for Andong's Sasin-ri zelkova, the Nine Pine and the three on Jeju; the register lists them as standing. The Daejeon zelkova's pin is approximate. Titles in eight languages were read by no native speaker.
 - Own research in South Korea is closed again in scripts/findable.py.
 

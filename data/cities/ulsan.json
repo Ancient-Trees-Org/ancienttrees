@@ -67,12 +67,30 @@
       "location_precision": "confirmed",
       "verify_notes": "Stands alone among paddy fields. Lost about a third of its crown to Typhoon Maemi in 2003. Legend: an official named Yi (Yi Ji-dae in some accounts), leaving office about 500 years ago, brought it from Seoul and planted it by his pond; women wanting a son prayed at the rotten hollow at its base. Alive: November 2026 travel article. Place: Ulju county in Ulsan city.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/uls_001-the-guryang-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362600640000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629723.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 600,
+        "season_seen": "green"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/uls_001-the-guryang-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362600640000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629726.jpg",
+          "status": "approved",
+          "width": 1600,
+          "height": 900,
+          "season_seen": "bare"
+        }
+      ]
     }
   ]
 }

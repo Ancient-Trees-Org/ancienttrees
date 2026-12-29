@@ -826,7 +826,7 @@
 },
 "charlwood": {
 "ja": "チャールウッド",
-"ko": "샤를우드"
+"ko": "찰우드"
 },
 "chatenay-malabry": {
 "nl": "Châtenay-Malabry",
@@ -977,7 +977,7 @@
 "craigends": {},
 "cranleigh": {
 "ja": "クランリー",
-"ko": "크랜레"
+"ko": "크랜리"
 },
 "crecy-en-ponthieu": {
 "ja": "クレシー＝アン＝ポンティユー",
@@ -2103,7 +2103,7 @@
 "ko-pha-ngan": {
 "de": "Ko Pha-ngan",
 "it": "Ko Phangan",
-"ja": "パナガン島",
+"ja": "パンガン島",
 "ko": "팡안섬"
 },
 "kochi": {
@@ -2116,7 +2116,7 @@
 "koenigslutter": {},
 "komjatice": {},
 "kopcany": {
-"ja": "コプツァニ"
+"ja": "コプチャニ"
 },
 "koriyama": {
 "ja": "郡山",
@@ -2622,7 +2622,7 @@
 },
 "meycauayan": {
 "ja": "メイカウアヤン",
-"ko": "메이카유안"
+"ko": "메이카우아얀"
 },
 "miami": {
 "ja": "マイアミ",
@@ -3205,7 +3205,7 @@
 "ja": "ペンバートン"
 },
 "penacova": {
-"ja": "ピナコーヴァ"
+"ja": "ペナコーヴァ"
 },
 "pennant-melangell": {},
 "perouges": {
@@ -3269,14 +3269,7 @@
 "poggio-renatico": {
 "ja": "ポッジョ・レナーティコ"
 },
-"polchow": {
-"nl": "Pölchow",
-"de": "Pölchow",
-"es": "Pölchow",
-"it": "Pölchow",
-"pt": "Pölchow",
-"fr": "Pölchow"
-},
+"polchow": {},
 "poleski-national-park": {},
 "port-renfrew": {},
 "portalegre": {
@@ -3698,7 +3691,7 @@
 "ko": "세도나"
 },
 "seferihisar": {
-"ja": "セェフェリヒサール"
+"ja": "セフェリヒサール"
 },
 "segovia": {
 "pt": "Segóvia",
@@ -3916,7 +3909,7 @@
 "store-heddinge": {},
 "stoutenburg": {},
 "stow-on-the-wold": {
-"ja": "ストーン・オン・ザ・ウォルド",
+"ja": "ストウ・オン・ザ・ウォルド",
 "ko": "스토온더월드"
 },
 "strasbourg": {

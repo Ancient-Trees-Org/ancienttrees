@@ -41,6 +41,16 @@ NEAR_KM = 40
 HAND = {
     # Known better by another word than the article's own, or by a shorter one.
     "assisi": {"pt": "Assis"},
+    # Misspelt in Wikidata's own label (2026-12-29, the second read of the tree titles).
+    "ko-pha-ngan": {"ja": "パンガン島"},
+    "seferihisar": {"ja": "セフェリヒサール"},
+    "stow-on-the-wold": {"ja": "ストウ・オン・ザ・ウォルド"},
+    "charlwood": {"ko": "찰우드"},
+    "cranleigh": {"ko": "크랜리"},
+    "penacova": {"ja": "ペナコーヴァ"},
+    "kopcany": {"ja": "コプチャニ"},
+    # Polchow near Laage; Pölchow is another village, by Rostock.
+    "polchow": {l: "" for l in ("nl", "de", "es", "it", "pt", "fr")},
     "brussels": {"nl": "Brussel", "de": "Brüssel", "es": "Bruselas", "it": "Bruxelles", "pt": "Bruxelas", "fr": "Bruxelles",
                  "ja": "ブリュッセル", "ko": "브뤼셀"},
     "bruges": {"ja": "ブルージュ", "ko": "브뤼주"},
@@ -120,7 +130,7 @@ HAND = {
     "mallorca": {"nl": ""},
     "market-bosworth": {"ja": ""},
     "menorca": {"nl": ""},
-    "meycauayan": {"es": ""},
+    "meycauayan": {"es": "", "ko": "메이카우아얀"},
     "miedzyzdroje": {"es": "Międzyzdroje", "it": "Międzyzdroje", "pt": "Międzyzdroje", "fr": "Międzyzdroje"},
     "monterey": {"es": ""},
     "new-plymouth": {"es": ""},

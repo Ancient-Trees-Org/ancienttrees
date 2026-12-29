@@ -60,12 +60,30 @@
       "location_precision": "confirmed",
       "verify_notes": "Alive: 2025-02 Jeonbuk Ilbo, about 50 residents held the full-moon village rite in front of it. Paper gives about 20 m and 9.3 m girth. Traditionally planted when the Danyang U clan first settled. Legend: the strongman officer U Gong pulled the tree from the hill behind and planted it before leaving the village (reign of King Sejo). Owner listed as a private person (clan); stands as village tree, no restriction found. Pin: register and Korean Wikipedia about 20 m apart.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/nmw_001-the-jingi-ri-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502810000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630705.jpg",
+        "status": "approved",
+        "width": 674,
+        "height": 800,
+        "season_seen": "green"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/nmw_001-the-jingi-ri-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502810000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630701.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 535,
+          "season_seen": "bare"
+        }
+      ]
     },
     {
       "id": "nmw_002",
@@ -99,12 +117,28 @@
       "location_precision": "approximate",
       "verify_notes": "Alive: 2026-02-26 Newsis, village rite held at the pine (first lunar month, day 10). Two pines 20 m apart: the larger, older Grandmother pine is the designated Thousand-Year Pine; the Grandfather pine stands beside it. Crown spreads 18 m, umbrella shape. Name of the village: clouds lie down to rest. Said to have grown there since before the Imjin War. The rite officiant stays indoors from New Year's Eve and bathes in the valley. Pin: register coordinate only, address is a mountain lot; OSM shows an unofficial (access=no) path about 85 m away, visitors should use the village route. Walking distance figure from a search result, not fetched.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/nmw_002-the-jirisan-thousand-year-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504240000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630801.jpg",
+        "status": "approved",
+        "width": 800,
+        "height": 535
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/nmw_002-the-jirisan-thousand-year-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504240000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630802.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 535
+        }
+      ]
     }
   ]
 }

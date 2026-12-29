@@ -61,12 +61,28 @@
       "location_precision": "confirmed",
       "verify_notes": "Alive: visitor blogs September and November 2026. Splits at about 3 m into three, then fans out. Name from Jangsa, the old name of the area; also called Jinheung pine after the cave in front of it, where Silla King Jinheung is said (legend) to have lived in retreat. Multi-stemmed form, encyclopaedia calls it a bansong. OSM tree node 7 m from register point.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/gcg_001-the-jangsa-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363503540000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630734.jpg",
+        "status": "approved",
+        "width": 530,
+        "height": 800
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gcg_001-the-jangsa-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363503540000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630732.jpg",
+          "status": "approved",
+          "width": 531,
+          "height": 800
+        }
+      ]
     }
   ]
 }

@@ -7,7 +7,7 @@
   "question_meta": "Busan's oldest mapped tree is the Busanjin Crape Myrtles pair, roughly 800 to 900 years old by family tradition, at Jeongmyosa shrine.",
   "question_answer": "Busan's oldest mapped tree is the Busanjin Crape Myrtles pair, roughly 800 to 900 years old by the family tradition that dates them, standing either side of an ancestral grave at Jeongmyosa shrine in Hwaji Park.",
   "question_context": "South Korea designated the two crape myrtles together on 7 April 1965 as Natural Monument No. 168, listed as a single entry of quantity two. They stand on either side of the tomb of Jeong Mun-do, founder of the Dongnae Jeong clan, at the Jeongmyosa shrine, and by the clan's own tradition one was planted on each side of the grave during the Goryeo period, which put them at roughly 800 years old when the state listed them and nearer 860 today. That is a genealogical date kept by the family who still manage the site, not a measured one, and we hold it loosely rather than state it as fact. At least one of the two has outlived its own original trunk: crape myrtles do not keep one stem for centuries, they grow on as a cluster of new stems rising off the old rootstock once the first one rots away, which is what happened here. The taller reaches 8.3 metres. They flower red from late July into mid-August, over a shrine that is quiet the rest of the year.",
-  "hero_tree_id": "bsn_001",
+  "hero_tree_id": "bsn_003",
   "oldest_tree_id": "bsn_001",
   "faq": [
     {
@@ -142,12 +142,30 @@
       "location_precision": "confirmed",
       "verify_notes": "Leaning tree with two great limbs (6.21 m and 4.50 m girth) that looks like two trees; the trunk tip is dead. Belief: a grandmother's spirit lives in it, so anyone who falls from it is not hurt. Alive: Kookje Sinmun citizen report of 10 November 2025 (which says '200 years or more' against the register's about 500). A pine that is also a Natural Monument (No. 270) grows in the same park. OSM tree node within 4 m of the register point.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/bsn_003-the-grandmother-muku-tree-of-suyeong.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362103110000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629572.jpg",
+        "status": "approved",
+        "width": 750,
+        "height": 536,
+        "season_seen": "green"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/bsn_003-the-grandmother-muku-tree-of-suyeong-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362103110000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629570.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 535,
+          "season_seen": "bare"
+        }
+      ]
     }
   ]
 }

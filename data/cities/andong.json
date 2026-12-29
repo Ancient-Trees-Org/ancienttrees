@@ -68,12 +68,30 @@
       "location_precision": "approximate",
       "verify_notes": "Stood in the Yonggye primary schoolyard; the Imha dam would have drowned it, so it was raised on 15 m of earth where it stood and now sits on an artificial island. Legend (register): Tak Sun-chang, a military commander under King Seonjo (1567-1608), formed a ginkgo society with friends to protect it; they met under it every July; his descendants still hold a yearly rite. The village itself is gone. 2025 wildfire: the fire reached Gilan-myeon in March 2025; no report of damage to this ginkgo was found; a Kyongbuk Daily column of 30 April 2025 describes it as standing sound, and October 2026 travel coverage shows it. Girth conflict: register 13.67 m, Kyongbuk Daily and Korean Wikipedia about 14 to 15 m and height 37 to 47 m. Pin: register coordinate; Korean Wikipedia's is about 195 m away, so approximate.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/adn_001-the-yonggye-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363701750000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021040815505502.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068,
+        "season_seen": "turning"
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/adn_001-the-yonggye-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363701750000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021040815505501.jpg",
+          "status": "approved",
+          "width": 1600,
+          "height": 1068,
+          "season_seen": "turning"
+        }
+      ]
     },
     {
       "id": "adn_002",
@@ -107,12 +125,29 @@
       "location_precision": "approximate",
       "verify_notes": "Alive sign is thin: newest article on the tree is Kyongbuk Daily July 2024 (says about 700 years, about 30 m, waist over 10 m); tourism page last modified April 2026. No 2025 fire damage reported for it (a different zelkova at Gwangyeon-ri, Iljik-myeon burned). Village guardian; legend/custom: on the first full moon the whole village gathers under it to ask for luck and a good harvest. Pin: register and Korean Wikipedia about 45 m apart.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/adn_002-the-sasin-ri-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702750000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021040815590700.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1068
       },
-      "curation_status": "flagged"
+      "curation_status": "flagged",
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/adn_002-the-sasin-ri-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702750000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631616.jpg",
+          "status": "approved",
+          "width": 634,
+          "height": 800,
+          "season_seen": "green"
+        }
+      ]
     }
   ]
 }

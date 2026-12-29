@@ -1,0 +1,77 @@
+{
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "status": "needs_curation",
+  "intro": "Dubai is the largest city of the United Arab Emirates, on the coast of the Persian Gulf. Umm Suqeim is one of its seaside districts, between Jumeirah and Al Sufouh, close to the canals and wind towers of Souk Madinat Jumeirah. In the middle of a building site there stands an old tree with a short, thick, twisted trunk and long branches that hang almost to the sand, left on its own while the ground around it is dug up.",
+  "meta_description": "An old weeping tree left standing in a building site in Umm Suqeim, Dubai, near Souk Madinat Jumeirah: what we know and where to find it.",
+  "hero_tree_id": "dxb_001",
+  "oldest_tree_id": "dxb_001",
+  "trees": [
+    {
+      "id": "dxb_001",
+      "name": "The Weeping Tree of Umm Suqeim",
+      "species": "Unknown species (broadleaf, to be confirmed)",
+      "location": {
+        "address": "Umm Suqeim 3, near Souk Madinat Jumeirah, Dubai",
+        "latitude": 25.1286305,
+        "longitude": 55.1947333333333,
+        "neighbourhood": "Umm Suqeim 3"
+      },
+      "how_to_recognise": "A big lone tree with a short, thick, twisted trunk on flaring roots and long branches hanging almost to the ground, standing in open sand among building works.",
+      "access": "In a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah. We do not know how close you can get while the work goes on.",
+      "verified_sources": [
+        "A reader's photograph and the photograph's own location, sent through the Ancient Trees app on 2026-12-17 (sighting 0941ca76-14bb-43d8-ac20-889dccb1e087)",
+        "https://nominatim.openstreetmap.org/ (OpenStreetMap: the fix lies in Umm Suqeim 3, Dubai)"
+      ],
+      "story": "Building work has cleared the ground all around this old tree in Umm Suqeim, and it still stands on its own in the middle of the site, about a kilometre from Souk Madinat Jumeirah. Its trunk is short, thick and twisted, and its long branches hang almost to the sand.",
+      "found_by_reader": {
+        "sighting_id": "0941ca76-14bb-43d8-ac20-889dccb1e087",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "0941ca76-14bb-43d8-ac20-889dccb1e087",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (0941ca76-14bb-43d8-ac20-889dccb1e087), location_kind photo. First filed on 2026-12-17 as tip-2687 without a photograph and kept as a lead in data/leads/dubai.json; the photograph is now here. Photograph viewed: the whole tree from the sand of a building site: a thick, twisted, deeply furrowed trunk on flaring roots, a ribbon tied round it, a broad crown of fine leaves on long hanging branches, site hoardings and plastic barriers behind, low sun, daylight, colour. Live under the closed list for a reader's tree: a big old tree that stands out in its setting, seen from where the reader stood; whether the site can be entered is unknown, and unsure means live. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. Species left open: the weeping crown and furrowed trunk fit a ghaf (Prosopis cineraria) but also a pepper tree (Schinus molle); the page asks. The reader's own figures: name 'A tree in Dubai', no species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/dxb_001-weeping-tree-of-umm-suqeim.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_84f03edc300cfd4dd24e38eb",
+        "sighting_id": "0941ca76-14bb-43d8-ac20-889dccb1e087",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app (2026-12-17); viewed and approved on 2026-12-29: the whole tree from the sand of a building site: a thick, twisted, deeply furrowed trunk on flaring roots, a ribbon tied round it, a broad crown of fine leaves on long hanging branches, site hoardings and plastic barriers behind, low sun, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      }
+    }
+  ],
+  "question_meta": "A remarkable tree in Dubai: the old weeping tree in Umm Suqeim, what we know about it and where it stands.",
+  "question_answer": "The tree we map in Dubai is an old tree with a thick, twisted trunk and long hanging branches, standing alone in a building site in Umm Suqeim 3, about a kilometre from Souk Madinat Jumeirah.",
+  "question_context": "Dubai grew from a small creek-side trading town into the largest city of the United Arab Emirates, and much of its coast, from Jumeirah to Al Sufouh, was built up within a few decades. Umm Suqeim is one of the seaside districts along that coast, a grid of low villas and quiet streets between Jumeirah Road and Al Sufouh Road, close to Souk Madinat Jumeirah, a market built in the style of an old Arabian town with wind towers and canals. Old trees are not easy to find in a city this new and this dry. In 2014 Dubai Municipality began numbering the emirate's aged trees, most of them ghaf, the hardy native desert tree, fitting each with a plaque, a barcode and a GPS position so that it could be protected. In a building site in Umm Suqeim 3 one old tree has been left standing while the sand around it is dug up. Its trunk is short, thick and twisted on flaring roots, and its long branches hang almost to the ground. We do not yet know its species or its age, and we would like to hear from anyone who does.",
+  "faq": [
+    {
+      "q": "Where is the old tree in Umm Suqeim?",
+      "a": "In a building site in Umm Suqeim 3, Dubai, about a kilometre from Souk Madinat Jumeirah."
+    },
+    {
+      "q": "What kind of tree is it?",
+      "a": "We have not confirmed its species yet. It has a short, thick, twisted trunk and long hanging branches."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "It stands in a building site. We do not know how close you can get while the work goes on."
+    }
+  ]
+}

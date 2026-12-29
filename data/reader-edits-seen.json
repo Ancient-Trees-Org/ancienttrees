@@ -295,6 +295,22 @@
     "species": "Caucasian Wingnut"
    }
   },
+  "0941ca76-14bb-43d8-ac20-889dccb1e087": {
+   "seen_at": "2026-12-29T11:01:29",
+   "tree": "dubai/dxb_001",
+   "values": {
+    "age": null,
+    "girth_cm": null,
+    "lat": 25.12863,
+    "lng": 55.194733,
+    "months": [
+     12
+    ],
+    "name": "A tree in Dubai",
+    "note": "62ec47beb2dc5cb1",
+    "species": null
+   }
+  },
   "094a2107-6343-4ef6-bf83-c771cebc64b3": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "mangaluru/mlr_002",
@@ -520,6 +536,22 @@
     "name": "A tree I found",
     "note": null,
     "species": null
+   }
+  },
+  "0d935701-96b4-4abd-a4ae-62445dfb4ac2": {
+   "seen_at": "2026-12-29T10:43:35",
+   "tree": "perth/per_015",
+   "values": {
+    "age": "?",
+    "girth_cm": 600,
+    "lat": -31.906696,
+    "lng": 115.89574,
+    "months": [
+     12
+    ],
+    "name": "River Red Gum in Perth",
+    "note": null,
+    "species": "River Red Gum"
    }
   },
   "0ddad207-52ba-4a72-8f76-64b3a09f2721": {
@@ -1092,6 +1124,23 @@
     "species": "Pedunculate Oak"
    }
   },
+  "23df3bbb-6e28-49fe-8edd-220e983915dd": {
+   "seen_at": "2026-12-29T10:08:17",
+   "tree": "stelle/sle_002",
+   "values": {
+    "age": "129",
+    "girth_cm": null,
+    "lat": 53.356105,
+    "lng": 10.084258,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Western red cedar near Kieselhöh",
+    "note": null,
+    "species": "Western Red Cedar"
+   }
+  },
   "24c1e280-6404-4056-af86-c3ac625d6e16": {
    "seen_at": "2026-11-30T09:56:21",
    "tree": "london/lon_053",
@@ -1431,6 +1480,23 @@
     "name": "Populus nigra",
     "note": "16d918663166e427",
     "species": "Populus nigra (Black poplar)"
+   }
+  },
+  "2c73c843-7505-4de3-8781-c5cb4f552216": {
+   "seen_at": "2026-12-29T10:43:35",
+   "tree": "stelle/sle_003",
+   "values": {
+    "age": "129",
+    "girth_cm": null,
+    "lat": 53.355862,
+    "lng": 10.083183,
+    "months": [
+     12,
+     12
+    ],
+    "name": "Douglas Fir near Kieselhöh",
+    "note": null,
+    "species": "Douglas Fir"
    }
   },
   "2cb06822-0a38-4545-8080-3567dc38c04f": {
@@ -5370,6 +5436,23 @@
     "name": "Ginkgo near Ueki",
     "note": null,
     "species": "Ginkgo"
+   }
+  },
+  "9ca76254-70bb-4092-9776-99b7b798c502": {
+   "seen_at": "2026-12-29T10:08:17",
+   "tree": "stelle/sle_001",
+   "values": {
+    "age": "166",
+    "girth_cm": null,
+    "lat": 53.357054,
+    "lng": 10.086301,
+    "months": [
+     12,
+     12
+    ],
+    "name": "European beech at “Waldlehrpfad” near Kieselhöh",
+    "note": null,
+    "species": "European Beech"
    }
   },
   "9d272e8f-dddb-4e2d-a69a-346f0d2faa2c": {
