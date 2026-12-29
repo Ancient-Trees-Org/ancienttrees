@@ -1,0 +1,97 @@
+{
+  "city": "Châtel-Saint-Denis",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Châtel-Saint-Denis lies at the foot of the Fribourg Pre-Alps, with the small mountain resort of Les Paccots above it. Two odd trees stand up there. On the shore of the Lac des Joncs is a very thick old spruce that has watched holidaymakers arrive since before the war. A little further into the hills a beech and a rowan have grown into one another so closely that they share a single crown.",
+  "meta_description": "An old spruce on the Lac des Joncs and a tree that is half beech, half rowan, above Châtel-Saint-Denis.",
+  "question_meta": "An old spruce on the Lac des Joncs and a tree that is half beech, half rowan, above Châtel-Saint-Denis.",
+  "question_answer": "The trees to see are both above Les Paccots: Le Vacancier, a spruce about 4.1 metres round on the Lac des Joncs, and Le Drôle d'Oiseau, half beech and half rowan.",
+  "question_context": "The two stand about 3.3 kilometres apart in a straight line. The spruce is on the easy path around the lake. The beech stands in a pasture in the bend of the road below Teysachaux, on a marked footpath.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "What is Le Drôle d'Oiseau?",
+      "a": "A beech and a rowan grown together into one crown, ten metres high."
+    },
+    {
+      "q": "Is the lake easy to reach?",
+      "a": "Yes, there is an inn with a car park and a path around the water."
+    }
+  ],
+  "hero_tree_id": "csd_002",
+  "oldest_tree_id": "csd_001",
+  "trees": [
+    {
+      "id": "csd_001",
+      "name": "Le Vacancier, the Spruce of the Lac des Joncs",
+      "species": "Norway Spruce (Picea abies)",
+      "age_estimate": "not documented",
+      "girth_cm": 410,
+      "height_m": 23,
+      "location": {
+        "address": "Lac des Joncs, 1619 Les Paccots, Switzerland",
+        "latitude": 46.512876,
+        "longitude": 6.94774,
+        "neighbourhood": "Les Paccots"
+      },
+      "story": "Holidaymakers were coming to the Lac des Joncs before the Second World War, and this old spruce on the shore has seen them all come and go. The canton of Fribourg named it Le Vacancier, the holidaymaker who stayed on. It is about 4.1 metres round and 23 metres high, thick for its height, at 1,230 metres above sea level.",
+      "how_to_recognise": "You can recognise it by the thickness: about four metres round, with heavy limbs, among the conifers on the east shore of the lake.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vacancier_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_vacancier_FICHE_FR.pdf"
+      },
+      "access": "Free. On the path around the lake, near the inn and its car park.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 59. Diameter 130 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The register point falls on the waterline beside three conifer crowns, so which one it is cannot be told from the air.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "csd_002",
+      "name": "Le Drôle d'Oiseau, Half Beech, Half Rowan",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "not documented",
+      "height_m": 10,
+      "location": {
+        "address": "Chemin de Teysachaux, La Pudze, 1619 Les Paccots, Switzerland",
+        "latitude": 46.533312,
+        "longitude": 6.979438,
+        "neighbourhood": "La Pudze"
+      },
+      "story": "Half of this tree is a beech and the other half is a rowan. The two have grown into each other so far that they make one crown, ten metres high and shaped like a bonsai. A beech alone in a pasture at 1,217 metres is odd enough by itself. The canton of Fribourg calls it Le Drôle d'Oiseau, the odd bird.",
+      "how_to_recognise": "You can recognise it by the two kinds of leaves in one crown, plain oval beech leaves and feathered rowan leaves. It stands alone in the bend of the road above the chalet of La Pudze.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_drole_d_oiseau_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_drole_d_oiseau_FICHE_FR.pdf"
+      },
+      "access": "Free. In open pasture about 15 metres from the road, which is also a marked footpath.",
+      "location_precision": "confirmed",
+      "pin_source": "Register point of the canton of Fribourg, on a single crown on the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 60. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. The sheet gives no diameter.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "city": "Siviriez",
+  "country": "Switzerland",
+  "status": "needs_curation",
+  "intro": "Siviriez lies in the hills of the Glâne district, in the south-west of the canton of Fribourg. Where its fields meet the Bois de Lieffrens stands a beech with a mass of thick mossy limbs, about 4.7 metres round. The foresters call it the little hydra. A second beech deeper in the same wood grew perfectly straight, so in one walk you can see how much the light decides about the shape of a tree.",
+  "meta_description": "Le Petit Hydre, a many-limbed beech 4.7 metres round at the edge of the forest near Siviriez.",
+  "question_meta": "Le Petit Hydre, a many-limbed beech 4.7 metres round at the edge of the forest near Siviriez.",
+  "question_answer": "The tree to see in Siviriez is Le Petit Hydre, a beech about 4.7 metres round with many mossy limbs, at the edge of the Bois de Lieffrens.",
+  "question_context": "The straight beech, Le Régulier, stands beside a forest track some 450 metres away in a straight line. It is about 3.8 metres round and 25 metres high, the same height as the little hydra.\n\nThe canton of Fribourg keeps a list of its spectacular trees, 60 of them out of the 20 to 30 million that grow there. The canton's forest service picks them for their size, their shape, their age or a story, and says openly that the choice is a matter of taste. The aim is to make people wonder at the trees around them. A tree on the list should stand in a natural place and be within reach on foot, not far from a path. Most of them have a name of their own, given by the foresters or by the person who pointed the tree out. Anyone can suggest a new one to the forest service.",
+  "faq": [
+    {
+      "q": "Why is it called the little hydra?",
+      "a": "For its many limbs, and after a larger beech called L'Hydre near Fiaugères."
+    },
+    {
+      "q": "Is there a path?",
+      "a": "Yes, a marked footpath passes a few steps away."
+    }
+  ],
+  "hero_tree_id": "siv_001",
+  "oldest_tree_id": "siv_001",
+  "trees": [
+    {
+      "id": "siv_001",
+      "name": "Le Petit Hydre, the Many-Headed Beech",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "not documented",
+      "girth_cm": 470,
+      "height_m": 25,
+      "location": {
+        "address": "Bois de Six Ecus, 1678 Siviriez, Switzerland",
+        "latitude": 46.627825,
+        "longitude": 6.894644,
+        "neighbourhood": "Edge of the Bois de Lieffrens"
+      },
+      "story": "Two beeches near each other show what light does to a tree. This one had room on one side and grew into a tangle of big mossy limbs reaching out of the wood, about 4.7 metres round. Deeper in the forest stands Le Régulier, hemmed in by conifers, which went straight up without a kink. The canton of Fribourg lists both and named this one the little hydra.",
+      "how_to_recognise": "You can recognise it by the many thick, mossy limbs that start low and reach out over the meadow. It stands at the edge of the forest, where the tracks meet at the boundary of two municipalities.",
+      "verified_sources": [
+        "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_petit_hydre_FICHE_FR.pdf",
+        "https://maps.fr.ch/ags/rest/services/OpenData/Arbres_spectaculaires/MapServer/0"
+      ],
+      "official_register": {
+        "name": "Arbres spectaculaires du canton de Fribourg",
+        "url": "https://maps.fr.ch/SFN/SFF_Arbres_spectaculaires/FICHES_FR/le_petit_hydre_FICHE_FR.pdf"
+      },
+      "access": "Free. At the edge of the forest, a few steps from the marked footpath.",
+      "location_precision": "approximate",
+      "pin_source": "Register point of the canton of Fribourg, checked against the swisstopo aerial photograph (state 2023).",
+      "verify_notes": "Canton register row 55. Diameter 150 cm on the sheet, girth is that times pi. Life: 2023 aerial and the sheet's last visit. Paths: swissTLM3D. Le Régulier: 120 cm in diameter, 25 m, 46.631624, 6.897232, some 450 m away.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
