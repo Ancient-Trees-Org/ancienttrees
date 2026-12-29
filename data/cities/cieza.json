@@ -1,0 +1,150 @@
+{
+  "city": "Cieza",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Cieza lies in a bend of the Segura, among peach and apricot orchards that turn whole valleys pink in early spring. Its best walk for trees is a road. Just across the river, a double row of elms planted in 1911 still meets overhead at Maripinar, although disease killed most elms in Spain. An olive with a ghostly name stands in the orchards on the other side of town.",
+  "meta_description": "The Great Elm of Maripinar in Cieza, Spain: 4.45 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Great Elm of Maripinar in Cieza, Spain: 4.45 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Cieza is the Great Elm of Maripinar, 4.45 metres round.",
+  "question_context": "Maripinar is a short way from the centre, over the bridge. About forty old elms line the RM-532 there, and Cieza measured them one by one in 2015. The road is in use, with lorries full of fruit in the season, so walk on the verge and look up between two waves of traffic. The Olivera de los Fantasmas stands in the orchards of Bolvax, by the cemetery. Its name means the olive of the ghosts. The strawberry tree of El Madroñal is a real walk into the hills south of the town. Two measurements of it exist, and they differ by almost a metre, so we show the later and smaller one. The orchards blossom around late February and early March, which is a good moment to combine with the trees. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Great Elm of Maripinar?",
+      "a": "Free. On the RM-532, the Avenida de los Olmos, just outside Cieza. The road is busy with fruit lorries, so take care on the verge."
+    },
+    {
+      "q": "How big is the Great Elm of Maripinar?",
+      "a": "The region's tree law of 2016 lists it at 4.45 metres round and 18.3 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "cza_001",
+  "trees": [
+    {
+      "id": "cza_001",
+      "name": "The Great Elm of Maripinar",
+      "species": "Field Elm (Ulmus minor)",
+      "story": "Dutch elm disease killed most of Spain's roadside elms. About forty survived in this double row at Maripinar, planted in 1911, and their branches meet over the road like a tunnel. This is the thickest of the row in Murcia's tree law, 4.45 metres round.",
+      "how_to_recognise": "You can recognise it by the trunk, 4.45 metres round, thicker than its neighbours in the row. In the law's list it is number 39 of Maripinar.",
+      "access": "Free. On the RM-532, the Avenida de los Olmos, just outside Cieza. The road is busy with fruit lorries, so take care on the verge.",
+      "location": {
+        "address": "Cieza, Murcia, Spain",
+        "latitude": 38.240446,
+        "longitude": -1.4326,
+        "neighbourhood": "Cieza"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. The crowns of the row have grown together, so the aerial photograph does not show which one it is.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.elsaltodiario.com/insolita-peninsula/la-olmeda-que-resiste",
+        "https://www.chsegura.es/export/sites/chs/descargas/cuenca/seguraripisilvanatura/docsdescarga/7-Catalogo-Arboles-Cieza_23102015.pdf",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 115,
+      "age_max": 115,
+      "age_estimate": "planted in 1911",
+      "age_basis": "source",
+      "girth_cm": 445,
+      "height_m": 18.3,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 303, \"Olmo del Maripinar 39\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cza_002",
+      "name": "The Olive of the Ghosts",
+      "species": "Olive (Olea europaea)",
+      "story": "Cieza has an olive of the ghosts, the Olivera de los Fantasmas. The town's tree survey says that several of its old olives come with legends. This one is six metres round and six metres tall, beside a lane between the orchards.",
+      "how_to_recognise": "You can recognise it by the trunk, six metres round. It stands right at the bend of the lane, beside a reed-lined ditch.",
+      "access": "Free to see from the lane, a few metres away, among the orchards of Bolvax near Cieza's cemetery.",
+      "location": {
+        "address": "Cieza, Murcia, Spain",
+        "latitude": 38.231315,
+        "longitude": -1.42368,
+        "neighbourhood": "Cieza"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.chsegura.es/export/sites/chs/descargas/cuenca/seguraripisilvanatura/docsdescarga/7-Catalogo-Arboles-Cieza_23102015.pdf",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 600,
+      "height_m": 6.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 140, \"Olivera de los Fantasmas\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "cza_003",
+      "name": "The Strawberry Tree of El Madroñal",
+      "species": "Strawberry Tree (Arbutus unedo)",
+      "story": "A whole hillside is named after its strawberry trees, and this is the great one. Murcia's law lists it at four metres round, thicker than any other. Cieza's own survey of 2015 measured 3.03 metres and called its condition fair.",
+      "how_to_recognise": "You can recognise it by the reddish, peeling bark and, late in the year, white flowers and red fruit at the same time. The trunk is over three metres round.",
+      "access": "Free. In the hills south of Cieza, near the Senda del Madroñal.",
+      "location": {
+        "address": "Cieza, Murcia, Spain",
+        "latitude": 38.210713,
+        "longitude": -1.453386,
+        "neighbourhood": "Cieza"
+      },
+      "location_precision": "approximate",
+      "pin_source": "The law's own point. Trees and shrubs stand close together at the point, so the aerial photograph does not show which crown it is. The town's own point is about ten metres away.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.chsegura.es/export/sites/chs/descargas/cuenca/seguraripisilvanatura/docsdescarga/7-Catalogo-Arboles-Cieza_23102015.pdf",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 303,
+      "height_m": 7.3,
+      "best_time": {
+        "months": [
+          11,
+          12
+        ],
+        "kind": "fruit",
+        "label": "November and December, when flowers and red fruit hang together"
+      },
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 5, \"Madroño del Madroñal\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ],
+  "oldest_tree_id": "cza_001"
+}

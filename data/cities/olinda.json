@@ -1,0 +1,60 @@
+{
+  "city": "Olinda",
+  "country": "Brazil",
+  "status": "needs_curation",
+  "intro": "Bats visit the baobab of Olinda at night, when its white flowers open. The tree stands in an open square in Carmo, by the small fort called the Fortim do Queijo and close to the sea. Seedlings from its fruits went to Candomblé houses in Salvador. You can walk right up to it, and the old town on the hill begins a few streets away.",
+  "meta_description": "The baobab of Olinda, in the square by the Fortim do Queijo: white flowers that open at night, and bats that come to pollinate them.",
+  "question_meta": "The remarkable tree of Olinda is the baobab in the square by the Fortim do Queijo, in Carmo.",
+  "question_answer": "The remarkable tree of Olinda is the baobab in the square by the Fortim do Queijo, in Carmo. Its age is not known.",
+  "question_context": "Olinda lies just north of Recife, and its old town is a World Heritage Site. The baobab is down by the sea, in the flat part of Carmo, next to a small old fort. A baobab flower opens after dark and lasts about a night, so by day you often find the fallen white petals under the tree. The bats that come for the nectar carry pollen from one flower to the next, and here they were photographed doing it in April 2012. The fruits that follow are long hanging pods with a velvety skin. The tree probably came from a dentist in Recife who grew baobabs in his garden and gave the seedlings away. In Recife, the baobabs of Encruzilhada and the law faculty square came from him too. People in Africa eat the dry white flesh of the fruit, and they make rope from the bark. The bark grows back afterwards, which most trees cannot do.",
+  "faq": [
+    {
+      "q": "Where is the baobab of Olinda?",
+      "a": "In the square by the Fortim do Queijo in Carmo, close to the sea."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has written down a year. It probably came from seedlings a dentist in Recife grew."
+    },
+    {
+      "q": "Is it free to visit?",
+      "a": "Yes, it stands in an open public square."
+    }
+  ],
+  "hero_tree_id": "oln_001",
+  "oldest_tree_id": "oln_001",
+  "trees": [
+    {
+      "id": "oln_001",
+      "name": "The Baobab of Praça do Fortim",
+      "species": "Baobab (Adansonia digitata)",
+      "age_estimate": "not documented",
+      "age_min": null,
+      "age_max": null,
+      "location": {
+        "address": "Praça do Fortim do Queijo, Carmo, Olinda",
+        "latitude": -8.015903,
+        "longitude": -34.846692,
+        "neighbourhood": "Carmo"
+      },
+      "story": "The white flowers of this baobab open at night, and bats come for them. In April 2012 the bats were photographed while they carried the pollen from flower to flower. The fruits have travelled too. Seedlings from this tree were sent to Candomblé houses in Salvador, in Bahia, where the baobab is sacred.",
+      "how_to_recognise": "You can recognise it by its thick smooth grey trunk and its big hanging pods. It stands in the open square by the Fortim do Queijo, close to the sea.",
+      "verified_sources": [
+        "https://repositorio.ufpe.br/jspui/bitstream/123456789/17998/1/Disserta%c3%a7%c3%a3o%20SANTOS%2c%20Fernando%20Batista%20dos.%20PPGA-UFPE.2016..pdf",
+        "https://www.inaturalist.org/observations/199350119"
+      ],
+      "access": "Free, in an open public square.",
+      "location_precision": "confirmed",
+      "pin_source": "GPS of a photograph taken at the tree on 1 July 2026, accurate to 3 metres (iNaturalist)",
+      "verify_notes": "Photographed alive on 1 July 2026. Probably from the seedlings of the same dentist who grew the Encruzilhada baobab in Recife (UFPE study of 2016). No age or girth found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "photos": [],
+      "curation_status": "flagged"
+    }
+  ]
+}

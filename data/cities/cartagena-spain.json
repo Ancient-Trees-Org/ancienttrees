@@ -1,0 +1,100 @@
+{
+  "city": "Cartagena",
+  "country": "Spain",
+  "status": "needs_curation",
+  "intro": "Cartagena is a naval port on the south coast of Spain, founded by the Carthaginians more than two thousand years ago. It also has a tree named after it. The Cartagena cypress is a North African conifer, and the dry hills east of the city are the only place on the European mainland where it grows wild. A tall planted one stands in the city itself. West of town, the hamlet of Galifa has a great carob.",
+  "meta_description": "The Cartagena Cypress of the Nursery in Cartagena, Spain: 1.75 metres round, with its place on the map and how to find it.",
+  "question_meta": "The Cartagena Cypress of the Nursery in Cartagena, Spain: 1.75 metres round, with its place on the map and how to find it.",
+  "question_answer": "The tree to see first in Cartagena is the Cartagena Cypress of the Nursery, 1.75 metres round.",
+  "question_context": "The Cartagena cypress is not a true cypress. It is the only living species of its genus, related to the African cypresses, and it grows in Morocco, Algeria, Tunisia and Malta. Near Cartagena it was thought to be close to dying out in the twentieth century. The city now counts about seven and a half thousand wild trees. You can see them in the hills of Calblanque and Peña del Águila, but they stay small there. The one in the Barrio de la Concepción was planted and had better soil, so it shows how tall the tree can become. The carob of Galifa is a different trip, about ten kilometres west, on the road towards the coast. Carobs belong to these dry hills and were grown for their pods, which were fed to horses and mules. The sizes come from the list of monumental trees printed in the region's tree law of 2016, so trunks may have grown since. We looked at every tree on Spain's national aerial photographs of summer 2025. Nobody of ours has stood there yet, and a photograph is very welcome.",
+  "faq": [
+    {
+      "q": "Can I visit the Cartagena Cypress of the Nursery?",
+      "a": "Free to see from the footpath at Calle Muro, in the Barrio de la Concepción. It stands behind a fence."
+    },
+    {
+      "q": "How big is the Cartagena Cypress of the Nursery?",
+      "a": "The region's tree law of 2016 lists it at 1.75 metres round and 17.5 metres tall."
+    },
+    {
+      "q": "Who decided that these trees are special?",
+      "a": "The Region of Murcia. Its tree law of 2016 prints a list of monumental trees, with the size and the place of each one, and protects them."
+    }
+  ],
+  "hero_tree_id": "ctv_002",
+  "trees": [
+    {
+      "id": "ctv_001",
+      "name": "The Carob of Galifa",
+      "species": "Carob (Ceratonia siliqua)",
+      "story": "A carob 5.75 metres round and 11 metres tall, beside the road through Galifa. Its crown fills the whole corner between the road and the field.",
+      "how_to_recognise": "You can recognise it by the dark, dense crown that comes down almost to the ground, on a trunk 5.75 metres round.",
+      "access": "Free to see from the RM-E21 in the hamlet of Galifa, west of Cartagena. It stands just inside a field.",
+      "location": {
+        "address": "Cartagena, Murcia, Spain",
+        "latitude": 37.606684,
+        "longitude": -1.06973,
+        "neighbourhood": "Cartagena"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 575,
+      "height_m": 11.0,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 40, \"Garrofero de Galifa\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    },
+    {
+      "id": "ctv_002",
+      "name": "The Cartagena Cypress of the Nursery",
+      "species": "Barbary Thuja (Tetraclinis articulata)",
+      "story": "This tree is called after the city. The Cartagena cypress is a North African conifer that grows wild on mainland Europe only in the hills east of Cartagena. In the twentieth century botanists feared it would vanish here, and by now there are thousands again. This one is 17.5 metres tall and 1.75 metres round.",
+      "how_to_recognise": "You can recognise it by the flat, scaly twigs and small cones that open in four parts. It stands tall beside the wall, a few steps from the footpath.",
+      "access": "Free to see from the footpath at Calle Muro, in the Barrio de la Concepción. It stands behind a fence.",
+      "location": {
+        "address": "Cartagena, Murcia, Spain",
+        "latitude": 37.606635,
+        "longitude": -0.993868,
+        "neighbourhood": "Cartagena"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The law's own point, laid on Spain's national aerial photograph (PNOA, June or July 2025): one crown stands on it.",
+      "verified_sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095",
+        "https://urbanismo.cartagena.es/medionatural/Descargas%5CExposicion%20Catalogo%20de%20%C3%81rboles%20Monumentales%20de%20Cartagena.pdf",
+        "https://www.ign.es/wms-inspire/pnoa-ma"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 175,
+      "height_m": 17.5,
+      "official_register": {
+        "name": "Catálogo de árboles monumentales de la Región de Murcia (Ley 14/2016, anexo I)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-11095"
+      },
+      "verify_notes": "Annex I row 298, \"Sabina del Vivero\". Alive: living crown on the PNOA aerial photograph of summer 2025, looked at 2026-12-29. The 2020 update of the catalogue (BORM 141 of 2020-06-20) could not be read."
+    }
+  ]
+}
