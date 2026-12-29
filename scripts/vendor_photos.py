@@ -81,6 +81,8 @@ def may_rehost(lic):
         return True, ""
     if l.startswith("kogl"):          # Korea Open Government Licence Type 1
         return True, ""
+    if l.startswith("licence ouverte"):   # the French state's open licence
+        return True, ""
     if "own photograph" in l:
         return True, ""
     if "permission" in l:

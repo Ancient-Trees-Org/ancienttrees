@@ -54,10 +54,17 @@
       "pin_source": "The department's register point, taken from an aerial map. The six crowns form one canopy on the IGN aerial photograph of August 2024.",
       "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register nos. 115, 116, 2220, 2221, 2222 and 2223.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/asn_001-the-six-planes-of-asni-res.jpg",
+        "license": "Licence Ouverte 1.0",
+        "attribution": "Département des Hauts-de-Seine, 2026-09-28",
+        "attribution_url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1036,
+        "height": 1600,
+        "taken_month": 4,
+        "season_seen": "bare"
       },
       "curation_status": "flagged"
     }

@@ -55,10 +55,15 @@
       "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
       "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/aty_001-the-himalayan-cedar-of-antony.jpg",
+        "license": "Licence Ouverte 1.0",
+        "attribution": "Département des Hauts-de-Seine, 2026-09-28",
+        "attribution_url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1200,
+        "height": 1600
       },
       "curation_status": "flagged"
     }

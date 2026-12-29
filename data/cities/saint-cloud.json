@@ -54,10 +54,16 @@
       "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
       "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. OpenStreetMap calls it a cedar of Lebanon; the register's species is used.",
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/scl_001-the-cedar-of-the-trocad-ro-garden.jpg",
+        "license": "Licence Ouverte 1.0",
+        "attribution": "Département des Hauts-de-Seine, 2026-09-28",
+        "attribution_url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1
       },
       "curation_status": "flagged"
     },
@@ -90,10 +96,17 @@
       "age_min": null,
       "age_max": null,
       "photo": {
-        "url": null,
-        "license": null,
-        "attribution": null,
-        "status": "missing"
+        "url": "https://ancienttrees.app/photos/scl_002-the-oak-of-the-jardin-du-piqueur.jpg",
+        "license": "Licence Ouverte 1.0",
+        "attribution": "Département des Hauts-de-Seine, 2026-09-28",
+        "attribution_url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "status": "approved",
+        "approved_by": "viewing pass",
+        "approved_on": "2026-12-29",
+        "width": 1200,
+        "height": 1600,
+        "taken_month": 1,
+        "season_seen": "bare"
       },
       "curation_status": "flagged"
     }
