@@ -120,6 +120,17 @@
 "ja": "アバルクーフの糸杉",
 "ko": "아바르쿠 사이프러스"
 },
+"abn_001": {
+"en": "The Olive of Zurca",
+"nl": "De olijfboom van Zurca",
+"de": "Der Olivenbaum von Zurca",
+"fr": "L'olivier de Zurca",
+"es": "La olivera de Zurca",
+"it": "L'olivo di Zurca",
+"pt": "A oliveira de Zurca",
+"ja": "スルカのオリーブ",
+"ko": "수르카의 올리브나무"
+},
 "abp_001": {
 "en": "The Patriarch Tree",
 "nl": "De Patriarch",
@@ -614,6 +625,28 @@
 "pt": "A figueira centenária da Plaza de España",
 "ja": "スペイン広場の百年のモートンベイイチジク",
 "ko": "스페인 광장의 백년 모턴베이무화과나무"
+},
+"agu_002": {
+"en": "The Carob of El Talayón",
+"nl": "De johannesbroodboom van El Talayón",
+"de": "Der Johannisbrotbaum von El Talayón",
+"fr": "Le caroubier d'El Talayón",
+"es": "El garrofero del Talayón",
+"it": "Il carrubo di El Talayón",
+"pt": "A alfarrobeira de El Talayón",
+"ja": "エル・タラヨンのイナゴマメの木",
+"ko": "엘 탈라욘의 캐럽나무"
+},
+"agu_003": {
+"en": "The Almond of Cuesta de Gos",
+"nl": "De amandelboom van Cuesta de Gos",
+"de": "Der Mandelbaum von Cuesta de Gos",
+"fr": "L'amandier de Cuesta de Gos",
+"es": "El almendro de Cuesta de Gos",
+"it": "Il mandorlo di Cuesta de Gos",
+"pt": "A amendoeira de Cuesta de Gos",
+"ja": "クエスタ・デ・ゴスのアーモンドの木",
+"ko": "쿠에스타 데 고스의 아몬드나무"
 },
 "agy_001": {
 "en": "The Plane of the Five Virgins",
@@ -12614,6 +12647,28 @@
 "ja": "カルダス・ダ・ライーニャの大サンザシ",
 "ko": "칼다스 다 라이냐의 큰 산사나무"
 },
+"ceh_001": {
+"en": "The Eucalyptus of Ruipérez",
+"nl": "De eucalyptus van Ruipérez",
+"de": "Der Eukalyptus von Ruipérez",
+"fr": "L'eucalyptus de Ruipérez",
+"es": "El eucalipto de Ruipérez",
+"it": "L'eucalipto di Ruipérez",
+"pt": "O eucalipto de Ruipérez",
+"ja": "ルイペレスのユーカリ",
+"ko": "루이페레스의 유칼립투스"
+},
+"ceh_002": {
+"en": "The Holm Oak of La Atalaya",
+"nl": "De steeneik van La Atalaya",
+"de": "Die Steineiche von La Atalaya",
+"fr": "Le chêne vert de La Atalaya",
+"es": "La carrasca de La Atalaya",
+"it": "Il leccio di La Atalaya",
+"pt": "A azinheira de La Atalaya",
+"ja": "ラ・アタラヤのセイヨウヒイラギガシ",
+"ko": "라 아탈라야의 털가시나무"
+},
 "cfl_001": {
 "en": "Combe Florey Yew",
 "nl": "De taxus van Combe Florey",
@@ -14010,6 +14065,28 @@
 "pt": "Hraniční buk (a faia da fronteira de Cínovec)",
 "ja": "ツィーノヴェツの国境のブナ",
 "ko": "치노베츠 국경의 너도밤나무"
+},
+"cjp_001": {
+"en": "The Olive of Friendship",
+"nl": "De olijfboom van de vriendschap",
+"de": "Der Olivenbaum der Freundschaft",
+"fr": "L'olivier de l'amitié",
+"es": "El Olivo de la Amistad",
+"it": "L'olivo dell'amicizia",
+"pt": "A oliveira da amizade",
+"ja": "友情のオリーブ",
+"ko": "우정의 올리브나무"
+},
+"cjp_002": {
+"en": "The White Poplar of the Santuario de la Esperanza",
+"nl": "De witte abeel bij het Santuario de la Esperanza",
+"de": "Die Silberpappel am Santuario de la Esperanza",
+"fr": "Le peuplier blanc du Santuario de la Esperanza",
+"es": "El álamo del Santuario de la Esperanza",
+"it": "Il pioppo bianco del Santuario de la Esperanza",
+"pt": "O choupo-branco do Santuario de la Esperanza",
+"ja": "エスペランサ聖所のウラジロハコヤナギ",
+"ko": "에스페란사 성소의 은백양"
 },
 "cju_001": {
 "en": "The Apgaksu Ginkgo",
@@ -16420,6 +16497,17 @@
 "ja": "市民公園のアラウカリア",
 "ko": "시민 공원 아라우카리아"
 },
+"cso_001": {
+"en": "The Baobab of Engenho Massangana",
+"nl": "De baobab van Engenho Massangana",
+"de": "Der Baobab von Engenho Massangana",
+"fr": "Le baobab d'Engenho Massangana",
+"es": "El baobab de Engenho Massangana",
+"it": "Il baobab di Engenho Massangana",
+"pt": "O baobá do Engenho Massangana",
+"ja": "エンジェーニョ・マサンガーナのバオバブ",
+"ko": "엥제뉴 마상가나의 바오바브나무"
+},
 "csr_001": {
 "en": "Crowhurst Yew",
 "nl": "De taxus van Crowhurst",
@@ -16540,6 +16628,28 @@
 "pt": "A canforeira de Pingding",
 "ja": "坪頂のクスノキ",
 "ko": "핑딩의 녹나무"
+},
+"ctv_001": {
+"en": "The Carob of Galifa",
+"nl": "De johannesbroodboom van Galifa",
+"de": "Der Johannisbrotbaum von Galifa",
+"fr": "Le caroubier de Galifa",
+"es": "El garrofero de Galifa",
+"it": "Il carrubo di Galifa",
+"pt": "A alfarrobeira de Galifa",
+"ja": "ガリファのイナゴマメの木",
+"ko": "갈리파의 캐럽나무"
+},
+"ctv_002": {
+"en": "The Cartagena Cypress of the Nursery",
+"nl": "De cipres van Cartagena bij de kwekerij",
+"de": "Die Cartagena-Zypresse der Baumschule",
+"fr": "Le cyprès de Carthagène de la pépinière",
+"es": "El ciprés de Cartagena del Vivero",
+"it": "Il cipresso di Cartagena del vivaio",
+"pt": "O cipreste-de-cartagena do viveiro",
+"ja": "苗圃のカクミヒバ",
+"ko": "묘목장의 산다락나무"
 },
 "cui_001": {
 "en": "The Fig of the Cuilápam Ex-Convent",
@@ -16683,6 +16793,72 @@
 "pt": "O carvalho de Cerro",
 "ja": "チェッロのオーク",
 "ko": "체로 참나무"
+},
+"cvz_001": {
+"en": "The Holm Oak of Las Fuentes del Marqués",
+"nl": "De steeneik van Las Fuentes del Marqués",
+"de": "Die Steineiche von Las Fuentes del Marqués",
+"fr": "Le chêne vert de Las Fuentes del Marqués",
+"es": "La carrasca de Las Fuentes del Marqués",
+"it": "Il leccio di Las Fuentes del Marqués",
+"pt": "A azinheira de Las Fuentes del Marqués",
+"ja": "ラス・フエンテス・デル・マルケスのセイヨウヒイラギガシ",
+"ko": "라스 푸엔테스 델 마르케스의 털가시나무"
+},
+"cvz_002": {
+"en": "The Ash of Las Fuentes del Marqués",
+"nl": "De smalbladige es van Las Fuentes del Marqués",
+"de": "Die Schmalblättrige Esche von Las Fuentes del Marqués",
+"fr": "Le frêne de Las Fuentes del Marqués",
+"es": "El fresno de Las Fuentes del Marqués",
+"it": "Il frassino di Las Fuentes del Marqués",
+"pt": "O freixo de Las Fuentes del Marqués",
+"ja": "ラス・フエンテス・デル・マルケスのホソバトネリコ",
+"ko": "라스 푸엔테스 델 마르케스의 좁은잎물푸레나무"
+},
+"cvz_003": {
+"en": "The Holm Oak of Cueva de los Negros",
+"nl": "De steeneik van Cueva de los Negros",
+"de": "Die Steineiche von Cueva de los Negros",
+"fr": "Le chêne vert de Cueva de los Negros",
+"es": "La carrasca de Cueva de los Negros",
+"it": "Il leccio di Cueva de los Negros",
+"pt": "A azinheira de Cueva de los Negros",
+"ja": "クエバ・デ・ロス・ネグロスのセイヨウヒイラギガシ",
+"ko": "쿠에바 데 로스 네그로스의 털가시나무"
+},
+"cvz_004": {
+"en": "The Hackberry of La Encarnación",
+"nl": "De netelboom van La Encarnación",
+"de": "Der Zürgelbaum von La Encarnación",
+"fr": "Le micocoulier de La Encarnación",
+"es": "El latonero de La Encarnación",
+"it": "Il bagolaro di La Encarnación",
+"pt": "O lódão de La Encarnación",
+"ja": "ラ・エンカルナシオンのヨーロッパエノキ",
+"ko": "라 엔카르나시온의 남유럽팽나무"
+},
+"cvz_005": {
+"en": "The Pine of Hoya Quemada",
+"nl": "De aleppoden van Hoya Quemada",
+"de": "Die Aleppo-Kiefer von Hoya Quemada",
+"fr": "Le pin d'Alep de Hoya Quemada",
+"es": "El pino de Hoya Quemada",
+"it": "Il pino d'Aleppo di Hoya Quemada",
+"pt": "O pinheiro-de-alepo de Hoya Quemada",
+"ja": "オヤ・ケマダのアレッポマツ",
+"ko": "오야 케마다의 알레포소나무"
+},
+"cvz_006": {
+"en": "The Poplar of Archivel",
+"nl": "De zwarte populier van Archivel",
+"de": "Die Schwarzpappel von Archivel",
+"fr": "Le peuplier noir d'Archivel",
+"es": "El chopo de Archivel",
+"it": "Il pioppo nero di Archivel",
+"pt": "O choupo-negro de Archivel",
+"ja": "アルチベルのクロポプラ",
+"ko": "아르치벨의 유럽흑포플러"
 },
 "cwh_001": {
 "en": "Coldwaltham Yew",
@@ -16914,6 +17090,39 @@
 "pt": "A pistácia-do-atlas da praça da aldeia de Simou",
 "ja": "シムー村の広場のテレビンノキ",
 "ko": "시무 마을 광장 테레빈나무"
+},
+"cza_001": {
+"en": "The Great Elm of Maripinar",
+"nl": "De iep van Maripinar",
+"de": "Die Ulme von Maripinar",
+"fr": "L'orme de Maripinar",
+"es": "El olmo de Maripinar",
+"it": "L'olmo di Maripinar",
+"pt": "O ulmeiro de Maripinar",
+"ja": "マリピナルのニレ",
+"ko": "마리피나르의 느릅나무"
+},
+"cza_002": {
+"en": "The Olive of the Ghosts",
+"nl": "De olijfboom van de spoken",
+"de": "Der Olivenbaum der Gespenster",
+"fr": "L'olivier des fantômes",
+"es": "La Olivera de los Fantasmas",
+"it": "L'olivo dei fantasmi",
+"pt": "A oliveira dos fantasmas",
+"ja": "幽霊のオリーブ",
+"ko": "유령의 올리브나무"
+},
+"cza_003": {
+"en": "The Strawberry Tree of El Madroñal",
+"nl": "De aardbeiboom van El Madroñal",
+"de": "Der Erdbeerbaum von El Madroñal",
+"fr": "L'arbousier d'El Madroñal",
+"es": "El madroño del Madroñal",
+"it": "Il corbezzolo di El Madroñal",
+"pt": "O medronheiro de El Madroñal",
+"ja": "エル・マドロニャルのイチゴノキ",
+"ko": "엘 마드로냘의 아르부투스"
 },
 "czl_001": {
 "en": "The Pino de Felix Rodriguez de la Fuente",
@@ -31105,6 +31314,28 @@
 "ja": "ロード・プレジデントのオーク",
 "ko": "로드 프레지던트 참나무"
 },
+"ipj_001": {
+"en": "The Baobab of Nossa Senhora do Ó",
+"nl": "De baobab van Nossa Senhora do Ó",
+"de": "Der Baobab von Nossa Senhora do Ó",
+"fr": "Le baobab de Nossa Senhora do Ó",
+"es": "El baobab de Nossa Senhora do Ó",
+"it": "Il baobab di Nossa Senhora do Ó",
+"pt": "O baobá de Nossa Senhora do Ó",
+"ja": "ノッサ・セニョーラ・ド・オーのバオバブ",
+"ko": "노사 세뇨라 두 오의 바오바브나무"
+},
+"ipj_002": {
+"en": "The Gameleira of Outeiro de Maracaípe",
+"nl": "De gameleira van Outeiro de Maracaípe",
+"de": "Die Gameleira von Outeiro de Maracaípe",
+"fr": "La gameleira d'Outeiro de Maracaípe",
+"es": "La gameleira de Outeiro de Maracaípe",
+"it": "La gameleira di Outeiro de Maracaípe",
+"pt": "A gameleira do Outeiro de Maracaípe",
+"ja": "オウテイロ・デ・マラカイペのガメレイラ",
+"ko": "오우테이루 지 마라카이피의 가멜레이라"
+},
 "ips_001": {
 "en": "The Great Pollard Oak by Bourne Park",
 "nl": "De grote knoteik bij Bourne Park",
@@ -31841,6 +32072,28 @@
 "pt": "O grande carvalho de Jemčina",
 "ja": "イェムチナの大オーク",
 "ko": "옘치나의 큰 참나무"
+},
+"jml_001": {
+"en": "The Pine of Casa de los Pozos",
+"nl": "De aleppoden van Casa de los Pozos",
+"de": "Die Aleppo-Kiefer von Casa de los Pozos",
+"fr": "Le pin d'Alep de Casa de los Pozos",
+"es": "El pino de Casa de los Pozos",
+"it": "Il pino d'Aleppo di Casa de los Pozos",
+"pt": "O pinheiro-de-alepo de Casa de los Pozos",
+"ja": "カサ・デ・ロス・ポソスのアレッポマツ",
+"ko": "카사 데 로스 포소스의 알레포소나무"
+},
+"jml_002": {
+"en": "The Strawberry Tree of Juan Marcos",
+"nl": "De aardbeiboom van Juan Marcos",
+"de": "Der Erdbeerbaum von Juan Marcos",
+"fr": "L'arbousier de Juan Marcos",
+"es": "El madroño de Juan Marcos",
+"it": "Il corbezzolo di Juan Marcos",
+"pt": "O medronheiro de Juan Marcos",
+"ja": "フアン・マルコスのイチゴノキ",
+"ko": "후안 마르코스의 아르부투스"
 },
 "jna_001": {
 "en": "The Eunsusa Pear",
@@ -38233,6 +38486,50 @@
 "ja": "パピーアミュール通りのセイヨウトチノキ",
 "ko": "파피어뮐 거리 가시칠엽수"
 },
+"lrc_001": {
+"en": "The Fat Plane of Avilés",
+"nl": "De dikke plataan van Avilés",
+"de": "Die dicke Platane von Avilés",
+"fr": "Le gros platane d'Avilés",
+"es": "El Plátano Gordo de Avilés",
+"it": "Il grande platano di Avilés",
+"pt": "O plátano gordo de Avilés",
+"ja": "アビレスの大プラタナス",
+"ko": "아빌레스의 큰 플라타너스"
+},
+"lrc_002": {
+"en": "The Carob of Viguegicos",
+"nl": "De johannesbroodboom van Viguegicos",
+"de": "Der Johannisbrotbaum von Viguegicos",
+"fr": "Le caroubier de Viguegicos",
+"es": "El garrofero de Viguegicos",
+"it": "Il carrubo di Viguegicos",
+"pt": "A alfarrobeira de Viguegicos",
+"ja": "ビゲヒコスのイナゴマメの木",
+"ko": "비게히코스의 캐럽나무"
+},
+"lrc_003": {
+"en": "The Stone Pine of Casa de Peseta",
+"nl": "De parasolden van Casa de Peseta",
+"de": "Die Pinie von Casa de Peseta",
+"fr": "Le pin parasol de Casa de Peseta",
+"es": "El pino piñonero de Casa de Peseta",
+"it": "Il pino domestico di Casa de Peseta",
+"pt": "O pinheiro-manso de Casa de Peseta",
+"ja": "カサ・デ・ペセタのイタリアカサマツ",
+"ko": "카사 데 페세타의 우산소나무"
+},
+"lrc_004": {
+"en": "The Poplar of El Hortillo",
+"nl": "De Italiaanse populier van El Hortillo",
+"de": "Die Pyramidenpappel von El Hortillo",
+"fr": "Le peuplier d'Italie d'El Hortillo",
+"es": "El chopo del Hortillo",
+"it": "Il pioppo cipressino di El Hortillo",
+"pt": "O choupo-lombardo de El Hortillo",
+"ja": "エル・オルティーヨのイタリアポプラ",
+"ko": "엘 오르티요의 이탈리아포플러"
+},
 "lri_001": {
 "en": "The Coolibah South of Lightning Ridge",
 "nl": "De coolibah ten zuiden van Lightning Ridge",
@@ -42445,6 +42742,39 @@
 "ja": "パールフィの思い出のオーク",
 "ko": "팔피 추억의 참나무"
 },
+"mla_001": {
+"en": "The Pine of the Eagles",
+"nl": "De den van de adelaars",
+"de": "Die Kiefer der Adler",
+"fr": "Le pin des aigles",
+"es": "El Pino de las Águilas",
+"it": "Il pino delle aquile",
+"pt": "O pinheiro das águias",
+"ja": "ワシの松",
+"ko": "독수리 소나무"
+},
+"mla_002": {
+"en": "The Eucalyptus of La Cueva",
+"nl": "De eucalyptus van La Cueva",
+"de": "Der Eukalyptus von La Cueva",
+"fr": "L'eucalyptus de La Cueva",
+"es": "El eucalipto de La Cueva",
+"it": "L'eucalipto di La Cueva",
+"pt": "O eucalipto de La Cueva",
+"ja": "ラ・クエバのユーカリ",
+"ko": "라 쿠에바의 유칼립투스"
+},
+"mla_003": {
+"en": "The Tamarisk of the River Mula",
+"nl": "De tamarisk aan de Río Mula",
+"de": "Die Tamariske am Río Mula",
+"fr": "Le tamaris du Río Mula",
+"es": "El taray del río Mula",
+"it": "La tamerice del Río Mula",
+"pt": "A tamargueira do Río Mula",
+"ja": "ムラ川のギョリュウ",
+"ko": "물라강의 위성류"
+},
 "mlc_001": {
 "en": "The Lledoner de Lluc",
 "nl": "De Lledoner de Lluc",
@@ -43346,6 +43676,72 @@
 "pt": "O grande embondeiro de Mirbat",
 "ja": "ミルバートの巨大バオバブ",
 "ko": "미르바트의 거대한 바오바브나무"
+},
+"mrc_001": {
+"en": "The Fig of Plaza Santo Domingo",
+"nl": "De vijgenboom van de Plaza Santo Domingo",
+"de": "Der Feigenbaum der Plaza Santo Domingo",
+"fr": "Le figuier de la Plaza Santo Domingo",
+"es": "El ficus de la plaza de Santo Domingo",
+"it": "Il ficus di Plaza Santo Domingo",
+"pt": "A figueira da Plaza Santo Domingo",
+"ja": "サント・ドミンゴ広場のモートンベイイチジク",
+"ko": "산토도밍고 광장의 모턴베이무화과나무"
+},
+"mrc_002": {
+"en": "The Eucalyptus of Murcia Station",
+"nl": "De eucalyptus bij het station van Murcia",
+"de": "Der Eukalyptus am Bahnhof von Murcia",
+"fr": "L'eucalyptus de la gare de Murcie",
+"es": "El Eucalipto de la Estación de Murcia",
+"it": "L'eucalipto della stazione di Murcia",
+"pt": "O eucalipto da estação de Múrcia",
+"ja": "ムルシア駅のユーカリ",
+"ko": "무르시아역의 유칼립투스"
+},
+"mrc_003": {
+"en": "The Plane of the Floridablanca Garden",
+"nl": "De plataan in de Jardín de Floridablanca",
+"de": "Die Platane im Jardín de Floridablanca",
+"fr": "Le platane du Jardín de Floridablanca",
+"es": "El Plátano del Jardín de Floridablanca",
+"it": "Il platano del Jardín de Floridablanca",
+"pt": "O plátano do Jardín de Floridablanca",
+"ja": "フロリダブランカ庭園のプラタナス",
+"ko": "플로리다블랑카 정원의 플라타너스"
+},
+"mrc_004": {
+"en": "The Stone Pine of Churra",
+"nl": "De parasolden van Churra",
+"de": "Die Pinie von Churra",
+"fr": "Le pin parasol de Churra",
+"es": "El pino piñonero de Churra",
+"it": "Il pino domestico di Churra",
+"pt": "O pinheiro-manso de Churra",
+"ja": "チューラのイタリアカサマツ",
+"ko": "추라의 우산소나무"
+},
+"mrc_005": {
+"en": "The Eucalyptus of Mayayo",
+"nl": "De eucalyptus van Mayayo",
+"de": "Der Eukalyptus von Mayayo",
+"fr": "L'eucalyptus de Mayayo",
+"es": "El eucalipto de Mayayo",
+"it": "L'eucalipto di Mayayo",
+"pt": "O eucalipto de Mayayo",
+"ja": "マヤヨのユーカリ",
+"ko": "마야요의 유칼립투스"
+},
+"mrc_006": {
+"en": "The Olive of La Murta",
+"nl": "De olijfboom van La Murta",
+"de": "Der Olivenbaum von La Murta",
+"fr": "L'olivier de La Murta",
+"es": "La olivera de La Murta",
+"it": "L'olivo di La Murta",
+"pt": "A oliveira de La Murta",
+"ja": "ラ・ムルタのオリーブ",
+"ko": "라 무르타의 올리브나무"
 },
 "mrd_001": {
 "en": "Ceibo de Itzimná",
@@ -45050,6 +45446,105 @@
 "pt": "O choupo-branco de Rūjiena",
 "ja": "ルーイエナのウラジロハコヤナギ",
 "ko": "루이에나의 은백양나무"
+},
+"mzt_001": {
+"en": "The Juniper of Bancales Llanos",
+"nl": "De Spaanse jeneverbes van Bancales Llanos",
+"de": "Der Spanische Wacholder von Bancales Llanos",
+"fr": "Le genévrier thurifère de Bancales Llanos",
+"es": "La sabina albar de Bancales Llanos",
+"it": "Il ginepro spagnolo di Bancales Llanos",
+"pt": "O zimbro-espanhol de Bancales Llanos",
+"ja": "バンカレス・リャノスのスペインビャクシン",
+"ko": "반칼레스 야노스의 스페인향나무"
+},
+"mzt_002": {
+"en": "The Martín Herrero Juniper",
+"nl": "De jeneverbes Martín Herrero",
+"de": "Der Wacholder Martín Herrero",
+"fr": "Le genévrier Martín Herrero",
+"es": "La Sabina de Martín Herrero",
+"it": "Il ginepro Martín Herrero",
+"pt": "O zimbro Martín Herrero",
+"ja": "マルティン・エレロのビャクシン",
+"ko": "마르틴 에레로 향나무"
+},
+"mzt_003": {
+"en": "The Holm Oak of La Molata",
+"nl": "De steeneik van La Molata",
+"de": "Die Steineiche von La Molata",
+"fr": "Le chêne vert de La Molata",
+"es": "La carrasca de La Molata",
+"it": "Il leccio di La Molata",
+"pt": "A azinheira de La Molata",
+"ja": "ラ・モラタのセイヨウヒイラギガシ",
+"ko": "라 몰라타의 털가시나무"
+},
+"mzt_004": {
+"en": "The Portuguese Oak of El Servalejo",
+"nl": "De Portugese eik van El Servalejo",
+"de": "Die Portugiesische Eiche von El Servalejo",
+"fr": "Le chêne du Portugal d'El Servalejo",
+"es": "El quejigo del Servalejo",
+"it": "La quercia portoghese di El Servalejo",
+"pt": "O carvalho-português de El Servalejo",
+"ja": "エル・セルバレホのポルトガルガシ",
+"ko": "엘 세르발레호의 포르투갈참나무"
+},
+"mzt_005": {
+"en": "The Olive of the Instituto",
+"nl": "De olijfboom bij het Instituto",
+"de": "Der Olivenbaum am Instituto",
+"fr": "L'olivier de l'Instituto",
+"es": "La Olivera del Instituto",
+"it": "L'olivo dell'Instituto",
+"pt": "A oliveira do Instituto",
+"ja": "インスティトゥートのオリーブ",
+"ko": "인스티투토의 올리브나무"
+},
+"mzt_006": {
+"en": "The Walnut of Casa Zoya",
+"nl": "De walnoot van Casa Zoya",
+"de": "Der Walnussbaum von Casa Zoya",
+"fr": "Le noyer de Casa Zoya",
+"es": "La noguera de Casa Zoya",
+"it": "Il noce di Casa Zoya",
+"pt": "A nogueira de Casa Zoya",
+"ja": "カサ・ソヤのクルミの木",
+"ko": "카사 소야의 호두나무"
+},
+"mzt_007": {
+"en": "The Mastic Tree of Cañada del Gallego",
+"nl": "De mastiekboom van Cañada del Gallego",
+"de": "Der Mastixbaum von Cañada del Gallego",
+"fr": "Le lentisque de Cañada del Gallego",
+"es": "El lentisco de Cañada del Gallego",
+"it": "Il lentisco di Cañada del Gallego",
+"pt": "A aroeira de Cañada del Gallego",
+"ja": "カニャーダ・デル・ガジェゴのマスティックの木",
+"ko": "카냐다 델 가예고의 매스틱나무"
+},
+"mzt_008": {
+"en": "The Phoenician Juniper of Priego",
+"nl": "De Fenicische jeneverbes van Priego",
+"de": "Der Phönizische Wacholder von Priego",
+"fr": "Le genévrier de Phénicie de Priego",
+"es": "La sabina mora de Priego",
+"it": "Il ginepro fenicio di Priego",
+"pt": "A sabina-das-praias de Priego",
+"ja": "プリエゴのフェニキアビャクシン",
+"ko": "프리에고의 페니키아향나무"
+},
+"mzt_009": {
+"en": "The Prickly Juniper of Cañada de la Cruz",
+"nl": "De stekelige jeneverbes van Cañada de la Cruz",
+"de": "Der Stechwacholder von Cañada de la Cruz",
+"fr": "Le genévrier cade de Cañada de la Cruz",
+"es": "El enebro de Cañada de la Cruz",
+"it": "Il ginepro rosso di Cañada de la Cruz",
+"pt": "O zimbro-bravo de Cañada de la Cruz",
+"ja": "カニャーダ・デ・ラ・クルスのケードネズ",
+"ko": "카냐다 데 라 크루스의 케이드향나무"
 },
 "nag_001": {
 "en": "Nago no Hinpun Gajumaru",
@@ -48889,6 +49384,17 @@
 "pt": "O carvalho de Napoleão",
 "ja": "ナポレオンのオーク",
 "ko": "나폴레옹의 참나무"
+},
+"oln_001": {
+"en": "The Baobab of Praça do Fortim",
+"nl": "De baobab van de Praça do Fortim",
+"de": "Der Baobab der Praça do Fortim",
+"fr": "Le baobab de la Praça do Fortim",
+"es": "El baobab de la Praça do Fortim",
+"it": "Il baobab di Praça do Fortim",
+"pt": "O baobá da Praça do Fortim",
+"ja": "フォルチン広場のバオバブ",
+"ko": "포르칭 광장의 바오바브나무"
 },
 "oly_001": {
 "en": "The Kalaloch Redcedar",
@@ -55600,6 +56106,116 @@
 "ja": "レオモンの空洞のボダイジュ",
 "ko": "레오몽의 속이 빈 피나무"
 },
+"rec_001": {
+"en": "The Baobab of the Jardim do Baobá",
+"nl": "De baobab van de Jardim do Baobá",
+"de": "Der Baobab im Jardim do Baobá",
+"fr": "Le baobab du Jardim do Baobá",
+"es": "El baobab del Jardim do Baobá",
+"it": "Il baobab del Jardim do Baobá",
+"pt": "O baobá do Jardim do Baobá",
+"ja": "ジャルジン・ド・バオバのバオバブ",
+"ko": "자르징 두 바오바의 바오바브나무"
+},
+"rec_002": {
+"en": "The Baobab of Praça da República",
+"nl": "De baobab van de Praça da República",
+"de": "Der Baobab der Praça da República",
+"fr": "Le baobab de la Praça da República",
+"es": "El baobab de la Praça da República",
+"it": "Il baobab di Praça da República",
+"pt": "O baobá da Praça da República",
+"ja": "レプブリカ広場のバオバブ",
+"ko": "헤푸블리카 광장의 바오바브나무"
+},
+"rec_003": {
+"en": "The Barriguda of Fundão",
+"nl": "De Barriguda van Fundão",
+"de": "Die Barriguda von Fundão",
+"fr": "La Barriguda de Fundão",
+"es": "La Barriguda de Fundão",
+"it": "La Barriguda di Fundão",
+"pt": "A Barriguda do Fundão",
+"ja": "フンダンのバリグーダ",
+"ko": "푼당의 바리구다"
+},
+"rec_004": {
+"en": "The Baobab of Casa Forte",
+"nl": "De baobab van Casa Forte",
+"de": "Der Baobab von Casa Forte",
+"fr": "Le baobab de Casa Forte",
+"es": "El baobab de Casa Forte",
+"it": "Il baobab di Casa Forte",
+"pt": "O baobá de Casa Forte",
+"ja": "カーザ・フォルテのバオバブ",
+"ko": "카자 포르치의 바오바브나무"
+},
+"rec_005": {
+"en": "The Baobab of Encruzilhada",
+"nl": "De baobab van Encruzilhada",
+"de": "Der Baobab von Encruzilhada",
+"fr": "Le baobab d'Encruzilhada",
+"es": "El baobab de Encruzilhada",
+"it": "Il baobab di Encruzilhada",
+"pt": "O baobá da Encruzilhada",
+"ja": "エンクルジリャーダのバオバブ",
+"ko": "엥크루질랴다의 바오바브나무"
+},
+"rec_006": {
+"en": "The Baobab of the Law Faculty",
+"nl": "De baobab van de rechtenfaculteit",
+"de": "Der Baobab der juristischen Fakultät",
+"fr": "Le baobab de la faculté de droit",
+"es": "El baobab de la Facultad de Derecho",
+"it": "Il baobab della facoltà di giurisprudenza",
+"pt": "O baobá da Faculdade de Direito",
+"ja": "法学部のバオバブ",
+"ko": "법학부의 바오바브나무"
+},
+"rec_007": {
+"en": "The Baobab of the University Campus",
+"nl": "De baobab van de universiteitscampus",
+"de": "Der Baobab auf dem Universitätscampus",
+"fr": "Le baobab du campus universitaire",
+"es": "El baobab del campus universitario",
+"it": "Il baobab del campus universitario",
+"pt": "O baobá do campus universitário",
+"ja": "大学キャンパスのバオバブ",
+"ko": "대학 캠퍼스의 바오바브나무"
+},
+"rec_008": {
+"en": "The Jackfruit of Várzea",
+"nl": "De jackfruitboom van Várzea",
+"de": "Der Jackfruchtbaum von Várzea",
+"fr": "Le jacquier de Várzea",
+"es": "El árbol de jaca de Várzea",
+"it": "L'albero del jackfruit di Várzea",
+"pt": "A jaqueira da Várzea",
+"ja": "ヴァルゼアのジャックフルーツの木",
+"ko": "바르제아의 잭프루트나무"
+},
+"rec_009": {
+"en": "The Mango of Rua Neil Armstrong",
+"nl": "De mangoboom van de Rua Neil Armstrong",
+"de": "Der Mangobaum der Rua Neil Armstrong",
+"fr": "Le manguier de la Rua Neil Armstrong",
+"es": "El mango de la Rua Neil Armstrong",
+"it": "Il mango di Rua Neil Armstrong",
+"pt": "A mangueira da Rua Neil Armstrong",
+"ja": "ニール・アームストロング通りのマンゴーの木",
+"ko": "닐 암스트롱 거리의 망고나무"
+},
+"rec_010": {
+"en": "The Gameleira of Espinheiro",
+"nl": "De gameleira van Espinheiro",
+"de": "Die Gameleira von Espinheiro",
+"fr": "La gameleira d'Espinheiro",
+"es": "La gameleira de Espinheiro",
+"it": "La gameleira di Espinheiro",
+"pt": "A gameleira do Espinheiro",
+"ja": "エスピニェイロのガメレイラ",
+"ko": "이스피녜이루의 가멜레이라"
+},
 "ren_001": {
 "en": "Renavas Thick Spruce",
 "nl": "De dikke spar van Renavas",
@@ -57733,6 +58349,61 @@
 "pt": "O plátano nativo (Riverside)",
 "ja": "在来のプラタナス（リヴァーサイド）",
 "ko": "토종 플라타너스 (리버사이드)"
+},
+"rvy_001": {
+"en": "The Olivera Gorda",
+"nl": "De Olivera Gorda",
+"de": "Die Olivera Gorda",
+"fr": "L'Olivera Gorda",
+"es": "La Olivera Gorda",
+"it": "L'Olivera Gorda",
+"pt": "A Olivera Gorda",
+"ja": "オリベラ・ゴルダ",
+"ko": "올리베라 고르다"
+},
+"rvy_002": {
+"en": "The Pine of Las Coberteras",
+"nl": "De aleppoden van Las Coberteras",
+"de": "Die Aleppo-Kiefer von Las Coberteras",
+"fr": "Le pin d'Alep de Las Coberteras",
+"es": "El pino de Las Coberteras",
+"it": "Il pino d'Aleppo di Las Coberteras",
+"pt": "O pinheiro-de-alepo de Las Coberteras",
+"ja": "ラス・コベルテラスのアレッポマツ",
+"ko": "라스 코베르테라스의 알레포소나무"
+},
+"rvy_003": {
+"en": "The Eucalyptus of Blanca",
+"nl": "De eucalyptus van Blanca",
+"de": "Der Eukalyptus von Blanca",
+"fr": "L'eucalyptus de Blanca",
+"es": "El eucalipto de Blanca",
+"it": "L'eucalipto di Blanca",
+"pt": "O eucalipto de Blanca",
+"ja": "ブランカのユーカリ",
+"ko": "블랑카의 유칼립투스"
+},
+"rvy_004": {
+"en": "The Elm of La Molineta",
+"nl": "De iep van La Molineta",
+"de": "Die Ulme von La Molineta",
+"fr": "L'orme de La Molineta",
+"es": "El olmo de La Molineta",
+"it": "L'olmo di La Molineta",
+"pt": "O ulmeiro de La Molineta",
+"ja": "ラ・モリネタのニレ",
+"ko": "라 몰리네타의 느릅나무"
+},
+"rvy_005": {
+"en": "The Plane of the Bridge in Archena",
+"nl": "De plataan bij de brug van Archena",
+"de": "Die Platane an der Brücke von Archena",
+"fr": "Le platane du pont d'Archena",
+"es": "El Plátano del Puente de Archena",
+"it": "Il platano del ponte di Archena",
+"pt": "O plátano da ponte de Archena",
+"ja": "アルチェナの橋のプラタナス",
+"ko": "아르체나 다리의 플라타너스"
 },
 "rye_001": {
 "en": "The Churchyard Beech of Rye",
@@ -62451,6 +63122,50 @@
 "pt": "U Chiuppu, o plátano-oriental de San Pietro in Amantea",
 "ja": "サン・ピエトロ・イン・アマンテーアのスズカケノキ「ウ・キウップ」",
 "ko": "산 피에트로 인 아만테아의 버즘나무 '우 키우푸'"
+},
+"spn_001": {
+"en": "The Cartagena Cypress of Huerta Espuña",
+"nl": "De cipres van Cartagena in Huerta Espuña",
+"de": "Die Cartagena-Zypresse in Huerta Espuña",
+"fr": "Le cyprès de Carthagène à Huerta Espuña",
+"es": "La Sabina de Huerta Espuña",
+"it": "Il cipresso di Cartagena a Huerta Espuña",
+"pt": "O cipreste-de-cartagena em Huerta Espuña",
+"ja": "ウエルタ・エスプーニャのカクミヒバ",
+"ko": "우에르타 에스푸냐의 산다락나무"
+},
+"spn_002": {
+"en": "The Portuguese Oak of Malvariche",
+"nl": "De Portugese eik van Malvariche",
+"de": "Die Portugiesische Eiche von Malvariche",
+"fr": "Le chêne du Portugal de Malvariche",
+"es": "El quejigo de Malvariche",
+"it": "La quercia portoghese di Malvariche",
+"pt": "O carvalho-português de Malvariche",
+"ja": "マルバリチェのポルトガルガシ",
+"ko": "말바리체의 포르투갈참나무"
+},
+"spn_003": {
+"en": "The Stone Pine of Las Lentejas",
+"nl": "De parasolden van Las Lentejas",
+"de": "Die Pinie von Las Lentejas",
+"fr": "Le pin parasol de Las Lentejas",
+"es": "El pino piñonero de Las Lentejas",
+"it": "Il pino domestico di Las Lentejas",
+"pt": "O pinheiro-manso de Las Lentejas",
+"ja": "ラス・レンテハスのイタリアカサマツ",
+"ko": "라스 렌테하스의 우산소나무"
+},
+"spn_004": {
+"en": "The Pine of the Pass",
+"nl": "De den van de bergpas",
+"de": "Die Kiefer am Pass",
+"fr": "Le pin du col",
+"es": "El Pino del Puerto",
+"it": "Il pino del valico",
+"pt": "O pinheiro do passo",
+"ja": "峠の松",
+"ko": "고갯길 소나무"
 },
 "spo_001": {
 "en": "The Cedar of Villa Redenta",
