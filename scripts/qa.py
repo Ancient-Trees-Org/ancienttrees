@@ -5819,6 +5819,12 @@ def check_the_apps_print_places_in_the_readers_language():
             for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
                 if printed.search(line) and not line.lstrip().startswith("//"):
                     problems.append("%s:%d prints an English name; use shownCity, PlaceShown.name() or postTitle()" % (f.relative_to(ROOT), i))
+    # French says "vous", as the iPhone does; Android mixed 35 "tu" texts in (2026-12-29).
+    tu = re.compile(r"\b(?:ton|ta|tes|tu|toi)\b", re.I)
+    for f in sorted((ROOT / "android/app/src/main/res/values-fr").glob("*.xml")):
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if tu.search(re.sub(r"<[^>]*>|<!--.*?-->", " ", line)):
+                problems.append("%s:%d says tu; French says vous" % (f.relative_to(ROOT), i))
     return problems
 
 

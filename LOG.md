@@ -4,6 +4,8 @@
 
 - **Build 20 was fully green and is not sent.** Hidde asked whether to wait; three things of today were not in it: a tree refused for a long age goes again cut to size, Activity shows each new tree of yours, and adding a tree says it is saved. Build 21 is build 20 plus main of this afternoon. He puts Android before the iPhone tonight if it needs the night.
 - **Two online checks were red on main since this morning's "Saved in your trees" line**, both about that one line. Android was held against an iPhone measurement of 24 December (15.7 high, now 38, Android 36.5): the own tree page is measured again. On the iPhone the sentence stopped 8 points short of the margin where it wraps; it runs to the margin now.
+- **French on Android said "tu" in 35 texts and "vous" in the rest**; the iPhone says "vous" everywhere. Android has the iPhone's words now, and qa refuses a "tu". Seen on the new screens' photographs in French, Japanese and Korean, which otherwise read right.
+- Still open: the iPhone's translations were read again and Android's wording lags in about 50 to 100 texts per language (Nadel for Markierung, épingle for repère). Style, not faults; not in 21.
 
 ## 2026-12-29 session: Android build 20 takes the place of 19, Korean on Google Play
 
