@@ -2,8 +2,8 @@
   "city": "Busan",
   "country": "South Korea",
   "status": "needs_curation",
-  "intro": "Busan's trees here carry South Korea's national Natural Monument designation. The Busanjin Crape Myrtles in Yangjeong-dong are counted as one monument, a pair whose original trunks rotted away long ago; what stands now is a cluster of stems that grew on from the old rootstock. The Suyeong Fortress Gomsol, a coastal black pine inside the walls of a seventeenth-century naval garrison, is where local tradition says sailors once prayed for a safe return. Both stand on public ground inside ordinary city parks, free to visit.",
-  "meta_description": "Two Natural Monument trees in Busan: the Busanjin Crape Myrtles and the Suyeong Fortress black pine sailors once prayed to. Free to visit.",
+  "intro": "Busan's trees here carry South Korea's national Natural Monument designation. The Busanjin Crape Myrtles in Yangjeong-dong are counted as one monument, a pair whose original trunks rotted away long ago; what stands now is a cluster of stems that grew on from the old rootstock. The Suyeong Fortress Gomsol, a coastal black pine inside the walls of a seventeenth-century naval garrison, is where local tradition says sailors once prayed for a safe return. A muku tree on the slope below it is believed to hold a grandmother's spirit. All stand in ordinary city parks, free to visit.",
+  "meta_description": "Natural Monument trees in Busan: the Busanjin Crape Myrtles, the Suyeong Fortress black pine and the Grandmother Muku Tree. Free to visit.",
   "question_meta": "Busan's oldest mapped tree is the Busanjin Crape Myrtles pair, roughly 800 to 900 years old by family tradition, at Jeongmyosa shrine.",
   "question_answer": "Busan's oldest mapped tree is the Busanjin Crape Myrtles pair, roughly 800 to 900 years old by the family tradition that dates them, standing either side of an ancestral grave at Jeongmyosa shrine in Hwaji Park.",
   "question_context": "South Korea designated the two crape myrtles together on 7 April 1965 as Natural Monument No. 168, listed as a single entry of quantity two. They stand on either side of the tomb of Jeong Mun-do, founder of the Dongnae Jeong clan, at the Jeongmyosa shrine, and by the clan's own tradition one was planted on each side of the grave during the Goryeo period, which put them at roughly 800 years old when the state listed them and nearer 860 today. That is a genealogical date kept by the family who still manage the site, not a measured one, and we hold it loosely rather than state it as fact. At least one of the two has outlived its own original trunk: crape myrtles do not keep one stem for centuries, they grow on as a cluster of new stems rising off the old rootstock once the first one rots away, which is what happened here. The taller reaches 8.3 metres. They flower red from late July into mid-August, over a shrine that is quiet the rest of the year.",
@@ -19,8 +19,8 @@
       "a": "A coastal black pine, Natural Monument No. 270, standing inside the walls of a seventeenth-century naval garrison in Busan; local tradition says sailors prayed to it for a safe return."
     },
     {
-      "q": "Can you visit both trees for free?",
-      "a": "Yes. The crape myrtles stand at Jeongmyosa shrine in Hwaji Park and the pine stands in Suyeongseong fortress park; both are public ground."
+      "q": "Can you visit these trees for free?",
+      "a": "Yes. The crape myrtles stand at Jeongmyosa shrine in Hwaji Park, and the pine and the muku tree stand in Suyeong Historic Park; both are public ground."
     },
     {
       "q": "Was the Suyeong pine alive during the Imjin War?",
@@ -110,6 +110,44 @@
         "attribution": null,
         "status": "missing"
       }
+    },
+    {
+      "id": "bsn_003",
+      "name": "The Grandmother Muku Tree of Suyeong",
+      "species": "Muku Tree (Aphananthe aspera)",
+      "age_estimate": "about 500 years",
+      "age_min": 200,
+      "age_max": 500,
+      "age_basis": "source",
+      "girth_cm": 621,
+      "height_m": 14,
+      "location": {
+        "address": "271 Suyeong-dong, Suyeong-gu, Busan (east slope of Suyeong Historic Park)",
+        "latitude": 35.170202,
+        "longitude": 129.114474,
+        "neighbourhood": "Suyeong Historic Park"
+      },
+      "story": "The people of Suyeong believe a grandmother's spirit lives in this muku tree, and that anyone who falls from it will not be hurt. It leans on the east slope of Suyeong Historic Park and looks like two trees, because it divides low down into two great limbs, one 6.21 metres round and the other 4.50. The national register estimates its age at about 500 years, while a local newspaper report from 2025 says only 200 or more. The tip of the trunk is dead. An old black pine in the same park is a Natural Monument too.",
+      "how_to_recognise": "You can recognise it by its lean and its two great limbs, which make it look like two trees. It stands on the east slope of Suyeong Historic Park; the park's other protected tree is a tall pine.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362103110000",
+        "https://www.openstreetmap.org/node/10840970553",
+        "https://v.daum.net/v/0nmz9z1ylO"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 311 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1362103110000"
+      },
+      "access": "Free public city park (Suyeong Historic Park), about 9 minutes on foot from Suyeong subway station.",
+      "location_precision": "confirmed",
+      "verify_notes": "Leaning tree with two great limbs (6.21 m and 4.50 m girth) that looks like two trees; the trunk tip is dead. Belief: a grandmother's spirit lives in it, so anyone who falls from it is not hurt. Alive: Kookje Sinmun citizen report of 10 November 2025 (which says '200 years or more' against the register's about 500). A pine that is also a Natural Monument (No. 270) grows in the same park. OSM tree node within 4 m of the register point.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
     }
   ]
 }

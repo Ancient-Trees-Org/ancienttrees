@@ -17756,6 +17756,22 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify",
+      "target": "south-korea",
+      "tokens": 567194,
+      "trees": 31,
+      "note": "Three passes on 33 Natural Monuments; coordinates, age and girth came free from the Korea Heritage Service's open search service (www.khs.go.kr/cha/SearchKindOpenapiList.do?ccbaKdcd=16, no account), so only alive, access and pin were left. Two rejected."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "write",
+      "target": "south-korea",
+      "tokens": 278574,
+      "trees": 31,
+      "note": "Two passes: 31 stories, 23 place texts, titles in eight languages."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "taiwan",
       "tokens": 300000,

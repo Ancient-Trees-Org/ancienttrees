@@ -25,16 +25,18 @@
     "https://commons.wikimedia.org/wiki/File:Songni_Jeongipumsong_Pine_Tree.jpg",
     "https://commons.wikimedia.org/wiki/File:Songni_Jeongipumsong_Pine_Tree_(2).jpg"
    ],
-   "status": "lead",
+   "status": "done",
    "species": "Pine (Pinus sp.)",
-   "species_basis": "genus read from the tree's own name; ask the reader which species"
+   "species_basis": "genus read from the tree's own name; ask the reader which species",
+   "published_as": "bun_001"
   },
   {
    "name": "Muku Tree of Sadang-ri, Gangjin",
    "lat": null,
    "lng": null,
    "photos": [],
-   "status": "lead"
+   "status": "done",
+   "published_as": "gjn_001"
   },
   {
    "name": "Sinmok",
@@ -46,6 +48,26 @@
     "https://commons.wikimedia.org/wiki/File:Sinmok_in_Seoul_Grand_Park_Zoo_(Detail).jpg"
    ],
    "status": "lead"
+  },
+  {
+   "name": "The Ballyong Pine of Dorip-ri",
+   "korean_name": "이천 도립리 반룡송",
+   "lat": 37.3404956787945,
+   "lng": 127.475434568692,
+   "photos": [],
+   "status": "blocked",
+   "species": "Japanese Red Pine (Pinus densiflora)",
+   "note": "Access closed: pine wilt disease confirmed October/November 2026, infected limbs removed, city fully restricted access (inews24 2026-11-10, SBS 2026-12-16). Alive as of 2026-12-27; retry when reopened."
+  },
+  {
+   "name": "The Daechi-ri Zelkova, Damyang",
+   "korean_name": "담양 대치리 느티나무",
+   "lat": 35.2780178320122,
+   "lng": 126.888981754555,
+   "photos": [],
+   "status": "blocked",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "note": "Access: stands on the Hanjae Elementary School playground (alive, Kyunghyang 2025-04-28, school events under it April 2026; visitors and no fence reported), but no source says strangers may enter and none shows it clearly from the public road."
   }
  ]
 }

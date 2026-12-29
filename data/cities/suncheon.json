@@ -1,0 +1,120 @@
+{
+  "city": "Suncheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Suncheon is a city in the south of South Korea, with two old temples on the mountain of Jogyesan. At Cheonjaam, a hermitage of Songgwangsa, two twisted junipers of about 800 years stand side by side, one of them as if it bows to the other. At Seonamsa two veteran plum trees, a white one and a red one, flower in late March. Both places are free to visit.",
+  "meta_description": "Two twisted junipers of about 800 years at Cheonjaam hermitage and the old plum trees of Seonamsa temple in Suncheon, South Korea.",
+  "hero_tree_id": "snc_001",
+  "oldest_tree_id": "snc_001",
+  "question_meta": "The oldest known trees in Suncheon are the twin junipers of Cheonjaam hermitage, thought to be about 800 years old.",
+  "question_answer": "The oldest trees we have mapped in Suncheon are the twin junipers of Cheonjaam, a mountain hermitage of Songgwangsa temple, thought to be about 800 years old. The old plum trees of Seonamsa are the other reason to come, in late March.",
+  "question_context": "The junipers have the better legend. Two monks of the Goryeo period, Bojo and Damdang, are said to have come back from China and put their staffs in the ground, and the staffs grew. Damdang was a prince who became a pupil of Bojo, and one tree looks as if it is making his bow to the other. The trunks are 4.1 and 3.3 metres round and heavily twisted. In March 2025 a fire burned down the house of the monks at the hermitage, and the junipers next to the Nahanjeon hall were spared. You have to climb to see them. The walk from the Ieup-ri side takes about 30 minutes, and there is also a steep forest road of 1.5 kilometres to a car park. The plums of Seonamsa grow between the halls of the temple, where about twenty plum trees stand together and two are protected as Natural Monument No. 488. A record from the Goryeo period, written on a roof beam, already mentions plum here. The age of the two is not recorded.",
+  "faq": [
+    {
+      "q": "How old are the Cheonjaam junipers?",
+      "a": "They are thought to be about 800 years old."
+    },
+    {
+      "q": "How do you reach them?",
+      "a": "On foot in about 30 minutes from the Ieup-ri side, or by a steep forest road of 1.5 kilometres to the car park of the hermitage."
+    },
+    {
+      "q": "When do the plums of Seonamsa flower?",
+      "a": "The blossom is at its best in late March."
+    },
+    {
+      "q": "Is there an entrance fee?",
+      "a": "No, both Cheonjaam and Seonamsa are free to visit."
+    }
+  ],
+  "trees": [
+    {
+      "id": "snc_001",
+      "name": "The Cheonjaam Twin Junipers",
+      "species": "Chinese Juniper (Juniperus chinensis)",
+      "age_estimate": "about 800 years",
+      "age_min": 700,
+      "age_max": 900,
+      "age_basis": "source",
+      "girth_cm": 410,
+      "height_m": 12.0,
+      "location": {
+        "address": "105 Cheonjaam-gil (Ieup-ri), Songgwang-myeon, Suncheon",
+        "latitude": 34.981317,
+        "longitude": 127.289981,
+        "neighbourhood": "Cheonjaam hermitage, Songgwangsa, Jogyesan"
+      },
+      "story": "Two monks came back from China and put their walking staffs in the ground here, side by side, and the staffs grew into these two junipers. That is the legend. The monks were Bojo and his pupil Damdang, a prince, and people say that one tree looks as if it is bowing to the other, as a pupil does to his teacher.\n\nBoth trunks are heavily twisted. They are 4.1 and 3.3 metres round, 12 metres tall and thought to be about 800 years old.\n\nThey stand at Cheonjaam, a hermitage of Songgwangsa temple on the mountain of Jogyesan. In March 2025 a fire destroyed the house of the monks here. The junipers escaped.",
+      "how_to_recognise": "You can recognise them by the two heavily twisted trunks standing side by side, one of them as if bowing to the other. They stand next to the Nahanjeon hall of Cheonjaam hermitage.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600880000",
+        "https://www.pressian.com/pages/articles/2025032517352261515",
+        "https://www.famtimes.co.kr/news/articleView.html?idxno=703461",
+        "https://blog.naver.com/sk453955/224482918877",
+        "https://www.ktriptips.com/kor/tourspot/228885"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 88 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363600880000"
+      },
+      "access": "Free. Mountain hermitage: walk up (about 30 minutes from the Ieup-ri side) or a steep 1.5 km forest road to the hermitage car park. Songgwangsa hours listed as 08:00-18:00 April to October, 09:00-17:00 November to March.",
+      "location_precision": "confirmed",
+      "verify_notes": "Two trunks standing side by side, one collectible point; girths 410 and 330 cm (girth_cm is the larger). Korean name calls it gophyangnamu (a juniper variety); species label is the general juniper, check before publishing. Legend: two Goryeo monks, Bojo and Damdang, stuck their walking staffs here on return from China and they took root; the shape looks like a disciple bowing to his teacher. Legend: it moves the same whether one person or many push it, and touching it leads to paradise. Alive: 2026 reports; 2025-03-16 fire destroyed a monks' dwelling at the hermitage, the tree next to Nahanjeon hall escaped (Pressian). Pin: register and Korean Wikipedia about 10 m apart. Walking time and road figures come from blog/news, not the temple.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "snc_002",
+      "name": "The Seonamsa Plum Trees",
+      "species": "Japanese Apricot (Prunus mume)",
+      "age_estimate": "not documented",
+      "girth_cm": 113,
+      "height_m": 7.0,
+      "location": {
+        "address": "450 Seonamsa-gil (Jukhak-ri), Seungju-eup, Suncheon",
+        "latitude": 34.997179,
+        "longitude": 127.330912,
+        "neighbourhood": "Seonamsa temple, beside Muujeon and Palsangjeon halls"
+      },
+      "location_site": {
+        "name": "Seonamsa temple plum wall by Muujeon hall",
+        "radius_m": 50
+      },
+      "story": "Two old plum trees at Seonamsa, one white and one red, are protected as a Natural Monument. They are the veterans among about twenty plums around the Muujeon and Palsangjeon halls. The white one is seven metres tall and has three stems. The red one is five metres tall and has two.\n\nPlum blossom has a long history at this temple. A record written on a roof beam, from a rebuilding in the Goryeo period, already mentions it. The age of these two is not recorded. In June 2026 the temple made syrup from their fruit.",
+      "how_to_recognise": "You can recognise them by their stems, three on the white plum, 7 metres tall, and two on the red, 5 metres tall. They stand among about 20 plums around the Muujeon and Palsangjeon halls of Seonamsa temple.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604880000",
+        "https://www.dhtoday.com/news/articleView.html?idxno=226204",
+        "https://blog.naver.com/dlqudrhs9/224528919539",
+        "https://blog.naver.com/babyferen/224465147916",
+        "https://ko.wikipedia.org/wiki/순천_선암사_선암매"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 488 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604880000"
+      },
+      "access": "Temple open daily, free admission and free parking.",
+      "best_time": {
+        "months": [
+          3
+        ],
+        "kind": "flowers",
+        "label": "late March, when the old white and red plums are in blossom"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "Two designated old plums, one white (7 m, three stems 88, 111, 113 cm girth) and one red (5 m, stems 86 and 56 cm), among about 20 plum trees around Muujeon and Palsangjeon; girth_cm is the largest single stem. Alive: June 2026 the temple held a plum syrup event with fruit of the Seonammae. Korean Wikipedia: 350 to 650 years for the old plums in the grounds, blossom peaks late March; not specific to these two, so no age set. A Goryeo ridge-beam record at the temple mentions the plum. Pin: register coordinate lies among the halls; which two trees are designated cannot be told from the sources fetched.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
