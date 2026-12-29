@@ -17,11 +17,11 @@
       "a": "It was 5.00 metres round when Wallonia's register last measured it, in 1997."
     }
   ],
-  "hero_tree_id": "rdx_001",
-  "oldest_tree_id": "rdx_001",
+  "hero_tree_id": "rnx_001",
+  "oldest_tree_id": "rnx_001",
   "trees": [
     {
-      "id": "rdx_001",
+      "id": "rnx_001",
       "name": "The Old Beech of the Bois des Fanges",
       "species": "European Beech (Fagus sylvatica)",
       "girth_cm": 500,

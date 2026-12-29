@@ -1,0 +1,60 @@
+{
+  "city": "Azambujeira dos Carros",
+  "country": "Portugal",
+  "status": "needs_curation",
+  "intro": "Azambujeira dos Carros is a village in the pear country around Bombarral, not far from Óbidos. An ash six and a half metres round stands in the road beside its chapel. The Ash of Azambujeira dos Carros is 6.5 metres round and about 11.1 metres tall. You can recognise it by the short, very thick trunk, 6.5 metres round. It stands alone on its island in the road, beside the chapel.",
+  "meta_description": "The tree to see in Azambujeira dos Carros is the Ash of Azambujeira dos Carros, a narrow-leaved ash 6.5 metres round.",
+  "question_meta": "The tree to see in Azambujeira dos Carros is the Ash of Azambujeira dos Carros, a narrow-leaved ash 6.5 metres round.",
+  "question_answer": "The tree to see in Azambujeira dos Carros is the Ash of Azambujeira dos Carros, a narrow-leaved ash 6.5 metres round.",
+  "question_context": "The chapel is that of Our Lady of the Olive Tree. The Ash of Azambujeira dos Carros is 6.5 metres round and about 11.1 metres tall. The register last measured the Ash of Azambujeira dos Carros in 2015, so it may have grown since. We found no reliable age for it, only its size.\n\nYou can recognise it by the short, very thick trunk, 6.5 metres round. It stands alone on its island in the road, beside the chapel. The pin is on the tree itself.\n\nThe tree is on Portugal's national register of trees of public interest, kept by the forest institute ICNF. That register covers the whole mainland and has 555 entries, from single trees to whole avenues and parks. It records the girth, the height and the year of the last measurement.\n\nFree, on the small square beside the chapel. Bring a tape measure if you like: girth is measured at 1.30 metres above the ground, the usual height for comparing trees.",
+  "faq": [
+    {
+      "q": "How big is the Ash of Azambujeira dos Carros?",
+      "a": "The trunk is 6.5 metres round and the tree is about 11.1 metres tall."
+    },
+    {
+      "q": "Can you visit the Ash of Azambujeira dos Carros?",
+      "a": "Free, on the small square beside the chapel."
+    }
+  ],
+  "hero_tree_id": "azb_001",
+  "oldest_tree_id": "azb_001",
+  "trees": [
+    {
+      "id": "azb_001",
+      "name": "The Ash of Azambujeira dos Carros",
+      "species": "Narrow-Leaved Ash (Fraxinus angustifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 650,
+      "height_m": 11.1,
+      "location": {
+        "address": "Largo da Capela, Azambujeira dos Carros, Roliça, Bombarral",
+        "latitude": 39.288854,
+        "longitude": -9.192159,
+        "neighbourhood": "Azambujeira dos Carros"
+      },
+      "story": "The chapel is dedicated to Our Lady of the Olive Tree, but the tree beside it is an ash. It has the middle of the road to itself and is six and a half metres round, though only eleven metres tall.",
+      "how_to_recognise": "You can recognise it by the short, very thick trunk, 6.5 metres round. It stands alone on its island in the road, beside the chapel.",
+      "verified_sources": [
+        "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      ],
+      "official_register": {
+        "name": "ICNF, Arvoredo de Interesse Público",
+        "url": "https://geocatalogo.icnf.pt/metadados/arv_class.html"
+      },
+      "access": "Free, on the small square beside the chapel.",
+      "location_precision": "confirmed",
+      "pin_source": "Register coordinate, on one clear crown in aerial imagery (checked 2026-12-29).",
+      "verify_notes": "2026-12-29 register run, KNJ1/233. Last measured 2015, 6.5 m, 11.1 m. Alive: green crown on the traffic island in current imagery; no recent dated photograph found.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
