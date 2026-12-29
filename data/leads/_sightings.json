@@ -26520,9 +26520,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: a big gum on open park lawn, its rough dark lower trunk splitting just above the ground into two stems that turn smooth and white higher up, a wide airy crown against blue sky, low evening sun, houses and palms beyond the lawn, two people far off at the left edge, daylight, colour. Live as perth/per_015 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "perth/per_015"
   },
   {
    "sighting_id": "2c73c843-7505-4de3-8781-c5cb4f552216",
@@ -26555,9 +26557,44 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: a straight, deeply furrowed red-brown trunk rising branchless far up among slimmer conifers and beeches in winter forest, a small wooden sign with a peaked roof on a post in front reading 'DOUGLASIE 1897', brown leaves on the ground, overcast daylight, colour. Live as stelle/sle_003 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "stelle/sle_003"
+  },
+  {
+   "sighting_id": "0941ca76-14bb-43d8-ac20-889dccb1e087",
+   "user_id": "p_84f03edc300cfd4dd24e38eb",
+   "mine": false,
+   "name": "A tree in Dubai",
+   "unsure_among": null,
+   "species": null,
+   "age": null,
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "An old tree, left all alone surrounded by construction work around Souk Madinat",
+   "latitude": 25.1286305,
+   "longitude": 55.1947333333333,
+   "location_kind": "photo",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_84f03edc300cfd4dd24e38eb/0941CA76-14BB-43D8-AC20-889DCCB1E087.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole tree from the sand of a building site: a thick, twisted, deeply furrowed trunk on flaring roots, a ribbon tied round it, a broad crown of fine leaves on long hanging branches, site hoardings and plastic barriers behind, low sun, daylight, colour. Live as dubai/dxb_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "dubai/dxb_001"
   }
  ]
 }

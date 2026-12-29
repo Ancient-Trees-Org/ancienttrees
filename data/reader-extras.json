@@ -1097,6 +1097,23 @@
    },
    "tree": "brook-kent/bko_001"
   },
+  "2c73c843-7505-4de3-8781-c5cb4f552216": {
+   "extras": {
+    "1": {
+     "date": "2026-12-29",
+     "file": "sle_003-the-douglas-fir-of-1897-in-the-buchwedel-2c73c843-x1.jpg",
+     "verdict": "published"
+    }
+   },
+   "same": {
+    "1": {
+     "feature": "the straight branchless trunk",
+     "in_new": "the centre, rising to the sky, a thick fibrous trunk at the right",
+     "in_old": "the centre behind the sign, a thick fibrous trunk at the right edge"
+    }
+   },
+   "tree": "stelle/sle_003"
+  },
   "2cbeafcc-400d-4069-a050-cee475026121": {
    "extras": {
     "1": {
