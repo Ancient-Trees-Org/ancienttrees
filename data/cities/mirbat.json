@@ -1,0 +1,99 @@
+{
+  "city": "Mirbat",
+  "country": "Oman",
+  "status": "needs_curation",
+  "intro": "Mirbat is an old port town on the Arabian Sea in Dhofar, the southern governorate of Oman, east of Salalah. The hills behind it hold some of the roughly 200 baobabs that grow in Dhofar, a tree otherwise known from Africa. One of the giants stands among limestone boulders north-west of the town: a vast grey trunk with thick limbs curving out on every side under a wide green crown.",
+  "meta_description": "A giant baobab among the limestone boulders north-west of Mirbat in Dhofar, Oman: what we know and where to find it.",
+  "hero_tree_id": "mrb_001",
+  "oldest_tree_id": "mrb_001",
+  "trees": [
+    {
+      "id": "mrb_001",
+      "name": "The Great Baobab of Mirbat",
+      "species": "Baobab (Adansonia digitata)",
+      "location": {
+        "address": "Hills off the road from Mirbat to Tawi Atayr, Wilayat Mirbat, Dhofar",
+        "latitude": 17.0562695,
+        "longitude": 54.6080633333333,
+        "neighbourhood": "Wilayat Mirbat"
+      },
+      "how_to_recognise": "A vast grey baobab trunk among limestone boulders, its lowest metre painted white, with thick limbs curving out low on every side.",
+      "access": "On foot over rocks and boulders in the hills north-west of Mirbat. We do not know whether a path is marked.",
+      "verified_sources": [
+        "A reader's photographs and the photograph's own location, sent through the Ancient Trees app (sighting c0379208-7e47-4f36-b7f5-3ce24bb368fa)",
+        "https://nominatim.openstreetmap.org/ (OpenStreetMap: the fix lies in Wilayat Mirbat, Dhofar Governorate, Oman)",
+        "https://gulfnews.com/world/gulf/oman/rare-giant-baobab-trees-in-oman-under-protection-1.81222072 (Gulf News: around 200 baobabs in Dhofar, in the Hashir area of Wilayat Mirbat and in Dhalkut; trunks treated against pests; some estimated at more than 300 years old)",
+        "https://timesofoman.com/article/153218-omans-first-ecological-park-for-baobab-trees-established-in-wilayat-of-mirbat (Times of Oman, 2024: Wadi Hanna among the main natural baobab sites of the governorate)"
+      ],
+      "story": "Dhofar, in the far south of Oman, has around 200 baobabs, the African tree with the swollen trunk, and this giant stands among the limestone boulders of the hills north-west of Mirbat. Oman's environment authorities protect the region's baobabs and treat their trunks against pests, and they estimate some of them at more than 300 years old.",
+      "found_by_reader": {
+        "sighting_id": "c0379208-7e47-4f36-b7f5-3ce24bb368fa",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "reader GPS fix",
+        "sighting_id": "c0379208-7e47-4f36-b7f5-3ce24bb368fa",
+        "moved_m": 0,
+        "date": "2026-12-29",
+        "note": "The photograph's own location; the photograph was checked to show this tree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by a reader through the app (c0379208-7e47-4f36-b7f5-3ce24bb368fa), location_kind photo, taken in August. Photograph viewed: looking up the whole lower tree from the boulders at its foot: a vast grey trunk, painted white for its lowest metre, breaking into thick curving limbs under a wide crown of fresh green leaves, limestone boulders in front, overcast daylight, colour. Nobody in the frame. Two further photographs of the same send show a person posing at the trunk among the boulders. Live under the closed list for a reader's tree: a giant baobab, plainly special. corroborate.py: no register entry within 100 m, no encyclopaedia article within 300 m. The fix lies about 9 km north-west of Mirbat, in the direction guides give for the Wadi Hinna baobab grove; we do not claim it is in that grove. The reader's own figures: name 'A tree I found', no species, age or girth.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/mrb_001-great-baobab-of-mirbat.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 1200,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_84f03edc300cfd4dd24e38eb",
+        "sighting_id": "c0379208-7e47-4f36-b7f5-3ce24bb368fa",
+        "taken_month": 8,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false,
+        "note": "Photographed by a reader and sent through the app; viewed and approved on 2026-12-29: looking up the whole lower tree from the boulders at its foot: a vast grey trunk, painted white for its lowest metre, breaking into thick curving limbs under a wide crown of fresh green leaves, limestone boulders in front, overcast daylight, colour. Nobody in the frame. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04)."
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/mrb_001-the-great-baobab-of-mirbat-c0379208-x2.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1067,
+          "height": 1600,
+          "taken_month": 8,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_84f03edc300cfd4dd24e38eb",
+          "sighting_id": "c0379208-7e47-4f36-b7f5-3ce24bb368fa-extra-2",
+          "people_shown": true,
+          "people_subject": true,
+          "sign_subject": false,
+          "tree_small": false,
+          "note": "The same reader's further photograph 2, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    }
+  ],
+  "question_meta": "A remarkable tree near Mirbat, Oman: a giant baobab in the Dhofar hills, what we know about it and where it stands.",
+  "question_answer": "The tree we map near Mirbat is a giant baobab, Adansonia digitata, standing among limestone boulders in the hills north-west of the town, off the road to Tawi Atayr.",
+  "question_context": "Mirbat lies on the coast of Dhofar, the southern governorate of Oman, about seventy kilometres east of Salalah. For centuries it was a harbour on the Arabian Sea, and frankincense from the hills inland was shipped from this coast. Behind the town the land climbs into limestone hills and wadis, which turn green in the summer monsoon. Dhofar is one of the few places in Arabia where the baobab grows, the African tree with the swollen trunk: around 200 of them stand in the governorate, in the Hashir area of Wilayat Mirbat and in Dhalkut in the west, and Oman's environment authorities protect them, treating their trunks against pests. Some are estimated at more than 300 years old. In 2024 the Environment Authority planted about 160 young baobabs in a new park on the Hasheer Plain near the natural groves, among them Wadi Hanna. The tree on our map stands among boulders north-west of Mirbat, a vast grey trunk painted white at its foot, with thick limbs curving out under a wide crown. We do not yet know its girth or its age, and we would like to hear from anyone who does.",
+  "faq": [
+    {
+      "q": "Where is the giant baobab near Mirbat?",
+      "a": "Among limestone boulders in the hills about nine kilometres north-west of Mirbat, off the road to Tawi Atayr, in Dhofar, Oman."
+    },
+    {
+      "q": "Are there baobabs in Oman?",
+      "a": "Yes. Dhofar has around 200 baobabs, in the hills of Wilayat Mirbat and in Dhalkut, protected by Oman's environment authorities."
+    },
+    {
+      "q": "Can I visit it?",
+      "a": "The reader reached it on foot over rocks. We do not know whether a path is marked, so wear good shoes."
+    }
+  ]
+}

@@ -26629,9 +26629,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: looking up the whole lower tree from the boulders at its foot: a vast grey trunk, painted white for its lowest metre, breaking into thick curving limbs under a wide crown of fresh green leaves, limestone boulders in front, overcast daylight, colour. Nobody in the frame. Live as mirbat/mrb_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "mirbat/mrb_001"
   }
  ]
 }
