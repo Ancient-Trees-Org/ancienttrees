@@ -1,0 +1,85 @@
+[
+ {
+  "id": "fi_co_1",
+  "name": "Träskända Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "over 300 years",
+  "age_min": 300,
+  "age_max": null,
+  "girth_cm": 550,
+  "height_m": 22,
+  "location": {
+   "address": "Träskändan manor park, near the river, Järvenperä / Lippajärvi, Espoo",
+   "latitude": 60.2355492,
+   "longitude": 24.7095908,
+   "neighbourhood": "Järvenperä"
+  },
+  "place": "Espoo",
+  "place_lat": 60.2055,
+  "place_lng": 24.6559,
+  "verified_sources": [
+   "https://www.espoo.fi/fi/liikunta-ja-luonto/retkelle-luontoon/luontokohteet/laaksolahden-luontokohteet",
+   "https://www.openstreetmap.org/node/384210523"
+  ],
+  "access": "Free. Public manor park and nature reserve with a signed nature trail (about 2.3 km per luontoon.fi); the manor park section is described by the city as easy, suitable for prams and wheelchairs.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "verify_notes": "City of Espoo (nature sites page, from the 2021 book Kotinurkilta kallioille): Träskändan tammi stands centrally near the river by a junction of recreation paths; girth about 5.5 m, the thickest single-trunk tree in Espoo; height a good 22 m, crown diameter about 28 m; thought to be over 300 years old. Large limbs dried in the hard winters of the late 1980s and were removed, saw marks visible. Park holds all native noble broadleaves; Aurora Karamzin was the estate's best-known owner (19th century). OSM tree node 384210523 named 'Träskändan tammi' (circumference 5.5, crown 28 m); a second OSM node 'Vanha tammi' is about 57 m away (60.2359658, 24.7089654), do not confuse. lifecheck: RECENT iNaturalist observation 2026-06-06 nearby (area, not this tree)."
+ },
+ {
+  "id": "fi_co_2",
+  "name": "Plattertallen",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "Old post road just west of the ruins of Skarpans inn, Bomarsund, Sund, Åland",
+   "latitude": 60.212914,
+   "longitude": 20.213373,
+   "neighbourhood": "Bomarsund"
+  },
+  "place": "Sund",
+  "place_lat": 60.2497,
+  "place_lng": 20.1114,
+  "verified_sources": [
+   "https://commons.wikimedia.org/wiki/File:Bomarsund_2011-06-26_image04.jpg",
+   "http://husbil.blogspot.com/2015/05/fortsatter-utforska-vart-lilla-aland.html"
+  ],
+  "access": "Free. Beside the old post road (Postvägen) in the Bomarsund area, walked past on foot.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "FLAGGED: newest evidence it stands is May 2015 (travel blog walking past 'Plattertallen vid Skarpans'); no official register found. Commons category Plattertallen, 6 photos by Håkan Skogsjö 26 June 2011, CC BY-SA 4.0: 'the pine tree whose crown extended over the road was known locally as Plattertallen', old main road (Post Route) just west of the remains of Skarpans inn. Coordinate is the camera position of the Commons photo, so the trunk is close by but not at the pin. Recognise: pine leaning its crown out over the old road. Age, girth, reason for the name not documented."
+ },
+ {
+  "id": "fi_co_3",
+  "name": "Runeberg's Spruce",
+  "species": "Norway Spruce (Picea abies)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": null,
+  "height_m": null,
+  "location": {
+   "address": "On the slope up towards Tennby, Tennbyvägen, across Kalkvägen, Pargas (Parainen)",
+   "latitude": 60.30098,
+   "longitude": 22.31803,
+   "neighbourhood": "Gamla Malmen"
+  },
+  "place": "Pargas",
+  "place_lat": 60.3062,
+  "place_lng": 22.3011,
+  "verified_sources": [
+   "https://www.maaseuduntulevaisuus.fi/mielipide/2601aec7-b73d-50f6-ac4c-d6a84d3e80be",
+   "https://www.lehtiluukku.fi/esikatselu/paraisten_kuulutukset/3.2.2022/301463.html",
+   "https://www.pargas.spfpension.fi/Site/Data/703/Files/Parentesen/2021/Parentese%201%20januari%202021%20ver%204%20web.pdf",
+   "http://www.runeberg.net/swe/c_2_3.html"
+  ],
+  "access": "Free. A stop on the children's poetry walk (Runostigen) in Pargas in February 2021 and 2022, on the slope by Tennbyvägen.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "verify_notes": "Town settled: Pargas. FLAGGED: no source says whether the living spruce is the one of Runeberg's time (1820s) or a successor; newest evidence it stands is February 2022 (Paraisten Kuulutukset 3.2.2022: poems hung in Runeberg's spruce on the slope up towards Tennby at child height). Maaseudun Tulevaisuus column, T. Kesäläinen, 29.8.2020: 'an odd, many-topped lump of a spruce'; story that J. L. Runeberg used to climb it to wait for a meeting with Fredrika, his later wife; gives ETRS-TM35FIN N 6694118 E 241373, converted here to 60.30098, 22.31803. runeberg.net (as read in search summary only, not re-confirmed on page): he crouched in it to watch for Fredrika on the road. Pargas SPF newsletter Feb 2021 (seen via search summary): 'Runebergs gran (Tennbyvägen på andra sidan Kalkvägen)'. Legend, tell it as 'the story goes'. Recognise: many-topped bushy spruce."
+ }
+]

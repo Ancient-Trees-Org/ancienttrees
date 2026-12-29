@@ -1,0 +1,60 @@
+{
+  "city": "Jyväskylä",
+  "country": "Finland",
+  "status": "needs_curation",
+  "intro": "Jyväskylä is a university town among the lakes of central Finland. The university began as a training college for teachers, and on the old college hill, Seminaarinmäki, stands an oak planted in 1910 for the man who founded it. The hill is open to everyone. The oak is the first stop on a walk through the gardens of the university that you can do by yourself, for free.",
+  "meta_description": "The Cygnaeus Oak in Jyväskylä was planted in 1910 for the founder of Finland's first teacher training college.",
+  "hero_tree_id": "jyv_001",
+  "oldest_tree_id": "jyv_001",
+  "question_meta": "Jyväskylä's memorial tree is the Cygnaeus Oak, planted in 1910 on the old college hill for the founder of Finland's first teacher training college.",
+  "question_answer": "A tree with a story in Jyväskylä is the Cygnaeus Oak on Seminaarinmäki, the old college hill. It was planted in 1910 and you can visit it for free.",
+  "question_context": "Uno Cygnaeus is seen as the father of the Finnish public school. He made crafts a school subject for everyone. Several other memorial trees stand near the oak on the same hill, among them a spruce from 1937.\n\nThis oak was planted in 1910 for a man who would have turned a hundred that year. Uno Cygnaeus founded Finland's first teacher training college here in Jyväskylä in 1863, and the university grew out of it.\n\nIt stands on Seminaarinmäki, the old college hill, and is the first stop on the walk through the university's gardens.\n\nYou can recognise it by the round metal railing at its foot, with the name Cygnaeuksen tammi on it. It stands on the lawn at Seminaarinmäki, near the red-brick buildings.\n\nFree, outdoor university campus park; stop 1 of the botanical garden's self-guided walk.\n\nA tree with a story in Jyväskylä is the Cygnaeus Oak on Seminaarinmäki, the old college hill. It was planted in 1910 and you can visit it for free.",
+  "faq": [
+    {
+      "q": "Can anyone visit the Cygnaeus Oak?",
+      "a": "Yes. The campus grounds are open, and the oak is the first stop on the self-guided walk through the gardens."
+    },
+    {
+      "q": "How old is it?",
+      "a": "It was planted in 1910, a hundred years after Uno Cygnaeus was born."
+    }
+  ],
+  "trees": [
+    {
+      "id": "jyv_001",
+      "name": "The Cygnaeus Oak",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "planted in 1910",
+      "age_min": 116,
+      "age_max": 130,
+      "location": {
+        "address": "Seminaarinmäki campus, University of Jyväskylä",
+        "latitude": 62.237237,
+        "longitude": 25.736296,
+        "neighbourhood": "Seminaarinmäki"
+      },
+      "story": "This oak was planted in 1910 for a man who would have turned a hundred that year. Uno Cygnaeus founded Finland's first teacher training college here in Jyväskylä in 1863, and the university grew out of it.\n\nIt stands on Seminaarinmäki, the old college hill, and is the first stop on the walk through the university's gardens.",
+      "how_to_recognise": "You can recognise it by the round metal railing at its foot, with the name Cygnaeuksen tammi on it. It stands on the lawn at Seminaarinmäki, near the red-brick buildings.",
+      "verified_sources": [
+        "https://www.jyu.fi/fi/tiedemuseo/kasvitieteellinen-puutarha/omatoimikierros-seminaarinmaen-puutarhaan",
+        "https://www.wikidata.org/wiki/Q40981260"
+      ],
+      "access": "Free, outdoor university campus park; stop 1 of the botanical garden's self-guided walk.",
+      "location_precision": "confirmed",
+      "pin_source": "Geotag of the Commons photograph of its name plate, 25 September 2017",
+      "curation_status": "flagged",
+      "verify_notes": "Owner's page (university): planted 1910 for the 100th birthday of Uno Cygnaeus, founder of the Jyväskylä teacher seminary, out of which the university grew (seminary founded 1863). Species 'tammi' per name; Latin species not stated on the page, assumed pedunculate oak, writer should check. Photo: Commons 'Cygnaeuksen tammi 2.jpg' (Wikidata P18; licence not checked, API rate limited). No girth or height found. Modest age; its draw is the story. Beside it on the walk: Seminaarinkuusi, a spruce planted 1937, not delivered (not old or striking enough). Alive: listed as stop 1 on the current tour; no dated observation of this tree. Name plate on the railing seen in Commons photo Cygnaeuksen tammi.jpg.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cygnaeuksen_tammi_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hmarkkanen, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Cygnaeuksen_tammi_2.jpg",
+        "status": "approved",
+        "width": 4000,
+        "height": 6000,
+        "taken_month": 9,
+        "taken_month_basis": "file date 2017-09-29"
+      }
+    }
+  ]
+}

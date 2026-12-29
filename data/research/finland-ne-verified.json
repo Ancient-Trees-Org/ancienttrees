@@ -1,0 +1,109 @@
+[
+ {
+  "id": "fi_ne_1",
+  "name": "Lönnrot's Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "over two centuries",
+  "age_min": 200,
+  "location": {
+   "address": "Kyläntie, Hummovaara, 82460 Kitee (Kesälahti)",
+   "latitude": 62.0716637,
+   "longitude": 29.6620891,
+   "neighbourhood": "Hummovaara"
+  },
+  "verified_sources": [
+   "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000045916",
+   "https://fi.wikipedia.org/wiki/L%C3%B6nnrotin_pet%C3%A4j%C3%A4",
+   "https://kerranelamassa.fi/kotimaan-matkailu/pohjois-karjala/lonnrotin-petaja/",
+   "https://auliskoivistoinen.blogspot.com/2024/05/lonnrotin-petaja.html",
+   "https://www.juhanantupa.net/aukioloajat"
+  ],
+  "official_register": {
+   "name": "Finnish Heritage Agency, register of ancient monuments (Muinaisjäännösrekisteri)",
+   "url": "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000045916"
+  },
+  "access": "Outdoors in the yard of Juhanantupa, Hummovaara; signposted from road 71, parking almost beside the tree. Free to see; the house serves food by arrangement.",
+  "location_precision": "confirmed",
+  "curation_status": "ai_generated",
+  "place": "Kitee (Kesälahti)",
+  "place_lat": 61.8918695,
+  "place_lng": 29.8258166,
+  "verify_notes": "Pin: OSM natural=tree node 5377825136 named for this tree (Wikidata Q18660686 agrees). Elias Lönnrot took down Juhana Kainulainen's poems and charms at its foot, June 1828 (fi.wikipedia; kyppi says 1823, which conflicts; 1828 is what wikipedia, the blog and juhanantupa.net give). Sacrificial tree of the Kainulainen family; Kainulainen brought the skulls of bears he killed to the pine (kyppi, wikipedia). Kyppi tradition: a young man of the family planted it on getting engaged, the bride planted a birch elsewhere and died. Age: derived only from it being a sacrificial tree under which Lönnrot sat in 1828, so 200+ is a floor, not a measurement. Gnarled branches (kerranelamassa). Alive: blog May 2024 (author hugged it; post date, not stated visit date), juhanantupa.net current (mentions 8.11.2026 event, pine named as part of the site); no explicit health report found. Log house Juhanantupa (1989) beside it, a cup-marked stone 500 m east. No girth or height found."
+ },
+ {
+  "id": "fi_ne_2",
+  "name": "Esa's Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "girth_cm": 355,
+  "location": {
+   "address": "Muuraismäentie 340, 41220 Uurainen",
+   "latitude": 62.456944,
+   "longitude": 25.3075,
+   "neighbourhood": "Kyynämöinen"
+  },
+  "verified_sources": [
+   "https://visitjyvaskyla.fi/en/attractions/esan-petaja-nature-trail/",
+   "https://retkipaikka.fi/esan-petaja-uurainen/",
+   "https://fi.wikipedia.org/wiki/Kyyn%C3%A4m%C3%B6inen"
+  ],
+  "access": "Free, marked nature trail of about 0.5 km one way (blue paint) from a narrow lay-by on Muuraismäentie; maintained by Uurainen municipality; no winter maintenance.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "place": "Uurainen",
+  "place_lat": 62.5007704,
+  "place_lng": 25.4379608,
+  "verify_notes": "Protected natural monument. Girth 355 cm is computed from the published diameter 113 cm (retkipaikka, wikipedia: 'once measured'). Trunk twisted counterclockwise; thick plated bark, peeled on one side showing the spiral grain; tall (retkipaikka, published 31.5.2014, author wondered whether it was starting to turn into a dead snag). Alive: newest direct observation is that 2014 article; current Visit Jyväskylä listing still presents the trail to the pine; lifecheck NONE. Pin is Wikidata Q18681727; Visit Jyväskylä gives 62.45517, 25.30560 (probably the trail start)."
+ },
+ {
+  "id": "fi_ne_3",
+  "name": "Cygnaeus Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "planted in 1910",
+  "age_min": 116,
+  "age_max": 130,
+  "location": {
+   "address": "Seminaarinmäki campus, University of Jyväskylä",
+   "latitude": 62.237372,
+   "longitude": 25.736083,
+   "neighbourhood": "Seminaarinmäki"
+  },
+  "verified_sources": [
+   "https://www.jyu.fi/fi/tiedemuseo/kasvitieteellinen-puutarha/omatoimikierros-seminaarinmaen-puutarhaan",
+   "https://www.wikidata.org/wiki/Q40981260"
+  ],
+  "access": "Free, outdoor university campus park; stop 1 of the botanical garden's self-guided walk.",
+  "location_precision": "approximate",
+  "curation_status": "ai_generated",
+  "place": "Jyväskylä",
+  "place_lat": 62.241672,
+  "place_lng": 25.7495806,
+  "verify_notes": "Owner's page (university): planted 1910 for the 100th birthday of Uno Cygnaeus, founder of the Jyväskylä teacher seminary, out of which the university grew (seminary founded 1863). Species 'tammi' per name; Latin species not stated on the page, assumed pedunculate oak, writer should check. Photo: Commons 'Cygnaeuksen tammi 2.jpg' (Wikidata P18; licence not checked, API rate limited). No girth or height found. Modest age; its draw is the story. Beside it on the walk: Seminaarinkuusi, a spruce planted 1937, not delivered (not old or striking enough). Alive: listed as stop 1 on the current tour; no dated observation of this tree."
+ },
+ {
+  "id": "fi_ne_4",
+  "name": "Eero's Path Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "said to be about 770 years",
+  "age_min": 400,
+  "age_max": 770,
+  "location": {
+   "address": "Eeronpolku, parking at Rovaniementie 222, 95770 Lankojärvi, Pello",
+   "latitude": 66.7383713,
+   "longitude": 24.4268116,
+   "neighbourhood": "Pallistajavaara, Lankojärvi"
+  },
+  "verified_sources": [
+   "https://travelpello.fi/en/attraction/nature-trail-eeros-path-eeronpolku/",
+   "https://retkipaikka.fi/eeron-polku-pellossa/",
+   "https://luontopolkumies.blogspot.com/2025/01/eeron-polku-pellossa.html"
+  ],
+  "access": "Free marked nature trail (about 1.6 to 2 km), small parking area at the trailhead for 5-6 cars; not maintained in winter; bus stop about 2 km away.",
+  "location_precision": "approximate",
+  "curation_status": "flagged",
+  "place": "Pello",
+  "place_lat": 66.7747332,
+  "place_lng": 23.9676822,
+  "verify_notes": "Flagged: the age of about 770 is repeated by the local tourism site and online sources, with no dating study found; do not state it as fact. Stands above the other trees, said to have survived at least five forest fires (travelpello). First stop on the trail, at the first information board, shortly after the climb starts through pine heath. Pin is the trail point retkipaikka publishes (start/parking), not the trunk. Trail tells of Olympic skier Eero Mäntyranta. Alive: visited 10.9.2024 (retkipaikka, luontopolkumies). No girth or height."
+ }
+]

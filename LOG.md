@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-29 session with Hidde: Finland from 14 to 34 trees, app first, before its nine press mails of 25 January
+
+- **20 new trees**, on the maps and in the app, no web pages. Ten in Espoo, among them two oaks of about 400 years less than 200 metres apart near lake Bodom, and one each in Hämeenlinna, Hämeenkyrö, Heinola, Tampere, Pargas, Kitee, Uurainen, Jyväskylä, Pello and Salo. Three have a photograph (Timi's Pine, the Tsar's Poplar, the Cygnaeus Oak).
+- **Two dead trees caught by looking.** Plattertallen on Åland was verified as standing, but has no needles left in its own 2011 photographs: not published. Timi's Pine is dead too, by the municipality's 2024 photograph; it stands and is striking, so it is on with "the pine has died since" in the story.
+- **Nine of the Espoo trees come from the city's own list** (a point per tree, girth, health, decisions up to 2026), kept in data/research/espoo-natural-monuments.json. Only trees within sight of a street or path were taken. No dated visit was found for them, and the pages carry `flagged`.
+- Still open: the Wijk manor oak in Kemiönsaari (676 cm) needs a pin and an answer about access. Tampere's and Oulu's lists did not answer that day.
+- Finland was opened for this in findable.py and is closed again. South Korea and Mexico run in their own sessions.
+
 ## 2026-12-29 session: every tree title proofread in eight languages (Hidde: "Ja, doe maar")
 
 - **What changed in the product:** about 13,000 of the 45,900 translated tree titles are corrected: Dutch 803, German 444, French 432, Spanish 425, Italian 645, Portuguese 775, Japanese 4,728, Korean 4,737. Both apps read them from the feed, so no new build is needed.
