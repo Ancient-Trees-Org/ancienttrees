@@ -905,6 +905,28 @@
    "agreed": null
   },
   {
+   "id": "sight:3fc933c7-dd80-46c1-81e9-da2fcc755594",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Party Tree",
+   "city": "Matamata",
+   "species": "Monterey Pine (Pinus radiata)",
+   "photo": "out/sightings/3fc933c7-dd80-46c1-81e9-da2fcc755594.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 135,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Monterey Pine (Pinus radiata)"
+   },
+   "verdict": "hold",
+   "reason": "doubt_photo for Hidde: the Party Tree from the hill across the lake, our pine by every sign, but the blind look could not match the trunk at that distance and its coordinate is 135 m from our confirmed pin; asked in the digest, no question to the reader",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",
