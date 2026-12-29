@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: the iPhone no longer downloads the whole catalogue at every start
+
+- **Every cold launch fetched all trees, walks, species and browse files again (3.6 MB over the line, 16 MB unpacked), even when nothing had changed.** Measured on the simulator: 3.6 MB received per launch before, 10 KB after. iOS calls a launch "active" too, so the check meant for coming back to the app ran before the saved copy had been read, had no version to compare, and took everything. Seen in the simulator: two launches in a row on the live version, both files rewritten both times.
+- **Fixed in CatalogueStore:** a refresh waits for the saved copy first. Both checks stay, at launch and on coming back (Hidde, 2026-10-21). In the simulator an unchanged version leaves the files alone and an outdated copy is replaced within seconds.
+- It also closes a second fault from the same order: the saved copy could finish reading after the new one had arrived and put the old trees back on screen until the next check.
+- CatalogueRefreshTests: three tests, red before the fix, green after. All unit tests green on iOS 18.6 and 26.5.
+- Android read, not changed: it reads the saved copy before it asks, and skips the first return.
+- Goes out with iPhone 1.1.1 (Hidde: "Ja, erbij"); nothing was archived or uploaded.
+
 ## 2026-12-29 session: Android build 21 takes the place of 20
 
 - **Build 20 was fully green and is not sent.** Hidde asked whether to wait; three things of today were not in it: a tree refused for a long age goes again cut to size, Activity shows each new tree of yours, and adding a tree says it is saved. Build 21 is build 20 plus main of this afternoon. He puts Android before the iPhone tonight if it needs the night.
