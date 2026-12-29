@@ -1,0 +1,243 @@
+{
+  "city": "Thann",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Thann has a poplar that moved house. It was planted on a square in 1848 and four years later taken to the foot of the Witches' Tower, where it still stands beside the river Thur. In the town forest above grows an oak with six trunks. Further up the valley, the park of an old royal textile factory at Wesserling holds a rare big field elm and a white pine of 50 metres, and the woods and pastures around it have a silver fir and a beech of 200 years and more.",
+  "meta_description": "Old trees around Thann, Alsace: the poplar of the Witches' Tower, moved there in 1852, an oak with six trunks and a rare big field elm at Wesserling.",
+  "question_meta": "The oldest with a known age is the silver fir of Oderen, about 240 years. The poplar of Thann was planted in 1848.",
+  "question_answer": "The oldest tree here with an age on record is the silver fir in the forest of Oderen, about 240 years. The beech on the way to the Lochberg is about 200. We know of no age for the oak with six trunks above Thann.",
+  "question_context": "The poplar is the only one with a firm date. The state's own file on the protected site says that it was planted on the Place de la République in 1848 and moved to the river in 1852. The other ages are estimates from the survey of remarkable trees of the Haut-Rhin, the southern half of Alsace, made between 2006 and 2011. In the town the poplar is easy to find, and the bridge over the Thur gives the best view of it with the tower and the church spire. The elm at Wesserling can be seen from the road through the park. The museum and the gardens there charge an entrance fee, so check the opening season before you go. The beech of the Lochberg stands on a farm track above the lake of Lachtelweiher. The silver fir and the six-trunked oak are in closed forest and their pins are approximate, so go by the trunk and not by the dot on the map.",
+  "faq": [
+    {
+      "q": "Why was the poplar of Thann moved?",
+      "a": "The older tree beside the Witches' Tower had been destroyed by lightning. The poplar was moved to the spot in 1852."
+    },
+    {
+      "q": "Can you visit the elm of Wesserling for free?",
+      "a": "You can see it from the road through the park. The museum and the gardens charge an entrance fee."
+    },
+    {
+      "q": "Where is the oak with six trunks?",
+      "a": "In the town forest above Thann, beside the Chemin du Roi de Rome."
+    }
+  ],
+  "hero_tree_id": "tha_001",
+  "trees": [
+    {
+      "id": "tha_001",
+      "name": "The Poplar of the Witches' Tower",
+      "species": "Black Poplar (Populus nigra)",
+      "story": "This poplar moved house. It was planted on the Place de la République in Thann in 1848 and carried to its present spot below the Witches' Tower in 1852. The tree that stood there before it had been destroyed by lightning. It is now 5.6 metres round, and since 1936 the tree has been a protected site.",
+      "how_to_recognise": "You can recognise it by the round tower with the red dome right beside it. It stands on the bank of the Thur.",
+      "access": "Free, on the riverside beside the Tour des Sorcières.",
+      "location": {
+        "address": "Thann, France",
+        "latitude": 47.811968,
+        "longitude": 7.103784,
+        "neighbourhood": "Thann"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "The tree's own point in the sources, compared with the IGN aerial photograph.",
+      "verified_sources": [
+        "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/68_drealgrandest_peuplier_thann_web.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 178,
+      "age_max": 178,
+      "age_estimate": "planted in 1848",
+      "age_basis": "source",
+      "girth_cm": 560,
+      "height_m": 15,
+      "verify_notes": "Not in the register's rows; from its own sources. Compared with the IGN aerial photograph, 2026-12-29."
+    },
+    {
+      "id": "tha_002",
+      "name": "The Six-Trunked Oak of Thann",
+      "species": "Sessile Oak (Quercus petraea)",
+      "story": "Six trunks grow from one base, 7.5 metres round and 25 metres high. This sessile oak stands in the town forest of Thann, along a path named after the King of Rome, the son of Napoleon.",
+      "how_to_recognise": "You can recognise it by its six trunks. It stands beside the Chemin du Roi de Rome, off the forest road of the Steinby.",
+      "access": "Free, in a public forest above the town.",
+      "location": {
+        "address": "Thann, France",
+        "latitude": 47.813447,
+        "longitude": 7.058656,
+        "neighbourhood": "Thann"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 25.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 75",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "tha_003",
+      "name": "The Elm of Wesserling",
+      "species": "Field Elm (Ulmus minor)",
+      "story": "Elm disease has killed most of the big field elms in Europe. This one still stands at the edge of the park of Wesserling, once the grounds of a royal textile factory. It is 3.72 metres round, 22 metres high and about 150 years old.",
+      "how_to_recognise": "You can recognise it by the rough, lopsided elm leaves. It stands in the bend of the road through the park, next to a small building and its car park.",
+      "access": "Free to see from the road. The museum and the gardens of the park charge an entrance fee.",
+      "location": {
+        "address": "Husseren-Wesserling, France",
+        "latitude": 47.88406,
+        "longitude": 6.996902,
+        "neighbourhood": "Husseren-Wesserling"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": 170,
+      "age_estimate": "about 150 years",
+      "age_basis": "source",
+      "girth_cm": 372,
+      "height_m": 22.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 66",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "tha_004",
+      "name": "The White Pine of Wesserling",
+      "species": "Eastern White Pine (Pinus strobus)",
+      "story": "The white pine in the park of Wesserling is 50 metres high in the county survey. It is 4.5 metres round and more than 150 years old. The species comes from the east of North America.",
+      "how_to_recognise": "You can recognise it by the soft, thin needles in bunches of five, and by its height. It stands at a clearing in the wooded part of the park.",
+      "access": "In the Parc de Wesserling. The museum and the gardens charge an entrance fee.",
+      "location": {
+        "address": "Husseren-Wesserling, France",
+        "latitude": 47.885404,
+        "longitude": 6.999749,
+        "neighbourhood": "Husseren-Wesserling"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": 200,
+      "age_estimate": "over 150 years",
+      "age_basis": "source",
+      "girth_cm": 450,
+      "height_m": 50.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 64",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "tha_005",
+      "name": "The Silver Fir of Oderen",
+      "species": "Silver Fir (Abies alba)",
+      "story": "A silver fir of about 240 years stands in the forest of Oderen, close to the old border between Alsace and Lorraine. It is 45 metres high and 4.85 metres round.",
+      "how_to_recognise": "You can recognise it by the smooth grey trunk, 4.85 metres round. It stands at Werschmatt, reached from the D13b between Kruth and the Col d'Oderen.",
+      "access": "Free, in a public forest. A walk from the pass road.",
+      "location": {
+        "address": "Oderen, France",
+        "latitude": 47.917365,
+        "longitude": 6.946959,
+        "neighbourhood": "Oderen"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 240,
+      "age_max": 260,
+      "age_estimate": "about 240 years",
+      "age_basis": "source",
+      "girth_cm": 485,
+      "height_m": 45.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 51",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "tha_006",
+      "name": "The Beech of the Lochberg",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "The farm track to the Lochberg runs straight under this beech. It has stood alone on the pasture for about 200 years, 5.18 metres round and 24 metres high, above the little lake of Lachtelweiher.",
+      "how_to_recognise": "You can recognise it by the crown that covers the whole track. No other tree stands near it.",
+      "access": "Free, on the track from the lake to the Lochberg farm.",
+      "location": {
+        "address": "Kirchberg, France",
+        "latitude": 47.779898,
+        "longitude": 6.929013,
+        "neighbourhood": "Kirchberg"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 220,
+      "age_estimate": "about 200 years",
+      "age_basis": "source",
+      "girth_cm": 518,
+      "height_m": 24.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 93",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ],
+  "oldest_tree_id": "tha_005"
+}

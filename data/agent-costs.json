@@ -18062,6 +18062,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "haut-rhin-register",
+      "tokens": 400000,
+      "trees": 42,
+      "note": "An estimate by the session, summarised halfway, so there is no exact count. One small web-fetch agent (12.6k). About 9,500 a tree. The aerial check of about 100 points cost most."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "latvia register",
       "tokens": 500000,
@@ -18091,6 +18099,14 @@
       "tokens": 400000,
       "trees": 14,
       "note": "An estimate: the session was summarised halfway, no agents. High per tree, because the city portal hangs and the list has no sign of life, so press, a dissertation and aerial images had to prove each tree."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "plymouth register",
+      "tokens": 330000,
+      "trees": 15,
+      "note": "An estimate, one session with two small web-fetch agents. About 22,000 a tree, over the 15k target: a small register from 2011 with no sign of life, so each tree needed its own dated photograph or aerial picture. iNaturalist gave the most, search summaries the least."
     },
     {
       "kind": "verify+write",

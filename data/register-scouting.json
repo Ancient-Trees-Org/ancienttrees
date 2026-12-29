@@ -1342,8 +1342,8 @@
   {
    "place": "Plymouth",
    "country": "United Kingdom",
-   "status": "found",
-   "note": "WORLD SEARCH 2026-12-29, detail in OPEN_DATA_SURVEY.md \"The overlooked registers\". 153 ancient trees, OGL, girth, access and life, surveyed 2011."
+   "status": "imported",
+   "note": "PICKED 2026-12-29: 14 trees from it live in data/cities/plymouth.json, plus the Belvedere cypress. 153 trees, OGL v3, surveyed 2010 to 2013. Garden points at Saltram are about 250 m off. Good ones left without a sign of life: data/leads/plymouth.json."
   },
   {
    "place": "Turkey",
@@ -1366,8 +1366,8 @@
   {
    "place": "Haut-Rhin",
    "country": "France",
-   "status": "found",
-   "note": "CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
+   "status": "imported",
+   "note": "IMPORTED 2026-12-29: 40 of the 137 published (42 trees with two from other sources), the rest with reasons in data/leads/_haut-rhin-register.json. CHECKED TWICE 2026-12-29. Free for the facts by French law (CRPA L. 321-1 and L. 322-1), source and date named. 137 trees. Never the photographs or the sheets' sentences. Detail: OPEN_DATA_SURVEY.md \"Checked twice on 2026-12-29\"."
   },
   {
    "place": "Istria",

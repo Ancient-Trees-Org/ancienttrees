@@ -1,0 +1,210 @@
+{
+  "city": "Guebwiller",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Around Guebwiller the plain, the vineyards and the high Vosges lie close together, and so do very different trees. Issenheim has planes of 200 years that tower over their street. At Hartmannswiller a bald cypress from the American South stands against the wall of a fortified churchyard. Up in the mountains there are a Douglas fir measured at 56 metres, a broad pasture beech above Linthal and a lone sycamore on the grassland of the Molkenrain.",
+  "meta_description": "Old trees around Guebwiller, Alsace: the planes of Issenheim, a bald cypress of 200 years at Hartmannswiller and a lone sycamore on the Molkenrain.",
+  "question_meta": "The planes of Issenheim, the bald cypress of Hartmannswiller and the beech of Linthal are each put at about 200 years.",
+  "question_answer": "Three trees around Guebwiller share the first place. The planes of Issenheim and the bald cypress of Hartmannswiller are put at about 200 years, and the pasture beech above Linthal at more than 200.",
+  "question_context": "All of these ages are estimates from the survey of remarkable trees of the Haut-Rhin, the southern half of Alsace, made between 2006 and 2011. We know of no planting dates. The height of the Douglas fir dates from 2005, so it has probably passed 56 metres by now. The planes and the bald cypress are the easiest to visit, because both stand in a village beside the street. Autumn is a good time for the cypress, when its needles turn rust red before they drop. The sycamore stands on the high pastures on the way to a farm inn, and in winter there may be snow on the road up. The Douglas fir and the beech are in the woods and need a short walk, and their pins are approximate. Guebwiller itself has more big trees in the park of the old teachers' college. We left those out for now, because we could not confirm that the grounds are open to everyone.",
+  "faq": [
+    {
+      "q": "Where are the planes of Issenheim?",
+      "a": "On the Chemin des Platanes, the street named after them, just past the bridge over the Lauch."
+    },
+    {
+      "q": "What is a bald cypress doing in Alsace?",
+      "a": "It was planted beside the church of Hartmannswiller about 200 years ago. We have found no record of who did it."
+    },
+    {
+      "q": "How tall is the Douglas fir of La Rolle?",
+      "a": "It was 56 metres in 2005, when it was last measured as far as we know."
+    }
+  ],
+  "hero_tree_id": "gbw_004",
+  "trees": [
+    {
+      "id": "gbw_001",
+      "name": "The Douglas Fir of La Rolle",
+      "species": "Douglas Fir (Pseudotsuga menziesii)",
+      "story": "Somebody measured this Douglas fir in 2005 and arrived at 56 metres. It stands on the edge of a forest road below the Grand Ballon, the highest mountain of the Vosges, and its trunk is 3.8 metres round.",
+      "how_to_recognise": "You can recognise it by its height and its straight trunk, 3.8 metres round. It stands on the uphill side of the forest road of La Rolle, about 400 metres from the forester's house.",
+      "access": "Free, in a public forest on the way to the Lac du Ballon.",
+      "location": {
+        "address": "Lautenbachzell, France",
+        "latitude": 47.922425,
+        "longitude": 7.082381,
+        "neighbourhood": "Lautenbachzell"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 380,
+      "height_m": 56.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 54",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "gbw_002",
+      "name": "The Pasture Beech of Linthal",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "This is a pasture beech, a tree that was left standing in the meadows of the high farms. It is 5.81 metres round and about 35 metres high, and the county survey gives it more than 200 years.",
+      "how_to_recognise": "You can recognise it by its thick trunk, 5.81 metres round, at the edge of the meadows. It stands at Obersengern above Linthal, near the donkey farm La Cabriole.",
+      "access": "Free, on foot from the lane above the village.",
+      "location": {
+        "address": "Linthal, France",
+        "latitude": 47.953318,
+        "longitude": 7.108821,
+        "neighbourhood": "Linthal"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 300,
+      "age_estimate": "over 200 years",
+      "age_basis": "source",
+      "girth_cm": 581,
+      "height_m": 35.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 49",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "gbw_003",
+      "name": "The Planes of Issenheim",
+      "species": "London Plane (Platanus x acerifolia)",
+      "story": "A street in Issenheim is named after its planes. They are about 200 years old, five metres round and up to 39 metres high, and together they make one enormous crown above the houses.",
+      "how_to_recognise": "You can recognise it by the crown that rises far above the roofs. It stands on the Chemin des Platanes, just after the bridge over the Lauch.",
+      "access": "Free to see from the street.",
+      "location": {
+        "address": "Issenheim, France",
+        "latitude": 47.904677,
+        "longitude": 7.254708,
+        "neighbourhood": "Issenheim"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://fr.wikipedia.org/wiki/Liste_des_arbres_remarquables_de_France"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 220,
+      "age_estimate": "about 200 years",
+      "age_basis": "source",
+      "height_m": 39.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 63",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "gbw_004",
+      "name": "The Bald Cypress of Hartmannswiller",
+      "species": "Bald Cypress (Taxodium distichum)",
+      "story": "A bald cypress belongs in the swamps of the American South, and this one has stood for about 200 years against a fortified churchyard in an Alsatian wine village. It is 4.12 metres round and more than 22 metres high.",
+      "how_to_recognise": "You can recognise it in winter, when it stands bare, and by its soft needles that turn rust red in autumn. It stands just outside the churchyard wall.",
+      "access": "Free, beside the church at the entrance of the village.",
+      "location": {
+        "address": "Hartmannswiller, France",
+        "latitude": 47.861429,
+        "longitude": 7.218385,
+        "neighbourhood": "Hartmannswiller"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 220,
+      "age_estimate": "about 200 years",
+      "age_basis": "source",
+      "girth_cm": 412,
+      "height_m": 22.5,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 68",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "gbw_005",
+      "name": "The Sycamore of the Molkenrain",
+      "species": "Sycamore (Acer pseudoplatanus)",
+      "story": "Near the crest of the Vosges, on the pastures of the Molkenrain, a sycamore stands completely alone. It is 4.7 metres round and 20 metres high, and more than 150 years old in the county survey.",
+      "how_to_recognise": "You can recognise it as the only tree in its meadow, with a round, closed crown. It stands beside the way to the farm inn of the Molkenrain.",
+      "access": "Free to see from the track to the farm inn. Cattle may graze around it.",
+      "location": {
+        "address": "Wattwiller, France",
+        "latitude": 47.854687,
+        "longitude": 7.135915,
+        "neighbourhood": "Wattwiller"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 150,
+      "age_max": 250,
+      "age_estimate": "over 150 years",
+      "age_basis": "source",
+      "girth_cm": 470,
+      "height_m": 20.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 70",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ]
+}

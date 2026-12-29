@@ -9,6 +9,16 @@
 - **Held back**: the two flamboyants on the bend at Nouville, because no crown shows at their point from the air. 13 other leads with the reason in the same file.
 - **Weak spots**: the register gives no girths and hardly any ages. The harbour banyan's story comes from a city booklet that names the street, not the register number; its photograph matches.
 
+## 2026-12-29 session: Plymouth in England, 15 new trees in the app
+
+- **In the app after the next deploy, no web pages.** Plymouth is new on the map with 15 trees: 14 from the city's survey of 153 ancient trees (Open Government Licence) and the cypress beside the Belvedere on the Hoe.
+- **The best**: the oak at Saltram that carried the treehouse in Sense and Sensibility, the twisted sweet chestnut in the same garden, and the Copleston Oak in Tamerton Foliot, tied to a murder.
+- **Two have a photograph**, both from iNaturalist (CC BY 4.0) and looked at.
+- **Sign of life**: the survey is from 2010 to 2013. Eight have a dated photograph, visit or article from 2023 to 2026. Of the Widey Oak there is a photograph of 2026 that is most likely the same trunk, not proven. For six there is only a crown standing on satellite pictures of 2024: the Turkey oak, the seven-metre oak, the Lucombe oak of Manadon, the Tamerton plane, Ham Green and Littlewood Close.
+- **The survey is wrong in places**: its points in Saltram's garden are about 250 metres off, so those pins come from photographs with GPS. It gives a Lucombe oak 390 years, older than the kind itself.
+- **Two pins are on the path**, because the oak stands in a grazed field: ply_006 and ply_007.
+- **Left out**, with the reason per tree in data/leads/plymouth.json. The best is a hollow Lucombe oak of 6.15 metres in Widey Woods without a recent sign of life. Two seem to be gone, a cedar and the Monterey pine at Saltram.
+
 ## 2026-12-29 session: our first trees in Colombia, 28 of them
 
 - **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.
@@ -41,6 +51,15 @@
 - **Live**: a reader's photograph of the path between the clipped yews of St Mary's, Painswick (pns_001), now the page's lead; the page had none. The photo check called it blurred (13 against 14), but at full size the yews, roof tiles and window are sharp and only the near yew is soft, on purpose, so it passed with `--allow blurry`. The reader was mailed yesterday about another photo, so this one waits in their weekly bundle. No pin moved: the coordinate was our own pin.
 - **Held**: one more "Demo" upload from our own UI-test account for the Totteridge Yew (a Japanese camphor, sent from Amsterdam), `wrong_tree`, no mail.
 - Nothing else waited: no copyright notices, reports, note checks, new notes, edits, feedback, tips or mailed photos. The 12 open leads in _sightings.json are all our own account's (`mine`) and stay leads. `reader_backlog.py --unjudged` empty at start and end.
+
+## 2026-12-29 session: the Haut-Rhin in Alsace, 42 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 42 trees in nine places, all new on the map: Colmar, Ribeauvillé, Kaysersberg, Munster, Guebwiller, Thann, Mulhouse, Altkirch and Ferrette. 40 come from the department's own survey of 137 remarkable trees, two (the tall sequoia of Ribeauvillé and the poplar of Thann) from other sources.
+- **The three best:** the lime of Bergheim, which the town says it planted in 1313; the sequoia in the forest of Ribeauvillé, planted for the birth of Napoleon III's son and 58.1 metres high in 2013; the Tafelbaum of Stetten, the oak the villagers came to fell and left standing.
+- **Sign of life**: about 100 register points were looked at on the French aerial photograph, which carries no date here. 21 pins say approximate, mostly in closed forest where one crown cannot be told from the next. For those the photograph shows forest, not the tree itself, and the survey is from 2006 to 2011.
+- **None has a photograph.** The two free ones we found carry an older licence we do not use.
+- **Weak spots**: nobody has been on the spot. The department's fact sheets are offline, so sizes are missing for a few trees. The age of 1313 at Bergheim is the town's word. The survey's 200 years for the sequoia of Orbey cannot be right and is left out.
+- Left lying, with the reason: data/leads/_haut-rhin-register.json.
 
 ## 2026-12-29 session with Hidde: the Feed's photographs come back after a failed load, and a phone fetches a quarter of the bytes
 
