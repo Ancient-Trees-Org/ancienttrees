@@ -31,7 +31,12 @@ final class FeedPeopleWalk: XCTestCase {
         XCTAssertTrue(app.buttons[gone].waitForNonExistence(timeout: 5), "the cross left its card standing")
         XCTAssertTrue(app.buttons["feed-person"].firstMatch.exists, "the cross took the whole row")
 
-        app.buttons["feed-person"].firstMatch.tapWhenSettled()
-        XCTAssertTrue(app.staticTexts["person-name"].firstMatch.waitForExistence(timeout: 15), "a face opened no profile")
+        // Marieke is the made-up person with a public profile, so her name proves whose page it is.
+        let face = app.buttons.matching(NSPredicate(format: "identifier == 'feed-person' AND label CONTAINS 'Marieke'")).firstMatch
+        XCTAssertTrue(face.waitForExistence(timeout: 5), "no card for Marieke")
+        face.tapWhenSettled()
+        let name = app.staticTexts["person-name"].firstMatch
+        XCTAssertTrue(name.waitForExistence(timeout: 15), "a face opened no profile")
+        XCTAssertEqual(name.label, "Marieke", "a face opened somebody else")
     }
 }
