@@ -1,0 +1,140 @@
+{
+  "city": "Boulogne-Billancourt",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The Rothschild family left Boulogne-Billancourt a park full of trees that they planted around 1865. A lime stands alone on the great lawn with a crown 34 metres wide, much wider than the tree is tall. Near it, right beside the path, is a catalpa that the department listed for its age, and in the wooded part an oriental plane reaches 35 metres. All three stand in the Parc Edmond de Rothschild, which is a public town park now and free to enter.",
+  "meta_description": "A lime 34 metres wide, an old catalpa and a plane 35 metres tall in the Parc Edmond de Rothschild in Boulogne-Billancourt.",
+  "question_meta": "A lime 34 metres wide, an old catalpa and a plane 35 metres tall in the Parc Edmond de Rothschild in Boulogne-Billancourt.",
+  "question_answer": "The trees to see in Boulogne-Billancourt stand in the Parc Edmond de Rothschild. The lime on the great lawn, the catalpa and the oriental plane all date from around 1865.",
+  "question_context": "The register lists 35 entries in Boulogne-Billancourt. The three trees here share the same planting year, 1865, when the park belonged to the Rothschild family. The plane is the tallest tree the register has in this town. The lime is listed for its shape, the catalpa for its age.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How wide is the lime?",
+      "a": "34 metres in the department's survey of 2013."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, it is a town park."
+    },
+    {
+      "q": "How old are the trees?",
+      "a": "All three were planted around 1865, so they are about 161 years old."
+    }
+  ],
+  "hero_tree_id": "blb_001",
+  "oldest_tree_id": "blb_001",
+  "trees": [
+    {
+      "id": "blb_001",
+      "name": "The Lime of the Grande Pelouse",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "age_estimate": "planted around 1865, about 161 years old",
+      "age_min": 156,
+      "age_max": 166,
+      "age_basis": "source",
+      "girth_cm": 410,
+      "height_m": 22.5,
+      "location": {
+        "address": "Parc Edmond de Rothschild, 92100 Boulogne-Billancourt, France",
+        "latitude": 48.85012,
+        "longitude": 2.23162,
+        "neighbourhood": "Parc Edmond de Rothschild"
+      },
+      "story": "This lime has the great lawn of the Rothschild park to itself. It was planted around 1865 and its crown has spread to 34 metres, while the tree is only 22.5 metres tall.",
+      "how_to_recognise": "You can recognise it by the wide low crown, much wider than the tree is tall. It stands alone on the Grande Pelouse of the Parc Edmond de Rothschild.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://www.pariszigzag.fr/?p=146749"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 196",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "blb_002",
+      "name": "The Catalpa of the Rothschild Park",
+      "species": "Southern Catalpa (Catalpa bignonioides)",
+      "age_estimate": "planted around 1865, about 161 years old",
+      "age_min": 156,
+      "age_max": 166,
+      "age_basis": "source",
+      "girth_cm": 420,
+      "height_m": 15,
+      "location": {
+        "address": "Parc Edmond de Rothschild, 92100 Boulogne-Billancourt, France",
+        "latitude": 48.84897,
+        "longitude": 2.2322,
+        "neighbourhood": "Parc Edmond de Rothschild"
+      },
+      "story": "The department listed this catalpa for its age. It was planted around 1865 and the trunk is 4.20 metres round, on a tree 15 metres tall.",
+      "how_to_recognise": "You can recognise it by the large heart-shaped leaves and the long thin pods that hang on in winter. It stands right beside the path in the Parc Edmond de Rothschild.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 466",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open in daytime.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on one clear crown on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "blb_003",
+      "name": "The Oriental Plane of the Rothschild Park",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "planted around 1865, about 161 years old",
+      "age_min": 156,
+      "age_max": 166,
+      "age_basis": "source",
+      "girth_cm": 420,
+      "height_m": 35,
+      "location": {
+        "address": "Parc Edmond de Rothschild, 92100 Boulogne-Billancourt, France",
+        "latitude": 48.84933,
+        "longitude": 2.2288,
+        "neighbourhood": "Parc Edmond de Rothschild"
+      },
+      "story": "This is the tallest tree the department lists in Boulogne-Billancourt: 35 metres. It was planted around 1865 in the Rothschild family's park, and the trunk is 4.20 metres round.",
+      "how_to_recognise": "You can recognise it by its height, 35 metres, and the deeply cut leaves. It stands in the wooded western part of the Parc Edmond de Rothschild.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 36",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open in daytime.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. Closed canopy on the IGN aerial photograph of August 2024, so the single crown cannot be told apart.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

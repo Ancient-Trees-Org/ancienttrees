@@ -1,0 +1,105 @@
+{
+  "city": "Rueil-Malmaison",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Joséphine planted a cedar at Malmaison in 1800 to celebrate Napoleon's victory at Marengo. The tree is still there, on the lawn beside her château, with a crown 27 metres wide. The park belongs to the museum and has its own cheap ticket. A little further south the town has a public forest, where an oak 5.70 metres round goes up in one straight trunk to 34 metres. The two trees make a good pair: one planted for a victory, one that belongs to the wood.",
+  "meta_description": "The Cedar of Marengo, planted by Joséphine in 1800 at the Château de Malmaison, and a straight oak 34 metres tall in the forest.",
+  "question_meta": "The Cedar of Marengo, planted by Joséphine in 1800 at the Château de Malmaison, and a straight oak 34 metres tall in the forest.",
+  "question_answer": "The tree to see in Rueil-Malmaison is the Cedar of Marengo, a cedar of Lebanon that Joséphine planted at Malmaison in 1800. It is 4.55 metres round.",
+  "question_context": "The register lists 61 entries in Rueil-Malmaison, and about a third are oaks. The Cedar of Marengo is listed for its history. The battle was fought on 14 June 1800. The park is closed on Tuesdays, and it is free on the first Sunday of the month.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "What does it cost to see the Cedar of Marengo?",
+      "a": "A ticket for the park alone costs 1.50 euros."
+    },
+    {
+      "q": "When is the park open?",
+      "a": "From 10:00, every day except Tuesdays, 25 December and 1 January."
+    },
+    {
+      "q": "Is the forest free?",
+      "a": "Yes, the forest of Malmaison is public and always open."
+    }
+  ],
+  "hero_tree_id": "rml_001",
+  "oldest_tree_id": "rml_001",
+  "trees": [
+    {
+      "id": "rml_001",
+      "name": "The Cedar of Marengo",
+      "species": "Cedar of Lebanon (Cedrus libani)",
+      "age_estimate": "planted around 1800, about 226 years old",
+      "age_min": 221,
+      "age_max": 231,
+      "age_basis": "source",
+      "girth_cm": 455,
+      "height_m": 22,
+      "location": {
+        "address": "Château de Malmaison, Avenue du Château de Malmaison, 92500 Rueil-Malmaison, France",
+        "latitude": 48.87105,
+        "longitude": 2.16605,
+        "neighbourhood": "Parc du château de Malmaison"
+      },
+      "story": "Joséphine planted this cedar in 1800 to celebrate a victory of her husband: Napoleon had beaten the Austrians at Marengo on 14 June. She had bought Malmaison the year before. The cedar outlived the marriage and the empire, and is now 4.55 metres round with a crown 27 metres wide.",
+      "how_to_recognise": "You can recognise it by the wide flat layers of blue-green needles, 27 metres across. It stands on the lawn beside the Château de Malmaison.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Malmaison",
+        "https://parisjetaime.com/culture/musee-national-des-chateaux-de-malmaison-bois-preau-p972",
+        "https://www.openstreetmap.org/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 17",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "In the park of the museum. A ticket for the park alone costs 1.50 euros. Open from 10:00, closed on Tuesdays, 25 December and 1 January.",
+      "paid_entry": true,
+      "location_precision": "confirmed",
+      "pin_source": "The register point and an OpenStreetMap tree node stand 8 metres apart on one clear crown on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register: historic, planted 1800.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "rml_002",
+      "name": "The Straight Oak of Malmaison Forest",
+      "species": "Oak (Quercus sp.)",
+      "age_estimate": "not documented",
+      "girth_cm": 570,
+      "height_m": 34,
+      "location": {
+        "address": "Forêt domaniale de la Malmaison, 92500 Rueil-Malmaison, France",
+        "latitude": 48.85354,
+        "longitude": 2.16347,
+        "neighbourhood": "Forêt de la Malmaison"
+      },
+      "story": "This oak goes up as one clean, straight trunk. It is 5.70 metres round and 34 metres tall.",
+      "how_to_recognise": "You can recognise it by the long straight trunk without low branches, 5.70 metres round. It stands a few steps from a footpath in the forest of Malmaison.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 3161",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public forest, open at all hours.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. The aerial photograph shows closed woodland, so the single crown cannot be told apart.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. The register gives the genus only.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

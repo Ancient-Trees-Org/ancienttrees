@@ -1,0 +1,64 @@
+{
+  "city": "Issy-les-Moulineaux",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The Île Saint-Germain is an island in the Seine just below Paris, and most of it is a park. Near the river bank stand two plane trees of nearly the same size, 5.10 and 5.00 metres round and up to 30 metres tall. Nobody has written down when they were planted. The park belongs to the department and is free, and you reach it over the bridges from Issy-les-Moulineaux, a short walk from the edge of the city.",
+  "meta_description": "Two plane trees about five metres round on the Île Saint-Germain, a park on an island in the Seine beside Paris.",
+  "question_meta": "Two plane trees about five metres round on the Île Saint-Germain, a park on an island in the Seine beside Paris.",
+  "question_answer": "The trees to see in Issy-les-Moulineaux are the two planes near the river on the Île Saint-Germain, 5.10 and 5.00 metres round. Their age is not known.",
+  "question_context": "The register lists 19 entries in Issy-les-Moulineaux. The taller of the two planes is the tallest tree on that list, at 30 metres. They were measured in October 2013. Several plane crowns join here, so look for the two thickest trunks standing close together.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How big are the planes?",
+      "a": "5.10 and 5.00 metres round in the department's survey of 2013."
+    },
+    {
+      "q": "Is the park free?",
+      "a": "Yes, it is a public departmental park."
+    },
+    {
+      "q": "How old are they?",
+      "a": "The register gives no planting year."
+    }
+  ],
+  "hero_tree_id": "ism_001",
+  "oldest_tree_id": "ism_001",
+  "trees": [
+    {
+      "id": "ism_001",
+      "name": "The Riverside Planes of the Île Saint-Germain",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "not documented",
+      "girth_cm": 510,
+      "height_m": 30,
+      "location": {
+        "address": "Parc départemental de l'Île Saint-Germain, 92130 Issy-les-Moulineaux, France",
+        "latitude": 48.82578,
+        "longitude": 2.2531,
+        "neighbourhood": "Île Saint-Germain"
+      },
+      "story": "Two planes of nearly the same size stand side by side on an island in the Seine: 5.10 and 5.00 metres round. The taller one is 30 metres.",
+      "how_to_recognise": "You can recognise them by the two thick pale trunks close together. They stand near the river bank in the park on the Île Saint-Germain.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 950",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public departmental park, open in daytime.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. Several plane crowns join at the point on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2013. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register nos. 950 and 949.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
