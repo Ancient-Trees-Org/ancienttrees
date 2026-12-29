@@ -2,12 +2,12 @@
   "city": "Gangjin",
   "country": "South Korea",
   "status": "needs_curation",
-  "intro": "Gangjin is a county on the south coast of South Korea, and celadon was fired here in the Goryeo period. Near the old kilns, by the road in front of Dangjeon village, stands a muku tree with six stems and a girth of about ten metres. It is thought to be about 300 years old. The village has long held it sacred, and a woodcutter who cut one of its branches is said to have died suddenly. The tree is free to visit.",
-  "meta_description": "A sacred muku tree with six stems in Gangjin, South Korea, about 300 years old, beside the old celadon kilns at Sadang-ri.",
+  "intro": "Gangjin is a county on the south coast of South Korea, and the Dutch sailor Hendrick Hamel was held here for seven years. In Byeongyeong stands the ginkgo he probably wrote about, estimated at about 800 years. Near the old celadon kilns of Sadang-ri stands a muku tree with six stems, about ten metres round and thought to be about 300 years old. A woodcutter who cut one of its branches is said to have died suddenly. Both trees are free to visit.",
+  "meta_description": "Old trees in Gangjin, South Korea: the ginkgo that Hendrick Hamel probably knew and the sacred muku tree of Sadang-ri.",
   "hero_tree_id": "gjn_001",
-  "oldest_tree_id": "gjn_001",
-  "question_meta": "The oldest mapped tree in Gangjin, South Korea, is the muku tree of Sadang-ri, estimated at about 300 years and about ten metres round.",
-  "question_answer": "The oldest tree we have mapped in Gangjin is the muku tree of Sadang-ri, estimated at about 300 years. It stands beside the road in front of Dangjeon village in Daegu-myeon and is free to visit.",
+  "oldest_tree_id": "gjn_002",
+  "question_meta": "The oldest mapped tree in Gangjin, South Korea, is the ginkgo of Byeongyeong, estimated at about 800 years.",
+  "question_answer": "The oldest tree we have mapped in Gangjin is the ginkgo of Seongdong-ri in Byeongyeong, estimated at about 800 years. The muku tree of Sadang-ri is put at about 300.",
   "question_context": "The muku tree is a relative of the elms that grows in the warmer parts of Korea, near streams and villages. It copes well with salt wind, which is why it was often planted as a windbreak near the sea. The one at Sadang-ri has six stems, and by one account they grew up after an older trunk broke in a storm about 300 years ago. The national register gives it 18.8 metres high and 10.5 metres round, while a county figure for the girth is 9.7 metres. It has been a Natural Monument since 1962. The tree grows near kilns where Goryeo celadon was made, and the heritage service thinks the potters looked after it. Later the village did. People told of a woodcutter who cut a branch and died suddenly, and they held a rite for the tree that brought the whole village together. The rite stopped for a time and has since been taken up again. You can park in the small space next to the tree, and there is no ticket.",
   "faq": [
     {
@@ -80,6 +80,68 @@
           "height": 533
         }
       ]
+    },
+    {
+      "id": "gjn_002",
+      "name": "The Hamel Ginkgo of Byeongyeong",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 800 years",
+      "age_min": 800,
+      "age_max": 830,
+      "age_basis": "source",
+      "girth_cm": 760,
+      "height_m": 26.5,
+      "location": {
+        "address": "70 Seongdong-ri, Byeongyeong-myeon, Gangjin, South Jeolla",
+        "latitude": 34.720172,
+        "longitude": 126.820037,
+        "neighbourhood": "Seongdong-ri, Byeongyeong"
+      },
+      "story": "The Dutch sailor Hendrick Hamel probably knew this tree. He and his shipmates were wrecked on the Korean coast and had to live in Byeongyeong for seven years, from 1656 to 1663. His journal speaks of a big old ginkgo, and this is thought to be the one.\n\nIt is 26.5 metres tall and 7.6 metres round, and was estimated at about 800 years. Its roots run under the kitchens and floors of the houses around it. An official once made a pillow from a broken branch and fell ill. He only got better when he gave the pillow back to the tree and held a rite for it, and the village has held one ever since.",
+      "how_to_recognise": "You can recognise it by its height, 26.5 metres, far above the houses. It stands in the middle of the village, with a big flat rock beside its roots.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603850000",
+        "https://ko.wikipedia.org/wiki/강진_성동리_은행나무"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 385 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603850000"
+      },
+      "access": "Free, always open. In the middle of the village.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early to mid-November, when it turns gold"
+      },
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: OhmyNews 2024-08-26; Farmers Newspaper 2025-11-21 on ginkgo outings. The register says the link with Hamel is presumed. Crown visible on aerial imagery at the register point.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/gjn_002-the-hamel-ginkgo-of-byeongyeong.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603850000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631238.jpg",
+        "status": "approved",
+        "width": 652,
+        "height": 800,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/gjn_002-the-hamel-ginkgo-of-byeongyeong-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603850000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631243.jpg",
+          "status": "approved",
+          "width": 555,
+          "height": 800,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
     }
   ]
 }

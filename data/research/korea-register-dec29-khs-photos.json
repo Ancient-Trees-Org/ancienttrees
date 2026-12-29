@@ -1,0 +1,556 @@
+{
+ "sjg_001": [
+  {
+   "file": "570-3.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2022051814540301.JPG",
+   "code": "A/F",
+   "desc": "세종 임난수 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1364505700000",
+   "season": "turning"
+  },
+  {
+   "file": "570-0.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2022051814532300.JPG",
+   "code": "A/F",
+   "desc": "세종 임난수 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1364505700000",
+   "season": "green"
+  }
+ ],
+ "cju_002": [
+  {
+   "file": "522-22.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711245901.jpg",
+   "code": "A/F",
+   "desc": "청주 연제리 모과나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305220000",
+   "season": "green"
+  },
+  {
+   "file": "522-19.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711251500.jpg",
+   "code": "A/F",
+   "desc": "청주 연제리 모과나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363305220000",
+   "season": "green"
+  }
+ ],
+ "cna_001": [
+  {
+   "file": "398-0.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630589.jpg",
+   "code": "A/F",
+   "desc": "천안 광덕사 호두나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403980000",
+   "season": "green"
+  }
+ ],
+ "gsn_001": [
+  {
+   "file": "382-2.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630450.jpg",
+   "code": "A/F",
+   "desc": "하절기느티나무전경(상괴목)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303820000",
+   "season": "green"
+  },
+  {
+   "file": "382-7.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630455.jpg",
+   "code": "A/F",
+   "desc": "하절기느티나무근경(하괴목)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363303820000",
+   "season": "green"
+  }
+ ],
+ "buy_001": [
+  {
+   "file": "564-2.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021081216360800.jpg",
+   "code": "A/F",
+   "desc": "부여 가림성 느티나무(성벽아래서)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405640000",
+   "season": "green"
+  },
+  {
+   "file": "564-1.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021081216352200.jpg",
+   "code": "A/F",
+   "desc": "부여 가림성 느티나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405640000",
+   "season": "green"
+  }
+ ],
+ "buy_002": [
+  {
+   "file": "320-12.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021052017304900.jpg",
+   "code": "A/F",
+   "desc": "부여 주암리 은행나무_동쪽에서 바라본 은행나무 (촬영년도 : 2015년)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403200000",
+   "season": "turning"
+  },
+  {
+   "file": "320-10.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630563.jpg",
+   "code": "A/F",
+   "desc": "부여내산면의은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403200000",
+   "season": "green"
+  }
+ ],
+ "gms_002": [
+  {
+   "file": "84-14.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2025022010312200.JPG",
+   "code": "A/F",
+   "desc": "금산 요광리 은행나무 전경(2023년)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363400840000",
+   "season": "turning"
+  },
+  {
+   "file": "84-7.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630479.jpg",
+   "code": "A/F",
+   "desc": "금산 요광리 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363400840000",
+   "season": "green"
+  }
+ ],
+ "djg_001": [
+  {
+   "file": "551-46.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711335700.jpg",
+   "code": "A/F",
+   "desc": "당진 면천 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405510000",
+   "season": "green"
+  },
+  {
+   "file": "551-28.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2023030711330501.jpg",
+   "code": "A/F",
+   "desc": "당진 면천 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405510000",
+   "season": "green"
+  }
+ ],
+ "gje_001": [
+  {
+   "file": "280-6.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630697.jpg",
+   "code": "A/F",
+   "desc": "김제봉남면의느티나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502800000",
+   "season": "turning"
+  },
+  {
+   "file": "280-2.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630693.jpg",
+   "code": "A/F",
+   "desc": "김제 행촌리 느티나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363502800000"
+  }
+ ],
+ "jna_001": [
+  {
+   "file": "386-4.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630764.jpg",
+   "code": "A/F",
+   "desc": "청실배나무줄기모습",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363503860000",
+   "season": "green"
+  }
+ ],
+ "guy_001": [
+  {
+   "file": "485-8.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2024050918020900.jpg",
+   "code": "A/F",
+   "desc": "구례 화엄사 화엄매(홍매화)_문화재청 대변인실",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604850000",
+   "season": "blossom"
+  },
+  {
+   "file": "485-10.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2024050918022700.jpg",
+   "code": "A/F",
+   "desc": "구례 화엄사 화엄매(홍매화)_문화재청 대변인실",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363604850000",
+   "season": "blossom"
+  }
+ ],
+ "hws_001": [
+  {
+   "file": "303-1.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631143.jpg",
+   "code": "A/F",
+   "desc": "화순 야사리 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603030000",
+   "season": "turning"
+  },
+  {
+   "file": "303-4.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631146.jpg",
+   "code": "A/F",
+   "desc": "화순이서면의은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603030000",
+   "season": "green"
+  }
+ ],
+ "gjn_002": [
+  {
+   "file": "385-3.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631238.jpg",
+   "code": "A/F",
+   "desc": "강진병영면의은행나무전경",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603850000",
+   "season": "green"
+  },
+  {
+   "file": "385-8.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631243.jpg",
+   "code": "A/F",
+   "desc": "은행나무줄기모습",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363603850000",
+   "season": "green"
+  }
+ ],
+ "gcg_002": [
+  {
+   "file": "494-3.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630818.jpg",
+   "code": "A/F",
+   "desc": "고창 수동리 팽나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504940000",
+   "season": "green"
+  },
+  {
+   "file": "494-2.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630817.jpg",
+   "code": "A/F",
+   "desc": "고창 수동리 팽나무의 뿌리근처",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363504940000",
+   "season": "green"
+  }
+ ],
+ "gcg_003": [
+  {
+   "file": "503-0.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630837.jpg",
+   "code": "A/F",
+   "desc": "고창 교촌리 멀구슬나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363505030000",
+   "season": "green"
+  }
+ ],
+ "ycn_001": [
+  {
+   "file": "294-13.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021041210341002.jpg",
+   "code": "A/F",
+   "desc": "예천 천향리 석송령_전경2 (촬영년도 : 2015년)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702940000"
+  },
+  {
+   "file": "294-10.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021041210340900.jpg",
+   "code": "A/F",
+   "desc": "예천 천향리 석송령_아랫부분1 (촬영년도 : 2015년)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363702940000"
+  }
+ ],
+ "ycn_002": [
+  {
+   "file": "400-5.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631782.jpg",
+   "code": "A/F",
+   "desc": "황목근의줄기",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704000000",
+   "season": "green"
+  },
+  {
+   "file": "400-2.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631779.jpg",
+   "code": "A/F",
+   "desc": "예천 금남리 황목근(팽나무)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704000000",
+   "season": "green"
+  }
+ ],
+ "hyn_002": [
+  {
+   "file": "406-7.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632199.jpg",
+   "code": "A/F",
+   "desc": "은행나무전경",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804060000",
+   "season": "turning"
+  },
+  {
+   "file": "406-5.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632197.jpg",
+   "code": "A/F",
+   "desc": "근경지하부",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804060000",
+   "season": "green"
+  }
+ ],
+ "uir_001": [
+  {
+   "file": "302-3.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632087.jpg",
+   "code": "A/F",
+   "desc": "의령유곡면의은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803020000",
+   "season": "green"
+  },
+  {
+   "file": "302-4.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632088.jpg",
+   "code": "A/F",
+   "desc": "의령유곡면의은행나무근부",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363803020000",
+   "season": "green"
+  }
+ ],
+ "uir_002": [
+  {
+   "file": "493-2.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632263.jpg",
+   "code": "A/F",
+   "desc": "의령 세간리 현고수(느티나무)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804930000",
+   "season": "green"
+  },
+  {
+   "file": "493-4.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632265.jpg",
+   "code": "A/F",
+   "desc": "의령 세간리 현고수(느티나무)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804930000"
+  }
+ ],
+ "nmh_001": [
+  {
+   "file": "299-3.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632080.jpg",
+   "code": "A/F",
+   "desc": "남해창선면의왕후박나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802990000"
+  },
+  {
+   "file": "299-4.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632081.jpg",
+   "code": "A/F",
+   "desc": "남해창선면의왕후박나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802990000"
+  }
+ ],
+ "hpc_001": [
+  {
+   "file": "289-4.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632075.jpg",
+   "code": "A/F",
+   "desc": "합천묘산면의소나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802890000"
+  },
+  {
+   "file": "289-1.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632072.jpg",
+   "code": "A/F",
+   "desc": "합천 화양리 소나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802890000"
+  }
+ ],
+ "geo_001": [
+  {
+   "file": "410-3.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632211.jpg",
+   "code": "A/F",
+   "desc": "거창 당산리 당송(촬영:문화재청)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804100000"
+  },
+  {
+   "file": "410-7.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632215.jpg",
+   "code": "A/F",
+   "desc": "거창 당산리 당송(촬영:문화재청)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363804100000"
+  }
+ ],
+ "ygw_002": [
+  {
+   "file": "76-7.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2025021316281800.bmp",
+   "code": "A/F",
+   "desc": "영월 하송리 은행나무 전경(2019년)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200760000",
+   "season": "green"
+  },
+  {
+   "file": "76-0.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629888.jpg",
+   "code": "A/F",
+   "desc": "영월 하송리 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363200760000",
+   "season": "turning"
+  }
+ ],
+ "gnn_001": [
+  {
+   "file": "166-0.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629910.jpg",
+   "code": "A/F",
+   "desc": "강릉 장덕리 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201660000",
+   "season": "green"
+  },
+  {
+   "file": "166-2.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1629912.jpg",
+   "code": "A/F",
+   "desc": "강릉 장덕리 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363201660000",
+   "season": "bare"
+  }
+ ],
+ "chg_003": [
+  {
+   "file": "301-4.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631682.jpg",
+   "code": "A/F",
+   "desc": "청도이서면의은행나무근부",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363703010000",
+   "season": "green"
+  },
+  {
+   "file": "301-0.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/1631678.jpg",
+   "code": "A/F",
+   "desc": "청도 대전리 은행나무",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363703010000",
+   "season": "bare"
+  }
+ ],
+ "sju_001": [
+  {
+   "file": "403-7.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021040710520400.jpg",
+   "code": "A/F",
+   "desc": "성주 경산리 성밖숲_숲 원경 (촬영년도 : 2015년)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704030000",
+   "season": "green"
+  },
+  {
+   "file": "403-6.jpg",
+   "url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021040710520300.jpg",
+   "code": "A/F",
+   "desc": "성주 경산리 성밖숲_숲 내부 (촬영년도 : 2015년)",
+   "license": "KOGL Type 1",
+   "credit": "Korea Heritage Service",
+   "page": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363704030000",
+   "season": "green"
+  }
+ ]
+}

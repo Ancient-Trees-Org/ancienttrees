@@ -1,5 +1,17 @@
 # LOG
 
+## 2026-12-29 session: 28 more old trees in South Korea, picked from the national register
+
+- **What changed in the product:** South Korea goes from 67 to 95 mapped trees, and from 28 to 45 places. New on the map: Sejong, Cheongju, Cheonan, Goesan, Buyeo, Dangjin, Gimje, Jinan, Gurye, Hwasun, Yecheon, Uiryeong, Namhae, Hapcheon, Geochang, Gangneung, Seongju. A second or third tree in Geumsan, Gangjin, Gochang, Hamyang, Yeongwol and Cheongdo. App and map first, no web pages.
+- **The three best:** the pine Seoksongnyeong in Yecheon, which owns land and pays tax; the ginkgo of Yogwang-ri in Geumsan, 13.2 metres round; the ginkgo of Byeongyeong that Hendrick Hamel probably knew.
+- **Photographs:** 27 of the 28, all from the Korea Heritage Service (KOGL Type 1, code A), each one looked at. The Apgaksu ginkgo in Cheongju has none: the only free picture was taken at night.
+- **The thin big cities did not grow.** The register holds no usable trees left inside Daegu, Daejeon, Gwangju, Ulsan or Suwon. New ones stand near them: Sejong and Cheongju by Daejeon, Hwasun by Gwangju, Seongju and Cheongdo by Daegu.
+- **Left out:** ten trees, with the reason in data/leads/_famous-south-korea.json. Among them the 800-year nutmeg-yew of Bijarim on Jeju (no exact pin), the Haje hackberry in Gunsan (no pin, beside an air base) and the Haksaru zelkova in Hamyang (school yard).
+- **Not certain:** the Hapcheon pine was last in the news in February 2023, the Hamel ginkgo in August 2024. Five pins are approximate. Many of the heritage service's photographs carry no date and look old. The Japanese and Korean titles were not read by native speakers.
+- **The register:** about 190 tree entries are left, some 105 of them single trees or small groups. Our guess is that 60 to 80 would suit.
+- My first push of the claim dropped Norway's claim from data/in-flight.json for a minute or so; put back in the next commit.
+- South Korea is closed again in findable.py. No press work, no mails. It cost about 350k tokens, over the 300k planned.
+
 ## 2026-12-29 session: Activity shows your new trees, and "like" instead of "give a heart"
 
 - **Found by a reader**: "2 trees you added are on the map" opened Activity, and Activity had no trees in it. With Activity already open the tap looked like it did nothing.

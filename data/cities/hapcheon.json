@@ -1,0 +1,81 @@
+{
+  "city": "Hapcheon",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Hapcheon is a mountain county in the south of South Korea, best known for the temple of Haeinsa and its wooden printing blocks. In the hills not far away, among the terraced fields of Nagok village, stands a red pine of about 500 years. The bark is cracked like a turtle's shell and the limbs bend down like dragons. A relative of a family condemned for treason in 1613 is said to have hidden here in a hut under the tree. It is free to visit.",
+  "meta_description": "The pine of Hwayang-ri in Hapcheon, South Korea, about 500 years old, where a man on the run lived in a hut after 1613.",
+  "hero_tree_id": "hpc_001",
+  "oldest_tree_id": "hpc_001",
+  "question_meta": "The oldest mapped tree in Hapcheon, South Korea, is the pine of Hwayang-ri, estimated at about 500 years.",
+  "question_answer": "The oldest tree we have mapped in Hapcheon is the pine of Hwayang-ri, estimated at about 500 years when it was protected in 1982. It stands in the fields of Nagok village.",
+  "question_context": "In 1613 the court of King Gwanghaegun accused Kim Je-nam of a plot to put his grandson, a young prince, on the throne. He was put to death and the punishment went out over three branches of his family. One distant cousin got away. His descendants, the Kim family of Yeonan, say that he came to this valley and built a thatched hut under the pine. The place still feels far from any court. The village lies at about 500 metres above the sea, with small terraced fields around it. The tree stands in the middle of those fields. It is 17.7 metres tall and 6.15 metres round, thick for a red pine. Between two and a half and just over three metres up it divides, and the limbs come down again on all sides. People also call it Guryongmok, turtle and dragon tree. The village holds a rite for it at the start of the year. The county reported on that in February 2023, and it is the last dated news we found.",
+  "faq": [
+    {
+      "q": "How old is the pine of Hwayang-ri?",
+      "a": "About 500 years, an estimate from when it was protected in 1982."
+    },
+    {
+      "q": "Why is it called the turtle and dragon tree?",
+      "a": "The bark is cracked like the shell of a turtle, and the limbs twist like dragons."
+    },
+    {
+      "q": "Is it near Haeinsa?",
+      "a": "It is in the same county, in the hills south of the temple. You need a car."
+    }
+  ],
+  "trees": [
+    {
+      "id": "hpc_001",
+      "name": "The Hwayang-ri Pine",
+      "species": "Japanese Red Pine (Pinus densiflora)",
+      "age_estimate": "about 500 years",
+      "age_min": 500,
+      "age_max": 540,
+      "age_basis": "source",
+      "girth_cm": 615,
+      "height_m": 17.7,
+      "location": {
+        "address": "835 Hwayang-ri, Myosan-myeon, Hapcheon, South Gyeongsang",
+        "latitude": 35.696333,
+        "longitude": 128.126411,
+        "neighbourhood": "Nagok village"
+      },
+      "story": "A man on the run built his hut under this pine. In 1613 the royal in-law Kim Je-nam was accused of treason and his whole family was condemned. A distant cousin fled into the hills and lived here, according to his descendants.\n\nThe pine stands among terraced fields at about 500 metres. It is 17.7 metres tall and 6.15 metres round, and about 500 years old. The bark is cracked like a turtle's shell and the limbs twist down like dragons, so it is also called Guryongmok, the turtle and dragon tree.",
+      "how_to_recognise": "You can recognise it by the bark, cracked like a turtle's shell, and by the heavy limbs that bend down again from about three metres up. It stands in the terraced fields of Nagok village.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802890000",
+        "https://www.asiae.co.kr/en/article/2023020519511696324"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 289 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802890000"
+      },
+      "access": "Free, always open. In the fields above the village, in the hills.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: village rite, Asia Business Daily 2023-02-06; nothing newer found. The age was estimated at designation in 1982. Crown visible at the register point on aerial imagery.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/hpc_001-the-hwayang-ri-pine.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802890000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632075.jpg",
+        "status": "approved",
+        "width": 750,
+        "height": 518
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/hpc_001-the-hwayang-ri-pine-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363802890000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1632072.jpg",
+          "status": "approved",
+          "width": 800,
+          "height": 600
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}

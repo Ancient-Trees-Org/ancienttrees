@@ -2866,6 +2866,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/buy_001-the-garimseong-zelkova.jpg": {
+   "base": "buy_001-the-garimseong-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/buy_001-the-garimseong-zelkova-second.jpg": {
+   "base": "buy_001-the-garimseong-zelkova-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/buy_002-the-juam-ri-ginkgo.jpg": {
+   "base": "buy_002-the-juam-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/buy_002-the-juam-ri-ginkgo-second.jpg": {
+   "base": "buy_002-the-juam-ri-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c2/Landeeiki_Grendi_040419.jpg": {
    "base": "bgl_001-the-lande-oak",
    "widths": [
@@ -3653,8 +3677,32 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/cna_001-the-gwangdeoksa-walnut.jpg": {
+   "base": "cna_001-the-gwangdeoksa-walnut",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/6a/%EC%B2%98%EC%A7%84%EC%86%8C%EB%82%98%EB%AC%B4.jpg": {
    "base": "chg_001-the-unmunsa-weeping-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/chg_003-the-daejeon-ri-ginkgo-second.jpg": {
+   "base": "chg_003-the-daejeon-ri-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cju_002-the-yeonje-ri-quince.jpg": {
+   "base": "cju_002-the-yeonje-ri-quince",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/cju_002-the-yeonje-ri-quince-second.jpg": {
+   "base": "cju_002-the-yeonje-ri-quince-second",
    "widths": [
     500
    ]
@@ -4677,6 +4725,18 @@
   },
   "https://inaturalist-open-data.s3.amazonaws.com/photos/63103485/medium.jpg": {
    "base": "dal_012-the-post-oak-grove-of-pioneer-park-cemetery",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/djg_001-the-myeoncheon-ginkgos.jpg": {
+   "base": "djg_001-the-myeoncheon-ginkgos",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/djg_001-the-myeoncheon-ginkgos-second.jpg": {
+   "base": "djg_001-the-myeoncheon-ginkgos-second",
    "widths": [
     500
    ]
@@ -6467,6 +6527,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/gjn_002-the-hamel-ginkgo-of-byeongyeong.jpg": {
+   "base": "gjn_002-the-hamel-ginkgo-of-byeongyeong",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gnn_001-the-jangdeok-ri-ginkgo.jpg": {
+   "base": "gnn_001-the-jangdeok-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gnn_001-the-jangdeok-ri-ginkgo-second.jpg": {
+   "base": "gnn_001-the-jangdeok-ri-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/gav_001-copper-curtain-of-soseto.jpg": {
    "base": "gav_001-copper-curtain-of-soseto",
    "widths": [
@@ -6647,6 +6725,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/geo_001-the-dangsong-pine.jpg": {
+   "base": "geo_001-the-dangsong-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/geo_001-the-dangsong-pine-second.jpg": {
+   "base": "geo_001-the-dangsong-pine-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo.jpg": {
    "base": "gms_001-the-boseoksa-ginkgo",
    "widths": [
@@ -6655,6 +6745,18 @@
   },
   "https://ancienttrees.app/photos/gms_001-the-boseoksa-ginkgo-second.jpg": {
    "base": "gms_001-the-boseoksa-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gms_002-the-yogwang-ri-ginkgo.jpg": {
+   "base": "gms_002-the-yogwang-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gms_002-the-yogwang-ri-ginkgo-second.jpg": {
+   "base": "gms_002-the-yogwang-ri-ginkgo-second",
    "widths": [
     500
    ]
@@ -6713,6 +6815,18 @@
   },
   "https://ancienttrees.app/photos/gil_001-the-grapevine-of-the-royal-hotel.jpg": {
    "base": "gil_001-the-grapevine-of-the-royal-hotel",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gje_001-the-haengchon-ri-zelkova.jpg": {
+   "base": "gje_001-the-haengchon-ri-zelkova",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gje_001-the-haengchon-ri-zelkova-second.jpg": {
+   "base": "gje_001-the-haengchon-ri-zelkova-second",
    "widths": [
     500
    ]
@@ -6875,6 +6989,36 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/19/Sosna_wszebora_4.jpg": {
    "base": "gln_001-wszebora",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gcg_002-the-sudong-ri-hackberry.jpg": {
+   "base": "gcg_002-the-sudong-ri-hackberry",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gcg_002-the-sudong-ri-hackberry-second.jpg": {
+   "base": "gcg_002-the-sudong-ri-hackberry-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gcg_003-the-gochang-county-hall-chinaberry.jpg": {
+   "base": "gcg_003-the-gochang-county-hall-chinaberry",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gsn_001-the-ogari-zelkovas.jpg": {
+   "base": "gsn_001-the-ogari-zelkovas",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/gsn_001-the-ogari-zelkovas-second.jpg": {
+   "base": "gsn_001-the-ogari-zelkovas-second",
    "widths": [
     500
    ]
@@ -7119,6 +7263,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/guy_001-the-hwaeomsa-red-plum.jpg": {
+   "base": "guy_001-the-hwaeomsa-red-plum",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/guy_001-the-hwaeomsa-red-plum-second.jpg": {
+   "base": "guy_001-the-hwaeomsa-red-plum-second",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/1000j%C3%A4hrige_Eibe%2C_Gutau.jpg": {
    "base": "gut_001-1000j-hrige-eibe-gutau",
    "widths": [
@@ -7337,8 +7493,32 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/hyn_002-the-ungok-ri-ginkgo.jpg": {
+   "base": "hyn_002-the-ungok-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hyn_002-the-ungok-ri-ginkgo-second.jpg": {
+   "base": "hyn_002-the-ungok-ri-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/hni_003-the-banyan-of-nhan-dan-71-hang-trong.jpg": {
    "base": "hni_003-the-banyan-of-nhan-dan-71-hang-trong",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hpc_001-the-hwayang-ri-pine.jpg": {
+   "base": "hpc_001-the-hwayang-ri-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hpc_001-the-hwayang-ri-pine-second.jpg": {
+   "base": "hpc_001-the-hwayang-ri-pine-second",
    "widths": [
     500
    ]
@@ -7961,6 +8141,12 @@
   },
   "https://ancienttrees.app/photos/hlb_001-the-louisiana-beech-2e72f578-x3.jpg": {
    "base": "hlb_001-the-louisiana-beech-2e72f578-x3",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/hws_001-the-yasa-ri-ginkgo.jpg": {
+   "base": "hws_001-the-yasa-ri-ginkgo",
    "widths": [
     500
    ]
@@ -12458,6 +12644,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/nmh_001-the-changseondo-bay-tree.jpg": {
+   "base": "nmh_001-the-changseondo-bay-tree",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/nmh_001-the-changseondo-bay-tree-second.jpg": {
+   "base": "nmh_001-the-changseondo-bay-tree-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/nmw_001-the-jingi-ri-zelkova.jpg": {
    "base": "nmw_001-the-jingi-ri-zelkova",
    "widths": [
@@ -15866,6 +16064,18 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/sjg_001-the-im-nan-su-ginkgos.jpg": {
+   "base": "sjg_001-the-im-nan-su-ginkgos",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sjg_001-the-im-nan-su-ginkgos-second.jpg": {
+   "base": "sjg_001-the-im-nan-su-ginkgos-second",
+   "widths": [
+    500
+   ]
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/ad/2015_Mulberry_tree_in_Senica_SK.jpg": {
    "base": "sen_001-the-white-mulberry-of-senica",
    "widths": [
@@ -15880,6 +16090,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/13/Ch%C3%AAne_Les_trois_fr%C3%A8res_rond_d%27Angoul%C3%AAme_Senonches_Eure-et-Loir_%28France%29.JPG": {
    "base": "sno_002-les-trois-fr-res",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sju_001-the-willows-of-seongbaksup.jpg": {
+   "base": "sju_001-the-willows-of-seongbaksup",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/sju_001-the-willows-of-seongbaksup-second.jpg": {
+   "base": "sju_001-the-willows-of-seongbaksup-second",
    "widths": [
     500
    ]
@@ -18289,6 +18511,30 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/uir_001-the-segan-ri-ginkgo.jpg": {
+   "base": "uir_001-the-segan-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/uir_001-the-segan-ri-ginkgo-second.jpg": {
+   "base": "uir_001-the-segan-ri-ginkgo-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/uir_002-the-drum-tree-of-segan-ri.jpg": {
+   "base": "uir_002-the-drum-tree-of-segan-ri",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/uir_002-the-drum-tree-of-segan-ri-second.jpg": {
+   "base": "uir_002-the-drum-tree-of-segan-ri-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/uls_001-the-guryang-ri-ginkgo.jpg": {
    "base": "uls_001-the-guryang-ri-ginkgo",
    "widths": [
@@ -19875,6 +20121,24 @@
     500
    ]
   },
+  "https://ancienttrees.app/photos/ycn_001-the-seoksongnyeong-pine.jpg": {
+   "base": "ycn_001-the-seoksongnyeong-pine",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ycn_001-the-seoksongnyeong-pine-second.jpg": {
+   "base": "ycn_001-the-seoksongnyeong-pine-second",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ycn_002-the-hwangmokgeun-hackberry-second.jpg": {
+   "base": "ycn_002-the-hwangmokgeun-hackberry-second",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/yel_001-petrified-tree.jpg": {
    "base": "yel_001-petrified-tree",
    "widths": [
@@ -19883,6 +20147,18 @@
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/74/260801_Yeongwol_Real_rism_09.jpg": {
    "base": "ygw_001-the-gwaneum-pine-of-cheongnyeongpo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ygw_002-the-hasong-ri-ginkgo.jpg": {
+   "base": "ygw_002-the-hasong-ri-ginkgo",
+   "widths": [
+    500
+   ]
+  },
+  "https://ancienttrees.app/photos/ygw_002-the-hasong-ri-ginkgo-second.jpg": {
+   "base": "ygw_002-the-hasong-ri-ginkgo-second",
    "widths": [
     500
    ]

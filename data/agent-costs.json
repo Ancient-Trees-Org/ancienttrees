@@ -17923,6 +17923,14 @@
       "tokens": 330000,
       "trees": 23,
       "note": "An estimate by the session, no agents, a little over the 300k asked for. Eight of 23 with a photograph. Long search answers and the 15 place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "south-korea-register",
+      "tokens": 350000,
+      "trees": 28,
+      "note": "An estimate, over the 300k asked for: one session, no agents. 27 of 28 with a photograph. The register gives pin, size, age, legend and free photographs in one place; contact sheets and 17 new place texts cost most, and its server blocks parallel calls."
     }
   ]
 }

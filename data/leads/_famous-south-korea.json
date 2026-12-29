@@ -204,6 +204,106 @@
    "status": "lead",
    "species": "Saw-leaf Zelkova (Zelkova serrata)",
    "note": "600 years at designation. No exact spot found. (Big-city pass, 2026-12-29.)"
+  },
+  {
+   "name": "The Haksaru Zelkova, Hamyang",
+   "korean_name": "함양 학사루 느티나무",
+   "lat": 35.520636,
+   "lng": 127.726491,
+   "photos": [],
+   "status": "lead",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "note": "Natural Monument 407, about 500 years, 8.3 m round, said to be planted by the scholar Kim Jong-jik. Stands in a school yard; the village rite was held there in 2025, but no source found that strangers may walk in or that it is seen from the street. Free KHS photographs exist. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Juha-ri Juniper, Andong",
+   "korean_name": "안동 주하리 뚝향나무",
+   "lat": 36.639532,
+   "lng": 128.741389,
+   "photos": [],
+   "status": "lead",
+   "species": "Chinese Juniper (Juniperus chinensis)",
+   "note": "Natural Monument 314, about 500 years, a flat crown on props. Stands in the yard of a clan house (Gyeongnyujeong); access and a recent sighting not found. Free KHS photographs exist, index 2 to 4. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Cheongok-ri Fringe Tree, Gimhae",
+   "korean_name": "김해 천곡리 이팝나무",
+   "lat": 35.232827,
+   "lng": 128.828811,
+   "photos": [],
+   "status": "lead",
+   "species": "Chinese Fringetree (Chionanthus retusus)",
+   "note": "Natural Monument 307, about 500 years, near Busan. No dated sighting after April 2025 that names it surely. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Danchon-ri and Taejang-ri Zelkovas, Yeongju",
+   "korean_name": "영풍 단촌리·태장리 느티나무",
+   "lat": 36.885169,
+   "lng": 128.56455,
+   "photos": [],
+   "status": "lead",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "note": "Natural Monuments 273 (10.3 m round, about 700 years) and 274 (36.901452,128.55135; 8.7 m round, about 600 years), 2 km apart near Sosu Seowon. Pins fit aerial imagery; no recent dated sighting found. Free KHS photographs exist. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Nongso-ri Ginkgo, Gumi",
+   "korean_name": "구미 농소리 은행나무",
+   "lat": 36.312872,
+   "lng": 128.279845,
+   "photos": [],
+   "status": "lead",
+   "species": "Ginkgo (Ginkgo biloba)",
+   "note": "Natural Monument 225, 13.4 m round with its shoots, about 400 years. Alive: News1 2026-10-24. Next in line, only left out to keep this run small. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Wolgok-ri Zelkova, Yeongam",
+   "korean_name": "영암 월곡리 느티나무",
+   "lat": 34.779,
+   "lng": 126.6494,
+   "photos": [],
+   "status": "lead",
+   "species": "Saw-leaf Zelkova (Zelkova serrata)",
+   "note": "Natural Monument 283, 8.8 m round, about 500 years. Pin fits aerial imagery; no recent dated sighting found. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Haje Village Hackberry, Gunsan",
+   "korean_name": "군산 하제마을 팽나무",
+   "lat": null,
+   "lng": null,
+   "photos": [],
+   "status": "lead",
+   "species": "Chinese Hackberry (Celtis sinensis)",
+   "note": "Natural Monument 580, 537 years by increment core, 7.5 m round. Last tree of a village cleared beside the air base; alive in OhmyNews 2026-11-09. The register has no coordinate, and access beside the base is not settled. A strong story. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Early Cherry of Jijangam, Hwaeomsa",
+   "korean_name": "구례 화엄사 올벚나무",
+   "lat": 35.255014,
+   "lng": 127.498031,
+   "photos": [],
+   "status": "lead",
+   "species": "Weeping Cherry (Prunus spachiana)",
+   "note": "Natural Monument 38, about 300 years, planted for bow wood after 1636. On the photographs a thin tree on props; no recent sighting found. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The Samcheon-dong Black Pine, Jeonju",
+   "korean_name": "전주 삼천동 곰솔",
+   "lat": 35.8004,
+   "lng": 127.1285,
+   "photos": [],
+   "status": "lead",
+   "species": "Japanese Black Pine (Pinus thunbergii)",
+   "note": "Natural Monument 355. Only 5 m tall in the register; most of the tree is gone. No recent sighting found. (Register run, 2026-12-29.)"
+  },
+  {
+   "name": "The New Millennium Nutmeg-yew of Bijarim, Jeju",
+   "korean_name": "비자림 새천년 비자나무",
+   "lat": 33.486273,
+   "lng": 126.807447,
+   "photos": [],
+   "status": "lead",
+   "species": "Japanese Nutmeg-yew (Torreya nucifera)",
+   "note": "About 800 years, 14 m (Kyunghyang 2004-06-15); both forest routes lead to it, 3,000 won, last entry 17:00 (Visit Jeju, read 2026-12-29). No exact pin: the point given is the forest's (Natural Monument 374). KHS photograph 374 index 1 may show it, not proven. Ships as soon as a geotagged photograph or a pin is found; the first thing to do for Jeju. (Register run, 2026-12-29.)"
   }
  ]
 }
