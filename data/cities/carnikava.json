@@ -1,0 +1,59 @@
+{
+  "city": "Carnikava",
+  "country": "Latvia",
+  "status": "needs_curation",
+  "intro": "Carnikava lies on the coast north of Riga, where the river Gauja reaches the sea. A path here passes one of the thickest pines on Latvia's register, more than four and a half metres round. Most of the great pines of Latvia stand deep in the woods, so a giant with a path at its foot is good news for a walker. You can stand right beside the bark.",
+  "meta_description": "One of the thickest pines in Latvia, beside a path in Carnikava.",
+  "question_meta": "One of the thickest pines in Latvia, beside a path in Carnikava.",
+  "question_answer": "The great pine of Carnikava is more than four and a half metres round.",
+  "question_context": "The pine has no name in the register and we found no story about it. The trunk itself is the reason to go. The path passes two metres from it. In figures, the Great Pine of Carnikava measures 4.54 metres round. Latvia keeps a national register of protected trees, with more than 27,000 trees on it. A tree earns its place by the girth of its trunk, measured 1.3 metres above the ground, and each species has its own limit. In Latvian such a tree is a dižkoks, a great tree. The sizes on this page come from that register unless another source is named. The register does not mark this tree as fallen, and aerial photographs show the crown standing. The pins come straight from the register, which places a tree within about fifteen metres. Many great trees in Latvia stand beside farms and carry the name of the farm. Where a tree stands on private land, look at it from the road. A photograph from a visitor is welcome, because it shows the next walker what to look for. The register is kept by Latvia's Nature Conservation Agency.",
+  "faq": [
+    {
+      "q": "Can I walk up to the pine of Carnikava?",
+      "a": "Yes, a public path passes two metres from the trunk."
+    }
+  ],
+  "hero_tree_id": "cvk_001",
+  "trees": [
+    {
+      "id": "cvk_001",
+      "name": "The Great Pine of Carnikava",
+      "species": "Scots Pine (Pinus sylvestris)",
+      "age_estimate": "not documented",
+      "girth_cm": 454,
+      "location": {
+        "address": "Carnikava parish, Ādaži municipality, Latvia",
+        "latitude": 57.131888,
+        "longitude": 24.246229,
+        "neighbourhood": "Carnikava parish"
+      },
+      "story": "This pine is more than four and a half metres round, one of the thickest on Latvia's register. A path runs two metres from its trunk, in the seaside parish of Carnikava north of Riga.",
+      "how_to_recognise": "You can recognise it by its very thick trunk with plates of rough bark. It stands right beside the path.",
+      "verified_sources": [
+        "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 680458)"
+      ],
+      "official_register": {
+        "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 680458",
+        "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+      },
+      "access": "Free, right beside a public path.",
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "register coordinate",
+        "source": "Aizsargājamie koki no. 680458, Dabas aizsardzības pārvalde, CC0 1.0",
+        "date": "2026-12-29",
+        "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+      },
+      "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-06-07. Access read from the map and the sources; nobody has been on the spot.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

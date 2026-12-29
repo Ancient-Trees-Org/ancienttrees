@@ -1,0 +1,2836 @@
+[
+ {
+  "slug": "tukums",
+  "id": "tkm_001",
+  "name": "The Senči Oak of Kaive",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 1053,
+  "height_m": 18.4,
+  "location": {
+   "address": "Kaive, Sēme parish, Tukums, Latvia",
+   "latitude": 57.064459,
+   "longitude": 23.025487,
+   "neighbourhood": "Kaive"
+  },
+  "story": "The thickest tree in Latvia and the Baltic states, ten and a half metres round. Most of its great limbs are gone and the thickest that remain rest on supports. A little roof keeps rain and snow out of the hollow trunk.",
+  "how_to_recognise": "You can recognise it by the supports under its limbs and the small roof over the hollow. It stands in a meadow near the old manor of Kaive.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35479)",
+   "https://www.celotajs.lv/en/e/kaives_ozols",
+   "https://lv.wikipedia.org/wiki/Kaives_Sen%C4%8Du_ozols"
+  ],
+  "access": "Free. There is a car park with an information stand close to the tree.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35479",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 35479, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-08-14. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "tukums",
+  "id": "tkm_002",
+  "name": "The Great Yew of Zentene",
+  "species": "European Yew (Taxus baccata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 290,
+  "location": {
+   "address": "Zentene manor park, Zentene, Latvia",
+   "latitude": 57.134769,
+   "longitude": 22.979559,
+   "neighbourhood": "Zentene manor park"
+  },
+  "story": "Yews rarely grow large this far north, but this one is nearly three metres round. It is recorded as the largest yew in Latvia. It stands right by the manor house of Zentene, in the old manor park.",
+  "how_to_recognise": "You can recognise it by its dark evergreen needles and reddish trunk. It stands about 30 metres from the manor house.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 637601)",
+   "https://lv.wikipedia.org/wiki/Zentenes_%C4%ABve"
+  ],
+  "access": "Free, beside a path in the manor park of Zentene.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 637601",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 637601, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-23. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "tukums",
+  "id": "tkm_003",
+  "name": "The Wild Pear of Kandava",
+  "species": "Wild Pear (Pyrus pyraster)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 298,
+  "height_m": 9,
+  "location": {
+   "address": "Sabiles iela, Kandava, Latvia",
+   "latitude": 57.035364,
+   "longitude": 22.774328,
+   "neighbourhood": "Sabiles iela"
+  },
+  "story": "The tourist office names this the thickest wild pear in Latvia, close to three metres round. Wild pears usually grow along forest edges, roads and rivers. This one stands in town, between a street and a block of flats.",
+  "how_to_recognise": "You can recognise it by its thick, rough trunk and small hard pears in autumn. It stands beside Sabiles iela in Kandava.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 201535)",
+   "https://visittukums.lv/en/What-to-see/Nature-places/The-thickest-wild-pear-tree-in-Latvia"
+  ],
+  "access": "Free, a few steps from the pavement of Sabiles iela.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 201535",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 201535, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-04. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "dundaga",
+  "id": "dug_001",
+  "name": "The Rīgzemji Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 964,
+  "location": {
+   "address": "Rīgzemji, Dundaga parish, Latvia",
+   "latitude": 57.622735,
+   "longitude": 22.386772,
+   "neighbourhood": "Rīgzemji"
+  },
+  "story": "Lightning has scarred this oak and its top is gone, but it is still 9.6 metres round. In 2022 it was the third thickest oak in Latvia. A narrow slit in the trunk shows how hollow it is inside.",
+  "how_to_recognise": "You can recognise it by the huge trunk that widens at the foot and the narrow slit into the hollow. It stands in long grass near the Rīgzemji farm.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 105953)",
+   "https://www.wondermondo.com/10-largest-oaks-in-latvia/"
+  ],
+  "access": "Free, about 15 metres from a farm track north of Dundaga.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 105953",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 105953, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-18. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "dundaga",
+  "id": "dug_002",
+  "name": "The Grīvas Lime",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 690,
+  "height_m": 22,
+  "location": {
+   "address": "Forest south of Dundaga, Dundaga parish, Latvia",
+   "latitude": 57.492534,
+   "longitude": 22.404832,
+   "neighbourhood": "Forest south of Dundaga"
+  },
+  "story": "Deep in the woods south of Dundaga stands a lime almost seven metres round and 22 metres tall. It is one of the thickest limes on Latvia's register of protected trees.",
+  "how_to_recognise": "You can recognise it by its very broad trunk among much thinner forest trees. It stands about 20 metres from a forest track.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34996)"
+  ],
+  "access": "Free, on foot along a forest track south of Dundaga.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34996",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 34996, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-18. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "dundaga",
+  "id": "dug_003",
+  "name": "The Money Oak of Dundaga",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 546,
+  "height_m": 21,
+  "location": {
+   "address": "Dundaga village, Latvia",
+   "latitude": 57.506382,
+   "longitude": 22.361583,
+   "neighbourhood": "Dundaga village"
+  },
+  "story": "People in Dundaga call this the Money Oak, Naudas ozols. It grows in the middle of the village, 21 metres tall and almost five and a half metres round.",
+  "how_to_recognise": "You can recognise it by its thick single trunk beside a village street. It stands a few steps from a footpath in Dundaga.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1364304)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, beside a footpath in the village.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1364304",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1364304, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-18. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "talsi",
+  "id": "tll_001",
+  "name": "The Great Beech of Pedvāle",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 517,
+  "height_m": 30,
+  "location": {
+   "address": "Pedvāle, near Sabile, Latvia",
+   "latitude": 57.032997,
+   "longitude": 22.568105,
+   "neighbourhood": "Pedvāle"
+  },
+  "story": "One of the two thickest beeches on Latvia's register, 30 metres tall and more than five metres round. Around it lies the open-air art museum of Pedvāle, with sculptures in the hills above Sabile.",
+  "how_to_recognise": "You can recognise it by its smooth grey bark and very thick trunk. It stands about 20 metres from the road at Pedvāle.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 920228)"
+  ],
+  "access": "By the public road at Pedvāle. The open-air museum around it charges for entry.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 920228",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 920228, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-04. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "talsi",
+  "id": "tll_002",
+  "name": "The Vīceži Ash",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 592,
+  "height_m": 23,
+  "location": {
+   "address": "Vīceži, Lībagi parish, Talsi, Latvia",
+   "latitude": 57.213392,
+   "longitude": 22.578083,
+   "neighbourhood": "Vīceži"
+  },
+  "story": "An ash almost six metres round, on the land of a former small manor called Vīceži. Latvia's countryside guide calls it a very beautiful and expressive tree.",
+  "how_to_recognise": "You can recognise it by the deeply ridged bark on a trunk almost six metres round. It stands beside a small building near the Talsi to Stende road.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 702054)",
+   "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+  ],
+  "access": "Seen from the Talsi to Stende road, about 30 metres away. Stay out of the yard.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 702054",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 702054, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-04. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "talsi",
+  "id": "tll_003",
+  "name": "The Red Oak of Talsi",
+  "species": "Northern Red Oak (Quercus rubra)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 368,
+  "height_m": 26,
+  "location": {
+   "address": "Road from Talsi towards Šķēde, Talsi, Latvia",
+   "latitude": 57.24808,
+   "longitude": 22.675043,
+   "neighbourhood": "Road from Talsi towards Šķēde"
+  },
+  "story": "Red oaks come from North America and were planted here. This one is 26 metres tall and nearly 3.7 metres round. Its large pointed leaves turn red in autumn.",
+  "how_to_recognise": "You can recognise it by its big leaves with pointed lobes and its smooth grey bark. It stands beside the road from Talsi towards Šķēde.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 573538)"
+  ],
+  "access": "Free, right beside the road.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 573538",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 573538, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-04. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "talsi",
+  "id": "tll_004",
+  "name": "The Spruce of Īve",
+  "species": "Norway Spruce (Picea abies)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 400,
+  "location": {
+   "address": "Īve manor park, Īve, Latvia",
+   "latitude": 57.428012,
+   "longitude": 22.530842,
+   "neighbourhood": "Īve manor park"
+  },
+  "story": "The manor house of Īve is a ruin, but its park still has this spruce, four metres round. Latvia's countryside guide lists it among the country's great trees.",
+  "how_to_recognise": "You can recognise it by its straight, unusually thick trunk with flaky bark. It stands in the old manor park of Īve.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34984)",
+   "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+  ],
+  "access": "Free, on foot through the old manor park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34984",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 34984, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2020-06-03. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "kuldiga",
+  "id": "kld_001",
+  "name": "The Upati Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 870,
+  "location": {
+   "address": "Near Rimzāti cemetery, Pelči parish, Kuldīga, Latvia",
+   "latitude": 56.916021,
+   "longitude": 22.040954,
+   "neighbourhood": "Near Rimzāti cemetery"
+  },
+  "story": "The crown of this oak has broken away, and still it comes into leaf every spring. The trunk is 8.7 metres round and rises out of a mound of earth in open grass. In May 2023 the branches that are left were full of green.",
+  "how_to_recognise": "You can recognise it by the dead top above a ring of living branches. It stands alone in a meadow near the Rimzāti cemetery.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1405561)",
+   "https://www.wondermondo.com/upatu-oak/"
+  ],
+  "access": "Seen from the lane to the Rimzāti cemetery, about 45 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1405561",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1405561, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-06-03; photographed in leaf in May 2023. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "kuldiga",
+  "id": "kld_002",
+  "name": "The Wild Apple of Ciemgaļi",
+  "species": "Wild Apple Tree (Malus sylvestris)",
+  "age_estimate": "more than 300 years, by one estimate",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "Sources: https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/, https://lv.wikipedia.org/wiki/Ciemga%C4%BCu_me%C5%BE%C4%81bele",
+  "girth_cm": 370,
+  "height_m": 12,
+  "location": {
+   "address": "Ciemgaļi, Turlava parish, Kuldīga, Latvia",
+   "latitude": 56.82941,
+   "longitude": 21.807946,
+   "neighbourhood": "Ciemgaļi"
+  },
+  "story": "In 2022 this wild apple came third in the vote for Latvia's Tree of the Year. It is 3.7 metres round, a size apple trees almost never reach. One estimate puts it at more than 300 years old.",
+  "how_to_recognise": "You can recognise it by its thick, twisted trunk and low spreading crown. It stands in open land near the village of Turlava.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 104485)",
+   "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/",
+   "https://lv.wikipedia.org/wiki/Ciemga%C4%BCu_me%C5%BE%C4%81bele"
+  ],
+  "access": "Seen from the country road, about 60 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 104485",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 104485, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-21. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "kuldiga",
+  "id": "kld_003",
+  "name": "The Silver Fir of Īvande",
+  "species": "Silver Fir (Abies alba)",
+  "age_estimate": "about 185 years (planted around 1840)",
+  "age_min": 180,
+  "age_max": 190,
+  "age_basis": "Sources: https://lv.wikipedia.org/wiki/%C4%AAvandes_baltegle",
+  "girth_cm": 477,
+  "height_m": 41,
+  "location": {
+   "address": "Īvande manor park, Īvande, Latvia",
+   "latitude": 57.000325,
+   "longitude": 21.759078,
+   "neighbourhood": "Īvande manor park"
+  },
+  "story": "Planted around 1840, when the manor park of Īvande was laid out, this silver fir is now 41 metres tall. Fifteen metres up the trunk splits into two tops. It is recorded as the largest silver fir in Latvia.",
+  "how_to_recognise": "You can recognise it by its two tops high above the park. It stands about 35 metres from the manor house.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 953849)",
+   "https://lv.wikipedia.org/wiki/%C4%AAvandes_baltegle"
+  ],
+  "access": "Free, beside a path in the manor park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 953849",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 953849, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-21. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ventspils",
+  "id": "vnt_001",
+  "name": "The Norway Maple of Ventspils",
+  "species": "Norway Maple (Acer platanoides)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 596,
+  "height_m": 19,
+  "location": {
+   "address": "Jubilejas iela, Ventspils, Latvia",
+   "latitude": 57.383119,
+   "longitude": 21.569117,
+   "neighbourhood": "Jubilejas iela"
+  },
+  "story": "A Norway maple almost six metres round, in a green strip between the streets of Ventspils. Most Norway maples never reach half that size.",
+  "how_to_recognise": "You can recognise it by its massive short trunk and dense round crown. It stands near Jubilejas iela.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 319269)"
+  ],
+  "access": "Free, on public green near Jubilejas iela.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 319269",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 319269, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ventspils",
+  "id": "vnt_002",
+  "name": "The Horse Chestnut of Kuldīgas iela",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 534,
+  "height_m": 18,
+  "location": {
+   "address": "Kuldīgas iela, Ventspils, Latvia",
+   "latitude": 57.383882,
+   "longitude": 21.568064,
+   "neighbourhood": "Kuldīgas iela"
+  },
+  "story": "More than five metres round, this horse chestnut is one of two giants that stand about 60 metres apart along Kuldīgas iela. In May they carry white candles of blossom.",
+  "how_to_recognise": "You can recognise it by its thick trunk right beside the footpath and cycle path. It stands along Kuldīgas iela in Ventspils.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 319668)"
+  ],
+  "access": "Free, beside the footpath.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 319668",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 319668, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ventspils",
+  "id": "vnt_003",
+  "name": "The Church Lime of Landze",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 735,
+  "height_m": 19,
+  "location": {
+   "address": "Landze church, Piltene parish, Ventspils, Latvia",
+   "latitude": 57.237429,
+   "longitude": 21.627084,
+   "neighbourhood": "Landze church"
+  },
+  "story": "Beside the Lutheran church of Landze stands a lime more than seven metres round. That is thicker than all but a handful of the limes on Latvia's register.",
+  "how_to_recognise": "You can recognise it by its very broad trunk. It stands about 27 metres from the church, right beside the path.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 193873)"
+  ],
+  "access": "Free, beside the path at the church.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 193873",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 193873, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ventspils",
+  "id": "vnt_004",
+  "name": "The Aļļi Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 450,
+  "height_m": 25.5,
+  "location": {
+   "address": "Bank of the Stende, Usma parish, Ventspils, Latvia",
+   "latitude": 57.298955,
+   "longitude": 22.171856,
+   "neighbourhood": "Bank of the Stende"
+  },
+  "story": "Often named as the mightiest pine in Latvia, this one leans out over the river Stende from a steep bank. It is four and a half metres round and more than 25 metres tall. The Aļļi farm that gave it its name has gone.",
+  "how_to_recognise": "You can recognise it by its thick reddish trunk on the edge of the slope. It stands on the left bank of the Stende, about 250 metres upstream of the bridge.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 783912)",
+   "https://lv.wikipedia.org/wiki/A%C4%BC%C4%BCu_priede"
+  ],
+  "access": "Free, on foot through the woods along the river. There is no made path.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 783912",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 783912, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-09. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ventspils",
+  "id": "vnt_005",
+  "name": "The Birch of Puze",
+  "species": "Silver Birch (Betula pendula)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 390,
+  "height_m": 23,
+  "location": {
+   "address": "Puze parish, Ventspils, Latvia",
+   "latitude": 57.39088,
+   "longitude": 21.984186,
+   "neighbourhood": "Puze parish"
+  },
+  "story": "Birches grow fast and die young, so a birch 3.9 metres round is a rare sight. This one stands right at the edge of a country road near Puze and is 23 metres tall.",
+  "how_to_recognise": "You can recognise it by the black, deeply cracked bark at its foot and the white bark above. It stands one metre from the road.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 356621)"
+  ],
+  "access": "Free, right beside the country road.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 356621",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 356621, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-03-22. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "aizpute",
+  "id": "azp_001",
+  "name": "The Copper Beech of Aizpute",
+  "species": "Copper Beech (Fagus sylvatica f. purpurea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 513,
+  "height_m": 17,
+  "location": {
+   "address": "Jāņa iela 4, Aizpute, Latvia",
+   "latitude": 56.72006,
+   "longitude": 21.60453,
+   "neighbourhood": "Jāņa iela 4"
+  },
+  "story": "Latvia's largest copper beech grows in the courtyard of a block of flats, next to the children's playground. It is more than five metres round and 17 metres tall, with dark purple leaves.",
+  "how_to_recognise": "You can recognise it by its purple leaves and smooth grey trunk. It stands in the courtyard at Jāņa iela 4.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 202688)",
+   "https://lv.wikipedia.org/wiki/Aizputes_di%C5%BEsk%C4%81bardis"
+  ],
+  "access": "Reached by the footpaths through the open courtyard. People live around it, so keep it quiet.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 202688",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 202688, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "aizpute",
+  "id": "azp_002",
+  "name": "Charlotte's Oak of Vecpils",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 300 years, by estimate",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "Sources: https://www.dienvidkurzeme.travel/visainfo/item/grobinas-apkartne/apskates-objekti-durbe/sarlotes-ozols/",
+  "girth_cm": 474,
+  "height_m": 25,
+  "location": {
+   "address": "Vecpils parish, Durbe, Latvia",
+   "latitude": 56.655269,
+   "longitude": 21.563887,
+   "neighbourhood": "Vecpils parish"
+  },
+  "story": "In 2021 this oak came second in the vote for Latvia's Tree of the Year. It hides behind a grain field, so from the road you see only its crown. It is thought to be about 300 years old and stands 25 metres tall.",
+  "how_to_recognise": "You can recognise it by the round crown rising behind the field. It stands about 150 metres from the road.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 145656)",
+   "https://www.dienvidkurzeme.travel/visainfo/item/grobinas-apkartne/apskates-objekti-durbe/sarlotes-ozols/"
+  ],
+  "access": "The crown is seen from the road. The tree itself stands behind a grain field, so do not walk through the crop.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 145656",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 145656, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-26. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "aizpute",
+  "id": "azp_003",
+  "name": "The Ash of Bakūze Manor",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 520,
+  "height_m": 28,
+  "location": {
+   "address": "Vībiņi, Embūte parish, Latvia",
+   "latitude": 56.49186,
+   "longitude": 21.896039,
+   "neighbourhood": "Vībiņi"
+  },
+  "story": "This ash belonged to the manor of Bakūze, in the hills of Embūte. It is more than five metres round and 28 metres tall.",
+  "how_to_recognise": "You can recognise it by its tall trunk with a net of deep ridges. It stands close to the road in the village of Vībiņi.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 116115)"
+  ],
+  "access": "Free, about 12 metres from the village road.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 116115",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 116115, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-21. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "liepaja",
+  "id": "lpj_001",
+  "name": "The Manchurian Walnut of Liepāja",
+  "species": "Manchurian Walnut (Juglans mandshurica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 379,
+  "height_m": 18,
+  "location": {
+   "address": "Rose Square, Liepāja, Latvia",
+   "latitude": 56.508296,
+   "longitude": 21.011498,
+   "neighbourhood": "Rose Square"
+  },
+  "story": "A walnut from north-east Asia, in the middle of Liepāja, near the Rose Square. It is nearly 3.8 metres round, with leaves that can grow more than half a metre long.",
+  "how_to_recognise": "You can recognise it by its very long leaves, like giant feathers. It stands on the green by the Rose Square.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 36032)"
+  ],
+  "access": "Free, between the footpaths of the square.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 36032",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 36032, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-06. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "liepaja",
+  "id": "lpj_002",
+  "name": "The Great Beech of Kalēti",
+  "species": "European Beech (Fagus sylvatica)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 507,
+  "location": {
+   "address": "Kalēti forest park, Kalēti parish, Latvia",
+   "latitude": 56.359698,
+   "longitude": 21.491953,
+   "neighbourhood": "Kalēti forest park"
+  },
+  "story": "The path through the forest park of Kalēti runs right past the foot of this beech. It is more than five metres round, one of the thickest beeches on Latvia's register.",
+  "how_to_recognise": "You can recognise it by its smooth grey trunk beside the trail. It stands in the forest park at Kalēti.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1405535)"
+  ],
+  "access": "Free, on the trail through the forest park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1405535",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1405535, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-06. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "saldus",
+  "id": "sld_001",
+  "name": "The Oak of Love in Saldus",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 524,
+  "height_m": 24,
+  "location": {
+   "address": "Kalnsētas park, Saldus, Latvia",
+   "latitude": 56.66346,
+   "longitude": 22.521318,
+   "neighbourhood": "Kalnsētas park"
+  },
+  "story": "Saldus has its own Oak of Love, Mīlestības ozols, in the park of the old manor of Kalnsētas. The path runs right along it. The tree is 24 metres tall and more than five metres round.",
+  "how_to_recognise": "You can recognise it by its broad trunk right on the path. It stands in Kalnsētas park.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 36180)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, on the path through Kalnsētas park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 36180",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 36180, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-08-28. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "saldus",
+  "id": "sld_002",
+  "name": "The Sacrifice Oak of Satiķi",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 672,
+  "location": {
+   "address": "Satiķi nature trail, Gaiķi parish, Saldus, Latvia",
+   "latitude": 56.802419,
+   "longitude": 22.531997,
+   "neighbourhood": "Satiķi nature trail"
+  },
+  "story": "The nature trail of Satiķi passes an old oak known as the Sacrifice Oak, Upuru ozols. In Latvia that name belongs to trees where people once left offerings. The trunk is 6.7 metres round.",
+  "how_to_recognise": "You can recognise it by its trunk, by far the thickest on the trail. It stands along the nature trail at Satiķi.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1404576)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, on the nature trail.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1404576",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1404576, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-08-28. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "saldus",
+  "id": "sld_003",
+  "name": "The Silver Maple of Lielauce",
+  "species": "Silver Maple (Acer saccharinum)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 470,
+  "height_m": 28.6,
+  "location": {
+   "address": "Lielauce manor park, Lielauce, Latvia",
+   "latitude": 56.521862,
+   "longitude": 22.898166,
+   "neighbourhood": "Lielauce manor park"
+  },
+  "story": "This silver maple came from North America as a park tree and is now 4.7 metres round and almost 29 metres tall. It stands in the park of Lielauce manor, right beside the path.",
+  "how_to_recognise": "You can recognise it by the silvery white underside of its deeply cut leaves. It stands beside the path in the manor park.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 36685)"
+  ],
+  "access": "Free, on the path through the manor park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 36685",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 36685, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-17. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "jurmala",
+  "id": "jrm_001",
+  "name": "The Butternut of Ķemeri",
+  "species": "Butternut (Juglans cinerea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 436,
+  "location": {
+   "address": "Ķemeri park, Ķemeri, Jūrmala, Latvia",
+   "latitude": 56.948539,
+   "longitude": 23.497433,
+   "neighbourhood": "Ķemeri park"
+  },
+  "story": "In the park of the old spa of Ķemeri grows a North American butternut, a cousin of the walnut. It is more than four metres round and stands between the paths, near the great white hotel.",
+  "how_to_recognise": "You can recognise it by its long feathered leaves and grey ridged bark. It stands in the park by the Ķemeri hotel.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 312864)"
+  ],
+  "access": "Free, between the paths of Ķemeri park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 312864",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 312864, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "jurmala",
+  "id": "jrm_002",
+  "name": "The Great Pine of Bigauņciems",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 350,
+  "location": {
+   "address": "Bigauņciems, Lapmežciems parish, Latvia",
+   "latitude": 56.985824,
+   "longitude": 23.537523,
+   "neighbourhood": "Bigauņciems"
+  },
+  "story": "A pine three and a half metres round in the fishing village of Bigauņciems, just behind the beach. You see it from the road that follows the coast.",
+  "how_to_recognise": "You can recognise it by its thick trunk between the houses. It stands about 20 metres from the main road along the coast.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1297439)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Seen from the main road through the village. It stands between houses.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1297439",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1297439, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-04-13. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "riga",
+  "id": "rig_006",
+  "name": "The Ozolaine Oak of Sarkandaugava",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 613,
+  "location": {
+   "address": "Sarkandaugava, Riga, Latvia",
+   "latitude": 56.986631,
+   "longitude": 24.135493,
+   "neighbourhood": "Sarkandaugava"
+  },
+  "story": "Between the blocks of flats of Sarkandaugava stands an oak more than six metres round. The grass around it is open to everybody.",
+  "how_to_recognise": "You can recognise it by its huge trunk on the grass between the flats. It stands a few steps from two footpaths.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1366280)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, on open grass beside the footpaths.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1366280",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1366280, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "riga",
+  "id": "rig_007",
+  "name": "The Great Pine of Mežaparks",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 347,
+  "height_m": 28,
+  "location": {
+   "address": "Mežaparks, Riga, Latvia",
+   "latitude": 57.007117,
+   "longitude": 24.153933,
+   "neighbourhood": "Mežaparks"
+  },
+  "story": "Mežaparks is Riga's suburb in the pines, and this is its giant. It is three and a half metres round and 28 metres tall, and a woodland path runs right past it.",
+  "how_to_recognise": "You can recognise it by its trunk, much thicker than the pines around it. It stands beside a path in the Mežaparks woods.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 354667)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, four metres from a woodland path.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 354667",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 354667, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "riga",
+  "id": "rig_008",
+  "name": "The Ginkgo by the City Canal",
+  "species": "Ginkgo (Ginkgo biloba)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 291,
+  "location": {
+   "address": "City canal park, Raiņa bulvāris, Riga, Latvia",
+   "latitude": 56.950383,
+   "longitude": 24.114884,
+   "neighbourhood": "City canal park"
+  },
+  "story": "A ginkgo almost three metres round, in the park along Riga's city canal, a short walk from the National Opera. In autumn its fan-shaped leaves turn clear yellow.",
+  "how_to_recognise": "You can recognise it by its small fan-shaped leaves. It stands beside the path near the Timma footbridge over the canal.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1223263)"
+  ],
+  "access": "Free, beside a path in the canal park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1223263",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1223263, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "carnikava",
+  "id": "cvk_001",
+  "name": "The Great Pine of Carnikava",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 454,
+  "location": {
+   "address": "Carnikava parish, Ādaži municipality, Latvia",
+   "latitude": 57.131888,
+   "longitude": 24.246229,
+   "neighbourhood": "Carnikava parish"
+  },
+  "story": "This pine is more than four and a half metres round, one of the thickest on Latvia's register. A path runs two metres from its trunk, in the seaside parish of Carnikava north of Riga.",
+  "how_to_recognise": "You can recognise it by its very thick trunk with plates of rough bark. It stands right beside the path.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 680458)"
+  ],
+  "access": "Free, right beside a public path.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 680458",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 680458, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-06-07. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "iecava",
+  "id": "iec_001",
+  "name": "The French General's Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 612,
+  "height_m": 24,
+  "location": {
+   "address": "Edvarta Virzas iela, Iecava, Latvia",
+   "latitude": 56.598592,
+   "longitude": 24.195117,
+   "neighbourhood": "Edvarta Virzas iela"
+  },
+  "story": "Latvia's register calls this the French General's Oak. In 2016 the town council of Iecava gave it a plainer name, the Centre Oak. It stands right by the street, 24 metres tall and more than six metres round.",
+  "how_to_recognise": "You can recognise it by its huge trunk beside the pavement. It stands along Edvarta Virzas iela.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 119326)"
+  ],
+  "access": "Free, beside the pavement of Edvarta Virzas iela.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 119326",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 119326, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-08-27. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "jelgava",
+  "id": "jlg_001",
+  "name": "Ģederts Eliass's Ash",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 553,
+  "location": {
+   "address": "Platone parish, Jelgava, Latvia",
+   "latitude": 56.502978,
+   "longitude": 23.674138,
+   "neighbourhood": "Platone parish"
+  },
+  "story": "This great ash is named after the painter Ģederts Eliass. It stands at the farm south of Jelgava that is now his memorial museum. The trunk is five and a half metres round.",
+  "how_to_recognise": "You can recognise it by its thick, ridged trunk beside the path. It stands on the grounds of the painter's museum in Platone.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 300697)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "On the museum grounds, beside a footpath. Go when the museum is open.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 300697",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 300697, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-21. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "jelgava",
+  "id": "jlg_002",
+  "name": "The Willow of Līvbērze",
+  "species": "Crack Willow (Salix fragilis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 623,
+  "location": {
+   "address": "Līvbērze parish, Jelgava, Latvia",
+   "latitude": 56.695111,
+   "longitude": 23.482925,
+   "neighbourhood": "Līvbērze parish"
+  },
+  "story": "A crack willow more than six metres round, in the flat farmland north-west of Jelgava. Its name comes from the twigs, which snap off cleanly at the base.",
+  "how_to_recognise": "You can recognise it by its broad, deeply cracked trunk and long narrow leaves. It stands about 20 metres from the country road near Līvbērze.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 450174)"
+  ],
+  "access": "Seen from the country road, about 20 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 450174",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 450174, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "sigulda",
+  "id": "sga_001",
+  "name": "The Spruce of Alciems",
+  "species": "Norway Spruce (Picea abies)",
+  "age_estimate": "about 150 years",
+  "age_min": 150,
+  "age_max": null,
+  "age_basis": "Sources: https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/19.02.2024-koku-eirovizija-jeb-ka-dizkoki-cinas-par-gada-uzvaretaja-titulu.a543542/, https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/19.02.2024-koku-eirovizija-jeb-ka-dizkoki-cinas-par-gada-uzvaretaja-titulu.a543542/",
+  "girth_cm": 440,
+  "height_m": 45,
+  "location": {
+   "address": "Krimulda manor park, Sigulda, Latvia",
+   "latitude": 57.164692,
+   "longitude": 24.819928,
+   "neighbourhood": "Krimulda manor park"
+  },
+  "story": "At 45 metres this is recorded as the tallest spruce in the Baltic states. It is about 150 years old and grows in the old manor park of Krimulda. In 2023 it stood among the finalists for Latvia's Tree of the Year.",
+  "how_to_recognise": "You can recognise it by its top, far above the trees around it. It stands in the old park of Krimulda, near Sigulda.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 129327)",
+   "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/19.02.2024-koku-eirovizija-jeb-ka-dizkoki-cinas-par-gada-uzvaretaja-titulu.a543542/",
+   "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/19.02.2024-koku-eirovizija-jeb-ka-dizkoki-cinas-par-gada-uzvaretaja-titulu.a543542/"
+  ],
+  "access": "Free, on foot through the old manor park. There is no path right up to it.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 129327",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 129327, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-16. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "sigulda",
+  "id": "sga_002",
+  "name": "The Černauskas Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 777,
+  "height_m": 22,
+  "location": {
+   "address": "Černauskas, Allaži parish, Sigulda, Latvia",
+   "latitude": 57.090543,
+   "longitude": 24.797856,
+   "neighbourhood": "Černauskas"
+  },
+  "story": "This oak near Allaži is almost eight metres round, yet you can see it without leaving the road. It stands nine metres from the verge and is 22 metres tall.",
+  "how_to_recognise": "You can recognise it by its enormous trunk beside the road. It stands near the Černauskas farm.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 357265)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Seen from the public road, nine metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 357265",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 357265, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-28. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "cesis",
+  "id": "css_001",
+  "name": "The Kvēpene Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 666,
+  "location": {
+   "address": "Kvēpene, Raiskums parish, Cēsis, Latvia",
+   "latitude": 57.276942,
+   "longitude": 25.18139,
+   "neighbourhood": "Kvēpene"
+  },
+  "story": "The mightiest tree in Gauja National Park, with a crown that spreads 28 by 30 metres. It took over that place when the older Kalnalkšņi oak died. Beside it rises the wooded castle hill of Kvēpene.",
+  "how_to_recognise": "You can recognise it by its huge, wide crown in the open. It stands beside the path at the Kvēpene castle hill.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1399695)",
+   "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE",
+   "https://lv.wikipedia.org/wiki/Kv%C4%93penes_di%C5%BEozols"
+  ],
+  "access": "Free, on the path in Gauja National Park, about six kilometres from Cēsis.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1399695",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1399695, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-09-10. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "cesis",
+  "id": "css_002",
+  "name": "The Swedish Pine of Āraiši",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "location": {
+   "address": "Āraiši, Drabeši parish, Cēsis, Latvia",
+   "latitude": 57.250144,
+   "longitude": 25.271707,
+   "neighbourhood": "Āraiši"
+  },
+  "story": "The story goes that Charles XII of Sweden planted this pine upside down, with its roots in the air. Its branches do look like a tangle of roots. The king really did pass through Āraiši in the summer of 1701.",
+  "how_to_recognise": "You can recognise it by its low, tangled crown that looks like roots. It stands beside the old road to Cēsis, about 150 metres north of the windmill.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1382078)",
+   "https://lv.wikipedia.org/wiki/%C4%80rai%C5%A1u_Zviedru_priede"
+  ],
+  "access": "Free, beside the road.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1382078",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1382078, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2021-06-18. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "cesis",
+  "id": "css_003",
+  "name": "The Valdens Oak of Ungurmuiža",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 577,
+  "location": {
+   "address": "Ungurmuiža, Raiskums parish, Cēsis, Latvia",
+   "latitude": 57.362794,
+   "longitude": 25.090233,
+   "neighbourhood": "Ungurmuiža"
+  },
+  "story": "This oak stands among the old manor buildings of Ungurmuiža, close to the granary. It is almost six metres round, and the path runs right beside the trunk.",
+  "how_to_recognise": "You can recognise it by its thick trunk right on the path. It stands about 40 metres from the old granary.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1393994)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "On the path through the manor grounds. Check the manor's opening hours before you go.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1393994",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1393994, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-09-10. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "cesis",
+  "id": "css_004",
+  "name": "The Ķiguri Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 687,
+  "height_m": 20,
+  "location": {
+   "address": "Ķiguri, Līgatne parish, Cēsis, Latvia",
+   "latitude": 57.136223,
+   "longitude": 25.086411,
+   "neighbourhood": "Ķiguri"
+  },
+  "story": "An oak nearly seven metres round in the hills east of Līgatne. A country track runs past it at eleven metres, and it stands 20 metres tall.",
+  "how_to_recognise": "You can recognise it by its broad trunk beside the track. It stands near the Ķiguri farm in the parish of Līgatne.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 954384)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Seen from the country track, eleven metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 954384",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 954384, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-09-10. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "valmiera",
+  "id": "vlm_001",
+  "name": "Rieteklis's Juniper",
+  "species": "Common Juniper (Juniperus communis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 314,
+  "height_m": 8.5,
+  "location": {
+   "address": "Baloži, Valmiera parish, Latvia",
+   "latitude": 57.590589,
+   "longitude": 25.531849,
+   "neighbourhood": "Baloži"
+  },
+  "story": "The poet Rieteklis was born on the farm next door and loved to rest beside this juniper. Its twisted trunk is over three metres round, more than any other juniper in Latvia. Old photographs show it upright, but now it leans, and it seems to lean a little further with the years.",
+  "how_to_recognise": "You can recognise it by its leaning, twisted grey trunk under a dense green crown. It stands alone in a field with a low wooden fence around it.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35149)",
+   "https://www.wondermondo.com/rieteklis-juniper/",
+   "https://lv.wikipedia.org/wiki/Rietek%C4%BCa_paeglis"
+  ],
+  "access": "Free, reached by a farm track through the fields. Keep to the track when there is a crop.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35149",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 35149, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "valmiera",
+  "id": "vlm_002",
+  "name": "The Staiši Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 843,
+  "height_m": 23,
+  "location": {
+   "address": "Forest near Ēvele, Ēvele parish, Latvia",
+   "latitude": 57.675178,
+   "longitude": 25.516418,
+   "neighbourhood": "Forest near Ēvele"
+  },
+  "story": "You walk through a wood of ordinary trees, and then this trunk appears between them, eight and a half metres round. The oak is healthy and has kept its whole crown, 23 metres tall. In the 1980s and 1990s it still measured less than eight metres.",
+  "how_to_recognise": "You can recognise it by its complete round crown and wide foot. It stands in a grassy clearing, with a small nature post beside it.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34941)",
+   "https://www.wondermondo.com/staisu-oak/"
+  ],
+  "access": "Free, on foot through the woods near Ēvele. It is a remote spot without a made path.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34941",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 34941, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); photographed in leaf in May 2023; crown seen on the current Esri aerial photograph, date not read. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "valmiera",
+  "id": "vlm_003",
+  "name": "The Rūtiņas Maple",
+  "species": "Norway Maple (Acer platanoides)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 660,
+  "height_m": 25,
+  "location": {
+   "address": "Rūtiņas, Trikāta, Latvia",
+   "latitude": 57.536413,
+   "longitude": 25.69053,
+   "neighbourhood": "Rūtiņas"
+  },
+  "story": "The largest Norway maple in Latvia and the Baltic states, more than six metres round. Its trunk splits in two, and in 2009 climbers tied the halves together with cables. They also closed the hollow so that no snow blows in.",
+  "how_to_recognise": "You can recognise it by its double top held by cables. It stands at the edge of the Rūtiņas farm garden near Trikāta.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32890)",
+   "https://lv.wikipedia.org/wiki/R%C5%ABti%C5%86u_k%C4%BCava"
+  ],
+  "access": "Seen from the lane, eleven metres away. It stands at the edge of a private garden.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32890",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 32890, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "valmiera",
+  "id": "vlm_004",
+  "name": "The Swedish Pine of Vaidava",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 320,
+  "height_m": 8,
+  "location": {
+   "address": "Vaidava parish, Valmiera, Latvia",
+   "latitude": 57.435,
+   "longitude": 25.290764,
+   "neighbourhood": "Vaidava parish"
+  },
+  "story": "This pine is only eight metres tall but more than three metres round. The story goes that a Swedish king planted it upside down, which is why its crown looks like roots.",
+  "how_to_recognise": "You can recognise it by its short trunk and wide, tangled crown. It stands about 20 metres from the lane at Vaidava.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34453)",
+   "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+  ],
+  "access": "Seen from the lane, about 20 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34453",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 34453, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "burtnieki",
+  "id": "btk_001",
+  "name": "The Dambji Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 880,
+  "height_m": 22.6,
+  "location": {
+   "address": "Dambji, Burtnieki, Latvia",
+   "latitude": 57.709094,
+   "longitude": 25.307349,
+   "neighbourhood": "Dambji"
+  },
+  "story": "This oak stands on a slope, and on the low side its roots lie bare as high as a person. The trunk above them is 8.8 metres round. A path leads right up to it, near the lake of Burtnieki.",
+  "how_to_recognise": "You can recognise it by the great bare roots that run down the slope. It stands beside the path near the Dambji farm.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 33476)",
+   "https://www.wondermondo.com/10-largest-oaks-in-latvia/",
+   "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE"
+  ],
+  "access": "Free, right beside a path.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 33476",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 33476, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "burtnieki",
+  "id": "btk_002",
+  "name": "The Great Lime of Burtnieki",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 598,
+  "height_m": 20,
+  "location": {
+   "address": "Mācītājmuiža, Burtnieki, Latvia",
+   "latitude": 57.718917,
+   "longitude": 25.299848,
+   "neighbourhood": "Mācītājmuiža"
+  },
+  "story": "By the old parsonage of Burtnieki stands a lime almost six metres round and 20 metres tall. The lake of Burtnieki lies just beyond the village.",
+  "how_to_recognise": "You can recognise it by its thick trunk and tall, rounded crown. It stands by the old parsonage, Mācītājmuiža.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35045)"
+  ],
+  "access": "Free, on foot on the open grounds by the parsonage.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35045",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 35045, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "burtnieki",
+  "id": "btk_003",
+  "name": "The Great Lime of Dikļi",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 658,
+  "location": {
+   "address": "Dikļi village, Latvia",
+   "latitude": 57.597956,
+   "longitude": 25.100942,
+   "neighbourhood": "Dikļi village"
+  },
+  "story": "More than six and a half metres round, this lime stands in the middle of the village of Dikļi. It has a footpath on one side and a street on the other.",
+  "how_to_recognise": "You can recognise it by its massive trunk close to the houses. It stands five metres from the village street.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1269169)"
+  ],
+  "access": "Free, beside the footpath in the village.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1269169",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1269169, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "burtnieki",
+  "id": "btk_004",
+  "name": "The Budenbroka Pine",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 450,
+  "height_m": 19,
+  "location": {
+   "address": "Budenbroka, Dikļi parish, Latvia",
+   "latitude": 57.62161,
+   "longitude": 25.079475,
+   "neighbourhood": "Budenbroka"
+  },
+  "story": "Where two country roads meet at the hamlet of Budenbroka stands a pine four and a half metres round. It is 19 metres tall and you see it as you drive up.",
+  "how_to_recognise": "You can recognise it by its thick trunk at the road junction. It stands about 12 metres from the road from Matīši.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35889)"
+  ],
+  "access": "Free, beside the road junction.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35889",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 35889, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "mazsalaca",
+  "id": "mzs_001",
+  "name": "The Sacrifice Oak of Ceipi",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 742,
+  "location": {
+   "address": "Ceipi, Mazsalaca parish, Latvia",
+   "latitude": 57.901463,
+   "longitude": 25.046818,
+   "neighbourhood": "Ceipi"
+  },
+  "story": "This oak in an open field is a protected archaeological monument as well as a protected tree. People also call it the King of Sweden's Oak. The trunk is 7.4 metres round.",
+  "how_to_recognise": "You can recognise it by its great crown alone in the field. It stands about 100 metres from the road from Mazsalaca to Ramata.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35059)",
+   "https://lv.wikipedia.org/wiki/Ceipu_upurozols"
+  ],
+  "access": "Seen from the road, about 100 metres away, five kilometres from Mazsalaca. Do not cross the crop.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35059",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 35059, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2017-06-16. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "mazsalaca",
+  "id": "mzs_002",
+  "name": "The Werewolf Pine of Mazsalaca",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 330,
+  "height_m": 24.1,
+  "location": {
+   "address": "Skaņaiskalns trail, Mazsalaca, Latvia",
+   "latitude": 57.862996,
+   "longitude": 25.022896,
+   "neighbourhood": "Skaņaiskalns trail"
+  },
+  "story": "In Latvian this is Vilkaču priede, the werewolf pine. It stands along the trail of Skaņaiskalns, the Sounding Hill, in the nature park on the river Salaca. It is 24 metres tall and more than three metres round.",
+  "how_to_recognise": "You can recognise it by its thick trunk right on the trail. It stands on the Skaņaiskalns trail outside Mazsalaca.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35709)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, right beside the trail in the nature park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35709",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 35709, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "mazsalaca",
+  "id": "mzs_003",
+  "name": "The Roadside Willow of Vilpulka",
+  "species": "White Willow (Salix alba)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 850,
+  "location": {
+   "address": "Vilpulka parish, road from Rūjiena to the border, Latvia",
+   "latitude": 57.990558,
+   "longitude": 25.288656,
+   "neighbourhood": "Vilpulka parish"
+  },
+  "story": "The road from Rūjiena to the Estonian border passes one metre from this white willow. The trunk is eight and a half metres round, and there is only a strip of grass between it and the cars.",
+  "how_to_recognise": "You can recognise it by its huge, broad trunk at the very edge of the road. It stands in the parish of Vilpulka.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1408780)"
+  ],
+  "access": "Free, right beside the road. Mind the traffic.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1408780",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1408780, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-21. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "mazsalaca",
+  "id": "mzs_004",
+  "name": "The White Poplar of Rūjiena Manor",
+  "species": "White Poplar (Populus alba)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 622,
+  "location": {
+   "address": "Rūjiena manor, Rūjiena, Latvia",
+   "latitude": 57.885175,
+   "longitude": 25.32227,
+   "neighbourhood": "Rūjiena manor"
+  },
+  "story": "On the old manor land of Rūjiena stands a white poplar more than six metres round. When the wind turns its leaves, the whole crown flashes white.",
+  "how_to_recognise": "You can recognise it by the white felt on the underside of its leaves. It stands about 60 metres from Ezeru iela.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 33366)"
+  ],
+  "access": "Seen from Ezeru iela, with a path about 75 metres from the tree.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 33366",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 33366, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-29. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "limbazi",
+  "id": "lbz_001",
+  "name": "The Aģe Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 260 years, by estimate",
+  "age_min": 260,
+  "age_max": null,
+  "age_basis": "Sources: https://lv.wikipedia.org/wiki/A%C4%A3es_di%C5%BEozols, https://jauns.lv/raksts/maja-un-darzs/734702-nobalso-par-savu-latvijas-koku-kurs-piedalisies-eirovizijas-finala-par-gada-dizaka-koka-statusu",
+  "girth_cm": 550,
+  "height_m": 16,
+  "location": {
+   "address": "Bank of the Aģe, Vidriži parish, Limbaži, Latvia",
+   "latitude": 57.37755,
+   "longitude": 24.631881,
+   "neighbourhood": "Bank of the Aģe"
+  },
+  "story": "This oak was lost in the undergrowth until 1995, when a family got their farm back after the Soviet years and found it on the riverbank. Ten years later they cleared the bushes around it. In 2022 it came ninth in the European Tree of the Year.",
+  "how_to_recognise": "You can recognise it by the limbs that spread low over the river, from a man's height upwards. It stands on the steep bank of the Aģe.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 35150)",
+   "https://lv.wikipedia.org/wiki/A%C4%A3es_di%C5%BEozols",
+   "https://jauns.lv/raksts/maja-un-darzs/734702-nobalso-par-savu-latvijas-koku-kurs-piedalisies-eirovizijas-finala-par-gada-dizaka-koka-statusu"
+  ],
+  "access": "Free, on the walking trail along the river Aģe.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 35150",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 35150, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-16. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "limbazi",
+  "id": "lbz_002",
+  "name": "The Holy Lime of Skomaki",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 764,
+  "location": {
+   "address": "Skomaki, Limbaži parish, Latvia",
+   "latitude": 57.436003,
+   "longitude": 24.7973,
+   "neighbourhood": "Skomaki"
+  },
+  "story": "Latvian has a word for limes like this, elku liepa, a lime where the old gods were honoured. This one near Limbaži is more than seven and a half metres round.",
+  "how_to_recognise": "You can recognise it by its very broad old trunk. It stands about 50 metres from the country road near Skomaki.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32349)"
+  ],
+  "access": "Seen from the country road, about 50 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32349",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 32349, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2021-06-17. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "limbazi",
+  "id": "lbz_003",
+  "name": "The Zaķi Elm",
+  "species": "Wych Elm (Ulmus glabra)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 576,
+  "location": {
+   "address": "Zaķi, Viļķene parish, Limbaži, Latvia",
+   "latitude": 57.635119,
+   "longitude": 24.648761,
+   "neighbourhood": "Zaķi"
+  },
+  "story": "Elm disease has killed most of Europe's great elms, and this wych elm is still standing. It is almost six metres round. A path passes nine metres from the trunk.",
+  "how_to_recognise": "You can recognise it by its rough, lopsided leaves and its broad trunk. It stands beside a path near the Zaķi farm in the parish of Viļķene.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32004)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, nine metres from a path.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32004",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 32004, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-05-02. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "smiltene",
+  "id": "smt_001",
+  "name": "The Three-Pronged Pine of Smiltene",
+  "species": "Scots Pine (Pinus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 474,
+  "location": {
+   "address": "Meža iela, Smiltene, Latvia",
+   "latitude": 57.424794,
+   "longitude": 25.925252,
+   "neighbourhood": "Meža iela"
+  },
+  "story": "A few metres above the ground this pine divides into three trunks of nearly the same size. Below the fork it is 4.7 metres round. More than twenty other protected pines grow in the park nearby.",
+  "how_to_recognise": "You can recognise it by the three equal stems that rise from one trunk. It stands near Meža iela in Smiltene.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32540)",
+   "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+  ],
+  "access": "Free, on paths about 20 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32540",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 32540, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "smiltene",
+  "id": "smt_002",
+  "name": "The White Pine of Kalnamuiža",
+  "species": "Eastern White Pine (Pinus strobus)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 345,
+  "height_m": 15,
+  "location": {
+   "address": "Kalnamuiža, Smiltene, Latvia",
+   "latitude": 57.428353,
+   "longitude": 25.908991,
+   "neighbourhood": "Kalnamuiža"
+  },
+  "story": "The branches of this North American pine begin almost at the ground, and its needles are long and soft. It grows in the park of Smiltene manor, next to the old stables, which are now a restaurant.",
+  "how_to_recognise": "You can recognise it by its low branches and long thin needles in bunches of five. It stands beside the restaurant and hotel at Kalnamuiža.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32926)",
+   "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+  ],
+  "access": "Free, between the footpaths of the manor park.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32926",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 32926, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "smiltene",
+  "id": "smt_003",
+  "name": "The Mēri Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 588,
+  "height_m": 28,
+  "location": {
+   "address": "Mēri, Bilska parish, Smiltene, Latvia",
+   "latitude": 57.444861,
+   "longitude": 26.093773,
+   "neighbourhood": "Mēri"
+  },
+  "story": "No tree in the Baltic states has a wider crown, 39 by 33.6 metres when it was measured in June 2024. Legend says a couple survived the plague by climbing into an oak here. In 2025 it came eighth in the European Tree of the Year.",
+  "how_to_recognise": "You can recognise it by its enormous low crown, wider than the tree is tall. It stands by the old manor of Mēri.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32404)",
+   "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/25.06.2024-koku-specialisti-smiltenes-puse-parmera-baltija-kuplako-dizozolu.a558374/",
+   "https://jauns.lv/raksts/maja-un-darzs/734702-nobalso-par-savu-latvijas-koku-kurs-piedalisies-eirovizijas-finala-par-gada-dizaka-koka-statusu"
+  ],
+  "access": "Free, in the open grounds by the manor.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32404",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 32404, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-09. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "smiltene",
+  "id": "smt_004",
+  "name": "The Sacrifice Oak of Kalnaegļi",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 300 years, by estimate",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": "Sources: https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/",
+  "girth_cm": 572,
+  "height_m": 17,
+  "location": {
+   "address": "Kalnaegļi, Bilska parish, Smiltene, Latvia",
+   "latitude": 57.475902,
+   "longitude": 26.032933,
+   "neighbourhood": "Kalnaegļi"
+  },
+  "story": "Legend says people called this oak the Old Father, brought it flowers and read the coming weather from it. An offering stone lies beside the trunk. The tree is thought to be about 300 years old and is 5.7 metres round.",
+  "how_to_recognise": "You can recognise it by the stone beside its trunk. It stands about 40 metres from a country track near Bilska.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 388124)",
+   "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+  ],
+  "access": "Seen from the country track, about 40 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 388124",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 388124, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2019-06-01. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "smiltene",
+  "id": "smt_005",
+  "name": "The Fairytale Oak of Blome",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 556,
+  "height_m": 12,
+  "location": {
+   "address": "Road V232, Blome parish, Smiltene, Latvia",
+   "latitude": 57.435951,
+   "longitude": 25.756489,
+   "neighbourhood": "Road V232"
+  },
+  "story": "When the road was built, the chairman of the collective farm forbade anyone to cut this oak down. People said its five branches stood for the five small farms that had joined into his. The story is local legend, but the oak is still there, right by the road.",
+  "how_to_recognise": "You can recognise it by its five great branches from one short trunk. It stands four metres from the road, about a kilometre from Blome.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 243087)",
+   "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+  ],
+  "access": "Free, right beside the road V232.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 243087",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 243087, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown seen on the current Esri aerial photograph, date not read. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "smiltene",
+  "id": "smt_006",
+  "name": "The Goat Willow of Žīdakalns",
+  "species": "Goat Willow (Salix caprea)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 544,
+  "location": {
+   "address": "Mīlakšas, Drusti parish, Smiltene, Latvia",
+   "latitude": 57.25108,
+   "longitude": 25.943334,
+   "neighbourhood": "Mīlakšas"
+  },
+  "story": "Goat willows are mostly shrubs or slender trees. This one is almost five and a half metres round and stands three metres from the road, near the village of Drusti.",
+  "how_to_recognise": "You can recognise it by its thick, split trunk and oval leaves. In early spring it is full of soft catkins. It stands beside the road near Drusti.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 349382)"
+  ],
+  "access": "Free, right beside the road.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 349382",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 349382, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "aluksne",
+  "id": "alx_001",
+  "name": "Glück's Oaks",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "about 340 years (planted in 1685 and 1689)",
+  "age_min": 337,
+  "age_max": 341,
+  "age_basis": "Sources: https://lv.wikipedia.org/wiki/Glika_ozoli, https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE, https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/",
+  "girth_cm": 544,
+  "height_m": 20,
+  "location": {
+   "address": "Pils iela, Alūksne, Latvia",
+   "latitude": 57.427459,
+   "longitude": 27.041177,
+   "neighbourhood": "Pils iela"
+  },
+  "story": "Pastor Ernst Glück planted one oak in 1685, when he had translated the Old Testament into Latvian, and the other in 1689, for the New Testament. They are among the few oaks in Latvia with a known planting year. Young oaks from their acorns now grow in towns all over the country.",
+  "how_to_recognise": "You can recognise them by the memorial stone with the years 1685 and 1689. The two oaks stand a few metres apart by the old parsonage.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 225482)",
+   "https://lv.wikipedia.org/wiki/Glika_ozoli",
+   "https://www.celotajs.lv/en/entity/list/country/LV/objectType/NatureSight/type/O-ETN-TREE",
+   "https://www.lsm.lv/raksts/dzive--stils/vide-un-dzivnieki/astonu-stastu-konkurence-par-eiropas-gada-koku-latvija-sogad-kluvis-sejas-dizozols.a484094/"
+  ],
+  "access": "Free, along Pils iela in Alūksne.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 225482",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 225482, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2025-06-04. Access read from the map and the sources; nobody has been on the spot. Second oak: register no. 225882, 4.77 m."
+ },
+ {
+  "slug": "ape",
+  "id": "ape_001",
+  "name": "The Dzenīši Willow",
+  "species": "White Willow (Salix alba)",
+  "age_estimate": "about 145 years (planted around 1880)",
+  "age_min": 140,
+  "age_max": 150,
+  "age_basis": "Sources: https://lv.wikipedia.org/wiki/Dzen%C4%AB%C5%A1u_v%C4%ABtols",
+  "girth_cm": 1055,
+  "height_m": 21,
+  "location": {
+   "address": "Dzenīši, Ape parish, Latvia",
+   "latitude": 57.543036,
+   "longitude": 26.71612,
+   "neighbourhood": "Dzenīši"
+  },
+  "story": "A farmer planted this white willow around 1880 to mark where his land ended. It became the thickest white willow in Latvia. The trunk breaks into 28 stems, some of them fallen, on a river meadow by the Vaidava.",
+  "how_to_recognise": "You can recognise it by its ball of many stems from one enormous base. It stands beside an old river arm in the meadow.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34069)",
+   "https://lv.wikipedia.org/wiki/Dzen%C4%AB%C5%A1u_v%C4%ABtols"
+  ],
+  "access": "Free, on a path through the river meadow near Ape.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34069",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 34069, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2023-05-11. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ape",
+  "id": "ape_002",
+  "name": "The Wild Apple of Vireši",
+  "species": "Wild Apple Tree (Malus sylvestris)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 291,
+  "location": {
+   "address": "Bridge over the Gauja, Vireši, Latvia",
+   "latitude": 57.453255,
+   "longitude": 26.342864,
+   "neighbourhood": "Bridge over the Gauja"
+  },
+  "story": "At the end of May this wild apple turns white with blossom, just before the bridge over the Gauja at Vireši. It is almost three metres round, very thick for an apple tree.",
+  "how_to_recognise": "You can recognise it by its thick twisted trunk and low crown. It stands beside a path near the bridge.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 312068)",
+   "https://visit.smiltene.lv/en/piedzivo/venerable-and-unusual-trees-in-smiltene-municipality/"
+  ],
+  "access": "Free, two metres from a path by the river.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 312068",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 312068, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-09. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "valka",
+  "id": "vka_001",
+  "name": "The Naglas Willow",
+  "species": "White Willow (Salix alba)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 982,
+  "height_m": 15,
+  "location": {
+   "address": "Naglas, Kārķi parish, Valka, Latvia",
+   "latitude": 57.779454,
+   "longitude": 25.659377,
+   "neighbourhood": "Naglas"
+  },
+  "story": "The main road from Valka to Rūjiena passes 13 metres from this white willow. The trunk is almost ten metres round, one of the thickest of any tree in Latvia.",
+  "how_to_recognise": "You can recognise it by its enormous, wide trunk under a crown only 15 metres high. It stands near the Jaunnaglas farm in the parish of Kārķi.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 32607)"
+  ],
+  "access": "Seen from the main road, 13 metres away. The farm beside it is private.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 32607",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 32607, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-05. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "gulbene",
+  "id": "glb_001",
+  "name": "The Larch of Silmači",
+  "species": "European Larch (Larix decidua)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 513,
+  "location": {
+   "address": "Silmači, Druviena parish, Gulbene, Latvia",
+   "latitude": 57.09021,
+   "longitude": 26.16382,
+   "neighbourhood": "Silmači"
+  },
+  "story": "Tailors' Days at Silmači is one of Latvia's best-known plays, and it is still performed in summer beside this larch, at the farm museum of Silmači. The trunk is more than five metres round.",
+  "how_to_recognise": "You can recognise it by its thick reddish trunk and soft needles that turn gold in autumn. It stands about 20 metres from the museum.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1345355)",
+   "https://www.celotajs.lv/en/e/druvienassilmaci"
+  ],
+  "access": "Free, beside the Silmači museum near Druviena.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1345355",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1345355, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2018-05-09. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "gulbene",
+  "id": "glb_002",
+  "name": "The Ozoli Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 692,
+  "location": {
+   "address": "Ozoli, Beļava parish, Gulbene, Latvia",
+   "latitude": 57.21049,
+   "longitude": 26.785473,
+   "neighbourhood": "Ozoli"
+  },
+  "story": "Ozoli means oaks, and the farm lives up to its name. The great oak in the field is almost seven metres round.",
+  "how_to_recognise": "You can recognise it by its broad trunk alone in the field. It stands about 40 metres from the country road in the parish of Beļava.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 335776)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Seen from the country road and a track, about 40 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 335776",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 335776, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-05-23. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "madona",
+  "id": "mdn_001",
+  "name": "The Great Oak of Sauleskalns",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 670,
+  "location": {
+   "address": "Sauleskalns, Bērzaune parish, Madona, Latvia",
+   "latitude": 56.807406,
+   "longitude": 26.069114,
+   "neighbourhood": "Sauleskalns"
+  },
+  "story": "Sauleskalns means hill of the sun, and its oak is 6.7 metres round. It stands in the village itself, between a footpath and the main road.",
+  "how_to_recognise": "You can recognise it by its thick trunk between the houses. It stands about 14 metres from the footpath.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 549107)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, seen from the footpath through the village.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 549107",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 549107, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-06-24. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "zaube",
+  "id": "zbe_001",
+  "name": "The Jaunpils Oak of Zaube",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 812,
+  "location": {
+   "address": "Village park, Zaube, Latvia",
+   "latitude": 56.994328,
+   "longitude": 25.256913,
+   "neighbourhood": "Village park"
+  },
+  "story": "An artist drew this oak in 1796, and it still stands on the lawn by the millpond. The trunk is more than eight metres round, with half of it bare wood. A second old oak, the Little Noble Oak, stands close by.",
+  "how_to_recognise": "You can recognise it by its trunk, half bark and half bare wood, beside the pond. It stands near the castle ruins in Zaube.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 534923)",
+   "https://www.wondermondo.com/jaunpils-oak-zaube-oak/"
+  ],
+  "access": "Free, on the lawn of the village park, with benches.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 534923",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 534923, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-10; photographed in leaf in May 2023. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "zaube",
+  "id": "zbe_002",
+  "name": "The Griķi Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 840,
+  "height_m": 16,
+  "location": {
+   "address": "Griķi, Zaube parish, Latvia",
+   "latitude": 56.980631,
+   "longitude": 25.172337,
+   "neighbourhood": "Griķi"
+  },
+  "story": "Many of its branches are bare, but this giant by the river Zaube still turns green in spring. The trunk is 8.4 metres round. The forest has closed in around it.",
+  "how_to_recognise": "You can recognise it by its pale dead top and the lumpy, mossy trunk. It stands near the river Zaube, by the Griķi farm.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 783911)",
+   "https://www.wondermondo.com/griku-oak/"
+  ],
+  "access": "Free, on foot from the country road, about 25 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 783911",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 783911, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-24; photographed in leaf in May 2023. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ogre",
+  "id": "ogr_001",
+  "name": "The Zāģeri Elm",
+  "species": "European White Elm (Ulmus laevis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 695,
+  "height_m": 31,
+  "location": {
+   "address": "Dārziņu Dižvīksnu iela, Ogresgals, Latvia",
+   "latitude": 56.822767,
+   "longitude": 24.677421,
+   "neighbourhood": "Dārziņu Dižvīksnu iela"
+  },
+  "story": "A street in Ogresgals is named after this tree, Dārziņu Dižvīksnu iela, the street of the great elms. It is a European white elm almost seven metres round and 31 metres tall.",
+  "how_to_recognise": "You can recognise it by the wide ridges at the foot of its trunk. It stands about 30 metres from the street.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 105983)"
+  ],
+  "access": "Seen from Dārziņu Dižvīksnu iela. There are gardens around it.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 105983",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 105983, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ogre",
+  "id": "ogr_002",
+  "name": "The Vecogre Elm",
+  "species": "European White Elm (Ulmus laevis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 652,
+  "height_m": 25,
+  "location": {
+   "address": "Road V967, Ogresgals parish, Latvia",
+   "latitude": 56.798979,
+   "longitude": 24.748054,
+   "neighbourhood": "Road V967"
+  },
+  "story": "This European white elm near the river Ogre is six and a half metres round and 25 metres tall. It has outlived the elm disease that felled most of the big elms of Europe.",
+  "how_to_recognise": "You can recognise it by its broad, ridged trunk. It stands about 20 metres from the road along the river, in the parish of Ogresgals.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 105976)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Seen from the road V967, about 20 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 105976",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 105976, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-05-01. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ogre",
+  "id": "ogr_003",
+  "name": "The Gāguļi Oak",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 804,
+  "height_m": 20,
+  "location": {
+   "address": "Gāguļi, Birzgale parish, Latvia",
+   "latitude": 56.564681,
+   "longitude": 24.733986,
+   "neighbourhood": "Gāguļi"
+  },
+  "story": "You can see this oak from the road through Birzgale, 17 metres from the verge. It is eight metres round and 20 metres tall.",
+  "how_to_recognise": "You can recognise it by its massive trunk close to the road. It stands at the hamlet of Gāguļi.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 370067)"
+  ],
+  "access": "Seen from the road between Birzgale and Valle.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 370067",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 370067, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2021-06-17. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "skriveri",
+  "id": "skv_001",
+  "name": "Big Andrew, the Oak of Skrīveri",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 615,
+  "location": {
+   "address": "Forest near Skrīveri, Skrīveri parish, Latvia",
+   "latitude": 56.630922,
+   "longitude": 25.094829,
+   "neighbourhood": "Forest near Skrīveri"
+  },
+  "story": "This oak has a man's name, Lielais Andrejs, Big Andrew. It is more than six metres round and grows in the woods near Skrīveri, a few steps from a forest path.",
+  "how_to_recognise": "You can recognise it by its trunk, far thicker than the trees around it. It stands about 15 metres from the forest path.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 821567)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Free, on foot along a forest path.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 821567",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 821567, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-24. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "nereta",
+  "id": "nrl_001",
+  "name": "The Willow of Grīcgale",
+  "species": "White Willow (Salix alba)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 837,
+  "location": {
+   "address": "Grīcgale, Pilskalne parish, Nereta, Latvia",
+   "latitude": 56.222219,
+   "longitude": 25.112313,
+   "neighbourhood": "Grīcgale"
+  },
+  "story": "The hamlet of Grīcgale lies near the Lithuanian border, and its biggest tree is a white willow. The trunk is more than eight metres round and stands eight metres from the road.",
+  "how_to_recognise": "You can recognise it by its very wide trunk beside the road. It stands in the hamlet of Grīcgale.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 490483)"
+  ],
+  "access": "Seen from the road to Nereta, eight metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 490483",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 490483, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-24. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "nereta",
+  "id": "nrl_002",
+  "name": "The White Poplar of Nokalni",
+  "species": "White Poplar (Populus alba)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 609,
+  "location": {
+   "address": "Zalve parish, Nereta, Latvia",
+   "latitude": 56.325198,
+   "longitude": 25.232568,
+   "neighbourhood": "Zalve parish"
+  },
+  "story": "This white poplar stands so close to the road that you could not miss it if you tried. It is more than six metres round, and in the wind its leaves show their white undersides.",
+  "how_to_recognise": "You can recognise it by its pale bark and leaves that are white below. It stands six metres from the road in the parish of Zalve.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1406418)"
+  ],
+  "access": "Free, right beside the road.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1406418",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1406418, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-24. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "jekabpils",
+  "id": "jkb_001",
+  "name": "The Putraimiņi Lime",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 640,
+  "height_m": 21,
+  "location": {
+   "address": "Putraimiņi, Leimaņi parish, Jēkabpils, Latvia",
+   "latitude": 56.305526,
+   "longitude": 25.890949,
+   "neighbourhood": "Putraimiņi"
+  },
+  "story": "Putraimiņi sounds like groats in Latvian, and the farm of that name has a lime 6.4 metres round. It stands beside a country road in the parish of Leimaņi and is 21 metres tall.",
+  "how_to_recognise": "You can recognise it by its broad trunk and dense crown. It stands about 20 metres from the country road.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 487037)",
+   "https://www.openstreetmap.org/ (named tree on the same spot)"
+  ],
+  "access": "Seen from the country road, about 20 metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 487037",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 487037, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2022-08-17. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "ludza",
+  "id": "ldz_001",
+  "name": "The Barisi Elm",
+  "species": "European White Elm (Ulmus laevis)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 690,
+  "height_m": 21,
+  "location": {
+   "address": "Barisi, Cibla parish, Ludza, Latvia",
+   "latitude": 56.480658,
+   "longitude": 27.963454,
+   "neighbourhood": "Barisi"
+  },
+  "story": "In the far east of Latvia, not far from Russia, grows a European white elm almost seven metres round. A track passes seven metres from its trunk.",
+  "how_to_recognise": "You can recognise it by its thick, uneven trunk beside the track. It stands at the hamlet of Barisi in the parish of Cibla.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 34878)"
+  ],
+  "access": "Free, seven metres from a country track.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 34878",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 34878, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2024-09-10. Access read from the map and the sources; nobody has been on the spot."
+ },
+ {
+  "slug": "dagda",
+  "id": "dgd_001",
+  "name": "The Lime of Murāni",
+  "species": "Small-leaved Lime (Tilia cordata)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "girth_cm": 787,
+  "location": {
+   "address": "Murāni, Andrupene parish, Latvia",
+   "latitude": 56.122213,
+   "longitude": 27.452758,
+   "neighbourhood": "Murāni"
+  },
+  "story": "This lime near the hamlet of Murāni is almost eight metres round, one of the four thickest limes on Latvia's register. It stands beside a country road in the lake district of Latgale.",
+  "how_to_recognise": "You can recognise it by its enormous, broad trunk. It stands eleven metres from the country road.",
+  "verified_sources": [
+   "https://data.gov.lv/dati/dataset/aizsargajamie-koki (national register of protected trees, no. 1337711)"
+  ],
+  "access": "Seen from the country road, eleven metres away.",
+  "location_precision": "confirmed",
+  "official_register": {
+   "name": "Aizsargājamie koki (Latvia's national register of protected trees), no. 1337711",
+   "url": "https://data.gov.lv/dati/dataset/aizsargajamie-koki"
+  },
+  "pin_source": {
+   "kind": "register coordinate",
+   "source": "Aizsargājamie koki no. 1337711, Dabas aizsardzības pārvalde, CC0 1.0",
+   "date": "2026-12-29",
+   "note": "Checked against about 150 named OpenStreetMap tree nodes across the country: the register lies within about 15 m of nearly all of them."
+  },
+  "verify_notes": "Alive in the live register on 2026-12-29 (not marked dead, fallen or cancelled); crown looked at on the aerial photograph dated 2019-06-07. Access read from the map and the sources; nobody has been on the spot."
+ }
+]
