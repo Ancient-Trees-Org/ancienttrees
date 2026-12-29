@@ -26987,6 +26987,74 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "cambridge/cam_014"
+  },
+  {
+   "sighting_id": "659ba007-67e2-4eb5-bb92-b432ea73b1f9",
+   "user_id": "p_bd4b33911efb53e848c36cea",
+   "mine": false,
+   "name": "Irish Yew",
+   "unsure_among": null,
+   "species": "Irish Yew",
+   "age": "Unknown",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "An extraordinary mature Irish yew standing beside the Grade II-listed West Cliff Baptist Church in Westbourne, Bournemouth.\n\nWith its immense, densely packed crown and numerous towering upright branches, this magnificent specimen has developed an unusually broad, almost cathedral-like silhouette. Its dark evergreen foliage is adorned with abundant red arils, making it particularly striking during autumn and winter.\n\nThe neighbouring Victorian church was built in 1891. Although the tree's exact p",
+   "latitude": 50.722159885103,
+   "longitude": -1.89992220946955,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bd4b33911efb53e848c36cea/659BA007-67E2-4EB5-BB92-B432EA73B1F9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/659ba007-67e2-4eb5-bb92-b432ea73b1f9-extra-1.jpg",
+    "out/sightings/659ba007-67e2-4eb5-bb92-b432ea73b1f9-extra-2.jpg"
+   ],
+   "extra_months": [
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
+  },
+  {
+   "sighting_id": "d99942ee-2eb6-472d-9daa-634d3ccea1a9",
+   "user_id": "p_bd4b33911efb53e848c36cea",
+   "mine": false,
+   "name": "Monkey Puzzle tree",
+   "unsure_among": null,
+   "species": "Monkey Puzzle",
+   "age": "Unknown",
+   "girth_cm": null,
+   "girth_hugs": null,
+   "note": "A magnificent mature monkey puzzle tree (Araucaria araucana) standing alongside an exceptionally large Irish yew in the grounds of the historic West Cliff Baptist Church, built in 1891.\nIts dramatic branching structure and distinctive prehistoric appearance provide a wonderful contrast to the dense, towering silhouette of its neighbouring yew. Together, these two remarkable evergreens form a distinctive botanical landmark in the heart of Westbourne, Bournemouth. Their exact planting dates are un",
+   "latitude": 50.7221601081736,
+   "longitude": -1.89997505894793,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_bd4b33911efb53e848c36cea/D99942EE-2EB6-472D-9DAA-634D3CCEA1A9.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [],
+   "extra_months": null,
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
