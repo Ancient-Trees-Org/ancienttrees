@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-29 session with Hidde: Korean in the App Store, ready with 1.1.1
+
+- **Version 1.1.1 stands as a draft in App Store Connect**, with Korean as its tenth language (name, subtitle, keywords, description) and What's new in all ten. Read back from Apple: every field equals drafts/app-store-metadata-1.1.1.md. No build attached, nothing submitted.
+- The first What's new was odd (Hidde: "rare text zeg") and promised the first tree that opens by itself, which only new people see. Rewritten; the pair is in PRODUCT_COPY.md.
+- No Korean speaker has read the text. The store pictures are English there, as in every other language.
+- Google Play has no Korean text yet: it is written in drafts/play-store-listing.md and waits for Hidde. Gallup Korea 2026: 81% Galaxy, 19% iPhone; in their twenties 53% iPhone.
+
 <!-- archive-index -->
 
 **Older entries live in the archive**, moved by `scripts/archive_logs.py`, nothing deleted:
@@ -49,7 +56,7 @@ So absence from this file is not evidence something was never tried: `grep -ri "
 - **For Hidde:** this reader needs the new app from Google Play, and only a mail by hand can say so (nothing was sent). Five phones on the old app opened it since 27 December.
 - **Aerial photos while placing a pin:** looked up, not built (CONVENTIONS.md "Satellite view while placing a pin"). It no longer needs a paid provider: Esri's imagery works in our own map on all three, free up to 2 million tiles a month. One thing to ask Esri in writing first: whether we may keep the pins readers place on it.
 - Found beside it, filed and not fixed: on Android's Move the pin the address field lies hidden behind the title bar (ESC-2026-12-29).
-- **Aerial photos parked the same day**, after Hidde asked whether they are really needed: one reader asked, and readers can already add extra photographs. A reply asking them to install the new app is drafted (drafts/reply-tauranga-ambassador-2026-12-29.md) and waits for his yes.
+- **Aerial photos parked the same day**, after Hidde asked whether they are really needed: one reader asked, and readers can already add extra photographs. A reply asking them to install the new app went out on his yes (drafts/reply-tauranga-ambassador-2026-12-29.md); they are off the waiting "The Android app is out" mail.
 
 ## 2026-12-29 reader judge: the North Walsham oak now stands in Pigney's Wood
 
