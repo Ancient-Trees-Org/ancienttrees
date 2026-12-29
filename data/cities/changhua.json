@@ -1,0 +1,60 @@
+{
+  "city": "Changhua",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "A bishop wood 9 metres round stands on a street corner in Changhua, against the red wall of its own temple. The road and the neighbourhood are named after its kind, and the Dajia Mazu procession passes it every year. Parents still bring their children here to be taken in as the tree's godchildren. A fire once burned some of its branches, and a low wall now keeps incense away from the trunk.",
+  "meta_description": "Changhua's Bishop Wood King, 9 metres round, stands beside its own temple on the route of the Dajia Mazu procession.",
+  "question_meta": "The remarkable tree of Changhua is a bishop wood 9 metres round on Jiadong Road, with its own temple beside it.",
+  "question_answer": "The tree to see in Changhua is the Bishop Wood King on Jiadong Road, 9 metres round and free to visit. It has its own temple, and parents bring children to become its godchildren.",
+  "question_context": "Jiadong is the Chinese name of the bishop wood, and many places in Taiwan carry it because one stood there first. The trees often became shrines, which kept them from being felled. The tree was measured at 9 metres round and a little over 12 metres high.\n\nThe great Dajia Mazu procession, which carries a sea goddess across western Taiwan on foot, passes this tree every year. It is a bishop wood 9 metres round, about as far as seven or eight people can reach, and the neighbourhood, the road and the temple beside it are all named after its kind. Parents bring children here to become the tree's godchildren. Stories about its age run in every direction. A low wall keeps incense away from the trunk since a fire, thought to have started that way, burned some of its branches.",
+  "oldest_tree_id": "cha_001",
+  "faq": [
+    {
+      "q": "Where is the Bishop Wood King?",
+      "a": "On the corner beside its temple at 292, Section 2, Jiadong Road, in Changhua City."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Stories differ widely and nobody has tested it, so no age is given here."
+    }
+  ],
+  "hero_tree_id": "cha_001",
+  "trees": [
+    {
+      "id": "cha_001",
+      "name": "The Bishop Wood King of Changhua",
+      "species": "Bishop Wood (Bischofia javanica)",
+      "age_estimate": "not documented",
+      "girth_cm": 900,
+      "height_m": 12.4,
+      "location": {
+        "address": "292, Section 2, Jiadong Road, Changhua City, Changhua County, Taiwan",
+        "latitude": 24.103796,
+        "longitude": 120.548136,
+        "neighbourhood": "Jiadong"
+      },
+      "story": "The great Dajia Mazu procession, which carries a sea goddess across western Taiwan on foot, passes this tree every year. It is a bishop wood 9 metres round, about as far as seven or eight people can reach, and the neighbourhood, the road and the temple beside it are all named after its kind. Parents bring children here to become the tree's godchildren. Stories about its age run in every direction. A low wall keeps incense away from the trunk since a fire, thought to have started that way, burned some of its branches.",
+      "how_to_recognise": "You can recognise it by the broad dark crown on the street corner against the red wall of its own temple, with a low wall around the trunk.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/彰化市茄苳王公"
+      ],
+      "access": "Free. On the corner beside the temple on Jiadong Road.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%BD%B0%E5%8C%96%E5%B8%82%E8%8C%84%E8%8B%B3%E7%8E%8B%E5%85%AC.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%BD%B0%E5%8C%96%E5%B8%82%E8%8C%84%E8%8B%B3%E7%8E%8B%E5%85%AC.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "One written source, citing a 2009 report for 9 m round and 12.43 m high. Photograph December 2017.",
+      "age_min": null,
+      "age_max": null,
+      "curation_status": "flagged"
+    }
+  ]
+}

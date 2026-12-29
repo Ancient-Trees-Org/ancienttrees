@@ -1,0 +1,61 @@
+{
+  "city": "Fenglin",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "The first settlers in this part of Fenglin named their hamlet after a bishop wood, and it is still standing. It is 5.7 metres round, about 300 years old, and has a small shrine at its foot. Sugar cane workers once kept an incense burner in a hollow among its roots. The road beside it carried their cane trains and is now one of the quieter ones in the township.",
+  "meta_description": "The Bishop Wood of Fenglin, Hualien: about 300 years old, 5.7 metres round, and the tree a hamlet was named after.",
+  "question_meta": "The remarkable tree of Fenglin is a bishop wood of about 300 years on Pinghe Road.",
+  "question_answer": "The tree to see in Fenglin is the old bishop wood on Pinghe Road in Nanping, 5.7 metres round, 20 metres high and about 300 years old. It stands beside the road and is free to visit.",
+  "question_context": "Pinghe Road was a light railway for sugar cane before the main highway was built. The traffic moved away and the tree was left on a quiet road among the fields. The county lists it among 331 protected trees.\n\nThe first settlers of this part of Fenglin named their hamlet after this tree: Jiadongjiao, the foot of the bishop wood. Pinghe Road, where it stands, was once a light railway for sugar cane. Under Japanese rule cane workers put an incense burner in a hollow among the roots and prayed there for a safe day. The hollow has since been buried by raised ground, and the shrine moved next to the trunk. The tree is 5.7 metres round, 20 metres high and thought to be the oldest in the township, at about 300 years.",
+  "oldest_tree_id": "fgl_001",
+  "faq": [
+    {
+      "q": "Where is it?",
+      "a": "Beside 31 Pinghe Road in Nanping, Fenglin."
+    },
+    {
+      "q": "How old is it?",
+      "a": "About 300 years, by the estimate used since the 1990s. It is thought to be the oldest tree in the township."
+    }
+  ],
+  "hero_tree_id": "fgl_001",
+  "trees": [
+    {
+      "id": "fgl_001",
+      "name": "The Bishop Wood of Fenglin",
+      "species": "Bishop Wood (Bischofia javanica)",
+      "age_estimate": "roughly 300 years",
+      "age_min": 300,
+      "age_max": 300,
+      "girth_cm": 570,
+      "height_m": 20,
+      "location": {
+        "address": "Beside 31 Pinghe Road, Nanping, Fenglin Township, Hualien County, Taiwan",
+        "latitude": 23.770012,
+        "longitude": 121.452845,
+        "neighbourhood": "Nanping"
+      },
+      "story": "The first settlers of this part of Fenglin named their hamlet after this tree: Jiadongjiao, the foot of the bishop wood. Pinghe Road, where it stands, was once a light railway for sugar cane. Under Japanese rule cane workers put an incense burner in a hollow among the roots and prayed there for a safe day. The hollow has since been buried by raised ground, and the shrine moved next to the trunk. The tree is 5.7 metres round, 20 metres high and thought to be the oldest in the township, at about 300 years.",
+      "how_to_recognise": "You can recognise it by the stout trunk splitting into several upright limbs, standing on gravel with a small red shrine against it.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/鳳林茄苳神木",
+        "https://today.line.me/tw/v3/article/aGyoDMW"
+      ],
+      "access": "Free. Beside Pinghe Road, open to the road.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%E9%B3%B3%E6%9E%97%E8%8C%84%E8%8B%B3%E7%A5%9E%E6%9C%A8.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%B3%B3%E6%9E%97%E8%8C%84%E8%8B%B3%E7%A5%9E%E6%9C%A8.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 11
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Measurements from 2005 (Wikipedia). 300 years: Hakka TV and Wikipedia. Photograph November 2025.",
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -185,6 +185,54 @@
         "label": "January, when the lowland heat finally lets it turn gold"
       },
       "how_to_recognise": "You can recognise it by the dawn redwood planted next to it outside the Geology Science Building, and by turning gold in January rather than in autumn."
+    },
+    {
+      "id": "tpe_005",
+      "name": "The Garlic Pear of Wenzhou Park",
+      "species": "Sacred Garlic Pear (Crateva religiosa)",
+      "age_estimate": "roughly 40 years",
+      "age_min": 36,
+      "age_max": 46,
+      "girth_cm": 297,
+      "location": {
+        "address": "30, Lane 283, Section 3, Roosevelt Road, Da'an District, Taipei, Taiwan",
+        "latitude": 25.01895,
+        "longitude": 121.53177,
+        "neighbourhood": "Gongguan, Da'an"
+      },
+      "story": "Two men from the power company planted this tree in the 1980s believing it was a bodhi, the tree the Buddha sat under, to bring luck to their work. For years nobody noticed anything wrong. Then it flowered, a rare sight in Taiwan, and turned out to be a garlic pear. The two were master and apprentice. The master died in a road accident before he could see it bloom, and the apprentice kept coming back to look after it. Each April the crown disappears for a week or two under white flowers that fade to yellow, and the lane fills with people looking up.",
+      "how_to_recognise": "You can recognise it in April by a crown covered in white and yellow flowers with long threads. It stands behind the power company's fence, across from Wenzhou Park.",
+      "verified_sources": [
+        "https://data.gov.tw/dataset/121274",
+        "https://udn.com/news/story/120910/9453057",
+        "https://health.tvbs.com.tw/life/346350"
+      ],
+      "official_register": {
+        "name": "Taipei City register of protected trees",
+        "url": "https://data.gov.tw/dataset/121274"
+      },
+      "access": "Free to see from the lane, over the power company's fence. Gongguan metro station is nearby.",
+      "best_time": {
+        "months": [
+          4
+        ],
+        "kind": "flowers",
+        "label": "April, when white and yellow flowers cover the crown for a week or two"
+      },
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/20260411_%E5%8A%A0%E7%BE%85%E6%9E%97%E9%AD%9A%E6%9C%A8_%E5%8F%B0%E5%8C%97%E5%B8%82%E6%BA%AB%E5%B7%9E%E8%A1%97-2.jpg",
+        "license": "CC0",
+        "attribution": "JSLin99, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:20260411_%E5%8A%A0%E7%BE%85%E6%9E%97%E9%AD%9A%E6%9C%A8_%E5%8F%B0%E5%8C%97%E5%B8%82%E6%BA%AB%E5%B7%9E%E8%A1%97-2.jpg",
+        "status": "approved",
+        "width": 1536,
+        "height": 2048,
+        "taken_month": 4
+      },
+      "location_precision": "confirmed",
+      "pin_source": "OpenStreetMap tree node, 14 metres from the GPS position of a photograph of its sign, and the register's address.",
+      "verify_notes": "Register number 705: girth 2.97 m. Planting story: United Daily News. Photograph April 2026.",
+      "curation_status": "flagged"
     }
   ]
 }

@@ -1,0 +1,719 @@
+[
+  {
+    "id": "tcg_001",
+    "slug": "taichung",
+    "name": "The Zemin Camphor of Houli",
+    "species": "Camphor Tree (Cinnamomum camphora)",
+    "age_estimate": "at least 500 years",
+    "age_min": 500,
+    "age_max": 1000,
+    "girth_cm": 1787,
+    "height_m": 17.4,
+    "location": {
+      "address": "Yuntou Road, Yuemei, Houli District, Taichung, Taiwan",
+      "latitude": 24.318245,
+      "longitude": 120.69846,
+      "neighbourhood": "Houli"
+    },
+    "story": "The temple under this camphor lends out money. People came with an identity card, threw divination blocks for permission and took home 200 dollars from the earth god to start a business with. The tree measures 17.87 metres round on the city's own sign and is counted as the second-largest camphor in Taiwan. It once stood on a mound in a pool. Silt filled the pool and buried the lower trunk, so one tree now rises as if it were two. Nobody knows its age, though a diseased stem that had to be cut off showed at least 500 rings. A businessman said the tree came to him in a dream four times, as an old man with a stick, to say it was dying. Tree doctors from Taiwan and Japan then nursed it back.",
+    "how_to_recognise": "You can recognise it by two huge camphor stems that seem to grow from the ground side by side, behind the Yuemei earth god temple. The city's green sign on the trunk reads number 1505002.",
+    "access": "Free. Beside the Yuemei earth god temple on Yuntou Road, about ten minutes on foot from the Yuemei sugar factory.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/澤民樹",
+      "https://news.ltn.com.tw/news/other/paper/55320",
+      "https://news.ltn.com.tw/news/local/paper/818946"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Girth and height from the Taichung City Protected Tree sign (1505002, July 2016), read from a photograph. 500 rings: Wikipedia, citing the disease specialists. Local claim of 1,000 years. Temple loans reported by Liberty Times.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%BE%9E%E6%9D%B1%E5%81%B4%E6%9C%9B%E6%BE%A4%E6%B0%91%E6%A8%B9.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 12
+    }
+  },
+  {
+    "id": "tcg_002",
+    "slug": "taichung",
+    "name": "The Sun and Moon Trees of Houli",
+    "species": "Camphor Tree (Cinnamomum camphora) and Indian Laurel Fig (Ficus microcarpa)",
+    "age_estimate": "over 1,000 years by local tradition",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 597,
+    "height_m": 30,
+    "location": {
+      "address": "Lane 158, Chenggong Road, Houli District, Taichung, Taiwan",
+      "latitude": 24.313478,
+      "longitude": 120.721224,
+      "neighbourhood": "Houli"
+    },
+    "story": "A camphor and a banyan have grown into each other here, and the village treats them as a married couple. The camphor is the Tree Grandfather, 5.97 metres round, and the banyan is the Tree Grandmother, about 4 metres. A county record from 2003 gives him more than 1,000 years, a figure nobody has tested, and her about 200. Five thick aerial roots hold the banyan up, helped by two iron props. Residents say the pair works as a matchmaker.",
+    "how_to_recognise": "You can recognise it by two kinds of leaf in one crown, camphor and banyan, spreading over the roof of the small Houli earth god temple.",
+    "access": "Free. Beside the Houli earth god temple on Lane 158 of Chenggong Road.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/日月神木"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "One written source, which cites a 2003 county document for the measurements and ages. Photograph December 2018.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E6%97%A5%E6%9C%88%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%88%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 12
+    }
+  },
+  {
+    "id": "tcg_003",
+    "slug": "taichung",
+    "name": "The Five Blessings Tree of Shigang",
+    "species": "Camphor Tree (Cinnamomum camphora)",
+    "age_estimate": "roughly 350 to 800 years",
+    "age_min": 350,
+    "age_max": 800,
+    "girth_cm": null,
+    "height_m": 20,
+    "location": {
+      "address": "Wanxian Street, Longxing, Shigang District, Taichung, Taiwan",
+      "latitude": 24.263858,
+      "longitude": 120.786468,
+      "neighbourhood": "Shigang"
+    },
+    "story": "Five kinds of tree used to grow here as one, with a great camphor in the middle and a banyan, an acacia, a nanmu and a hackberry wrapped around it. That earned it the name Wufu Linmen, five blessings at the door. Typhoons have since killed the hackberry and the first nanmu, and a new nanmu was planted in its place. The camphor survived the Japanese camphor trade because local people pleaded for it, and it was kept as seed tree number 36. Later a rescue team broke up 12 tonnes of concrete that had been poured over its roots. Its age is given as anything from 350 to 800 years.",
+    "how_to_recognise": "You can recognise it by the wide, low camphor crown on metal props, with other trees growing through it, in the middle of a paved square ringed by a hedge.",
+    "access": "Free. An open square on Wanxian Street in Longxing, in the hills of Shigang.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/五福臨門神木",
+      "https://news.ltn.com.tw/news/life/breakingnews/1538645",
+      "https://www.chinatimes.com/realtimenews/20170724004085-260405"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Height and 350 years: a 2016 report cited by Wikipedia. 800 years: Liberty Times. Photograph October 2026, crown green. The 5.88 m sign on site (2010002) belongs to the banyan, not the camphor, so no girth is given.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E7%9F%B3%E5%B2%A1%E4%BA%94%E7%A6%8F%E8%87%A8%E9%96%80%E7%A5%9E%E6%9C%A8.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E5%B2%A1%E4%BA%94%E7%A6%8F%E8%87%A8%E9%96%80%E7%A5%9E%E6%9C%A8.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 10
+    }
+  },
+  {
+    "id": "tcg_004",
+    "slug": "taichung",
+    "name": "The Mango of Meizi",
+    "species": "Mango (Mangifera indica)",
+    "age_estimate": "over a century, 400 years by local account",
+    "age_min": 100,
+    "age_max": 400,
+    "girth_cm": 1217,
+    "height_m": 16.2,
+    "location": {
+      "address": "Beside Chengfu Temple, Meizi, Shigang District, Taichung, Taiwan",
+      "latitude": 24.275423,
+      "longitude": 120.80453,
+      "neighbourhood": "Shigang"
+    },
+    "story": "This mango tree is 12.17 metres round, measured by the city, and from a distance it looks like three trees standing together. Children have always climbed it, and older residents say hardly anyone who fell out was hurt, because the earth god in the temple below looks after them. The village planned to sell the fruit to rebuild that temple after the 1999 earthquake and told the children to stay off. Accidents followed, people took it as a message, and the mangoes went back to the children. It is said to crop twice a year, first on the north side and then on the south.",
+    "how_to_recognise": "You can recognise it by its size: one mango that looks like three, 12.17 metres round, beside the red-roofed Chengfu Temple. The city's sign on the trunk reads number 2006002.",
+    "access": "Free. Two or three minutes on foot from the Dongfeng Bicycle Green Way, signposted at about the 5.7 km mark in the direction of Dongshi.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/梅子社區百年芒果樹",
+      "https://www.taiwancnews.com/archives/515939"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Girth and height from the Taichung City Protected Tree sign (2006002, July 2016), read from a photograph. 400 years: a local newspaper. Photograph December 2024.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%A2%85%E5%AD%90%E7%A4%BE%E5%8D%80%E7%99%BE%E5%B9%B4%E8%8A%92%E6%9E%9C%E6%A8%B9.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E5%AD%90%E7%A4%BE%E5%8D%80%E7%99%BE%E5%B9%B4%E8%8A%92%E6%9E%9C%E6%A8%B9.jpg",
+      "status": "approved",
+      "width": 5712,
+      "height": 4284,
+      "taken_month": 12
+    }
+  },
+  {
+    "id": "tnn_001",
+    "slug": "tainan",
+    "name": "The Banyan Forest of Shierdian",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "age_estimate": "roughly 175 to 205 years",
+    "age_min": 175,
+    "age_max": 205,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "Lane 54, Section 4, Gongxue Road, Annan District, Tainan, Taiwan",
+      "latitude": 23.069979,
+      "longitude": 120.178325,
+      "neighbourhood": "Annan"
+    },
+    "story": "What looks like a small wood is one banyan. Villagers planted a single sapling here between 1821 and 1850, hoping it would hold back the floods of the Zengwen River. Its aerial roots reached the sand, thickened into trunks and kept walking outwards, and by one count the tree now covers about 3,000 ping, close to a hectare. When the roots reached a neighbour's field, he burned incense and gave up the ground. One night somebody hacked at it with a blade 236 times. The temple asked its god what to do, and the answer was that the culprit should come and apologise.",
+    "how_to_recognise": "You can recognise it by the hundreds of pillar roots around the Wusheng Temple. The founding trunk carries a white board with red characters, 開基王松.",
+    "access": "Free. A walk-through park around the Wusheng Temple, with paths from four sides.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/十二佃神榕",
+      "https://travel.yam.com/article/122568",
+      "https://news.ltn.com.tw/news/local/paper/737737"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "age_basis": "source",
+    "verify_notes": "Planting in the Daoguang reign (1821 to 1850): Wikipedia and Yam Travel. The pin is on the park, at the founding trunk. 3,000 ping: Yam Travel; Wikipedia quotes over 2,000 ping in 1977.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E5%8D%81%E4%BA%8C%E4%BD%83%E7%A5%9E%E6%A6%95%E5%85%AC%E5%9C%92%E5%BA%AD%E5%9C%92.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%81%E4%BA%8C%E4%BD%83%E7%A5%9E%E6%A6%95%E5%85%AC%E5%9C%92%E5%BA%AD%E5%9C%92.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 1
+    }
+  },
+  {
+    "id": "tnn_002",
+    "slug": "tainan",
+    "name": "The Banyan of National Cheng Kung University",
+    "species": "Indian Laurel Fig (Ficus microcarpa)",
+    "age_estimate": "over 100 years",
+    "age_min": 103,
+    "age_max": 110,
+    "girth_cm": 719,
+    "height_m": null,
+    "location": {
+      "address": "Banyan Garden, Kuang-Fu Campus, National Cheng Kung University, Tainan, Taiwan",
+      "latitude": 23.000189,
+      "longitude": 120.216138,
+      "neighbourhood": "East District"
+    },
+    "story": "You may have seen this tree before, as a logo. The Cathay group, one of the island's big insurers, modelled its green tree on it. Crown Prince Hirohito of Japan planted it on 21 April 1923, when this lawn belonged to an infantry regiment. Taiwanese recruits stationed here in 1943 remembered being made to run laps around it. The ground became a university campus in 1966. The trunk is 7.19 metres round and carries the whole dome with few of the pillar roots banyans usually lean on, so in the winter of 2024 climbers and cranes took more than two metres off the top to lighten it.",
+    "how_to_recognise": "You can recognise it by the single great dome, wider than it is high, alone inside a round fence on the lawn. A flat memorial stone lies in the grass in front.",
+    "access": "Free. The Banyan Garden is an open lawn on the Kuang-Fu Campus, a short walk from Tainan railway station.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/國泰大榕",
+      "https://news.ltn.com.tw/news/Tainan/breakingnews/4917740"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "age_basis": "source",
+    "verify_notes": "Planting date and time from Wikipedia; Liberty Times (January 2025) confirms the planting by the later Showa emperor and the pruning of December 2024.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E5%9C%8B%E6%B3%B0%E5%A4%A7%E6%A6%95%E6%A8%B9.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E6%B3%B0%E5%A4%A7%E6%A6%95%E6%A8%B9.jpg",
+      "status": "approved",
+      "width": 5506,
+      "height": 4132,
+      "taken_month": 8
+    }
+  },
+  {
+    "id": "cha_001",
+    "slug": "changhua",
+    "name": "The Bishop Wood King of Changhua",
+    "species": "Bishop Wood (Bischofia javanica)",
+    "age_estimate": "not documented",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 900,
+    "height_m": 12.4,
+    "location": {
+      "address": "292, Section 2, Jiadong Road, Changhua City, Changhua County, Taiwan",
+      "latitude": 24.103796,
+      "longitude": 120.548136,
+      "neighbourhood": "Jiadong"
+    },
+    "story": "The great Dajia Mazu procession, which carries a sea goddess across western Taiwan on foot, passes this tree every year. It is a bishop wood 9 metres round, about as far as seven or eight people can reach, and the neighbourhood, the road and the temple beside it are all named after its kind. Parents bring children here to become the tree's godchildren. Stories about its age run in every direction. A low wall keeps incense away from the trunk since a fire, thought to have started that way, burned some of its branches.",
+    "how_to_recognise": "You can recognise it by the broad dark crown on the street corner against the red wall of its own temple, with a low wall around the trunk.",
+    "access": "Free. On the corner beside the temple on Jiadong Road.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/彰化市茄苳王公"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "One written source, citing a 2009 report for 9 m round and 12.43 m high. Photograph December 2017.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%BD%B0%E5%8C%96%E5%B8%82%E8%8C%84%E8%8B%B3%E7%8E%8B%E5%85%AC.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%BD%B0%E5%8C%96%E5%B8%82%E8%8C%84%E8%8B%B3%E7%8E%8B%E5%85%AC.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 12
+    }
+  },
+  {
+    "id": "ggu_001",
+    "slug": "gongguan",
+    "name": "The Couple Trees of Hegang",
+    "species": "Camphor Tree (Cinnamomum camphora) and Bishop Wood (Bischofia javanica)",
+    "age_estimate": "roughly 500 and 800 years",
+    "age_min": 500,
+    "age_max": 800,
+    "girth_cm": 750,
+    "height_m": 13,
+    "location": {
+      "address": "Shipu, Hegang, Gongguan Township, Miaoli County, Taiwan",
+      "latitude": 24.526906,
+      "longitude": 120.828344,
+      "neighbourhood": "Hegang"
+    },
+    "story": "Two old trees have leaned on each other here for so long that their feet have joined. One is a camphor put at about 800 years, the other a bishop wood put at about 500, and Hegang calls them a married couple. Typhoon Xangsane snapped the camphor's main trunk before dawn on 1 November 2000. The wreckage blocked the road and missed both the temple and the house next to it. The two are lower than they were, 10 and 13 metres when last reported, and still grow through each other's branches. In 2020 the county treated the bishop wood for an attack of thrips.",
+    "how_to_recognise": "You can recognise it by two trunks joined at the base, camphor and bishop wood, with branches crossing, beside the little Shipu earth god temple.",
+    "access": "Free. A small paved park around the temple in Hegang village.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/鶴岡千年鶼鰈老樹",
+      "https://news.ltn.com.tw/news/society/paper/201890",
+      "https://www.chinatimes.com/realtimenews/20200812007198-260421"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Girth of 7.5 m is the bishop wood's, reported in 1992. Protected tree number 13 of Miaoli County (China Times 2020). Ages are press estimates.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E9%B6%BC%E9%B0%88%E8%80%81%E6%A8%B9%E4%B8%80%E6%99%AF1.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%B6%BC%E9%B0%88%E8%80%81%E6%A8%B9%E4%B8%80%E6%99%AF1.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 11
+    }
+  },
+  {
+    "id": "jij_001",
+    "slug": "jiji",
+    "name": "The Camphor of Jiji",
+    "species": "Camphor Tree (Cinnamomum camphora)",
+    "age_estimate": "roughly 700 years",
+    "age_min": 600,
+    "age_max": 800,
+    "girth_cm": 550,
+    "height_m": 30,
+    "location": {
+      "address": "Beside Dazhongye Temple, Heping, Jiji Township, Nantou County, Taiwan",
+      "latitude": 23.828775,
+      "longitude": 120.780079,
+      "neighbourhood": "Jiji"
+    },
+    "story": "Older people in Jiji say the dead of a battle lie under this camphor. Rebels led by Tai Chao-chuen attacked the town again in 1863, many were killed, and the tree's feast day is still kept on the date of the fight, the 23rd of the eighth lunar month. It is about 30 metres high and 5.5 metres round, on the lawn beside the temple of the unnamed dead. Plants growing on it once nearly finished it off. Three years later, with a tree doctor's help, the town threw it a party, with incense from the elders and fertiliser from the schoolchildren.",
+    "how_to_recognise": "You can recognise it by one very wide camphor on the lawn beside the red arched roof of Dazhongye Temple, with a tiled post propping a heavy low limb.",
+    "access": "Free. On the open lawn beside Dazhongye Temple in Jiji.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/集集大樟樹",
+      "https://news.ltn.com.tw/news/local/paper/1155471"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Girth about 5.5 m, height about 30 m and 'over 700 years' from Liberty Times; Wikipedia has 5.3 m. The age has not been tested. Photograph June 2020.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E9%9B%86%E9%9B%86%E5%A4%A7%E6%A8%9F%E6%A8%B9.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%86%E9%9B%86%E5%A4%A7%E6%A8%9F%E6%A8%B9.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 6
+    }
+  },
+  {
+    "id": "cto_001",
+    "slug": "caotun",
+    "name": "The Pingding Camphor",
+    "species": "Camphor Tree (Cinnamomum camphora)",
+    "age_estimate": "roughly 500 to 600 years",
+    "age_min": 500,
+    "age_max": 600,
+    "girth_cm": null,
+    "height_m": 32,
+    "location": {
+      "address": "Pingding, Caotun Township, Nantou County, Taiwan",
+      "latitude": 23.963694,
+      "longitude": 120.729219,
+      "neighbourhood": "Pingding"
+    },
+    "story": "When Taiwan went mad for illegal lottery numbers in the 1980s, gamblers travelled to this camphor to photograph snakes winding round the trunk and read winning digits in them. The trunk survived something worse before that. The Japanese administration meant to boil it down for camphor, and the head of the neighbourhood got up a petition that saved it. Foresters put the tree at more than 500 years, though people around Caotun call it a thousand. At the end of 2024 a tree doctor found a strangler fig growing on it for the second time and had it marked for removal.",
+    "how_to_recognise": "You can recognise it by one huge, many-limbed camphor on the slope at Pingding, protected by its own lightning rod.",
+    "access": "Free. On public forest land at Pingding, in the hills east of Caotun. Local people walk up from the town in about 50 minutes.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/坪頂七股神木",
+      "https://news.ltn.com.tw/news/life/breakingnews/4905163"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "500 years or more: Liberty Times, December 2024, quoting the forestry agency's visit. Height 32 m from a 1994 report. The same report's '8 m diameter' is not credible and is left out.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E5%9D%AA%E9%A0%82%E4%B8%83%E8%82%A1%E7%A5%9E%E6%9C%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%9D%AA%E9%A0%82%E4%B8%83%E8%82%A1%E7%A5%9E%E6%9C%A8.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 4
+    }
+  },
+  {
+    "id": "nto_001",
+    "slug": "nantou",
+    "name": "The Mother and Daughter Trees",
+    "species": "Camphor Tree (Cinnamomum camphora)",
+    "age_estimate": "roughly 250 to 300 years",
+    "age_min": 250,
+    "age_max": 300,
+    "girth_cm": 710,
+    "height_m": 25,
+    "location": {
+      "address": "County Road 139, Fengshan, Nantou City, Nantou County, Taiwan",
+      "latitude": 23.946178,
+      "longitude": 120.635797,
+      "neighbourhood": "Fengshan"
+    },
+    "story": "For generations people here saw a mother camphor with her daughter pressed against her side, and wondered why the daughter never grew up. In 2019 tree doctors came to treat the pair for rot and termites and found they are not related. The small one is an elaeocarpus, a different species altogether. The mother is 7.1 metres round and about 25 metres high, a survivor from the time this hill was called the camphor huts. Loggers cut the rest for camphor oil and are said to have left this one for fear of offending a god.",
+    "how_to_recognise": "You can recognise it by one towering camphor with a much smaller tree of another kind held against its trunk, beside the road and a small shrine.",
+    "access": "Free to see from the roadside. The ground under the tree belongs to a local family.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/老樟母女樹",
+      "https://news.ltn.com.tw/news/Nantou/breakingnews/2841354"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "7.1 m round and 250 years from the sign quoted by Wikipedia; Liberty Times (July 2019) gives over 300 years. Protected tree number 6 of Nantou County. Photograph February 2020.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E8%80%81%E6%A8%9F%E6%AF%8D%E5%A5%B3%E6%A8%B91.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E8%80%81%E6%A8%9F%E6%AF%8D%E5%A5%B3%E6%A8%B91.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 2
+    }
+  },
+  {
+    "id": "gkg_001",
+    "slug": "gukeng",
+    "name": "The Bishop Wood of Xinzhuang",
+    "species": "Bishop Wood (Bischofia javanica)",
+    "age_estimate": "roughly 450 to 500 years",
+    "age_min": 450,
+    "age_max": 500,
+    "girth_cm": 530,
+    "height_m": 14,
+    "location": {
+      "address": "Xinzhuang, Gukeng Township, Yunlin County, Taiwan",
+      "latitude": 23.689659,
+      "longitude": 120.589296,
+      "neighbourhood": "Xinzhuang"
+    },
+    "story": "This bishop wood has its own museum. The village of Xinzhuang first made a picture book about the tree, then built a small story house and a wishing pavilion next to it, with a tiger painted on the front as guard. Tree gods, unlike most gods, do not get a tiger of their own. The trunk was measured at 5.3 metres round in 1990, when the tree was put at 450 years. In 2008 Yunlin County made it number one on its list of protected trees.",
+    "how_to_recognise": "You can recognise it by the low, very wide crown that comes down almost to the roof of a small red-brick building, beside the story house and wishing pavilion.",
+    "access": "Free. In the open beside the stream in Xinzhuang village.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/新庄茄苳公",
+      "https://news.ltn.com.tw/news/local/paper/864688"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Measurements from 1990 (Wikipedia). 500 years: Liberty Times. Photograph February 2019.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E6%96%B0%E5%BA%84%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BA%84%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 2
+    }
+  },
+  {
+    "id": "gkg_002",
+    "slug": "gukeng",
+    "name": "The Bishop Wood of Zhanghu",
+    "species": "Bishop Wood (Bischofia javanica)",
+    "age_estimate": "roughly 500 to 1,000 years",
+    "age_min": 500,
+    "age_max": 1000,
+    "girth_cm": null,
+    "height_m": 25,
+    "location": {
+      "address": "Shiqiao, Zhanghu, Gukeng Township, Yunlin County, Taiwan",
+      "latitude": 23.608022,
+      "longitude": 120.642632,
+      "neighbourhood": "Zhanghu"
+    },
+    "story": "Zhanghu means camphor lake, and hardly any old camphors are left there. The tree that outlived them is a bishop wood. Most of the village has been given to it as godchildren, a custom meant to make a child easier to raise, and people bring offerings at New Year, the Dragon Boat Festival and Mid-Autumn. In 2002 hundreds of villagers walked up to watch the electricity company cut away the strangler figs that were smothering it. Residents say it is over 1,000 years old. The forestry agency kept to 500 or more.",
+    "how_to_recognise": "You can recognise it by the tall, many-domed crown standing over a few low houses just below County Road 149A.",
+    "access": "Free to see from the lane off County Road 149A. It stands among houses, so keep to the lane.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/樟湖神木",
+      "https://news.ltn.com.tw/news/local/paper/364704"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Height 25 m and 500 years or more: forestry agency 2011, cited by Wikipedia. Over 1,000: a resident in Liberty Times. Photograph December 2025.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E6%A8%9F%E6%B9%96%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%A8%9F%E6%B9%96%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+      "status": "approved",
+      "width": 5712,
+      "height": 4284,
+      "taken_month": 12
+    }
+  },
+  {
+    "id": "fgl_001",
+    "slug": "fenglin",
+    "name": "The Bishop Wood of Fenglin",
+    "species": "Bishop Wood (Bischofia javanica)",
+    "age_estimate": "roughly 300 years",
+    "age_min": 300,
+    "age_max": 300,
+    "girth_cm": 570,
+    "height_m": 20,
+    "location": {
+      "address": "Beside 31 Pinghe Road, Nanping, Fenglin Township, Hualien County, Taiwan",
+      "latitude": 23.770012,
+      "longitude": 121.452845,
+      "neighbourhood": "Nanping"
+    },
+    "story": "The first settlers of this part of Fenglin named their hamlet after this tree: Jiadongjiao, the foot of the bishop wood. Pinghe Road, where it stands, was once a light railway for sugar cane. Under Japanese rule cane workers put an incense burner in a hollow among the roots and prayed there for a safe day. The hollow has since been buried by raised ground, and the shrine moved next to the trunk. The tree is 5.7 metres round, 20 metres high and thought to be the oldest in the township, at about 300 years.",
+    "how_to_recognise": "You can recognise it by the stout trunk splitting into several upright limbs, standing on gravel with a small red shrine against it.",
+    "access": "Free. Beside Pinghe Road, open to the road.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/鳳林茄苳神木",
+      "https://today.line.me/tw/v3/article/aGyoDMW"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "Measurements from 2005 (Wikipedia). 300 years: Hakka TV and Wikipedia. Photograph November 2025.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%E9%B3%B3%E6%9E%97%E8%8C%84%E8%8B%B3%E7%A5%9E%E6%9C%A8.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%B3%B3%E6%9E%97%E8%8C%84%E8%8B%B3%E7%A5%9E%E6%9C%A8.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 11
+    }
+  },
+  {
+    "id": "lgg_001",
+    "slug": "ligang",
+    "name": "The Bishop Wood King of Ligang",
+    "species": "Bishop Wood (Bischofia javanica)",
+    "age_estimate": "roughly 520 to 560 years",
+    "age_min": 520,
+    "age_max": 560,
+    "girth_cm": 570,
+    "height_m": 16,
+    "location": {
+      "address": "67-1 Jiadong Road, Jiadong, Ligang Township, Pingtung County, Taiwan",
+      "latitude": 22.776705,
+      "longitude": 120.522164,
+      "neighbourhood": "Jiadong"
+    },
+    "story": "An election was once fought over this tree. One candidate for mayor of Ligang wanted to straighten the highway and move the bishop wood out of the way. The other promised to leave it where it was, and won. It stands beside Provincial Highway 22 with a temple under its branches, 5.7 metres round. More than a hundred others of its kind used to grow around the village until the Japanese administration felled them and spared this one. Every year around Mid-Autumn hundreds of its godchildren come back to pay their respects.",
+    "how_to_recognise": "You can recognise it by the wide dark crown right beside Highway 22, with the small Bao'an Temple built in underneath it.",
+    "access": "Free. Beside Provincial Highway 22, next to Bao'an Temple.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/里港茄苳尊王",
+      "https://web.archive.org/web/20191211113633/http://news.e2.com.tw/big5/2008-9/8542310.htm"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "verify_notes": "5.7 m round, 15 to 16 m high and 530 years when listed in 1995 (Wikipedia); 520 years in a 2008 local report. Photograph December 2019.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E9%87%8C%E6%B8%AF%E8%8C%84%E8%8B%B3%E5%B0%8A%E7%8E%8B.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E9%87%8C%E6%B8%AF%E8%8C%84%E8%8B%B3%E5%B0%8A%E7%8E%8B.jpg",
+      "status": "approved",
+      "width": 4032,
+      "height": 3024,
+      "taken_month": 12
+    }
+  },
+  {
+    "id": "tyn_001",
+    "slug": "taoyuan",
+    "name": "The Camphor of Yangmei",
+    "species": "Camphor Tree (Cinnamomum camphora)",
+    "age_estimate": "roughly 750 years by local account",
+    "age_min": null,
+    "age_max": null,
+    "girth_cm": 730,
+    "height_m": 13.6,
+    "location": {
+      "address": "5 Xiaoyangmei, Yongning, Yangmei District, Taoyuan, Taiwan",
+      "latitude": 24.884887,
+      "longitude": 121.149162,
+      "neighbourhood": "Yangmei"
+    },
+    "story": "The end of a war saved this camphor. Workmen had already moved the earth god's shrine out from under it, ready to fell it for the camphor the Japanese army wanted, when Japan surrendered. Most of the camphors between here and Miaoli had gone that way. The city's register has it at 7.3 metres round and 13.6 metres high. Local people say it is 750 years old. A mayor once came to tie a red sash around the trunk.",
+    "how_to_recognise": "You can recognise it by the huge trunk that divides low down into limbs as thick as trees, usually tied with a red sash, beside a tiny earth god shrine.",
+    "access": "Free. A short path from the road near the Huangwu bus stop on Taoyuan route 71 leads past an old family courtyard to the tree.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/26129",
+      "https://zh.wikipedia.org/wiki/永寧里樟樹伯公",
+      "https://news.ltn.com.tw/news/local/paper/755791"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+    "official_register": {
+      "name": "Taoyuan City register of protected trees",
+      "url": "https://data.gov.tw/dataset/26129"
+    },
+    "verify_notes": "Register entry Yangmei 032: girth 7.302 m, height 13.576 m, updated December 2026. The age is a local claim.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%E6%A5%8A%E6%A2%85%E6%A8%9F%E6%A8%B9%E4%BC%AF%E5%85%AC%E9%81%A0%E6%99%AF2.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Outlookxp, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%A5%8A%E6%A2%85%E6%A8%9F%E6%A8%B9%E4%BC%AF%E5%85%AC%E9%81%A0%E6%99%AF2.jpg",
+      "status": "approved",
+      "width": 3264,
+      "height": 2448,
+      "taken_month": 10
+    }
+  },
+  {
+    "id": "tyn_002",
+    "slug": "taoyuan",
+    "name": "Giant No. 5 of Lalashan",
+    "species": "Taiwan Red Cypress (Chamaecyparis formosensis)",
+    "age_estimate": "848 years",
+    "age_min": 800,
+    "age_max": 900,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "Lalashan National Forest Recreation Area, Fuxing District, Taoyuan, Taiwan",
+      "latitude": 24.70859,
+      "longitude": 121.43937,
+      "neighbourhood": "Lalashan, Fuxing"
+    },
+    "story": "For decades visitors were told this red cypress was 2,800 years old. Then researchers took a core from it and brought it down to 848. The same work reshuffled the whole grove of 24 numbered giants on Lalashan, found by a university professor in 1973. No. 3 turned out to be at least six trees fused together and only 326 years old, and the real elder is No. 24, at 1,495. Even with 2,000 years taken off, No. 5 was already a tree before Marco Polo was born.",
+    "how_to_recognise": "You can recognise it by its number: the giants along the trail are signed, and this one is No. 5.",
+    "access": "Paid entry. On the giant tree trail in Lalashan National Forest Recreation Area.",
+    "verified_sources": [
+      "https://news.pts.org.tw/article/631949",
+      "https://www.taiwan.net.tw/m1.aspx?sNo=0001107&id=R147"
+    ],
+    "location_precision": "approximate",
+    "pin_source": "OpenStreetMap tree node 'giant no. 5' (24.70859, 121.43937), not checked against a second position.",
+    "paid_entry": true,
+    "age_basis": "source",
+    "verify_notes": "848 years by core sampling and the figures for No. 3 and No. 24: Public Television Service, quoting the forestry agency. The tourism bureau's page still prints 2,800."
+  },
+  {
+    "id": "phu_001",
+    "slug": "baisha",
+    "name": "The Great Banyan of Tongliang",
+    "species": "Weeping Fig (Ficus benjamina)",
+    "age_estimate": "roughly 350 years",
+    "age_min": 350,
+    "age_max": 353,
+    "girth_cm": null,
+    "height_m": null,
+    "location": {
+      "address": "In front of Bao'an Temple, Tongliang, Baisha Township, Penghu County, Taiwan",
+      "latitude": 23.6566647,
+      "longitude": 119.5571338,
+      "neighbourhood": "Tongliang"
+    },
+    "story": "The story goes that a merchant ship from Xiamen went down off this village in 1673 and one fig sapling washed ashore. A villager named Lin planted it. On an island where the winter wind keeps most trees small, it grew sideways, sending down close to a hundred aerial roots that became trunks of their own. Today it roofs the whole square in front of Bao'an Temple, more than 2,000 square metres of shade held up on concrete beams. The first trunk has died. It still stands, wrapped in red cloth beside a stone that tells the story, and the rest of the tree carries on without it.",
+    "how_to_recognise": "You can recognise it by the roof of branches over the entire temple square. The original trunk is on the right as you face the temple, tied with red cloth.",
+    "access": "Free. The square in front of Bao'an Temple, with tables and benches in the shade. Penghu buses from Magong stop at Tongliang Banyan.",
+    "verified_sources": [
+      "https://zh.wikipedia.org/wiki/通梁古榕",
+      "https://www.taiwan.net.tw/m1.aspx?sNo=0001125&id=11470",
+      "https://supertaste.tvbs.com.tw/special/329192"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "Coordinate on Wikidata for the tree, in front of Bao'an Temple.",
+    "verify_notes": "1673 planting by tradition: Wikipedia, tourism bureau (over 300 years) and TVBS, which also reports the first trunk dead. Photograph September 2026.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tongliang_Great_Banyan_20260923.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "S8321414, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:Tongliang_Great_Banyan_20260923.jpg",
+      "status": "approved",
+      "width": 4000,
+      "height": 3000,
+      "taken_month": 9
+    }
+  },
+  {
+    "id": "tpe_005",
+    "slug": "taipei",
+    "name": "The Garlic Pear of Wenzhou Park",
+    "species": "Sacred Garlic Pear (Crateva religiosa)",
+    "age_estimate": "roughly 40 years",
+    "age_min": 36,
+    "age_max": 46,
+    "girth_cm": 297,
+    "height_m": null,
+    "location": {
+      "address": "30, Lane 283, Section 3, Roosevelt Road, Da'an District, Taipei, Taiwan",
+      "latitude": 25.01895,
+      "longitude": 121.53177,
+      "neighbourhood": "Gongguan, Da'an"
+    },
+    "story": "Two men from the power company planted this tree in the 1980s believing it was a bodhi, the tree the Buddha sat under, to bring luck to their work. For years nobody noticed anything wrong. Then it flowered, a rare sight in Taiwan, and turned out to be a garlic pear. The two were master and apprentice. The master died in a road accident before he could see it bloom, and the apprentice kept coming back to look after it. Each April the crown disappears for a week or two under white flowers that fade to yellow, and the lane fills with people looking up.",
+    "how_to_recognise": "You can recognise it in April by a crown covered in white and yellow flowers with long threads. It stands behind the power company's fence, across from Wenzhou Park.",
+    "access": "Free to see from the lane, over the power company's fence. Gongguan metro station is nearby.",
+    "verified_sources": [
+      "https://data.gov.tw/dataset/121274",
+      "https://udn.com/news/story/120910/9453057",
+      "https://health.tvbs.com.tw/life/346350"
+    ],
+    "location_precision": "confirmed",
+    "pin_source": "OpenStreetMap tree node, 14 metres from the GPS position of a photograph of its sign, and the register's address.",
+    "official_register": {
+      "name": "Taipei City register of protected trees",
+      "url": "https://data.gov.tw/dataset/121274"
+    },
+    "best_time": {
+      "months": [
+        4
+      ],
+      "kind": "flowers",
+      "label": "April, when white and yellow flowers cover the crown for a week or two"
+    },
+    "verify_notes": "Register number 705: girth 2.97 m. Planting story: United Daily News. Photograph April 2026.",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/20260411_%E5%8A%A0%E7%BE%85%E6%9E%97%E9%AD%9A%E6%9C%A8_%E5%8F%B0%E5%8C%97%E5%B8%82%E6%BA%AB%E5%B7%9E%E8%A1%97-2.jpg",
+      "license": "CC0",
+      "attribution": "JSLin99, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:20260411_%E5%8A%A0%E7%BE%85%E6%9E%97%E9%AD%9A%E6%9C%A8_%E5%8F%B0%E5%8C%97%E5%B8%82%E6%BA%AB%E5%B7%9E%E8%A1%97-2.jpg",
+      "status": "approved",
+      "width": 1536,
+      "height": 2048,
+      "taken_month": 4
+    }
+  }
+]

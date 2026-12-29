@@ -11195,6 +11195,17 @@
 "ja": "リーダー・ロック・ガーデンのコロラドトウヒ",
 "ko": "리더 록 가든의 콜로라도가문비나무"
 },
+"cha_001": {
+"en": "The Bishop Wood King of Changhua",
+"nl": "De bischofiakoning van Changhua",
+"de": "Der Bischofiakönig von Changhua",
+"fr": "Le roi bischofia de Changhua",
+"es": "El rey bischofia de Changhua",
+"it": "Il re bischofia di Changhua",
+"pt": "O rei bischofia de Changhua",
+"ja": "彰化のアカギの王",
+"ko": "장화의 비숍우드 왕"
+},
 "chc_001": {
 "en": "The Alpine Ash of the Botanic Gardens",
 "nl": "De alpeneucalyptus van de Botanische Tuin",
@@ -14153,6 +14164,17 @@
 "pt": "O tung gigante de Cat Tien",
 "ja": "カッティエンの巨大なテトラメレス",
 "ko": "깟띠엔의 거대한 테트라멜레스"
+},
+"cto_001": {
+"en": "The Pingding Camphor",
+"nl": "De kamferboom van Pingding",
+"de": "Der Kampferbaum von Pingding",
+"fr": "Le camphrier de Pingding",
+"es": "El alcanforero de Pingding",
+"it": "Il canforo di Pingding",
+"pt": "A canforeira de Pingding",
+"ja": "坪頂のクスノキ",
+"ko": "핑딩의 녹나무"
 },
 "cun_001": {
 "en": "The Hanging-Root Fig of Supermanzana 32",
@@ -17784,6 +17806,17 @@
 "ja": "シャトー・ヴューのボダイジュ",
 "ko": "샤토비외 피나무"
 },
+"fgl_001": {
+"en": "The Bishop Wood of Fenglin",
+"nl": "De bischofia van Fenglin",
+"de": "Die Bischofia von Fenglin",
+"fr": "Le bischofia de Fenglin",
+"es": "La bischofia de Fenglin",
+"it": "La bischofia di Fenglin",
+"pt": "A bischofia de Fenglin",
+"ja": "鳳林のアカギ",
+"ko": "펑린의 비숍우드"
+},
 "fjk_001": {
 "en": "Shoji no Osugi",
 "nl": "Shoji no Osugi",
@@ -20281,6 +20314,17 @@
 "ja": "グレスフォードのイチイ",
 "ko": "그레스퍼드 주목"
 },
+"ggu_001": {
+"en": "The Couple Trees of Hegang",
+"nl": "De echtpaarbomen van Hegang",
+"de": "Die Ehepaarbäume von Hegang",
+"fr": "Les arbres mariés de Hegang",
+"es": "Los árboles esposos de Hegang",
+"it": "Gli alberi sposi di Hegang",
+"pt": "As árvores casadas de Hegang",
+"ja": "鶴岡の夫婦木",
+"ko": "허강의 부부나무"
+},
 "ghn_001": {
 "en": "The Ash of Dwarsgracht",
 "nl": "De es van Dwarsgracht",
@@ -20456,6 +20500,28 @@
 "pt": "O carvalho de Asbjørnsen",
 "ja": "アスビョルンセンのオーク",
 "ko": "아스비에른센 참나무"
+},
+"gkg_001": {
+"en": "The Bishop Wood of Xinzhuang",
+"nl": "De bischofia van Xinzhuang",
+"de": "Die Bischofia von Xinzhuang",
+"fr": "Le bischofia de Xinzhuang",
+"es": "La bischofia de Xinzhuang",
+"it": "La bischofia di Xinzhuang",
+"pt": "A bischofia de Xinzhuang",
+"ja": "新庄のアカギ",
+"ko": "신좡의 비숍우드"
+},
+"gkg_002": {
+"en": "The Bishop Wood of Zhanghu",
+"nl": "De bischofia van Zhanghu",
+"de": "Die Bischofia von Zhanghu",
+"fr": "Le bischofia de Zhanghu",
+"es": "La bischofia de Zhanghu",
+"it": "La bischofia di Zhanghu",
+"pt": "A bischofia de Zhanghu",
+"ja": "樟湖のアカギ",
+"ko": "장후의 비숍우드"
 },
 "gla_001": {
 "en": "The Darnley Sycamore",
@@ -26848,6 +26914,17 @@
 "ja": "聖ヤコブ教会のそばのブナ",
 "ko": "성 야고보 성당 옆 너도밤나무"
 },
+"jij_001": {
+"en": "The Camphor of Jiji",
+"nl": "De kamferboom van Jiji",
+"de": "Der Kampferbaum von Jiji",
+"fr": "Le camphrier de Jiji",
+"es": "El alcanforero de Jiji",
+"it": "Il canforo di Jiji",
+"pt": "A canforeira de Jiji",
+"ja": "集集の大クスノキ",
+"ko": "지지의 녹나무"
+},
 "jju_001": {
 "en": "The 600-Year-Old Ginkgo of Jeonju Hanok Village",
 "nl": "De 600 jaar oude ginkgo van het hanokdorp van Jeonju",
@@ -30235,6 +30312,17 @@
 "pt": "O zimbro de Jardine",
 "ja": "ジャーディン・ジュニパー",
 "ko": "자딘 향나무"
+},
+"lgg_001": {
+"en": "The Bishop Wood King of Ligang",
+"nl": "De bischofiakoning van Ligang",
+"de": "Der Bischofiakönig von Ligang",
+"fr": "Le roi bischofia de Ligang",
+"es": "El rey bischofia de Ligang",
+"it": "Il re bischofia di Ligang",
+"pt": "O rei bischofia de Ligang",
+"ja": "里港のアカギの王",
+"ko": "리강의 비숍우드 왕"
 },
 "lgr_001": {
 "en": "The Lough Gur Oak",
@@ -39870,6 +39958,17 @@
 "ja": "ウォラトン公園のアーチのオーク",
 "ko": "울러턴 공원 아치 참나무"
 },
+"nto_001": {
+"en": "The Mother and Daughter Trees",
+"nl": "De moeder-en-dochterbomen",
+"de": "Die Mutter-und-Tochter-Bäume",
+"fr": "Les arbres mère et fille",
+"es": "Los árboles madre e hija",
+"it": "Gli alberi madre e figlia",
+"pt": "As árvores mãe e filha",
+"ja": "母娘の木",
+"ko": "어머니와 딸 나무"
+},
 "ntt_001": {
 "en": "The Yew of Mt Sentsu (Sentsuzan no Ichii)",
 "nl": "De taxus van de berg Sentsu (Sentsuzan no Ichii)",
@@ -44599,6 +44698,17 @@
 "pt": "O plátano bifurcado de 101 Cheswold",
 "ja": "チェスウォルド101番地の二股のアメリカスズカケノキ",
 "ko": "체스월드 101번지의 두 갈래 양버즘나무"
+},
+"phu_001": {
+"en": "The Great Banyan of Tongliang",
+"nl": "De grote banyan van Tongliang",
+"de": "Der große Banyan von Tongliang",
+"fr": "Le grand banian de Tongliang",
+"es": "El gran baniano de Tongliang",
+"it": "Il grande baniano di Tongliang",
+"pt": "A grande figueira de Tongliang",
+"ja": "通梁の大榕樹",
+"ko": "퉁량의 큰 반얀나무"
 },
 "pin_001": {
 "en": "Pine Island, Derryclare Lough",
@@ -54730,6 +54840,50 @@
 "ja": "ランドロ谷の背の高いカラマツ",
 "ko": "란드로 계곡의 키 큰 잎갈나무"
 },
+"tcg_001": {
+"en": "The Zemin Camphor of Houli",
+"nl": "De Zemin-kamferboom van Houli",
+"de": "Der Zemin-Kampferbaum von Houli",
+"fr": "Le camphrier Zemin de Houli",
+"es": "El alcanforero Zemin de Houli",
+"it": "Il canforo Zemin di Houli",
+"pt": "A canforeira Zemin de Houli",
+"ja": "后里の沢民樹",
+"ko": "허우리의 쩌민 녹나무"
+},
+"tcg_002": {
+"en": "The Sun and Moon Trees of Houli",
+"nl": "De zon- en maanbomen van Houli",
+"de": "Die Sonne-und-Mond-Bäume von Houli",
+"fr": "Les arbres du Soleil et de la Lune de Houli",
+"es": "Los árboles del Sol y la Luna de Houli",
+"it": "Gli alberi del Sole e della Luna di Houli",
+"pt": "As árvores do Sol e da Lua de Houli",
+"ja": "后里の日月神木",
+"ko": "허우리의 해와 달 나무"
+},
+"tcg_003": {
+"en": "The Five Blessings Tree of Shigang",
+"nl": "De boom van de vijf zegeningen in Shigang",
+"de": "Der Baum der fünf Segnungen in Shigang",
+"fr": "L'arbre des Cinq Bénédictions de Shigang",
+"es": "El árbol de las Cinco Bendiciones de Shigang",
+"it": "L'albero delle Cinque Benedizioni di Shigang",
+"pt": "A árvore das Cinco Bênçãos de Shigang",
+"ja": "石岡の五福臨門神木",
+"ko": "스강의 오복 나무"
+},
+"tcg_004": {
+"en": "The Mango of Meizi",
+"nl": "De mangoboom van Meizi",
+"de": "Der Mangobaum von Meizi",
+"fr": "Le manguier de Meizi",
+"es": "El mango de Meizi",
+"it": "Il mango di Meizi",
+"pt": "A mangueira de Meizi",
+"ja": "梅子のマンゴーの木",
+"ko": "메이쯔의 망고나무"
+},
 "tco_001": {
 "en": "The Silver Lime of Santa Maria",
 "nl": "De zilverlinde van Santa Maria",
@@ -55852,6 +56006,28 @@
 "ja": "エーレンスレーヤーのブナ",
 "ko": "외렌슐레게르의 너도밤나무"
 },
+"tnn_001": {
+"en": "The Banyan Forest of Shierdian",
+"nl": "Het banyanbos van Shierdian",
+"de": "Der Banyanwald von Shierdian",
+"fr": "La forêt de banian de Shierdian",
+"es": "El bosque de baniano de Shierdian",
+"it": "La foresta di baniano di Shierdian",
+"pt": "A floresta de figueira-de-bengala de Shierdian",
+"ja": "十二佃のガジュマルの森",
+"ko": "스얼뎬의 반얀나무 숲"
+},
+"tnn_002": {
+"en": "The Banyan of National Cheng Kung University",
+"nl": "De banyan van de National Cheng Kung University",
+"de": "Der Banyan der National Cheng Kung University",
+"fr": "Le banian de l'université nationale Cheng Kung",
+"es": "El baniano de la Universidad Nacional Cheng Kung",
+"it": "Il baniano dell'Università nazionale Cheng Kung",
+"pt": "A figueira da Universidade Nacional Cheng Kung",
+"ja": "国立成功大学のガジュマル",
+"ko": "국립성공대학의 반얀나무"
+},
 "tnw_001": {
 "en": "The Tomnafinnoge Oak",
 "nl": "De eik van Tomnafinnoge",
@@ -56433,6 +56609,17 @@
 "pt": "O ginkgo do edifício de geologia",
 "ja": "地質学館のイチョウ",
 "ko": "지질학관 은행나무"
+},
+"tpe_005": {
+"en": "The Garlic Pear of Wenzhou Park",
+"nl": "De crateva van het Wenzhoupark",
+"de": "Die Crateva am Wenzhou-Park",
+"fr": "Le crateva du parc Wenzhou",
+"es": "El crateva del parque Wenzhou",
+"it": "Il crateva del parco Wenzhou",
+"pt": "O crateva do parque Wenzhou",
+"ja": "温州公園のギョボク",
+"ko": "원저우 공원의 크라테바"
 },
 "trc_001": {
 "en": "Quercia Vallonea di Tricase",
@@ -57478,6 +57665,28 @@
 "pt": "O carvalho emblemático de Rio Frio",
 "ja": "リオ・フリオの目印のオーク",
 "ko": "리오 프리오 이정표 참나무"
+},
+"tyn_001": {
+"en": "The Camphor of Yangmei",
+"nl": "De kamferboom van Yangmei",
+"de": "Der Kampferbaum von Yangmei",
+"fr": "Le camphrier de Yangmei",
+"es": "El alcanforero de Yangmei",
+"it": "Il canforo di Yangmei",
+"pt": "A canforeira de Yangmei",
+"ja": "楊梅のクスノキ",
+"ko": "양메이의 녹나무"
+},
+"tyn_002": {
+"en": "Giant No. 5 of Lalashan",
+"nl": "Reus nr. 5 van Lalashan",
+"de": "Riese Nr. 5 von Lalashan",
+"fr": "Le géant n° 5 de Lalashan",
+"es": "El gigante n.º 5 de Lalashan",
+"it": "Il gigante n. 5 di Lalashan",
+"pt": "O gigante n.º 5 de Lalashan",
+"ja": "拉拉山の5号巨木",
+"ko": "라라산 5호 거목"
 },
 "uda_001": {
 "en": "Matabei-zakura",

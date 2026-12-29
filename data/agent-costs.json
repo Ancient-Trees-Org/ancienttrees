@@ -17673,6 +17673,14 @@
       "tokens": 81000,
       "trees": 1,
       "note": "One verify pass on 14 gaps. phl_007 got the cemetery's own Notable Trees page as register record; a list page for phl_020 was refused. 26 gaps recorded as dead ends, about half never researched."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write+photo",
+      "target": "taiwan",
+      "tokens": 260000,
+      "trees": 19,
+      "note": "One session, no agents; tokens estimated by the session. Wikidata trees with a point, geotagged Commons photographs, and the open Taipei and Taoyuan registers did most of the work. 18 of 19 with a photograph."
     }
   ]
 }

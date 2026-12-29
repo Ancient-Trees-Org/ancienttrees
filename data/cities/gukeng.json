@@ -1,0 +1,97 @@
+{
+  "city": "Gukeng",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "Gukeng keeps two of the oldest bishop woods in Yunlin. The one in Xinzhuang has its own story house, and the one higher up in Zhanghu has most of the village for godchildren. Xinzhuang's is number one on the county's list of protected trees. Zhanghu's is said by the people who live around it to be over a thousand years old.",
+  "meta_description": "Gukeng's two ancient bishop woods: Xinzhuang's tree with its own story house, and the giant of Zhanghu in the hills.",
+  "question_meta": "Gukeng's remarkable trees are two bishop woods, one in Xinzhuang and one in Zhanghu, both thought to be around 500 years old or more.",
+  "question_answer": "The trees to see in Gukeng are two bishop woods. The one in Xinzhuang is 5.3 metres round and put at 450 to 500 years. The one in Zhanghu, in the hills, is about 25 metres high and at least as old. Both are free to see.",
+  "question_context": "The township library spent two years visiting 77 old trees and writing down what older residents knew about them. The bishop wood came up more often than any other kind.\n\nThis bishop wood has its own museum. The village of Xinzhuang first made a picture book about the tree, then built a small story house and a wishing pavilion next to it, with a tiger painted on the front as guard. Tree gods, unlike most gods, do not get a tiger of their own. The trunk was measured at 5.3 metres round in 1990, when the tree was put at 450 years. In 2008 Yunlin County made it number one on its list of protected trees.\n\nZhanghu means camphor lake, and hardly any old camphors are left there. The tree that outlived them is a bishop wood. Most of the village has been given to it as godchildren, a custom meant to make a child easier to raise, and people bring offerings at New Year, the Dragon Boat Festival and Mid-Autumn.",
+  "oldest_tree_id": "gkg_002",
+  "faq": [
+    {
+      "q": "Which one is older?",
+      "a": "Zhanghu, by local account. Residents say over 1,000 years, and the forestry agency said 500 or more."
+    },
+    {
+      "q": "What is the story house?",
+      "a": "A small building beside the Xinzhuang tree about its history, built by the village together with a wishing pavilion."
+    }
+  ],
+  "hero_tree_id": "gkg_001",
+  "trees": [
+    {
+      "id": "gkg_001",
+      "name": "The Bishop Wood of Xinzhuang",
+      "species": "Bishop Wood (Bischofia javanica)",
+      "age_estimate": "roughly 450 to 500 years",
+      "age_min": 450,
+      "age_max": 500,
+      "girth_cm": 530,
+      "height_m": 14,
+      "location": {
+        "address": "Xinzhuang, Gukeng Township, Yunlin County, Taiwan",
+        "latitude": 23.689659,
+        "longitude": 120.589296,
+        "neighbourhood": "Xinzhuang"
+      },
+      "story": "This bishop wood has its own museum. The village of Xinzhuang first made a picture book about the tree, then built a small story house and a wishing pavilion next to it, with a tiger painted on the front as guard. Tree gods, unlike most gods, do not get a tiger of their own. The trunk was measured at 5.3 metres round in 1990, when the tree was put at 450 years. In 2008 Yunlin County made it number one on its list of protected trees.",
+      "how_to_recognise": "You can recognise it by the low, very wide crown that comes down almost to the roof of a small red-brick building, beside the story house and wishing pavilion.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/新庄茄苳公",
+        "https://news.ltn.com.tw/news/local/paper/864688"
+      ],
+      "access": "Free. In the open beside the stream in Xinzhuang village.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E6%96%B0%E5%BA%84%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%BA%84%E8%8C%84%E8%8B%B3%E5%85%AC%E4%B8%80%E6%99%AF1.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 2
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Measurements from 1990 (Wikipedia). 500 years: Liberty Times. Photograph February 2019.",
+      "curation_status": "flagged"
+    },
+    {
+      "id": "gkg_002",
+      "name": "The Bishop Wood of Zhanghu",
+      "species": "Bishop Wood (Bischofia javanica)",
+      "age_estimate": "roughly 500 to 1,000 years",
+      "age_min": 500,
+      "age_max": 1000,
+      "height_m": 25,
+      "location": {
+        "address": "Shiqiao, Zhanghu, Gukeng Township, Yunlin County, Taiwan",
+        "latitude": 23.608022,
+        "longitude": 120.642632,
+        "neighbourhood": "Zhanghu"
+      },
+      "story": "Zhanghu means camphor lake, and hardly any old camphors are left there. The tree that outlived them is a bishop wood. Most of the village has been given to it as godchildren, a custom meant to make a child easier to raise, and people bring offerings at New Year, the Dragon Boat Festival and Mid-Autumn. In 2002 hundreds of villagers walked up to watch the electricity company cut away the strangler figs that were smothering it. Residents say it is over 1,000 years old. The forestry agency kept to 500 or more.",
+      "how_to_recognise": "You can recognise it by the tall, many-domed crown standing over a few low houses just below County Road 149A.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/樟湖神木",
+        "https://news.ltn.com.tw/news/local/paper/364704"
+      ],
+      "access": "Free to see from the lane off County Road 149A. It stands among houses, so keep to the lane.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E6%A8%9F%E6%B9%96%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E6%A8%9F%E6%B9%96%E7%A5%9E%E6%9C%A8%E4%B8%80%E6%99%AF.jpg",
+        "status": "approved",
+        "width": 5712,
+        "height": 4284,
+        "taken_month": 12
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "Height 25 m and 500 years or more: forestry agency 2011, cited by Wikipedia. Over 1,000: a resident in Liberty Times. Photograph December 2025.",
+      "curation_status": "flagged"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "city": "Caotun",
+  "country": "Taiwan",
+  "status": "needs_curation",
+  "intro": "Above Caotun, on the slopes of Pingding, stands a camphor of more than 500 years. A petition saved it from being boiled down for camphor, and in the 1980s gamblers came to read lottery numbers in the snakes on its trunk. The forestry agency still sends a tree doctor to look at it. At the end of 2024 he found a strangler fig on the trunk and had it marked for removal.",
+  "meta_description": "The Pingding Camphor above Caotun, Nantou: more than 500 years old and saved from the camphor trade by a petition.",
+  "question_meta": "The remarkable tree of Caotun is the Pingding Camphor, more than 500 years old, in the hills east of the town.",
+  "question_answer": "The tree to see near Caotun is the Pingding Camphor, more than 500 years old and about 32 metres high. It stands on public forest land in the hills east of the town and is free to visit.",
+  "question_context": "Neighbours have looked after this tree in turns. Whoever held a wooden tablet from the local Mazu temple lit incense and swept under it for ten days, then passed the tablet on. It is about 32 metres high. The forestry agency owns the ground and the township rents it, so there is no gate and no ticket.\n\nWhen Taiwan went mad for illegal lottery numbers in the 1980s, gamblers travelled to this camphor to photograph snakes winding round the trunk and read winning digits in them. The trunk survived something worse before that. The Japanese administration meant to boil it down for camphor, and the head of the neighbourhood got up a petition that saved it. Foresters put the tree at more than 500 years, though people around Caotun call it a thousand. At the end of 2024 a tree doctor found a strangler fig growing on it for the second time and had it marked for removal.",
+  "oldest_tree_id": "cto_001",
+  "faq": [
+    {
+      "q": "How do I get there?",
+      "a": "It stands at Pingding in the hills east of Caotun. Local people walk up from the town in about 50 minutes."
+    },
+    {
+      "q": "How old is it?",
+      "a": "More than 500 years according to the forestry agency's visit in 2024. One estimate says 600."
+    }
+  ],
+  "hero_tree_id": "cto_001",
+  "trees": [
+    {
+      "id": "cto_001",
+      "name": "The Pingding Camphor",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "roughly 500 to 600 years",
+      "age_min": 500,
+      "age_max": 600,
+      "height_m": 32,
+      "location": {
+        "address": "Pingding, Caotun Township, Nantou County, Taiwan",
+        "latitude": 23.963694,
+        "longitude": 120.729219,
+        "neighbourhood": "Pingding"
+      },
+      "story": "When Taiwan went mad for illegal lottery numbers in the 1980s, gamblers travelled to this camphor to photograph snakes winding round the trunk and read winning digits in them. The trunk survived something worse before that. The Japanese administration meant to boil it down for camphor, and the head of the neighbourhood got up a petition that saved it. Foresters put the tree at more than 500 years, though people around Caotun call it a thousand. At the end of 2024 a tree doctor found a strangler fig growing on it for the second time and had it marked for removal.",
+      "how_to_recognise": "You can recognise it by one huge, many-limbed camphor on the slope at Pingding, protected by its own lightning rod.",
+      "verified_sources": [
+        "https://zh.wikipedia.org/wiki/坪頂七股神木",
+        "https://news.ltn.com.tw/news/life/breakingnews/4905163"
+      ],
+      "access": "Free. On public forest land at Pingding, in the hills east of Caotun. Local people walk up from the town in about 50 minutes.",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E5%9D%AA%E9%A0%82%E4%B8%83%E8%82%A1%E7%A5%9E%E6%9C%A8.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Outlookxp, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:%E5%9D%AA%E9%A0%82%E4%B8%83%E8%82%A1%E7%A5%9E%E6%9C%A8.jpg",
+        "status": "approved",
+        "width": 4032,
+        "height": 3024,
+        "taken_month": 4
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Coordinate on Wikidata, matching the GPS positions of the photographs taken at the tree (Wikimedia Commons).",
+      "verify_notes": "500 years or more: Liberty Times, December 2024, quoting the forestry agency's visit. Height 32 m from a 1994 report. The same report's '8 m diameter' is not credible and is left out.",
+      "curation_status": "flagged"
+    }
+  ]
+}
