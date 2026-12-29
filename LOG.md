@@ -4,7 +4,7 @@
 
 - **Nothing changed on the product.** 16 trees in Castile and León and 15 in Portugal are staged on a branch and wait for Hidde to see the list.
 - Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
-- Weakest part: ten of the 31 show only a green crown from the air as a sign of life. Named in data/research/iberia-registers-dec29-notes.md.
+- Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
 
 ## 2026-12-29 reader judge: one app tree held, nothing else waiting
 
