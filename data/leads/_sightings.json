@@ -26674,9 +26674,11 @@
      }
     ]
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: looking up from the gravel path at a bare tree with a dark, furrowed trunk knobbed with burrs and tufts of sprouts, on the bank of the water, a small label post at its foot (too small to read), a white eight-sided tea pavilion behind it, a smooth grey beech on the right, a yellow weeping willow across the water, overcast daylight, colour. One person far off by the pavilion, a speck at card size. Live as bredevoort/bdv_001 under the closed list.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "bredevoort/bdv_001"
   }
  ]
 }
