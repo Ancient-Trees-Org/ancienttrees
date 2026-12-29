@@ -428,7 +428,9 @@
   "p_bbdee5b7a8f38ffa1b4a1176|mmt_001": "2026-12-29T19:35:37.073829+00:00",
   "p_b88d0387be93737c1e25f04f|cam_014": "2026-12-29T19:21:59.63622+00:00",
   "p_bd4b33911efb53e848c36cea|bmh_002": "2026-12-29T20:46:11.967964+00:00",
-  "p_bd4b33911efb53e848c36cea|bmh_001": "2026-12-29T20:46:11.741724+00:00"
+  "p_bd4b33911efb53e848c36cea|bmh_001": "2026-12-29T20:46:11.741724+00:00",
+  "p_81c58c51dd7f98c91361dc6c|lhb_001": "2026-12-29T22:00:33.217348+00:00",
+  "p_146c0df3beab979f077e71bd|bmh_001": "2026-12-29T21:50:42.737+00:00"
  },
  "taken_down": [
   {
@@ -443,6 +445,13 @@
    "tree_id": "pla_001",
    "hidden": true,
    "why": "test data from the Android emulator account that sent a fake camera picture from the emulator's default spot the same day (spam)",
+   "on": "2026-12-29"
+  },
+  {
+   "code": "p_146c0df3beab979f077e71bd",
+   "tree_id": "bmh_001",
+   "hidden": true,
+   "why": "spam: a bare test string with no words, sent in the same minutes as a simulator test photograph and two feedback rows carrying the same string",
    "on": "2026-12-29"
   }
  ],

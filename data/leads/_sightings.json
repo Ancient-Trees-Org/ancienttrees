@@ -27132,9 +27132,11 @@
     "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
     "nearest": []
    },
-   "status": "lead",
-   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
-   "seen": "2026-12-29"
+   "status": "published",
+   "why": "Photograph viewed 2026-12-29: the whole tall hoop pine from across Cameron Road, its trunk rising out of the dark crowns of the trees round its foot into a ragged column of tufted branches against grey cloud, the school's tennis courts and a white building behind, school signs and cars in front, daylight, colour. Matches New Zealand Tree Register BPR/1368 within about 6 m. Live as tauranga/tgr_005 under the closed list; pin on the register's coordinate, approximate.",
+   "seen": "2026-12-29",
+   "judged": "2026-12-29",
+   "published_as": "tauranga/tgr_005"
   }
  ]
 }

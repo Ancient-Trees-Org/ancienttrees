@@ -15299,8 +15299,14 @@
    "date": "2026-12-29"
   },
   "4e05c8c7-b835-45a2-9eae-052f88d89028": {
-   "outcome": "lead",
+   "outcome": "published",
    "date": "2026-12-29"
+  },
+  "e7e61168-99b3-49e5-adc5-803df48522bd": {
+   "outcome": "rejected",
+   "date": "2026-12-29",
+   "tree_id": "bmh_001",
+   "reason": "wrong_subject: a drawn pixel-art placeholder of a green house with a brown roof, not a photograph and no tree; filed about 8,600 km from the yew, like the simulator test sent for the O'Hair Park oak earlier today. An app test. No mail."
   }
  },
  "a7751610-e6bc-4dc1-96f6-63005ef4f2dc": {

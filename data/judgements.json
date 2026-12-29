@@ -1034,6 +1034,56 @@
    "agreed": null
   },
   {
+   "id": "sight:e7e61168-99b3-49e5-adc5-803df48522bd",
+   "seen": "2026-12-29",
+   "kind": "photo of a tree we map",
+   "tree": "The Irish Yew of West Cliff Baptist Church",
+   "city": "Bournemouth",
+   "species": "Irish Yew (Taxus baccata 'Fastigiata')",
+   "photo": "out/sightings/e7e61168-99b3-49e5-adc5-803df48522bd.jpg",
+   "reader_note": "",
+   "reader_girth_cm": null,
+   "match": "app",
+   "distance_m": 8609982,
+   "current_photo": "approved",
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Irish Yew (Taxus baccata 'Fastigiata')"
+   },
+   "verdict": "hold",
+   "reason": "Rejected as wrong_subject: a drawn pixel-art placeholder house, no tree, filed 8,600 km from the yew. An app test like the O'Hair Park one earlier today. No mail.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
+   "id": "lead:4e05c8c7-b835-45a2-9eae-052f88d89028",
+   "seen": "2026-12-29",
+   "kind": "a tree we do not map",
+   "tree": "The Tauranga Boys College Hoop Pine",
+   "city": null,
+   "species": "Hoop Pine",
+   "photo": "p_bbdee5b7a8f38ffa1b4a1176/4E05C8C7-B835-45A2-9EAE-052F88D89028.jpg",
+   "reader_note": "One of several large trees planted at the school in approximately 1890. Listed in Burstall and Sale's Great Trees of New Zealand book, as the tallest of three hoop pines located on the northern boundary of Tauranga Boys College and the tree that was considered to be 'the best in New Zealand' in that 1984 publication. At approximately 34 metres tall it stands out on the corner of Cameron Road and Thirteenth Avenue",
+   "reader_girth_cm": 435,
+   "coords": [
+    null,
+    null
+   ],
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "measure": {
+    "score": null,
+    "note": "nothing measurable about Hoop Pine"
+   },
+   "verdict": "publish",
+   "reason": "Live as tauranga/tgr_005: the whole tall hoop pine from Cameron Road, its tufted column crown above the school's boundary trees. New Zealand Tree Register BPR/1368 within about 6 m of the reader's pin: 34.1 m, 410 cm, planted around 1890, called the best hoop pine in New Zealand by Great Trees of New Zealand. Seen from the street.",
+   "hidde": null,
+   "agreed": null
+  },
+  {
    "id": "sight:51fe7a9a-4d70-4616-b0f8-11fc98344f83",
    "seen": "2026-12-28",
    "kind": "photo of a tree we map",

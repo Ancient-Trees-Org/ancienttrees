@@ -991,6 +991,11 @@
    "status": "needs_hidde",
    "what": "mail reply on mol_001: asks about a girth or age formula and weighs the ambassador role; suggested reply in drafts/reply-reader-3283-2026-12-29.md"
   },
+  "3292": {
+   "date": "2026-12-29",
+   "status": "handled",
+   "what": "a bare test string from the profile screen, part of the same app test; nothing to do"
+  },
   "405": {
    "date": "2026-11-17",
    "status": "handled",
@@ -1112,6 +1117,11 @@
    "date": "2026-12-28",
    "status": "handled",
    "what": "an address typed with no ask; nothing to do"
+  },
+  "plus:46": {
+   "date": "2026-12-29",
+   "status": "handled",
+   "what": "a bare test string with no ask, sent with an app test the same evening; nothing to do"
   },
   "plus:9": {
    "date": "2026-11-27",

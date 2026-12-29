@@ -2,11 +2,11 @@
   "city": "Tauranga",
   "country": "New Zealand",
   "status": "needs_curation",
-  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand, and readers have sent us four of its trees. On Pitau Road in Mount Maunganui stands a pōhutukawa of about 500 years, sacred to the local iwi, its sprawling limbs propped on poles. On Moffats Road in Bethlehem, seen over the gate of a private garden, rises what the New Zealand Tree Register calls the tallest known Monterey cypress in the world. Yatton Park has a tall Queensland kauri and Faulkner Park a bald cypress.",
-  "meta_description": "Four trees in Tauranga from readers: the 500-year-old Pitau Road pōhutukawa, the tallest known Monterey cypress, a Queensland kauri and a bald cypress.",
+  "intro": "Tauranga is a harbour city in the Bay of Plenty, on the North Island of New Zealand, and readers have sent us five of its trees. On Pitau Road in Mount Maunganui stands a pōhutukawa of about 500 years, sacred to the local iwi, its limbs propped on poles. On Moffats Road in Bethlehem rises what the New Zealand Tree Register calls the tallest known Monterey cypress in the world. A hoop pine of about 1890 towers over Cameron Road, Yatton Park has a tall Queensland kauri and Faulkner Park a bald cypress.",
+  "meta_description": "Five reader trees in Tauranga: the 500-year-old Pitau Road pōhutukawa, the tallest known Monterey cypress, an 1890 hoop pine, a kauri and a bald cypress.",
   "question_meta": "The oldest tree we map in Tauranga is the Pitau Road pōhutukawa in Mount Maunganui, estimated at about 500 years old.",
   "question_answer": "The oldest tree we map in Tauranga is the pōhutukawa on Pitau Road in Mount Maunganui, estimated at about 500 years old by the board beside it, which calls it one of the oldest in Aotearoa and the last on the Maunganui sand bar older than European settlement. The Monterey cypress at Bernadene in Bethlehem was planted around 1892 and is the tallest known of its kind in the world at 50.9 metres.",
-  "question_context": "All four trees we map in Tauranga came to us from readers, with photographs. The oldest is the pōhutukawa on Pitau Road in Mount Maunganui, rākau tapu to Ngāi Te Rangi and Ngāti Pukenga. The board at the tree puts it at about 500 years, tells that the ground around it was used for hahunga, preparing the remains of the dead, and that its limbs have been propped on wooden poles since a split in the mid-1990s. The Monterey cypress at Bernadene, on Moffats Road in Bethlehem, was planted around 1892 according to the New Zealand Tree Register, which measured it at 50.9 metres in 2002 and names it the tallest known of its species; the garden is private, so it is seen from the road. The Queensland kauri in Tutarawānanga, Yatton Park, stands right behind the park's blue sign, about 160 years old by its reader's estimate. In Faulkner Park a bald cypress grows in damp ground among tree ferns, about 80 by its reader's estimate, and drops its needles in autumn.",
+  "question_context": "All five trees we map in Tauranga came to us from readers, with photographs. The oldest is the pōhutukawa on Pitau Road in Mount Maunganui, rākau tapu to Ngāi Te Rangi and Ngāti Pukenga. The board at the tree puts it at about 500 years, tells that the ground around it was used for hahunga, preparing the remains of the dead, and that its limbs have been propped on wooden poles since a split in the mid-1990s. The Monterey cypress at Bernadene, on Moffats Road in Bethlehem, was planted around 1892 according to the New Zealand Tree Register, which measured it at 50.9 metres in 2002 and names it the tallest known of its species; the garden is private, so it is seen from the road. The Queensland kauri in Tutarawānanga, Yatton Park, stands right behind the park's blue sign, about 160 years old by its reader's estimate. In Faulkner Park a bald cypress grows in damp ground among tree ferns, about 80 by its reader's estimate, and drops its needles in autumn. On the corner of Cameron Road and 13th Avenue, by Tauranga Boys' College, a hoop pine planted around 1890 stands 34.1 metres tall.",
   "faq": [
     {
       "q": "Where is the Pitau Road pōhutukawa?",
@@ -312,6 +312,84 @@
           "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
           "sighting_id": "fde36f4f-a94d-40b5-bacb-8596bf14f675-extra-3",
           "note": "The same reader's further photograph 3, sent with the tree and put in its gallery on 2026-12-28 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "tgr_005",
+      "name": "The Tauranga Boys' College Hoop Pine",
+      "species": "Hoop Pine (Araucaria cunninghamii)",
+      "age_estimate": "about 136 years, planted around 1890",
+      "age_min": 130,
+      "age_max": 140,
+      "age_basis": "source",
+      "location": {
+        "address": "Corner of Cameron Road and 13th Avenue, Tauranga South, Tauranga",
+        "latitude": -37.70158804388197,
+        "longitude": 176.15660831331184,
+        "neighbourhood": "Tauranga South"
+      },
+      "how_to_recognise": "On the corner of Cameron Road and 13th Avenue: the tallest conifer above the school's boundary trees, a ragged column of dark tufted branches rather than neat tiers.",
+      "access": "In a small reserve on the corner of Cameron Road and 13th Avenue, seen from the street at any hour; the school grounds behind it are not open to visitors.",
+      "story": "Great Trees of New Zealand, by Burstall and Sale, called this the best hoop pine in the country. It is the tallest of three hoop pines on the northern edge of Tauranga Boys' College and was planted around 1890. The New Zealand Tree Register measured it at 34.1 metres high and 4.1 metres round in 2016. Where other hoop pines grow in neat tiers, this one carries its branches in loose tufts all the way up the trunk.",
+      "height_m": 34.1,
+      "girth_cm": 410,
+      "official_register": {
+        "name": "New Zealand Tree Register",
+        "id": "BPR/1368",
+        "url": "https://www.treeregister.nz/tree/view/1368"
+      },
+      "verified_sources": [
+        "https://www.treeregister.nz/tree/view/1368 (New Zealand Tree Register, BPR/1368: Araucaria cunninghamii at Tauranga Boys College, 664 & 666 Cameron Road, Tauranga South; 'in a small reserve on the corner of Cameron Road and 13th Avenue'; number 42 in Burstall and Sale's Great Trees of New Zealand, the tallest of three hoop pines on the college's northern boundary, considered 'the best in New Zealand' in that publication; thought to have been planted around 1890; height 34.10 m by laser, girth 410 cm at 1.4 m, observed M.J. Smillie 18 Apr 2016; tree present: yes; 'appears in fine health'; form disorderly with tufted branching)",
+        "Reader's photographs and note, sent to Ancient Trees 2026-12-29, through the app (4e05c8c7-b835-45a2-9eae-052f88d89028): the hoop pine on the corner of Cameron Road and Thirteenth Avenue"
+      ],
+      "found_by_reader": {
+        "sighting_id": "4e05c8c7-b835-45a2-9eae-052f88d89028",
+        "date": "2026-12-29"
+      },
+      "location_precision": "confirmed",
+      "pin_source": {
+        "kind": "official register",
+        "register": "New Zealand Tree Register BPR/1368",
+        "sighting_id": "4e05c8c7-b835-45a2-9eae-052f88d89028",
+        "date": "2026-12-29",
+        "note": "On the register's coordinate; the reader's own pin from the tree's corner lies about 6 m away, two independent positions that agree."
+      },
+      "curation_status": "flagged",
+      "verify_notes": "2026-12-29 reader judge: sent by the ambassador of Tauranga (4e05c8c7-b835-45a2-9eae-052f88d89028, through the app). Photographs viewed: the whole tall hoop pine from across Cameron Road, its trunk rising out of the dark crowns of the trees round its foot into a ragged column of tufted branches against grey cloud, the school's tennis courts and a white building behind, school signs and cars in front, daylight, colour. A second photograph shows the tree from the far side of the Cameron Road and 13th Avenue crossing, small behind traffic lights. Register entry BPR/1368 read the same day; it matches the reader's figures (about 34 m, planted around 1890, 136 years). The reader gave a girth of 435 cm; the register's 410 cm of 2016 is in girth_cm. The register text says the book is of 1984 and lists it in references as 1985, so the story gives no year. The reader's description follows the register's own wording closely, so it is neither the story nor a note (data/reader-text-notes.json left); the story is ours from the register's facts. Seen from the street: the photograph is taken from Cameron Road.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/tgr_005-tauranga-boys-college-hoop-pine.jpg",
+        "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+        "attribution": null,
+        "status": "approved",
+        "width": 900,
+        "height": 1600,
+        "source": "contributor",
+        "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+        "sighting_id": "4e05c8c7-b835-45a2-9eae-052f88d89028",
+        "note": "Photographed by a reader and sent to Ancient Trees (2026-12-29, through the app); viewed and approved on 2026-12-29: the whole tall hoop pine from across Cameron Road, its trunk rising out of the dark crowns of the trees round its foot into a ragged column of tufted branches against grey cloud, the school's tennis courts and a white building behind, school signs and cars in front, daylight, colour. Not an open licence: ask before reuse elsewhere. No name is printed beside it (2026-09-04).",
+        "taken_month": 12,
+        "taken_month_basis": "the photograph's own date",
+        "people_shown": false,
+        "sign_subject": false,
+        "tree_small": false
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/tgr_005-the-tauranga-boys-college-hoop-pine-4e05c8c7-x1.jpg",
+          "license": "Provided by a reader through the Ancient Trees app, all rights reserved",
+          "attribution": null,
+          "status": "approved",
+          "width": 1200,
+          "height": 1600,
+          "taken_month": 12,
+          "taken_month_basis": "the photograph's own date, kept by the app",
+          "source": "contributor",
+          "contributor_user_id": "p_bbdee5b7a8f38ffa1b4a1176",
+          "sighting_id": "4e05c8c7-b835-45a2-9eae-052f88d89028-extra-1",
+          "note": "The same reader's further photograph 1, sent with the tree and put in its gallery on 2026-12-29 (scripts/reader_extras.py). Not an open licence: ask before reuse elsewhere.",
+          "tree_small": true,
+          "people_shown": false
         }
       ]
     }
