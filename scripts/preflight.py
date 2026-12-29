@@ -1673,6 +1673,28 @@ def check_place_and_country_intros_state_no_count():
     return out
 
 
+def check_best_time_is_an_object():
+    """best_time is {months, label, kind} or absent, never a sentence.
+
+    2026-12-29: sixteen Israeli trees went out with "best_time": "year-round".
+    Preflight passed, and the site build and the smoke test both refused them
+    (content.config.ts, bestTimeSchema), so no deploy could go through."""
+    out = []
+    for path in sorted(glob.glob("data/cities/*.json")):
+        with open(path, encoding="utf-8") as fh:
+            city = json.load(fh)
+        for tree in city.get("trees", []):
+            bt = tree.get("best_time")
+            if "best_time" in tree and not (
+                    isinstance(bt, dict) and isinstance(bt.get("label"), str)
+                    and isinstance(bt.get("months"), list)
+                    and all(type(m) is int and 1 <= m <= 12 for m in bt["months"])):
+                out.append("%s: %s best_time is %r; the site build needs "
+                           "{months, label, kind}, or leave the field out when "
+                           "the tree has no real peak" % (path, tree.get("id"), bt))
+    return out
+
+
 def check_a_tree_can_be_told_apart():
     """Nothing ships with a rough pin, no photograph and no recognition line.
 
@@ -4475,6 +4497,7 @@ def main():
                 + check_species_copy_states_no_count()
                 + check_place_and_country_intros_state_no_count()
                 + check_a_tree_can_be_told_apart()
+                + check_best_time_is_an_object()
                 + check_covered_countries_want_a_photo_or_a_pin()
                 + check_a_new_tree_is_rich_or_a_readers()
                 + check_a_new_tree_has_a_photograph()
