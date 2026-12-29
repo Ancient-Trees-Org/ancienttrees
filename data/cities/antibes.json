@@ -1,0 +1,97 @@
+{
+  "city": "Antibes",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "In the narrow streets of old Antibes there is hardly room for a tree, and two hackberries have taken it all the same. One fills most of the small Place du Revely. The other stands at the end of the covered market, as high as the houses around it. Mediterranean hackberries put up with heat, stone and little water, which is why so many southern towns planted them.",
+  "meta_description": "Two great hackberries in the old town of Antibes: one fills the Place du Revely, the other stands at the end of the covered market.",
+  "question_meta": "Nobody has dated the hackberries of old Antibes. They are 3.08 and 3.18 metres round and as high as the houses.",
+  "question_answer": "The largest old trees we know in the old town of Antibes are two Mediterranean hackberries, 3.08 and 3.18 metres round. We have found no planting date for either of them.",
+  "question_context": "The two trees are only a few minutes apart on foot, so they fit into any walk through the old town. Start at the covered market on the Cours Masséna, which is busiest in the morning, and look for the trunk at the end of the hall. From there it is a short walk through the lanes to the Place du Revely. The hackberry is called micocoulier in French. It has smooth grey bark, leaves with one lopsided corner at the base, and small dark berries in autumn that taste faintly of dates. The berries are mostly stone, and birds take them quickly. The wood is tough and bends well, and it used to be made into forks, whips and oars. In a street the tree has another virtue, since its roots seldom lift the paving. We left out the old cypresses of the Château Salé, which were listed in the same survey as these two. The aerial photograph shows a building site there, and the trees are gone.",
+  "faq": [
+    {
+      "q": "Where are the old hackberries of Antibes?",
+      "a": "One is on the Place du Revely, and the other stands in the street at the end of the covered market on the Cours Masséna."
+    },
+    {
+      "q": "How far apart are the two trees?",
+      "a": "A few minutes on foot, through the lanes of the old town."
+    },
+    {
+      "q": "Can you eat hackberries?",
+      "a": "Yes, though there is little on them. The small dark fruit of autumn is a thin sweet skin around a hard stone."
+    }
+  ],
+  "hero_tree_id": "atb_001",
+  "trees": [
+    {
+      "id": "atb_001",
+      "name": "The Hackberry of the Place du Revely",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "One hackberry fills nearly the whole of this small square in the old town of Antibes. It is 3.08 metres round and 17 metres high, which puts its crown level with the roofs.",
+      "how_to_recognise": "You can recognise it by its smooth grey trunk. It is the only large tree on the Place du Revely.",
+      "access": "Free, on a square in the old town.",
+      "location": {
+        "address": "Antibes, France",
+        "latitude": 43.582165,
+        "longitude": 7.12832,
+        "neighbourhood": "Antibes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 308,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 06-004-08",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "atb_002",
+      "name": "The Hackberry of the Antibes Market",
+      "species": "Mediterranean Hackberry (Celtis australis)",
+      "story": "A hackberry 3.18 metres round stands at the end of the covered market in old Antibes. It is 17 metres high, as high as the houses beside it.",
+      "how_to_recognise": "You can recognise it by its smooth grey trunk, right at the end of the market hall on the Cours Masséna.",
+      "access": "Free, on the street at the end of the covered market.",
+      "location": {
+        "address": "Antibes, France",
+        "latitude": 43.580409,
+        "longitude": 7.127439,
+        "neighbourhood": "Antibes"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 318,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 06-004-09",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}

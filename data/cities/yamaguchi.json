@@ -1,0 +1,62 @@
+{
+  "city": "Yamaguchi",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "In the hills just outside Yamaguchi lies Ryuzo-ji, an old temple with a ginkgo about 45 metres high. The valley is narrow and the ginkgo stands far above the maples around it. In mid to late November the ground below is yellow from edge to edge. The temple asks a small fee to come in. The trunk is about 6.7 metres round.",
+  "meta_description": "In the hills just outside Yamaguchi lies Ryuzo-ji, an old temple with a ginkgo about 45 metres high. The Great Ginkgo of Ryuzo-ji, 6.7 metres round.",
+  "question_meta": "In Yamaguchi it is the Great Ginkgo of Ryuzo-ji, 6.7 metres round. The age given for it is roughly 900 years.",
+  "question_answer": "In Yamaguchi it is the Great Ginkgo of Ryuzo-ji, 6.7 metres round. The age given for it is roughly 900 years.",
+  "question_context": "Temple legend says that En no Gyoja planted it, a hermit of the mountains who lived 1300 years ago. There were probably no ginkgos in Japan yet in his time, and most people put the tree at about 900 years. What you notice first is the height, so stand back near the gate to see the top. Old ginkgos send up new stems from the base, which is why a very old one often looks like several trees standing close together. The leaves turn clear yellow in autumn and then fall almost all at once. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2025 other crowns stand close to it, so look around you when you arrive. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Great Ginkgo of Ryuzo-ji?",
+      "a": "You can recognise it by its height, about 45 metres, for a trunk under seven metres round. It stands in the grounds of Ryuzo-ji. Open temple grounds. Ask the temple whether there is an entry fee."
+    }
+  ],
+  "oldest_tree_id": "ygc_001",
+  "hero_tree_id": "ygc_001",
+  "trees": [
+    {
+      "id": "ygc_001",
+      "name": "The Great Ginkgo of Ryuzo-ji",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "Roughly 900 years",
+      "age_basis": "source",
+      "girth_cm": 670,
+      "height_m": 45.0,
+      "location": {
+        "address": "Ryuzo-ji, Yoshiki, Yamaguchi, Japan",
+        "latitude": 34.16753,
+        "longitude": 131.41206,
+        "neighbourhood": "Yoshiki"
+      },
+      "story": "Temple legend says the mountain hermit En no Gyoja planted it, which would make it 1300 years old, but there were probably no ginkgos in Japan yet. It is more often put at about 900. What you notice is the height: about 45 metres. In autumn the ground under it is yellow from edge to edge.",
+      "how_to_recognise": "You can recognise it by its height, about 45 metres, for a trunk under seven metres round. It stands in the grounds of Ryuzo-ji.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/ryuuzouji-ichou.htm",
+        "https://yamaguchi-tourism.jp/spot/detail_17671.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Open temple grounds. Ask the temple whether there is an entry fee.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "mid to late November, when the ground under it turns yellow"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2025-04-16.",
+      "verify_notes": "Alive: autumn colour page kept up for 2026. Pin stays approximate: other crowns close by on the image of 2025-04-16. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

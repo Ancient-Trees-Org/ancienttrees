@@ -1,0 +1,55 @@
+{
+  "city": "Zentsuji",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Zentsuji is named after the temple where Kobo Daishi was born. Two camphors stand in its grounds, and the larger is by the south gate. The one by the gate is 12.4 metres round and about 29 metres high. The other stands further on, behind the small shrine of Gosha Myojin. The grounds are open and free, and this is temple 75 of the Shikoku pilgrimage.",
+  "meta_description": "Zentsuji is named after the temple where Kobo Daishi was born. The Great Camphor at the South Gate of Zentsu-ji, 12.4 metres round.",
+  "question_meta": "In Zentsuji it is the Great Camphor at the South Gate of Zentsu-ji, 12.4 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_answer": "In Zentsuji it is the Great Camphor at the South Gate of Zentsu-ji, 12.4 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_context": "Kobo Daishi was born here in 774. He founded Shingon, one of the large schools of Buddhism in Japan, and pilgrims walk around Shikoku in his footsteps. The temple says that both camphors were already growing when he was a child. That is a tradition, and nobody has measured their age. Camphor trees like the warm south and west of Japan and keep their leaves in winter. The old leaves fall in spring, when the new ones come out. The leaves smell of camphor when you crush one that has fallen. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, and in an aerial photograph from 2025 it falls on the crown. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Great Camphor at the South Gate of Zentsu-ji?",
+      "a": "You can recognise it by the trunk, 12.4 metres round, close to the south gate. The second great camphor stands further on, behind the Gosha Myojin shrine. Free, open temple grounds. Zentsu-ji is temple 75 of the Shikoku pilgrimage."
+    }
+  ],
+  "oldest_tree_id": "znt_001",
+  "hero_tree_id": "znt_001",
+  "trees": [
+    {
+      "id": "znt_001",
+      "name": "The Great Camphor at the South Gate of Zentsu-ji",
+      "species": "Camphor Tree (Cinnamomum camphora)",
+      "age_estimate": "Over 1000 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 1240,
+      "height_m": 29.0,
+      "location": {
+        "address": "Zentsu-ji, Zentsujicho 3-chome, Zentsuji, Kagawa, Japan",
+        "latitude": 34.22567,
+        "longitude": 133.77644,
+        "neighbourhood": "Zentsujicho"
+      },
+      "story": "Kobo Daishi, the monk who founded Shingon Buddhism, was born here in 774, and the two great camphors of the temple are said to have been growing then. This is the one by the south gate, 12.4 metres round. The other stands behind the small Gosha Myojin shrine in the same grounds.",
+      "how_to_recognise": "You can recognise it by the trunk, 12.4 metres round, close to the south gate. The second great camphor stands further on, behind the Gosha Myojin shrine.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/zentsuji-kusu-A.htm",
+        "https://www.mlit.go.jp/tagengo-db/R1-02551.html",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, open temple grounds. Zentsu-ji is temple 75 of the Shikoku pilgrimage.",
+      "location_precision": "confirmed",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), and it lands on one clear crown on Esri World Imagery, image of 2025-05-14.",
+      "verify_notes": "Alive: crown in leaf or standing on Esri World Imagery of 2025-05-14. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

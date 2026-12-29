@@ -1,0 +1,55 @@
+{
+  "city": "Yufuin",
+  "country": "Japan",
+  "status": "needs_curation",
+  "intro": "Yufuin is a hot spring town below Mount Yufu in Oita. Half an hour on foot from the station, in the woods, is a cedar with a room inside. The room is as big as three tatami mats, and a figure of a god stands in it behind a wooden grille. The cedar is about 11 metres round and 38 metres high, beside the small shrine of Ogosha.",
+  "meta_description": "Yufuin is a hot spring town below Mount Yufu in Oita. The Great Cedar of Ogosha, 10.9 metres round.",
+  "question_meta": "In Yufuin it is the Great Cedar of Ogosha, 10.9 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_answer": "In Yufuin it is the Great Cedar of Ogosha, 10.9 metres round. The age given for it is over 1000 years, by tradition.",
+  "question_context": "The opening is at the back of the trunk, so walk around the tree to find it. From the station it is 25 to 30 minutes on foot. Please stay off the roots. Somebody photographed the tree on 10 May 2025 and it was standing well. It is said to be more than 1000 years old. Sugi is an evergreen, and it is a relative of the American redwoods rather than a true cedar. The bark is reddish and comes off in long strips. The ministry of the environment measures giant trees at 1.3 metres above the ground. When a tree splits lower than that, the stems are added up. The pin was measured at the tree, but in the aerial photograph from 2018 other crowns stand close to it, so look around you when you arrive. The measurements come from the ministry or the sign at the tree, by way of a private survey that has visited giant trees all over Japan.",
+  "faq": [
+    {
+      "q": "How do I find the Great Cedar of Ogosha?",
+      "a": "You can recognise it by the grille over the opening at the back of the trunk. It stands beside the main building of Ogosha Shrine, on the left as you face it. Free, always open. About 25 to 30 minutes on foot from Yufuin Station. Please stay off the roots."
+    }
+  ],
+  "oldest_tree_id": "yfu_001",
+  "hero_tree_id": "yfu_001",
+  "trees": [
+    {
+      "id": "yfu_001",
+      "name": "The Great Cedar of Ogosha",
+      "species": "Japanese Cedar (Cryptomeria japonica)",
+      "age_estimate": "Over 1000 years, by tradition",
+      "age_basis": "source",
+      "girth_cm": 1090,
+      "height_m": 38.0,
+      "location": {
+        "address": "Ogosha Shrine, Kawaminami, Yufuincho, Yufu, Oita, Japan",
+        "latitude": 33.25222,
+        "longitude": 131.35806,
+        "neighbourhood": "Yufuin"
+      },
+      "story": "There is a room inside this cedar, as big as three tatami mats, with a figure of a god behind a wooden grille. The tree is about 11 metres round and stands beside a small shrine in the woods above the hot spring town of Yufuin.",
+      "how_to_recognise": "You can recognise it by the grille over the opening at the back of the trunk. It stands beside the main building of Ogosha Shrine, on the left as you face it.",
+      "verified_sources": [
+        "http://www.hitozato-kyoboku.com/oogosha-sugi.htm",
+        "https://www.inaturalist.org/observations/279919492",
+        "https://pl-moej.gisservice.jp/arcgis/apps/storymaps/stories/7a77e6ab03704a25a7bd40b90e5205c0"
+      ],
+      "access": "Free, always open. About 25 to 30 minutes on foot from Yufuin Station. Please stay off the roots.",
+      "location_precision": "approximate",
+      "pin_source": "Position measured at the tree by the survey Hitozato no Kyoboku (published to the second), image of 2018-04-02.",
+      "verify_notes": "Alive: iNaturalist observation of 10 May 2025 (found through scripts/lifecheck.py). Pin stays approximate: other crowns close by on the image of 2018-04-02. Girth and height from the survey page or the official page, which take them from the ministry or a sign at the tree.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

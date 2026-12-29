@@ -1,6 +1,5 @@
 # LOG
 
-<<<<<<< HEAD
 ## 2026-12-29 session: our first trees in Colombia, 28 of them
 
 - **New in the app: 28 trees in 10 places.** Bogotá 14, Cali 4, Medellín 3, and one each in Palmar, San Marcos, Sonsón, Caracolí, Valledupar, Villa del Rosario and Santa Marta. App first, no web page.
@@ -9,7 +8,15 @@
 - **One photograph**, the walking fig in Cali. Two more have an open licence and were too poor to use: the redwood of Sonsón (against the light) and the Guacarí (heavily filtered).
 - **Least certain**: the Tamarindo Histórico in Villa del Rosario (no recent sign of life beyond newspapers), the Caracolí (pin on the stream it stands by, not on the tree) and which cedar at the Quinta de Bolívar is the one Bolívar is said to have planted. All three are marked for checking.
 - **Left out, kept as leads**: the Palo del Ahorcado, the best story in Bogotá, burnt in February 2026 with no sign of life since April; trees inside ministries, clubs and housing blocks; the 420-year-old ceiba of San Fernando in Cali, whose exact place we could not find.
-=======
+
+## 2026-12-29 session: Provence and the southern Alps, 66 new trees in the app
+
+- **In the app after the next deploy, no web pages.** 66 trees in 20 places, all new on the map: 29 in the Hautes-Alpes (Gap, Guillestre, Briançon, Veynes, Orpierre, Saint-Firmin, La Grave), 18 in the Vaucluse, 12 in the Alpes-de-Haute-Provence, 5 in the Alpes-Maritimes and 2 in the Bouches-du-Rhône. Every kind Hidde's list asked for: planes, oaks, larches, chestnuts, one olive.
+- **Sign of life**: each was looked at on the French aerial photograph, some on a street photograph as well. 31 pins say approximate, mostly in mountain woods where one crown cannot be told from the next. The register itself is from 2003 to 2012.
+- **The register covers half the region.** It has the departments 04, 05 and 84 and little else, so the famous ones on the coast (the olive of Roquebrune, the elm of Gorbio, the ash of Vence, the plane of Lamanon, the pine of Miramas) come from their own sources. Nothing in the Var could be verified.
+- **Two have a photograph** (Roquebrune, Lamanon), both public domain and looked at.
+- **Held back**: the magnolia of 1780 at Brantes (visits by appointment only) and the cedar in the courtyard at Buoux (one has to ask), with 31 others and their reasons in data/leads/_provence-register.json.
+- **Weak spots**: the juniper of Saint-Crépin broke in 2017 and what stands is a hiker's report; whether the black locust still lives in the plane of Cadenet is not checked.
 ## 2026-12-29 reader judge: a carob above Lobres, and first photographs for a Hong Kong banyan and a Rome cork oak
 
 - **New tree and place**: the Carob of Camino del Arco (molvizar/mol_001), a big old carob whose twisted trunk grows against a small whitewashed building above Lobres, Molvízar, on Granada's Costa Tropical. Pinned on the photograph's GPS fix, all three of the reader's photographs on the page, access "seen from the track". No register or article found for it.
@@ -30,7 +37,6 @@
 - **In the app after the next deploy, no web pages**: Christchurch 12 to 22 trees, Lyttelton new with 6, Akaroa 2 to 7, Hong Kong 23 to 29. Hidde saw the list first and said all 27. Among them the oak from Gallipoli, the 52 metre mountain ash of Orton Bradley Park, the rātā that came in a matchbox and the hollow tree of Lai Chi Wo.
 - Four have a photograph. Weakest signs of life: the St Cuthbert's oak (2015) and Reuben's swings (2021), both with a full crown on the aerial image.
 - Left out, with the reason per tree: data/leads/christchurch.json and hong-kong.json.
->>>>>>> origin/main
 
 ## 2026-12-29 session: the reminder about readers' trees under answers that had nothing to do with it
 
@@ -56,6 +62,14 @@
 - Three register trees turned out not to be there: the Pino Macareno fell in 2019, the chestnut of Soito is dead, and the juniper of Calatañazor has an empty field at its point.
 - Weakest part: eleven of the 31 show only a green crown from the air as a sign of life, and the cypress of Silos has no dated sign. Named in data/research/iberia-registers-dec29-notes.md.
 - Spain and Portugal stay closed for new searching; placing these did not need them open.
+
+## 2026-12-29 session: 37 Japanese trees go to the app
+
+- **New in the app: 37 trees in 35 Japanese places**, 34 of the places new, with names in eight languages. Miyagi and Tochigi had no tree at all. Hidde saw the list: "Alle 37 erin". No web pages, app first.
+- 23 pins fall on the crown in an aerial photograph, 14 are approximate. None has a photograph of ours yet.
+- For 7 the proof that the tree still stands is thin, and their pages say so: Seicho-ji, Fuma, Shitabi, Yusuhara, Misaki, Takayama Fudo and Yakusho-ji.
+- 11 finalists fell off, mostly for want of recent proof, and are leads in data/leads/_famous-japan.json.
+- The ministry's database moved to a new site this month and the old reader is dead. scripts/jp_kyoju_layer.py replaces it.
 
 ## 2026-12-29 session with Hidde: the Asian press mails go in the first week of January
 

@@ -12025,6 +12025,12 @@
     500
    ]
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/86/Olivier_de_Roquebrune_Cap-Martin.jpg": {
+   "base": "mtx_001-the-olive-of-roquebrune-cap-martin",
+   "widths": [
+    500
+   ]
+  },
   "https://ancienttrees.app/photos/mrl_001-oak-of-fenners-field.jpg": {
    "base": "mrl_001-oak-of-fenners-field",
    "widths": [
@@ -15698,6 +15704,12 @@
   },
   "https://ancienttrees.app/photos/sgl_001-the-sagole-baobab.jpg": {
    "base": "sgl_001-the-sagole-baobab",
+   "widths": [
+    500
+   ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/ec/Le_Platane_G%C3%A9ant_De_Provence_%C3%A0_Lamanon.JPG": {
+   "base": "sdp_001-the-giant-plane-of-lamanon",
    "widths": [
     500
    ]

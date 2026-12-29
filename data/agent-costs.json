@@ -17987,6 +17987,14 @@
       "tokens": 300000,
       "trees": 33,
       "note": "Trial, one session, no agents, tokens read from the session's own counter. Published 2026-12-29; the last nine and the merge are an estimate on top of 231k. 73 candidates looked at. The join of natural monuments and county girths did the choosing; web searches (12, about 3k each) and place texts cost most."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "provence-alpes-cote-d-azur",
+      "tokens": 400000,
+      "trees": 66,
+      "note": "An estimate by the session, no agents. About 6,000 a tree. Two of 66 with a photograph. The aerial check of about 150 points and the 20 place texts cost most."
     }
   ]
 }

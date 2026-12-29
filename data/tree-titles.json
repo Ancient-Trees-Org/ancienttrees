@@ -637,6 +637,17 @@
 "ja": "ガラガナータ寺院のフィカス",
 "ko": "갈라가나타 사원 고무나무"
 },
+"akg_001": {
+"en": "The Great Ginkgo of Banna-ji",
+"nl": "De grote ginkgo van Banna-ji",
+"de": "Der große Ginkgo von Banna-ji",
+"fr": "Le grand ginkgo du Banna-ji",
+"es": "El gran ginkgo de Banna-ji",
+"it": "Il grande ginkgo di Banna-ji",
+"pt": "O grande ginkgo de Banna-ji",
+"ko": "반나지의 큰 은행나무",
+"ja": "鑁阿寺の大銀杏"
+},
 "akl_001": {
 "en": "Old Albert",
 "nl": "Old Albert",
@@ -3057,6 +3068,28 @@
 "ja": "三嶋大社のキンモクセイ",
 "ko": "미시마타이샤 금목서"
 },
+"atb_001": {
+"en": "The Hackberry of the Place du Revely",
+"nl": "De netelboom van de Place du Revely",
+"de": "Der Zürgelbaum auf der Place du Revely",
+"fr": "Le micocoulier de la place du Revely",
+"es": "El almez de la Place du Revely",
+"it": "Il bagolaro di Place du Revely",
+"pt": "O lódão da Place du Revely",
+"ja": "ルヴリー広場のエノキ",
+"ko": "르블리 광장의 팽나무"
+},
+"atb_002": {
+"en": "The Hackberry of the Antibes Market",
+"nl": "De netelboom van de markt van Antibes",
+"de": "Der Zürgelbaum am Markt von Antibes",
+"fr": "Le micocoulier du marché d'Antibes",
+"es": "El almez del mercado de Antibes",
+"it": "Il bagolaro del mercato di Antibes",
+"pt": "O lódão do mercado de Antibes",
+"ja": "アンティーブの市場のエノキ",
+"ko": "앙티브 시장의 팽나무"
+},
 "atg_001": {
 "en": "The Son of the Tree That Owns Itself",
 "nl": "De zoon van de boom die zichzelf bezit",
@@ -3562,6 +3595,28 @@
 "pt": "O abeto-branco de Avondale",
 "ja": "アヴォンデールのヨーロッパモミ",
 "ko": "애번데일 유럽전나무"
+},
+"avg_001": {
+"en": "The Roundabout Cedar of Montfavet",
+"nl": "De rotondeceder van Montfavet",
+"de": "Die Zeder im Kreisverkehr von Montfavet",
+"fr": "Le cèdre du rond-point de Montfavet",
+"es": "El cedro de la rotonda de Montfavet",
+"it": "Il cedro della rotonda di Montfavet",
+"pt": "O cedro da rotunda de Montfavet",
+"ja": "モンファヴェのロータリーのシダー",
+"ko": "몽파베 로터리의 시더"
+},
+"avg_002": {
+"en": "The White Poplar of the Barthelasse",
+"nl": "De witte abeel van de Barthelasse",
+"de": "Die Silberpappel auf der Barthelasse",
+"fr": "Le peuplier blanc de la Barthelasse",
+"es": "El álamo blanco de la Barthelasse",
+"it": "Il pioppo bianco della Barthelasse",
+"pt": "O choupo-branco da Barthelasse",
+"ja": "バルトラス島のウラジロハコヤナギ",
+"ko": "바르틀라스섬의 은백양"
 },
 "avl_001": {
 "en": "Treasured White Oak, Center for Spiritual Living",
@@ -4825,6 +4880,28 @@
 "pt": "O carvalho-branco de Bryn Coed",
 "ja": "ブリン・コイドのホワイトオーク",
 "ko": "브린 코이드 미국흰참나무"
+},
+"bcx_001": {
+"en": "The Sycamores of Briançon",
+"nl": "De esdoorns van Briançon",
+"de": "Die Bergahorne von Briançon",
+"fr": "Les érables sycomores de Briançon",
+"es": "Los arces de Briançon",
+"it": "Gli aceri di Briançon",
+"pt": "Os bordos de Briançon",
+"ja": "ブリアンソンのカエデ",
+"ko": "브리앙송의 단풍나무들"
+},
+"bcx_002": {
+"en": "The Wolf Larch of Chambran",
+"nl": "De wolvenlariks van Chambran",
+"de": "Die Wolfslärche von Chambran",
+"fr": "Le mélèze aux loups de Chambran",
+"es": "El alerce de los lobos de Chambran",
+"it": "Il larice dei lupi di Chambran",
+"pt": "O lariço dos lobos de Chambran",
+"ja": "シャンブランの狼のカラマツ",
+"ko": "샹브랑의 늑대 낙엽송"
 },
 "bdh_001": {
 "en": "Tanzlinde (Baldenhain)",
@@ -7026,6 +7103,17 @@
 "ja": "バルメリーノ修道院のヨーロッパグリ",
 "ko": "밸메리노 수도원 유럽밤나무"
 },
+"bln_001": {
+"en": "The Oak of Barry",
+"nl": "De eik van Barry",
+"de": "Die Eiche von Barry",
+"fr": "Le chêne de Barry",
+"es": "El roble de Barry",
+"it": "La quercia di Barry",
+"pt": "O carvalho de Barry",
+"ja": "バリーのオーク",
+"ko": "바리의 참나무"
+},
 "blr_001": {
 "en": "The Chestnut of Beltrum",
 "nl": "De kastanje van Beltrum",
@@ -7487,6 +7575,61 @@
 "pt": "A sequoia-vermelha da Villa Comunale, Benevento",
 "ja": "ベネヴェント市民公園のセコイア",
 "ko": "베네벤토 시민 공원 세쿼이아"
+},
+"bnx_001": {
+"en": "The Cedars of Bonnieux",
+"nl": "De ceders van Bonnieux",
+"de": "Die Zedern von Bonnieux",
+"fr": "Les cèdres de Bonnieux",
+"es": "Los cedros de Bonnieux",
+"it": "I cedri di Bonnieux",
+"pt": "Os cedros de Bonnieux",
+"ja": "ボニューのシダー",
+"ko": "보니외의 시더들"
+},
+"bnx_002": {
+"en": "The Four-Trunked Cedar of Bonnieux",
+"nl": "De ceder met vier stammen van Bonnieux",
+"de": "Die vierstämmige Zeder von Bonnieux",
+"fr": "Le cèdre à quatre troncs de Bonnieux",
+"es": "El cedro de cuatro troncos de Bonnieux",
+"it": "Il cedro a quattro tronchi di Bonnieux",
+"pt": "O cedro de quatro troncos de Bonnieux",
+"ja": "ボニューの四本幹のシダー",
+"ko": "보니외의 네 줄기 시더"
+},
+"bnx_004": {
+"en": "The Hackberries of Goult",
+"nl": "De netelbomen van Goult",
+"de": "Die Zürgelbäume von Goult",
+"fr": "Les micocouliers de Goult",
+"es": "Los almeces de Goult",
+"it": "I bagolari di Goult",
+"pt": "Os lódãos de Goult",
+"ja": "グーのエノキ",
+"ko": "구의 팽나무들"
+},
+"bnx_005": {
+"en": "The Liberty Chestnut of Goult",
+"nl": "De vrijheidskastanje van Goult",
+"de": "Die Freiheitskastanie von Goult",
+"fr": "Le marronnier de la Liberté de Goult",
+"es": "El castaño de la Libertad de Goult",
+"it": "L'ippocastano della Libertà di Goult",
+"pt": "O castanheiro-da-índia da Liberdade de Goult",
+"ja": "グーの自由のマロニエ",
+"ko": "구의 자유의 마로니에"
+},
+"bnx_006": {
+"en": "The Pear of the Régalon Gorge",
+"nl": "De peer van de Régalon-kloof",
+"de": "Die Birne an der Régalon-Schlucht",
+"fr": "Le poirier des gorges de Régalon",
+"es": "El peral de las gargantas de Régalon",
+"it": "Il pero delle gole di Régalon",
+"pt": "A pereira da garganta de Régalon",
+"ja": "レガロン渓谷のナシ",
+"ko": "레갈롱 협곡의 배나무"
 },
 "bog_001": {
 "en": "El Nogal, the Walnut of Calle 77",
@@ -12306,6 +12449,17 @@
 "ja": "チャルマのアウェウェテ",
 "ko": "찰마 아우에우에테"
 },
+"chb_001": {
+"en": "The Ginkgo of Chiba-dera",
+"nl": "De ginkgo van Chiba-dera",
+"de": "Der Ginkgo von Chiba-dera",
+"fr": "Le ginkgo du Chiba-dera",
+"es": "El ginkgo de Chiba-dera",
+"it": "Il ginkgo di Chiba-dera",
+"pt": "O ginkgo de Chiba-dera",
+"ko": "지바데라의 은행나무",
+"ja": "千葉寺の大イチョウ"
+},
 "chc_001": {
 "en": "The Alpine Ash of the Botanic Gardens",
 "nl": "De alpeneucalyptus van de Botanische Tuin",
@@ -15210,6 +15364,50 @@
 "ja": "ファーンウッドのイチジクの木",
 "ko": "펀우드의 무화과나무"
 },
+"cpx_001": {
+"en": "The Plane of Serres",
+"nl": "De plataan van Serres",
+"de": "Die Platane von Serres",
+"fr": "Le platane de Serres",
+"es": "El plátano de Serres",
+"it": "Il platano di Serres",
+"pt": "O plátano de Serres",
+"ja": "セールのプラタナス",
+"ko": "세르의 플라타너스"
+},
+"cpx_002": {
+"en": "The Plane of Pernes-les-Fontaines",
+"nl": "De plataan van Pernes-les-Fontaines",
+"de": "Die Platane von Pernes-les-Fontaines",
+"fr": "Le platane de Pernes-les-Fontaines",
+"es": "El plátano de Pernes-les-Fontaines",
+"it": "Il platano di Pernes-les-Fontaines",
+"pt": "O plátano de Pernes-les-Fontaines",
+"ja": "ペルヌ＝レ＝フォンテーヌのプラタナス",
+"ko": "페른레퐁텐의 플라타너스"
+},
+"cpx_003": {
+"en": "The Cypress of the Chemin de la Tarlette",
+"nl": "De cipres van de Chemin de la Tarlette",
+"de": "Die Zypresse am Chemin de la Tarlette",
+"fr": "Le cyprès du chemin de la Tarlette",
+"es": "El ciprés del Chemin de la Tarlette",
+"it": "Il cipresso del Chemin de la Tarlette",
+"pt": "O cipreste do Chemin de la Tarlette",
+"ja": "タルレット通りのイトスギ",
+"ko": "타를레트 길의 사이프러스"
+},
+"cpx_004": {
+"en": "The Almond of Saint-Christol",
+"nl": "De amandelboom van Saint-Christol",
+"de": "Der Mandelbaum von Saint-Christol",
+"fr": "L'amandier de Saint-Christol",
+"es": "El almendro de Saint-Christol",
+"it": "Il mandorlo di Saint-Christol",
+"pt": "A amendoeira de Saint-Christol",
+"ja": "サン＝クリストルのアーモンド",
+"ko": "생크리스톨의 아몬드나무"
+},
 "cra_001": {
 "en": "The Craigends Yew",
 "nl": "De taxus van Craigends",
@@ -16716,6 +16914,39 @@
 "pt": "Adam, o ginkgo de Daruvar",
 "ja": "ダルヴァルのイチョウ、アダム",
 "ko": "다루바르 은행나무 아담"
+},
+"dgn_001": {
+"en": "The Railway Sequoia of Barrême",
+"nl": "De spoorwegsequoia van Barrême",
+"de": "Der Eisenbahn-Mammutbaum von Barrême",
+"fr": "Le séquoia de la gare de Barrême",
+"es": "La secuoya de la estación de Barrême",
+"it": "La sequoia della stazione di Barrême",
+"pt": "A sequoia da estação de Barrême",
+"ja": "バレーム駅のセコイア",
+"ko": "바렘역의 세쿼이아"
+},
+"dgn_002": {
+"en": "The Sequoias of Labouret",
+"nl": "De mammoetbomen van Labouret",
+"de": "Die Mammutbäume von Labouret",
+"fr": "Les séquoias du Labouret",
+"es": "Las secuoyas de Labouret",
+"it": "Le sequoie di Labouret",
+"pt": "As sequoias de Labouret",
+"ja": "ラブレのセコイア",
+"ko": "라부레의 세쿼이아들"
+},
+"dgn_003": {
+"en": "The Willows of Notre-Dame d'Entraigues",
+"nl": "De wilgen van Notre-Dame d'Entraigues",
+"de": "Die Weiden von Notre-Dame d'Entraigues",
+"fr": "Les saules de Notre-Dame d'Entraigues",
+"es": "Los sauces de Notre-Dame d'Entraigues",
+"it": "I salici di Notre-Dame d'Entraigues",
+"pt": "Os salgueiros de Notre-Dame d'Entraigues",
+"ja": "ノートル＝ダム・ダントレーグのヤナギ",
+"ko": "노트르담 당트레그의 버드나무들"
 },
 "dgu_001": {
 "en": "The Dodong Seowon Ginkgo",
@@ -19588,6 +19819,28 @@
 "ja": "トーレードのオーク",
 "ko": "토뢰드 참나무"
 },
+"fdv_001": {
+"en": "The Petrarch Museum Planes",
+"nl": "De platanen van het Petrarcamuseum",
+"de": "Die Platanen am Petrarca-Museum",
+"fr": "Les platanes du musée Pétrarque",
+"es": "Los plátanos del museo Petrarca",
+"it": "I platani del museo Petrarca",
+"pt": "Os plátanos do museu Petrarca",
+"ja": "ペトラルカ博物館のプラタナス",
+"ko": "페트라르카 박물관의 플라타너스들"
+},
+"fdv_002": {
+"en": "The Village Plane of Fontaine-de-Vaucluse",
+"nl": "De dorpsplataan van Fontaine-de-Vaucluse",
+"de": "Die Dorfplatane von Fontaine-de-Vaucluse",
+"fr": "Le platane de la place de Fontaine-de-Vaucluse",
+"es": "El plátano de la plaza de Fontaine-de-Vaucluse",
+"it": "Il platano della piazza di Fontaine-de-Vaucluse",
+"pt": "O plátano da praça de Fontaine-de-Vaucluse",
+"ja": "フォンテーヌ＝ド＝ヴォクリューズの広場のプラタナス",
+"ko": "퐁텐드보클뤼즈 광장의 플라타너스"
+},
 "fdw_001": {
 "en": "The Sycamore by the Post Office",
 "nl": "De plataan bij het postkantoor",
@@ -19785,6 +20038,17 @@
 "pt": "As cerejeiras casadas do santuário de Miyajidake",
 "ja": "宮地嶽神社の夫婦桜",
 "ko": "미야지다케 신사 부부 벚나무"
+},
+"fky_001": {
+"en": "The Great Ginkgo of Kitakanegasawa",
+"nl": "De grote ginkgo van Kitakanegasawa",
+"de": "Der große Ginkgo von Kitakanegasawa",
+"fr": "Le grand ginkgo de Kitakanegasawa",
+"es": "El gran ginkgo de Kitakanegasawa",
+"it": "Il grande ginkgo di Kitakanegasawa",
+"pt": "O grande ginkgo de Kitakanegasawa",
+"ko": "기타카네가사와의 큰 은행나무",
+"ja": "北金ヶ沢のイチョウ"
 },
 "flc_001": {
 "en": "The Florence Court Irish Yew",
@@ -21656,6 +21920,83 @@
 "ja": "アフリック最後のエント",
 "ko": "애프릭의 마지막 엔트"
 },
+"gap_001": {
+"en": "The Ash of the Col Bayard",
+"nl": "De es van de Col Bayard",
+"de": "Die Esche am Col Bayard",
+"fr": "Le frêne du col Bayard",
+"es": "El fresno del Col Bayard",
+"it": "Il frassino del Col Bayard",
+"pt": "O freixo do Col Bayard",
+"ja": "バイヤール峠のトネリコ",
+"ko": "바야르 고개의 물푸레나무"
+},
+"gap_002": {
+"en": "The Spanish Fir of Charance",
+"nl": "De Spaanse zilverspar van Charance",
+"de": "Die Spanische Tanne von Charance",
+"fr": "Le sapin d'Espagne de Charance",
+"es": "El pinsapo de Charance",
+"it": "L'abete di Spagna di Charance",
+"pt": "O abeto-espanhol de Charance",
+"ja": "シャランスのスペインモミ",
+"ko": "샤랑스의 스페인전나무"
+},
+"gap_003": {
+"en": "The Ash of La Bâtie-Vieille",
+"nl": "De es van La Bâtie-Vieille",
+"de": "Die Esche von La Bâtie-Vieille",
+"fr": "Le frêne de La Bâtie-Vieille",
+"es": "El fresno de La Bâtie-Vieille",
+"it": "Il frassino di La Bâtie-Vieille",
+"pt": "O freixo de La Bâtie-Vieille",
+"ja": "ラ・バティ＝ヴィエイユのトネリコ",
+"ko": "라 바티비에유의 물푸레나무"
+},
+"gap_004": {
+"en": "The Limes of Saint-Maurice at Valserres",
+"nl": "De linden van Saint-Maurice in Valserres",
+"de": "Die Linden von Saint-Maurice in Valserres",
+"fr": "Les tilleuls de Saint-Maurice à Valserres",
+"es": "Los tilos de Saint-Maurice en Valserres",
+"it": "I tigli di Saint-Maurice a Valserres",
+"pt": "As tílias de Saint-Maurice em Valserres",
+"ja": "ヴァルセール、サン＝モーリスのシナノキ",
+"ko": "발세르 생모리스의 피나무들"
+},
+"gap_005": {
+"en": "The Fir of Twelve Lives at Céüze",
+"nl": "De zilverspar met de twaalf levens van Céüze",
+"de": "Die Tanne der zwölf Leben am Céüze",
+"fr": "Le sapin aux douze vies de Céüze",
+"es": "El abeto de las doce vidas de Céüze",
+"it": "L'abete dalle dodici vite di Céüze",
+"pt": "O abeto das doze vidas de Céüze",
+"ja": "セユーズの十二の命のモミ",
+"ko": "세위즈의 열두 목숨 전나무"
+},
+"gap_006": {
+"en": "The Beech of La Crotte",
+"nl": "De beuk van La Crotte",
+"de": "Die Buche von La Crotte",
+"fr": "Le hêtre de la Crotte",
+"es": "El haya de La Crotte",
+"it": "Il faggio di La Crotte",
+"pt": "A faia de La Crotte",
+"ja": "ラ・クロットのブナ",
+"ko": "라 크로트의 너도밤나무"
+},
+"gap_007": {
+"en": "The Fir of the Cabane des Pierres",
+"nl": "De zilverspar van de Cabane des Pierres",
+"de": "Die Tanne an der Cabane des Pierres",
+"fr": "Le sapin de la cabane des Pierres",
+"es": "El abeto de la Cabane des Pierres",
+"it": "L'abete della Cabane des Pierres",
+"pt": "O abeto da Cabane des Pierres",
+"ja": "カバーヌ・デ・ピエールのモミ",
+"ko": "카반 데 피에르의 전나무"
+},
 "gar_001": {
 "en": "The Zagradski Plane (Zagradski Chinar)",
 "nl": "De Zagradski-plataan (Zagradski Chinar)",
@@ -22909,6 +23250,94 @@
 "pt": "Os teixos de Chalice Well",
 "ja": "チャリス・ウェルのイチイ",
 "ko": "챌리스 웰 주목"
+},
+"glt_001": {
+"en": "L'Éléphante, the Juniper of Saint-Crépin",
+"nl": "L'Éléphante, de jeneverbes van Saint-Crépin",
+"de": "L'Éléphante, der Wacholder von Saint-Crépin",
+"fr": "L'Éléphante, le genévrier de Saint-Crépin",
+"es": "L'Éléphante, la sabina de Saint-Crépin",
+"it": "L'Éléphante, il ginepro di Saint-Crépin",
+"pt": "L'Éléphante, o zimbro de Saint-Crépin",
+"ja": "レレファント、サン＝クレパンのビャクシン",
+"ko": "레레팡트, 생크레팽의 향나무"
+},
+"glt_002": {
+"en": "The Larch of Bramousse",
+"nl": "De lariks van Bramousse",
+"de": "Die Lärche von Bramousse",
+"fr": "Le mélèze de Bramousse",
+"es": "El alerce de Bramousse",
+"it": "Il larice di Bramousse",
+"pt": "O lariço de Bramousse",
+"ja": "ブラムースのカラマツ",
+"ko": "브라무스의 낙엽송"
+},
+"glt_003": {
+"en": "The Swiss Pine of the Lac Miroir",
+"nl": "De alpenden van het Lac Miroir",
+"de": "Die Zirbelkiefer am Lac Miroir",
+"fr": "Le pin cembro du lac Miroir",
+"es": "El pino cembro del Lac Miroir",
+"it": "Il cembro del Lac Miroir",
+"pt": "O pinheiro-cembro do Lac Miroir",
+"ja": "ミロワール湖のスイスマツ",
+"ko": "미루아르 호수의 스위스잣나무"
+},
+"glt_004": {
+"en": "The Great Larch of Ceillac",
+"nl": "De grote lariks van Ceillac",
+"de": "Die große Lärche von Ceillac",
+"fr": "Le grand mélèze de Ceillac",
+"es": "El gran alerce de Ceillac",
+"it": "Il grande larice di Ceillac",
+"pt": "O grande lariço de Ceillac",
+"ja": "セイヤックの大カラマツ",
+"ko": "세이야크의 큰 낙엽송"
+},
+"glt_005": {
+"en": "The Larch of the Val d'Escreins",
+"nl": "De lariks van de Val d'Escreins",
+"de": "Die Lärche im Val d'Escreins",
+"fr": "Le mélèze du val d'Escreins",
+"es": "El alerce del Val d'Escreins",
+"it": "Il larice della Val d'Escreins",
+"pt": "O lariço do Val d'Escreins",
+"ja": "エスクラン谷のカラマツ",
+"ko": "에스크랭 계곡의 낙엽송"
+},
+"glt_006": {
+"en": "The Dancing Pine of Vars",
+"nl": "De dansende alpenden van Vars",
+"de": "Die tanzende Zirbelkiefer von Vars",
+"fr": "Le pin danseur de Vars",
+"es": "El pino bailarín de Vars",
+"it": "Il cembro danzante di Vars",
+"pt": "O pinheiro bailarino de Vars",
+"ja": "ヴァールの踊るスイスマツ",
+"ko": "바르의 춤추는 잣나무"
+},
+"glt_007": {
+"en": "The Larch of La Got",
+"nl": "De lariks van La Got",
+"de": "Die Lärche von La Got",
+"fr": "Le mélèze de La Got",
+"es": "El alerce de La Got",
+"it": "Il larice di La Got",
+"pt": "O lariço de La Got",
+"ja": "ラ・ゴのカラマツ",
+"ko": "라 고의 낙엽송"
+},
+"glt_008": {
+"en": "The Candlestick Pine of Aiguilles",
+"nl": "De kandelaarden van Aiguilles",
+"de": "Die Kandelaberzirbe von Aiguilles",
+"fr": "Le pin chandelier d'Aiguilles",
+"es": "El pino candelabro de Aiguilles",
+"it": "Il cembro candelabro di Aiguilles",
+"pt": "O pinheiro-candelabro de Aiguilles",
+"ja": "エギーユの燭台のマツ",
+"ko": "에기유의 촛대 잣나무"
 },
 "glz_001": {
 "en": "Sahuaro Ranch 1891 Date Palms",
@@ -24482,6 +24911,28 @@
 "pt": "Os teixos de Gwytherin",
 "ja": "グウィゼリンのイチイ",
 "ko": "귀데린 주목"
+},
+"gxb_001": {
+"en": "The Cedar of the Old Baths at Gréoux",
+"nl": "De ceder van het oude badhuis van Gréoux",
+"de": "Die Zeder am alten Thermalbad von Gréoux",
+"fr": "Le cèdre des anciens thermes de Gréoux",
+"es": "El cedro de las antiguas termas de Gréoux",
+"it": "Il cedro delle vecchie terme di Gréoux",
+"pt": "O cedro das antigas termas de Gréoux",
+"ja": "グレウー旧温泉のシダー",
+"ko": "그레우 옛 온천의 시더"
+},
+"gxb_002": {
+"en": "The Cypresses of Sainte-Tulle",
+"nl": "De cipressen van Sainte-Tulle",
+"de": "Die Zypressen von Sainte-Tulle",
+"fr": "Les cyprès de Sainte-Tulle",
+"es": "Los cipreses de Sainte-Tulle",
+"it": "I cipressi di Sainte-Tulle",
+"pt": "Os ciprestes de Sainte-Tulle",
+"ja": "サント＝テュルのイトスギ",
+"ko": "생트튈의 사이프러스들"
 },
 "gzm_001": {
 "en": "The Chaparro de las Animas",
@@ -26606,6 +27057,17 @@
 "ja": "ノカンムリ神社のタブノキ",
 "ko": "노칸무리 신사 후박나무"
 },
+"hji_001": {
+"en": "The Cycad of Shooku-ji",
+"nl": "De cycaspalm van Shooku-ji",
+"de": "Der Palmfarn von Shooku-ji",
+"fr": "Le cycas du Shooku-ji",
+"es": "La cica de Shooku-ji",
+"it": "La cycas di Shooku-ji",
+"pt": "A cica de Shooku-ji",
+"ko": "쇼오쿠지의 소철",
+"ja": "松屋寺のソテツ"
+},
 "hjo_001": {
 "en": "The Great Alder of Hjo",
 "nl": "De grote els van Hjo",
@@ -26935,6 +27397,17 @@
 "pt": "A árvore-da-chuva de Wong Chuk Hang",
 "ja": "黄竹坑のアメリカネムノキ",
 "ko": "웡척항의 레인트리"
+},
+"hks_001": {
+"en": "The Rice Offering Cedar of Yoshino",
+"nl": "De rijstoffer-ceder van Yoshino",
+"de": "Die Reisopfer-Sicheltanne von Yoshino",
+"fr": "Le cèdre de l'offrande de riz de Yoshino",
+"es": "El cedro de la ofrenda de arroz de Yoshino",
+"it": "Il cedro dell'offerta di riso di Yoshino",
+"pt": "O cedro da oferenda de arroz de Yoshino",
+"ko": "요시노의 공양밥 삼나무",
+"ja": "御仏供スギ"
 },
 "hkv_001": {
 "en": "The Churchyard Oak of Huskvarna (Kyrkogårdseken)",
@@ -27738,6 +28211,17 @@
 "pt": "O choupo do Czar",
 "ja": "皇帝のポプラ",
 "ko": "차르의 포플러"
+},
+"hnn_001": {
+"en": "The Great Ginkgo of Takayama Fudo",
+"nl": "De grote ginkgo van Takayama Fudo",
+"de": "Der große Ginkgo von Takayama Fudo",
+"fr": "Le grand ginkgo de Takayama Fudo",
+"es": "El gran ginkgo de Takayama Fudo",
+"it": "Il grande ginkgo di Takayama Fudo",
+"pt": "O grande ginkgo de Takayama Fudo",
+"ko": "다카야마 후도의 큰 은행나무",
+"ja": "高山不動の大イチョウ"
 },
 "hno_001": {
 "en": "Kumano no Hidarimakigaya",
@@ -28971,6 +29455,17 @@
 "ja": "毛賀くよとのシダレザクラ",
 "ko": "게가쿠요토 수양벚나무"
 },
+"ikt_001": {
+"en": "The Akou Trees of Misaki",
+"nl": "De akou-vijgen van Misaki",
+"de": "Die Akou-Feigen von Misaki",
+"fr": "Les figuiers akou de Misaki",
+"es": "Los ficus akou de Misaki",
+"it": "I fichi akou di Misaki",
+"pt": "As figueiras akou de Misaki",
+"ko": "미사키의 아코우나무",
+"ja": "三崎のアコウ"
+},
 "ilg_001": {
 "en": "The Fig on the Abraãozinho Trail",
 "nl": "De vijgenboom aan het Abraãozinho-pad",
@@ -29334,6 +29829,28 @@
 "ja": "チナル通りのスズカケノキ",
 "ko": "츠나르 거리 버즘나무"
 },
+"iss_001": {
+"en": "The Great Cedar of Meotogi",
+"nl": "De grote Japanse ceder van Meotogi",
+"de": "Die große Sicheltanne von Meotogi",
+"fr": "Le grand cèdre du Japon de Meotogi",
+"es": "El gran cedro japonés de Meotogi",
+"it": "Il grande cedro giapponese di Meotogi",
+"pt": "O grande cedro-japonês de Meotogi",
+"ko": "메오토기의 큰 삼나무",
+"ja": "女夫木の大スギ"
+},
+"iss_002": {
+"en": "The Ogatama of Konagai",
+"nl": "De ogatama-magnolia van Konagai",
+"de": "Die Ogatama-Magnolie von Konagai",
+"fr": "Le magnolia ogatama de Konagai",
+"es": "La magnolia ogatama de Konagai",
+"it": "La magnolia ogatama di Konagai",
+"pt": "A magnólia ogatama de Konagai",
+"ko": "고나가이의 초령목",
+"ja": "小長井のオガタマノキ"
+},
 "ist_001": {
 "en": "The Oldest Plane of Bahçeköy",
 "nl": "De oudste plataan van Bahçeköy",
@@ -29685,6 +30202,17 @@
 "pt": "Kitahama no Okayanoki (a grande kaya de Kitahama)",
 "ja": "北浜の大カヤノキ",
 "ko": "기타하마의 큰 비자나무"
+},
+"izm_001": {
+"en": "The Muku Tree of Inochinushi Shrine",
+"nl": "De mukuboom van het Inochinushi-heiligdom",
+"de": "Der Mukubaum von dem Inochinushi-Schrein",
+"fr": "Le muku du sanctuaire Inochinushi",
+"es": "El muku del santuario Inochinushi",
+"it": "Il muku del santuario Inochinushi",
+"pt": "O muku do santuário Inochinushi",
+"ko": "이노치누시 신사의 푸조나무",
+"ja": "命主社のムクノキ"
 },
 "jac_001": {
 "en": "The Popov Ash",
@@ -30610,6 +31138,17 @@
 "ja": "キングリー・ヴェールのイチイの古木",
 "ko": "킹리 베일 주목 고목"
 },
+"kgw_001": {
+"en": "The Thousand Year Cedar of Seicho-ji",
+"nl": "De duizendjarige ceder van Seicho-ji",
+"de": "Die tausendjährige Sicheltanne von Seicho-ji",
+"fr": "Le cèdre de mille ans du Seicho-ji",
+"es": "El cedro milenario de Seicho-ji",
+"it": "Il cedro millenario di Seicho-ji",
+"pt": "O cedro milenar de Seicho-ji",
+"ko": "세이초지의 천년 삼나무",
+"ja": "清澄寺の千年杉"
+},
 "khh_001": {
 "en": "The Bo Gum Tree of Central Park",
 "nl": "De Bo-gum-boom van Central Park",
@@ -30840,6 +31379,17 @@
 "pt": "Kuningamänd (o pinheiro do Rei)",
 "ja": "王の松",
 "ko": "왕의 소나무"
+},
+"kmi_001": {
+"en": "The Ginkgo of Nyuho Shrine",
+"nl": "De ginkgo van het Nyuho-heiligdom",
+"de": "Der Ginkgo von dem Nyuho-Schrein",
+"fr": "Le ginkgo du sanctuaire Nyuho",
+"es": "El ginkgo del santuario Nyuho",
+"it": "Il ginkgo del santuario Nyuho",
+"pt": "O ginkgo do santuário Nyuho",
+"ko": "뉴호 신사의 은행나무",
+"ja": "乳保神社のイチョウ"
 },
 "kmk_001": {
 "en": "The Junipers of Kenchoji",
@@ -31896,6 +32446,28 @@
 "pt": "O grande ginkgo do santuário de Shingu Kumano",
 "ja": "新宮熊野神社の大イチョウ",
 "ko": "신구쿠마노 신사의 큰 은행나무"
+},
+"kto_001": {
+"en": "The Great Chinquapin of Hoki",
+"nl": "De grote schijnkastanje van Hoki",
+"de": "Die große Scheinkastanie von Hoki",
+"fr": "Le grand castanopsis de Hoki",
+"es": "El gran castanopsis de Hoki",
+"it": "Il grande castanopsis di Hoki",
+"pt": "O grande castanopsis de Hoki",
+"ko": "호키의 큰 구실잣밤나무",
+"ja": "伯耆の大シイ"
+},
+"ktr_001": {
+"en": "The Great Bay Tree of Fuma",
+"nl": "De grote Japanse laurierboom van Fuma",
+"de": "Der große Tabunoki von Fuma",
+"fr": "Le grand laurier japonais de Fuma",
+"es": "El gran laurel japonés de Fuma",
+"it": "Il grande alloro giapponese di Fuma",
+"pt": "O grande loureiro japonês de Fuma",
+"ko": "후마의 큰 후박나무",
+"ja": "府馬の大クス"
 },
 "ktw_001": {
 "en": "The Bartek Oak of Kotwasice",
@@ -33711,6 +34283,17 @@
 "pt": "Chandelier Tree",
 "ja": "シャンデリアの木",
 "ko": "샹들리에 나무"
+},
+"lgv_001": {
+"en": "The Liberty Poplar of Les Hières",
+"nl": "De vrijheidspopulier van Les Hières",
+"de": "Die Freiheitspappel von Les Hières",
+"fr": "Le peuplier de la Liberté des Hières",
+"es": "El álamo de la Libertad de Les Hières",
+"it": "Il pioppo della Libertà di Les Hières",
+"pt": "O choupo da Liberdade de Les Hières",
+"ja": "レ・ジエールの自由のポプラ",
+"ko": "레 지에르의 자유의 포플러"
 },
 "lgw_001": {
 "en": "Lady Liberty",
@@ -40267,6 +40850,17 @@
 "ja": "トルグ・オド・キナのクロポプラ",
 "ko": "트르그 오드 키나 유럽흑포플러"
 },
+"mnj_001": {
+"en": "The Daigo Cherry",
+"nl": "De Daigo-kers",
+"de": "Die Daigo-Kirsche",
+"fr": "Le cerisier Daigo",
+"es": "El cerezo Daigo",
+"it": "Il ciliegio Daigo",
+"pt": "A cerejeira Daigo",
+"ko": "다이고 벚나무",
+"ja": "醍醐桜"
+},
 "mnp_001": {
 "en": "The Rockwood Oak",
 "nl": "De Rockwood-eik",
@@ -41158,6 +41752,17 @@
 "ja": "聖フィンタンの願いの木",
 "ko": "성 핀탄의 소원 나무"
 },
+"mts_001": {
+"en": "The Chinquapin of Shitabi Shrine",
+"nl": "De schijnkastanje van het Shitabi-heiligdom",
+"de": "Die Scheinkastanie von dem Shitabi-Schrein",
+"fr": "Le castanopsis du sanctuaire Shitabi",
+"es": "El castanopsis del santuario Shitabi",
+"it": "Il castanopsis del santuario Shitabi",
+"pt": "O castanopsis do santuário Shitabi",
+"ko": "시타비 신사의 구실잣밤나무",
+"ja": "志多備神社のスダジイ"
+},
 "mtv_001": {
 "en": "The Devil's Tree",
 "nl": "De Duivelsboom",
@@ -41168,6 +41773,28 @@
 "pt": "A árvore do diabo",
 "ja": "悪魔の木",
 "ko": "악마의 나무"
+},
+"mtx_001": {
+"en": "The Olive of Roquebrune-Cap-Martin",
+"nl": "De olijfboom van Roquebrune-Cap-Martin",
+"de": "Der Olivenbaum von Roquebrune-Cap-Martin",
+"fr": "L'olivier de Roquebrune-Cap-Martin",
+"es": "El olivo de Roquebrune-Cap-Martin",
+"it": "L'olivo di Roquebrune-Cap-Martin",
+"pt": "A oliveira de Roquebrune-Cap-Martin",
+"ja": "ロクブリュヌ＝カップ＝マルタンのオリーブ",
+"ko": "로크브륀카프마르탱의 올리브나무"
+},
+"mtx_002": {
+"en": "The Elm of Gorbio",
+"nl": "De iep van Gorbio",
+"de": "Die Ulme von Gorbio",
+"fr": "L'orme de Gorbio",
+"es": "El olmo de Gorbio",
+"it": "L'olmo di Gorbio",
+"pt": "O ulmeiro de Gorbio",
+"ja": "ゴルビオのニレ",
+"ko": "고르비오의 느릅나무"
 },
 "mty_001": {
 "en": "The Lone Cypress",
@@ -41937,6 +42564,17 @@
 "pt": "A figueira das raízes pintadas",
 "ja": "根が彩られたフィカス",
 "ko": "뿌리에 색을 칠한 고무나무"
+},
+"muo_001": {
+"en": "The Great Katsura of Yakusho-ji",
+"nl": "De grote katsura van Yakusho-ji",
+"de": "Der große Kuchenbaum von Yakusho-ji",
+"fr": "Le grand katsura du Yakusho-ji",
+"es": "El gran katsura de Yakusho-ji",
+"it": "La grande katsura di Yakusho-ji",
+"pt": "O grande katsura de Yakusho-ji",
+"ko": "야쿠쇼지의 큰 계수나무",
+"ja": "薬照寺の大カツラ"
 },
 "mur_001": {
 "en": "The Great Downy Oak of Murs",
@@ -43016,6 +43654,17 @@
 "ja": "シャンブラン公園の大レバノンスギ",
 "ko": "샹브룅 공원의 큰 레바논시다"
 },
+"nck_001": {
+"en": "The Camphor of Nachi",
+"nl": "De kamferboom van Nachi",
+"de": "Der Kampferbaum von Nachi",
+"fr": "Le camphrier de Nachi",
+"es": "El alcanforero de Nachi",
+"it": "La canfora di Nachi",
+"pt": "A canforeira de Nachi",
+"ko": "나치의 녹나무",
+"ja": "那智の樟"
+},
 "ncl_001": {
 "en": "Quercia Castagnara",
 "nl": "Quercia Castagnara",
@@ -43180,6 +43829,17 @@
 "pt": "As canforeiras do santuário de Sannō atingidas pela bomba atómica",
 "ja": "山王神社の被爆クスノキ",
 "ko": "산노 신사 피폭 녹나무"
+},
+"ngs_002": {
+"en": "The Great Camphor of Daitoku-ji",
+"nl": "De grote kamferboom van Daitoku-ji",
+"de": "Der große Kampferbaum von Daitoku-ji",
+"fr": "Le grand camphrier du Daitoku-ji",
+"es": "El gran alcanforero de Daitoku-ji",
+"it": "La grande canfora di Daitoku-ji",
+"pt": "A grande canforeira de Daitoku-ji",
+"ko": "다이토쿠지의 큰 녹나무",
+"ja": "大徳寺の大クス"
 },
 "ngt_001": {
 "en": "The Many-Stemmed Tree of Eastwoodhill",
@@ -44049,6 +44709,28 @@
 "pt": "Hjälmseryds lind",
 "ja": "イェルムセリュードのボダイジュ",
 "ko": "옐름세뤼드 피나무"
+},
+"nso_001": {
+"en": "The Upside-down Cedars of Shiobara",
+"nl": "De omgekeerde Japanse ceders van Shiobara",
+"de": "Die umgekehrten Sicheltannen von Shiobara",
+"fr": "Les cèdres renversés de Shiobara",
+"es": "Los cedros invertidos de Shiobara",
+"it": "I cedri capovolti di Shiobara",
+"pt": "Os cedros invertidos de Shiobara",
+"ko": "시오바라의 거꾸로 삼나무",
+"ja": "塩原八幡宮の逆杉"
+},
+"nsr_001": {
+"en": "The Milk Ginkgo of Ichosan Shrine",
+"nl": "De melkginkgo van het Ichosan-heiligdom",
+"de": "Der Milch-Ginkgo von dem Ichosan-Schrein",
+"fr": "Le ginkgo à lait du sanctuaire Ichosan",
+"es": "El ginkgo de la leche del santuario Ichosan",
+"it": "Il ginkgo del latte del santuario Ichosan",
+"pt": "O ginkgo do leite do santuário Ichosan",
+"ko": "이초산 신사의 젖은행나무",
+"ja": "銀杏山神社の乳イチョウ"
 },
 "ntm_001": {
 "en": "The Arbour Oak of Wollaton Park",
@@ -45425,6 +46107,17 @@
 "ja": "ザ・プールの池の折れたシダレヤナギ",
 "ko": "더 풀 연못의 부러진 수양버들"
 },
+"nyd_001": {
+"en": "The Great Ginkgo of Choja",
+"nl": "De grote ginkgo van Choja",
+"de": "Der große Ginkgo von Choja",
+"fr": "Le grand ginkgo de Choja",
+"es": "El gran ginkgo de Choja",
+"it": "Il grande ginkgo di Choja",
+"pt": "O grande ginkgo de Choja",
+"ko": "조자의 큰 은행나무",
+"ja": "長者の大銀杏"
+},
 "nyi_001": {
 "en": "King Cypress",
 "nl": "De Koningscipres",
@@ -45645,6 +46338,17 @@
 "ja": "下城の大イチョウ",
 "ko": "시모조의 큰 은행나무"
 },
+"oit_001": {
+"en": "The Camphor of Yusuhara Hachimangu",
+"nl": "De kamferboom van Yusuhara",
+"de": "Der Kampferbaum von Yusuhara",
+"fr": "Le camphrier de Yusuhara",
+"es": "El alcanforero de Yusuhara",
+"it": "La canfora di Yusuhara",
+"pt": "A canforeira de Yusuhara",
+"ko": "유스하라 하치만구의 녹나무",
+"ja": "柞原八幡宮のクス"
+},
 "ojk_001": {
 "en": "The Oak at the Horse Grave",
 "nl": "De eik bij het paardengraf",
@@ -45854,6 +46558,17 @@
 "ja": "オンダテギのオーク",
 "ko": "온다테기 참나무"
 },
+"onf_001": {
+"en": "The Great Zelkova of Senpuku-ji",
+"nl": "De grote zelkova van Senpuku-ji",
+"de": "Die große Zelkove von Senpuku-ji",
+"fr": "Le grand zelkova du Senpuku-ji",
+"es": "La gran zelkova de Senpuku-ji",
+"it": "La grande zelkova di Senpuku-ji",
+"pt": "A grande zelkova de Senpuku-ji",
+"ko": "센푸쿠지의 큰 느티나무",
+"ja": "専福寺の大ケヤキ"
+},
 "ong_001": {
 "en": "The Great Tōtara of A'Deane's Bush",
 "nl": "De grote tōtara van A'Deane's Bush",
@@ -45963,6 +46678,50 @@
 "pt": "A laranjeira-mãe",
 "ja": "母なるオレンジの木",
 "ko": "어머니 오렌지나무"
+},
+"orp_001": {
+"en": "The Plane of Orpierre",
+"nl": "De plataan van Orpierre",
+"de": "Die Platane von Orpierre",
+"fr": "Le platane d'Orpierre",
+"es": "El plátano de Orpierre",
+"it": "Il platano di Orpierre",
+"pt": "O plátano de Orpierre",
+"ja": "オルピエールのプラタナス",
+"ko": "오르피에르의 플라타너스"
+},
+"orp_002": {
+"en": "The Lime of the Pas du Tilleul",
+"nl": "De linde van de Pas du Tilleul",
+"de": "Die Linde am Pas du Tilleul",
+"fr": "Le tilleul du Pas du Tilleul",
+"es": "El tilo del Pas du Tilleul",
+"it": "Il tiglio del Pas du Tilleul",
+"pt": "A tília do Pas du Tilleul",
+"ja": "パ・デュ・ティユルのシナノキ",
+"ko": "파 뒤 티욀의 피나무"
+},
+"orp_003": {
+"en": "The Cypresses of Trescléoux",
+"nl": "De cipressen van Trescléoux",
+"de": "Die Zypressen von Trescléoux",
+"fr": "Les cyprès de Trescléoux",
+"es": "Los cipreses de Trescléoux",
+"it": "I cipressi di Trescléoux",
+"pt": "Os ciprestes de Trescléoux",
+"ja": "トレスクレウーのイトスギ",
+"ko": "트레스클레우의 사이프러스들"
+},
+"orp_004": {
+"en": "The Lime of Éourres",
+"nl": "De linde van Éourres",
+"de": "Die Linde von Éourres",
+"fr": "Le tilleul d'Éourres",
+"es": "El tilo de Éourres",
+"it": "Il tiglio di Éourres",
+"pt": "A tília de Éourres",
+"ja": "エウールのシナノキ",
+"ko": "에우르의 피나무"
 },
 "orr_001": {
 "en": "The Orroroo Giant Gum",
@@ -51442,6 +52201,50 @@
 "ja": "プトゥイの大プラタナス",
 "ko": "프투이의 큰 플라타너스"
 },
+"ptx_001": {
+"en": "The Oak of Grambois",
+"nl": "De eik van Grambois",
+"de": "Die Eiche von Grambois",
+"fr": "Le chêne de Grambois",
+"es": "El roble de Grambois",
+"it": "La quercia di Grambois",
+"pt": "O carvalho de Grambois",
+"ja": "グランボワのオーク",
+"ko": "그랑부아의 참나무"
+},
+"ptx_002": {
+"en": "The Cedar of Villelaure",
+"nl": "De ceder van Villelaure",
+"de": "Die Zeder von Villelaure",
+"fr": "Le cèdre de Villelaure",
+"es": "El cedro de Villelaure",
+"it": "Il cedro di Villelaure",
+"pt": "O cedro de Villelaure",
+"ja": "ヴィルロールのシダー",
+"ko": "빌로르의 시더"
+},
+"ptx_003": {
+"en": "The Holm Oak of Cabrières-d'Aigues",
+"nl": "De steeneik van Cabrières-d'Aigues",
+"de": "Die Steineiche von Cabrières-d'Aigues",
+"fr": "Le chêne vert de Cabrières-d'Aigues",
+"es": "La encina de Cabrières-d'Aigues",
+"it": "Il leccio di Cabrières-d'Aigues",
+"pt": "A azinheira de Cabrières-d'Aigues",
+"ja": "カブリエール＝デーグのトキワガシ",
+"ko": "카브리에르데그의 털가시나무"
+},
+"ptx_004": {
+"en": "The Plane of Cadenet",
+"nl": "De plataan van Cadenet",
+"de": "Die Platane von Cadenet",
+"fr": "Le platane de Cadenet",
+"es": "El plátano de Cadenet",
+"it": "Il platano di Cadenet",
+"pt": "O plátano de Cadenet",
+"ja": "カドネのプラタナス",
+"ko": "카드네의 플라타너스"
+},
 "pty_001": {
 "en": "The Platane de Préty",
 "nl": "De plataan van Préty",
@@ -54434,6 +55237,17 @@
 "ja": "6番街の腕の長いフィカス",
 "ko": "6번가의 팔이 긴 고무나무"
 },
+"sdi_001": {
+"en": "The Milk Ginkgo of Nigatake",
+"nl": "De melkginkgo van Nigatake",
+"de": "Der Milch-Ginkgo von Nigatake",
+"fr": "Le ginkgo à lait de Nigatake",
+"es": "El ginkgo de la leche de Nigatake",
+"it": "Il ginkgo del latte di Nigatake",
+"pt": "O ginkgo do leite de Nigatake",
+"ko": "니가타케의 젖은행나무",
+"ja": "苦竹のイチョウ"
+},
 "sdl_001": {
 "en": "The Pollarded Ashes of Sandholt",
 "nl": "De knotessen van Sandholt",
@@ -54477,6 +55291,28 @@
 "pt": "O eucalipto de Sardoal",
 "ja": "サルドアルのユーカリ",
 "ko": "사르도알의 유칼립투스"
+},
+"sdp_001": {
+"en": "The Giant Plane of Lamanon",
+"nl": "De reuzenplataan van Lamanon",
+"de": "Die Riesenplatane von Lamanon",
+"fr": "Le platane géant de Lamanon",
+"es": "El plátano gigante de Lamanon",
+"it": "Il platano gigante di Lamanon",
+"pt": "O plátano gigante de Lamanon",
+"ja": "ラマノンの巨大プラタナス",
+"ko": "라마농의 거대한 플라타너스"
+},
+"sdp_002": {
+"en": "Le Quillé, the Leaning Pine of Miramas-le-Vieux",
+"nl": "Le Quillé, de scheve den van Miramas-le-Vieux",
+"de": "Le Quillé, die schiefe Kiefer von Miramas-le-Vieux",
+"fr": "Le Quillé, le pin penché de Miramas-le-Vieux",
+"es": "Le Quillé, el pino inclinado de Miramas-le-Vieux",
+"it": "Le Quillé, il pino inclinato di Miramas-le-Vieux",
+"pt": "Le Quillé, o pinheiro inclinado de Miramas-le-Vieux",
+"ja": "ル・キエ、ミラマ＝ル＝ヴューの傾いたマツ",
+"ko": "르 키예, 미라마르비외의 기운 소나무"
 },
 "sdr_001": {
 "en": "The Ceiba of Santa Ana del Río",
@@ -55743,6 +56579,39 @@
 "ja": "ストラータ・フロリダ、ダヴィズ・アプ・グウィリムのイチイ",
 "ko": "스트라타 플로리다, 다비드 압 귈림의 주목"
 },
+"sfm_001": {
+"en": "The Sully Lime of Saint-Maurice-en-Valgodemard",
+"nl": "De Sully-linde van Saint-Maurice-en-Valgodemard",
+"de": "Die Sully-Linde von Saint-Maurice-en-Valgodemard",
+"fr": "Le tilleul de Sully de Saint-Maurice-en-Valgodemard",
+"es": "El tilo de Sully de Saint-Maurice-en-Valgodemard",
+"it": "Il tiglio di Sully di Saint-Maurice-en-Valgodemard",
+"pt": "A tília de Sully de Saint-Maurice-en-Valgodemard",
+"ja": "サン＝モーリス＝アン＝ヴァルゴドマールのシュリーのシナノキ",
+"ko": "생모리스앙발고드마르의 쉴리 피나무"
+},
+"sfm_002": {
+"en": "The Great Chestnut of Saint-Firmin",
+"nl": "De grote kastanje van Saint-Firmin",
+"de": "Die große Kastanie von Saint-Firmin",
+"fr": "Le grand châtaignier de Saint-Firmin",
+"es": "El gran castaño de Saint-Firmin",
+"it": "Il grande castagno di Saint-Firmin",
+"pt": "O grande castanheiro de Saint-Firmin",
+"ja": "サン＝フィルマンの大クリ",
+"ko": "생피르맹의 큰 밤나무"
+},
+"sfm_003": {
+"en": "The Upper Chestnut of Saint-Firmin",
+"nl": "De bovenste kastanje van Saint-Firmin",
+"de": "Die obere Kastanie von Saint-Firmin",
+"fr": "Le châtaignier d'en haut de Saint-Firmin",
+"es": "El castaño de arriba de Saint-Firmin",
+"it": "Il castagno di sopra di Saint-Firmin",
+"pt": "O castanheiro de cima de Saint-Firmin",
+"ja": "サン＝フィルマンの上のクリ",
+"ko": "생피르맹의 위쪽 밤나무"
+},
 "sfn_001": {
 "en": "El Zaguán horse chestnut",
 "nl": "De paardenkastanje van El Zaguán",
@@ -56478,6 +57347,28 @@
 "pt": "Shogen-in no Sakasa Gashiwa",
 "ja": "勝源院の逆さガシワ",
 "ko": "쇼겐인 거꾸로 선 떡갈나무"
+},
+"shz_001": {
+"en": "The Juniper of Hosho-in",
+"nl": "De jeneverbes van Hosho-in",
+"de": "Der Wacholder von Hosho-in",
+"fr": "Le genévrier du Hosho-in",
+"es": "El enebro de Hosho-in",
+"it": "Il ginepro di Hosho-in",
+"pt": "O zimbro de Hosho-in",
+"ko": "호쇼인의 향나무",
+"ja": "宝生院のシンパク"
+},
+"shz_002": {
+"en": "The Cycad of Seigan-ji",
+"nl": "De cycaspalm van Seigan-ji",
+"de": "Der Palmfarn von Seigan-ji",
+"fr": "Le cycas du Seigan-ji",
+"es": "La cica de Seigan-ji",
+"it": "La cycas di Seigan-ji",
+"pt": "A cica de Seigan-ji",
+"ko": "세이간지의 소철",
+"ja": "誓願寺のソテツ"
 },
 "sig_001": {
 "en": "La Enebra de Sigueruelo",
@@ -57270,6 +58161,83 @@
 "pt": "Schlosslinde (Schlettau)",
 "ja": "シュレッタウ城のボダイジュ",
 "ko": "슐레타우 성 피나무"
+},
+"slu_001": {
+"en": "The Walnut of Notre-Dame de Lure",
+"nl": "De walnoot van Notre-Dame de Lure",
+"de": "Der Walnussbaum von Notre-Dame de Lure",
+"fr": "Le noyer de Notre-Dame de Lure",
+"es": "El nogal de Notre-Dame de Lure",
+"it": "Il noce di Notre-Dame de Lure",
+"pt": "A nogueira de Notre-Dame de Lure",
+"ja": "ノートル＝ダム・ド・リュールのクルミ",
+"ko": "노트르담 드 뤼르의 호두나무"
+},
+"slu_002": {
+"en": "The Limes of Notre-Dame de Lure",
+"nl": "De linden van Notre-Dame de Lure",
+"de": "Die Linden von Notre-Dame de Lure",
+"fr": "Les tilleuls de Notre-Dame de Lure",
+"es": "Los tilos de Notre-Dame de Lure",
+"it": "I tigli di Notre-Dame de Lure",
+"pt": "As tílias de Notre-Dame de Lure",
+"ja": "ノートル＝ダム・ド・リュールのシナノキ",
+"ko": "노트르담 드 뤼르의 피나무들"
+},
+"slu_003": {
+"en": "The Beech on the Crest of Lure",
+"nl": "De beuk op de kam van Lure",
+"de": "Die Buche auf dem Kamm von Lure",
+"fr": "Le hêtre de la crête de Lure",
+"es": "El haya de la cresta de Lure",
+"it": "Il faggio sulla cresta di Lure",
+"pt": "A faia da crista de Lure",
+"ja": "リュール山の尾根のブナ",
+"ko": "뤼르산 능선의 너도밤나무"
+},
+"slu_004": {
+"en": "The Beech of the Bergerie du Gros Chêne",
+"nl": "De beuk van de Bergerie du Gros Chêne",
+"de": "Die Buche an der Bergerie du Gros Chêne",
+"fr": "Le hêtre de la bergerie du Gros Chêne",
+"es": "El haya de la Bergerie du Gros Chêne",
+"it": "Il faggio della Bergerie du Gros Chêne",
+"pt": "A faia da Bergerie du Gros Chêne",
+"ja": "ベルジュリー・デュ・グロ・シェーヌのブナ",
+"ko": "베르주리 뒤 그로 셴의 너도밤나무"
+},
+"slu_005": {
+"en": "The Maple of Saint-Michel de Bétranet",
+"nl": "De esdoorn van Saint-Michel de Bétranet",
+"de": "Der Ahorn von Saint-Michel de Bétranet",
+"fr": "L'érable de Saint-Michel de Bétranet",
+"es": "El arce de Saint-Michel de Bétranet",
+"it": "L'acero di Saint-Michel de Bétranet",
+"pt": "O bordo de Saint-Michel de Bétranet",
+"ja": "サン＝ミシェル・ド・ベトラネのカエデ",
+"ko": "생미셸 드 베트라네의 단풍나무"
+},
+"slu_006": {
+"en": "The Service Tree of Revest-du-Bion",
+"nl": "De peerlijsterbes van Revest-du-Bion",
+"de": "Der Speierling von Revest-du-Bion",
+"fr": "Le cormier de Revest-du-Bion",
+"es": "El serbal de Revest-du-Bion",
+"it": "Il sorbo di Revest-du-Bion",
+"pt": "A sorveira de Revest-du-Bion",
+"ja": "ルヴェスト＝デュ＝ビオンのナナカマド",
+"ko": "르베스트뒤비옹의 마가목"
+},
+"slu_007": {
+"en": "The Wild Pear of Reillanne",
+"nl": "De wilde peer van Reillanne",
+"de": "Die Wildbirne von Reillanne",
+"fr": "Le poirier sauvage de Reillanne",
+"es": "El peral silvestre de Reillanne",
+"it": "Il pero selvatico di Reillanne",
+"pt": "A pereira-brava de Reillanne",
+"ja": "レイヤンヌの野生ナシ",
+"ko": "레얀의 야생 배나무"
 },
 "slv_001": {
 "en": "The Old Elm (Stariyat Bryast)",
@@ -58360,6 +59328,17 @@
 "ja": "ロザレッラのヨーロッパモミ",
 "ko": "로사렐라 유럽전나무"
 },
+"ssk_001": {
+"en": "The Great Camphor of Shishijima",
+"nl": "De grote kamferboom van Shishijima",
+"de": "Der große Kampferbaum von Shishijima",
+"fr": "Le grand camphrier de Shishijima",
+"es": "El gran alcanforero de Shishijima",
+"it": "La grande canfora di Shishijima",
+"pt": "A grande canforeira de Shishijima",
+"ko": "시시지마의 큰 녹나무",
+"ja": "志々島の大楠"
+},
 "ssn_001": {
 "en": "The Redwood of Sonsón",
 "nl": "De kustmammoetboom van Sonsón",
@@ -59338,6 +60317,17 @@
 "pt": "Dąb 500-lecia",
 "ja": "五百周年のオーク",
 "ko": "500주년 참나무"
+},
+"sus_001": {
+"en": "The Camphor of Otani",
+"nl": "De kamferboom van Otani",
+"de": "Der Kampferbaum von Otani",
+"fr": "Le camphrier d'Otani",
+"es": "El alcanforero de Otani",
+"it": "La canfora di Otani",
+"pt": "A canforeira de Otani",
+"ko": "오타니의 녹나무",
+"ja": "大谷のクス"
 },
 "suz_001": {
 "en": "Shiroko Fudan Zakura",
@@ -61462,6 +62452,17 @@
 "ja": "トレーミティ諸島サン・ニコラ島のオンブー",
 "ko": "트레미티 제도 산니콜라섬 옴부나무"
 },
+"tnb_001": {
+"en": "The One-sided Cedars of Nonaka",
+"nl": "De eenzijdige ceders van Nonaka",
+"de": "Die einseitigen Sicheltannen von Nonaka",
+"fr": "Les cèdres à branches d'un seul côté de Nonaka",
+"es": "Los cedros de un solo lado de Nonaka",
+"it": "I cedri da un solo lato di Nonaka",
+"pt": "Os cedros de um só lado de Nonaka",
+"ko": "노나카의 한쪽 삼나무",
+"ja": "野中の一方杉"
+},
 "tng_001": {
 "en": "The Moreton Bay Fig of the Mendoubia",
 "nl": "De Moreton Bay-vijg van de Mendoubia",
@@ -63133,6 +64134,17 @@
 "ja": "リプスキーのボダイジュ",
 "ko": "립스키 피나무"
 },
+"tsy_001": {
+"en": "The Muku Tree of Unade Wood",
+"nl": "De mukuboom van het Unade-bos",
+"de": "Der Mukubaum vom Unade-Wald",
+"fr": "Le muku du bois d'Unade",
+"es": "El muku del bosque de Unade",
+"it": "Il muku del bosco di Unade",
+"pt": "O muku do bosque de Unade",
+"ko": "우나데 숲의 푸조나무",
+"ja": "宇那提森のムクノキ"
+},
 "tta_001": {
 "en": "The Great Plane of Tata (Tatai nagy platán)",
 "nl": "De grote plataan van Tata (Tatai nagy platán)",
@@ -63418,6 +64430,17 @@
 "pt": "A figueira-de-bengala de Mikveh Israel",
 "ja": "ミクヴェ・イスラエルのバンヤンツリー",
 "ko": "미크베 이스라엘의 반얀트리"
+},
+"twa_001": {
+"en": "The Ginkgo of Horyo",
+"nl": "De ginkgo van Horyo",
+"de": "Der Ginkgo von Horyo",
+"fr": "Le ginkgo de Horyo",
+"es": "El ginkgo de Horyo",
+"it": "Il ginkgo di Horyo",
+"pt": "O ginkgo de Horyo",
+"ko": "호료의 은행나무",
+"ja": "法量のイチョウ"
 },
 "txf_004": {
 "en": "Rio Frio Landmark Oak",
@@ -64067,6 +65090,17 @@
 "pt": "Os plátanos do tribunal da Hamburgerstraat",
 "ja": "ハンブルガー通りの裁判所のプラタナス",
 "ko": "함뷔르허르 거리 법원 플라타너스"
+},
+"uts_001": {
+"en": "The Great Ginkgo of Asahimachi",
+"nl": "De grote ginkgo van Asahimachi",
+"de": "Der große Ginkgo von Asahimachi",
+"fr": "Le grand ginkgo d'Asahimachi",
+"es": "El gran ginkgo de Asahimachi",
+"it": "Il grande ginkgo di Asahimachi",
+"pt": "O grande ginkgo de Asahimachi",
+"ko": "아사히마치의 큰 은행나무",
+"ja": "旭町の大いちょう"
 },
 "uur_001": {
 "en": "Esa's Pine",
@@ -64771,6 +65805,50 @@
 "pt": "A árvore dourada junto aos mastros",
 "ja": "旗竿のそばの黄金の木",
 "ko": "깃대 옆의 황금빛 나무"
+},
+"vey_001": {
+"en": "The Sequoias of Aspres-sur-Buëch",
+"nl": "De mammoetbomen van Aspres-sur-Buëch",
+"de": "Die Mammutbäume von Aspres-sur-Buëch",
+"fr": "Les séquoias d'Aspres-sur-Buëch",
+"es": "Las secuoyas de Aspres-sur-Buëch",
+"it": "Le sequoie di Aspres-sur-Buëch",
+"pt": "As sequoias de Aspres-sur-Buëch",
+"ja": "アスプル＝シュル＝ビュエシュのセコイア",
+"ko": "아스프르쉬르뷔에슈의 세쿼이아들"
+},
+"vey_002": {
+"en": "The Maple of Clausonne",
+"nl": "De esdoorn van Clausonne",
+"de": "Der Ahorn von Clausonne",
+"fr": "L'érable de Clausonne",
+"es": "El arce de Clausonne",
+"it": "L'acero di Clausonne",
+"pt": "O bordo de Clausonne",
+"ja": "クローゾンヌのカエデ",
+"ko": "클로존의 단풍나무"
+},
+"vey_003": {
+"en": "The Beech of the Col de la Souchière",
+"nl": "De beuk van de Col de la Souchière",
+"de": "Die Buche am Col de la Souchière",
+"fr": "Le hêtre du col de la Souchière",
+"es": "El haya del Col de la Souchière",
+"it": "Il faggio del Col de la Souchière",
+"pt": "A faia do Col de la Souchière",
+"ja": "スシエール峠のブナ",
+"ko": "수시에르 고개의 너도밤나무"
+},
+"vey_004": {
+"en": "The Beech of Vaunières",
+"nl": "De beuk van Vaunières",
+"de": "Die Buche von Vaunières",
+"fr": "Le hêtre de Vaunières",
+"es": "El haya de Vaunières",
+"it": "Il faggio di Vaunières",
+"pt": "A faia de Vaunières",
+"ja": "ヴォニエールのブナ",
+"ko": "보니에르의 너도밤나무"
 },
 "vfb_001": {
 "en": "The Giant Chestnut of Ribón",
@@ -66311,6 +67389,17 @@
 "pt": "O carvalho de Viiralti (carvalho de Tamme-Koori)",
 "ja": "ヴィーラルトのオーク（タンメ・コーリのオーク）",
 "ko": "비랄트 참나무 (탐메코리 참나무)"
+},
+"vnc_001": {
+"en": "The Ash of Vence",
+"nl": "De es van Vence",
+"de": "Die Esche von Vence",
+"fr": "Le frêne de Vence",
+"es": "El fresno de Vence",
+"it": "Il frassino di Vence",
+"pt": "O freixo de Vence",
+"ja": "ヴァンスのトネリコ",
+"ko": "방스의 물푸레나무"
 },
 "vnd_001": {
 "en": "The Larch of Rio Freddo",
@@ -68930,6 +70019,28 @@
 "ja": "石化した木",
 "ko": "화석이 된 나무"
 },
+"yfu_001": {
+"en": "The Great Cedar of Ogosha",
+"nl": "De grote Japanse ceder van Ogosha",
+"de": "Die große Sicheltanne von Ogosha",
+"fr": "Le grand cèdre du Japon d'Ogosha",
+"es": "El gran cedro japonés de Ogosha",
+"it": "Il grande cedro giapponese di Ogosha",
+"pt": "O grande cedro-japonês de Ogosha",
+"ko": "오고샤의 큰 삼나무",
+"ja": "大杵社の大杉"
+},
+"ygc_001": {
+"en": "The Great Ginkgo of Ryuzo-ji",
+"nl": "De grote ginkgo van Ryuzo-ji",
+"de": "Der große Ginkgo von Ryuzo-ji",
+"fr": "Le grand ginkgo du Ryuzo-ji",
+"es": "El gran ginkgo de Ryuzo-ji",
+"it": "Il grande ginkgo di Ryuzo-ji",
+"pt": "O grande ginkgo de Ryuzo-ji",
+"ko": "류조지의 큰 은행나무",
+"ja": "龍蔵寺の大イチョウ"
+},
 "ygw_001": {
 "en": "The Gwaneum Pine of Cheongnyeongpo",
 "nl": "De Gwaneum-den van Cheongnyeongpo",
@@ -69480,6 +70591,17 @@
 "ja": "ソコロフスカー通りのカエデ",
 "ko": "소콜로브스카 거리 단풍나무"
 },
+"znt_001": {
+"en": "The Great Camphor at the South Gate of Zentsu-ji",
+"nl": "De grote kamferboom bij de zuidpoort van Zentsu-ji",
+"de": "Der große Kampferbaum am Südtor von Zentsu-ji",
+"fr": "Le grand camphrier de la porte sud du Zentsu-ji",
+"es": "El gran alcanforero de la puerta sur de Zentsu-ji",
+"it": "La grande canfora della porta sud di Zentsu-ji",
+"pt": "A grande canforeira do portão sul de Zentsu-ji",
+"ko": "젠쓰지 남대문의 큰 녹나무",
+"ja": "善通寺南大門の大クス"
+},
 "zps_001": {
 "en": "The Elephant's Foot of Zapotitlán",
 "nl": "De olifantspoot van Zapotitlán",
@@ -69809,6 +70931,17 @@
 "pt": "A faia-chorona do Park Boschwijk",
 "ja": "ボスウェイク公園のシダレブナ",
 "ko": "보스베이크 공원 처진너도밤나무"
+},
+"zyg_001": {
+"en": "The Camphor of Jugosha",
+"nl": "De kamferboom van Jugosha",
+"de": "Der Kampferbaum von Jugosha",
+"fr": "Le camphrier de Jugosha",
+"es": "El alcanforero de Jugosha",
+"it": "La canfora di Jugosha",
+"pt": "A canforeira de Jugosha",
+"ko": "주고샤의 녹나무",
+"ja": "十五社の楠"
 },
 "zyw_001": {
 "en": "Dąb Franciszek (the Franciszek Oak)",

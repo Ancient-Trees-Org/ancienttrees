@@ -1,0 +1,166 @@
+{
+  "city": "Orpierre",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Climbers come to Orpierre for the cliffs, and most of them end up under the plane tree on the square. It is short, swollen and seven-branched, and it shades the café beside the fountain. The hills around the village have more old trees with a place in local life: a lime that gave its name to a mountain path, two cypresses among the graves of Trescléoux, and a lime with its roots in a stream at Éourres.",
+  "meta_description": "The seven-branched plane on the square of Orpierre, the lime that named the Pas du Tilleul, and the thick cypresses of Trescléoux's cemetery.",
+  "question_meta": "Nobody has dated the old trees around Orpierre. The lime of the Pas du Tilleul was known well enough to give its name to the path.",
+  "question_answer": "Nobody has dated the old trees around Orpierre. The lime of the Pas du Tilleul, 6.04 metres round, was already known well enough to give its name to the path beside it.",
+  "question_context": "The four trees on this page are in four different communes, and the drive between them runs through the lavender hills of the Baronnies. The plane of Orpierre needs no walk at all. It is written down as an Oriental plane in the regional survey, which is worth knowing, because nearly every other village plane in Provence is the hybrid that we call London plane. The cypresses are inside a working cemetery, so go quietly and keep to the paths. The two limes are for walkers. The one at Éourres stands about 200 metres below the village by the stream, and the one on the mountain of Chabre is beside the path of the same name, below a forest road. Their pins are approximate. We looked for older records that would tell us when any of the four was planted and found none, and the girths alone cannot settle it, since limes that have been cut back many times can grow thick quite early.",
+  "faq": [
+    {
+      "q": "Where is the old plane tree of Orpierre?",
+      "a": "On the village square, beside the fountain. It shades the terrace of the café."
+    },
+    {
+      "q": "What is the Pas du Tilleul?",
+      "a": "A path on the mountain of Chabre above Sainte-Colombe, named after the old lime that stands beside it."
+    },
+    {
+      "q": "Can I visit the cypresses of Trescléoux?",
+      "a": "Yes. They stand inside the village cemetery, which is open to visitors in the daytime."
+    }
+  ],
+  "hero_tree_id": "orp_001",
+  "trees": [
+    {
+      "id": "orp_001",
+      "name": "The Plane of Orpierre",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "story": "Seven branches rise from the short, swollen trunk of the plane in the square at Orpierre, and a recent village legend explains them. The tree is 5.48 metres round and shades the café terrace beside the fountain. A large hollow was once filled with concrete.",
+      "how_to_recognise": "You can recognise it by the short, swollen trunk with seven branches. It stands beside the fountain on the village square.",
+      "access": "Free, on the village square.",
+      "location": {
+        "address": "Orpierre, France",
+        "latitude": 44.31359,
+        "longitude": 5.6928,
+        "neighbourhood": "Orpierre"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 548,
+      "height_m": 11.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-097-02",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "orp_002",
+      "name": "The Lime of the Pas du Tilleul",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "The pass took its name from this lime, Pas du Tilleul. It is 6.04 metres round and has hardly any trunk, because its limbs arch down to the ground and then turn straight up again.",
+      "how_to_recognise": "You can recognise it by the arching limbs that touch the ground and rise again. It stands on the right of the path called Pas du Tilleul, below the forest road of Beynaves.",
+      "access": "Free, on foot, on the mountain of Chabre above Sainte-Colombe.",
+      "location": {
+        "address": "Sainte-Colombe, France",
+        "latitude": 44.28647,
+        "longitude": 5.711846,
+        "neighbourhood": "Sainte-Colombe"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 604,
+      "height_m": 15.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-135-04",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "orp_003",
+      "name": "The Cypresses of Trescléoux",
+      "species": "Mediterranean Cypress (Cupressus sempervirens)",
+      "story": "Two cypresses stand among the graves of Trescléoux. The thicker one measured 5.52 metres round at only 15 metres high.",
+      "how_to_recognise": "You can recognise them as the two dark cypresses inside the walls of the village cemetery.",
+      "access": "Free, in the village cemetery during opening hours.",
+      "location": {
+        "address": "Trescléoux, France",
+        "latitude": 44.356163,
+        "longitude": 5.713803,
+        "neighbourhood": "Trescléoux"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 552,
+      "height_m": 15.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-172-04",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    },
+    {
+      "id": "orp_004",
+      "name": "The Lime of Éourres",
+      "species": "Large-leaved Lime (Tilia platyphyllos)",
+      "story": "This lime grows over the stream below Éourres, on roots that spread out above the water. It has five stems, 6.05 metres round together, with knobs from the years when it was regularly cut.",
+      "how_to_recognise": "You can recognise it by the five stems and the roots spread over the bank of the stream, about 200 metres down the path from the village.",
+      "access": "Free, on a footpath along the stream below the village.",
+      "location": {
+        "address": "Éourres, France",
+        "latitude": 44.213865,
+        "longitude": 5.692942,
+        "neighbourhood": "Éourres"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "height_m": 17.0,
+      "official_register": {
+        "name": "Arbres remarquables de Provence-Alpes-Côte d'Azur (DREAL PACA), 05-047-03",
+        "url": "https://www.data.gouv.fr/datasets/673788602681d108c1c2538a"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2003 to 2019."
+    }
+  ]
+}
