@@ -628,5 +628,275 @@
     "a": "Nobody has published an age that we could find. If you know more, tell us."
    }
   ]
+ },
+ "vaderstad": {
+  "hero_tree_id": "vds_001",
+  "oldest_tree_id": "vds_001",
+  "city": "Väderstad",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak has been protected since 1925, a hundred years and more. The county found it healthy, 8.46 metres round, and visited it again in 2007. It stands in the wood, about twelve metres from a small road. In Sweden you may walk through the woods freely. Leave the car at the public road. You can recognise it by the trunk, 8.46 metres round, far thicker than the trees around it. It stands in the wood, about 12 metres west of the small road.",
+  "meta_description": "The Great Oak of Bosgård, 8.46 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Väderstad: The Great Oak of Bosgård.",
+  "question_answer": "In Väderstad we map The Great Oak of Bosgård, 8.46 metres round. It stands here: the wood by Östad, Väderstad.",
+  "question_context": "The Great Oak of Bosgård was 8.46 metres round when the county measured it in May 2001. It has been a protected natural monument since 1925, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In Sweden you may walk through the woods freely. Leave the car at the public road. The nearest other trees on our map are The Great Lime of Västra Harg in Västra Harg, about 22 km away in a straight line, and The Great Ash of Västerlösa in Linköping, about 29 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "In Sweden you may walk through the woods freely. Leave the car at the public road."
+   },
+   {
+    "q": "How do you recognise The Great Oak of Bosgård?",
+    "a": "You can recognise it by the trunk, 8.46 metres round, far thicker than the trees around it. It stands in the wood, about 12 metres west of the small road."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "8.46 metres round, measured by the county in May 2001."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "herrestad": {
+  "hero_tree_id": "hrr_001",
+  "oldest_tree_id": "hrr_001",
+  "city": "Herrestad",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Seven metres and 78 centimetres round, this oak stands in the wood behind the houses of Röd. It has been protected since 1945, and the county found it healthy in 2005. In the wood beside the houses of Röd. In Sweden you may walk through the woods freely; stay out of the gardens. You can recognise it by the trunk, 7.78 metres round, far thicker than the trees around it. It stands in the wood at Röd, about 30 metres from the nearest road.",
+  "meta_description": "The Great Oak of Röd, 7.78 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Herrestad: The Great Oak of Röd.",
+  "question_answer": "In Herrestad we map The Great Oak of Röd, 7.78 metres round. It stands here: Röd, Herrestad, Uddevalla.",
+  "question_context": "The Great Oak of Röd was 7.78 metres round when the county measured it in September 2005. It has been a protected natural monument since 1945, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In the wood beside the houses of Röd. In Sweden you may walk through the woods freely; stay out of the gardens. The nearest other trees on our map are The Oak of Gustafsberg in Uddevalla, about 6 km away in a straight line, and The Great Oak of Tunhem in Västra Tunhem, about 34 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "In the wood beside the houses of Röd. In Sweden you may walk through the woods freely; stay out of the gardens."
+   },
+   {
+    "q": "How do you recognise The Great Oak of Röd?",
+    "a": "You can recognise it by the trunk, 7.78 metres round, far thicker than the trees around it. It stands in the wood at Röd, about 30 metres from the nearest road."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "7.78 metres round, measured by the county in September 2005."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "arnas": {
+  "hero_tree_id": "rns_001",
+  "oldest_tree_id": "rns_001",
+  "city": "Årnäs",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak stands among tall trees at Årnäs, in the woods along lake Vänern. It is 7.45 metres round, was healthy in 2007 and has been protected since 1958. In Sweden you may walk through the woods freely. Leave the car at the public road. You can recognise it by the trunk, 7.45 metres round, far thicker than the trees around it. It stands among taller, thinner trees, about nine metres from the small road.",
+  "meta_description": "The Great Oak of Årnäs, 7.45 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Årnäs: The Great Oak of Årnäs.",
+  "question_answer": "In Årnäs we map The Great Oak of Årnäs, 7.45 metres round. It stands here: Årnäs, Götene.",
+  "question_context": "The Great Oak of Årnäs was 7.45 metres round when the county measured it in November 2007. It has been a protected natural monument since 1958, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In Sweden you may walk through the woods freely. Leave the car at the public road. The nearest other trees on our map are The Great Oak of Trästena in Trästena, about 24 km away in a straight line, and The Great Oak of Läckö in Läckö, about 26 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "In Sweden you may walk through the woods freely. Leave the car at the public road."
+   },
+   {
+    "q": "How do you recognise The Great Oak of Årnäs?",
+    "a": "You can recognise it by the trunk, 7.45 metres round, far thicker than the trees around it. It stands among taller, thinner trees, about nine metres from the small road."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "7.45 metres round, measured by the county in November 2007."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "byhult": {
+  "hero_tree_id": "byu_001",
+  "oldest_tree_id": "byu_001",
+  "city": "Byhult",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak was protected in 1951, and the county found it healthy when it came by in February 2014. The trunk is 7.2 metres round. It stands in a leafy wood at Karlsnäs. In Sweden you may walk through the woods freely. Leave the car at the public road. You can recognise it by the trunk, 7.20 metres round, far thicker than the trees around it. It stands in the wood at Karlsnäs, about 90 metres from the path.",
+  "meta_description": "The Great Oak of Byhult, 7.20 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Byhult: The Great Oak of Byhult.",
+  "question_answer": "In Byhult we map The Great Oak of Byhult, 7.20 metres round. It stands here: Karlsnäs, Byhult, Värnamo.",
+  "question_context": "The Great Oak of Byhult was 7.20 metres round when the county measured it in February 2014. It has been a protected natural monument since 1951, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In Sweden you may walk through the woods freely. Leave the car at the public road. The nearest other trees on our map are Hjälmseryds lind in Nässjö, about 26 km away in a straight line, and The Ash of Fröderyd in Fröderyd, about 33 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "In Sweden you may walk through the woods freely. Leave the car at the public road."
+   },
+   {
+    "q": "How do you recognise The Great Oak of Byhult?",
+    "a": "You can recognise it by the trunk, 7.20 metres round, far thicker than the trees around it. It stands in the wood at Karlsnäs, about 90 metres from the path."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "7.20 metres round, measured by the county in February 2014."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "ormanas": {
+  "hero_tree_id": "omn_001",
+  "oldest_tree_id": "omn_001",
+  "city": "Ormanäs",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "You have to look for this one. The oak of Lillasäte stands deep in a leafy wood, and we found no path that leads to it. The trunk is 7.14 metres round, and it has been protected since 1954. In Sweden you may walk through the woods freely. Leave the car at the public road. We found no path to the tree on the map.",
+  "meta_description": "The Oak of Lillasäte, 7.14 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Ormanäs: The Oak of Lillasäte.",
+  "question_answer": "In Ormanäs we map The Oak of Lillasäte, 7.14 metres round. It stands here: Lillasäte, Ormanäs, Höör.",
+  "question_context": "The Oak of Lillasäte was 7.14 metres round when the county measured it in 2004. It has been a protected natural monument since 1954, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In Sweden you may walk through the woods freely. Leave the car at the public road. We found no path to the tree on the map. The nearest other trees on our map are Bosjöklostereken (Thousand Year Oak) in Höör, about 6 km away in a straight line, and The Wide Oak of Fulltofta in Fulltofta, about 10 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "In Sweden you may walk through the woods freely. Leave the car at the public road. We found no path to the tree on the map."
+   },
+   {
+    "q": "How do you recognise The Oak of Lillasäte?",
+    "a": "You can recognise it by the trunk, 7.14 metres round, far thicker than the trees around it. It stands inside the leafy wood, away from any path."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "7.14 metres round, measured by the county in 2004."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "trastena": {
+  "hero_tree_id": "trz_001",
+  "oldest_tree_id": "trz_001",
+  "city": "Trästena",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This oak stands in the wood beside road 2966. It is 7.05 metres round, was healthy in 2005 and has been protected since 1958. In Sweden you may walk through the woods freely. Leave the car at the public road. You can recognise it by the trunk, 7.05 metres round, far thicker than the trees around it. It stands in the wood, about 75 metres from road 2966.",
+  "meta_description": "The Great Oak of Trästena, 7.05 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Trästena: The Great Oak of Trästena.",
+  "question_answer": "In Trästena we map The Great Oak of Trästena, 7.05 metres round. It stands here: road 2966, Trästena, Töreboda.",
+  "question_context": "The Great Oak of Trästena was 7.05 metres round when the county measured it in July 2005. It has been a protected natural monument since 1958, which in Sweden is a decision about this one tree and not about the wood around it. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. In Sweden you may walk through the woods freely. Leave the car at the public road. The nearest other trees on our map are The Great Oak of Årnäs in Årnäs, about 24 km away in a straight line, and The Great Alder of Hjo in Hjo, about 42 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "In Sweden you may walk through the woods freely. Leave the car at the public road."
+   },
+   {
+    "q": "How do you recognise The Great Oak of Trästena?",
+    "a": "You can recognise it by the trunk, 7.05 metres round, far thicker than the trees around it. It stands in the wood, about 75 metres from road 2966."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "7.05 metres round, measured by the county in July 2005."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "herrevadskloster": {
+  "hero_tree_id": "hvk_001",
+  "oldest_tree_id": "hvk_001",
+  "city": "Herrevadskloster",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "The county has measured 850 old trees around the former monastery of Herrevad, and this oak, 8.7 metres round, is the thickest we found on its list. Do not mix it up with the famous Snapphaneeken. That oak, where partisans were hanged in the 1670s, died and is now a stump beside the road to Broröd. Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room.",
+  "meta_description": "The Great Oak of Herrevadskloster, 8.70 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Herrevadskloster: The Great Oak of Herrevadskloster.",
+  "question_answer": "In Herrevadskloster we map The Great Oak of Herrevadskloster, 8.70 metres round. It stands here: Herrevadskloster nature reserve, Klippan.",
+  "question_context": "The Great Oak of Herrevadskloster was 8.70 metres round when the county measured it in January 2008. The nature reserve protects the whole area, this tree included. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room. The nearest other trees on our map are The Oak of Lillasäte in Ormanäs, about 23 km away in a straight line, and The Great Oak of Maglö in Hässleholm, about 24 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room."
+   },
+   {
+    "q": "How do you recognise The Great Oak of Herrevadskloster?",
+    "a": "You can recognise it by the trunk, 8.70 metres round, far thicker than the trees around it. It stands in the wooded pasture, about 100 metres from the path."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "8.70 metres round, measured by the county in January 2008."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "hallands-vadero": {
+  "hero_tree_id": "hva_001",
+  "oldest_tree_id": "hva_001",
+  "city": "Hallands Väderö",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "You need a boat for this oak. It grows on Hallands Väderö, an island three kilometres long off Torekov, and it is 7.9 metres round. Animals have grazed the island since ancient times, and its old trees are home to rare beetles and lichens. Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas.",
+  "meta_description": "The Great Oak of Hallands Väderö, 7.90 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Hallands Väderö: The Great Oak of Hallands Väderö.",
+  "question_answer": "In Hallands Väderö we map The Great Oak of Hallands Väderö, 7.90 metres round. It stands here: Hallands Väderö nature reserve, Båstad.",
+  "question_context": "The Great Oak of Hallands Väderö was 7.90 metres round when the county measured it in 2005 or 2006. The nature reserve protects the whole area, this tree included. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas. The nearest other trees on our map are The Great Oak of Herrevadskloster in Herrevadskloster, about 58 km away in a straight line, and Sparreken, Jeppatorp in Hässleholm, about 76 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas."
+   },
+   {
+    "q": "How do you recognise The Great Oak of Hallands Väderö?",
+    "a": "You can recognise it by the trunk, 7.90 metres round, far thicker than the trees around it. It stands in the wood, about 100 metres from the marked paths."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "7.90 metres round, measured by the county in 2005 or 2006."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
+ },
+ "vastra-harg": {
+  "hero_tree_id": "vhg_001",
+  "oldest_tree_id": "vhg_001",
+  "city": "Västra Harg",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This lime tree is 6.1 metres round, far more than most limes in the county's list. It was healthy in 2001. A maple of 4.6 metres round, just as rare a size for a maple, stands about 130 metres away in the same reserve. Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg. You can recognise it by the trunk, 6.10 metres round, far thicker than the trees around it. It stands at the edge of the wood, close to the field.",
+  "meta_description": "The Great Lime of Västra Harg, 6.10 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Västra Harg: The Great Lime of Västra Harg.",
+  "question_answer": "In Västra Harg we map The Great Lime of Västra Harg, 6.10 metres round. It stands here: Västra Hargs lövskogar nature reserve, Mjölby.",
+  "question_context": "The Great Lime of Västra Harg was 6.10 metres round when the county measured it in April 2001. The nature reserve protects the whole area, this tree included. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg. The nearest other trees on our map are The Great Ash of Västerlösa in Linköping, about 20 km away in a straight line, and The Great Oak of Bosgård in Väderstad, about 22 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off. We have no photograph yet, so if you go there, yours would be the first.",
+  "faq": [
+   {
+    "q": "Can you visit it?",
+    "a": "Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg."
+   },
+   {
+    "q": "How do you recognise The Great Lime of Västra Harg?",
+    "a": "You can recognise it by the trunk, 6.10 metres round, far thicker than the trees around it. It stands at the edge of the wood, close to the field."
+   },
+   {
+    "q": "How thick is it?",
+    "a": "6.10 metres round, measured by the county in April 2001."
+   },
+   {
+    "q": "How old is it?",
+    "a": "Nobody has published an age that we could find. If you know more, tell us."
+   }
+  ]
  }
 }

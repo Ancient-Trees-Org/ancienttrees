@@ -275,73 +275,7 @@
    "register": "LstF",
    "nature_reserve": null,
    "measured": "2007-05-20",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register ek, Skarplyckan",
-   "species": "ek",
-   "girth_cm": 846,
-   "lat": 58.30009,
-   "lon": 14.911446,
-   "register": "LstE",
-   "nature_reserve": null,
-   "measured": "08-maj-01",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register ek, Röd",
-   "species": "ek",
-   "girth_cm": 778,
-   "lat": 58.368251,
-   "lon": 11.839413,
-   "register": "LstO.27",
-   "nature_reserve": null,
-   "measured": "2005-09-23",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register ek, Östra Vänerns Skärgårdsskogar",
-   "species": "ek",
-   "girth_cm": 745,
-   "lat": 58.669954,
-   "lon": 13.590521,
-   "register": "LstO.36",
-   "nature_reserve": null,
-   "measured": "2007-11-15",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register ek-släktet, Karlsnäs",
-   "species": "ek-släktet",
-   "girth_cm": 720,
-   "lat": 57.298067,
-   "lon": 14.326212,
-   "register": "LstF",
-   "nature_reserve": null,
-   "measured": "2014-02-04",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register ek, Höör",
-   "species": "ek",
-   "girth_cm": 714,
-   "lat": 55.927908,
-   "lon": 13.477505,
-   "register": "LstM",
-   "nature_reserve": null,
-   "measured": "2004",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register ek, Trästena",
-   "species": "ek",
-   "girth_cm": 705,
-   "lat": 58.648089,
-   "lon": 13.996545,
-   "register": "LstO.163",
-   "nature_reserve": null,
-   "measured": "2005-07-19",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "clearly declining when measured in 2007"
   },
   {
    "name": "Register ek, Gunnebo Slott",
@@ -352,7 +286,7 @@
    "register": "LstO.605",
    "nature_reserve": null,
    "measured": "2005-03-03",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register gran, Ytterby",
@@ -363,7 +297,7 @@
    "register": "LstE",
    "nature_reserve": null,
    "measured": "2005-06-03",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register ek, Stjärnvik",
@@ -374,41 +308,8 @@
    "register": "LstE",
    "nature_reserve": null,
    "measured": "2005-02-08",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands",
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it",
    "extra": "the county noted a plaque on it dated 28 June 1795, 'Kunga ek'"
-  },
-  {
-   "name": "Register ek, Herrevadskloster",
-   "species": "ek",
-   "girth_cm": 870,
-   "lat": 56.093309,
-   "lon": 13.246398,
-   "register": "LstM",
-   "nature_reserve": "Herrevadskloster",
-   "measured": "2008-01-16",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register ek, Hallands Väderö",
-   "species": "ek",
-   "girth_cm": 790,
-   "lat": 56.446517,
-   "lon": 12.557184,
-   "register": "LstM",
-   "nature_reserve": "Hallands Väderö",
-   "measured": "2005/2006",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
-  },
-  {
-   "name": "Register lind, Stensäng",
-   "species": "lind",
-   "girth_cm": 610,
-   "lat": 58.245208,
-   "lon": 15.269466,
-   "register": "LstE",
-   "nature_reserve": "Västra Hargs lövskogar",
-   "measured": "12-apr-01",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
   },
   {
    "name": "Register gran, Stadsparken Jönköping",
@@ -419,7 +320,7 @@
    "register": "LstF",
    "nature_reserve": null,
    "measured": "2008-11-07",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register vårtbjörk, Älgön",
@@ -430,7 +331,7 @@
    "register": "LstO.2150",
    "nature_reserve": "Älgön",
    "measured": "2025-05-14",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "healthy in 2025; how to get to the island is not looked into yet"
   },
   {
    "name": "Register ek, Freberga",
@@ -441,7 +342,7 @@
    "register": "LstE",
    "nature_reserve": null,
    "measured": "2005-03-02",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register ek, 289",
@@ -452,7 +353,7 @@
    "register": "LstO.348",
    "nature_reserve": null,
    "measured": "2015-11-25",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register lind, Toftaholm",
@@ -463,7 +364,7 @@
    "register": "LstG",
    "nature_reserve": "Toftaholm",
    "measured": "2005-12-19",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register ek, Kattala",
@@ -474,7 +375,7 @@
    "register": "LstE",
    "nature_reserve": null,
    "measured": "2006-06-27",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "damaged when measured, the top was dead in 2006"
   },
   {
    "name": "Register lönn, Matteus  kyrka",
@@ -485,7 +386,7 @@
    "register": "LstE",
    "nature_reserve": null,
    "measured": "2006-03-27",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register tall, Slottsparken",
@@ -496,7 +397,7 @@
    "register": "LstF",
    "nature_reserve": null,
    "measured": "2009-06-12",
-   "why": "closed wood, the trunk cannot be singled out and nothing dated says it still stands"
+   "why": "under six metres round; not worked out yet, the wood around it is no reason against it"
   },
   {
    "name": "Register ek, Tullgarn",

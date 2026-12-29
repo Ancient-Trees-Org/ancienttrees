@@ -772,5 +772,292 @@
   "location_precision": "approximate",
   "pin_source": "register coordinate LstAB.30002483, Länsstyrelsen Stockholm tree inventory",
   "verify_notes": "Register LstAB.30002483, 975 cm, last visit 2007-10-18. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: Green crowns beside the track at the point. Healthy in 2007, no later sign of life found."
+ },
+ {
+  "slug": "vaderstad",
+  "id": "vds_001",
+  "name": "The Great Oak of Bosgård",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 846,
+  "height_m": null,
+  "location": {
+   "address": "the wood by Östad, Väderstad",
+   "latitude": 58.30009,
+   "longitude": 14.911446,
+   "neighbourhood": "Väderstad"
+  },
+  "story": "This oak has been protected since 1925, a hundred years and more. The county found it healthy, 8.46 metres round, and visited it again in 2007. It stands in the wood, about twelve metres from a small road.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.46 metres round, far thicker than the trees around it. It stands in the wood, about 12 metres west of the small road.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2011238",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "In Sweden you may walk through the woods freely. Leave the car at the public road.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstE.842982t1, Länsstyrelsen Östergötland tree inventory; the natural monument's own position agrees within 35 m",
+  "verify_notes": "Register LstE.842982t1, 846 cm, May 2001. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "herrestad",
+  "id": "hrr_001",
+  "name": "The Great Oak of Röd",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 778,
+  "height_m": null,
+  "location": {
+   "address": "Röd, Herrestad, Uddevalla",
+   "latitude": 58.368251,
+   "longitude": 11.839413,
+   "neighbourhood": "Herrestad"
+  },
+  "story": "Seven metres and 78 centimetres round, this oak stands in the wood behind the houses of Röd. It has been protected since 1945, and the county found it healthy in 2005.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.78 metres round, far thicker than the trees around it. It stands in the wood at Röd, about 30 metres from the nearest road.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2040188",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "In the wood beside the houses of Röd. In Sweden you may walk through the woods freely; stay out of the gardens.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstO.27, Länsstyrelsen Västra Götaland tree inventory; the natural monument's own position agrees within 35 m",
+  "verify_notes": "Register LstO.27, 778 cm, September 2005. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "arnas",
+  "id": "rns_001",
+  "name": "The Great Oak of Årnäs",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 745,
+  "height_m": null,
+  "location": {
+   "address": "Årnäs, Götene",
+   "latitude": 58.669954,
+   "longitude": 13.590521,
+   "neighbourhood": "Årnäs"
+  },
+  "story": "This oak stands among tall trees at Årnäs, in the woods along lake Vänern. It is 7.45 metres round, was healthy in 2007 and has been protected since 1958.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.45 metres round, far thicker than the trees around it. It stands among taller, thinner trees, about nine metres from the small road.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2040299",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "In Sweden you may walk through the woods freely. Leave the car at the public road.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstO.36, Länsstyrelsen Västra Götaland tree inventory; the natural monument's own position agrees within 35 m",
+  "verify_notes": "Register LstO.36, 745 cm, November 2007. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "byhult",
+  "id": "byu_001",
+  "name": "The Great Oak of Byhult",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 720,
+  "height_m": null,
+  "location": {
+   "address": "Karlsnäs, Byhult, Värnamo",
+   "latitude": 57.298067,
+   "longitude": 14.326212,
+   "neighbourhood": "Byhult"
+  },
+  "story": "This oak was protected in 1951, and the county found it healthy when it came by in February 2014. The trunk is 7.2 metres round. It stands in a leafy wood at Karlsnäs.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.20 metres round, far thicker than the trees around it. It stands in the wood at Karlsnäs, about 90 metres from the path.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2003536",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "In Sweden you may walk through the woods freely. Leave the car at the public road.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstF.107828, Länsstyrelsen Jönköping tree inventory; the natural monument's own position agrees within 35 m",
+  "verify_notes": "Register LstF.107828, 720 cm, February 2014. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "ormanas",
+  "id": "omn_001",
+  "name": "The Oak of Lillasäte",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 714,
+  "height_m": null,
+  "location": {
+   "address": "Lillasäte, Ormanäs, Höör",
+   "latitude": 55.927908,
+   "longitude": 13.477505,
+   "neighbourhood": "Ormanäs"
+  },
+  "story": "You have to look for this one. The oak of Lillasäte stands deep in a leafy wood, and we found no path that leads to it. The trunk is 7.14 metres round, and it has been protected since 1954.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.14 metres round, far thicker than the trees around it. It stands inside the leafy wood, away from any path.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2012412",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "In Sweden you may walk through the woods freely. Leave the car at the public road. We found no path to the tree on the map.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstM.52663, Länsstyrelsen Skåne tree inventory; the natural monument's own position agrees within 35 m",
+  "verify_notes": "Register LstM.52663, 714 cm, 2004. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "trastena",
+  "id": "trz_001",
+  "name": "The Great Oak of Trästena",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 705,
+  "height_m": null,
+  "location": {
+   "address": "road 2966, Trästena, Töreboda",
+   "latitude": 58.648089,
+   "longitude": 13.996545,
+   "neighbourhood": "Trästena"
+  },
+  "story": "This oak stands in the wood beside road 2966. It is 7.05 metres round, was healthy in 2005 and has been protected since 1958.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.05 metres round, far thicker than the trees around it. It stands in the wood, about 75 metres from road 2966.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/97d7c820-f382-458c-aeb8-89ca6a519f34",
+   "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  ],
+  "official_register": {
+   "name": "Swedish natural monument 2040296",
+   "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+  },
+  "access": "In Sweden you may walk through the woods freely. Leave the car at the public road.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstO.163, Länsstyrelsen Västra Götaland tree inventory; the natural monument's own position agrees within 35 m",
+  "verify_notes": "Register LstO.163, 705 cm, July 2005. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "herrevadskloster",
+  "id": "hvk_001",
+  "name": "The Great Oak of Herrevadskloster",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 870,
+  "height_m": null,
+  "location": {
+   "address": "Herrevadskloster nature reserve, Klippan",
+   "latitude": 56.093309,
+   "longitude": 13.246398,
+   "neighbourhood": "Herrevadskloster"
+  },
+  "story": "The county has measured 850 old trees around the former monastery of Herrevad, and this oak, 8.7 metres round, is the thickest we found on its list. Do not mix it up with the famous Snapphaneeken. That oak, where partisans were hanged in the 1670s, died and is now a stump beside the road to Broröd.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.70 metres round, far thicker than the trees around it. It stands in the wooded pasture, about 100 metres from the path.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/klippan/herrevadskloster.html"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Skåne tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+  },
+  "access": "Free, in the Herrevadskloster nature reserve, with marked trails and a car park. Hundreds of cows graze here, so give them room.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstM.36113, Länsstyrelsen Skåne tree inventory",
+  "verify_notes": "Register LstM.36113, 870 cm, January 2008. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "hallands-vadero",
+  "id": "hva_001",
+  "name": "The Great Oak of Hallands Väderö",
+  "species": "Pedunculate Oak (Quercus robur)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 790,
+  "height_m": null,
+  "location": {
+   "address": "Hallands Väderö nature reserve, Båstad",
+   "latitude": 56.446517,
+   "longitude": 12.557184,
+   "neighbourhood": "Hallands Väderö"
+  },
+  "story": "You need a boat for this oak. It grows on Hallands Väderö, an island three kilometres long off Torekov, and it is 7.9 metres round. Animals have grazed the island since ancient times, and its old trees are home to rare beetles and lichens.",
+  "how_to_recognise": "You can recognise it by the trunk, 7.90 metres round, far thicker than the trees around it. It stands in the wood, about 100 metres from the marked paths.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+   "https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/bastad/hallands-vadero.html"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Skåne tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934"
+  },
+  "access": "Boats sail from Torekov and Båstad in summer; at other times you have to book one. Keep dogs on a lead and stay out of the seal and bird areas.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstM.26551, Länsstyrelsen Skåne tree inventory",
+  "verify_notes": "Register LstM.26551, 790 cm, 2005 or 2006. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
+ },
+ {
+  "slug": "vastra-harg",
+  "id": "vhg_001",
+  "name": "The Great Lime of Västra Harg",
+  "species": "Lime (Tilia sp.)",
+  "age_estimate": "not documented",
+  "age_min": null,
+  "age_max": null,
+  "age_basis": null,
+  "girth_cm": 610,
+  "height_m": null,
+  "location": {
+   "address": "Västra Hargs lövskogar nature reserve, Mjölby",
+   "latitude": 58.245208,
+   "longitude": 15.269466,
+   "neighbourhood": "Västra Harg"
+  },
+  "story": "This lime tree is 6.1 metres round, far more than most limes in the county's list. It was healthy in 2001. A maple of 4.6 metres round, just as rare a size for a maple, stands about 130 metres away in the same reserve.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.10 metres round, far thicker than the trees around it. It stands at the edge of the wood, close to the field.",
+  "verified_sources": [
+   "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+  ],
+  "official_register": {
+   "name": "Länsstyrelsen Östergötland tree inventory",
+   "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+  },
+  "access": "Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg.",
+  "location_precision": "approximate",
+  "pin_source": "register coordinate LstE.851344t2, Länsstyrelsen Östergötland tree inventory",
+  "verify_notes": "Register LstE.851344t2, 610 cm, April 2001. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found."
  }
 ]

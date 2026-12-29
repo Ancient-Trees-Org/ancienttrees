@@ -23,7 +23,16 @@
   "vtu_001": "De grote eik van Tunhem",
   "vsg_001": "De eik van Kumlaby",
   "bdn_001": "De grote iep van Baldersnäs",
-  "bhb_001": "De grote eik van Braheberg"
+  "bhb_001": "De grote eik van Braheberg",
+  "vds_001": "De grote eik van Bosgård",
+  "hrr_001": "De grote eik van Röd",
+  "rns_001": "De grote eik van Årnäs",
+  "byu_001": "De grote eik van Byhult",
+  "omn_001": "De eik van Lillasäte",
+  "trz_001": "De grote eik van Trästena",
+  "hvk_001": "De grote eik van Herrevadskloster",
+  "hva_001": "De grote eik van Hallands Väderö",
+  "vhg_001": "De grote linde van Västra Harg"
  },
  "de": {
   "hjo_001": "Die große Erle von Hjo",
@@ -49,7 +58,16 @@
   "vtu_001": "Die große Eiche von Tunhem",
   "vsg_001": "Die Eiche von Kumlaby",
   "bdn_001": "Die große Ulme von Baldersnäs",
-  "bhb_001": "Die große Eiche von Braheberg"
+  "bhb_001": "Die große Eiche von Braheberg",
+  "vds_001": "Die große Eiche von Bosgård",
+  "hrr_001": "Die große Eiche von Röd",
+  "rns_001": "Die große Eiche von Årnäs",
+  "byu_001": "Die große Eiche von Byhult",
+  "omn_001": "Die Eiche von Lillasäte",
+  "trz_001": "Die große Eiche von Trästena",
+  "hvk_001": "Die große Eiche von Herrevadskloster",
+  "hva_001": "Die große Eiche von Hallands Väderö",
+  "vhg_001": "Die große Linde von Västra Harg"
  },
  "fr": {
   "hjo_001": "Le grand aulne de Hjo",
@@ -75,7 +93,16 @@
   "vtu_001": "Le grand chêne de Tunhem",
   "vsg_001": "Le chêne de Kumlaby",
   "bdn_001": "Le grand orme de Baldersnäs",
-  "bhb_001": "Le grand chêne de Braheberg"
+  "bhb_001": "Le grand chêne de Braheberg",
+  "vds_001": "Le grand chêne de Bosgård",
+  "hrr_001": "Le grand chêne de Röd",
+  "rns_001": "Le grand chêne d'Årnäs",
+  "byu_001": "Le grand chêne de Byhult",
+  "omn_001": "Le chêne de Lillasäte",
+  "trz_001": "Le grand chêne de Trästena",
+  "hvk_001": "Le grand chêne de Herrevadskloster",
+  "hva_001": "Le grand chêne de Hallands Väderö",
+  "vhg_001": "Le grand tilleul de Västra Harg"
  },
  "es": {
   "hjo_001": "El gran aliso de Hjo",
@@ -101,7 +128,16 @@
   "vtu_001": "El gran roble de Tunhem",
   "vsg_001": "El roble de Kumlaby",
   "bdn_001": "El gran olmo de Baldersnäs",
-  "bhb_001": "El gran roble de Braheberg"
+  "bhb_001": "El gran roble de Braheberg",
+  "vds_001": "El gran roble de Bosgård",
+  "hrr_001": "El gran roble de Röd",
+  "rns_001": "El gran roble de Årnäs",
+  "byu_001": "El gran roble de Byhult",
+  "omn_001": "El roble de Lillasäte",
+  "trz_001": "El gran roble de Trästena",
+  "hvk_001": "El gran roble de Herrevadskloster",
+  "hva_001": "El gran roble de Hallands Väderö",
+  "vhg_001": "El gran tilo de Västra Harg"
  },
  "it": {
   "hjo_001": "Il grande ontano di Hjo",
@@ -127,7 +163,16 @@
   "vtu_001": "La grande quercia di Tunhem",
   "vsg_001": "La quercia di Kumlaby",
   "bdn_001": "Il grande olmo di Baldersnäs",
-  "bhb_001": "La grande quercia di Braheberg"
+  "bhb_001": "La grande quercia di Braheberg",
+  "vds_001": "La grande quercia di Bosgård",
+  "hrr_001": "La grande quercia di Röd",
+  "rns_001": "La grande quercia di Årnäs",
+  "byu_001": "La grande quercia di Byhult",
+  "omn_001": "La quercia di Lillasäte",
+  "trz_001": "La grande quercia di Trästena",
+  "hvk_001": "La grande quercia di Herrevadskloster",
+  "hva_001": "La grande quercia di Hallands Väderö",
+  "vhg_001": "Il grande tiglio di Västra Harg"
  },
  "pt": {
   "hjo_001": "O grande amieiro de Hjo",
@@ -153,7 +198,16 @@
   "vtu_001": "O grande carvalho de Tunhem",
   "vsg_001": "O carvalho de Kumlaby",
   "bdn_001": "O grande ulmeiro de Baldersnäs",
-  "bhb_001": "O grande carvalho de Braheberg"
+  "bhb_001": "O grande carvalho de Braheberg",
+  "vds_001": "O grande carvalho de Bosgård",
+  "hrr_001": "O grande carvalho de Röd",
+  "rns_001": "O grande carvalho de Årnäs",
+  "byu_001": "O grande carvalho de Byhult",
+  "omn_001": "O carvalho de Lillasäte",
+  "trz_001": "O grande carvalho de Trästena",
+  "hvk_001": "O grande carvalho de Herrevadskloster",
+  "hva_001": "O grande carvalho de Hallands Väderö",
+  "vhg_001": "A grande tília de Västra Harg"
  },
  "ja": {
   "hjo_001": "Hjoの大ハンノキ",
@@ -179,7 +233,16 @@
   "vtu_001": "Tunhemの大オーク",
   "vsg_001": "Kumlabyのオーク",
   "bdn_001": "Baldersnäsの大ニレ",
-  "bhb_001": "Brahebergの大オーク"
+  "bhb_001": "Brahebergの大オーク",
+  "vds_001": "Bosgårdの大オーク",
+  "hrr_001": "Rödの大オーク",
+  "rns_001": "Årnäsの大オーク",
+  "byu_001": "Byhultの大オーク",
+  "omn_001": "Lillasäteのオーク",
+  "trz_001": "Trästenaの大オーク",
+  "hvk_001": "Herrevadsklosterの大オーク",
+  "hva_001": "Hallands Väderöの大オーク",
+  "vhg_001": "Västra Hargの大シナノキ"
  },
  "ko": {
   "hjo_001": "Hjo의 큰 오리나무",
@@ -205,6 +268,15 @@
   "vtu_001": "Tunhem의 큰 참나무",
   "vsg_001": "Kumlaby의 참나무",
   "bdn_001": "Baldersnäs의 큰 느릅나무",
-  "bhb_001": "Braheberg의 큰 참나무"
+  "bhb_001": "Braheberg의 큰 참나무",
+  "vds_001": "Bosgård의 큰 참나무",
+  "hrr_001": "Röd의 큰 참나무",
+  "rns_001": "Årnäs의 큰 참나무",
+  "byu_001": "Byhult의 큰 참나무",
+  "omn_001": "Lillasäte의 참나무",
+  "trz_001": "Trästena의 큰 참나무",
+  "hvk_001": "Herrevadskloster의 큰 참나무",
+  "hva_001": "Hallands Väderö의 큰 참나무",
+  "vhg_001": "Västra Harg의 큰 피나무"
  }
 }

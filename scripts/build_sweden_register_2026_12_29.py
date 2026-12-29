@@ -1,4 +1,4 @@
-"""STAGED, NOT RUN: 24 Swedish trees out of the county registers, for data/cities/.
+"""STAGED, NOT RUN: 33 Swedish trees out of the county registers, for data/cities/.
 
     python3 scripts/build_sweden_register_2026_12_29.py [--check]
 
