@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "bsp_001",
+  "oldest_tree_id": "bsp_001",
+  "city": "Tjörneröd",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This beech has several stems and measures 7.74 metres round, taken together. It stands alone in a pasture, so the crown could spread to every side. The county made it a natural monument in 2019. It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. You can recognise it by its several stems and its wide, round crown. It stands alone in the middle of the pasture.",
+  "meta_description": "The Beech of Tjörneröd: This beech has several stems and measures 7.74 metres round, taken.",
+  "question_meta": "The remarkable tree we map in Tjörneröd: The Beech of Tjörneröd.",
+  "question_answer": "In Tjörneröd we map The Beech of Tjörneröd. Tjörneröd, Tomelilla, 7.74 metres round.",
+  "question_context": "The Beech of Tjörneröd was 7.74 metres round when it was measured in 2008. It has been a protected natural monument since 2019, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops. The nearest other trees on our map are The Wide Oak of Fulltofta in Fulltofta, about 33 km away in a straight line, and Bosjöklostereken (Thousand Year Oak) in Höör, about 38 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit The Beech of Tjörneröd?",
+      "a": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops."
+    },
+    {
+      "q": "How do you recognise The Beech of Tjörneröd?",
+      "a": "You can recognise it by its several stems and its wide, round crown. It stands alone in the middle of the pasture."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Beech of Tjörneröd was 7.74 metres round when it was measured in 2008."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "bsp_001",
+      "name": "The Beech of Tjörneröd",
+      "species": "European Beech (Fagus sylvatica)",
+      "age_estimate": "not documented",
+      "girth_cm": 774,
+      "location": {
+        "address": "Tjörneröd, Tomelilla",
+        "latitude": 55.68463,
+        "longitude": 14.01238,
+        "neighbourhood": "Tjörneröd"
+      },
+      "story": "This beech has several stems and measures 7.74 metres round, taken together. It stands alone in a pasture, so the crown could spread to every side. The county made it a natural monument in 2019.",
+      "how_to_recognise": "You can recognise it by its several stems and its wide, round crown. It stands alone in the middle of the pasture.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/33a8add0-5db3-4a97-be7d-9aee9e1c9934",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2051579",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands in a pasture. In Sweden you may walk there; close the gates and keep away from the animals and the crops.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstM.40816, Länsstyrelsen Skåne tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstM.40816, 774 cm, last visit 2008-05-07. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: One round, solitary crown lies exactly on the point. Protected by the county on 29 May 2019, so standing then. The girth covers all stems (2008).",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "hero_tree_id": "vhg_001",
+  "oldest_tree_id": "vhg_001",
+  "city": "Västra Harg",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This lime tree is 6.1 metres round, far more than most limes in the county's list. It was healthy in 2001. A maple of 4.6 metres round, just as rare a size for a maple, stands about 130 metres away in the same reserve. Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg. You can recognise it by the trunk, 6.10 metres round, far thicker than the trees around it. It stands at the edge of the wood, close to the field.",
+  "meta_description": "The Great Lime of Västra Harg, 6.10 metres round, on the map with its exact place, its story and how to get there.",
+  "question_meta": "The remarkable tree we map in Västra Harg: The Great Lime of Västra Harg.",
+  "question_answer": "In Västra Harg we map The Great Lime of Västra Harg, 6.10 metres round. It stands here: Västra Hargs lövskogar nature reserve, Mjölby.",
+  "question_context": "The Great Lime of Västra Harg was 6.10 metres round when the county measured it in April 2001. The nature reserve protects the whole area, this tree included. We have not found a more recent report on how it is doing. From the air you only see the roof of the wood, so nobody at a desk can tell. Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg. The nearest other trees on our map are The Great Ash of Västerlösa in Linköping, about 20 km away in a straight line, and The Great Oak of Bosgård in Väderstad, about 22 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. The pin is the surveyor's own point, so it can be a few metres off. We have no photograph yet, so if you go there, yours would be the first.",
+  "faq": [
+    {
+      "q": "Can you visit it?",
+      "a": "Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg."
+    },
+    {
+      "q": "How do you recognise The Great Lime of Västra Harg?",
+      "a": "You can recognise it by the trunk, 6.10 metres round, far thicker than the trees around it. It stands at the edge of the wood, close to the field."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "6.10 metres round, measured by the county in April 2001."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "vhg_001",
+      "name": "The Great Lime of Västra Harg",
+      "species": "Lime (Tilia sp.)",
+      "age_estimate": "not documented",
+      "girth_cm": 610,
+      "location": {
+        "address": "Västra Hargs lövskogar nature reserve, Mjölby",
+        "latitude": 58.245208,
+        "longitude": 15.269466,
+        "neighbourhood": "Västra Harg"
+      },
+      "story": "This lime tree is 6.1 metres round, far more than most limes in the county's list. It was healthy in 2001. A maple of 4.6 metres round, just as rare a size for a maple, stands about 130 metres away in the same reserve.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.10 metres round, far thicker than the trees around it. It stands at the edge of the wood, close to the field.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+      ],
+      "official_register": {
+        "name": "Länsstyrelsen Östergötland tree inventory",
+        "url": "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/f3d5ad74-6368-4ff0-8ddb-d5e98d5aecd4"
+      },
+      "access": "Free, in the Västra Hargs lövskogar nature reserve, near the running and ski track of Västra Harg.",
+      "location_precision": "approximate",
+      "pin_source": "register coordinate LstE.851344t2, Länsstyrelsen Östergötland tree inventory",
+      "verify_notes": "Register LstE.851344t2, 610 cm, April 2001. Stands in a wood, so an aerial photograph (looked at 2026-12-29) shows no single trunk. No later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

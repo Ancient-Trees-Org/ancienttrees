@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "fdy_001",
+  "oldest_tree_id": "fdy_001",
+  "city": "Fröderyd",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "This ash was protected in 1951 and still looked healthy when the county came by in January 2017. It is 5.45 metres round and stands across the road from the churchyard. It stands on open ground beside a public road, so you can always see it. You can recognise it by the trunk, 5.45 metres round. It stands beside the road, across from the churchyard wall.",
+  "meta_description": "The Ash of Fröderyd: This ash was protected in 1951 and still looked healthy when the county came by in January.",
+  "question_meta": "The remarkable tree we map in Fröderyd: The Ash of Fröderyd.",
+  "question_answer": "In Fröderyd we map The Ash of Fröderyd. Fröderydsvägen, by the church of Fröderyd, 5.45 metres round.",
+  "question_context": "The Ash of Fröderyd was 5.45 metres round when it was measured in 2017. It has been a protected natural monument since 1951, which in Sweden is a decision about this one tree and not about the ground around it. It stands on open ground beside a public road, so you can always see it. The nearest other trees on our map are Hjälmseryds lind in Nässjö, about 21 km away in a straight line, and The Eksjö Oak in Eksjö, about 39 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map. The girth is measured at chest height, or at the narrowest point below it. Sweden's right of public access lets you walk through fields and woods as long as you stay away from houses, gardens and growing crops.",
+  "faq": [
+    {
+      "q": "Can you visit The Ash of Fröderyd?",
+      "a": "It stands on open ground beside a public road, so you can always see it."
+    },
+    {
+      "q": "How do you recognise The Ash of Fröderyd?",
+      "a": "You can recognise it by the trunk, 5.45 metres round. It stands beside the road, across from the churchyard wall."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "The Ash of Fröderyd was 5.45 metres round when it was measured in 2017."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "fdy_001",
+      "name": "The Ash of Fröderyd",
+      "species": "European Ash (Fraxinus excelsior)",
+      "age_estimate": "not documented",
+      "girth_cm": 545,
+      "location": {
+        "address": "Fröderydsvägen, by the church of Fröderyd",
+        "latitude": 57.320948,
+        "longitude": 14.868192,
+        "neighbourhood": "Fröderydsvägen"
+      },
+      "story": "This ash was protected in 1951 and still looked healthy when the county came by in January 2017. It is 5.45 metres round and stands across the road from the churchyard.",
+      "how_to_recognise": "You can recognise it by the trunk, 5.45 metres round. It stands beside the road, across from the churchyard wall.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/251f9f84-e8b4-4e76-af39-1ccb19445a8f",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2003533",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands on open ground beside a public road, so you can always see it.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstF.121435, Länsstyrelsen Jönköping tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstF.121435, 545 cm, last visit 2017-01-16. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: One full green crown at the point. Healthy on 2017-01-16. Ash dieback is the risk.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}

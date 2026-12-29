@@ -1,0 +1,66 @@
+{
+  "hero_tree_id": "svj_001",
+  "oldest_tree_id": "svj_001",
+  "city": "Sävsjöström",
+  "country": "Sweden",
+  "status": "needs_curation",
+  "intro": "Kungseken, the King's Oak, stands beside the road at Sävsjöström. The trunk is 5.25 metres round and there is a hollow at its foot. It was protected in 1966. We have not found which king it is named after. It stands on open ground beside a public road, so you can always see it. You can recognise it by the hollow at the foot of the trunk, 5.25 metres round. It stands between road 930 and the open field.",
+  "meta_description": "Kungseken, Sävsjöström: Kungseken, the King's Oak, stands beside the road at.",
+  "question_meta": "The remarkable tree we map in Sävsjöström: Kungseken, Sävsjöström.",
+  "question_answer": "In Sävsjöström we map Kungseken, Sävsjöström. road 930, Sävsjöström, 5.25 metres round.",
+  "question_context": "Kungseken was 5.25 metres round when it was measured in 2009. It has been a protected natural monument since 1966, which in Sweden is a decision about this one tree and not about the ground around it. That measurement is some years old, so the trunk may be thicker by now. We have not found a more recent report on how it is doing. It stands on open ground beside a public road, so you can always see it. The nearest other trees on our map are The Ash of Fröderyd in Fröderyd, about 46 km away in a straight line, and The Oak of Urshult in Urshult, about 65 km. The position and the size come from the county board, whose surveyors went round measuring old and thick trees and noted how healthy each one looked. We compared the place with the aerial photographs of the Swedish mapping agency before putting it on the map.",
+  "faq": [
+    {
+      "q": "Can you visit Kungseken?",
+      "a": "It stands on open ground beside a public road, so you can always see it."
+    },
+    {
+      "q": "How do you recognise Kungseken?",
+      "a": "You can recognise it by the hollow at the foot of the trunk, 5.25 metres round. It stands between road 930 and the open field."
+    },
+    {
+      "q": "How thick is it?",
+      "a": "Kungseken was 5.25 metres round when it was measured in 2009."
+    },
+    {
+      "q": "How old is it?",
+      "a": "Nobody has published an age that we could find. If you know more, tell us."
+    }
+  ],
+  "trees": [
+    {
+      "id": "svj_001",
+      "name": "Kungseken, Sävsjöström",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "age_estimate": "not documented",
+      "girth_cm": 525,
+      "location": {
+        "address": "road 930, Sävsjöström",
+        "latitude": 57.013421,
+        "longitude": 15.388321,
+        "neighbourhood": "road 930"
+      },
+      "story": "Kungseken, the King's Oak, stands beside the road at Sävsjöström. The trunk is 5.25 metres round and there is a hollow at its foot. It was protected in 1966. We have not found which king it is named after.",
+      "how_to_recognise": "You can recognise it by the hollow at the foot of the trunk, 5.25 metres round. It stands between road 930 and the open field.",
+      "verified_sources": [
+        "https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/e7b410db-ab55-442c-8b4f-fc3c5281b412",
+        "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      ],
+      "official_register": {
+        "name": "Swedish natural monument 2004959",
+        "url": "https://geodata.naturvardsverket.se/nedladdning/naturvardsregistret/NM.zip"
+      },
+      "access": "It stands on open ground beside a public road, so you can always see it.",
+      "location_precision": "confirmed",
+      "pin_source": "register coordinate LstG.12242, Länsstyrelsen Kronoberg tree inventory, on one clear crown in Lantmäteriet's aerial photograph",
+      "verify_notes": "Register LstG.12242, 525 cm, last visit 2009-06-11. Aerial photograph of Lantmäteriet (undated), looked at on 2026-12-29: A single crown with its shadow stands at the point, between road and field. Alive in 2009, no later sign of life found.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "ai_generated"
+    }
+  ]
+}
