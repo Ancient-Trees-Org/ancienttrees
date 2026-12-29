@@ -87,6 +87,7 @@ const PUBLIC_CREDIT: Record<string, { name: string; attribution?: string; licenc
   "geneva-sitg-arbres-remarquables": { name: "Inventaire cantonal des arbres isolés, remarkable trees", attribution: "SITG / Ville de Genève", licence: "SITG open data terms (libre accès)" },
   "graz-naturdenkmale": { name: "Naturdenkmale in Graz", licence: "CC BY 4.0" },
   "hamburg-naturdenkmale": { name: "Naturdenkmale in Hamburg", attribution: "Freie und Hansestadt Hamburg, Behörde für Umwelt und Energie", licence: "Datenlizenz Deutschland Namensnennung 2.0" },
+  "hauts-de-seine-arbres-remarquables": { name: "Arbres remarquables, Hauts-de-Seine", attribution: "Département des Hauts-de-Seine, updated 28 September 2026", licence: "Licence Ouverte (Etalab)" },
   "hawaii-exceptional-trees": { name: "Exceptional Trees of Hawaii", attribution: "City and County of Honolulu, Department of Parks and Recreation", licence: "CC0 1.0" },
   "hobart-significant-trees": { name: "Significant Tree Register, Hobart", attribution: "City of Hobart", licence: "CC BY 4.0" },
   "hongkong-ovt": { name: "Register of Old and Valuable Trees and Stonewall Trees", licence: "DATA.GOV.HK Terms and Conditions of Use" },
