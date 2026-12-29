@@ -1,0 +1,143 @@
+{
+  "city": "Buyeo",
+  "country": "South Korea",
+  "status": "needs_curation",
+  "intro": "Buyeo was the last capital of Baekje, the kingdom that fell in 660, and its two great trees both have a link with it. A zelkova of about 400 years stands on the wall of Garimseong, a fortress from 501, with a view over four towns. Koreans call it the tree of love. The ginkgo of Juam-ri is about 1,000 years old, and by tradition it was planted in 538, when the capital moved here. Both are free to visit.",
+  "meta_description": "Old trees in Buyeo, South Korea: the zelkova on the fortress wall of Garimseong and the thousand-year ginkgo of Juam-ri.",
+  "hero_tree_id": "buy_001",
+  "oldest_tree_id": "buy_002",
+  "question_meta": "The oldest mapped tree in Buyeo, South Korea, is the ginkgo of Juam-ri, estimated at about 1,000 years.",
+  "question_answer": "The oldest tree we have mapped in Buyeo is the ginkgo of Juam-ri, estimated at about 1,000 years. By tradition it was planted even earlier, in 538.",
+  "question_context": "In 538 King Seong moved the capital of Baekje to Buyeo, and a minister named Maeng is said to have planted the ginkgo in that year. The heritage register stays with about 1,000 years. It is 23 metres tall and 8.6 metres round, and the village holds a rite for it each winter, in 2026 on 20 February. The zelkova of Garimseong is younger, about 400 years, and it is the one most people come for. It stands on its own on the south side of a fortress on the hill of Seongheungsan. Only the walls are left. You leave the car below and walk up in a few minutes. The tree is 22 metres tall, and from under it you look out over Nonsan, Ganggyeong, Iksan and Seocheon. Couples take their picture there, because one branch with its mirror image makes a heart. It became a natural monument in 2021. The two trees are about 16 kilometres apart, so you can see both in an afternoon by car.",
+  "faq": [
+    {
+      "q": "Why is it called the tree of love?",
+      "a": "Couples take photographs under it, and a branch together with its mirror image makes the shape of a heart."
+    },
+    {
+      "q": "How long is the walk to the Garimseong zelkova?",
+      "a": "A few minutes uphill from the car park below the fortress."
+    },
+    {
+      "q": "How old is the ginkgo of Juam-ri?",
+      "a": "About 1,000 years according to the national heritage register. The village tradition says it was planted in 538."
+    }
+  ],
+  "trees": [
+    {
+      "id": "buy_001",
+      "name": "The Garimseong Zelkova",
+      "species": "Saw-leaf Zelkova (Zelkova serrata)",
+      "age_estimate": "about 400 years",
+      "age_min": 400,
+      "age_max": 420,
+      "age_basis": "source",
+      "girth_cm": 540,
+      "height_m": 22,
+      "location": {
+        "address": "San 1-1 Gunsa-ri, Imcheon-myeon, Buyeo, South Chungcheong",
+        "latitude": 36.196143,
+        "longitude": 126.900263,
+        "neighbourhood": "Garimseong fortress"
+      },
+      "story": "This zelkova stands on a fortress wall that the kingdom of Baekje built in 501. Only the walls are left of Garimseong, high on the hill of Seongheungsan, and the tree grows by the old south gate.\n\nIt is about 400 years old, 22 metres tall and 5.4 metres round, with roots spread out over the bare ground. From under it you can see the towns of Nonsan, Ganggyeong, Iksan and Seocheon. Koreans know it as the tree of love, and couples come up to be photographed with it.",
+      "how_to_recognise": "You can recognise it from far off, a single wide crown on top of the fortress wall. It stands beside the south gate of Garimseong, with its roots spread over the bare ground.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405640000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 564 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405640000"
+      },
+      "access": "Free, always open. A short climb from the car park below the fortress.",
+      "location_precision": "confirmed",
+      "verify_notes": "Alive: News and 2026-09-04; Newsis 2025-05-08 on it as a photo spot. Crown visible on aerial imagery at the register point; Korean Wikipedia's point is for the fortress. The register estimates 400 years.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/buy_001-the-garimseong-zelkova.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405640000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021081216360800.jpg",
+        "status": "approved",
+        "width": 1569,
+        "height": 843,
+        "season_seen": "green"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/buy_001-the-garimseong-zelkova-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363405640000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021081216352200.jpg",
+          "status": "approved",
+          "width": 1600,
+          "height": 1067,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    },
+    {
+      "id": "buy_002",
+      "name": "The Juam-ri Ginkgo",
+      "species": "Ginkgo (Ginkgo biloba)",
+      "age_estimate": "about 1,000 years",
+      "age_min": 1000,
+      "age_max": 1500,
+      "age_basis": "source",
+      "girth_cm": 862,
+      "height_m": 23,
+      "location": {
+        "address": "148-1 Juam-ri, Naesan-myeon, Buyeo, South Chungcheong",
+        "latitude": 36.294116,
+        "longitude": 126.774627,
+        "neighbourhood": "Juam-ri"
+      },
+      "story": "Vines are said to have climbed this ginkgo three times, when Baekje fell, when Silla fell and when Goryeo fell. By tradition a minister named Maeng planted it in 538, the year Baekje moved its capital to Buyeo.\n\nAnother story is about an abbot who cut a big limb for a roof beam. He dropped dead and his temple went to ruin. When a plague came, only this village was spared, and people thanked the tree.\n\nThe heritage register puts it at about 1,000 years. It is 23 metres tall and 8.6 metres round, and the village still holds a rite here every winter.",
+      "how_to_recognise": "You can recognise it by the trunk, 8.6 metres round, under a crown that thins out toward the top. It stands behind the village of Juam-ri, next to a small pavilion.",
+      "verified_sources": [
+        "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403200000"
+      ],
+      "official_register": {
+        "name": "Natural Monument No. 320 (Korea Heritage Service)",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403200000"
+      },
+      "access": "Free, always open. Behind the village.",
+      "best_time": {
+        "months": [
+          11
+        ],
+        "kind": "autumn colour",
+        "label": "early November, when it turns gold"
+      },
+      "location_precision": "approximate",
+      "verify_notes": "Alive: village rite 2026-02-20 (Chungcheong Message); Balpum News 2026-10-08. The register estimates about 1,000 years; the tradition of 538 would make it older.",
+      "photo": {
+        "url": "https://ancienttrees.app/photos/buy_002-the-juam-ri-ginkgo.jpg",
+        "license": "KOGL Type 1",
+        "attribution": "Korea Heritage Service",
+        "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403200000",
+        "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/2021052017304900.jpg",
+        "status": "approved",
+        "width": 1600,
+        "height": 1067,
+        "season_seen": "turning"
+      },
+      "photos": [
+        {
+          "url": "https://ancienttrees.app/photos/buy_002-the-juam-ri-ginkgo-second.jpg",
+          "license": "KOGL Type 1",
+          "attribution": "Korea Heritage Service",
+          "attribution_url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363403200000",
+          "source_url": "https://www.khs.go.kr/unisearch/images/natural_monument/1630563.jpg",
+          "status": "approved",
+          "width": 750,
+          "height": 711,
+          "season_seen": "green"
+        }
+      ],
+      "curation_status": "flagged"
+    }
+  ]
+}
