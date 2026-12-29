@@ -174,7 +174,7 @@ class SpeciesSearchTest {
     // The feed said "The Old Oak of Old Hall Street" to a French phone while Discover
     // printed its French title (2026-12-29): the server sends a post's English one.
     @Test fun aFeedPostPrintsTheReadersOwnTitle() {
-        val row = """{"trees":[{"id":"x_1","name":"The Oak","titles":{"fr":"Le chêne"},"lat":1.0,"lng":2.0,"city":"X"}]}"""
+        val row = """{"version":"v1","count":1,"trees":[{"id":"a1","name":"The Oak","titles":{"fr":"Le chêne"},"species":"Oak","lat":52.1,"lng":5.2,"city":"Baarn","city_slug":"baarn","country":"Netherlands","story":"Old.","url":"/baarn/oak"}]}"""
         val oak = FeedParser.trees(row).rows.single()
         assertEquals("Le chêne", postTitle("The Oak", oak, "fr"))
         assertEquals("The Oak", postTitle("The Oak", oak, "ko"))
