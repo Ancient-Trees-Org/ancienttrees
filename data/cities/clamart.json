@@ -1,0 +1,64 @@
+{
+  "city": "Clamart",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The thickest oak we map in the forest of Meudon stands on the Clamart side. It is a sessile oak 6.30 metres round, 33 metres tall and 34 metres wide, and the department put it on its register for its age, though it does not say how old it is. The tree stands by the bridle path of the Fond de Bel-Ébat, close to the Route de Crouy. The forest is public and always open, and Paris is only a few kilometres away.",
+  "meta_description": "A sessile oak 6.30 metres round in the forest of Meudon at Clamart, a few kilometres from Paris. Free and always open.",
+  "question_meta": "A sessile oak 6.30 metres round in the forest of Meudon at Clamart, a few kilometres from Paris. Free and always open.",
+  "question_answer": "The tree to see in Clamart is the Sessile Oak of Bel-Ébat, 6.30 metres round, in the forest of Meudon. The register lists it for its age but gives no year.",
+  "question_context": "The register lists 89 entries in Clamart. Sessile oak is the most common species among them, followed by beech. The oak of Bel-Ébat is one of the few listed for its age. It stands in closed woodland by the bridle path, so look for the trunk and not for the crown.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How big is the oak?",
+      "a": "6.30 metres round and 33 metres tall in the department's survey of 2014."
+    },
+    {
+      "q": "How old is it?",
+      "a": "The register lists it for its age, without giving a year."
+    },
+    {
+      "q": "Is the forest free?",
+      "a": "Yes, it is a public forest and always open."
+    }
+  ],
+  "hero_tree_id": "cmf_001",
+  "oldest_tree_id": "cmf_001",
+  "trees": [
+    {
+      "id": "cmf_001",
+      "name": "The Sessile Oak of Bel-Ébat",
+      "species": "Sessile Oak (Quercus petraea)",
+      "age_estimate": "not documented",
+      "girth_cm": 630,
+      "height_m": 33,
+      "location": {
+        "address": "Route de Crouy, Forêt domaniale de Meudon, 92140 Clamart, France",
+        "latitude": 48.78988,
+        "longitude": 2.24029,
+        "neighbourhood": "Forêt de Meudon, Clamart side"
+      },
+      "story": "This oak is 6.30 metres round, thicker than the famous Chêne des Missions in the same forest. It is 33 metres tall and its crown is 34 metres wide. The department listed it for its age, without giving one.",
+      "how_to_recognise": "You can recognise it by the trunk, 6.30 metres round, far thicker than the trees near it. It stands by the bridle path of the Fond de Bel-Ébat, near the Route de Crouy.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 111",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public forest, open at all hours.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. The aerial photograph shows closed woodland, so the single crown cannot be told apart.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}

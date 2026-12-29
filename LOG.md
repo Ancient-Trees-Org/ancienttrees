@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-29 session: Hauts-de-Seine, 37 new trees beside Paris in the app
+
+- **In the app after the next deploy, no web pages.** From the department's open register of 1,127 trees: 37 in 20 towns, 19 of them new on the map (Sceaux, Meudon, Clamart, Rueil-Malmaison, Marnes-la-Coquette, Saint-Cloud, Sèvres, Suresnes, Boulogne-Billancourt, Garches, Issy, Asnières, Puteaux, Nanterre, Fontenay-aux-Roses, Châtillon, Le Plessis-Robinson, Vanves, Antony). Châtenay-Malabry goes from 3 to 11.
+- **The best**: Joséphine's Cedar of Marengo at Malmaison, the plane of Villeneuve-l'Étang with a crown 45 metres wide, and the Chêne des Missions in its ring of fake standing stones.
+- **Sign of life**: a crown at the point on the government's aerial photograph of August 2024. The register itself was measured in 2013 and 2014. Trees with no crown there were left out.
+- **Weak spots**: 14 pins are approximate, most in closed woodland. Four trees are named by genus only or against the register (cma_010 is a cedar of Lebanon by the museum, an Atlas cedar by the register). The Sèvres empress tree looks smaller from above than in 2013.
+- **Photographs**: one, the bamboo-leaved oak (CC BY-SA 4.0, looked at). The register has 639 more. Its licence covers them, but our own list of allowed licences does not name it, so none are used until Hidde says yes.
+- Left lying, with the reason: data/leads/_hauts-de-seine-register.json.
+
 ## 2026-12-29 session with Hidde: the Mac's disk was full again, because every worktree held its own 2 GB of photographs
 
 - Nothing changed for readers. 8 GB was free, with 41 worktrees each holding the same photographs. They now share that space with the main folder (`scripts/share_photos.py`), which gave back about 40 GB in two rounds without deleting anything. No photograph changed in any of the 19 worktrees of the first round.
@@ -321,7 +330,6 @@
 - **A photograph on the wrong tree, fixed:** the five Szustra Oaks in Warsaw wore the picture of the single oak 40 m further on. The camera position and the Polish monument list both say so. It moved to that oak, and the five have a new one of an oak with the monument plate.
 - **Still short:** Krakow is just under half; Poznan, Wroclaw and Gdansk are below it because the photographs of their trees are CC BY-SA 3.0, which we do not use. The list is in CURATION.md. The white poplar on plac Serkowskiego stays held on Hidde's doubt.
 - **Tool:** vendor_photos.py no longer stops the whole run when Wikimedia has no copy of a small photograph; it takes the original.
-
 
 ## 2026-12-29 session: no address in what the workflows print
 

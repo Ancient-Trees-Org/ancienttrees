@@ -1,0 +1,103 @@
+{
+  "city": "Suresnes",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "Suresnes lies on the hill across the Seine from the Bois de Boulogne, and it has the tallest tree in the department's register: a plane of 41 metres in the Parc du Château. Higher up, two oriental planes shade the graves of the American cemetery that President Wilson opened in 1919. One of them has a crown 41 metres wide, so Suresnes has 41 metres up and 41 metres across. Both places are free, and the cemetery looks out over Paris.",
+  "meta_description": "A plane 41 metres tall, the tallest in the department's register, and two wide planes in the American cemetery of Suresnes.",
+  "question_meta": "A plane 41 metres tall, the tallest in the department's register, and two wide planes in the American cemetery of Suresnes.",
+  "question_answer": "The oldest tree we map in Suresnes is the plane of the Parc du Château, planted around 1860. At 41 metres it is also the tallest tree in the department's register.",
+  "question_context": "The register lists 44 entries in Suresnes. The Parc du Château is what remains of the grounds of a château that was pulled down in 1986, and it opened as a town park in 1988. The American cemetery is on the slope of Mont Valérien and opens every day at 9:00, except 25 December and 1 January.\n\nThe department of Hauts-de-Seine keeps an open register of its remarkable trees, with 1,127 entries. Nearly all of them were measured in 2013 and 2014, so a trunk will have grown a little since. Each entry gives the species, the girth of the trunk, the height, the width of the crown and the reason it was chosen: its size, its age, its shape, its rarity or its history. A planting year is given only where the department has one. Trees in private gardens are left out. The positions were taken from aerial maps, so a point can be a few metres off the trunk. In September 2026 eleven trees and groups of trees in the department were given the national label Arbre remarquable de France.",
+  "faq": [
+    {
+      "q": "How tall is the plane in the Parc du Château?",
+      "a": "41 metres in the department's survey of 2014."
+    },
+    {
+      "q": "Can you visit the American cemetery?",
+      "a": "Yes, every day from 9:00 to 17:00, except 25 December and 1 January. It is free."
+    },
+    {
+      "q": "Is the Parc du Château free?",
+      "a": "Yes, it is a town park."
+    }
+  ],
+  "hero_tree_id": "sns_002",
+  "oldest_tree_id": "sns_002",
+  "trees": [
+    {
+      "id": "sns_001",
+      "name": "The Planes of the American Cemetery",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "age_estimate": "not documented",
+      "girth_cm": 420,
+      "height_m": 37,
+      "location": {
+        "address": "Suresnes American Cemetery, 123 Boulevard Washington, 92150 Suresnes, France",
+        "latitude": 48.87248,
+        "longitude": 2.218,
+        "neighbourhood": "Suresnes American Cemetery"
+      },
+      "story": "Two oriental planes, 37 and 36 metres tall, shade the white crosses of American soldiers of the First World War. President Wilson opened the cemetery on 30 May 1919, while he was in Paris for the peace talks. The larger crown is 41 metres wide.",
+      "how_to_recognise": "You can recognise them by their joined crowns above the rows of white crosses. They stand at the edge of the graves in the Suresnes American Cemetery.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_am%C3%A9ricain_de_Suresnes"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1361",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free. Open every day from 9:00 to 17:00, except 25 December and 1 January.",
+      "location_precision": "confirmed",
+      "pin_source": "The register point falls on the joined crowns of the two trees at the edge of the graves on the IGN aerial photograph of August 2024.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29. Register nos. 1361 and 1360, 4.20 and 4.15 m round.",
+      "age_min": null,
+      "age_max": null,
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    },
+    {
+      "id": "sns_002",
+      "name": "The Tall Plane of the Parc du Château",
+      "species": "London Plane (Platanus x acerifolia)",
+      "age_estimate": "planted around 1860, about 166 years old",
+      "age_min": 161,
+      "age_max": 171,
+      "age_basis": "source",
+      "girth_cm": 460,
+      "height_m": 41,
+      "location": {
+        "address": "Parc du Château, 92150 Suresnes, France",
+        "latitude": 48.86428,
+        "longitude": 2.22518,
+        "neighbourhood": "Parc du Château"
+      },
+      "story": "At 41 metres this is the tallest tree in the department's register. It was planted around 1860 in the grounds of a château that was pulled down in 1986. Two years later the town opened what was left of the grounds as a park.",
+      "how_to_recognise": "You can recognise it by its height, 41 metres, on a pale flaking trunk 4.60 metres round. It stands among other tall trees in the Parc du Château.",
+      "verified_sources": [
+        "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/",
+        "https://en.suresnes-tourisme.com/Local/suresnes/files/2493/FicheRando_Mont-Valerien.pdf"
+      ],
+      "official_register": {
+        "name": "Arbres remarquables, Département des Hauts-de-Seine, no. 1421",
+        "url": "https://opendata.hauts-de-seine.fr/explore/dataset/fr-229200506-arbres-remarquables/"
+      },
+      "access": "Free, in a public town park, open in daytime.",
+      "location_precision": "approximate",
+      "pin_source": "The department's register point, taken from an aerial map. Closed canopy on the IGN aerial photograph of August 2024, so the single crown cannot be told apart.",
+      "verify_notes": "Register survey of 2014. Crown visible on the IGN aerial photograph of August 2024, checked 2026-12-29.",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "curation_status": "flagged"
+    }
+  ]
+}
