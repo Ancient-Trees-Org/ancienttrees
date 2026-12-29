@@ -18062,6 +18062,14 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "verify+write",
+      "target": "haut-rhin-register",
+      "tokens": 400000,
+      "trees": 42,
+      "note": "An estimate by the session, summarised halfway, so there is no exact count. One small web-fetch agent (12.6k). About 9,500 a tree. The aerial check of about 100 points cost most."
+    },
+    {
+      "date": "2026-12-29",
       "kind": "verify+write+photo",
       "target": "latvia register",
       "tokens": 500000,

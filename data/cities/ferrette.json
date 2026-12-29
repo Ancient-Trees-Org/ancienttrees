@@ -1,0 +1,248 @@
+{
+  "city": "Ferrette",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The far south of Alsace, where the Jura begins, has oaks with stories. The Napoleon oak of Sondersdorf was hit by lightning twice in one year and is still alive. At Stetten the villagers spared an oak where witches were said to meet. A third, near the castle ruin of Morimont, is said to be over 500 years old. Around them grow a beech on the high pastures, a larch of 40 metres and a pear tree of 200 years, alone in the fields.",
+  "meta_description": "Old trees around Ferrette in the Alsatian Jura: the Napoleon oak of Sondersdorf, the witches' oak of Stetten and a pear tree of about 200 years.",
+  "question_meta": "The Napoleon oak of Sondersdorf and the oak of Morimont are both said to be around 500 years old. Nobody has proved it.",
+  "question_answer": "Two oaks compete for the title. The Napoleon oak of Sondersdorf is put at 400 to 500 years by the tourist office and at seven centuries by its own plaque. The oak of Morimont near Oberlarg is said to be more than 500.",
+  "question_context": "None of these ages has been proved, and for old oaks that is normal. The heart of the trunk is often gone, so there are no rings left to count. The figure for the Tafelbaum of Stetten, about 400 years, comes from the state's file on protected sites, which also tells the legend. The sizes of the other trees come from the survey of remarkable trees of the Haut-Rhin, made between 2006 and 2011. The Napoleon oak has a signposted walk from two villages, about two hours there and back, and it is the best one to start with. The oak of Morimont can be combined with the castle ruin. The path to the beech crosses private pastures where walkers are welcome on the marked route, so stay on it. The pear tree and the Tafelbaum stand at the edge of open fields. The pins of the oaks, the beech and the larch are approximate, because all of them stand in or against closed forest.",
+  "faq": [
+    {
+      "q": "How do you get to the Napoleon oak?",
+      "a": "Follow the blue triangles of the Club Vosgien from Sondersdorf or Raedersdorf. The walk takes about two hours."
+    },
+    {
+      "q": "What does Tafelbaum mean?",
+      "a": "Picture tree. The legend says the villagers of Stetten hung a picture of the Virgin on it."
+    },
+    {
+      "q": "How old is the pear tree of Muespach?",
+      "a": "About 200 years, by the county survey. It is 3.9 metres round."
+    }
+  ],
+  "hero_tree_id": "ftt_001",
+  "trees": [
+    {
+      "id": "ftt_001",
+      "name": "The Napoleon Oak of Sondersdorf",
+      "species": "Sessile Oak (Quercus petraea)",
+      "story": "Lightning struck the Napoleon oak twice in 1988, then came the storm of 1999 and the drought of 2003. It was once 25 metres high and is now about 12. The tourist office puts it at 400 or even 500 years, and the plaque at its foot claims seven centuries. Foresters already had it on their list of remarkable trees in 1912.",
+      "how_to_recognise": "You can recognise it by the huge, shortened trunk and the plaque at its foot. It stands at the edge of the wood, 580 metres up.",
+      "access": "Free, all year. Follow the blue triangles of the Club Vosgien from Sondersdorf or Raedersdorf.",
+      "location": {
+        "address": "Sondersdorf, France",
+        "latitude": 47.486702,
+        "longitude": 7.349021,
+        "neighbourhood": "Sondersdorf"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://www.sundgau-sud-alsace.fr/en/detail/332/1831/242010447/gros-chene-sondersdorf-sondersdorf/",
+        "https://www.visorando.com/randonnee-le-gros-chene-de-sondersdorf.html"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 400,
+      "age_max": 700,
+      "age_estimate": "400 to 500 years, or more",
+      "age_basis": "source",
+      "height_m": 12,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 118",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "ftt_002",
+      "name": "The Oak of Morimont",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "An oak said to be more than 500 years old stands in the forest near the ruined castle of Morimont, close to the Swiss border. The long-distance path GR 5 goes right past it.",
+      "how_to_recognise": "You can recognise it as by far the thickest oak along this path. It stands just below the path, on the right as you come from the Morimont farm.",
+      "access": "Free, on a marked footpath. Follow the yellow rectangles of the Club Vosgien from the Morimont farm.",
+      "location": {
+        "address": "Oberlarg, France",
+        "latitude": 47.439234,
+        "longitude": 7.214855,
+        "neighbourhood": "Oberlarg"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://fr.wikipedia.org/wiki/Liste_des_arbres_remarquables_de_France"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 500,
+      "age_max": 600,
+      "age_estimate": "said to be over 500 years",
+      "age_basis": "source",
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 124",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "ftt_003",
+      "name": "The Beech of Les Ebourbettes",
+      "species": "European Beech (Fagus sylvatica)",
+      "story": "On the high pastures of Les Ebourbettes, 710 metres up in the Alsatian Jura, stands a beech 5.63 metres round and 31 metres high. The farmers' pastures around it lie close to the Swiss border.",
+      "how_to_recognise": "You can recognise it by its thick trunk, 5.63 metres round, a few steps from the track through the pastures.",
+      "access": "Free, on foot from the D432 near Winkel. The track is private and walkers may use it, marked with yellow triangles.",
+      "location": {
+        "address": "Oberlarg, France",
+        "latitude": 47.444502,
+        "longitude": 7.241886,
+        "neighbourhood": "Oberlarg"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 563,
+      "height_m": 31.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 123",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "ftt_004",
+      "name": "The Great Larch of Durmenach",
+      "species": "European Larch (Larix decidua)",
+      "story": "Larches belong high in the Alps, and this one has done well for about 220 years in the low hills near Basel. It is 40 metres high and 3.9 metres round, and the forest path that leads to it is named after the larches.",
+      "how_to_recognise": "You can recognise it in winter, when it stands without needles, and by its trunk, 3.9 metres round. It stands about 15 minutes along the larch trail.",
+      "access": "Free, on a marked trail in the village forest.",
+      "location": {
+        "address": "Durmenach, France",
+        "latitude": 47.520877,
+        "longitude": 7.328432,
+        "neighbourhood": "Durmenach"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 220,
+      "age_max": 240,
+      "age_estimate": "about 220 years",
+      "age_basis": "source",
+      "girth_cm": 390,
+      "height_m": 40.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 116",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "ftt_005",
+      "name": "The Pear Tree of Muespach",
+      "species": "European Pear (Pyrus communis)",
+      "story": "Pear trees rarely get to be 200 years old, and hardly ever as big as this one. It is 3.9 metres round and 20 metres high, alone in the fields just north of Muespach.",
+      "how_to_recognise": "You can recognise it as the only tree beside the farm road, about 100 metres north of the village.",
+      "access": "Free to see from the farm road, which is also a cycle route.",
+      "location": {
+        "address": "Muespach, France",
+        "latitude": 47.557632,
+        "longitude": 7.374495,
+        "neighbourhood": "Muespach"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 200,
+      "age_max": 220,
+      "age_estimate": "about 200 years",
+      "age_basis": "source",
+      "girth_cm": 390,
+      "height_m": 20.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 115",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "ftt_006",
+      "name": "The Tafelbaum of Stetten",
+      "species": "Sessile Oak (Quercus petraea)",
+      "story": "The villagers of Stetten once came with axes to fell this oak. Witches were said to meet under it, and snow was still falling in April. The legend says they found the tree in full green leaf with the sun on it, so they left it standing and hung a picture of the Virgin on the trunk. Tafelbaum means picture tree. It is 5.7 metres round, about 400 years old and protected since 1937.",
+      "how_to_recognise": "You can recognise it by its thick trunk, 5.7 metres round, right on the border between the Grossholz wood and the open fields.",
+      "access": "Free, on foot along the edge of the fields outside Stetten.",
+      "location": {
+        "address": "Stetten, France",
+        "latitude": 47.620134,
+        "longitude": 7.407565,
+        "neighbourhood": "Stetten"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/68_drealgrandest_chenetafelbaum_web.pdf"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 380,
+      "age_max": 450,
+      "age_estimate": "about 400 years",
+      "age_basis": "source",
+      "girth_cm": 570,
+      "height_m": 26.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 108",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ]
+}

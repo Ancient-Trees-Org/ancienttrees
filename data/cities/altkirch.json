@@ -1,0 +1,138 @@
+{
+  "city": "Altkirch",
+  "country": "France",
+  "status": "needs_curation",
+  "intro": "The villages around Altkirch, in the hills of the Sundgau, each keep a tree worth stopping for. Hirtzbach has an oak in the castle park that is listed as a historic monument. In Saint-Ulrich the main road bends around an oak of about 220 years. The strangest of the three stands behind the football field of Tagsdorf, a willow cut back so often and for so long that it is 6.5 metres round and hardly taller than a person can reach.",
+  "meta_description": "Old trees around Altkirch in the Sundgau, Alsace: a listed oak in the park of Hirtzbach, a village oak and a pollard willow 6.5 metres round.",
+  "question_meta": "The oldest with an age on record is the pollard willow of Tagsdorf, about 250 years.",
+  "question_answer": "The oldest tree around Altkirch with an age on record is the pollard willow behind the football field of Tagsdorf, about 250 years. The village oak of Saint-Ulrich is about 220.",
+  "question_context": "Both ages are estimates from the survey of remarkable trees of the Haut-Rhin, the southern half of Alsace, made between 2006 and 2011. The part of the survey that is still online has no age for the oak of Hirtzbach, although that is the tree with the highest protection. The tourist office of the Sundgau says it is entered on the list of historic monuments. All three are easy to visit. The park of Hirtzbach is free and open every day from 9:00 to 19:00, and it also has ponds and one of the last ice houses of the region. The oak of Saint-Ulrich stands on the street in the middle of the village. For the willow you park at the football field of Tagsdorf and walk around behind it. In summer, with its shoots grown out, it looks like a bush from a distance, and in winter you see how thick the trunk really is. The pin in the park is approximate, because the crowns there grow into each other.",
+  "faq": [
+    {
+      "q": "Is the park of Hirtzbach free?",
+      "a": "Yes. It is open every day from 9:00 to 19:00."
+    },
+    {
+      "q": "Why is the willow of Tagsdorf so short?",
+      "a": "It is a pollard. People cut the branches back to the same height again and again, and the trunk grew thick instead of tall."
+    },
+    {
+      "q": "Where is the oak of Saint-Ulrich?",
+      "a": "At the junction in the middle of the village, beside the street."
+    }
+  ],
+  "hero_tree_id": "atk_003",
+  "trees": [
+    {
+      "id": "atk_001",
+      "name": "The Oak of Hirtzbach",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "The oak in the park of Hirtzbach is listed as a historic monument in its own right. The park was laid out as an English garden in the nineteenth century, opposite the castle, and has ponds and an ice house. The oak is 5.4 metres round and 31 metres high.",
+      "how_to_recognise": "You can recognise it as the thickest oak in the park, 5.4 metres round. It stands on the western side, towards the houses of the village.",
+      "access": "Free, in a park open every day from 9:00 to 19:00.",
+      "location": {
+        "address": "Hirtzbach, France",
+        "latitude": 47.597403,
+        "longitude": 7.222715,
+        "neighbourhood": "Hirtzbach"
+      },
+      "location_precision": "approximate",
+      "pin_source": "Register point. The aerial photograph does not show which crown it is, or the crown stands beside the point.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f",
+        "https://www.sundgau-sud-alsace.fr/en/detail/314/1721/242011744/le-parc-charles-de-reinach-hirtzbach/"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": null,
+      "age_max": null,
+      "girth_cm": 540,
+      "height_m": 31.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 112",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "atk_002",
+      "name": "The Oak of Saint-Ulrich",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "story": "The road through Saint-Ulrich bends around an oak of about 220 years. It is 4.1 metres round and 20 metres high, and its crown reaches over both sides of the junction.",
+      "how_to_recognise": "You can recognise it by its crown over the junction in the middle of the village.",
+      "access": "Free, beside the street.",
+      "location": {
+        "address": "Saint-Ulrich, France",
+        "latitude": 47.595902,
+        "longitude": 7.119179,
+        "neighbourhood": "Saint-Ulrich"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 220,
+      "age_max": 240,
+      "age_estimate": "about 220 years",
+      "age_basis": "source",
+      "girth_cm": 410,
+      "height_m": 20.0,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 113",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    },
+    {
+      "id": "atk_003",
+      "name": "The Pollard Willow of Tagsdorf",
+      "species": "White Willow (Salix alba)",
+      "story": "This willow is almost three times as round as it is high. For about 250 years people have cut it back to a stump of two and a half metres, and the trunk has swollen to 6.5 metres round.",
+      "how_to_recognise": "You can recognise it by the very short, fat trunk with thin shoots on top. It stands just behind the football field.",
+      "access": "Free, on foot from the car park of the football field.",
+      "location": {
+        "address": "Tagsdorf, France",
+        "latitude": 47.623361,
+        "longitude": 7.299,
+        "neighbourhood": "Tagsdorf"
+      },
+      "location_precision": "confirmed",
+      "pin_source": "Register point, checked on the IGN aerial photograph: one crown or group stands there.",
+      "verified_sources": [
+        "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      ],
+      "curation_status": "flagged",
+      "photo": {
+        "url": null,
+        "license": null,
+        "attribution": null,
+        "status": "missing"
+      },
+      "age_min": 250,
+      "age_max": 270,
+      "age_estimate": "about 250 years",
+      "age_basis": "source",
+      "girth_cm": 650,
+      "height_m": 2.5,
+      "official_register": {
+        "name": "Arbres remarquables du Haut-Rhin (Collectivité européenne d'Alsace, 2016), no. 107",
+        "url": "https://datalsace.maps.arcgis.com/apps/MapSeries/index.html?appid=914d66c8da30406990ab1497559f2c1f"
+      },
+      "verify_notes": "Alive: crown on the IGN aerial photograph, looked at 2026-12-29. Register survey 2006 to 2011, export of 2016-01-11."
+    }
+  ],
+  "oldest_tree_id": "atk_003"
+}

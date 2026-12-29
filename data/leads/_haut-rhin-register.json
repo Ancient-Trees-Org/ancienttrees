@@ -1,0 +1,144 @@
+{
+ "country": "France",
+ "note": "The survey of remarkable trees of the Haut-Rhin (data/registers/haut-rhin-arbres-remarquables.json), what the pick of 2026-12-29 left lying and why. The other rows are ordinary in size or have their sizes cut off in the open layer; nothing was found against them. The newer inventory on alsace.eu (/arbres-remarquables/) did not answer from here.",
+ "leads": [
+  {
+   "name": "Hêtre de pâturage, Sondernach",
+   "lat": 47.991478,
+   "lng": 7.048625,
+   "reason": "Register no. 39. Felled. The aerial photograph shows a pile of wood at the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chêne Voltaire, Luttenbach",
+   "lat": 48.033928,
+   "lng": 7.122293,
+   "reason": "Register no. 34. The register point lies in an empty field and no big crown stands near it. Voltaire stayed at Luttenbach in October 1753. Publish if somebody finds the tree. Looked at 2026-12-29."
+  },
+  {
+   "name": "Peuplier noir, Brunstatt",
+   "lat": 47.722568,
+   "lng": 7.319036,
+   "reason": "Register no. 90. Not visible at the register point on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilleuls à petites feuilles, Sentheim",
+   "lat": 47.755732,
+   "lng": 7.058595,
+   "reason": "Register no. 99. Not visible at the register point on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Poirier, Aspach-le-Bas",
+   "lat": 47.771536,
+   "lng": 7.154264,
+   "reason": "Register no. 79. Not visible at the register point on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platanes et marroniers, Ranspach-le-bas",
+   "lat": 47.587173,
+   "lng": 7.437213,
+   "reason": "Register no. 110. Not visible at the register point on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tilleul à grandes feuilles, Riquewihr",
+   "lat": 48.16523,
+   "lng": 7.29929,
+   "reason": "Register no. 11. Not visible at the register point on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Platane, Balgau",
+   "lat": 47.949834,
+   "lng": 7.492253,
+   "reason": "Register no. 48. Not visible at the register point on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Hêtre du Kirchberg, Kirchberg",
+   "lat": 47.784508,
+   "lng": 6.915037,
+   "reason": "Register no. 94. Broken, by our check. Looked at 2026-12-29."
+  },
+  {
+   "name": "Peuplier noir, Cernay",
+   "lat": 47.803168,
+   "lng": 7.160915,
+   "reason": "Register no. 77. The register gives 7 metres round, but the crown shows dead branches and stands some 20 metres from the point. Looked at 2026-12-29."
+  },
+  {
+   "name": "Grand Chêne, Ottmarsheim",
+   "lat": 47.792353,
+   "lng": 7.525941,
+   "reason": "Register no. 74. Enclosed in the container port, no public way in. Looked at 2026-12-29."
+  },
+  {
+   "name": "Tulipier de Virginie, Masevaux",
+   "lat": 47.773026,
+   "lng": 6.999593,
+   "reason": "Register no. 96. 4.8 metres round and 240 years, a fine tree. Whether the public may enter the grounds is not proven. Publish if they are open. Looked at 2026-12-29."
+  },
+  {
+   "name": "Séquoia, Guebwiller",
+   "lat": 47.904876,
+   "lng": 7.20323,
+   "reason": "Register no. 57. Park of the old teachers' college at Guebwiller (register rows 57 to 61). Whether the grounds are open to everyone is not proven. Publish if they are. Looked at 2026-12-29."
+  },
+  {
+   "name": "Sophora japonica, Bollwiller",
+   "lat": 47.8596,
+   "lng": 7.266983,
+   "reason": "Register no. 69. On the Baumann grave. Not seen on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Saule, Guevenatten",
+   "lat": 47.678994,
+   "lng": 7.076719,
+   "reason": "Register no. 102. 7.8 metres round, on a private pasture, crown reduced. Looked at 2026-12-29."
+  },
+  {
+   "name": "Chêne du Pfaffenloch, Lucelle",
+   "lat": 47.436139,
+   "lng": 7.26073,
+   "reason": "Register no. 127. 6.85 metres round, on private ground where permission is needed (hard rule 10). Looked at 2026-12-29."
+  },
+  {
+   "name": "Séquoia géant, Wintzenheim",
+   "lat": 48.062842,
+   "lng": 7.234196,
+   "reason": "Register no. 31. 8.1 metres round, inside the grounds of an institution. Looked at 2026-12-29."
+  },
+  {
+   "name": "Marronnier de l'Armistice, Bernwiller",
+   "lat": 47.691893,
+   "lng": 7.192942,
+   "reason": "Register no. 101. In a farmyard. Looked at 2026-12-29."
+  },
+  {
+   "name": "Thuya géant, Bouxwiller",
+   "lat": 47.505981,
+   "lng": 7.329512,
+   "reason": "Register no. 117. In the grounds of a rest home. Looked at 2026-12-29."
+  },
+  {
+   "name": "Thuya géant, Mulhouse",
+   "lat": 47.732822,
+   "lng": 7.348208,
+   "reason": "Register no. 86. Zoo of Mulhouse, paid entry (register rows 85 to 88). Which of the old trees still stand is not confirmed; the hazel is not on a newer list of the zoo. Looked at 2026-12-29."
+  },
+  {
+   "name": "Séquoia géant, Ribeauvillé",
+   "lat": 48.197154,
+   "lng": 7.314179,
+   "reason": "Register no. 6. In the garden of a care institution. Looked at 2026-12-29."
+  },
+  {
+   "name": "Hêtre pourpre, Masevaux",
+   "lat": 47.764636,
+   "lng": 6.986198,
+   "reason": "Register no. 95. Looks as if it is dying on the aerial photograph. Looked at 2026-12-29."
+  },
+  {
+   "name": "Saule blanc, Saint-Louis",
+   "lat": 47.624321,
+   "lng": 7.536166,
+   "reason": "Register no. 137. Dead in the register itself. Looked at 2026-12-29."
+  }
+ ]
+}
