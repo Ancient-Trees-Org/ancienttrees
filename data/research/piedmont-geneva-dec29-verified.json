@@ -1,0 +1,768 @@
+[
+ {
+  "id": "mrr_001",
+  "slug": "monteu-roero",
+  "name": "The Castagna Granda of Monteu Roero",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "estimated at about 400 years",
+  "age_min": 350,
+  "age_max": 450,
+  "age_basis": "source",
+  "girth_cm": 970,
+  "location": {
+   "address": "Sentiero della Castagna Granda, 12046 Monteu Roero (CN), Italy",
+   "latitude": 44.79301,
+   "longitude": 7.91747,
+   "neighbourhood": "Roero"
+  },
+  "story": "Monteu Roero named a whole walk after this chestnut. The Castagna Granda, the big chestnut, is 9.70 metres round in Piedmont's register of monumental trees and is estimated to be about 400 years old. It stands in a clearing among other old chestnuts, on a six-kilometre loop that starts at the village square.",
+  "how_to_recognise": "You can recognise it by the trunk, 9.70 metres round, far thicker than the old chestnuts around it. It stands in the clearing below Cascina Avaj, on the signposted Castagna Granda path.",
+  "access": "Free. On the signposted Castagna Granda path, a loop of about 6 km from Piazza Roma in Monteu Roero. The ground is privately owned.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://www.visitlmr.it/en/itineraries/outdoor-and-nature/trekking/roero/the-castagna-granda-path-monteu-roero"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point, the same as the OpenStreetMap tree node. The aerial photograph shows closed woodland, so the single crown cannot be told apart.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/F654/CN/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Register: owner private, but the tourist board sends walkers to it. Hiking sites give 10.50 m; the register figure is used.",
+  "height_m": 19
+ },
+ {
+  "id": "als_001",
+  "slug": "alessandria",
+  "name": "The Plane Tree of Napoleon",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "over 200 years",
+  "age_min": 200,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 760,
+  "location": {
+   "address": "Via Marengo, 15122 Alessandria, Italy",
+   "latitude": 44.90789,
+   "longitude": 8.64007,
+   "neighbourhood": "Marengo"
+  },
+  "story": "Napoleon planted this plane tree in 1800 to honour the men who fell at Marengo, or so the story goes. The battlefield is about 900 metres away. Another account makes it the last of an avenue between Alessandria and Marengo. It is 7.60 metres round and now stands hard against the guard rail of the main road.",
+  "how_to_recognise": "You can recognise it by its place: it stands right against the guard rail of Via Marengo, on the field side, with its crown hanging over the road. A plaque stands near it.",
+  "access": "Free, on the verge of a busy main road between Alessandria and Spinetta Marengo. Mind the traffic.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://fondoambiente.it/luoghi/albero-di-napoleone",
+   "https://luoghi.italianbotanicalheritage.com/en/napoleons-old-world-sycamore"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29. The FAI publishes the same position.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/A182/AL/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. The planting by Napoleon is a legend: 1800 in FAI, 1799 in Italian Botanical Heritage, which also calls it Platanus orientalis. The register has acerifolia.",
+  "height_m": 37
+ },
+ {
+  "id": "snr_001",
+  "slug": "santena",
+  "name": "L'Altare, the Plane Tree of Cavour",
+  "species": "London Plane (Platanus x acerifolia)",
+  "age_estimate": "over 260 years",
+  "age_min": 264,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 680,
+  "location": {
+   "address": "Parco Cavour, 10026 Santena (TO), Italy",
+   "latitude": 44.95064,
+   "longitude": 7.77644,
+   "neighbourhood": "Castello Cavour"
+  },
+  "story": "Camillo Cavour, the first prime minister of Italy, is said to have taken his coffee under this plane tree with friends and family. It stands in the park of his family's castle and is nicknamed L'altare, the altar. The sign beside it says it belonged to a group of trees already drawn on a plan of 1762. The trunk is 6.80 metres round and splits into three limbs, each the size of a large tree.",
+  "how_to_recognise": "You can recognise it by the three huge limbs that carry the crown, on a trunk 6.80 metres round. It stands at the edge of the castle park, near the street, with a sign that calls it L'altare.",
+  "access": "In the park of Castello Cavour, which is open to visitors. Check the park's opening hours.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://commons.wikimedia.org/wiki/File:Targa_di_presentazione_del_platano_di_Santena.jpg",
+   "https://commons.wikimedia.org/wiki/File:Platano_di_Cavour_a_Santena.jpg"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on the edge of one large crown on the Esri aerial photograph; the OpenStreetMap node Platano di Cavour is at the same spot.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/I327/TO/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Everything in the story is on the sign of the Region and IPLA at the tree, photographed 24 May 2026. A second plane in the same park is thicker (7.81 m, register 004/I327/TO/01) but has no story.",
+  "height_m": 40,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Platano_di_Cavour_a_Santena.jpg?width=1280",
+   "license": "CC BY-SA 4.0",
+   "attribution": "MadBob",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Platano_di_Cavour_a_Santena.jpg",
+   "status": "approved",
+   "width": 2304,
+   "height": 4096,
+   "season_seen": "green",
+   "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the named plane in leaf, trunk and limbs in view, May 2026"
+  }
+ },
+ {
+  "id": "mgz_001",
+  "slug": "mergozzo",
+  "name": "The Elm of Mergozzo",
+  "species": "Field Elm (Ulmus minor)",
+  "age_estimate": "over 400 years",
+  "age_min": 403,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 550,
+  "location": {
+   "address": "Lakefront square, 28802 Mergozzo (VB), Italy",
+   "latitude": 45.96037,
+   "longitude": 8.44893,
+   "neighbourhood": "Lago di Mergozzo"
+  },
+  "story": "This elm is already in a painting of 1623, the altarpiece of the Madonna of the Rosary in Mergozzo's parish church. The village consuls once met under its branches to run the village and to give justice. It is hollow now, 5.50 metres round, and it still stands on the square by the lake.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, 5.50 metres round. It stands at the entrance of the square on the lakefront.",
+  "access": "Free. On the public square by the lake.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://www.regione.piemonte.it/web/media/30571/download"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point on the lakefront square, the same as the OpenStreetMap node Olmo monumentale. The crown does not show clearly on the aerial photograph.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/F146/VB/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. The painting (Carolus Canis, 1623), the consuls and the hollow trunk are from the municipality of Mergozzo, on the Region's website.",
+  "height_m": 13
+ },
+ {
+  "id": "stx_001",
+  "slug": "stresa",
+  "name": "The Kashmir Cypress of Isola Madre",
+  "species": "Kashmir Cypress (Cupressus cashmeriana)",
+  "age_estimate": "said to be over 200 years",
+  "age_min": 200,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 450,
+  "location": {
+   "address": "Palazzo Borromeo gardens, Isola Madre, 28838 Stresa (VB), Italy",
+   "latitude": 45.91112,
+   "longitude": 8.5378,
+   "neighbourhood": "Isola Madre"
+  },
+  "story": "A whirlwind tore this cypress out of the ground one night in June 2006. Three cranes lifted it upright again, and the gardeners kept its roots wet and sprayed the crown while they worked. The tree weighs about 45 tonnes, by a report of that summer. It is still growing beside the palace on Isola Madre, held by steel cables.",
+  "how_to_recognise": "You can recognise it by the blue-grey foliage that hangs down like a curtain, and by the cables that hold it. It stands on the lawn beside the palace.",
+  "access": "Ticket for the palace and gardens of Isola Madre, reached by boat from Stresa. Check the opening dates before you go.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://www.montagna.tv/1979/stresa-salvato-il-cipresso-dellhimalaya/amp/",
+   "https://www.varesenews.it/2006/07/un-equipe-di-esperti-salvera-il-cipresso-centenario/251649/",
+   "https://commons.wikimedia.org/wiki/File:Cipresso_del_Cashmere_monumentale_(Stresa)_01.jpg"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 13 October 2025, 22 metres from the register point.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 004/I976/VB/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Age: register over 200 years, VareseNews 200 years, montagna.tv 18th century. Cables: photograph of 2019 titled Stabilising Cupressus cashmeriana, and visible in 2025.",
+  "height_m": 25,
+  "paid_entry": true,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cipresso_del_Cashmere_monumentale_(Stresa)_01.jpg?width=1280",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Ivan Ruggiero",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Cipresso_del_Cashmere_monumentale_(Stresa)_01.jpg",
+   "status": "approved",
+   "width": 3072,
+   "height": 4080,
+   "season_seen": "evergreen",
+   "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree beside the palace, 13 October 2025"
+  }
+ },
+ {
+  "id": "stx_002",
+  "slug": "stresa",
+  "name": "The Camphor Tree of Isola Bella",
+  "species": "Camphor Tree (Cinnamomum camphora)",
+  "age_estimate": "planted around 1820",
+  "age_min": 205,
+  "age_max": 208,
+  "age_basis": "source",
+  "girth_cm": 720,
+  "location": {
+   "address": "Palazzo Borromeo gardens, Isola Bella, 28838 Stresa (VB), Italy",
+   "latitude": 45.89548,
+   "longitude": 8.52722,
+   "neighbourhood": "Isola Bella"
+  },
+  "story": "The first terrace you reach from the palace on Isola Bella is named after this tree, the Piano della Canfora. The camphor was planted around 1820. Its trunk is 7.20 metres round and its crown covers most of the terrace, just before the garden's great stone theatre.",
+  "how_to_recognise": "You can recognise it by its size: it is the giant on the first terrace after the palace, 7.20 metres round, with thick limbs that spread low and wide.",
+  "access": "Ticket for the palace and gardens of Isola Bella, reached by boat from Stresa. Check the opening dates before you go.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://www.museionline.info/musei/palazzo-borromeo-isola-bella"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/I976/VB/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Museionline gives 1820, OpenStreetMap 1819. The only Commons photograph found is CC BY-SA 3.0, which we do not use.",
+  "height_m": 30,
+  "paid_entry": true
+ },
+ {
+  "id": "mcs_001",
+  "slug": "moncenisio",
+  "name": "The Ash of Moncenisio",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "said to be about 400 years",
+  "age_min": 350,
+  "age_max": 425,
+  "age_basis": "source",
+  "girth_cm": 570,
+  "location": {
+   "address": "Church square, 10050 Moncenisio (TO), Italy",
+   "latitude": 45.20528,
+   "longitude": 6.98231,
+   "neighbourhood": "Ferrera Cenisio"
+  },
+  "story": "Newly baptised babies were hung from a branch of this ash, out over the stream. A child who stayed up was worthy of Ferrera, as the village was called. One who fell would be carried down to Novalesa by the water. So the local tradition tells it. The ash stands between the church and the stream, 5.70 metres round, and is said to date from the building of the rectory about 400 years ago.",
+  "how_to_recognise": "You can recognise it by its place, in front of the parish church and beside the stream, and by a trunk 5.70 metres round under a crown only 11 metres high.",
+  "access": "Free. On the square in front of the parish church.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://www.valsusainfo.it/valcenischia/files/basic-html/page14.html",
+   "https://luoghi.italianbotanicalheritage.com/en/?p=34581"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/D553/TO/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Tradition from the Valcenischia guide; age from Italian Botanical Heritage (\"allegedly\").",
+  "height_m": 11
+ },
+ {
+  "id": "ccf_001",
+  "slug": "carcoforo",
+  "name": "The Frasso del Vote of Carcoforo",
+  "species": "European Ash (Fraxinus excelsior)",
+  "age_estimate": "over 200 years",
+  "age_min": 200,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 540,
+  "location": {
+   "address": "Path 122, 13026 Carcoforo (VC), Italy",
+   "latitude": 45.91073,
+   "longitude": 8.04931,
+   "neighbourhood": "Val Sesia"
+  },
+  "story": "Farmers used this ash as an account book. In winter each of them piled baskets of manure under it, away from the houses, and in spring took back exactly as many to spread on the fields higher up. A basket was a vota, and the tree became the Frasso del Vote. The trunk is 5.40 metres round and completely hollow.",
+  "how_to_recognise": "You can recognise it by the hollow trunk, 5.40 metres round. It stands on a grassy slope beside path 122, just above the last houses of Carcoforo.",
+  "access": "Free. Beside path 122, just outside the village towards I Glac.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://piemonteitalia.eu/it/natura/alberi-monumentali/frassino-di-carcoforo",
+   "https://commons.wikimedia.org/wiki/File:Carcoforo_Frasso_del_Vote.jpg"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken at the tree on 13 September 2020, 14 metres from the register point.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/B752/VC/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Story from Piemonte Italia. Owner: the municipality.",
+  "height_m": 21,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carcoforo_Frasso_del_Vote.jpg?width=1280",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Francoerbi",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Carcoforo_Frasso_del_Vote.jpg",
+   "status": "approved",
+   "width": 3447,
+   "height": 4398,
+   "season_seen": "green",
+   "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree in leaf on its slope, hollow trunk in view, September 2020"
+  }
+ },
+ {
+  "id": "pzp_001",
+  "slug": "pietraporzio",
+  "name": "Lou Merze Gros, the Big Larch",
+  "species": "European Larch (Larix decidua)",
+  "age_estimate": "estimated at about 650 years",
+  "age_min": 600,
+  "age_max": 700,
+  "age_basis": "source",
+  "girth_cm": 660,
+  "location": {
+   "address": "Vallone del Piz, 12010 Pietraporzio (CN), Italy",
+   "latitude": 44.30794,
+   "longitude": 6.99902,
+   "neighbourhood": "Valle Stura"
+  },
+  "story": "People in this valley steered by this larch when fog came down on the mountain. It grows alone at almost 2,000 metres, 6.60 metres round, and is estimated to be at least 650 years old. Its name, Lou Merze Gros, means the big larch. Alpine soldiers of the Dronero battalion fixed a stone plaque to it in 1936.",
+  "how_to_recognise": "You can recognise it by the wooden sign with its name and the plaque of 1936 on the trunk, which splits into three about three metres up. It stands right beside the track to Rifugio Zanotti.",
+  "access": "Free. A mountain walk from Pian della Regina along the track to Rifugio Zanotti. Snow in winter.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://piemonteitalia.eu/it/natura/alberi-monumentali/larice-di-pietraporzio",
+   "https://luoghi.italianbotanicalheritage.com/en/?p=34732"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls beside the track, 6 metres from one free-standing crown on the Esri aerial photograph.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/G625/CN/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Age is an estimate by IPLA, the regional tree institute, from size and site. Some decay, pruned by IPLA.",
+  "height_m": 23,
+  "best_time": {
+   "months": [
+    10
+   ],
+   "kind": "autumn colour",
+   "label": "October, when the larch turns gold"
+  }
+ },
+ {
+  "id": "dmn_001",
+  "slug": "demonte",
+  "name": "The Elm of Bergemolo",
+  "species": "Wych Elm (Ulmus glabra)",
+  "age_estimate": "about 400 years, by tradition",
+  "age_min": 350,
+  "age_max": 410,
+  "age_basis": "source",
+  "girth_cm": 625,
+  "location": {
+   "address": "Chapel of San Michele, Bergemolo, 12014 Demonte (CN), Italy",
+   "latitude": 44.29547,
+   "longitude": 7.28551,
+   "neighbourhood": "Bergemolo"
+  },
+  "story": "This elm was going to be felled until one of the three families who owned it refused. It grows by the little chapel of San Michele in Bergemolo and is said to have been planted in 1620, the year the chapel was built. Local legend prefers Napoleon. The trunk is 6.25 metres round and has lost one of its three main limbs.",
+  "how_to_recognise": "You can recognise it by the trunk, 6.25 metres round, with a cavity where one of the three main limbs broke away. It stands beside the chapel of San Michele.",
+  "access": "Free, beside the chapel. A narrow, steep road leads up from Demonte.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://luoghi.italianbotanicalheritage.com/en/bergemolo-scotch-elm",
+   "https://piemonteitalia.eu/en/node/278440"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point, the same as the OpenStreetMap node. The aerial photograph shows a crown there beside a building, and a larger one about 25 metres south, so the pin stays approximate.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/D271/CN/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Which of the two crowns is the elm is not settled. The register now has it as public property. Piemonte Italia calls it a white elm and prints an impossible girth of 26 metres; the register figure is used."
+ },
+ {
+  "id": "vnd_001",
+  "slug": "vinadio",
+  "name": "The Larch of Rio Freddo",
+  "species": "European Larch (Larix decidua)",
+  "age_estimate": "over 200 years",
+  "age_min": 200,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 563,
+  "location": {
+   "address": "Vallone di Rio Freddo, 12010 Vinadio (CN), Italy",
+   "latitude": 44.21811,
+   "longitude": 7.18013,
+   "neighbourhood": "Rifugio Malinvern"
+  },
+  "story": "Snow has broken this larch for centuries. The top is gone, the trunk is full of holes and the branches have snapped off short, but it is still alive at about 2,000 metres. It is 5.63 metres round, and thought to be about as old as the giant larch of Pietraporzio, in the same mountains.",
+  "how_to_recognise": "You can recognise it by the missing top, the holes in the trunk and the sparse, broken branches. Coming up from Rifugio Malinvern it stands on the left of the path after about 20 minutes.",
+  "access": "Free. On the path from Rifugio Malinvern to the Orgials lakes, about 20 minutes on foot from the hut. Snow in winter.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://piemonteitalia.eu/it/natura/alberi-monumentali/larice-del-vallone-di-rio-freddo-vinadio"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point. Cloud covers part of the aerial photograph here, so the crown could not be checked.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/M055/CN/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Description, route and the comparison with Pietraporzio from Piemonte Italia. Owner: the municipality.",
+  "height_m": 22
+ },
+ {
+  "id": "pdl_001",
+  "slug": "piedimulera",
+  "name": "The Horse Chestnut of Cimamulera",
+  "species": "Horse Chestnut (Aesculus hippocastanum)",
+  "age_estimate": "around 150 years",
+  "age_min": 125,
+  "age_max": 175,
+  "age_basis": "source",
+  "girth_cm": 475,
+  "location": {
+   "address": "Church of Sant'Antonio Abate, Cimamulera, 28885 Piedimulera (VB), Italy",
+   "latitude": 46.02186,
+   "longitude": 8.24815,
+   "neighbourhood": "Cimamulera"
+  },
+  "story": "A guidebook of 1912 already showed this horse chestnut full-grown beside the church of Cimamulera, high above the Ossola valley. Nobody has ever cut its crown back and no storm has broken it. It is 4.75 metres round and 25 metres tall.",
+  "how_to_recognise": "You can recognise it by the full, round crown, 25 metres high. It stands beside the church of Sant'Antonio Abate, on the terrace above the valley.",
+  "access": "Free. Beside the church, on public ground.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://piemonteitalia.eu/it/natura/alberi-monumentali/ippocastano-di-cimamulera",
+   "https://commons.wikimedia.org/wiki/File:Cimamulera_Aesculus_hippocastanum.jpg"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "GPS of a photograph taken beside the church on 13 June 2022, 13 metres from the register point.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/G600/VB/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Planted probably in the second half of the 19th century, from old photographs and postcards (Piemonte Italia). Guidebook: D'Avino and Grossetti, La Valle Anzasca e il Monte Rosa, 1912.",
+  "height_m": 25,
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cimamulera_Aesculus_hippocastanum.jpg?width=1280",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Francoerbi",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Cimamulera_Aesculus_hippocastanum.jpg",
+   "status": "approved",
+   "width": 5472,
+   "height": 3648,
+   "season_seen": "green",
+   "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree in leaf beside the church, June 2022"
+  }
+ },
+ {
+  "id": "ggl_001",
+  "slug": "giaglione",
+  "name": "The Chestnut of the Giaglione Passion Play",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "over 200 years",
+  "age_min": 210,
+  "age_max": null,
+  "age_basis": "source",
+  "girth_cm": 810,
+  "location": {
+   "address": "Meadow north of the church of San Vincenzo, 10050 Giaglione (TO), Italy",
+   "latitude": 45.14246,
+   "longitude": 7.01476,
+   "neighbourhood": "Val di Susa"
+  },
+  "story": "Giaglione staged its passion play under this chestnut. The play lasted three days, the last one was in 1814, and in 1649 it is said to have drawn 15,000 people. The actors stayed on stage the whole time, sitting down when they were not in the scene. The tree stands in the meadow north of the church, 8.10 metres round.",
+  "how_to_recognise": "You can recognise it by its place, alone in the middle of the meadow north of the church, and by a trunk 8.10 metres round under a crown only 11 metres high.",
+  "access": "Free to visit, by the regional tourist site. It stands in a privately owned meadow, in plain view from the road.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://piemonteitalia.eu/it/natura/alberi-monumentali/castagno-di-giaglione"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the Esri aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/E009/TO/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Plays and figures from Piemonte Italia, which gives access as Libero and the owner as private. No source dates the tree itself.",
+  "height_m": 11
+ },
+ {
+  "id": "cro_001",
+  "slug": "crodo",
+  "name": "The Maria Bona Chestnut",
+  "species": "Sweet Chestnut (Castanea sativa)",
+  "age_estimate": "about 400 years",
+  "age_min": 350,
+  "age_max": 411,
+  "age_basis": "source",
+  "girth_cm": 870,
+  "location": {
+   "address": "Maglioggio, 28862 Crodo (VB), Italy",
+   "latitude": 46.23057,
+   "longitude": 8.3383,
+   "neighbourhood": "Valle Antigorio"
+  },
+  "story": "This chestnut has a name, Maria Bona, and nobody we have read explains who she was. The tree stands just outside the hamlet of Maglioggio, 8.70 metres round. It is estimated at 350 to 400 years.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.70 metres round. It stands just above the last houses of Maglioggio, at the edge of the wood.",
+  "access": "Free to see from the edge of the hamlet. The ground is privately owned.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://postcardfromossola.blogspot.com/2015/07",
+   "https://www.openstreetmap.org/#map=19/46.23073/8.33833"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point; the OpenStreetMap node Castagno Maria Bona, marked as an attraction, is 18 metres away. The crown runs into the wood on the aerial photograph.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 002/D177/VB/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. Age from a local blog of 2015 (350 to 400) and OpenStreetMap (400). An old mule track passes close by on OpenStreetMap.",
+  "height_m": 18
+ },
+ {
+  "id": "rsg_001",
+  "slug": "rima",
+  "name": "The Larch of Rima",
+  "species": "European Larch (Larix decidua)",
+  "age_estimate": "estimated at about 500 years",
+  "age_min": 450,
+  "age_max": 550,
+  "age_basis": "source",
+  "girth_cm": 550,
+  "location": {
+   "address": "Village entrance, Rima, 13029 Alto Sermenza (VC), Italy",
+   "latitude": 45.8844,
+   "longitude": 8.00035,
+   "neighbourhood": "Val Sermenza"
+  },
+  "story": "The Walser, settlers who crossed these mountains from the 14th century, are said to have laid out their villages in a square with a tree at each corner. By legend this larch is one of those corners. It is about 45 metres tall, and a print from the late 1700s already shows it as a big tree.",
+  "how_to_recognise": "You can recognise it by its height, about 45 metres, and its straight trunk. It stands on the left as you enter the village.",
+  "access": "View it from the road at the entrance of the village. It stands on private ground, so do not go in.",
+  "verified_sources": [
+   "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf",
+   "https://piemonteitalia.eu/it/natura/alberi-monumentali/larice-di-rima-san-giuseppe"
+  ],
+  "location_precision": "approximate",
+  "pin_source": "Register point at the entrance of Rima. The aerial photograph is too dark there to pick out the crown.",
+  "official_register": {
+   "name": "Elenco regionale degli alberi monumentali del Piemonte, 001/M389/VC/01",
+   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2026/30/attach/dda1610000550_10300.pdf"
+  },
+  "verify_notes": "Named in the Piedmont region's own list approved on 23 July 2026, which also takes off trees that died: the sign that it lives. View-only: Piemonte Italia says it is visible from outside the property. The text there says 40 m, its data sheet and the register 45 m. Age estimated at 500 years.",
+  "height_m": 45
+ },
+ {
+  "id": "gen_022",
+  "slug": "geneva",
+  "name": "The Atlas Cedar of Parc Trembley",
+  "species": "Atlas Cedar (Cedrus atlantica)",
+  "girth_cm": 597,
+  "height_m": 30,
+  "location": {
+   "address": "Parc Trembley, Avenue Trembley, 1209 Geneva, Switzerland",
+   "latitude": 46.220847,
+   "longitude": 6.122978,
+   "neighbourhood": "Petit-Saconnex"
+  },
+  "story": "An Atlas cedar thirty metres tall, alone on the lawn of Parc Trembley. The canton's tree survey calls it remarkable, measured it at almost six metres round in 2014 and put it at about 150 years old.",
+  "how_to_recognise": "You can recognise it by the wide, dark crown, about thirty metres high. It stands by itself on the lawn, on the inside of a bend in the path.",
+  "access": "Free. Public city park.",
+  "verified_sources": [
+   "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+   "https://www.openstreetmap.org/#map=19/46.22085/6.12298"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Inventaire cantonal des arbres isoles, tree 152604",
+   "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+  },
+  "verify_notes": "Canton of Geneva tree 152604, flagged remarkable, vitality Bon, surveyed 2014-01-29. Seen standing on swisstopo's aerial photograph. The planting date in the survey, 1 April 1864, is 150 years before the survey, so it is an estimate. The city writes of a famous cedar of Lebanon in this park; nothing says it is this tree, so the story leaves it out.",
+  "age_estimate": "about 160 years",
+  "age_min": 130,
+  "age_max": 190,
+  "age_basis": "source"
+ },
+ {
+  "id": "gen_023",
+  "slug": "geneva",
+  "name": "The Cedar by the Rose Garden of La Grange",
+  "species": "Atlas Cedar (Cedrus atlantica)",
+  "girth_cm": 600,
+  "height_m": 30,
+  "location": {
+   "address": "Parc La Grange, 1207 Geneva, Switzerland",
+   "latitude": 46.208309,
+   "longitude": 6.166951,
+   "neighbourhood": "Eaux-Vives"
+  },
+  "story": "This Atlas cedar rises thirty metres beside the rose garden of Parc La Grange. It is six metres round, thicker than the park's other great Atlas cedar, and the canton found it in good health in 2024.",
+  "how_to_recognise": "You can recognise it by its place, on the grass just east of the rose garden, and by a trunk six metres round.",
+  "access": "Free. Public city park.",
+  "verified_sources": [
+   "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+   "https://www.openstreetmap.org/#map=19/46.20831/6.16695"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Inventaire cantonal des arbres isoles, tree 220645",
+   "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+  },
+  "verify_notes": "Canton of Geneva tree 220645, flagged remarkable, vitality Bon, surveyed 2024-06-19. Seen standing on swisstopo's aerial photograph. No planting date. Compared with gen_021 (553 cm)."
+ },
+ {
+  "id": "gen_024",
+  "slug": "geneva",
+  "name": "The Walnut of Meinier",
+  "species": "Hybrid Walnut (Juglans x intermedia)",
+  "girth_cm": 647,
+  "height_m": 25,
+  "location": {
+   "address": "Route de Gy, 1252 Meinier, Switzerland",
+   "latitude": 46.246218,
+   "longitude": 6.234766,
+   "neighbourhood": "Meinier"
+  },
+  "story": "The crown of this walnut measures 113 metres around its edge. The tree was planted in 1863 and is a cross between the common walnut and the black walnut of North America. It is considered the oldest hybrid walnut in Switzerland. Such crosses are mostly grown for their wood.",
+  "how_to_recognise": "You can recognise it by the enormous low crown inside a round fence. It stands alone in the meadow beside the houses on the Route de Gy.",
+  "access": "Seen from the edge of the meadow, where a low fence keeps people off the roots.",
+  "verified_sources": [
+   "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+   "https://www.fibl.org/fileadmin/documents/shop/1758-la-noix.pdf",
+   "https://commons.wikimedia.org/wiki/File:Noyer_de_Meinier_2025.jpg"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Inventaire cantonal des arbres isoles, tree 118877",
+   "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+  },
+  "verify_notes": "Canton of Geneva tree 118877, flagged remarkable, vitality Bon, surveyed 2014-01-21. Seen standing on swisstopo's aerial photograph. Planting year, crown and rank from FiBL, La noix. FiBL gives 35 m of height, the canton 25 m. Who owns the meadow is not known; OpenStreetMap has the tree by name.",
+  "age_estimate": "planted in 1863",
+  "age_min": 163,
+  "age_max": 163,
+  "age_basis": "source",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noyer_de_Meinier_2025.jpg?width=1280",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Lafaze3",
+   "attribution_url": "https://commons.wikimedia.org/wiki/File:Noyer_de_Meinier_2025.jpg",
+   "status": "approved",
+   "width": 5712,
+   "height": 4284,
+   "season_seen": "green",
+   "note": "Viewed 2026-12-29 (Piedmont and Geneva session): the whole tree in leaf behind its fence, 4 May 2025"
+  }
+ },
+ {
+  "id": "gen_025",
+  "slug": "geneva",
+  "name": "The Cedar on Place Duchêne",
+  "species": "Atlas Cedar (Cedrus atlantica)",
+  "girth_cm": 635,
+  "height_m": 30,
+  "location": {
+   "address": "Place Duchêne, 1213 Onex, Switzerland",
+   "latitude": 46.182081,
+   "longitude": 6.101256,
+   "neighbourhood": "Onex"
+  },
+  "story": "The canton of Geneva marks 205 trees as remarkable, and this is the only one where the reason given is its size. The Atlas cedar is 6.35 metres round and its crown fills the space between the old village houses of Onex and the new buildings behind them.",
+  "how_to_recognise": "You can recognise it by its crown, which fills the whole space between the old houses and the modern buildings beside Place Duchêne.",
+  "access": "Free to see from Place Duchêne, a pedestrian square in the old village.",
+  "verified_sources": [
+   "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+   "https://www.openstreetmap.org/#map=19/46.18208/6.10126"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Inventaire cantonal des arbres isoles, tree 321108",
+   "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+  },
+  "verify_notes": "Canton of Geneva tree 321108, flagged remarkable, vitality Bon, surveyed 2016-02-03. Seen standing on swisstopo's aerial photograph. REMARQUABLE reads Dimension on this tree and Autre on the other 204. Exact ownership under the crown not checked."
+ },
+ {
+  "id": "gen_026",
+  "slug": "geneva",
+  "name": "The Cedar of Lebanon at Onex Town Hall",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "girth_cm": 578,
+  "height_m": 20,
+  "location": {
+   "address": "Parc de la Mairie, Chemin Charles-Borgeaud 27, 1213 Onex, Switzerland",
+   "latitude": 46.181418,
+   "longitude": 6.102189,
+   "neighbourhood": "Onex"
+  },
+  "story": "A cedar of Lebanon beside the town hall of Onex, 5.78 metres round and twenty metres high. The canton's survey put it at about 200 years old in 2016. The largest cedar in the village, on Place Duchêne, is a hundred metres away.",
+  "how_to_recognise": "You can recognise it by the broad, flat crown. It stands between the town hall and the gravel court in the park.",
+  "access": "Free. Public park beside the town hall.",
+  "verified_sources": [
+   "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+   "https://www.openstreetmap.org/#map=19/46.18142/6.10219"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Inventaire cantonal des arbres isoles, tree 27319",
+   "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+  },
+  "verify_notes": "Canton of Geneva tree 27319, flagged remarkable, vitality Bon, surveyed 2016-09-29. Seen standing on swisstopo's aerial photograph. Planting date in the survey, 1 January 1816, is 200 years before the survey, so it is an estimate.",
+  "age_estimate": "about 200 years",
+  "age_min": 170,
+  "age_max": 240,
+  "age_basis": "source"
+ },
+ {
+  "id": "gen_027",
+  "slug": "geneva",
+  "name": "The Blue Cedar of Parc des Délices",
+  "species": "Atlas Cedar (Cedrus atlantica 'Glauca')",
+  "girth_cm": 570,
+  "height_m": 27,
+  "location": {
+   "address": "Parc des Délices, Route de Colovrex 18, 1218 Le Grand-Saconnex, Switzerland",
+   "latitude": 46.235579,
+   "longitude": 6.126528,
+   "neighbourhood": "Le Grand-Saconnex"
+  },
+  "story": "A blue Atlas cedar behind the town hall of Le Grand-Saconnex, between the building and the playground of Parc des Délices. It is 5.70 metres round and 27 metres high, and the canton found it in good health in September 2025.",
+  "how_to_recognise": "You can recognise it by the blue-grey needles. It is the big cedar right behind the town hall; a second, smaller one stands nearer the playground.",
+  "access": "Free. Public park beside the town hall.",
+  "verified_sources": [
+   "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+   "https://www.openstreetmap.org/#map=19/46.23558/6.12653"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Inventaire cantonal des arbres isoles, tree 7457",
+   "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+  },
+  "verify_notes": "Canton of Geneva tree 7457, flagged remarkable, vitality Bon, surveyed 2025-09-29. Seen standing on swisstopo's aerial photograph. Park and town hall from OpenStreetMap."
+ },
+ {
+  "id": "gen_028",
+  "slug": "geneva",
+  "name": "The Great Cedar of Genthod",
+  "species": "Cedar of Lebanon (Cedrus libani)",
+  "girth_cm": 879,
+  "height_m": 29,
+  "location": {
+   "address": "Route du Saugy, 1294 Genthod, Switzerland",
+   "latitude": 46.261372,
+   "longitude": 6.157023,
+   "neighbourhood": "Genthod"
+  },
+  "story": "The footpath makes a loop around this cedar of Lebanon, between the vineyards of Genthod and Parc Lullin. It is 8.79 metres round, one of the thickest cedars in the canton's survey, and was put at about 200 years old.",
+  "how_to_recognise": "You can recognise it by the trunk, 8.79 metres round, right beside the Route du Saugy. The path bends around it, with vines on the other side of the road.",
+  "access": "Free. Beside the public road and a footpath.",
+  "verified_sources": [
+   "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0",
+   "https://www.openstreetmap.org/#map=19/46.26137/6.15702"
+  ],
+  "location_precision": "confirmed",
+  "pin_source": "The register point falls on one clear crown on the swisstopo aerial photograph, checked 2026-12-29.",
+  "official_register": {
+   "name": "Inventaire cantonal des arbres isoles, tree 50049",
+   "url": "https://vector.sitg.ge.ch/arcgis/rest/services/SIPV_ICA_ARBRE_ISOLE/FeatureServer/0"
+  },
+  "verify_notes": "Canton of Geneva tree 50049, flagged remarkable, vitality Bon, surveyed 2014-01-29. Seen standing on swisstopo's aerial photograph. Planting date in the survey, 1 January 1813, is about 200 years before the survey, so it is an estimate.",
+  "age_estimate": "about 200 years",
+  "age_min": 170,
+  "age_max": 240,
+  "age_basis": "source"
+ }
+]
