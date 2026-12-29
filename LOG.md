@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-29 session with Hidde: adding a tree says that we look into the rest, and that it is saved
+
+- **Both apps, in their next build** (a reader's questions through Hidde): while adding a tree it says "Fill in what you know. We'll look into the rest after you save." After Save the sheet says "Your tree is saved", with Done in green and Share grey. The tree's own page shows a green tick, "Saved in your trees. We're looking into it for the map.", and its Share button is grey too. All nine languages.
+- **Website:** the add-a-tree page and its thank-you say the same.
+- **Why a reader's Dubai tree waited twelve days:** on 17 December only its coordinate reached us, not the photograph. The judge took it for deleted by its sender and filed it. The photograph arrived today and the tree went live the same morning. Ten more app trees since 21 November are filed the same way, without a photograph.
+
 ## 2026-12-29 reader judge: a third signed tree at Stelle, and a twin-trunked red gum in Perth
 
 - **What changed in the product:** two readers' trees are live. Stelle now has three trees: a Douglas fir (sle_003) on the Waldlehrpfad Buchwedel, from the same reader as the beech and the cedar. Its trail sign reads "Douglasie 1897", the same year as the cedar's, and that sign gives its age (about 129 years). Perth has a river red gum in Brown's Lake Reserve, Bedford (per_015), which splits just above the ground into two great trunks. The reader measured it at about six metres round, and the page gives that figure as theirs. The park's name comes from OpenStreetMap.

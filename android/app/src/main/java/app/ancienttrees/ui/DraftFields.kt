@@ -70,7 +70,11 @@ fun DraftFields(
 ) {
     val brand = Brand.colors
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        if (!unsure) NameLine(typed, onTyped, madeUp, onPin)
+        if (!unsure) {
+            NameLine(typed, onTyped, madeUp, onPin)
+            // The fields are not homework (DraftFields.swift; Hidde, 2026-12-29).
+            Text(stringResource(R.string.ot_we_look), fontSize = 15.sp, color = brand.ink, modifier = Modifier.testTag("draft-we-look"))
+        }
         FormField(
             species.ifEmpty { stringResource(R.string.et_not_sure) }, {}, stringResource(R.string.cf_species),
             Modifier.fillMaxWidth().testTag("draft-species"), trailingIcon = Sym.ChevronRight, onClick = onSpecies,

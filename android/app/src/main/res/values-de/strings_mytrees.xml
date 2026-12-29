@@ -31,6 +31,7 @@
     <string name="ot_prompt_girth">Wie dick ist der Stamm rundherum?</string>
     <string name="ot_prompt_story">Was macht diesen Baum besonders?</string>
     <string name="ot_girth_hint">In Metern, auf Brusthöhe. Eine Umarmung sind etwa 1,5 m.</string>
+    <string name="ot_we_look">Trag ein, was du weißt. Dem Rest gehen wir nach, sobald du gespeichert hast.</string>
     <string name="ot_story_hint">Erscheint auf der Seite des Baums, mit deinem Profilnamen.</string>
     <string name="ot_save">Sichern</string>
     <string name="ot_more">Mehr</string>
@@ -47,7 +48,7 @@
     <string name="ot_approved_body">Du hast diesen Baum auf die Karte gebracht, damit alle ihn finden.</string>
     <!-- Pending: a tree you added that we have not looked at yet (Hidde, 2026-12-14). -->
     <string name="ot_pending">Ausstehend</string>
-    <string name="ot_added_next">Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so.</string>
+    <string name="ot_added_next">Wir gehen seiner Art, seinem Alter und seiner Geschichte nach. Ist er einen Umweg wert, zeigen wir ihn allen auf der Karte. In deinen Bäumen bleibt er so oder so.</string>
     <!-- Only in your trees: looked at, not on the map (Hidde, 2026-12-14). -->
     <string name="ot_only">Nur in deinen Bäumen</string>
     <string name="ot_only_body">Hier bleibt er für dich. Fügen andere ihn auch hinzu, kann er noch auf die Karte kommen.</string>
@@ -69,5 +70,5 @@
     <string name="mt_your_photos">Deine Fotos</string>
     <string name="mt_want_title">Speichere die Bäume, die du besuchen möchtest</string>
     <string name="mt_want_body">Tippe bei einem Baum auf das Lesezeichen, dann findest du ihn hier wieder.</string>
-    <string name="ot_looking">In deinen Bäumen. Wir schauen, ob er auf die Karte kommt.</string>
+    <string name="ot_looking">In deinen Bäumen gespeichert. Wir prüfen ihn für die Karte.</string>
 </resources>
