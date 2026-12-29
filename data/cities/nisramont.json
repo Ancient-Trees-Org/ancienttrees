@@ -17,11 +17,11 @@
       "a": "It was 5.33 metres round when Wallonia's register last measured it, in 1994."
     }
   ],
-  "hero_tree_id": "nsr_001",
-  "oldest_tree_id": "nsr_001",
+  "hero_tree_id": "nmx_001",
+  "oldest_tree_id": "nmx_001",
   "trees": [
     {
-      "id": "nsr_001",
+      "id": "nmx_001",
       "name": "The Beech of Nisramont",
       "species": "European Beech (Fagus sylvatica)",
       "girth_cm": 533,
