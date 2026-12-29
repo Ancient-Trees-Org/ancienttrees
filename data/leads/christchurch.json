@@ -59,6 +59,97 @@
       "latitude": null,
       "longitude": null,
       "reason": "These sites carry the bulk of the remaining 582 unresearched register rows (St James Park 67, Mona Vale 35, Abberley Park 33, Woodham Park 32, Sunnyside Heritage Garden 25, Dudley Street 24, Risingholme Park 17, etc). None were researched this pass; the brief specified the CENTRAL CITY cluster (Botanic Gardens / Avon riverbank / the historic squares / Barbadoes Cemetery / Godley Statue Reserve) as the priority for Christchurchs opening walk. These are candidates for a second Christchurch cluster (several, e.g. Mona Vale, are themselves historic estate gardens likely to be walkable clusters in their own right) in a future pass."
+    },
+    {
+      "name": "Six Wellingtonias of Archery Lawn, Botanic Gardens",
+      "species": "Giant Sequoia (Sequoiadendron giganteum)",
+      "latitude": -43.530882,
+      "longitude": 172.624051,
+      "reason": "2026-12-29 register run: CR/1112, 821 cm, 40.4 m in 2012; a row of six. Left out because chc_007 stands close by; good as an ensemble."
+    },
+    {
+      "name": "Incense cedar, Botanic Gardens",
+      "species": "Incense Cedar (Calocedrus decurrens)",
+      "latitude": -43.530098,
+      "longitude": 172.619845,
+      "reason": "2026-12-29 register run: CR/2179: 43.9 m and 378 cm; the council says 30 m and 612 cm. Too far apart to publish."
+    },
+    {
+      "name": "Cottonwood at Hagley Oval",
+      "species": "Eastern Cottonwood (Populus deltoides)",
+      "latitude": -43.535513,
+      "longitude": 172.618761,
+      "reason": "2026-12-29 register run: CR/1647: 654 cm, 32.4 m; the council's nearest poplar is 474 cm, 12 m away. Needs one measurement."
+    },
+    {
+      "name": "George Grey Oak, Riccarton House",
+      "species": "Pedunculate Oak (Quercus robur)",
+      "latitude": -43.526335,
+      "longitude": 172.598535,
+      "reason": "2026-12-29 register run: CR/0550, council 1245: planted around 1849, 358 cm. Would be older than chc_002, which the city page calls the oldest with a documented date; publish only together with that text."
+    },
+    {
+      "name": "Blue gum, Riccarton House",
+      "species": "Tasmanian Blue Gum (Eucalyptus globulus)",
+      "latitude": -43.52632,
+      "longitude": 172.597232,
+      "reason": "2026-12-29 register run: CR/0559, council 1285: 681 cm, 34 m. Surplus to the lime beside the house."
+    },
+    {
+      "name": "Hippocrates plane, by the hospital",
+      "species": "Oriental Plane (Platanus orientalis)",
+      "latitude": -43.532841,
+      "longitude": 172.6258,
+      "reason": "2026-12-29 register run: CR/2178: seed from Kos, planted 1981, 135 cm. A story, but a small young tree."
+    },
+    {
+      "name": "Silver lime, Botanic Gardens",
+      "species": "Silver Lime (Tilia tomentosa)",
+      "latitude": -43.528006,
+      "longitude": 172.619542,
+      "reason": "2026-12-29 register run: CR/1085: heavily reduced and in very poor condition in November 2025. Do not publish."
+    },
+    {
+      "name": "Deodar opposite the hotel, Governors Bay",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "latitude": -43.623492,
+      "longitude": 172.648462,
+      "reason": "2026-12-29 register run: CR/1271, council 135825: 537 cm, probably planted by T.H. Potts in the early 1860s. Public reserve; good next one for Lyttelton."
+    },
+    {
+      "name": "Cedar of St Paul's, Port Levy",
+      "species": "Himalayan Cedar (Cedrus deodara)",
+      "latitude": -43.664622,
+      "longitude": 172.81009,
+      "reason": "2026-12-29 register run: CR/2195: 577 cm, 35 m, one of a pair at the site of an early Anglican church. Surplus this time."
+    },
+    {
+      "name": "Hollow tōtara of Dawbers Road",
+      "species": "Tōtara (Podocarpus totara)",
+      "latitude": -43.756651,
+      "longitude": 173.025462,
+      "reason": "2026-12-29 register run: CR/2075: 880 cm, hollow, 500 years or more. The register calls it semi-private; whether it is visible from public road is not known."
+    },
+    {
+      "name": "Tōtara of Morice Scenic Reserve",
+      "species": "Tōtara (Podocarpus totara)",
+      "latitude": -43.722615,
+      "longitude": 172.832905,
+      "reason": "2026-12-29 register run: CR/1815: 651 cm, public reserve, but in dense bush without a track."
+    },
+    {
+      "name": "Kahikatea of Kaituna Valley Scenic Reserve",
+      "species": "Kahikatea (Dacrycarpus dacrydioides)",
+      "latitude": -43.743359,
+      "longitude": 172.687681,
+      "reason": "2026-12-29 register run: CR/2119: 416 cm, 33.6 m, on a track, last forest on the valley floor. Public; good next one."
+    },
+    {
+      "name": "Sequoias of Kinloch Estate and black poplar of Takamatua",
+      "species": "various",
+      "latitude": -43.79042,
+      "longitude": 172.796351,
+      "reason": "2026-12-29 register run: CR/2215 (1204 cm, 46.8 m), CR/2217, CR/2184 (1209 cm): larger than anything we list, all in private gardens."
     }
   ],
   "blocked": []
