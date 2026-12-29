@@ -27059,6 +27059,45 @@
    "seen": "2026-12-29",
    "judged": "2026-12-29",
    "published_as": "bournemouth/bmh_002"
+  },
+  {
+   "sighting_id": "52c65597-666d-40e0-b5e1-eaf68edd8a23",
+   "user_id": "p_81c58c51dd7f98c91361dc6c",
+   "mine": false,
+   "name": "Silver Fir in Le Haut-Bréda",
+   "unsure_among": null,
+   "species": "Silver Fir",
+   "age": "400",
+   "girth_cm": 549,
+   "girth_hugs": null,
+   "note": "",
+   "latitude": 45.3314078299417,
+   "longitude": 6.11550878470352,
+   "location_kind": "placed",
+   "near": null,
+   "taken_month": 12,
+   "photo": "p_81c58c51dd7f98c91361dc6c/52C65597-666D-40E0-B5E1-EAF68EDD8A23.jpg",
+   "sign_photo": null,
+   "sign_file": null,
+   "extra_files": [
+    "out/sightings/52c65597-666d-40e0-b5e1-eaf68edd8a23-extra-1.jpg",
+    "out/sightings/52c65597-666d-40e0-b5e1-eaf68edd8a23-extra-2.jpg",
+    "out/sightings/52c65597-666d-40e0-b5e1-eaf68edd8a23-extra-3.jpg"
+   ],
+   "extra_months": [
+    12,
+    12,
+    12
+   ],
+   "nearest_published_m": null,
+   "register": {
+    "verdict": "unlisted",
+    "why": "no register entry within 100 m: only this reader has said it is remarkable, so it needs the normal bar",
+    "nearest": []
+   },
+   "status": "lead",
+   "why": "added by a reader through the app; matches no tree we map. Verify to the normal bar before it gets a page.",
+   "seen": "2026-12-29"
   }
  ]
 }
