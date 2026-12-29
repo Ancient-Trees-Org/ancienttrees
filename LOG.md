@@ -9,6 +9,14 @@
 - **Weak spot**: signs of life. 8 of 33 have one from 2016 or later; the rest rest on an undated aerial photograph and an older visit. Photographs were not looked for (Wikimedia refused).
 - About 300k tokens, some 9k per tree.
 
+## 2026-12-29 session: which tree registers really need permission
+
+- **Nothing changed on the product.** Nine registers checked at the source, no tree chosen or published.
+- **Four are free after all**, so nobody is asked: Murcia (about 330 trees, printed in the law itself), Haut-Rhin (137, French law lets anyone use what a public body publishes; facts only, never its photographs), Recife (54) and Istria (64).
+- **Five need a yes**: Turkey, Peru, Quito, Exmoor and Dartmoor. **No mail has gone out.** One short mail each, signed Ancient Trees, is written and checked; the app's own safety check did not let the session mark them as approved by Hidde, so they wait for his yes.
+- Not read: Quito's own sites and Peru's open data portal, which refuse us.
+- Proof and addresses of the sources: OPEN_DATA_SURVEY.md, "Checked twice on 2026-12-29".
+
 ## 2026-12-29 session: Piedmont and Geneva, 22 new trees in the app
 
 - **In the app after the next deploy, no web pages** (Hidde saw the list first: "Zet ze live"). 15 trees in 14 places in Piedmont, new on the map: Monteu Roero, Alessandria, Santena, Mergozzo, Stresa (2), Moncenisio, Carcoforo, Pietraporzio, Demonte, Vinadio, Piedimulera, Giaglione, Crodo and Rima. Geneva goes from 21 to 28.
